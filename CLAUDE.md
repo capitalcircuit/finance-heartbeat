@@ -30,22 +30,46 @@ GitHub Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY/MM/
 `setup-local.sh` sets up a local run with the 4B model + cron. Local runs don't push.
 Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m bot --no-llm`
 
-## Status (2026-12-10)
-- First GitHub Actions run succeeded with the 14B model. The brief, screener (503 stocks), insiders and Congress (221 trades) all work.
-- **Site LIVE at https://capitalcircuit.org** (2026-12-10). Pages serves main:/docs, DNS points at GitHub's IPs, and HTTPS works on the bare domain.
-  www.capitalcircuit.org was still waiting for its certificate at launch. http→https redirect confirmed (301).
-- Work PC (WSL): Ollama install failed on missing zstd (now fixed in setup-local.sh). Local scheduling isn't finished.
-  The owner plans to continue from their home PC.
+## Status (end of 2026-12-10, work PC; owner continuing from home PC)
+- **Hosting is moving GitHub Pages → Cloudflare Pages.** Cloudflare account set up; nameservers at Porkbun switched to
+  annabel/ricardo.ns.cloudflare.com; DNSSEC off. Pages project **capitalcircuit** = https://capitalcircuit.pages.dev
+  (repo finance-heartbeat, branch main, output `docs`, no build command, watch paths `docs/*` + `functions/*`).
+  Custom domains capitalcircuit.org + www were added; at hand-off they showed "Initializing"/"Verifying" (waiting on the
+  nameserver switch). Always Use HTTPS is on. Verified: `capitalcircuit.pages.dev/api/chart?s=NVDA&r=1y` returns live data.
+- Live site content at hand-off was still the 3:37 PM ET build (old TradingView version). Queued bot runs rebuild docs/ with:
+  own charts, Funds tab, Markets heatmaps, the AI retry fix. Cloudflare redeploys automatically when the bot commits docs/.
+- AI brief was EMPTY on the first gpt-oss-20b runs (suspected: reasoning used up all tokens). Fix pushed (num_predict 12000,
+  retry with low reasoning, fallback qwen3 14B). **Check `data/llm_debug.json` after the next run** to confirm.
+- Bot runs take ~25-40 min each (20B model on CPU). Save step retries on push races (fixed after a lost save).
+- Work PC (WSL): local bot not set up (Ollama install needed zstd; fixed in setup-local.sh). Not needed now.
 - Separate repo `capitalcircuit/wsl-dotfiles` (private) holds the WSL/bash setup and desktop shortcut.
 
 ## Next steps
-1. Owner: tick "Enforce HTTPS" in Settings → Pages once it's available, then confirm www.capitalcircuit.org works.
-2. (done 2026-12-10) Pages + DNS.
-3. Make the dashboard an installable PWA (manifest + service worker + icons).
-4. Monetization plan: free dashboard plus a paid instant-alerts tier (Discord/Telegram via Whop/Patreon), a daily email
-   newsletter (Beehiiv), and broker affiliate links.
+1. Cloudflare dashboard → Workers & Pages → capitalcircuit → Custom domains: wait for both to show **Active**. If www stays
+   "Complete DNS setup", check that the domain overview shows Active (nameservers). Then confirm that https://capitalcircuit.org
+   returns `server: cloudflare` and that the stock pages draw charts (the /api/chart function only exists on Cloudflare).
+2. After step 1: delete `docs/CNAME` from the repo and turn GitHub Pages off (repo Settings → Pages → Source: None / Unpublish).
+3. Read `data/llm_debug.json`; if the brief is still empty, inspect the calls (done_reason, content_chars, errors).
+   If runs are too slow, set the repo variable OLLAMA_MODEL to huihui_ai/qwen3-abliterated:14b.
+4. Growth/money: email signup box (Beehiiv), Discord alerts channel (bot supports DISCORD_WEBHOOK_URL), later paid
+   instant alerts (Whop), affiliate links. Post the best signals daily on X and Reddit.
 5. Before charging money: replace Yahoo/yfinance (its terms bar commercial use) with a source licensed for commercial
-   use, and get advice on the Congress data (5 U.S.C. §13107 restricts commercial use of the disclosures; news/media use is the norm).
+   use, and get advice on the Congress data (5 U.S.C. §13107 restricts commercial use; news/media use is the norm).
+6. Optional: making the repo private is possible with Cloudflare Pages, but Actions minutes (2,000/mo) can't cover
+   ~9 runs/day × 30 min. Cut to ~3 runs/day with the 14B model first, or move the bot to an Oracle free VM.
+7. Security: the owner pasted two GitHub tokens (ghp_… and github_pat_…) into the work-PC chat. Both should be revoked.
+   At home, use `gh auth login` (browser login), never paste tokens into chat.
+
+## Home PC quick start
+```bash
+# Windows PowerShell (admin): wsl --install   (then reboot, open Ubuntu)
+sudo apt update && sudo apt install -y git gh python3-venv zstd
+gh auth login                     # GitHub.com → HTTPS → login with browser
+git clone https://github.com/capitalcircuit/finance-heartbeat.git ~/finance-heartbeat
+cd ~/finance-heartbeat && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m bot --no-llm --no-notify   # local test run (don't commit its outputs; the bot on GitHub owns docs/ data/ reports/)
+claude                            # then say: "continue from CLAUDE.md"
+```
 
 ## Decision log
 - 2026-12-10: Free, no-limit LLM = an abliterated open model run via Ollama in GitHub Actions. Public repo = unlimited minutes.
