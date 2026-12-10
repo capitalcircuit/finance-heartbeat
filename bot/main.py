@@ -44,7 +44,7 @@ def main():
     ai, model = (None, "disabled") if args.no_llm else step("AI brief", lambda: llm.brief(text, cfg), (None, "error"))
 
     repo = os.environ.get("GITHUB_REPOSITORY", "")
-    site = f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else ""
+    site = cfg.get("site_url") or (f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else "")
     md = report.markdown(now_et, args.kind, ai, model, mkt, buys, sells, clusters, heads, checked, cg_new, site)
 
     cutoff30 = (now_et.date().toordinal() - 30)

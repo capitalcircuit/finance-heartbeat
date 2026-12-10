@@ -55,6 +55,8 @@ def parse_form4(text, acc, url):
     if g(root, "documentType") not in ("4", "4/A"):
         return []
     ticker = g(root, "issuer/issuerTradingSymbol").upper()
+    if ticker in ("N/A", "NA", "NONE", "-", "--"):  # private / non-traded issuers
+        return []
     issuer = g(root, "issuer/issuerName")
     plan = g(root, "aff10b5One").lower() in ("1", "true")
 
