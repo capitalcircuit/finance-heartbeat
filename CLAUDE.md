@@ -29,15 +29,15 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ## Status (2026-12-10)
 - First GitHub Actions run succeeded with the 14B model. The brief, screener (503 stocks), insiders and Congress (221 trades) all work.
-- `docs/CNAME` = capitalcircuit.org is committed. **GitHub Pages is not enabled yet**, and DNS isn't pointed yet (see Next steps).
+- **Site LIVE at https://capitalcircuit.org** (2026-12-10). Pages serves main:/docs, DNS points at GitHub's IPs, and HTTPS works on the bare domain.
+  www.capitalcircuit.org was still waiting for its certificate at launch.
 - Work PC (WSL): Ollama install failed on missing zstd (now fixed in setup-local.sh). Local scheduling isn't finished.
   The owner plans to continue from their home PC.
 - Separate repo `capitalcircuit/wsl-dotfiles` (private) holds the WSL/bash setup and desktop shortcut.
 
 ## Next steps
-1. Owner: Settings → Pages → Deploy from branch `main` `/docs`; custom domain capitalcircuit.org; Enforce HTTPS.
-2. Owner (at the registrar): A records `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153;
-   CNAME `www` → `capitalcircuit.github.io`. Remove the registrar's default parking records.
+1. Owner: tick "Enforce HTTPS" in Settings → Pages once it's available, then confirm www.capitalcircuit.org works.
+2. (done 2026-12-10) Pages + DNS.
 3. Make the dashboard an installable PWA (manifest + service worker + icons).
 4. Monetization plan: free dashboard plus a paid instant-alerts tier (Discord/Telegram via Whop/Patreon), a daily email
    newsletter (Beehiiv), and broker affiliate links.
