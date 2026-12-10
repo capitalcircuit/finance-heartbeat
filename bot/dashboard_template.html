@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0f17">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>Finance Heartbeat</title>
 <style>
   :root{
@@ -19,8 +21,8 @@
   .sub{color:var(--muted);font-size:13px}
   h2{font-size:15px;margin:0 0 12px;display:flex;align-items:center;gap:8px;letter-spacing:.01em}
   h2 .tag{font-size:11px;color:var(--muted);font-weight:500}
-  .grid{display:grid;gap:16px} .g2{grid-template-columns:repeat(auto-fit,minmax(420px,1fr))}
-  .g3{grid-template-columns:repeat(auto-fit,minmax(330px,1fr))}
+  .grid{display:grid;gap:16px} .g2{grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}
   .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
         border-radius:var(--radius);padding:16px;overflow:hidden}
   .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin-bottom:16px}
@@ -55,6 +57,14 @@
   .empty{color:var(--muted);padding:14px 4px}
   footer{color:var(--muted);font-size:12px;margin-top:28px;text-align:center}
   svg.spark{display:block}
+  .scroll,.card>table{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .card>table{display:block}
+  @media (max-width:640px){
+    .wrap{padding:14px 10px 40px} h1{font-size:21px} .card{padding:12px}
+    .strip{grid-template-columns:repeat(2,1fr)} .heat{grid-template-columns:repeat(2,1fr)}
+    td,th{padding:6px 5px} .nm{max-width:120px} .scroll{max-height:none}
+    header>div:last-child{min-width:0!important;width:100%}
+  }
 </style>
 </head>
 <body>
