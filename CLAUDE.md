@@ -62,4 +62,7 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - 2026-12-10: Owner said the AI info was "dumb" and didn't want the model name shown. Fix: code-computed signals plus a
   2-pass brief; upgraded to gpt-oss-20b (MoE, ~3.6B active, so it's faster and sharper on CPU). 14 GB is over the cache limit,
   so it's downloaded each run after freeing runner disk space. Added the crypto tab.
+- 2026-12-10: Branded the site "Capital Circuit". Logo = a circuit-trace "C" with a green heartbeat arrow breaking out
+  (`brand/logo.svg`; PNG icons rendered by `brand/make_icons.py docs` with Pillow). PWA: `docs/manifest.webmanifest` +
+  `docs/sw.js` (added by the owner on GitHub) + icons in docs/. The dashboard only rewrites docs/index.html, so these files persist.
 - 2026-12-10: Not financial advice; keep content general, never personalized.

@@ -5,14 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0f17">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>Finance Heartbeat</title>
+<title>Capital Circuit · Market Heartbeat</title>
+<meta name="description" content="Live market heartbeat: S&amp;P 500 screener, insider buys, Congress trades and crypto, with an AI brief.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Capital Circuit">
+<meta property="og:title" content="Capital Circuit · Market Heartbeat">
+<meta property="og:image" content="https://capitalcircuit.org/icon-512.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Capital Circuit">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});</script>
 <style>
   :root{
     --bg:#0b0f17; --panel:#121826; --panel2:#171f30; --line:#222c40; --text:#e6ebf5; --muted:#8a97b1;
@@ -24,7 +28,8 @@
        color:var(--text);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
   .wrap{max-width:1320px;margin:0 auto;padding:24px 20px 60px}
   header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:18px}
-  h1{font-size:26px;margin:0;letter-spacing:-.02em} h1 span{color:var(--accent)}
+  h1{font-size:26px;margin:0;letter-spacing:-.02em} h1 span{background:linear-gradient(90deg,#60a5fa,#22c55e);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .brand{display:flex;align-items:center;gap:12px} .brand img{border-radius:12px;box-shadow:0 0 24px rgba(34,197,94,.18)}
   .sub{color:var(--muted);font-size:13px}
   h2{font-size:15px;margin:0 0 12px;display:flex;align-items:center;gap:8px;letter-spacing:.01em}
   h2 .tag{font-size:11px;color:var(--muted);font-weight:500}
@@ -87,7 +92,8 @@
 <body>
 <div class="wrap">
   <header>
-    <div><h1>📈 Finance <span>Heartbeat</span></h1><div class="sub" id="updated"></div></div>
+    <div class="brand"><img src="/logo.svg" alt="" width="46" height="46">
+      <div><h1>Capital <span>Circuit</span></h1><div class="sub" id="updated"></div></div></div>
     <div style="min-width:260px"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div>
   </header>
 
@@ -193,7 +199,7 @@ function md(s) {  // tiny, safe markdown: **bold**, bullets, paragraphs
 }
 
 // ---------- render ----------
-$("updated").textContent = `Updated ${D.time_label} · ${D.kind} run`;
+$("updated").textContent = `Market Heartbeat · updated ${D.time_label}`;
 const S = D.screener || {};
 if (S.count) {
   $("breadthTxt").innerHTML = `Breadth: <span class="up">${S.advancers} up</span> · <span class="down">${S.decliners} down</span> of ${S.count}`;
@@ -341,6 +347,7 @@ function show(v) {
 }
 document.querySelectorAll(".nav button").forEach(b => b.onclick = () => show(b.dataset.v));
 if (location.hash === "#crypto") show("crypto");
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
 </script>
 </body>
 </html>
