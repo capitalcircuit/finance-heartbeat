@@ -83,6 +83,9 @@ def main():
          "clusters": clusters, "news": heads, "crypto": {k: v for k, v in cx.items() if k != "coins"}},
         indent=1, default=str))
     STATE.write_text(json.dumps(state))
+    (ROOT / "data" / "llm_debug.json").write_text(json.dumps(
+        {"time_et": now_et.isoformat(), "kind": args.kind, "ok": bool(ai), "result": None if ai else model,
+         "calls": llm.DEBUG}, indent=1))
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         Path(summary).write_text(md)
     print(f"✔ report: {out.relative_to(ROOT)}  ({len(buys)} buys, {len(clusters)} clusters, model={model})")

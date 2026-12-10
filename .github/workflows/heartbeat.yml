@@ -81,4 +81,10 @@ jobs:
           git add -A reports data docs
           git diff --cached --quiet && exit 0
           git commit -m "heartbeat: $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git pull --rebase --autostash && git push
+          # Retry: someone may push while the bot runs. Generated files: keep this run's version on conflict.
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --autostash && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 10))
+          done
+          exit 1

@@ -6,6 +6,7 @@ Optional: Venice AI when VENICE_API_KEY is set.
 import json
 import os
 import re
+import time
 
 from .util import http
 
@@ -50,14 +51,29 @@ def _think_level(model, kind):
     return None
 
 
+DEBUG = []  # written to data/llm_debug.json so runs can be diagnosed without Actions logs
+
+
 def _ollama_chat(model, messages, kind, host):
-    body = {"model": model, "stream": False, "messages": messages,
-            "options": {"temperature": 0.25, "num_ctx": 16384, "num_predict": 4096}}
     think = _think_level(model, kind)
-    if think is not None:
-        body["think"] = think
-    r = json.loads(http(f"{host}/api/chat", data=body, timeout=2400, retries=1))
-    return _clean(r["message"]["content"])
+    for attempt in range(2):
+        body = {"model": model, "stream": False, "messages": messages,
+                "options": {"temperature": 0.25, "num_ctx": 16384, "num_predict": 12000}}
+        if think is not None:
+            body["think"] = think
+        t0 = time.time()
+        r = json.loads(http(f"{host}/api/chat", data=body, timeout=2700, retries=1))
+        msg = r.get("message") or {}
+        out = _clean(msg.get("content"))
+        DEBUG.append({"model": model, "kind": kind, "think": think, "secs": round(time.time() - t0),
+                      "prompt_tokens": r.get("prompt_eval_count"), "out_tokens": r.get("eval_count"),
+                      "done_reason": r.get("done_reason"), "content_chars": len(out),
+                      "thinking_chars": len(msg.get("thinking") or "")})
+        if len(out.split()) >= 40:
+            return out
+        # empty answer = it spent everything thinking; retry with less reasoning
+        think = "low" if "gpt-oss" in model else False
+    raise RuntimeError(f"{model} returned an empty answer")
 
 
 def _ollama(system, user, cfg, kind):
@@ -75,6 +91,7 @@ def _ollama(system, user, cfg, kind):
             return _ollama_chat(model, msgs, kind, host), model
         except Exception as e:
             last = e
+            DEBUG.append({"model": model, "error": str(e)[:300]})
             print(f"  model {model} failed: {e}")
     raise last
 
