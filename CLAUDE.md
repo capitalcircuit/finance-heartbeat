@@ -73,4 +73,9 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - 2026-12-10: Added 💼 Funds tab (`bot/funds.py`): ~76 ETFs + mutual funds in 7 categories (edit FUNDS or config "funds"),
   with returns, expense ratio, size, yield, fund news and leaderboards. Fund facts feed the AI. Empty AI boxes now fall back to
   the code-computed facts. `data/llm_debug.json` records each AI call (time, tokens, retries, errors), so check it when the brief is missing.
+- 2026-12-10: Owner rejected TradingView ("make it my own"). All TradingView removed. Own SVG charts (candles/line,
+  1D-5Y, MA20/50/200, volume, RSI, crosshair), own Key Stats + Technical Snapshot, own ticker tape and heatmaps.
+  Price history comes from `functions/api/chart.js`, a Cloudflare Pages Function (`/api/chart?s=AAPL&r=1y`) that fetches
+  Yahoo chart data server-side and caches it at the edge. **Charts only work when the site is served by Cloudflare Pages**
+  (on GitHub Pages the chart falls back to a 30-day sparkline). Pages "Build watch paths" must include `docs/*` and `functions/*`.
 - 2026-12-10: Not financial advice; keep content general, never personalized.

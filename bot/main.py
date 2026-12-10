@@ -74,6 +74,7 @@ def main():
         "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
         "crypto": cx, "crypto_news": cx_news, "funds": fd,
+        "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
     }), None)
     out = ROOT / "reports" / f"{now_et:%Y/%m/%d}" / f"{now_et:%H%M}-ET.md"
     out.parent.mkdir(parents=True, exist_ok=True)

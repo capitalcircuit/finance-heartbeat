@@ -1,0 +1,61 @@
+// Cloudflare Pages Function: GET /api/chart?s=AAPL&r=1y
+// Fetches price history server-side (browsers can't call the source directly), trims it to a compact
+// format and caches it at Cloudflare's edge so repeat views are instant and cheap.
+const RANGES = {
+  "1d": { range: "1d", interval: "5m", ttl: 120 },
+  "5d": { range: "5d", interval: "15m", ttl: 300 },
+  "3mo": { range: "3mo", interval: "1d", ttl: 900 },
+  "1y": { range: "1y", interval: "1d", ttl: 900 },
+  "2y": { range: "2y", interval: "1d", ttl: 1800 },
+  "5y": { range: "5y", interval: "1wk", ttl: 3600 },
+};
+const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
+
+const json = (obj, status = 200, ttl = 60) =>
+  new Response(JSON.stringify(obj), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": `public, max-age=${ttl}` },
+  });
+
+export async function onRequestGet({ request, waitUntil }) {
+  const url = new URL(request.url);
+  const sym = (url.searchParams.get("s") || "").toUpperCase().replace(/[^A-Z0-9.\-^=]/g, "").slice(0, 20);
+  const cfg = RANGES[url.searchParams.get("r") || "1y"];
+  if (!sym || !cfg) return json({ error: "bad request" }, 400);
+
+  const cache = caches.default;
+  const key = new Request(`https://capitalcircuit.org/__chart/${sym}/${cfg.range}`);
+  const hit = await cache.match(key);
+  if (hit) return hit;
+
+  let data = null;
+  for (const host of ["query1", "query2"]) {
+    const r = await fetch(
+      `https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${cfg.range}&interval=${cfg.interval}&includePrePost=false`,
+      { headers: { "User-Agent": UA, Accept: "application/json" } },
+    );
+    if (r.ok) { data = await r.json(); break; }
+  }
+  const res0 = data?.chart?.result?.[0];
+  if (!res0 || !res0.timestamp) return json({ error: "not found", symbol: sym }, 404, 300);
+
+  const q = res0.indicators?.quote?.[0] || {};
+  const m = res0.meta || {};
+  const r2 = (v) => (v == null ? null : Math.round(v * 10000) / 10000);
+  const out = { s: sym, i: cfg.interval, t: [], o: [], h: [], l: [], c: [], v: [] };
+  res0.timestamp.forEach((t, k) => {
+    if (q.close?.[k] == null) return; // skip empty bars
+    out.t.push(t);
+    out.o.push(r2(q.open[k])); out.h.push(r2(q.high[k])); out.l.push(r2(q.low[k])); out.c.push(r2(q.close[k]));
+    out.v.push(q.volume?.[k] ?? 0);
+  });
+  out.meta = {
+    name: m.longName || m.shortName || sym, currency: m.currency, exchange: m.fullExchangeName || m.exchangeName,
+    type: m.instrumentType, price: m.regularMarketPrice, prevClose: m.chartPreviousClose ?? m.previousClose,
+    dayHigh: m.regularMarketDayHigh, dayLow: m.regularMarketDayLow, volume: m.regularMarketVolume,
+    high52: m.fiftyTwoWeekHigh, low52: m.fiftyTwoWeekLow, time: m.regularMarketTime,
+  };
+  const res = json(out, 200, cfg.ttl);
+  waitUntil(cache.put(key, res.clone()));
+  return res;
+}
