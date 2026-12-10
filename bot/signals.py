@@ -160,7 +160,7 @@ def facts(mkt, scr, buys, clusters, cg_new, cg_log, crypto, headlines):
     if tnx and tnx.get("d1") is not None:
         prev = tnx["last"] / (1 + tnx["d1"] / 100)
         F.append(f"10Y yield {tnx['last']:.2f}% ({(tnx['last'] - prev) * 100:+.0f} bp).")
-    for n in ("US Dollar", "Gold", "Oil (WTI)"):
+    for n in ("Dollar Index", "Gold", "Oil (WTI)"):
         if g(n) is not None and abs(g(n)) >= 1:
             F.append(f"{n} moved {fmt_pct(g(n))} - notable.")
     if scr.get("sectors"):

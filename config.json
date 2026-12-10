@@ -7,7 +7,7 @@
     "Russell 2000": "^RUT",
     "VIX": "^VIX",
     "10Y Yield": "^TNX",
-    "US Dollar": "DX-Y.NYB",
+    "Dollar Index": "DX-Y.NYB",
     "Gold": "GC=F",
     "Oil (WTI)": "CL=F",
     "Bitcoin": "BTC-USD"
