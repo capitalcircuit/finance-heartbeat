@@ -42,10 +42,11 @@ def _clean(text):
 
 
 def _think_level(model, kind):
+    # CPU-only runner: keep reasoning modest so runs finish in ~10-20 min
     if "gpt-oss" in model:
-        return "high" if kind == "daily" else "medium"
+        return "medium" if kind == "daily" else "low"
     if "qwen3" in model:
-        return kind == "daily"  # thinking on CPU is slow; use it for the daily wrap only
+        return kind == "daily"
     return None
 
 
@@ -103,7 +104,7 @@ def brief(facts, data_text, cfg, kind="hourly"):
             draft, model = call(SYSTEM, f"{FORMAT}\n\n{context}", llm, kind)
             print(f"  draft written by {model} ({len(draft.split())} words); reviewing...")
             try:
-                final, _ = call(REVIEW, f"{context}\n\nDRAFT:\n{draft}", llm, kind)
+                final, _ = call(REVIEW, f"{context}\n\nDRAFT:\n{draft}", llm, "review")
                 if "**Bottom line**" in final and len(final.split()) > 60:
                     draft = final
             except Exception as e:
