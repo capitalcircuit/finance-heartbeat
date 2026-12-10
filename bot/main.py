@@ -29,6 +29,8 @@ def main():
     args = ap.parse_args()
 
     cfg = json.loads((ROOT / "config.json").read_text())
+    for d in ("data", "reports", "docs"):
+        (ROOT / d).mkdir(exist_ok=True)
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     now_et = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York"))
 

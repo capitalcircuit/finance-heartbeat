@@ -54,6 +54,7 @@ jobs:
       - name: Start Ollama + load model
         if: env.USE_VENICE != 'true'
         run: |
+          sudo apt-get install -y -qq zstd
           curl -fsSL https://ollama.com/install.sh | sh
           sudo systemctl stop ollama 2>/dev/null || true
           (OLLAMA_KEEP_ALIVE=1h ollama serve > /tmp/ollama.log 2>&1 &)
