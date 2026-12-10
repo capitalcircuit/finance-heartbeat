@@ -47,6 +47,10 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - Work PC (WSL): local bot not set up (Ollama install needed zstd; fixed in setup-local.sh). Not needed now.
 - Separate repo `capitalcircuit/wsl-dotfiles` (private) holds the WSL/bash setup and desktop shortcut.
 
+- **2026-12-10 21:30 UTC: capitalcircuit.org is served by Cloudflare Pages** (server: cloudflare; /api/chart works on the domain).
+- Site has NO outbound links (owner's request): headlines and filings are shown as plain text. Charts on 1D/5D and the
+  ticker tape refresh live every 60 s from /api/chart (edge cache 60 s).
+
 ## Next steps
 1. Cloudflare dashboard → Workers & Pages → capitalcircuit → Custom domains: wait for both to show **Active**. If www stays
    "Complete DNS setup", check that the domain overview shows Active (nameservers). Then confirm that https://capitalcircuit.org

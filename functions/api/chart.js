@@ -2,7 +2,7 @@
 // Fetches price history server-side (browsers can't call the source directly), trims it to a compact
 // format and caches it at Cloudflare's edge so repeat views are instant and cheap.
 const RANGES = {
-  "1d": { range: "1d", interval: "5m", ttl: 120 },
+  "1d": { range: "1d", interval: "5m", ttl: 60 },
   "5d": { range: "5d", interval: "15m", ttl: 300 },
   "3mo": { range: "3mo", interval: "1d", ttl: 900 },
   "1y": { range: "1y", interval: "1d", ttl: 900 },
