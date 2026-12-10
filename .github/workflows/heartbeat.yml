@@ -6,6 +6,10 @@ on:
     - cron: "40 14-21 * * 1-5"
     # Daily wrap / screener after the close (~6:15pm ET) - also runs weekends for Congress + insider filings
     - cron: "15 23 * * *"
+  # Also run whenever the bot's code or settings change (reports/docs commits don't trigger it)
+  push:
+    branches: [main]
+    paths: [".github/workflows/**", "bot/**", "config.json", "requirements.txt"]
   workflow_dispatch:
     inputs:
       kind:
@@ -59,7 +63,7 @@ jobs:
       - name: Run bot
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          HEARTBEAT_KIND: ${{ inputs.kind || (github.event.schedule == '15 23 * * *' && 'daily' || 'hourly') }}
+          HEARTBEAT_KIND: ${{ inputs.kind || ((github.event_name == 'push' || github.event.schedule == '15 23 * * *') && 'daily' || 'hourly') }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
           LLM_PROVIDER: ${{ env.USE_VENICE == 'true' && 'venice' || 'ollama' }}
           VENICE_API_KEY: ${{ secrets.VENICE_API_KEY }}
