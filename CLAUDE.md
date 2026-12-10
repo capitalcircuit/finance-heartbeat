@@ -112,3 +112,6 @@ claude                            # then say: "continue from CLAUDE.md"
 - 2026-12-10: Not financial advice; keep content general, never personalized.
 - 2026-12-10: Cloudflare move finished. The data phase no longer writes `data/llm_debug.json` (it used to overwrite the
   AI phase's diagnosis with "skipped"), so that file always describes the last real AI run.
+- 2026-12-10: Added 🏦 SoFi tab (`#sofi`, in dashboard_template.html): the owner's SoFi referral link, HYSA benefits, a savings
+  calculator and how-to steps. It's the ONE allowed outbound link (rel="sponsored"), with a referral disclosure on the tab and in
+  the footer (FTC). No specific APY or bonus amounts are written on the site, because SoFi changes them, and there's no SoFi logo (trademark).

@@ -74,6 +74,15 @@
               cursor:pointer;font:inherit;font-weight:650;font-size:14px}
   .nav button.on{color:#fff;border-color:var(--accent);background:linear-gradient(180deg,rgba(96,165,250,.22),rgba(96,165,250,.08))}
   .view{display:none} .view.on{display:block}
+  .nav{flex-wrap:wrap}
+  .sofi-hero p{color:var(--text);line-height:1.55;max-width:760px;margin:6px 0 14px}
+  .sofi-cta{display:inline-block;background:var(--accent);color:#06101f;font-weight:700;padding:12px 20px;border-radius:11px;text-decoration:none}
+  .sofi-cta:hover{filter:brightness(1.1)}
+  .calc{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+  .calc label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);flex:1 1 120px}
+  .calc input{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px;font-size:15px;width:100%;box-sizing:border-box}
+  .sf-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
+  .sf-row.big{font-size:17px;border-bottom:0} .sf-row b.up{color:var(--up)}
   .facts{margin:0;padding-left:18px} .facts li{margin:5px 0;color:#cfd8ea}
   .score{display:inline-block;min-width:34px;text-align:center;padding:2px 6px;border-radius:7px;font-weight:700;font-size:12px}
   .why{color:var(--muted);font-size:11.5px;max-width:260px}
@@ -130,7 +139,7 @@
   </header>
 
   <div class="tape" id="tape"></div>
-  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="markets">🌐 Markets</button></div>
+  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="markets">🌐 Markets</button><button data-v="sofi">🏦 SoFi</button></div>
 
 <section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
@@ -197,12 +206,47 @@
   </div>
 </section>
 
+<section class="view" id="view-sofi">
+  <div class="card sofi-hero" style="margin-bottom:16px">
+    <h2>🏦 Grow your cash with a SoFi high-yield savings account</h2>
+    <p>Cash sitting in a regular bank savings account often earns close to nothing. A high-yield savings account (HYSA) pays
+      many times more on the same money, it's FDIC insured, and you can take it out any time. SoFi is the one Capital Circuit uses.</p>
+    <a class="sofi-cta" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">Open a SoFi account with our referral link →</a>
+    <div class="sub" style="margin-top:10px">Referral link: Capital Circuit may get a bonus if you open an account through it, and SoFi's referral
+      program may give you one too. SoFi sets the bonus terms. Capital Circuit is not affiliated with or sponsored by SoFi.</div>
+  </div>
+  <div class="grid g2" style="margin-bottom:16px">
+    <div class="card"><h2>✅ Why a SoFi savings account</h2><ul class="facts">
+      <li><b>High APY</b>: SoFi's savings rate is well above the national average. The top rate needs qualifying direct deposit
+        (or meeting SoFi's other requirements), and rates can change, so check SoFi's site for today's APY.</li>
+      <li><b>No account fees</b>: no monthly fees and no minimum balance.</li>
+      <li><b>FDIC insured</b>: SoFi Bank, N.A. is a Member FDIC bank, and its program banks add extra coverage beyond the standard $250K.</li>
+      <li><b>Vaults</b>: split savings into goals (emergency fund, trip, taxes) inside one account.</li>
+      <li><b>Paycheck up to 2 days early</b> with direct deposit, plus automatic savings and roundups.</li>
+      <li><b>Checking + savings together</b>, with fee-free ATMs in SoFi's network.</li></ul></div>
+    <div class="card"><h2>🧮 What a higher APY earns you <span class="tag">type your own numbers</span></h2>
+      <div class="calc">
+        <label>Savings ($)<input id="sf-amt" type="number" min="0" step="500" value="10000"></label>
+        <label>HYSA APY (%)<input id="sf-hy" type="number" min="0" step="0.05" value="4.00"></label>
+        <label>Regular bank APY (%)<input id="sf-lo" type="number" min="0" step="0.05" value="0.40"></label>
+      </div>
+      <div id="sf-out"></div>
+      <div class="sub">Example numbers only. Put in SoFi's current APY. Assumes the rate stays the same for the whole year.</div></div>
+  </div>
+  <div class="card"><h2>📋 How to get started</h2><ul class="facts">
+    <li><b>1.</b> Open an account through the referral link above (takes a few minutes).</li>
+    <li><b>2.</b> Set up direct deposit to qualify for the top APY and any referral bonus. SoFi's terms list the exact requirements.</li>
+    <li><b>3.</b> Make Vaults for your goals and turn on automatic savings.</li>
+    <li>Rates, bonuses and features are set by SoFi and can change at any time. Read SoFi's terms before you open an account. Not financial advice.</li></ul></div>
+</section>
+
 <section class="view" id="view-markets">
   <div class="card" style="margin-bottom:16px"><h2>🗺️ S&amp;P 500 Heatmap <span class="tag">every stock by sector · color = today's move · click any box</span></h2><div id="heat-sp"></div></div>
   <div class="card"><h2>🪙 Crypto Heatmap <span class="tag">top 60 · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
 </section>
 
   <footer>Data: SEC EDGAR · Clerk of the U.S. House · Yahoo Finance · CoinGecko · alternative.me · public RSS. Prices may be delayed. Not financial advice.
+    <br>The SoFi tab contains a referral link; Capital Circuit may get a bonus from it. Not affiliated with SoFi.
     <br>Charts drawn by Capital Circuit.</footer>
 </div>
 
@@ -758,6 +802,18 @@ function closePage() {
 $("pg-close").onclick = () => { location.hash = lastView === "stocks" ? "" : lastView; };
 document.addEventListener("keydown", e => { if (e.key === "Escape" && $("page").classList.contains("on")) $("pg-close").click(); });
 
+// ---------- SoFi tab: savings calculator ----------
+function sofiCalc() {
+  const n = id => Math.max(0, parseFloat($(id).value) || 0);
+  const amt = n("sf-amt"), hy = amt * n("sf-hy") / 100, lo = amt * n("sf-lo") / 100;
+  const usd = v => "$" + v.toLocaleString(undefined, { maximumFractionDigits: 0 });
+  $("sf-out").innerHTML = `<div class="sf-row"><span>High-yield savings, per year</span><b class="up">${usd(hy)}</b></div>
+    <div class="sf-row"><span>Regular savings, per year</span><b>${usd(lo)}</b></div>
+    <div class="sf-row big"><span>Extra you'd earn per year</span><b class="up">+${usd(hy - lo)}</b></div>`;
+}
+["sf-amt", "sf-hy", "sf-lo"].forEach(id => $(id).addEventListener("input", sofiCalc));
+sofiCalc();
+
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
@@ -770,7 +826,7 @@ function route() {
   const m = h.match(/^([sc])\/(.+)$/);
   if (m) return openPage(m[1], m[2].toUpperCase());
   closePage();
-  show(["crypto", "funds", "markets"].includes(h) ? h : "stocks");
+  show(["crypto", "funds", "markets", "sofi"].includes(h) ? h : "stocks");
 }
 document.querySelectorAll(".nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.v === "stocks" ? "" : b.dataset.v; });
 window.addEventListener("hashchange", route);
