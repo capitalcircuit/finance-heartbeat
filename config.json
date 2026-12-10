@@ -1,0 +1,53 @@
+{
+  "indices": {
+    "S&P 500": "^GSPC",
+    "Nasdaq": "^IXIC",
+    "Dow": "^DJI",
+    "Russell 2000": "^RUT",
+    "VIX": "^VIX",
+    "10Y Yield": "^TNX",
+    "US Dollar": "DX-Y.NYB",
+    "Gold": "GC=F",
+    "Oil (WTI)": "CL=F",
+    "Bitcoin": "BTC-USD"
+  },
+  "watchlist": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "TSLA",
+    "AVGO",
+    "JPM",
+    "XOM",
+    "BRK-B",
+    "PLTR"
+  ],
+  "insider": {
+    "min_buy_usd": 25000,
+    "big_buy_usd": 1000000,
+    "big_sell_usd": 10000000,
+    "max_filings_per_run": 150,
+    "cluster_days": 14
+  },
+  "news_feeds": [
+    "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+    "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
+    "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "https://www.cnbc.com/id/15839069/device/rss/rss.html",
+    "https://seekingalpha.com/market_currents.xml"
+  ],
+  "llm": {
+    "provider": "ollama",
+    "ollama_model": "huihui_ai/qwen3-abliterated:14b",
+    "ollama_host": "http://127.0.0.1:11434",
+    "venice_model": "venice-uncensored",
+    "venice_base_url": "https://api.venice.ai/api/v1"
+  },
+  "alerts": {
+    "spx_move_pct": 1.5,
+    "vix_move_pct": 10
+  }
+}

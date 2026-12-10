@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance Heartbeat</title>
+<style>
+  :root{
+    --bg:#0b0f17; --panel:#121826; --panel2:#171f30; --line:#222c40; --text:#e6ebf5; --muted:#8a97b1;
+    --up:#22c55e; --up-bg:rgba(34,197,94,.12); --down:#ef4444; --down-bg:rgba(239,68,68,.12);
+    --accent:#60a5fa; --gold:#f5b942; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,#1a2440 0%,transparent 60%),var(--bg);
+       color:var(--text);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+  .wrap{max-width:1320px;margin:0 auto;padding:24px 20px 60px}
+  header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:18px}
+  h1{font-size:26px;margin:0;letter-spacing:-.02em} h1 span{color:var(--accent)}
+  .sub{color:var(--muted);font-size:13px}
+  h2{font-size:15px;margin:0 0 12px;display:flex;align-items:center;gap:8px;letter-spacing:.01em}
+  h2 .tag{font-size:11px;color:var(--muted);font-weight:500}
+  .grid{display:grid;gap:16px} .g2{grid-template-columns:repeat(auto-fit,minmax(420px,1fr))}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(330px,1fr))}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+        border-radius:var(--radius);padding:16px;overflow:hidden}
+  .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin-bottom:16px}
+  .tick{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+  .tick .n{color:var(--muted);font-size:12px} .tick .v{font-size:17px;font-weight:650;margin:2px 0}
+  .up{color:var(--up)} .down{color:var(--down)}
+  .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-weight:600;font-size:12px;font-variant-numeric:tabular-nums}
+  .pill.up{background:var(--up-bg)} .pill.down{background:var(--down-bg)}
+  .breadth{height:8px;border-radius:99px;background:var(--down);overflow:hidden;margin-top:8px}
+  .breadth div{height:100%;background:var(--up)}
+  .brief{font-size:14.5px} .brief p{margin:.4em 0} .brief strong{color:#fff}
+  .brief ul{margin:.3em 0;padding-left:1.2em}
+  .heat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+  .heat div{border-radius:10px;padding:10px;font-size:12px} .heat b{display:block;font-size:16px;margin-top:2px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th{color:var(--muted);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em;text-align:left;
+     padding:6px 8px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap;user-select:none}
+  th:hover{color:var(--text)} td{padding:7px 8px;border-bottom:1px solid rgba(255,255,255,.04);vertical-align:middle}
+  tr:hover td{background:rgba(255,255,255,.025)} td.r,th.r{text-align:right}
+  .sym{font-weight:700;color:#fff;text-decoration:none} .sym:hover{color:var(--accent)}
+  .nm{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:180px}
+  .badge{font-size:10.5px;padding:1px 6px;border-radius:6px;background:#26324a;color:#b9c6e0;margin-left:4px;white-space:nowrap}
+  .badge.ceo{background:rgba(245,185,66,.15);color:var(--gold)} .badge.cl{background:rgba(96,165,250,.15);color:var(--accent)}
+  .badge.plan{background:#2a2a2a;color:#999}
+  .tabs{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+  .tabs button{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:6px 12px;border-radius:9px;
+               cursor:pointer;font:inherit;font-size:12.5px}
+  .tabs button.on{color:#fff;border-color:var(--accent);background:rgba(96,165,250,.12)}
+  .scroll{max-height:560px;overflow:auto}
+  .news a{color:var(--text);text-decoration:none} .news a:hover{color:var(--accent)}
+  .news li{margin:6px 0} .news{padding-left:18px;margin:0}
+  .empty{color:var(--muted);padding:14px 4px}
+  footer{color:var(--muted);font-size:12px;margin-top:28px;text-align:center}
+  svg.spark{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>📈 Finance <span>Heartbeat</span></h1><div class="sub" id="updated"></div></div>
+    <div style="min-width:260px"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div>
+  </header>
+
+  <div class="strip" id="strip"></div>
+
+  <div class="grid g2" style="margin-bottom:16px">
+    <div class="card"><h2>🧠 AI Brief <span class="tag" id="model"></span></h2><div class="brief" id="brief"></div></div>
+    <div class="card"><h2>🗺️ Sectors <span class="tag">S&amp;P 500 avg move today</span></h2><div class="heat" id="heat"></div></div>
+  </div>
+
+  <div class="card" style="margin-bottom:16px">
+    <h2>🔎 Screener <span class="tag" id="scount"></span></h2>
+    <div class="tabs" id="stabs"></div>
+    <div class="scroll"><table id="stable"></table></div>
+  </div>
+
+  <div class="grid g2" style="margin-bottom:16px">
+    <div class="card"><h2>💰 Huge Insider Buys <span class="tag">open-market purchases · last 30 days · SEC Form 4</span></h2>
+      <div class="scroll"><table id="buys"></table></div></div>
+    <div class="card"><h2>🏛️ Congress Trades <span class="tag">U.S. House disclosures · up to 45-day lag</span></h2>
+      <div class="tabs" id="ctabs"></div>
+      <div class="scroll"><table id="congress"></table></div></div>
+  </div>
+
+  <div class="grid g3">
+    <div class="card"><h2>🔥 Cluster Buys <span class="tag">2+ insiders, 14 days</span></h2><table id="clusters"></table></div>
+    <div class="card"><h2>🔴 Big Insider Sells</h2><table id="sells"></table></div>
+    <div class="card"><h2>📰 Headlines</h2><ul class="news" id="news"></ul></div>
+  </div>
+
+  <footer>Data: SEC EDGAR · Clerk of the U.S. House · Yahoo Finance · public RSS. Prices may be delayed. Not financial advice.</footer>
+</div>
+
+<script>
+const D = /*__DATA__*/null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct = v => v == null ? '<span class="sub">–</span>'
+  : `<span class="pill ${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v.toFixed(2)}%</span>`;
+const usd = v => { v = +v || 0; for (const [d, s] of [[1e9,"B"],[1e6,"M"],[1e3,"K"]]) if (Math.abs(v) >= d) return "$" + (v/d).toFixed(v/d >= 100 ? 0 : 1) + s; return "$" + v.toFixed(0); };
+const num = v => v == null ? "–" : (+v).toLocaleString(undefined, {maximumFractionDigits: 2});
+const yurl = s => `https://finance.yahoo.com/quote/${encodeURIComponent(s)}`;
+const sym = s => `<a class="sym" href="${yurl(s)}" target="_blank" rel="noopener">${esc(s)}</a>`;
+
+function spark(a) {
+  if (!a || a.length < 2) return "";
+  const w = 90, h = 26, mn = Math.min(...a), mx = Math.max(...a), r = mx - mn || 1;
+  const pts = a.map((v, i) => `${(i/(a.length-1)*w).toFixed(1)},${(h - (v-mn)/r*h).toFixed(1)}`).join(" ");
+  const c = a[a.length-1] >= a[0] ? "var(--up)" : "var(--down)";
+  return `<svg class="spark" width="${w}" height="${h}"><polyline fill="none" stroke="${c}" stroke-width="1.6" points="${pts}"/></svg>`;
+}
+
+// Sortable table: cols = [{k, t, f(row)->html, r(right-align)}]
+function table(el, cols, rows, empty) {
+  if (!rows || !rows.length) { el.innerHTML = `<tr><td class="empty">${empty || "Nothing yet."}</td></tr>`; return; }
+  let sortK = null, dir = -1;
+  const draw = () => {
+    const rs = sortK ? [...rows].sort((a, b) => ((a[sortK] ?? -1e18) > (b[sortK] ?? -1e18) ? 1 : -1) * dir) : rows;
+    el.innerHTML = "<thead><tr>" + cols.map(c => `<th class="${c.r ? "r" : ""}" data-k="${c.k || ""}">${c.t}${sortK === c.k ? (dir > 0 ? " ▲" : " ▼") : ""}</th>`).join("") +
+      "</tr></thead><tbody>" + rs.map(r => "<tr>" + cols.map(c => `<td class="${c.r ? "r" : ""}">${c.f(r)}</td>`).join("") + "</tr>").join("") + "</tbody>";
+    el.querySelectorAll("th").forEach(th => th.onclick = () => {
+      const k = th.dataset.k; if (!k) return; dir = sortK === k ? -dir : -1; sortK = k; draw(); });
+  };
+  draw();
+}
+
+function tabs(el, defs, onPick) {
+  el.innerHTML = defs.map((d, i) => `<button class="${i ? "" : "on"}" data-i="${i}">${d.label}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => {
+    el.querySelectorAll("button").forEach(x => x.classList.remove("on")); b.classList.add("on"); onPick(defs[+b.dataset.i]); });
+  onPick(defs[0]);
+}
+
+function md(s) {  // tiny, safe markdown: **bold**, bullets, paragraphs
+  return esc(s || "").split(/\n{2,}/).map(block => {
+    const lines = block.split("\n");
+    const inl = t => t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/(^|\s)\*(.+?)\*/g, "$1<em>$2</em>");
+    if (lines.every(l => /^\s*[-*•]\s+/.test(l))) return "<ul>" + lines.map(l => `<li>${inl(l.replace(/^\s*[-*•]\s+/, ""))}</li>`).join("") + "</ul>";
+    return "<p>" + lines.map(l => inl(l.replace(/^#+\s*/, ""))).join("<br>") + "</p>";
+  }).join("");
+}
+
+// ---------- render ----------
+$("updated").textContent = `Updated ${D.time_label} · ${D.kind} run`;
+const S = D.screener || {};
+if (S.count) {
+  $("breadthTxt").innerHTML = `Breadth: <span class="up">${S.advancers} up</span> · <span class="down">${S.decliners} down</span> of ${S.count}`;
+  $("breadthBar").style.width = (S.advancers / S.count * 100).toFixed(1) + "%";
+}
+$("strip").innerHTML = (D.indices || []).map(r =>
+  `<div class="tick"><div class="n">${esc(r.name)}</div><div class="v">${num(r.last)}</div>${pct(r.d1)} <span class="sub">5D ${r.d5 == null ? "–" : (r.d5 >= 0 ? "+" : "") + r.d5.toFixed(1) + "%"}</span></div>`).join("");
+
+$("brief").innerHTML = D.ai ? md(D.ai) : `<div class="empty">AI brief unavailable this run.</div>`;
+$("model").textContent = D.model || "";
+
+$("heat").innerHTML = (S.sectors || []).map(s => {
+  const a = Math.min(Math.abs(s.d1) / 2.5, 1) * .55 + .08;
+  const bg = s.d1 >= 0 ? `rgba(34,197,94,${a})` : `rgba(239,68,68,${a})`;
+  return `<div style="background:${bg}">${esc(s.sector)}<b>${s.d1 >= 0 ? "+" : ""}${s.d1.toFixed(2)}%</b><span class="sub">5D ${s.d5 >= 0 ? "+" : ""}${s.d5.toFixed(1)}%</span></div>`;
+}).join("") || `<div class="empty">No sector data.</div>`;
+
+const scCols = [
+  {t: "", f: r => spark(r.spark)},
+  {k: "symbol", t: "Ticker", f: r => `${sym(r.symbol)}<div class="nm">${esc(r.name)}</div>`},
+  {k: "sector", t: "Sector", f: r => `<span class="sub">${esc(r.sector)}</span>`},
+  {k: "price", t: "Price", r: 1, f: r => num(r.price)},
+  {k: "d1", t: "1D", r: 1, f: r => pct(r.d1)},
+  {k: "d5", t: "5D", r: 1, f: r => pct(r.d5)},
+  {k: "m1", t: "1M", r: 1, f: r => pct(r.m1)},
+  {k: "m3", t: "3M", r: 1, f: r => pct(r.m3)},
+  {k: "off_high", t: "vs 52w High", r: 1, f: r => pct(r.off_high)},
+  {k: "rel_vol", t: "Rel Vol", r: 1, f: r => (r.rel_vol >= 2 ? `<b class="up">${r.rel_vol}×</b>` : `${r.rel_vol ?? "–"}×`)},
+];
+$("scount").textContent = S.count ? `${S.count} stocks · S&P 500 + watchlist` : "";
+tabs($("stabs"), [
+  {label: "🚀 Top Gainers", key: "gainers"}, {label: "📉 Top Losers", key: "losers"},
+  {label: "📅 Week Winners", key: "week_winners"}, {label: "⚡ 1-Month Momentum", key: "month_momentum"},
+  {label: "🏔️ Near 52-Week High", key: "near_highs"}, {label: "🔊 Unusual Volume", key: "unusual_volume"},
+  {label: "⭐ Watchlist", key: "watchlist"},
+], d => table($("stable"), scCols, S[d.key], "Screener data not available yet."));
+
+const roleBadges = e => {
+  const r = e.roles || "", b = [];
+  if (/chief executive|ceo|president|chair/i.test(r)) b.push('<span class="badge ceo">Top exec</span>');
+  if (/chief financial|cfo/i.test(r)) b.push('<span class="badge ceo">CFO</span>');
+  if ((D.cluster_tickers || []).includes(e.ticker)) b.push('<span class="badge cl">Cluster</span>');
+  if (e.planned_10b5_1) b.push('<span class="badge plan">10b5-1</span>');
+  return b.join("");
+};
+table($("buys"), [
+  {k: "ticker", t: "Ticker", f: e => `<a class="sym" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.ticker)}</a><div class="nm">${esc(e.issuer)}</div>`},
+  {k: "owner", t: "Insider", f: e => `${esc(e.owner)}${roleBadges(e)}<div class="nm">${esc(e.roles)}</div>`},
+  {k: "value", t: "Value", r: 1, f: e => `<b class="up">${usd(e.value)}</b>`},
+  {k: "avg_price", t: "Avg $", r: 1, f: e => num(e.avg_price)},
+  {k: "stake_change_pct", t: "Stake Δ", r: 1, f: e => e.stake_change_pct ? `+${e.stake_change_pct}%` : "–"},
+  {k: "date", t: "Date", f: e => `<span class="sub">${esc(e.date)}</span>`},
+], D.huge_buys, "No large insider buys logged yet — the list fills up as the bot runs.");
+
+const cg = D.congress || [];
+const cgCols = [
+  {k: "politician", t: "Member", f: t => `${esc(t.politician)}<div class="nm">${esc(t.chamber)} ${esc(t.district)}${t.owner && t.owner !== "Self" ? " · " + esc(t.owner) : ""}</div>`},
+  {k: "ticker", t: "Ticker", f: t => `${sym(t.ticker)}<div class="nm">${esc(t.asset)}</div>`},
+  {k: "type", t: "Type", f: t => `<span class="pill ${t.type === "BUY" ? "up" : t.type === "SELL" ? "down" : ""}">${esc(t.type)}</span>`},
+  {k: "amount_low", t: "Amount", r: 1, f: t => esc(t.amount)},
+  {k: "date", t: "Traded", f: t => `<a class="sub" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.date)}</a>`},
+];
+const topCg = Object.values(cg.filter(t => t.type === "BUY").reduce((m, t) => {
+  const x = m[t.ticker] ||= {ticker: t.ticker, asset: t.asset, buys: 0, members: new Set(), min_total: 0};
+  x.buys++; x.members.add(t.politician); x.min_total += t.amount_low; return m; }, {}))
+  .map(x => ({...x, members: x.members.size})).sort((a, b) => b.members - a.members || b.min_total - a.min_total).slice(0, 25);
+tabs($("ctabs"), [
+  {label: "🕒 Latest", rows: () => [...cg].sort((a, b) => (b.filed + b.date).localeCompare(a.filed + a.date)).slice(0, 80), cols: cgCols},
+  {label: "💵 Biggest", rows: () => [...cg].sort((a, b) => b.amount_low - a.amount_low).slice(0, 60), cols: cgCols},
+  {label: "🏆 Most Bought", rows: () => topCg, cols: [
+    {k: "ticker", t: "Ticker", f: x => `${sym(x.ticker)}<div class="nm">${esc(x.asset)}</div>`},
+    {k: "members", t: "Members", r: 1, f: x => x.members},
+    {k: "buys", t: "Buys", r: 1, f: x => x.buys},
+    {k: "min_total", t: "Min. Total", r: 1, f: x => usd(x.min_total)}]},
+], d => table($("congress"), d.cols, d.rows(), "No congressional trades logged yet."));
+
+table($("clusters"), [
+  {k: "ticker", t: "Ticker", f: c => `${sym(c.ticker)}<div class="nm">${esc(c.issuer)}</div>`},
+  {k: "insiders", t: "Insiders", r: 1, f: c => c.insiders},
+  {k: "total", t: "Total", r: 1, f: c => `<b class="up">${usd(c.total)}</b>`},
+], D.clusters, "No cluster buys right now.");
+table($("sells"), [
+  {k: "ticker", t: "Ticker", f: e => `<a class="sym" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.ticker)}</a>`},
+  {k: "owner", t: "Insider", f: e => `${esc(e.owner)}<div class="nm">${esc(e.roles)}</div>`},
+  {k: "value", t: "Value", r: 1, f: e => `<b class="down">${usd(e.value)}</b>`},
+], D.sells, "No big sells this run.");
+$("news").innerHTML = (D.news || []).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join("")
+  || `<li class="empty">No new headlines.</li>`;
+</script>
+</body>
+</html>

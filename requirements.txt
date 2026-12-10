@@ -1,0 +1,2 @@
+yfinance>=0.2.60
+pypdf>=5.0
