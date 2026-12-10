@@ -10,7 +10,11 @@ SYSTEM = (
     "Use ONLY the data provided; never invent numbers, tickers or events. Be specific and dense, no filler. "
     "Insider buying signal strength: open-market buys by CEO/CFO/Chair or several insiders (clusters) "
     "matter most; larger buys relative to existing stake matter more; 10b5-1 planned trades and "
-    "10% owner/fund trades matter less. Sells are weak signals unless huge or clustered."
+    "10% owner/fund trades matter less. Sells are weak signals unless huge or clustered. "
+    "Size language must match the dollars: always quote the actual amount; never call anything 'heavy', 'large', "
+    "'massive' or 'aggressive' unless it is at least $1M (insiders) or at least $250K (Congress, using the low end of the range). "
+    "Congress trades under $50K are routine noise - mention them only if several members bought the same stock. "
+    "If nothing is significant, say so plainly instead of inflating it."
 )
 
 INSTRUCTIONS = (

@@ -40,6 +40,11 @@ def main():
     scr = step("screener (S&P 500)", lambda: screener.run(cfg), {})
     cg_new, cg_log = step("congress trades (House)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
 
+    # Only recent Congress trades: late filers sometimes disclose trades from many months ago
+    cg_cut = datetime.fromordinal(now_et.date().toordinal() - cfg.get("congress_max_age_days", 90)).date().isoformat()
+    cg_new = [t for t in cg_new if t["date"] >= cg_cut]
+    cg_log = [t for t in cg_log if t["date"] >= cg_cut]
+
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
     ai, model = (None, "disabled") if args.no_llm else step("AI brief", lambda: llm.brief(text, cfg), (None, "error"))
 

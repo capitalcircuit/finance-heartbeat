@@ -30,7 +30,7 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ## Status (2026-12-10)
 - First GitHub Actions run succeeded with the 14B model. The brief, screener (503 stocks), insiders and Congress (221 trades) all work.
 - **Site LIVE at https://capitalcircuit.org** (2026-12-10). Pages serves main:/docs, DNS points at GitHub's IPs, and HTTPS works on the bare domain.
-  www.capitalcircuit.org was still waiting for its certificate at launch.
+  www.capitalcircuit.org was still waiting for its certificate at launch. http→https redirect confirmed (301).
 - Work PC (WSL): Ollama install failed on missing zstd (now fixed in setup-local.sh). Local scheduling isn't finished.
   The owner plans to continue from their home PC.
 - Separate repo `capitalcircuit/wsl-dotfiles` (private) holds the WSL/bash setup and desktop shortcut.
@@ -54,4 +54,6 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - 2026-12-10: Hosting decided: the bot stays on GitHub Actions (~9 min/run with the 14B model) and the site on GitHub Pages.
   Cloudflare Workers was rejected (10 ms CPU limit on the free plan; Workers AI is rate-limited). Oracle Always Free is deferred
   until real-time paid alerts or subscriber accounts need an always-on server.
+- 2026-12-10: AI brief must quote real dollar amounts; "heavy/large" only for ≥$1M (insiders) or ≥$250K (Congress).
+  Congress trades older than 90 days (config `congress_max_age_days`) are hidden, because late filers made the table look stale.
 - 2026-12-10: Not financial advice; keep content general, never personalized.
