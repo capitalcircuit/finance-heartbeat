@@ -1,0 +1,41 @@
+{
+ "time_et": "2026-12-10T16:09:38.380598-05:00",
+ "kind": "daily",
+ "ok": true,
+ "result": null,
+ "calls": [
+  {
+   "model": "huihui_ai/gpt-oss-abliterated:20b",
+   "kind": "daily",
+   "think": "medium",
+   "secs": 1967,
+   "prompt_tokens": 3098,
+   "out_tokens": 12000,
+   "done_reason": "length",
+   "content_chars": 0,
+   "thinking_chars": 42914
+  },
+  {
+   "model": "huihui_ai/gpt-oss-abliterated:20b",
+   "kind": "daily",
+   "think": "low",
+   "secs": 179,
+   "prompt_tokens": 3098,
+   "out_tokens": 627,
+   "done_reason": "stop",
+   "content_chars": 1637,
+   "thinking_chars": 434
+  },
+  {
+   "model": "huihui_ai/gpt-oss-abliterated:20b",
+   "kind": "review",
+   "think": "low",
+   "secs": 222,
+   "prompt_tokens": 3381,
+   "out_tokens": 967,
+   "done_reason": "stop",
+   "content_chars": 1778,
+   "thinking_chars": 1088
+  }
+ ]
+}
