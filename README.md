@@ -8,7 +8,9 @@ A free, always-on market bot. It runs on GitHub Actions and publishes a dashboar
 - **Cluster buys:** 2 or more insiders buying the same stock within 14 days. Also flags big insider sells.
 - **Congress trades:** official U.S. House disclosures (PTRs), with Latest, Biggest and Most Bought views
 - **Market heartbeat:** indices, VIX, yields, dollar, gold, oil, bitcoin, and headlines
-- **AI brief:** written by a free, abliterated **Qwen3 14B** model that runs inside the GitHub runner, with no API key and no limits
+- **Crypto tab:** top 100 coins, 24h/7d/30d movers, trending coins, total market cap, BTC dominance, Fear & Greed, crypto headlines
+- **Key signals:** computed by code (market regime, insider signal scores 0-12, why each mover moved, Congress multi-member buys)
+- **AI brief:** a free abliterated **gpt-oss-20b** model running inside the GitHub runner. It writes from the computed signals, then a second pass fact-checks the draft. No API key and no limits.
 
 **Schedule:** hourly during US market hours, plus a daily wrap at about 6:15pm ET (weekends too). Each run updates
 `docs/index.html` (the dashboard), `reports/latest.md` and `reports/YYYY/MM/DD/*.md`.
@@ -26,7 +28,8 @@ A free, always-on market bot. It runs on GitHub Actions and publishes a dashboar
 | `DISCORD_WEBHOOK_URL` | secret | Sends alerts to a Discord channel |
 | `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID` | secrets | Sends alerts to Telegram |
 | `VENICE_API_KEY` | secret | Uses Venice AI instead of the free local model (Venice may charge API credits) |
-| `OLLAMA_MODEL` | variable | Changes the free model, e.g. `huihui_ai/qwen3-abliterated:8b` (faster) |
+| `OLLAMA_MODEL` | variable | Changes the free model (default `huihui_ai/gpt-oss-abliterated:20b`) |
+| `OLLAMA_FALLBACK` | variable | Used if the main model fails (default `huihui_ai/qwen3-abliterated:14b`) |
 | `SEC_USER_AGENT` | variable | SEC asks bots to identify themselves, e.g. `MyBot contact@example.com` |
 
 Edit `config.json` to change the watchlist, alert thresholds, news feeds or minimum buy size.

@@ -15,7 +15,10 @@ GitHub Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY/MM/
 - **Insider trades:** SEC EDGAR Form 4 open-market buys and sells, a 30-day "huge buys" list, cluster buys (2+ insiders in 14 days)
 - **Congress trades:** U.S. House Clerk PTR PDFs, parsed with pypdf
 - **Market:** indices, VIX, 10Y, DXY, gold, oil, BTC via yfinance; headlines from MarketWatch, CNBC and Seeking Alpha RSS
-- **AI brief:** `huihui_ai/qwen3-abliterated:14b` via Ollama inside the Actions runner (free, no limits). Optional
+- **AI brief:** `huihui_ai/gpt-oss-abliterated:20b` (fallback `qwen3-abliterated:14b`) via Ollama inside the Actions runner (free, no limits).
+  `signals.py` computes FACTS first (regime, insider scores 0-12, per-ticker Yahoo news for movers, Congress multi-member buys,
+  crypto). The model writes from FACTS, then a second review pass fact-checks the draft. The model name is never shown on the site.
+- **Crypto tab:** `crypto.py` (CoinGecko public API, alternative.me Fear & Greed, crypto RSS). Dashboard has Stocks / Crypto tabs (`#crypto`). Optional
   `VENICE_API_KEY` secret switches the brief to Venice AI.
 - **Alerts:** comments on the "📈 Finance Heartbeat alerts" issue, plus optional Discord/Telegram secrets
 
@@ -56,4 +59,7 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
   until real-time paid alerts or subscriber accounts need an always-on server.
 - 2026-12-10: AI brief must quote real dollar amounts; "heavy/large" only for ≥$1M (insiders) or ≥$250K (Congress).
   Congress trades older than 90 days (config `congress_max_age_days`) are hidden, because late filers made the table look stale.
+- 2026-12-10: Owner said the AI info was "dumb" and didn't want the model name shown. Fix: code-computed signals plus a
+  2-pass brief; upgraded to gpt-oss-20b (MoE, ~3.6B active, so it's faster and sharper on CPU). 14 GB is over the cache limit,
+  so it's downloaded each run after freeing runner disk space. Added the crypto tab.
 - 2026-12-10: Not financial advice; keep content general, never personalized.

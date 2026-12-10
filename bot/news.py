@@ -6,10 +6,10 @@ import xml.etree.ElementTree as ET
 from .util import http
 
 
-def fetch(cfg, state, limit=15):
-    seen = set(state.get("seen_news", []))
+def fetch(cfg, state, limit=15, feeds=None, key="seen_news"):
+    seen = set(state.get(key, []))
     items = []
-    for url in cfg["news_feeds"]:
+    for url in feeds or cfg["news_feeds"]:
         try:
             root = ET.fromstring(http(url, timeout=20))
         except Exception as e:
@@ -29,6 +29,6 @@ def fetch(cfg, state, limit=15):
             except Exception:
                 ts = 0
             items.append({"title": title, "link": link, "ts": ts})
-    state["seen_news"] = list(seen)[-3000:]
+    state[key] = list(seen)[-3000:]
     items.sort(key=lambda i: -i["ts"])
     return items[:limit]

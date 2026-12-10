@@ -1,4 +1,8 @@
-"""AI brief. Default: free local abliterated model via Ollama. Optional: Venice AI (VENICE_API_KEY)."""
+"""AI brief, written in two passes: (1) write from pre-computed FACTS, (2) fact-check and tighten.
+
+Default: free, local abliterated model via Ollama (runs inside GitHub Actions).
+Optional: Venice AI when VENICE_API_KEY is set.
+"""
 import json
 import os
 import re
@@ -6,69 +10,113 @@ import re
 from .util import http
 
 SYSTEM = (
-    "You are a sharp, skeptical markets analyst writing a heartbeat brief for an experienced trader. "
-    "Use ONLY the data provided; never invent numbers, tickers or events. Be specific and dense, no filler. "
-    "Insider buying signal strength: open-market buys by CEO/CFO/Chair or several insiders (clusters) "
-    "matter most; larger buys relative to existing stake matter more; 10b5-1 planned trades and "
-    "10% owner/fund trades matter less. Sells are weak signals unless huge or clustered. "
-    "Size language must match the dollars: always quote the actual amount; never call anything 'heavy', 'large', "
-    "'massive' or 'aggressive' unless it is at least $1M (insiders) or at least $250K (Congress, using the low end of the range). "
-    "Congress trades under $50K are routine noise - mention them only if several members bought the same stock. "
-    "If nothing is significant, say so plainly instead of inflating it."
+    "You are a senior markets strategist writing a short, high-signal brief for experienced traders. "
+    "You are given FACTS (pre-computed analysis you should trust and build on) and DATA (raw numbers for support). "
+    "Rules: every sentence must contain a specific number, ticker or name from FACTS/DATA. Never invent anything. "
+    "No generic filler ('investors are cautious', 'markets were mixed', 'time will tell'). "
+    "Explain WHY things matter and connect dots (e.g. a sector move plus a headline, an insider buying after a drop). "
+    "If a cause is unknown, say it is unknown rather than guessing. "
+    "Size words must match the dollars: quote the amount; 'large/heavy' only for at least $1M insider or $250K Congress. "
+    "Small or routine trades are noise; skip them unless the FACTS flag them. Signal scores are on a 0-12 scale."
 )
 
-INSTRUCTIONS = (
-    "Write the brief in Markdown, under 300 words, with these sections:\n"
-    "**Bottom line** - one or two sentences.\n"
-    "**Market** - what moved and what it implies (risk-on/off, rates, dollar, commodities, crypto).\n"
-    "**Insider signals** - the 3-5 most meaningful insider trades and why they stand out; skip noise.\n"
-    "**Watch next** - 2-4 concrete things to monitor.\n"
+FORMAT = (
+    "Write Markdown, at most 320 words, with exactly these bold headers on their own lines:\n"
+    "**Bottom line** - the single most important takeaway in 1-2 sentences.\n"
+    "**Market** - regime, what drove it, sectors, rates/dollar/commodities if notable.\n"
+    "**Smart money** - the best insider signals (with score and why) plus anything notable from Congress.\n"
+    "**Crypto** - BTC/ETH, sentiment, standout movers or trending coins.\n"
+    "**Watch next** - 3 specific, checkable things (a level, a ticker, an event)."
+)
+
+REVIEW = (
+    "You are the editor. Check the DRAFT against FACTS and DATA. Fix wrong numbers, remove any claim not "
+    "supported by them, remove exaggeration and filler, keep the same five bold headers and the 320-word limit. "
+    "Output ONLY the corrected brief, nothing else."
 )
 
 
 def _clean(text):
-    return re.sub(r"<think>.*?</think>", "", text or "", flags=re.S).strip()
+    text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.S)
+    return text.strip().removeprefix("```markdown").removeprefix("```").removesuffix("```").strip()
 
 
-def _ollama(prompt, cfg):
+def _think_level(model, kind):
+    if "gpt-oss" in model:
+        return "high" if kind == "daily" else "medium"
+    if "qwen3" in model:
+        return kind == "daily"  # thinking on CPU is slow; use it for the daily wrap only
+    return None
+
+
+def _ollama_chat(model, messages, kind, host):
+    body = {"model": model, "stream": False, "messages": messages,
+            "options": {"temperature": 0.25, "num_ctx": 16384, "num_predict": 4096}}
+    think = _think_level(model, kind)
+    if think is not None:
+        body["think"] = think
+    r = json.loads(http(f"{host}/api/chat", data=body, timeout=2400, retries=1))
+    return _clean(r["message"]["content"])
+
+
+def _ollama(system, user, cfg, kind):
     host = os.environ.get("OLLAMA_HOST_URL") or cfg["ollama_host"]
-    model = os.environ.get("OLLAMA_MODEL") or cfg["ollama_model"]
-    body = {
-        "model": model, "stream": False, "think": False,
-        "messages": [{"role": "system", "content": SYSTEM},
-                     {"role": "user", "content": prompt + "\n\n/no_think"}],
-        "options": {"temperature": 0.3, "num_ctx": 8192, "num_predict": 900},
-    }
-    r = json.loads(http(f"{host}/api/chat", data=body, timeout=1800, retries=1))
-    return _clean(r["message"]["content"]), model
+    models = [os.environ.get("OLLAMA_MODEL") or cfg["ollama_model"]]
+    if fb := (os.environ.get("OLLAMA_FALLBACK") or cfg.get("ollama_fallback")):
+        models.append(fb)
+    last = None
+    for i, model in enumerate(models):
+        try:
+            if i > 0:  # fallback model is only downloaded when needed
+                print(f"  pulling fallback model {model}")
+                http(f"{host}/api/pull", data={"model": model, "stream": False}, timeout=1800, retries=1)
+            msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+            return _ollama_chat(model, msgs, kind, host), model
+        except Exception as e:
+            last = e
+            print(f"  model {model} failed: {e}")
+    raise last
 
 
-def _venice(prompt, cfg):
-    key = os.environ["VENICE_API_KEY"]
+def _venice(system, user, cfg, kind):
     model = os.environ.get("VENICE_MODEL") or cfg["venice_model"]
-    body = {
-        "model": model, "temperature": 0.3,
-        "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}],
-        "venice_parameters": {"include_venice_system_prompt": False},
-    }
-    r = json.loads(http(f"{cfg['venice_base_url']}/chat/completions", data=body, timeout=300,
-                        retries=2, headers={"Authorization": f"Bearer {key}"}))
+    body = {"model": model, "temperature": 0.25,
+            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            "venice_parameters": {"include_venice_system_prompt": False}}
+    r = json.loads(http(f"{cfg['venice_base_url']}/chat/completions", data=body, timeout=600, retries=2,
+                        headers={"Authorization": f"Bearer {os.environ['VENICE_API_KEY']}"}))
     return _clean(r["choices"][0]["message"]["content"]), f"venice/{model}"
 
 
-def brief(data_text, cfg):
-    """Returns (markdown, model_name) or (None, reason)."""
+def brief(facts, data_text, cfg, kind="hourly"):
+    """Returns (markdown, model_name) or (None, reason). The model name is for logs only, never shown on the site."""
     llm = cfg["llm"]
     provider = os.environ.get("LLM_PROVIDER") or llm["provider"]
     order = ["venice", "ollama"] if provider == "venice" else ["ollama", "venice"]
-    prompt = f"{INSTRUCTIONS}\nDATA:\n{data_text}"
+    context = "FACTS:\n" + "\n".join(f"- {f}" for f in facts) + f"\n\nDATA:\n{data_text}"
     errors = []
     for p in order:
         if p == "venice" and not os.environ.get("VENICE_API_KEY"):
             continue
+        call = _venice if p == "venice" else _ollama
         try:
-            return (_venice if p == "venice" else _ollama)(prompt, llm)
+            draft, model = call(SYSTEM, f"{FORMAT}\n\n{context}", llm, kind)
+            print(f"  draft written by {model} ({len(draft.split())} words); reviewing...")
+            try:
+                final, _ = call(REVIEW, f"{context}\n\nDRAFT:\n{draft}", llm, kind)
+                if "**Bottom line**" in final and len(final.split()) > 60:
+                    draft = final
+            except Exception as e:
+                print(f"  review pass failed, keeping draft: {e}")
+            return draft, model
         except Exception as e:
             errors.append(f"{p}: {e}")
-            print(f"  LLM {p} failed: {e}")
     return None, "; ".join(errors) or "no LLM available"
+
+
+def split_crypto(md):
+    """Pulls the **Crypto** section out of the brief for the crypto tab."""
+    if not md:
+        return None
+    m = re.search(r"\*\*Crypto\*\*\s*[:\-–]?\s*(.*?)(?=\n\s*\*\*[A-Z][^*]+\*\*|\Z)", md, re.S)
+    return m.group(1).strip() if m else None

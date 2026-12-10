@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import congress, dashboard, insiders, llm, market, news, notify, report, screener
+from . import congress, crypto, dashboard, insiders, llm, market, news, notify, report, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -38,37 +38,50 @@ def main():
     buys, sells, clusters, checked = step("insiders (SEC EDGAR)", lambda: insiders.fetch(cfg, state), ([], [], [], 0))
     heads = step("news", lambda: news.fetch(cfg, state), [])
     scr = step("screener (S&P 500)", lambda: screener.run(cfg), {})
+    step("mover news", lambda: signals.mover_news(scr), 0)
     cg_new, cg_log = step("congress trades (House)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
+    cx = step("crypto (CoinGecko)", lambda: crypto.fetch(cfg), {})
+    cx_news = step("crypto news", lambda: news.fetch(cfg, state, 12, cfg.get("crypto_feeds", []), "seen_crypto_news"), [])
 
     # Only recent Congress trades: late filers sometimes disclose trades from many months ago
     cg_cut = datetime.fromordinal(now_et.date().toordinal() - cfg.get("congress_max_age_days", 90)).date().isoformat()
     cg_new = [t for t in cg_new if t["date"] >= cg_cut]
     cg_log = [t for t in cg_log if t["date"] >= cg_cut]
 
+    # Score insider buys (this run + last 30 days) with price context
+    cutoff30 = datetime.fromordinal(now_et.date().toordinal() - 30).date().isoformat()
+    recent = [e for e in state.get("buy_log", []) if "url" in e and (e.get("date") or "") >= cutoff30]
+    cl_t = {c["ticker"] for c in clusters}
+    ctx = step("price context", lambda: signals.price_context([e["ticker"] for e in buys + recent], scr), {})
+    buys = signals.rank_buys(buys, ctx, cl_t)
+    huge = signals.rank_buys([dict(e) for e in recent], ctx, cl_t)[:150]
+
+    facts = signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news)
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
-    ai, model = (None, "disabled") if args.no_llm else step("AI brief", lambda: llm.brief(text, cfg), (None, "error"))
+    ai, model = (None, "disabled") if args.no_llm else step(
+        "AI brief", lambda: llm.brief(facts, text, cfg, args.kind), (None, "error"))
 
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     site = cfg.get("site_url") or (f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else "")
-    md = report.markdown(now_et, args.kind, ai, model, mkt, buys, sells, clusters, heads, checked, cg_new, site)
+    md = report.markdown(now_et, args.kind, ai, mkt, buys, sells, clusters, heads, checked, cg_new, site)
 
-    cutoff30 = (now_et.date().toordinal() - 30)
-    huge = sorted((e for e in state.get("buy_log", [])
-                   if "url" in e and e["date"] and datetime.fromisoformat(e["date"]).toordinal() >= cutoff30),
-                  key=lambda e: -e["value"])[:150]
+    scr_pub = {k: v for k, v in scr.items() if k != "all"}
     step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", {
-        "time_label": f"{now_et:%a %b %d, %Y · %I:%M %p} ET", "kind": args.kind, "ai": ai, "model": model,
-        "indices": mkt.get("indices", []), "screener": scr, "huge_buys": huge, "clusters": clusters,
-        "cluster_tickers": [c["ticker"] for c in clusters], "sells": sells, "news": heads,
+        "time_label": f"{now_et:%a %b %d, %Y · %I:%M %p} ET", "kind": args.kind,
+        "ai": ai, "ai_crypto": llm.split_crypto(ai), "facts": facts,
+        "indices": mkt.get("indices", []), "screener": scr_pub, "huge_buys": huge, "clusters": clusters,
+        "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
+        "crypto": cx, "crypto_news": cx_news,
     }), None)
     out = ROOT / "reports" / f"{now_et:%Y/%m/%d}" / f"{now_et:%H%M}-ET.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(md)
     (ROOT / "reports" / "latest.md").write_text(md)
     (ROOT / "data" / "latest.json").write_text(json.dumps(
-        {"time_et": now_et.isoformat(), "model": model, "market": mkt, "buys": buys,
-         "sells": sells, "clusters": clusters, "news": heads}, indent=1, default=str))
+        {"time_et": now_et.isoformat(), "facts": facts, "market": mkt, "buys": buys, "sells": sells,
+         "clusters": clusters, "news": heads, "crypto": {k: v for k, v in cx.items() if k != "coins"}},
+        indent=1, default=str))
     STATE.write_text(json.dumps(state))
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         Path(summary).write_text(md)

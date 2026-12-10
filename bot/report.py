@@ -40,13 +40,13 @@ def data_text(mkt, buys, sells, clusters, news, scr=None, congress=None):
     return "\n".join(L)
 
 
-def markdown(when_et, kind, ai, model, mkt, buys, sells, clusters, news, checked, congress=(), site=""):
+def markdown(when_et, kind, ai, mkt, buys, sells, clusters, news, checked, congress=(), site=""):
     L = [f"# 📈 Finance Heartbeat — {when_et:%a %b %d, %Y %I:%M %p} ET", f"_{kind} run_"
          + (f" · **[Open the dashboard]({site})**" if site else ""), ""]
     if ai:
-        L += ["## 🧠 AI Brief", ai, "", f"<sub>Model: {model}</sub>", ""]
+        L += ["## 🧠 AI Brief", ai, ""]
     else:
-        L += [f"> AI brief unavailable ({model}). Raw data below.", ""]
+        L += ["> AI brief unavailable this run. Raw data below.", ""]
 
     if mkt.get("indices"):
         L += ["## Market", "| | Last | 1D | 5D | 1M |", "|---|---:|---:|---:|---:|"]
@@ -66,12 +66,12 @@ def markdown(when_et, kind, ai, model, mkt, buys, sells, clusters, news, checked
 
     L += [f"## 🟢 Insider Buys ({len(buys)} new, {checked} filings checked)"]
     if buys:
-        L += ["| Ticker | Insider | Role | Value | Avg $ | Stake Δ | Date |", "|---|---|---|---:|---:|---:|---|"]
+        L += ["| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |", "|---|---|---|---:|---:|---:|---|"]
         for e in buys[:40]:
             stake = f"+{e['stake_change_pct']}%" if e["stake_change_pct"] else ""
             plan = " ⓟ" if e["planned_10b5_1"] else ""
             L.append(f"| [{e['ticker']}]({e['url']}) | {e['owner']}{plan} | {e['roles']} | {fmt_usd(e['value'])} "
-                     f"| {e['avg_price']} | {stake} | {e['date']} |")
+                     f"| {e.get('score', '')} | {stake} | {e['date']} |")
         L.append("\n<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>")
     else:
         L.append("_No new open-market insider buys above threshold._")

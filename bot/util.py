@@ -36,7 +36,7 @@ def http(url, headers=None, data=None, timeout=60, retries=3, method=None):
 
 def fmt_usd(v):
     v = float(v or 0)
-    for div, suf in ((1e9, "B"), (1e6, "M"), (1e3, "K")):
+    for div, suf in ((1e12, "T"), (1e9, "B"), (1e6, "M"), (1e3, "K")):
         if abs(v) >= div:
             return f"${v / div:.2f}{suf}"
     return f"${v:,.0f}"

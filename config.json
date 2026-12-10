@@ -42,13 +42,19 @@
   ],
   "llm": {
     "provider": "ollama",
-    "ollama_model": "huihui_ai/qwen3-abliterated:14b",
+    "ollama_model": "huihui_ai/gpt-oss-abliterated:20b",
     "ollama_host": "http://127.0.0.1:11434",
     "venice_model": "venice-uncensored",
-    "venice_base_url": "https://api.venice.ai/api/v1"
+    "venice_base_url": "https://api.venice.ai/api/v1",
+    "ollama_fallback": "huihui_ai/qwen3-abliterated:14b"
   },
   "alerts": {
     "spx_move_pct": 1.5,
     "vix_move_pct": 10
-  }
+  },
+  "crypto_feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.coindesk.com/arc/outboundfeeds/rss/"
+  ]
 }

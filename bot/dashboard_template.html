@@ -64,6 +64,16 @@
   .empty{color:var(--muted);padding:14px 4px}
   footer{color:var(--muted);font-size:12px;margin-top:28px;text-align:center}
   svg.spark{display:block}
+  .nav{display:flex;gap:8px;margin:0 0 16px}
+  .nav button{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:9px 18px;border-radius:11px;
+              cursor:pointer;font:inherit;font-weight:650;font-size:14px}
+  .nav button.on{color:#fff;border-color:var(--accent);background:linear-gradient(180deg,rgba(96,165,250,.22),rgba(96,165,250,.08))}
+  .view{display:none} .view.on{display:block}
+  .facts{margin:0;padding-left:18px} .facts li{margin:5px 0;color:#cfd8ea}
+  .score{display:inline-block;min-width:34px;text-align:center;padding:2px 6px;border-radius:7px;font-weight:700;font-size:12px}
+  .why{color:var(--muted);font-size:11.5px;max-width:260px}
+  .coin{display:flex;align-items:center;gap:8px} .coin img{width:20px;height:20px;border-radius:50%}
+  .fng{font-size:28px;font-weight:750;margin:4px 0}
   .scroll,.card>table{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .card>table{display:block}
   @media (max-width:640px){
@@ -81,10 +91,16 @@
     <div style="min-width:260px"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div>
   </header>
 
+  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button></div>
+
+<section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
 
   <div class="grid g2" style="margin-bottom:16px">
-    <div class="card"><h2>🧠 AI Brief <span class="tag" id="model"></span></h2><div class="brief" id="brief"></div></div>
+    <div class="card"><h2>🧠 AI Brief</h2><div class="brief" id="brief"></div></div>
+    <div class="card"><h2>📌 Key Signals <span class="tag">computed from the data, not the AI</span></h2><ul class="facts" id="facts"></ul></div>
+  </div>
+  <div class="grid g2" style="margin-bottom:16px">
     <div class="card"><h2>🗺️ Sectors <span class="tag">S&amp;P 500 avg move today</span></h2><div class="heat" id="heat"></div></div>
   </div>
 
@@ -108,7 +124,23 @@
     <div class="card"><h2>📰 Headlines</h2><ul class="news" id="news"></ul></div>
   </div>
 
-  <footer>Data: SEC EDGAR · Clerk of the U.S. House · Yahoo Finance · public RSS. Prices may be delayed. Not financial advice.</footer>
+</section>
+
+<section class="view" id="view-crypto">
+  <div class="strip" id="cstrip"></div>
+  <div class="grid g2" style="margin-bottom:16px">
+    <div class="card"><h2>🧠 Crypto Take</h2><div class="brief" id="cbrief"></div></div>
+    <div class="card"><h2>🔥 Trending <span class="tag">most searched on CoinGecko</span></h2><table id="ctrend"></table></div>
+  </div>
+  <div class="card" style="margin-bottom:16px">
+    <h2>🪙 Crypto Screener <span class="tag">top 100 by market cap · stablecoins &amp; wrapped tokens excluded from movers</span></h2>
+    <div class="tabs" id="cxtabs"></div>
+    <div class="scroll"><table id="cxtable"></table></div>
+  </div>
+  <div class="card"><h2>📰 Crypto Headlines</h2><ul class="news" id="cnews"></ul></div>
+</section>
+
+  <footer>Data: SEC EDGAR · Clerk of the U.S. House · Yahoo Finance · CoinGecko · alternative.me · public RSS. Prices may be delayed. Not financial advice.</footer>
 </div>
 
 <script>
@@ -171,7 +203,7 @@ $("strip").innerHTML = (D.indices || []).map(r =>
   `<div class="tick"><div class="n">${esc(r.name)}</div><div class="v">${num(r.last)}</div>${pct(r.d1)} <span class="sub">5D ${r.d5 == null ? "–" : (r.d5 >= 0 ? "+" : "") + r.d5.toFixed(1) + "%"}</span></div>`).join("");
 
 $("brief").innerHTML = D.ai ? md(D.ai) : `<div class="empty">AI brief unavailable this run.</div>`;
-$("model").textContent = D.model || "";
+$("facts").innerHTML = (D.facts || []).map(f => `<li>${esc(f)}</li>`).join("") || `<li class="empty">No signals.</li>`;
 
 $("heat").innerHTML = (S.sectors || []).map(s => {
   const a = Math.min(Math.abs(s.d1) / 2.5, 1) * .55 + .08;
@@ -181,7 +213,8 @@ $("heat").innerHTML = (S.sectors || []).map(s => {
 
 const scCols = [
   {t: "", f: r => spark(r.spark)},
-  {k: "symbol", t: "Ticker", f: r => `${sym(r.symbol)}<div class="nm">${esc(r.name)}</div>`},
+  {k: "symbol", t: "Ticker", f: r => `${sym(r.symbol)}<div class="nm">${esc(r.name)}</div>` + (r.news
+      ? `<a class="why" style="display:block;color:var(--accent);text-decoration:none" href="${esc(r.news.url)}" target="_blank" rel="noopener" title="${esc(r.news.summary)}">📰 ${esc(r.news.title)}</a>` : "")},
   {k: "sector", t: "Sector", f: r => `<span class="sub">${esc(r.sector)}</span>`},
   {k: "price", t: "Price", r: 1, f: r => num(r.price)},
   {k: "d1", t: "1D", r: 1, f: r => pct(r.d1)},
@@ -199,6 +232,11 @@ tabs($("stabs"), [
   {label: "⭐ Watchlist", key: "watchlist"},
 ], d => table($("stable"), scCols, S[d.key], "Screener data not available yet."));
 
+const scoreBadge = v => {
+  if (v == null) return "–";
+  const c = v >= 7 ? "var(--up)" : v >= 4 ? "var(--gold)" : "var(--muted)";
+  return `<span class="score" style="color:${c};background:${v >= 4 ? "rgba(255,255,255,.06)" : "transparent"}">${v}</span>`;
+};
 const roleBadges = e => {
   const r = e.roles || "", b = [];
   if (/chief executive|ceo|president|chair/i.test(r)) b.push('<span class="badge ceo">Top exec</span>');
@@ -211,9 +249,9 @@ table($("buys"), [
   {k: "ticker", t: "Ticker", f: e => `<a class="sym" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.ticker)}</a><div class="nm">${esc(e.issuer)}</div>`},
   {k: "owner", t: "Insider", f: e => `${esc(e.owner)}${roleBadges(e)}<div class="nm">${esc(e.roles)}</div>`},
   {k: "value", t: "Value", r: 1, f: e => `<b class="up">${usd(e.value)}</b>`},
-  {k: "avg_price", t: "Avg $", r: 1, f: e => num(e.avg_price)},
+  {k: "score", t: "Signal", r: 1, f: e => scoreBadge(e.score)},
   {k: "stake_change_pct", t: "Stake Δ", r: 1, f: e => e.stake_change_pct ? `+${e.stake_change_pct}%` : "–"},
-  {k: "date", t: "Date", f: e => `<span class="sub">${esc(e.date)}</span>`},
+  {k: "date", t: "Date", f: e => `<span class="sub">${esc(e.date)}</span><div class="why">${esc((e.why || []).slice(1).join(" · "))}</div>`},
 ], D.huge_buys, "No large insider buys logged yet — the list fills up as the bot runs.");
 
 const cg = D.congress || [];
@@ -250,6 +288,59 @@ table($("sells"), [
 ], D.sells, "No big sells this run.");
 $("news").innerHTML = (D.news || []).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join("")
   || `<li class="empty">No new headlines.</li>`;
+
+// ---------- crypto ----------
+const C = D.crypto || {};
+const cprice = v => v == null ? "–" : "$" + (v >= 1000 ? (+v).toLocaleString(undefined, {maximumFractionDigits: 0})
+  : v >= 1 ? (+v).toFixed(2) : v >= 0.01 ? (+v).toFixed(4) : (+v).toPrecision(3));
+const coin = c => `<div class="coin">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy">` : ""}<div>
+  <a class="sym" href="https://www.coingecko.com/en/coins/${encodeURIComponent(c.id || c.name || "")}" target="_blank" rel="noopener">${esc(c.symbol)}</a>
+  <div class="nm">${esc(c.name)}</div></div></div>`;
+const G = C.global || {}, F = C.fng;
+const fngColor = v => v < 25 ? "var(--down)" : v < 45 ? "#f97316" : v < 55 ? "var(--gold)" : "var(--up)";
+const btc = (C.coins || []).find(c => c.symbol === "BTC"), eth = (C.coins || []).find(c => c.symbol === "ETH");
+$("cstrip").innerHTML = [
+  G.mcap && `<div class="tick"><div class="n">Total Market Cap</div><div class="v">${usd(G.mcap)}</div>${pct(G.mcap_d1)}</div>`,
+  btc && `<div class="tick"><div class="n">Bitcoin</div><div class="v">${cprice(btc.price)}</div>${pct(btc.d1)} <span class="sub">7D ${(btc.d7 ?? 0).toFixed(1)}%</span></div>`,
+  eth && `<div class="tick"><div class="n">Ethereum</div><div class="v">${cprice(eth.price)}</div>${pct(eth.d1)} <span class="sub">7D ${(eth.d7 ?? 0).toFixed(1)}%</span></div>`,
+  G.btc_dom && `<div class="tick"><div class="n">BTC Dominance</div><div class="v">${G.btc_dom.toFixed(1)}%</div><span class="sub">ETH ${G.eth_dom.toFixed(1)}%</span></div>`,
+  G.volume && `<div class="tick"><div class="n">24h Volume</div><div class="v">${usd(G.volume)}</div></div>`,
+  F && `<div class="tick"><div class="n">Fear &amp; Greed</div><div class="fng" style="color:${fngColor(F.value)}">${F.value}</div><span class="sub">${esc(F.label)}${F.prev != null ? " · yday " + F.prev : ""}</span></div>`,
+].filter(Boolean).join("");
+$("cbrief").innerHTML = D.ai_crypto ? md(D.ai_crypto) : `<div class="empty">Crypto take unavailable this run.</div>`;
+table($("ctrend"), [
+  {k: "symbol", t: "Coin", f: c => coin(c)},
+  {k: "rank", t: "Rank", r: 1, f: c => c.rank ?? "–"},
+  {k: "d1", t: "24h", r: 1, f: c => pct(c.d1)},
+], C.trending, "No trending data.");
+const cxCols = [
+  {k: "rank", t: "#", r: 1, f: c => `<span class="sub">${c.rank ?? ""}</span>`},
+  {k: "symbol", t: "Coin", f: c => coin(c)},
+  {k: "price", t: "Price", r: 1, f: c => cprice(c.price)},
+  {k: "h1", t: "1h", r: 1, f: c => pct(c.h1)},
+  {k: "d1", t: "24h", r: 1, f: c => pct(c.d1)},
+  {k: "d7", t: "7d", r: 1, f: c => pct(c.d7)},
+  {k: "m1", t: "30d", r: 1, f: c => pct(c.m1)},
+  {k: "mcap", t: "Mkt Cap", r: 1, f: c => usd(c.mcap)},
+  {k: "volume", t: "Volume", r: 1, f: c => usd(c.volume)},
+  {k: "ath_off", t: "vs ATH", r: 1, f: c => pct(c.ath_off)},
+  {t: "7d", f: c => spark(c.spark)},
+];
+tabs($("cxtabs"), [
+  {label: "🏆 Top 100", key: "coins"}, {label: "🚀 24h Gainers", key: "gainers"}, {label: "📉 24h Losers", key: "losers"},
+  {label: "📅 7-Day Winners", key: "week"}, {label: "⚡ 30-Day Momentum", key: "month"},
+], d => table($("cxtable"), cxCols, C[d.key], "Crypto data not available this run."));
+$("cnews").innerHTML = (D.crypto_news || []).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join("")
+  || `<li class="empty">No new crypto headlines.</li>`;
+
+// ---------- top nav (Stocks / Crypto), remembers choice via #crypto ----------
+function show(v) {
+  document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
+  history.replaceState(null, "", v === "crypto" ? "#crypto" : location.pathname);
+}
+document.querySelectorAll(".nav button").forEach(b => b.onclick = () => show(b.dataset.v));
+if (location.hash === "#crypto") show("crypto");
 </script>
 </body>
 </html>

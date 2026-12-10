@@ -61,4 +61,5 @@ def run(cfg):
         "near_highs": sorted((x for x in stocks if x["off_high"] >= -1), key=lambda x: -(x["m1"] or 0))[:15],
         "unusual_volume": top("rel_vol"), "sectors": sector_rows,
         "watchlist": [x for x in stocks if x["symbol"] in cfg["watchlist"]],
+        "all": stocks,  # used for analysis; removed before the dashboard is written
     }
