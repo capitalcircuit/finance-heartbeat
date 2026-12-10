@@ -110,7 +110,7 @@
   </header>
 
   <div class="tape" id="tape"></div>
-  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="markets">🌐 Markets</button></div>
+  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="markets">🌐 Markets</button></div>
 
 <section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
@@ -157,6 +157,24 @@
     <div class="scroll"><table id="cxtable"></table></div>
   </div>
   <div class="card"><h2>📰 Crypto Headlines</h2><ul class="news" id="cnews"></ul></div>
+</section>
+
+<section class="view" id="view-funds">
+  <div class="strip" id="fstrip"></div>
+  <div class="card" style="margin-bottom:16px">
+    <h2>💼 ETF &amp; Mutual Fund Screener <span class="tag">click a fund for its chart · lower expense ratio = more of the return stays with you</span></h2>
+    <div class="tabs" id="ftabs"></div>
+    <div class="scroll"><table id="ftable"></table></div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><h2>📰 Fund News <span class="tag">funds that moved most today</span></h2><ul class="news" id="fnews"></ul></div>
+    <div class="card"><h2>ℹ️ How to read this</h2><ul class="facts">
+      <li><b>Expense ratio</b>: yearly fee. 0.03% = $3 a year per $10,000. Index funds are usually the cheapest.</li>
+      <li><b>Yield</b>: trailing income (dividends/interest) as a % of price.</li>
+      <li><b>Size</b>: total money in the fund; bigger funds usually trade more easily.</li>
+      <li><b>Mutual funds</b> price once a day after the market closes, so their "1D" is the last closing day.</li>
+      <li>Past performance does not predict future returns. Not financial advice.</li></ul></div>
+  </div>
 </section>
 
 <section class="view" id="view-markets">
@@ -246,7 +264,8 @@ if (S.count) {
 $("strip").innerHTML = (D.indices || []).map(r =>
   `<div class="tick"><div class="n">${esc(r.name)}</div><div class="v">${num(r.last)}</div>${pct(r.d1)} <span class="sub">5D ${r.d5 == null ? "–" : (r.d5 >= 0 ? "+" : "") + r.d5.toFixed(1) + "%"}</span></div>`).join("");
 
-$("brief").innerHTML = D.ai ? md(D.ai) : `<div class="empty">AI brief unavailable this run.</div>`;
+$("brief").innerHTML = D.ai ? md(D.ai)
+  : `<div class="sub" style="margin-bottom:6px">Today's top signals:</div><ul class="facts">${(D.facts || []).slice(0, 8).map(f => `<li>${esc(f)}</li>`).join("")}</ul>`;
 $("facts").innerHTML = (D.facts || []).map(f => `<li>${esc(f)}</li>`).join("") || `<li class="empty">No signals.</li>`;
 
 $("heat").innerHTML = (S.sectors || []).map(s => {
@@ -351,7 +370,9 @@ $("cstrip").innerHTML = [
   G.volume && `<div class="tick"><div class="n">24h Volume</div><div class="v">${usd(G.volume)}</div></div>`,
   F && `<div class="tick"><div class="n">Fear &amp; Greed</div><div class="fng" style="color:${fngColor(F.value)}">${F.value}</div><span class="sub">${esc(F.label)}${F.prev != null ? " · yday " + F.prev : ""}</span></div>`,
 ].filter(Boolean).join("");
-$("cbrief").innerHTML = D.ai_crypto ? md(D.ai_crypto) : `<div class="empty">Crypto take unavailable this run.</div>`;
+const cfacts = (D.facts || []).filter(f => /^(Crypto|BTC|ETH|SOL|Trending|IBIT|ETHA)/.test(f));
+$("cbrief").innerHTML = D.ai_crypto ? md(D.ai_crypto)
+  : (cfacts.length ? `<ul class="facts">${cfacts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : `<div class="empty">No crypto data this run.</div>`);
 table($("ctrend"), [
   {k: "symbol", t: "Coin", f: c => coin(c)},
   {k: "rank", t: "Rank", r: 1, f: c => c.rank ?? "–"},
@@ -376,6 +397,35 @@ tabs($("cxtabs"), [
 ], d => table($("cxtable"), cxCols, C[d.key], "Crypto data not available this run."));
 $("cnews").innerHTML = (D.crypto_news || []).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join("")
   || `<li class="empty">No new crypto headlines.</li>`;
+
+// ---------- funds ----------
+const FD = D.funds || {};
+$("fstrip").innerHTML = (FD.by_category || []).map(c =>
+  `<div class="tick"><div class="n">${esc(c.category)}</div><div class="v">${pct(c.d1)}</div><span class="sub">1M ${c.m1 >= 0 ? "+" : ""}${c.m1.toFixed(1)}% · ${c.count} funds</span></div>`).join("");
+const fCols = [
+  {t: "", f: r => spark(r.spark)},
+  {k: "symbol", t: "Fund", f: r => `${sym(r.symbol)}<div class="nm" style="max-width:230px">${esc(r.name || "")}</div>` + (r.news
+      ? `<a class="why" style="display:block;color:var(--accent);text-decoration:none" href="#s/${encodeURIComponent(r.symbol)}">📰 ${esc(r.news.title)}</a>` : "")},
+  {k: "category", t: "Type", f: r => `<span class="sub">${esc(r.fund_cat || r.category)}</span>`},
+  {k: "price", t: "Price", r: 1, f: r => num(r.price)},
+  {k: "d1", t: "1D", r: 1, f: r => pct(r.d1)},
+  {k: "m1", t: "1M", r: 1, f: r => pct(r.m1)},
+  {k: "m3", t: "3M", r: 1, f: r => pct(r.m3)},
+  {k: "ytd", t: "YTD", r: 1, f: r => pct(r.ytd)},
+  {k: "y1", t: "1Y", r: 1, f: r => pct(r.y1)},
+  {k: "expense", t: "Expense", r: 1, f: r => r.expense == null ? "–" : `<span style="color:${r.expense <= 0.1 ? "var(--up)" : r.expense >= 0.6 ? "var(--gold)" : "inherit"}">${(+r.expense).toFixed(2)}%</span>`},
+  {k: "aum", t: "Size", r: 1, f: r => r.aum ? usd(r.aum) : "–"},
+  {k: "yield", t: "Yield", r: 1, f: r => r.yield == null ? "–" : r.yield.toFixed(2) + "%"},
+];
+const fAll = FD.all || [];
+tabs($("ftabs"), [
+  {label: "⚡ Best 1 Month", rows: () => FD.best_1m}, {label: "📈 Best 1 Year", rows: () => FD.best_1y},
+  {label: "🗓️ Best YTD", rows: () => FD.best_ytd}, {label: "🪙 Lowest Cost", rows: () => FD.lowest_cost},
+  {label: "💵 Highest Yield", rows: () => FD.top_yield},
+  ...(FD.categories || []).map(c => ({label: c, rows: () => fAll.filter(r => r.category === c)})),
+], d => table($("ftable"), fCols, d.rows(), "Fund data not available this run."));
+$("fnews").innerHTML = fAll.filter(r => r.news).map(r =>
+  `<li><a href="#s/${encodeURIComponent(r.symbol)}"><b>${esc(r.symbol)}</b> ${pct(r.d1)} ${esc(r.news.title)}</a></li>`).join("") || `<li class="empty">No fund news today.</li>`;
 
 // ---------- TradingView widgets (free embeds; attribution kept in footer) ----------
 function tv(el, name, cfg) {
@@ -414,6 +464,7 @@ const allStocks = {};
 for (const k of ["gainers", "losers", "week_winners", "month_momentum", "near_highs", "unusual_volume", "watchlist"])
   for (const r of (S[k] || [])) allStocks[r.symbol] ||= r;
 for (const r of (D.indices || [])) allStocks[r.symbol] ||= {...r, name: r.name};
+for (const r of fAll) allStocks[r.symbol] ||= {...r, sector: r.fund_cat || r.category, off_high: null, rel_vol: null};
 const allCoins = {};
 for (const k of ["coins", "trending"]) for (const c of (C[k] || [])) allCoins[c.symbol] ||= c;
 
@@ -480,7 +531,7 @@ function route() {
   const m = h.match(/^([sc])\/(.+)$/);
   if (m) return openPage(m[1], m[2].toUpperCase());
   closePage();
-  show(["crypto", "markets"].includes(h) ? h : "stocks");
+  show(["crypto", "funds", "markets"].includes(h) ? h : "stocks");
 }
 document.querySelectorAll(".nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.v === "stocks" ? "" : b.dataset.v; });
 window.addEventListener("hashchange", route);

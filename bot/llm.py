@@ -24,9 +24,9 @@ SYSTEM = (
 FORMAT = (
     "Write Markdown, at most 320 words, with exactly these bold headers on their own lines:\n"
     "**Bottom line** - the single most important takeaway in 1-2 sentences.\n"
-    "**Market** - regime, what drove it, sectors, rates/dollar/commodities if notable.\n"
+    "**Market** - regime, what drove it, sectors, rates/dollar/commodities, notable ETF/fund moves.\n"
     "**Smart money** - the best insider signals (with score and why) plus anything notable from Congress.\n"
-    "**Crypto** - BTC/ETH, sentiment, standout movers or trending coins.\n"
+    "**Crypto** - BTC/ETH, sentiment, crypto ETFs (IBIT/ETHA), standout movers or trending coins.\n"
     "**Watch next** - 3 specific, checkable things (a level, a ticker, an event)."
 )
 

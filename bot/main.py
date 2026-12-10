@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import congress, crypto, dashboard, insiders, llm, market, news, notify, report, screener, signals
+from . import congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -41,6 +41,7 @@ def main():
     step("mover news", lambda: signals.mover_news(scr), 0)
     cg_new, cg_log = step("congress trades (House)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
     cx = step("crypto (CoinGecko)", lambda: crypto.fetch(cfg), {})
+    fd = step("funds (ETFs & mutual funds)", lambda: funds.run(cfg), {})
     cx_news = step("crypto news", lambda: news.fetch(cfg, state, 12, cfg.get("crypto_feeds", []), "seen_crypto_news"), [])
 
     # Only recent Congress trades: late filers sometimes disclose trades from many months ago
@@ -56,7 +57,7 @@ def main():
     buys = signals.rank_buys(buys, ctx, cl_t)
     huge = signals.rank_buys([dict(e) for e in recent], ctx, cl_t)[:150]
 
-    facts = signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news)
+    facts = signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
     ai, model = (None, "disabled") if args.no_llm else step(
         "AI brief", lambda: llm.brief(facts, text, cfg, args.kind), (None, "error"))
@@ -72,7 +73,7 @@ def main():
         "indices": mkt.get("indices", []), "screener": scr_pub, "huge_buys": huge, "clusters": clusters,
         "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
-        "crypto": cx, "crypto_news": cx_news,
+        "crypto": cx, "crypto_news": cx_news, "funds": fd,
     }), None)
     out = ROOT / "reports" / f"{now_et:%Y/%m/%d}" / f"{now_et:%H%M}-ET.md"
     out.parent.mkdir(parents=True, exist_ok=True)

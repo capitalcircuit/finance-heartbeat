@@ -70,4 +70,7 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
   signals for that ticker. Added a TradingView ticker tape and a 🌐 Markets tab (S&P heatmap, crypto heatmap, economic calendar,
   market overview). TradingView's free-widget terms require keeping the attribution (it's in the footer).
   Test the page JS with: `.venv/bin/pip install nodejs-bin` + jsdom (see git history for the test script).
+- 2026-12-10: Added 💼 Funds tab (`bot/funds.py`): ~76 ETFs + mutual funds in 7 categories (edit FUNDS or config "funds"),
+  with returns, expense ratio, size, yield, fund news and leaderboards. Fund facts feed the AI. Empty AI boxes now fall back to
+  the code-computed facts. `data/llm_debug.json` records each AI call (time, tokens, retries, errors), so check it when the brief is missing.
 - 2026-12-10: Not financial advice; keep content general, never personalized.
