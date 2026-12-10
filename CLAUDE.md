@@ -65,4 +65,9 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - 2026-12-10: Branded the site "Capital Circuit". Logo = a circuit-trace "C" with a green heartbeat arrow breaking out
   (`brand/logo.svg`; PNG icons rendered by `brand/make_icons.py docs` with Pillow). PWA: `docs/manifest.webmanifest` +
   `docs/sw.js` (added by the owner on GitHub) + icons in docs/. The dashboard only rewrites docs/index.html, so these files persist.
+- 2026-12-10: Owner didn't want clicks going to Yahoo. Every ticker/coin now opens an on-site page (`#s/NVDA`, `#c/BTC`)
+  with free TradingView embed widgets (advanced chart + drawing tools, technical rating, financials, profile) plus our own
+  signals for that ticker. Added a TradingView ticker tape and a 🌐 Markets tab (S&P heatmap, crypto heatmap, economic calendar,
+  market overview). TradingView's free-widget terms require keeping the attribution (it's in the footer).
+  Test the page JS with: `.venv/bin/pip install nodejs-bin` + jsdom (see git history for the test script).
 - 2026-12-10: Not financial advice; keep content general, never personalized.

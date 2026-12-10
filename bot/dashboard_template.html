@@ -79,6 +79,18 @@
   .why{color:var(--muted);font-size:11.5px;max-width:260px}
   .coin{display:flex;align-items:center;gap:8px} .coin img{width:20px;height:20px;border-radius:50%}
   .fng{font-size:28px;font-weight:750;margin:4px 0}
+  .tape{margin:-6px 0 14px;min-height:46px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+  #page{position:fixed;inset:0;z-index:50;background:rgba(5,8,14,.86);backdrop-filter:blur(6px);display:none;overflow:auto}
+  #page.on{display:block}
+  .pg{max-width:1320px;margin:0 auto;padding:18px 18px 50px}
+  .pg-head{display:flex;align-items:center;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+  .pg-head h2{font-size:24px;margin:0} .pg-head .x{margin-left:auto;background:var(--panel);border:1px solid var(--line);
+    color:var(--text);border-radius:10px;padding:8px 14px;cursor:pointer;font:inherit;font-weight:600}
+  .pg-grid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:16px}
+  .chart{height:560px} .tvbox{min-height:120px}
+  .kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px} .kv b{color:var(--muted);font-weight:500}
+  a.sym{cursor:pointer}
+  @media (max-width:900px){.pg-grid{grid-template-columns:1fr} .chart{height:62vh}}
   .scroll,.card>table{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .card>table{display:block}
   @media (max-width:640px){
@@ -97,7 +109,8 @@
     <div style="min-width:260px"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div>
   </header>
 
-  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button></div>
+  <div class="tape" id="tape"></div>
+  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="markets">🌐 Markets</button></div>
 
 <section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
@@ -146,8 +159,34 @@
   <div class="card"><h2>📰 Crypto Headlines</h2><ul class="news" id="cnews"></ul></div>
 </section>
 
-  <footer>Data: SEC EDGAR · Clerk of the U.S. House · Yahoo Finance · CoinGecko · alternative.me · public RSS. Prices may be delayed. Not financial advice.</footer>
+<section class="view" id="view-markets">
+  <div class="card" style="margin-bottom:16px"><h2>🗺️ S&amp;P 500 Heatmap <span class="tag">size = market cap · color = today's move · click a box for details</span></h2><div class="tvbox" id="tv-heat" style="height:600px"></div></div>
+  <div class="grid g2" style="margin-bottom:16px">
+    <div class="card"><h2>🪙 Crypto Heatmap</h2><div class="tvbox" id="tv-cheat" style="height:520px"></div></div>
+    <div class="card"><h2>📅 Economic Calendar <span class="tag">US · high/medium impact</span></h2><div class="tvbox" id="tv-cal" style="height:520px"></div></div>
+  </div>
+  <div class="card"><h2>🌍 Market Overview</h2><div class="tvbox" id="tv-overview" style="height:520px"></div></div>
+</section>
+
+  <footer>Data: SEC EDGAR · Clerk of the U.S. House · Yahoo Finance · CoinGecko · alternative.me · public RSS. Prices may be delayed. Not financial advice.
+    <br>Charts &amp; market widgets by <a href="https://www.tradingview.com/" target="_blank" rel="noopener" style="color:var(--muted)">TradingView</a>.</footer>
 </div>
+
+<div id="page"><div class="pg">
+  <div class="pg-head"><div id="pg-logo"></div><div><h2 id="pg-title"></h2><div class="sub" id="pg-sub"></div></div>
+    <button class="x" id="pg-close">✕ Close</button></div>
+  <div class="pg-grid">
+    <div>
+      <div class="card" style="padding:0;margin-bottom:16px"><div class="chart" id="pg-chart"></div></div>
+      <div class="card" id="pg-ours" style="margin-bottom:16px"></div>
+      <div class="card" id="pg-fin-card"><h2>📊 Financials</h2><div class="tvbox" id="pg-fin" style="height:480px"></div></div>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:16px"><h2>🧭 Technical Rating</h2><div class="tvbox" id="pg-ta" style="height:420px"></div></div>
+      <div class="card" id="pg-prof-card"><h2>🏢 Profile</h2><div class="tvbox" id="pg-prof" style="height:440px"></div></div>
+    </div>
+  </div>
+</div></div>
 
 <script>
 const D = /*__DATA__*/null;
@@ -157,8 +196,7 @@ const pct = v => v == null ? '<span class="sub">–</span>'
   : `<span class="pill ${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v.toFixed(2)}%</span>`;
 const usd = v => { v = +v || 0; for (const [d, s] of [[1e9,"B"],[1e6,"M"],[1e3,"K"]]) if (Math.abs(v) >= d) return "$" + (v/d).toFixed(v/d >= 100 ? 0 : 1) + s; return "$" + v.toFixed(0); };
 const num = v => v == null ? "–" : (+v).toLocaleString(undefined, {maximumFractionDigits: 2});
-const yurl = s => `https://finance.yahoo.com/quote/${encodeURIComponent(s)}`;
-const sym = s => `<a class="sym" href="${yurl(s)}" target="_blank" rel="noopener">${esc(s)}</a>`;
+const sym = s => `<a class="sym" href="#s/${encodeURIComponent(s)}">${esc(s)}</a>`;
 
 function spark(a) {
   if (!a || a.length < 2) return "";
@@ -220,7 +258,7 @@ $("heat").innerHTML = (S.sectors || []).map(s => {
 const scCols = [
   {t: "", f: r => spark(r.spark)},
   {k: "symbol", t: "Ticker", f: r => `${sym(r.symbol)}<div class="nm">${esc(r.name)}</div>` + (r.news
-      ? `<a class="why" style="display:block;color:var(--accent);text-decoration:none" href="${esc(r.news.url)}" target="_blank" rel="noopener" title="${esc(r.news.summary)}">📰 ${esc(r.news.title)}</a>` : "")},
+      ? `<a class="why" style="display:block;color:var(--accent);text-decoration:none" href="#s/${encodeURIComponent(r.symbol)}" title="${esc(r.news.summary)}">📰 ${esc(r.news.title)}</a>` : "")},
   {k: "sector", t: "Sector", f: r => `<span class="sub">${esc(r.sector)}</span>`},
   {k: "price", t: "Price", r: 1, f: r => num(r.price)},
   {k: "d1", t: "1D", r: 1, f: r => pct(r.d1)},
@@ -252,7 +290,7 @@ const roleBadges = e => {
   return b.join("");
 };
 table($("buys"), [
-  {k: "ticker", t: "Ticker", f: e => `<a class="sym" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.ticker)}</a><div class="nm">${esc(e.issuer)}</div>`},
+  {k: "ticker", t: "Ticker", f: e => `${sym(e.ticker)}<div class="nm">${esc(e.issuer)} · <a class="sub" href="${esc(e.url)}" target="_blank" rel="noopener">SEC filing</a></div>`},
   {k: "owner", t: "Insider", f: e => `${esc(e.owner)}${roleBadges(e)}<div class="nm">${esc(e.roles)}</div>`},
   {k: "value", t: "Value", r: 1, f: e => `<b class="up">${usd(e.value)}</b>`},
   {k: "score", t: "Signal", r: 1, f: e => scoreBadge(e.score)},
@@ -288,7 +326,7 @@ table($("clusters"), [
   {k: "total", t: "Total", r: 1, f: c => `<b class="up">${usd(c.total)}</b>`},
 ], D.clusters, "No cluster buys right now.");
 table($("sells"), [
-  {k: "ticker", t: "Ticker", f: e => `<a class="sym" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.ticker)}</a>`},
+  {k: "ticker", t: "Ticker", f: e => sym(e.ticker)},
   {k: "owner", t: "Insider", f: e => `${esc(e.owner)}<div class="nm">${esc(e.roles)}</div>`},
   {k: "value", t: "Value", r: 1, f: e => `<b class="down">${usd(e.value)}</b>`},
 ], D.sells, "No big sells this run.");
@@ -300,7 +338,7 @@ const C = D.crypto || {};
 const cprice = v => v == null ? "–" : "$" + (v >= 1000 ? (+v).toLocaleString(undefined, {maximumFractionDigits: 0})
   : v >= 1 ? (+v).toFixed(2) : v >= 0.01 ? (+v).toFixed(4) : (+v).toPrecision(3));
 const coin = c => `<div class="coin">${c.image ? `<img src="${esc(c.image)}" alt="" loading="lazy">` : ""}<div>
-  <a class="sym" href="https://www.coingecko.com/en/coins/${encodeURIComponent(c.id || c.name || "")}" target="_blank" rel="noopener">${esc(c.symbol)}</a>
+  <a class="sym" href="#c/${encodeURIComponent(c.symbol)}">${esc(c.symbol)}</a>
   <div class="nm">${esc(c.name)}</div></div></div>`;
 const G = C.global || {}, F = C.fng;
 const fngColor = v => v < 25 ? "var(--down)" : v < 45 ? "#f97316" : v < 55 ? "var(--gold)" : "var(--up)";
@@ -339,14 +377,114 @@ tabs($("cxtabs"), [
 $("cnews").innerHTML = (D.crypto_news || []).map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join("")
   || `<li class="empty">No new crypto headlines.</li>`;
 
-// ---------- top nav (Stocks / Crypto), remembers choice via #crypto ----------
+// ---------- TradingView widgets (free embeds; attribution kept in footer) ----------
+function tv(el, name, cfg) {
+  if (typeof el === "string") el = $(el);
+  el.innerHTML = '<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div></div>';
+  const sc = document.createElement("script");
+  sc.src = `https://s3.tradingview.com/external-embedding/embed-widget-${name}.js`;
+  sc.async = true; sc.type = "text/javascript"; sc.text = JSON.stringify({locale: "en", colorTheme: "dark", isTransparent: true, ...cfg});
+  el.firstChild.appendChild(sc);
+}
+const tvStock = s => s.replace("-", ".");                 // BRK-B -> BRK.B
+const tvCoin = s => `CRYPTO:${s}USD`;
+tv("tape", "ticker-tape", {displayMode: "adaptive", showSymbolLogo: true, symbols: [
+  {proName: "FOREXCOM:SPXUSD", title: "S&P 500"}, {proName: "FOREXCOM:NSXUSD", title: "Nasdaq 100"},
+  {proName: "FOREXCOM:DJI", title: "Dow"}, {proName: "TVC:VIX", title: "VIX"}, {proName: "TVC:US10Y", title: "US 10Y"},
+  {proName: "TVC:DXY", title: "Dollar"}, {proName: "TVC:GOLD", title: "Gold"}, {proName: "TVC:USOIL", title: "Oil"},
+  {proName: "CRYPTO:BTCUSD", title: "Bitcoin"}, {proName: "CRYPTO:ETHUSD", title: "Ethereum"}, {proName: "CRYPTO:SOLUSD", title: "Solana"}]});
+
+let marketsLoaded = false;
+function loadMarkets() {
+  if (marketsLoaded) return; marketsLoaded = true;
+  tv("tv-heat", "stock-heatmap", {dataSource: "SPX500", grouping: "sector", blockSize: "market_cap_basic",
+    blockColor: "change", hasTopBar: true, isDataSetEnabled: false, isZoomEnabled: true, hasSymbolTooltip: true, width: "100%", height: "100%"});
+  tv("tv-cheat", "crypto-coins-heatmap", {dataSource: "Crypto", blockSize: "market_cap_calc", blockColor: "change",
+    hasTopBar: false, isZoomEnabled: true, hasSymbolTooltip: true, width: "100%", height: "100%"});
+  tv("tv-cal", "events", {width: "100%", height: "100%", importanceFilter: "0,1", countryFilter: "us"});
+  tv("tv-overview", "market-overview", {width: "100%", height: "100%", showChart: true, showSymbolLogo: true, tabs: [
+    {title: "Indices", symbols: [{s: "FOREXCOM:SPXUSD", d: "S&P 500"}, {s: "FOREXCOM:NSXUSD", d: "Nasdaq 100"}, {s: "FOREXCOM:DJI", d: "Dow 30"}, {s: "TVC:RUT", d: "Russell 2000"}, {s: "TVC:VIX", d: "VIX"}]},
+    {title: "Rates & FX", symbols: [{s: "TVC:US10Y", d: "US 10Y"}, {s: "TVC:US02Y", d: "US 2Y"}, {s: "TVC:DXY", d: "Dollar Index"}, {s: "FX:EURUSD", d: "EUR/USD"}, {s: "FX:USDJPY", d: "USD/JPY"}]},
+    {title: "Commodities", symbols: [{s: "TVC:GOLD", d: "Gold"}, {s: "TVC:SILVER", d: "Silver"}, {s: "TVC:USOIL", d: "WTI Oil"}, {s: "TVC:UKOIL", d: "Brent"}, {s: "NYMEX:NG1!", d: "Natural Gas"}]},
+    {title: "Crypto", symbols: [{s: "CRYPTO:BTCUSD", d: "Bitcoin"}, {s: "CRYPTO:ETHUSD", d: "Ethereum"}, {s: "CRYPTO:SOLUSD", d: "Solana"}, {s: "CRYPTO:XRPUSD", d: "XRP"}, {s: "CRYPTO:DOGEUSD", d: "Dogecoin"}]}]});
+}
+
+// ---------- stock / coin page ----------
+const allStocks = {};
+for (const k of ["gainers", "losers", "week_winners", "month_momentum", "near_highs", "unusual_volume", "watchlist"])
+  for (const r of (S[k] || [])) allStocks[r.symbol] ||= r;
+for (const r of (D.indices || [])) allStocks[r.symbol] ||= {...r, name: r.name};
+const allCoins = {};
+for (const k of ["coins", "trending"]) for (const c of (C[k] || [])) allCoins[c.symbol] ||= c;
+
+function ourStock(t) {
+  const r = allStocks[t] || {}, L = [];
+  if (r.price != null) L.push(`<div class="kv"><b>Price</b><span>${num(r.price)}</span><b>1D / 5D / 1M / 3M</b><span>${pct(r.d1)} ${pct(r.d5)} ${pct(r.m1)} ${pct(r.m3)}</span>
+    <b>vs 52-week high</b><span>${pct(r.off_high)}</span><b>Relative volume</b><span>${r.rel_vol ?? "–"}×</span><b>Sector</b><span>${esc(r.sector || "–")}</span></div>`);
+  if (r.news) L.push(`<p style="margin:12px 0 0"><b>📰 ${esc(r.news.title)}</b><br><span class="sub">${esc(r.news.summary || "")}</span>
+    ${r.news.url ? `<br><a class="sub" href="${esc(r.news.url)}" target="_blank" rel="noopener">Read on ${esc(r.news.source || "source")} ↗</a>` : ""}</p>`);
+  const ib = (D.huge_buys || []).filter(e => e.ticker === t), is = (D.sells || []).filter(e => e.ticker === t);
+  if (ib.length) L.push(`<h2 style="margin-top:16px">💰 Insider buys (30 days)</h2>` + ib.map(e =>
+    `<div style="margin:6px 0">${scoreBadge(e.score)} <b>${esc(e.owner)}</b> <span class="sub">${esc(e.roles)}</span> · <b class="up">${usd(e.value)}</b> @ ${num(e.avg_price)} · ${esc(e.date)}
+     <div class="why">${esc((e.why || []).slice(1).join(" · "))} · <a class="sub" href="${esc(e.url)}" target="_blank" rel="noopener">SEC filing ↗</a></div></div>`).join(""));
+  if (is.length) L.push(`<h2 style="margin-top:16px">🔴 Big insider sells</h2>` + is.map(e =>
+    `<div>${esc(e.owner)} <span class="sub">${esc(e.roles)}</span> · <b class="down">${usd(e.value)}</b> · ${esc(e.date)}</div>`).join(""));
+  const cg = (D.congress || []).filter(x => x.ticker === t);
+  if (cg.length) L.push(`<h2 style="margin-top:16px">🏛️ Congress trades</h2>` + cg.slice(0, 12).map(x =>
+    `<div style="margin:4px 0"><span class="pill ${x.type === "BUY" ? "up" : "down"}">${esc(x.type)}</span> ${esc(x.politician)} <span class="sub">${esc(x.district)}${x.owner !== "Self" ? " · " + esc(x.owner) : ""}</span> · ${esc(x.amount)} · ${esc(x.date)}</div>`).join(""));
+  return L.join("") || `<div class="empty">No Capital Circuit signals for ${esc(t)} right now.</div>`;
+}
+function ourCoin(c) {
+  if (!c) return `<div class="empty">Not in today's top 100.</div>`;
+  return `<div class="kv"><b>Price</b><span>${cprice(c.price)}</span><b>1h / 24h / 7d / 30d</b><span>${pct(c.h1)} ${pct(c.d1)} ${pct(c.d7)} ${pct(c.m1)}</span>
+    <b>Market cap</b><span>${usd(c.mcap)}${c.rank ? " · #" + c.rank : ""}</span><b>24h volume</b><span>${usd(c.volume)}</span><b>vs all-time high</b><span>${pct(c.ath_off)}</span></div>`;
+}
+
+let lastView = "stocks";
+function openPage(kind, t) {
+  const isCoin = kind === "c", tvSym = isCoin ? tvCoin(t) : tvStock(t);
+  const r = isCoin ? allCoins[t] : allStocks[t];
+  $("pg-logo").innerHTML = isCoin && r && r.image ? `<img src="${esc(r.image)}" width="40" height="40" style="border-radius:50%">` : "";
+  $("pg-title").textContent = t;
+  $("pg-sub").textContent = (r && r.name) || (isCoin ? "Crypto" : "Stock");
+  $("pg-ours").innerHTML = `<h2>⚡ Capital Circuit signals</h2>` + (isCoin ? ourCoin(r) : ourStock(t));
+  tv("pg-chart", "advanced-chart", {autosize: true, symbol: tvSym, interval: "D", timezone: "America/New_York", style: "1",
+    isTransparent: false, backgroundColor: "#121826", gridColor: "rgba(255,255,255,0.04)", allow_symbol_change: true,
+    hide_side_toolbar: false, withdateranges: true, details: true, calendar: false, studies: ["STD;RSI"], support_host: "https://www.tradingview.com"});
+  tv("pg-ta", "technical-analysis", {symbol: tvSym, interval: "1D", width: "100%", height: "100%", showIntervalTabs: true, displayMode: "single"});
+  $("pg-fin-card").style.display = $("pg-prof-card").style.display = isCoin ? "none" : "";
+  if (!isCoin) {
+    tv("pg-fin", "financials", {symbol: tvSym, width: "100%", height: "100%", displayMode: "regular"});
+    tv("pg-prof", "symbol-profile", {symbol: tvSym, width: "100%", height: "100%"});
+  }
+  $("page").classList.add("on"); $("page").scrollTop = 0; document.body.style.overflow = "hidden";
+  document.title = `${t} · Capital Circuit`;
+}
+function closePage() {
+  $("page").classList.remove("on"); document.body.style.overflow = "";
+  ["pg-chart", "pg-ta", "pg-fin", "pg-prof"].forEach(id => $(id).innerHTML = "");
+  document.title = "Capital Circuit · Market Heartbeat";
+}
+$("pg-close").onclick = () => { location.hash = lastView === "stocks" ? "" : lastView; };
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("page").classList.contains("on")) $("pg-close").click(); });
+
+// ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
+  lastView = v;
   document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
-  history.replaceState(null, "", v === "crypto" ? "#crypto" : location.pathname);
+  if (v === "markets") loadMarkets();
 }
-document.querySelectorAll(".nav button").forEach(b => b.onclick = () => show(b.dataset.v));
-if (location.hash === "#crypto") show("crypto");
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const m = h.match(/^([sc])\/(.+)$/);
+  if (m) return openPage(m[1], m[2].toUpperCase());
+  closePage();
+  show(["crypto", "markets"].includes(h) ? h : "stocks");
+}
+document.querySelectorAll(".nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.v === "stocks" ? "" : b.dataset.v; });
+window.addEventListener("hashchange", route);
+route();
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
 </script>
 </body>
