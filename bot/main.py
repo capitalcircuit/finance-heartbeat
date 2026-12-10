@@ -94,7 +94,8 @@ def main():
          "clusters": clusters, "news": heads, "crypto": {k: v for k, v in cx.items() if k != "coins"}},
         indent=1, default=str))
     STATE.write_text(json.dumps(state))
-    write_debug(now_et, args.kind, ai, model)
+    if args.phase != "data":  # the data phase never calls the AI; keep the last AI run's diagnosis
+        write_debug(now_et, args.kind, ai, model)
     # hand-off for the AI phase (not committed; see .gitignore)
     (ROOT / "data" / "payload.json").write_text(json.dumps(
         {"payload": payload, "text": text, "report": rel_report, "reasons": reasons, "site": site,

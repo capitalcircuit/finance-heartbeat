@@ -1,6 +1,6 @@
 # 📈 Finance Heartbeat
 
-A free, always-on market bot. It runs on GitHub Actions and publishes a dashboard to GitHub Pages.
+A free, always-on market bot. It runs on GitHub Actions and publishes a dashboard to **[capitalcircuit.org](https://capitalcircuit.org)** (Cloudflare Pages).
 
 **What it tracks**
 - **Daily screener** (S&P 500 + watchlist): top gainers and losers, week winners, 1-month momentum, stocks near their 52-week high, unusual volume, sector heatmap, market breadth
@@ -16,9 +16,11 @@ A free, always-on market bot. It runs on GitHub Actions and publishes a dashboar
 `docs/index.html` (the dashboard), `reports/latest.md` and `reports/YYYY/MM/DD/*.md`.
 
 ## Setup (one time)
-1. The repo must be **public**. Public repos get unlimited free Actions minutes and free GitHub Pages.
-2. **Settings → Pages:** Source *Deploy from a branch* → `main` / `/docs` → Save.
-   The dashboard goes live at `https://<username>.github.io/finance-heartbeat/`
+1. The repo must be **public**. Public repos get unlimited free Actions minutes.
+2. **Cloudflare Pages:** create a Pages project from this repo (branch `main`, no build command, output directory `docs`,
+   build watch paths `docs/*` and `functions/*`), then add your custom domain. `functions/api/chart.js` serves the
+   live price charts (`/api/chart?s=AAPL&r=1y`), so charts only work on Cloudflare, not on GitHub Pages.
+   Set `site_url` in `config.json` to your domain.
 3. **Actions tab:** enable workflows, then click *Finance Heartbeat* → *Run workflow* to run it now.
 4. To get email alerts, watch the repo. The bot comments on a "📈 Finance Heartbeat alerts" issue when something big happens.
 

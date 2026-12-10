@@ -10,7 +10,7 @@ Never write tokens, passwords, emails or other secrets into this file or anywher
 
 ## What it is
 A free market bot. GitHub Actions runs it on a schedule. It writes `docs/index.html` (a dark dashboard served by
-GitHub Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY/MM/DD/HHMM-ET.md` and `data/*.json`.
+Cloudflare Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY/MM/DD/HHMM-ET.md` and `data/*.json`.
 - **Screener:** S&P 500 + watchlist (gainers, losers, 5D, 1M momentum, near 52w high, unusual volume, sectors, breadth)
 - **Insider trades:** SEC EDGAR Form 4 open-market buys and sells, a 30-day "huge buys" list, cluster buys (2+ insiders in 14 days)
 - **Congress trades:** U.S. House Clerk PTR PDFs, parsed with pypdf
@@ -31,7 +31,7 @@ GitHub Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY/MM/
 Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m bot --no-llm`
 
 ## Status (end of 2026-12-10, work PC; owner continuing from home PC)
-- **Hosting is moving GitHub Pages → Cloudflare Pages.** Cloudflare account set up; nameservers at Porkbun switched to
+- **Hosting moved GitHub Pages → Cloudflare Pages (done 2026-12-10).** nameservers at Porkbun switched to
   annabel/ricardo.ns.cloudflare.com; DNSSEC off. Pages project **capitalcircuit** = https://capitalcircuit.pages.dev
   (repo finance-heartbeat, branch main, output `docs`, no build command, watch paths `docs/*` + `functions/*`).
   Custom domains capitalcircuit.org + www were added; at hand-off they showed "Initializing"/"Verifying" (waiting on the
@@ -52,10 +52,10 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
   ticker tape refresh live every 60 s from /api/chart (edge cache 60 s).
 
 ## Next steps
-1. Cloudflare dashboard → Workers & Pages → capitalcircuit → Custom domains: wait for both to show **Active**. If www stays
-   "Complete DNS setup", check that the domain overview shows Active (nameservers). Then confirm that https://capitalcircuit.org
-   returns `server: cloudflare` and that the stock pages draw charts (the /api/chart function only exists on Cloudflare).
-2. After step 1: delete `docs/CNAME` from the repo and turn GitHub Pages off (repo Settings → Pages → Source: None / Unpublish).
+1. DONE 2026-12-10: capitalcircuit.org and www both return `server: cloudflare`, and /api/chart works on the domain.
+   `docs/CNAME` was deleted. **Owner still to do:** turn GitHub Pages off (repo Settings → Pages → Unpublish), because
+   capitalcircuit.github.io/finance-heartbeat still answers.
+2. (merged into 1)
 3. Read `data/llm_debug.json`; if the brief is still empty, inspect the calls (done_reason, content_chars, errors).
    If runs are too slow, set the repo variable OLLAMA_MODEL to huihui_ai/qwen3-abliterated:14b.
 4. Growth/money: email signup box (Beehiiv), Discord alerts channel (bot supports DISCORD_WEBHOOK_URL), later paid
@@ -110,3 +110,5 @@ claude                            # then say: "continue from CLAUDE.md"
   Yahoo chart data server-side and caches it at the edge. **Charts only work when the site is served by Cloudflare Pages**
   (on GitHub Pages the chart falls back to a 30-day sparkline). Pages "Build watch paths" must include `docs/*` and `functions/*`.
 - 2026-12-10: Not financial advice; keep content general, never personalized.
+- 2026-12-10: Cloudflare move finished. The data phase no longer writes `data/llm_debug.json` (it used to overwrite the
+  AI phase's diagnosis with "skipped"), so that file always describes the last real AI run.
