@@ -23,7 +23,7 @@ SYSTEM = (
 
 FORMAT = (
     "Write Markdown, at most 320 words, with exactly these bold headers on their own lines:\n"
-    "**Bottom line** - the single most important takeaway in 1-2 sentences.\n"
+    "**Bottom line** - the single most important takeaway in 1-2 sentences (include what changed since the previous brief, if one is given).\n"
     "**Market** - regime, what drove it, sectors, rates/dollar/commodities, notable ETF/fund moves.\n"
     "**Smart money** - the best insider signals (with score and why) plus anything notable from Congress.\n"
     "**Crypto** - BTC/ETH, sentiment, crypto ETFs (IBIT/ETHA), standout movers or trending coins.\n"
@@ -44,8 +44,9 @@ def _clean(text):
 
 def _think_level(model, kind):
     # CPU-only runner: keep reasoning modest so runs finish in ~10-20 min
+    # The AI now runs after the data is already published, so it can afford to think harder
     if "gpt-oss" in model:
-        return "medium" if kind == "daily" else "low"
+        return {"daily": "high", "hourly": "medium"}.get(kind, "low")
     if "qwen3" in model:
         return kind == "daily"
     return None
@@ -106,12 +107,15 @@ def _venice(system, user, cfg, kind):
     return _clean(r["choices"][0]["message"]["content"]), f"venice/{model}"
 
 
-def brief(facts, data_text, cfg, kind="hourly"):
+def brief(facts, data_text, cfg, kind="hourly", previous=None):
     """Returns (markdown, model_name) or (None, reason). The model name is for logs only, never shown on the site."""
     llm = cfg["llm"]
     provider = os.environ.get("LLM_PROVIDER") or llm["provider"]
     order = ["venice", "ollama"] if provider == "venice" else ["ollama", "venice"]
     context = "FACTS:\n" + "\n".join(f"- {f}" for f in facts) + f"\n\nDATA:\n{data_text}"
+    if previous and previous.get("text"):
+        context += (f"\n\nPREVIOUS BRIEF ({previous.get('time', 'earlier')}), for context only - say what CHANGED since it "
+                    f"(new signals, moves that extended or reversed); do not repeat it:\n{previous['text'][:1800]}")
     errors = []
     for p in order:
         if p == "venice" and not os.environ.get("VENICE_API_KEY"):

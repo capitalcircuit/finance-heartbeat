@@ -2,14 +2,14 @@ name: Finance Heartbeat
 
 on:
   schedule:
-    # Hourly during US market hours (Mon-Fri, ~9:30am-4pm ET)
-    - cron: "40 14-21 * * 1-5"
-    # Daily wrap / screener after the close (~6:15pm ET) - also runs weekends for Congress + insider filings
+    # Every 30 min during US market hours (Mon-Fri). Runs queue back-to-back, so data refreshes as often as possible.
+    - cron: "10,40 13-21 * * 1-5"
+    # Daily wrap after the close (~6:15pm ET) - also runs weekends for Congress + insider filings
     - cron: "15 23 * * *"
   # Also run whenever the bot's code or settings change (reports/docs commits don't trigger it)
   push:
     branches: [main]
-    paths: [".github/workflows/**", "bot/**", "config.json", "requirements.txt"]
+    paths: [".github/workflows/**", ".github/scripts/**", "bot/**", "config.json", "requirements.txt"]
   workflow_dispatch:
     inputs:
       kind:
@@ -29,11 +29,19 @@ concurrency:
 jobs:
   heartbeat:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 100
     env:
       OLLAMA_MODEL: ${{ vars.OLLAMA_MODEL || 'huihui_ai/gpt-oss-abliterated:20b' }}
       OLLAMA_FALLBACK: ${{ vars.OLLAMA_FALLBACK || 'huihui_ai/qwen3-abliterated:14b' }}
       USE_VENICE: ${{ secrets.VENICE_API_KEY != '' }}
+      HEARTBEAT_KIND: ${{ inputs.kind || ((github.event_name == 'push' || github.event.schedule == '15 23 * * *') && 'daily' || 'hourly') }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+      LLM_PROVIDER: ${{ secrets.VENICE_API_KEY != '' && 'venice' || 'ollama' }}
+      VENICE_API_KEY: ${{ secrets.VENICE_API_KEY }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
 
@@ -44,47 +52,31 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # ---- Free, unlimited, abliterated LLM running inside the GitHub runner ----
-      # The 20B model (~14 GB) is larger than the 10 GB Actions cache, so free disk space and download it each run
-      - name: Free disk space
+      # Start the free AI model download in the background while the data phase runs
+      - name: Start Ollama + download model (background)
         if: env.USE_VENICE != 'true'
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
-          df -h / | tail -1
-
-      - name: Start Ollama + load model
-        if: env.USE_VENICE != 'true'
-        run: |
           sudo apt-get install -y -qq zstd
           curl -fsSL https://ollama.com/install.sh | sh
           sudo systemctl stop ollama 2>/dev/null || true
-          (OLLAMA_KEEP_ALIVE=1h ollama serve > /tmp/ollama.log 2>&1 &)
+          (OLLAMA_KEEP_ALIVE=1h nohup ollama serve > /tmp/ollama.log 2>&1 &)
           for i in $(seq 1 30); do curl -s localhost:11434/api/tags >/dev/null && break; sleep 1; done
-          ollama pull "$OLLAMA_MODEL" || ollama pull "$OLLAMA_FALLBACK"
+          (nohup sh -c 'ollama pull "$OLLAMA_MODEL" || ollama pull "$OLLAMA_FALLBACK"; touch /tmp/pull.done' > /tmp/pull.log 2>&1 &)
 
-      - name: Run bot
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          HEARTBEAT_KIND: ${{ inputs.kind || ((github.event_name == 'push' || github.event.schedule == '15 23 * * *') && 'daily' || 'hourly') }}
-          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
-          LLM_PROVIDER: ${{ env.USE_VENICE == 'true' && 'venice' || 'ollama' }}
-          VENICE_API_KEY: ${{ secrets.VENICE_API_KEY }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python -m bot
+      # Phase 1: fresh prices, signals, screeners -> published within minutes
+      - name: Data phase
+        run: python -m bot --phase data
+      - name: Publish data
+        run: .github/scripts/save.sh data
 
-      - name: Save reports + dashboard
+      # Phase 2: AI brief (takes longer; the site already has fresh data meanwhile)
+      - name: Wait for model
+        if: env.USE_VENICE != 'true'
         run: |
-          git config user.name "finance-heartbeat[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A reports data docs
-          git diff --cached --quiet && exit 0
-          git commit -m "heartbeat: $(date -u +'%Y-%m-%d %H:%M UTC')"
-          # Retry: someone may push while the bot runs. Generated files: keep this run's version on conflict.
-          for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs --autostash && git push && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep $((i * 10))
-          done
-          exit 1
+          for i in $(seq 1 240); do [ -f /tmp/pull.done ] && break; sleep 5; done
+          tail -3 /tmp/pull.log; ollama list
+      - name: AI phase
+        run: python -m bot --phase ai
+      - name: Publish AI brief
+        run: .github/scripts/save.sh ai

@@ -40,6 +40,9 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
   own charts, Funds tab, Markets heatmaps, the AI retry fix. Cloudflare redeploys automatically when the bot commits docs/.
 - AI brief was EMPTY on the first gpt-oss-20b runs (suspected: reasoning used up all tokens). Fix pushed (num_predict 12000,
   retry with low reasoning, fallback qwen3 14B). **Check `data/llm_debug.json` after the next run** to confirm.
+- **Two-phase runs (2026-12-10):** each run publishes fresh data in ~3-5 min (`--phase data`), then the AI brief
+  ~20-40 min later (`--phase ai`, reads the gitignored data/payload.json). Schedule: every 30 min in market hours + 6:15pm ET.
+  Smarter AI: gpt-oss reasons "high" on the daily wrap, "medium" hourly, and gets the previous brief (state.last_brief) to say what changed.
 - Bot runs take ~25-40 min each (20B model on CPU). Save step retries on push races (fixed after a lost save).
 - Work PC (WSL): local bot not set up (Ollama install needed zstd; fixed in setup-local.sh). Not needed now.
 - Separate repo `capitalcircuit/wsl-dotfiles` (private) holds the WSL/bash setup and desktop shortcut.

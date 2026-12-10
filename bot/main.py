@@ -26,9 +26,13 @@ def main():
     ap.add_argument("--no-llm", action="store_true", help="skip the AI brief")
     ap.add_argument("--no-notify", action="store_true", help="don't send alerts")
     ap.add_argument("--kind", default=os.environ.get("HEARTBEAT_KIND", "hourly"), help="hourly | daily")
+    ap.add_argument("--phase", default="all", choices=["all", "data", "ai"],
+                    help="data = publish fresh numbers fast (no AI); ai = add the AI brief to the last data run")
     args = ap.parse_args()
 
     cfg = json.loads((ROOT / "config.json").read_text())
+    if args.phase == "ai":
+        return run_ai_phase(args, cfg)
     for d in ("data", "reports", "docs"):
         (ROOT / d).mkdir(exist_ok=True)
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
@@ -59,24 +63,29 @@ def main():
 
     facts = signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
-    ai, model = (None, "disabled") if args.no_llm else step(
-        "AI brief", lambda: llm.brief(facts, text, cfg, args.kind), (None, "error"))
-
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     site = cfg.get("site_url") or (f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else "")
-    md = report.markdown(now_et, args.kind, ai, mkt, buys, sells, clusters, heads, checked, cg_new, site)
+    reasons = alert_reasons(args.kind, cfg, mkt, buys, clusters, cg_new)
+    rel_report = f"reports/{now_et:%Y/%m/%d}/{now_et:%H%M}-ET.md"
 
-    scr_pub = {k: v for k, v in scr.items() if k != "all"}
-    step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", {
+    skip_ai = args.no_llm or args.phase == "data"
+    ai, model = (None, "skipped") if skip_ai else step(
+        "AI brief", lambda: llm.brief(facts, text, cfg, args.kind, state.get("last_brief")), (None, "error"))
+    if ai:
+        state["last_brief"] = {"time": f"{now_et:%a %I:%M %p} ET", "text": ai}
+
+    md = report.markdown(now_et, args.kind, ai, mkt, buys, sells, clusters, heads, checked, cg_new, site)
+    payload = {
         "time_label": f"{now_et:%a %b %d, %Y · %I:%M %p} ET", "kind": args.kind,
         "ai": ai, "ai_crypto": llm.split_crypto(ai), "facts": facts,
-        "indices": mkt.get("indices", []), "screener": scr_pub, "huge_buys": huge, "clusters": clusters,
-        "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
+        "indices": mkt.get("indices", []), "screener": {k: v for k, v in scr.items() if k != "all"},
+        "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
         "crypto": cx, "crypto_news": cx_news, "funds": fd,
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
-    }), None)
-    out = ROOT / "reports" / f"{now_et:%Y/%m/%d}" / f"{now_et:%H%M}-ET.md"
+    }
+    step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", payload), None)
+    out = ROOT / rel_report
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(md)
     (ROOT / "reports" / "latest.md").write_text(md)
@@ -85,18 +94,23 @@ def main():
          "clusters": clusters, "news": heads, "crypto": {k: v for k, v in cx.items() if k != "coins"}},
         indent=1, default=str))
     STATE.write_text(json.dumps(state))
-    (ROOT / "data" / "llm_debug.json").write_text(json.dumps(
-        {"time_et": now_et.isoformat(), "kind": args.kind, "ok": bool(ai), "result": None if ai else model,
-         "calls": llm.DEBUG}, indent=1))
+    write_debug(now_et, args.kind, ai, model)
+    # hand-off for the AI phase (not committed; see .gitignore)
+    (ROOT / "data" / "payload.json").write_text(json.dumps(
+        {"payload": payload, "text": text, "report": rel_report, "reasons": reasons, "site": site,
+         "buys": buys[:8], "clusters": clusters}, default=str))
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         Path(summary).write_text(md)
-    print(f"✔ report: {out.relative_to(ROOT)}  ({len(buys)} buys, {len(clusters)} clusters, model={model})")
+    print(f"✔ report: {rel_report}  ({len(buys)} buys, {len(clusters)} clusters, model={model})")
+    if args.phase != "data":
+        send_alert(args, reasons, site, ai, buys, clusters)
 
-    # Alert only when something notable happened (or on the daily wrap)
+
+def alert_reasons(kind, cfg, mkt, buys, clusters, cg_new):
     a, icfg = cfg["alerts"], cfg["insider"]
     idx = {r["name"]: r for r in mkt.get("indices", [])}
     reasons = []
-    if args.kind == "daily":
+    if kind == "daily":
         reasons.append("daily wrap")
     if big := [e for e in buys if e["value"] >= icfg["big_buy_usd"]]:
         reasons.append(f"{len(big)} insider buy(s) ≥ ${icfg['big_buy_usd']:,}")
@@ -108,7 +122,38 @@ def main():
         reasons.append(f"S&P 500 {idx['S&P 500']['d1']:+.2f}%")
     if abs((idx.get("VIX") or {}).get("d1") or 0) >= a["vix_move_pct"]:
         reasons.append(f"VIX {idx['VIX']['d1']:+.1f}%")
+    return reasons
+
+
+def send_alert(args, reasons, site, ai, buys, clusters):
     if reasons and not args.no_notify:
-        link = site or (f"https://github.com/{repo}/blob/main/{out.relative_to(ROOT)}" if repo else "")
-        notify.send(notify.alert_text(link, ai, buys, clusters, reasons))
+        notify.send(notify.alert_text(site, ai, buys, clusters, reasons))
         print(f"✔ alert sent: {', '.join(reasons)}")
+
+
+def write_debug(now_et, kind, ai, model):
+    (ROOT / "data" / "llm_debug.json").write_text(json.dumps(
+        {"time_et": now_et.isoformat(), "kind": kind, "ok": bool(ai), "result": None if ai else model,
+         "calls": llm.DEBUG}, indent=1))
+
+
+def run_ai_phase(args, cfg):
+    """Adds the AI brief to the dashboard/report published by the data phase."""
+    p = json.loads((ROOT / "data" / "payload.json").read_text())
+    state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    pl = p["payload"]
+    now_et = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York"))
+    ai, model = step("AI brief", lambda: llm.brief(pl["facts"], p["text"], cfg, pl["kind"], state.get("last_brief")),
+                     (None, "error"))
+    write_debug(now_et, pl["kind"], ai, model)
+    if ai:
+        pl["ai"], pl["ai_crypto"] = ai, llm.split_crypto(ai)
+        step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", pl), None)
+        for path in (ROOT / p["report"], ROOT / "reports" / "latest.md"):
+            if path.exists():
+                path.write_text(path.read_text().replace(
+                    "> AI brief unavailable this run. Raw data below.", "## 🧠 AI Brief\n" + ai, 1))
+        state["last_brief"] = {"time": pl["time_label"], "text": ai}
+        STATE.write_text(json.dumps(state))
+    print(f"✔ AI phase done (model={model}, ok={bool(ai)})")
+    send_alert(args, p["reasons"], p["site"], ai, p["buys"], p["clusters"])
