@@ -51,4 +51,7 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
   The unofficial third-party congress-trade APIs aren't used; only official government sources are.
 - 2026-12-10: SEC requests use the generic User-Agent `FinanceHeartbeat/1.0` (override with the `SEC_USER_AGENT` repo variable).
 - 2026-12-10: Work PC has 7 GB RAM and no GPU, so local runs use the 4B model. Prefer the home PC or GitHub for real use.
+- 2026-12-10: Hosting decided: the bot stays on GitHub Actions (~9 min/run with the 14B model) and the site on GitHub Pages.
+  Cloudflare Workers was rejected (10 ms CPU limit on the free plan; Workers AI is rate-limited). Oracle Always Free is deferred
+  until real-time paid alerts or subscriber accounts need an always-on server.
 - 2026-12-10: Not financial advice; keep content general, never personalized.
