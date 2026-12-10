@@ -1,7 +1,30 @@
 {
- "time_et": "2026-12-10T16:53:17.619556-05:00",
- "kind": "daily",
- "ok": false,
- "result": "skipped",
- "calls": []
+ "time_et": "2026-12-10T17:40:50.677879-05:00",
+ "kind": "hourly",
+ "ok": true,
+ "result": null,
+ "calls": [
+  {
+   "model": "huihui_ai/gpt-oss-abliterated:20b",
+   "kind": "hourly",
+   "think": "low",
+   "secs": 205,
+   "prompt_tokens": 3313,
+   "out_tokens": 700,
+   "done_reason": "stop",
+   "content_chars": 1997,
+   "thinking_chars": 221
+  },
+  {
+   "model": "huihui_ai/gpt-oss-abliterated:20b",
+   "kind": "review",
+   "think": "low",
+   "secs": 191,
+   "prompt_tokens": 3495,
+   "out_tokens": 673,
+   "done_reason": "stop",
+   "content_chars": 1843,
+   "thinking_chars": 220
+  }
+ ]
 }
