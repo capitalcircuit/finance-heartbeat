@@ -74,6 +74,7 @@
               cursor:pointer;font:inherit;font-weight:650;font-size:14px}
   .nav button.on{color:#fff;border-color:var(--accent);background:linear-gradient(180deg,rgba(96,165,250,.22),rgba(96,165,250,.08))}
   .view{display:none} .view.on{display:block}
+  .fresh{margin-left:auto;background:var(--up-bg);color:var(--up);border:1px solid var(--up);border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer}
   .nav{flex-wrap:wrap}
   .sofi-hero p{color:var(--text);line-height:1.55;max-width:760px;margin:6px 0 14px}
   .sofi-cta{display:inline-block;background:var(--accent);color:#06101f;font-weight:700;padding:12px 20px;border-radius:11px;text-decoration:none}
@@ -134,7 +135,8 @@
 <div class="wrap">
   <header>
     <div class="brand"><img src="/logo.svg" alt="" width="46" height="46">
-      <div><h1>Capital <span>Circuit</span></h1><div class="sub" id="updated"></div></div></div>
+      <div><h1>Capital <span>Circuit</span></h1><div class="sub" id="updated"></div></div>
+      <button id="fresh" class="fresh" hidden>🔄 New data · refresh</button></div>
     <div style="min-width:260px"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div>
   </header>
 
@@ -145,7 +147,7 @@
   <div class="strip" id="strip"></div>
 
   <div class="grid g2" style="margin-bottom:16px">
-    <div class="card"><h2>🧠 AI Brief</h2><div class="brief" id="brief"></div></div>
+    <div class="card"><h2>🧠 AI Brief <span class="tag" id="brief-time"></span></h2><div class="brief" id="brief"></div></div>
     <div class="card"><h2>📌 Key Signals <span class="tag">computed from the data, not the AI</span></h2><ul class="facts" id="facts"></ul></div>
   </div>
   <div class="grid g2" style="margin-bottom:16px">
@@ -323,8 +325,13 @@ if (S.count) {
 $("strip").innerHTML = (D.indices || []).map(r =>
   `<div class="tick"><div class="n">${esc(r.name)}</div><div class="v">${num(r.last)}</div>${pct(r.d1)} <span class="sub">5D ${r.d5 == null ? "–" : (r.d5 >= 0 ? "+" : "") + r.d5.toFixed(1) + "%"}</span></div>`).join("");
 
-$("brief").innerHTML = D.ai ? md(D.ai)
-  : `<div class="sub" style="margin-bottom:6px">Today's top signals:</div><ul class="facts">${(D.facts || []).slice(0, 8).map(f => `<li>${esc(f)}</li>`).join("")}</ul>`;
+function showBrief(ai, aiCrypto, when) {
+  $("brief").innerHTML = ai ? md(ai)
+    : `<div class="sub" style="margin-bottom:6px">Today's top signals:</div><ul class="facts">${(D.facts || []).slice(0, 8).map(f => `<li>${esc(f)}</li>`).join("")}</ul>`;
+  $("brief-time").textContent = ai ? (when ? `written ${when}` : "") : "AI brief coming soon · computed signals for now";
+  if (ai && aiCrypto) $("cbrief").innerHTML = md(aiCrypto);
+}
+showBrief(D.ai, null, D.ai_time);
 $("facts").innerHTML = (D.facts || []).map(f => `<li>${esc(f)}</li>`).join("") || `<li class="empty">No signals.</li>`;
 
 $("heat").innerHTML = (S.sectors || []).map(s => {
@@ -813,6 +820,21 @@ function sofiCalc() {
 }
 ["sf-amt", "sf-hy", "sf-lo"].forEach(id => $(id).addEventListener("input", sofiCalc));
 sofiCalc();
+
+// ---------- live updates: new AI brief appears by itself; new data offers a refresh ----------
+let briefSeen = D.ai_time || "";
+async function poll() {
+  const get = f => fetch(`/${f}?t=${Date.now()}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const [a, v] = await Promise.all([get("ai.json"), get("version.json")]);
+  if (a && a.ai && a.time_label !== briefSeen) { briefSeen = a.time_label; showBrief(a.ai, a.ai_crypto, a.time_label); }
+  if (v && D.version && v.version > D.version) {
+    if (document.hidden) location.reload();          // not looking: refresh quietly
+    else { $("fresh").hidden = false; $("fresh").textContent = `🔄 New data (${v.time_label.split("· ").pop()}) · refresh`; }
+  }
+}
+$("fresh").onclick = () => location.reload();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) poll(); });
+poll(); setInterval(poll, 60000);
 
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {

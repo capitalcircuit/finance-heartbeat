@@ -10,6 +10,18 @@ from . import congress, crypto, dashboard, funds, insiders, llm, market, news, n
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
+AI_JSON = ROOT / "docs" / "ai.json"  # latest AI brief; the page loads it live, so the brief never waits for (or overwrites) data
+
+
+def last_brief(state):
+    """The newest published AI brief: {"time": label, "text": md, "crypto": md} or None."""
+    try:
+        a = json.loads(AI_JSON.read_text())
+        if a.get("ai"):
+            return {"time": a.get("time_label"), "text": a["ai"], "crypto": a.get("ai_crypto")}
+    except Exception:
+        pass
+    return state.get("last_brief")
 
 
 def step(name, fn, default):
@@ -69,15 +81,18 @@ def main():
     rel_report = f"reports/{now_et:%Y/%m/%d}/{now_et:%H%M}-ET.md"
 
     skip_ai = args.no_llm or args.phase == "data"
+    prev = last_brief(state)
     ai, model = (None, "skipped") if skip_ai else step(
-        "AI brief", lambda: llm.brief(facts, text, cfg, args.kind, state.get("last_brief")), (None, "error"))
+        "AI brief", lambda: llm.brief(facts, text, cfg, args.kind, prev), (None, "error"))
     if ai:
-        state["last_brief"] = {"time": f"{now_et:%a %I:%M %p} ET", "text": ai}
+        state["last_brief"] = prev = {"time": f"{now_et:%a %I:%M %p} ET", "text": ai, "crypto": llm.split_crypto(ai)}
+    version = now_et.isoformat(timespec="seconds")
 
-    md = report.markdown(now_et, args.kind, ai, mkt, buys, sells, clusters, heads, checked, cg_new, site)
+    md = report.markdown(now_et, args.kind, ai or (prev and f"_(written {prev['time']})_\n\n{prev['text']}"), mkt, buys, sells, clusters, heads, checked, cg_new, site)
     payload = {
         "time_label": f"{now_et:%a %b %d, %Y · %I:%M %p} ET", "kind": args.kind,
-        "ai": ai, "ai_crypto": llm.split_crypto(ai), "facts": facts,
+        "version": version, "ai": prev and prev["text"], "ai_crypto": prev and (prev.get("crypto") or llm.split_crypto(prev["text"])),
+        "ai_time": prev and prev["time"], "facts": facts,
         "indices": mkt.get("indices", []), "screener": {k: v for k, v in scr.items() if k != "all"},
         "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
@@ -85,6 +100,8 @@ def main():
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
     }
     step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", payload), None)
+    # the open page polls this and offers a refresh when newer data is published
+    (ROOT / "docs" / "version.json").write_text(json.dumps({"version": version, "time_label": payload["time_label"]}))
     out = ROOT / rel_report
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(md)
@@ -103,8 +120,9 @@ def main():
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         Path(summary).write_text(md)
     print(f"✔ report: {rel_report}  ({len(buys)} buys, {len(clusters)} clusters, model={model})")
-    if args.phase != "data":
-        send_alert(args, reasons, site, ai, buys, clusters)
+    if args.phase == "data":  # event alerts go out with the data; the daily wrap waits for the AI brief
+        reasons = [r for r in reasons if r != "daily wrap"]
+    send_alert(args, reasons, site, ai, buys, clusters)
 
 
 def alert_reasons(kind, cfg, mkt, buys, clusters, cg_new):
@@ -139,22 +157,22 @@ def write_debug(now_et, kind, ai, model):
 
 
 def run_ai_phase(args, cfg):
-    """Adds the AI brief to the dashboard/report published by the data phase."""
+    """Writes the AI brief to docs/ai.json (the page loads it live) plus a report file.
+    It never rewrites docs/index.html, so it can't overwrite newer data published meanwhile."""
     p = json.loads((ROOT / "data" / "payload.json").read_text())
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     pl = p["payload"]
     now_et = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York"))
-    ai, model = step("AI brief", lambda: llm.brief(pl["facts"], p["text"], cfg, pl["kind"], state.get("last_brief")),
+    ai, model = step("AI brief", lambda: llm.brief(pl["facts"], p["text"], cfg, pl["kind"], last_brief(state)),
                      (None, "error"))
     write_debug(now_et, pl["kind"], ai, model)
     if ai:
-        pl["ai"], pl["ai_crypto"] = ai, llm.split_crypto(ai)
-        step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", pl), None)
-        for path in (ROOT / p["report"], ROOT / "reports" / "latest.md"):
-            if path.exists():
-                path.write_text(path.read_text().replace(
-                    "> AI brief unavailable this run. Raw data below.", "## 🧠 AI Brief\n" + ai, 1))
-        state["last_brief"] = {"time": pl["time_label"], "text": ai}
-        STATE.write_text(json.dumps(state))
+        AI_JSON.write_text(json.dumps({
+            "time_label": f"{now_et:%a %I:%M %p} ET", "time": now_et.isoformat(timespec="seconds"),
+            "data_time": pl["time_label"], "kind": pl["kind"], "ai": ai, "ai_crypto": llm.split_crypto(ai)}))
+        out = ROOT / f"reports/{now_et:%Y/%m/%d}/{now_et:%H%M}-ET-brief.md"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(f"# 🧠 AI Brief: {now_et:%a %b %d, %Y %I:%M %p} ET\n_from data at {pl['time_label']}_\n\n{ai}\n")
     print(f"✔ AI phase done (model={model}, ok={bool(ai)})")
-    send_alert(args, p["reasons"], p["site"], ai, p["buys"], p["clusters"])
+    if pl["kind"] == "daily":
+        send_alert(args, ["daily wrap"], p["site"], ai, p["buys"], p["clusters"])

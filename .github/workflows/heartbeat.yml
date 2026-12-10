@@ -1,20 +1,24 @@
 name: Finance Heartbeat
 
+# DATA only: prices, screener, insiders, Congress, crypto, funds. About 2 min per run, published right away.
+# The AI brief is a separate workflow (heartbeat-ai.yml), so data never waits for the AI.
 on:
   schedule:
-    # Every 30 min during US market hours (Mon-Fri). Runs queue back-to-back, so data refreshes as often as possible.
-    - cron: "10,40 13-21 * * 1-5"
-    # Daily wrap after the close (~6:15pm ET) - also runs weekends for Congress + insider filings
+    # Every 10 min, Mon-Fri 13:03-21:53 UTC (pre-market through after the close, in both EST and EDT)
+    - cron: "3-59/10 13-21 * * 1-5"
+    # Hourly the rest of the time, weekends included (crypto trades 24/7; insider + Congress filings keep coming)
+    - cron: "33 0-12,22 * * *"
+    - cron: "33 13-21 * * 0,6"
+    # Daily wrap after the close (~6:15pm ET)
     - cron: "15 23 * * *"
-  # Also run whenever the bot's code or settings change (reports/docs commits don't trigger it)
   push:
     branches: [main]
-    paths: [".github/workflows/**", ".github/scripts/**", "bot/**", "config.json", "requirements.txt"]
+    paths: [".github/workflows/heartbeat.yml", ".github/scripts/**", "bot/**", "config.json", "requirements.txt"]
   workflow_dispatch:
     inputs:
       kind:
         description: "Run type"
-        default: "daily"
+        default: "hourly"
         type: choice
         options: [hourly, daily]
 
@@ -23,60 +27,28 @@ permissions:
   issues: write     # alert comments (GitHub emails you)
 
 concurrency:
-  group: heartbeat
+  group: heartbeat-data
   cancel-in-progress: false
 
 jobs:
-  heartbeat:
+  data:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 20
     env:
-      OLLAMA_MODEL: ${{ vars.OLLAMA_MODEL || 'huihui_ai/gpt-oss-abliterated:20b' }}
-      OLLAMA_FALLBACK: ${{ vars.OLLAMA_FALLBACK || 'huihui_ai/qwen3-abliterated:14b' }}
-      USE_VENICE: ${{ secrets.VENICE_API_KEY != '' }}
-      HEARTBEAT_KIND: ${{ inputs.kind || ((github.event_name == 'push' || github.event.schedule == '15 23 * * *') && 'daily' || 'hourly') }}
+      HEARTBEAT_KIND: ${{ inputs.kind || (github.event.schedule == '15 23 * * *' && 'daily' || 'hourly') }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
-      LLM_PROVIDER: ${{ secrets.VENICE_API_KEY != '' && 'venice' || 'ollama' }}
-      VENICE_API_KEY: ${{ secrets.VENICE_API_KEY }}
       DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-
       - run: pip install -r requirements.txt
-
-      # Start the free AI model download in the background while the data phase runs
-      - name: Start Ollama + download model (background)
-        if: env.USE_VENICE != 'true'
-        run: |
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
-          sudo apt-get install -y -qq zstd
-          curl -fsSL https://ollama.com/install.sh | sh
-          sudo systemctl stop ollama 2>/dev/null || true
-          (OLLAMA_KEEP_ALIVE=1h nohup ollama serve > /tmp/ollama.log 2>&1 &)
-          for i in $(seq 1 30); do curl -s localhost:11434/api/tags >/dev/null && break; sleep 1; done
-          (nohup sh -c 'ollama pull "$OLLAMA_MODEL" || ollama pull "$OLLAMA_FALLBACK"; touch /tmp/pull.done' > /tmp/pull.log 2>&1 &)
-
-      # Phase 1: fresh prices, signals, screeners -> published within minutes
       - name: Data phase
         run: python -m bot --phase data
       - name: Publish data
         run: .github/scripts/save.sh data
-
-      # Phase 2: AI brief (takes longer; the site already has fresh data meanwhile)
-      - name: Wait for model
-        if: env.USE_VENICE != 'true'
-        run: |
-          for i in $(seq 1 240); do [ -f /tmp/pull.done ] && break; sleep 5; done
-          tail -3 /tmp/pull.log; ollama list
-      - name: AI phase
-        run: python -m bot --phase ai
-      - name: Publish AI brief
-        run: .github/scripts/save.sh ai

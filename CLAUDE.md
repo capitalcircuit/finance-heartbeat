@@ -25,8 +25,14 @@ Cloudflare Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY
 ## Layout
 `bot/main.py` orchestrates. Modules: `market.py`, `screener.py`, `insiders.py`, `congress.py`, `news.py`, `llm.py`,
 `report.py`, `notify.py`, `dashboard.py` + `dashboard_template.html` (data is embedded as JSON; the page is rendered by vanilla JS).
-`config.json` holds the watchlist, thresholds, feeds, model and site_url. Workflow: `.github/workflows/heartbeat.yml`
-(runs hourly at :40 during market hours, a daily wrap at 23:15 UTC, on push to bot/config changes, and on manual dispatch).
+`config.json` holds the watchlist, thresholds, feeds, model and site_url. Two workflows:
+- `.github/workflows/heartbeat.yml` = DATA only (~2 min): every 10 min Mon-Fri 13-21 UTC, hourly otherwise (weekends too),
+  daily wrap 23:15 UTC. Commits docs/index.html, docs/version.json, data/, reports/. Sends event alerts.
+- `.github/workflows/heartbeat-ai.yml` = AI brief (~10 min): every 30 min Mon-Fri 13-21 UTC + daily 23:35 UTC. Gathers numbers
+  itself (unpublished), writes the brief, and commits ONLY docs/ai.json, data/llm_debug.json and reports/.../HHMM-ET-brief.md.
+  Sends the daily-wrap alert with the brief.
+- The page polls /ai.json and /version.json every 60 s: a new brief appears by itself, and new data shows a "🔄 New data" button
+  (or reloads quietly if the tab is hidden). Data runs also embed the latest brief from docs/ai.json.
 `setup-local.sh` sets up a local run with the 4B model + cron. Local runs don't push.
 Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m bot --no-llm`
 
@@ -40,10 +46,12 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
   own charts, Funds tab, Markets heatmaps, the AI retry fix. Cloudflare redeploys automatically when the bot commits docs/.
 - AI brief was EMPTY on the first gpt-oss-20b runs (suspected: reasoning used up all tokens). Fix pushed (num_predict 12000,
   retry with low reasoning, fallback qwen3 14B). **Check `data/llm_debug.json` after the next run** to confirm.
-- **Two-phase runs (2026-12-10):** each run publishes fresh data in ~3-5 min (`--phase data`), then the AI brief
-  ~20-40 min later (`--phase ai`, reads the gitignored data/payload.json). Schedule: every 30 min in market hours + 6:15pm ET.
-  Smarter AI: gpt-oss reasons "high" on the daily wrap, "medium" hourly, and gets the previous brief (state.last_brief) to say what changed.
-- Bot runs take ~25-40 min each (20B model on CPU). Save step retries on push races (fixed after a lost save).
+- **Data and AI are separate workflows (2026-12-10 evening)**, see Layout. Before that, the AI blocked data runs for 40+ min
+  (site stuck at 4:53 PM). gpt-oss now always uses "low" reasoning (~3 min/call at ~6 tokens/s on the CPU runner).
+- **The AI brief had NEVER been published before this change**: medium/high reasoning burned all 12,000 tokens (33 min) with no
+  answer. **Check `data/llm_debug.json` and https://capitalcircuit.org/ai.json after the first heartbeat-ai run.**
+- Owner wants "smarter language". Done so far: a STYLE block in llm.SYSTEM (desk-note voice, examples, word rules) and a sharper
+  editor pass. The real jump needs a bigger model than the free CPU runner can run; the options are in Next steps.
 - Work PC (WSL): local bot not set up (Ollama install needed zstd; fixed in setup-local.sh). Not needed now.
 - Separate repo `capitalcircuit/wsl-dotfiles` (private) holds the WSL/bash setup and desktop shortcut.
 
@@ -57,7 +65,9 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
    capitalcircuit.github.io/finance-heartbeat still answers.
 2. (merged into 1)
 3. Read `data/llm_debug.json`; if the brief is still empty, inspect the calls (done_reason, content_chars, errors).
-   If runs are too slow, set the repo variable OLLAMA_MODEL to huihui_ai/qwen3-abliterated:14b.
+   Smarter-AI options for the owner to pick (each is a decision the owner must make; none is free AND unlimited AND big):
+   GitHub Models (free with GITHUB_TOKEN, ~150 requests/day; enough for ~2 calls x 20 runs), Claude/OpenAI API (paid, about
+   cents per day), Venice (already supported via VENICE_API_KEY, paid credits), or a home-PC GPU running Ollama.
 4. Growth/money: email signup box (Beehiiv), Discord alerts channel (bot supports DISCORD_WEBHOOK_URL), later paid
    instant alerts (Whop), affiliate links. Post the best signals daily on X and Reddit.
 5. Before charging money: replace Yahoo/yfinance (its terms bar commercial use) with a source licensed for commercial
@@ -110,6 +120,10 @@ claude                            # then say: "continue from CLAUDE.md"
   Yahoo chart data server-side and caches it at the edge. **Charts only work when the site is served by Cloudflare Pages**
   (on GitHub Pages the chart falls back to a 30-day sparkline). Pages "Build watch paths" must include `docs/*` and `functions/*`.
 - 2026-12-10: Not financial advice; keep content general, never personalized.
+- 2026-12-10: Split DATA (every 10 min) and AI (every 30 min) into separate workflows with separate concurrency groups, so
+  data is never queued behind the AI. The AI only commits docs/ai.json (the page loads it live), so it can't overwrite newer data.
+  gpt-oss reasoning fixed at "low", num_predict 3000, 20-min call timeout. save.sh takes the paths to commit and hard-resets
+  everything else before rebasing.
 - 2026-12-10: Cloudflare move finished. The data phase no longer writes `data/llm_debug.json` (it used to overwrite the
   AI phase's diagnosis with "skipped"), so that file always describes the last real AI run.
 - 2026-12-10: Added 🏦 SoFi tab (`#sofi`, in dashboard_template.html): the owner's SoFi referral link, HYSA benefits, a savings

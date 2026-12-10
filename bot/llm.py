@@ -18,7 +18,15 @@ SYSTEM = (
     "Explain WHY things matter and connect dots (e.g. a sector move plus a headline, an insider buying after a drop). "
     "If a cause is unknown, say it is unknown rather than guessing. "
     "Size words must match the dollars: quote the amount; 'large/heavy' only for at least $1M insider or $250K Congress. "
-    "Small or routine trades are noise; skip them unless the FACTS flag them. Signal scores are on a 0-12 scale."
+    "Small or routine trades are noise; skip them unless the FACTS flag them. Signal scores are on a 0-12 scale.\n"
+    "STYLE - write like a sharp desk note from a top trading desk, in plain, confident English:\n"
+    "- Lead with the so-what, then the evidence. Example: 'Rate fears, not earnings, sank tech: the 10Y jumped to 4.41% and "
+    "NVDA (-3.2%) and AMD (-2.8%) led the Nasdaq's 1.1% drop.' NOT 'Technology stocks experienced declines today.'\n"
+    "- Active verbs (bought, sank, ripped, lagged, rotated); short sentences mixed with longer ones.\n"
+    "- Exact figures ($4.2M, +3.1%, 4.41%), never vague ones ('significant', 'notable amount').\n"
+    "- Big words (soar, plunge, crash, surge) only for moves of 5% or more on a stock, 2% or more on an index.\n"
+    "- No hedging stacks ('may potentially'), no openers like 'Notably', 'Overall', 'In conclusion', no emojis.\n"
+    "- Connect cause and effect across sections when the FACTS support it (rates -> growth stocks, dollar -> gold, risk mood -> crypto)."
 )
 
 FORMAT = (
@@ -33,6 +41,8 @@ FORMAT = (
 REVIEW = (
     "You are the editor. Check the DRAFT against FACTS and DATA. Fix wrong numbers, remove any claim not "
     "supported by them, remove exaggeration and filler, keep the same five bold headers and the 320-word limit. "
+    "Then sharpen the language: make **Bottom line** one punchy, specific sentence; replace vague words with exact figures; "
+    "use active verbs; cut any sentence that says nothing a trader could act on. "
     "Output ONLY the corrected brief, nothing else."
 )
 
@@ -43,12 +53,12 @@ def _clean(text):
 
 
 def _think_level(model, kind):
-    # CPU-only runner: keep reasoning modest so runs finish in ~10-20 min
-    # The AI now runs after the data is already published, so it can afford to think harder
+    # CPU-only runner (~6 tokens/s): "medium" reasoning burned 12,000 tokens in 33 min and wrote nothing (2026-12-10),
+    # while "low" wrote a full brief in 3 min. The smarts come from the pre-computed FACTS and the prompt, not long thinking.
     if "gpt-oss" in model:
-        return {"daily": "high", "hourly": "medium"}.get(kind, "low")
+        return "low"
     if "qwen3" in model:
-        return kind == "daily"
+        return False
     return None
 
 
@@ -59,11 +69,11 @@ def _ollama_chat(model, messages, kind, host):
     think = _think_level(model, kind)
     for attempt in range(2):
         body = {"model": model, "stream": False, "messages": messages,
-                "options": {"temperature": 0.25, "num_ctx": 16384, "num_predict": 12000}}
+                "options": {"temperature": 0.3, "num_ctx": 16384, "num_predict": 3000}}
         if think is not None:
             body["think"] = think
         t0 = time.time()
-        r = json.loads(http(f"{host}/api/chat", data=body, timeout=2700, retries=1))
+        r = json.loads(http(f"{host}/api/chat", data=body, timeout=1200, retries=1))
         msg = r.get("message") or {}
         out = _clean(msg.get("content"))
         DEBUG.append({"model": model, "kind": kind, "think": think, "secs": round(time.time() - t0),

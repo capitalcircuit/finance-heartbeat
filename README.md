@@ -12,8 +12,9 @@ A free, always-on market bot. It runs on GitHub Actions and publishes a dashboar
 - **Key signals:** computed by code (market regime, insider signal scores 0-12, why each mover moved, Congress multi-member buys)
 - **AI brief:** a free abliterated **gpt-oss-20b** model running inside the GitHub runner. It writes from the computed signals, then a second pass fact-checks the draft. No API key and no limits.
 
-**Schedule:** hourly during US market hours, plus a daily wrap at about 6:15pm ET (weekends too). Each run updates
-`docs/index.html` (the dashboard), `reports/latest.md` and `reports/YYYY/MM/DD/*.md`.
+**Schedule:** data every 10 minutes during US market hours and hourly otherwise (weekends too), plus a daily wrap at about
+6:15pm ET (`heartbeat.yml`). The AI brief is a separate workflow (`heartbeat-ai.yml`, every 30 minutes in market hours) that
+writes `docs/ai.json`, and the open page picks up new briefs and new data by itself.
 
 ## Setup (one time)
 1. The repo must be **public**. Public repos get unlimited free Actions minutes.

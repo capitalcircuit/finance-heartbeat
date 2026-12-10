@@ -1,0 +1,76 @@
+name: Finance Heartbeat AI
+
+# AI brief only. Gathers fresh numbers (not published: the data workflow owns the dashboard), writes the brief
+# with the free local model, and commits just docs/ai.json, which the open page picks up within a minute.
+on:
+  schedule:
+    # Every 30 min, Mon-Fri 13:20-21:50 UTC (~10 min per run)
+    - cron: "20,50 13-21 * * 1-5"
+    # Daily wrap, after the data workflow's 23:15 run
+    - cron: "35 23 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/heartbeat-ai.yml", "bot/llm.py", "bot/signals.py", "bot/main.py"]
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "Run type"
+        default: "hourly"
+        type: choice
+        options: [hourly, daily]
+
+permissions:
+  contents: write   # commit docs/ai.json
+  issues: write     # daily-wrap alert comment
+
+concurrency:
+  group: heartbeat-ai
+  cancel-in-progress: false
+
+jobs:
+  ai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OLLAMA_MODEL: ${{ vars.OLLAMA_MODEL || 'huihui_ai/gpt-oss-abliterated:20b' }}
+      OLLAMA_FALLBACK: ${{ vars.OLLAMA_FALLBACK || 'huihui_ai/qwen3-abliterated:14b' }}
+      USE_VENICE: ${{ secrets.VENICE_API_KEY != '' }}
+      HEARTBEAT_KIND: ${{ inputs.kind || (github.event.schedule == '35 23 * * *' && 'daily' || 'hourly') }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+      LLM_PROVIDER: ${{ secrets.VENICE_API_KEY != '' && 'venice' || 'ollama' }}
+      VENICE_API_KEY: ${{ secrets.VENICE_API_KEY }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # Start the free AI model download in the background while the numbers are gathered
+      - name: Start Ollama + download model (background)
+        if: env.USE_VENICE != 'true'
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          sudo apt-get install -y -qq zstd
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama 2>/dev/null || true
+          (OLLAMA_KEEP_ALIVE=1h nohup ollama serve > /tmp/ollama.log 2>&1 &)
+          for i in $(seq 1 30); do curl -s localhost:11434/api/tags >/dev/null && break; sleep 1; done
+          (nohup sh -c 'ollama pull "$OLLAMA_MODEL" || ollama pull "$OLLAMA_FALLBACK"; touch /tmp/pull.done' > /tmp/pull.log 2>&1 &)
+
+      - name: Gather numbers (not published)
+        run: python -m bot --phase data --no-notify
+      - name: Wait for model
+        if: env.USE_VENICE != 'true'
+        run: |
+          for i in $(seq 1 240); do [ -f /tmp/pull.done ] && break; sleep 5; done
+          tail -3 /tmp/pull.log; ollama list
+      - name: AI phase
+        run: python -m bot --phase ai
+      - name: Publish AI brief
+        run: .github/scripts/save.sh ai docs/ai.json data/llm_debug.json ':(glob)reports/**/*-brief.md'
