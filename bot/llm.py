@@ -18,7 +18,10 @@ SYSTEM = (
     "Explain WHY things matter and connect dots (e.g. a sector move plus a headline, an insider buying after a drop). "
     "If a cause is unknown, say it is unknown rather than guessing. "
     "Size words must match the dollars: quote the amount; 'large/heavy' only for at least $1M insider or $250K Congress. "
-    "Small or routine trades are noise; skip them unless the FACTS flag them. Signal scores are on a 0-12 scale.\n"
+    "Small or routine trades are noise; skip them unless the FACTS flag them. Signal scores are on a 0-12 scale and ONLY "
+    "insider buys have them: never give a score to anything else. Copy numbers exactly as FACTS/DATA write them, next to the "
+    "ticker they belong to; never compute or guess a price, a dollar amount or a percentage. Congress disclosures give dollar "
+    "RANGES, not prices. A sector that fell less than others did NOT rise.\n"
     "STYLE - write like a sharp desk note from a top trading desk, in plain, confident English:\n"
     "- Lead with the so-what, then the evidence. Example: 'Rate fears, not earnings, sank tech: the 10Y jumped to 4.41% and "
     "NVDA (-3.2%) and AMD (-2.8%) led the Nasdaq's 1.1% drop.' NOT 'Technology stocks experienced declines today.'\n"
@@ -140,10 +143,90 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None):
                     draft = final
             except Exception as e:
                 print(f"  review pass failed, keeping draft: {e}")
-            return draft, model
+            clean, dropped = verify(draft, context)
+            DEBUG.append({"fact_check_dropped": dropped})
+            if dropped:
+                print(f"  fact-check removed {len(dropped)} sentence(s) with numbers not in the data")
+            if "**Bottom line**" not in clean or len(clean.split()) < 60:
+                # too much was made up: publish nothing, so the page keeps the last checked brief
+                raise RuntimeError(f"fact-check rejected the brief ({len(dropped)} sentences with numbers not in the data)")
+            return clean, model
         except Exception as e:
             errors.append(f"{p}: {e}")
     return None, "; ".join(errors) or "no LLM available"
+
+
+# ---------- code fact-check: every number must come from the data, next to the same ticker/name ----------
+_NUM = re.compile(r"(?<![\w.])[-+−]?\$?(\d[\d,]*(?:\.\d+)?)")
+_ENT = re.compile(r"\b[A-Z][A-Z0-9.]{1,5}\b")
+_SKIP_ENT = {"AI", "ET", "US", "USD", "CEO", "CFO", "ETF", "ETFS", "IPO", "YTD", "EPS", "AND", "THE", "M", "B", "K", "BP"}
+_SECTORS = ("Consumer Staples", "Consumer Discretionary", "Information Technology", "Health Care", "Financials", "Energy",
+            "Utilities", "Industrials", "Materials", "Real Estate", "Communication Services")
+# words in a sentence -> the word(s) that label the same thing in FACTS/DATA (matched without case)
+_ALIASES = {"s&p": ["s&p 500"], "nasdaq": ["nasdaq"], "dow": ["dow"], "russell": ["russell"], "vix": ["vix"],
+            "10y": ["10y"], "10-year": ["10y"], "10‑year": ["10y"], "treasury": ["10y"], "yield": ["10y", "yield"],
+            "dollar": ["dollar"], "dxy": ["dollar"], "gold": ["gold"], "oil": ["oil"], "wti": ["oil"],
+            "bitcoin": ["bitcoin", "btc"], "btc": ["bitcoin", "btc"], "ethereum": ["ethereum", "eth"], "eth": ["ethereum", "eth"],
+            "fear": ["fear"], "greed": ["fear"], "breadth": ["breadth"], "dominance": ["dominance"], "market cap": ["market cap"]}
+
+
+def _nums(text):
+    out = []
+    for m in _NUM.finditer(text):
+        try:
+            out.append((float(m.group(1).replace(",", "")), m.group(1)))
+        except ValueError:
+            pass
+    return out
+
+
+def _matches(v, raw, pool):
+    dec = len(raw.split(".")[1]) if "." in raw else 0
+    tol = 0.5 * 10 ** -dec + 1e-9  # allow the model to round: 4.381 -> 4.38, 7046.57 -> 7,047
+    return any(abs(v - c) <= tol for c, _ in pool)
+
+
+def _entity_lines(sentence, lines):
+    """Context lines about the things this sentence names (tickers, sectors, indices, assets)."""
+    low = sentence.lower()
+    tick = {e for e in _ENT.findall(sentence) if e not in _SKIP_ENT}
+    words = {s.lower() for s in _SECTORS if s.lower() in low}
+    words |= {t for k, ts in _ALIASES.items() if k in low for t in ts}
+    if not tick and not words:
+        return []
+    return [l for l in lines if any(re.search(rf"\b{re.escape(t)}\b", l) for t in tick) or any(w in l.lower() for w in words)]
+
+
+def verify(md, context):
+    """Drops sentences whose numbers aren't in the data. Returns (clean_md, dropped_sentences)."""
+    lines = context.splitlines()
+    all_nums = _nums(context)
+    dropped, out = [], []
+    for para in md.split("\n"):
+        if re.match(r"^\s*\*\*[^*]+\*\*\s*$", para) or not para.strip():
+            out.append(para)
+            continue
+        keep = []
+        for sent in re.split(r"(?<=[.!?])\s+(?=[A-Z*\d(\"])", para):
+            ent_lines = _entity_lines(sent, lines)
+            pool = _nums("\n".join(ent_lines)) if ent_lines else all_nums
+            bad = [raw for v, raw in _nums(sent)
+                   if not (v <= 12 and raw.isdigit())          # list numbers, "3 members", "10-year"
+                   and not _matches(v, raw, pool) and not (ent_lines and _matches(v, raw, all_nums) and v in (500, 2000, 100))]
+            if bad:
+                dropped.append(sent)
+            else:
+                keep.append(sent)
+        if keep:
+            out.append(" ".join(keep))
+    # drop headers whose section is now empty
+    text = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+    parts = re.split(r"(?m)^(\s*\*\*[^*\n]+\*\*\s*)$", text)
+    keep = [parts[0]] if parts[0].strip() else []
+    for i in range(1, len(parts), 2):
+        if parts[i + 1].strip():
+            keep += [parts[i].strip(), parts[i + 1].strip()]
+    return "\n\n".join(keep).replace("**\n\n", "**\n"), dropped
 
 
 def split_crypto(md):

@@ -52,6 +52,8 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
   answer. **Check `data/llm_debug.json` and https://capitalcircuit.org/ai.json after the first heartbeat-ai run.**
 - Owner wants "smarter language". Done so far: a STYLE block in llm.SYSTEM (desk-note voice, examples, word rules) and a sharper
   editor pass. The real jump needs a bigger model than the free CPU runner can run; the options are in Next steps.
+- **First real AI brief published 2026-12-10 17:40 ET** (10 min run). It had made-up numbers (invented signal scores, wrong
+  prices, "Staples rose" when it fell least), so `llm.verify()` now fact-checks in code (see Decision log).
 - Work PC (WSL): local bot not set up (Ollama install needed zstd; fixed in setup-local.sh). Not needed now.
 - Separate repo `capitalcircuit/wsl-dotfiles` (private) holds the WSL/bash setup and desktop shortcut.
 
@@ -124,6 +126,10 @@ claude                            # then say: "continue from CLAUDE.md"
   data is never queued behind the AI. The AI only commits docs/ai.json (the page loads it live), so it can't overwrite newer data.
   gpt-oss reasoning fixed at "low", num_predict 3000, 20-min call timeout. save.sh takes the paths to commit and hard-resets
   everything else before rebasing.
+- 2026-12-10: Code fact-check of the AI brief (`llm.verify`): every number in a sentence must appear in a FACTS/DATA line about the
+  same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
+  `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
+  published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
 - 2026-12-10: Cloudflare move finished. The data phase no longer writes `data/llm_debug.json` (it used to overwrite the
   AI phase's diagnosis with "skipped"), so that file always describes the last real AI run.
 - 2026-12-10: Added 🏦 SoFi tab (`#sofi`, in dashboard_template.html): the owner's SoFi referral link, HYSA benefits, a savings
