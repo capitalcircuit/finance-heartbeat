@@ -126,6 +126,7 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None):
     provider = os.environ.get("LLM_PROVIDER") or llm["provider"]
     order = ["venice", "ollama"] if provider == "venice" else ["ollama", "venice"]
     context = "FACTS:\n" + "\n".join(f"- {f}" for f in facts) + f"\n\nDATA:\n{data_text}"
+    evidence = context  # the fact-check uses only real data, never the previous brief (it may hold the model's own mistakes)
     if previous and previous.get("text"):
         context += (f"\n\nPREVIOUS BRIEF ({previous.get('time', 'earlier')}), for context only - say what CHANGED since it "
                     f"(new signals, moves that extended or reversed); do not repeat it:\n{previous['text'][:1800]}")
@@ -143,7 +144,7 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None):
                     draft = final
             except Exception as e:
                 print(f"  review pass failed, keeping draft: {e}")
-            clean, dropped = verify(draft, context)
+            clean, dropped = verify(draft, evidence)
             DEBUG.append({"fact_check_dropped": dropped})
             if dropped:
                 print(f"  fact-check removed {len(dropped)} sentence(s) with numbers not in the data")
