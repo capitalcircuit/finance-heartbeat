@@ -58,6 +58,11 @@ def main():
     cg_new, cg_log = step("congress trades (House)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
     cx = step("crypto (CoinGecko)", lambda: crypto.fetch(cfg), {})
     fd = step("funds (ETFs & mutual funds)", lambda: funds.run(cfg), {})
+    # One Bitcoin number everywhere: CoinGecko's rolling 24h (Yahoo's daily bar resets at midnight UTC)
+    btc = next((c for c in (cx or {}).get("coins", []) if c.get("symbol") == "BTC"), None)
+    for r in mkt.get("indices", []):
+        if r.get("name") == "Bitcoin" and btc and btc.get("price") and btc.get("d1") is not None:
+            r["last"], r["d1"] = float(btc["price"]), float(btc["d1"])
     cx_news = step("crypto news", lambda: news.fetch(cfg, state, 12, cfg.get("crypto_feeds", []), "seen_crypto_news"), [])
 
     # Only recent Congress trades: late filers sometimes disclose trades from many months ago

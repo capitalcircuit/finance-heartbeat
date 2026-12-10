@@ -24,7 +24,7 @@ export async function onRequestGet({ request, waitUntil }) {
   if (!sym || !cfg) return json({ error: "bad request" }, 400);
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__chart/${sym}/${cfg.range}`);
+  const key = new Request(`https://capitalcircuit.org/__chart2/${sym}/${cfg.range}`);  // __chart2: prevClose fix (2026-12-10)
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -49,9 +49,18 @@ export async function onRequestGet({ request, waitUntil }) {
     out.o.push(r2(q.open[k])); out.h.push(r2(q.high[k])); out.l.push(r2(q.low[k])); out.c.push(r2(q.close[k]));
     out.v.push(q.volume?.[k] ?? 0);
   });
+  // Yesterday's close. Yahoo's chartPreviousClose is the close BEFORE THE WHOLE RANGE (2 years ago on a 2y chart),
+  // so it's only right for the 1-day range. For daily bars, use the bar before today's.
+  let prevClose = null;
+  if (cfg.range === "1d") prevClose = m.chartPreviousClose ?? m.previousClose ?? null;
+  else if (cfg.interval === "1d" && out.c.length > 1) {
+    const day = (t) => Math.floor((t + (m.gmtoffset || 0)) / 86400);
+    const N = out.c.length, lastIsToday = m.regularMarketTime && day(out.t[N - 1]) === day(m.regularMarketTime);
+    prevClose = lastIsToday ? out.c[N - 2] : out.c[N - 1];
+  }
   out.meta = {
     name: m.longName || m.shortName || sym, currency: m.currency, exchange: m.fullExchangeName || m.exchangeName,
-    type: m.instrumentType, price: m.regularMarketPrice, prevClose: m.chartPreviousClose ?? m.previousClose,
+    type: m.instrumentType, price: m.regularMarketPrice, prevClose,
     dayHigh: m.regularMarketDayHigh, dayLow: m.regularMarketDayLow, volume: m.regularMarketVolume,
     high52: m.fiftyTwoWeekHigh, low52: m.fiftyTwoWeekLow, time: m.regularMarketTime,
   };

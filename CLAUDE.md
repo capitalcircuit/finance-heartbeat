@@ -130,6 +130,9 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-10: Accuracy audit: site prices match Yahoo exactly. Fixed: stock-page "Previous close" showed the close from BEFORE THE
+  CHART RANGE (2 years ago; Yahoo's chartPreviousClose). `functions/api/chart.js` now derives it from the daily bars (cache key
+  bumped to __chart2). Bitcoin in the market strip now uses CoinGecko's rolling 24h, like the Crypto tab (Yahoo's bar resets at UTC midnight).
 - 2026-12-10: Cloudflare move finished. The data phase no longer writes `data/llm_debug.json` (it used to overwrite the
   AI phase's diagnosis with "skipped"), so that file always describes the last real AI run.
 - 2026-12-10: Added 🏦 SoFi tab (`#sofi`, in dashboard_template.html): the owner's SoFi referral link, HYSA benefits, a savings
