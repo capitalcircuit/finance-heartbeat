@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-10T17:57:13.550861-05:00",
+ "time_et": "2026-12-10T18:13:59.987883-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,26 +8,31 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 377,
-   "prompt_tokens": 3967,
-   "out_tokens": 736,
+   "secs": 455,
+   "prompt_tokens": 4086,
+   "out_tokens": 767,
    "done_reason": "stop",
-   "content_chars": 2012,
-   "thinking_chars": 213
+   "content_chars": 2043,
+   "thinking_chars": 310
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 344,
-   "prompt_tokens": 4119,
-   "out_tokens": 728,
+   "secs": 485,
+   "prompt_tokens": 4250,
+   "out_tokens": 925,
    "done_reason": "stop",
-   "content_chars": 2029,
-   "thinking_chars": 155
+   "content_chars": 1922,
+   "thinking_chars": 723
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "Congress saw three members buy MSFT at $441.60, two buy AAPL at $341.43, and two buy MRVL at $322.66, indicating institutional confidence in tech and auto.",
+    "The 7.44% jump in SKYD scored 6.2/12 for its 2.42\u00d7 volume and the strategic cost\u2011cut plan announced by co\u2011CEO Ynon Kreiz.",
+    "CPRT\u2019s 4.48% gain also scores 6.2/12, reflecting strong earnings momentum.",
+    "IBIT fell 5.69% to $5,269.45, and ETHA slipped 2.65% to $1,457.28, both reflecting a 1\u2011month decline of 35.81% and 28.80% respectively."
+   ]
   }
  ]
 }
