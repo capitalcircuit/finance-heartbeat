@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 06:10 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 06:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Thu 05:57 PM ET)_
+_(written Thu 06:13 PM ET)_
 
 **Bottom line**
-Risk‑off sentiment pulled the S&P 500 down 2.91% to 7,046.57, while the 10‑year yield slipped to 4.93% and VIX climbed to 26.23, setting a volatile backdrop. Consumer Staples rose 1.22 points, outpacing Information Technology’s 4.37‑point decline, a shift from the 1.19‑point drop seen in the previous brief.
+Risk‑off sentiment pulled the S&P 500 down 2.91% to 7,046.57, while the 10‑year yield slipped to 4.93% and VIX climbed to 26.23, setting a volatile backdrop that favors defensive sectors.
 
 **Market**
-The S&P 500 fell 2.91% as breadth 29/501 up, with Consumer Staples leading the decline at –1.19% and Information Technology lagging at –4.37%. VIX 26.23 (+26.53%) and the 10‑year yield 4.93% (-1 bp) set the risk‑off backdrop. Gold slid 2.54% to 3,705.40, while the Dollar Index rose 0.97% to 105.67. Nasdaq lagged 3.03% to 23,334.34, and the Russell 2000 slipped 2.99% to 2,653.03. The sector move in Consumer Staples was driven by SKYD’s 7.44% gain (2.42× volume) and CPRT’s 4.48% rise, both supported by recent cost‑cutting news.
+The S&P 500 fell 2.91% as breadth 29/503 up, with Consumer Staples leading the decline at –1.19% and Information Technology lagging at –4.38%. VIX 26.23 (+26.53%) and the 10‑year yield 4.93% (-1 bp) set the risk‑off backdrop. Gold slid 2.51% to 3,706.50, while the Dollar Index rose 1.00% to 105.69. Nasdaq lagged 3.03% to 23,334.34, and the Russell 2000 slipped 2.99% to 2,653.03. The sector move in Consumer Staples was driven by SKYD’s 7.44% gain (2.42× volume) and CPRT’s 4.48% rise, both supported by recent cost‑cutting news.
 
 **Smart money**
-Congress saw three members buy MSFT at $441.60, two buy AAPL at $341.43, and two buy MRVL at $322.66, indicating institutional confidence in tech and auto. The 7.44% jump in SKYD scored 10.5/12 for its 2.42× volume and the strategic cost‑cut plan announced by co‑CEO Ynon Kreiz. CPRT’s 4.48% gain also scores 9.8/12, reflecting strong earnings momentum. Insider buying this run added a $257.11 K stake in GLPI at $36.73 on 2026‑12‑10, and a $137.77 K stake in ECF at $10.29 on 2026‑12‑09, both small but notable.
+Insider buying this run added a $175.76 K stake in CAL at $8.79 on 2026‑12‑09, and a $415.96 K stake in SLRC at $10.40 on 2026‑12‑10, both large moves.
 
 **Crypto**
-Bitcoin fell 6.88% to $46,963.00, while Ethereum dropped 4.13% to $1,449.46. The Crypto Fear & Greed index at 5 (Extreme Fear) and the 54.2% dominance of BTC keep the market defensive. IBIT fell 5.69% to $5,269.45, and ETHA slipped 2.65% to $1,457.28, both reflecting a 1‑month decline of 35.81% and 28.80% respectively. The top‑100 gainer BTW rose 29.29% in 24 h, while RAIN gained 21.61% and ALGO 2.94%.
+Bitcoin fell 6.20% to $47,095.00, while Ethereum dropped 3.69% to $1,449.57. The Crypto Fear & Greed index at 5 (Extreme Fear) and the 54.2% dominance of BTC keep the market defensive. The top‑100 gainer BTW rose 31.22% in 24 h, while RAIN gained 17.70% in 24 h.
 
 **Watch next**
-1. Monitor the 10‑year yield at 4.93% as it may influence Treasury demand.  
+1. Monitor the 10‑year yield at 4.93% as it may influence risk‑off sentiment.  
 2. Watch SKYD’s volume trend for a potential 2.42× spike.  
-3. Check the 26.23 VIX level for volatility cues.
+3. Track the next insider buy in CAL at $8.79 for a possible 6.2/12 signal.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,9 @@ Bitcoin fell 6.88% to $46,963.00, while Ethereum dropped 4.13% to $1,449.46. The
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.70 | +1.00% | +0.63% | +3.40% |
-| Gold | 3,706.90 | -2.50% | -1.70% | -8.02% |
-| Oil (WTI) | 81.34 | -0.82% | -3.58% | -5.46% |
-| Bitcoin | 47,053.28 | -6.68% | +9.38% | -36.17% |
+| Dollar Index | 105.70 | +1.00% | +0.63% | +3.39% |
+| Oil (WTI) | 81.29 | -0.88% | -3.64% | -5.52% |
+| Bitcoin | 47,141.00 | -6.27% | +9.45% | -36.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,23 +54,25 @@ Bitcoin fell 6.88% to $46,963.00, while Ethereum dropped 4.13% to $1,449.46. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (3 new, 20 filings checked)
+## 🟢 Insider Buys (5 new, 28 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [SLRC](https://www.sec.gov/Archives/edgar/data/1418076/000119312526493482/0001193125-26-493482-index.htm) | Gross Michael S | Director, See Remarks | $415.96K | 3.9 | +1.0% | 2026-12-10 |
-| [ISTR](https://www.sec.gov/Archives/edgar/data/1706122/000143774926039413/0001437749-26-039413-index.htm) | Jordan Robert Chris | Director | $51.24K | 2.5 | +3.3% | 2026-12-07 |
-| [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000527/0001510281-26-000527-index.htm) | Saba Capital Management, L.P. | 10% Owner | $25.09K | -0.1 | +0.1% | 2026-12-09 |
+| [MELI](https://www.sec.gov/Archives/edgar/data/1912731/000162828026078478/0001628280-26-078478-index.htm) | Sanders Richard A | Director | $5.03M | 6.2 | +689.0% | 2026-12-08 |
+| [CAL](https://www.sec.gov/Archives/edgar/data/1511976/000001470726000180/0000014707-26-000180-index.htm) | Schmidt John W | Director, President & CEO, Caleres | $175.76K | 6.2 | +3.3% | 2026-12-09 |
+| [EPSN](https://www.sec.gov/Archives/edgar/data/1937240/000110465926136313/0001104659-26-136313-index.htm) | Stabell Jason | Chief Executive Officer, Director | $47.47K | 3.7 | +1.3% | 2026-12-09 |
+| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526493506/0001193125-26-493506-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $108.21K | 3.5 | +2.4% | 2026-12-09 |
+| [MXF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000528/0001510281-26-000528-index.htm) | Saba Capital Management, L.P. | 10% Owner | $274.82K | 0.9 | +0.5% | 2026-12-09 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [Ryman Hospitality Properties raises quarterly dividend by 4.25 to  $1.25/share](https://seekingalpha.com/news/4681435-ryman-hospitality-properties-raises-quarterly-dividend-by-425-to-125share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [W. P. Carey raises quarterly dividend by 1.1% to  $0.96/share](https://seekingalpha.com/news/4681434-w-p-carey-raises-quarterly-dividend-by-11-to-096share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Zoetis raises quarterly dividend by 3.8% to  $0.55/share](https://seekingalpha.com/news/4681433-zoetis-raises-quarterly-dividend-by-38-to-055share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Erie Indemnity raises quarterly dividend by 7.2% to  $1.5675/share](https://seekingalpha.com/news/4681432-erie-indemnity-raises-quarterly-dividend-by-72-to-15675share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trinity Industries raises quarterly dividend by 32% to  $0.32/share](https://seekingalpha.com/news/4681431-trinity-industries-raises-quarterly-dividend-by-32-to-032share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TFI International Inc. raises quarterly dividend by 6.4% to  $0.50/share](https://seekingalpha.com/news/4681430-tfi-international-inc-raises-quarterly-dividend-by-64-to-050share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Andersons raises quarterly dividend by 2.5% to  $0.205/share](https://seekingalpha.com/news/4681429-andersons-raises-quarterly-dividend-by-25-to-0205share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Flaherty & Crumrine Dynamic Preferred and Income Fund declares $0.1314 dividend](https://seekingalpha.com/news/4681454-flaherty-and-crumrine-dynamic-preferred-and-income-fund-declares-0_1314-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Flaherty & Crumrine Total Return Fund Inc declares $0.1067 dividend](https://seekingalpha.com/news/4681453-flaherty-and-crumrine-total-return-fund-inc-declares-0_1067-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Flaherty & Crumrine Preferred and Income Securities Fund Incorporated declares $0.1046 dividend](https://seekingalpha.com/news/4681452-flaherty-and-crumrine-preferred-and-income-securities-fund-incorporated-declares-0_1046?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Flaherty & Crumrine Preferred and Inc Opp Fund Inc declares $0.0567 dividend](https://seekingalpha.com/news/4681451-flaherty-and-crumrine-preferred-and-inc-opp-fund-inc-declares-0_0567-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Flaherty & Crumrine Preferred and Income Fund Inc declares $0.0703 dividend](https://seekingalpha.com/news/4681450-flaherty-and-crumrine-preferred-and-income-fund-inc-declares-0_0703-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing](https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html)
+- [A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now](https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
