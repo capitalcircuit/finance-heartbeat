@@ -1,47 +1,47 @@
 {
- "time_et": "2026-12-10T12:24:33.890357-05:00",
+ "time_et": "2026-12-10T14:18:06.327868-05:00",
  "model": "huihui_ai/qwen3-abliterated:14b",
  "market": {
   "indices": [
    {
     "name": "S&P 500",
     "symbol": "^GSPC",
-    "last": 7109.25,
-    "d1": -2.0504049674772706,
-    "d5": -4.006626823881431,
-    "m1": -5.473793349484013
+    "last": 7062.81982421875,
+    "d1": -2.6901091437352864,
+    "d5": -4.633555007642354,
+    "m1": -6.091139538001533
    },
    {
     "name": "Nasdaq",
     "symbol": "^IXIC",
-    "last": 23588.59765625,
-    "d1": -1.9730527721752988,
-    "d5": -4.781096117515704,
-    "m1": -5.893557794015381
+    "last": 23384.484375,
+    "d1": -2.8212847078406433,
+    "d5": -5.605029917723304,
+    "m1": -6.707865409302438
    },
    {
     "name": "Dow",
     "symbol": "^DJI",
-    "last": 49515.12109375,
-    "d1": -2.4047435657770677,
-    "d5": -3.2092463141291994,
-    "m1": -5.2013616561481735
+    "last": 49272.28125,
+    "d1": -2.8833855704761047,
+    "d5": -3.6839427499314903,
+    "m1": -5.666288046604673
    },
    {
     "name": "Russell 2000",
     "symbol": "^RUT",
-    "last": 2685.20458984375,
-    "d1": -1.8156510983274643,
-    "d5": -3.36471598125212,
-    "m1": -4.826549370338718
+    "last": 2661.7001953125,
+    "d1": -2.6750879107429792,
+    "d5": -4.210593367953674,
+    "m1": -5.659630894540257
    },
    {
     "name": "VIX",
     "symbol": "^VIX",
-    "last": 23.93000030517578,
-    "d1": 15.4365693854436,
-    "d5": 29.631644051944363,
-    "m1": 22.970202625907564
+    "last": 26.049999237060547,
+    "d1": 25.66328901254913,
+    "d5": 41.11592919293319,
+    "m1": 33.86433947906053
    },
    {
     "name": "10Y Yield",
@@ -54,241 +54,241 @@
    {
     "name": "US Dollar",
     "symbol": "DX-Y.NYB",
-    "last": 105.37699890136719,
-    "d1": 0.6946940897162746,
-    "d5": 0.32082823962544804,
-    "m1": 3.0783482745725177
+    "last": 105.54000091552734,
+    "d1": 0.8504532983005797,
+    "d5": 0.47600913522658495,
+    "m1": 3.237794629661672
    },
    {
     "name": "Gold",
     "symbol": "GC=F",
-    "last": 3752.39990234375,
-    "d1": -1.2993883384162297,
-    "d5": -0.4905990739372701,
-    "m1": -6.892959460915781
+    "last": 3732.199951171875,
+    "d1": -1.8307143132817782,
+    "d5": -1.0262789300724107,
+    "m1": -7.394174075987214
    },
    {
     "name": "Oil (WTI)",
     "symbol": "CL=F",
-    "last": 82.06999969482422,
-    "d1": 0.07315883066809636,
-    "d5": -2.7145577275474175,
-    "m1": -4.6141343310779455
+    "last": 81.97000122070312,
+    "d1": -0.048775654780375266,
+    "d5": -2.833095510142958,
+    "m1": -4.730357568010812
    },
    {
     "name": "Bitcoin",
     "symbol": "BTC-USD",
-    "last": 47654.390625,
-    "d1": -5.485385184937841,
-    "d5": 10.776927062533481,
-    "m1": -35.35768465506416
+    "last": 47435.828125,
+    "d1": -5.91886781328731,
+    "d5": 10.26885882782178,
+    "m1": -35.654160716603926
    }
   ],
   "watchlist": [
    {
     "name": "NVDA",
     "symbol": "NVDA",
-    "last": 126.99500274658203,
-    "d1": -4.385637898225426,
-    "d5": -15.657171701448636,
-    "m1": -24.806084904062253
-   },
-   {
-    "name": "AVGO",
-    "symbol": "AVGO",
-    "last": 326.2200012207031,
-    "d1": 3.1134450976828765,
-    "d5": -5.190649281722015,
-    "m1": -1.7350471639879017
+    "last": 126.2301025390625,
+    "d1": -4.961530207621534,
+    "d5": -16.16517473678919,
+    "m1": -25.258983364766728
    },
    {
     "name": "GOOGL",
     "symbol": "GOOGL",
-    "last": 273.7550048828125,
-    "d1": -3.1092954613231805,
-    "d5": -6.155081107336913,
-    "m1": -4.741109252035813
-   },
-   {
-    "name": "AAPL",
-    "symbol": "AAPL",
-    "last": 344.510009765625,
-    "d1": -2.2028499418228042,
-    "d5": -0.6746421498381783,
-    "m1": -1.1477432176740132
-   },
-   {
-    "name": "MSFT",
-    "symbol": "MSFT",
-    "last": 448.0,
-    "d1": -2.1599105313600098,
-    "d5": -4.091110434554224,
-    "m1": -15.972686892128285
-   },
-   {
-    "name": "AMZN",
-    "symbol": "AMZN",
-    "last": 252.05990600585938,
-    "d1": -2.13165678405024,
-    "d5": -2.596836233533184,
-    "m1": -6.944323642487693
-   },
-   {
-    "name": "JPM",
-    "symbol": "JPM",
-    "last": 306.05999755859375,
-    "d1": -2.1203123959982917,
-    "d5": -4.627467493706239,
-    "m1": -10.527087729002272
+    "last": 272.1099853515625,
+    "d1": -3.691520803398385,
+    "d5": -6.719004037451326,
+    "m1": -5.313528871807483
    },
    {
     "name": "PLTR",
     "symbol": "PLTR",
-    "last": 185.52000427246094,
-    "d1": -1.5338885056397022,
-    "d5": 2.0630466588860363,
-    "m1": 9.892190631273845
+    "last": 181.99000549316406,
+    "d1": -3.407461410838253,
+    "d5": 0.12103274221930693,
+    "m1": 7.801206964558616
    },
    {
-    "name": "BRK-B",
-    "symbol": "BRK-B",
-    "last": 563.152099609375,
-    "d1": -1.4589740445988486,
-    "d5": -1.9684437438223457,
-    "m1": -3.460747817172438
+    "name": "MSFT",
+    "symbol": "MSFT",
+    "last": 442.9800109863281,
+    "d1": -3.2562412774074345,
+    "d5": -5.165801443331031,
+    "m1": -16.914240884650344
+   },
+   {
+    "name": "AMZN",
+    "symbol": "AMZN",
+    "last": 249.6999969482422,
+    "d1": -3.0479484437160087,
+    "d5": -3.5087726539479003,
+    "m1": -7.815556743295415
+   },
+   {
+    "name": "AAPL",
+    "symbol": "AAPL",
+    "last": 342.3599853515625,
+    "d1": -2.813184197114438,
+    "d5": -1.2945136724642592,
+    "m1": -1.7646622024424574
+   },
+   {
+    "name": "AVGO",
+    "symbol": "AVGO",
+    "last": 324.510009765625,
+    "d1": 2.5729414211427715,
+    "d5": -5.68762426481042,
+    "m1": -2.250135843573653
+   },
+   {
+    "name": "JPM",
+    "symbol": "JPM",
+    "last": 304.9649963378906,
+    "d1": -2.47049986990332,
+    "d5": -4.96868503389114,
+    "m1": -10.847197998028356
    },
    {
     "name": "XOM",
     "symbol": "XOM",
-    "last": 161.6999969482422,
-    "d1": -0.985855510636402,
-    "d5": 0.20450011838635263,
-    "m1": -1.6842003112433002
+    "last": 160.19000244140625,
+    "d1": -1.9104740455758606,
+    "d5": -0.7312342514011583,
+    "m1": -2.602297529963249
    },
    {
-    "name": "TSLA",
-    "symbol": "TSLA",
-    "last": 350.8662109375,
-    "d1": 0.5289731195756264,
-    "d5": -17.3965997573308,
-    "m1": -7.613299261344109
+    "name": "BRK-B",
+    "symbol": "BRK-B",
+    "last": 563.5900268554688,
+    "d1": -1.3823450128437775,
+    "d5": -1.8922108939558036,
+    "m1": -3.385675436411184
    },
    {
     "name": "META",
     "symbol": "META",
-    "last": 648.6900024414062,
-    "d1": -0.38084993685775226,
-    "d5": 3.3752437963008752,
-    "m1": 1.138151144584021
+    "last": 644.0150146484375,
+    "d1": -1.0987865610362357,
+    "d5": 2.6302377055271497,
+    "m1": 0.40926736307842493
+   },
+   {
+    "name": "TSLA",
+    "symbol": "TSLA",
+    "last": 346.3900146484375,
+    "d1": -0.7535311581054915,
+    "d5": -18.450417486436788,
+    "m1": -8.79192802100761
    }
   ],
   "movers": {
    "day_gainers": [
     {
-     "symbol": "XPEV",
-     "name": "XPeng Inc.",
-     "price": 8.605,
-     "chg": 7.971775
-    },
-    {
-     "symbol": "PL",
-     "name": "Planet Labs PBC",
-     "price": 12.6833,
-     "chg": 7.3037252
-    },
-    {
-     "symbol": "BRC",
-     "name": "Brady Corporation",
-     "price": 78.02,
-     "chg": 6.661203
+     "symbol": "VKTX",
+     "name": "Viking Therapeutics, Inc.",
+     "price": 39.71,
+     "chg": 13.613608
     },
     {
      "symbol": "SKYD",
      "name": "Skydance Corporation",
-     "price": 6.8472,
-     "chg": 6.158141
+     "price": 6.95,
+     "chg": 7.7519383
+    },
+    {
+     "symbol": "XPEV",
+     "name": "XPeng Inc.",
+     "price": 8.495,
+     "chg": 6.587203
+    },
+    {
+     "symbol": "MBX",
+     "name": "MBX Biosciences, Inc.",
+     "price": 85.49,
+     "chg": 6.3573036
+    },
+    {
+     "symbol": "PL",
+     "name": "Planet Labs PBC",
+     "price": 12.5401,
+     "chg": 6.0922203
+    },
+    {
+     "symbol": "BRC",
+     "name": "Brady Corporation",
+     "price": 76.95,
+     "chg": 5.2091846
+    },
+    {
+     "symbol": "MAAS",
+     "name": "Maase Inc.",
+     "price": 15.6899,
+     "chg": 5.16019
     },
     {
      "symbol": "KRMN",
      "name": "Karman Holdings Inc.",
-     "price": 35.91,
-     "chg": 5.3697124
-    },
-    {
-     "symbol": "NTSK",
-     "name": "Netskope, Inc.",
-     "price": 35.775,
-     "chg": 4.2091455
-    },
-    {
-     "symbol": "VKTX",
-     "name": "Viking Therapeutics, Inc.",
-     "price": 36.34,
-     "chg": 3.9702923
-    },
-    {
-     "symbol": "INFQ",
-     "name": "Infleqtion, Inc.",
-     "price": 9.4122,
-     "chg": 3.7728808
+     "price": 35.68,
+     "chg": 4.694831
     }
    ],
    "day_losers": [
     {
      "symbol": "BIRK",
      "name": "Birkenstock Holding plc",
-     "price": 25.4961,
-     "chg": -21.561144
+     "price": 25.025,
+     "chg": -23.000002
     },
     {
      "symbol": "UEC",
      "name": "Uranium Energy Corp.",
-     "price": 5.125,
-     "chg": -14.583333
+     "price": 5.01,
+     "chg": -16.499996
     },
     {
      "symbol": "CIEN",
      "name": "Ciena Corporation",
-     "price": 234.075,
-     "chg": -11.419111
-    },
-    {
-     "symbol": "GRAL",
-     "name": "GRAIL, Inc.",
-     "price": 100.21,
-     "chg": -9.345036
-    },
-    {
-     "symbol": "SBSW",
-     "name": "D/B/A Sibanye-Stillwater Limit",
-     "price": 8.18,
-     "chg": -9.211986
-    },
-    {
-     "symbol": "POWL",
-     "name": "Powell Industries, Inc.",
-     "price": 152.435,
-     "chg": -8.945108
+     "price": 230.87,
+     "chg": -12.631979
     },
     {
      "symbol": "TEM",
      "name": "Tempus AI, Inc.",
-     "price": 56.8099,
-     "chg": -8.739119
+     "price": 55.005,
+     "chg": -11.637618
     },
     {
-     "symbol": "TWST",
-     "name": "Twist Bioscience Corporation",
-     "price": 100.83,
-     "chg": -8.749096
+     "symbol": "INIO",
+     "name": "INNIO N.V.",
+     "price": 12.96,
+     "chg": -11.414901
+    },
+    {
+     "symbol": "POWL",
+     "name": "Powell Industries, Inc.",
+     "price": 149.03,
+     "chg": -10.979036
+    },
+    {
+     "symbol": "SBSW",
+     "name": "D/B/A Sibanye-Stillwater Limit",
+     "price": 8.0695,
+     "chg": -10.438404
+    },
+    {
+     "symbol": "GRAL",
+     "name": "GRAIL, Inc.",
+     "price": 99.025,
+     "chg": -10.417044
     }
    ],
    "most_actives": [
     {
      "symbol": "NVDA",
      "name": "NVIDIA Corporation",
-     "price": 126.995,
-     "chg": -4.385473
+     "price": 126.235,
+     "chg": -4.9578424
     },
     {
      "symbol": "AES",
@@ -299,125 +299,65 @@
     {
      "symbol": "SNDK",
      "name": "Sandisk Corporation",
-     "price": 88.67,
-     "chg": -5.084564
-    },
-    {
-     "symbol": "SPCX",
-     "name": "Space Exploration Technologies",
-     "price": 138.955,
-     "chg": 0.7066286
-    },
-    {
-     "symbol": "ANT",
-     "name": "Anthropic, PBC",
-     "price": 120.725,
-     "chg": 1.9034331
+     "price": 86.43,
+     "chg": -7.4823356
     },
     {
      "symbol": "NIO",
      "name": "NIO Inc.",
-     "price": 2.489,
-     "chg": 7.7455707
+     "price": 2.459,
+     "chg": 6.450224
+    },
+    {
+     "symbol": "SPCX",
+     "name": "Space Exploration Technologies",
+     "price": 137.8356,
+     "chg": -0.10463752
+    },
+    {
+     "symbol": "ANT",
+     "name": "Anthropic, PBC",
+     "price": 116.5328,
+     "chg": -1.6351839
     },
     {
      "symbol": "INTC",
      "name": "Intel Corporation",
-     "price": 54.5199,
-     "chg": -5.265148
+     "price": 54.025,
+     "chg": -6.1251044
     },
     {
-     "symbol": "IREN",
-     "name": "IREN LIMITED",
-     "price": 14.01,
-     "chg": -1.9594103
+     "symbol": "NOK",
+     "name": "Nokia Corporation Sponsored",
+     "price": 7.59,
+     "chg": -5.0062532
     }
    ]
   }
  },
  "buys": [
   {
-   "accession": "0002089261-26-000009",
-   "url": "https://www.sec.gov/Archives/edgar/data/2089261/000208926126000009/0002089261-26-000009-index.htm",
-   "ticker": "N/A",
-   "issuer": "Partners Group Growth, LLC",
-   "owner": "Partners Group Finance (Usd) Ag",
-   "roles": "Affiliate of the Adviser",
+   "accession": "0000027996-26-000143",
+   "url": "https://www.sec.gov/Archives/edgar/data/1654739/000002799626000143/0000027996-26-000143-index.htm",
+   "ticker": "DLX",
+   "issuer": "DELUXE CORP",
+   "owner": "Mccarthy Barry C",
+   "roles": "Director, President & CEO",
    "type": "BUY",
-   "shares": 4769627,
-   "value": 10000000,
-   "avg_price": 2.1,
-   "date": "2026-12-01",
+   "shares": 4792,
+   "value": 100009,
+   "avg_price": 20.87,
+   "date": "2026-12-08",
    "stake_change_pct": null,
    "planned_10b5_1": false
   },
   {
-   "accession": "0000764065-26-000123",
-   "url": "https://www.sec.gov/Archives/edgar/data/1236128/000076406526000123/0000764065-26-000123-index.htm",
-   "ticker": "CLF",
-   "issuer": "CLEVELAND-CLIFFS INC.",
-   "owner": "Goncalves Lourenco",
-   "roles": "Chairman and CEO, Director",
-   "type": "BUY",
-   "shares": 100000,
-   "value": 1112870,
-   "avg_price": 11.13,
-   "date": "2026-12-10",
-   "stake_change_pct": 3.3,
-   "planned_10b5_1": false
-  },
-  {
-   "accession": "0000764065-26-000121",
-   "url": "https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm",
-   "ticker": "CLF",
-   "issuer": "CLEVELAND-CLIFFS INC.",
-   "owner": "Goncalves Celso L Jr",
-   "roles": "Director, President and CFO",
-   "type": "BUY",
-   "shares": 100000,
-   "value": 1104040,
-   "avg_price": 11.04,
-   "date": "2026-12-10",
-   "stake_change_pct": 54.2,
-   "planned_10b5_1": false
-  },
-  {
-   "accession": "0001045463-26-000028",
-   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000028/0001045463-26-000028-index.htm",
-   "ticker": "PRTA",
-   "issuer": "PROTHENA CORP PUBLIC LTD CO",
-   "owner": "Scully William P",
-   "roles": "10% Owner",
-   "type": "BUY",
-   "shares": 90000,
-   "value": 732033,
-   "avg_price": 8.13,
-   "date": "2026-12-08",
-   "stake_change_pct": 8.8,
-   "planned_10b5_1": false
-  },
-  {
-   "accession": "0000764065-26-000125",
-   "url": "https://www.sec.gov/Archives/edgar/data/1316514/000076406526000125/0000764065-26-000125-index.htm",
-   "ticker": "CLF",
-   "issuer": "CLEVELAND-CLIFFS INC.",
-   "owner": "Koci Keith",
-   "roles": "EVP & President, CC Services",
-   "type": "BUY",
-   "shares": 8900,
-   "value": 99591,
-   "avg_price": 11.19,
-   "date": "2026-12-10",
-   "stake_change_pct": 1.7,
-   "planned_10b5_1": false
-  },
-  {
-   "accession": "0000832480-26-000031",
-   "url": "https://www.sec.gov/Archives/edgar/data/1064869/000083248026000031/0000832480-26-000031-index.htm",
+   "accession": "0000832480-26-000032",
+   "url": "https://www.sec.gov/Archives/edgar/data/1064892/000083248026000032/0000832480-26-000032-index.htm",
    "ticker": "UTGN",
    "issuer": "UTG INC",
-   "owner": "First Southern Funding Llc",
-   "roles": "10% Owner",
+   "owner": "Correll Jesse T",
+   "roles": "10% Owner, Chairman & CEO, Director",
    "type": "BUY",
    "shares": 856,
    "value": 53072,
@@ -425,92 +365,122 @@
    "date": "2026-12-08",
    "stake_change_pct": 0.2,
    "planned_10b5_1": false
+  },
+  {
+   "accession": "0001104659-26-136190",
+   "url": "https://www.sec.gov/Archives/edgar/data/1754636/000110465926136190/0001104659-26-136190-index.htm",
+   "ticker": "BFC",
+   "issuer": "Bank First Corp",
+   "owner": "Lemahieu Kevin M.",
+   "roles": "Chief Financial Officer",
+   "type": "BUY",
+   "shares": 384,
+   "value": 49897,
+   "avg_price": 129.94,
+   "date": "2026-12-10",
+   "stake_change_pct": 1.7,
+   "planned_10b5_1": false
+  },
+  {
+   "accession": "0001780074-26-000002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1780074/000178007426000002/0001780074-26-000002-index.htm",
+   "ticker": "BY",
+   "issuer": "BYLINE BANCORP, INC.",
+   "owner": "Kent Steven P.",
+   "roles": "Director",
+   "type": "BUY",
+   "shares": 1000,
+   "value": 35000,
+   "avg_price": 35.0,
+   "date": "2026-12-08",
+   "stake_change_pct": null,
+   "planned_10b5_1": false
   }
  ],
  "sells": [],
  "clusters": [
   {
-   "ticker": "CLF",
-   "issuer": "CLEVELAND-CLIFFS INC.",
-   "insiders": 3,
-   "total": 2316501
+   "ticker": "UTGN",
+   "issuer": "UTG INC",
+   "insiders": 2,
+   "total": 106144
   }
  ],
  "news": [
   {
-   "title": "This \u2018mega backdoor\u2019 Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-   "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
-   "ts": 1796923200.0
+   "title": "Residential REITs gain as higher mortgage rates bode well for rental markets",
+   "link": "https://seekingalpha.com/news/4681328-residential-reits-gain-as-higher-mortgage-rates-bode-well-for-rental-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "ts": 1796930132.0
   },
   {
-   "title": "Philip Morris declares $1.60 dividend",
-   "link": "https://seekingalpha.com/news/4681298-philip-morris-declares-1_60-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "ts": 1796923197.0
+   "title": "Rowan Digital Infrastructure pausing work on Texas data center: report",
+   "link": "https://seekingalpha.com/news/4681329-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "ts": 1796930079.0
   },
   {
-   "title": "Projected hyperscaler CapEx to hit $1.7T a year \u2014 bigger than the interstate system",
-   "link": "https://seekingalpha.com/news/4681296-projected-hyperscaler-capex-to-hit-17t-a-year-bigger-than-the-interstate-system?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "ts": 1796923027.0
+   "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+   "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+   "ts": 1796929380.0
   },
   {
-   "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+   "title": "Nvidia stock sinks below where it stood before Huang\u2019s surprise comeback",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+   "ts": 1796929241.0
+  },
+  {
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "ts": 1796929210.0
+  },
+  {
+   "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
    "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "ts": 1796923008.0
+   "ts": 1796929149.0
   },
   {
-   "title": "Is tax-loss harvesting worth it as markets dip? Here\u2019s when this tax play makes sense.",
-   "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-   "ts": 1796922540.0
+   "title": "Pfizer, GSK, Astra, Novartis upgraded as HSBC previews healthcare in 2027",
+   "link": "https://seekingalpha.com/news/4681327-pfizer-gsk-astra-and-novartis-upgraded-hsbc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "ts": 1796928902.0
   },
   {
-   "title": "ERock drops after short report from Wolfpack Research (update)",
-   "link": "https://seekingalpha.com/news/4681258-erock-drops-after-short-report-from-wolfpack-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "ts": 1796922454.0
+   "title": "Ciena projects $8.6B fiscal 2027 revenue with 46% adjusted gross margin as supply remains constrained until 2028",
+   "link": "https://seekingalpha.com/news/4681326-ciena-projects-8_6b-fiscal-2027-revenue-with-46-percent-adjusted-gross-margin-as-supply?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "ts": 1796928552.0
   },
   {
-   "title": "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
-   "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "ts": 1796922407.0
+   "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
+   "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "ts": 1796928516.0
   },
   {
-   "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "ts": 1796922088.0
+   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+   "ts": 1796928420.0
   },
   {
-   "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "ts": 1796922000.0
+   "title": "Caterpillar\u2019s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
+   "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+   "ts": 1796928060.0
   },
   {
-   "title": "Harmony Gold Mining retreats nearly 7% amid weakness in precious-metal miners",
-   "link": "https://seekingalpha.com/news/4681269-harmony-gold-mining-retreats-nearly-7-amid-weakness-in-precious-metals-miners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "ts": 1796922000.0
+   "title": "Fed board approves new rules that lower banks' capital requirements",
+   "link": "https://seekingalpha.com/news/4681283-fed-board-approves-new-rules-that-lower-banks-capital-requirements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "ts": 1796927107.0
   },
   {
-   "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani\u2019s plan",
-   "link": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
-   "ts": 1796921982.0
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "ts": 1796926959.0
   },
   {
-   "title": "American Bitcoin slides 12% as broader market pullback coincides with retreat",
-   "link": "https://seekingalpha.com/news/4681290-american-bitcoin-slides-12-as-broader-market-pullback-coincides-with-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "ts": 1796921778.0
+   "title": "Could you stomach a bitcoin-funded retirement right now?",
+   "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+   "ts": 1796926860.0
   },
   {
-   "title": "Congress tries to squeeze chip export controls through year-end logjam",
-   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-   "ts": 1796921587.0
-  },
-  {
-   "title": "Dow drops more than 2% as consumer inflation proves persistent",
-   "link": "https://seekingalpha.com/news/4681217-sp500-nasdaq-composite-dow-jones-wall-street?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "ts": 1796921538.0
-  },
-  {
-   "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-   "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-   "ts": 1796921533.0
+   "title": "SunCar Technology Group reports 9M results",
+   "link": "https://seekingalpha.com/news/4681324-suncar-technology-group-reports-9m-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "ts": 1796926830.0
   }
  ]
 }

@@ -1,136 +1,113 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 12:24 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.github.io/finance-heartbeat/)**
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 02:18 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
 **Bottom line**  
-Markets are in full risk-off mode, with broad equity declines, rising volatility, and a weak dollar. Strong insider buying in steelmaker Cleveland-Cliffs stands out, suggesting near-term optimism in the sector.
+Markets are in freefall across all major indices, with volatility spiking and AI stocks leading the selloff. Strong insider buying in retail and financials offers a glimmer of hope, but watch for follow-through on the selloff and the Fed’s next move.
 
 **Market**  
-The S&P 500, Nasdaq, and Dow all fell sharply, with the S&P down 2.05% and the Nasdaq down 1.97%. Volatility spiked, with the VIX rising 15.44% on the day. The 10-year yield dropped slightly, but the dollar rose 0.69% as risk appetite waned. Gold fell 1.30%, while oil edged up 0.07%. Bitcoin suffered a 5.49% loss, though it remained up 10.78% over five days. Tech giants like NVDA and MSFT fell sharply, while AVGO rose 3.11%.
+A broad selloff across equities, with the S&P 500, Nasdaq, and Dow all down over 2.5% for the day. Volatility spiked with the VIX up 25.66%, signaling a risk-off move. The 10Y yield fell slightly, but the dollar rose, gold declined, and oil held steady. Bitcoin dropped 5.92%, while NVDA and MSFT led the tech selloff. The Russell 2000 also fell sharply, indicating small-cap stress. A flat yield curve suggests continued rate hikes could be on the horizon.
 
 **Insider signals**  
-- **CLF (Cleveland-Cliffs)** saw a cluster buy of $2.32M from three insiders, including the CEO and CFO, with stake increases of 3.3% and 54.2%. This is a strong signal, especially given the sector’s recent weakness.  
-- **PRTA** got a $732K buy from a 10% owner, adding 8.8% to their stake — a meaningful move.  
-- **UTGN** saw a $53K buy from a 10% owner, though the size is smaller.  
-- The **Partners Group** made a $10M open-market buy of N/A (Partners Group Finance), but the ticker is unclear and the timing is far out.
+- **DLX (Deluxe Corp)**: CEO Barry McCarthy bought $100K at $20.87, a strong signal from the top.  
+- **UTGN (UTG Inc)**: Chairman & CEO Jesse Correll bought $53K at $62, boosting his stake by 0.2%, with a cluster buy from another insider.  
+- **BFC (Bank First Corp)**: CFO Kevin Lemahieu bought $49.9K at $129.94, adding 1.7% to his stake, a meaningful move from a key executive.  
+- **BY (Byline Bancorp)**: Director Steven Kent bought $35K at $35, a clean, straightforward buy.  
+Cluster buys at UTGN add weight to the signal.
 
 **Watch next**  
-- Monitor **CLF** for follow-through, especially if steel prices stabilize or rebound.  
-- Track **Bitcoin** for potential bounceback, as it remains up 10.78% over five days despite the daily loss.  
-- Watch **AVGO** and **XPEV** for momentum shifts, as they were top gainers.  
-- Keep an eye on **Congressional trade disclosures**, especially for **Harriet Hageman** and **Kevin Hern**, who are actively selling multiple stocks.
+- Follow-through on the selloff, especially in AI and tech sectors.  
+- The Fed’s next rate decision and its impact on the yield curve.  
+- Performance of insider-bought stocks (DLX, UTGN, BFC) in the coming days.  
+- Congressional trade activity, especially from David J. Taylor, who is heavily buying and selling across multiple stocks.
 
 <sub>Model: huihui_ai/qwen3-abliterated:14b</sub>
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,109.25 | -2.05% | -4.01% | -5.47% |
-| Nasdaq | 23,588.60 | -1.97% | -4.78% | -5.89% |
-| Dow | 49,515.12 | -2.40% | -3.21% | -5.20% |
-| Russell 2000 | 2,685.20 | -1.82% | -3.36% | -4.83% |
-| VIX | 23.93 | +15.44% | +29.63% | +22.97% |
+| S&P 500 | 7,062.82 | -2.69% | -4.63% | -6.09% |
+| Nasdaq | 23,384.48 | -2.82% | -5.61% | -6.71% |
+| Dow | 49,272.28 | -2.88% | -3.68% | -5.67% |
+| Russell 2000 | 2,661.70 | -2.68% | -4.21% | -5.66% |
+| VIX | 26.05 | +25.66% | +41.12% | +33.86% |
 | 10Y Yield | 4.92 | -0.36% | -3.09% | -1.28% |
-| US Dollar | 105.38 | +0.69% | +0.32% | +3.08% |
-| Gold | 3,752.40 | -1.30% | -0.49% | -6.89% |
-| Oil (WTI) | 82.07 | +0.07% | -2.71% | -4.61% |
-| Bitcoin | 47,654.39 | -5.49% | +10.78% | -35.36% |
+| US Dollar | 105.54 | +0.85% | +0.48% | +3.24% |
+| Gold | 3,732.20 | -1.83% | -1.03% | -7.39% |
+| Oil (WTI) | 81.97 | -0.05% | -2.83% | -4.73% |
+| Bitcoin | 47,435.83 | -5.92% | +10.27% | -35.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 127.00 | -4.39% | -15.66% | -24.81% |
-| AVGO | 326.22 | +3.11% | -5.19% | -1.74% |
-| GOOGL | 273.76 | -3.11% | -6.16% | -4.74% |
-| AAPL | 344.51 | -2.20% | -0.67% | -1.15% |
-| MSFT | 448.00 | -2.16% | -4.09% | -15.97% |
-| AMZN | 252.06 | -2.13% | -2.60% | -6.94% |
-| JPM | 306.06 | -2.12% | -4.63% | -10.53% |
-| PLTR | 185.52 | -1.53% | +2.06% | +9.89% |
-| BRK-B | 563.15 | -1.46% | -1.97% | -3.46% |
-| XOM | 161.70 | -0.99% | +0.20% | -1.68% |
-| TSLA | 350.87 | +0.53% | -17.40% | -7.61% |
-| META | 648.69 | -0.38% | +3.38% | +1.14% |
+| NVDA | 126.23 | -4.96% | -16.17% | -25.26% |
+| GOOGL | 272.11 | -3.69% | -6.72% | -5.31% |
+| PLTR | 181.99 | -3.41% | +0.12% | +7.80% |
+| MSFT | 442.98 | -3.26% | -5.17% | -16.91% |
+| AMZN | 249.70 | -3.05% | -3.51% | -7.82% |
+| AAPL | 342.36 | -2.81% | -1.29% | -1.76% |
+| AVGO | 324.51 | +2.57% | -5.69% | -2.25% |
+| JPM | 304.96 | -2.47% | -4.97% | -10.85% |
+| XOM | 160.19 | -1.91% | -0.73% | -2.60% |
+| BRK-B | 563.59 | -1.38% | -1.89% | -3.39% |
+| META | 644.02 | -1.10% | +2.63% | +0.41% |
+| TSLA | 346.39 | -0.75% | -18.45% | -8.79% |
 
-**Top gainers:** XPEV +7.97% · PL +7.30% · BRC +6.66% · SKYD +6.16% · KRMN +5.37% · NTSK +4.21% · VKTX +3.97% · INFQ +3.77%
-**Top losers:** BIRK -21.56% · UEC -14.58% · CIEN -11.42% · GRAL -9.35% · SBSW -9.21% · POWL -8.95% · TEM -8.74% · TWST -8.75%
-**Most active:** NVDA -4.39% · AES +0.00% · SNDK -5.08% · SPCX +0.71% · ANT +1.90% · NIO +7.75% · INTC -5.27% · IREN -1.96%
+**Top gainers:** VKTX +13.61% · SKYD +7.75% · XPEV +6.59% · MBX +6.36% · PL +6.09% · BRC +5.21% · MAAS +5.16% · KRMN +4.69%
+**Top losers:** BIRK -23.00% · UEC -16.50% · CIEN -12.63% · TEM -11.64% · INIO -11.41% · POWL -10.98% · SBSW -10.44% · GRAL -10.42%
+**Most active:** NVDA -4.96% · AES +0.00% · SNDK -7.48% · NIO +6.45% · SPCX -0.10% · ANT -1.64% · INTC -6.13% · NOK -5.01%
 
-## 🟢 Insider Buys (6 new, 150 filings checked)
+## 🟢 Insider Buys (4 new, 96 filings checked)
 | Ticker | Insider | Role | Value | Avg $ | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [N/A](https://www.sec.gov/Archives/edgar/data/2089261/000208926126000009/0002089261-26-000009-index.htm) | Partners Group Finance (Usd) Ag | Affiliate of the Adviser | $10.00M | 2.1 |  | 2026-12-01 |
-| [CLF](https://www.sec.gov/Archives/edgar/data/1236128/000076406526000123/0000764065-26-000123-index.htm) | Goncalves Lourenco | Chairman and CEO, Director | $1.11M | 11.13 | +3.3% | 2026-12-10 |
-| [CLF](https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm) | Goncalves Celso L Jr | Director, President and CFO | $1.10M | 11.04 | +54.2% | 2026-12-10 |
-| [PRTA](https://www.sec.gov/Archives/edgar/data/1559053/000104546326000028/0001045463-26-000028-index.htm) | Scully William P | 10% Owner | $732.03K | 8.13 | +8.8% | 2026-12-08 |
-| [CLF](https://www.sec.gov/Archives/edgar/data/1316514/000076406526000125/0000764065-26-000125-index.htm) | Koci Keith | EVP & President, CC Services | $99.59K | 11.19 | +1.7% | 2026-12-10 |
-| [UTGN](https://www.sec.gov/Archives/edgar/data/1064869/000083248026000031/0000832480-26-000031-index.htm) | First Southern Funding Llc | 10% Owner | $53.07K | 62.0 | +0.2% | 2026-12-08 |
+| [DLX](https://www.sec.gov/Archives/edgar/data/1654739/000002799626000143/0000027996-26-000143-index.htm) | Mccarthy Barry C | Director, President & CEO | $100.01K | 20.87 |  | 2026-12-08 |
+| [UTGN](https://www.sec.gov/Archives/edgar/data/1064892/000083248026000032/0000832480-26-000032-index.htm) | Correll Jesse T | 10% Owner, Chairman & CEO, Director | $53.07K | 62.0 | +0.2% | 2026-12-08 |
+| [BFC](https://www.sec.gov/Archives/edgar/data/1754636/000110465926136190/0001104659-26-136190-index.htm) | Lemahieu Kevin M. | Chief Financial Officer | $49.90K | 129.94 | +1.7% | 2026-12-10 |
+| [BY](https://www.sec.gov/Archives/edgar/data/1780074/000178007426000002/0001780074-26-000002-index.htm) | Kent Steven P. | Director | $35.00K | 35.0 |  | 2026-12-08 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
-- **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
+- **UTGN** (UTG INC): 2 insiders, $106.14K
 
 ## 🏛️ New Congress Trades
 | Member | Ticker | Type | Amount | Traded | Owner |
 |---|---|---|---|---|---|
-| Kevin Hern (OK01) | [ROK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf) | SELL | $100,001 - $250,000 | 2026-11-16 | Self |
-| Kevin Hern (OK01) | [ROK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf) | SELL | $50,001 - $100,000 | 2026-11-17 | Self |
-| Kevin Hern (OK01) | [ROK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf) | SELL | $50,001 - $100,000 | 2026-11-17 | Self |
-| Jennifer McClellan (VA04) | [VZ](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf) | SELL | $50,001 - $100,000 | 2026-11-19 | Self |
-| Harriet Hageman (WY00) | [CVS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $15,001 - $50,000 | 2026-02-13 | Self |
-| Harriet Hageman (WY00) | [UPS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | BUY | $15,001 - $50,000 | 2026-02-13 | Self |
-| Harriet Hageman (WY00) | [LYB](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | BUY | $15,001 - $50,000 | 2026-04-29 | Self |
-| Harriet Hageman (WY00) | [WMB](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $15,001 - $50,000 | 2026-04-29 | Spouse |
-| Harriet Hageman (WY00) | [CLX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $15,001 - $50,000 | 2026-05-06 | Spouse |
-| Harriet Hageman (WY00) | [PLD](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | BUY | $15,001 - $50,000 | 2026-05-18 | Spouse |
-| Harriet Hageman (WY00) | [DG](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $15,001 - $50,000 | 2026-06-01 | Self |
-| Harriet Hageman (WY00) | [BAC](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $15,001 - $50,000 | 2026-08-26 | Self |
-| Harriet Hageman (WY00) | [PLD](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | BUY | $15,001 - $50,000 | 2026-08-26 | Spouse |
-| Harriet Hageman (WY00) | [BAC](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $15,001 - $50,000 | 2026-08-27 | Self |
-| Harriet Hageman (WY00) | [PLD](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | BUY | $15,001 - $50,000 | 2026-08-27 | Spouse |
-| Harriet Hageman (WY00) | [VZ](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $15,001 - $50,000 | 2026-08-27 | Self |
-| Thomas H. Kean (NJ07) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf) | SELL | $15,001 - $50,000 | 2026-10-27 | Self |
-| Greg Steube (FL17) | [PNFP](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf) | SELL | $15,001 - $50,000 | 2026-10-29 | Self |
-| Robert For Onder (MO03) | [DUK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf) | SELL | $15,001 - $50,000 | 2026-10-29 | Self |
-| Robert For Onder (MO03) | [MDLZ](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf) | SELL | $15,001 - $50,000 | 2026-10-29 | Self |
-| Robert For Onder (MO03) | [PEP](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf) | SELL | $15,001 - $50,000 | 2026-10-29 | Self |
-| Robert For Onder (MO03) | [PG](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf) | SELL | $15,001 - $50,000 | 2026-10-29 | Self |
-| William R. Keating (MA09) | [JPM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf) | SELL | $15,001 - $50,000 | 2026-11-06 | Self |
-| William R. Keating (MA09) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf) | SELL | $15,001 - $50,000 | 2026-11-06 | Self |
-| Harriet Hageman (WY00) | [CVS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf) | SELL | $15,001 - $50,000 | 2026-11-09 | Self |
-| Harriet Hageman (WY00) | [PEP](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf) | BUY | $15,001 - $50,000 | 2026-11-09 | Spouse |
-| Kevin Hern (OK01) | [ASML](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf) | SELL | $15,001 - $50,000 | 2026-11-09 | Self |
-| Kevin Hern (OK01) | [ETN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf) | SELL | $15,001 - $50,000 | 2026-11-10 | Self |
-| Kevin Hern (OK01) | [PSX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf) | SELL | $15,001 - $50,000 | 2026-11-10 | Joint |
-| Kevin Hern (OK01) | [STX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf) | SELL | $15,001 - $50,000 | 2026-11-10 | Self |
-| Kevin Hern (OK01) | [CMI](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf) | SELL | $15,001 - $50,000 | 2026-11-16 | Joint |
-| Debbie Dingell (MI06) | [KO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf) | SELL | $15,001 - $50,000 | 2026-11-23 | Self |
-| William R. Keating (MA09) | [KKR](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf) | SELL | $1,001 - $15,000 | 2025-01-21 | Spouse |
-| William R. Keating (MA09) | [MCK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf) | SELL | $1,001 - $15,000 | 2025-04-04 | Self |
-| William R. Keating (MA09) | [TMO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf) | BUY | $1,001 - $15,000 | 2025-04-04 | Self |
-| William R. Keating (MA09) | [VEEV](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf) | SELL | $1,001 - $15,000 | 2025-04-04 | Self |
-| Harriet Hageman (WY00) | [COST](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | BUY | $1,001 - $15,000 | 2026-01-14 | Self |
-| Harriet Hageman (WY00) | [MS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $1,001 - $15,000 | 2026-01-21 | Spouse |
-| Harriet Hageman (WY00) | [MS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $1,001 - $15,000 | 2026-01-21 | Spouse |
-| Harriet Hageman (WY00) | [WMT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf) | SELL | $1,001 - $15,000 | 2026-01-21 | Spouse |
+| Lloyd Doggett (TX37) | [KO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035826.pdf) | BUY | $1,001 - $15,000 | 2026-10-01 | Self |
+| Richard W. Allen (GA12) | [SHW](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035821.pdf) | SELL | $1,001 - $15,000 | 2026-10-09 | Spouse |
+| David J. Taylor (OH02) | [GOOGL](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | BUY | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [GOOGL](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | BUY | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [AMGN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | SELL | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [AMGN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | SELL | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [T](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | BUY | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [T](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | BUY | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [ETN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | BUY | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [ETN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | BUY | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [IBP](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | BUY | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [KR](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | SELL | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [KR](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | SELL | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [V](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | SELL | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [V](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | SELL | $1,001 - $15,000 | 2026-11-03 | Self |
+| David J. Taylor (OH02) | [HD](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | SELL | $1,001 - $15,000 | 2026-11-05 | Self |
+| David J. Taylor (OH02) | [LRCX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | BUY | $1,001 - $15,000 | 2026-11-05 | Self |
+| David J. Taylor (OH02) | [PG](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf) | SELL | $1,001 - $15,000 | 2026-11-05 | Self |
 
 ## 📰 Headlines
-- [This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027](https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories)
-- [Philip Morris declares $1.60 dividend](https://seekingalpha.com/news/4681298-philip-morris-declares-1_60-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Projected hyperscaler CapEx to hit $1.7T a year — bigger than the interstate system](https://seekingalpha.com/news/4681296-projected-hyperscaler-capex-to-hit-17t-a-year-bigger-than-the-interstate-system?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia CEO Jensen Huang to make third congressional appearance in 10 days](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html)
-- [Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.](https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories)
-- [ERock drops after short report from Wolfpack Research (update)](https://seekingalpha.com/news/4681258-erock-drops-after-short-report-from-wolfpack-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’](https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html)
-- [IBM sees $30 billion in annual quantum revenue potential within a decade](https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html)
-- [My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?](https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories)
-- [Harmony Gold Mining retreats nearly 7% amid weakness in precious-metal miners](https://seekingalpha.com/news/4681269-harmony-gold-mining-retreats-nearly-7-amid-weakness-in-precious-metals-miners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan](https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html)
-- [American Bitcoin slides 12% as broader market pullback coincides with retreat](https://seekingalpha.com/news/4681290-american-bitcoin-slides-12-as-broader-market-pullback-coincides-with-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Congress tries to squeeze chip export controls through year-end logjam](https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html)
-- [Dow drops more than 2% as consumer inflation proves persistent](https://seekingalpha.com/news/4681217-sp500-nasdaq-composite-dow-jones-wall-street?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai](https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html)
+- [Residential REITs gain as higher mortgage rates bode well for rental markets](https://seekingalpha.com/news/4681328-residential-reits-gain-as-higher-mortgage-rates-bode-well-for-rental-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rowan Digital Infrastructure pausing work on Texas data center: report](https://seekingalpha.com/news/4681329-rowan-digital-infrastructure-pausing-work-on-texas-data-center-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fed rate hikes are flattening the yield curve again. Could a recession warning be next?](https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories)
+- [Nvidia stock sinks below where it stood before Huang’s surprise comeback](https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html)
+- [U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden](https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html)
+- [Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html)
+- [Pfizer, GSK, Astra, Novartis upgraded as HSBC previews healthcare in 2027](https://seekingalpha.com/news/4681327-pfizer-gsk-astra-and-novartis-upgraded-hsbc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ciena projects $8.6B fiscal 2027 revenue with 46% adjusted gross margin as supply remains constrained until 2028](https://seekingalpha.com/news/4681326-ciena-projects-8_6b-fiscal-2027-revenue-with-46-percent-adjusted-gross-margin-as-supply?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner](https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html)
+- [Over 65? You have 2 years left to convert to a Roth with this tax break.](https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories)
+- [Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech](https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories)
+- [Fed board approves new rules that lower banks' capital requirements](https://seekingalpha.com/news/4681283-fed-board-approves-new-rules-that-lower-banks-capital-requirements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Affirm wins FDIC approval to establish its own bank as Fed raises interest rates](https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html)
+- [Could you stomach a bitcoin-funded retirement right now?](https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories)
+- [SunCar Technology Group reports 9M results](https://seekingalpha.com/news/4681324-suncar-technology-group-reports-9m-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
