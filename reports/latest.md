@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:16 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:17 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,18 +28,17 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 26.06 | -0.65% | +20.26% | +49.00% |
+| VIX | 26.14 | -0.34% | +20.63% | +49.46% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.18 | -0.47% | +0.26% | +2.20% |
-| Gold | 3,737.80 | -0.21% | -1.20% | -6.57% |
-| Oil (WTI) | 78.19 | -4.54% | -5.97% | -9.64% |
-| Bitcoin | 46,712.00 | -3.50% | +0.68% | -36.83% |
+| Dollar Index | 105.17 | -0.48% | +0.26% | +2.19% |
+| Gold | 3,741.00 | -0.13% | -1.12% | -6.49% |
+| Oil (WTI) | 78.22 | -4.50% | -5.93% | -9.60% |
+| Bitcoin | 46,764.00 | -3.54% | +0.71% | -36.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 125.57 | -5.46% | -16.60% | -27.72% |
-| PLTR | 180.87 | -4.00% | -0.50% | +4.91% |
 | GOOGL | 271.98 | -3.74% | -6.76% | -7.32% |
 | MSFT | 441.60 | -3.56% | -5.46% | -15.26% |
 | AAPL | 341.43 | -3.08% | -1.56% | -3.99% |
@@ -58,6 +57,7 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
+- [Citi joins global lenders expanding in India - report](https://seekingalpha.com/news/4681580-citi-joins-global-lenders-expanding-in-india---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Price of Nvidia black market chips may actually be underreported, Wedbush says](https://seekingalpha.com/news/4681582-price-of-nvidia-black-market-chips-may-actually-be-underreported-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [OFS Credit Core NII of $0.23, net investment income of $8.1M](https://seekingalpha.com/news/4681591-ofs-credit-core-nii-of-023-net-investment-income-of-81m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [RH points to high mortgage rates and tariffs as major headwinds](https://seekingalpha.com/news/4681585-rh-points-to-high-mortgage-rates-and-tariffs-as-major-headwinds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
