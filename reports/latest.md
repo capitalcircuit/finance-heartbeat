@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 02:46 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 02:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,46 +24,48 @@ BTC traded at $46,638.00, down 1.80 % 24 h, while ETH was $1,440.86, down 1.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,090.37 | +0.62% | -2.83% | -6.94% |
-| Nasdaq | 23,631.35 | +1.27% | -2.30% | -7.21% |
-| Dow | 49,176.96 | +0.06% | -3.12% | -6.31% |
-| Russell 2000 | 2,653.70 | +0.03% | -4.30% | -6.77% |
-| VIX | 23.36 | -10.94% | +7.80% | +33.56% |
-| 10Y Yield | 4.88 | -0.97% | -2.81% | -2.34% |
+| S&P 500 | 7,081.16 | +0.49% | -2.96% | -7.06% |
+| Nasdaq | 23,591.58 | +1.10% | -2.46% | -7.36% |
+| Dow | 49,126.72 | -0.04% | -3.22% | -6.40% |
+| Russell 2000 | 2,654.29 | +0.05% | -4.28% | -6.74% |
+| VIX | 23.22 | -11.48% | +7.15% | +32.76% |
+| 10Y Yield | 4.89 | -0.85% | -2.69% | -2.22% |
 | Dollar Index | 105.50 | -0.16% | +0.57% | +2.52% |
-| Gold | 3,741.90 | -0.10% | -1.09% | -6.46% |
-| Oil (WTI) | 77.01 | -5.98% | -7.38% | -11.00% |
-| Bitcoin | 46,672.00 | -1.59% | +0.60% | -36.88% |
+| Gold | 3,738.70 | -0.19% | -1.18% | -6.54% |
+| Oil (WTI) | 77.13 | -5.84% | -7.24% | -10.86% |
+| Bitcoin | 46,611.00 | -1.78% | +0.30% | -37.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 351.08 | +8.81% | +10.69% | +1.70% |
-| META | 683.92 | +5.33% | +9.31% | +8.77% |
-| XOM | 153.26 | -4.81% | -5.57% | -8.07% |
-| NVDA | 128.81 | +2.58% | -7.20% | -25.85% |
-| GOOGL | 268.04 | -1.45% | -6.08% | -8.66% |
-| AMZN | 252.42 | +1.01% | -0.83% | -5.17% |
-| TSLA | 350.73 | +0.82% | -14.59% | -10.26% |
-| BRK-B | 561.94 | -0.29% | -3.44% | -4.47% |
-| MSFT | 440.46 | -0.26% | -2.12% | -15.48% |
-| PLTR | 180.44 | -0.24% | +1.41% | +4.66% |
-| AAPL | 340.80 | -0.18% | -1.47% | -4.17% |
-| JPM | 303.18 | -0.00% | -4.62% | -11.71% |
+| AVGO | 349.70 | +8.38% | +10.25% | +1.30% |
+| META | 682.28 | +5.07% | +9.04% | +8.51% |
+| XOM | 153.17 | -4.87% | -5.63% | -8.12% |
+| NVDA | 128.26 | +2.14% | -7.60% | -26.17% |
+| GOOGL | 267.50 | -1.65% | -6.27% | -8.84% |
+| AMZN | 252.09 | +0.88% | -0.95% | -5.29% |
+| PLTR | 179.69 | -0.65% | +1.00% | +4.23% |
+| TSLA | 349.82 | +0.56% | -14.81% | -10.49% |
+| MSFT | 440.15 | -0.33% | -2.19% | -15.54% |
+| AAPL | 340.61 | -0.24% | -1.52% | -4.22% |
+| BRK-B | 562.25 | -0.23% | -3.38% | -4.42% |
+| JPM | 302.92 | -0.09% | -4.70% | -11.79% |
 
-**Top gainers:** ULCC +16.27% · TRLN +16.62% · AGLT +13.69% · MMYT +11.32% · ALK +11.22% · SEZL +10.80% · VSEC +10.00% · ALGT +10.37%
-**Top losers:** GME -15.72% · FIZZ -11.18% · IREN -9.83% · PTEN -9.21% · NOG -9.23% · HP -9.01% · DELL -8.86% · SSL -8.95%
-**Most active:** NVDA +2.58% · HBAN -6.48% · AES +0.00% · SPCX +1.05% · SNDK +1.38% · AAL +9.72% · IREN -9.79% · NIO +6.85%
+**Top gainers:** TRLN +16.35% · ULCC +15.52% · AGLT +13.80% · MMYT +11.29% · SEZL +10.04% · ALK +10.57% · ALGT +9.79% · VSEC +10.29%
+**Top losers:** GME -16.29% · FIZZ -11.07% · IREN -10.15% · PTEN -9.69% · DELL -9.52% · HP -9.19% · SSL -9.25% · NOG -9.09%
+**Most active:** NVDA +2.14% · HBAN -5.69% · AES +0.00% · SPCX +0.98% · SNDK +0.43% · AAL +9.22% · IREN -10.15% · NIO +6.58%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [TRex Bio slumps 16% as recent gains cool](https://seekingalpha.com/news/4681811-trex-bio-slumps-16-percent-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Agility Robotics gains 14% as recent upswing continues](https://seekingalpha.com/news/4681810-agility-robotics-gains-14-as-recent-upswing-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI cited as top risk to financial stability: Fed's Lisa Cook](https://seekingalpha.com/news/4681802-ai-cited-as-top-risk-to-financial-stability-feds-lisa-cook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aterian climbs 16% to new 52-week high](https://seekingalpha.com/news/4681807-aterian-climbs-16-to-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [NIO climbs 7% as Chinese EV stocks rise](https://seekingalpha.com/news/4681794-nio-climbs-7-as-chinese-ev-stocks-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Evernorth Holdings drops 11% to a new 52-week low](https://seekingalpha.com/news/4681815-evernorth-holdings-drops-11-percent-to-a-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Daylight saving push jeopardizes government funding deal](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html)
+- [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)
+- [ADARx Pharmaceuticals sheds 13%, extending recent slide](https://seekingalpha.com/news/4681823-adarx-pharmaceuticals-sheds-13-extending-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Intuitive Surgical a new short idea at Hedgeye](https://seekingalpha.com/news/4681812-intuitive-surgical-a-new-short-idea-at-hedgeye?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stay away from growth 'at any cost,' says PNC Asset Management's Amanda Agati](https://seekingalpha.com/news/4681814-stay-away-from-growth-at-any-cost-says-pnc-asset-managements-amanda-agati?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups](https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
