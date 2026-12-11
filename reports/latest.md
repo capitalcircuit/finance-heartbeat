@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:00 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:03 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -30,10 +30,9 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.65 | +0.95% | +0.58% | +2.66% |
-| Gold | 3,670.70 | -3.45% | -2.66% | -8.24% |
-| Oil (WTI) | 79.82 | -2.67% | -5.38% | -7.75% |
-| Bitcoin | 46,696.00 | -4.34% | +8.60% | -36.84% |
+| Dollar Index | 105.64 | +0.94% | +0.57% | +2.65% |
+| Oil (WTI) | 79.88 | -2.60% | -5.31% | -7.69% |
+| Bitcoin | 46,771.00 | -4.12% | +8.60% | -36.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,6 +58,7 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
+- [Friday's Economic Calendar](https://seekingalpha.com/news/4681159-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Balchem boosts annual dividend by 10.4% to $1.06 a share](https://seekingalpha.com/news/4681468-balchem-boosts-annual-dividend-by-104-to-106-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Costco outlines plan for 33 fiscal 2027 warehouse openings while targeting 1,000 by fiscal 2028 end](https://seekingalpha.com/news/4681467-costco-outlines-plan-for-33-fiscal-2027-warehouse-openings-while-targeting-1000-by-fiscal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Gadi Eisenkot to succeed Netanyahu as Israel’s prime minister](https://seekingalpha.com/news/4681466-gadi-eisenkot-to-succeed-netanyahu-as-israels-prime-minister?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
