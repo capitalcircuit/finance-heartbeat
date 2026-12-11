@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 11:36 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 11:44 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -30,10 +30,10 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.68 | +0.99% | +0.61% | +3.38% |
-| Gold | 3,667.60 | -3.53% | -2.74% | -9.00% |
-| Oil (WTI) | 79.90 | -2.57% | -5.29% | -7.14% |
-| Bitcoin | 46,928.00 | -4.14% | +9.09% | -36.55% |
+| Dollar Index | 105.67 | +0.98% | +0.60% | +3.37% |
+| Gold | 3,668.80 | -3.50% | -2.71% | -8.97% |
+| Oil (WTI) | 79.84 | -2.65% | -5.36% | -7.21% |
+| Bitcoin | 46,897.00 | -4.27% | +8.73% | -36.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,9 +59,8 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [James Cameron’s Lightstorm strikes exclusive deal with Skydance](https://seekingalpha.com/news/4681465-james-camerons-lightstorm-strikes-exclusive-deal-with-skydance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron ships first automotive LPDDR6 samples for vehicles, AI](https://seekingalpha.com/news/4681464-micron-ships-first-automotive-lpddr6-samples-for-vehicles-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Huntington Bancshares shares fall after report of cyber incident](https://seekingalpha.com/news/4681462-huntington-bancshares-shares-fall-after-report-of-cyber-incident?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. House advances resolution to halt Iran war as government shutdown looms](https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html)
+- [Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
