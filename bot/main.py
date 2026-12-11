@@ -18,7 +18,8 @@ def last_brief(state):
     try:
         a = json.loads(AI_JSON.read_text())
         if a.get("ai"):
-            return {"time": a.get("time_label"), "text": a["ai"], "crypto": a.get("ai_crypto"), "kind": a.get("kind")}
+            return {"time": a.get("time_label"), "text": a["ai"], "crypto": a.get("ai_crypto"), "kind": a.get("kind"),
+                    "source": a.get("source", "ai"), "iso": a.get("time")}
     except Exception:
         pass
     return state.get("last_brief")
@@ -139,6 +140,7 @@ def main():
         "time_label": f"{now_et:%a %b %d, %Y · %I:%M %p} ET", "kind": kind,
         "version": version, "ai": prev and prev["text"], "ai_crypto": prev and (prev.get("crypto") or llm.split_crypto(prev["text"])),
         "ai_time": prev and prev["time"], "ai_kind": prev and prev.get("kind"), "facts": facts,
+        "ai_source": prev and prev.get("source", "ai"), "ai_iso": prev and prev.get("iso"),
         "indices": mkt.get("indices", []), "screener": {k: v for k, v in scr.items() if k != "all"},
         "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
@@ -214,13 +216,18 @@ def run_ai_phase(args, cfg):
     ai, model = step("AI brief", lambda: llm.brief(pl["facts"], p["text"], cfg, pl["kind"], last_brief(state), p.get("meta")),
                      (None, "error"))
     write_debug(now_et, pl["kind"], ai, model)
+    source = "ai"
+    if not ai:  # never leave an old brief up: publish one written by code from the facts (always accurate, always fresh)
+        ai, source = llm.facts_brief(pl["facts"]), "facts"
+        print(f"  AI brief failed; publishing the facts summary instead ({model})")
     if ai:
         AI_JSON.write_text(json.dumps({
             "time_label": f"{now_et:%a %I:%M %p} ET", "time": now_et.isoformat(timespec="seconds"),
-            "data_time": pl["time_label"], "kind": pl["kind"], "ai": ai, "ai_crypto": llm.split_crypto(ai)}))
+            "data_time": pl["time_label"], "kind": pl["kind"], "ai": ai, "ai_crypto": llm.split_crypto(ai), "source": source}))
         out = ROOT / f"reports/{now_et:%Y/%m/%d}/{now_et:%H%M}-ET-brief.md"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(f"# 🧠 AI Brief: {now_et:%a %b %d, %Y %I:%M %p} ET\n_from data at {pl['time_label']}_\n\n{ai}\n")
+        title = "🧠 AI Brief" if source == "ai" else "📋 Auto Brief (from the data)"
+        out.write_text(f"# {title}: {now_et:%a %b %d, %Y %I:%M %p} ET\n_from data at {pl['time_label']}_\n\n{ai}\n")
     print(f"✔ AI phase done (model={model}, ok={bool(ai)})")
     if pl["kind"] == "daily":
         send_alert(args, ["daily wrap"], p["site"], ai, p["buys"], p["clusters"])

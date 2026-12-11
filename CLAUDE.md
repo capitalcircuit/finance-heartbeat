@@ -302,3 +302,12 @@ claude                            # then say: "continue from CLAUDE.md"
   sector headers link to #sector/...), labels scale with tile size, a color legend sits under the S&P map, and a
   ResizeObserver redraws on resize. Same engine for the sector, institution and Congress heatmaps (`heatInto`). Crypto map
   excludes stablecoins (grey, 0% boxes took a third of the area).
+- 2026-12-11: **Brief can't go stale any more** (owner: the 7:20 AM brief was still up at 11 AM). Cause: every AI run since 8:22
+  failed the fact-check (the free 20B model invents numbers in every draft; the checker was right most of the time), and a
+  rejected run published nothing, so the old brief stayed. Fixes: (1) if only the Bottom line was dropped and >= 40 words
+  survive, a bottom line built from the facts is put on top (`llm.facts_bottom_line`); (2) if the AI fails completely, the run
+  publishes `llm.facts_brief()` (code-written from the facts, every number real) with `"source": "facts"` in ai.json, and the
+  page labels it "Auto summary · from the data"; (3) the prompt now forbids quoting/comparing numbers from the previous brief
+  (they're not in the evidence, so they always failed); (4) the page shows the brief's age and a note when it's > 150 min old.
+  The real fix for quality is a stronger model (see Next steps 3); the checker also still misses some errors (e.g. SKYD as
+  "defensive", insider "3.56x volume").

@@ -317,6 +317,7 @@
   .brief-card{padding:22px 24px}
   .kicker-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .kicker{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .stale-note{margin:8px 0 4px;padding:7px 10px;border-left:3px solid var(--gold,#e7c36a);background:var(--panel2);font-size:12.5px;color:var(--muted)}
   .ai-tag{margin-left:auto;font-size:11px;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:2px 9px;cursor:help}
   .lede{font-size:19px;line-height:1.45;font-weight:600;color:var(--strong);letter-spacing:-.01em;margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
   .bsec{display:grid;grid-template-columns:108px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
@@ -703,7 +704,8 @@
     <div class="home-main">
       <article class="card brief-card">
         <div class="kicker-row"><span class="kicker" id="brief-kind">Market Brief</span><span class="sub" id="brief-time"></span>
-          <span class="ai-tag" title="Written by AI from the data on this page. Every number is checked against that data before it is published.">AI-written · fact-checked</span></div>
+          <span class="ai-tag" id="ai-tag" title="Written by AI from the data on this page. Every number is checked against that data before it is published.">AI-written · fact-checked</span></div>
+        <div class="stale-note" id="brief-stale" hidden></div>
         <div id="brief"></div>
       </article>
       <div class="card">
@@ -1051,14 +1053,29 @@ function briefHTML(ai) {
     return sx.t ? `<section class="bsec"><h3>${esc(sx.t)}</h3><div>${html}</div></section>` : `<div class="bsec-plain">${html}</div>`;
   }).join("");
 }
-function showBrief(ai, aiCrypto, when, kind) {
+let briefAt = null, briefWhen = "";
+function briefAge() {  // "· 12 min ago", plus a note when the brief is old (prices elsewhere on the page stay live)
+  if (!briefAt || !$("brief-time")) return;
+  const m = Math.max(0, Math.round((Date.now() - briefAt) / 6e4)), ago = m < 1 ? "just now" : m < 60 ? `${m} min ago` : `${Math.floor(m / 60)} h ${m % 60} min ago`;
+  $("brief-time").textContent = `${briefWhen} · ${ago}`;
+  const st = $("brief-stale"); st.hidden = m < 150;
+  if (!st.hidden) st.textContent = `This brief was written ${ago}, so its numbers may be out of date. Prices, movers and signals on this page are live.`;
+}
+setInterval(briefAge, 60000);
+function showBrief(ai, aiCrypto, when, kind, source, iso) {
+  const auto = source === "facts";
+  $("ai-tag").textContent = auto ? "Auto summary · from the data" : "AI-written · fact-checked";
+  $("ai-tag").title = auto ? "Written by code directly from the data on this page (the AI draft didn't pass the fact-check this time)."
+    : "Written by AI from the data on this page. Every number is checked against that data before it is published.";
   $("brief-kind").textContent = ai ? ({premarket: "Pre-Market Brief", overnight: "Overnight Brief"})[kind] || "Market Brief" : "Market Brief";
   $("brief").innerHTML = ai ? briefHTML(ai)
     : `<p class="lede">Today's brief is being written. Here are the signals computed from the data so far.</p><ul class="facts">${(D.facts || []).slice(0, 6).map(f => `<li>${richText(esc(f))}</li>`).join("")}</ul>`;
-  $("brief-time").textContent = ai ? (when ? when.replace(/^(\w{3}) /, "$1 · ") : "") : "";
+  briefWhen = ai ? (when ? when.replace(/^(\w{3}) /, "$1 · ") : "") : "";
+  briefAt = ai && iso && !isNaN(Date.parse(iso)) ? Date.parse(iso) : null;
+  $("brief-time").textContent = briefWhen; $("brief-stale").hidden = true; briefAge();
   if (ai && aiCrypto) $("cbrief").innerHTML = briefHTML(aiCrypto);
 }
-showBrief(D.ai, null, D.ai_time, D.ai_kind);
+showBrief(D.ai, null, D.ai_time, D.ai_kind, D.ai_source, D.ai_iso);
 $("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).join("") || `<li class="empty">No signals.</li>`;
 // Market Signals panel: structured, from the same data
 (function signals() {
@@ -2832,7 +2849,7 @@ let briefSeen = D.ai_time || "";
 async function poll() {
   const get = f => fetch(`/${f}?t=${Date.now()}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
   const [a, v] = await Promise.all([get("ai.json"), get("version.json")]);
-  if (a && a.ai && a.time_label !== briefSeen) { briefSeen = a.time_label; showBrief(a.ai, a.ai_crypto, a.time_label, a.kind); }
+  if (a && a.ai && a.time_label !== briefSeen) { briefSeen = a.time_label; showBrief(a.ai, a.ai_crypto, a.time_label, a.kind, a.source, a.time); }
   if (v && D.version && v.version > D.version) {
     if (document.hidden) location.reload();          // not looking: refresh quietly
     else { $("fresh").hidden = false; $("fresh").textContent = `New data (${v.time_label.split("· ").pop()}) · refresh`; }

@@ -155,7 +155,8 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
     evidence = context  # the fact-check uses only real data, never the previous brief (it may hold the model's own mistakes)
     if previous and previous.get("text"):
         context += (f"\n\nPREVIOUS BRIEF ({previous.get('time', 'earlier')}), for context only - say what CHANGED since it "
-                    f"(new signals, moves that extended or reversed); do not repeat it:\n{previous['text'][:1800]}")
+                    f"(new signals, moves that extended or reversed); do not repeat it, and NEVER quote its numbers or "
+                    f"compare against them (they can't be checked; use only numbers from FACTS and DATA):\n{previous['text'][:1800]}")
     errors = []
     for p in order:
         if p == "venice" and not os.environ.get("VENICE_API_KEY"):
@@ -175,6 +176,10 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
             DEBUG.append({"fact_check_dropped": dropped})
             if dropped:
                 print(f"  fact-check removed {len(dropped)} sentence(s) with numbers not in the data")
+            if "**Bottom line**" not in clean and len(clean.split()) >= 40:
+                # the opening failed the check but the rest held up: open with a bottom line built from the facts
+                clean = f"**Bottom line**\n{facts_bottom_line(facts)}\n\n{clean}"
+                DEBUG.append({"bottom_line": "from facts"})
             if "**Bottom line**" not in clean or len(clean.split()) < 60:
                 # too much was made up: publish nothing, so the page keeps the last checked brief
                 raise RuntimeError(f"fact-check rejected the brief ({len(dropped)} sentences with numbers not in the data)")
@@ -182,6 +187,46 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
         except Exception as e:
             errors.append(f"{p}: {e}")
     return None, "; ".join(errors) or "no LLM available"
+
+
+# ---------- code-written brief: used when the AI draft fails the fact-check, so the page never shows a stale brief ----------
+def _short(f):
+    """A fact line without the long news blurb in parentheses at its end."""
+    return re.sub(r'"\s*\((?:[^()]|\([^()]*\))*\)\s*$', '"', f).strip()
+
+
+def facts_bottom_line(facts):
+    reg = next((f for f in facts if f.startswith("Regime:")), None)
+    sec = next((f for f in facts if f.startswith("Best sector")), None)
+    out = []
+    if reg:
+        m = re.match(r"Regime:\s*([A-Z\-]+)\s*-\s*(.*)", reg)
+        out.append(f"Market regime {m.group(1).lower()}: {m.group(2).rstrip('.')}." if m else reg.rstrip(".") + ".")
+    if sec:
+        out.append(sec.rstrip(".") + ".")
+    return " ".join(out) or (_short(facts[0]) if facts else "")
+
+
+def facts_brief(facts):
+    """A short brief made only from the computed facts (every number is real data). None if there are no facts."""
+    if not facts:
+        return None
+    groups = {"What's moving": [], "Insiders & Congress": [], "Crypto": []}
+    for f in facts:
+        if f.startswith(("Regime:", "Best sector")) or f.startswith(("Fund", "Best funds", "IBIT", "ETHA")):
+            continue
+        if f.startswith(("Insider", "Cluster", "Congress")):
+            k = "Insiders & Congress"
+        elif re.search(r"crypto|bitcoin|\b(BTC|ETH|SOL)\b|coins?\b|Fear & Greed", f, re.I):
+            k = "Crypto"
+        else:
+            k = "What's moving"
+        groups[k].append(_short(f))
+    md = ["**Bottom line**", facts_bottom_line(facts)]
+    for k, n in (("What's moving", 8), ("Insiders & Congress", 5), ("Crypto", 6)):
+        if groups[k]:
+            md += ["", f"**{k}**"] + [f"- {x}" for x in groups[k][:n]]
+    return "\n".join(md)
 
 
 # ---------- code fact-check: every number must come from the data, next to the same ticker/name ----------
