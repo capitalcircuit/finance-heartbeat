@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T16:25:16.134619-05:00",
+ "time_et": "2026-12-11T16:55:14.226287-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,28 +8,29 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 454,
-   "prompt_tokens": 4227,
-   "out_tokens": 661,
+   "secs": 440,
+   "prompt_tokens": 4088,
+   "out_tokens": 639,
    "done_reason": "stop",
-   "content_chars": 1675,
-   "thinking_chars": 305
+   "content_chars": 1568,
+   "thinking_chars": 327
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 539,
-   "prompt_tokens": 4123,
-   "out_tokens": 1147,
+   "secs": 411,
+   "prompt_tokens": 3956,
+   "out_tokens": 656,
    "done_reason": "stop",
-   "content_chars": 1547,
-   "thinking_chars": 1360
+   "content_chars": 1563,
+   "thinking_chars": 256
   },
   {
    "fact_check_dropped": [
-    "Insider buying highlighted BMNM (BIMINI CAPITAL MANAGEMENT, INC.) \u2013 Haas G Hunter Iv purchased $46.94\u202fK at $2.73 on 2026\u201112\u201110, adding 1.2\u202f% stake, score 5.7/12.",
-    "Whether oil (WTI) rebounds above 77.08 to lift airline shares.  "
+    "Thematic ETFs gained 0.65\u202f%, Core Index 0.13\u202f%, Bonds & Cash 0.11\u202f%, Mutual Funds 0.00\u202f%, Sectors +0.92\u202f%, Gold & Commodities +0.17\u202f%, Crypto ETFs \u20131.80\u202f%.",
+    "The 5.98x volume on HBAN at \u20136.65\u202f% is a notable outlier that may influence the energy sector.",
+    "Whether the 5.98x volume on HBAN at \u20136.65\u202f% will trigger a rebound in the energy sector."
    ]
   }
  ]
