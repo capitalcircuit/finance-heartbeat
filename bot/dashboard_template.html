@@ -317,6 +317,7 @@
   .brief-card{padding:22px 24px}
   .kicker-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .kicker{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .ms-stars{color:#f5b942;letter-spacing:1px;white-space:nowrap;font-size:13px} .ms-stars i{font-style:normal;color:var(--line2)}
   .ic-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:2px 0 10px}
   .ic-head .big{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums} .ic-head .vs{font-size:13px;color:var(--muted)}
   .ic-box{position:relative;user-select:none} .ic-box svg{display:block;overflow:visible}
@@ -773,7 +774,9 @@
     <div class="card"><h2>Fund News <span class="tag">funds that moved most today</span></h2><ul class="news" id="fnews"></ul></div>
     <div class="card"><h2>ℹ️ How to read this</h2><ul class="facts">
       <li><b>Expense ratio</b>: yearly fee. 0.03% = $3 a year per $10,000. Index funds are usually the cheapest.</li>
-      <li><b>Yield</b>: trailing income (dividends/interest) as a % of price.</li>
+      <li><b>Yield</b>: trailing income (dividends/interest) as a % of price. 4% or more is shown in green.</li>
+      <li><b>5Y / yr</b>: average yearly return over the last 5 years.</li>
+      <li><b>Morningstar</b>: Morningstar's Overall Rating, 1 to 5 stars, based on risk-adjusted returns against similar funds. Our free data source only carries it for mutual funds, so ETFs show –.</li>
       <li><b>Size</b>: total money in the fund; bigger funds usually trade more easily.</li>
       <li><b>Mutual funds</b> price once a day after the market closes, so their "1D" is the last closing day.</li>
       <li>Past performance does not predict future returns. Not financial advice.</li></ul></div>
@@ -848,6 +851,7 @@
       <li><b>S&amp;P 500</b> = 500 large US companies. <b>Total US Market</b> adds mid and small companies (about 3,500+ stocks).</li>
       <li><b>Size</b> is the whole fund. Vanguard reports the same total for its ETF and mutual fund share classes.</li>
       <li><b>Yield</b> is trailing income from dividends or interest, as a % of price.</li>
+      <li><b>Morningstar</b> is Morningstar's Overall Rating (1 to 5 stars, risk-adjusted returns against similar funds). Only mutual funds have it in our free data.</li>
       <li>Past performance does not predict future returns. Not financial advice.</li></ul></div>
   </div>
 </section>
@@ -1308,6 +1312,10 @@ $("cnews").innerHTML = (D.crypto_news || []).map(n => `<li>${esc(n.title)}</li>`
 const FD = D.funds || {};
 $("fstrip").innerHTML = (FD.by_category || []).map(c =>
   `<div class="tick"><div class="n">${esc(c.category)}</div><div class="v">${pct(c.d1)}</div><span class="sub">1M ${c.m1 >= 0 ? "+" : ""}${c.m1.toFixed(1)}% · ${c.count} funds</span></div>`).join("");
+// yield in %, highlighted at 4%+; Morningstar Overall Rating as stars (the free source only has it for mutual funds)
+const fYield = r => r.yield == null ? "–" : `<span style="color:${r.yield >= 4 ? "var(--up)" : "inherit"};font-weight:${r.yield >= 4 ? 600 : 400}">${r.yield.toFixed(2)}%</span>`;
+const fStars = r => r.ms ? `<span class="ms-stars" title="Morningstar Overall Rating: ${r.ms} of 5 stars">${"★".repeat(r.ms)}<i>${"★".repeat(5 - r.ms)}</i></span>`
+  : `<span class="sub" title="${/^(ETF)$/.test(r.type || "") || !r.type ? "Not available for ETFs from our free data source" : "Not rated"}">–</span>`;
 const fCols = [
   {t: "", f: r => spark(r.spark)},
   {k: "symbol", t: "Fund", f: r => `${sym(r.symbol)}<div class="nm" style="max-width:230px">${esc(r.name || "")}</div>` + (r.news
@@ -1321,7 +1329,9 @@ const fCols = [
   {k: "y1", t: "1Y", r: 1, f: r => pct(r.y1)},
   {k: "expense", t: "Expense", r: 1, f: r => r.expense == null ? "–" : `<span style="color:${r.expense <= 0.1 ? "var(--up)" : r.expense >= 0.6 ? "var(--gold)" : "inherit"}">${(+r.expense).toFixed(2)}%</span>`},
   {k: "aum", t: "Size", r: 1, f: r => r.aum ? usd(r.aum) : "–"},
-  {k: "yield", t: "Yield", r: 1, f: r => r.yield == null ? "–" : r.yield.toFixed(2) + "%"},
+  {k: "yield", t: "Yield", r: 1, f: fYield},
+  {k: "r5", t: "5Y / yr", r: 1, f: r => r.r5 == null ? "–" : pct(r.r5)},
+  {k: "ms", t: "Morningstar", r: 1, f: fStars},
 ];
 const fAll = FD.all || [];
 tabs($("ftabs"), [
@@ -2278,7 +2288,8 @@ const ixCols = [
   {k: "m1", t: "1M", r: 1, f: r => pct(r.m1)},
   {k: "ytd", t: "YTD", r: 1, f: r => pct(r.ytd)},
   {k: "y1", t: "1Y", r: 1, f: r => pct(r.y1)},
-  {k: "yield", t: "Yield", r: 1, f: r => r.yield == null ? "–" : r.yield.toFixed(2) + "%"},
+  {k: "yield", t: "Yield", r: 1, f: fYield},
+  {k: "ms", t: "Morningstar", r: 1, f: fStars},
 ];
 function ixCalc() {
   const n = id => Math.max(0, parseFloat($(id).value) || 0);

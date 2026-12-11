@@ -2,8 +2,16 @@
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
+import json
+from pathlib import Path
 import yfinance as yf
 from . import quotes
+
+# Fund details (fee, yield, size, rating) barely change, and Yahoo rate-limits the runner now and then (HTTP 429 /
+# "Invalid Crumb"), which used to blank the Expense/Size/Yield columns. So they're cached here and refreshed once a day;
+# when a refresh fails, the last good copy is kept.
+INFO_CACHE = Path(__file__).resolve().parent.parent / "data" / "fund_info.json"
+INFO_MAX_AGE = timedelta(hours=20)
 
 # Edit freely: category -> tickers. Mutual funds work too (e.g. FXAIX).
 FUNDS = {
@@ -34,22 +42,61 @@ INDEX_FUNDS = {
 }
 
 
+def _pct(v):
+    return round(v * 100, 2) if isinstance(v, (int, float)) else None
+
+
 def _info(sym):
     try:
         i = yf.Ticker(sym).info
     except Exception:
         return sym, {}
+    if not (i.get("longName") or i.get("shortName")) or not i.get("quoteType"):
+        return sym, {}  # blocked or empty answer: the caller keeps the cached copy
     y = i.get("yield")
     if y is None and i.get("dividendYield") is not None:
         y = i["dividendYield"] / 100
+    ms = i.get("morningStarOverallRating")  # Yahoo only has it for mutual funds, not ETFs
     return sym, {
         "name": (i.get("longName") or i.get("shortName") or sym)[:46],
         "expense": i.get("netExpenseRatio"),  # already in percent, e.g. 0.03 = 0.03%
         "aum": i.get("totalAssets"),
         "yield": round(y * 100, 2) if y is not None else None,
         "fund_cat": i.get("category"),
+        "family": i.get("fundFamily"),
         "type": i.get("quoteType"),
+        "r3": _pct(i.get("threeYearAverageReturn")),  # average yearly return over 3 / 5 years, in %
+        "r5": _pct(i.get("fiveYearAverageReturn")),
+        "ms": int(ms) if isinstance(ms, (int, float)) and 1 <= ms <= 5 else None,
     }
+
+
+def _infos(syms):
+    """Fund details for syms: fresh from Yahoo once a day, otherwise (or when Yahoo blocks us) the cached copy."""
+    try:
+        cache = json.loads(INFO_CACHE.read_text())
+    except Exception:
+        cache = {}
+    now = datetime.now(timezone.utc)
+    def stale(s):
+        try:
+            return now - datetime.fromisoformat(cache[s]["at"]) > INFO_MAX_AGE
+        except Exception:
+            return True
+    todo = [s for s in syms if stale(s)]
+    ok = 0
+    if todo:
+        with ThreadPoolExecutor(4) as ex:
+            for s, inf in ex.map(_info, todo):
+                if inf:
+                    cache[s] = {**inf, "at": now.isoformat(timespec="seconds")}; ok += 1
+    print(f"  fund details: {len(syms) - len(todo)} cached, {ok}/{len(todo)} refreshed"
+          + (f", {len(todo) - ok} kept from cache or missing" if len(todo) > ok else ""))
+    try:
+        INFO_CACHE.write_text(json.dumps(cache, separators=(",", ":"), sort_keys=True))
+    except Exception as e:
+        print(f"  fund details cache not saved: {e}")
+    return {s: {k: v for k, v in cache[s].items() if k != "at"} for s in syms if s in cache}
 
 
 def _news(sym, days=3):
@@ -77,8 +124,7 @@ def run(cfg):
     df = yf.download(syms, period="1y", interval="1d", group_by="ticker",
                      progress=False, auto_adjust=True, threads=True)
     qs = quotes.get(syms)  # today's price (daily history can stop at yesterday)
-    with ThreadPoolExecutor(8) as ex:
-        infos = dict(ex.map(_info, syms))
+    infos = _infos(syms)
 
     year = str(datetime.now().year)
     rows = []

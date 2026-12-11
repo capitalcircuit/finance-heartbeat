@@ -316,3 +316,9 @@ claude                            # then say: "continue from CLAUDE.md"
   with a hover crosshair, vs the same money in the S&P 500 (^GSPC). Ranges: 1D (5-min, from previous close), 5D, 1M,
   "Since <quarter end>" (default; starts at the 13F valuation date), 6M, 1Y. Each view fetches up to 61 price histories,
   8 at a time (edge-cached). Broad index managers are only partly covered (BlackRock top 60 = 55% of value); the note says so.
+- 2026-12-11: **Fund screener: details cached, Morningstar + 5Y columns** (owner: Expense/Size/Yield showed "–", wants
+  yield in % and Morningstar ratings). Cause of the dashes: Yahoo sometimes rate-limits the runner (429 / "Invalid Crumb")
+  and `.info` came back empty. `funds._infos()` now caches details in `data/fund_info.json` (refreshed once a day, last good
+  copy kept on failure). New fields: `ms` (Morningstar Overall Rating; Yahoo only has it for mutual funds, ETFs are empty
+  there), `r5`/`r3` (5Y/3Y average yearly return), `family`. Morningstar ratings are Morningstar's licensed data: fine for a
+  free research site via Yahoo, but before charging money, license it (Morningstar) or drop the column (see Next steps 5).
