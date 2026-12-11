@@ -700,7 +700,7 @@
   </nav>
     <button class="tb-btn theme-btn" id="theme-btn" aria-label="Switch light or dark mode" title="Light / dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <div class="srch" id="srch">
-      <input id="q" type="search" placeholder="Search stocks, ETFs, coins… or type a command (HELP)" autocomplete="off" spellcheck="false"
+      <input id="q" type="search" placeholder="Search stocks, ETFs, coins…" title="Search, or type a command such as HELP" autocomplete="off" spellcheck="false"
         aria-label="Search stocks, ETFs and crypto" role="combobox" aria-expanded="false" aria-controls="qres">
       <div class="qres" id="qres" role="listbox" hidden></div>
     </div>
@@ -1021,6 +1021,24 @@ const sgn = v => v == null ? "–" : (v >= 0 ? "+" : "−") + Math.abs(v).toFixe
 // SEC filings often spell names in capitals; show them the way a newsroom would ("Cleveland-Cliffs Inc.")
 const niceName = n => !n || /[a-z]/.test(n) ? (n || "") : n.toLowerCase().replace(/(^|[\s\-\/&(.])([a-z])/g, (m, a, b) => a + b.toUpperCase())
   .replace(/\b(Inc|Corp|Co|Ltd|Plc|Llc|Lp|Sa|Nv|Ag)\b\.?/g, m => m).replace(/\b(Llc|Lp|Plc|Sa|Nv|Ag|Reit|Etf|Usa|Us)\b/g, m => m.toUpperCase());
+// SEC Form 4 lists people as "LAST FIRST MIDDLE" (the bot title-cases it: "Miller Charles C Iii"): show "Charles C. Miller III".
+const ENTITY_RE = /\b(llc|inc|corp|corporation|co|company|capital|funds?|trust|lp|l\.p\.|partners|partnership|management|holdings|group|ltd|limited|foundation|bank|advis[oe]rs|investments?|associates|plc|sa|ag|nv|gmbh|ventures|equity|master|offshore|opportunit\w*|family)\b/i;
+const personName = raw => (raw || "").split(" & ").map(part => {
+  let p = part.trim().replace(/\bLlc\b/g, "LLC").replace(/\bLp\b/g, "LP").replace(/\bL\.p\./g, "L.P.");
+  if (ENTITY_RE.test(p) || p.includes(",")) return p;
+  const w = p.split(/\s+/);
+  if (w.length < 2) return p;
+  let suf = "";
+  if (/^(jr|sr|ii|iii|iv|v)\.?$/i.test(w[w.length - 1])) {
+    const x = w.pop().replace(/\.$/, "");
+    suf = " " + (/^(jr|sr)$/i.test(x) ? x[0].toUpperCase() + x.slice(1).toLowerCase() + "." : x.toUpperCase());
+  }
+  if (w.length < 2) return p;
+  const last = w.shift();
+  return [...w.map(x => /^[A-Za-z]$/.test(x) ? x.toUpperCase() + "." : x), last].join(" ").replace(/\bMc([a-z])/g, (m, c) => "Mc" + c.toUpperCase()) + suf;
+}).join(" & ");
+// SEC officer titles are often all caps ("EXECUTIVE VICE PRESIDENT"); keep short acronyms (CEO, EVP, SVP)
+const roleText = r => (r || "").replace(/\b[A-Z][A-Z'&]{3,}\b/g, x => x[0] + x.slice(1).toLowerCase()).replace(/\b(AND|OF|THE|FOR)\b/g, x => x.toLowerCase());
 const shortAmt = n => n >= 1e6 ? (n / 1e6).toFixed(n % 1e6 ? 1 : 0).replace(/\.0$/, "") + "M" : n >= 1e3 ? Math.round(n / 1e3) + "K" : String(n);
 const shortDate = d => { if (!d) return "–"; const x = new Date(String(d).slice(0, 10) + "T12:00:00Z"); return isNaN(x) ? esc(d) : x.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }); };
 function md(s) {  // tiny, safe markdown: **bold**, bullets, paragraphs
@@ -1033,7 +1051,7 @@ function md(s) {  // tiny, safe markdown: **bold**, bullets, paragraphs
 }
 
 // ---------- render ----------
-$("updated").textContent = `Data as of ${String(D.time_label || "").split("· ").pop()}`;
+$("updated").textContent = `Lists updated ${String(D.time_label || "").split("· ").pop().replace(/^0/, "")}`;
 const S = D.screener || {};
 if (S.count) {
   $("breadthTxt").innerHTML = `Breadth: <span class="up">${S.advancers} up</span> · <span class="down">${S.decliners} down</span> of ${S.count}`;
@@ -1090,7 +1108,7 @@ function showBrief(ai, aiCrypto, when, kind, source, iso) {
   $("brief-kind").textContent = ai ? ({premarket: "Pre-Market Brief", overnight: "Overnight Brief"})[kind] || "Market Brief" : "Market Brief";
   $("brief").innerHTML = ai ? briefHTML(ai)
     : `<p class="lede">Today's brief is being written. Here are the signals computed from the data so far.</p><ul class="facts">${(D.facts || []).slice(0, 6).map(f => `<li>${richText(esc(f))}</li>`).join("")}</ul>`;
-  briefWhen = ai ? (when ? when.replace(/^(\w{3}) /, "$1 · ") : "") : "";
+  briefWhen = ai ? (when ? when.replace(/^(\w{3}) 0?/, "$1 · ") : "") : "";
   briefAt = ai && iso && !isNaN(Date.parse(iso)) ? Date.parse(iso) : null;
   $("brief-time").textContent = briefWhen; $("brief-stale").hidden = true; briefAge();
   if (ai && aiCrypto) $("cbrief").innerHTML = briefHTML(aiCrypto);
@@ -1120,8 +1138,8 @@ function gaugeHTML() {
     body = `When the S&amp;P 500 dips in an uptrend, the next week has averaged ${p2(U["5"].avg)}, vs ${p2(B["5"].avg)} for any week (${U["5"].n} cases since ${yrs}).`;
   }
   const trend = G.above
-    ? `<b class="up">${Math.abs(G.vs200).toFixed(1)}% above</b> its 200-day average (${num(G.ma200)}). <span class="sub">Calmer conditions: since ${yrs}, swings above this line were about half as big as below it; the worst 10% of months fell ${Math.abs(TA.p10).toFixed(1)}% or more.</span>`
-    : `<b class="down">${Math.abs(G.vs200).toFixed(1)}% below</b> its 200-day average (${num(G.ma200)}). <span class="sub">Bumpier conditions: since ${yrs}, below this line the market swung about twice as much and the worst 10% of months fell ${Math.abs(TB.p10).toFixed(1)}% or more (vs ${Math.abs(TA.p10).toFixed(1)}% above it). Average returns were not lower.</span>`;
+    ? `<b class="up">${Math.abs(G.vs200).toFixed(1)}% above</b> its 200-day average. <span class="sub">Calmer conditions: since ${yrs}, swings above this line were about half as big as below it; the worst 10% of months fell ${Math.abs(TA.p10).toFixed(1)}% or more.</span>`
+    : `<b class="down">${Math.abs(G.vs200).toFixed(1)}% below</b> its 200-day average. <span class="sub">Bumpier conditions: since ${yrs}, below this line the market swung about twice as much and the worst 10% of months fell ${Math.abs(TB.p10).toFixed(1)}% or more (vs ${Math.abs(TA.p10).toFixed(1)}% above it). Average returns were not lower.</span>`;
   return `<div class="sh">S&amp;P 500 dip check</div><div class="mg">${state}<div class="mgb">${body}</div></div>
     <div class="sh">Trend</div><div class="mg">S&amp;P 500 is ${trend}</div>
     <div class="mgn" title="RSI(2) is a 2-day relative strength index; a dip = it closes under 10. Uptrend = above the 200-day average. Bought at the next close; SPY with dividends, ${esc(M.period || "")}. During market hours the reading uses today's price so far; the signal counts at the close.">SPY with dividends, ${yrs}–${(M.period || "").slice(-10, -6)}. ${dipNow && G.live ? "Today's reading is provisional until the close. " : ""}Past patterns, not a forecast or advice.</div>`;
@@ -1190,7 +1208,7 @@ const roleBadges = e => {
 };
 table($("buys"), [
   {k: "ticker", t: "Ticker", f: e => `${sym(e.ticker)}<div class="nm">${esc(niceName(e.issuer))}</div>`},
-  {k: "owner", t: "Insider", f: e => `${esc(e.owner)}${roleBadges(e)}<div class="nm">${esc(e.roles)}</div>`},
+  {k: "owner", t: "Insider", f: e => `${esc(personName(e.owner))}${roleBadges(e)}<div class="nm">${esc(roleText(e.roles))}</div>`},
   {k: "value", t: "Value", r: 1, f: e => `<b class="up">${usd(e.value)}</b>`},
   {k: "score", t: "Signal", r: 1, f: e => scoreBadge(e.score)},
   {k: "stake_change_pct", t: "Stake Δ", r: 1, f: e => e.stake_change_pct ? `+${e.stake_change_pct}%` : "–"},
@@ -1226,7 +1244,7 @@ table($("clusters"), [
 ], D.clusters, "No cluster buys right now.");
 table($("sells"), [
   {k: "ticker", t: "Ticker", f: e => sym(e.ticker)},
-  {k: "owner", t: "Insider", f: e => `${esc(e.owner)}<div class="nm">${esc(e.roles)}</div>`},
+  {k: "owner", t: "Insider", f: e => `${esc(personName(e.owner))}<div class="nm">${esc(roleText(e.roles))}</div>`},
   {k: "value", t: "Value", r: 1, f: e => `<b class="down">${usd(e.value)}</b>`},
 ], D.sells, "No big sells this run.");
 $("news").innerHTML = (D.news || []).map(n => `<li>${esc(n.title)}</li>`).join("");
@@ -2247,10 +2265,10 @@ function ourStock(t) {
     ${r.news.source ? `<br><span class="sub">via ${esc(r.news.source)}</span>` : ""}</p>`);
   const ib = (D.huge_buys || []).filter(e => e.ticker === t), is = (D.sells || []).filter(e => e.ticker === t);
   if (ib.length) L.push(`<h2 style="margin-top:16px">Insider buys (30 days)</h2>` + ib.map(e =>
-    `<div style="margin:6px 0">${scoreBadge(e.score)} <b>${esc(e.owner)}</b> <span class="sub">${esc(e.roles)}</span> · <b class="up">${usd(e.value)}</b> @ ${num(e.avg_price)} · ${esc(e.date)}
+    `<div style="margin:6px 0">${scoreBadge(e.score)} <b>${esc(personName(e.owner))}</b> <span class="sub">${esc(roleText(e.roles))}</span> · <b class="up">${usd(e.value)}</b> @ ${num(e.avg_price)} · ${esc(e.date)}
      <div class="why">${esc((e.why || []).slice(1).join(" · "))} · SEC Form 4</div></div>`).join(""));
   if (is.length) L.push(`<h2 style="margin-top:16px">Big insider sells</h2>` + is.map(e =>
-    `<div>${esc(e.owner)} <span class="sub">${esc(e.roles)}</span> · <b class="down">${usd(e.value)}</b> · ${esc(e.date)}</div>`).join(""));
+    `<div>${esc(personName(e.owner))} <span class="sub">${esc(roleText(e.roles))}</span> · <b class="down">${usd(e.value)}</b> · ${esc(e.date)}</div>`).join(""));
   const cg = (D.congress || []).filter(x => x.ticker === t);
   if (cg.length) L.push(`<h2 style="margin-top:16px">Congress trades</h2>` + cg.slice(0, 12).map(x =>
     `<div style="margin:4px 0"><span class="pill ${x.type === "BUY" ? "up" : "down"}">${esc(x.type)}</span> ${esc(x.politician)} <span class="sub">${esc(x.district)}${x.owner !== "Self" ? " · " + esc(x.owner) : ""}</span> · ${esc(x.amount)} · ${esc(x.date)}</div>`).join(""));

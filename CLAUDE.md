@@ -366,3 +366,14 @@ claude                            # then say: "continue from CLAUDE.md"
   ON THE SITE (2026-12-11): Market Signals panel "S&P 500 dip check" + "Trend" (market.spy_gauge() -> payload mgauge;
   record = bot/market_stats.json from that script). Dip shown today and for 4 trading days after; uptrend dips get the
   1w/2w/1m table, downtrend dips the "no reliable bounce" record. Intraday reading labeled provisional until the close.
+- 2026-12-11: **Polish pass (owner: "make it more professional")**. Brief: during the regular session (weekdays 9:30-4:00 ET,
+  `llm.session_open()`), hourly briefs get a TIMING rule (never "closed/settled") and `llm.live_wording()` rewrites
+  "closed at X" -> "was at X", "closed up" -> "is up", and drops sentences that still claim a close (logged as
+  `dropped_close_wording`). Seen live: a 2:55 PM brief said "The S&P 500 closed at 7,084.98". New style bans: "breadth gain",
+  "fear-to-risk shift", "momentum was driven by", 0.00% filler, "Congress added members to X", VIX as support; Watch next items
+  must be full sentences. Page: insider names shown "First M. Last Jr./III" (`personName()`; SEC sends LAST FIRST; entities
+  with LLC/Inc/Capital/... untouched), all-caps officer titles title-cased (`roleText()`), times without leading zeros
+  (Python %-I, plus JS strip for old data), search placeholder shortened (commands in its tooltip), Trend line no longer shows
+  SPY's 200-day value next to the S&P 500 index, "Data as of" -> "Lists updated". Still open from that review: About /
+  Methodology / Disclaimer / Privacy / Contact pages, "Savings" referral out of the main menu, shorter "Why:" lines in
+  Market Movers, sidebar declutter, phone overflow check (headless screenshot showed the brief running off the right edge).

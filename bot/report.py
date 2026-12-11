@@ -41,7 +41,7 @@ def data_text(mkt, buys, sells, clusters, news, scr=None, congress=None):
 
 
 def markdown(when_et, kind, ai, mkt, buys, sells, clusters, news, checked, congress=(), site=""):
-    L = [f"# 📈 Finance Heartbeat — {when_et:%a %b %d, %Y %I:%M %p} ET", f"_{kind} run_"
+    L = [f"# 📈 Finance Heartbeat — {when_et:%a %b %-d, %Y %-I:%M %p} ET", f"_{kind} run_"
          + (f" · **[Open the dashboard]({site})**" if site else ""), ""]
     if ai:
         L += ["## 🧠 AI Brief", ai, ""]

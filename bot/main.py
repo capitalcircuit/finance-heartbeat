@@ -134,12 +134,12 @@ def main():
     ai, model = (None, "skipped") if skip_ai else step(
         "AI brief", lambda: llm.brief(facts, text, cfg, kind, prev, meta), (None, "error"))
     if ai:
-        state["last_brief"] = prev = {"time": f"{now_et:%a %I:%M %p} ET", "text": ai, "crypto": llm.split_crypto(ai), "kind": kind}
+        state["last_brief"] = prev = {"time": f"{now_et:%a %-I:%M %p} ET", "text": ai, "crypto": llm.split_crypto(ai), "kind": kind}
     version = now_et.isoformat(timespec="seconds")
 
     md = report.markdown(now_et, args.kind, ai or (prev and f"_(written {prev['time']})_\n\n{prev['text']}"), mkt, buys, sells, clusters, heads, checked, cg_new, site)
     payload = {
-        "time_label": f"{now_et:%a %b %d, %Y · %I:%M %p} ET", "kind": kind,
+        "time_label": f"{now_et:%a %b %-d, %Y · %-I:%M %p} ET", "kind": kind,
         "version": version, "ai": prev and prev["text"], "ai_crypto": prev and (prev.get("crypto") or llm.split_crypto(prev["text"])),
         "ai_time": prev and prev["time"], "ai_kind": prev and prev.get("kind"), "facts": facts,
         "ai_source": prev and prev.get("source", "ai"), "ai_iso": prev and prev.get("iso"),
@@ -226,12 +226,12 @@ def run_ai_phase(args, cfg):
         print(f"  AI brief failed; publishing the facts summary instead ({model})")
     if ai:
         AI_JSON.write_text(json.dumps({
-            "time_label": f"{now_et:%a %I:%M %p} ET", "time": now_et.isoformat(timespec="seconds"),
+            "time_label": f"{now_et:%a %-I:%M %p} ET", "time": now_et.isoformat(timespec="seconds"),
             "data_time": pl["time_label"], "kind": pl["kind"], "ai": ai, "ai_crypto": llm.split_crypto(ai), "source": source}))
         out = ROOT / f"reports/{now_et:%Y/%m/%d}/{now_et:%H%M}-ET-brief.md"
         out.parent.mkdir(parents=True, exist_ok=True)
         title = "🧠 AI Brief" if source == "ai" else "📋 Auto Brief (from the data)"
-        out.write_text(f"# {title}: {now_et:%a %b %d, %Y %I:%M %p} ET\n_from data at {pl['time_label']}_\n\n{ai}\n")
+        out.write_text(f"# {title}: {now_et:%a %b %-d, %Y %-I:%M %p} ET\n_from data at {pl['time_label']}_\n\n{ai}\n")
     print(f"✔ AI phase done (model={model}, ok={bool(ai)})")
     if pl["kind"] == "daily":
         send_alert(args, ["daily wrap"], p["site"], ai, p["buys"], p["clusters"])

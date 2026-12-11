@@ -29,7 +29,18 @@ SYSTEM = (
     "- Exact figures ($4.2M, +3.1%, 4.41%), never vague ones ('significant', 'notable amount').\n"
     "- Big words (soar, plunge, crash, surge) only for moves of 5% or more on a stock, 2% or more on an index.\n"
     "- No hedging stacks ('may potentially'), no openers like 'Notably', 'Overall', 'In conclusion', no emojis.\n"
-    "- Connect cause and effect across sections when the FACTS support it (rates -> growth stocks, dollar -> gold, risk mood -> crypto)."
+    "- Connect cause and effect across sections when the FACTS support it (rates -> growth stocks, dollar -> gold, risk mood -> crypto).\n"
+    "- Plain words a reader can check. Breadth is a share of stocks ('263 of 503 stocks rose'), never a 'breadth gain'. "
+    "Never write 'fear-to-risk shift', 'risk-on/off shift', 'momentum was driven by', 'reinforcing', 'tailwind', 'headwind'.\n"
+    "- Skip anything that moved 0.00% or that the FACTS don't call notable; don't list every category.\n"
+    "- Congress: 'three House members disclosed MSFT purchases', never 'Congress added members to MSFT'.\n"
+    "- VIX is a fear gauge, not a price level for stocks: never call it support or resistance."
+)
+
+LIVE_SESSION = (
+    "TIMING: this brief is written DURING the regular U.S. session (it is {now} ET; the market closes at 4:00 PM). "
+    "Nothing has closed yet: NEVER write closed, settled, ended, finished or 'on the day' for U.S. stocks, indexes, "
+    "the VIX or yields. Write 'is up 0.4%', 'was trading at 7,085', 'so far today'.\n"
 )
 
 FORMAT = (
@@ -38,7 +49,8 @@ FORMAT = (
     "**Market** - regime, what drove it, sectors, rates/dollar/commodities, notable ETF/fund moves.\n"
     "**Smart money** - the best insider signals (with score and why) plus anything notable from Congress.\n"
     "**Crypto** - BTC/ETH, sentiment, crypto ETFs (IBIT/ETHA), standout movers or trending coins.\n"
-    "**Watch next** - 3 specific, checkable things (a level, a ticker, an event)."
+    "**Watch next** - 3 specific, checkable things, each a full sentence saying what to watch and why "
+    "(e.g. 'Whether UAL holds above $110 after its 8.9% jump on cheaper fuel.'). Never 'Ticker X for a possible breakout'."
 )
 
 OVERNIGHT_FORMAT = (
@@ -157,6 +169,7 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
         context += (f"\n\nPREVIOUS BRIEF ({previous.get('time', 'earlier')}), for context only - say what CHANGED since it "
                     f"(new signals, moves that extended or reversed); do not repeat it, and NEVER quote its numbers or "
                     f"compare against them (they can't be checked; use only numbers from FACTS and DATA):\n{previous['text'][:1800]}")
+    live = None if kind in ("premarket", "overnight", "daily") else session_open()
     errors = []
     for p in order:
         if p == "venice" and not os.environ.get("VENICE_API_KEY"):
@@ -164,6 +177,8 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
         call = _venice if p == "venice" else _ollama
         try:
             fmt = {"premarket": PREMARKET_FORMAT, "overnight": OVERNIGHT_FORMAT}.get(kind, FORMAT)
+            if live:
+                fmt = LIVE_SESSION.format(now=live) + fmt
             draft, model = call(SYSTEM, f"{fmt}\n\n{context}", llm, kind)
             print(f"  draft written by {model} ({len(draft.split())} words); reviewing...")
             try:
@@ -172,6 +187,8 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
                     draft = final
             except Exception as e:
                 print(f"  review pass failed, keeping draft: {e}")
+            if live:
+                draft = live_wording(draft)
             clean, dropped = verify(draft, evidence, meta)
             DEBUG.append({"fact_check_dropped": dropped})
             if dropped:
@@ -187,6 +204,41 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
         except Exception as e:
             errors.append(f"{p}: {e}")
     return None, "; ".join(errors) or "no LLM available"
+
+
+def session_open(now=None):
+    """'2:55 PM' while the regular U.S. session is open (weekdays 9:30-4:00 ET), else None. Holidays aren't known here."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    now = now or datetime.now(ZoneInfo("America/New_York"))
+    if now.weekday() >= 5 or not (9 * 60 + 30 <= now.hour * 60 + now.minute < 16 * 60):
+        return None
+    return now.strftime("%-I:%M %p")
+
+
+_CLOSE_WORDS = [  # end-of-day wording -> intraday wording (the session is still open)
+    (r"\b(closed|settled|ended|finished) (the (?:day|session) )?(up|down|higher|lower|flat)\b", r"is \3"),
+    (r"\b(closed|settled|ended|finished) at\b", "was at"),
+    (r"\b(closed|settled|ended|finished) (?=[+\-−]?\d)", "is "),
+    (r"\bat the close\b", "so far today"),
+    (r"\bon the day\b", "so far today"),
+]
+_CLOSE_LEFT = re.compile(r"\b(closed|closing|settled|ended the (?:day|session)|finished the (?:day|session))\b", re.I)
+
+
+def live_wording(md):
+    """While the market is open: rewrite 'closed at X' style wording; drop sentences that still claim a close."""
+    out = []
+    for para in md.split("\n"):
+        for a, b in _CLOSE_WORDS:
+            para = re.sub(a, b, para, flags=re.I)
+        if _CLOSE_LEFT.search(para) and not re.match(r"^\s*\*\*[^*]+\*\*\s*$", para):
+            sents = re.split(r"(?<=[.!?])\s+(?=[A-Z*\d(\"])", para)
+            kept = [x for x in sents if not _CLOSE_LEFT.search(x)]
+            DEBUG.append({"dropped_close_wording": [x for x in sents if _CLOSE_LEFT.search(x)]})
+            para = " ".join(kept)
+        out.append(para)
+    return "\n".join(out)
 
 
 # ---------- code-written brief: used when the AI draft fails the fact-check, so the page never shows a stale brief ----------
