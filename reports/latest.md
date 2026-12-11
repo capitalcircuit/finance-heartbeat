@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:56 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,12 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 25.96 | -1.03% | +19.80% | +48.43% |
-| 10Y Yield | 4.90 | -0.65% | -2.49% | -2.02% |
-| Dollar Index | 105.27 | -0.38% | +0.35% | +2.29% |
-| Gold | 3,747.30 | +0.04% | -0.95% | -6.33% |
-| Oil (WTI) | 77.71 | -5.13% | -6.54% | -10.19% |
-| Bitcoin | 46,576.00 | -3.05% | +0.35% | -37.03% |
+| VIX | 26.11 | -0.46% | +20.49% | +49.29% |
+| 10Y Yield | 4.89 | -0.69% | -2.53% | -2.06% |
+| Dollar Index | 105.28 | -0.37% | +0.36% | +2.30% |
+| Gold | 3,744.60 | -0.03% | -1.02% | -6.40% |
+| Oil (WTI) | 77.63 | -5.23% | -6.64% | -10.29% |
+| Bitcoin | 46,511.00 | -3.55% | +0.00% | -37.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,17 +55,21 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 16 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Dynex Capital declares $0.17 dividend](https://seekingalpha.com/news/4681614-dynex-capital-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Greenlane launches review of strategic alternatives amid weakening demand](https://seekingalpha.com/news/4681609-greenlane-launches-review-of-strategic-alternatives-amid-weakening-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Flux Power announces $6M strategic investment](https://seekingalpha.com/news/4681612-flux-power-announces-6m-strategic-investment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [3 stocks to watch on Friday: MSFT, PFG, and APP](https://seekingalpha.com/news/4681607-3-stocks-to-watch-on-friday-msft-pfg-and-app?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [4 stocks to watch on Friday: ANT, MSFT, TSM, and COST](https://seekingalpha.com/news/4681611-4-stocks-to-watch-on-friday-ant-msft-tsm-and-cost?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Wells Fargo flags Tesla robotaxi threat, downgrades Uber and Lyft](https://seekingalpha.com/news/4681579-wells-fargo-flags-tesla-robotaxi-threat-downgrades-uber-and-lyft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The stock market looks like it’s seeing a ‘buyers strike,’ and history suggests a 95% likelihood of gains to follow](https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories)
+- [First Trust Asia Pacific ex-Japan AlphaDEX Fund ETF declares $2.3711 dividend](https://seekingalpha.com/news/4681622-first-trust-asia-pacific-ex-japan-alphadex-fund-etf-declares-2_3711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Citizens, WSFS Financial initiated with Hold equivalent at RBC Capital](https://seekingalpha.com/news/4681610-first-citizens-wsfs-financial-initiated-with-hold-equivalent-at-rbc-capital?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Blackstone and CD&R work with advisors on possible bids for Magnum Ice Cream - report](https://seekingalpha.com/news/4681606-blackstone-and-cdr-work-with-advisors-on-possible-bids-for-magnum-ice-cream---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. Global Investors declares $0.0075 dividend](https://seekingalpha.com/news/4681619-u-s-global-investors-declares-0_0075-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey](https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html)
+- [Magnum Ice Cream gains on report of takeover interest](https://seekingalpha.com/news/4681608-magnum-ice-cream-gains-on-report-of-takeover-interest?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Alternative Absolute Return Strategy ETF declares $3.2405 dividend](https://seekingalpha.com/news/4681618-first-trust-alternative-absolute-return-strategy-etf-declares-3_2405-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?](https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories)
+- [Ardent slips as Morgan Stanley cuts to Underweight after recent rally](https://seekingalpha.com/news/4681616-ardent-stock-slips-morgan-stanley-downgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)
+- [We're trimming our position in a stock that is in the Federal Reserve's crosshairs](https://www.cnbc.com/investingclub/2026/12/11/were-trimming-our-position-in-a-stock-that-is-in-the-federal-reserves-crosshairs.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
