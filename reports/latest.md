@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:33 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,44 +24,39 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| Nasdaq | 23,515.77 | +0.78% | -2.77% | -7.66% |
-| Dow | 49,337.07 | +0.38% | -2.80% | -6.00% |
-| Russell 2000 | 2,649.94 | -0.12% | -4.43% | -6.90% |
-| VIX | 25.41 | -3.13% | +17.26% | +45.28% |
-| 10Y Yield | 4.86 | -1.42% | -3.25% | -2.78% |
-| Dollar Index | 105.43 | -0.23% | +0.50% | +2.44% |
-| Gold | 3,716.20 | -0.79% | -1.77% | -7.11% |
-| Oil (WTI) | 76.39 | -6.74% | -8.13% | -11.72% |
-| Bitcoin | 46,285.00 | -2.28% | -0.38% | -37.49% |
+| S&P 500 | 7,077.13 | +0.43% | -3.01% | -7.12% |
+| Nasdaq | 23,499.86 | +0.71% | -2.84% | -7.72% |
+| Dow | 49,353.70 | +0.42% | -2.77% | -5.97% |
+| Russell 2000 | 2,650.41 | -0.10% | -4.42% | -6.88% |
+| VIX | 25.35 | -3.35% | +16.98% | +44.94% |
+| 10Y Yield | 4.86 | -1.50% | -3.33% | -2.86% |
+| Dollar Index | 105.41 | -0.25% | +0.49% | +2.43% |
+| Gold | 3,715.30 | -0.81% | -1.80% | -7.13% |
+| Oil (WTI) | 76.31 | -6.84% | -8.23% | -11.81% |
+| Bitcoin | 46,246.00 | -2.41% | +0.10% | -37.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 152.39 | -5.35% | -6.11% | -8.59% |
-| AVGO | 337.62 | +4.64% | +6.44% | -2.20% |
-| META | 677.74 | +4.37% | +8.32% | +7.79% |
-| GOOGL | 266.15 | -2.14% | -6.74% | -9.30% |
-| AMZN | 254.49 | +1.84% | -0.01% | -4.39% |
-| PLTR | 178.33 | -1.40% | +0.23% | +3.44% |
-| JPM | 306.63 | +1.14% | -3.53% | -10.70% |
-| AAPL | 339.88 | -0.45% | -1.73% | -4.43% |
-| MSFT | 439.83 | -0.40% | -2.26% | -15.60% |
-| TSLA | 346.89 | -0.28% | -15.53% | -11.25% |
-| NVDA | 125.73 | +0.13% | -9.42% | -27.63% |
-| BRK-B | 563.00 | -0.10% | -3.26% | -4.29% |
+| XOM | 152.41 | -5.34% | -6.09% | -8.58% |
+| AVGO | 337.25 | +4.52% | +6.33% | -2.31% |
+| META | 676.60 | +4.20% | +8.13% | +7.61% |
+| GOOGL | 266.17 | -2.14% | -6.73% | -9.30% |
+| AMZN | 254.68 | +1.92% | +0.06% | -4.32% |
+| PLTR | 177.70 | -1.75% | -0.12% | +3.07% |
+| JPM | 306.58 | +1.12% | -3.55% | -10.72% |
+| AAPL | 339.68 | -0.51% | -1.79% | -4.48% |
+| MSFT | 440.05 | -0.35% | -2.21% | -15.56% |
+| TSLA | 346.77 | -0.32% | -15.56% | -11.28% |
+| NVDA | 125.67 | +0.08% | -9.47% | -27.67% |
+| BRK-B | 563.34 | -0.04% | -3.20% | -4.23% |
 
-**Top gainers:** ULCC +15.71% · ALK +14.22% · ALGT +13.32% · UAL +11.10% · VSEC +10.50% · AAL +9.90% · LUV +9.82% · LTM +9.08%
-**Top losers:** FIZZ -10.19% · GME -10.03% · SSL -9.67% · PL -9.02% · CRGY -8.14% · PTEN -8.28% · APA -8.12% · MTDR -7.67%
-**Most active:** NVDA +0.13% · AES +0.00% · SNDK +1.02% · IREN -7.79% · SPCX +1.30% · ANT +3.49% · NIO +4.23% · CIFR -3.73%
+**Top gainers:** ULCC +15.39% · ALK +14.28% · ALGT +13.54% · UAL +10.96% · VSEC +10.29% · AAL +9.94% · LUV +9.73% · LTM +9.11%
+**Top losers:** FIZZ -9.92% · GME -9.31% · SSL -9.33% · PL -9.14% · PTEN -8.73% · APA -8.12% · IREN -7.82% · CRGY -7.85%
+**Most active:** NVDA +0.08% · AES +0.00% · SNDK +0.44% · IREN -7.82% · SPCX +1.28% · ANT +2.84% · NIO +4.16% · CIFR -4.27%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
-
-## 📰 Headlines
-- [Anthropic co-founder Brown confirms donation of shares to Trump accounts](https://seekingalpha.com/news/4681679-anthropic-co-founder-brown-confirms-donation-of-shares-to-trump-accounts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Germany AlphaDEX® Fund declares $2.4021 dividend](https://seekingalpha.com/news/4681683-first-trust-germany-alphadex-fund-declares-2_4021-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Suja Life gains after PE owner says evaluating take-private](https://seekingalpha.com/news/4681676-suja-life-gains-after-pe-owner-says-evaluating-take-private?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.](https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
