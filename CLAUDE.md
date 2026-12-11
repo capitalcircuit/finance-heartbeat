@@ -70,9 +70,11 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
    Smarter-AI options for the owner to pick (each is a decision the owner must make; none is free AND unlimited AND big):
    GitHub Models (free with GITHUB_TOKEN, ~150 requests/day; enough for ~2 calls x 20 runs), Claude/OpenAI API (paid, about
    cents per day), Venice (already supported via VENICE_API_KEY, paid credits), or a home-PC GPU running Ollama.
-3b. Reliable schedule: GitHub cron is unreliable (never fired here). Plan: a free Cloudflare Worker with a Cron Trigger
-   (every 10 min) that calls the GitHub API workflow_dispatch for heartbeat.yml (and every 30 min for heartbeat-ai.yml), using a
-   fine-grained PAT (this repo only, Actions: read/write) stored as a Worker secret. Owner must create the PAT.
+3b. DONE 2026-12-11: Cloudflare Worker `capitalcircuit-timer` (code in `cron/`, cron */5) starts the workflows via
+   workflow_dispatch: data every 10 min Mon-Fri 13-21 UTC, hourly at :35 otherwise, daily wrap 23:15; brief :20/:50 in market
+   hours + 23:35. Secret GH_TOKEN = the owner's `gh` CLI login token (all repos). Optional hardening: replace it with a
+   fine-grained PAT (this repo only, Actions read/write): `gh`-less, run `wrangler secret put GH_TOKEN` in cron/.
+   Deploy changes: `cd cron && npx wrangler deploy` (needs `wrangler login` once per machine).
 4. Growth/money: email signup box (Beehiiv), Discord alerts channel (bot supports DISCORD_WEBHOOK_URL), later paid
    instant alerts (Whop), affiliate links. Post the best signals daily on X and Reddit.
 5. Before charging money: replace Yahoo/yfinance (its terms bar commercial use) with a source licensed for commercial
@@ -240,3 +242,5 @@ claude                            # then say: "continue from CLAUDE.md"
   gauge), mover panels (gainers, losers, highest volume, trending), markets table (live flashing prices, 1h/24h/7d, 24h range bar,
   7-day area chart, tabs, search, "hide stablecoins & tokenized funds"). Live via `functions/api/coins.js` (CoinGecko top 100,
   edge cache 30 s), polled every 30 s only while the tab is open.
+- 2026-12-11: Scheduling moved to a Cloudflare Worker cron (`cron/worker.js`): GitHub's schedule never fired on this repo (0 scheduled
+  runs; workflows active). The GitHub cron lines stay as a harmless backup (concurrency groups prevent pile-ups).
