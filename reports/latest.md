@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 5:56 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 6:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ BTC traded at $46,630.00, down 1.60 % 24 h, while ETH was $1,439.88, down 1.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 46,826.00 | -0.35% | +0.89% | -36.70% |
+| Bitcoin | 46,753.00 | -0.34% | +0.70% | -36.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,18 +53,10 @@ BTC traded at $46,630.00, down 1.60 % 24 h, while ETH was $1,439.88, down 1.
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
-**Most active:** NVDA +1.56% · ANT +4.68% · HBAN -6.65% · SPCX +3.98% · SNDK +0.18% · AAL +9.31% · SHOP +10.31% · INTC +2.57%
+**Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · INTC +2.57%
 
-## 🟢 Insider Buys (1 new, 10 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [NKLR](https://www.sec.gov/Archives/edgar/data/2089064/000121390026129023/0001213900-26-129023-index.htm) | Petruzzi Alessandro & Cherubini Marco | 10% Owner, CTO and Product Director, Chief Executive Officer, Director | $740.58K | 5.9 | +1.3% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
-
-## 📰 Headlines
-- [Sen. Scott relents on daylight saving push for now, paving way for government funding deal](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html)
-- [Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack](https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+## 🟢 Insider Buys (0 new, 35 filings checked)
+_No new open-market insider buys above threshold._
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
