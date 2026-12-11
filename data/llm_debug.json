@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T12:32:46.911782-05:00",
+ "time_et": "2026-12-11T12:56:41.213160-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,28 +8,31 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 360,
-   "prompt_tokens": 4129,
-   "out_tokens": 698,
+   "secs": 347,
+   "prompt_tokens": 3919,
+   "out_tokens": 688,
    "done_reason": "stop",
-   "content_chars": 1690,
-   "thinking_chars": 516
+   "content_chars": 1822,
+   "thinking_chars": 235
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 660,
-   "prompt_tokens": 4182,
-   "out_tokens": 2432,
+   "secs": 326,
+   "prompt_tokens": 4019,
+   "out_tokens": 678,
    "done_reason": "stop",
-   "content_chars": 2239,
-   "thinking_chars": 5057
+   "content_chars": 1814,
+   "thinking_chars": 204
   },
   {
    "fact_check_dropped": [
-    "Nasdaq\u2019s 1.22\u202f% gain was led by tech and biotech stocks, and Russell\u202f2000\u2019s 0.71\u202f% lift reflected gains in industrials and utilities."
+    "Risk\u2011on momentum surged as the S&P\u202f500 climbed 0.88\u202f% to 7,108.40, breadth 336/503 up (67\u202f%), and VIX fell 10.67\u202f% to 23.43; oil (WTI) slid 5.81\u202f% to 77.15, lifting airline stocks and widening the gap between consumer discretionary (+2.11\u202f%) and energy (\u20113.93\u202f%)."
    ]
+  },
+  {
+   "bottom_line": "from facts"
   }
  ]
 }
