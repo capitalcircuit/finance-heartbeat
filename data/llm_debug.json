@@ -1,37 +1,35 @@
 {
- "time_et": "2026-12-11T08:22:16.265252-05:00",
+ "time_et": "2026-12-11T08:43:44.895791-05:00",
  "kind": "premarket",
  "ok": false,
- "result": "ollama: fact-check rejected the brief (4 sentences with numbers not in the data)",
+ "result": "ollama: fact-check rejected the brief (2 sentences with numbers not in the data)",
  "calls": [
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "premarket",
    "think": "low",
-   "secs": 462,
-   "prompt_tokens": 4645,
-   "out_tokens": 686,
+   "secs": 474,
+   "prompt_tokens": 4712,
+   "out_tokens": 745,
    "done_reason": "stop",
-   "content_chars": 1763,
-   "thinking_chars": 183
+   "content_chars": 1903,
+   "thinking_chars": 244
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 539,
-   "prompt_tokens": 4674,
-   "out_tokens": 1038,
+   "secs": 465,
+   "prompt_tokens": 4789,
+   "out_tokens": 760,
    "done_reason": "stop",
-   "content_chars": 1671,
-   "thinking_chars": 1015
+   "content_chars": 1910,
+   "thinking_chars": 153
   },
   {
    "fact_check_dropped": [
-    "S&P\u202f500 futures sit at 7,050.50, nudging the open up 0.04% as the 10\u2011year yield holds at 4.93% and VIX stays near 26.2, a risk\u2011off backdrop that favors defensive names like SKYD and CPRT.",
-    "Key earnings to watch include JPM at 08:30\u202fET and AMZN at 08:30\u202fET, both scheduled before the open.",
-    "The top\u2011100 gainer, BTW, surged 67.79% over 24\u202fh, while PIEVERSE and ALGO added 6.30% and 6.28% respectively.",
-    "Keep an eye on SKYD and CPRT as they continue to lead defensive gains."
+    "S&P\u202f500 futures edge higher at 7,053.50, nudging the open toward a 0.01% gain, while Nasdaq 100 futures climb 0.24% to 26,077.00, signaling a risk\u2011off tilt that favors defensive names such as SKYD and CPRT.",
+    "Watch the performance of SKYD and CPRT as they continue to lead defensive gains."
    ]
   }
  ]
