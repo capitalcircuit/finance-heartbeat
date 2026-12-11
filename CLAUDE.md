@@ -235,3 +235,8 @@ claude                            # then say: "continue from CLAUDE.md"
   in a matching sector, and the up/down word nearest each ticker or sector must match today's sign. Owner flagged "a 2.91% drop
   benefited defensive stocks like MU and SNPS" (wrong label, and MU's +11% was yesterday's stale move). Ticker links in the brief
   skip single letters and the P in "S&P".
+- 2026-12-11: Crypto tab redesigned exchange-style (owner: "like Hyperliquid / Binance / Coinbase"): BTC/ETH/SOL hero cards (price,
+  24h pill, 7-day area chart, 24h high/low), overview row (market cap, volume, BTC/ETH dominance bar, 24h breadth, fear & greed
+  gauge), mover panels (gainers, losers, highest volume, trending), markets table (live flashing prices, 1h/24h/7d, 24h range bar,
+  7-day area chart, tabs, search, "hide stablecoins & tokenized funds"). Live via `functions/api/coins.js` (CoinGecko top 100,
+  edge cache 30 s), polled every 30 s only while the tab is open.
