@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:16 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,49 +24,50 @@ BTC traded at $46,718.00, down 1.70 % 24 h, while ETH was $1,439.48, down 2.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,107.92 | +0.87% | -2.59% | -6.71% |
-| Nasdaq | 23,644.50 | +1.33% | -2.24% | -7.15% |
-| Dow | 49,390.79 | +0.49% | -2.70% | -5.90% |
-| Russell 2000 | 2,671.49 | +0.70% | -3.66% | -6.14% |
-| VIX | 23.60 | -10.03% | +8.91% | +34.93% |
-| 10Y Yield | 4.87 | -1.18% | -3.01% | -2.54% |
-| Dollar Index | 105.46 | -0.20% | +0.54% | +2.48% |
-| Gold | 3,737.60 | -0.22% | -1.21% | -6.57% |
-| Oil (WTI) | 77.30 | -5.63% | -7.04% | -10.67% |
-| Bitcoin | 46,837.00 | -1.45% | +0.81% | -36.75% |
+| S&P 500 | 7,093.23 | +0.66% | -2.79% | -6.91% |
+| Nasdaq | 23,582.96 | +1.07% | -2.50% | -7.40% |
+| Dow | 49,304.00 | +0.32% | -2.87% | -6.06% |
+| Russell 2000 | 2,672.99 | +0.75% | -3.60% | -6.09% |
+| VIX | 23.24 | -11.40% | +7.25% | +32.88% |
+| 10Y Yield | 4.87 | -1.14% | -2.97% | -2.50% |
+| Dollar Index | 105.51 | -0.15% | +0.58% | +2.53% |
+| Gold | 3,737.10 | -0.23% | -1.22% | -6.58% |
+| Oil (WTI) | 77.11 | -5.86% | -7.26% | -10.89% |
+| Bitcoin | 46,696.00 | -2.00% | +0.53% | -36.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 345.88 | +7.20% | +9.05% | +0.19% |
-| META | 684.65 | +5.44% | +9.42% | +8.89% |
-| XOM | 152.66 | -5.19% | -5.94% | -8.43% |
-| AMZN | 253.92 | +1.61% | -0.24% | -4.60% |
-| GOOGL | 268.82 | -1.16% | -5.81% | -8.39% |
-| PLTR | 179.33 | -0.85% | +0.79% | +4.02% |
-| NVDA | 126.62 | +0.84% | -8.78% | -27.12% |
-| JPM | 305.23 | +0.68% | -3.97% | -11.11% |
-| AAPL | 340.51 | -0.27% | -1.55% | -4.25% |
-| BRK-B | 562.40 | -0.20% | -3.36% | -4.39% |
-| TSLA | 347.21 | -0.19% | -15.45% | -11.16% |
-| MSFT | 441.36 | -0.05% | -1.92% | -15.31% |
+| AVGO | 344.81 | +6.86% | +8.71% | -0.12% |
+| META | 683.34 | +5.24% | +9.21% | +8.68% |
+| XOM | 152.79 | -5.11% | -5.86% | -8.35% |
+| GOOGL | 267.65 | -1.59% | -6.22% | -8.79% |
+| AMZN | 253.05 | +1.26% | -0.58% | -4.93% |
+| PLTR | 178.74 | -1.18% | +0.46% | +3.68% |
+| TSLA | 346.02 | -0.53% | -15.74% | -11.47% |
+| NVDA | 126.14 | +0.45% | -9.13% | -27.39% |
+| BRK-B | 561.60 | -0.35% | -3.50% | -4.53% |
+| AAPL | 340.33 | -0.32% | -1.60% | -4.30% |
+| JPM | 304.06 | +0.29% | -4.34% | -11.45% |
+| MSFT | 440.99 | -0.14% | -2.00% | -15.38% |
 
-**Top gainers:** ULCC +18.14% · ALGT +13.66% · ALK +13.12% · UAL +11.23% · VSEC +10.75% · LTM +10.37% · LSCC +10.08% · AAL +10.02%
-**Top losers:** GME -11.97% · IREN -9.06% · SSL -8.57% · PTEN -8.28% · HP -7.64% · NOG -7.47% · CRGY -7.32% · TALO -7.02%
-**Most active:** NVDA +0.84% · AES +0.00% · SNDK +0.77% · SPCX +1.44% · IREN -9.06% · NIO +6.05% · HBAN -3.18% · AAL +10.02%
+**Top gainers:** ULCC +17.26% · ALGT +13.13% · ALK +12.51% · UAL +10.72% · MMYT +10.45% · VSEC +10.37% · LTM +10.21% · LSCC +9.70%
+**Top losers:** GME -12.56% · IREN -10.34% · SSL -8.65% · PTEN -8.58% · NOG -7.65% · HP -7.64% · CRGY -7.51% · DELL -7.50%
+**Most active:** NVDA +0.45% · AES +0.00% · SNDK -0.23% · NIO +7.06% · SPCX +1.05% · IREN -10.34% · HBAN -3.21% · AAL +9.48%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [UEC](https://www.sec.gov/Archives/edgar/data/1346101/000143774926039456/0001437749-26-039456-index.htm) | Adnani Amir | Director, President and CEO | $125.00K | 6.1 | +0.7% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 8 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Penumbra/Boston Scientific set to get EC approval - report](https://seekingalpha.com/news/4681744-penumbraboston-scientific-set-to-get-ec-approval---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cook's lawyer, Trump's committee continue to dispute on terms ahead of Monday hearing - report](https://seekingalpha.com/news/4681741-cooks-lawyer-trumps-committee-continue-to-dispute-on-terms-ahead-of-monday-hearing---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BioNTech scraps rights deal with co-founders’ mRNA startup](https://seekingalpha.com/news/4681748-biontech-scraps-rights-deal-co-founders-mrna-startup?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The Fed will hike rates just once more in January – JPMorgan’s Phil Camporeale](https://seekingalpha.com/news/4681747-the-fed-will-hike-rates-just-once-more-in-january-jpmorgan-s-phil-camporeale?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oil prices will decline due to oversupply, says Niles Investment Management’s Dan Niles](https://seekingalpha.com/news/4681759-oil-prices-will-decline-due-to-oversupply-says-niles-investment-management-s-dan-niles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust NASDAQ Clean Edge Green Energy Idx Fd ETF declares $0.0414 dividend](https://seekingalpha.com/news/4681761-first-trust-nasdaq-clean-edge-green-energy-idx-fd-etf-declares-0_0414-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now](https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories)
+- [Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead](https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories)
+- [Cable One surges after it tries to avert default with $10M interest payment; can proceed with Mega Broadband (update)](https://seekingalpha.com/news/4681731-cable-one-surges-after-it-tries-to-avert-default-with-10m-interest-payment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust US Equity Dividend Select ETF declares $0.3287 dividend](https://seekingalpha.com/news/4681760-first-trust-us-equity-dividend-select-etf-declares-0_3287-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Small Cap Core AlphaDEX® Fund declares $0.5458 dividend](https://seekingalpha.com/news/4681758-first-trust-small-cap-core-alphadex-fund-declares-0_5458-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Small Cap Growth AlphaDEX® Fund declares $0.0852 dividend](https://seekingalpha.com/news/4681757-first-trust-small-cap-growth-alphadex-fund-declares-0_0852-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Small Cap Value AlphaDEX® Fund declares $0.4004 dividend](https://seekingalpha.com/news/4681756-first-trust-small-cap-value-alphadex-fund-declares-0_4004-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
