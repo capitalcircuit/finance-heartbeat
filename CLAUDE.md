@@ -335,5 +335,5 @@ claude                            # then say: "continue from CLAUDE.md"
   bounce slightly more than the average stock (down 15%+ in 30 days: +2.73% avg vs +1.50% typical, t 3.3; down 25%+: +4.81%),
   RSI alone has none. Site: screener.py computes b30 (% vs 30-day avg), rsi (14), z20, t200 for every stock (into fscreen);
   stock pages show "Oversold check" (readings + each active rule's backtest record from `bot/signal_stats.json`, badge
-  "Historical edge" only if t >= 2.5 and > +0.2% vs the average stock); screener preset "Oversold (backtested)" (b30 < -10)
+  "Historical edge" only if t >= 2.5 and > +0.2% vs the average stock); screener preset "Oversold" (b30 < -10; renamed from "Oversold (backtested)" at the owner's request)
   and columns vs 30D avg / RSI. Wording rule: show the record (avg, % up, beat SPY, worst 10%), never "buy".

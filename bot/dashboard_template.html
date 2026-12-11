@@ -2756,7 +2756,7 @@ const EQF = [["cap", "Market cap ($B)"], ["pe", "P/E ratio"], ["ps", "Price / sa
 const EQP = {
   "Value": [["pe", "<", 15], ["fcf_y", ">", 5]], "Dividend income": [["dy", ">", 3], ["pe", "<", 25]],
   "Quality growth": [["rev_g", ">", 10], ["om", ">", 20], ["roe", ">", 15]], "Profitable & cheap": [["nm", ">", 10], ["pe", "<", 20]],
-  "Oversold (backtested)": [["b30", "<", -10]], "Near 52-week high": [["hi", ">", -3]], "Beaten down": [["hi", "<", -30], ["nm", ">", 0]], "Mega caps": [["cap", ">", 200]],
+  "Oversold": [["b30", "<", -10]], "Near 52-week high": [["hi", ">", -3]], "Beaten down": [["hi", "<", -30], ["nm", ">", 0]], "Mega caps": [["cap", ">", 200]],
 };
 let EQS = (() => { try { const v = JSON.parse(localStorage.getItem("cc-screener-v1")); if (v && Array.isArray(v.f)) return v; } catch (e) {} return { f: [], sector: "", ins: false, preset: "" }; })();
 const eqSave = () => { try { localStorage.setItem("cc-screener-v1", JSON.stringify(EQS)); } catch (e) {} };
