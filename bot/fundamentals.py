@@ -213,12 +213,13 @@ def parse(facts, sym):
         "netinc": ttm("netinc"), "eps": eps_ttm / div if eps_ttm is not None else None, "ocf": ttm("ocf"), "capex": ttm("capex"),
         "fcf": ttm("fcf"), "divpaid": ttm("divpaid"), "dps": (ttm("dps") / div) if ttm("dps") is not None else None,
         "equity": last("equity"), "ltdebt": last("ltdebt"), "cash": last("cash"), "assets": last("assets"),
+        "cur_assets": last("cur_assets"), "cur_liab": last("cur_liab"), "liab": last("liab"), "buyback": ttm("buyback"),
     }
     return {"symbol": sym, "name": facts.get("entityName"), "cik": facts.get("cik"), "annual": annual, "quarterly": quarterly,
             "ttm": t, "shares_out": shares_out, "per_share_div": div}
 
 
-def ratios(f, price):
+def ratios(f, price, quote_cap=None, bal=None):
     """Screener metrics from TTM numbers + today's price. None when they can't be computed honestly."""
     t = f["ttm"]
     sh = f.get("shares_out")
@@ -227,6 +228,12 @@ def ratios(f, price):
     cap = price * sh if price and sh else None
     if cap is not None and cap < 1e9:
         cap = None  # impossible for an S&P 500 company: bad share data
+    if quote_cap and quote_cap > 1e9 and (cap is None or not (1 / 1.5 < cap / quote_cap < 1.5)):
+        cap = quote_cap  # SEC share counts can lag a spin-off, split or big buyback; the live quote's cap is the better number
+    t = dict(t)
+    nc_liab = (t.get("liab") or 0) - (t.get("cur_liab") or 0)
+    if t.get("ltdebt") == 0 and t.get("liab") and nc_liab > 0.3 * t["liab"]:
+        t["ltdebt"] = None  # "0" with large long-term liabilities = a debt tag we couldn't find, not zero debt
     g = lambda a, b: (a / b) if a is not None and b not in (None, 0) else None
     pe = g(price, t["eps"]) if t["eps"] and t["eps"] > 0 else None
     rev_g = (g(t["revenue"], t["revenue_prev"]) - 1) * 100 if g(t["revenue"], t["revenue_prev"]) else None
@@ -241,7 +248,38 @@ def ratios(f, price):
         "de": g(t["ltdebt"], t["equity"]) if t["equity"] and t["equity"] > 0 else None,
         "fcf_y": g(t["fcf"], cap) * 100 if t["fcf"] is not None and cap else None,
         "dy": dy, "ps": g(cap, t["revenue"]) if t["revenue"] and t["revenue"] > 0 else None,
+        # balance sheet + cash flow (dollars, latest quarter / trailing 12 months)
+        "fcf": t["fcf"], "ocf": t["ocf"], "ni": t["netinc"], "cash": t.get("cash") if t.get("cur_assets") else None, "debt": t.get("ltdebt"),
+        # banks/insurers: "cash" includes deposits held for customers and there is no current-asset split, so no net cash
+        "net_cash": None,
+        "cr": g(t.get("cur_assets"), t.get("cur_liab")),
+        "eq_a": g(t.get("equity"), t.get("assets")) * 100 if g(t.get("equity"), t.get("assets")) is not None else None,
+        "roa": g(t["netinc"], t.get("assets")) * 100 if g(t["netinc"], t.get("assets")) is not None else None,
+        "fcf_m": g(t["fcf"], t["revenue"]) * 100 if t["fcf"] is not None and t["revenue"] and t["revenue"] > 0 else None,
+        "bb": t.get("buyback"),
+        "sh_y": g((t.get("buyback") or 0) + (t["divpaid"] or 0), cap) * 100 if cap and (t.get("buyback") or t["divpaid"]) else None,
     }
+    # net cash = total cash - total debt (all borrowings, from the quote provider); SEC tags as a fallback
+    fin_co = not t.get("cur_assets")  # banks/insurers: no current-asset split; their cash and cash flow include customers' money
+    if not fin_co:
+        if bal and bal.get("cash") is not None and bal.get("debt") is not None:
+            out["net_cash"], out["debt"] = bal["cash"] - bal["debt"], bal["debt"]
+        elif t.get("cash") is not None and t.get("ltdebt") is not None:
+            out["net_cash"] = t["cash"] - t["ltdebt"]
+    else:
+        for k in ("fcf", "fcf_y", "fcf_m", "cash", "ocf"):
+            out[k] = None
+    if out["cr"] is not None and not (0 < out["cr"] < 50): out["cr"] = None
+    if out["fcf_m"] is not None and not (-300 <= out["fcf_m"] <= 100): out["fcf_m"] = None
+    if out["sh_y"] is not None and out["sh_y"] > 40: out["sh_y"] = None
+    # balance-sheet strength 0-100: liquidity, leverage, net cash vs size, cash generation (banks/insurers have no
+    # current ratio and naturally high leverage, so they get no score rather than a misleading one)
+    parts = []
+    if out["cr"] is not None: parts.append(min(out["cr"] / 2.0, 1) * 25)
+    if out["de"] is not None: parts.append(max(0, 1 - out["de"] / 2.0) * 25)
+    if out["net_cash"] is not None and cap: parts.append(max(0, min(1, 0.5 + out["net_cash"] / cap * 5)) * 25)
+    if out["fcf"] is not None: parts.append(25 if out["fcf"] > 0 and (out["fcf_m"] or 0) >= 10 else 15 if out["fcf"] > 0 else 0)
+    out["bs"] = round(sum(parts) * 4 / len(parts)) if len(parts) == 4 else None
     # drop impossible values (bad tags, odd share classes) instead of showing nonsense
     if out["pe"] is not None and not (1 <= out["pe"] <= 2000): out["pe"] = None
     if out["dy"] is not None and not (0 <= out["dy"] <= 25): out["dy"] = None
@@ -264,6 +302,9 @@ def _sec(url):
     return json.loads(http(url, dict(HDR), timeout=60))
 
 
+IDX_VERSION = 2  # bump when the TTM summary gains fields, so the next run refreshes everything
+
+
 def run(symbols, out_dir, max_age_h=20, force=False):
     """Refresh docs/fin once a day. Returns {symbol: summary} (cached copy when fresh)."""
     out_dir = Path(out_dir)
@@ -271,7 +312,7 @@ def run(symbols, out_dir, max_age_h=20, force=False):
     if idx_path.exists() and not force:
         idx = json.loads(idx_path.read_text())
         age = (datetime.now(timezone.utc) - datetime.fromisoformat(idx["updated"])).total_seconds() / 3600
-        if age < max_age_h and set(symbols) <= set(idx["symbols"]) | set(idx.get("missing", [])):
+        if age < max_age_h and idx.get("v") == IDX_VERSION and set(symbols) <= set(idx["symbols"]) | set(idx.get("missing", [])):
             return idx["ttm"]
     tickers = _sec("https://www.sec.gov/files/company_tickers.json")
     cik = {v["ticker"].upper().replace(".", "-"): int(v["cik_str"]) for v in tickers.values()}
@@ -296,7 +337,7 @@ def run(symbols, out_dir, max_age_h=20, force=False):
         res = dict(ex.map(one, symbols))
     ttm = {s: {"ttm": f["ttm"], "shares_out": f["shares_out"], "per_share_div": f["per_share_div"]} for s, f in res.items() if f}
     missing = sorted(s for s, f in res.items() if not f)
-    idx_path.write_text(json.dumps({"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    idx_path.write_text(json.dumps({"v": IDX_VERSION, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                     "symbols": sorted(ttm), "missing": missing, "ttm": ttm}, separators=(",", ":")))
     print(f"  financials: {len(ttm)} companies, {len(missing)} missing")
     return ttm

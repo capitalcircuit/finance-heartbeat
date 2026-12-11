@@ -85,7 +85,7 @@ export async function onRequestGet({ request, waitUntil }) {
   const sym = (params.get("s") || "").toUpperCase().replace(/[^A-Z0-9.\-^=]/g, "").slice(0, 20);
   if (!sym) return json({ error: "bad request" }, 400, 60);
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__info2/${sym}`);
+  const key = new Request(`https://capitalcircuit.org/__info3/${sym}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -157,6 +157,11 @@ export async function onRequestGet({ request, waitUntil }) {
         top: holders(q?.institutionOwnership?.ownershipList), funds: holders(q?.fundOwnership?.ownershipList),
       };
     })(),
+    short: {  // short INTEREST (open short positions), FINRA via Yahoo, reported twice a month
+      shares: raw(ks.sharesShort), prior: raw(ks.sharesShortPriorMonth), pctFloat: raw(ks.shortPercentOfFloat),
+      pctOut: raw(ks.sharesPercentSharesOut), days: raw(ks.shortRatio), date: raw(ks.dateShortInterest),
+      priorDate: raw(ks.sharesShortPreviousMonthDate), float: raw(ks.floatShares),
+    },
     detailed: !!q, // false = Yahoo's detailed data was unavailable; news + dividend history still shown
   };
   const res = json(out, 200, q ? TTL : 120);

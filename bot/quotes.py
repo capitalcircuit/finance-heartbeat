@@ -68,7 +68,7 @@ def get(symbols):
                     continue
                 out[x["symbol"]] = {"price": float(x["regularMarketPrice"]), "prev": x.get("regularMarketPreviousClose"),
                                     "time": int(x["regularMarketTime"]), "volume": x.get("regularMarketVolume"),
-                                    "state": x.get("marketState")}
+                                    "state": x.get("marketState"), "mcap": x.get("marketCap")}
     return out
 
 
@@ -96,3 +96,33 @@ def patch(close, volume=None, q=None):
         volume = volume.copy()
         volume.loc[ts] = q["volume"] if q.get("volume") is not None else (volume.loc[ts] if ts in volume.index else 0)
     return close, volume
+
+
+def balance(symbols, path, max_age_h=20):
+    """Total cash and total debt per stock (Yahoo financialData; includes all borrowings, which SEC tags often split
+    across many concepts). Cached in `path` for a day. {symbol: {"cash", "debt"}}"""
+    import time as _t
+    from pathlib import Path
+    path = Path(path)
+    if path.exists():
+        old = json.loads(path.read_text())
+        if _t.time() - old.get("t", 0) < max_age_h * 3600 and set(symbols) <= set(old["d"]):
+            return old["d"]
+    op, crumb = _session()
+
+    def one(s):
+        for _ in range(3):
+            try:
+                j = json.loads(op.open(f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{urllib.parse.quote(s)}"
+                                       f"?modules=financialData&crumb={urllib.parse.quote(crumb)}", timeout=20).read())
+                fd = j["quoteSummary"]["result"][0]["financialData"]
+                raw = lambda k: (fd.get(k) or {}).get("raw")
+                return s, {"cash": raw("totalCash"), "debt": raw("totalDebt")}
+            except Exception:
+                _t.sleep(1)
+        return s, None
+    with ThreadPoolExecutor(6) as ex:
+        d = {s: v for s, v in ex.map(one, symbols) if v}
+    path.write_text(json.dumps({"t": _t.time(), "d": d}, separators=(",", ":")))
+    print(f"  balance sheet (Yahoo): {len(d)}/{len(symbols)}")
+    return d

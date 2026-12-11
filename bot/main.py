@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import calendar_data, fundamentals, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
+from . import calendar_data, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -56,6 +56,7 @@ def main():
     scr = step("screener (S&P 500)", lambda: screener.run(cfg), {})
     step("mover news", lambda: signals.mover_news(scr), 0)
     cg_new, cg_log = step("congress trades (House)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
+    cg_new_all = list(cg_new)
     cx = step("crypto (CoinGecko)", lambda: crypto.fetch(cfg), {})
     fd = step("funds (ETFs & mutual funds)", lambda: funds.run(cfg), {})
     # One Bitcoin number everywhere: CoinGecko's rolling 24h (Yahoo's daily bar resets at midnight UTC)
@@ -85,13 +86,24 @@ def main():
     fin = step("financial statements (SEC)", lambda: fundamentals.run([x["symbol"] for x in scr.get("all", [])], ROOT / "docs" / "fin"), {})
     ins_t = {e["ticker"] for e in huge} | cl_t
     r2 = lambda v: round(v, 2) if isinstance(v, float) else v
+    bal = step("balance sheet (Yahoo)", lambda: quotes.balance([x["symbol"] for x in scr.get("all", [])], ROOT / "data" / "balance.json"), {})
     fscreen = []
     for x in scr.get("all", []):
         f = fin.get(x["symbol"])
-        rt = fundamentals.ratios(f, x.get("price")) if f else {}
+        rt = fundamentals.ratios(f, x.get("price"), x.get("mcap"), bal.get(x["symbol"])) if f else {}
         fscreen.append({"s": x["symbol"], "n": x.get("name"), "sec": x.get("sector"), "p": x.get("price"), "d1": r2(x.get("d1")),
                         "m1": r2(x.get("m1")), "m3": r2(x.get("m3")), "hi": r2(x.get("off_high")), "ins": x["symbol"] in ins_t,
-                        **{k: (round(v) if k in ("cap", "rev") and v else r2(v)) for k, v in rt.items()}})
+                        "dv": x.get("dollar_vol"), "rv": r2(x.get("rel_vol")),
+                        **{k: (round(v) if k in ("cap", "rev", "fcf", "ocf", "ni", "cash", "debt", "net_cash", "bb") and v else r2(v)) for k, v in rt.items()}})
+
+    # Institutional managers (SEC 13F) + daily short-sale volume (FINRA)
+    stock_syms = [x["symbol"] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")]
+    universe = [(x["symbol"], x.get("name"), x.get("price")) for x in scr.get("all", [])] + \
+               [(x["symbol"], x.get("name"), x.get("price")) for x in (fd or {}).get("all", [])]
+    step("institutions (SEC 13F)", lambda: institutions.run(universe, ROOT / "docs" / "inst", ROOT / "data" / "inst_cusip.json", stock_syms), None)
+    hist = step("congress history", lambda: congress.history(cg_new_all, ROOT / "data" / "congress_history.json"), [])
+    step("congress portfolios", lambda: congress.portfolios(hist, ROOT / "docs" / "congress.json"), None)
+    step("short volume (FINRA)", lambda: shorts.run([u[0] for u in universe], ROOT / "docs" / "short.json"), None)
 
     facts = signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
@@ -100,10 +112,15 @@ def main():
     reasons = alert_reasons(args.kind, cfg, mkt, buys, clusters, cg_new)
     rel_report = f"reports/{now_et:%Y/%m/%d}/{now_et:%H%M}-ET.md"
 
+    # what the fact-check needs to catch wrong sector labels and wrong up/down claims
+    meta = {"sector": {x["symbol"]: x["sector"] for x in scr.get("all", []) if x.get("sector")},
+            "d1": {**{x["symbol"]: x["d1"] for x in scr.get("all", []) if x.get("d1") is not None},
+                   **{x["sector"]: x["d1"] for x in scr.get("sectors", [])},
+                   **{r["symbol"]: r["d1"] for r in (fd or {}).get("all", []) if r.get("d1") is not None}}}
     skip_ai = args.no_llm or args.phase == "data"
     prev = last_brief(state)
     ai, model = (None, "skipped") if skip_ai else step(
-        "AI brief", lambda: llm.brief(facts, text, cfg, args.kind, prev), (None, "error"))
+        "AI brief", lambda: llm.brief(facts, text, cfg, args.kind, prev, meta), (None, "error"))
     if ai:
         state["last_brief"] = prev = {"time": f"{now_et:%a %I:%M %p} ET", "text": ai, "crypto": llm.split_crypto(ai)}
     version = now_et.isoformat(timespec="seconds")

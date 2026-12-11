@@ -120,7 +120,7 @@ def _venice(system, user, cfg, kind):
     return _clean(r["choices"][0]["message"]["content"]), f"venice/{model}"
 
 
-def brief(facts, data_text, cfg, kind="hourly", previous=None):
+def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
     """Returns (markdown, model_name) or (None, reason). The model name is for logs only, never shown on the site."""
     llm = cfg["llm"]
     provider = os.environ.get("LLM_PROVIDER") or llm["provider"]
@@ -144,7 +144,7 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None):
                     draft = final
             except Exception as e:
                 print(f"  review pass failed, keeping draft: {e}")
-            clean, dropped = verify(draft, evidence)
+            clean, dropped = verify(draft, evidence, meta)
             DEBUG.append({"fact_check_dropped": dropped})
             if dropped:
                 print(f"  fact-check removed {len(dropped)} sentence(s) with numbers not in the data")
@@ -198,8 +198,55 @@ def _entity_lines(sentence, lines):
     return [l for l in lines if any(re.search(rf"\b{re.escape(t)}\b", l) for t in tick) or any(w in l.lower() for w in words)]
 
 
-def verify(md, context):
-    """Drops sentences whose numbers aren't in the data. Returns (clean_md, dropped_sentences)."""
+# ---------- meaning checks: sector labels and up/down direction must match the data ----------
+_LABELS = {  # a stock called this must be in one of these sectors
+    r"defensive": {"Consumer Staples", "Utilities", "Health Care"},
+    r"cyclical": {"Consumer Discretionary", "Industrials", "Materials", "Energy", "Financials"},
+    r"chip|semiconductor|semis\b": {"Information Technology"},
+    r"\btech\b|technology|software": {"Information Technology", "Communication Services"},
+    r"\bbanks?\b|financials?\b|lenders?": {"Financials"},
+    r"energy|oil (?:stocks|names|producers|majors)": {"Energy"},
+    r"utilit": {"Utilities"}, r"staples": {"Consumer Staples"}, r"health ?care|pharma|biotech": {"Health Care"},
+    r"retail|consumer discretionary": {"Consumer Discretionary"},
+}
+_UP = re.compile(r"\b(rose|rise|rising|gain(?:s|ed|ing)?|rall(?:y|ied|ies)|climb(?:s|ed)?|jump(?:s|ed)?|advanc(?:e|ed|es)|surg(?:e|ed|es)|soar(?:s|ed)?|"
+                 r"higher|outperform(?:s|ed)?|benefit(?:s|ed)?|strength|popped|up\b)", re.I)
+_DOWN = re.compile(r"\b(f[ae]ll|falls|falling|drop(?:s|ped)?|slid|slip(?:s|ped)?|declin(?:e|ed|es)|sank|sink(?:s)?|tumbl(?:e|ed|es)|plung(?:e|ed|es)|"
+                   r"los(?:s|ses|t)|lower|weak(?:ness|er)?|underperform(?:s|ed)?|lagg?(?:ed|s)?|down\b|slump(?:s|ed)?|retreat(?:s|ed)?)", re.I)
+_CLAUSE = re.compile(r"\s*(?:[,;:]|\bwhile\b|\bbut\b|\bwhereas\b|\bthough\b|\balthough\b)\s*")
+
+
+def meaning_errors(sent, meta):
+    """Reasons a sentence misstates the data (wrong sector label, wrong direction). Empty list = fine."""
+    if not meta:
+        return []
+    sec, d1 = meta.get("sector", {}), meta.get("d1", {})
+    errs = []
+    for clause in _CLAUSE.split(sent):
+        if not clause or len(clause) < 4:
+            continue
+        # tickers (not the P in "S&P"), and sector names, with their positions
+        ents = [(m.start(), m.group(0)) for m in re.finditer(r"(?<![&\w])[A-Z][A-Z.\-]{0,5}\b", clause) if m.group(0) in sec]
+        ents += [(clause.lower().index(x.lower()), x) for x in _SECTORS if x.lower() in clause.lower()]
+        for pat, ok in _LABELS.items():
+            if re.search(pat, clause, re.I):
+                errs += [f"{t} is {sec[t]}, not '{pat}'" for _, t in ents if t in sec and sec[t] not in ok]
+        words = [(m.start(), True) for m in _UP.finditer(clause)] + [(m.start(), False) for m in _DOWN.finditer(clause)]
+        if not words:
+            continue
+        for pos, name in ents:
+            v = d1.get(name)
+            if v is None or abs(v) < 0.05:
+                continue
+            up = min(words, key=lambda w: abs(w[0] - pos))[1]  # the direction word closest to this name
+            if (v > 0) != up:
+                errs.append(f"{name} {'up' if up else 'down'} claimed, data {v:+.2f}%")
+    return errs
+
+
+def verify(md, context, meta=None):
+    """Drops sentences whose numbers aren't in the data, or that mislabel a stock's sector or get a move's direction
+    wrong (meta = {"sector": {ticker: sector}, "d1": {ticker or sector: % today}}). Returns (clean_md, dropped)."""
     lines = context.splitlines()
     all_nums = _nums(context)
     dropped, out = [], []
@@ -214,7 +261,7 @@ def verify(md, context):
             bad = [raw for v, raw in _nums(sent)
                    if not (v <= 12 and raw.isdigit())          # list numbers, "3 members", "10-year"
                    and not _matches(v, raw, pool) and not (ent_lines and _matches(v, raw, all_nums) and v in (500, 2000, 100))]
-            if bad:
+            if bad or meaning_errors(sent, meta):
                 dropped.append(sent)
             else:
                 keep.append(sent)

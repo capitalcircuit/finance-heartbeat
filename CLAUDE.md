@@ -209,3 +209,29 @@ claude                            # then say: "continue from CLAUDE.md"
   colored numbers, tickers link to our pages) + "Market Signals" panel (regime, S&P/VIX/10Y, breadth bar, sector bars,
   leaders/laggards, smart money, crypto fear & greed); the full signal list sits under "All signals". User-facing text says
   "indexes" (not "indices").
+- 2026-12-11: Institutions (`bot/institutions.py`, `#inst`, `#inst/<slug>`): managers = every name Yahoo lists as a top-10 holder of
+  an S&P 500 stock (refreshed weekly, ~215), matched to an SEC filer via EDGAR name search + "actually files 13F-HR" (JPMorgan,
+  Morgan Stanley, Wells Fargo pinned in FIXED_CIK: the search ranks their subsidiaries first). Latest vs previous 13F-HR (empty
+  placeholder filings skipped, e.g. Norges Bank) -> docs/inst/<slug>.json (top 400 holdings, buys, sells) + _index.json. CUSIP->ticker
+  by issuer name (SEC official names, spaces ignored, "EXXON MOBIL"="EXXONMOBIL") accepted only if value/shares is near today's price
+  (wide band for exact names); rows merge by ticker (a new CUSIP is not "sold out + new"). Learned CUSIPs in data/inst_cusip.json.
+  Queue: new filings only, 150 s budget per run. Page: holdings heatmap (live), est. P&L today, holdings/purchases/sales. Stock-page
+  holder names link to these pages.
+- 2026-12-11: Congress portfolios (`#politicians`, `#politicians/<slug>`): data/congress_history.json keeps 2 years of House PTR trades
+  (backfilled once with `congress.backfill`, ~1,000 PDFs, 7,074 trades; the bot appends new ones). docs/congress.json (daily): per
+  member, estimated position per ticker = disclosed buys minus sells at range midpoints, plus % move since each buy. Labeled as an
+  estimate, not their full portfolio.
+- 2026-12-11: Sector pages (`#sector/<name>`): heatmap by market cap, boards (biggest, gainers, losers, $ volume, unusual volume, 3M,
+  dividend), SPDR sector ETF, news (ETF headlines + movers). Sector tiles, signal rows and heatmap headers link there.
+- 2026-12-11: Leaderboards (`#leaders/<board>`): 17 boards from fscreen (balance-sheet score 0-100, FCF, FCF yield, net cash, cash,
+  current ratio, low debt, ROE/ROA, margins, growth, buybacks, shareholder yield, dividend yield, low P/E) with sector / size / top-N
+  filters and sortable columns. Data rules: market cap = Yahoo's when the SEC share count is off by >1.5x (SNDK); net cash = Yahoo
+  totalCash - totalDebt (data/balance.json, daily; SEC debt tags miss e.g. Ford Credit); banks/insurers (no current assets) get no
+  cash, FCF or net cash; SEC long-term debt "0" with large long-term liabilities = unknown (ORCL). fundamentals IDX_VERSION=2.
+- 2026-12-11: Short interest on stock pages (info.js `short`, cache key __info3): short % of float, shares short, days to cover,
+  change vs prior month; plus FINRA Reg SHO daily short-sale VOLUME for the last 20 days (`bot/shorts.py` -> docs/short.json),
+  labeled as different from short interest.
+- 2026-12-11: Brief fact-check now also checks MEANING (`llm.meaning_errors`): a stock called defensive/cyclical/tech/bank/etc. must be
+  in a matching sector, and the up/down word nearest each ticker or sector must match today's sign. Owner flagged "a 2.91% drop
+  benefited defensive stocks like MU and SNPS" (wrong label, and MU's +11% was yesterday's stale move). Ticker links in the brief
+  skip single letters and the P in "S&P".

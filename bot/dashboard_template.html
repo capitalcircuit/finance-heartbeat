@@ -60,7 +60,7 @@
   .brief{font-size:14.5px} .brief p{margin:.4em 0} .brief strong{color:#fff}
   .brief ul{margin:.3em 0;padding-left:1.2em}
   .heat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
-  .heat div{border-radius:10px;padding:10px;font-size:12px} .heat b{display:block;font-size:16px;margin-top:2px}
+  .heat div,.heat a{border-radius:10px;padding:10px;font-size:12px;display:block} .heat b{display:block;font-size:16px;margin-top:2px}
   table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
   th{color:var(--muted);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em;text-align:left;
      padding:6px 8px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap;user-select:none}
@@ -260,7 +260,7 @@
   th{font-size:10.5px;letter-spacing:.06em;font-weight:600} td{border-bottom-color:rgba(255,255,255,.045)}
   td,.tick .v,.big2,.kv,.mini{font-variant-numeric:tabular-nums}
   tr:hover td{background:rgba(255,255,255,.025)}
-  .heat div,.ht{border-radius:6px}
+  .heat div,.heat a,.ht{border-radius:6px}
   .fresh{font-size:12.5px;padding:5px 12px;font-weight:600}
   .sofi-band{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--up)} .sofi-band:hover{border-color:var(--line2);border-left-color:var(--up)}
   .sb-ico{color:var(--up);display:grid;place-items:center} .sb-go{border-radius:7px} .sofi-cta{border-radius:8px}
@@ -343,6 +343,28 @@
   .allsig .facts{margin-top:8px;font-size:12.5px;max-height:420px;overflow:auto} .allsig .facts li{color:#b9c2d0;line-height:1.5}
   @media (max-width:900px){ .brief-grid{grid-template-columns:minmax(0,1fr)} }
   @media (max-width:640px){ .brief-card{padding:16px} .lede{font-size:17px} .bsec{grid-template-columns:1fr;gap:4px} }
+  /* ---------- entity pages: institutions, Congress, sectors, leaderboards ---------- */
+  .entpage>.card{margin-bottom:16px}
+  .ent-head{margin:4px 0 16px} .ent-head h1{font-size:28px;letter-spacing:-.02em;margin:4px 0 4px;color:#fff}
+  .ent-head .back{font-size:12.5px;color:var(--muted);text-decoration:none} .ent-head .back:hover{color:var(--accent)}
+  .statrow.wide{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+  .statrow.wide>div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+  .statrow.wide>div>span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em} .statrow.wide b{font-size:18px;font-variant-numeric:tabular-nums}
+  .statrow.wide b span{display:inline;font-size:inherit;text-transform:none;letter-spacing:0;margin:0}
+  .wbar{height:3px;background:var(--line);border-radius:2px;margin-top:4px} .wbar i{display:block;height:100%;background:var(--accent);border-radius:2px}
+  .nolink{color:var(--text);font-weight:600} .hl{color:var(--accent)} .lbv{font-weight:700;color:#fff}
+  .grid.g2b{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;margin-bottom:16px} .grid.g2b>.card{margin:0}
+  .sec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+  .sec-tile{display:flex;flex-direction:column;gap:2px;padding:14px;border-radius:8px;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.06)}
+  .sec-tile b{font-size:14px} .sec-tile span{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums} .sec-tile small{opacity:.8}
+  .sec-tile:hover{outline:1px solid rgba(255,255,255,.35)}
+  .newsl{list-style:none;margin:0;padding:0} .newsl li{padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.45} .newsl li:last-child{border:0}
+  .own-link{color:var(--text);text-decoration:none;border-bottom:1px dotted var(--line2)} .own-link:hover{color:var(--accent)}
+  .hsh a{color:inherit;text-decoration:none} .hsh a:hover{color:var(--accent)}
+  a.srow{color:inherit;text-decoration:none} a.srow:hover .sn{color:var(--accent)}
+  #heat a{text-decoration:none;color:inherit} #heat a:hover{outline:1px solid rgba(255,255,255,.3)}
+  .h3s{font-size:13px;margin:14px 0 6px;display:flex;gap:8px;flex-wrap:wrap;align-items:baseline} .svbars{width:100%;height:140px;display:block}
+  @media (max-width:900px){ .grid.g2b{grid-template-columns:minmax(0,1fr)} .ent-head h1{font-size:22px} }
   /* ---------- live prices ---------- */
   .livebadge{display:flex;align-items:center;gap:8px;margin-top:3px;min-height:18px}
   .lb{font-size:11px;font-weight:600;border-radius:999px;padding:1px 8px 1px 18px;position:relative}
@@ -398,12 +420,16 @@
       <div class="menu" role="menu">
         <a role="menuitem" href="#markets/wei"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>World &amp; Rates</b><small>Global indexes · Treasury yield curve</small></div></a>
         <a role="menuitem" href="#markets/heat"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><div><b>Heatmaps</b><small>Every S&amp;P 500 stock and top coins</small></div></a>
+        <a role="menuitem" href="#sector"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9l7.8 4.5"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Sectors</b><small>Heatmap, biggest stocks, volume, news</small></div></a>
         <a role="menuitem" href="#calendar"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Calendar</b><small>Earnings · ex-dividends · economic data</small></div></a>
         <a role="menuitem" href="#stocks/news"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5M8 16h3"/></svg></span><div><b>Headlines</b><small>Market news and movers</small></div></a>
       </div></div>
     <div class="dd"><button class="nv" data-g="invest" aria-haspopup="true" aria-expanded="false">Invest <i>▾</i></button>
       <div class="menu" role="menu">
         <a role="menuitem" href="#screener"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg></span><div><b>Stock Screener</b><small>Filter the S&amp;P 500 by value, growth, yield</small></div></a>
+        <a role="menuitem" href="#leaders"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><div><b>Leaderboards</b><small>Best balance sheets, cash flow, margins</small></div></a>
+        <a role="menuitem" href="#inst"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/></svg></span><div><b>Institutions</b><small>What BlackRock, Vanguard &amp; 200 more own</small></div></a>
+        <a role="menuitem" href="#politicians"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M6 21V11M10 21V11M14 21V11M18 21V11M3 11h18L12 4z"/></svg></span><div><b>Congress Portfolios</b><small>Members' disclosed trades and positions</small></div></a>
         <a role="menuitem" href="#funds"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg></span><div><b>Funds &amp; ETFs</b><small>Screener: returns, fees, yield</small></div></a>
         <a role="menuitem" href="#index"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M11 20V5M17 20v-7M3 20h18"/></svg></span><div><b>Index Funds</b><small>Same index, lowest fee wins</small></div></a>
         <a role="menuitem" href="#crypto"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5h3.8a2.2 2.2 0 0 1 0 4.5H9.5zm0 4.5h4.3a2.2 2.2 0 0 1 0 4.5H9.5zM9.5 6v12"/></svg></span><div><b>Crypto</b><small>Top 100 coins, sentiment, movers</small></div></a>
@@ -446,7 +472,7 @@
       <details class="allsig"><summary>All signals</summary><ul class="facts" id="facts"></ul></details></aside>
   </div>
   <div class="grid g2" style="margin-bottom:16px">
-    <div class="card"><h2>Sectors <span class="tag">S&amp;P 500 avg move today</span></h2><div class="heat" id="heat"></div></div>
+    <div class="card"><h2>Sectors <span class="tag">S&amp;P 500 avg move today · click a sector for its stocks, heatmap and news</span></h2><div class="heat" id="heat"></div></div>
   </div>
 
   <div class="card" style="margin-bottom:16px">
@@ -624,6 +650,11 @@
       INS = insider open-market buying in the last 30 days. For information only, not financial advice.</div></div>
 </section>
 
+<section class="view" id="view-inst"><div id="inst-body" class="entpage"></div></section>
+<section class="view" id="view-politicians"><div id="pol-body" class="entpage"></div></section>
+<section class="view" id="view-sector"><div id="sec-body" class="entpage"></div></section>
+<section class="view" id="view-leaders"><div id="ld-body" class="entpage"></div></section>
+
 <section class="view" id="view-calendar">
   <div class="card" style="margin-bottom:16px"><h2>Market Calendar <span class="tag">next 5 trading days · earnings, dividends, economic data</span></h2><div class="tabs" id="cal-days" style="margin:0"></div></div>
   <div class="card" style="margin-bottom:16px" id="calendar-ern"><h2>Earnings <span class="tag" id="cal-ern-tag">companies worth $2B+ and the ones we track</span></h2><div class="scroll"><table id="cal-ern"></table></div></div>
@@ -676,6 +707,7 @@
       <div class="card" style="margin-bottom:16px" id="pg-div-card"><h2>Dividends</h2><div id="pg-div"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-earn-card"><h2>Earnings</h2><div id="pg-earn"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-val-card"><h2>Valuation &amp; Analysts</h2><div id="pg-val"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-short-card" hidden><h2>Short interest <span class="tag">FINRA</span></h2><div id="pg-short"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-own-card"><h2>Ownership <span class="tag">13F filings</span></h2><div id="pg-own"></div></div>
       <div class="card"><h2>Technical Snapshot</h2><div id="pg-tech"></div></div>
     </div>
@@ -748,10 +780,10 @@ const NOT_TICKERS = new Set(["VIX", "ETF", "ETFS", "AI", "US", "USD", "CEO", "CF
 function richText(t) {  // t is already HTML-escaped
   t = t.replace(/(^|[\s(])([+\-−–])(\d[\d,]*(?:\.\d+)?)\s?(%|\s?bp)/g, (m, a, sg, n, u) => `${a}<span class="${sg === "+" ? "up" : "down"} num">${sg === "+" ? "+" : "−"}${n}${u.trim()}</span>`);
   t = t.replace(/(^|[^\w>])(\d[\d,]*(?:\.\d+)?%)(?![^<]*<\/span>)/g, (m, a, n) => `${a}<span class="num">${n}</span>`);
-  t = t.replace(/\b([A-Z]{1,5}(?:[.\-][A-Z])?)\b(?![^<]*>)/g, (m, x) => {
+  t = t.replace(/(^|[^&\w;])([A-Z]{2,5}(?:[.\-][A-Z])?)\b(?![^<]*>)(?!&amp;|&)/g, (m, pre, x) => {
     if (NOT_TICKERS.has(x) || !KNOWN.has(x)) return m;
     const coin = ((D.crypto || {}).coins || []).some(c => c.symbol === x) && !(D.names || []).some(n => n[0] === x);
-    return `<a class="tk" href="#${coin ? "c/" : "s/"}${encodeURIComponent(x)}">${x}</a>`; });
+    return `${pre}<a class="tk" href="#${coin ? "c/" : "s/"}${encodeURIComponent(x)}">${x}</a>`; });
   return t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 }
 function briefHTML(ai) {
@@ -786,7 +818,7 @@ $("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).
   const idx = Object.fromEntries((D.indices || []).map(r => [r.name, r])), SS = D.screener || {};
   const st = (n, r, dp = 2, sfx = "") => r ? `<div><span>${n}</span><b data-lp="${esc(r.symbol)}" data-f="num">${num(r.last)}${sfx}</b><span data-lc="${esc(r.symbol)}" data-f="plain">${sgn(r.d1)}</span></div>` : "";
   const secs = (SS.sectors || []).slice().sort((a, b) => b.d1 - a.d1), mx = Math.max(0.5, ...secs.map(x => Math.abs(x.d1)));
-  const secRow = x => `<div class="srow"><span class="sn">${esc(x.sector)}</span><span class="sbar"><i class="${x.d1 >= 0 ? "pos" : "neg"}" style="width:${(Math.abs(x.d1) / mx * 50).toFixed(1)}%"></i></span><span class="${x.d1 >= 0 ? "up" : "down"} sv">${sgn(x.d1)}</span></div>`;
+  const secRow = x => `<a class="srow" href="#sector/${encodeURIComponent(x.sector)}"><span class="sn">${esc(x.sector)}</span><span class="sbar"><i class="${x.d1 >= 0 ? "pos" : "neg"}" style="width:${(Math.abs(x.d1) / mx * 50).toFixed(1)}%"></i></span><span class="${x.d1 >= 0 ? "up" : "down"} sv">${sgn(x.d1)}</span></a>`;
   const mover = r => `<a class="mrow" href="#s/${encodeURIComponent(r.symbol)}"><b>${esc(r.symbol)}</b><span class="mn">${esc(r.name || "")}</span>${r.rel_vol >= 2 ? `<span class="badge">${r.rel_vol.toFixed(1)}× vol</span>` : ""}<span class="${r.d1 >= 0 ? "up" : "down"}">${sgn(r.d1)}</span></a>`;
   const cut = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10), cg = {};
   for (const t of D.congress || []) if (t.type === "BUY" && t.ticker && t.date >= cut) (cg[t.ticker] ||= new Set()).add(t.politician);
@@ -806,7 +838,7 @@ $("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).
 $("heat").innerHTML = (S.sectors || []).map(s => {
   const a = Math.min(Math.abs(s.d1) / 2.5, 1) * .55 + .08;
   const bg = s.d1 >= 0 ? `rgba(34,197,94,${a})` : `rgba(239,68,68,${a})`;
-  return `<div style="background:${bg}">${esc(s.sector)}<b>${s.d1 >= 0 ? "+" : ""}${s.d1.toFixed(2)}%</b><span class="sub">5D ${s.d5 >= 0 ? "+" : ""}${s.d5.toFixed(1)}%</span></div>`;
+  return `<a href="#sector/${encodeURIComponent(s.sector)}" style="background:${bg}" title="Open the ${esc(s.sector)} sector">${esc(s.sector)}<b>${s.d1 >= 0 ? "+" : ""}${s.d1.toFixed(2)}%</b><span class="sub">5D ${s.d5 >= 0 ? "+" : ""}${s.d5.toFixed(1)}%</span></a>`;
 }).join("") || `<div class="empty">No sector data.</div>`;
 
 const scCols = [
@@ -1263,6 +1295,307 @@ new MutationObserver(() => { clearTimeout(lqMo); lqMo = setTimeout(() => { lqApp
 window.addEventListener("hashchange", () => setTimeout(LQ.kick, 150));
 setTimeout(lqPoll, 300);
 
+// ---------- shared helpers for the data pages below ----------
+const JS = {};
+const getJSON = u => JS[u] ||= fetch(u).then(r => r.ok ? r.json() : null).catch(() => null).then(j => { if (!j) delete JS[u]; return j; });
+const TODAY = {}, PRICE = {}, NAME = {}, ROW = {};
+for (const r of D.fscreen || []) { TODAY[r.s] = r.d1; PRICE[r.s] = r.p; NAME[r.s] = r.n; ROW[r.s] = r; }
+for (const r of ((D.funds || {}).all || [])) { TODAY[r.symbol] ??= r.d1; PRICE[r.symbol] ??= r.price; NAME[r.symbol] ??= r.name; }
+const mvNow = t => LQ.data[t]?.pct ?? TODAY[t] ?? null;
+const pxNow = t => LQ.data[t]?.price ?? PRICE[t] ?? null;
+const shNum = v => v == null ? "–" : Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(2) + "B" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(2) + "M" : Math.abs(v) >= 1e3 ? (v / 1e3).toFixed(1) + "K" : Math.round(v).toLocaleString("en-US");
+const sUsd = v => v == null ? "–" : (v < 0 ? "−" : "") + bigUsd(Math.abs(v));
+const pnl = v => v == null ? '<span class="sub">–</span>' : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : "−"}${bigUsd(Math.abs(v))}</span>`;
+const isoDay = d => d ? new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "–";
+const tkOrName = (t, n) => t ? `${sym(t)}<div class="nm">${esc(n || NAME[t] || "")}</div>` : `<b class="nolink">${esc(n || "")}</b><div class="nm">not in our coverage</div>`;
+// heatmap: tiles sized by weight, colored by today's move (live)
+function heatTiles(items, label) {
+  const mx = Math.max(...items.map(x => x.w), 1e-9);
+  return `<div class="hgrid">${items.map(x => { const v = mvNow(x.t), w = 48 + 230 * Math.sqrt(x.w / mx);
+    return `<a class="ht" href="#s/${encodeURIComponent(x.t)}" style="flex:${w} 1 ${w}px;min-height:${Math.max(46, w / 2.3)}px;background:${heatColor(v)}" title="${esc(x.t)} ${label ? esc(label(x)) : ""}"><b>${esc(x.t)}</b><span>${v == null ? "" : (v >= 0 ? "+" : "") + v.toFixed(1) + "%"}</span></a>`; }).join("")}</div>`;
+}
+const pageHead = (kicker, title, sub, back) => `<div class="ent-head"><a class="back" href="${back[0]}">← ${esc(back[1])}</a><div class="kicker">${esc(kicker)}</div><h1>${esc(title)}</h1>${sub ? `<div class="sub">${sub}</div>` : ""}</div>`;
+const statRow = items => `<div class="statrow wide">${items.filter(Boolean).map(([k, v, cls]) => `<div><span>${k}</span><b class="${cls || ""}">${v}</b></div>`).join("")}</div>`;
+
+// ---------- Institutions (SEC 13F) ----------
+const instIdx = () => getJSON("/inst/_index.json");
+const normMgr = s => String(s || "").toUpperCase().replace(/&/g, " AND ").replace(/[^A-Z0-9 ]/g, " ").split(/\s+/).filter(Boolean).join(" ");
+async function instSlug(name) { const ix = await instIdx(); if (!ix) return null;
+  const sl = ix.names?.[name]; if (sl && ix.inst[sl]?.acc) return sl;
+  const n = normMgr(name), hit = Object.entries(ix.names || {}).find(([k, v]) => v && normMgr(k) === n); return hit ? hit[1] : null; }
+async function instShow(sl) {
+  const el = $("inst-body"); LQ.unsub("inst");
+  if (!sl) return instList(el);
+  el.innerHTML = `<div class="card"><div class="skel" style="height:240px"></div></div>`;
+  const d = await getJSON(`/inst/${encodeURIComponent(sl)}.json`);
+  if (!d) { el.innerHTML = `<div class="card empty">This institution's filing isn't available yet.</div>`; return; }
+  document.title = `${d.name} holdings (13F) · Capital Circuit`;
+  const mapped = d.h.filter(h => h.t), heatItems = mapped.slice(0, 150).map(h => ({ t: h.t, w: h.v, wt: h.w }));
+  const draw = () => {
+    let p = 0, cov = 0;
+    for (const h of mapped) { const v = mvNow(h.t), px = pxNow(h.t); if (v == null || !px) continue; p += h.sh * px * v / (100 + v); cov += h.v; }
+    $("inst-pnl").innerHTML = pnl(p); $("inst-pnl-n").textContent = `covers ${(cov / d.value * 100).toFixed(0)}% of reported value`;
+    $("inst-heat").innerHTML = heatTiles(heatItems, x => `${x.wt.toFixed(2)}% of portfolio`);
+  };
+  el.innerHTML = pageHead("Institution · Form 13F", d.name, `SEC filer: ${esc(d.sec_name)} · CIK ${d.cik} · quarter ended ${isoDay(d.period)}, filed ${isoDay(d.filed)}`, ["#inst", "All institutions"])
+    + `<div class="card">${statRow([["Reported value", bigUsd(d.value)], ["Positions", d.count.toLocaleString("en-US")], ["Est. P&L today", '<span id="inst-pnl">–</span>'],
+      ["New positions", d.prev_period ? d.new : "–"], ["Sold out", d.prev_period ? d.exits : "–"]])}<div class="sub" id="inst-pnl-n" style="margin-top:6px"></div></div>
+    <div class="card"><h2>Top holdings today <span class="tag">size = position value · color = today's move · live</span></h2><div id="inst-heat"></div></div>
+    <div class="card"><div class="seg" id="inst-tabs"><button class="on" data-k="h">Holdings</button><button data-k="buys">Recent purchases</button><button data-k="sells">Recent sales</button></div>
+      <div class="scroll" style="max-height:70vh"><table id="inst-table"></table></div>
+      <div class="note">From SEC Form 13F for the quarter ended ${isoDay(d.period)}${d.prev_period ? `, compared with ${isoDay(d.prev_period)}` : ""}. 13F lists long positions in U.S.-listed stocks and ETFs only:
+        no short positions, options are excluded here, and it can be up to 45 days old when filed. Today's P&amp;L is an estimate that assumes the positions haven't changed since.
+        ${d.matched_pct < 100 ? `${(100 - d.matched_pct).toFixed(0)}% of the value is in securities outside our coverage (shown without a link).` : ""}</div></div>`;
+  const tab = k => {
+    if (k === "h") table($("inst-table"), [
+      {k: "t", t: "Holding", f: h => tkOrName(h.t, h.n)},
+      {k: "w", t: "% of portfolio", r: 1, f: h => `${h.w.toFixed(2)}%<div class="wbar"><i style="width:${Math.min(100, h.w / d.h[0].w * 100)}%"></i></div>`},
+      {k: "sh", t: "Shares", r: 1, f: h => shNum(h.sh)},
+      {k: "v", t: "Value (reported)", r: 1, f: h => bigUsd(h.v)},
+      {k: "chg", t: "Shares vs last qtr", r: 1, f: h => !d.prev_period ? "–" : !h.psh ? '<span class="badge up">New</span>' : sg((h.sh / h.psh - 1) * 100)},
+      {k: "mv", t: "Today", r: 1, f: h => h.t ? `<span data-lc="${esc(h.t)}" data-f="plain">${sg(mvNow(h.t), 2)}</span>` : '<span class="sub">–</span>'},
+    ], d.h.map(h => ({ ...h, chg: h.psh ? h.sh / h.psh - 1 : 9, mv: h.t ? mvNow(h.t) : null })));
+    else table($("inst-table"), [
+      {k: "t", t: "Company", f: h => tkOrName(h.t, h.n)},
+      {k: "kind", t: "Action", f: h => `<span class="badge ${h.dv > 0 ? "up" : "down"}">${({ new: "New position", add: "Added", cut: "Reduced", exit: "Sold out" })[h.kind]}</span>`},
+      {k: "ds", t: "Shares", r: 1, f: h => (h.ds > 0 ? "+" : "−") + shNum(Math.abs(h.ds))},
+      {k: "pc", t: "Change", r: 1, f: h => h.kind === "new" ? '<span class="sub">new</span>' : h.kind === "exit" ? '<span class="sub">all</span>' : sg(h.pc)},
+      {k: "dv", t: "Est. value", r: 1, f: h => pnl(h.dv)},
+      {k: "mv", t: "Today", r: 1, f: h => h.t ? sg(mvNow(h.t), 2) : '<span class="sub">–</span>'},
+    ], (d[k] || []).map(h => ({ ...h, ds: h.sh - h.psh, pc: h.psh ? (h.sh / h.psh - 1) * 100 : null, mv: h.t ? mvNow(h.t) : null })),
+      d.prev_period ? "No changes." : "Only one filing so far, so there's nothing to compare yet.");
+  };
+  $("inst-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("inst-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); tab(b.dataset.k); });
+  tab("h"); draw();
+  LQ.sub("inst", heatItems.map(x => x.t).slice(0, 120), draw);
+}
+async function instList(el) {
+  document.title = "Institutional investors (13F) · Capital Circuit";
+  el.innerHTML = `<div class="card"><div class="skel" style="height:200px"></div></div>`;
+  const ix = await instIdx();
+  if (!ix) { el.innerHTML = `<div class="card empty">Institution data arrives with the next update.</div>`; return; }
+  const rows = Object.entries(ix.inst).filter(([, m]) => m.acc && m.value).map(([sl, m]) => ({ sl, ...m, cites: Object.entries(ix.counts || {}).reduce((a, [n, c]) => a + (ix.names[n] === sl ? c : 0), 0) }))
+    .sort((a, b) => b.value - a.value);
+  el.innerHTML = pageHead("Smart money", "Institutional investors", `${rows.length} asset managers that are top-10 holders of S&amp;P 500 stocks, from their latest SEC Form 13F`, ["#", "Overview"])
+    + `<div class="card"><div class="pf-bar"><input class="eq-sel" id="inst-q" placeholder="Filter by name…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="inst-list"></table></div>
+      <div class="note">13F reports are filed quarterly, up to 45 days after the quarter ends, and list long U.S. stock positions only.</div></div>`;
+  const draw = () => { const q = ($("inst-q").value || "").toLowerCase();
+    table($("inst-list"), [
+      {k: "name", t: "Institution", f: m => `<a class="sym" href="#inst/${encodeURIComponent(m.sl)}">${esc(m.name)}</a><div class="nm">${esc(m.sec_name || "")}</div>`},
+      {k: "value", t: "Reported value", r: 1, f: m => bigUsd(m.value)},
+      {k: "count", t: "Positions", r: 1, f: m => (m.count || 0).toLocaleString("en-US")},
+      {k: "cites", t: "Top-10 holder in", r: 1, f: m => `${m.cites} stocks`},
+      {t: "Largest holdings", f: m => (m.top || []).map(t => /^[A-Z.\-]{1,6}$/.test(t) ? sym(t) : `<span class="sub">${esc(t)}</span>`).join(" ")},
+      {k: "period", t: "Quarter", r: 1, f: m => `<span class="sub">${isoDay(m.period)}</span>`},
+    ], rows.filter(m => !q || (m.name + " " + (m.sec_name || "")).toLowerCase().includes(q)));
+  };
+  $("inst-q").oninput = draw; draw();
+}
+// stock page: holder names link to the institution's page
+function linkHolders() {
+  document.querySelectorAll("#pg-own td.own-n[data-n]").forEach(async td => {
+    const sl = await instSlug(td.dataset.n); td.removeAttribute("data-n");
+    if (sl) td.innerHTML = `<a class="own-link" href="#inst/${encodeURIComponent(sl)}">${td.innerHTML}</a>`;
+  });
+}
+
+// ---------- Congress portfolios ----------
+async function polShow(sl) {
+  const el = $("pol-body"); LQ.unsub("pol");
+  el.innerHTML = `<div class="card"><div class="skel" style="height:240px"></div></div>`;
+  const C = await getJSON("/congress.json");
+  if (!C) { el.innerHTML = `<div class="card empty">Congress portfolio data arrives with the next update.</div>`; return; }
+  const note = `<div class="note">From STOCK Act periodic transaction reports filed with the Clerk of the House (last 2 years). Members report trades in dollar ranges, up to 45 days late;
+    amounts here use the middle of each range. "Estimated position" = disclosed buys minus sells, so stock owned before the window, in funds, or never traded isn't included. It is not their full portfolio.</div>`;
+  if (!sl) {
+    document.title = "Congress stock portfolios · Capital Circuit";
+    const tick = {};
+    for (const p of C.people) for (const q of p.pos) { const x = tick[q.t] ||= { t: q.t, net: 0, who: 0 }; x.net += q.net; if (q.net > 0) x.who++; }
+    const most = Object.values(tick).filter(x => x.net > 0).sort((a, b) => b.who - a.who || b.net - a.net).slice(0, 40);
+    el.innerHTML = pageHead("Smart money", "Congress portfolios", `${C.people.length} House members · ${C.trades.length.toLocaleString("en-US")} disclosed trades`, ["#", "Overview"])
+      + `<div class="card"><h2>Most held by members <span class="tag">size = estimated net buying · color = today's move</span></h2><div id="pol-heat"></div></div>
+      <div class="card"><div class="pf-bar"><input class="eq-sel" id="pol-q" placeholder="Filter by name or state…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="pol-list"></table></div>${note}</div>`;
+    const drawHeat = () => $("pol-heat").innerHTML = heatTiles(most.filter(x => PRICE[x.t] || LQ.data[x.t]).map(x => ({ t: x.t, w: x.net, who: x.who })), x => `${x.who} members, ~${bigUsd(x.w)} net`);
+    drawHeat(); LQ.sub("pol", most.map(x => x.t), drawHeat);
+    const draw = () => { const q = ($("pol-q").value || "").toLowerCase();
+      table($("pol-list"), [
+        {k: "name", t: "Member", f: p => `<a class="sym" href="#politicians/${encodeURIComponent(p.slug)}">${esc(p.name)}</a><div class="nm">${esc(p.chamber)} · ${esc(p.district)}</div>`},
+        {k: "trades", t: "Trades", r: 1, f: p => p.trades},
+        {k: "buys", t: "Buys / sells", r: 1, f: p => `<span class="up">${p.buys}</span> / <span class="down">${p.sells}</span>`},
+        {k: "vol", t: "Disclosed volume", r: 1, f: p => "~" + bigUsd(p.vol)},
+        {k: "est", t: "Est. holdings", r: 1, f: p => p.est ? "~" + bigUsd(p.est) : "–"},
+        {t: "Top positions", f: p => p.pos.filter(q => q.net > 0).slice(0, 4).map(q => sym(q.t)).join(" ")},
+        {k: "last", t: "Last filing", r: 1, f: p => `<span class="sub">${isoDay(p.last)}</span>`},
+      ], C.people.filter(p => !q || (p.name + " " + p.district).toLowerCase().includes(q)));
+    };
+    $("pol-q").oninput = draw; draw(); return;
+  }
+  const p = C.people.find(x => x.slug === sl);
+  if (!p) { el.innerHTML = `<div class="card empty">No disclosed trades for this member.</div>`; return; }
+  document.title = `${p.name} stock trades & portfolio · Capital Circuit`;
+  const held = p.pos.filter(q => q.net > 0), tr = C.trades.filter(t => t.p === p.name);
+  const buysR = tr.filter(t => t.r != null), avg = buysR.length ? buysR.reduce((a, t) => a + t.r, 0) / buysR.length : null;
+  el.innerHTML = pageHead("Congress · " + p.chamber, p.name, esc(p.district), ["#politicians", "All members"])
+    + `<div class="card">${statRow([["Disclosed trades", p.trades], ["Buys / sells", `<span class="up">${p.buys}</span> / <span class="down">${p.sells}</span>`],
+      ["Disclosed volume", "~" + bigUsd(p.vol)], ["Est. holdings", p.est ? "~" + bigUsd(p.est) : "–"],
+      ["Avg. move since buys", avg == null ? "–" : sg(avg)], ["Last filing", isoDay(p.last)]])}</div>
+    ${held.length ? `<div class="card"><h2>Estimated positions <span class="tag">size = net disclosed buying · color = today's move · live</span></h2><div id="pol-heat"></div></div>` : ""}
+    <div class="card"><div class="seg" id="pol-tabs"><button class="on" data-k="pos">Positions</button><button data-k="tr">All trades</button></div>
+      <div class="scroll" style="max-height:70vh"><table id="pol-table"></table></div>${note}</div>`;
+  const drawHeat = () => { if ($("pol-heat")) $("pol-heat").innerHTML = heatTiles(held.map(q => ({ t: q.t, w: q.net })), x => `~${bigUsd(x.w)} net bought`); };
+  drawHeat(); LQ.sub("pol", held.map(q => q.t).slice(0, 80), drawHeat);
+  const tab = k => k === "pos" ? table($("pol-table"), [
+      {k: "t", t: "Stock", f: q => `${sym(q.t)}<div class="nm">${esc(q.a || NAME[q.t] || "")}</div>`},
+      {k: "net", t: "Est. net bought", r: 1, f: q => q.net > 0 ? `<span class="up">~${bigUsd(q.net)}</span>` : q.net < 0 ? `<span class="down">~−${bigUsd(-q.net)}</span>` : "–"},
+      {k: "b", t: "Buys / sells", r: 1, f: q => `${q.b} / ${q.s}`},
+      {k: "first", t: "First trade", r: 1, f: q => `<span class="sub">${isoDay(q.first)}</span>`},
+      {k: "last", t: "Last trade", r: 1, f: q => `<span class="sub">${isoDay(q.last)}</span>`},
+      {k: "chg", t: "Since first trade", r: 1, f: q => sg(q.chg)},
+      {k: "mv", t: "Today", r: 1, f: q => sg(mvNow(q.t), 2)},
+    ], p.pos.map(q => ({ ...q, mv: mvNow(q.t) })))
+    : table($("pol-table"), [
+      {k: "d", t: "Traded", f: t => `${isoDay(t.d)}<div class="nm">filed ${isoDay(t.f)}</div>`},
+      {k: "t", t: "Stock", f: t => `${sym(t.t)}<div class="nm">${esc(t.a)}</div>`},
+      {k: "ty", t: "Type", f: t => `<span class="badge ${t.ty === "BUY" ? "up" : t.ty === "SELL" ? "down" : ""}">${esc(t.ty)}</span>`},
+      {k: "amt", t: "Amount", f: t => `<span class="sub">${esc(t.amt)}</span>`},
+      {k: "o", t: "Owner", f: t => `<span class="sub">${esc(t.o || "Self")}</span>`},
+      {k: "r", t: "Since buy", r: 1, f: t => t.r == null ? '<span class="sub">–</span>' : sg(t.r)},
+    ], tr);
+  $("pol-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("pol-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); tab(b.dataset.k); });
+  tab("pos");
+}
+
+// ---------- Sector pages ----------
+const SECTOR_ETF = { "Information Technology": "XLK", "Health Care": "XLV", "Financials": "XLF", "Consumer Discretionary": "XLY", "Communication Services": "XLC",
+  "Industrials": "XLI", "Consumer Staples": "XLP", "Energy": "XLE", "Utilities": "XLU", "Real Estate": "XLRE", "Materials": "XLB" };
+const secHref = n => "#sector/" + encodeURIComponent(n);
+function secShow(name) {
+  const el = $("sec-body"); LQ.unsub("sec");
+  const secs = (D.screener || {}).sectors || [];
+  if (!name || !secs.some(s => s.sector === name)) {
+    el.innerHTML = pageHead("Markets", "Sectors", "S&amp;P 500 sectors, today", ["#", "Overview"]) + `<div class="card"><div class="sec-grid">${secs.map(s =>
+      `<a class="sec-tile" href="${secHref(s.sector)}" style="background:${heatColor(s.d1)}"><b>${esc(s.sector)}</b><span>${sgn(s.d1)}</span><small>5D ${sgn(s.d5)} · ${s.count} stocks</small></a>`).join("")}</div></div>`;
+    document.title = "S&P 500 sectors · Capital Circuit"; return;
+  }
+  document.title = `${name} sector stocks today · Capital Circuit`;
+  const s = secs.find(x => x.sector === name), rows = (D.fscreen || []).filter(r => r.sec === name), etf = SECTOR_ETF[name];
+  const cap = rows.reduce((a, r) => a + (r.cap || 0), 0), up = rows.filter(r => (r.d1 || 0) > 0).length;
+  el.innerHTML = pageHead("Sector", name, `${rows.length} S&amp;P 500 companies${etf ? ` · sector ETF ${sym(etf)}` : ""}`, ["#sector", "All sectors"])
+    + `<div class="card">${statRow([["Avg. move today", sgn(s.d1), s.d1 >= 0 ? "up" : "down"], ["5 days", sgn(s.d5), s.d5 >= 0 ? "up" : "down"], ["Up / down", `<span class="up">${up}</span> / <span class="down">${rows.length - up}</span>`],
+      ["Combined market cap", cap ? bigUsd(cap) : "–"], etf ? ["Sector ETF", `<span data-lp="${etf}" data-f="money">${money(PRICE[etf])}</span> <span data-lc="${etf}" data-f="plain"></span>`] : null])}</div>
+    <div class="grid g2b"><div class="card"><h2>Heatmap <span class="tag">size = market cap · color = today's move · live</span></h2><div id="sec-heat"></div></div>
+      <div class="card"><h2>Sector news</h2><div id="sec-news"><div class="skel" style="height:160px"></div></div></div></div>
+    <div class="card"><div class="seg seg-wrap" id="sec-tabs">${[["cap", "Biggest"], ["up", "Top gainers"], ["down", "Top losers"], ["dv", "Highest volume"], ["rv", "Unusual volume"], ["m3", "Best 3 months"], ["dy", "Highest dividend"]]
+      .map(([k, t], i) => `<button class="${i ? "" : "on"}" data-k="${k}">${t}</button>`).join("")}</div><div class="scroll" style="max-height:70vh"><table id="sec-table"></table></div>
+      <div class="note">Volume = today's dollar volume (shares × price). Unusual volume = today's shares vs the 20-day average.</div></div>`;
+  const heat = () => $("sec-heat").innerHTML = heatTiles(rows.filter(r => r.cap).map(r => ({ t: r.s, w: r.cap })), x => bigUsd(x.w));
+  heat(); LQ.sub("sec", rows.map(r => r.s), heat);
+  const sorters = { cap: (a, b) => (b.cap || 0) - (a.cap || 0), up: (a, b) => (b.d1 ?? -1e9) - (a.d1 ?? -1e9), down: (a, b) => (a.d1 ?? 1e9) - (b.d1 ?? 1e9),
+    dv: (a, b) => (b.dv || 0) - (a.dv || 0), rv: (a, b) => (b.rv || 0) - (a.rv || 0), m3: (a, b) => (b.m3 ?? -1e9) - (a.m3 ?? -1e9), dy: (a, b) => (b.dy ?? -1) - (a.dy ?? -1) };
+  const tab = k => table($("sec-table"), [
+    {k: "rk", t: "#", r: 1, f: r => `<span class="sub">${r.rk}</span>`},
+    {k: "s", t: "Company", f: r => `${sym(r.s)}<div class="nm">${esc(r.n || "")}</div>`},
+    {k: "p", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.s)}" data-f="money">${money(r.p)}</span>`},
+    {k: "d1", t: "Today", r: 1, f: r => `<span data-lc="${esc(r.s)}" data-f="plain">${sg(r.d1, 2)}</span>`},
+    {k: "cap", t: "Mkt cap", r: 1, f: r => r.cap ? bigUsd(r.cap) : "–"},
+    {k: "dv", t: "$ volume", r: 1, f: r => r.dv ? bigUsd(r.dv) : "–"},
+    {k: "rv", t: "Rel. vol", r: 1, f: r => r.rv == null ? "–" : `<span class="${r.rv >= 2 ? "hl" : ""}">${r.rv.toFixed(2)}×</span>`},
+    {k: "pe", t: "P/E", r: 1, f: r => f1(r.pe)},
+    {k: "dy", t: "Div yield", r: 1, f: r => f1(r.dy, 2, "%")},
+    {k: "m3", t: "3M", r: 1, f: r => sg(r.m3)},
+  ], rows.slice().sort(sorters[k]).map((r, i) => ({ ...r, rk: i + 1 })));
+  $("sec-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("sec-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); tab(b.dataset.k); });
+  tab("cap");
+  // news: the sector ETF's headlines + headlines on today's biggest movers in the sector
+  const movers = ((D.screener || {}).all || []).filter(r => r.sector === name && r.news).map(r => ({ title: r.news.title, publisher: r.symbol, sym: r.symbol }));
+  const show = list => { $("sec-news").innerHTML = list.length ? `<ul class="newsl">${list.slice(0, 10).map(n => `<li>${n.sym ? `<a class="chip" href="#s/${encodeURIComponent(n.sym)}">${esc(n.sym)}</a> ` : ""}${esc(n.title)}${n.publisher && !n.sym ? ` <span class="sub">· ${esc(n.publisher)}</span>` : ""}</li>`).join("")}</ul>` : `<div class="sub">No sector headlines right now.</div>`; };
+  show(movers);
+  if (etf && location.protocol.startsWith("http")) getJSON(`/api/info?s=${etf}`).then(j => { if (j && $("sec-news")) show([...movers, ...(j.news || []).map(n => ({ title: n.title, publisher: n.publisher }))]); });
+}
+
+// ---------- Leaderboards (SEC financials) ----------
+const LB = [
+  ["bs", "Strongest balance sheet", "Score 0-100: liquidity, low debt, net cash vs size and free cash flow", -1, v => v == null ? "–" : `<b>${v}</b><span class="sub">/100</span>`],
+  ["fcf", "Most free cash flow", "Operating cash flow minus capital spending, last 12 months", -1, v => sUsd(v)],
+  ["fcf_y", "Highest FCF yield", "Free cash flow ÷ market cap", -1, v => f1(v, 1, "%")],
+  ["net_cash", "Most net cash", "Cash minus long-term debt", -1, v => sUsd(v)],
+  ["cash", "Biggest cash pile", "Cash and equivalents, latest quarter", -1, v => sUsd(v)],
+  ["cr", "Best liquidity", "Current assets ÷ current liabilities", -1, v => f1(v, 2, "×")],
+  ["de", "Lowest debt", "Long-term debt ÷ equity (companies with positive equity)", 1, v => f1(v, 2, "×")],
+  ["ni", "Most profitable", "Net income, last 12 months", -1, v => sUsd(v)],
+  ["roe", "Highest return on equity", "Net income ÷ shareholders' equity", -1, v => f1(v, 1, "%")],
+  ["roa", "Highest return on assets", "Net income ÷ total assets", -1, v => f1(v, 1, "%")],
+  ["om", "Highest operating margin", "Operating income ÷ revenue", -1, v => f1(v, 1, "%")],
+  ["fcf_m", "Highest FCF margin", "Free cash flow ÷ revenue", -1, v => f1(v, 1, "%")],
+  ["rev_g", "Fastest revenue growth", "Last 12 months vs the 12 months before", -1, v => sg(v)],
+  ["bb", "Biggest buybacks", "Cash spent repurchasing stock, last 12 months", -1, v => sUsd(v)],
+  ["sh_y", "Highest shareholder yield", "(Dividends + buybacks) ÷ market cap", -1, v => f1(v, 1, "%")],
+  ["dy", "Highest dividend yield", "Dividends paid ÷ market cap", -1, v => f1(v, 2, "%")],
+  ["pe", "Lowest P/E", "Price ÷ earnings per share (profitable companies)", 1, v => f1(v, 1)],
+];
+let LBS = (() => { try { return { b: "bs", sec: "", cap: 0, n: 25, ...JSON.parse(localStorage.getItem("cc-leaders-v1") || "{}") }; } catch (e) { return { b: "bs", sec: "", cap: 0, n: 25 }; } })();
+function ldShow(b) {
+  if (b && LB.some(x => x[0] === b)) LBS.b = b;
+  try { localStorage.setItem("cc-leaders-v1", JSON.stringify(LBS)); } catch (e) {}
+  document.title = "Stock leaderboards: balance sheet, cash flow, margins · Capital Circuit";
+  const el = $("ld-body"), def = LB.find(x => x[0] === LBS.b);
+  const secs = [...new Set((D.fscreen || []).map(r => r.sec).filter(s => s && s !== "Watchlist"))].sort();
+  if (!$("ld-table")) el.innerHTML = pageHead("Fundamentals", "Leaderboards", "The S&amp;P 500 ranked by financial strength, from SEC filings", ["#screener", "Stock screener"])
+    + `<div class="card"><div class="seg seg-wrap" id="ld-boards"></div>
+      <div class="pf-bar"><select class="eq-sel" id="ld-sec"><option value="">All sectors</option>${secs.map(s => `<option>${esc(s)}</option>`).join("")}</select>
+        <select class="eq-sel" id="ld-cap"><option value="0">Any size</option><option value="10">$10B+</option><option value="50">$50B+</option><option value="200">$200B+</option></select>
+        <select class="eq-sel" id="ld-n"><option>25</option><option>50</option><option>100</option><option value="999">All</option></select></div>
+      <h2 id="ld-title" style="margin-top:12px"></h2><div class="scroll" style="max-height:75vh"><table id="ld-table"></table></div>
+      <div class="note">From SEC 10-K / 10-Q filings (trailing 12 months, balance sheet = latest quarter), refreshed daily. Banks and insurers don't report current
+        assets and liabilities, so they get no liquidity ratio or balance-sheet score. Click a column header to re-sort. For information only, not financial advice.</div></div>`;
+  $("ld-boards").innerHTML = LB.map(x => `<button class="${x[0] === LBS.b ? "on" : ""}" data-b="${x[0]}">${esc(x[1])}</button>`).join("");
+  $("ld-boards").querySelectorAll("button").forEach(btn => btn.onclick = () => { location.hash = "leaders/" + btn.dataset.b; });
+  $("ld-sec").value = LBS.sec; $("ld-cap").value = String(LBS.cap); $("ld-n").value = String(LBS.n);
+  $("ld-sec").onchange = e => { LBS.sec = e.target.value; ldShow(); }; $("ld-cap").onchange = e => { LBS.cap = +e.target.value; ldShow(); }; $("ld-n").onchange = e => { LBS.n = +e.target.value; ldShow(); };
+  const [k, title, desc, dir, fmt] = def;
+  $("ld-title").innerHTML = `${esc(title)} <span class="tag">${esc(desc)}</span>`;
+  const rows = (D.fscreen || []).filter(r => r[k] != null && (!LBS.sec || r.sec === LBS.sec) && (r.cap || 0) / 1e9 >= LBS.cap && (k !== "pe" || r[k] > 0))
+    .sort((a, b) => (a[k] - b[k]) * dir).slice(0, LBS.n).map((r, i) => ({ ...r, rk: i + 1 }));
+  const col = (kk, t, f) => ({ k: kk, t: kk === k ? `<span class="hl">${t}</span>` : t, r: 1, f });
+  table($("ld-table"), [
+    {k: "rk", t: "#", r: 1, f: r => `<span class="sub">${r.rk}</span>`},
+    {k: "s", t: "Company", f: r => `${sym(r.s)}<div class="nm">${esc(r.n || "")} · ${esc(r.sec || "")}</div>`},
+    {k, t: `<span class="hl">${esc(title.replace(/^(Most|Highest|Biggest|Best|Lowest|Fastest|Strongest) /, ""))}</span>`, r: 1, f: r => `<span class="lbv">${fmt(r[k])}</span>`},
+    ...[["cap", "Mkt cap", r => r.cap ? bigUsd(r.cap) : "–"], ["fcf", "FCF", r => sUsd(r.fcf)], ["net_cash", "Net cash", r => sUsd(r.net_cash)], ["cr", "Current ratio", r => f1(r.cr, 2, "×")],
+      ["de", "Debt/Eq", r => f1(r.de, 2, "×")], ["roe", "ROE", r => f1(r.roe, 1, "%")], ["om", "Op margin", r => f1(r.om, 1, "%")], ["rev_g", "Rev growth", r => sg(r.rev_g)],
+      ["d1", "Today", r => `<span data-lc="${esc(r.s)}" data-f="plain">${sg(r.d1, 2)}</span>`]].filter(([kk]) => kk !== k).map(([kk, t, f]) => col(kk, t, f)),
+  ], rows, (D.fscreen || []).some(r => r[k] != null) ? "No companies match these filters." : "This leaderboard fills in with the next daily financials update.");
+}
+
+// ---------- short interest + short volume (stock page) ----------
+async function drawShort(sym0, S0) {
+  const card = $("pg-short-card"), el = $("pg-short");
+  const sv = await getJSON("/short.json"), v = sv?.s?.[sym0];
+  if (CH.sym !== sym0) return;
+  const has = S0 && (S0.shares || S0.pctFloat != null);
+  if (!has && !v) { card.hidden = true; return; }
+  card.hidden = false;
+  let html = "";
+  if (has) {
+    const ch = S0.prior ? (S0.shares / S0.prior - 1) * 100 : null;
+    html += statRow([["Short % of float", S0.pctFloat != null ? (S0.pctFloat * 100).toFixed(2) + "%" : "–", S0.pctFloat >= 0.1 ? "down" : ""],
+      ["Shares short", shNum(S0.shares)], ["Days to cover", S0.days != null ? S0.days.toFixed(1) : "–"],
+      ["vs prior month", ch == null ? "–" : sg(ch)]]);
+    html += `<div class="sub" style="margin:6px 0 4px">Short interest as of ${S0.date ? fDate(S0.date) : "–"}${S0.priorDate ? ` (prior: ${fDate(S0.priorDate)})` : ""}. Exchanges publish it twice a month.</div>`;
+  }
+  if (v) {
+    const days = sv.dates.map((d, i) => ({ d, x: v[i] })).filter(o => o.x && o.x[1] > 0), pcts = days.map(o => o.x[0] / o.x[1] * 100);
+    const avg = pcts.reduce((a, b) => a + b, 0) / (pcts.length || 1), W = 600, H = 120, bw = W / Math.max(days.length, 1);
+    html += `<h3 class="h3s">Daily short-sale volume <span class="sub">share of each day's volume sold short · ${days.length}-day avg ${avg.toFixed(1)}%</span></h3>
+      <svg viewBox="0 0 ${W} ${H + 18}" class="svbars" preserveAspectRatio="none">${pcts.map((p, i) => { const h = p / 100 * H;
+        return `<rect x="${i * bw + 2}" y="${H - h}" width="${bw - 4}" height="${h}" rx="2" fill="${p > avg ? "var(--down)" : "var(--accent)"}" opacity=".85"><title>${days[i].d}: ${p.toFixed(1)}% short (${shNum(days[i].x[0])} of ${shNum(days[i].x[1])})</title></rect>`; }).join("")}
+        <line x1="0" x2="${W}" y1="${H - avg / 100 * H}" y2="${H - avg / 100 * H}" stroke="var(--muted)" stroke-dasharray="4 4"/>
+        <text x="2" y="${H + 14}" fill="var(--muted)" font-size="11">${isoDay(days[0]?.d)}</text><text x="${W - 2}" y="${H + 14}" fill="var(--muted)" font-size="11" text-anchor="end">${isoDay(days.at(-1)?.d)}</text></svg>
+      <div class="note">FINRA Reg SHO daily short-sale volume (FINRA-reported venues). It counts trades marked short that day, including market makers' hedging, so ~40-50% is normal; it is not the same as short interest.</div>`;
+  }
+  el.innerHTML = html;
+}
+
 // ---------- own heatmaps (Markets tab) ----------
 let marketsLoaded = false;
 function heatColor(v) {
@@ -1274,7 +1607,7 @@ function drawHeat() {
   const bySec = {};
   for (const [s, sec, d1] of (D.heat || [])) { const q = LQ.data[s]; (bySec[sec] ||= []).push([s, q?.pct ?? d1]); }
   const secs = Object.entries(bySec).map(([k, v]) => [k, v, v.reduce((a, x) => a + (x[1] || 0), 0) / v.length]).sort((a, b) => b[2] - a[2]);
-  $("heat-sp").innerHTML = secs.map(([k, v, avg]) => `<div class="hsec"><div class="hsh">${esc(k)} <span class="${avg >= 0 ? "up" : "down"}">${avg >= 0 ? "+" : ""}${avg.toFixed(2)}%</span></div>
+  $("heat-sp").innerHTML = secs.map(([k, v, avg]) => `<div class="hsec"><div class="hsh"><a href="#sector/${encodeURIComponent(k)}">${esc(k)}</a> <span class="${avg >= 0 ? "up" : "down"}">${avg >= 0 ? "+" : ""}${avg.toFixed(2)}%</span></div>
     <div class="hgrid">${v.sort((a, b) => (b[1] || 0) - (a[1] || 0)).map(([s, d1]) =>
       `<a class="ht" href="#s/${encodeURIComponent(s)}" style="background:${heatColor(d1)}" title="${esc(s)} ${d1 == null ? "" : d1.toFixed(2) + "%"}"><b>${esc(s)}</b><span>${d1 == null ? "" : (d1 >= 0 ? "+" : "") + d1.toFixed(1) + "%"}</span></a>`).join("")}</div></div>`).join("")
     || `<div class="empty">No heatmap data this run.</div>`;
@@ -1466,10 +1799,12 @@ async function loadInfo(sym, isCoin, name) {
         <div><span>Holders</span><b>${O.count ? Math.round(O.count).toLocaleString("en-US") : "–"}</b></div></div>
       <div class="own-bar"><i style="width:${cl(O.institutions)}%;background:var(--accent)"></i><i style="width:${Math.min(cl(O.insiders), 100 - cl(O.institutions))}%;background:var(--gold)"></i></div>
       ${(O.top || []).length ? `<table class="mini own"><thead><tr><th>Top institutional holders</th><th class="r">% held</th><th class="r">Value</th><th class="r">Chg</th></tr></thead><tbody>${O.top.map(h =>
-        `<tr><td class="own-n">${esc(h.name)}</td><td class="r">${pctv(h.pct, 2)}</td><td class="r">${h.value ? bigUsd(h.value) : "–"}</td>
+        `<tr><td class="own-n" data-n="${esc(h.name)}">${esc(h.name)}</td><td class="r">${pctv(h.pct, 2)}</td><td class="r">${h.value ? bigUsd(h.value) : "–"}</td>
         <td class="r ${h.change > 0 ? "up" : h.change < 0 ? "down" : "sub"}">${h.change == null ? "–" : (h.change > 0 ? "+" : "") + (h.change * 100).toFixed(1) + "%"}</td></tr>`).join("")}</tbody></table>` : ""}
-      <div class="note">From 13F filings${O.top?.[0]?.date ? `, as of ${fDate(O.top[0].date)}` : ""}. Managers report quarterly, up to 45 days after the quarter ends. Chg = change in shares held since their previous filing.</div>`;
+      <div class="note">From 13F filings${O.top?.[0]?.date ? `, as of ${fDate(O.top[0].date)}` : ""}. Managers report quarterly, up to 45 days after the quarter ends. Chg = change in shares held since their previous filing. Click a holder to see everything it owns.</div>`;
+    linkHolders();
   }
+  if (stock) drawShort(CH.sym, j.short); else $("pg-short-card").hidden = true;
 
   // Earnings
   const E = j.earnings || {};
@@ -1971,7 +2306,7 @@ function qCmds(q) {
   }
   return [];
 }
-const PG_SEC = { fin: "pg-fin-card", own: "pg-own-card", dvd: "pg-div-card", ern: "pg-earn-card", val: "pg-val-card", about: "pg-about-card", news: "pg-news-card", comp: "pg-comp-card" };
+const PG_SEC = { short: "pg-short-card", si: "pg-short-card", fin: "pg-fin-card", own: "pg-own-card", dvd: "pg-div-card", ern: "pg-earn-card", val: "pg-val-card", about: "pg-about-card", news: "pg-news-card", comp: "pg-comp-card" };
 function pgFocus(sec, extra) {
   if (sec === "comp" && extra) { CMP.syms = extra.split(",").slice(0, 3); $("cmp-in").value = CMP.syms.join(", "); loadCompare(); }
   const el = $(PG_SEC[sec]); if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
@@ -2065,18 +2400,20 @@ poll(); setInterval(poll, 60000);
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", portfolio: "money", sofi: "money" }[v];
+  const grp = { inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
   if (v === "markets") { loadMarkets(); loadWEI(); drawCurve(); LQ.sub("heat", (D.heat || []).map(x => x[0]), drawHeat); }
   else LQ.unsub("heat");
+  if (v !== "inst") LQ.unsub("inst"); if (v !== "politicians") LQ.unsub("pol"); if (v !== "sector") LQ.unsub("sec");
   if (v === "sofi") sofiStock();
   clearInterval(pfTimer);
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 let lastShown = null;
-const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi"];
+const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders"];
+const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const m = h.match(/^([sc])\/([^/]+)(?:\/(\w+)(?:\/(.+))?)?$/);
@@ -2084,6 +2421,7 @@ function route() {
   closePage();
   const [v, sec] = h.split("/");
   show(VIEWS.includes(v) ? v : "stocks");
+  if (DETAIL[v]) { DETAIL[v](h.slice(v.length + 1) || ""); return; }
   if (sec) setTimeout(() => document.getElementById(`${v}-${sec}`)?.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
 }
 // dropdown menus: click/tap to open, hover on desktop, arrow keys + Esc on keyboard
