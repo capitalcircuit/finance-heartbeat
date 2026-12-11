@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:40 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:53 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -31,9 +31,9 @@ Bitcoin fell 6.82% to $46,839.00, while Ethereum dropped 4.06% to $1,446.88. The
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
 | Dollar Index | 105.70 | +1.00% | +0.63% | +3.39% |
-| Gold | 3,681.60 | -3.16% | -2.37% | -8.65% |
-| Oil (WTI) | 80.97 | -1.27% | -4.02% | -5.89% |
-| Bitcoin | 46,961.00 | -6.17% | +9.34% | -36.40% |
+| Gold | 3,684.60 | -3.08% | -2.29% | -8.58% |
+| Oil (WTI) | 80.96 | -1.28% | -4.03% | -5.90% |
+| Bitcoin | 47,278.00 | -5.10% | +9.88% | -36.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,15 +55,8 @@ Bitcoin fell 6.82% to $46,839.00, while Ethereum dropped 4.06% to $1,446.88. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [SKYD](https://www.sec.gov/Archives/edgar/data/2041610/000089534526000515/0000895345-26-000515-index.htm) | Cardinale Gerald J. | Director | $9.84M | 5.2 |  | 2026-12-08 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
-
-## 📰 Headlines
-- [Organigram acquisition of Aurora Cannabis backed by ISS, Glass Lewis](https://seekingalpha.com/news/4681456-organigram-acquisition-aurora-cannabis-backed-iss-glass-lewis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+## 🟢 Insider Buys (0 new, 4 filings checked)
+_No new open-market insider buys above threshold._
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
