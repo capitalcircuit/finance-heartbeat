@@ -112,6 +112,90 @@ def mover_news(scr, max_age_days=3):
     return sum(1 for v in cache.values() if v)
 
 
+# ---------------- why did it move? rule-based reasons, built only from this run's data (no AI) ----------------
+_GROUPS = [  # (name pattern, plural label): stocks whose business ties them to a driver or to each other
+    (r"\bairlines?\b|\bair lines\b|\bairways\b", "airlines"),
+    (r"cruise|carnival|royal caribbean", "cruise lines"),
+    (r"semiconductor|micro devices|micron|nvidia|broadcom|qualcomm|lam research|applied materials|kla\b", "chipmakers"),
+    (r"\bbank|bancorp|financial group", "banks"),
+    (r"homes?\b|homebuild|d\.r\. horton|lennar|pultegroup", "homebuilders"),
+]
+_CRYPTO = {"COIN", "MSTR", "HOOD", "MARA", "RIOT", "XYZ"}
+_NEWS_KIND = [
+    (r"\b(earnings|results|quarter(ly)?|Q[1-4]\b|revenue|profit|EPS|guidance|outlook|forecast|beats?|miss(es|ed)?)\b", "earnings or outlook news"),
+    (r"\b(upgrade[sd]?|downgrade[sd]?|price target|initiates?|overweight|underweight|outperform|underperform)\b", "an analyst rating change"),
+    (r"\b(acquir\w*|acquisition|merger|buyout|takeover|to buy|deal)\b", "deal news"),
+    (r"\b(FDA|approval|trial)\b", "regulatory news"),
+]
+
+
+def _group(name):
+    for pat, label in _GROUPS:
+        if re.search(pat, name or "", re.I):
+            return label
+    return None
+
+
+def explain_movers(scr, mkt, cal, buys, today):
+    """Adds row['why'] = up to 3 short reasons to the top gainers and losers. Every reason is a rule applied to numbers
+    or headlines collected in this run, so it can't invent anything. Returns how many rows got a reason."""
+    idx = {r["name"]: r for r in mkt.get("indices", [])}
+    oil, btc = (idx.get("Oil (WTI)") or {}).get("d1"), (idx.get("Bitcoin") or {}).get("d1")
+    tnx = idx.get("10Y Yield") or {}
+    bp = (tnx["last"] - tnx["last"] / (1 + tnx["d1"] / 100)) * 100 if tnx.get("last") and tnx.get("d1") is not None else None
+    sect = {s["sector"]: s["d1"] for s in scr.get("sectors", [])}
+    earn = {e["symbol"]: e for e in (cal or {}).get("earnings", []) if e.get("date") == today and e.get("time") == "Before open"}
+    ins = {}
+    for b in buys or []:
+        ins.setdefault(b.get("ticker"), b)
+    pool = (scr.get("gainers") or [])[:15] + (scr.get("losers") or [])[:15]
+    n = 0
+    for r in (scr.get("gainers") or [])[:8] + (scr.get("losers") or [])[:8]:
+        d, up, why = r.get("d1") or 0, (r.get("d1") or 0) >= 0, []
+        grp, sec = _group(r.get("name")), r.get("sector")
+        if r["symbol"] in earn:
+            why.append("reported earnings before the open today")
+        t = (r.get("news") or {}).get("title") or ""
+        names_it = bool(re.search(rf"\b{re.escape(r['symbol'])}\b", t)) or any(
+            w.lower() in t.lower() for w in re.findall(r"[A-Za-z]{4,}", r.get("name") or "")[:1])
+        if t and names_it and not why:  # only a headline that names the company counts as its reason
+            kind = next((k for pat, k in _NEWS_KIND if re.search(pat, t, re.I)), None)
+            why.append(kind or f'in the news: "{t[:90]}{"…" if len(t) > 90 else ""}"')
+        if oil is not None and abs(oil) >= 2:
+            if grp in ("airlines", "cruise lines") and (oil < 0) == up:
+                why.append(f"oil {fmt_pct(oil)}: {'cheaper' if oil < 0 else 'pricier'} fuel")
+            elif sec == "Energy" and (oil > 0) == up:
+                why.append(f"oil {fmt_pct(oil)} today")
+        if bp is not None and abs(bp) >= 8 and sec in ("Real Estate", "Utilities") and (bp < 0) == up:
+            why.append(f"10Y yield {bp:+.0f} bp (rate-sensitive)")
+        if r["symbol"] in _CRYPTO and btc is not None and abs(btc) >= 3 and (btc > 0) == up:
+            why.append(f"Bitcoin {fmt_pct(btc)}")
+        peers = [p for p in pool if p is not r and abs(p.get("d1") or 0) >= 3 and ((p.get("d1") or 0) >= 0) == up
+                 and (_group(p.get("name")) == grp if grp else p.get("sector") == sec)][:2]
+        if peers:
+            who = ", ".join(f"{p['symbol']} {fmt_pct(p['d1'])}" for p in peers)
+            why.append(f"other {grp or (sec or 'sector').lower() + ' stocks'} {'up' if up else 'down'} too ({who})")
+        elif sec in sect and abs(sect[sec]) >= 1 and (sect[sec] >= 0) == up:
+            why.append(f"{sec} sector {fmt_pct(sect[sec])} today")
+        if (r.get("rel_vol") or 0) >= 2:
+            why.append(f"{r['rel_vol']:.1f}x normal volume")
+        m1, hi = r.get("m1"), r.get("off_high")
+        if up and m1 is not None and m1 <= -15:
+            why.append(f"rebound after a {m1:.0f}% month")
+        elif not up and m1 is not None and m1 >= 20:
+            why.append(f"giving back part of a +{m1:.0f}% month")
+        elif up and hi is not None and hi >= -1:
+            why.append("at a 52-week high")
+        b = ins.get(r["symbol"])
+        if b and up:
+            why.append(f"insider bought {fmt_usd(b['value'])} on {b['date']}")
+        if not why:
+            why.append("no clear driver in our news or data yet")
+        r["why"] = why[:3]
+        n += 1
+    return n
+
+
 # ---------------- headline matching ----------------
 def _keys(sym, name):
     """(regex, flags): ticker must match case-sensitively; company word case-insensitively."""
@@ -172,10 +256,11 @@ def facts(mkt, scr, buys, clusters, cg_new, cg_log, crypto, headlines):
         for x in (scr.get(key) or [])[:4]:
             n = x.get("news")
             h = n["title"] if n else headline_for(x["symbol"], x["name"], headlines)
-            vol = f", {x['rel_vol']}x normal volume" if (x.get("rel_vol") or 0) >= 2 else ""
+            vol = f", {x['rel_vol']}x normal volume" if (x.get("rel_vol") or 0) >= 2 and not x.get("why") else ""
+            why = f" - why: {'; '.join(x['why'])}" if x.get("why") else ""
             detail = f' - news: "{h}"' + (f" ({n['summary']})" if n and n.get("summary") else "") if h \
-                else " - no recent company news (likely moving with the market/sector)"
-            F.append(f"{label}: {x['symbol']} ({x['name']}) {fmt_pct(x['d1'])}{vol}{detail}")
+                else ("" if why else " - no recent company news (likely moving with the market/sector)")
+            F.append(f"{label}: {x['symbol']} ({x['name']}) {fmt_pct(x['d1'])}{vol}{why}{detail}")
     for x in (scr.get("unusual_volume") or [])[:3]:
         if x["rel_vol"] >= 3:
             F.append(f"Unusual volume: {x['symbol']} at {x['rel_vol']}x average, {fmt_pct(x['d1'])} today.")

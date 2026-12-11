@@ -68,6 +68,7 @@ def main():
     known = [x["symbol"] for x in scr.get("all", [])] + [r["symbol"] for r in (fd or {}).get("all", [])]
     cal = step("calendars (earnings, dividends, economy)", lambda: calendar_data.calendars(known), {})
     curve = step("Treasury yield curve", calendar_data.yield_curve, {})
+    step("why movers moved (rules, no AI)", lambda: signals.explain_movers(scr, mkt, cal, buys, f"{now_et:%Y-%m-%d}"), 0)
     # The brief follows the clock (ET): 6 PM-6 AM before a trading day = overnight sum-up (Asia, Europe, futures, overseas news);
     # 6:00-9:30 AM weekdays = pre-market (futures, pre-market movers, today's calendar); otherwise the normal brief.
     # The evening daily wrap always stays a daily wrap.

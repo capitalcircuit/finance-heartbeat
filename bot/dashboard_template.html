@@ -354,6 +354,9 @@
   .sbar{position:relative;height:6px;background:var(--bg);border-radius:3px} .sbar::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--line2)}
   .sbar i{position:absolute;top:0;bottom:0;border-radius:3px} .sbar i.pos{left:50%;background:var(--up)} .sbar i.neg{right:50%;background:var(--down)}
   .mrow{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:12.5px;color:var(--text);text-decoration:none;border-bottom:1px solid var(--hover)}
+  .mwhy{font-size:11.5px;color:var(--muted);padding:0 0 6px 54px;margin-top:-2px;border-bottom:1px solid var(--hover);line-height:1.35}
+  .mwhy::before{content:"Why: ";color:var(--text);font-weight:600}
+  .mrow:has(+ .mwhy){border-bottom:0}
   .mrow b{min-width:46px} .mrow .mn{flex:1;min-width:0;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .mrow>span:last-child{font-variant-numeric:tabular-nums;font-weight:600} .mrow:hover b{color:var(--accent)}
   .chips2{display:flex;flex-direction:column;gap:6px}
@@ -1096,7 +1099,7 @@ $("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).
   const st = (n, r, dp = 2, sfx = "") => r ? `<div><span>${n}</span><b data-lp="${esc(r.symbol)}" data-f="num">${num(r.last)}${sfx}</b><span data-lc="${esc(r.symbol)}" data-f="plain">${sgn(r.d1)}</span></div>` : "";
   const secs = (SS.sectors || []).slice().sort((a, b) => b.d1 - a.d1), mx = Math.max(0.5, ...secs.map(x => Math.abs(x.d1)));
   const secRow = x => `<a class="srow" href="#sector/${encodeURIComponent(x.sector)}"><span class="sn">${esc(x.sector)}</span><span class="sbar"><i class="${x.d1 >= 0 ? "pos" : "neg"}" style="width:${(Math.abs(x.d1) / mx * 50).toFixed(1)}%"></i></span><span class="${x.d1 >= 0 ? "up" : "down"} sv">${sgn(x.d1)}</span></a>`;
-  const mover = r => `<a class="mrow" href="#s/${encodeURIComponent(r.symbol)}"><b>${esc(r.symbol)}</b><span class="mn">${esc(r.name || "")}</span>${r.rel_vol >= 2 ? `<span class="badge">${r.rel_vol.toFixed(1)}× vol</span>` : ""}<span class="${r.d1 >= 0 ? "up" : "down"}">${sgn(r.d1)}</span></a>`;
+  const mover = r => `<a class="mrow" href="#s/${encodeURIComponent(r.symbol)}"><b>${esc(r.symbol)}</b><span class="mn">${esc(r.name || "")}</span>${r.rel_vol >= 2 ? `<span class="badge">${r.rel_vol.toFixed(1)}× vol</span>` : ""}<span class="${r.d1 >= 0 ? "up" : "down"}">${sgn(r.d1)}</span></a>${r.why ? `<div class="mwhy" title="Reasons are built by code from today's data (prices, oil, sectors, volume, earnings calendar, insider filings, headlines). Not AI.">${esc(r.why.join(" · "))}</div>` : ""}`;
   const cut = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10), cg = {};
   for (const t of D.congress || []) if (t.type === "BUY" && t.ticker && t.date >= cut) (cg[t.ticker] ||= new Set()).add(t.politician);
   const smart = [...Object.entries(cg).filter(([, v]) => v.size >= 2).sort((a, b) => b[1].size - a[1].size).slice(0, 4).map(([t, v]) => `<a class="chip2" href="#s/${encodeURIComponent(t)}"><b>${esc(t)}</b> ${v.size} members of Congress bought</a>`),
@@ -1119,7 +1122,7 @@ $("heat").innerHTML = (S.sectors || []).map(s => {
 }).join("") || `<div class="empty">No sector data.</div>`;
 
 const scCols = [
-  {k: "symbol", t: "Company", f: r => `${sym(r.symbol)}<div class="nm"${r.news ? ` title="${esc(r.news.title)}"` : ""}>${esc(r.name)}</div>`},
+  {k: "symbol", t: "Company", f: r => `${sym(r.symbol)}<div class="nm"${r.news ? ` title="${esc(r.news.title)}"` : ""}>${esc(r.name)}</div>${r.why ? `<div class="why" style="min-width:250px;max-width:330px">Why: ${esc(r.why.slice(0, 2).join(" · "))}</div>` : ""}`},
   {k: "sector", t: "Sector", f: r => `<span class="sub sec-c">${esc(r.sector)}</span>`},
   {k: "price", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.symbol)}" data-f="num">${num(r.price)}</span>`},
   {k: "d1", t: "1D", r: 1, f: r => `<span data-lc="${esc(r.symbol)}">${pct(r.d1)}</span>`},

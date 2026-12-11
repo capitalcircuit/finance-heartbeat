@@ -322,3 +322,10 @@ claude                            # then say: "continue from CLAUDE.md"
   copy kept on failure). New fields: `ms` (Morningstar Overall Rating; Yahoo only has it for mutual funds, ETFs are empty
   there), `r5`/`r3` (5Y/3Y average yearly return), `family`. Morningstar ratings are Morningstar's licensed data: fine for a
   free research site via Yahoo, but before charging money, license it (Morningstar) or drop the column (see Next steps 5).
+- 2026-12-11: **"Why it moved" reasons for the top 8 gainers/losers, by rules (no AI)** (owner: brief/Leaders need reasoning,
+  fact-checked, not AI-written). `signals.explain_movers()` sets row["why"] (max 3) from this run's data only: earnings
+  before the open today (Nasdaq calendar), a headline that NAMES the company (typed as earnings/analyst/deal/regulatory, else
+  quoted), oil >= 2% for airlines/cruise lines (opposite) and Energy (same), 10Y >= 8 bp for Real Estate/Utilities, Bitcoin for
+  crypto stocks, peers in the same group (`_GROUPS` name patterns, else sector) moving the same way >= 3%, sector >= 1%,
+  >= 2x volume, rebound/give-back/52w high, insider buy. Shown under Leaders/Laggards ("Why:") and in Market Movers; also in
+  the facts ("- why: ..."), so the AI brief and the facts summary carry the same reasons.
