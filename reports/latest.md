@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:26 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:30 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,43 +24,45 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,062.36 | +0.22% | -3.22% | -7.31% |
-| Nasdaq | 23,449.91 | +0.50% | -3.05% | -7.92% |
-| Dow | 49,238.60 | +0.18% | -3.00% | -6.19% |
-| Russell 2000 | 2,646.88 | -0.23% | -4.55% | -7.01% |
-| VIX | 25.44 | -3.01% | +17.40% | +45.45% |
-| 10Y Yield | 4.87 | -1.30% | -3.13% | -2.66% |
-| Dollar Index | 105.41 | -0.25% | +0.49% | +2.43% |
-| Gold | 3,708.50 | -1.00% | -1.98% | -7.30% |
-| Oil (WTI) | 76.08 | -7.12% | -8.50% | -12.08% |
-| Bitcoin | 46,185.00 | -2.81% | -0.62% | -37.64% |
+| S&P 500 | 7,067.65 | +0.30% | -3.14% | -7.24% |
+| Nasdaq | 23,463.85 | +0.56% | -2.99% | -7.86% |
+| Dow | 49,275.51 | +0.26% | -2.93% | -6.12% |
+| Russell 2000 | 2,649.19 | -0.14% | -4.46% | -6.92% |
+| VIX | 25.40 | -3.16% | +17.21% | +45.23% |
+| 10Y Yield | 4.87 | -1.26% | -3.09% | -2.62% |
+| Dollar Index | 105.44 | -0.22% | +0.51% | +2.45% |
+| Gold | 3,708.00 | -1.01% | -1.99% | -7.31% |
+| Oil (WTI) | 76.24 | -6.92% | -8.31% | -11.89% |
+| Bitcoin | 46,134.00 | -3.01% | -0.44% | -37.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 152.86 | -5.06% | -5.82% | -8.31% |
-| AVGO | 337.04 | +4.46% | +6.26% | -2.37% |
-| META | 674.00 | +3.80% | +7.72% | +7.19% |
-| GOOGL | 265.54 | -2.37% | -6.96% | -9.51% |
-| PLTR | 177.18 | -2.04% | -0.42% | +2.77% |
-| AMZN | 253.15 | +1.30% | -0.54% | -4.89% |
-| JPM | 305.95 | +0.92% | -3.74% | -10.90% |
-| AAPL | 339.15 | -0.67% | -1.94% | -4.63% |
-| MSFT | 439.44 | -0.49% | -2.35% | -15.67% |
-| TSLA | 346.73 | -0.33% | -15.57% | -11.29% |
-| NVDA | 125.21 | -0.29% | -9.80% | -27.93% |
-| BRK-B | 562.27 | -0.23% | -3.38% | -4.41% |
+| XOM | 152.56 | -5.25% | -6.00% | -8.49% |
+| AVGO | 336.55 | +4.30% | +6.11% | -2.51% |
+| META | 675.39 | +4.01% | +7.94% | +7.41% |
+| GOOGL | 265.50 | -2.38% | -6.97% | -9.52% |
+| PLTR | 177.44 | -1.90% | -0.27% | +2.92% |
+| AMZN | 253.80 | +1.56% | -0.28% | -4.65% |
+| JPM | 306.26 | +1.02% | -3.65% | -10.81% |
+| AAPL | 339.05 | -0.70% | -1.97% | -4.66% |
+| MSFT | 439.24 | -0.53% | -2.39% | -15.71% |
+| NVDA | 125.05 | -0.42% | -9.92% | -28.02% |
+| BRK-B | 562.62 | -0.17% | -3.32% | -4.36% |
+| TSLA | 347.31 | -0.16% | -15.42% | -11.14% |
 
-**Top gainers:** ULCC +13.98% · ALK +12.56% · ALGT +10.96% · VSEC +9.11% · UAL +9.19% · LUV +8.76% · AAL +8.33% · CPA +7.59%
-**Top losers:** GME -10.52% · SSL -9.67% · PL -9.12% · FIZZ -9.06% · PTEN -8.09% · APA -7.85% · CRGY -7.89% · DELL -7.85%
-**Most active:** AES +0.00% · NVDA -0.31% · SNDK +0.63% · IREN -7.28% · SPCX +0.87% · NIO +3.02% · ANT +2.80% · CIFR -3.05%
+**Top gainers:** ULCC +15.03% · ALK +13.83% · ALGT +13.01% · VSEC +9.65% · UAL +10.19% · LUV +9.29% · AAL +9.35% · LTM +8.94%
+**Top losers:** GME -10.34% · SSL -9.84% · FIZZ -9.95% · PL -9.10% · PTEN -8.38% · CRGY -8.53% · DELL -8.05% · APA -8.28%
+**Most active:** NVDA -0.41% · AES +0.00% · SNDK +0.73% · IREN -7.58% · SPCX +0.92% · ANT +3.14% · NIO +4.03% · CIFR -3.79%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Regeneron, Moderna, Merck among winners of EU drug recommendations this month](https://seekingalpha.com/news/4681674-regeneron-moderna-among-winners-eu-drug-recommendations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BTIG sees more downside for S&P 500 as complacency returns](https://seekingalpha.com/news/4681672-btig-sees-more-downside-for-sp-500-as-complacency-returns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Eurozone AlphaDEX® ETF declares $0.3592 dividend](https://seekingalpha.com/news/4681681-first-trust-eurozone-alphadex-etf-declares-0_3592-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Europe AlphaDEX Fund ETF declares $0.3398 dividend](https://seekingalpha.com/news/4681680-first-trust-europe-alphadex-fund-etf-declares-0_3398-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Enhanced Equity Income Fund declares $0.425 dividend](https://seekingalpha.com/news/4681678-first-trust-enhanced-equity-income-fund-declares-0_425-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Emerging Markets Sm Cap AlphaDEX Fund ETF declares $0.3413 dividend](https://seekingalpha.com/news/4681677-first-trust-emerging-markets-sm-cap-alphadex-fund-etf-declares-0_3413-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
