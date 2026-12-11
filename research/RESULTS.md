@@ -144,3 +144,28 @@ Reading: on the INDEX, short-term dips really did bounce: days held after RSI(2)
 halves (2009-17 and 2018-26). It is the one RSI effect here that survives an unbiased test. But it's only in the market 12% of
 the time, so as a strategy it earned far less than simply holding. The trend filter cut the worst drop (-21% vs -34%) at the
 cost of ~5 points a year. Nothing beat buy and hold on total return.
+
+## Market dip check + trend line on SPY, 1993-2026: `backtest_market_dip.py`
+SPY adjusted for dividends, 1993-01 .. 2026-12 (no survivorship bias). Dip = first day RSI(2) closes under 10; bought at the
+next close.
+
+| After an S&P 500 dip (RSI(2) < 10) | Cases | 1 day | 1 week | 2 weeks | 1 month (21d) | % up after 1 month |
+|---|---|---|---|---|---|---|
+| Any day (baseline) | 8,327 days | +0.05% | +0.23% | +0.45% | +0.95% | 65% |
+| Dip in an uptrend (above 200-day avg) | 297 | +0.14% | +0.57% | +0.88% | +1.46% | 71% |
+| Dip in a downtrend (below 200-day avg) | 166 | -0.00% | +0.38% | +0.78% | +0.95% | 58% |
+
+Uptrend dip, 1 week, by period: 1993-2008 +0.67% (baseline +0.15%), 2009-2017 +0.44% (+0.31%), 2018-2026 +0.53% (+0.28%).
+t (monthly clusters): 1 week 3.1, 2 weeks 2.9, 1 month 2.4. Worst 10% after 1 week: -1.98% or worse.
+Classic exit (sell at the first close above the 5-day average): 297 trades, avg +0.48%, won 72%, held 2.6 days on average,
+worst -9.9%; the same in every period (+0.56% / +0.41% / +0.44%, won 70-73%).
+Downtrend dips: inconsistent (1993-2008 +0.16% after a month, 58% up), so no claim.
+
+Trend line, every day 1993-2026:
+| S&P 500 is... | Share of days | Average return per year | Swings (yearly volatility) | Next month avg | Worst 10% of months |
+|---|---|---|---|---|---|
+| Above its 200-day average | 77% | +12.0% | 14% | +1.02% (67% up) | -3.7% |
+| Below its 200-day average | 23% | +14.1% | 30% | +0.71% (58% up) | -8.2% |
+Reading: below the 200-day line, returns were NOT reliably lower (lower in 1993-2008, higher since 2009, when sharp V-shaped
+rebounds happened below the line), but the market swung about twice as much and the bad months were twice as bad. It is a
+risk gauge, not a sell signal.

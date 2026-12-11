@@ -360,3 +360,7 @@ claude                            # then say: "continue from CLAUDE.md"
   static files (it was storing every ?t= poll forever). 503s come from /api/quote and /api/coins when Yahoo/CoinGecko fail.
   AdSense: not now (data licensing for commercial use, little real traffic, owner's own tabs = invalid-traffic risk, no
   privacy/about/contact pages, only / + /stock/* pages are indexable).
+- 2026-12-11: Market dip / trend research on SPY since 1993 (`research/backtest_market_dip.py`): RSI(2) < 10 in an uptrend ->
+  next week +0.57% vs +0.23% typical (t 3.1), holds in 1993-2008, 2009-17, 2018-26; classic exit +0.48% per trade, 72% wins,
+  2.6 days. Below the 200-day line: similar average return but ~2x the swings and bad months twice as bad (risk gauge only).
+  Not on the site yet (offered to the owner).
