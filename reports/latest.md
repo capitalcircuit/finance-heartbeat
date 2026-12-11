@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 03:16 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 3:25 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,54 +24,48 @@ BTC traded at $46,654.00, down 1.90 % 24 h, while ETH was $1,442.09, down 2.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,068.83 | +0.32% | -3.13% | -7.23% |
-| Nasdaq | 23,549.49 | +0.92% | -2.63% | -7.53% |
-| Dow | 49,078.44 | -0.14% | -3.31% | -6.49% |
-| Russell 2000 | 2,652.20 | -0.03% | -4.35% | -6.82% |
-| VIX | 23.53 | -10.29% | +8.58% | +34.53% |
+| S&P 500 | 7,069.00 | +0.32% | -3.13% | -7.22% |
+| Nasdaq | 23,553.02 | +0.94% | -2.62% | -7.51% |
+| Dow | 49,071.69 | -0.16% | -3.33% | -6.51% |
+| Russell 2000 | 2,647.96 | -0.19% | -4.51% | -6.97% |
+| VIX | 23.87 | -9.00% | +10.15% | +36.48% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.51 | -0.15% | +0.58% | +2.52% |
-| Gold | 3,740.90 | -0.13% | -1.12% | -6.49% |
-| Oil (WTI) | 76.97 | -6.03% | -7.43% | -11.05% |
-| Bitcoin | 46,518.00 | -2.07% | +0.19% | -37.14% |
+| Dollar Index | 105.50 | -0.16% | +0.57% | +2.52% |
+| Gold | 3,741.70 | -0.11% | -1.10% | -6.47% |
+| Oil (WTI) | 76.90 | -6.12% | -7.52% | -11.13% |
+| Bitcoin | 46,523.00 | -1.95% | +0.17% | -37.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 347.20 | +7.61% | +9.46% | +0.57% |
-| META | 681.32 | +4.92% | +8.89% | +8.36% |
-| NVDA | 127.93 | +1.88% | -7.84% | -26.36% |
-| GOOGL | 267.86 | -1.52% | -6.14% | -8.72% |
-| AMZN | 252.17 | +0.91% | -0.92% | -5.26% |
-| PLTR | 179.70 | -0.65% | +1.00% | +4.23% |
-| TSLA | 349.73 | +0.53% | -14.84% | -10.52% |
-| AAPL | 339.61 | -0.53% | -1.81% | -4.50% |
-| BRK-B | 561.38 | -0.39% | -3.53% | -4.57% |
-| JPM | 302.64 | -0.18% | -4.78% | -11.87% |
-| MSFT | 441.09 | -0.12% | -1.98% | -15.36% |
+| AVGO | 346.71 | +7.46% | +9.31% | +0.43% |
+| META | 682.25 | +5.07% | +9.04% | +8.51% |
+| XOM | 153.09 | -4.92% | -5.67% | -8.17% |
+| NVDA | 127.94 | +1.89% | -7.83% | -26.36% |
+| GOOGL | 268.26 | -1.37% | -6.00% | -8.58% |
+| AMZN | 252.24 | +0.94% | -0.90% | -5.23% |
+| AAPL | 339.62 | -0.53% | -1.81% | -4.50% |
+| BRK-B | 561.07 | -0.44% | -3.59% | -4.62% |
+| TSLA | 349.29 | +0.41% | -14.94% | -10.63% |
+| PLTR | 180.21 | -0.36% | +1.29% | +4.53% |
+| JPM | 302.75 | -0.14% | -4.75% | -11.83% |
+| MSFT | 441.24 | -0.08% | -1.95% | -15.33% |
 
-**Top gainers:** TRLN +16.12% · ULCC +15.16% · AGLT +13.14% · MMYT +12.41% · SEZL +10.15% · ALK +10.07% · ALGT +9.80% · IQMX +9.94%
-**Top losers:** GME -15.81% · FIZZ -11.29% · IREN -10.30% · PTEN -9.64% · DELL -9.51% · SSL -9.50% · HP -9.20% · PENG -9.05%
-**Most active:** NVDA +1.88% · HBAN -5.87% · SPCX +1.06% · SNDK +0.16% · AES +0.00% · AAL +8.71% · IREN -10.30% · ANT +3.57%
+**Top gainers:** ULCC +16.02% · TRLN +15.06% · MMYT +12.70% · AGLT +12.54% · ALK +10.52% · ALGT +9.92% · SEZL +9.64% · IQMX +9.71%
+**Top losers:** GME -16.29% · IREN -10.81% · FIZZ -10.60% · SSL -9.92% · DELL -9.65% · PTEN -9.69% · CIFR -9.68% · WULF -9.62%
+**Most active:** NVDA +1.89% · HBAN -6.49% · SPCX +1.09% · SNDK +0.18% · AAL +8.84% · AES +0.00% · IREN -10.81% · ANT +3.48%
 
-## 🟢 Insider Buys (2 new, 7 filings checked)
+## 🟢 Insider Buys (1 new, 10 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [UEC](https://www.sec.gov/Archives/edgar/data/1619749/000143774926039488/0001437749-26-039488-index.htm) | Melbye Scott | EXECUTIVE VICE PRESIDENT | $75.25K | 7.4 | +1.2% | 2026-12-11 |
-| [TG](https://www.sec.gov/Archives/edgar/data/1094960/000162828026078596/0001628280-26-078596-index.htm) | Pratt Gregory A | Director | $108.80K | 3.5 | +17.8% | 2026-12-07 |
+| [AVD](https://www.sec.gov/Archives/edgar/data/2136376/000119312526494344/0001193125-26-494344-index.htm) | Mcdougal Rubin J | Director | $51.12K | 4.7 | +225.9% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
-## 🔥 Cluster Buys (2+ insiders, recent)
-- **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
-
 ## 📰 Headlines
-- [Caleres advances 11%, rebounding from a recent slide](https://seekingalpha.com/news/4681819-caleres-advances-11-rebounding-from-a-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rivian climbs 7% as auto peers advance](https://seekingalpha.com/news/4681801-rivian-climbs-7-as-auto-peers-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Groupon rises 10% amid gains among online marketplace peers](https://seekingalpha.com/news/4681824-groupon-rises-10-amid-gains-among-online-marketplace-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [HighPeak Energy drops 12% amid broad energy-sector slide](https://seekingalpha.com/news/4681827-highpeak-energy-drops-12-percent-amid-broad-energy-sector-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Orchestra BioMed Holdings climbs 13%, rebounding from recent weakness](https://seekingalpha.com/news/4681817-orchestra-biomed-holdings-climbs-13-rebounding-from-recent-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bitdeer Technologies Group sheds 11% amid soft crypto trading](https://seekingalpha.com/news/4681822-bitdeer-technologies-group-sheds-11-amid-soft-crypto-trading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Quanex signals Q1 2027 revenue flat to down 2% as it expects ~100 bps adjusted EBITDA margin pressure](https://seekingalpha.com/news/4681834-quanex-signals-q1-2027-revenue-flat-to-down-2-percent-as-it-expects-100-bps-adjusted-ebitda?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MakeMyTrip advances 11% as travel peers also gain](https://seekingalpha.com/news/4681816-makemytrip-advances-11-percent-as-travel-peers-also-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Icahn Enterprises extends gains with another 12% rise](https://seekingalpha.com/news/4681820-icahn-enterprises-extends-gains-with-another-12-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
