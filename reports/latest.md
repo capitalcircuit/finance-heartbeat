@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 03:36 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 04:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -26,14 +26,14 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,046.57 | -2.91% | -4.85% | -7.52% |
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
-| Dow | 49,148.60 | -3.13% | -3.93% | -6.36% |
+| Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 27.70 | +5.60% | +27.83% | +58.38% |
+| VIX | 27.14 | +3.47% | +25.24% | +55.17% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.15 | -0.49% | +0.24% | +2.18% |
-| Gold | 3,733.00 | -0.34% | -1.33% | -6.69% |
-| Oil (WTI) | 77.75 | -5.08% | -6.49% | -10.15% |
-| Bitcoin | 46,701.00 | -3.11% | +0.83% | -36.74% |
+| Dollar Index | 105.11 | -0.53% | +0.20% | +2.13% |
+| Gold | 3,751.10 | +0.14% | -0.85% | -6.23% |
+| Oil (WTI) | 77.92 | -4.87% | -6.29% | -9.95% |
+| Bitcoin | 46,531.00 | -2.32% | +0.34% | -37.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -41,7 +41,6 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | NVDA | 125.57 | -5.46% | -16.60% | -27.72% |
 | PLTR | 180.87 | -4.00% | -0.50% | +4.91% |
 | GOOGL | 271.98 | -3.74% | -6.76% | -7.32% |
-| MSFT | 441.60 | -3.56% | -5.46% | -15.26% |
 | AAPL | 341.43 | -3.08% | -1.56% | -3.99% |
 | JPM | 303.18 | -3.04% | -5.52% | -11.71% |
 | AMZN | 249.89 | -2.97% | -3.44% | -6.12% |
@@ -59,14 +58,15 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Temasek and Universal Music Group target Chinese music catalogues through $800M venture](https://seekingalpha.com/news/4681480-temasek-and-universal-music-group-target-chinese-music-catalogues-through-800m-venture?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Texas grid delays 18 AI projects, clears most](https://seekingalpha.com/news/4681487-texas-grid-delays-18-ai-projects-clears-most?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtract One Technologies GAAP EPS of -C$0.005, revenue of C$8.24M](https://seekingalpha.com/news/4681497-xtract-one-technologies-gaap-eps-of-c0005-revenue-of-c824m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI resolves errors affecting ChatGPT web and Codex](https://seekingalpha.com/news/4681483-openai-resolves-errors-affecting-chatgpt-web-and-codex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FT Vest GOOG & Target Income ETF declares $0.3026 dividend](https://seekingalpha.com/news/4681496-ft-vest-goog--target-income-etf-declares-03026-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sompo Holdings names CFO Katsuyuki Tajiri to succeed Mikio Okumura as Group CEO](https://seekingalpha.com/news/4681484-sompo-holdings-names-cfo-katsuyuki-tajiri-to-succeed-mikio-okumura-as-group-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Global Asset Management enters definitive agreements for 25-site distributed energy portfolio](https://seekingalpha.com/news/4681475-global-asset-management-enters-definitive-agreements-for-25-site-distributed-energy-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Forward-deployed engineers: The six-figure AI job companies can’t fill](https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html)
+- [Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns](https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories)
+- [Europe's STOXX slides nearly 2% as AI funding worries hit equities](https://seekingalpha.com/news/4681065-europe-markets-under-pressure-as-ai-funding-worries-hit-equities?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stock futures drop as inflation worries resurface](https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI startup Instinct expands beyond WhatsApp as restrictions loom](https://seekingalpha.com/news/4681498-ai-startup-instinct-expands-beyond-whatsapp-as-restrictions-loom?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Lunt U.S. Factor Rotation ETF declares $0.0979 dividend](https://seekingalpha.com/news/4681531-first-trust-lunt-us-factor-rotation-etf-declares-00979-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FT Vest Dow Jones Internet & Target Income ETF declares $0.1371 dividend](https://seekingalpha.com/news/4681530-ft-vest-dow-jones-internet--target-income-etf-declares-01371-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FT Cboe Vest S&P 500® Dividend Aristocrats Target Income ETF® declares $0.3705 dividend](https://seekingalpha.com/news/4681529-ft-cboe-vest-sp-500-dividend-aristocrats-target-income-etf-declares-03705-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Biggest stock movers Friday: SFIX, PL, and more](https://seekingalpha.com/news/4681503-biggest-stock-movers-friday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
