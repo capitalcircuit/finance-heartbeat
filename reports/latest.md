@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 4:36 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 4:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Fri 4:05 PM ET)_
+_(written Fri 4:25 PM ET)_
 
 **Bottom line**
-The S&P 500 closed at 7,066.10, up 0.28 % with 240 of 501 stocks advancing—48 % breadth. Oil (WTI) slipped 5.90 %, sparking a 0.93 % rise in Consumer Discretionary and a 10.81 % jump in United Airlines.
+The S&P 500 finished at 7,066.17, up 0.28 % with 242 of 502 stocks advancing—48 % breadth—while oil slipped 5.93 % to 77.05, lifting Consumer Discretionary 0.92 % and United Airlines 10.81 %.
 
 **Market**
-The 10‑year Treasury yield eased to 4.88 %, while VIX 23.43 gave a fear gauge that helped the 48 % breadth. Consumer Discretionary led the day with +0.93 %, Energy lagged at –4.70 %. Nasdaq climbed 1.09 % to 23,587.96, Russell 2000 edged –0.18 % to 2,648.24, and Gold moved –0.09 % to 3,742.30. Thematic ETFs gained 0.66 %, Core Index 0.12 %, Bonds & Cash 0.11 %, Mutual Funds 0.00 %, Sectors –0.11 %, Gold & Commodities –0.67 %, Crypto ETFs –1.78 %. Airline stocks UAL (+10.81 %) and LUV (+6.85 %) jumped as oil fell, while chip stocks AVGO (+8.72 %) and MU (+6.62 %) rose on a sector rebound.
+The 10‑year Treasury yield eased to 4.88 %, and VIX 23.42 steadied the 48 % breadth. Nasdaq rose 1.09 % to 23,587.96, Russell 2000 fell 0.26 % to 2,646.16, and Gold edged 0.07 % to 3,748.30. Thematic ETFs gained 0.65 %, Core Index 0.13 %, Bonds & Cash 0.11 %, Mutual Funds 0.00 %, Sectors –0.11 %, Gold & Commodities –0.68 %, Crypto ETFs –1.80 %. Airline shares UAL (10.81 %) and LUV (6.84 %) jumped as oil fell, while chip stocks AVGO (8.72 %) and MU (6.62 %) rose on a sector rebound.
 
 **Smart money**
-Insider buying produced a high‑score signal: GAME (GameSquare Holdings, Inc.) – Porter Stuart D bought $516.80 K at $1.60 on 2026‑12‑09, +215.4 % stake, score 5.7/12. Congress added three members to MSFT, reinforcing tech‑heavy momentum. The 5.93x volume on HBAN at –6.65 % is a notable outlier that may influence the sector.
+Congress added three members to MSFT, reinforcing tech‑heavy momentum. The 5.98x volume on HBAN at –6.65 % is a notable outlier that may influence the sector.
 
 **Crypto**
-BTC traded at $46,442.00, down 1.86 % 24 h, while ETH was $1,434.96, down 1.93 % 24 h. Crypto Fear & Greed stood at 5 (Extreme Fear), BTC dominance 54.0 %. Standout movers included BTW (+80.43 %) and LTC (+7.23 %) in the top‑100 gainer list.
+BTC traded at $46,697.00, down 1.15 % 24 h, while ETH was $1,442.80, down 1.15 % 24 h. Crypto Fear & Greed stood at 5 (Extreme Fear), BTC dominance 54.1 %. Standout movers included BTW (+83.76 %) and PEARL (+9.15 %) in the top‑100 gainer list.
 
 **Watch next**
-1. Whether VIX 23.43 holds above 23.40 as a support for the S&P 500.  
-2. Whether oil (WTI) rebounds above 77.08 to lift airline shares.  
-3. Whether Consumer Discretionary stays above 0.93 % to sustain the mixed regime.
+1. Whether VIX 23.42 holds above 23.40 as a support for the S&P 500.  
+2.
+3. Whether Consumer Discretionary stays above 0.92 % to sustain the mixed regime.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ BTC traded at $46,442.00, down 1.86 % 24 h, while ETH was $1,434.96, down 1.
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
 | VIX | 23.25 | -11.36% | +7.29% | +32.93% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.48 | -0.18% | +0.55% | +2.50% |
-| Gold | 3,748.90 | +0.08% | -0.91% | -6.29% |
+| Dollar Index | 105.49 | -0.17% | +0.56% | +2.51% |
+| Gold | 3,753.00 | +0.19% | -0.80% | -6.19% |
 | Oil (WTI) | 76.97 | -6.03% | -7.43% | -11.05% |
-| Bitcoin | 46,751.00 | -1.53% | +0.72% | -36.81% |
+| Bitcoin | 46,632.00 | -1.43% | +0.57% | -36.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,32 +48,34 @@ BTC traded at $46,442.00, down 1.86 % 24 h, while ETH was $1,434.96, down 1.
 | PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.94% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.89% |
-| TSLA | 349.17 | +0.37% | -14.97% | -12.15% |
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
-**Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · AAL +9.31% · SNDK +0.18% · IREN -12.23% · INTC +2.57%
+**Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · IREN -12.23%
 
-## 🟢 Insider Buys (1 new, 52 filings checked)
+## 🟢 Insider Buys (2 new, 83 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000051/0002119764-26-000051-index.htm) | Elsztain Alejandro Gustavo | Director | $52.40K | 3.7 | +2.6% | 2026-12-11 |
+| [GAIIX](https://www.sec.gov/Archives/edgar/data/2026098/000090019926000003/0000900199-26-000003-index.htm) | Gladstone David & Gladstone Companies, Inc. | 10% Owner, Chairman, Chief Executive Officer | $413.52K | 4.6 |  | 2026-12-09 |
+| [GROV](https://www.sec.gov/Archives/edgar/data/1841761/000184176126000133/0001841761-26-000133-index.htm) | Karp Jason H. | Director | $54.07K | 3.7 | +15.3% | 2026-12-10 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔴 Large Insider Sells
-- [SARO](https://www.sec.gov/Archives/edgar/data/2035691/000149315226056429/0001493152-26-056429-index.htm) Carlyle Group Inc. & Carlyle Holdings I Gp Inc. & Carlyle Holdings I Gp Sub L.L. (10% Owner): $452.45M @ $28.54
-- [BV](https://www.sec.gov/Archives/edgar/data/1743848/000114036126047840/0001140361-26-047840-index.htm) Kkr Brightview Aggregator L.P. & Kkr Brightview Aggregator Gp Llc & Kkr North Am (10% Owner): $194.44M @ $9.03
-- [AMRX](https://www.sec.gov/Archives/edgar/data/1738701/000162828026078654/0001628280-26-078654-index.htm) Patel Chirag K. (Director, President & Co-CEO): $35.90M @ $22.28
+- [BV](https://www.sec.gov/Archives/edgar/data/1932162/000114036126047843/0001140361-26-047843-index.htm) Kkr Group Partnership L.P. & Kkr Group Holdings Corp. & Kkr Group Co. Inc. & Kkr (10% Owner): $194.44M @ $9.03
+- [AMRX](https://www.sec.gov/Archives/edgar/data/1737428/000162828026078657/0001628280-26-078657-index.htm) Patel Chintu (Co-CEO, Director): $30.94M @ $22.28
 
 ## 📰 Headlines
-- [Blackstone senior floating rate declares $0.084 dividend](https://seekingalpha.com/news/4681884-blackstone-senior-floating-rate-declares-0_084-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Blackstone Senior Floating Rate Term Fund declares $0.075 dividend](https://seekingalpha.com/news/4681882-blackstone-senior-floating-rate-term-fund-declares-0_075-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Blackstone Long-Short Credit Income Fund declares $0.081 dividend](https://seekingalpha.com/news/4681880-blackstone-long-short-credit-income-fund-declares-0_081-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’](https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories)
-- [Kaixin to acquire 83.17% of Shizong County Yida Natural Gas](https://seekingalpha.com/news/4681856-kaixin-to-acquire-8317-of-shizong-county-yida-natural-gas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘A curious case SOX bullishness’ and Q4 options expiry could reverse stocks to the upside, says SA Analyst](https://seekingalpha.com/news/4681876-a-curious-case-sox-bullishness-and-q4-options-expiry-could-reverse-stocks-to-the-upside-says-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada](https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html)
+- [Hoyne Bancorp announces share repurchase program of up to 801,596 shares](https://seekingalpha.com/news/4681890-hoyne-bancorp-announces-repurchases-of-up-to-801596-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The 10-year Treasury yield is falling fast in December as investors flip between relief and fear](https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories)
+- [RadNet discloses three cybersecurity incidents in October, November, and December 2026](https://seekingalpha.com/news/4681887-radnet-discloses-three-cybersecurity-incidents-in-october-november-and-december-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kewaunee Scientific CFO Donald Gardner resigns](https://seekingalpha.com/news/4681881-kewaunee-scientific-cfo-donald-gardner-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Franklin Financial Services announces share buyback](https://seekingalpha.com/news/4681888-franklin-financial-services-announces-share-buyback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Apollo, CVC explore bids for part of Melrose Industries - FT](https://seekingalpha.com/news/4681873-apollo-cvc-explore-bids-for-part-of-melrose-industries---ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NYSE Regulation accepts Calidi Biotherapeutics' compliance plan; shares drop](https://seekingalpha.com/news/4681879-nyse-regulation-accepts-calidi-biotherapeutics-compliance-plan-shares-drop?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MCAP declares $0.10 dividend](https://seekingalpha.com/news/4681886-mcap-declares-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
