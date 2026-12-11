@@ -329,3 +329,11 @@ claude                            # then say: "continue from CLAUDE.md"
   crypto stocks, peers in the same group (`_GROUPS` name patterns, else sector) moving the same way >= 3%, sector >= 1%,
   >= 2x volume, rebound/give-back/52w high, insider buy. Shown under Leaders/Laggards ("Why:") and in Market Movers; also in
   the facts ("- why: ..."), so the AI brief and the facts summary carry the same reasons.
+- 2026-12-11: **Signals: backtested, never empty** (owner: "No signals for GE... find a way to predict the next 30 days,
+  backtest"). Research in `research/` (see RESULTS.md): 12 price factors, 10 chart setups and SEC insider buying (Form 4 bulk
+  data 2012-2026) have NO reliable 30-day edge on S&P 500 stocks (out-of-sample 2019-2026). Oversold, 10 years: deep sell-offs
+  bounce slightly more than the average stock (down 15%+ in 30 days: +2.73% avg vs +1.50% typical, t 3.3; down 25%+: +4.81%),
+  RSI alone has none. Site: screener.py computes b30 (% vs 30-day avg), rsi (14), z20, t200 for every stock (into fscreen);
+  stock pages show "Oversold check" (readings + each active rule's backtest record from `bot/signal_stats.json`, badge
+  "Historical edge" only if t >= 2.5 and > +0.2% vs the average stock); screener preset "Oversold (backtested)" (b30 < -10)
+  and columns vs 30D avg / RSI. Wording rule: show the record (avg, % up, beat SPY, worst 10%), never "buy".

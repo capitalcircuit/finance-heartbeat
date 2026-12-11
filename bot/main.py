@@ -102,7 +102,7 @@ def main():
         rt = fundamentals.ratios(f, x.get("price"), x.get("mcap"), bal.get(x["symbol"])) if f else {}
         fscreen.append({"s": x["symbol"], "n": x.get("name"), "sec": x.get("sector"), "p": x.get("price"), "d1": r2(x.get("d1")),
                         "m1": r2(x.get("m1")), "m3": r2(x.get("m3")), "hi": r2(x.get("off_high")), "ins": x["symbol"] in ins_t,
-                        "dv": x.get("dollar_vol"), "rv": r2(x.get("rel_vol")),
+                        "dv": x.get("dollar_vol"), "rv": r2(x.get("rel_vol")), "b30": x.get("b30"), "rsi": x.get("rsi"), "t200": x.get("t200"),
                         **{k: (round(v) if k in ("cap", "rev", "fcf", "ocf", "ni", "cash", "debt", "net_cash", "bb") and v else r2(v)) for k, v in rt.items()}})
 
     # Institutional managers (SEC 13F) + daily short-sale volume (FINRA)
@@ -148,6 +148,7 @@ def main():
         "crypto": cx, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
+        "sigstats": json.loads((ROOT / "bot" / "signal_stats.json").read_text()),
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
     }
     step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", payload), None)

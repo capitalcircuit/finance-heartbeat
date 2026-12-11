@@ -39,11 +39,19 @@ def run(cfg):
         ch = lambda n: round((last / float(c.iloc[-1 - n]) - 1) * 100, 2) if len(c) > n else None
         hi = float(c.max())
         avg_vol = float(v.iloc[-21:-1].mean()) or 1
+        # oversold readings (see research/backtest_oversold.py for what they did over the next 30 days)
+        dc = c.diff()
+        up_, dn_ = dc.clip(lower=0).ewm(alpha=1 / 14, adjust=False).mean().iloc[-1], (-dc.clip(upper=0)).ewm(alpha=1 / 14, adjust=False).mean().iloc[-1]
+        rsi14 = 100 - 100 / (1 + up_ / dn_) if dn_ > 0 else 100.0
+        sd20 = float(c.iloc[-20:].std())
         stocks.append({
             "symbol": s, "name": info[s]["name"][:32], "sector": info[s]["sector"], "price": round(last, 2),
             "d1": ch(1), "d5": ch(5), "m1": ch(21), "m3": ch(63), "ytd_ish": ch(len(c) - 1),
             "off_high": round((last / hi - 1) * 100, 2), "rel_vol": round(float(v.iloc[-1]) / avg_vol, 2),
             "dollar_vol": round(float(v.iloc[-1]) * last), "mcap": (qs.get(s) or {}).get("mcap"),
+            "b30": round((last / float(c.iloc[-30:].mean()) - 1) * 100, 2), "rsi": round(float(rsi14), 1),
+            "z20": round((last - float(c.iloc[-20:].mean())) / sd20, 2) if sd20 > 0 else None,
+            "t200": round((last / float(c.iloc[-200:].mean()) - 1) * 100, 2) if len(c) >= 200 else None,
             "spark": [round(float(x), 2) for x in c.iloc[-30:]],
         })
 

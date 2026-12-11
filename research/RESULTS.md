@@ -27,3 +27,24 @@ drift) are mostly in small caps and over 6-12 months, and have shrunk since they
 ## Not tested yet
 - Post-earnings drift (needs per-stock earnings-surprise history).
 - A survivorship-free universe (needs historical index membership, a paid dataset).
+
+## Oversold S&P 500 stocks, 10 years (2016-12 to 2026-11): `backtest_oversold.py`
+One event per sell-off (first day the rule is met, not met in the prior 21 trading days); bought at the NEXT close; held
+21 trading days (~30 calendar days). Typical S&P 500 stock over 30 days: +1.50% average, up 57.5% of the time.
+
+| Rule | Events | Avg 30d | Median | % up | Beat SPY | vs avg stock | t | Worst 10% |
+|---|---|---|---|---|---|---|---|---|
+| 5-10% below 30-day avg | 12,265 | +1.85% | +1.66% | 58.2% | 48.8% | +0.08% | 1.5 | -9.9% |
+| 10-15% below 30-day avg | 5,368 | +2.28% | +2.30% | 59.7% | 49.7% | +0.35% | 3.1 | -12.7% |
+| 15-20% below 30-day avg | 2,258 | +3.12% | +3.25% | 61.2% | 52.3% | +0.74% | 3.2 | -14.7% |
+| 20%+ below 30-day avg | 1,064 | +3.50% | +3.59% | 60.0% | 50.6% | +0.34% | 1.5 | -15.8% |
+| RSI(14) < 30 | 7,036 | +1.69% | +1.88% | 59.4% | 48.6% | -0.09% | 0.4 | -10.1% |
+| RSI(14) < 20 | 1,006 | +1.62% | +2.52% | 62.1% | 51.2% | +0.12% | 0.6 | -13.9% |
+| down 15%+ in 30 days | 4,490 | +2.73% | +2.81% | 60.2% | 52.7% | +0.79% | 3.3 | -12.3% |
+| down 25%+ in 30 days | 1,237 | +4.81% | +4.28% | 61.4% | 52.2% | +1.30% | 2.5 | -13.6% |
+
+Reading: deep sell-offs (15%+ in a month, or 10-20% under the 30-day average) bounced a little more than the average
+stock, statistically significantly (t >= 2.5), but only beat the S&P 500 about half the time, and 1 in 10 lost another
+12-16%. RSI alone had no edge. 2020 (COVID) was the exception: these signals averaged -3.7%. Survivorship bias (today's members
+only) flatters exactly this kind of signal, so the true edge is smaller than shown. The site's "Signal check" uses these
+numbers (`bot/signal_stats.json`); rerun the script and regenerate that file to refresh them.
