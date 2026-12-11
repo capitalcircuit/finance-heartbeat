@@ -133,6 +133,9 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-11: Design + navigation: sticky blurred top bar (logo, dropdown menus Overview / Markets ▾ / Invest ▾ / My Money ▾ /
+  SoFi, search), Inter font (Google Fonts), view fade-in, sticky table headers, focus rings, reduced-motion support, and a 4-column
+  footer. Menus open on click/tap, hover on desktop, arrow keys + Esc. View hashes are unchanged.
 - 2026-12-11: Bloomberg-style features (owner asked to "combat" the Terminal): command bar in the search box (WEI, GC, ECO,
   ERN, DVD, TOP, HEAT, PORT, WATCH, HELP; "<TICKER> DVD|ERN|DES|CN|FA|ANR|GP|COMP x y"), deep links (#s/AAPL/dvd,
   #s/AAPL/comp/MSFT,NVDA, #markets/wei, #calendar/eco); 🌍 World indices (22, live via /api/chart) and 📉 Treasury yield curve

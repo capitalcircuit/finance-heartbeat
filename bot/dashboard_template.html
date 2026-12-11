@@ -11,6 +11,8 @@
 <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <meta name="apple-mobile-web-app-title" content="Capital Circuit">
 <meta property="og:title" content="Capital Circuit · Market Heartbeat">
 <meta property="og:image" content="https://capitalcircuit.org/icon-512.png">
@@ -70,9 +72,6 @@
   footer{color:var(--muted);font-size:12px;margin-top:28px;text-align:center}
   svg.spark{display:block}
   .nav{display:flex;gap:8px;margin:0 0 16px}
-  .nav button{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:9px 18px;border-radius:11px;
-              cursor:pointer;font:inherit;font-weight:650;font-size:14px}
-  .nav button.on{color:#fff;border-color:var(--accent);background:linear-gradient(180deg,rgba(96,165,250,.22),rgba(96,165,250,.08))}
   .view{display:none} .view.on{display:block}
   .srch{position:relative;flex:1 1 300px;max-width:460px;align-self:center}
   .srch input{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:11px;padding:11px 14px;font-size:15px;outline:none}
@@ -168,24 +167,109 @@
     td,th{padding:6px 5px} .nm{max-width:120px} .scroll{max-height:none}
     header>div:last-child{min-width:0!important;width:100%}
   }
+  /* ---------- polish layer (2026-12-11) ---------- */
+  :root{--radius:16px;--panel:#111827;--panel2:#162033;--line:#1f2a3d;--glass:rgba(10,14,22,.72)}
+  html{scroll-behavior:smooth;scroll-padding-top:84px} body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased;letter-spacing:-.003em}
+  .skip{position:absolute;left:-9999px;top:8px;z-index:99;background:var(--accent);color:#04101f;padding:8px 12px;border-radius:8px}
+  .skip:focus{left:12px}
+  .topbar{position:sticky;top:0;z-index:40;background:var(--glass);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid rgba(255,255,255,.06)}
+  .topin{max-width:1320px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px;position:relative}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);flex:0 0 auto}
+  .brand h1{font-size:20px;font-weight:800;letter-spacing:-.025em;margin:0;white-space:nowrap}
+  .nav{display:flex;align-items:center;gap:4px;margin:0;flex:1 1 auto}
+  .nv{background:none;border:0;color:var(--muted);font:inherit;font-weight:600;font-size:14px;padding:8px 12px;border-radius:10px;cursor:pointer;
+    text-decoration:none;white-space:nowrap;transition:color .15s,background .15s}
+  .nv:hover,.dd.open>.nv{color:var(--text);background:rgba(255,255,255,.05)} .nv.on{color:#fff;background:rgba(96,165,250,.14)}
+  .nv i{font-style:normal;font-size:10px;opacity:.7;margin-left:2px;display:inline-block;transition:transform .2s} .dd.open>.nv i{transform:rotate(180deg)}
+  .nv-sofi{color:var(--up)} .nv-sofi:hover{color:var(--up);background:var(--up-bg)}
+  .dd{position:relative}
+  .menu{position:absolute;top:calc(100% + 8px);left:0;min-width:300px;padding:6px;border-radius:14px;background:rgba(18,25,40,.98);
+    border:1px solid rgba(255,255,255,.08);box-shadow:0 24px 60px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(-6px);
+    transition:opacity .16s,transform .16s,visibility .16s;z-index:45}
+  .menu::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+  .dd.open .menu{opacity:1;visibility:visible;transform:none}
+  .menu a{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:10px;color:var(--text);text-decoration:none}
+  .menu a:hover,.menu a:focus-visible{background:rgba(96,165,250,.12);outline:none}
+  .menu a span{font-size:18px;line-height:1.2;width:24px;text-align:center} .menu b{display:block;font-size:14px;font-weight:650}
+  .menu small{display:block;color:var(--muted);font-size:12px;margin-top:1px}
+  .srch{flex:0 1 380px;max-width:380px;margin-left:auto}
+  .srch input{padding:10px 14px;font-size:14px;border-radius:12px;background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.08)}
+  .subbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:2px 0 14px}
+  .subbar .bw{margin-left:auto;min-width:240px} .subbar .fresh{margin-left:0}
+  .wrap{padding-top:16px}
+  .card{background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,0)) ,var(--panel);border:1px solid var(--line);
+    box-shadow:0 1px 0 rgba(255,255,255,.03) inset,0 10px 30px rgba(0,0,0,.18);transition:border-color .2s,transform .2s}
+  .card:hover{border-color:#2a3852}
+  h2{font-size:15px;font-weight:700;letter-spacing:-.005em}
+  .tick{background:var(--panel);border-color:var(--line);transition:border-color .2s} .tick:hover{border-color:#2a3852}
+  .tick .v{font-weight:700;letter-spacing:-.01em}
+  .view.on{animation:fadeUp .28s ease both} @keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .scroll thead th{position:sticky;top:0;background:var(--panel);z-index:1}
+  tbody tr{transition:background .12s} tr:hover td{background:rgba(96,165,250,.05)}
+  .tabs button{transition:all .15s} .tabs button:hover{color:var(--text);border-color:#33425e}
+  .pill{letter-spacing:-.01em}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+  ::-webkit-scrollbar{width:10px;height:10px} ::-webkit-scrollbar-thumb{background:#243049;border-radius:99px;border:2px solid var(--bg)}
+  ::-webkit-scrollbar-track{background:transparent} *{scrollbar-color:#243049 transparent}
+  .foot{margin-top:40px;padding-top:28px;border-top:1px solid var(--line);text-align:left}
+  .fcols{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:24px} .fcols b{display:block;color:var(--text);margin-bottom:8px;font-size:13px}
+  .fcols a{display:block;color:var(--muted);text-decoration:none;padding:3px 0;font-size:13px} .fcols a:hover{color:var(--text)}
+  .fcols p{margin:6px 0 0;max-width:340px;line-height:1.5}
+  .fbrand{font-size:18px;font-weight:800;color:var(--text);letter-spacing:-.02em} .fbrand span,.brand h1 span{background:linear-gradient(90deg,#60a5fa,#22c55e);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .fine{margin:22px 0 0;font-size:11.5px;line-height:1.6;color:#6b7893}
+  #page{background:rgba(5,8,14,.9)} .pg-head .x{transition:border-color .15s} .pg-head .x:hover{border-color:var(--accent)}
+  @media (max-width:980px){
+    .topin{flex-wrap:wrap;gap:10px;padding:10px 14px} .srch{order:2;flex:1 1 100%;max-width:none}
+    .nav{order:3;flex:1 1 100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -4px} .nav::-webkit-scrollbar{display:none}
+    .dd{position:static} .menu{left:10px;right:10px;min-width:0;top:auto;margin-top:6px}
+    html{scroll-padding-top:150px}
+  }
+  @media (max-width:640px){ .brand h1{font-size:18px} .fcols{grid-template-columns:1fr 1fr} .fcols>div:first-child{grid-column:1/-1} .subbar .bw{min-width:0;width:100%} }
+  @media (prefers-reduced-motion: reduce){ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important} .tape .track{animation:none!important} }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="brand"><img src="/logo.svg" alt="" width="46" height="46">
-      <div><h1>Capital <span>Circuit</span></h1><div class="sub" id="updated"></div></div>
-      <button id="fresh" class="fresh" hidden>🔄 New data · refresh</button></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="topin">
+  <a class="brand" href="#" aria-label="Capital Circuit home"><img src="/logo.svg" alt="" width="38" height="38">
+    <h1>Capital <span>Circuit</span></h1></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a class="nv" href="#" data-g="overview">Overview</a>
+    <div class="dd"><button class="nv" data-g="markets" aria-haspopup="true" aria-expanded="false">Markets <i>▾</i></button>
+      <div class="menu" role="menu">
+        <a role="menuitem" href="#markets/wei"><span>🌍</span><div><b>World &amp; Rates</b><small>Global indices · Treasury yield curve</small></div></a>
+        <a role="menuitem" href="#markets/heat"><span>🗺️</span><div><b>Heatmaps</b><small>Every S&amp;P 500 stock and top coins</small></div></a>
+        <a role="menuitem" href="#calendar"><span>📅</span><div><b>Calendar</b><small>Earnings · ex-dividends · economic data</small></div></a>
+        <a role="menuitem" href="#stocks/news"><span>📰</span><div><b>Headlines</b><small>Market news and movers</small></div></a>
+      </div></div>
+    <div class="dd"><button class="nv" data-g="invest" aria-haspopup="true" aria-expanded="false">Invest <i>▾</i></button>
+      <div class="menu" role="menu">
+        <a role="menuitem" href="#funds"><span>💼</span><div><b>Funds &amp; ETFs</b><small>Screener: returns, fees, yield</small></div></a>
+        <a role="menuitem" href="#index"><span>📊</span><div><b>Index Funds</b><small>Same index, lowest fee wins</small></div></a>
+        <a role="menuitem" href="#crypto"><span>₿</span><div><b>Crypto</b><small>Top 100 coins, sentiment, movers</small></div></a>
+      </div></div>
+    <div class="dd"><button class="nv" data-g="money" aria-haspopup="true" aria-expanded="false">My Money <i>▾</i></button>
+      <div class="menu" role="menu">
+        <a role="menuitem" href="#portfolio"><span>📁</span><div><b>Portfolio</b><small>Simulated trades, live gains</small></div></a>
+        <a role="menuitem" href="#portfolio/wl"><span>⭐</span><div><b>Watchlist</b><small>Stocks you follow, next earnings &amp; dividends</small></div></a>
+        <a role="menuitem" href="#sofi"><span>🏦</span><div><b>High-Yield Savings</b><small>Earn more on your cash with SoFi</small></div></a>
+      </div></div>
+    <a class="nv nv-sofi" href="#sofi" data-g="sofi">🏦 SoFi</a>
+  </nav>
     <div class="srch" id="srch">
       <input id="q" type="search" placeholder="🔍 Search stocks, ETFs, coins… or type a command (HELP)" autocomplete="off" spellcheck="false"
         aria-label="Search stocks, ETFs and crypto" role="combobox" aria-expanded="false" aria-controls="qres">
       <div class="qres" id="qres" role="listbox" hidden></div>
     </div>
-    <div style="min-width:260px"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div>
-  </header>
+</div></div>
+<div class="wrap" id="main">
+  <div class="subbar"><div><div class="sub" id="updated"></div></div>
+    <button id="fresh" class="fresh" hidden>🔄 New data · refresh</button>
+    <div class="bw"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div></div>
 
   <div class="tape" id="tape"></div>
-  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="index">📊 Index Funds</button><button data-v="portfolio">📁 Portfolio</button><button data-v="calendar">📅 Calendar</button><button data-v="markets">🌐 Markets</button><button data-v="sofi">🏦 SoFi</button></div>
 
 <section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
@@ -384,9 +468,17 @@
   <div class="card"><h2>🪙 Crypto Heatmap <span class="tag">top 60 · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
 </section>
 
-  <footer>Data: SEC EDGAR · Clerk of the U.S. House · Yahoo Finance · CoinGecko · alternative.me · public RSS. Prices may be delayed. Not financial advice.
-    <br>The SoFi tab contains a referral link; Capital Circuit may get a bonus from it. Not affiliated with SoFi.
-    <br>Charts drawn by Capital Circuit.</footer>
+  <footer class="foot">
+    <div class="fcols">
+      <div><div class="fbrand">Capital <span>Circuit</span></div><p>Free market intelligence: live prices, insider and Congress trades, calendars, funds and tools. Built for everyday investors.</p></div>
+      <div><b>Markets</b><a href="#">Overview</a><a href="#markets/wei">World &amp; Rates</a><a href="#markets/heat">Heatmaps</a><a href="#calendar">Calendar</a></div>
+      <div><b>Invest</b><a href="#funds">Funds &amp; ETFs</a><a href="#index">Index Funds</a><a href="#crypto">Crypto</a></div>
+      <div><b>My Money</b><a href="#portfolio">Portfolio</a><a href="#portfolio/wl">Watchlist</a><a href="#sofi">High-Yield Savings</a></div>
+    </div>
+    <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · U.S. Treasury · Nasdaq · Yahoo Finance · CoinGecko · alternative.me · public RSS. Prices may be delayed.
+      Not financial advice; for information and education only. The SoFi links are referral links: Capital Circuit may get a bonus. Not affiliated with SoFi.
+      Charts drawn by Capital Circuit. Tip: press <span class="cmdk">/</span> and type <span class="cmdk">HELP</span> for commands.</p>
+  </footer>
 </div>
 
 <div id="page"><div class="pg">
@@ -1537,13 +1629,16 @@ poll(); setInterval(poll, 60000);
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  const grp = { stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", portfolio: "money", sofi: "money" }[v];
+  document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
+  if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
   if (v === "markets") { loadMarkets(); loadWEI(); drawCurve(); }
   if (v === "sofi") sofiStock();
   clearInterval(pfTimer);
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
+let lastShown = null;
 const VIEWS = ["stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi"];
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1554,7 +1649,26 @@ function route() {
   show(VIEWS.includes(v) ? v : "stocks");
   if (sec) setTimeout(() => document.getElementById(`${v}-${sec}`)?.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
 }
-document.querySelectorAll(".nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.v === "stocks" ? "" : b.dataset.v; });
+// dropdown menus: click/tap to open, hover on desktop, arrow keys + Esc on keyboard
+const closeMenus = (except) => document.querySelectorAll(".dd.open").forEach(dd => { if (dd !== except) { dd.classList.remove("open"); dd.querySelector("button").setAttribute("aria-expanded", "false"); } });
+const hoverOK = matchMedia("(hover: hover) and (pointer: fine)").matches;
+document.querySelectorAll(".dd").forEach(dd => {
+  const b = dd.querySelector("button"), items = [...dd.querySelectorAll(".menu a")];
+  const set = o => { closeMenus(dd); dd.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); };
+  b.addEventListener("click", e => { e.stopPropagation(); const o = !dd.classList.contains("open"); set(o); if (o && e.detail === 0) items[0].focus(); });
+  b.addEventListener("keydown", e => { if (e.key === "ArrowDown") { e.preventDefault(); set(true); items[0].focus(); } });
+  if (hoverOK) { let t; dd.addEventListener("mouseenter", () => { clearTimeout(t); set(true); }); dd.addEventListener("mouseleave", () => { t = setTimeout(() => set(false), 160); }); }
+  dd.querySelector(".menu").addEventListener("keydown", e => {
+    const i = items.indexOf(document.activeElement);
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); items[(i + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length].focus(); }
+    if (e.key === "Escape") { set(false); b.focus(); }
+  });
+});
+document.addEventListener("click", () => closeMenus());
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenus(); });
+// any in-page link to the current hash still navigates (e.g. clicking "Calendar" while on #calendar scrolls back to it)
+document.addEventListener("click", e => { const a = e.target.closest('a[href^="#"]'); if (!a) return; closeMenus();
+  if (a.getAttribute("href") === location.hash || (a.getAttribute("href") === "#" && !location.hash)) { e.preventDefault(); route(); } });
 window.addEventListener("hashchange", route);
 let rsz; window.addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(() => { if (CH.sym && $("page").classList.contains("on")) loadChart(); }, 250); });
 route();
