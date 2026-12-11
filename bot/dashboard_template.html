@@ -74,6 +74,16 @@
               cursor:pointer;font:inherit;font-weight:650;font-size:14px}
   .nav button.on{color:#fff;border-color:var(--accent);background:linear-gradient(180deg,rgba(96,165,250,.22),rgba(96,165,250,.08))}
   .view{display:none} .view.on{display:block}
+  .srch{position:relative;flex:1 1 300px;max-width:460px;align-self:center}
+  .srch input{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:11px;padding:11px 14px;font-size:15px;outline:none}
+  .srch input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(96,165,250,.18)}
+  .qres{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:60;background:var(--panel2);border:1px solid var(--line);border-radius:12px;
+        box-shadow:0 18px 40px rgba(0,0,0,.45);overflow:hidden;max-height:70vh;overflow-y:auto}
+  .qr{display:flex;align-items:center;gap:10px;padding:10px 14px;cursor:pointer;border-bottom:1px solid var(--line)}
+  .qr:last-child{border-bottom:0} .qr.on,.qr:hover{background:rgba(96,165,250,.12)}
+  .qr b{min-width:64px;font-variant-numeric:tabular-nums} .qr .nm2{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text)}
+  .qr .ty{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 7px;white-space:nowrap}
+  .qr .pill{min-width:58px;text-align:right} .qhead{padding:7px 14px;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
   .fresh{margin-left:auto;background:var(--up-bg);color:var(--up);border:1px solid var(--up);border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer}
   .nav{flex-wrap:wrap}
   .sofi-hero p{color:var(--text);line-height:1.55;max-width:760px;margin:6px 0 14px}
@@ -137,6 +147,11 @@
     <div class="brand"><img src="/logo.svg" alt="" width="46" height="46">
       <div><h1>Capital <span>Circuit</span></h1><div class="sub" id="updated"></div></div>
       <button id="fresh" class="fresh" hidden>🔄 New data · refresh</button></div>
+    <div class="srch" id="srch">
+      <input id="q" type="search" placeholder="🔍 Search any stock, ETF or coin…  ( / )" autocomplete="off" spellcheck="false"
+        aria-label="Search stocks, ETFs and crypto" role="combobox" aria-expanded="false" aria-controls="qres">
+      <div class="qres" id="qres" role="listbox" hidden></div>
+    </div>
     <div style="min-width:260px"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div>
   </header>
 
@@ -820,6 +835,72 @@ function sofiCalc() {
 }
 ["sf-amt", "sf-hy", "sf-lo"].forEach(id => $(id).addEventListener("input", sofiCalc));
 sofiCalc();
+
+// ---------- stock search: instant from today's data, then any ticker worldwide via /api/search ----------
+const SX = [];  // [symbol, name, type, d1]
+{
+  const seen = new Set(), add = (s, n, t, d1) => { if (s && !seen.has(s)) { seen.add(s); SX.push([s, n || "", t, d1]); } };
+  const d1 = {}; for (const [s, , d] of (D.heat || [])) d1[s] = d;
+  for (const [s, n] of (D.names || [])) add(s, n, "Stock", d1[s]);
+  for (const r of Object.values(allStocks)) if (!(/-USD$/.test(r.symbol || "") && allCoins[r.symbol.replace(/-USD$/, "")])) add(r.symbol, r.name, r.fund_cat || r.category ? "Fund" : (r.symbol || "").startsWith("^") ? "Index" : "Stock", r.d1);
+  for (const c of Object.values(allCoins)) add("c:" + c.symbol, c.name, "Crypto", c.d1);
+}
+function qLocal(q) {
+  const Q = q.toUpperCase(), ql = q.toLowerCase(), out = [];
+  for (const [s, n, t, d1] of SX) {
+    const sym = s.replace(/^c:/, ""), nl = n.toLowerCase();
+    const score = sym === Q ? 0 : sym.startsWith(Q) ? 1 : nl.startsWith(ql) ? 2 : nl.includes(" " + ql) ? 3 : nl.includes(ql) ? 4 : 9;
+    if (score < 9) out.push({ s, n, t, d1, score });
+  }
+  return out.sort((a, b) => a.score - b.score || a.s.length - b.s.length).slice(0, 8);
+}
+let qTimer, qSel = -1, qItems = [];
+function qRender(local, remote, loading) {
+  const seen = new Set(local.map(r => r.s.replace(/^c:/, "")));
+  const extra = (remote || []).filter(r => !seen.has(r.s) && !seen.has(r.s.replace(/-USD$/, "")));
+  qItems = [...local, ...extra.map(r => ({ s: r.t === "Crypto" && allCoins[r.s.replace(/-USD$/, "")] ? "c:" + r.s.replace(/-USD$/, "") : r.s, n: r.n, t: r.t, x: r.x }))];
+  const row = (r, i) => `<div class="qr${i === qSel ? " on" : ""}" role="option" data-i="${i}"><b>${esc(r.s.replace(/^c:/, "").replace(/^\^/, ""))}</b>
+    <span class="nm2">${esc(r.n)}</span>${r.d1 != null ? pct(r.d1) : ""}<span class="ty">${esc(r.t)}${r.x ? " · " + esc(r.x) : ""}</span></div>`;
+  let h = qItems.slice(0, local.length).map(row).join("");
+  if (extra.length) h += `<div class="qhead">More results</div>` + qItems.slice(local.length).map((r, j) => row(r, local.length + j)).join("");
+  if (!qItems.length) h = `<div class="qhead">${loading ? "Searching…" : "No matches. Try a ticker (AAPL) or a company name."}</div>`;
+  $("qres").innerHTML = h; $("qres").hidden = false; $("q").setAttribute("aria-expanded", "true");
+  $("qres").querySelectorAll(".qr").forEach(el => el.onmousedown = e => { e.preventDefault(); qGo(qItems[+el.dataset.i]); });
+}
+function qClose() { $("qres").hidden = true; $("q").setAttribute("aria-expanded", "false"); qSel = -1; }
+function qGo(r) {
+  if (!r) return;
+  qClose(); $("q").value = ""; $("q").blur();
+  location.hash = r.s.startsWith("c:") ? "c/" + r.s.slice(2) : "s/" + encodeURIComponent(r.s.toUpperCase());
+}
+$("q").addEventListener("input", () => {
+  const q = $("q").value.trim(); qSel = -1; clearTimeout(qTimer);
+  if (!q) return qClose();
+  const local = qLocal(q); qRender(local, null, true);
+  qTimer = setTimeout(async () => {
+    let remote = [];
+    try { remote = (await (await fetch(`/api/search?q=${encodeURIComponent(q)}`)).json()).results || []; } catch (e) {}
+    if ($("q").value.trim() === q) qRender(local, remote, false);
+  }, 220);
+});
+$("q").addEventListener("keydown", e => {
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault(); if (!qItems.length) return;
+    qSel = (qSel + (e.key === "ArrowDown" ? 1 : -1) + qItems.length) % qItems.length;
+    $("qres").querySelectorAll(".qr").forEach(el => el.classList.toggle("on", +el.dataset.i === qSel));
+    $("qres").querySelector(".qr.on")?.scrollIntoView?.({ block: "nearest" });
+  } else if (e.key === "Enter") {
+    const q = $("q").value.trim();
+    if (qSel >= 0) qGo(qItems[qSel]);
+    else if (qItems.length) qGo(qItems[0]);
+    else if (/^[A-Za-z0-9.\-^=]{1,12}$/.test(q)) qGo({ s: q });  // typed a ticker we haven't seen: try it anyway
+  } else if (e.key === "Escape") { qClose(); $("q").blur(); }
+});
+$("q").addEventListener("blur", () => setTimeout(qClose, 120));
+$("q").addEventListener("focus", () => { if ($("q").value.trim()) $("q").dispatchEvent(new Event("input")); });
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); $("q").focus(); }
+});
 
 // ---------- live updates: new AI brief appears by itself; new data offers a refresh ----------
 let briefSeen = D.ai_time || "";

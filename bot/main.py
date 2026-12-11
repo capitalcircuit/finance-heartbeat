@@ -102,6 +102,7 @@ def main():
         "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
         "crypto": cx, "crypto_news": cx_news, "funds": fd,
+        "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
     }
     step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", payload), None)

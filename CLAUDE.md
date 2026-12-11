@@ -70,6 +70,9 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
    Smarter-AI options for the owner to pick (each is a decision the owner must make; none is free AND unlimited AND big):
    GitHub Models (free with GITHUB_TOKEN, ~150 requests/day; enough for ~2 calls x 20 runs), Claude/OpenAI API (paid, about
    cents per day), Venice (already supported via VENICE_API_KEY, paid credits), or a home-PC GPU running Ollama.
+3b. Reliable schedule: GitHub cron is unreliable (never fired here). Plan: a free Cloudflare Worker with a Cron Trigger
+   (every 10 min) that calls the GitHub API workflow_dispatch for heartbeat.yml (and every 30 min for heartbeat-ai.yml), using a
+   fine-grained PAT (this repo only, Actions: read/write) stored as a Worker secret. Owner must create the PAT.
 4. Growth/money: email signup box (Beehiiv), Discord alerts channel (bot supports DISCORD_WEBHOOK_URL), later paid
    instant alerts (Whop), affiliate links. Post the best signals daily on X and Reddit.
 5. Before charging money: replace Yahoo/yfinance (its terms bar commercial use) with a source licensed for commercial
@@ -130,6 +133,11 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-10: Stock search in the header (`/` focuses it). Instant matches from today's data (payload "names" = S&P 500 names,
+  plus funds, indices, coins), then any ticker via `functions/api/search.js` (Yahoo search, server-side, edge-cached 1 day;
+  US listings first; crypto only -USD). Picking a result opens #s/TICKER or #c/COIN; any Yahoo symbol gets a chart.
+- 2026-12-10: **GitHub's cron has NEVER fired on this repo** (created 2026-12-10 15:56 UTC; 0 schedule events by 00:15 UTC).
+  Every run so far came from pushes. Fix needed: an external trigger (see Next steps).
 - 2026-12-10: Accuracy audit: site prices match Yahoo exactly. Fixed: stock-page "Previous close" showed the close from BEFORE THE
   CHART RANGE (2 years ago; Yahoo's chartPreviousClose). `functions/api/chart.js` now derives it from the daily bars (cache key
   bumped to __chart2). Bitcoin in the market strip now uses CoinGecko's rolling 24h, like the Crypto tab (Yahoo's bar resets at UTC midnight).
