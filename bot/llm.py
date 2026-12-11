@@ -41,9 +41,21 @@ FORMAT = (
     "**Watch next** - 3 specific, checkable things (a level, a ticker, an event)."
 )
 
+PREMARKET_FORMAT = (
+    "This is a PRE-MARKET brief: the regular session has NOT opened yet. Write about what is happening BEFORE the open, "
+    "using the PRE-MARKET facts first; yesterday's session is only background (call it 'yesterday').\n"
+    "Write Markdown, at most 320 words, with exactly these bold headers on their own lines:\n"
+    "**Bottom line** - how the open is setting up in 1-2 sentences (futures direction and the main reason, if FACTS give one).\n"
+    "**Futures & overnight** - S&P/Nasdaq/Dow/Russell futures, Asia and Europe, 10Y yield, dollar, oil, gold.\n"
+    "**Pre-market movers** - the biggest S&P 500 gainers and losers before the open and the headline behind each (if any).\n"
+    "**Today's calendar** - economic releases with their ET times, and notable earnings before the open / after the close.\n"
+    "**Crypto** - BTC/ETH overnight, sentiment, standout movers.\n"
+    "**Watch next** - 3 specific, checkable things for the session (a level, a ticker, a release time)."
+)
+
 REVIEW = (
     "You are the editor. Check the DRAFT against FACTS and DATA. Fix wrong numbers, remove any claim not "
-    "supported by them, remove exaggeration and filler, keep the same five bold headers and the 320-word limit. "
+    "supported by them, remove exaggeration and filler, keep the same bold headers as the draft and the 320-word limit. "
     "Then sharpen the language: make **Bottom line** one punchy, specific sentence; replace vague words with exact figures; "
     "use active verbs; cut any sentence that says nothing a trader could act on. "
     "Output ONLY the corrected brief, nothing else."
@@ -136,7 +148,8 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
             continue
         call = _venice if p == "venice" else _ollama
         try:
-            draft, model = call(SYSTEM, f"{FORMAT}\n\n{context}", llm, kind)
+            fmt = PREMARKET_FORMAT if kind == "premarket" else FORMAT
+            draft, model = call(SYSTEM, f"{fmt}\n\n{context}", llm, kind)
             print(f"  draft written by {model} ({len(draft.split())} words); reviewing...")
             try:
                 final, _ = call(REVIEW, f"{context}\n\nDRAFT:\n{draft}", llm, "review")

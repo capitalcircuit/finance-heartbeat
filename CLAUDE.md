@@ -269,4 +269,9 @@ claude                            # then say: "continue from CLAUDE.md"
   windows, typical price x volume, resets daily; button shown only on 1D/5D) next to MA20/50/200. LINES map = label, color, dash,
   tooltip text. Legend shows each line's latest value; the hover box shows values at the cursor. Toggle choices persist in
   localStorage "cc-chart-ind-v1" (defaults: MA50, MA200, VWAP, volume on).
-
+- 2026-12-11: Pre-market brief (owner: "the recap should be premarket stuff"): weekdays 4:00-9:30 AM ET, `bot/premarket.py` adds
+  index futures (ES/NQ/YM/RTY), oil, gold, 10Y, dollar, BTC, overseas indexes, S&P 500 pre-market movers (Yahoo preMarketPrice,
+  +-1.5% or more, with their latest headline labeled "may be unrelated") and today's U.S. releases + earnings to the FACTS. The run's
+  kind becomes "premarket": llm.PREMARKET_FORMAT (headers Bottom line / Futures & overnight / Pre-market movers / Today's calendar /
+  Crypto / Watch next), the fact-check's up/down check uses the pre-market moves, and the page titles it "Pre-Market Brief"
+  (ai.json "kind"). The existing :20/:50 brief runs at 13:20 and 13:50 UTC fall in the pre-market window, so no timer change was needed.

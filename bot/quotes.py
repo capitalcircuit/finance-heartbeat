@@ -68,7 +68,9 @@ def get(symbols):
                     continue
                 out[x["symbol"]] = {"price": float(x["regularMarketPrice"]), "prev": x.get("regularMarketPreviousClose"),
                                     "time": int(x["regularMarketTime"]), "volume": x.get("regularMarketVolume"),
-                                    "state": x.get("marketState"), "mcap": x.get("marketCap")}
+                                    "state": x.get("marketState"), "mcap": x.get("marketCap"),
+                                    "pre": x.get("preMarketPrice"), "pre_pct": x.get("preMarketChangePercent"),
+                                    "pre_volume": x.get("preMarketVolume")}
     return out
 
 

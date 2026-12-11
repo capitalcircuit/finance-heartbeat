@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import calendar_data, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
+from . import calendar_data, premarket, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -18,7 +18,7 @@ def last_brief(state):
     try:
         a = json.loads(AI_JSON.read_text())
         if a.get("ai"):
-            return {"time": a.get("time_label"), "text": a["ai"], "crypto": a.get("ai_crypto")}
+            return {"time": a.get("time_label"), "text": a["ai"], "crypto": a.get("ai_crypto"), "kind": a.get("kind")}
     except Exception:
         pass
     return state.get("last_brief")
@@ -67,6 +67,9 @@ def main():
     known = [x["symbol"] for x in scr.get("all", [])] + [r["symbol"] for r in (fd or {}).get("all", [])]
     cal = step("calendars (earnings, dividends, economy)", lambda: calendar_data.calendars(known), {})
     curve = step("Treasury yield curve", calendar_data.yield_curve, {})
+    # before the open (weekdays 4:00-9:30 ET) the brief becomes a pre-market brief: futures, overseas, pre-market movers, today's calendar
+    pm = step("pre-market", lambda: premarket.snapshot([x["symbol"] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")], cal), {})
+    kind = "premarket" if pm else args.kind
     cx_news = step("crypto news", lambda: news.fetch(cfg, state, 12, cfg.get("crypto_feeds", []), "seen_crypto_news"), [])
 
     # Only recent Congress trades: late filers sometimes disclose trades from many months ago
@@ -105,7 +108,7 @@ def main():
     step("congress portfolios", lambda: congress.portfolios(hist, ROOT / "docs" / "congress.json"), None)
     step("short volume (FINRA)", lambda: shorts.run([u[0] for u in universe], ROOT / "docs" / "short.json"), None)
 
-    facts = signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)
+    facts = premarket.facts(pm) + signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     site = cfg.get("site_url") or (f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else "")
@@ -117,19 +120,21 @@ def main():
             "d1": {**{x["symbol"]: x["d1"] for x in scr.get("all", []) if x.get("d1") is not None},
                    **{x["sector"]: x["d1"] for x in scr.get("sectors", [])},
                    **{r["symbol"]: r["d1"] for r in (fd or {}).get("all", []) if r.get("d1") is not None}}}
+    if pm:  # a pre-market brief talks about pre-market moves: check up/down claims against those, not yesterday's
+        meta["d1"] = premarket.meta_moves(pm)
     skip_ai = args.no_llm or args.phase == "data"
     prev = last_brief(state)
     ai, model = (None, "skipped") if skip_ai else step(
-        "AI brief", lambda: llm.brief(facts, text, cfg, args.kind, prev, meta), (None, "error"))
+        "AI brief", lambda: llm.brief(facts, text, cfg, kind, prev, meta), (None, "error"))
     if ai:
-        state["last_brief"] = prev = {"time": f"{now_et:%a %I:%M %p} ET", "text": ai, "crypto": llm.split_crypto(ai)}
+        state["last_brief"] = prev = {"time": f"{now_et:%a %I:%M %p} ET", "text": ai, "crypto": llm.split_crypto(ai), "kind": kind}
     version = now_et.isoformat(timespec="seconds")
 
     md = report.markdown(now_et, args.kind, ai or (prev and f"_(written {prev['time']})_\n\n{prev['text']}"), mkt, buys, sells, clusters, heads, checked, cg_new, site)
     payload = {
-        "time_label": f"{now_et:%a %b %d, %Y · %I:%M %p} ET", "kind": args.kind,
+        "time_label": f"{now_et:%a %b %d, %Y · %I:%M %p} ET", "kind": kind,
         "version": version, "ai": prev and prev["text"], "ai_crypto": prev and (prev.get("crypto") or llm.split_crypto(prev["text"])),
-        "ai_time": prev and prev["time"], "facts": facts,
+        "ai_time": prev and prev["time"], "ai_kind": prev and prev.get("kind"), "facts": facts,
         "indices": mkt.get("indices", []), "screener": {k: v for k, v in scr.items() if k != "all"},
         "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
@@ -155,7 +160,7 @@ def main():
     # hand-off for the AI phase (not committed; see .gitignore)
     (ROOT / "data" / "payload.json").write_text(json.dumps(
         {"payload": payload, "text": text, "report": rel_report, "reasons": reasons, "site": site,
-         "buys": buys[:8], "clusters": clusters}, default=str))
+         "buys": buys[:8], "clusters": clusters, "meta": meta}, default=str))
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         Path(summary).write_text(md)
     print(f"✔ report: {rel_report}  ({len(buys)} buys, {len(clusters)} clusters, model={model})")
@@ -202,7 +207,7 @@ def run_ai_phase(args, cfg):
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     pl = p["payload"]
     now_et = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York"))
-    ai, model = step("AI brief", lambda: llm.brief(pl["facts"], p["text"], cfg, pl["kind"], last_brief(state)),
+    ai, model = step("AI brief", lambda: llm.brief(pl["facts"], p["text"], cfg, pl["kind"], last_brief(state), p.get("meta")),
                      (None, "error"))
     write_debug(now_et, pl["kind"], ai, model)
     if ai:
