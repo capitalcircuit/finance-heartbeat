@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-10T18:35:17.204055-05:00",
+ "time_et": "2026-12-10T19:13:13.839863-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,23 +8,23 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 441,
-   "prompt_tokens": 4084,
-   "out_tokens": 638,
+   "secs": 356,
+   "prompt_tokens": 4201,
+   "out_tokens": 661,
    "done_reason": "stop",
-   "content_chars": 1678,
-   "thinking_chars": 261
+   "content_chars": 1990,
+   "thinking_chars": 190
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 959,
-   "prompt_tokens": 4128,
-   "out_tokens": 2675,
+   "secs": 334,
+   "prompt_tokens": 4287,
+   "out_tokens": 639,
    "done_reason": "stop",
-   "content_chars": 2186,
-   "thinking_chars": 5976
+   "content_chars": 1957,
+   "thinking_chars": 104
   },
   {
    "fact_check_dropped": []
