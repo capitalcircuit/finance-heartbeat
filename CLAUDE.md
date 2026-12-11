@@ -381,4 +381,11 @@ claude                            # then say: "continue from CLAUDE.md"
   carry (~4-8%/yr, low drawdown) and daily trend on BTC+ETH (MA40-60, long/cash). Crash bounce failed on Hyperliquid; grids are a
   bar-resolution artifact; every 5/15-minute strategy lost after costs. Data dirs research/{hl,bn}_data* are gitignored
   (re-download with the fetch scripts; Hyperliquid API pacing 2.4 s/call, only the last 5000 candles per interval).
+- 2026-12-11: More Hyperliquid tests (all in research/): day-trading setups (`daytrade.py`: ORB US/UTC, Asia range, prev-day H/L,
+  intraday momentum; follow + fade) all lose after costs; candle-streak rebound (`streaks.py`, 330 combos with filters) is real
+  but 3-20x smaller than costs, 0 of 11 in-sample winners survived; commodity trend (`trend_commod.py`, Yahoo 2000-2026) fails
+  out-of-sample; memecoin strategies (`short_memes.py`, `meme_strats.py`, 44 memes incl. delisted) are pure regime bets (best
+  in one period, -70 to -100% in the other). xyz (HIP-3) funding carry (`xyz_carry.py`, data since 2026-01 only): portfolio
+  looks like +38%/yr, but it comes from NATGAS/oil (funding likely pays for the futures roll a real hedge would pay) and
+  pre-IPO names (UNITREE, CXMT: no hedge exists); hedgeable US stocks/ETFs alone = -0.5%/yr out-of-sample. Not a strategy.
 
