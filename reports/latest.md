@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 3:27 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 3:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,48 +24,45 @@ BTC traded at $46,654.00, down 1.90 % 24 h, while ETH was $1,442.09, down 2.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,066.99 | +0.29% | -3.15% | -7.25% |
-| Nasdaq | 23,541.80 | +0.89% | -2.67% | -7.56% |
-| Dow | 49,057.50 | -0.19% | -3.36% | -6.53% |
-| Russell 2000 | 2,647.69 | -0.20% | -4.52% | -6.98% |
-| VIX | 23.95 | -8.69% | +10.52% | +36.94% |
+| S&P 500 | 7,075.31 | +0.41% | -3.04% | -7.14% |
+| Nasdaq | 23,570.19 | +1.01% | -2.55% | -7.45% |
+| Dow | 49,104.33 | -0.09% | -3.26% | -6.44% |
+| Russell 2000 | 2,646.48 | -0.25% | -4.56% | -7.02% |
+| VIX | 23.88 | -8.96% | +10.20% | +36.54% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.50 | -0.16% | +0.57% | +2.52% |
-| Gold | 3,742.20 | -0.10% | -1.09% | -6.46% |
-| Oil (WTI) | 76.90 | -6.12% | -7.52% | -11.13% |
-| Bitcoin | 46,501.00 | -2.00% | +0.16% | -37.15% |
+| Dollar Index | 105.48 | -0.18% | +0.55% | +2.49% |
+| Gold | 3,743.50 | -0.06% | -1.05% | -6.42% |
+| Oil (WTI) | 76.80 | -6.24% | -7.64% | -11.24% |
+| Bitcoin | 46,542.00 | -1.88% | +0.26% | -37.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 346.67 | +7.44% | +9.30% | +0.42% |
-| META | 681.48 | +4.95% | +8.91% | +8.38% |
-| XOM | 153.07 | -4.93% | -5.69% | -8.18% |
-| NVDA | 127.77 | +1.75% | -7.96% | -26.46% |
-| GOOGL | 268.20 | -1.39% | -6.02% | -8.60% |
-| AMZN | 252.22 | +0.93% | -0.90% | -5.24% |
-| AAPL | 339.67 | -0.52% | -1.79% | -4.49% |
-| PLTR | 179.95 | -0.51% | +1.14% | +4.38% |
-| BRK-B | 561.12 | -0.43% | -3.58% | -4.61% |
+| AVGO | 347.28 | +7.63% | +9.49% | +0.60% |
+| META | 683.08 | +5.20% | +9.17% | +8.64% |
+| XOM | 153.25 | -4.82% | -5.58% | -8.07% |
+| NVDA | 128.06 | +1.98% | -7.74% | -26.29% |
+| GOOGL | 268.52 | -1.27% | -5.91% | -8.50% |
+| AMZN | 252.55 | +1.06% | -0.77% | -5.12% |
+| AAPL | 340.04 | -0.41% | -1.69% | -4.38% |
 | TSLA | 349.22 | +0.39% | -14.96% | -10.65% |
-| MSFT | 441.16 | -0.10% | -1.96% | -15.35% |
-| JPM | 302.92 | -0.09% | -4.70% | -11.79% |
+| BRK-B | 561.40 | -0.38% | -3.53% | -4.56% |
+| MSFT | 440.58 | -0.23% | -2.09% | -15.46% |
+| JPM | 303.58 | +0.13% | -4.49% | -11.59% |
 
-**Top gainers:** ULCC +16.02% · TRLN +14.82% · MMYT +12.77% · AGLT +12.54% · ALK +10.74% · ALGT +9.92% · SEZL +9.63% · LTM +9.74%
-**Top losers:** GME -16.35% · IREN -11.03% · FIZZ -10.20% · CIFR -10.37% · SSL -9.88% · WULF -9.97% · DELL -9.81% · PTEN -9.69%
-**Most active:** NVDA +1.75% · HBAN -6.79% · SPCX +0.97% · SNDK +0.11% · AAL +8.93% · AES +0.00% · IREN -11.03% · ANT +3.16%
+**Top gainers:** TRLN +14.91% · ULCC +15.59% · MMYT +13.01% · AGLT +13.24% · ALK +10.57% · IQMX +9.71% · ALGT +10.00% · SEZL +9.35%
+**Top losers:** GME -16.07% · IREN -11.42% · WULF -10.42% · CIFR -10.43% · FIZZ -10.30% · SSL -9.80% · PTEN -9.79% · NOG -9.51%
+**Most active:** NVDA +1.98% · HBAN -6.54% · SPCX +0.94% · SNDK +1.11% · AAL +9.05% · AES +0.00% · IREN -11.42% · ANT +3.32%
 
-## 🟢 Insider Buys (1 new, 10 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [AVD](https://www.sec.gov/Archives/edgar/data/2136376/000119312526494344/0001193125-26-494344-index.htm) | Mcdougal Rubin J | Director | $51.12K | 4.7 | +225.9% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 5 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Quanex signals Q1 2027 revenue flat to down 2% as it expects ~100 bps adjusted EBITDA margin pressure](https://seekingalpha.com/news/4681834-quanex-signals-q1-2027-revenue-flat-to-down-2-percent-as-it-expects-100-bps-adjusted-ebitda?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MakeMyTrip advances 11% as travel peers also gain](https://seekingalpha.com/news/4681816-makemytrip-advances-11-percent-as-travel-peers-also-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Icahn Enterprises extends gains with another 12% rise](https://seekingalpha.com/news/4681820-icahn-enterprises-extends-gains-with-another-12-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Helmerich & Payne retreats 9% amid steep energy-sector slide](https://seekingalpha.com/news/4681833-helmerich-and-payne-retreats-9-percent-amid-steep-energy-sector-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Patterson-UTI Energy slumps 10% amid energy sector decline](https://seekingalpha.com/news/4681836-patterson-uti-energy-slumps-10-amid-energy-sector-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?](https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories)
+- [Obsidian Therapeutics drops 11% as recent monthly gains cool](https://seekingalpha.com/news/4681840-obsidian-therapeutics-drops-11-percent-as-recent-monthly-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [City Therapeutics declines 13% as recent slide continues](https://seekingalpha.com/news/4681829-city-therapeutics-declines-13-as-recent-slide-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
