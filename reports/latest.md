@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:06 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,12 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 26.11 | -0.46% | +20.49% | +49.29% |
-| 10Y Yield | 4.89 | -0.69% | -2.53% | -2.06% |
-| Dollar Index | 105.28 | -0.37% | +0.36% | +2.30% |
-| Gold | 3,744.60 | -0.03% | -1.02% | -6.40% |
-| Oil (WTI) | 77.63 | -5.23% | -6.64% | -10.29% |
-| Bitcoin | 46,511.00 | -3.55% | +0.00% | -37.26% |
+| VIX | 26.12 | -0.42% | +20.54% | +49.34% |
+| 10Y Yield | 4.89 | -0.77% | -2.61% | -2.14% |
+| Dollar Index | 105.30 | -0.35% | +0.38% | +2.32% |
+| Gold | 3,740.10 | -0.15% | -1.14% | -6.51% |
+| Oil (WTI) | 77.54 | -5.34% | -6.75% | -10.39% |
+| Bitcoin | 46,492.00 | -3.58% | +0.22% | -37.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,21 +55,20 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 12 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [First Trust Asia Pacific ex-Japan AlphaDEX Fund ETF declares $2.3711 dividend](https://seekingalpha.com/news/4681622-first-trust-asia-pacific-ex-japan-alphadex-fund-etf-declares-2_3711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Citizens, WSFS Financial initiated with Hold equivalent at RBC Capital](https://seekingalpha.com/news/4681610-first-citizens-wsfs-financial-initiated-with-hold-equivalent-at-rbc-capital?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Blackstone and CD&R work with advisors on possible bids for Magnum Ice Cream - report](https://seekingalpha.com/news/4681606-blackstone-and-cdr-work-with-advisors-on-possible-bids-for-magnum-ice-cream---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. Global Investors declares $0.0075 dividend](https://seekingalpha.com/news/4681619-u-s-global-investors-declares-0_0075-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey](https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html)
-- [Magnum Ice Cream gains on report of takeover interest](https://seekingalpha.com/news/4681608-magnum-ice-cream-gains-on-report-of-takeover-interest?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Alternative Absolute Return Strategy ETF declares $3.2405 dividend](https://seekingalpha.com/news/4681618-first-trust-alternative-absolute-return-strategy-etf-declares-3_2405-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?](https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories)
-- [Ardent slips as Morgan Stanley cuts to Underweight after recent rally](https://seekingalpha.com/news/4681616-ardent-stock-slips-morgan-stanley-downgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)
-- [We're trimming our position in a stock that is in the Federal Reserve's crosshairs](https://www.cnbc.com/investingclub/2026/12/11/were-trimming-our-position-in-a-stock-that-is-in-the-federal-reserves-crosshairs.html)
+- [First Trust California Municipal High Income ETF declares $0.147 dividend](https://seekingalpha.com/news/4681632-first-trust-california-municipal-high-income-etf-declares-0_147-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Dividend Strength ETF declares $0.2648 dividend](https://seekingalpha.com/news/4681631-first-trust-dividend-strength-etf-declares-0_2648-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war](https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories)
+- [First Trust BuyWrite Income ETF declares $0.176 dividend](https://seekingalpha.com/news/4681630-first-trust-buywrite-income-etf-declares-0_176-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Developed Markets ex-US SC AlphaDEX Fd ETF declares $0.8698 dividend](https://seekingalpha.com/news/4681629-first-trust-developed-markets-ex-us-sc-alphadex-fd-etf-declares-0_8698-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Afya announces plan to buy back up to 4M outstanding Class A common shares](https://seekingalpha.com/news/4681623-afya-announces-plan-to-buy-back-up-to-4m-outstanding-class-a-common-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Zedge Q1 2027 Earnings Preview](https://seekingalpha.com/news/4681628-zedge-q1-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Developed Markets ex-US AlphaDEX Fund ETF declares $1.3241 dividend](https://seekingalpha.com/news/4681627-first-trust-developed-markets-ex-us-alphadex-fund-etf-declares-1_3241-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says](https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html)
+- [Jim Cramer's top 10 things to watch in the stock market Friday](https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
