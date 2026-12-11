@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:57 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 02:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -25,45 +25,50 @@ BTC traded at $46,761.00, down 1.91 % 24 h, while ETH was $1,439.59, down 2.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,103.68 | +0.81% | -2.65% | -6.77% |
-| Nasdaq | 23,655.94 | +1.38% | -2.19% | -7.11% |
-| Dow | 49,275.43 | +0.26% | -2.93% | -6.12% |
-| Russell 2000 | 2,662.51 | +0.36% | -3.98% | -6.46% |
-| VIX | 22.83 | -12.96% | +5.35% | +30.53% |
-| 10Y Yield | 4.89 | -0.85% | -2.69% | -2.22% |
-| Dollar Index | 105.54 | -0.12% | +0.61% | +2.55% |
-| Gold | 3,745.30 | -0.01% | -1.00% | -6.38% |
-| Oil (WTI) | 77.21 | -5.74% | -7.14% | -10.77% |
-| Bitcoin | 46,762.00 | -1.26% | +0.68% | -36.83% |
+| S&P 500 | 7,096.30 | +0.71% | -2.75% | -6.87% |
+| Nasdaq | 23,628.26 | +1.26% | -2.31% | -7.22% |
+| Dow | 49,229.54 | +0.16% | -3.02% | -6.21% |
+| Russell 2000 | 2,662.13 | +0.34% | -4.00% | -6.47% |
+| VIX | 22.72 | -13.38% | +4.85% | +29.90% |
+| 10Y Yield | 4.89 | -0.69% | -2.53% | -2.06% |
+| Dollar Index | 105.52 | -0.14% | +0.59% | +2.54% |
+| Gold | 3,746.40 | +0.02% | -0.98% | -6.35% |
+| Oil (WTI) | 77.35 | -5.57% | -6.98% | -10.61% |
+| Bitcoin | 46,788.00 | -1.29% | +0.82% | -36.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 352.22 | +9.16% | +11.05% | +2.03% |
-| META | 684.41 | +5.40% | +9.38% | +8.85% |
-| XOM | 153.92 | -4.40% | -5.16% | -7.67% |
-| NVDA | 128.03 | +1.96% | -7.76% | -26.30% |
-| GOOGL | 267.82 | -1.53% | -6.16% | -8.73% |
-| AMZN | 252.82 | +1.17% | -0.67% | -5.02% |
-| TSLA | 350.55 | +0.77% | -14.64% | -10.31% |
-| PLTR | 179.70 | -0.65% | +1.00% | +4.23% |
-| JPM | 303.86 | +0.22% | -4.40% | -11.51% |
-| BRK-B | 562.61 | -0.17% | -3.32% | -4.36% |
-| MSFT | 441.67 | +0.01% | -1.85% | -15.25% |
-| AAPL | 341.38 | -0.01% | -1.30% | -4.01% |
+| AVGO | 352.74 | +9.32% | +11.21% | +2.18% |
+| META | 682.32 | +5.08% | +9.05% | +8.52% |
+| XOM | 154.12 | -4.28% | -5.04% | -7.56% |
+| NVDA | 127.82 | +1.79% | -7.92% | -26.43% |
+| GOOGL | 267.53 | -1.64% | -6.26% | -8.83% |
+| AMZN | 252.44 | +1.02% | -0.82% | -5.16% |
+| TSLA | 351.08 | +0.92% | -14.51% | -10.17% |
+| PLTR | 180.33 | -0.30% | +1.35% | +4.60% |
+| BRK-B | 562.27 | -0.23% | -3.38% | -4.41% |
+| AAPL | 340.75 | -0.20% | -1.48% | -4.18% |
+| MSFT | 440.89 | -0.16% | -2.02% | -15.40% |
+| JPM | 303.55 | +0.12% | -4.50% | -11.60% |
 
-**Top gainers:** ULCC +17.95% · AGLT +15.66% · MAAS +11.98% · MMYT +11.99% · ALK +11.81% · ALGT +11.54% · VSEC +11.15% · UAL +10.48%
-**Top losers:** GME -15.16% · FIZZ -10.60% · IREN -9.34% · PTEN -8.87% · SSL -8.57% · NOG -8.26% · DELL -8.05% · HP -7.90%
-**Most active:** NVDA +1.96% · AES +0.00% · SNDK +0.67% · SPCX +1.59% · IREN -9.34% · NIO +7.46% · AAL +10.11% · HBAN -2.92%
+**Top gainers:** ULCC +17.64% · AGLT +14.02% · MAAS +12.52% · ALK +11.67% · ALGT +11.69% · MMYT +10.77% · VSEC +11.32% · UAL +10.24%
+**Top losers:** GME -15.74% · FIZZ -10.74% · IREN -9.28% · PTEN -8.58% · DELL -8.29% · SSL -8.35% · HP -8.16% · NOG -8.21%
+**Most active:** NVDA +1.79% · AES +0.00% · SNDK +0.59% · SPCX +1.91% · AAL +9.87% · IREN -9.28% · NIO +7.59% · HBAN -3.32%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 12 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [CWGL](https://www.sec.gov/Archives/edgar/data/1562151/000162828026078586/0001628280-26-078586-index.htm) | Steinberg Joseph S | 10% Owner, Director | $197.84K | 4.3 | +3.9% | 2026-12-10 |
+| [CWGL](https://www.sec.gov/Archives/edgar/data/1568794/000162828026078587/0001628280-26-078587-index.htm) | Cumming John D. | 10% Owner, Director | $197.83K | 4.3 | +4.1% | 2026-12-10 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+
+## 🔥 Cluster Buys (2+ insiders, recent)
+- **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
 
 ## 📰 Headlines
-- [Micron Technology climbs 7% as semiconductor stocks move higher](https://seekingalpha.com/news/4681793-micron-technology-climbs-7-percent-as-semiconductor-stocks-move-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue](https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html)
-- [Medtronic weighs exiting lower-growth segments in China: Reuters](https://seekingalpha.com/news/4681798-medtronic-weighs-exiting-lower-growth-china-units?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [National Beverage drops 12% as Q2 EPS misses estimates](https://seekingalpha.com/news/4681796-national-beverage-drops-12-as-q2-eps-misses-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model](https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
