@@ -96,6 +96,10 @@
   .pf-btn:hover{border-color:var(--accent)} .pf-btn.danger:hover{border-color:var(--down);color:var(--down)}
   .pf-alloc{display:flex;height:12px;border-radius:999px;overflow:hidden;margin-top:12px;background:var(--line)}
   .pf-alloc div{height:100%} .pf-x{background:none;border:0;color:var(--muted);cursor:pointer;font-size:15px} .pf-x:hover{color:var(--down)}
+  .pf-in{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px 10px;font-size:14px;min-width:0;flex:1 1 180px}
+  .wei td,.wei th{padding:7px 8px} .wei .rg td{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding-top:12px;border-bottom:1px solid var(--line)}
+  .star.on{color:var(--gold);border-color:var(--gold)}
+  .cmdk{display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:0 5px;color:var(--gold)}
   .fresh{margin-left:auto;background:var(--up-bg);color:var(--up);border:1px solid var(--up);border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer}
   .nav{flex-wrap:wrap}
   .sofi-top{display:flex;gap:18px;flex-wrap:wrap;align-items:stretch} .sofi-top>div{flex:1 1 420px}
@@ -173,7 +177,7 @@
       <div><h1>Capital <span>Circuit</span></h1><div class="sub" id="updated"></div></div>
       <button id="fresh" class="fresh" hidden>🔄 New data · refresh</button></div>
     <div class="srch" id="srch">
-      <input id="q" type="search" placeholder="🔍 Search any stock, ETF or coin…  ( / )" autocomplete="off" spellcheck="false"
+      <input id="q" type="search" placeholder="🔍 Search stocks, ETFs, coins… or type a command (HELP)" autocomplete="off" spellcheck="false"
         aria-label="Search stocks, ETFs and crypto" role="combobox" aria-expanded="false" aria-controls="qres">
       <div class="qres" id="qres" role="listbox" hidden></div>
     </div>
@@ -181,7 +185,7 @@
   </header>
 
   <div class="tape" id="tape"></div>
-  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="index">📊 Index Funds</button><button data-v="portfolio">📁 Portfolio</button><button data-v="markets">🌐 Markets</button><button data-v="sofi">🏦 SoFi</button></div>
+  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="index">📊 Index Funds</button><button data-v="portfolio">📁 Portfolio</button><button data-v="calendar">📅 Calendar</button><button data-v="markets">🌐 Markets</button><button data-v="sofi">🏦 SoFi</button></div>
 
 <section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
@@ -215,7 +219,7 @@
   <div class="grid g3">
     <div class="card"><h2>🔥 Cluster Buys <span class="tag">2+ insiders, 14 days</span></h2><table id="clusters"></table></div>
     <div class="card"><h2>🔴 Big Insider Sells</h2><table id="sells"></table></div>
-    <div class="card"><h2>📰 Headlines</h2><ul class="news" id="news"></ul></div>
+    <div class="card" id="stocks-news"><h2>📰 Headlines</h2><ul class="news" id="news"></ul></div>
   </div>
 
 </section>
@@ -336,6 +340,10 @@
     </div>
     <div class="sub" style="margin-top:6px">Practice with pretend money. Saved only in this browser on this device: use Export to back it up or move it. Prices update every minute.</div>
   </div>
+  <div class="card" style="margin-bottom:16px" id="portfolio-wl"><h2>⭐ Watchlist <span class="tag">follow stocks without buying · tap ☆ Watch on any stock page</span></h2>
+    <div class="pf-bar" style="margin-bottom:10px"><input id="wl-add" list="pf-syms" placeholder="Add a ticker, e.g. MSFT" autocomplete="off" spellcheck="false" class="pf-in">
+      <button class="pf-btn" id="wl-add-btn">＋ Add</button><span class="sub" id="wl-msg"></span></div>
+    <div class="scroll"><table id="wl-table"></table></div></div>
   <div class="strip" id="pf-strip"></div>
   <div class="grid g2" style="margin-bottom:16px">
     <div class="card"><h2>➕ Add a trade</h2>
@@ -358,8 +366,21 @@
     <div class="note">Simulated trades only, no real money. Dividends, fees and taxes aren't included. Not financial advice.</div></div>
 </section>
 
+<section class="view" id="view-calendar">
+  <div class="card" style="margin-bottom:16px"><h2>📅 Market Calendar <span class="tag">next 5 trading days · earnings, dividends, economic data</span></h2><div class="tabs" id="cal-days" style="margin:0"></div></div>
+  <div class="card" style="margin-bottom:16px" id="calendar-ern"><h2>📣 Earnings <span class="tag" id="cal-ern-tag">companies worth $2B+ and the ones we track</span></h2><div class="scroll"><table id="cal-ern"></table></div></div>
+  <div class="grid g2">
+    <div class="card" id="calendar-dvd"><h2>💵 Ex-Dividend Dates <span class="tag">own shares before this day to get the payment</span></h2><div class="scroll"><table id="cal-dvd"></table></div></div>
+    <div class="card" id="calendar-eco"><h2>🏛️ Economic Calendar <span class="tag">ECO · times in ET</span></h2><div class="scroll"><table id="cal-eco"></table></div></div>
+  </div>
+</section>
+
 <section class="view" id="view-markets">
-  <div class="card" style="margin-bottom:16px"><h2>🗺️ S&amp;P 500 Heatmap <span class="tag">every stock by sector · color = today's move · click any box</span></h2><div id="heat-sp"></div></div>
+  <div class="grid g2" style="margin-bottom:16px">
+    <div class="card" id="markets-wei"><h2>🌍 World Indices <span class="tag">WEI · live · click any index for its chart</span></h2><div class="scroll"><table id="wei" class="wei"></table></div></div>
+    <div class="card" id="markets-gc"><h2>📉 US Treasury Yield Curve <span class="tag">GC · official U.S. Treasury data</span></h2><div id="gc"></div></div>
+  </div>
+  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>🗺️ S&amp;P 500 Heatmap <span class="tag">every stock by sector · color = today's move · click any box</span></h2><div id="heat-sp"></div></div>
   <div class="card"><h2>🪙 Crypto Heatmap <span class="tag">top 60 · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
 </section>
 
@@ -370,12 +391,15 @@
 
 <div id="page"><div class="pg">
   <div class="pg-head"><div id="pg-logo"></div><div><h2 id="pg-title"></h2><div class="sub" id="pg-sub"></div></div>
-    <button class="x" id="pg-close">✕ Close</button></div>
+    <button class="x star" id="pg-star" title="Add to your watchlist">☆ Watch</button><button class="x" id="pg-close">✕ Close</button></div>
   <div class="pg-grid">
     <div>
       <div class="card" style="padding:0;margin-bottom:16px"><div id="pg-chart"></div></div>
       <div class="card" id="pg-ours" style="margin-bottom:16px"></div>
-      <div class="card" style="margin-bottom:16px"><h2>📰 Latest News <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
+      <div class="card" style="margin-bottom:16px" id="pg-comp-card"><h2>⚖️ Compare <span class="tag">COMP · % change from the same start date</span></h2>
+        <div class="pf-bar"><input id="cmp-in" class="pf-in" placeholder="Add up to 3 tickers: MSFT, QQQ…" autocomplete="off" spellcheck="false">
+          <div class="tabs" id="cmp-r" style="margin:0"></div></div><div id="cmp-chart" style="margin-top:10px"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-news-card"><h2>📰 Latest News <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
       <div class="card" id="pg-about-card"><h2>🏢 About</h2><div id="pg-about"></div></div>
     </div>
     <div>
@@ -920,6 +944,7 @@ function openPage(kind, t) {
   CH.sym = isCoin ? t + "-USD" : t; CH.label = t;
   $("page").classList.add("on"); $("page").scrollTop = 0; document.body.style.overflow = "hidden";
   document.title = `${t} · Capital Circuit`;
+  CMP.syms = []; $("cmp-in").value = ""; pgStar(); loadCompare();
   loadChart(); loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
   getChart(CH.sym, "2y").then(d => { if (!$("pg-sub").textContent && d.meta?.name) $("pg-sub").textContent = d.meta.name; }).catch(() => {});
 }
@@ -1243,6 +1268,187 @@ $("pf-imp").onchange = async () => {
 };
 let pfTimer = null;
 
+// ---------- WEI: world equity indices (live from our chart feed) ----------
+const WEI = [
+  ["Americas", [["^GSPC", "S&P 500", "🇺🇸"], ["^DJI", "Dow Jones", "🇺🇸"], ["^IXIC", "Nasdaq Composite", "🇺🇸"], ["^RUT", "Russell 2000", "🇺🇸"],
+    ["^GSPTSE", "S&P/TSX", "🇨🇦"], ["^BVSP", "Bovespa", "🇧🇷"], ["^MXX", "IPC Mexico", "🇲🇽"]]],
+  ["Europe", [["^STOXX50E", "Euro Stoxx 50", "🇪🇺"], ["^FTSE", "FTSE 100", "🇬🇧"], ["^GDAXI", "DAX", "🇩🇪"], ["^FCHI", "CAC 40", "🇫🇷"],
+    ["^IBEX", "IBEX 35", "🇪🇸"], ["FTSEMIB.MI", "FTSE MIB", "🇮🇹"], ["^SSMI", "SMI", "🇨🇭"]]],
+  ["Asia-Pacific", [["^N225", "Nikkei 225", "🇯🇵"], ["^HSI", "Hang Seng", "🇭🇰"], ["000001.SS", "Shanghai Composite", "🇨🇳"], ["^KS11", "KOSPI", "🇰🇷"],
+    ["^TWII", "Taiwan Weighted", "🇹🇼"], ["^BSESN", "Sensex", "🇮🇳"], ["^AXJO", "ASX 200", "🇦🇺"], ["^STI", "Straits Times", "🇸🇬"]]],
+];
+async function loadWEI() {
+  const all = WEI.flatMap(([, l]) => l);
+  const q = await Promise.all(all.map(([sym]) => getChart(sym, "1d", true).then(d => d.meta || {}).catch(() => null)));
+  const by = {}; all.forEach(([sym], i) => by[sym] = q[i]);
+  const ago = t => t ? new Date(t * 1000).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) : "–";
+  $("wei").innerHTML = "<thead><tr><th>Index</th><th class='r'>Last</th><th class='r'>Change</th><th class='r'>%</th><th class='r'>As of (ET)</th></tr></thead><tbody>" +
+    WEI.map(([rg, l]) => `<tr class="rg"><td colspan="5">${rg}</td></tr>` + l.map(([sym, nm, fl]) => { const m = by[sym];
+      const ch = m && m.price != null && m.prevClose ? m.price - m.prevClose : null;
+      return `<tr><td>${fl} <a class="sym" href="#s/${encodeURIComponent(sym)}">${esc(nm)}</a></td><td class="r">${m?.price != null ? num(m.price) : "–"}</td>
+        <td class="r ${ch == null ? "" : ch >= 0 ? "up" : "down"}">${ch == null ? "–" : (ch >= 0 ? "+" : "") + num(ch)}</td><td class="r">${ch == null ? "–" : pct(ch / m.prevClose * 100)}</td>
+        <td class="r sub">${ago(m?.time)}</td></tr>`; }).join("")).join("") + "</tbody>";
+}
+
+// ---------- GC: Treasury yield curve ----------
+function drawCurve() {
+  const C = D.curve || {}, cs = C.curves || [];
+  if (!cs.length) { $("gc").innerHTML = `<div class="empty">Yield curve data unavailable this run.</div>`; return; }
+  const T = C.tenors, W = 640, H = 230, pad = 34, vals = cs.flatMap(c => c.y).filter(v => v != null);
+  const lo = Math.floor((Math.min(...vals) - .15) * 4) / 4, hi = Math.ceil((Math.max(...vals) + .15) * 4) / 4;
+  const X = i => pad + i * (W - pad - 10) / (T.length - 1), Y = v => 10 + (hi - v) / (hi - lo) * (H - 40);
+  const col = ["var(--accent)", "var(--muted)", "#f5b942"], dash = ["", "4 4", "2 5"];
+  const grid = []; for (let v = lo; v <= hi + 1e-9; v += .25) grid.push(`<line x1="${pad}" x2="${W - 10}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="10" fill="var(--muted)">${v.toFixed(2)}</text>`);
+  const lines = cs.map((c, k) => `<polyline fill="none" stroke="${col[k]}" stroke-width="${k ? 1.6 : 2.6}" stroke-dasharray="${dash[k]}" points="${c.y.map((v, i) => v == null ? "" : X(i) + "," + Y(v)).join(" ")}"/>`).join("");
+  const dots = cs[0].y.map((v, i) => v == null ? "" : `<circle cx="${X(i)}" cy="${Y(v)}" r="3.2" fill="var(--accent)"/>`).join("");
+  const xl = T.map((t, i) => `<text x="${X(i)}" y="${H - 8}" text-anchor="middle" font-size="10" fill="var(--muted)">${t.replace(" Mo", "M").replace(" Yr", "Y")}</text>`).join("");
+  const y = cs[0].y, at = t => y[T.indexOf(t)], sp = (a, b) => at(a) != null && at(b) != null ? Math.round((at(a) - at(b)) * 100) : null;
+  const s210 = sp("10 Yr", "2 Yr"), s3m10 = sp("10 Yr", "3 Mo");
+  const sb = (v, n) => v == null ? "" : `<span class="pill ${v >= 0 ? "up" : "down"}">${n}: ${v >= 0 ? "+" : ""}${v} bp${v < 0 ? " · inverted" : ""}</span>`;
+  $("gc").innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Treasury yield curve">${grid.join("")}${lines}${dots}${xl}</svg>
+    <div class="sub" style="display:flex;gap:12px;flex-wrap:wrap;margin:6px 0">${cs.map((c, k) => `<span><b style="color:${col[k]}">━</b> ${esc(c.label)} (${esc(c.date)})</span>`).join("")}</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">${sb(s210, "10Y − 2Y")} ${sb(s3m10, "10Y − 3M")}</div>
+    <div class="note">An inverted curve (short-term yields above long-term) has often come before recessions, but not always and not on a schedule.</div>`;
+}
+
+// ---------- Calendar: earnings, ex-dividends, economy ----------
+const CAL = D.calendar || {};
+const FLAG = { "United States": "🇺🇸", "Euro Zone": "🇪🇺", "China": "🇨🇳", "Japan": "🇯🇵", "United Kingdom": "🇬🇧", "Germany": "🇩🇪", "Canada": "🇨🇦" };
+function calDay(day) {
+  const ern = (CAL.earnings || []).filter(e => e.date === day), dvd = (CAL.dividends || []).filter(e => e.date === day), eco = (CAL.economy || []).filter(e => e.date === day);
+  table($("cal-ern"), [
+    {k: "symbol", t: "Company", f: e => `${sym(e.symbol)}<div class="nm" style="max-width:230px">${esc(e.name)}</div>`},
+    {k: "time", t: "When", f: e => `<span class="${e.time === "Before open" ? "soon" : "sub"}">${esc(e.time)}</span>`},
+    {k: "eps_est", t: "EPS estimate", r: 1, f: e => e.eps_est == null ? "–" : money(e.eps_est)},
+    {k: "eps_last_year", t: "Same qtr last year", r: 1, f: e => e.eps_last_year == null ? "–" : money(e.eps_last_year)},
+    {k: "cap", t: "Market cap", r: 1, f: e => e.cap ? usd(e.cap) : "–"},
+    {k: "quarter", t: "Quarter", r: 1, f: e => `<span class="sub">${esc(e.quarter || "")}</span>`},
+  ], ern, "No earnings from tracked or $2B+ companies on this day.");
+  table($("cal-dvd"), [
+    {k: "symbol", t: "Company", f: e => `${sym(e.symbol)}<div class="nm" style="max-width:200px">${esc(e.name)}</div>`},
+    {k: "amount", t: "Amount", r: 1, f: e => e.amount == null ? "–" : "$" + (+e.amount).toFixed(4).replace(/0{1,2}$/, "")},
+    {k: "annual", t: "Per year", r: 1, f: e => e.annual == null ? "–" : "$" + (+e.annual).toFixed(2)},
+    {k: "pay", t: "Paid on", r: 1, f: e => `<span class="sub">${esc(e.pay || "–")}</span>`},
+  ], dvd, "No ex-dividend dates on this day.");
+  // Only show an "actual" once the release time has passed (the source sometimes fills it early)
+  const nowET = new Date().toLocaleString("sv-SE", { timeZone: "America/New_York" }).slice(0, 16);
+  const released = e => `${e.date} ${/^\d{1,2}:\d{2}$/.test(e.et || "") ? e.et.padStart(5, "0") : "23:59"}` <= nowET;
+  const et = g => { const m = /^(\d{1,2}):(\d{2})$/.exec(g || ""); if (!m) return g || "–"; const h = +m[1]; return `${h % 12 || 12}:${m[2]} ${h < 12 ? "AM" : "PM"}`; };
+  table($("cal-eco"), [
+    {k: "et", t: "Time", f: e => `<span class="sub">${esc(et(e.et))}</span>`},
+    {k: "event", t: "Event", f: e => `${FLAG[e.country] || ""} ${esc(e.event)}`},
+    {k: "actual", t: "Actual", r: 1, f: e => e.actual && released(e) ? `<b>${esc(e.actual)}</b>` : `<span class="sub">${released(e) ? "–" : "pending"}</span>`},
+    {k: "consensus", t: "Expected", r: 1, f: e => esc(e.consensus || "–")},
+    {k: "previous", t: "Previous", r: 1, f: e => `<span class="sub">${esc(e.previous || "–")}</span>`},
+  ], eco, "No major economic releases on this day.");
+}
+{
+  const days = CAL.days || [], tdy = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const lab = d => d === tdy ? "Today" : new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
+  if (days.length) tabs($("cal-days"), days.map(d => ({ label: `${lab(d)} <span class="sub">· ${(CAL.earnings || []).filter(e => e.date === d).length} earnings</span>`, d })), x => calDay(x.d));
+  else $("cal-days").innerHTML = `<div class="empty">Calendar data unavailable this run.</div>`;
+}
+
+// ---------- COMP: compare chart on stock pages ----------
+const CMP = { syms: [], range: "1Y" };
+const CMP_R = { "1M": ["3mo", 22], "6M": ["1y", 126], "1Y": ["2y", 252], "5Y": ["5y", 260] };
+async function loadCompare() {
+  const base = CH.sym; if (!base) return;
+  $("cmp-r").innerHTML = Object.keys(CMP_R).map(k => `<button class="${k === CMP.range ? "on" : ""}" data-k="${k}">${k}</button>`).join("");
+  $("cmp-r").querySelectorAll("button").forEach(b => b.onclick = () => { CMP.range = b.dataset.k; loadCompare(); });
+  const list = [base, ...CMP.syms.filter(s => s !== base)].slice(0, 4);
+  if (!list.includes("^GSPC")) list.push("^GSPC");
+  const [r, n] = CMP_R[CMP.range];
+  $("cmp-chart").innerHTML = `<div class="empty">Loading…</div>`;
+  const hs = await Promise.all(list.map(s => getChart(s, r).catch(() => null)));
+  if (CH.sym !== base) return;
+  if (!hs[0]) { $("cmp-chart").innerHTML = `<div class="empty">Comparison unavailable right now.</div>`; return; }
+  const key = t => new Date(t * 1000).toISOString().slice(0, 10), dates = hs[0].t.slice(-n).map(key);
+  const ser = hs.map(h => { if (!h) return null; const ks = h.t.map(key); let j = 0, last = null;
+    return dates.map(d => { while (j < ks.length && ks[j] <= d) last = h.c[j++]; return last; }); });
+  const norm = ser.map(a => { if (!a) return null; const f = a.find(v => v != null); return a.map(v => v == null || !f ? null : (v / f - 1) * 100); });
+  const vals = norm.flat().filter(v => v != null), lo = Math.min(0, ...vals), hi = Math.max(0, ...vals);
+  const W = 640, H = 220, X = i => (i / (dates.length - 1) * W).toFixed(1), Y = v => (8 + (hi - v) / ((hi - lo) || 1) * (H - 16)).toFixed(1);
+  const col = ["var(--accent)", "#22c55e", "#f472b6", "#a78bfa", "#f5b942"];
+  const lines = norm.map((a, k) => a ? `<polyline fill="none" stroke="${list[k] === "^GSPC" ? "#f5b942" : col[k]}" stroke-width="${k ? 1.7 : 2.6}" ${list[k] === "^GSPC" ? 'stroke-dasharray="5 4"' : ""}
+    points="${a.map((v, i) => v == null ? "" : X(i) + "," + Y(v)).join(" ")}"/>` : "").join("");
+  $("cmp-chart").innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" preserveAspectRatio="none"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>${lines}</svg>
+    <div class="sub" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">${list.map((s, k) => { const a = norm[k], e = a ? a.filter(v => v != null).pop() : null;
+      return `<span><b style="color:${s === "^GSPC" ? "#f5b942" : col[k]}">━</b> ${esc(s === "^GSPC" ? "S&P 500" : s.replace(/^\^/, ""))} ${e == null ? "<span class='sub'>n/a</span>" : pct(e)}</span>`; }).join("")}</div>
+    <div class="note">Price change only (dividends not included), from ${esc(dates[0])}.</div>`;
+}
+$("cmp-in").addEventListener("change", () => {
+  CMP.syms = $("cmp-in").value.toUpperCase().split(/[\s,]+/).filter(s => /^[A-Z0-9.\-^=]{1,20}$/.test(s)).slice(0, 3);
+  loadCompare();
+});
+
+// ---------- Watchlist (saved in this browser) ----------
+const WL_KEY = "cc-watchlist-v1";
+let WL = (() => { try { const v = JSON.parse(localStorage.getItem(WL_KEY)); return Array.isArray(v) ? v.filter(s => /^[A-Z0-9.\-^=]{1,20}$/.test(s)).slice(0, 50) : []; } catch (e) { return []; } })();
+const wlSave = () => { try { localStorage.setItem(WL_KEY, JSON.stringify(WL)); } catch (e) {} };
+const INFO = {};
+const getInfo = s => (INFO[s] && Date.now() - INFO[s].t < 9e5) ? INFO[s].p : (INFO[s] = { t: Date.now(), p: fetch(`/api/info?s=${encodeURIComponent(s)}`).then(r => r.ok ? r.json() : null).catch(() => null) }).p;
+function pgStar() { const on = WL.includes(CH.sym); $("pg-star").classList.toggle("on", on); $("pg-star").textContent = on ? "★ Watching" : "☆ Watch"; }
+$("pg-star").onclick = () => { const s = CH.sym; if (!s) return; WL = WL.includes(s) ? WL.filter(x => x !== s) : [...WL, s].slice(-50); wlSave(); pgStar(); };
+const wlLink = s => { const b = s.replace(/-USD$/, ""); return s.endsWith("-USD") && allCoins[b] ? "#c/" + b : "#s/" + encodeURIComponent(s); };
+async function wlRender() {
+  if (!WL.length) { $("wl-table").innerHTML = `<tr><td class="empty">Your watchlist is empty. Add a ticker above or tap ☆ Watch on any stock page.</td></tr>`; return; }
+  const rows = await Promise.all(WL.map(async s => { const [q, i] = await Promise.all([pfQuote(s).catch(() => null), getInfo(s)]); const now = Date.now() / 1000;
+    const nx = (i?.earnings?.next || []).find(t => t > now - 86400), dv = i?.dividend || {};
+    const ex = dv.exDate && dv.exDate > now ? { date: dv.exDate, est: false } : dv.nextEx ? { date: dv.nextEx.date, est: dv.nextEx.estimated } : null;
+    return { s, name: q?.name || i?.name || "", price: q?.price, d1: q?.prev ? (q.price / q.prev - 1) * 100 : null, nx, ex, yld: dv.yield }; }));
+  table($("wl-table"), [
+    {k: "s", t: "Symbol", f: r => `<a class="sym" href="${wlLink(r.s)}">${esc(r.s)}</a><div class="nm" style="max-width:200px">${esc(r.name)}</div>`},
+    {k: "price", t: "Price", r: 1, f: r => money(r.price)},
+    {k: "d1", t: "Today", r: 1, f: r => pct(r.d1)},
+    {k: "nx", t: "Next earnings", r: 1, f: r => r.nx ? `${fDate(r.nx)}<div class="sub">${rel(r.nx)}</div>` : "–"},
+    {k: "ex", t: "Next ex-dividend", r: 1, f: r => r.ex ? `${r.ex.est ? "~" : ""}${fDate(r.ex.date)}<div class="sub">${r.ex.est ? "estimate" : rel(r.ex.date)}</div>` : "–"},
+    {k: "yld", t: "Yield", r: 1, f: r => r.yld ? pctv(r.yld) : "–"},
+    {t: "", f: r => `<button class="pf-x" data-s="${esc(r.s)}" title="Remove">✕</button>`},
+  ], rows, "");
+  $("wl-table").querySelectorAll(".pf-x").forEach(b => b.onclick = () => { WL = WL.filter(x => x !== b.dataset.s); wlSave(); wlRender(); });
+}
+const wlAdd = async () => {
+  const s = $("wl-add").value.trim().toUpperCase(); if (!/^[A-Z0-9.\-^=]{1,20}$/.test(s)) return $("wl-msg").textContent = "Enter a ticker, e.g. MSFT.";
+  if (WL.includes(s)) return $("wl-msg").textContent = `${s} is already on your watchlist.`;
+  try { await pfQuote(s, true); } catch (e) { return $("wl-msg").textContent = `Couldn't find "${s}".`; }
+  WL.push(s); wlSave(); $("wl-add").value = ""; $("wl-msg").textContent = `Added ${s}.`; wlRender();
+};
+$("wl-add-btn").onclick = wlAdd; $("wl-add").addEventListener("keydown", e => { if (e.key === "Enter") wlAdd(); });
+$("wl-add").addEventListener("input", () => { const q = $("wl-add").value.trim();
+  $("pf-syms").innerHTML = q ? qLocal(q).map(r => `<option value="${esc(r.s.startsWith("c:") ? r.s.slice(2) + "-USD" : r.s)}">${esc(r.n)}</option>`).join("") : ""; });
+
+// ---------- Command bar (Bloomberg-style mnemonics in the search box) ----------
+const CMDS = {
+  WEI: ["markets/wei", "World equity indices"], GC: ["markets/gc", "US Treasury yield curve"], CURVE: ["markets/gc", "US Treasury yield curve"],
+  ECO: ["calendar/eco", "Economic calendar"], ERN: ["calendar/ern", "Earnings calendar"], EVTS: ["calendar/ern", "Earnings calendar"],
+  DVD: ["calendar/dvd", "Ex-dividend calendar"], TOP: ["stocks/news", "Top headlines"], NEWS: ["stocks/news", "Top headlines"],
+  HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
+  WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
+  INDEX: ["index", "Index funds"], CRYPTO: ["crypto", "Crypto"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "SoFi savings"],
+};
+const SFN = { GP: ["", "Chart"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
+  EE: ["ern", "Earnings estimates"], FA: ["val", "Valuation"], ANR: ["val", "Analyst ratings"], RV: ["val", "Valuation"], COMP: ["comp", "Compare"] };
+function qCmds(q) {
+  const t = q.trim().toUpperCase().split(/\s+/).filter(Boolean);
+  if (!t.length) return [];
+  const it = (code, label, go) => ({ cmd: 1, s: code, n: label, t: "Command", go });
+  if (t[0] === "HELP" || t[0] === "?") return [...Object.entries(CMDS).filter(([k], i, a) => a.findIndex(x => x[1][0] === CMDS[k][0]) === i).map(([k, [g, l]]) => it(k, l, g)),
+    it("AAPL DVD", "Any ticker + DVD, ERN, DES, CN, FA, GP", "s/AAPL/dvd"), it("AAPL COMP MSFT", "Compare tickers", "s/AAPL/comp/MSFT")];
+  if (t.length === 1 && CMDS[t[0]]) return [it(t[0], CMDS[t[0]][1], CMDS[t[0]][0])];
+  if (t.length >= 2 && SFN[t[1]] && /^[A-Z0-9.\-^=]{1,20}$/.test(t[0])) {
+    const [sec, l] = SFN[t[1]], extra = t.slice(2).filter(x => /^[A-Z0-9.\-^=]{1,20}$/.test(x)).slice(0, 3).join(",");
+    return [it(`${t[0]} ${t[1]}${extra ? " " + extra.replace(/,/g, " ") : ""}`, `${l}: ${t[0]}${extra ? " vs " + extra.replace(/,/g, ", ") : ""}`,
+      `s/${encodeURIComponent(t[0])}${sec ? "/" + sec : ""}${extra ? "/" + extra : ""}`)];
+  }
+  return [];
+}
+const PG_SEC = { dvd: "pg-div-card", ern: "pg-earn-card", val: "pg-val-card", about: "pg-about-card", news: "pg-news-card", comp: "pg-comp-card" };
+function pgFocus(sec, extra) {
+  if (sec === "comp" && extra) { CMP.syms = extra.split(",").slice(0, 3); $("cmp-in").value = CMP.syms.join(", "); loadCompare(); }
+  const el = $(PG_SEC[sec]); if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
+}
+
 // ---------- stock search: instant from today's data, then any ticker worldwide via /api/search ----------
 const SX = [];  // [symbol, name, type, d1]
 {
@@ -1265,8 +1471,11 @@ let qTimer, qSel = -1, qItems = [];
 function qRender(local, remote, loading) {
   const seen = new Set(local.map(r => r.s.replace(/^c:/, "")));
   const extra = (remote || []).filter(r => !seen.has(r.s) && !seen.has(r.s.replace(/-USD$/, "")));
+  const cmds = qCmds($("q").value);
+  local = [...cmds, ...local];
   qItems = [...local, ...extra.map(r => ({ s: r.t === "Crypto" && allCoins[r.s.replace(/-USD$/, "")] ? "c:" + r.s.replace(/-USD$/, "") : r.s, n: r.n, t: r.t, x: r.x }))];
-  const row = (r, i) => `<div class="qr${i === qSel ? " on" : ""}" role="option" data-i="${i}"><b>${esc(r.s.replace(/^c:/, "").replace(/^\^/, ""))}</b>
+  const row = (r, i) => r.cmd ? `<div class="qr${i === qSel ? " on" : ""}" role="option" data-i="${i}"><span class="cmdk">${esc(r.s)}</span>
+    <span class="nm2">${esc(r.n)}</span><span class="ty">Command</span></div>` : `<div class="qr${i === qSel ? " on" : ""}" role="option" data-i="${i}"><b>${esc(r.s.replace(/^c:/, "").replace(/^\^/, ""))}</b>
     <span class="nm2">${esc(r.n)}</span>${r.d1 != null ? pct(r.d1) : ""}<span class="ty">${esc(r.t)}${r.x ? " · " + esc(r.x) : ""}</span></div>`;
   let h = qItems.slice(0, local.length).map(row).join("");
   if (extra.length) h += `<div class="qhead">More results</div>` + qItems.slice(local.length).map((r, j) => row(r, local.length + j)).join("");
@@ -1278,6 +1487,7 @@ function qClose() { $("qres").hidden = true; $("q").setAttribute("aria-expanded"
 function qGo(r) {
   if (!r) return;
   qClose(); $("q").value = ""; $("q").blur();
+  if (r.cmd) { location.hash = r.go; return; }
   location.hash = r.s.startsWith("c:") ? "c/" + r.s.slice(2) : "s/" + encodeURIComponent(r.s.toUpperCase());
 }
 $("q").addEventListener("input", () => {
@@ -1329,17 +1539,20 @@ function show(v) {
   lastView = v;
   document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
-  if (v === "markets") loadMarkets();
+  if (v === "markets") { loadMarkets(); loadWEI(); drawCurve(); }
   if (v === "sofi") sofiStock();
   clearInterval(pfTimer);
-  if (v === "portfolio") { pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
+  if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
+const VIEWS = ["stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi"];
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
-  const m = h.match(/^([sc])\/(.+)$/);
-  if (m) return openPage(m[1], m[2].toUpperCase());
+  const m = h.match(/^([sc])\/([^/]+)(?:\/(\w+)(?:\/(.+))?)?$/);
+  if (m) { const t = m[2].toUpperCase(); if (CH.label !== t || !$("page").classList.contains("on")) openPage(m[1], t); if (m[3]) pgFocus(m[3], m[4]); return; }
   closePage();
-  show(["crypto", "funds", "index", "portfolio", "markets", "sofi"].includes(h) ? h : "stocks");
+  const [v, sec] = h.split("/");
+  show(VIEWS.includes(v) ? v : "stocks");
+  if (sec) setTimeout(() => document.getElementById(`${v}-${sec}`)?.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
 }
 document.querySelectorAll(".nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.v === "stocks" ? "" : b.dataset.v; });
 window.addEventListener("hashchange", route);

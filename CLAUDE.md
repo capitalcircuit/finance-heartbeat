@@ -133,6 +133,13 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-11: Bloomberg-style features (owner asked to "combat" the Terminal): command bar in the search box (WEI, GC, ECO,
+  ERN, DVD, TOP, HEAT, PORT, WATCH, HELP; "<TICKER> DVD|ERN|DES|CN|FA|ANR|GP|COMP x y"), deep links (#s/AAPL/dvd,
+  #s/AAPL/comp/MSFT,NVDA, #markets/wei, #calendar/eco); 🌍 World indices (22, live via /api/chart) and 📉 Treasury yield curve
+  (Treasury.gov CSV, today/1M/1Y, 10Y-2Y & 10Y-3M spreads) on Markets; 📅 Calendar tab (Nasdaq public calendar API, next 5
+  weekdays: earnings $2B+ or tracked, ex-dividends, economic events; `bot/calendar_data.py`). Nasdaq's "gmt" time field is
+  actually US Eastern. "Actual" values are hidden until the release time passes (Nasdaq pre-fills some).
+  ⚖️ Compare chart on stock pages (vs S&P 500). ⭐ Watchlist (localStorage "cc-watchlist-v1") with next earnings/ex-div/yield.
 - 2026-12-11: 📁 Portfolio tab (`#portfolio`): simulated portfolios like Yahoo's, NO accounts: saved in the visitor's browser
   (localStorage "cc-portfolios-v1"), with Export/Import JSON to back up or move devices. Buy/sell trades (any symbol; price
   auto-fills live, or the close on a past date), average-cost basis, realized gains, live prices every 60 s, allocation bar,

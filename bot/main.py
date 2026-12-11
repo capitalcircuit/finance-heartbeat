@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
+from . import calendar_data, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -63,6 +63,9 @@ def main():
     for r in mkt.get("indices", []):
         if r.get("name") == "Bitcoin" and btc and btc.get("price") and btc.get("d1") is not None:
             r["last"], r["d1"] = float(btc["price"]), float(btc["d1"])
+    known = [x["symbol"] for x in scr.get("all", [])] + [r["symbol"] for r in (fd or {}).get("all", [])]
+    cal = step("calendars (earnings, dividends, economy)", lambda: calendar_data.calendars(known), {})
+    curve = step("Treasury yield curve", calendar_data.yield_curve, {})
     cx_news = step("crypto news", lambda: news.fetch(cfg, state, 12, cfg.get("crypto_feeds", []), "seen_crypto_news"), [])
 
     # Only recent Congress trades: late filers sometimes disclose trades from many months ago
@@ -103,6 +106,7 @@ def main():
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
         "crypto": cx, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
+        "calendar": cal, "curve": curve,
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
     }
     step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", payload), None)
