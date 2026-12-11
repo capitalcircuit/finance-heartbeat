@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 3:46 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 3:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,49 +24,44 @@ BTC traded at $46,458.00, down 2.10 % 24 h, while ETH was $1,436.45, down 2.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,080.84 | +0.49% | -2.96% | -7.07% |
-| Nasdaq | 23,586.84 | +1.08% | -2.48% | -7.38% |
-| Dow | 49,141.03 | -0.02% | -3.19% | -6.37% |
-| Russell 2000 | 2,644.73 | -0.31% | -4.62% | -7.08% |
-| VIX | 24.03 | -8.39% | +10.89% | +37.39% |
+| S&P 500 | 7,068.91 | +0.32% | -3.13% | -7.22% |
+| Nasdaq | 23,585.62 | +1.08% | -2.49% | -7.38% |
+| Dow | 49,029.10 | -0.24% | -3.41% | -6.59% |
+| Russell 2000 | 2,648.72 | -0.16% | -4.48% | -6.94% |
+| VIX | 23.64 | -9.87% | +9.09% | +35.16% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.48 | -0.18% | +0.55% | +2.49% |
-| Gold | 3,744.50 | -0.03% | -1.03% | -6.40% |
-| Oil (WTI) | 76.96 | -6.04% | -7.44% | -11.06% |
-| Bitcoin | 46,562.00 | -1.77% | +0.41% | -37.00% |
+| Dollar Index | 105.49 | -0.17% | +0.56% | +2.51% |
+| Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
+| Oil (WTI) | 77.13 | -5.84% | -7.24% | -10.86% |
+| Bitcoin | 46,528.00 | -1.54% | +0.24% | -37.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 347.78 | +7.79% | +9.65% | +0.74% |
-| META | 683.44 | +5.25% | +9.23% | +8.69% |
-| XOM | 153.46 | -4.69% | -5.45% | -7.95% |
-| NVDA | 127.91 | +1.86% | -7.86% | -26.38% |
-| GOOGL | 268.78 | -1.18% | -5.82% | -8.41% |
-| AMZN | 252.32 | +0.97% | -0.86% | -5.20% |
-| AAPL | 339.73 | -0.50% | -1.78% | -4.47% |
-| TSLA | 349.18 | +0.38% | -14.97% | -10.66% |
-| BRK-B | 562.05 | -0.27% | -3.42% | -4.45% |
-| JPM | 303.94 | +0.25% | -4.38% | -11.49% |
-| MSFT | 441.34 | -0.06% | -1.92% | -15.31% |
-| PLTR | 180.87 | +0.00% | +1.66% | +4.91% |
+| AVGO | 350.81 | +8.73% | +10.60% | +1.62% |
+| META | 686.80 | +5.77% | +9.77% | +9.23% |
+| XOM | 152.55 | -5.25% | -6.01% | -8.49% |
+| NVDA | 127.48 | +1.53% | -8.16% | -26.62% |
+| GOOGL | 268.75 | -1.19% | -5.83% | -8.42% |
+| AMZN | 252.35 | +0.99% | -0.85% | -5.19% |
+| AAPL | 338.95 | -0.73% | -2.00% | -4.69% |
+| BRK-B | 560.37 | -0.56% | -3.71% | -4.74% |
+| TSLA | 349.78 | +0.55% | -14.82% | -10.51% |
+| PLTR | 179.96 | -0.51% | +1.14% | +4.38% |
+| MSFT | 439.99 | -0.36% | -2.22% | -15.57% |
+| JPM | 303.63 | +0.15% | -4.47% | -11.58% |
 
-**Top gainers:** TRLN +15.59% · ULCC +15.28% · AGLT +13.80% · MMYT +12.99% · ALK +10.82% · ALGT +10.53% · LTM +10.00% · IQMX +9.87%
-**Top losers:** GME -16.25% · IREN -11.71% · CIFR -10.70% · WULF -10.46% · FIZZ -10.33% · PTEN -9.99% · NOG -9.79% · SSL -9.54%
-**Most active:** NVDA +1.86% · HBAN -6.20% · SPCX +0.87% · SNDK +1.09% · AAL +9.22% · AES +0.00% · IREN -11.72% · ANT +4.13%
+**Top gainers:** ULCC +14.10% · AGLT +14.13% · MMYT +12.84% · ALK +11.28% · ALGT +10.78% · UAL +10.77% · SHOP +10.28% · LTM +9.82%
+**Top losers:** GME -17.62% · IREN -12.12% · WULF -9.28% · FIZZ -10.88% · CIFR -10.50% · SSL -10.05% · PTEN -9.64% · CRGY -9.74%
+**Most active:** NVDA +1.52% · HBAN -6.46% · SPCX +3.32% · SNDK +0.49% · AAL +9.39% · ANT +4.27% · IREN -12.12% · AES +0.00%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [IQM Quantum Computers advances 10%, renewing gains after a recent swoon](https://seekingalpha.com/news/4681831-iqm-quantum-computers-advances-10-renewing-gains-after-a-recent-swoon?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began](https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories)
-- [IREN drops 10% as post-Nvidia filing slide continues](https://seekingalpha.com/news/4681838-iren-drops-10-percent-as-post-nvidia-filing-slide-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nexstar Media falls as court extends pause on Tegna deal](https://seekingalpha.com/news/4681825-nexstar-media-falls-as-court-extends-paause-on-tegna-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Penguin Solutions falls 9%, extending recent slide](https://seekingalpha.com/news/4681832-penguin-solutions-falls-9-extending-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Kosmos Energy declines 10% amid broad pullback in energy shares](https://seekingalpha.com/news/4681830-kosmos-energy-declines-10-amid-broad-pullback-in-energy-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TeraWulf declines 9% as part of sector-wide retreat](https://seekingalpha.com/news/4681837-terawulf-declines-9-as-part-of-sector-wide-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CleanSpark drops 10% as crypto-linked peers also decline](https://seekingalpha.com/news/4681835-cleanspark-drops-10-percent-as-crypto-linked-peers-also-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hertz Global Holdings climbs 9%, continuing rebound](https://seekingalpha.com/news/4681845-hertz-global-holdings-climbs-9-continuing-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Obsidian Energy retreats 9% as energy stocks move lower](https://seekingalpha.com/news/4681843-obsidian-energy-retreats-9-percent-as-energy-stocks-move-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Generate Biomedicines extends slide, falling 11%](https://seekingalpha.com/news/4681839-generate-biomedicines-extends-slide-falling-11?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
