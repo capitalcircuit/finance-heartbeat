@@ -1,37 +1,33 @@
 {
- "time_et": "2026-12-11T17:55:06.751484-05:00",
- "kind": "hourly",
+ "time_et": "2026-12-11T18:41:01.307730-05:00",
+ "kind": "daily",
  "ok": true,
  "result": null,
  "calls": [
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
-   "kind": "hourly",
+   "kind": "daily",
    "think": "low",
-   "secs": 437,
-   "prompt_tokens": 4117,
-   "out_tokens": 664,
+   "secs": 341,
+   "prompt_tokens": 4008,
+   "out_tokens": 582,
    "done_reason": "stop",
-   "content_chars": 1983,
-   "thinking_chars": 274
+   "content_chars": 1669,
+   "thinking_chars": 324
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 390,
-   "prompt_tokens": 4022,
-   "out_tokens": 593,
+   "secs": 305,
+   "prompt_tokens": 3819,
+   "out_tokens": 638,
    "done_reason": "stop",
-   "content_chars": 1820,
-   "thinking_chars": 94
+   "content_chars": 1669,
+   "thinking_chars": 434
   },
   {
-   "fact_check_dropped": [
-    "Insider METC (Ramaco Resources, Inc.) bought $49.97\u202fK at $5.57 on 2026\u201112\u201110, a 5.7/12\u2011score signal that may lift Broadcom and Coherent.",
-    "Whether 10\u2011year Treasury yield 4.88\u202f% stays above 4.85\u202f% to sustain the mixed regime.  ",
-    "Whether oil price 76.95 remains below 77.50 to keep Consumer Discretionary 0.92\u202f% buoyant."
-   ]
+   "fact_check_dropped": []
   }
  ]
 }
