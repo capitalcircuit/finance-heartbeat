@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 6:36 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 6:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,11 @@ BTC traded at $46,840.00, down 0.30 % 24 h, while ETH was $1,446.24, down 0.
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.01% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.32% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
-| VIX | 23.25 | -11.36% | +7.29% | +32.93% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 46,908.00 | -0.40% | +1.01% | -36.62% |
+| Bitcoin | 46,922.00 | -0.12% | +1.09% | -36.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,7 +54,7 @@ BTC traded at $46,840.00, down 0.30 % 24 h, while ETH was $1,446.24, down 0.
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · ANT +4.68% · HBAN -6.65% · SPCX +3.98% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · INTC +2.57%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ---
