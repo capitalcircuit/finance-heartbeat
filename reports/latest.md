@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:53 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:55 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -30,10 +30,10 @@ Bitcoin fell 6.82% to $46,839.00, while Ethereum dropped 4.06% to $1,446.88. The
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.70 | +1.00% | +0.63% | +3.39% |
-| Gold | 3,684.60 | -3.08% | -2.29% | -8.58% |
-| Oil (WTI) | 80.96 | -1.28% | -4.03% | -5.90% |
-| Bitcoin | 47,278.00 | -5.10% | +9.88% | -36.09% |
+| Dollar Index | 105.63 | +0.94% | +0.56% | +3.33% |
+| Gold | 3,684.20 | -3.09% | -2.30% | -8.59% |
+| Oil (WTI) | 80.93 | -1.32% | -4.07% | -5.94% |
+| Bitcoin | 47,265.00 | -5.15% | +10.00% | -36.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,7 +55,7 @@ Bitcoin fell 6.82% to $46,839.00, while Ethereum dropped 4.06% to $1,446.88. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ---
