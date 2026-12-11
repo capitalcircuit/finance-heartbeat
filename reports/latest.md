@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:26 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,51 +24,46 @@ BTC traded at $46,968.00, down 1.28 % 24 h, while ETH was $1,446.54, down 1.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,107.12 | +0.86% | -2.60% | -6.72% |
-| Nasdaq | 23,665.85 | +1.42% | -2.15% | -7.07% |
-| Dow | 49,319.02 | +0.35% | -2.84% | -6.03% |
-| Russell 2000 | 2,666.26 | +0.50% | -3.85% | -6.32% |
-| VIX | 22.97 | -12.43% | +6.00% | +31.33% |
-| 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.53 | -0.13% | +0.61% | +2.55% |
-| Gold | 3,744.60 | -0.03% | -1.02% | -6.40% |
-| Oil (WTI) | 77.18 | -5.77% | -7.18% | -10.81% |
-| Bitcoin | 46,842.00 | -1.54% | +1.04% | -36.60% |
+| S&P 500 | 7,110.35 | +0.91% | -2.56% | -6.68% |
+| Nasdaq | 23,682.73 | +1.49% | -2.08% | -7.00% |
+| Dow | 49,320.09 | +0.35% | -2.84% | -6.03% |
+| Russell 2000 | 2,663.77 | +0.40% | -3.94% | -6.41% |
+| VIX | 23.13 | -11.82% | +6.74% | +32.25% |
+| 10Y Yield | 4.88 | -0.89% | -2.73% | -2.26% |
+| Dollar Index | 105.55 | -0.11% | +0.62% | +2.57% |
+| Gold | 3,745.30 | -0.01% | -1.00% | -6.38% |
+| Oil (WTI) | 77.13 | -5.84% | -7.24% | -10.86% |
+| Bitcoin | 46,785.00 | -1.37% | +0.76% | -36.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 351.20 | +8.85% | +10.73% | +1.73% |
-| META | 685.13 | +5.51% | +9.50% | +8.96% |
-| NVDA | 128.04 | +1.97% | -7.76% | -26.30% |
-| GOOGL | 268.31 | -1.35% | -5.98% | -8.57% |
-| AMZN | 252.79 | +1.16% | -0.68% | -5.03% |
-| PLTR | 179.96 | -0.50% | +1.15% | +4.39% |
-| JPM | 304.01 | +0.28% | -4.35% | -11.47% |
-| BRK-B | 562.22 | -0.24% | -3.39% | -4.42% |
-| TSLA | 347.30 | -0.16% | -15.43% | -11.14% |
-| MSFT | 442.05 | +0.10% | -1.77% | -15.17% |
-| AAPL | 341.35 | -0.02% | -1.31% | -4.02% |
+| AVGO | 351.60 | +8.97% | +10.85% | +1.85% |
+| META | 686.60 | +5.74% | +9.73% | +9.20% |
+| XOM | 153.46 | -4.69% | -5.45% | -7.95% |
+| NVDA | 128.35 | +2.21% | -7.54% | -26.12% |
+| GOOGL | 268.15 | -1.41% | -6.04% | -8.62% |
+| AMZN | 253.11 | +1.29% | -0.55% | -4.91% |
+| JPM | 304.06 | +0.29% | -4.34% | -11.45% |
+| BRK-B | 562.11 | -0.26% | -3.41% | -4.44% |
+| PLTR | 180.44 | -0.23% | +1.42% | +4.67% |
+| MSFT | 442.11 | +0.12% | -1.75% | -15.16% |
+| TSLA | 348.17 | +0.09% | -15.21% | -10.92% |
+| AAPL | 341.32 | -0.03% | -1.32% | -4.02% |
 
-**Top gainers:** ULCC +17.89% · AGLT +13.69% · ALK +11.91% · ALGT +11.58% · MMYT +11.83% · VSEC +11.59% · MAAS +8.90% · UAL +10.76%
-**Top losers:** GME -15.40% · PTEN -8.96% · IREN -8.70% · SSL -8.73% · HP -8.36% · NOG -8.21% · CRGY -7.99% · DELL -7.80%
-**Most active:** NVDA +1.97% · AES +0.00% · SNDK +0.41% · SPCX +1.42% · IREN -8.70% · NIO +6.65% · AAL +10.07% · HBAN -2.84%
+**Top gainers:** ULCC +18.93% · AGLT +14.33% · MMYT +12.39% · VSEC +12.05% · ALK +11.79% · ALGT +11.49% · UAL +10.85% · AAL +10.56%
+**Top losers:** GME -14.74% · FIZZ -10.12% · PTEN -8.87% · SSL -8.69% · IREN -8.39% · NOG -8.30% · HP -8.39% · DELL -8.12%
+**Most active:** NVDA +2.21% · AES +0.00% · SNDK +0.77% · SPCX +2.06% · IREN -8.39% · NIO +6.97% · AAL +10.56% · HBAN -2.77%
 
-## 🟢 Insider Buys (2 new, 65 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [ASYS](https://www.sec.gov/Archives/edgar/data/2136935/000213693526000007/0002136935-26-000007-index.htm) | Shechter Guy | President & CEO | $49.46K | 4.2 |  | 2026-08-24 |
-| [QCRH](https://www.sec.gov/Archives/edgar/data/1436519/000090646526000069/0000906465-26-000069-index.htm) | Griesemer John F | Director | $181.02K | 4.0 | +8.5% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 72 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Johnson Outdoors details Minn Kota brand integration while emphasizing inventory normalization in fiscal 2027](https://seekingalpha.com/news/4681789-johnson-outdoors-details-minn-kota-brand-integration-while-emphasizing-inventory?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CDC confirms 17 measles-linked deaths this year in line with state figures](https://seekingalpha.com/news/4681786-cdc-confirmed-measles-deaths-hit-17-this-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Korea Fund Inc declares $16.96 dividend](https://seekingalpha.com/news/4681788-korea-fund-inc-declares-16_96-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war](https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories)
-- [Lego owner agrees to buy Legoland operator from Blackstone, CPPIB](https://seekingalpha.com/news/4681785-lego-owner-agrees-to-buy-legoland-operator-from-blackstone-cppib?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Mondelēz declares $0.52 dividend](https://seekingalpha.com/news/4681787-mondelez-declares-0_52-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds](https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories)
+- [Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?](https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories)
+- [HP set to continue seven straight sessions of losses](https://seekingalpha.com/news/4681791-hp-set-to-continue-seven-straight-sessions-of-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Starbucks' winning year faces a rough week; $105 looms as resistance](https://seekingalpha.com/news/4681784-starbucks-winning-year-faces-a-rough-week-105-looms-as-resistance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fanatics continues to expand with sports betting now live in Arkansas](https://seekingalpha.com/news/4681790-fanatics-continues-to-expand-with-sports-betting-now-live-in-arkansas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
