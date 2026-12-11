@@ -349,3 +349,6 @@ claude                            # then say: "continue from CLAUDE.md"
 - 2026-12-11: Portfolio backtest of the oversold rules (`research/backtest_portfolio.py`): big returns 2016-21 (survivorship-
   inflated), but since 2021-07 the 10%/15% rules trailed an equal-weight hold of the same stocks with ~1.5x the volatility;
   balance-sheet filters made every version worse. Conclusion told to owner: no proven tradable edge; don't sell it as a strategy.
+- 2026-12-11: RSI rules (`research/backtest_rsi.py`): on stocks every RSI rule lost to an equal-weight hold. On SPY (no
+  survivorship bias, 2009-2026) RSI(2) < 10 dips did bounce (~2.4x an average day, both halves), but in the market 12% of the
+  time, so far below buy and hold in total. Trend filter (SPY > 200-day) = smaller drawdowns, lower return.

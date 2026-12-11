@@ -126,3 +126,21 @@ stocks equal-weighted, with ~1.5x the volatility. Survivorship bias is largest i
 partly for surviving and rising since then), which is exactly where the edge sits, so the early numbers are not trustworthy.
 "down 25%+" still beat in the recent half, but with a -75% worst drop and -45% in 2022: not a usable strategy.
 Balance-sheet filters made every portfolio WORSE (quality stocks' dips bounce less). Conclusion: no proven, tradable edge.
+
+## RSI and trend rules as portfolios: `backtest_rsi.py`
+Stocks (today's S&P 500 members, 2016-12..2026-12; benchmark = equal-weight hold of the same stocks, +17.7%/yr): every RSI rule
+LOST to holding: RSI(2)<10 in an uptrend (the classic "Connors" dip rule) +10.0%/yr, RSI(2)<10 any trend +14.4%,
+RSI(14)>70 momentum +10.2%, RSI(14)<30 in an uptrend -0.3%.
+
+SPY itself, 2009-2026 (no survivorship bias; buy and hold +14.4%/yr, worst drop -34%):
+| Rule | Per year | Worst drop | Time in market | Avg day in market (all days: +0.060%) |
+|---|---|---|---|---|
+| Above 200-day avg, else cash | +9.6% | -21% | 83% | |
+| RSI(2) < 10 & above 200-day, exit when close > 5-day avg | +3.6% | -15% | 12% | +0.146% (520 days, 56% up) |
+| RSI(2) < 10 any trend, same exit | +4.0% | -28% | 16% | +0.129% |
+| RSI(14) < 30, exit when RSI(14) > 50 | +2.8% | -29% | 6% | +0.220% (265 days, few episodes) |
+| RSI(14) > 50, else cash | +5.1% | -22% | 71% | |
+Reading: on the INDEX, short-term dips really did bounce: days held after RSI(2) < 10 earned ~2.4x an average day, in both
+halves (2009-17 and 2018-26). It is the one RSI effect here that survives an unbiased test. But it's only in the market 12% of
+the time, so as a strategy it earned far less than simply holding. The trend filter cut the worst drop (-21% vs -34%) at the
+cost of ~5 points a year. Nothing beat buy and hold on total return.
