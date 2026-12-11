@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:20 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:23 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -30,10 +30,10 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.61 | -0.05% | +0.68% | +2.63% |
-| Gold | 3,675.40 | -1.88% | -2.85% | -8.13% |
+| Dollar Index | 105.62 | -0.05% | +0.68% | +2.63% |
+| Gold | 3,675.00 | -1.89% | -2.86% | -8.14% |
 | Oil (WTI) | 79.71 | -2.69% | -4.14% | -7.88% |
-| Bitcoin | 46,716.00 | -4.10% | +8.48% | -36.90% |
+| Bitcoin | 46,700.00 | -4.24% | +8.41% | -36.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
