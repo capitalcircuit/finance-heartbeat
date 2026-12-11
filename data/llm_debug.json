@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T15:45:18.553840-05:00",
+ "time_et": "2026-12-11T16:05:32.839866-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,28 +8,26 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 469,
-   "prompt_tokens": 4482,
-   "out_tokens": 687,
+   "secs": 437,
+   "prompt_tokens": 4509,
+   "out_tokens": 649,
    "done_reason": "stop",
-   "content_chars": 1711,
-   "thinking_chars": 284
+   "content_chars": 1672,
+   "thinking_chars": 286
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 418,
-   "prompt_tokens": 4313,
-   "out_tokens": 621,
+   "secs": 404,
+   "prompt_tokens": 4394,
+   "out_tokens": 643,
    "done_reason": "stop",
-   "content_chars": 1651,
-   "thinking_chars": 99
+   "content_chars": 1669,
+   "thinking_chars": 226
   },
   {
-   "fact_check_dropped": [
-    "Whether UAL stays above $110 after its 9.68\u202f% jump on cheaper fuel.  "
-   ]
+   "fact_check_dropped": []
   }
  ]
 }
