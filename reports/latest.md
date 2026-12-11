@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 09:24 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 09:27 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -30,15 +30,16 @@ Bitcoin fell 4.80% to $47,163.00, while Ethereum dropped 2.31% to $1,455.71. The
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.60 | +0.91% | +0.53% | +3.29% |
-| Gold | 3,671.40 | -3.43% | -2.64% | -8.90% |
+| Dollar Index | 105.59 | +0.90% | +0.52% | +3.29% |
+| Gold | 3,676.00 | -3.31% | -2.52% | -8.79% |
 | Oil (WTI) | 80.43 | -1.93% | -4.66% | -6.52% |
-| Bitcoin | 47,062.00 | -3.76% | +9.31% | -36.42% |
+| Bitcoin | 47,055.00 | -3.69% | +9.55% | -36.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 125.57 | -5.46% | -16.60% | -27.72% |
+| PLTR | 180.87 | -4.00% | -0.50% | +4.91% |
 | GOOGL | 271.98 | -3.74% | -6.76% | -7.32% |
 | MSFT | 441.60 | -3.56% | -5.46% | -15.26% |
 | AAPL | 341.43 | -3.08% | -1.56% | -3.99% |
@@ -54,17 +55,8 @@ Bitcoin fell 4.80% to $47,163.00, while Ethereum dropped 2.31% to $1,455.71. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 18 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
-
-## 🔴 Large Insider Sells
-- [NET](https://www.sec.gov/Archives/edgar/data/1786951/000110465926136348/0001104659-26-136348-index.htm) Zatlyn Michelle (Director, President and Board Co-Chair): $29.90M @ $258.4
-
-## 📰 Headlines
-- [Comtech anticipates $17M-$19M annual cost savings as it targets January 2027 close of Gilat sale](https://seekingalpha.com/news/4681461-comtech-anticipates-17m-19m-annual-cost-savings-as-it-targets-january-2027-close-of-gilat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Mitek outlines FY 2027 revenue of $209M-$219M while targeting 18%-22% Fraud and Identity SaaS growth](https://seekingalpha.com/news/4681460-mitek-outlines-fy-2027-revenue-of-209m-219m-while-targeting-18-percentminus-22-percent-fraud?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M](https://seekingalpha.com/news/4681459-stitch-fix-outlines-q2-revenue-of-340m-345m-while-maintaining-fy-2027-adjusted-ebitda-of-27m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum](https://seekingalpha.com/news/4681458-planet-projects-430m-435m-fy2027-revenue-while-outlining-q4-113m-118m-on-eur-450m-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
