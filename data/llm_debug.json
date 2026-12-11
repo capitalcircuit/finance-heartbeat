@@ -1,35 +1,37 @@
 {
- "time_et": "2026-12-11T09:04:08.534061-05:00",
+ "time_et": "2026-12-11T09:25:47.947737-05:00",
  "kind": "premarket",
  "ok": false,
- "result": "ollama: fact-check rejected the brief (2 sentences with numbers not in the data)",
+ "result": "ollama: fact-check rejected the brief (4 sentences with numbers not in the data)",
  "calls": [
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "premarket",
    "think": "low",
-   "secs": 487,
-   "prompt_tokens": 4834,
-   "out_tokens": 645,
+   "secs": 285,
+   "prompt_tokens": 4831,
+   "out_tokens": 713,
    "done_reason": "stop",
-   "content_chars": 1790,
-   "thinking_chars": 216
+   "content_chars": 1806,
+   "thinking_chars": 199
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 507,
-   "prompt_tokens": 4815,
-   "out_tokens": 829,
+   "secs": 322,
+   "prompt_tokens": 4883,
+   "out_tokens": 1177,
    "done_reason": "stop",
-   "content_chars": 1639,
-   "thinking_chars": 674
+   "content_chars": 1774,
+   "thinking_chars": 1493
   },
   {
    "fact_check_dropped": [
-    "S&P\u202f500 futures are down 0.10% at 7,045.75, while Nasdaq\u202f100 futures are up 0.08% at 26,036.00, setting a cautious bounce that favors defensive names such as IDXX (+5.57%) and UAL (+5.04%) ahead of the open.  ",
-    "Watch the performance of SKYD and CPRT as they continue to lead defensive gains."
+    "S&P\u202f500 futures rose 0.08% to 7,047.25, while Nasdaq 100 futures climbed 0.16% to 26,057.25, positioning the market for a cautious bounce that favors defensive names such as SKYD (+7.44%) and CPRT (+4.48%).",
+    "Earnings to watch before the open: NRG Energy, Inc.",
+    "Top\u2011100 gainer BTW rose 57.97% 24\u202fh, PIEVERSE 7.75%, ALGO 4.70%.",
+    "Watch SKYD and CPRT as they continue to lead defensive gains."
    ]
   }
  ]
