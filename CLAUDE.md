@@ -296,3 +296,9 @@ claude                            # then say: "continue from CLAUDE.md"
   localStorage "cc-chart-iv-v1". Range windows are now by time (span days), not bar counts.
 - 2026-12-11: **Dark mode is the default** (owner request). The head script sets data-theme="dark" unless localStorage "cc-theme"
   says "light"; one theme-color meta (#0d0f13). The moon button still switches, and the choice is remembered.
+- 2026-12-11: **Heatmaps are real treemaps** (owner: "heatmap looks broken"). The old flex-wrap tiles were all the same size
+  (AAPL = smallest stock) and the last row of each sector stretched to fill the width, so a few stocks (e.g. FOX, GOOGL, CF)
+  showed as giant bars. Now `squarify()` lays out tiles by area = market cap (caps from D.fscreen; S&P map grouped by sector,
+  sector headers link to #sector/...), labels scale with tile size, a color legend sits under the S&P map, and a
+  ResizeObserver redraws on resize. Same engine for the sector, institution and Congress heatmaps (`heatInto`). Crypto map
+  excludes stablecoins (grey, 0% boxes took a third of the area).

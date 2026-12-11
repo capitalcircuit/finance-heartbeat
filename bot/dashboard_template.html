@@ -168,6 +168,20 @@
   .hgrid{display:flex;flex-wrap:wrap;gap:3px}
   .ht{flex:1 0 64px;min-height:42px;border-radius:6px;padding:5px 6px;text-decoration:none;color:#fff;display:flex;flex-direction:column;justify-content:center;font-size:11px}
   .ht b{font-size:12px} .ht span{opacity:.9;font-variant-numeric:tabular-nums} .ht:hover{outline:1px solid rgba(255,255,255,.6)}
+  /* treemap heatmaps: squarified layout, tile area = market cap (or weight), color = move */
+  .tmap{position:relative;width:100%;overflow:hidden;border-radius:6px;background:var(--panel)}
+  .tm{position:absolute;box-sizing:border-box;border:1px solid var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:1px;color:#fff;text-decoration:none;overflow:hidden;line-height:1.05;text-align:center;white-space:nowrap;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+  .tm b{font-weight:700;letter-spacing:.01em} .tm span{opacity:.92;font-variant-numeric:tabular-nums}
+  .tm:hover{border-color:rgba(255,255,255,.9);z-index:2}
+  .tm-h{position:absolute;box-sizing:border-box;display:flex;align-items:center;gap:6px;padding:0 3px;font-size:11px;font-weight:600;
+    text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-decoration:none;overflow:hidden;white-space:nowrap}
+  .tm-h span{min-width:0;overflow:hidden;text-overflow:ellipsis} .tm-h:hover span{color:var(--text)}
+  .tm-h i{flex:none;font-style:normal;font-variant-numeric:tabular-nums;text-transform:none}
+  .tm-legend{display:flex;justify-content:flex-end;align-items:center;gap:2px;margin-top:10px;font-size:11px;color:var(--muted)}
+  .tm-legend span{min-width:44px;padding:3px 0;text-align:center;color:#fff;font-variant-numeric:tabular-nums}
+  .tm-legend em{font-style:normal;margin-right:8px;white-space:nowrap}
+  @media (max-width:640px){.tm-h{font-size:10px;letter-spacing:.02em} .tm-legend span{min-width:34px}}
   @media (max-width:900px){.pg-grid{grid-template-columns:1fr} .chart{height:62vh}}
   .scroll,.card>table{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .card>table{display:block}
@@ -895,8 +909,8 @@
     <div class="card" id="markets-wei"><h2>World Indexes <span class="tag">Live</span></h2><div class="scroll"><table id="wei" class="wei"></table></div></div>
     <div class="card" id="markets-gc"><h2>US Treasury Yield Curve <span class="tag">U.S. Treasury</span></h2><div id="gc"></div></div>
   </div>
-  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 Heatmap <span class="tag">Today's move, by sector</span></h2><div id="heat-sp"></div></div>
-  <div class="card"><h2>Crypto Heatmap <span class="tag">top 60 · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
+  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 Heatmap <span class="tag">size = market cap · color = today's move · grouped by sector</span></h2><div id="heat-sp"></div><div class="tm-legend" id="heat-legend"></div></div>
+  <div class="card"><h2>Crypto Heatmap <span class="tag">top 60 coins (excl. stablecoins) · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
 </section>
 
   <footer class="foot">
@@ -1651,11 +1665,54 @@ const sUsd = v => v == null ? "–" : (v < 0 ? "−" : "") + bigUsd(Math.abs(v))
 const pnl = v => v == null ? '<span class="sub">–</span>' : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : "−"}${bigUsd(Math.abs(v))}</span>`;
 const isoDay = d => d ? new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "–";
 const tkOrName = (t, n) => t ? `${sym(t)}<div class="nm">${esc(n || NAME[t] || "")}</div>` : `<b class="nolink">${esc(n || "")}</b><div class="nm">not in our coverage</div>`;
-// heatmap: tiles sized by weight, colored by today's move (live)
-function heatTiles(items, label) {
-  const mx = Math.max(...items.map(x => x.w), 1e-9);
-  return `<div class="hgrid">${items.map(x => { const v = mvNow(x.t), w = 48 + 230 * Math.sqrt(x.w / mx);
-    return `<a class="ht" href="#s/${encodeURIComponent(x.t)}" style="flex:${w} 1 ${w}px;min-height:${Math.max(46, w / 2.3)}px;background:${heatColor(v)}" title="${esc(x.t)} ${label ? esc(label(x)) : ""}"><b>${esc(x.t)}</b><span>${v == null ? "" : (v >= 0 ? "+" : "") + v.toFixed(1) + "%"}</span></a>`; }).join("")}</div>`;
+// ---------- treemap heatmaps: tile area = weight (market cap), color = move; redrawn on resize ----------
+function squarify(items, x, y, w, h) {  // items sorted by .v (desc, > 0) -> [{it, x, y, w, h}]
+  const total = items.reduce((a, b) => a + b.v, 0), out = [];
+  if (!total || w <= 0 || h <= 0) return out;
+  const k = w * h / total, rest = items.map(it => ({ it, a: it.v * k }));
+  let X = x, Y = y, W = w, H = h, i = 0;
+  while (i < rest.length) {
+    const side = Math.min(W, H); let n = 0, sum = 0, best = Infinity;
+    while (i + n < rest.length) {
+      const a = rest[i + n].a, s2 = sum + a, mx = rest[i].a,  // sorted desc: max = first, min = last
+        worst = Math.max(side * side * mx / (s2 * s2), s2 * s2 / (side * side * a));
+      if (worst > best) break;
+      best = worst; sum = s2; n++;
+    }
+    const thick = sum / side; let off = 0;
+    for (const r of rest.slice(i, i + n)) { const len = r.a / thick;
+      out.push(W >= H ? { it: r.it, x: X, y: Y + off, w: thick, h: len } : { it: r.it, x: X + off, y: Y, w: len, h: thick }); off += len; }
+    if (W >= H) { X += thick; W -= thick; } else { Y += thick; H -= thick; }
+    i += n;
+  }
+  return out;
+}
+const pct2 = v => v == null ? "" : (v >= 0 ? "+" : "") + v.toFixed(2) + "%";
+function tmTile(r, t, v, href, title) {
+  const fs = Math.min(26, r.w * 0.8 / (t.length * 0.62 + 0.4), r.h * 0.36);
+  const lbl = fs >= 8 ? `<b style="font-size:${fs.toFixed(1)}px">${esc(t)}</b>` : "";
+  const pc = lbl && v != null && r.h >= fs * 2.3 && r.w >= 36 ? `<span style="font-size:${Math.max(8, fs * 0.6).toFixed(1)}px">${pct2(v)}</span>` : "";
+  return `<a class="tm" href="${href}" style="left:${r.x.toFixed(1)}px;top:${r.y.toFixed(1)}px;width:${r.w.toFixed(1)}px;height:${r.h.toFixed(1)}px;background:${heatColor(v)}" title="${esc(title)}">${lbl}${pc}</a>`;
+}
+const tmRO = typeof ResizeObserver === "function" ? new ResizeObserver(es => es.forEach(e => { if (e.target.clientWidth !== e.target._w) tmDraw(e.target); })) : null;
+function tmDraw(el) {
+  const w = el.clientWidth; if (!w || !el._tm) return;
+  const h = Math.round(el._tm.aspect(w)); el._w = w; el.style.height = h + "px"; el.innerHTML = el._tm.build(w, h);
+}
+function tmInto(host, build, aspect) {  // draws into host; keeps the same box across live updates (no flicker)
+  if (!host) return;
+  let el = host.firstElementChild;
+  if (!el || !el.classList.contains("tmap")) { host.innerHTML = `<div class="tmap"></div>`; el = host.firstElementChild; tmRO?.observe(el); }
+  el._tm = { build, aspect }; tmDraw(el);
+}
+if (!tmRO) addEventListener("resize", () => document.querySelectorAll(".tmap").forEach(tmDraw));
+// simple heatmap (sector, institution, Congress pages): items {t, w}, colored by today's live move
+function heatInto(host, items, label) {
+  const list = items.filter(x => x.w > 0).sort((a, b) => b.w - a.w).map(x => ({ ...x, v: x.w }));
+  if (!list.length) { if (host) host.innerHTML = `<div class="empty">No heatmap data.</div>`; return; }
+  tmInto(host, (W, H) => squarify(list, 0, 0, W, H).map(r => { const x = r.it, v = mvNow(x.t);
+    return tmTile(r, x.t, v, `#s/${encodeURIComponent(x.t)}`, `${x.t}${NAME[x.t] ? " · " + NAME[x.t] : ""} ${pct2(v)}${label ? " · " + label(x) : ""}`); }).join(""),
+    w => Math.min(Math.max(w * 0.7, 260), 560));
 }
 const pageHead = (kicker, title, sub, back) => `<div class="ent-head"><a class="back" href="${back[0]}">← ${esc(back[1])}</a><div class="kicker">${esc(kicker)}</div><h1>${esc(title)}</h1>${sub ? `<div class="sub">${sub}</div>` : ""}</div>`;
 const statRow = items => `<div class="statrow wide">${items.filter(Boolean).map(([k, v, cls]) => `<div><span>${k}</span><b class="${cls || ""}">${v}</b></div>`).join("")}</div>`;
@@ -1678,7 +1735,7 @@ async function instShow(sl) {
     let p = 0, cov = 0;
     for (const h of mapped) { const v = mvNow(h.t), px = pxNow(h.t); if (v == null || !px) continue; p += h.sh * px * v / (100 + v); cov += h.v; }
     $("inst-pnl").innerHTML = pnl(p); $("inst-pnl-n").textContent = `covers ${(cov / d.value * 100).toFixed(0)}% of reported value`;
-    $("inst-heat").innerHTML = heatTiles(heatItems, x => `${x.wt.toFixed(2)}% of portfolio`);
+    heatInto($("inst-heat"), heatItems, x => `${x.wt.toFixed(2)}% of portfolio`);
   };
   el.innerHTML = pageHead("Institution · Form 13F", d.name, `SEC filer: ${esc(d.sec_name)} · CIK ${d.cik} · quarter ended ${isoDay(d.period)}, filed ${isoDay(d.filed)}`, ["#inst", "All institutions"])
     + `<div class="card">${statRow([["Reported value", bigUsd(d.value)], ["Positions", d.count.toLocaleString("en-US")], ["Est. P&L today", '<span id="inst-pnl">–</span>'],
@@ -1758,7 +1815,7 @@ async function polShow(sl) {
     el.innerHTML = pageHead("Smart money", "Congress portfolios", `${C.people.length} House members · ${C.trades.length.toLocaleString("en-US")} disclosed trades`, ["#", "Overview"])
       + `<div class="card"><h2>Most held by members <span class="tag">size = estimated net buying · color = today's move</span></h2><div id="pol-heat"></div></div>
       <div class="card"><div class="pf-bar"><input class="eq-sel" id="pol-q" placeholder="Filter by name or state…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="pol-list"></table></div>${note}</div>`;
-    const drawHeat = () => $("pol-heat").innerHTML = heatTiles(most.filter(x => PRICE[x.t] || LQ.data[x.t]).map(x => ({ t: x.t, w: x.net, who: x.who })), x => `${x.who} members, ~${bigUsd(x.w)} net`);
+    const drawHeat = () => heatInto($("pol-heat"), most.filter(x => PRICE[x.t] || LQ.data[x.t]).map(x => ({ t: x.t, w: x.net, who: x.who })), x => `${x.who} members, ~${bigUsd(x.w)} net`);
     drawHeat(); LQ.sub("pol", most.map(x => x.t), drawHeat);
     const draw = () => { const q = ($("pol-q").value || "").toLowerCase();
       table($("pol-list"), [
@@ -1785,7 +1842,7 @@ async function polShow(sl) {
     ${held.length ? `<div class="card"><h2>Estimated positions <span class="tag">size = net disclosed buying · color = today's move · live</span></h2><div id="pol-heat"></div></div>` : ""}
     <div class="card"><div class="seg" id="pol-tabs"><button class="on" data-k="pos">Positions</button><button data-k="tr">All trades</button></div>
       <div class="scroll" style="max-height:70vh"><table id="pol-table"></table></div>${note}</div>`;
-  const drawHeat = () => { if ($("pol-heat")) $("pol-heat").innerHTML = heatTiles(held.map(q => ({ t: q.t, w: q.net })), x => `~${bigUsd(x.w)} net bought`); };
+  const drawHeat = () => { if ($("pol-heat")) heatInto($("pol-heat"), held.map(q => ({ t: q.t, w: q.net })), x => `~${bigUsd(x.w)} net bought`); };
   drawHeat(); LQ.sub("pol", held.map(q => q.t).slice(0, 80), drawHeat);
   const tab = k => k === "pos" ? table($("pol-table"), [
       {k: "t", t: "Stock", f: q => `${sym(q.t)}<div class="nm">${esc(q.a || NAME[q.t] || "")}</div>`},
@@ -1831,7 +1888,7 @@ function secShow(name) {
     <div class="card"><div class="seg seg-wrap" id="sec-tabs">${[["cap", "Biggest"], ["up", "Top gainers"], ["down", "Top losers"], ["dv", "Highest volume"], ["rv", "Unusual volume"], ["m3", "Best 3 months"], ["dy", "Highest dividend"]]
       .map(([k, t], i) => `<button class="${i ? "" : "on"}" data-k="${k}">${t}</button>`).join("")}</div><div class="scroll" style="max-height:70vh"><table id="sec-table"></table></div>
       <div class="note">Volume = today's dollar volume (shares × price). Unusual volume = today's shares vs the 20-day average.</div></div>`;
-  const heat = () => $("sec-heat").innerHTML = heatTiles(rows.filter(r => r.cap).map(r => ({ t: r.s, w: r.cap })), x => bigUsd(x.w));
+  const heat = () => heatInto($("sec-heat"), rows.filter(r => r.cap).map(r => ({ t: r.s, w: r.cap })), x => bigUsd(x.w));
   heat(); LQ.sub("sec", rows.map(r => r.s), heat);
   const sorters = { cap: (a, b) => (b.cap || 0) - (a.cap || 0), up: (a, b) => (b.d1 ?? -1e9) - (a.d1 ?? -1e9), down: (a, b) => (a.d1 ?? 1e9) - (b.d1 ?? 1e9),
     dv: (a, b) => (b.dv || 0) - (a.dv || 0), rv: (a, b) => (b.rv || 0) - (a.rv || 0), m3: (a, b) => (b.m3 ?? -1e9) - (a.m3 ?? -1e9), dy: (a, b) => (b.dy ?? -1) - (a.dy ?? -1) };
@@ -1954,24 +2011,31 @@ function heatColor(v) {  // Finviz-style solid scale: neutral grey -> green / re
   const a = Math.pow(Math.min(Math.abs(v) / 3, 1), 0.75), base = [78, 84, 96], to = v >= 0 ? [18, 140, 78] : [204, 44, 50];
   return `rgb(${base.map((b, i) => Math.round(b + (to[i] - b) * a)).join(",")})`;
 }
-// S&P 500 heatmap: today's move from the live quote feed when available, else the last data run
+// S&P 500 heatmap: sectors sized by total market cap, stocks by market cap; today's move from the live feed, else the last run
 function drawHeat() {
-  const bySec = {};
-  for (const [s, sec, d1] of (D.heat || [])) { const q = LQ.data[s]; (bySec[sec] ||= []).push([s, q?.pct ?? d1]); }
-  const secs = Object.entries(bySec).map(([k, v]) => [k, v, v.reduce((a, x) => a + (x[1] || 0), 0) / v.length]).sort((a, b) => b[2] - a[2]);
-  $("heat-sp").innerHTML = secs.map(([k, v, avg]) => `<div class="hsec"><div class="hsh"><a href="#sector/${encodeURIComponent(k)}">${esc(k)}</a> <span class="${avg >= 0 ? "up" : "down"}">${avg >= 0 ? "+" : ""}${avg.toFixed(2)}%</span></div>
-    <div class="hgrid">${v.sort((a, b) => (b[1] || 0) - (a[1] || 0)).map(([s, d1]) =>
-      `<a class="ht" href="#s/${encodeURIComponent(s)}" style="background:${heatColor(d1)}" title="${esc(s)} ${d1 == null ? "" : d1.toFixed(2) + "%"}"><b>${esc(s)}</b><span>${d1 == null ? "" : (d1 >= 0 ? "+" : "") + d1.toFixed(1) + "%"}</span></a>`).join("")}</div></div>`).join("")
-    || `<div class="empty">No heatmap data this run.</div>`;
+  const cap = {}; for (const r of (D.fscreen || [])) if (r.cap > 0) cap[r.s] = r.cap;
+  const minCap = Math.min(...Object.values(cap), 1e9), bySec = {};
+  for (const [s, sec, d1] of (D.heat || [])) { const q = LQ.data[s]; (bySec[sec] ||= []).push({ s, d: q?.pct ?? d1, v: cap[s] || minCap }); }
+  const secs = Object.entries(bySec).map(([k, st]) => { st.sort((a, b) => b.v - a.v); const m = st.filter(x => x.d != null);
+    return { k, st, v: st.reduce((a, x) => a + x.v, 0), avg: m.length ? m.reduce((a, x) => a + x.d, 0) / m.length : null }; }).sort((a, b) => b.v - a.v);
+  if (!secs.length) { $("heat-sp").innerHTML = `<div class="empty">No heatmap data this run.</div>`; return; }
+  tmInto($("heat-sp"), (W, H) => squarify(secs, 0, 0, W + 3, H + 3).map(r => {
+    const g = r.it, hd = r.h > 56 && r.w > 64 ? 18 : 0, iw = r.w - 3, ih = r.h - 3 - hd;  // 3px gutter between sectors
+    const head = hd ? `<a class="tm-h" href="#sector/${encodeURIComponent(g.k)}" style="left:${r.x.toFixed(1)}px;top:${r.y.toFixed(1)}px;width:${iw.toFixed(1)}px;height:${hd}px" title="${esc(g.k)}: average move ${pct2(g.avg)}"><span>${esc(g.k)}</span><i class="${(g.avg || 0) >= 0 ? "up" : "down"}">${pct2(g.avg)}</i></a>` : "";
+    return head + squarify(g.st, r.x, r.y + hd, iw, ih).map(q => tmTile(q, q.it.s, q.it.d, `#s/${encodeURIComponent(q.it.s)}`,
+      `${q.it.s}${NAME[q.it.s] ? " · " + NAME[q.it.s] : ""} · ${g.k} · ${pct2(q.it.d)} · ${bigUsd(q.it.v)}`)).join("");
+  }).join(""), w => w < 640 ? w * 1.5 : Math.min(Math.max(w * 0.6, 460), 820));
 }
 function loadMarkets() {
   if (marketsLoaded) return; marketsLoaded = true;
   drawHeat();
-  const coins = (C.coins || []).filter(c => c.mcap).slice(0, 60), mx = Math.max(...coins.map(c => c.mcap), 1);
-  $("heat-cx").innerHTML = `<div class="hgrid">${coins.map(c => {
-    const w = 56 + 260 * Math.sqrt(c.mcap / mx);
-    return `<a class="ht" href="#c/${encodeURIComponent(c.symbol)}" style="flex:${w} 1 ${w}px;min-height:${Math.max(48, w / 2.2)}px;background:${heatColor(c.d1)}"><b>${esc(c.symbol)}</b><span>${c.d1 == null ? "" : (c.d1 >= 0 ? "+" : "") + c.d1.toFixed(1) + "%"}</span></a>`;
-  }).join("")}</div>`;
+  $("heat-legend").innerHTML = `<em>Today's move</em>` + [-3, -2, -1, 0, 1, 2, 3].map(v => `<span style="background:${heatColor(v)}">${v > 0 ? "+" : ""}${v}%</span>`).join("");
+  const stable = c => /USD|^DAI$|^USYC$|^EURC$|_/i.test(c.symbol || "") || /\bdollar\b|usd/i.test(c.name || "");  // pegged coins hide the moves
+  const coins = (C.coins || []).filter(c => c.mcap > 0 && !stable(c)).slice(0, 60).sort((a, b) => b.mcap - a.mcap).map(c => ({ c, v: c.mcap }));
+  if (!coins.length) { $("heat-cx").innerHTML = `<div class="empty">No coin data this run.</div>`; return; }
+  tmInto($("heat-cx"), (W, H) => squarify(coins, 0, 0, W, H).map(r => { const c = r.it.c;
+    return tmTile(r, c.symbol, c.d1, `#c/${encodeURIComponent(c.symbol)}`, `${c.symbol}${c.name ? " · " + c.name : ""} · 24h ${pct2(c.d1)} · ${bigUsd(c.mcap)}`); }).join(""),
+    w => w < 640 ? w * 1.1 : Math.min(Math.max(w * 0.45, 360), 600));
 }
 
 // ---------- stock / coin page ----------
