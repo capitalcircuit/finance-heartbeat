@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 02:56 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 03:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,48 +24,47 @@ BTC traded at $46,638.00, down 1.80 % 24 h, while ETH was $1,440.86, down 1.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,081.16 | +0.49% | -2.96% | -7.06% |
-| Nasdaq | 23,591.58 | +1.10% | -2.46% | -7.36% |
-| Dow | 49,126.72 | -0.04% | -3.22% | -6.40% |
-| Russell 2000 | 2,654.29 | +0.05% | -4.28% | -6.74% |
+| S&P 500 | 7,074.59 | +0.40% | -3.05% | -7.15% |
+| Nasdaq | 23,577.12 | +1.04% | -2.52% | -7.42% |
+| Dow | 49,106.42 | -0.09% | -3.26% | -6.44% |
+| Russell 2000 | 2,653.26 | +0.01% | -4.31% | -6.78% |
 | VIX | 23.22 | -11.48% | +7.15% | +32.76% |
 | 10Y Yield | 4.89 | -0.85% | -2.69% | -2.22% |
-| Dollar Index | 105.50 | -0.16% | +0.57% | +2.52% |
-| Gold | 3,738.70 | -0.19% | -1.18% | -6.54% |
-| Oil (WTI) | 77.13 | -5.84% | -7.24% | -10.86% |
-| Bitcoin | 46,611.00 | -1.78% | +0.30% | -37.07% |
+| Dollar Index | 105.52 | -0.14% | +0.59% | +2.54% |
+| Gold | 3,742.70 | -0.08% | -1.07% | -6.44% |
+| Oil (WTI) | 77.08 | -5.90% | -7.30% | -10.92% |
+| Bitcoin | 46,564.00 | -2.11% | +0.39% | -37.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 349.70 | +8.38% | +10.25% | +1.30% |
-| META | 682.28 | +5.07% | +9.04% | +8.51% |
-| XOM | 153.17 | -4.87% | -5.63% | -8.12% |
-| NVDA | 128.26 | +2.14% | -7.60% | -26.17% |
-| GOOGL | 267.50 | -1.65% | -6.27% | -8.84% |
-| AMZN | 252.09 | +0.88% | -0.95% | -5.29% |
-| PLTR | 179.69 | -0.65% | +1.00% | +4.23% |
-| TSLA | 349.82 | +0.56% | -14.81% | -10.49% |
-| MSFT | 440.15 | -0.33% | -2.19% | -15.54% |
-| AAPL | 340.61 | -0.24% | -1.52% | -4.22% |
-| BRK-B | 562.25 | -0.23% | -3.38% | -4.42% |
-| JPM | 302.92 | -0.09% | -4.70% | -11.79% |
+| AVGO | 348.31 | +7.95% | +9.81% | +0.90% |
+| XOM | 152.97 | -4.99% | -5.75% | -8.24% |
+| META | 681.00 | +4.88% | +8.84% | +8.31% |
+| NVDA | 128.41 | +2.26% | -7.49% | -26.09% |
+| GOOGL | 267.33 | -1.71% | -6.33% | -8.90% |
+| AMZN | 252.01 | +0.85% | -0.98% | -5.32% |
+| PLTR | 179.67 | -0.66% | +0.98% | +4.22% |
+| TSLA | 349.59 | +0.49% | -14.87% | -10.55% |
+| AAPL | 340.23 | -0.35% | -1.63% | -4.33% |
+| BRK-B | 561.86 | -0.30% | -3.45% | -4.48% |
+| JPM | 302.89 | -0.10% | -4.71% | -11.79% |
+| MSFT | 441.20 | -0.09% | -1.96% | -15.34% |
 
-**Top gainers:** TRLN +16.35% · ULCC +15.52% · AGLT +13.80% · MMYT +11.29% · SEZL +10.04% · ALK +10.57% · ALGT +9.79% · VSEC +10.29%
-**Top losers:** GME -16.29% · FIZZ -11.07% · IREN -10.15% · PTEN -9.69% · DELL -9.52% · HP -9.19% · SSL -9.25% · NOG -9.09%
-**Most active:** NVDA +2.14% · HBAN -5.69% · AES +0.00% · SPCX +0.98% · SNDK +0.43% · AAL +9.22% · IREN -10.15% · NIO +6.58%
+**Top gainers:** TRLN +16.38% · ULCC +15.90% · AGLT +13.57% · MMYT +12.06% · SEZL +10.50% · ALK +10.47% · ALGT +9.95% · LTM +9.64%
+**Top losers:** GME -16.13% · FIZZ -10.92% · IREN -9.97% · PTEN -9.84% · HP -9.35% · DELL -9.31% · SSL -9.33% · PFG -8.40%
+**Most active:** NVDA +2.26% · HBAN -5.08% · SPCX +1.06% · SNDK +0.40% · AES +0.00% · AAL +8.97% · IREN -9.97% · NIO +6.25%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Evernorth Holdings drops 11% to a new 52-week low](https://seekingalpha.com/news/4681815-evernorth-holdings-drops-11-percent-to-a-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Daylight saving push jeopardizes government funding deal](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html)
-- [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)
-- [ADARx Pharmaceuticals sheds 13%, extending recent slide](https://seekingalpha.com/news/4681823-adarx-pharmaceuticals-sheds-13-extending-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Intuitive Surgical a new short idea at Hedgeye](https://seekingalpha.com/news/4681812-intuitive-surgical-a-new-short-idea-at-hedgeye?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stay away from growth 'at any cost,' says PNC Asset Management's Amanda Agati](https://seekingalpha.com/news/4681814-stay-away-from-growth-at-any-cost-says-pnc-asset-managements-amanda-agati?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups](https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html)
+- [Sezzle gains 11% amid sector strength](https://seekingalpha.com/news/4681821-sezzle-gains-11-amid-sector-strength?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Beta Bionics advances 13%, renewing recent gains](https://seekingalpha.com/news/4681818-beta-bionics-advances-13-renewing-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Catalyst watch: Anthropic, G-20 deals, quadruple witching day, and 'Dunesday'](https://seekingalpha.com/news/4681675-catalyst-watch-anthropic-g-20-deals-quadruple-witching-day-and-dunesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fed's Waller acknowledges getting Trump's email on lowering rates; he read and deleted it - Bloomberg](https://seekingalpha.com/news/4681813-feds-waller-acknowledges-getting-trumps-email-on-lowering-rates-he-read-and-deleted-it---bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SA Asks: Is Nvidia's stock a buy right now?](https://seekingalpha.com/news/4681805-sa-asks-is-nvidias-stock-a-buy-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
