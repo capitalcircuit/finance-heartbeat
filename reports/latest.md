@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:11 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:13 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -32,9 +32,9 @@ Also keep an eye on the 10‑year yield’s 4.93% level and the VIX’s 26.23 re
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
 | Dollar Index | 105.70 | +1.00% | +0.63% | +3.39% |
-| Gold | 3,693.10 | -2.86% | -2.06% | -8.36% |
-| Oil (WTI) | 81.06 | -1.16% | -3.91% | -5.79% |
-| Bitcoin | 46,839.00 | -6.82% | +8.97% | -36.62% |
+| Gold | 3,690.10 | -2.94% | -2.14% | -8.44% |
+| Oil (WTI) | 81.02 | -1.21% | -3.96% | -5.83% |
+| Bitcoin | 46,858.00 | -6.70% | +8.91% | -36.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,18 +56,8 @@ Also keep an eye on the 10‑year yield’s 4.93% level and the VIX’s 26.23 re
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (1 new, 1 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BKV](https://www.sec.gov/Archives/edgar/data/1953932/000162828026078491/0001628280-26-078491-index.htm) | Kalnin Christopher P | Chief Executive Officer, Director | $501.11K | 9.2 | +3.6% | 2026-12-09 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
-
-## 🔥 Cluster Buys (2+ insiders, recent)
-- **BKV** (BKV Corp): 2 insiders, $1.08M
-
-## 📰 Headlines
-- [GameStop’s stock drops 13% after the company floats more than double its share count](https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories)
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
