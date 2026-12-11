@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:09 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -32,9 +32,9 @@ Also keep an eye on the 10‑year yield’s 4.93% level and the VIX’s 26.23 re
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
 | Dollar Index | 105.70 | +1.00% | +0.63% | +3.39% |
-| Gold | 3,686.00 | -3.05% | -2.25% | -8.54% |
+| Gold | 3,693.10 | -2.86% | -2.06% | -8.36% |
 | Oil (WTI) | 81.06 | -1.16% | -3.91% | -5.79% |
-| Bitcoin | 46,853.00 | -6.60% | +8.89% | -36.67% |
+| Bitcoin | 46,839.00 | -6.82% | +8.97% | -36.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,25 +56,18 @@ Also keep an eye on the 10‑year yield’s 4.93% level and the VIX’s 26.23 re
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (4 new, 18 filings checked)
+## 🟢 Insider Buys (1 new, 1 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BKV](https://www.sec.gov/Archives/edgar/data/1838406/000162828026078489/0001628280-26-078489-index.htm) | Miller Charles C Iii | Director | $582.22K | 6.8 | +387.9% | 2026-12-09 |
-| [MOBI](https://www.sec.gov/Archives/edgar/data/1489993/000119312526493522/0001193125-26-493522-index.htm) | Ellison Douglas T | Chief Commercial Officer | $70.60K | 2.8 | +35.4% | 2026-12-09 |
-| [LEO](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000529/0001510281-26-000529-index.htm) | Saba Capital Management, L.P. | 10% Owner | $1.43M | 1.7 | +3.6% | 2026-12-09 |
-| [TCPC](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000530/0001510281-26-000530-index.htm) | Saba Capital Management, L.P. | 10% Owner | $1.36M | 1.6 | +4.0% | 2026-12-09 |
+| [BKV](https://www.sec.gov/Archives/edgar/data/1953932/000162828026078491/0001628280-26-078491-index.htm) | Kalnin Christopher P | Chief Executive Officer, Director | $501.11K | 9.2 | +3.6% | 2026-12-09 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
-## 🔴 Large Insider Sells
-- [SN](https://www.sec.gov/Archives/edgar/data/1987144/000090883426000601/0000908834-26-000601-index.htm) Barrocas Mark (Chief Executive Officer, Director): $189.88M @ $253.18
-- [KNTK](https://www.sec.gov/Archives/edgar/data/2020905/000090514826005275/0000905148-26-005275-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $15.44M @ $58.93
+## 🔥 Cluster Buys (2+ insiders, recent)
+- **BKV** (BKV Corp): 2 insiders, $1.08M
 
 ## 📰 Headlines
-- [Cramer's lightning round: Buy Nextpower](https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html)
-- [Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity](https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html)
-- [Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out](https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories)
-- [Live Ventures details SEC matter resolved as fiscal 2026 operating loss includes $17.5M goodwill impairments](https://seekingalpha.com/news/4681455-live-ventures-details-sec-matter-resolved-as-fiscal-2026-operating-loss-includes-17_5m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GameStop’s stock drops 13% after the company floats more than double its share count](https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
