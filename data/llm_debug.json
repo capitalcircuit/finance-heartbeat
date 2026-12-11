@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T12:18:52.183925-05:00",
+ "time_et": "2026-12-11T12:32:46.911782-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,27 +8,27 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 250,
-   "prompt_tokens": 4039,
-   "out_tokens": 806,
+   "secs": 360,
+   "prompt_tokens": 4129,
+   "out_tokens": 698,
    "done_reason": "stop",
-   "content_chars": 1674,
-   "thinking_chars": 918
+   "content_chars": 1690,
+   "thinking_chars": 516
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 260,
-   "prompt_tokens": 4058,
-   "out_tokens": 1090,
+   "secs": 660,
+   "prompt_tokens": 4182,
+   "out_tokens": 2432,
    "done_reason": "stop",
-   "content_chars": 1956,
-   "thinking_chars": 1344
+   "content_chars": 2239,
+   "thinking_chars": 5057
   },
   {
    "fact_check_dropped": [
-    "Broadcom (AVGO) added 7.14\u202f% to the tech mix, while Dell (DELL) fell 6.76\u202f% and Principal Financial (PFG) slid 6.30\u202f%."
+    "Nasdaq\u2019s 1.22\u202f% gain was led by tech and biotech stocks, and Russell\u202f2000\u2019s 0.71\u202f% lift reflected gains in industrials and utilities."
    ]
   }
  ]
