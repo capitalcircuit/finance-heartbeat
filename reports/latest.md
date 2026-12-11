@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 10:36 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 11:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -26,14 +26,14 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,046.57 | -2.91% | -4.85% | -7.52% |
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
-| Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
+| Dow | 49,148.60 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.64 | +0.95% | +0.57% | +3.34% |
-| Gold | 3,669.10 | -3.49% | -2.70% | -8.96% |
-| Oil (WTI) | 80.21 | -2.19% | -4.92% | -6.78% |
-| Bitcoin | 46,724.00 | -4.73% | +8.60% | -36.84% |
+| Dollar Index | 105.68 | +0.99% | +0.61% | +3.38% |
+| Gold | 3,667.60 | -3.53% | -2.74% | -9.00% |
+| Oil (WTI) | 79.90 | -2.57% | -5.29% | -7.14% |
+| Bitcoin | 46,928.00 | -4.14% | +9.09% | -36.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,17 +55,13 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (1 new, 9 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [LAB](https://www.sec.gov/Archives/edgar/data/1919480/000091957426008421/0000919574-26-008421-index.htm) | Casdin Partners Master Fund, L.P. & Casdin Eli & Casdin Capital, Llc & Casdin Pa | 10% Owner, Director | $829.75K | 3.7 | +0.9% | 2026-12-09 |
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
-
-## 🔴 Large Insider Sells
-- [ARXS](https://www.sec.gov/Archives/edgar/data/2129030/000095010326019126/0000950103-26-019126-index.htm) Arcline Double Eagle Master Fund-A Lp & Engineered Components Borrower Series Lp (10% Owner, Director): $986.18M @ $51.63
-- [SAIL](https://www.sec.gov/Archives/edgar/data/2030781/000119312526493681/0001193125-26-493681-index.htm) Thoma Bravo Co-Invest Opportunities Xv-3, L.P. & Project Quail Opportunities, L. (10% Owner): $636.40M @ $24.49
-- [SAIL](https://www.sec.gov/Archives/edgar/data/2030781/000119312526493680/0001193125-26-493680-index.htm) Thoma Bravo Ugp, Llc & Thoma Bravo Executive Fund Xiii, L.P. & Thoma Bravo Fund  (10% Owner): $636.40M @ $24.49
+## 📰 Headlines
+- [James Cameron’s Lightstorm strikes exclusive deal with Skydance](https://seekingalpha.com/news/4681465-james-camerons-lightstorm-strikes-exclusive-deal-with-skydance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron ships first automotive LPDDR6 samples for vehicles, AI](https://seekingalpha.com/news/4681464-micron-ships-first-automotive-lpddr6-samples-for-vehicles-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Huntington Bancshares shares fall after report of cyber incident](https://seekingalpha.com/news/4681462-huntington-bancshares-shares-fall-after-report-of-cyber-incident?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
