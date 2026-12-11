@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 02:36 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 03:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -26,14 +26,14 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,046.57 | -2.91% | -4.85% | -7.52% |
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
-| Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
+| Dow | 49,148.60 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 26.23 | +26.53% | +42.09% | +34.79% |
+| VIX | 27.70 | +5.60% | +27.83% | +58.38% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.46 | -0.19% | +0.54% | +2.48% |
-| Gold | 3,701.10 | -1.19% | -2.17% | -7.48% |
-| Oil (WTI) | 78.79 | -3.81% | -5.24% | -8.94% |
-| Bitcoin | 46,655.00 | -3.86% | +0.44% | -36.98% |
+| Dollar Index | 105.15 | -0.49% | +0.24% | +2.18% |
+| Gold | 3,733.00 | -0.34% | -1.33% | -6.69% |
+| Oil (WTI) | 77.75 | -5.08% | -6.49% | -10.15% |
+| Bitcoin | 46,701.00 | -3.11% | +0.83% | -36.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,12 +59,14 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Stellantis signs three-year framework with Canadian governments, Unifor to redevelop Brampton plant](https://seekingalpha.com/news/4681479-stellantis-signs-three-year-framework-with-canadian-governments-unifor-to-redevelop-brampton-plant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [UK GDP misses forecasts as services output declines](https://seekingalpha.com/news/4681478-uk-gdp-misses-forecasts-as-services-output-declines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Texas shifts nearly $500M of rainy day funds into physical gold - report](https://seekingalpha.com/news/4681476-texas-shifts-nearly-500m-of-rainy-day-funds-into-physical-gold---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Indian investors pull out from domestic stock market as foreign capital makes record comeback](https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html)
-- [Anthropic raises AI risk warning as CEO criticizes Zuckerberg, Huang over understanding of AI systems](https://seekingalpha.com/news/4681477-anthropic-raises-ai-risk-warning-as-ceo-criticizes-zuckerberg-huang-over-understanding-of-ai-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Resverlogix announces $3.3M AI-driven biomarker collaboration](https://seekingalpha.com/news/4681470-resverlogix-announces-33m-ai-driven-biomarker-collaboration?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Temasek and Universal Music Group target Chinese music catalogues through $800M venture](https://seekingalpha.com/news/4681480-temasek-and-universal-music-group-target-chinese-music-catalogues-through-800m-venture?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Texas grid delays 18 AI projects, clears most](https://seekingalpha.com/news/4681487-texas-grid-delays-18-ai-projects-clears-most?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtract One Technologies GAAP EPS of -C$0.005, revenue of C$8.24M](https://seekingalpha.com/news/4681497-xtract-one-technologies-gaap-eps-of-c0005-revenue-of-c824m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OpenAI resolves errors affecting ChatGPT web and Codex](https://seekingalpha.com/news/4681483-openai-resolves-errors-affecting-chatgpt-web-and-codex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FT Vest GOOG & Target Income ETF declares $0.3026 dividend](https://seekingalpha.com/news/4681496-ft-vest-goog--target-income-etf-declares-03026-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sompo Holdings names CFO Katsuyuki Tajiri to succeed Mikio Okumura as Group CEO](https://seekingalpha.com/news/4681484-sompo-holdings-names-cfo-katsuyuki-tajiri-to-succeed-mikio-okumura-as-group-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global Asset Management enters definitive agreements for 25-site distributed energy portfolio](https://seekingalpha.com/news/4681475-global-asset-management-enters-definitive-agreements-for-25-site-distributed-energy-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Forward-deployed engineers: The six-figure AI job companies can’t fill](https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
