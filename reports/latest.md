@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:16 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -27,13 +27,12 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | S&P 500 | 7,046.57 | -2.91% | -4.85% | -7.52% |
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
-| Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 26.12 | -0.42% | +20.54% | +49.34% |
-| 10Y Yield | 4.89 | -0.77% | -2.61% | -2.14% |
-| Dollar Index | 105.30 | -0.35% | +0.38% | +2.32% |
-| Gold | 3,740.10 | -0.15% | -1.14% | -6.51% |
-| Oil (WTI) | 77.54 | -5.34% | -6.75% | -10.39% |
-| Bitcoin | 46,492.00 | -3.58% | +0.22% | -37.12% |
+| VIX | 26.26 | +0.11% | +21.18% | +50.14% |
+| 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
+| Dollar Index | 105.28 | -0.37% | +0.37% | +2.31% |
+| Gold | 3,747.30 | +0.04% | -0.95% | -6.33% |
+| Oil (WTI) | 77.26 | -5.68% | -7.08% | -10.71% |
+| Bitcoin | 46,651.00 | -3.54% | +0.29% | -37.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,20 +54,18 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [First Trust California Municipal High Income ETF declares $0.147 dividend](https://seekingalpha.com/news/4681632-first-trust-california-municipal-high-income-etf-declares-0_147-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Dividend Strength ETF declares $0.2648 dividend](https://seekingalpha.com/news/4681631-first-trust-dividend-strength-etf-declares-0_2648-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders hedge bets on end to Iran war](https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories)
-- [First Trust BuyWrite Income ETF declares $0.176 dividend](https://seekingalpha.com/news/4681630-first-trust-buywrite-income-etf-declares-0_176-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Developed Markets ex-US SC AlphaDEX Fd ETF declares $0.8698 dividend](https://seekingalpha.com/news/4681629-first-trust-developed-markets-ex-us-sc-alphadex-fd-etf-declares-0_8698-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Afya announces plan to buy back up to 4M outstanding Class A common shares](https://seekingalpha.com/news/4681623-afya-announces-plan-to-buy-back-up-to-4m-outstanding-class-a-common-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Zedge Q1 2027 Earnings Preview](https://seekingalpha.com/news/4681628-zedge-q1-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Developed Markets ex-US AlphaDEX Fund ETF declares $1.3241 dividend](https://seekingalpha.com/news/4681627-first-trust-developed-markets-ex-us-alphadex-fund-etf-declares-1_3241-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says](https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html)
-- [Jim Cramer's top 10 things to watch in the stock market Friday](https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html)
+- [Vanguard sees room for fewer 2027 rate hikes than the Fed projects](https://seekingalpha.com/news/4681643-vanguard-sees-room-for-fewer-2027-rate-hikes-than-the-fed-projects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Emerging Markets AlphaDEX Fund ETF declares $0.1888 dividend](https://seekingalpha.com/news/4681655-first-trust-emerging-markets-alphadex-fund-etf-declares-0_1888-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Dow Jones International Internet ETF declares $0.0562 dividend](https://seekingalpha.com/news/4681654-first-trust-dow-jones-international-internet-etf-declares-0_0562-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Dorsey Wright Momentum & Value ETF declares $0.1343 dividend](https://seekingalpha.com/news/4681653-first-trust-dorsey-wright-momentum-and-value-etf-declares-0_1343-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Managed Municipal ETF declares $0.161 dividend](https://seekingalpha.com/news/4681652-first-trust-managed-municipal-etf-declares-0_161-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MetaVia secures $5M private placement with $10M warrant upside](https://seekingalpha.com/news/4681620-metavia-secures-5m-private-placement-with-10m-warrant-upside?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Retail sales rose 3.4% in November per NRF, led by demand for electronics](https://seekingalpha.com/news/4681647-retail-sales-rose-3_4-percent-in-november-per-nrf-led-by-demand-for-electronics?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war](https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
