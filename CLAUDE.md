@@ -133,6 +133,12 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-11: SEO: `functions/stock/[sym].js` serves /stock/TICKER (the normal app via env.ASSETS, rewritten with
+  HTMLRewriter: unique title/description/canonical/OG/Twitter tags, WebPage+Breadcrumb+Corporation JSON-LD, and a visible
+  text overview card with price, cap, P/E, dividend, next earnings, about and news from /api/info). Lowercase → 301; unknown
+  ticker → 404 + noindex. Edge-cached 10 min. The app turns /stock/X into #s/X on load. `/?q=` fills the search box (WebSite
+  SearchAction). `bot/dashboard.py` writes docs/sitemap.xml (home + every S&P 500 stock and tracked fund); docs/robots.txt.
+  Owner to do: add the site in Google Search Console and Bing Webmaster Tools and submit the sitemap.
 - 2026-12-11: Design + navigation: sticky blurred top bar (logo, dropdown menus Overview / Markets ▾ / Invest ▾ / My Money ▾ /
   SoFi, search), Inter font (Google Fonts), view fade-in, sticky table headers, focus rings, reduced-motion support, and a 4-column
   footer. Menus open on click/tap, hover on desktop, arrow keys + Esc. View hashes are unchanged.

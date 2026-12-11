@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0f17">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>Capital Circuit · Market Heartbeat</title>
-<meta name="description" content="Live market heartbeat: S&amp;P 500 screener, insider buys, Congress trades and crypto, with an AI brief.">
+<title>Capital Circuit: Free Live Stock Market Dashboard, Insider Trades &amp; Earnings Calendar</title>
+<meta name="description" content="Free live market dashboard: S&amp;P 500 charts and screener, insider buys, Congress trades, earnings and dividend calendar, world indices, yield curve, index funds, crypto and a simulated portfolio.">
+<link rel="canonical" href="https://capitalcircuit.org/">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/icon-180.png">
@@ -14,8 +16,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <meta name="apple-mobile-web-app-title" content="Capital Circuit">
-<meta property="og:title" content="Capital Circuit · Market Heartbeat">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Capital Circuit">
+<meta property="og:title" content="Capital Circuit: Free Live Stock Market Dashboard">
+<meta property="og:description" content="Live charts, insider and Congress trades, earnings and dividend calendars, index funds, crypto and a simulated portfolio. Free, no sign-up.">
+<meta property="og:url" content="https://capitalcircuit.org/">
 <meta property="og:image" content="https://capitalcircuit.org/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Capital Circuit: Free Live Stock Market Dashboard">
+<meta name="twitter:description" content="Live charts, insider and Congress trades, earnings and dividend calendars, index funds, crypto and a simulated portfolio.">
+<script type="application/ld+json" id="ld-site">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://capitalcircuit.org/#website","url":"https://capitalcircuit.org/","name":"Capital Circuit","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://capitalcircuit.org/?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://capitalcircuit.org/#org","name":"Capital Circuit","url":"https://capitalcircuit.org/","logo":"https://capitalcircuit.org/icon-512.png"}]}</script>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Capital Circuit">
@@ -1651,7 +1661,7 @@ function route() {
 }
 // dropdown menus: click/tap to open, hover on desktop, arrow keys + Esc on keyboard
 const closeMenus = (except) => document.querySelectorAll(".dd.open").forEach(dd => { if (dd !== except) { dd.classList.remove("open"); dd.querySelector("button").setAttribute("aria-expanded", "false"); } });
-const hoverOK = matchMedia("(hover: hover) and (pointer: fine)").matches;
+const hoverOK = !!window.matchMedia?.("(hover: hover) and (pointer: fine)").matches;
 document.querySelectorAll(".dd").forEach(dd => {
   const b = dd.querySelector("button"), items = [...dd.querySelectorAll(".menu a")];
   const set = o => { closeMenus(dd); dd.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); };
@@ -1670,6 +1680,12 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenus()
 document.addEventListener("click", e => { const a = e.target.closest('a[href^="#"]'); if (!a) return; closeMenus();
   if (a.getAttribute("href") === location.hash || (a.getAttribute("href") === "#" && !location.hash)) { e.preventDefault(); route(); } });
 window.addEventListener("hashchange", route);
+{ // crawlable URLs: /stock/AAPL opens the AAPL page; /?q=apple runs a search (used by Google's sitelinks search box)
+  const m = location.pathname.match(/^\/stock\/([^/]+)\/?$/), q = new URLSearchParams(location.search).get("q");
+  if (m && !location.hash) history.replaceState(null, "", location.pathname + "#s/" + m[1]);
+  else if (q && !location.hash) { history.replaceState(null, "", "/");
+    setTimeout(() => { $("q").value = q.slice(0, 60); $("q").focus(); $("q").dispatchEvent(new Event("input")); }, 50); }
+}
 let rsz; window.addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(() => { if (CH.sym && $("page").classList.contains("on")) loadChart(); }, 250); });
 route();
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
