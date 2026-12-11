@@ -1,26 +1,25 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:24 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 07:40 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Thu 06:35 PM ET)_
+_(written Thu 07:13 PM ET)_
 
 **Bottom line**
 Risk‑off sentiment pulled the S&P 500 down 2.91% to 7,046.57, while the 10‑year yield slipped to 4.93% and VIX climbed to 26.23, setting a volatile backdrop that favors defensive sectors.
 
 **Market**
-The S&P 500 fell 2.91% as breadth 29/502 up, with Consumer Staples leading the decline at –1.20% and Information Technology lagging at –4.38%. VIX 26.23 (+26.53%) and the 10‑year yield 4.93% (-1 bp) set the risk‑off backdrop. Gold slid 2.53% to 3,705.50, while the Dollar Index rose 1.00% to 105.70. Nasdaq lagged 3.03% to 23,334.34, and the Russell 2000 slipped 2.99% to 2,653.03. The sector move in Consumer Staples was driven by SKYD’s 7.44% gain (2.42× volume) and CPRT’s 4.48% rise, both supported by recent cost‑cutting news. Nasdaq’s 3.03% decline was led by tech names like NVDA and AVGO, while Russell 2000’s 2.99% drop was driven by energy and utilities. Consumer Staples’ 1.20% decline was offset by gains in Information Technology, boosting overall breadth.
+The S&P 500 fell 2.91% as breadth 29/503 up, with Consumer Staples down 1.19% and Information Technology down 4.38%. VIX 26.23 (+26.53%) and the 10‑year yield 4.93% (-1 bp) set the risk‑off backdrop. Gold slid 2.85% to 3,693.30, while the Dollar Index rose 1.00% to 105.70. Nasdaq lagged 3.03% to 23,334.34, and the Russell 2000 slipped 2.99% to 2,653.03. The sector move in Consumer Staples was driven by SKYD’s 7.44% gain (2.42× volume) and CPRT’s 4.48% rise, both supported by recent cost‑cutting news. Nasdaq’s 3.03% decline was led by tech names like NVDA and AVGO, while Russell 2000’s 2.99% drop was driven by energy and utilities. Consumer Staples’ 1.19% decline was offset by gains in Information Technology, boosting overall breadth.
 
 **Smart money**
-Insider buying this run added a $5.03 M stake in MELI at $1,436.53 on 2026‑12‑08, scoring 6.2/12, and a $175.76 K stake in CAL at $8.79 on 2026‑12‑09, also scoring 6.2/12. Congress added three members to MSFT and two to AAPL, and two to MRVL, reinforcing the tech‑heavy rally. The insider activity in MELI and CAL signals a bullish tilt, while congressional purchases in MSFT, AAPL, and MRVL suggest institutional confidence in tech and renewable sectors.
+Insider buying added a $582.22 K stake in BKV Corp at $11.64 on 2026‑12‑09, scoring 6.8/12, and a $70.60 K stake in MOBI at $17.65 on 2026‑12‑09, also scoring 6.8/12. Congress added three members to MSFT and two to AAPL, and two to MRVL, reinforcing the tech‑heavy rally. The insider activity in BKV and MOBI signals a bullish tilt, while congressional purchases in MSFT, AAPL, and MRVL suggest institutional confidence in tech and renewable sectors.
 
 **Crypto**
-Bitcoin fell 6.54% to $47,100.00, while Ethereum dropped 3.85% to $1,450.92. The Crypto Fear & Greed index at 5 (Extreme Fear) and the 54.3% dominance of BTC keep the market defensive. The top‑100 gainer BTW rose 36.87% in 24 h, while RAIN gained 15.61% in 24 h. Crypto ETFs IBIT and ETHA fell 5.69% and 2.65% today, reflecting a shift in crypto‑ETF sentiment.
+Bitcoin fell 6.82% to $46,839.00, while Ethereum dropped 4.06% to $1,446.88. The Crypto Fear & Greed index at 5 (Extreme Fear) and the 54.2% dominance of BTC keep the market defensive. Crypto ETFs IBIT and ETHA fell 5.69% and 2.65% today, reflecting a shift toward risk‑off assets.
 
 **Watch next**
-1. Monitor the 10‑year yield at 4.93% as it may influence risk‑off sentiment.  
-2. Watch SKYD’s volume trend for a potential 2.42× spike.  
-3. Track the next insider buy in CAL at $8.79 for a possible 6.2/12 signal.  
-Also keep an eye on the 10‑year yield’s 4.93% level and the VIX’s 26.23 reading for potential volatility cues.
+1. Monitor the 10‑year yield at 4.93% for a potential rebound.  
+2. Watch SKYD’s volume trend as it leads Consumer Staples.  
+3. Check the next congressional purchase in MSFT for a possible tech rally.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -32,9 +31,9 @@ Also keep an eye on the 10‑year yield’s 4.93% level and the VIX’s 26.23 re
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
 | Dollar Index | 105.70 | +1.00% | +0.63% | +3.39% |
-| Gold | 3,686.80 | -3.02% | -2.23% | -8.52% |
-| Oil (WTI) | 81.03 | -1.19% | -3.95% | -5.82% |
-| Bitcoin | 46,819.00 | -6.51% | +8.78% | -36.73% |
+| Gold | 3,681.60 | -3.16% | -2.37% | -8.65% |
+| Oil (WTI) | 80.97 | -1.27% | -4.02% | -5.89% |
+| Bitcoin | 46,961.00 | -6.17% | +9.34% | -36.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,15 +55,15 @@ Also keep an eye on the 10‑year yield’s 4.93% level and the VIX’s 26.23 re
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (1 new, 10 filings checked)
+## 🟢 Insider Buys (1 new, 3 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [UTI](https://www.sec.gov/Archives/edgar/data/1454123/000119312526493596/0001193125-26-493596-index.htm) | Coliseum Capital Management, Llc & Shackelton Christopher S & Coliseum Capital,  | Director | $32.52M | 7.8 | +159.3% | 2026-12-10 |
+| [SKYD](https://www.sec.gov/Archives/edgar/data/2041610/000089534526000515/0000895345-26-000515-index.htm) | Cardinale Gerald J. | Director | $9.84M | 5.2 |  | 2026-12-08 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [GameStop’s stock drops 13% after the company proposes more than doubling its share count](https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories)
+- [Organigram acquisition of Aurora Cannabis backed by ISS, Glass Lewis](https://seekingalpha.com/news/4681456-organigram-acquisition-aurora-cannabis-backed-iss-glass-lewis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
