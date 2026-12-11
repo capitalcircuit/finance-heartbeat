@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:06 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,12 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 25.78 | -1.72% | +18.97% | +47.40% |
+| VIX | 26.06 | -0.65% | +20.26% | +49.00% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.14 | -0.50% | +0.23% | +2.17% |
-| Gold | 3,741.00 | -0.13% | -1.12% | -6.49% |
-| Oil (WTI) | 77.83 | -4.98% | -6.40% | -10.05% |
-| Bitcoin | 46,602.00 | -3.96% | +0.42% | -36.99% |
+| Dollar Index | 105.18 | -0.47% | +0.26% | +2.20% |
+| Gold | 3,737.80 | -0.21% | -1.20% | -6.57% |
+| Oil (WTI) | 78.19 | -4.54% | -5.97% | -9.64% |
+| Bitcoin | 46,712.00 | -3.50% | +0.68% | -36.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,7 +44,6 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | MSFT | 441.60 | -3.56% | -5.46% | -15.26% |
 | AAPL | 341.43 | -3.08% | -1.56% | -3.99% |
 | JPM | 303.18 | -3.04% | -5.52% | -11.71% |
-| AMZN | 249.89 | -2.97% | -3.44% | -6.12% |
 | AVGO | 322.66 | +1.99% | -6.23% | -6.53% |
 | XOM | 161.01 | -1.41% | -0.22% | -3.42% |
 | BRK-B | 563.55 | -1.39% | -1.90% | -4.20% |
@@ -55,23 +54,14 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (1 new, 5 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [AGMB](https://www.sec.gov/Archives/edgar/data/2020932/000144582626000023/0001445826-26-000023-index.htm) | Epstein David R | Director | $52.65K | 4.7 | +16.7% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 3 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Novo signs $260M deal with U.K. to expand obesity and diabetes studies](https://seekingalpha.com/news/4681589-novo-signs-260m-uk-deal-expand-clinical-studies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I recover?](https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories)
-- [Applied Materials declares $0.53 dividend](https://seekingalpha.com/news/4681588-applied-materials-declares-0_53-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AGF Management Limited declares CAD 0.135 dividend](https://seekingalpha.com/news/4681587-agf-management-limited-declares-cad-0_135-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BofA downgrades Carrier Global on margin, competition concerns](https://seekingalpha.com/news/4681584-bofa-downgrades-carrier-global-on-margin-competition-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Principal Financial slides after security incident halts American Express, McCormick retirement plans](https://seekingalpha.com/news/4681572-principal-financial-slides-after-security-incident-halts-american-express-mccormick-retirement-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.](https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories)
-- [RH outlines fiscal 2026 revenue growth of 2.7% to 3.2% amid $100M to $120M 2027 capex plan](https://seekingalpha.com/news/4681583-rh-outlines-fiscal-2026-revenue-growth-of-2_7-percent-to-3_2-percent-amid-100m-to-120m-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [GlobalFoundries definitively getting silicon photonics award is a positive: Wedbush](https://seekingalpha.com/news/4681581-globalfoundries-definitively-getting-silicon-photonics-award-is-a-positive-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Price of Nvidia black market chips may actually be underreported, Wedbush says](https://seekingalpha.com/news/4681582-price-of-nvidia-black-market-chips-may-actually-be-underreported-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OFS Credit Core NII of $0.23, net investment income of $8.1M](https://seekingalpha.com/news/4681591-ofs-credit-core-nii-of-023-net-investment-income-of-81m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [RH points to high mortgage rates and tariffs as major headwinds](https://seekingalpha.com/news/4681585-rh-points-to-high-mortgage-rates-and-tariffs-as-major-headwinds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NASDAQ 7HANDL Index ETF declares $0.1255 dividend](https://seekingalpha.com/news/4681590-nasdaq-7handl-index-etf-declares-0_1255-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
