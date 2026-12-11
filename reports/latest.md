@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 5:36 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 5:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,12 +33,11 @@ BTC traded at $46,717.00, down 1.22 % 24 h, while ETH was $1,443.42, down 1.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 46,739.00 | -1.32% | +0.71% | -36.81% |
+| Bitcoin | 46,793.00 | -0.50% | +0.77% | -36.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 350.80 | +8.72% | +10.60% | -3.72% |
 | META | 687.34 | +5.85% | +9.85% | +10.22% |
 | XOM | 152.54 | -5.26% | -6.01% | -10.15% |
 | NVDA | 127.53 | +1.56% | -8.13% | -23.26% |
@@ -55,13 +54,15 @@ BTC traded at $46,717.00, down 1.22 % 24 h, while ETH was $1,443.42, down 1.
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · ANT +4.68% · HBAN -6.65% · SPCX +3.98% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · INTC +2.57%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 13 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [LEE](https://www.sec.gov/Archives/edgar/data/2111899/000118301026000080/0001183010-26-000080-index.htm) | Hoffmann David Henry ⓟ | 10% Owner, Director | $260.71K | 0.4 | +0.3% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [19 stocks that were up at least 5% as the S&P 500 sank this week](https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories)
-- [Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html)
-- [BioMarin wins FDA nod to expand Pompe therapy in adolescents](https://seekingalpha.com/news/4681897-biomarin-wins-fda-nod-to-expand-pompe-therapy-in-adolescents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NeoTerrex closes $630.04K in first tranche of offering](https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
