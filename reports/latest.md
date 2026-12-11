@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 5:16 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 5:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ BTC traded at $46,717.00, down 1.22 % 24 h, while ETH was $1,443.42, down 1.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 46,591.00 | -1.64% | +0.38% | -37.02% |
+| Bitcoin | 46,714.00 | -1.45% | +0.65% | -36.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,18 +53,20 @@ BTC traded at $46,717.00, down 1.22 % 24 h, while ETH was $1,443.42, down 1.
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
-**Most active:** NVDA +1.56% · ANT +4.68% · HBAN -6.65% · SPCX +3.98% · SNDK +0.18% · AAL +9.31% · SHOP +10.31% · INTC +2.57%
+**Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · INTC +2.57%
 
-## 🟢 Insider Buys (2 new, 39 filings checked)
+## 🟢 Insider Buys (3 new, 30 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [SKYD](https://www.sec.gov/Archives/edgar/data/2041610/000089534526000520/0000895345-26-000520-index.htm) | Cardinale Gerald J. | Director | $11.00M | 7.3 | +112.7% | 2026-12-09 |
-| [ETD](https://www.sec.gov/Archives/edgar/data/1620159/000143774926039531/0001437749-26-039531-index.htm) | Oblak Steve | Director | $70.78K | 4.8 | +13.3% | 2026-12-10 |
+| [METC](https://www.sec.gov/Archives/edgar/data/2010712/000121390026129004/0001213900-26-129004-index.htm) | Jenkins Evan H | Director, Director, CAO, and Secretary | $49.97K | 5.7 | +38.5% | 2026-12-10 |
+| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000053/0001666120-26-000053-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.76M | 5.2 | +2.5% | 2026-12-10 |
+| [SSII](https://www.sec.gov/Archives/edgar/data/2035070/000121390026129006/0001213900-26-129006-index.htm) | Adams Timothy P. | Director | $35.91K | 4.6 | +45.6% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity](https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html)
+- [J-Star receives Nasdaq minimum shares deficiency notice](https://seekingalpha.com/news/4681894-j-star-receives-nasdaq-minimum-shares-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kairos Pharma gets NYSE non-compliance notice over equity shortfall](https://seekingalpha.com/news/4681895-kairos-pharma-gets-nyse-non-compliance-notice-over-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
