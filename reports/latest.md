@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:36 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 02:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,11 +28,12 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
+| VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.59 | -0.07% | +0.66% | +2.61% |
-| Gold | 3,670.70 | -2.00% | -2.98% | -8.24% |
-| Oil (WTI) | 79.18 | -3.33% | -4.77% | -8.49% |
-| Bitcoin | 46,711.00 | -4.00% | +8.58% | -36.85% |
+| Dollar Index | 105.46 | -0.19% | +0.54% | +2.48% |
+| Gold | 3,701.10 | -1.19% | -2.17% | -7.48% |
+| Oil (WTI) | 78.79 | -3.81% | -5.24% | -8.94% |
+| Bitcoin | 46,655.00 | -3.86% | +0.44% | -36.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,12 +59,12 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5%](https://seekingalpha.com/news/4681471-asia-markets-tumble-on-wall-street-tech-selloff-kospi-plunges-nearly-5?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [India, Canada advance trade talks as Modi makes first visit since 2015](https://seekingalpha.com/news/4681472-india-canada-advance-trade-talks-as-modi-makes-first-visit-since-2015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Quantumania: How quantum computers work and why they could threaten digital security](https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html)
-- [MBX Biosciences prices $400M public offering at $76.00/share](https://seekingalpha.com/news/4681474-mbx-biosciences-prices-400m-public-offering-at-7600share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dianthus Therapeutics prices 3.89M-share upsized offering at $90.00/share](https://seekingalpha.com/news/4681469-dianthus-therapeutics-prices-389m-share-upsized-offering-at-9000share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia stock erases gains sparked by Jensen Huang’s surprise return](https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html)
+- [Stellantis signs three-year framework with Canadian governments, Unifor to redevelop Brampton plant](https://seekingalpha.com/news/4681479-stellantis-signs-three-year-framework-with-canadian-governments-unifor-to-redevelop-brampton-plant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [UK GDP misses forecasts as services output declines](https://seekingalpha.com/news/4681478-uk-gdp-misses-forecasts-as-services-output-declines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Texas shifts nearly $500M of rainy day funds into physical gold - report](https://seekingalpha.com/news/4681476-texas-shifts-nearly-500m-of-rainy-day-funds-into-physical-gold---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Indian investors pull out from domestic stock market as foreign capital makes record comeback](https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html)
+- [Anthropic raises AI risk warning as CEO criticizes Zuckerberg, Huang over understanding of AI systems](https://seekingalpha.com/news/4681477-anthropic-raises-ai-risk-warning-as-ceo-criticizes-zuckerberg-huang-over-understanding-of-ai-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Resverlogix announces $3.3M AI-driven biomarker collaboration](https://seekingalpha.com/news/4681470-resverlogix-announces-33m-ai-driven-biomarker-collaboration?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
