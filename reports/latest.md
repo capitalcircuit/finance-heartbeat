@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 04:36 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 05:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,12 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 27.14 | +3.47% | +25.24% | +55.17% |
+| VIX | 26.08 | -0.57% | +20.35% | +49.11% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.11 | -0.53% | +0.20% | +2.13% |
-| Gold | 3,751.10 | +0.14% | -0.85% | -6.23% |
-| Oil (WTI) | 77.92 | -4.87% | -6.29% | -9.95% |
-| Bitcoin | 46,531.00 | -2.32% | +0.34% | -37.04% |
+| Dollar Index | 105.10 | -0.54% | +0.19% | +2.13% |
+| Gold | 3,743.10 | -0.07% | -1.06% | -6.43% |
+| Oil (WTI) | 77.98 | -4.80% | -6.22% | -9.88% |
+| Bitcoin | 46,736.00 | -2.33% | +0.80% | -36.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -41,6 +41,7 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | NVDA | 125.57 | -5.46% | -16.60% | -27.72% |
 | PLTR | 180.87 | -4.00% | -0.50% | +4.91% |
 | GOOGL | 271.98 | -3.74% | -6.76% | -7.32% |
+| MSFT | 441.60 | -3.56% | -5.46% | -15.26% |
 | AAPL | 341.43 | -3.08% | -1.56% | -3.99% |
 | JPM | 303.18 | -3.04% | -5.52% | -11.71% |
 | AMZN | 249.89 | -2.97% | -3.44% | -6.12% |
@@ -58,15 +59,11 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns](https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories)
-- [Europe's STOXX slides nearly 2% as AI funding worries hit equities](https://seekingalpha.com/news/4681065-europe-markets-under-pressure-as-ai-funding-worries-hit-equities?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stock futures drop as inflation worries resurface](https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI startup Instinct expands beyond WhatsApp as restrictions loom](https://seekingalpha.com/news/4681498-ai-startup-instinct-expands-beyond-whatsapp-as-restrictions-loom?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Lunt U.S. Factor Rotation ETF declares $0.0979 dividend](https://seekingalpha.com/news/4681531-first-trust-lunt-us-factor-rotation-etf-declares-00979-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FT Vest Dow Jones Internet & Target Income ETF declares $0.1371 dividend](https://seekingalpha.com/news/4681530-ft-vest-dow-jones-internet--target-income-etf-declares-01371-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FT Cboe Vest S&P 500® Dividend Aristocrats Target Income ETF® declares $0.3705 dividend](https://seekingalpha.com/news/4681529-ft-cboe-vest-sp-500-dividend-aristocrats-target-income-etf-declares-03705-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Biggest stock movers Friday: SFIX, PL, and more](https://seekingalpha.com/news/4681503-biggest-stock-movers-friday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)
+- [IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery](https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html)
+- [Stellantis scraps plant sale after Canada, Ontario offer support](https://seekingalpha.com/news/4681533-stellantis-scraps-plant-sale-after-canada-ontario-offer-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million](https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories)
+- [My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.](https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories)
+- [Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks](https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
