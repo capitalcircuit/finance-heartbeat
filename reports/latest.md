@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:46 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,12 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 25.76 | -1.79% | +18.87% | +47.28% |
-| 10Y Yield | 4.90 | -0.57% | -2.41% | -1.94% |
-| Dollar Index | 105.24 | -0.40% | +0.33% | +2.27% |
-| Gold | 3,754.00 | +0.22% | -0.77% | -6.16% |
-| Oil (WTI) | 77.56 | -5.31% | -6.72% | -10.37% |
-| Bitcoin | 46,687.00 | -2.94% | +0.55% | -36.91% |
+| VIX | 25.96 | -1.03% | +19.80% | +48.43% |
+| 10Y Yield | 4.90 | -0.65% | -2.49% | -2.02% |
+| Dollar Index | 105.27 | -0.38% | +0.35% | +2.29% |
+| Gold | 3,747.30 | +0.04% | -0.95% | -6.33% |
+| Oil (WTI) | 77.71 | -5.13% | -6.54% | -10.19% |
+| Bitcoin | 46,576.00 | -3.05% | +0.35% | -37.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,11 +55,17 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Inside Texas’ AI data center boom: 286 projects and zero customers](https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories)
+- [Dynex Capital declares $0.17 dividend](https://seekingalpha.com/news/4681614-dynex-capital-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Greenlane launches review of strategic alternatives amid weakening demand](https://seekingalpha.com/news/4681609-greenlane-launches-review-of-strategic-alternatives-amid-weakening-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Flux Power announces $6M strategic investment](https://seekingalpha.com/news/4681612-flux-power-announces-6m-strategic-investment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [3 stocks to watch on Friday: MSFT, PFG, and APP](https://seekingalpha.com/news/4681607-3-stocks-to-watch-on-friday-msft-pfg-and-app?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [4 stocks to watch on Friday: ANT, MSFT, TSM, and COST](https://seekingalpha.com/news/4681611-4-stocks-to-watch-on-friday-ant-msft-tsm-and-cost?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wells Fargo flags Tesla robotaxi threat, downgrades Uber and Lyft](https://seekingalpha.com/news/4681579-wells-fargo-flags-tesla-robotaxi-threat-downgrades-uber-and-lyft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The stock market looks like it’s seeing a ‘buyers strike,’ and history suggests a 95% likelihood of gains to follow](https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
