@@ -84,8 +84,27 @@
   .qr b{min-width:64px;font-variant-numeric:tabular-nums} .qr .nm2{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text)}
   .qr .ty{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 7px;white-space:nowrap}
   .qr .pill{min-width:58px;text-align:right} .qhead{padding:7px 14px;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .pgnews li{padding:9px 0;border-bottom:1px solid var(--line);list-style:none} .pgnews{padding:0;margin:0}
+  .pgnews li:last-child{border-bottom:0} .pgnews .t{color:var(--text);font-weight:600;line-height:1.35}
+  .chip{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:0 7px;margin:3px 4px 0 0;color:var(--accent);text-decoration:none}
+  .big2{font-size:24px;font-weight:700;letter-spacing:-.01em} .note{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.4}
+  .soon{color:var(--gold);font-weight:600} .mini{width:100%;font-size:12.5px;margin-top:10px;border-collapse:collapse}
+  .mini td{padding:4px 0;border-bottom:1px solid var(--line)} .mini td.r{text-align:right}
   .fresh{margin-left:auto;background:var(--up-bg);color:var(--up);border:1px solid var(--up);border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer}
   .nav{flex-wrap:wrap}
+  .sofi-top{display:flex;gap:18px;flex-wrap:wrap;align-items:stretch} .sofi-top>div{flex:1 1 420px}
+  .sofi-kicker{font-size:11px;letter-spacing:.12em;color:var(--up);font-weight:700;margin-bottom:4px}
+  .sofi-h{font-size:24px;line-height:1.2;margin:0 0 6px;display:block}
+  .sofi-pts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px} .sofi-pts span{background:var(--up-bg);color:var(--up);border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:600}
+  .sofi-stock{flex:0 1 260px;display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:var(--text)}
+  .sofi-stock:hover{border-color:var(--accent)} .ss-top{display:flex;align-items:baseline;gap:10px;margin:4px 0} .ss-top b{font-size:20px}
+  .ss-top #ss-px{font-size:20px;font-variant-numeric:tabular-nums} .ss-spark{height:56px;margin:6px 0} .ss-go{color:var(--accent);font-weight:600;margin-top:8px;font-size:13px}
+  .sofi-band{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding:12px 16px;border-radius:var(--radius);text-decoration:none;color:var(--text);
+    background:linear-gradient(90deg,rgba(34,197,94,.14),rgba(96,165,250,.10));border:1px solid rgba(34,197,94,.35)}
+  .sofi-band:hover{border-color:var(--up)} .sb-ico{font-size:22px} .sb-txt{flex:1;line-height:1.4}
+  .sb-go{background:var(--up);color:#04140a;font-weight:700;border-radius:9px;padding:8px 14px;white-space:nowrap}
+  .sb-ad{font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 6px;align-self:flex-start}
+  @media (max-width:640px){.sofi-band{flex-wrap:wrap} .sb-txt{flex:1 1 100%;order:2} .sb-go{order:3} .sofi-h{font-size:20px}}
   .sofi-hero p{color:var(--text);line-height:1.55;max-width:760px;margin:6px 0 14px}
   .sofi-cta{display:inline-block;background:var(--accent);color:#06101f;font-weight:700;padding:12px 20px;border-radius:11px;text-decoration:none}
   .sofi-cta:hover{filter:brightness(1.1)}
@@ -160,6 +179,10 @@
 
 <section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
+  <a class="sofi-band" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">
+    <span class="sb-ico">🏦</span>
+    <span class="sb-txt"><b>Your cash should be working too.</b> A SoFi high-yield savings account pays many times what a typical bank savings account pays, with no account fees.</span>
+    <span class="sb-go">Open SoFi →</span><span class="sb-ad">Referral</span></a>
 
   <div class="grid g2" style="margin-bottom:16px">
     <div class="card"><h2>🧠 AI Brief <span class="tag" id="brief-time"></span></h2><div class="brief" id="brief"></div></div>
@@ -225,12 +248,23 @@
 
 <section class="view" id="view-sofi">
   <div class="card sofi-hero" style="margin-bottom:16px">
-    <h2>🏦 Grow your cash with a SoFi high-yield savings account</h2>
-    <p>Cash sitting in a regular bank savings account often earns close to nothing. A high-yield savings account (HYSA) pays
-      many times more on the same money, it's FDIC insured, and you can take it out any time. SoFi is the one Capital Circuit uses.</p>
+    <div class="sofi-top"><div>
+    <div class="sofi-kicker">CAPITAL CIRCUIT PICK FOR YOUR CASH</div>
+    <h2 class="sofi-h">Stop letting your cash sit in a near-zero savings account.</h2>
+    <p>Cash in a regular bank savings account earns close to nothing. A SoFi high-yield savings account pays many times more
+      on the same money, has no monthly fees or minimum balance, is FDIC insured, and you can move your money any time.
+      It takes about 5 minutes to open.</p>
+    <div class="sofi-pts"><span>✓ High APY with direct deposit</span><span>✓ No account fees</span><span>✓ FDIC insured</span><span>✓ Paycheck up to 2 days early</span></div>
     <a class="sofi-cta" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">Open a SoFi account with our referral link →</a>
+    </div>
+    <a class="sofi-stock" id="sofi-stock" href="#s/SOFI" title="SoFi Technologies stock: chart, news, earnings">
+      <div class="sub">SoFi Technologies stock</div><div class="ss-top"><b>SOFI</b><span id="ss-px">–</span><span id="ss-ch"></span></div>
+      <div id="ss-spark" class="ss-spark"></div><div class="sub" id="ss-meta">Loading live price…</div>
+      <div class="ss-go">Chart, news &amp; earnings →</div></a>
+    </div>
     <div class="sub" style="margin-top:10px">Referral link: Capital Circuit may get a bonus if you open an account through it, and SoFi's referral
-      program may give you one too. SoFi sets the bonus terms. Capital Circuit is not affiliated with or sponsored by SoFi.</div>
+      program may give you one too. SoFi sets the bonus terms. Capital Circuit is not affiliated with or sponsored by SoFi.
+      The SOFI stock card is market information only; opening an account is not a reason to buy the stock. Not financial advice.</div>
   </div>
   <div class="grid g2" style="margin-bottom:16px">
     <div class="card"><h2>✅ Why a SoFi savings account</h2><ul class="facts">
@@ -301,10 +335,15 @@
   <div class="pg-grid">
     <div>
       <div class="card" style="padding:0;margin-bottom:16px"><div id="pg-chart"></div></div>
-      <div class="card" id="pg-ours"></div>
+      <div class="card" id="pg-ours" style="margin-bottom:16px"></div>
+      <div class="card" style="margin-bottom:16px"><h2>📰 Latest News <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
+      <div class="card" id="pg-about-card"><h2>🏢 About</h2><div id="pg-about"></div></div>
     </div>
     <div>
       <div class="card" style="margin-bottom:16px"><h2>📋 Key Stats</h2><div id="pg-stats"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-div-card"><h2>💵 Dividends</h2><div id="pg-div"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-earn-card"><h2>📅 Earnings</h2><div id="pg-earn"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-val-card"><h2>🎯 Valuation &amp; Analysts</h2><div id="pg-val"></div></div>
       <div class="card"><h2>🧭 Technical Snapshot</h2><div id="pg-tech"></div></div>
     </div>
   </div>
@@ -842,7 +881,7 @@ function openPage(kind, t) {
   CH.sym = isCoin ? t + "-USD" : t; CH.label = t;
   $("page").classList.add("on"); $("page").scrollTop = 0; document.body.style.overflow = "hidden";
   document.title = `${t} · Capital Circuit`;
-  loadChart(); loadStats();
+  loadChart(); loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
   getChart(CH.sym, "2y").then(d => { if (!$("pg-sub").textContent && d.meta?.name) $("pg-sub").textContent = d.meta.name; }).catch(() => {});
 }
 function closePage() {
@@ -863,6 +902,21 @@ function sofiCalc() {
     <div class="sf-row big"><span>Extra you'd earn per year</span><b class="up">+${usd(hy - lo)}</b></div>`;
 }
 ["sf-amt", "sf-hy", "sf-lo"].forEach(id => $(id).addEventListener("input", sofiCalc));
+async function sofiStock() {
+  try {
+    const d = await getChart("SOFI", "1d", true), m = d.meta || {}, c = d.c || [];
+    const px = m.price ?? c[c.length - 1], ch = m.prevClose ? (px / m.prevClose - 1) * 100 : null;
+    $("ss-px").textContent = "$" + (+px).toFixed(2); $("ss-ch").innerHTML = ch == null ? "" : pct(ch);
+    if (c.length > 1) {
+      const lo = Math.min(...c, m.prevClose ?? Infinity), hi = Math.max(...c, m.prevClose ?? -Infinity), W = 240, H = 56;
+      const pts = c.map((v, i) => `${(i / (c.length - 1) * W).toFixed(1)},${(H - (v - lo) / ((hi - lo) || 1) * H).toFixed(1)}`).join(" ");
+      const base = m.prevClose ? (H - (m.prevClose - lo) / ((hi - lo) || 1) * H).toFixed(1) : null;
+      $("ss-spark").innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" preserveAspectRatio="none">${base ? `<line x1="0" x2="${W}" y1="${base}" y2="${base}" stroke="var(--muted)" stroke-dasharray="3 3" stroke-width="1"/>` : ""}
+        <polyline points="${pts}" fill="none" stroke="${(ch ?? 0) >= 0 ? "var(--up)" : "var(--down)"}" stroke-width="2"/></svg>`;
+    }
+    $("ss-meta").textContent = `Today · 5-min · as of ${m.time ? new Date(m.time * 1000).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) + " ET" : "–"}`;
+  } catch (e) { $("ss-meta").textContent = "Live price unavailable right now."; }
+}
 sofiCalc();
 
 // ---------- index funds tab ----------
@@ -905,6 +959,98 @@ tabs($("itabs"), Object.entries(IXG).map(([g, syms]) => ({label: g, syms})), d =
   table($("itable"), ixCols, ixRows, "Index fund data not available this run.");
   ixCalc();
 });
+
+// ---------- stock page: news, dividends, earnings, valuation, analysts, profile (from /api/info) ----------
+const fDate = t => t ? new Date(t * 1000).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "–";
+const daysTo = t => Math.round((t * 1000 - Date.now()) / 864e5);
+const rel = t => { const d = daysTo(t); return d === 0 ? "today" : d === 1 ? "tomorrow" : d === -1 ? "yesterday" : d > 0 ? `in ${d} days` : `${-d} days ago`; };
+const ago = t => { const m = Math.round((Date.now() / 1000 - t) / 60); return m < 60 ? `${Math.max(1, m)} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`; };
+const pctv = (v, d = 2) => v == null ? "–" : (v * 100).toFixed(d) + "%";
+const money = (v, d = 2) => v == null ? "–" : "$" + (+v).toLocaleString(undefined, { minimumFractionDigits: d, maximumFractionDigits: d });
+const kv = rows => `<div class="kv">${rows.filter(r => r && r[1] != null && r[1] !== "–").map(([k, v]) => `<b>${k}</b><span>${v}</span>`).join("")}</div>`;
+async function loadInfo(sym, isCoin, name) {
+  ["pg-news", "pg-div", "pg-earn", "pg-val", "pg-about"].forEach(id => $(id).innerHTML = `<div class="empty">Loading…</div>`);
+  ["pg-div-card", "pg-earn-card", "pg-val-card", "pg-about-card"].forEach(id => $(id).hidden = false);
+  $("pg-news-tag").textContent = "";
+  let j;
+  try { const r = await fetch(`/api/info?s=${encodeURIComponent(sym)}${name ? "&n=" + encodeURIComponent(name) : ""}`); if (!r.ok) throw 0; j = await r.json(); }
+  catch (e) { ["pg-news", "pg-div", "pg-earn", "pg-val", "pg-about"].forEach(id => $(id).innerHTML = `<div class="empty">Not available right now.</div>`); return; }
+  if (CH.sym !== sym) return;  // user already opened another page
+  const fund = /ETF|MUTUALFUND/.test(j.type || ""), stock = j.type === "EQUITY";
+
+  // News (plain text: the site doesn't send visitors away)
+  $("pg-news").innerHTML = (j.news || []).map(n => `<li><div class="t">${esc(n.title)}</div>
+    <span class="sub">${esc(n.source || "")} · ${n.time ? ago(n.time) : ""}</span>
+    <div>${(n.tickers || []).filter(t => t !== sym).slice(0, 4).map(t => `<a class="chip" href="#s/${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}</div></li>`).join("")
+    || `<li class="empty">No recent news${fund ? " for this fund (funds rarely make headlines)" : ""}.</li>`;
+  $("pg-news-tag").textContent = j.news?.length ? `${j.news.length} latest headlines` : "";
+
+  // Dividends
+  const dv = j.dividend || {}, pays = dv.yield || dv.rate || (dv.history || []).length;
+  if (isCoin) $("pg-div-card").hidden = true;
+  else if (!pays) $("pg-div").innerHTML = `<div class="sub">${esc(j.name || sym)} doesn't pay a dividend.</div>`;
+  else {
+    const now = Date.now() / 1000, exAhead = dv.exDate && dv.exDate > now, payAhead = dv.payDate && dv.payDate > now;
+    $("pg-div").innerHTML = `<div class="big2">${dv.yield != null ? pctv(dv.yield) : "–"} <span class="sub" style="font-size:13px;font-weight:400">yield${dv.rate ? ` · ${money(dv.rate)} a year per share` : ""}</span></div>` + kv([
+      ["How often", dv.frequency],
+      ["Last payment", dv.lastAmount != null ? `${money(dv.lastAmount, 4).replace(/0{1,2}$/, "")} per share` : null],
+      ["Ex-dividend date", dv.exDate ? `${fDate(dv.exDate)} <span class="${exAhead ? "soon" : "sub"}">(${rel(dv.exDate)})</span>` : null],
+      ["Payment date", dv.payDate ? `${fDate(dv.payDate)} <span class="${payAhead ? "soon" : "sub"}">(${payAhead ? rel(dv.payDate) : "paid"})</span>` : null],
+      ["Next ex-dividend", dv.nextEx && !exAhead ? `~${fDate(dv.nextEx.date)} <span class="sub">(${dv.nextEx.estimated ? "estimate, not announced yet" : rel(dv.nextEx.date)})</span>` : null],
+      ["Payout ratio", stock && dv.payout != null ? `${pctv(dv.payout, 0)} of earnings` : null],
+      ["5-year avg yield", dv.avg5y != null ? dv.avg5y.toFixed(2) + "%" : null],
+    ]) + `<div class="note">To get a dividend you must own the shares <b>before</b> the ex-dividend date. The payment date is when the cash arrives.</div>`
+      + ((dv.history || []).length ? `<table class="mini"><tbody>${dv.history.slice(0, 8).map(h => `<tr><td>${fDate(h.date)}</td><td class="r">${money(h.amount, 4).replace(/0{1,2}$/, "")}</td></tr>`).join("")}</tbody></table>` : "");
+  }
+
+  // Earnings
+  const E = j.earnings || {};
+  if (!stock) $("pg-earn-card").hidden = true;
+  else {
+    const nx = (E.next || []).find(t => t > Date.now() / 1000 - 86400);
+    $("pg-earn").innerHTML = (nx ? `<div class="big2">${fDate(nx)}</div><div class="${daysTo(nx) <= 14 ? "soon" : "sub"}">${rel(nx)}${E.estimated ? " · date estimated, not confirmed" : " · confirmed"}</div>` : `<div class="sub">No upcoming date announced.</div>`)
+      + kv([
+        ["EPS estimate", E.eps?.avg != null ? `${money(E.eps.avg)} <span class="sub">(range ${money(E.eps.low)} – ${money(E.eps.high)})</span>` : null],
+        ["Revenue estimate", E.revenue?.avg != null ? `${usd(E.revenue.avg)} <span class="sub">(${usd(E.revenue.low)} – ${usd(E.revenue.high)})</span>` : null],
+      ])
+      + ((E.history || []).length ? `<table class="mini"><tbody><tr class="sub"><td>Quarter</td><td class="r">Actual EPS</td><td class="r">Estimate</td><td class="r">Result</td></tr>${E.history.slice().reverse().map(h =>
+        `<tr><td>${esc(h.q)}</td><td class="r">${money(h.actual)}</td><td class="r">${money(h.estimate)}</td><td class="r">${h.surprise == null ? "–" : `<span class="pill ${h.surprise >= 0 ? "up" : "down"}">${h.surprise >= 0 ? "Beat" : "Miss"} ${Math.abs(h.surprise).toFixed(1)}%</span>`}</td></tr>`).join("")}</tbody></table>` : "");
+  }
+
+  // Valuation & analysts
+  const V = j.valuation || {}, A = j.analysts || {};
+  const up = A.target && A.price ? (A.target / A.price - 1) * 100 : null;
+  const rating = { strong_buy: "Strong buy", buy: "Buy", hold: "Hold", underperform: "Underperform", sell: "Sell" }[A.rating] || A.rating;
+  const vRows = fund ? [
+    ["Expense ratio", V.expense != null ? (V.expense * 100).toFixed(3).replace(/0$/, "") + "%" : null],
+    ["Fund size", V.totalAssets ? usd(V.totalAssets) : null],
+    ["P/E of holdings", V.pe != null ? V.pe.toFixed(1) : null],
+    ["Beta (vs market)", V.beta != null ? V.beta.toFixed(2) : null],
+  ] : [
+    ["Market cap", V.marketCap ? usd(V.marketCap) : null],
+    ["P/E (last 12 mo)", V.pe != null ? V.pe.toFixed(1) : null],
+    ["Forward P/E", V.forwardPe != null ? V.forwardPe.toFixed(1) : null],
+    ["EPS (last 12 mo)", V.eps != null ? money(V.eps) : null],
+    ["Profit margin", V.profitMargin != null ? pctv(V.profitMargin, 1) : null],
+    ["Revenue growth", V.revenueGrowth != null ? pctv(V.revenueGrowth, 1) + " <span class='sub'>(year over year)</span>" : null],
+    ["Beta (vs market)", V.beta != null ? V.beta.toFixed(2) : null],
+  ];
+  const aBlock = A.target ? `<div style="margin-top:12px" class="sub">Analysts${A.count ? ` (${A.count})` : ""}</div>` + kv([
+    ["Consensus", rating ? `<b style="color:var(--text)">${esc(rating)}</b>` : null],
+    ["Avg price target", `${money(A.target)} ${up != null ? pct(up) : ""}`],
+    ["Target range", A.targetLow ? `${money(A.targetLow)} – ${money(A.targetHigh)}` : null],
+  ]) + `<div class="note">Analyst targets are opinions, often wrong, and not advice.</div>` : "";
+  const vHtml = kv(vRows) + aBlock;
+  if (isCoin || !/<span>/.test(vHtml)) $("pg-val-card").hidden = true; else $("pg-val").innerHTML = vHtml;
+
+  // About
+  const P = j.profile || {};
+  if (!P.about && !P.sector) $("pg-about-card").hidden = true;
+  else $("pg-about").innerHTML = kv([["Sector", esc(P.sector)], ["Industry", esc(P.industry)], ["Employees", P.employees ? (+P.employees).toLocaleString() : null],
+    ["Headquarters", esc(P.city)], ["Fund family", esc(P.family)]].map(r => r[1] === "" ? [r[0], null] : r))
+    + (P.about ? `<p class="sub" style="margin:10px 0 0;line-height:1.5">${esc(P.about)}${P.about.length >= 700 ? "…" : ""}</p>` : "");
+  if (!j.detailed) $("pg-val").insertAdjacentHTML("beforeend", `<div class="note">Some details are temporarily unavailable.</div>`);
+}
 
 // ---------- stock search: instant from today's data, then any ticker worldwide via /api/search ----------
 const SX = [];  // [symbol, name, type, d1]
@@ -993,6 +1139,7 @@ function show(v) {
   document.querySelectorAll(".nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
   if (v === "markets") loadMarkets();
+  if (v === "sofi") sofiStock();
 }
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));

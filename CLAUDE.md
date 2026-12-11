@@ -133,6 +133,13 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-11: Stock pages show 📰 news, 💵 dividends (yield, rate, ex-date, pay date, next ex-date estimated from past spacing
+  and labeled so, frequency, payout, 5y avg, history), 📅 earnings (next date, confirmed/estimated, EPS + revenue estimates, last 4
+  quarters beat/miss), 🎯 valuation & analysts, 🏢 about. Source: `functions/api/info.js` (Yahoo quoteSummary via a cookie+crumb
+  session kept at the edge 1 h; dividend history from the chart API; news from Yahoo search, by name if the ticker finds none).
+  Edge cache 15 min; partial answers aren't cached. News is plain text (no outbound links), ticker chips open our pages.
+- 2026-12-11: SoFi: stronger pitch on the tab, a live SOFI stock card (price, 5-min sparkline, opens #s/SOFI) and a slim
+  referral banner on the Stocks tab (labeled "Referral", rel=sponsored). The tab notes the stock card is not a reason to buy.
 - 2026-12-11: 📊 Index Funds tab (`#index`): `funds.INDEX_FUNDS` (override: config "index_funds") groups ETFs + mutual funds by
   the index they track (S&P 500, Total US, Nasdaq-100, ..., Total Bond); sorted by expense ratio, cheapest marked ★; fee
   calculator (lump sum + monthly, years, return). Extra symbols get category "Index Funds" and are kept out of the Funds tab
