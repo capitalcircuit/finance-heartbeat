@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:24 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,46 +24,42 @@ BTC traded at $46,521.00, down 2.06% 24h, while ETH was $1,436.30, down 1.76% 24
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,112.51 | +0.94% | -2.53% | -6.65% |
-| Nasdaq | 23,663.26 | +1.41% | -2.16% | -7.08% |
-| Dow | 49,434.00 | +0.58% | -2.61% | -5.82% |
-| Russell 2000 | 2,663.36 | +0.39% | -3.95% | -6.43% |
-| VIX | 23.87 | -9.00% | +10.15% | +36.48% |
+| S&P 500 | 7,112.04 | +0.93% | -2.54% | -6.66% |
+| Nasdaq | 23,659.24 | +1.39% | -2.18% | -7.10% |
+| Dow | 49,446.27 | +0.61% | -2.59% | -5.79% |
+| Russell 2000 | 2,664.06 | +0.42% | -3.93% | -6.40% |
+| VIX | 23.79 | -9.30% | +9.78% | +36.02% |
 | 10Y Yield | 4.87 | -1.26% | -3.09% | -2.62% |
-| Dollar Index | 105.46 | -0.20% | +0.53% | +2.47% |
-| Gold | 3,727.20 | -0.50% | -1.48% | -6.83% |
-| Oil (WTI) | 76.78 | -6.26% | -7.66% | -11.27% |
-| Bitcoin | 46,795.00 | -1.51% | +1.01% | -36.62% |
+| Dollar Index | 105.44 | -0.22% | +0.51% | +2.46% |
+| Gold | 3,731.40 | -0.38% | -1.37% | -6.73% |
+| Oil (WTI) | 76.72 | -6.34% | -7.73% | -11.34% |
+| Bitcoin | 46,784.00 | -1.43% | +0.81% | -36.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 346.04 | +7.25% | +9.10% | +0.24% |
-| XOM | 152.47 | -5.31% | -6.06% | -8.54% |
-| META | 682.50 | +5.11% | +9.08% | +8.55% |
-| AMZN | 255.02 | +2.05% | +0.20% | -4.19% |
-| GOOGL | 268.34 | -1.34% | -5.97% | -8.56% |
-| NVDA | 127.19 | +1.29% | -8.37% | -26.79% |
-| JPM | 306.38 | +1.06% | -3.61% | -10.78% |
-| PLTR | 179.75 | -0.62% | +1.03% | +4.27% |
-| MSFT | 442.72 | +0.25% | -1.62% | -15.05% |
-| TSLA | 347.43 | -0.13% | -15.40% | -11.11% |
-| AAPL | 341.04 | -0.12% | -1.40% | -4.10% |
-| BRK-B | 563.63 | +0.01% | -3.15% | -4.18% |
+| AVGO | 344.85 | +6.88% | +8.72% | -0.11% |
+| META | 684.03 | +5.34% | +9.32% | +8.79% |
+| XOM | 152.44 | -5.32% | -6.08% | -8.56% |
+| AMZN | 255.19 | +2.12% | +0.26% | -4.13% |
+| GOOGL | 268.36 | -1.33% | -5.97% | -8.55% |
+| NVDA | 126.98 | +1.12% | -8.52% | -26.91% |
+| JPM | 306.56 | +1.11% | -3.55% | -10.73% |
+| PLTR | 179.78 | -0.60% | +1.05% | +4.28% |
+| MSFT | 442.73 | +0.26% | -1.62% | -15.04% |
+| TSLA | 347.11 | -0.22% | -15.47% | -11.19% |
+| AAPL | 341.08 | -0.10% | -1.38% | -4.09% |
+| BRK-B | 563.64 | +0.02% | -3.15% | -4.18% |
 
-**Top gainers:** ULCC +16.31% · ALK +12.96% · ALGT +11.93% · VSEC +9.70% · UAL +10.16% · LTM +9.92% · CORT +9.65% · AAL +9.48%
-**Top losers:** PL -9.55% · GME -9.43% · SSL -8.61% · IREN -7.57% · TALO -7.91% · CRGY -7.66% · FIZZ -7.88% · APA -7.41%
-**Most active:** NVDA +1.29% · AES +0.00% · SNDK +1.55% · SPCX +1.83% · IREN -7.57% · NIO +5.24% · ANT +2.90% · AAL +9.48%
+**Top gainers:** ULCC +16.16% · ALK +13.01% · ALGT +11.93% · UAL +10.13% · LTM +9.90% · VSEC +9.71% · CORT +9.65% · AAL +9.30%
+**Top losers:** PL -9.59% · GME -9.61% · SSL -8.57% · TALO -7.81% · FIZZ -7.88% · IREN -7.93% · CRGY -7.51% · APA -7.23%
+**Most active:** NVDA +1.12% · AES +0.00% · SNDK +1.21% · SPCX +1.64% · IREN -7.93% · NIO +5.37% · ANT +2.74% · AAL +9.30%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [First Trust International Equity Opportunities ETF declares $0.1998 dividend](https://seekingalpha.com/news/4681738-first-trust-international-equity-opportunities-etf-declares-0_1998-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cable One surges after it tries to avert default with $10M interest payment](https://seekingalpha.com/news/4681731-cable-one-surges-after-it-tries-to-avert-default-with-10m-interest-payment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust International Dev Capital Strength ETF declares $0.1053 dividend](https://seekingalpha.com/news/4681737-first-trust-international-dev-capital-strength-etf-declares-0_1053-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [QXO climbs about 7% as shares rebound from recent weakness](https://seekingalpha.com/news/4681726-qxo-climbs-about-7-as-shares-rebound-from-recent-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Indxx NextG ETF declares $22.06 dividend](https://seekingalpha.com/news/4681736-first-trust-indxx-nextg-etf-declares-22_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chicago Fed President Goolsbee worries that inflation is 'getting worse'](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
