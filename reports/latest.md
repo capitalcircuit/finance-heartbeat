@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:26 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,48 +24,53 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,046.57 | -2.91% | -4.85% | -7.52% |
-| Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
-| Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
-| VIX | 26.26 | +0.11% | +21.18% | +50.14% |
-| 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.28 | -0.37% | +0.37% | +2.31% |
-| Gold | 3,747.30 | +0.04% | -0.95% | -6.33% |
-| Oil (WTI) | 77.26 | -5.68% | -7.08% | -10.71% |
-| Bitcoin | 46,651.00 | -3.54% | +0.29% | -37.07% |
+| S&P 500 | 7,063.90 | +0.25% | -3.20% | -7.29% |
+| Nasdaq | 23,410.89 | +0.33% | -3.21% | -8.07% |
+| Dow | 49,251.29 | +0.21% | -2.97% | -6.16% |
+| Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
+| VIX | 26.00 | -0.88% | +19.98% | +48.66% |
+| 10Y Yield | 4.88 | -1.01% | -2.85% | -2.38% |
+| Dollar Index | 105.31 | -0.34% | +0.40% | +2.34% |
+| Gold | 3,749.60 | +0.10% | -0.89% | -6.27% |
+| Oil (WTI) | 77.23 | -5.71% | -7.12% | -10.75% |
+| Bitcoin | 46,484.00 | -3.62% | -0.12% | -37.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 125.57 | -5.46% | -16.60% | -27.72% |
-| PLTR | 180.87 | -4.00% | -0.50% | +4.91% |
-| GOOGL | 271.98 | -3.74% | -6.76% | -7.32% |
-| MSFT | 441.60 | -3.56% | -5.46% | -15.26% |
-| AAPL | 341.43 | -3.08% | -1.56% | -3.99% |
-| JPM | 303.18 | -3.04% | -5.52% | -11.71% |
-| AMZN | 249.89 | -2.97% | -3.44% | -6.12% |
-| AVGO | 322.66 | +1.99% | -6.23% | -6.53% |
-| XOM | 161.01 | -1.41% | -0.22% | -3.42% |
-| BRK-B | 563.55 | -1.39% | -1.90% | -4.20% |
-| TSLA | 347.87 | -0.33% | -18.10% | -10.99% |
-| META | 649.34 | -0.28% | +3.48% | +3.27% |
+| XOM | 153.96 | -4.38% | -5.14% | -7.65% |
+| AVGO | 335.45 | +3.97% | +5.76% | -2.83% |
+| PLTR | 175.13 | -3.17% | -1.57% | +1.58% |
+| META | 667.99 | +2.87% | +6.76% | +6.24% |
+| GOOGL | 267.92 | -1.49% | -6.12% | -8.70% |
+| TSLA | 352.53 | +1.34% | -14.15% | -9.80% |
+| AMZN | 252.64 | +1.10% | -0.74% | -5.08% |
+| MSFT | 440.51 | -0.25% | -2.11% | -15.47% |
+| NVDA | 125.27 | -0.24% | -9.75% | -27.89% |
+| AAPL | 342.23 | +0.23% | -1.05% | -3.77% |
+| BRK-B | 564.84 | +0.23% | -2.94% | -3.98% |
+| JPM | 303.74 | +0.19% | -4.44% | -11.55% |
 
-**Top gainers:** VKTX +15.57% · SKYD +7.44% · XPEV +7.15% · FRHC +5.57% · VSNT +5.42% · LYCA +5.18% · GPI +5.15% · BRC +5.02%
-**Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
-**Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
+**Top gainers:** CORT +13.32% · ULCC +9.89% · LI +8.64% · ALK +8.30% · UAL +6.86% · RYAAY +6.52% · LTM +5.80% · BIDU +5.83%
+**Top losers:** GME -12.92% · PL -12.90% · SSL -9.06% · DELL -8.70% · PTEN -8.43% · TDW -7.56% · APA -7.39% · TALO -6.71%
+**Most active:** AES +0.00% · NVDA -0.24% · SNDK -0.95% · ANT -0.43% · NIO +7.41% · SPCX -1.13% · IREN -2.97% · INTC +0.21%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 11 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [MPB](https://www.sec.gov/Archives/edgar/data/1511696/000151169626000012/0001511696-26-000012-index.htm) | Abel Robert A | Director | $32.00K | 2.3 | +3.6% | 2026-12-09 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [Vanguard sees room for fewer 2027 rate hikes than the Fed projects](https://seekingalpha.com/news/4681643-vanguard-sees-room-for-fewer-2027-rate-hikes-than-the-fed-projects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Emerging Markets AlphaDEX Fund ETF declares $0.1888 dividend](https://seekingalpha.com/news/4681655-first-trust-emerging-markets-alphadex-fund-etf-declares-0_1888-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Dow Jones International Internet ETF declares $0.0562 dividend](https://seekingalpha.com/news/4681654-first-trust-dow-jones-international-internet-etf-declares-0_0562-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Dorsey Wright Momentum & Value ETF declares $0.1343 dividend](https://seekingalpha.com/news/4681653-first-trust-dorsey-wright-momentum-and-value-etf-declares-0_1343-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Managed Municipal ETF declares $0.161 dividend](https://seekingalpha.com/news/4681652-first-trust-managed-municipal-etf-declares-0_161-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MetaVia secures $5M private placement with $10M warrant upside](https://seekingalpha.com/news/4681620-metavia-secures-5m-private-placement-with-10m-warrant-upside?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Retail sales rose 3.4% in November per NRF, led by demand for electronics](https://seekingalpha.com/news/4681647-retail-sales-rose-3_4-percent-in-november-per-nrf-led-by-demand-for-electronics?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war](https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories)
+- [American Vanguard receives non-compliance notice from NYSE](https://seekingalpha.com/news/4681621-american-vanguard-receives-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stock market mixed even as inflation worries linger](https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oracle Q2 earnings on deck: Cloud revenue, cash burn in focus](https://seekingalpha.com/news/4681656-oracle-q2-earnings-on-deck-cloud-revenue-cash-burn-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?](https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories)
+- [First Trust Municipal High Income ETF declares $0.18 dividend](https://seekingalpha.com/news/4681658-first-trust-municipal-high-income-etf-declares-0_18-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Who is Gadi Eisenkot, Israel’s new prime minister?](https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html)
+- [Affirm Holdings upgraded to Outperform at RBC on confidence in medium-term targets](https://seekingalpha.com/news/4681605-affirm-holdings-upgraded-to-outperform-at-rbc-on-confidence-in-medium-term-targets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Multi-Asset Diversified Income Idx Fd ETF declares $0.0942 dividend](https://seekingalpha.com/news/4681657-first-trust-multi-asset-diversified-income-idx-fd-etf-declares-0_0942-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
