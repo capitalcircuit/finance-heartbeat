@@ -2,6 +2,11 @@
 // title, description, canonical URL, social tags and JSON-LD rewritten for that stock, plus a plain-text
 // summary card search engines can read. The app then opens the stock page itself (#s/AAPL).
 import { onRequestGet as info } from "../api/info.js";
+import { liveFile } from "../_live.js";
+
+// the newest dashboard / statements from the live branch, else the docs/ copy
+const asset = async (env, url, path) => { try { const r = await liveFile(path); if (r) return r; } catch (e) {}
+  return env.ASSETS.fetch(new URL("/" + (path === "index.html" ? "" : path), url)); };
 
 const SITE = "https://capitalcircuit.org";
 const OK = /^[A-Z0-9.\-^=]{1,20}$/;
@@ -20,7 +25,7 @@ export async function onRequestGet(ctx) {
   const raw = decodeURIComponent(String(params.sym || ""));
   const sym = raw.toUpperCase();
   const url = new URL(request.url);
-  if (!OK.test(sym)) return env.ASSETS.fetch(new URL("/", url));
+  if (!OK.test(sym)) return asset(env, url, "index.html");
   if (raw !== sym) return Response.redirect(`${SITE}/stock/${encodeURIComponent(sym)}`, 301);
 
   const cache = caches.default, key = new Request(`${SITE}/__stockpage2/${sym}`);
@@ -28,8 +33,8 @@ export async function onRequestGet(ctx) {
   if (hit) return hit;
 
   const [page, fin, d] = await Promise.all([
-    env.ASSETS.fetch(new URL("/", url)),
-    env.ASSETS.fetch(new URL(`/fin/${encodeURIComponent(sym)}.json`, url)).then(r => r.ok ? r.json() : null).catch(() => null),
+    asset(env, url, "index.html"),
+    asset(env, url, `fin/${sym}.json`).then(r => r.ok ? r.json() : null).catch(() => null),
     info({ request: new Request(`${SITE}/api/info?s=${encodeURIComponent(sym)}`), waitUntil: p => ctx.waitUntil(p) })
       .then(r => r.ok ? r.json() : null).catch(() => null),
   ]);

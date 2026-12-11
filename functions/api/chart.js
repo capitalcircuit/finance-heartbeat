@@ -9,6 +9,11 @@ const RANGES = {
   "2y": { range: "2y", interval: "1d", ttl: 1800 },
   "5y": { range: "5y", interval: "1wk", ttl: 3600 },
 };
+// candle sizes the chart may ask for on each range (?i=), Yahoo's names. Intraday under 1h only exists for the last 60 days.
+const ALLOWED = {
+  "1d": ["1m", "2m", "5m", "15m", "30m", "60m"], "5d": ["5m", "15m", "30m", "60m"], "3mo": ["60m", "1d"],
+  "1y": ["1d", "1wk"], "2y": ["1d", "1wk"], "5y": ["1wk", "1mo"],
+};
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
 
 const json = (obj, status = 200, ttl = 60) =>
@@ -20,11 +25,14 @@ const json = (obj, status = 200, ttl = 60) =>
 export async function onRequestGet({ request, waitUntil }) {
   const url = new URL(request.url);
   const sym = (url.searchParams.get("s") || "").toUpperCase().replace(/[^A-Z0-9.\-^=]/g, "").slice(0, 20);
-  const cfg = RANGES[url.searchParams.get("r") || "1y"];
-  if (!sym || !cfg) return json({ error: "bad request" }, 400);
+  const r = url.searchParams.get("r") || "1y", base = RANGES[r];
+  if (!sym || !base) return json({ error: "bad request" }, 400);
+  const iv = url.searchParams.get("i");
+  if (iv && !ALLOWED[r].includes(iv)) return json({ error: "bad interval" }, 400);
+  const cfg = iv ? { ...base, interval: iv, ext: base.ext && iv.endsWith("m"), ttl: iv.endsWith("m") ? 60 : base.ttl } : base;
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__chart4/${sym}/${cfg.range}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
+  const key = new Request(`https://capitalcircuit.org/__chart4/${sym}/${cfg.range}/${cfg.interval}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
   const hit = await cache.match(key);
   if (hit) return hit;
 

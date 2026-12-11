@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import calendar_data, premarket, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
+from . import calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -37,7 +37,7 @@ def main():
     ap = argparse.ArgumentParser(description="Finance heartbeat bot")
     ap.add_argument("--no-llm", action="store_true", help="skip the AI brief")
     ap.add_argument("--no-notify", action="store_true", help="don't send alerts")
-    ap.add_argument("--kind", default=os.environ.get("HEARTBEAT_KIND", "hourly"), help="hourly | daily")
+    ap.add_argument("--kind", default=os.environ.get("HEARTBEAT_KIND", "hourly"), help="hourly | daily | overnight")
     ap.add_argument("--phase", default="all", choices=["all", "data", "ai"],
                     help="data = publish fresh numbers fast (no AI); ai = add the AI brief to the last data run")
     args = ap.parse_args()
@@ -67,9 +67,13 @@ def main():
     known = [x["symbol"] for x in scr.get("all", [])] + [r["symbol"] for r in (fd or {}).get("all", [])]
     cal = step("calendars (earnings, dividends, economy)", lambda: calendar_data.calendars(known), {})
     curve = step("Treasury yield curve", calendar_data.yield_curve, {})
-    # before the open (weekdays 4:00-9:30 ET) the brief becomes a pre-market brief: futures, overseas, pre-market movers, today's calendar
-    pm = step("pre-market", lambda: premarket.snapshot([x["symbol"] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")], cal), {})
-    kind = "premarket" if pm else args.kind
+    # The brief follows the clock (ET): 6 PM-6 AM before a trading day = overnight sum-up (Asia, Europe, futures, overseas news);
+    # 6:00-9:30 AM weekdays = pre-market (futures, pre-market movers, today's calendar); otherwise the normal brief.
+    # The evening daily wrap always stays a daily wrap.
+    on = {} if args.kind == "daily" else step("overnight", lambda: overnight.snapshot(force=args.kind == "overnight"), {})
+    pm = {} if (on or args.kind == "daily") else step("pre-market", lambda: premarket.snapshot(
+        [x["symbol"] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")], cal), {})
+    kind = "overnight" if on else "premarket" if pm else args.kind
     cx_news = step("crypto news", lambda: news.fetch(cfg, state, 12, cfg.get("crypto_feeds", []), "seen_crypto_news"), [])
 
     # Only recent Congress trades: late filers sometimes disclose trades from many months ago
@@ -108,7 +112,7 @@ def main():
     step("congress portfolios", lambda: congress.portfolios(hist, ROOT / "docs" / "congress.json"), None)
     step("short volume (FINRA)", lambda: shorts.run([u[0] for u in universe], ROOT / "docs" / "short.json"), None)
 
-    facts = premarket.facts(pm) + signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)
+    facts = overnight.facts(on) + premarket.facts(pm) + signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     site = cfg.get("site_url") or (f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else "")

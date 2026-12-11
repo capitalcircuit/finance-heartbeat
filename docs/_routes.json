@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/", "/index.html", "/version.json", "/ai.json", "/short.json", "/congress.json", "/sitemap.xml", "/fin/*", "/inst/*", "/api/*", "/stock/*"],
+  "exclude": []
+}

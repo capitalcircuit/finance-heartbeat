@@ -36,7 +36,7 @@ Cloudflare Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY
 `setup-local.sh` sets up a local run with the 4B model + cron. Local runs don't push.
 Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m bot --no-llm`
 
-## Status (2026-12-11: design v3 (light default + dark toggle) shipped; live prices + after hours shipped; earlier notes below from end of 2026-12-10, work PC; owner continuing from home PC)
+## Status (2026-12-11: data now published via the `live` branch, 24/7 schedule, overnight + pre-market briefs; design v3 (light default + dark toggle) shipped; live prices + after hours shipped; earlier notes below from end of 2026-12-10, work PC; owner continuing from home PC)
 - **Hosting moved GitHub Pages → Cloudflare Pages (done 2026-12-10).** nameservers at Porkbun switched to
   annabel/ricardo.ns.cloudflare.com; DNSSEC off. Pages project **capitalcircuit** = https://capitalcircuit.pages.dev
   (repo finance-heartbeat, branch main, output `docs`, no build command, watch paths `docs/*` + `functions/*`).
@@ -62,6 +62,8 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
   ticker tape refresh live every 60 s from /api/chart (edge cache 60 s).
 
 ## Next steps
+0. (2026-12-11) **Publishing moved to the `live` branch** (see Decision log). After the first runs, check: `curl -sI https://capitalcircuit.org/ | grep x-live-commit`
+   should change every ~10 min; `git ls-remote origin live` = one commit. Cloudflare Pages builds should now only happen on code pushes.
 1. DONE 2026-12-10: capitalcircuit.org and www both return `server: cloudflare`, and /api/chart works on the domain.
    `docs/CNAME` was deleted. **Owner still to do:** turn GitHub Pages off (repo Settings → Pages → Unpublish), because
    capitalcircuit.github.io/finance-heartbeat still answers.
@@ -275,3 +277,20 @@ claude                            # then say: "continue from CLAUDE.md"
   kind becomes "premarket": llm.PREMARKET_FORMAT (headers Bottom line / Futures & overnight / Pre-market movers / Today's calendar /
   Crypto / Watch next), the fact-check's up/down check uses the pre-market moves, and the page titles it "Pre-Market Brief"
   (ai.json "kind"). The existing :20/:50 brief runs at 13:20 and 13:50 UTC fall in the pre-market window, so no timer change was needed.
+- 2026-12-11: **24/7 updates + no more Pages builds for data.** Cloudflare Pages Free allows 500 builds/month and every bot commit to
+  docs/ was a build (~75/day, so the site would have frozen mid-month). Now the bot publishes its site files (index.html, version.json,
+  ai.json, sitemap.xml, short.json, congress.json, fin/, inst/) to the orphan branch `live` (ONE commit, force-pushed each time by
+  `.github/scripts/publish-live.sh`, so the repo doesn't grow). `functions/_middleware.js` + `_live.js` serve those paths from
+  raw.githubusercontent.com at the branch's latest commit (read from GitHub's public git endpoint `info/refs`, no token, 15 s edge
+  cache; files cached by commit hash). Any failure falls back to the docs/ copy (now stale; only a fallback). Workflows first restore
+  docs/ from `live`, then publish; main only gets data/ + reports/ commits, marked [CI Skip]. `docs/_routes.json` limits Functions
+  to the paths that need them (100k requests/day free). Timer (cron/worker.js) now uses New York time: data every 10 min around the
+  clock every day; brief :20/:50 from Sunday 7 PM to Friday 6 PM, hourly on weekends; daily wrap 6:15/6:35 PM; no brief 6-7 PM.
+- 2026-12-11: Overnight brief (owner: "overnight China and Japan and overseas news ... one sum-up prior to 6 AM"): 7 PM-6 AM ET on
+  nights before a trading day, `bot/overnight.py` adds Asia (Nikkei, Shanghai, Shenzhen, Hang Seng, KOSPI, TAIEX, ASX, Sensex),
+  Europe, U.S. futures, USD/JPY, USD/CNY, EUR/USD, oil, gold, 10Y, BTC and 18 hours of headlines (Japan Times business, SCMP business
+  + China economy, CNBC world, BBC business) to FACTS; llm.OVERNIGHT_FORMAT; the page titles it "Overnight Brief". Pre-market brief
+  now starts at 6 AM (was 4). The 5:20 AM run is the sum-up that is up before 6.
+- 2026-12-11: Candle size picker on stock charts (owner: 5-min candles on 1D looked bad): /api/chart takes `&i=` (whitelist per
+  range: 1D 1m-1h, 5D 5m-1h, 1M 1h/day, 6M+1Y day/week, 5Y week/month). Defaults: 1D 15-min, 5D 30-min. Choice per range saved in
+  localStorage "cc-chart-iv-v1". Range windows are now by time (span days), not bar counts.

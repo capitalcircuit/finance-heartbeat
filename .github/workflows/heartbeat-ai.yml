@@ -17,7 +17,7 @@ on:
         description: "Run type"
         default: "hourly"
         type: choice
-        options: [hourly, daily]
+        options: [hourly, daily, overnight]
 
 permissions:
   contents: write   # commit docs/ai.json
@@ -63,6 +63,9 @@ jobs:
           for i in $(seq 1 30); do curl -s localhost:11434/api/tags >/dev/null && break; sleep 1; done
           (nohup sh -c 'ollama pull "$OLLAMA_MODEL" || ollama pull "$OLLAMA_FALLBACK"; touch /tmp/pull.done' > /tmp/pull.log 2>&1 &)
 
+      # the site's current data files live on the `live` branch (not in docs/): start from them
+      - name: Restore published files
+        run: git fetch -q --depth=1 origin live && git archive FETCH_HEAD | tar -x -C docs || echo "no live branch yet"
       - name: Gather numbers (not published)
         run: python -m bot --phase data --no-notify
       - name: Wait for model
@@ -73,4 +76,6 @@ jobs:
       - name: AI phase
         run: python -m bot --phase ai
       - name: Publish AI brief
-        run: .github/scripts/save.sh ai docs/ai.json data/llm_debug.json ':(glob)reports/**/*-brief.md'
+        run: |
+          [ -f docs/ai.json ] && .github/scripts/publish-live.sh ai ai.json
+          .github/scripts/save.sh ai data/llm_debug.json ':(glob)reports/**/*-brief.md'

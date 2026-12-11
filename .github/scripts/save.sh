@@ -8,7 +8,8 @@ label=$1; shift
 [ $# -eq 0 ] && set -- reports data docs
 git add -A -- "$@"
 git diff --cached --quiet && { echo "nothing to save"; exit 0; }
-git commit -q -m "heartbeat ($label): $(date -u +'%Y-%m-%d %H:%M UTC')"
+# [CI Skip]: these commits only hold bot state and reports, so Cloudflare Pages must not build (500 builds/month on the free plan)
+git commit -q -m "heartbeat ($label): $(date -u +'%Y-%m-%d %H:%M UTC') [CI Skip]"
 # drop everything that wasn't committed (e.g. the AI run's unpublished numbers) so the rebase below can't trip on it
 git reset -q --hard && git clean -fdq -- reports docs data
 for i in 1 2 3 4 5; do

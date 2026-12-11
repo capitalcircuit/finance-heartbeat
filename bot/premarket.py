@@ -1,4 +1,4 @@
-"""Pre-market snapshot (weekdays 4:00-9:30 AM ET): index futures, overnight markets, S&P 500 pre-market movers with their
+"""Pre-market snapshot (weekdays 6:00-9:30 AM ET): index futures, overnight markets, S&P 500 pre-market movers with their
 news, and today's calendar. Returns {} outside the pre-market window, so the normal brief is unchanged the rest of the day.
 Every number here goes into FACTS, so the brief's fact-check can verify it."""
 from datetime import datetime, timedelta, timezone
@@ -15,9 +15,9 @@ OVERSEAS = [("^N225", "Japan Nikkei 225"), ("^HSI", "Hong Kong Hang Seng"), ("00
 
 
 def window(now=None):
-    """True on weekdays between 4:00 and 9:30 AM New York time."""
+    """True on weekdays between 6:00 and 9:30 AM New York time (before 6 the overnight brief runs)."""
     now = (now or datetime.now(timezone.utc)).astimezone(ET)
-    return now.weekday() < 5 and (4, 0) <= (now.hour, now.minute) < (9, 30)
+    return now.weekday() < 5 and (6, 0) <= (now.hour, now.minute) < (9, 30)
 
 
 def _pct(q):

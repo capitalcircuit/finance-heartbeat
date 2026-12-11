@@ -1039,7 +1039,7 @@ function briefHTML(ai) {
   }).join("");
 }
 function showBrief(ai, aiCrypto, when, kind) {
-  $("brief-kind").textContent = ai && kind === "premarket" ? "Pre-Market Brief" : "Market Brief";
+  $("brief-kind").textContent = ai ? ({premarket: "Pre-Market Brief", overnight: "Overnight Brief"})[kind] || "Market Brief" : "Market Brief";
   $("brief").innerHTML = ai ? briefHTML(ai)
     : `<p class="lede">Today's brief is being written. Here are the signals computed from the data so far.</p><ul class="facts">${(D.facts || []).slice(0, 6).map(f => `<li>${richText(esc(f))}</li>`).join("")}</ul>`;
   $("brief-time").textContent = ai ? (when ? when.replace(/^(\w{3}) /, "$1 · ") : "") : "";
@@ -1298,12 +1298,23 @@ $("fnews").innerHTML = fAll.filter(r => r.news).map(r =>
 const allCoinsEarly = {};
 for (const c of ((D.crypto || {}).coins || [])) allCoinsEarly[c.symbol] ||= c;
 // ---------- Capital Circuit charts (our own; data from /api/chart, a Cloudflare Pages Function) ----------
-const RANGES = {"1D": {r: "1d"}, "5D": {r: "5d"}, "1M": {r: "3mo", show: 22}, "6M": {r: "1y", show: 126},
-                "1Y": {r: "2y", show: 252}, "5Y": {r: "5y", show: 260}};
+// iv = candle sizes offered on each range (first = label, second = Yahoo interval); def = the default. span = days shown
+// (the extra history in r is there so moving averages start filled in).
+const RANGES = {"1D": {r: "1d", def: "15m", iv: [["1m", "1m"], ["5m", "5m"], ["15m", "15m"], ["30m", "30m"], ["1h", "60m"]]},
+                "5D": {r: "5d", def: "30m", iv: [["5m", "5m"], ["15m", "15m"], ["30m", "30m"], ["1h", "60m"]]},
+                "1M": {r: "3mo", span: 31, def: "1d", iv: [["1h", "60m"], ["Day", "1d"]]},
+                "6M": {r: "1y", span: 183, def: "1d", iv: [["Day", "1d"], ["Week", "1wk"]]},
+                "1Y": {r: "2y", span: 366, def: "1d", iv: [["Day", "1d"], ["Week", "1wk"]]},
+                "5Y": {r: "5y", def: "1wk", iv: [["Week", "1wk"], ["Month", "1mo"]]}};
+const IVL = {"1m": "1-min", "2m": "2-min", "5m": "5-min", "15m": "15-min", "30m": "30-min", "60m": "1-hour", "1d": "daily", "1wk": "weekly", "1mo": "monthly"};
+// first bar inside the range's window (by time, so it works for any candle size)
+const startIdx = d => { const sp = RANGES[CH.range].span, N = d.t.length; if (!sp || N < 2) return 0;
+  const cut = d.t[N - 1] - sp * 86400; let i = 0; while (i < N - 2 && d.t[i] < cut) i++; return i; };
 const chartCache = {};
 const LIVE = {"1d": 60e3, "5d": 60e3};   // intraday data re-fetched this often while visible
-const getChart = (s, r, fresh) => (fresh ? chartCache[s + "|" + r] = null : 0, chartCache[s + "|" + r] ||= fetch(`/api/chart?s=${encodeURIComponent(s)}&r=${r}`)
-  .then(x => x.ok ? x.json() : Promise.reject(new Error(String(x.status)))).catch(e => { chartCache[s + "|" + r] = null; throw e; }));
+const getChart = (s, r, fresh, iv) => { const k = s + "|" + r + "|" + (iv || "");
+  return (fresh ? chartCache[k] = null : 0, chartCache[k] ||= fetch(`/api/chart?s=${encodeURIComponent(s)}&r=${r}${iv ? "&i=" + iv : ""}`)
+  .then(x => x.ok ? x.json() : Promise.reject(new Error(String(x.status)))).catch(e => { chartCache[k] = null; throw e; })); };
 const sma = (a, n) => { const o = Array(a.length).fill(null); let s = 0;
   for (let i = 0; i < a.length; i++) { s += a[i]; if (i >= n) s -= a[i - n]; if (i >= n - 1) o[i] = s / n; } return o; };
 const ema = (a, n) => { const k = 2 / (n + 1); let e = null; return a.map(v => e = e == null ? v : v * k + e * (1 - k)); };
@@ -1328,6 +1339,9 @@ function fmtT(t, intra, wk) {
 const CH = {sym: null, label: null, range: "1D", type: "candle",
   ind: {sma20: false, sma50: true, sma200: true, ema9: false, ema21: false, ema50: false, vwap: true, vol: true, rsi: false}};
 try { Object.assign(CH.ind, JSON.parse(localStorage.getItem("cc-chart-ind-v1") || "{}")); } catch (e) {}
+// chosen candle size per range, remembered in the browser
+CH.iv = {}; try { CH.iv = JSON.parse(localStorage.getItem("cc-chart-iv-v1") || "{}") || {}; } catch (e) {}
+const curIv = () => { const R = RANGES[CH.range], v = CH.iv[CH.range]; return R.iv.some(x => x[1] === v) ? v : R.def; };
 // overlay lines: label, color, dash, explanation (shown as the button tooltip)
 const LINES = {
   sma20: ["MA20", "#f5b942", "", "Simple 20-period moving average"],
@@ -1353,6 +1367,7 @@ function chartToolbar() {
   const b = (grp, k, lab, on) => `<button data-g="${grp}" data-k="${k}" class="${on ? "on" : ""}">${lab}</button>`;
   return `<div class="ctb">
     <div class="tabs" style="margin:0">${Object.keys(RANGES).map(k => b("r", k, k, CH.range === k)).join("")}</div>
+    <div class="tabs" style="margin:0" title="Candle size"><span class="sub" style="align-self:center;margin-right:2px">Candle</span>${RANGES[CH.range].iv.map(([lab, v]) => b("v", v, lab, curIv() === v)).join("")}</div>
     <div class="tabs" style="margin:0">${b("t", "candle", "Candles", CH.type === "candle")}${b("t", "line", "Line", CH.type === "line")}</div>
     <div class="tabs" style="margin:0">${Object.entries(LINES).filter(([k]) => k !== "vwap" || RANGES[CH.range].r === "1d" || RANGES[CH.range].r === "5d")
       .map(([k, [lab, col, , tip]]) => `<button data-g="i" data-k="${k}" class="${CH.ind[k] ? "on" : ""}" title="${esc(tip)}"><i class="lsw" style="background:${col}"></i>${lab}</button>`).join("")}${b("i", "vol", "Volume", CH.ind.vol)}${b("i", "rsi", "RSI", CH.ind.rsi)}</div>
@@ -1367,7 +1382,8 @@ function scheduleLive() {
   liveTimer = setTimeout(async () => {
     const sym = CH.sym;
     if (document.hidden) return scheduleLive();
-    try { const d = await getChart(sym, r, true); if (sym === CH.sym && RANGES[CH.range].r === r && $("ch-box")) drawChart($("ch-box"), d); } catch (e) {}
+    const iv = curIv();
+    try { const d = await getChart(sym, r, true, iv); if (sym === CH.sym && RANGES[CH.range].r === r && curIv() === iv && $("ch-box")) drawChart($("ch-box"), d); } catch (e) {}
     scheduleLive();
   }, LIVE[r]);
 }
@@ -1377,12 +1393,13 @@ async function loadChart() {
   host.querySelectorAll(".ctb button").forEach(btn => btn.onclick = () => {
     const g = btn.dataset.g, k = btn.dataset.k;
     if (g === "r") CH.range = k; else if (g === "t") CH.type = k;
+    else if (g === "v") { CH.iv[CH.range] = k; try { localStorage.setItem("cc-chart-iv-v1", JSON.stringify(CH.iv)); } catch (e) {} }
     else { CH.ind[k] = !CH.ind[k]; try { localStorage.setItem("cc-chart-ind-v1", JSON.stringify(CH.ind)); } catch (e) {} }
     loadChart();
   });
   const sym = CH.sym;
   try {
-    const d = await getChart(sym, RANGES[CH.range].r);
+    const d = await getChart(sym, RANGES[CH.range].r, false, curIv());
     if (sym !== CH.sym) return;
     drawChart($("ch-box"), d);
     scheduleLive();
@@ -1396,7 +1413,7 @@ async function loadChart() {
 // header: live price (quote feed), change, market state and pre-market / after-hours price
 function drawHead() {
   const d = CH.d, el = $("ch-head"); if (!d || !el) return;
-  const N = d.c.length, def = RANGES[CH.range], n0 = def.show ? Math.max(0, N - def.show) : 0;
+  const N = d.c.length, n0 = startIdx(d);
   const q = LQ.data[CH.sym], reg = d.reg && d.reg.length;
   const lastReg = reg ? (() => { for (let i = N - 1; i >= 0; i--) if (d.reg.some(([a, b]) => d.t[i] >= a && d.t[i] < b)) return d.c[i]; return d.c[N - 1]; })() : d.c[N - 1];
   const px = q?.price ?? d.meta?.price ?? lastReg;
@@ -1405,15 +1422,15 @@ function drawHead() {
   el.innerHTML = `<span class="big">${fmtP(px)}</span> <span class="sub">${esc(d.meta?.currency || "")}</span>
     ${pct(chg)} <span class="sub">${CH.range === "1D" ? "today" : "over " + CH.range}</span>
     ${st ? `<span class="mstate ${st.c}">${st.t}</span>` : ""}
-    <span class="sub" style="margin-left:auto">${({"5m": "5-min", "15m": "15-min", "1d": "daily", "1wk": "weekly"})[d.i] || esc(d.i)} candles · as of ${etTime(q?.time || d.meta?.time) || "–"}</span>
+    <span class="sub" style="margin-left:auto">${IVL[d.i] || esc(d.i)} candles · as of ${etTime(q?.time || d.meta?.time) || "–"}</span>
     ${x ? `<div class="exth"><span class="ext-l">${x.label}</span> <b>${fmtP(x.price)}</b> <span class="${x.pct >= 0 ? "up" : "down"}">${x.chg != null ? (x.chg >= 0 ? "+" : "−") + Math.abs(x.chg).toFixed(2) + " " : ""}(${sgn(x.pct)})</span> <span class="sub">· ${etTime(x.time)}</span></div>` : ""}`;
 }
 
 function drawChart(box, d) {
   const N = d.c.length;
   if (N < 2) { box.innerHTML = `<div class="empty">Not enough data.</div>`; return; }
-  const def = RANGES[CH.range], n0 = def.show ? Math.max(0, N - def.show) : 0, n = N - n0;
-  const intra = d.i.endsWith("m"), wk = d.i === "1wk";
+  const n0 = startIdx(d), n = N - n0;
+  const intra = d.i.endsWith("m"), wk = d.i === "1wk" || d.i === "1mo";
   const S = {sma20: sma(d.c, 20), sma50: sma(d.c, 50), sma200: sma(d.c, 200), ema9: emaLine(d.c, 9), ema21: emaLine(d.c, 21), ema50: emaLine(d.c, 50),
     vwap: intra && /^(1d|5d)$/.test(RANGES[CH.range].r) ? vwapLine(d) : null}, R = rsi(d.c);
   const ON = Object.keys(LINES).filter(k => CH.ind[k] && S[k]);

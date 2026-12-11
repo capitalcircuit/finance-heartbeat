@@ -1,0 +1,44 @@
+// The bot's output (dashboard, brief, data files) lives on the repo's `live` branch, not in docs/, so publishing new data
+// doesn't use a Cloudflare Pages build (the free plan allows 500 builds a month; the bot publishes ~150 times a day).
+// The branch's latest commit is read from GitHub's public git endpoint (no token, ~15 s cache per Cloudflare location);
+// files are fetched by commit hash, which never changes, so they can be cached for a day.
+// If anything fails, the copy in docs/ is served instead.
+const REPO = "capitalcircuit/finance-heartbeat";
+const TYPES = { html: "text/html; charset=utf-8", json: "application/json; charset=utf-8", xml: "application/xml; charset=utf-8" };
+let memo = { sha: null, at: 0 };
+
+export async function liveSha() {
+  if (memo.sha && Date.now() - memo.at < 10e3) return memo.sha;
+  const cache = caches.default, key = new Request("https://capitalcircuit.org/__livesha");
+  const hit = await cache.match(key);
+  if (hit) { const sha = await hit.text(); memo = { sha, at: Date.now() }; return sha; }
+  const r = await fetch(`https://github.com/${REPO}.git/info/refs?service=git-upload-pack`, { headers: { "User-Agent": "git/2.43.0" } });
+  if (!r.ok) throw new Error(`refs ${r.status}`);
+  const m = (await r.text()).match(/([0-9a-f]{40}) refs\/heads\/live\b/);
+  if (!m) throw new Error("no live branch");
+  memo = { sha: m[1], at: Date.now() };
+  await cache.put(key, new Response(m[1], { headers: { "cache-control": "public, max-age=15" } }));
+  return m[1];
+}
+
+// Returns a Response for a file on the live branch (path without leading slash), or null if it isn't there.
+export async function liveFile(path, maxAge = 0) {
+  const sha = await liveSha();
+  const r = await fetch(`https://raw.githubusercontent.com/${REPO}/${sha}/${path.split("/").map(encodeURIComponent).join("/")}`,
+    { cf: { cacheTtl: 86400, cacheEverything: true } });
+  if (!r.ok) return null;
+  const ext = path.split(".").pop();
+  return new Response(r.body, { headers: {
+    "content-type": TYPES[ext] || "application/octet-stream",
+    "cache-control": maxAge ? `public, max-age=${maxAge}` : "no-cache",
+    "x-live-commit": sha.slice(0, 12),
+  } });
+}
+
+// Paths the bot publishes, and how long browsers may keep them
+export function livePath(pathname) {
+  if (pathname === "/" || pathname === "/index.html") return ["index.html", 0];
+  const m = pathname.match(/^\/(version\.json|ai\.json|short\.json|congress\.json|sitemap\.xml|(?:fin|inst)\/[A-Za-z0-9._\-^=]+\.json)$/);
+  if (!m) return null;
+  return [m[1], /^(fin|inst)\//.test(m[1]) || m[1] === "sitemap.xml" ? 300 : 0];
+}

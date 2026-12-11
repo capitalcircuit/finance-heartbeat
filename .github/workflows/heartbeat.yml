@@ -48,7 +48,12 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      # the site's current data files live on the `live` branch (not in docs/): start from them
+      - name: Restore published files
+        run: git fetch -q --depth=1 origin live && git archive FETCH_HEAD | tar -x -C docs || echo "no live branch yet"
       - name: Data phase
         run: python -m bot --phase data
-      - name: Publish data
-        run: .github/scripts/save.sh data
+      - name: Publish data (site files -> live branch, bot state -> main)
+        run: |
+          .github/scripts/publish-live.sh data index.html version.json sitemap.xml short.json congress.json fin inst
+          .github/scripts/save.sh data reports data

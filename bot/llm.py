@@ -41,6 +41,20 @@ FORMAT = (
     "**Watch next** - 3 specific, checkable things (a level, a ticker, an event)."
 )
 
+OVERNIGHT_FORMAT = (
+    "This is the OVERNIGHT brief: U.S. stock markets are closed. Sum up what happened overseas overnight, using the OVERNIGHT "
+    "facts first (Asia, Europe, futures, currencies, overseas headlines); yesterday's U.S. session is only background (call it "
+    "'yesterday'). Explain how it may matter for the U.S. open, only where the facts support it.\n"
+    "Write Markdown, at most 340 words, with exactly these bold headers on their own lines:\n"
+    "**Bottom line** - the overnight story in 1-2 sentences.\n"
+    "**Asia** - Japan (Nikkei, yen) and China (Shanghai, Shenzhen, Hang Seng, yuan) first, then Korea, Taiwan, Australia, India; "
+    "the headlines behind the moves.\n"
+    "**Europe** - the major indexes and the main headlines.\n"
+    "**U.S. futures & macro** - S&P/Nasdaq/Dow futures, 10Y yield, dollar, oil, gold.\n"
+    "**Crypto** - BTC/ETH overnight, standout movers.\n"
+    "**Watch next** - 3 specific, checkable things for the U.S. session (a level, a ticker, a release time)."
+)
+
 PREMARKET_FORMAT = (
     "This is a PRE-MARKET brief: the regular session has NOT opened yet. Write about what is happening BEFORE the open, "
     "using the PRE-MARKET facts first; yesterday's session is only background (call it 'yesterday').\n"
@@ -148,7 +162,7 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
             continue
         call = _venice if p == "venice" else _ollama
         try:
-            fmt = PREMARKET_FORMAT if kind == "premarket" else FORMAT
+            fmt = {"premarket": PREMARKET_FORMAT, "overnight": OVERNIGHT_FORMAT}.get(kind, FORMAT)
             draft, model = call(SYSTEM, f"{fmt}\n\n{context}", llm, kind)
             print(f"  draft written by {model} ({len(draft.split())} words); reviewing...")
             try:

@@ -1,17 +1,27 @@
 // Capital Circuit timer. GitHub's own cron never fires on this repo, so this Cloudflare Worker runs every 5 minutes
-// and starts the GitHub Actions workflows on the intended schedule (times in UTC):
-//   data  (heartbeat.yml):    every 10 min Mon-Fri 13:05-21:55, hourly at :35 otherwise, daily wrap 23:15
-//   brief (heartbeat-ai.yml): :20 and :50 Mon-Fri 13-21, daily wrap 23:35
+// and starts the GitHub Actions workflows. Times are New York time (handles daylight saving):
+//   data  (heartbeat.yml):    every 10 min (:05, :15, ...) around the clock, every day; daily wrap 6:15 PM
+//   brief (heartbeat-ai.yml): :20 and :50 around the clock from Sunday 7 PM to Friday 6 PM (overnight, pre-market and
+//                             market briefs), hourly at :50 on weekends; daily wrap 6:35 PM; nothing else 6-7 PM
+//                             (so the evening wrap stays up until the first overnight brief)
 // Secret GH_TOKEN (set with `wrangler secret put GH_TOKEN`) = a GitHub token allowed to run this repo's workflows.
 const REPO = "capitalcircuit/finance-heartbeat";
+const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+export function nyTime(d) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hourCycle: "h23",
+    weekday: "short", hour: "2-digit", minute: "2-digit" }).formatToParts(d).map(x => [x.type, x.value]));
+  return { h: +p.hour % 24, m: +p.minute, wd: DAYS.indexOf(p.weekday) };
+}
 
 export function plan(d) {
-  const h = d.getUTCHours(), m = d.getUTCMinutes(), wd = d.getUTCDay(), weekday = wd >= 1 && wd <= 5, market = weekday && h >= 13 && h <= 21;
-  const out = [];
-  if (h === 23 && m === 15) out.push(["heartbeat.yml", "daily"]);
-  else if (market ? m % 10 === 5 : m === 35 && h !== 23) out.push(["heartbeat.yml", "hourly"]);
-  if (h === 23 && m === 35) out.push(["heartbeat-ai.yml", "daily"]);
-  else if (market && (m === 20 || m === 50)) out.push(["heartbeat-ai.yml", "hourly"]);
+  const { h, m, wd } = nyTime(d), out = [];
+  if (h === 18 && m === 15) out.push(["heartbeat.yml", "daily"]);
+  else if (m % 10 === 5) out.push(["heartbeat.yml", "hourly"]);
+  // trading week = Sunday 7 PM (Asia's Monday) to Friday 6 PM
+  const week = (wd >= 1 && wd <= 4) || (wd === 5 && h < 18) || (wd === 0 && h >= 19);
+  if (h === 18) { if (m === 35) out.push(["heartbeat-ai.yml", "daily"]); }
+  else if (week ? m === 20 || m === 50 : m === 50) out.push(["heartbeat-ai.yml", "hourly"]);
   return out;
 }
 
@@ -36,7 +46,7 @@ export default {
     console.log(d.toISOString(), res.join(" | "));
   },
   async fetch() {
-    return new Response("Capital Circuit timer: starts the data run every 10 min in market hours (hourly otherwise) and the brief every 30 min.\n",
+    return new Response("Capital Circuit timer: starts the data run every 10 min around the clock and the brief every 30 min (hourly on weekends).\n",
       { headers: { "content-type": "text/plain" } });
   },
 };
