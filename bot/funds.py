@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
 import yfinance as yf
+from . import quotes
 
 # Edit freely: category -> tickers. Mutual funds work too (e.g. FXAIX).
 FUNDS = {
@@ -75,6 +76,7 @@ def run(cfg):
     syms = list(cat_of)
     df = yf.download(syms, period="1y", interval="1d", group_by="ticker",
                      progress=False, auto_adjust=True, threads=True)
+    qs = quotes.get(syms)  # today's price (daily history can stop at yesterday)
     with ThreadPoolExecutor(8) as ex:
         infos = dict(ex.map(_info, syms))
 
@@ -85,6 +87,7 @@ def run(cfg):
             c = df[s]["Close"].dropna()
         except KeyError:
             continue
+        c, _ = quotes.patch(c, None, qs.get(s))
         if len(c) < 22:
             continue
         last = float(c.iloc[-1])

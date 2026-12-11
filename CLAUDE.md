@@ -36,7 +36,7 @@ Cloudflare Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY
 `setup-local.sh` sets up a local run with the 4B model + cron. Local runs don't push.
 Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m bot --no-llm`
 
-## Status (end of 2026-12-10, work PC; owner continuing from home PC)
+## Status (2026-12-11: live prices + after hours shipped; earlier notes below from end of 2026-12-10, work PC; owner continuing from home PC)
 - **Hosting moved GitHub Pages → Cloudflare Pages (done 2026-12-10).** nameservers at Porkbun switched to
   annabel/ricardo.ns.cloudflare.com; DNSSEC off. Pages project **capitalcircuit** = https://capitalcircuit.pages.dev
   (repo finance-heartbeat, branch main, output `docs`, no build command, watch paths `docs/*` + `functions/*`).
@@ -197,3 +197,15 @@ claude                            # then say: "continue from CLAUDE.md"
 - 2026-12-10: Added 🏦 SoFi tab (`#sofi`, in dashboard_template.html): the owner's SoFi referral link, HYSA benefits, a savings
   calculator and how-to steps. It's the ONE allowed outbound link (rel="sponsored"), with a referral disclosure on the tab and in
   the footer (FTC). No specific APY or bonus amounts are written on the site, because SoFi changes them, and there's no SoFi logo (trademark).
+- 2026-12-11: STALE DAILY CHANGE fixed: Yahoo's daily history for stocks/funds often lacks today's bar until the next morning
+  (indices have it), so screener 1D, gainers/losers, sectors, breadth, heatmap and funds showed YESTERDAY's move. `bot/quotes.py`
+  (Yahoo v7 quote, cookie+crumb) patches the current quote onto the end of each series in screener.py, funds.py and market.py.
+- 2026-12-11: Live prices: `functions/api/quote.js` (`/api/quote?s=`, up to 60 symbols, Yahoo v7 + CoinGecko for coins, edge cache
+  15 s, includes pre-market/after-hours). The page polls it every 15 s 4 AM-8 PM ET on weekdays (60 s otherwise, paused when the
+  tab is hidden). Elements opt in with data-lp / data-lc / data-lx attributes (strip, tape, tables, watchlist, screener,
+  heatmap, stock header). Market-state badge under "updated". Stock header shows "After hours"/"Pre-market" price; 1D/5D charts
+  include extended-hours bars, shaded (chart.js includePrePost, `reg` windows, cache key __chart4).
+- 2026-12-11: Brief redesign: "Market Brief" card (lead sentence, labeled sections in a left column, numbered Watch list,
+  colored numbers, tickers link to our pages) + "Market Signals" panel (regime, S&P/VIX/10Y, breadth bar, sector bars,
+  leaders/laggards, smart money, crypto fear & greed); the full signal list sits under "All signals". User-facing text says
+  "indexes" (not "indices").

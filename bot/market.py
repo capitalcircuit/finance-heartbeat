@@ -1,5 +1,6 @@
 """Market snapshot via Yahoo Finance (free, no key)."""
 import yfinance as yf
+from . import quotes
 
 
 def _changes(close):
@@ -18,9 +19,10 @@ def snapshot(cfg):
     df = yf.download(syms, period="1mo", interval="1d", group_by="ticker",
                      progress=False, auto_adjust=False, threads=True)
     rows = {"indices": [], "watchlist": []}
+    qs = quotes.get(syms)
     for label, sym in names.items():
         try:
-            c = _changes(df[sym]["Close"])
+            c = _changes(quotes.patch(df[sym]["Close"].dropna(), None, qs.get(sym))[0])
         except KeyError:
             c = None
         if c:

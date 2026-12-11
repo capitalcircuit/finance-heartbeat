@@ -5,6 +5,7 @@ import io
 import yfinance as yf
 
 from .util import http
+from . import quotes
 
 SP500_CSV = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
 
@@ -23,6 +24,8 @@ def run(cfg):
     syms = list(info)
     df = yf.download(syms, period="1y", interval="1d", group_by="ticker",
                      progress=False, auto_adjust=True, threads=True)
+    qs = quotes.get(syms)  # daily history often lacks today's bar: patch in the current quote
+    print(f"  screener: {len(qs)}/{len(syms)} live quotes")
     stocks = []
     for s in syms:
         try:
@@ -31,7 +34,7 @@ def run(cfg):
             continue
         if len(d) < 30:
             continue
-        c, v = d["Close"], d["Volume"]
+        c, v = quotes.patch(d["Close"], d["Volume"], qs.get(s))
         last = float(c.iloc[-1])
         ch = lambda n: round((last / float(c.iloc[-1 - n]) - 1) * 100, 2) if len(c) > n else None
         hi = float(c.max())

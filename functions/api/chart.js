@@ -2,8 +2,8 @@
 // Fetches price history server-side (browsers can't call the source directly), trims it to a compact
 // format and caches it at Cloudflare's edge so repeat views are instant and cheap.
 const RANGES = {
-  "1d": { range: "1d", interval: "5m", ttl: 60 },
-  "5d": { range: "5d", interval: "5m", ttl: 60 },   // 5-minute candles, refreshed every minute
+  "1d": { range: "1d", interval: "5m", ttl: 60, ext: true },
+  "5d": { range: "5d", interval: "5m", ttl: 60, ext: true },   // 5-minute candles incl. pre-market & after hours, refreshed every minute
   "3mo": { range: "3mo", interval: "1d", ttl: 900 },
   "1y": { range: "1y", interval: "1d", ttl: 900 },
   "2y": { range: "2y", interval: "1d", ttl: 1800 },
@@ -24,14 +24,14 @@ export async function onRequestGet({ request, waitUntil }) {
   if (!sym || !cfg) return json({ error: "bad request" }, 400);
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__chart3/${sym}/${cfg.range}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
+  const key = new Request(`https://capitalcircuit.org/__chart4/${sym}/${cfg.range}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
   const hit = await cache.match(key);
   if (hit) return hit;
 
   let data = null;
   for (const host of ["query1", "query2"]) {
     const r = await fetch(
-      `https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${cfg.range}&interval=${cfg.interval}&includePrePost=false`,
+      `https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${cfg.range}&interval=${cfg.interval}&includePrePost=${cfg.ext ? "true" : "false"}`,
       { headers: { "User-Agent": UA, Accept: "application/json" } },
     );
     if (r.ok) { data = await r.json(); break; }
@@ -64,6 +64,15 @@ export async function onRequestGet({ request, waitUntil }) {
     dayHigh: m.regularMarketDayHigh, dayLow: m.regularMarketDayLow, volume: m.regularMarketVolume,
     high52: m.fiftyTwoWeekHigh, low52: m.fiftyTwoWeekLow, time: m.regularMarketTime,
   };
+  // regular-session windows, so the page can shade pre-market / after-hours bars
+  if (cfg.ext) {
+    const tp = m.tradingPeriods, per = [];
+    const add = (x) => { if (x && x.start && x.end) per.push([x.start, x.end]); };
+    if (tp && !Array.isArray(tp) && tp.regular) tp.regular.flat().forEach(add);
+    else if (Array.isArray(tp)) tp.flat().forEach(add);
+    if (!per.length && m.currentTradingPeriod?.regular) add(m.currentTradingPeriod.regular);
+    out.reg = per;
+  }
   const res = json(out, 200, cfg.ttl);
   waitUntil(cache.put(key, res.clone()));
   return res;

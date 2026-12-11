@@ -297,6 +297,66 @@
   .pg-grid>div,.grid>*{min-width:0}
   @media (max-width:640px){ .fin td:first-child{white-space:normal;min-width:118px;max-width:140px;line-height:1.25} .fin{font-size:12px} }
   .fin-wrap{max-height:none;margin:0 -4px;padding:0 4px} .fin td,.fin th{padding:6px 7px} .fin td:last-child,.fin th:last-child{padding-right:2px}
+  /* ---------- Market Brief + Market Signals ---------- */
+  .brief-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:16px;align-items:start}
+  .brief-card{padding:22px 24px}
+  .kicker-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .kicker{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .ai-tag{margin-left:auto;font-size:11px;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:2px 9px;cursor:help}
+  .lede{font-size:19px;line-height:1.45;font-weight:600;color:#fff;letter-spacing:-.01em;margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  .bsec{display:grid;grid-template-columns:108px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .bsec:last-child{border-bottom:0;padding-bottom:0}
+  .bsec h3{margin:2px 0 0;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+  .bsec p{margin:0 0 8px;font-size:14.5px;line-height:1.62;color:#d3d9e4} .bsec p:last-child{margin-bottom:0}
+  .num{font-variant-numeric:tabular-nums;font-weight:600;color:#fff} .num.up{color:var(--up)} .num.down{color:var(--down)}
+  a.tk{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px dotted rgba(76,141,255,.5)} a.tk:hover{border-bottom-style:solid}
+  .watch{list-style:none;counter-reset:w;margin:0;padding:0}
+  .watch li{counter-increment:w;position:relative;padding:0 0 8px 32px;font-size:14.5px;line-height:1.55;color:#d3d9e4}
+  .watch li::before{content:counter(w);position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(76,141,255,.14);color:var(--accent);font-size:11px;font-weight:700;display:grid;place-items:center}
+  .sig-card h2{margin-bottom:10px}
+  .regime{display:flex;align-items:baseline;gap:10px;padding:10px 12px;border-radius:8px;margin-bottom:10px;border:1px solid var(--line)}
+  .regime span{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)} .regime b{font-size:18px}
+  .r-off{background:rgba(229,72,77,.08);border-color:rgba(229,72,77,.3)} .r-off b{color:var(--down)}
+  .r-on{background:rgba(31,179,107,.08);border-color:rgba(31,179,107,.3)} .r-on b{color:var(--up)} .r-mix b{color:var(--gold)}
+  .sstats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:4px}
+  .sstats div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column}
+  .sstats span:first-child{font-size:10.5px;color:var(--muted)} .sstats b{font-size:15px;font-variant-numeric:tabular-nums} .sstats span:last-child{font-size:12px}
+  .sh{font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px;display:flex;justify-content:space-between}
+  .sh .sub{text-transform:none;letter-spacing:0;font-weight:400;font-size:11.5px}
+  .bbar{height:6px;border-radius:99px;background:var(--down);overflow:hidden} .bbar i{display:block;height:100%;background:var(--up)}
+  .srow{display:grid;grid-template-columns:minmax(0,1.3fr) 1fr 56px;gap:8px;align-items:center;font-size:12.5px;padding:3px 0}
+  .sn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#cfd6e2} .sv{text-align:right;font-variant-numeric:tabular-nums}
+  .sbar{position:relative;height:6px;background:var(--bg);border-radius:3px} .sbar::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--line2)}
+  .sbar i{position:absolute;top:0;bottom:0;border-radius:3px} .sbar i.pos{left:50%;background:var(--up)} .sbar i.neg{right:50%;background:var(--down)}
+  .mrow{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:12.5px;color:var(--text);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.04)}
+  .mrow b{min-width:46px} .mrow .mn{flex:1;min-width:0;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mrow>span:last-child{font-variant-numeric:tabular-nums;font-weight:600} .mrow:hover b{color:var(--accent)}
+  .chips2{display:flex;flex-direction:column;gap:6px}
+  .chip2{display:block;font-size:12.5px;color:#cfd6e2;text-decoration:none;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+  .chip2 b{color:#fff;margin-right:4px} .chip2:hover{border-color:var(--line2)}
+  .fgbar{position:relative;height:6px;border-radius:99px;background:linear-gradient(90deg,#e5484d,#d4a23a,#1fb36b)}
+  .fgbar i{position:absolute;top:-4px;width:3px;height:14px;background:#fff;border-radius:2px;transform:translateX(-50%)}
+  .fgl{display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);margin-top:5px} .fgl b{color:var(--text);font-size:12px}
+  .allsig{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+  .allsig summary{cursor:pointer;font-size:12.5px;color:var(--accent);list-style:none} .allsig summary::-webkit-details-marker{display:none}
+  .allsig summary::after{content:" ▾"} .allsig[open] summary::after{content:" ▴"}
+  .allsig .facts{margin-top:8px;font-size:12.5px;max-height:420px;overflow:auto} .allsig .facts li{color:#b9c2d0;line-height:1.5}
+  @media (max-width:900px){ .brief-grid{grid-template-columns:minmax(0,1fr)} }
+  @media (max-width:640px){ .brief-card{padding:16px} .lede{font-size:17px} .bsec{grid-template-columns:1fr;gap:4px} }
+  /* ---------- live prices ---------- */
+  .livebadge{display:flex;align-items:center;gap:8px;margin-top:3px;min-height:18px}
+  .lb{font-size:11px;font-weight:600;border-radius:999px;padding:1px 8px 1px 18px;position:relative}
+  .lb::before{content:"";position:absolute;left:7px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:currentColor}
+  .lb.open{color:var(--up);background:var(--up-bg)} .lb.open::before{animation:blink 2s infinite}
+  .lb.ext{color:var(--gold);background:rgba(212,162,58,.12)} .lb.closed{color:var(--muted);background:rgba(255,255,255,.05)}
+  .mstate{font-size:11px;font-weight:600;border-radius:999px;padding:2px 9px} .mstate.open{color:var(--up);background:var(--up-bg)}
+  .mstate.ext{color:var(--gold);background:rgba(212,162,58,.12)} .mstate.closed{color:var(--muted);background:rgba(255,255,255,.06)}
+  .exth{flex-basis:100%;font-size:13px;color:var(--text);margin-top:2px;font-variant-numeric:tabular-nums}
+  .ext{font-size:11px;color:var(--muted);margin-top:3px;font-variant-numeric:tabular-nums;white-space:nowrap} .ext:empty{display:none}
+  .ext-l{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-right:2px}
+  .extsw{display:inline-block;width:12px;height:9px;background:rgba(140,160,200,.25);border-radius:2px;margin-right:5px;vertical-align:-1px}
+  @keyframes flup{from{background:rgba(31,179,107,.35)}to{background:transparent}} @keyframes fldn{from{background:rgba(229,72,77,.35)}to{background:transparent}}
+  .fl-up{animation:flup 1.2s ease-out} .fl-dn{animation:fldn 1.2s ease-out} [data-lp]{border-radius:3px}
   /* ---------- phone/tablet header: compact bar + one full-width menu panel ---------- */
   .tb-btn{display:none}
   @media (max-width:980px){
@@ -336,7 +396,7 @@
     <a class="nv" href="#" data-g="overview">Overview</a>
     <div class="dd"><button class="nv" data-g="markets" aria-haspopup="true" aria-expanded="false">Markets <i>▾</i></button>
       <div class="menu" role="menu">
-        <a role="menuitem" href="#markets/wei"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>World &amp; Rates</b><small>Global indices · Treasury yield curve</small></div></a>
+        <a role="menuitem" href="#markets/wei"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>World &amp; Rates</b><small>Global indexes · Treasury yield curve</small></div></a>
         <a role="menuitem" href="#markets/heat"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><div><b>Heatmaps</b><small>Every S&amp;P 500 stock and top coins</small></div></a>
         <a role="menuitem" href="#calendar"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Calendar</b><small>Earnings · ex-dividends · economic data</small></div></a>
         <a role="menuitem" href="#stocks/news"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5M8 16h3"/></svg></span><div><b>Headlines</b><small>Market news and movers</small></div></a>
@@ -363,7 +423,7 @@
     </div>
 </div></div>
 <div class="wrap" id="main">
-  <div class="subbar"><div><div class="sub" id="updated"></div></div>
+  <div class="subbar"><div><div class="sub" id="updated"></div><div class="livebadge" id="livebadge"></div></div>
     <button id="fresh" class="fresh" hidden>New data · refresh</button>
     <div class="bw"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div></div>
 
@@ -376,9 +436,14 @@
     <span class="sb-txt"><b>Your cash should be working too.</b> A SoFi high-yield savings account pays many times what a typical bank savings account pays, with no account fees.</span>
     <span class="sb-go">Open SoFi →</span><span class="sb-ad">Referral</span></a>
 
-  <div class="grid g2" style="margin-bottom:16px">
-    <div class="card"><h2>AI Brief <span class="tag" id="brief-time"></span></h2><div class="brief" id="brief"></div></div>
-    <div class="card"><h2>Key Signals <span class="tag">computed from the data, not the AI</span></h2><ul class="facts" id="facts"></ul></div>
+  <div class="brief-grid" style="margin-bottom:16px">
+    <article class="card brief-card">
+      <div class="kicker-row"><span class="kicker">Market Brief</span><span class="sub" id="brief-time"></span>
+        <span class="ai-tag" title="Written by AI from the data on this page. Every number is checked against that data before it is published.">AI-written · numbers verified</span></div>
+      <div id="brief"></div>
+    </article>
+    <aside class="card sig-card"><h2>Market Signals <span class="tag">computed from the data</span></h2><div id="signals"></div>
+      <details class="allsig"><summary>All signals</summary><ul class="facts" id="facts"></ul></details></aside>
   </div>
   <div class="grid g2" style="margin-bottom:16px">
     <div class="card"><h2>Sectors <span class="tag">S&amp;P 500 avg move today</span></h2><div class="heat" id="heat"></div></div>
@@ -570,10 +635,10 @@
 
 <section class="view" id="view-markets">
   <div class="grid g2" style="margin-bottom:16px">
-    <div class="card" id="markets-wei"><h2>World Indices <span class="tag">WEI · live · click any index for its chart</span></h2><div class="scroll"><table id="wei" class="wei"></table></div></div>
+    <div class="card" id="markets-wei"><h2>World Indexes <span class="tag">WEI · live · click any index for its chart</span></h2><div class="scroll"><table id="wei" class="wei"></table></div></div>
     <div class="card" id="markets-gc"><h2>US Treasury Yield Curve <span class="tag">GC · official U.S. Treasury data</span></h2><div id="gc"></div></div>
   </div>
-  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 Heatmap <span class="tag">every stock by sector · color = today's move · click any box</span></h2><div id="heat-sp"></div></div>
+  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 Heatmap <span class="tag">every stock by sector · color = today's move · live</span></h2><div id="heat-sp"></div></div>
   <div class="card"><h2>Crypto Heatmap <span class="tag">top 60 · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
 </section>
 
@@ -656,6 +721,7 @@ function tabs(el, defs, onPick) {
   onPick(defs[0]);
 }
 
+const sgn = v => v == null ? "–" : (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2) + "%";
 function md(s) {  // tiny, safe markdown: **bold**, bullets, paragraphs
   return esc(s || "").split(/\n{2,}/).map(block => {
     const lines = block.split("\n");
@@ -674,16 +740,68 @@ if (S.count) {
 }
 const tickHref = s => s === "BTC-USD" ? "#c/BTC" : s === "ETH-USD" ? "#c/ETH" : "#s/" + encodeURIComponent(s);
 $("strip").innerHTML = (D.indices || []).map(r =>
-  `<a class="tick" href="${tickHref(r.symbol)}" title="Open the ${esc(r.name)} chart"><div class="n">${esc(r.name)}</div><div class="v">${num(r.last)}</div>${pct(r.d1)} <span class="sub">5D ${r.d5 == null ? "–" : (r.d5 >= 0 ? "+" : "") + r.d5.toFixed(1) + "%"}</span></a>`).join("");
+  `<a class="tick" href="${tickHref(r.symbol)}" title="Open the ${esc(r.name)} chart"><div class="n">${esc(r.name)}</div><div class="v" data-lp="${esc(r.symbol)}" data-f="num">${num(r.last)}</div><span data-lc="${esc(r.symbol)}">${pct(r.d1)}</span> <span class="sub">5D ${r.d5 == null ? "–" : (r.d5 >= 0 ? "+" : "") + r.d5.toFixed(1) + "%"}</span><div class="ext" data-lx="${esc(r.symbol)}"></div></a>`).join("");
 
+// Brief layout: lead sentence, labeled sections, numbered watch list; colored numbers and clickable tickers
+const KNOWN = new Set([...(D.names || []).map(x => x[0]), ...((D.funds || {}).all || []).map(x => x.symbol), ...((D.crypto || {}).coins || []).map(c => c.symbol)]);
+const NOT_TICKERS = new Set(["VIX", "ETF", "ETFS", "AI", "US", "USD", "CEO", "CFO", "GDP", "CPI", "PPI", "FOMC", "SEC", "IPO", "EPS", "YTD", "ET", "PM", "AM", "BTC", "ETH", "SOL", "NYSE", "LLC", "INC", "THE", "AND", "FOR", "IT", "ON", "A", "I"]);
+function richText(t) {  // t is already HTML-escaped
+  t = t.replace(/(^|[\s(])([+\-−–])(\d[\d,]*(?:\.\d+)?)\s?(%|\s?bp)/g, (m, a, sg, n, u) => `${a}<span class="${sg === "+" ? "up" : "down"} num">${sg === "+" ? "+" : "−"}${n}${u.trim()}</span>`);
+  t = t.replace(/(^|[^\w>])(\d[\d,]*(?:\.\d+)?%)(?![^<]*<\/span>)/g, (m, a, n) => `${a}<span class="num">${n}</span>`);
+  t = t.replace(/\b([A-Z]{1,5}(?:[.\-][A-Z])?)\b(?![^<]*>)/g, (m, x) => {
+    if (NOT_TICKERS.has(x) || !KNOWN.has(x)) return m;
+    const coin = ((D.crypto || {}).coins || []).some(c => c.symbol === x) && !(D.names || []).some(n => n[0] === x);
+    return `<a class="tk" href="#${coin ? "c/" : "s/"}${encodeURIComponent(x)}">${x}</a>`; });
+  return t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+}
+function briefHTML(ai) {
+  const secs = []; let cur = null;
+  for (const line of String(ai || "").split("\n")) {
+    const h = line.match(/^\s*(?:\*\*|#+\s*)([^*#]{2,40}?)(?:\*\*|:)?\s*$/);
+    if (h && !/^\d/.test(h[1])) { cur = { t: h[1].replace(/:$/, "").trim(), lines: [] }; secs.push(cur); continue; }
+    if (!cur) { cur = { t: "", lines: [] }; secs.push(cur); }
+    if (line.trim()) cur.lines.push(line.trim());
+  }
+  return secs.map(sx => {
+    const body = sx.lines.map(l => esc(l));
+    if (/bottom line/i.test(sx.t)) return `<p class="lede">${richText(body.join(" "))}</p>`;
+    const items = body.filter(l => /^(\d+[.)]|[-*•])\s+/.test(l));
+    const html = items.length === body.length && items.length
+      ? `<ol class="watch">${items.map(l => `<li>${richText(l.replace(/^(\d+[.)]|[-*•])\s+/, ""))}</li>`).join("")}</ol>`
+      : body.map(l => `<p>${richText(l)}</p>`).join("");
+    return sx.t ? `<section class="bsec"><h3>${esc(sx.t)}</h3><div>${html}</div></section>` : `<div class="bsec-plain">${html}</div>`;
+  }).join("");
+}
 function showBrief(ai, aiCrypto, when) {
-  $("brief").innerHTML = ai ? md(ai)
-    : `<div class="sub" style="margin-bottom:6px">Today's top signals:</div><ul class="facts">${(D.facts || []).slice(0, 8).map(f => `<li>${esc(f)}</li>`).join("")}</ul>`;
-  $("brief-time").textContent = ai ? (when ? `written ${when}` : "") : "AI brief coming soon · computed signals for now";
-  if (ai && aiCrypto) $("cbrief").innerHTML = md(aiCrypto);
+  $("brief").innerHTML = ai ? briefHTML(ai)
+    : `<p class="lede">Today's brief is being written. Here are the signals computed from the data so far.</p><ul class="facts">${(D.facts || []).slice(0, 6).map(f => `<li>${richText(esc(f))}</li>`).join("")}</ul>`;
+  $("brief-time").textContent = ai ? (when ? when.replace(/^(\w{3}) /, "$1 · ") : "") : "";
+  if (ai && aiCrypto) $("cbrief").innerHTML = briefHTML(aiCrypto);
 }
 showBrief(D.ai, null, D.ai_time);
-$("facts").innerHTML = (D.facts || []).map(f => `<li>${esc(f)}</li>`).join("") || `<li class="empty">No signals.</li>`;
+$("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).join("") || `<li class="empty">No signals.</li>`;
+// Market Signals panel: structured, from the same data
+(function signals() {
+  const f0 = (D.facts || []).find(f => /^Regime:/.test(f)) || "", reg = ((f0.match(/^Regime:\s*([A-Z\-]+)/) || [])[1] || "MIXED").toUpperCase();
+  const idx = Object.fromEntries((D.indices || []).map(r => [r.name, r])), SS = D.screener || {};
+  const st = (n, r, dp = 2, sfx = "") => r ? `<div><span>${n}</span><b data-lp="${esc(r.symbol)}" data-f="num">${num(r.last)}${sfx}</b><span data-lc="${esc(r.symbol)}" data-f="plain">${sgn(r.d1)}</span></div>` : "";
+  const secs = (SS.sectors || []).slice().sort((a, b) => b.d1 - a.d1), mx = Math.max(0.5, ...secs.map(x => Math.abs(x.d1)));
+  const secRow = x => `<div class="srow"><span class="sn">${esc(x.sector)}</span><span class="sbar"><i class="${x.d1 >= 0 ? "pos" : "neg"}" style="width:${(Math.abs(x.d1) / mx * 50).toFixed(1)}%"></i></span><span class="${x.d1 >= 0 ? "up" : "down"} sv">${sgn(x.d1)}</span></div>`;
+  const mover = r => `<a class="mrow" href="#s/${encodeURIComponent(r.symbol)}"><b>${esc(r.symbol)}</b><span class="mn">${esc(r.name || "")}</span>${r.rel_vol >= 2 ? `<span class="badge">${r.rel_vol.toFixed(1)}× vol</span>` : ""}<span class="${r.d1 >= 0 ? "up" : "down"}">${sgn(r.d1)}</span></a>`;
+  const cut = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10), cg = {};
+  for (const t of D.congress || []) if (t.type === "BUY" && t.ticker && t.date >= cut) (cg[t.ticker] ||= new Set()).add(t.politician);
+  const smart = [...Object.entries(cg).filter(([, v]) => v.size >= 2).sort((a, b) => b[1].size - a[1].size).slice(0, 4).map(([t, v]) => `<a class="chip2" href="#s/${encodeURIComponent(t)}"><b>${esc(t)}</b> ${v.size} members of Congress bought</a>`),
+    ...(D.clusters || []).slice(0, 3).map(c => `<a class="chip2" href="#s/${encodeURIComponent(c.ticker)}"><b>${esc(c.ticker)}</b> ${c.insiders} insiders bought ${usd(c.total)}</a>`)];
+  const fg = (D.crypto || {}).fng;
+  const adv = SS.advancers || 0, dec = SS.decliners || 0;
+  $("signals").innerHTML = `<div class="regime ${/OFF/.test(reg) ? "r-off" : /ON/.test(reg) ? "r-on" : "r-mix"}"><span>Regime</span><b>${esc(reg.replace("-", " ").toLowerCase().replace(/^\w/, c => c.toUpperCase()))}</b></div>
+    <div class="sstats">${st("S&P 500", idx["S&P 500"])}${st("VIX", idx["VIX"])}${st("10Y yield", idx["10Y Yield"], 2, "%")}</div>
+    ${SS.count ? `<div class="sh">Breadth <span class="sub">${adv} up · ${dec} down</span></div><div class="bbar"><i style="width:${(adv / SS.count * 100).toFixed(1)}%"></i></div>` : ""}
+    ${secs.length ? `<div class="sh">Sectors today</div>${[...secs.slice(0, 3), ...secs.slice(-3)].map(secRow).join("")}` : ""}
+    ${(SS.gainers || []).length ? `<div class="sh">Leaders</div>${SS.gainers.slice(0, 3).map(mover).join("")}<div class="sh">Laggards</div>${(SS.losers || []).slice(0, 3).map(mover).join("")}` : ""}
+    ${smart.length ? `<div class="sh">Smart money</div><div class="chips2">${smart.join("")}</div>` : ""}
+    ${fg ? `<div class="sh">Crypto sentiment <span class="sub">Fear &amp; Greed</span></div><div class="fgbar"><i style="left:${fg.value}%"></i></div><div class="fgl"><span>Extreme fear</span><b>${fg.value} · ${esc(fg.label)}</b><span>Extreme greed</span></div>` : ""}`;
+})();
 
 $("heat").innerHTML = (S.sectors || []).map(s => {
   const a = Math.min(Math.abs(s.d1) / 2.5, 1) * .55 + .08;
@@ -696,8 +814,8 @@ const scCols = [
   {k: "symbol", t: "Ticker", f: r => `${sym(r.symbol)}<div class="nm">${esc(r.name)}</div>` + (r.news
       ? `<a class="why" style="display:block;color:var(--accent);text-decoration:none" href="#s/${encodeURIComponent(r.symbol)}" title="${esc(r.news.summary)}">${esc(r.news.title)}</a>` : "")},
   {k: "sector", t: "Sector", f: r => `<span class="sub">${esc(r.sector)}</span>`},
-  {k: "price", t: "Price", r: 1, f: r => num(r.price)},
-  {k: "d1", t: "1D", r: 1, f: r => pct(r.d1)},
+  {k: "price", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.symbol)}" data-f="num">${num(r.price)}</span>`},
+  {k: "d1", t: "1D", r: 1, f: r => `<span data-lc="${esc(r.symbol)}">${pct(r.d1)}</span>`},
   {k: "d5", t: "5D", r: 1, f: r => pct(r.d5)},
   {k: "m1", t: "1M", r: 1, f: r => pct(r.m1)},
   {k: "m3", t: "3M", r: 1, f: r => pct(r.m3)},
@@ -824,8 +942,8 @@ const fCols = [
   {k: "symbol", t: "Fund", f: r => `${sym(r.symbol)}<div class="nm" style="max-width:230px">${esc(r.name || "")}</div>` + (r.news
       ? `<a class="why" style="display:block;color:var(--accent);text-decoration:none" href="#s/${encodeURIComponent(r.symbol)}">${esc(r.news.title)}</a>` : "")},
   {k: "category", t: "Type", f: r => `<span class="sub">${esc(r.fund_cat || r.category)}</span>`},
-  {k: "price", t: "Price", r: 1, f: r => num(r.price)},
-  {k: "d1", t: "1D", r: 1, f: r => pct(r.d1)},
+  {k: "price", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.symbol)}" data-f="num">${num(r.price)}</span>`},
+  {k: "d1", t: "1D", r: 1, f: r => `<span data-lc="${esc(r.symbol)}">${pct(r.d1)}</span>`},
   {k: "m1", t: "1M", r: 1, f: r => pct(r.m1)},
   {k: "m3", t: "3M", r: 1, f: r => pct(r.m3)},
   {k: "ytd", t: "YTD", r: 1, f: r => pct(r.ytd)},
@@ -918,6 +1036,22 @@ async function loadChart() {
   }
 }
 
+// header: live price (quote feed), change, market state and pre-market / after-hours price
+function drawHead() {
+  const d = CH.d, el = $("ch-head"); if (!d || !el) return;
+  const N = d.c.length, def = RANGES[CH.range], n0 = def.show ? Math.max(0, N - def.show) : 0;
+  const q = LQ.data[CH.sym], reg = d.reg && d.reg.length;
+  const lastReg = reg ? (() => { for (let i = N - 1; i >= 0; i--) if (d.reg.some(([a, b]) => d.t[i] >= a && d.t[i] < b)) return d.c[i]; return d.c[N - 1]; })() : d.c[N - 1];
+  const px = q?.price ?? d.meta?.price ?? lastReg;
+  const chg = CH.range === "1D" ? (q?.pct ?? (d.meta?.prevClose ? (px / d.meta.prevClose - 1) * 100 : null)) : (px / d.c[n0] - 1) * 100;
+  const x = extQ(q), st = stateLabel(q);
+  el.innerHTML = `<span class="big">${fmtP(px)}</span> <span class="sub">${esc(d.meta?.currency || "")}</span>
+    ${pct(chg)} <span class="sub">${CH.range === "1D" ? "today" : "over " + CH.range}</span>
+    ${st ? `<span class="mstate ${st.c}">${st.t}</span>` : ""}
+    <span class="sub" style="margin-left:auto">${({"5m": "5-min", "15m": "15-min", "1d": "daily", "1wk": "weekly"})[d.i] || esc(d.i)} candles · as of ${etTime(q?.time || d.meta?.time) || "–"}</span>
+    ${x ? `<div class="exth"><span class="ext-l">${x.label}</span> <b>${fmtP(x.price)}</b> <span class="${x.pct >= 0 ? "up" : "down"}">${x.chg != null ? (x.chg >= 0 ? "+" : "−") + Math.abs(x.chg).toFixed(2) + " " : ""}(${sgn(x.pct)})</span> <span class="sub">· ${etTime(x.time)}</span></div>` : ""}`;
+}
+
 function drawChart(box, d) {
   const N = d.c.length;
   if (N < 2) { box.innerHTML = `<div class="empty">Not enough data.</div>`; return; }
@@ -944,6 +1078,11 @@ function drawChart(box, d) {
   // time labels
   const step = Math.max(1, Math.round(n / 6));
   for (let i = n0; i < N; i += step) g += `<text x="${X(i)}" y="${H - 6}" class="axl" text-anchor="middle">${fmtT(d.t[i], intra, wk)}</text>`;
+  // pre-market / after-hours bars sit on a shaded background
+  const inReg = i => d.reg.some(([a, b]) => d.t[i] >= a && d.t[i] < b);
+  const hasExt = intra && d.reg && d.reg.length && d.t.filter((t, i) => i >= n0 && !inReg(i)).length > 2;
+  if (hasExt) for (let i = n0; i < N;) { if (inReg(i)) { i++; continue; } let j = i; while (j < N && !inReg(j)) j++;
+    g += `<rect x="${X(i) - cw / 2}" y="0" width="${(j - i) * cw}" height="${PH}" fill="rgba(140,160,200,.07)"/>`; i = j; }
   // volume
   if (CH.ind.vol) {
     let mv = 0; for (let i = n0; i < N; i++) mv = Math.max(mv, d.v[i] || 0);
@@ -993,16 +1132,9 @@ function drawChart(box, d) {
         <line id="cxh" x1="0" x2="${W - PR}" stroke="rgba(255,255,255,.35)" stroke-dasharray="3 3"/></g>
         <rect id="cxa" x="0" y="0" width="${W - PR}" height="${H - XH}" fill="transparent" style="touch-action:pan-y"/>`;
   box.innerHTML = `<div style="position:relative"><svg width="${W}" height="${H}" style="display:block">${g}</svg><div class="tip" id="cxt"></div></div>
-    <div class="sub" style="padding:4px 10px 10px">${Object.keys(MA).filter(k => CH.ind[k]).map(k => `<span style="color:${MA[k]}">━ ${k.replace("sma", "MA")}</span>`).join(" · ")}</div>`;
+    <div class="sub" style="padding:4px 10px 10px">${Object.keys(MA).filter(k => CH.ind[k]).map(k => `<span style="color:${MA[k]}">━ ${k.replace("sma", "MA")}</span>`).join(" · ")}${hasExt && d.t.some((t, i) => i >= n0 && !inReg(i)) ? `${Object.keys(MA).some(k => CH.ind[k]) ? " · " : ""}<span><i class="extsw"></i>Shaded: pre-market &amp; after hours</span>` : ""}</div>`;
 
-  // header: price + change for the visible range
-  const base = intra && CH.range === "1D" && d.meta?.prevClose ? d.meta.prevClose : d.c[n0];
-  const chg = (d.c[N - 1] / base - 1) * 100;
-  $("ch-head").innerHTML = `<span class="big">${fmtP(d.meta?.price ?? d.c[N - 1])}</span> <span class="sub">${esc(d.meta?.currency || "")}</span>
-    ${pct(chg)} <span class="sub">${CH.range === "1D" ? "today" : "over " + CH.range}</span>
-    <span class="sub">· ${({"5m": "5-min", "15m": "15-min", "1d": "daily", "1wk": "weekly"})[d.i] || esc(d.i)} candles</span>
-    ${LIVE[RANGES[CH.range].r] ? `<span class="live">● LIVE</span>` : ""}
-    <span class="sub" style="margin-left:auto">as of ${d.meta?.time ? new Date(d.meta.time * 1000).toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"}) + " ET" : "–"}</span>`;
+  CH.d = d; drawHead();
 
   const area = box.querySelector("#cxa"), cx = box.querySelector("#cx"), tip = box.querySelector("#cxt");
   const move = ev => {
@@ -1064,26 +1196,72 @@ async function loadStats() {
   const items = (D.indices || []).map(r => ({s: r.symbol, n: r.name, p: r.last, c: r.d1}))
     .concat(["BTC", "ETH", "SOL"].map(s => allCoinsEarly[s]).filter(Boolean).map(c => ({s: c.symbol + "-USD", n: c.symbol, p: c.price, c: c.d1, coin: c.symbol})));
   if (!items.length) { $("tape").style.display = "none"; return; }
-  const one = items.map(x => `<a href="#${x.coin ? "c/" + x.coin : "s/" + encodeURIComponent(x.s)}" class="ti"><b>${esc(x.n)}</b> ${fmtP(x.p)} <span class="${(x.c ?? 0) >= 0 ? "up" : "down"}">${x.c == null ? "" : (x.c >= 0 ? "▲ " : "▼ ") + Math.abs(x.c).toFixed(2) + "%"}</span></a>`).join("");
-  $("tape").innerHTML = `<div class="track">${one}${one}</div>`;
-  // live prices: refresh every minute from our own price feed (only on the Cloudflare site)
-  const draw = () => {
-    const html = items.map(x => `<a href="#${x.coin ? "c/" + x.coin : "s/" + encodeURIComponent(x.s)}" class="ti"><b>${esc(x.n)}</b> ${fmtP(x.p)} <span class="${(x.c ?? 0) >= 0 ? "up" : "down"}">${x.c == null ? "" : (x.c >= 0 ? "▲ " : "▼ ") + Math.abs(x.c).toFixed(2) + "%"}</span></a>`).join("");
-    $("tape").querySelector(".track").innerHTML = html + html;
-  };
-  const refresh = async () => {
-    if (document.hidden) return;
-    let any = false;
-    await Promise.all(items.map(async x => {
-      try {
-        const d = await getChart(x.s, "1d", true), m = d.meta || {}, p = m.price ?? d.c[d.c.length - 1];
-        if (p != null) { x.p = p; if (m.prevClose) x.c = (p / m.prevClose - 1) * 100; any = true; }
-      } catch (e) {}
-    }));
-    if (any) draw();
-  };
-  if (location.protocol.startsWith("http")) { refresh(); setInterval(refresh, 60e3); }
+  const one = items.map(x => `<a href="#${x.coin ? "c/" + x.coin : "s/" + encodeURIComponent(x.s)}" class="ti"><b>${esc(x.n)}</b> <span data-lp="${esc(x.s)}">${fmtP(x.p)}</span> <span data-lc="${esc(x.s)}" data-f="arrow"><span class="${(x.c ?? 0) >= 0 ? "up" : "down"}">${x.c == null ? "" : (x.c >= 0 ? "▲ " : "▼ ") + Math.abs(x.c).toFixed(2) + "%"}</span></span></a>`).join("");
+  $("tape").innerHTML = `<div class="track">${one}${one}</div>`;  // prices refresh through the live quote feed
 })();
+
+// ---------- Live quotes: one batched feed (/api/quote) updates every price on screen ----------
+// Elements opt in with data-lp="SYM" (price; data-f = num|money), data-lc="SYM" (change; data-f = plain|arrow|pill)
+// and data-lx="SYM" (pre-market / after-hours line). Polls every 15 s from 4 AM to 8 PM ET on weekdays, else every 60 s.
+const LQ = { data: {}, subs: new Map(), timer: null, last: 0, busy: false };
+const etParts = () => Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", hour12: false }).formatToParts(new Date()).map(x => [x.type, x.value]));
+const busyHours = () => { const p = etParts(); return !["Sat", "Sun"].includes(p.weekday) && +p.hour >= 4 && +p.hour < 20; };
+function extQ(q) {
+  if (!q || !q.time) return null;
+  if (/^PRE/.test(q.state || "") && q.pre && q.pre.time > q.time) return { ...q.pre, label: "Pre-market" };
+  if (q.post && q.post.time > q.time && q.post.pct != null) return { ...q.post, label: "After hours" };
+  return null;
+}
+function stateLabel(q) {
+  const s = q?.state || "";
+  return s === "24H" ? { t: "24/7 market", c: "open" } : s === "REGULAR" ? { t: "Market open", c: "open" } : s === "PRE" ? { t: "Pre-market", c: "ext" }
+    : s === "POST" ? { t: "After hours", c: "ext" } : s ? { t: "Market closed", c: "closed" } : null;
+}
+const etTime = t => t ? new Date(t * 1000).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) + " ET" : "";
+const lqSet = (el, html) => { if (el.dataset.h !== html) { el.dataset.h = html; el.innerHTML = html; } };
+function lqApply() {
+  document.querySelectorAll("[data-lp]").forEach(el => { const q = LQ.data[el.dataset.lp]; if (q?.price == null) return;
+    const old = parseFloat(el.dataset.v);
+    lqSet(el, el.dataset.f === "money" ? money(q.price) : el.dataset.f === "num" ? num(q.price) : fmtP(q.price));
+    if (!isNaN(old) && old !== q.price) { el.classList.remove("fl-up", "fl-dn"); void el.offsetWidth; el.classList.add(q.price > old ? "fl-up" : "fl-dn"); }
+    el.dataset.v = q.price; });
+  document.querySelectorAll("[data-lc]").forEach(el => { const q = LQ.data[el.dataset.lc]; if (q?.pct == null) return;
+    const v = q.pct, f = el.dataset.f;
+    lqSet(el, f === "plain" ? `<span class="${v >= 0 ? "up" : "down"}">${sgn(v)}</span>` : f === "arrow" ? `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "▲ " : "▼ "}${Math.abs(v).toFixed(2)}%</span>` : pct(v)); });
+  document.querySelectorAll("[data-lx]").forEach(el => { const x = extQ(LQ.data[el.dataset.lx]);
+    lqSet(el, x ? `<span class="ext-l">${x.label}</span> ${fmtP(x.price)} <span class="${x.pct >= 0 ? "up" : "down"}">${sgn(x.pct)}</span>` : ""); });
+  const m = LQ.data["^GSPC"], st = stateLabel(m), b = $("livebadge");
+  if (b && LQ.last) b.innerHTML = `<span class="lb ${st?.c || "open"}">${st ? st.t : "Live"}</span><span class="sub">prices live · ${new Date(LQ.last).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", second: "2-digit", timeZone: "America/New_York" })} ET</span>`;
+}
+function lqSymbols() {
+  const set = new Set(["^GSPC"]);
+  document.querySelectorAll("[data-lp],[data-lc],[data-lx]").forEach(el => { if (set.size < 180 && el.offsetParent !== null) set.add(el.dataset.lp || el.dataset.lc || el.dataset.lx); });
+  LQ.subs.forEach(v => v.syms.forEach(x => x && set.add(x)));
+  return [...set];
+}
+async function lqPoll() {
+  clearTimeout(LQ.timer);
+  if (!document.hidden && location.protocol.startsWith("http") && !LQ.busy) {
+    LQ.busy = true;
+    const syms = lqSymbols(), chunks = [];
+    for (let i = 0; i < syms.length; i += 50) chunks.push(syms.slice(i, i + 50));
+    const res = await Promise.all(chunks.map(c => fetch(`/api/quote?s=${encodeURIComponent(c.join(","))}`).then(r => r.ok ? r.json() : null).catch(() => null)));
+    let got = false; for (const r of res) if (r?.q) { Object.assign(LQ.data, r.q); got = true; }
+    LQ.busy = false;
+    if (got) { LQ.last = Date.now(); lqApply(); LQ.subs.forEach(v => { try { v.fn(); } catch (e) {} }); }
+  }
+  LQ.timer = setTimeout(lqPoll, busyHours() ? 15e3 : 60e3);
+}
+LQ.sub = (key, syms, fn) => { LQ.subs.set(key, { syms, fn }); if (syms.some(x => !LQ.data[x])) LQ.kick(); else fn(); };
+LQ.unsub = key => LQ.subs.delete(key);
+LQ.kick = () => { if (Date.now() - LQ.last > 2500) { clearTimeout(LQ.timer); LQ.timer = setTimeout(lqPoll, 120); } };
+document.addEventListener("visibilitychange", () => { if (!document.hidden) LQ.kick(); });
+// new prices appear when tables redraw or views change: fill them from what we have, fetch the rest
+let lqMo = null;
+new MutationObserver(() => { clearTimeout(lqMo); lqMo = setTimeout(() => { lqApply(); if (lqSymbols().some(x => !LQ.data[x])) LQ.kick(); }, 80); })
+  .observe(document.body, { childList: true, subtree: true });
+window.addEventListener("hashchange", () => setTimeout(LQ.kick, 150));
+setTimeout(lqPoll, 300);
 
 // ---------- own heatmaps (Markets tab) ----------
 let marketsLoaded = false;
@@ -1091,15 +1269,19 @@ function heatColor(v) {
   const a = Math.min(Math.abs(v || 0) / 3, 1);
   return v >= 0 ? `rgba(34,197,94,${0.12 + a * 0.6})` : `rgba(239,68,68,${0.12 + a * 0.6})`;
 }
-function loadMarkets() {
-  if (marketsLoaded) return; marketsLoaded = true;
+// S&P 500 heatmap: today's move from the live quote feed when available, else the last data run
+function drawHeat() {
   const bySec = {};
-  for (const [s, sec, d1] of (D.heat || [])) (bySec[sec] ||= []).push([s, d1]);
+  for (const [s, sec, d1] of (D.heat || [])) { const q = LQ.data[s]; (bySec[sec] ||= []).push([s, q?.pct ?? d1]); }
   const secs = Object.entries(bySec).map(([k, v]) => [k, v, v.reduce((a, x) => a + (x[1] || 0), 0) / v.length]).sort((a, b) => b[2] - a[2]);
   $("heat-sp").innerHTML = secs.map(([k, v, avg]) => `<div class="hsec"><div class="hsh">${esc(k)} <span class="${avg >= 0 ? "up" : "down"}">${avg >= 0 ? "+" : ""}${avg.toFixed(2)}%</span></div>
     <div class="hgrid">${v.sort((a, b) => (b[1] || 0) - (a[1] || 0)).map(([s, d1]) =>
       `<a class="ht" href="#s/${encodeURIComponent(s)}" style="background:${heatColor(d1)}" title="${esc(s)} ${d1 == null ? "" : d1.toFixed(2) + "%"}"><b>${esc(s)}</b><span>${d1 == null ? "" : (d1 >= 0 ? "+" : "") + d1.toFixed(1) + "%"}</span></a>`).join("")}</div></div>`).join("")
     || `<div class="empty">No heatmap data this run.</div>`;
+}
+function loadMarkets() {
+  if (marketsLoaded) return; marketsLoaded = true;
+  drawHeat();
   const coins = (C.coins || []).filter(c => c.mcap).slice(0, 60), mx = Math.max(...coins.map(c => c.mcap), 1);
   $("heat-cx").innerHTML = `<div class="hgrid">${coins.map(c => {
     const w = 56 + 260 * Math.sqrt(c.mcap / mx);
@@ -1151,13 +1333,14 @@ function openPage(kind, t) {
   $("page").classList.add("on"); $("page").scrollTop = 0; document.body.style.overflow = "hidden";
   document.title = `${t} · Capital Circuit`;
   CMP.syms = []; $("cmp-in").value = ""; pgStar(); loadCompare();
+  CH.d = null; LQ.sub("page", [CH.sym], drawHead);
   loadFin(isCoin ? null : t);
   loadChart(); loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
   getChart(CH.sym, "2y").then(d => { if (!$("pg-sub").textContent && d.meta?.name) $("pg-sub").textContent = d.meta.name; }).catch(() => {});
 }
 function closePage() {
   $("page").classList.remove("on"); document.body.style.overflow = "";
-  CH.sym = null; clearTimeout(liveTimer); ["pg-chart", "pg-stats", "pg-tech"].forEach(id => $(id).innerHTML = "");
+  CH.sym = null; CH.d = null; LQ.unsub("page"); clearTimeout(liveTimer); ["pg-chart", "pg-stats", "pg-tech"].forEach(id => $(id).innerHTML = "");
   document.title = "Capital Circuit · Market Heartbeat";
 }
 $("pg-close").onclick = () => { location.hash = lastView === "stocks" ? "" : lastView; };
@@ -1201,8 +1384,8 @@ const ixCols = [
   {k: "expense", t: "Expense", r: 1, f: r => r.expense == null ? "–"
     : `<span style="color:${r.cheapest ? "var(--up)" : "inherit"};font-weight:${r.cheapest ? 700 : 400}">${(+r.expense).toFixed(3).replace(/0$/, "")}%${r.cheapest ? " ★" : ""}</span>`},
   {k: "aum", t: "Size", r: 1, f: r => r.aum ? usd(r.aum) : "–"},
-  {k: "price", t: "Price", r: 1, f: r => num(r.price)},
-  {k: "d1", t: "1D", r: 1, f: r => pct(r.d1)},
+  {k: "price", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.symbol)}" data-f="num">${num(r.price)}</span>`},
+  {k: "d1", t: "1D", r: 1, f: r => `<span data-lc="${esc(r.symbol)}">${pct(r.d1)}</span>`},
   {k: "m1", t: "1M", r: 1, f: r => pct(r.m1)},
   {k: "ytd", t: "YTD", r: 1, f: r => pct(r.ytd)},
   {k: "y1", t: "1Y", r: 1, f: r => pct(r.y1)},
@@ -1655,7 +1838,8 @@ function eqRun() {
   table($("eq-table"), [
     {k: "s", t: "Company", f: r => `${sym(r.s)}${r.ins ? ' <span class="badge cl" title="Insider open-market buying in the last 30 days">INS</span>' : ""}<div class="nm">${esc(r.n || "")}</div>`},
     {k: "sec", t: "Sector", f: r => `<span class="sub">${esc(r.sec || "")}</span>`},
-    {k: "p", t: "Price", r: 1, f: r => money(r.p)},
+    {k: "p", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.s)}" data-f="money">${money(r.p)}</span>`},
+    {k: "d1", t: "Today", r: 1, f: r => `<span data-lc="${esc(r.s)}" data-f="plain">${sg(r.d1, 2)}</span>`},
     {k: "cap", t: "Mkt cap", r: 1, f: r => r.cap ? bigUsd(r.cap) : '<span class="sub">–</span>'},
     {k: "pe", t: "P/E", r: 1, f: r => f1(r.pe)},
     {k: "rev_g", t: "Rev growth", r: 1, f: r => sg(r.rev_g)},
@@ -1743,8 +1927,8 @@ async function wlRender() {
     return { s, name: q?.name || i?.name || "", price: q?.price, d1: q?.prev ? (q.price / q.prev - 1) * 100 : null, nx, ex, yld: dv.yield }; }));
   table($("wl-table"), [
     {k: "s", t: "Symbol", f: r => `<a class="sym" href="${wlLink(r.s)}">${esc(r.s)}</a><div class="nm" style="max-width:200px">${esc(r.name)}</div>`},
-    {k: "price", t: "Price", r: 1, f: r => money(r.price)},
-    {k: "d1", t: "Today", r: 1, f: r => pct(r.d1)},
+    {k: "price", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.s)}" data-f="money">${money(r.price)}</span>`},
+    {k: "d1", t: "Today", r: 1, f: r => `<span data-lc="${esc(r.s)}">${pct(r.d1)}</span><div class="ext" data-lx="${esc(r.s)}"></div>`},
     {k: "nx", t: "Next earnings", r: 1, f: r => r.nx ? `${fDate(r.nx)}<div class="sub">${rel(r.nx)}</div>` : "–"},
     {k: "ex", t: "Next ex-dividend", r: 1, f: r => r.ex ? `${r.ex.est ? "~" : ""}${fDate(r.ex.date)}<div class="sub">${r.ex.est ? "estimate" : rel(r.ex.date)}</div>` : "–"},
     {k: "yld", t: "Yield", r: 1, f: r => r.yld ? pctv(r.yld) : "–"},
@@ -1764,7 +1948,7 @@ $("wl-add").addEventListener("input", () => { const q = $("wl-add").value.trim()
 
 // ---------- Command bar (Bloomberg-style mnemonics in the search box) ----------
 const CMDS = {
-  WEI: ["markets/wei", "World equity indices"], GC: ["markets/gc", "US Treasury yield curve"], CURVE: ["markets/gc", "US Treasury yield curve"],
+  WEI: ["markets/wei", "World equity indexes"], GC: ["markets/gc", "US Treasury yield curve"], CURVE: ["markets/gc", "US Treasury yield curve"],
   ECO: ["calendar/eco", "Economic calendar"], ERN: ["calendar/ern", "Earnings calendar"], EVTS: ["calendar/ern", "Earnings calendar"],
   DVD: ["calendar/dvd", "Ex-dividend calendar"], TOP: ["stocks/news", "Top headlines"], NEWS: ["stocks/news", "Top headlines"],
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
@@ -1885,7 +2069,8 @@ function show(v) {
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
-  if (v === "markets") { loadMarkets(); loadWEI(); drawCurve(); }
+  if (v === "markets") { loadMarkets(); loadWEI(); drawCurve(); LQ.sub("heat", (D.heat || []).map(x => x[0]), drawHeat); }
+  else LQ.unsub("heat");
   if (v === "sofi") sofiStock();
   clearInterval(pfTimer);
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }

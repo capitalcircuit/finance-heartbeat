@@ -14,7 +14,7 @@ const json = (obj, status = 200, ttl = TTL) =>
 const raw = (v) => (v && typeof v === "object" ? (v.raw ?? null) : v ?? null);
 
 // Yahoo's detailed data needs a session cookie + "crumb". Get one and keep it at the edge for an hour.
-async function session(cache, fresh) {
+export async function session(cache, fresh) {
   const key = new Request("https://capitalcircuit.org/__yahoo_session_v1");
   if (!fresh) {
     const hit = await cache.match(key);
