@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:18 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:24 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,55 +24,46 @@ BTC traded at $46,521.00, down 2.06% 24h, while ETH was $1,436.30, down 1.76% 24
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,098.47 | +0.74% | -2.72% | -6.84% |
-| Nasdaq | 23,594.35 | +1.11% | -2.45% | -7.35% |
-| Dow | 49,386.16 | +0.48% | -2.71% | -5.91% |
-| Russell 2000 | 2,662.94 | +0.37% | -3.97% | -6.44% |
-| VIX | 23.88 | -8.96% | +10.20% | +36.54% |
-| 10Y Yield | 4.87 | -1.18% | -3.01% | -2.54% |
-| Dollar Index | 105.45 | -0.21% | +0.52% | +2.47% |
-| Gold | 3,719.20 | -0.71% | -1.69% | -7.03% |
-| Oil (WTI) | 76.84 | -6.19% | -7.59% | -11.20% |
-| Bitcoin | 46,684.00 | -1.72% | +0.77% | -36.77% |
+| S&P 500 | 7,112.51 | +0.94% | -2.53% | -6.65% |
+| Nasdaq | 23,663.26 | +1.41% | -2.16% | -7.08% |
+| Dow | 49,434.00 | +0.58% | -2.61% | -5.82% |
+| Russell 2000 | 2,663.36 | +0.39% | -3.95% | -6.43% |
+| VIX | 23.87 | -9.00% | +10.15% | +36.48% |
+| 10Y Yield | 4.87 | -1.26% | -3.09% | -2.62% |
+| Dollar Index | 105.46 | -0.20% | +0.53% | +2.47% |
+| Gold | 3,727.20 | -0.50% | -1.48% | -6.83% |
+| Oil (WTI) | 76.78 | -6.26% | -7.66% | -11.27% |
+| Bitcoin | 46,795.00 | -1.51% | +1.01% | -36.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 344.36 | +6.73% | +8.57% | -0.25% |
-| XOM | 152.38 | -5.36% | -6.11% | -8.60% |
-| META | 680.59 | +4.81% | +8.77% | +8.24% |
-| AMZN | 254.80 | +1.96% | +0.11% | -4.27% |
-| GOOGL | 267.14 | -1.78% | -6.40% | -8.97% |
-| JPM | 306.52 | +1.10% | -3.56% | -10.74% |
-| PLTR | 179.08 | -0.99% | +0.65% | +3.87% |
-| TSLA | 345.02 | -0.82% | -15.98% | -11.72% |
-| NVDA | 126.32 | +0.60% | -9.00% | -27.29% |
-| AAPL | 340.48 | -0.28% | -1.56% | -4.26% |
-| MSFT | 441.98 | +0.09% | -1.78% | -15.19% |
-| BRK-B | 563.85 | +0.05% | -3.11% | -4.15% |
+| AVGO | 346.04 | +7.25% | +9.10% | +0.24% |
+| XOM | 152.47 | -5.31% | -6.06% | -8.54% |
+| META | 682.50 | +5.11% | +9.08% | +8.55% |
+| AMZN | 255.02 | +2.05% | +0.20% | -4.19% |
+| GOOGL | 268.34 | -1.34% | -5.97% | -8.56% |
+| NVDA | 127.19 | +1.29% | -8.37% | -26.79% |
+| JPM | 306.38 | +1.06% | -3.61% | -10.78% |
+| PLTR | 179.75 | -0.62% | +1.03% | +4.27% |
+| MSFT | 442.72 | +0.25% | -1.62% | -15.05% |
+| TSLA | 347.43 | -0.13% | -15.40% | -11.11% |
+| AAPL | 341.04 | -0.12% | -1.40% | -4.10% |
+| BRK-B | 563.63 | +0.01% | -3.15% | -4.18% |
 
-**Top gainers:** ULCC +16.36% · ALK +12.71% · ALGT +11.64% · CORT +10.45% · UAL +10.18% · LTM +9.57% · VSEC +9.51% · AAL +9.43%
-**Top losers:** PL -10.44% · GME -9.12% · SSL -8.66% · IREN -8.16% · TALO -8.18% · CRGY -7.70% · FIZZ -7.65% · DELL -7.12%
-**Most active:** NVDA +0.59% · AES +0.00% · SNDK +0.90% · IREN -8.15% · SPCX +1.49% · NIO +5.25% · ANT +2.36% · AAL +9.43%
+**Top gainers:** ULCC +16.31% · ALK +12.96% · ALGT +11.93% · VSEC +9.70% · UAL +10.16% · LTM +9.92% · CORT +9.65% · AAL +9.48%
+**Top losers:** PL -9.55% · GME -9.43% · SSL -8.61% · IREN -7.57% · TALO -7.91% · CRGY -7.66% · FIZZ -7.88% · APA -7.41%
+**Most active:** NVDA +1.29% · AES +0.00% · SNDK +1.55% · SPCX +1.83% · IREN -7.57% · NIO +5.24% · ANT +2.90% · AAL +9.48%
 
-## 🟢 Insider Buys (1 new, 23 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [USCB](https://www.sec.gov/Archives/edgar/data/1901637/000143774926039448/0001437749-26-039448-index.htm) | Rodriguez Ramon A | Director | $54.57K | 4.5 | +25.0% | 2026-12-09 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 12 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Qfin Holdings gains 12% as fintech peers trade higher](https://seekingalpha.com/news/4681718-qfin-holdings-gains-12-percent-as-fintech-peers-trade-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chaince Digital Holdings gains 10% as shares rebound from recent losses](https://seekingalpha.com/news/4681704-chaince-digital-holdings-gains-10-percent-as-shares-rebound-from-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Indxx Innovative Transaction & Process ETF declares $0.2576 dividend](https://seekingalpha.com/news/4681735-first-trust-indxx-innovative-transaction-and-process-etf-declares-0_2576-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Coinbase reports delays on some wire transfer, direct deposit transactions](https://seekingalpha.com/news/4681730-coinbase-reports-delays-on-some-wire-transfer-direct-deposit-transactions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [LATAM Airlines Group picks up 9% as airline peers gain](https://seekingalpha.com/news/4681708-latam-airlines-group-picks-up-9-percent-as-airline-peers-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Indxx Global Natural Resources Income ETF declares $0.1321 dividend](https://seekingalpha.com/news/4681734-first-trust-indxx-global-natural-resources-income-etf-declares-0_1321-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MediaAlpha drops 13%, continuing to reverse recent gains](https://seekingalpha.com/news/4681706-mediaalpha-drops-13-continuing-to-reverse-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.](https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories)
-- [U.S. hemp THC restrictions take effect after shoppers rush to stock up](https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html)
-- [Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts](https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html)
+- [First Trust International Equity Opportunities ETF declares $0.1998 dividend](https://seekingalpha.com/news/4681738-first-trust-international-equity-opportunities-etf-declares-0_1998-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cable One surges after it tries to avert default with $10M interest payment](https://seekingalpha.com/news/4681731-cable-one-surges-after-it-tries-to-avert-default-with-10m-interest-payment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust International Dev Capital Strength ETF declares $0.1053 dividend](https://seekingalpha.com/news/4681737-first-trust-international-dev-capital-strength-etf-declares-0_1053-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [QXO climbs about 7% as shares rebound from recent weakness](https://seekingalpha.com/news/4681726-qxo-climbs-about-7-as-shares-rebound-from-recent-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Indxx NextG ETF declares $22.06 dividend](https://seekingalpha.com/news/4681736-first-trust-indxx-nextg-etf-declares-22_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
