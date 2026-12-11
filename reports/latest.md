@@ -1,5 +1,5 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 07:00 AM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 07:36 AM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
 _(written Thu 09:29 PM ET)_
@@ -28,12 +28,12 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 25.33 | -3.43% | +16.89% | +44.83% |
+| VIX | 25.10 | -4.31% | +15.83% | +43.51% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.14 | -0.50% | +0.23% | +2.17% |
-| Gold | 3,761.20 | +0.41% | -0.58% | -5.98% |
-| Oil (WTI) | 77.28 | -5.65% | -7.06% | -10.69% |
-| Bitcoin | 46,878.00 | -2.81% | +1.07% | -36.58% |
+| Dollar Index | 105.12 | -0.52% | +0.21% | +2.15% |
+| Gold | 3,751.60 | +0.15% | -0.84% | -6.22% |
+| Oil (WTI) | 77.27 | -5.66% | -7.07% | -10.70% |
+| Bitcoin | 46,790.00 | -2.92% | +0.75% | -36.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,6 +44,7 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | MSFT | 441.60 | -3.56% | -5.46% | -15.26% |
 | AAPL | 341.43 | -3.08% | -1.56% | -3.99% |
 | JPM | 303.18 | -3.04% | -5.52% | -11.71% |
+| AMZN | 249.89 | -2.97% | -3.44% | -6.12% |
 | AVGO | 322.66 | +1.99% | -6.23% | -6.53% |
 | XOM | 161.01 | -1.41% | -0.22% | -3.42% |
 | BRK-B | 563.55 | -1.39% | -1.90% | -4.20% |
@@ -54,18 +55,25 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 5 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [OPAL](https://www.sec.gov/Archives/edgar/data/1842279/000162828026078516/0001628280-26-078516-index.htm) | Nisar Nadeem | Director | $26.75K | 3.4 | +7.3% | 2026-12-09 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [PG&E raises dividend by 50% to $0.075](https://seekingalpha.com/news/4681555-pge-raises-dividend-by-50-to-0075?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chiron Real Estate Inc. 8.0 PF CUM SR B declares $0.50 dividend](https://seekingalpha.com/news/4681554-chiron-real-estate-inc-8_0-pf-cum-sr-b-declares-0_50-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chiron Real Estate Inc. 7.50% CUM PFD A declares $0.4688 dividend](https://seekingalpha.com/news/4681553-chiron-real-estate-inc-7_50-percent-cum-pfd-a-declares-0_4688-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chiron Real Estate declares $0.16 dividend](https://seekingalpha.com/news/4681551-chiron-real-estate-declares-0_16-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Metalpha Technology Holding Limited reports 1H results](https://seekingalpha.com/news/4681550-metalpha-technology-holding-limited-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Arthur J. Gallagher & Co. buys Robins Row Insurance Holdings](https://seekingalpha.com/news/4681546-arthur-j-gallagher-co-buys-robins-row-insurance-holdings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TerraVest Industries GAAP EPS of $1.55, revenue of $0.55M](https://seekingalpha.com/news/4681548-terravest-industries-gaap-eps-of-155-revenue-of-055m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns](https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories)
+- [Taiwan Semiconductor's November sales show AI spending continues, Wedbush says](https://seekingalpha.com/news/4681578-taiwan-semiconductors-november-sales-show-ai-spending-continues-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pinnacle Medicines seeks Nasdaq listing in all-stock merger with Artiva](https://seekingalpha.com/news/4681577-artiva-stock-gains-pinnacle-medicines-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cloudflare rises on back of Jefferies upgrade; firm sees an 'inflection point'](https://seekingalpha.com/news/4681575-cloudflare-rises-on-back-of-jefferies-upgrade-firm-sees-an-inflection-point?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks](https://seekingalpha.com/news/4681552-applovin-duolingo-and-roblox-among-jpmorgans-upgraded-stock-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Blue Gold sets 1-for-20 share consolidation for December 15](https://seekingalpha.com/news/4681568-blue-gold-sets-1-forminus-20-share-consolidation-for-december-15?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Destination XL urges shareholders to vote against merger with FullBeauty](https://seekingalpha.com/news/4681571-destination-xl-urges-shareholders-to-vote-against-merger-with-fullbeauty?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Essential 40 Stock ETF declares $0.196 dividend](https://seekingalpha.com/news/4681574-essential-40-stock-etf-declares-0_196-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html)
+- [Default risk: Private credit's $107 billion refinancing test looms as interest rates climb](https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html)
+- [Last-mile delivery companies gain ground as retailers diversify carriers](https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html)
+- [Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans](https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
