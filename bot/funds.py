@@ -15,6 +15,23 @@ FUNDS = {
     "Mutual Funds": ["FXAIX", "VFIAX", "SWPPX", "VTSAX", "FSKAX", "VTIAX", "FCNTX", "FBGRX", "VWELX", "VBTLX"],
 }
 
+# Index Funds tab: funds grouped by the index they track. Funds on the same index perform almost the same,
+# so the expense ratio is what separates them. ETFs and mutual funds side by side. Override with config "index_funds".
+INDEX_FUNDS = {
+    "S&P 500": ["VOO", "SPY", "IVV", "SPYM", "FXAIX", "VFIAX", "SWPPX"],
+    "Total US Market": ["VTI", "ITOT", "SCHB", "VTSAX", "FSKAX", "FZROX", "SWTSX"],
+    "Nasdaq-100": ["QQQ", "QQQM"],
+    "Dow 30": ["DIA"],
+    "Mid Caps": ["IJH", "VO", "MDY", "SCHM"],
+    "Small Caps": ["IWM", "VTWO", "IJR", "VB", "SCHA"],
+    "International": ["VXUS", "IXUS", "VEA", "IEFA", "VTIAX", "FTIHX", "FZILX"],
+    "Emerging Markets": ["VWO", "IEMG", "SCHE", "FPADX"],
+    "Total Bond": ["BND", "AGG", "SCHZ", "VBTLX", "FXNAX"],
+    "Dividend": ["SCHD", "VYM", "VIG", "DGRO"],
+    "Growth & Value": ["VUG", "SCHG", "IWF", "VTV", "SCHV", "IWD"],
+    "Equal Weight S&P 500": ["RSP"],
+}
+
 
 def _info(sym):
     try:
@@ -51,7 +68,10 @@ def _news(sym, days=3):
 
 def run(cfg):
     groups = cfg.get("funds") or FUNDS
+    index_groups = cfg.get("index_funds") or INDEX_FUNDS
     cat_of = {s: c for c, syms in groups.items() for s in syms}
+    for s in (s for v in index_groups.values() for s in v):
+        cat_of.setdefault(s, "Index Funds")  # only on the Index Funds tab
     syms = list(cat_of)
     df = yf.download(syms, period="1y", interval="1d", group_by="ticker",
                      progress=False, auto_adjust=True, threads=True)
@@ -93,12 +113,15 @@ def run(cfg):
     for r in rows:
         by_cat.setdefault(r["category"], []).append(r)
     cat_rows = [{"category": k, "d1": round(sum(x["d1"] or 0 for x in v) / len(v), 2),
-                 "m1": round(sum(x["m1"] or 0 for x in v) / len(v), 2), "count": len(v)} for k, v in by_cat.items()]
+                 "m1": round(sum(x["m1"] or 0 for x in v) / len(v), 2), "count": len(v)}
+                for k, v in by_cat.items() if k in groups]
     return {
-        "all": rows, "categories": list(groups), "by_category": cat_rows,
-        "best_1m": top("m1"), "best_1y": top("y1"), "best_ytd": top("ytd"),
+        "all": rows, "categories": list(groups), "by_category": cat_rows, "index_groups": index_groups,
+        "best_1m": top("m1", where=lambda r: r["category"] != "Index Funds"),
+        "best_1y": top("y1", where=lambda r: r["category"] != "Index Funds"),
+        "best_ytd": top("ytd", where=lambda r: r["category"] != "Index Funds"),
         "lowest_cost": top("expense", 12, rev=False, where=lambda r: r["category"] in ("Core Index", "Mutual Funds", "Bonds & Cash")),
-        "top_yield": top("yield"),
+        "top_yield": top("yield", where=lambda r: r["category"] != "Index Funds"),
     }
 
 

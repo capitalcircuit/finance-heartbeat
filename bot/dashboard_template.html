@@ -156,7 +156,7 @@
   </header>
 
   <div class="tape" id="tape"></div>
-  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="markets">🌐 Markets</button><button data-v="sofi">🏦 SoFi</button></div>
+  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="index">📊 Index Funds</button><button data-v="markets">🌐 Markets</button><button data-v="sofi">🏦 SoFi</button></div>
 
 <section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
@@ -255,6 +255,34 @@
     <li><b>2.</b> Set up direct deposit to qualify for the top APY and any referral bonus. SoFi's terms list the exact requirements.</li>
     <li><b>3.</b> Make Vaults for your goals and turn on automatic savings.</li>
     <li>Rates, bonuses and features are set by SoFi and can change at any time. Read SoFi's terms before you open an account. Not financial advice.</li></ul></div>
+</section>
+
+<section class="view" id="view-index">
+  <div class="card" style="margin-bottom:16px">
+    <h2>📊 Index Funds <span class="tag">grouped by the index they track · click a fund for its chart</span></h2>
+    <p class="sub" style="margin:0 0 12px;max-width:820px">Funds that track the same index hold the same stocks, so their returns are almost identical.
+      The biggest difference is the <b style="color:var(--text)">expense ratio</b> (the yearly fee). <span style="color:var(--up)">★ Lowest cost</span> marks the cheapest fund in each group.</p>
+    <div class="tabs" id="itabs"></div>
+    <div class="scroll"><table id="itable"></table></div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><h2>🧮 What fees cost you <span class="tag">for the funds in the group above</span></h2>
+      <div class="calc">
+        <label>Invest ($)<input id="ix-amt" type="number" min="0" step="1000" value="10000"></label>
+        <label>Add per month ($)<input id="ix-mo" type="number" min="0" step="50" value="200"></label>
+        <label>Years<input id="ix-yrs" type="number" min="1" max="60" step="1" value="30"></label>
+        <label>Return before fees (%/yr)<input id="ix-ret" type="number" min="0" max="20" step="0.5" value="7"></label>
+      </div>
+      <div class="scroll"><table id="ix-out"></table></div>
+      <div class="sub" style="margin-top:8px">Example return only; real returns vary and can be negative. Fees are taken every year, so small differences compound.</div></div>
+    <div class="card"><h2>ℹ️ Index fund basics</h2><ul class="facts">
+      <li><b>ETF vs mutual fund</b>: same idea. ETFs trade all day like a stock; mutual funds price once after the close and may need a minimum to start.</li>
+      <li><b>Expense ratio</b>: 0.03% = $3 a year per $10,000. Cheaper is better when funds track the same index.</li>
+      <li><b>S&amp;P 500</b> = 500 large US companies. <b>Total US Market</b> adds mid and small companies (about 3,500+ stocks).</li>
+      <li><b>Size</b> is the whole fund. Vanguard reports the same total for its ETF and mutual fund share classes.</li>
+      <li><b>Yield</b> is trailing income from dividends or interest, as a % of price.</li>
+      <li>Past performance does not predict future returns. Not financial advice.</li></ul></div>
+  </div>
 </section>
 
 <section class="view" id="view-markets">
@@ -837,6 +865,47 @@ function sofiCalc() {
 ["sf-amt", "sf-hy", "sf-lo"].forEach(id => $(id).addEventListener("input", sofiCalc));
 sofiCalc();
 
+// ---------- index funds tab ----------
+const IXG = FD.index_groups || {};
+const fBy = {}; for (const r of fAll) fBy[r.symbol] = r;
+let ixRows = [];
+const ixCols = [
+  {t: "", f: r => spark(r.spark)},
+  {k: "symbol", t: "Fund", f: r => `${sym(r.symbol)}<div class="nm" style="max-width:250px">${esc(r.name || "")}</div>`},
+  {k: "type", t: "Kind", f: r => `<span class="sub">${r.type === "MUTUALFUND" ? "Mutual fund" : r.type === "ETF" ? "ETF" : esc(r.type || "–")}</span>`},
+  {k: "expense", t: "Expense", r: 1, f: r => r.expense == null ? "–"
+    : `<span style="color:${r.cheapest ? "var(--up)" : "inherit"};font-weight:${r.cheapest ? 700 : 400}">${(+r.expense).toFixed(3).replace(/0$/, "")}%${r.cheapest ? " ★" : ""}</span>`},
+  {k: "aum", t: "Size", r: 1, f: r => r.aum ? usd(r.aum) : "–"},
+  {k: "price", t: "Price", r: 1, f: r => num(r.price)},
+  {k: "d1", t: "1D", r: 1, f: r => pct(r.d1)},
+  {k: "m1", t: "1M", r: 1, f: r => pct(r.m1)},
+  {k: "ytd", t: "YTD", r: 1, f: r => pct(r.ytd)},
+  {k: "y1", t: "1Y", r: 1, f: r => pct(r.y1)},
+  {k: "yield", t: "Yield", r: 1, f: r => r.yield == null ? "–" : r.yield.toFixed(2) + "%"},
+];
+function ixCalc() {
+  const n = id => Math.max(0, parseFloat($(id).value) || 0);
+  const P = n("ix-amt"), M = n("ix-mo"), Y = Math.min(60, Math.round(n("ix-yrs")) || 1), R = n("ix-ret") / 100;
+  const fv = fee => { let v = P; const g = (1 + R) * (1 - fee / 100); for (let y = 0; y < Y; y++) v = v * g + 12 * M * Math.sqrt(g); return v; };
+  const noFee = fv(0);
+  const rows = ixRows.filter(r => r.expense != null).map(r => ({...r, end: fv(r.expense), lost: noFee - fv(r.expense)}))
+    .sort((a, b) => b.end - a.end);
+  const money = v => "$" + Math.round(v).toLocaleString();
+  $("ix-out").innerHTML = rows.length ? "<thead><tr><th>Fund</th><th class='r'>Fee</th><th class='r'>Ending value</th><th class='r'>Lost to fees</th></tr></thead><tbody>" +
+    rows.map(r => `<tr><td><a href="#s/${encodeURIComponent(r.symbol)}" style="color:inherit"><b>${esc(r.symbol)}</b></a></td><td class="r">${(+r.expense).toFixed(3).replace(/0$/, "")}%</td>
+      <td class="r">${money(r.end)}</td><td class="r" style="color:${r.lost > 1 ? "var(--gold)" : "var(--up)"}">${money(r.lost)}</td></tr>`).join("") + "</tbody>"
+    : `<tr><td class="empty">No fee data for this group.</td></tr>`;
+}
+["ix-amt", "ix-mo", "ix-yrs", "ix-ret"].forEach(id => $(id).addEventListener("input", ixCalc));
+tabs($("itabs"), Object.entries(IXG).map(([g, syms]) => ({label: g, syms})), d => {
+  const rows = d.syms.map(s => fBy[s]).filter(Boolean);
+  const fees = rows.map(r => r.expense).filter(v => v != null), low = fees.length ? Math.min(...fees) : null;
+  ixRows = rows.map(r => ({...r, cheapest: rows.length > 1 && low != null && r.expense === low}))
+    .sort((a, b) => (a.expense ?? 9) - (b.expense ?? 9));
+  table($("itable"), ixCols, ixRows, "Index fund data not available this run.");
+  ixCalc();
+});
+
 // ---------- stock search: instant from today's data, then any ticker worldwide via /api/search ----------
 const SX = [];  // [symbol, name, type, d1]
 {
@@ -930,7 +999,7 @@ function route() {
   const m = h.match(/^([sc])\/(.+)$/);
   if (m) return openPage(m[1], m[2].toUpperCase());
   closePage();
-  show(["crypto", "funds", "markets", "sofi"].includes(h) ? h : "stocks");
+  show(["crypto", "funds", "index", "markets", "sofi"].includes(h) ? h : "stocks");
 }
 document.querySelectorAll(".nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.v === "stocks" ? "" : b.dataset.v; });
 window.addEventListener("hashchange", route);
