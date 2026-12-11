@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T14:55:53.898269-05:00",
+ "time_et": "2026-12-11T15:25:21.766733-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,26 +8,28 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 354,
-   "prompt_tokens": 4037,
-   "out_tokens": 671,
+   "secs": 518,
+   "prompt_tokens": 4116,
+   "out_tokens": 914,
    "done_reason": "stop",
-   "content_chars": 1797,
-   "thinking_chars": 206
+   "content_chars": 1903,
+   "thinking_chars": 821
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 325,
-   "prompt_tokens": 4127,
-   "out_tokens": 659,
+   "secs": 450,
+   "prompt_tokens": 4259,
+   "out_tokens": 705,
    "done_reason": "stop",
-   "content_chars": 1797,
-   "thinking_chars": 148
+   "content_chars": 1864,
+   "thinking_chars": 141
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "Crypto ETFs IBIT fell 1.72\u202f% today, ETHA fell 1.90\u202f% today, while gold fund GLD moved \u20130.58\u202f%."
+   ]
   }
  ]
 }
