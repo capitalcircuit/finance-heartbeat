@@ -628,6 +628,8 @@
   .mbar b{font-size:14px;font-weight:600;color:var(--strong);font-variant-numeric:tabular-nums}
   @media (max-width:640px){ .mbar div{flex:1 0 45%;border-bottom:1px solid var(--line)}
     :root[data-skin="term"] #page .fkeys{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none} .fkeys a{flex:none} :root[data-skin="term"] #page .pg-head h2::after{content:""} }
+  .ctb .lsw{display:inline-block;width:8px;height:2px;margin-right:5px;vertical-align:middle;border-radius:1px}
+  .lv{color:var(--text);font-weight:600}
 </style>
 </head>
 <body>
@@ -1322,14 +1324,37 @@ function fmtT(t, intra, wk) {
   return d.toLocaleDateString("en-US", wk ? {month: "short", year: "2-digit"} : {month: "short", day: "numeric", year: "2-digit"});
 }
 
-const CH = {sym: null, label: null, range: "1D", type: "candle", ind: {sma20: false, sma50: true, sma200: true, vol: true, rsi: false}};
+const CH = {sym: null, label: null, range: "1D", type: "candle",
+  ind: {sma20: false, sma50: true, sma200: true, ema9: false, ema21: false, ema50: false, vwap: true, vol: true, rsi: false}};
+try { Object.assign(CH.ind, JSON.parse(localStorage.getItem("cc-chart-ind-v1") || "{}")); } catch (e) {}
+// overlay lines: label, color, dash, explanation (shown as the button tooltip)
+const LINES = {
+  sma20: ["MA20", "#f5b942", "", "Simple 20-period moving average"],
+  sma50: ["MA50", "#60a5fa", "", "Simple 50-period moving average"],
+  sma200: ["MA200", "#c084fc", "", "Simple 200-period moving average"],
+  ema9: ["EMA9", "#06b6d4", "", "Exponential 9-period moving average: reacts fastest, used for short-term trend"],
+  ema21: ["EMA21", "#f97316", "", "Exponential 21-period moving average: common pullback level for swing traders"],
+  ema50: ["EMA50", "#ec4899", "", "Exponential 50-period moving average"],
+  vwap: ["VWAP", "#d4a017", "6 4", "Volume-weighted average price for each regular session (9:30-4:00 ET), reset every day. Intraday charts only (1D, 5D)"],
+};
+const emaLine = (a, n) => { const e = ema(a, n); return e.map((v, i) => i < n - 1 ? null : v); };
+// VWAP per regular session: running sum of typical price x volume / running volume; null outside regular hours
+function vwapLine(d) {
+  const o = Array(d.c.length).fill(null); if (!d.reg || !d.reg.length) return o;
+  for (const [a, b] of d.reg) { let pv = 0, vv = 0;
+    for (let i = 0; i < d.c.length; i++) { if (d.t[i] < a || d.t[i] >= b) continue;
+      const v = d.v[i] || 0, tp = ((d.h[i] ?? d.c[i]) + (d.l[i] ?? d.c[i]) + d.c[i]) / 3;
+      pv += tp * v; vv += v; o[i] = vv > 0 ? pv / vv : tp; } }
+  return o;
+}
 
 function chartToolbar() {
   const b = (grp, k, lab, on) => `<button data-g="${grp}" data-k="${k}" class="${on ? "on" : ""}">${lab}</button>`;
   return `<div class="ctb">
     <div class="tabs" style="margin:0">${Object.keys(RANGES).map(k => b("r", k, k, CH.range === k)).join("")}</div>
     <div class="tabs" style="margin:0">${b("t", "candle", "Candles", CH.type === "candle")}${b("t", "line", "Line", CH.type === "line")}</div>
-    <div class="tabs" style="margin:0">${b("i", "sma20", "MA20", CH.ind.sma20)}${b("i", "sma50", "MA50", CH.ind.sma50)}${b("i", "sma200", "MA200", CH.ind.sma200)}${b("i", "vol", "Volume", CH.ind.vol)}${b("i", "rsi", "RSI", CH.ind.rsi)}</div>
+    <div class="tabs" style="margin:0">${Object.entries(LINES).filter(([k]) => k !== "vwap" || RANGES[CH.range].r === "1d" || RANGES[CH.range].r === "5d")
+      .map(([k, [lab, col, , tip]]) => `<button data-g="i" data-k="${k}" class="${CH.ind[k] ? "on" : ""}" title="${esc(tip)}"><i class="lsw" style="background:${col}"></i>${lab}</button>`).join("")}${b("i", "vol", "Volume", CH.ind.vol)}${b("i", "rsi", "RSI", CH.ind.rsi)}</div>
   </div>`;
 }
 
@@ -1350,7 +1375,8 @@ async function loadChart() {
   host.innerHTML = `<div class="chd" id="ch-head"></div>${chartToolbar()}<div class="chbox" id="ch-box"><div class="empty">Loading chart…</div></div>`;
   host.querySelectorAll(".ctb button").forEach(btn => btn.onclick = () => {
     const g = btn.dataset.g, k = btn.dataset.k;
-    if (g === "r") CH.range = k; else if (g === "t") CH.type = k; else CH.ind[k] = !CH.ind[k];
+    if (g === "r") CH.range = k; else if (g === "t") CH.type = k;
+    else { CH.ind[k] = !CH.ind[k]; try { localStorage.setItem("cc-chart-ind-v1", JSON.stringify(CH.ind)); } catch (e) {} }
     loadChart();
   });
   const sym = CH.sym;
@@ -1387,13 +1413,15 @@ function drawChart(box, d) {
   if (N < 2) { box.innerHTML = `<div class="empty">Not enough data.</div>`; return; }
   const def = RANGES[CH.range], n0 = def.show ? Math.max(0, N - def.show) : 0, n = N - n0;
   const intra = d.i.endsWith("m"), wk = d.i === "1wk";
-  const S = {sma20: sma(d.c, 20), sma50: sma(d.c, 50), sma200: sma(d.c, 200)}, R = rsi(d.c);
+  const S = {sma20: sma(d.c, 20), sma50: sma(d.c, 50), sma200: sma(d.c, 200), ema9: emaLine(d.c, 9), ema21: emaLine(d.c, 21), ema50: emaLine(d.c, 50),
+    vwap: intra && /^(1d|5d)$/.test(RANGES[CH.range].r) ? vwapLine(d) : null}, R = rsi(d.c);
+  const ON = Object.keys(LINES).filter(k => CH.ind[k] && S[k]);
   const W = Math.max(320, box.clientWidth || 800), PR = 64, PH = 330, RSIH = CH.ind.rsi ? 110 : 0, XH = 22;
   const H = PH + (RSIH ? RSIH + 12 : 0) + XH;
   let lo = Infinity, hi = -Infinity;
   for (let i = n0; i < N; i++) {
     lo = Math.min(lo, CH.type === "candle" ? d.l[i] ?? d.c[i] : d.c[i]); hi = Math.max(hi, CH.type === "candle" ? d.h[i] ?? d.c[i] : d.c[i]);
-    for (const k of ["sma20", "sma50", "sma200"]) if (CH.ind[k] && S[k][i] != null) { lo = Math.min(lo, S[k][i]); hi = Math.max(hi, S[k][i]); }
+    for (const k of ON) if (S[k][i] != null) { lo = Math.min(lo, S[k][i]); hi = Math.max(hi, S[k][i]); }
   }
   const pad = (hi - lo) * 0.06 || hi * 0.01; lo -= pad; hi += pad;
   const cw = (W - PR) / n, X = i => (i - n0 + 0.5) * cw, Y = v => 8 + (hi - v) / (hi - lo) * (PH - 16);
@@ -1435,11 +1463,11 @@ function drawChart(box, d) {
           <path d="${p}L${X(N - 1)},${PH}L${X(n0)},${PH}Z" fill="url(#ar)"/><path d="${p}" fill="none" stroke="${col}" stroke-width="2"/>`;
   }
   // moving averages
-  const MA = {sma20: "#f5b942", sma50: "#60a5fa", sma200: "#c084fc"};
-  for (const k of Object.keys(MA)) if (CH.ind[k]) {
+  for (const k of ON) {
     let p = "", pen = false;
     for (let i = n0; i < N; i++) { const v = S[k][i]; if (v == null) { pen = false; continue; } p += `${pen ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`; pen = true; }
-    if (p) g += `<path d="${p}" fill="none" stroke="${MA[k]}" stroke-width="1.4" opacity=".9"/>`;
+    const [, col, dash] = LINES[k];
+    if (p) g += `<path d="${p}" fill="none" stroke="${col}" stroke-width="${k === "vwap" ? 1.8 : 1.4}"${dash ? ` stroke-dasharray="${dash}"` : ""} opacity=".95"/>`;
   }
   // RSI pane
   if (RSIH) {
@@ -1462,7 +1490,7 @@ function drawChart(box, d) {
         <line id="cxh" x1="0" x2="${W - PR}" style="stroke:var(--muted)" stroke-dasharray="3 3"/></g>
         <rect id="cxa" x="0" y="0" width="${W - PR}" height="${H - XH}" fill="transparent" style="touch-action:pan-y"/>`;
   box.innerHTML = `<div style="position:relative"><svg width="${W}" height="${H}" style="display:block">${g}</svg><div class="tip" id="cxt"></div></div>
-    <div class="sub" style="padding:4px 10px 10px">${Object.keys(MA).filter(k => CH.ind[k]).map(k => `<span style="color:${MA[k]}">━ ${k.replace("sma", "MA")}</span>`).join(" · ")}${hasExt && d.t.some((t, i) => i >= n0 && !inReg(i)) ? `${Object.keys(MA).some(k => CH.ind[k]) ? " · " : ""}<span><i class="extsw"></i>Shaded: pre-market &amp; after hours</span>` : ""}</div>`;
+    <div class="sub" style="padding:4px 10px 10px">${ON.map(k => { const last = [...S[k]].reverse().find(v => v != null); return `<span style="color:${LINES[k][1]}">━ ${LINES[k][0]}</span>${last != null ? ` <b class="lv">${fmtP(last)}</b>` : ""}`; }).join(" · ")}${hasExt && d.t.some((t, i) => i >= n0 && !inReg(i)) ? `${ON.length ? " · " : ""}<span><i class="extsw"></i>Shaded: pre-market &amp; after hours</span>` : ""}</div>`;
 
   CH.d = d; drawHead();
 
@@ -1473,7 +1501,7 @@ function drawChart(box, d) {
     cx.style.display = ""; box.querySelector("#cxv").setAttribute("x1", X(i)); box.querySelector("#cxv").setAttribute("x2", X(i));
     const yy = Y(d.c[i]); box.querySelector("#cxh").setAttribute("y1", yy); box.querySelector("#cxh").setAttribute("y2", yy);
     const ch = i > 0 ? (d.c[i] / d.c[i - 1] - 1) * 100 : 0;
-    tip.innerHTML = `<b>${fmtT(d.t[i], intra, wk)}</b><br>O ${fmtP(d.o[i])} H ${fmtP(d.h[i])}<br>L ${fmtP(d.l[i])} C <b>${fmtP(d.c[i])}</b> ${pct(ch)}<br>Vol ${fmtV(d.v[i])}${R[i] != null && CH.ind.rsi ? ` · RSI ${R[i].toFixed(0)}` : ""}`;
+    tip.innerHTML = `<b>${fmtT(d.t[i], intra, wk)}</b><br>O ${fmtP(d.o[i])} H ${fmtP(d.h[i])}<br>L ${fmtP(d.l[i])} C <b>${fmtP(d.c[i])}</b> ${pct(ch)}<br>Vol ${fmtV(d.v[i])}${R[i] != null && CH.ind.rsi ? ` · RSI ${R[i].toFixed(0)}` : ""}${ON.filter(k => S[k][i] != null).map(k => `<br><span style="color:${LINES[k][1]}">${LINES[k][0]}</span> ${fmtP(S[k][i])}`).join("")}`;
     tip.style.display = "block"; tip.style.left = (X(i) > (W - PR) / 2 ? X(i) - 190 : X(i) + 12) + "px"; tip.style.top = "8px";
   };
   area.addEventListener("pointermove", move); area.addEventListener("pointerdown", move);

@@ -265,4 +265,8 @@ claude                            # then say: "continue from CLAUDE.md"
   (VHEAD map + viewHead(); views with their own ent-head hide it). New flat logo (navy square, white "C", green dot; brand/logo.svg,
   PNGs via `brand/make_icons.py docs`), one-color wordmark. Copy de-hyped: nav "SoFi" -> "Savings", SoFi page = "Sponsored ·
   referral" + plain description + "Open an account"; filler "·" subtitles trimmed; "Capital Circuit signals" -> "Signals".
+- 2026-12-11: Chart indicators: EMA 9/21/50 (warm-up bars blank) and VWAP (per regular session 9:30-4:00 ET from the chart's `reg`
+  windows, typical price x volume, resets daily; button shown only on 1D/5D) next to MA20/50/200. LINES map = label, color, dash,
+  tooltip text. Legend shows each line's latest value; the hover box shows values at the cursor. Toggle choices persist in
+  localStorage "cc-chart-ind-v1" (defaults: MA50, MA200, VWAP, volume on).
 
