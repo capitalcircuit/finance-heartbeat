@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0d0f13" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<script>try{var t=localStorage.getItem("cc-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="theme-color" content="#0d0f13">
+<script>try{var t=localStorage.getItem("cc-theme");document.documentElement.dataset.theme=(t==="light"||t==="dark")?t:"dark"}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Capital Circuit: Free Live Stock Market Dashboard, Insider Trades &amp; Earnings Calendar</title>
 <meta name="description" content="Free live market dashboard: S&amp;P 500 charts and screener, insider buys, Congress trades, earnings and dividend calendar, world indices, yield curve, index funds, crypto and a simulated portfolio.">
@@ -441,7 +440,7 @@
     html{scroll-padding-top:70px}
     body.nav-open{overflow:hidden}
   }
-  /* ================= Design system v3: neutral, light by default (dark by toggle or system setting) ================= */
+  /* ================= Design system v3: neutral, dark by default (light by toggle) ================= */
   :root{--bg:#f4f5f7;--panel:#ffffff;--panel2:#f0f2f5;--line:#e2e5ea;--line2:#d0d5dd;--text:#15181d;--muted:#5d6574;--strong:#0a0c0f;
     --soft:#2a303a;--hover:rgba(15,23,42,.045);--mark:#15181d;--tip:rgba(255,255,255,.98);--glass:rgba(255,255,255,.9);
     --accent:#1859d1;--teal:#0f8a7e;--up:#0b8a4c;--down:#cf3036;--up-bg:rgba(11,138,76,.09);--down-bg:rgba(207,48,54,.09);--gold:#a86b12;

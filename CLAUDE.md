@@ -294,3 +294,5 @@ claude                            # then say: "continue from CLAUDE.md"
 - 2026-12-11: Candle size picker on stock charts (owner: 5-min candles on 1D looked bad): /api/chart takes `&i=` (whitelist per
   range: 1D 1m-1h, 5D 5m-1h, 1M 1h/day, 6M+1Y day/week, 5Y week/month). Defaults: 1D 15-min, 5D 30-min. Choice per range saved in
   localStorage "cc-chart-iv-v1". Range windows are now by time (span days), not bar counts.
+- 2026-12-11: **Dark mode is the default** (owner request). The head script sets data-theme="dark" unless localStorage "cc-theme"
+  says "light"; one theme-color meta (#0d0f13). The moon button still switches, and the choice is remembered.
