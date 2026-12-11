@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T10:55:34.918136-05:00",
+ "time_et": "2026-12-11T11:15:28.289649-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,27 +8,28 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 475,
-   "prompt_tokens": 3784,
-   "out_tokens": 714,
+   "secs": 344,
+   "prompt_tokens": 3816,
+   "out_tokens": 675,
    "done_reason": "stop",
-   "content_chars": 1760,
-   "thinking_chars": 482
+   "content_chars": 1774,
+   "thinking_chars": 378
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 421,
-   "prompt_tokens": 3855,
-   "out_tokens": 640,
+   "secs": 303,
+   "prompt_tokens": 3872,
+   "out_tokens": 615,
    "done_reason": "stop",
    "content_chars": 1757,
-   "thinking_chars": 150
+   "thinking_chars": 137
   },
   {
    "fact_check_dropped": [
-    "Notable ETF moves included Thematic +1.08% and Sectors +0.57%, with IBIT down 0.95% and ETHA down 1.40%."
+    "Notable ETF moves included Thematic +0.99% and Sectors +0.52%, with Crypto ETFs IBIT and ETHA slipping 1.5% and 1.74% today.",
+    "The cluster of insider activity in USCB added $54.57K in 14 days, a significant injection that may support the 10\u2011year yield at 4.88%."
    ]
   }
  ]
