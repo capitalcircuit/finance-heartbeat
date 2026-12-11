@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 6:06 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 6:16 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Fri 5:24 PM ET)_
+_(written Fri 5:55 PM ET)_
 
 **Bottom line**
-The S&P 500 closed at 7,066.17, up 0.28 % with 242 of 503 stocks advancing—48 % breadth—while oil slid 6.06 % to 76.95, propelling Consumer Discretionary 0.92 % and United Airlines 10.81 %. This session also saw a modest increase in trading volume across the index. Overall, the market looks poised for a steady climb.
+The S&P 500 closed at 7,066.17, up 0.28 % with 242 of 503 stocks advancing—48 % breadth—while oil slid 6.06 % to 76.95, lifting Consumer Discretionary 0.92 % and United Airlines 10.81 %. Trading volume spiked across the index, positioning the market for a steady climb.
 
 **Market**
-The 10‑year Treasury yield eased to 4.88 %, and VIX 23.25 steadied the 48 % breadth. Nasdaq rose 1.09 % to 23,587.96, Russell 2000 fell 0.26 % to 2,646.16, and Gold edged 0.20 % to 3,753.40. Airline shares UAL (10.81 %) and LUV (6.84 %) jumped as oil fell, while chip stocks AVGO (8.72 %) and MU (6.62 %) surged on a sector rebound. Oil’s decline lifted the energy sector, while the tech-heavy momentum from recent insider activity kept the index buoyant. The index’s breadth indicates a balanced market with broad participation.
+The 10‑year Treasury yield eased to 4.88 %, and VIX 23.25 steadied the 48 % breadth. Nasdaq rose 1.09 % to 23,587.96, Russell 2000 fell 0.26 % to 2,646.16, and Gold edged 0.20 % to 3,753.40. Airline shares UAL (10.81 %) and LUV (6.84 %) jumped as oil fell, while chip stocks AVGO (8.72 %) and MU (6.62 %) surged on a sector rebound. Oil’s decline lifted the energy sector, while tech‑heavy momentum from insider activity kept the index buoyant. The index’s breadth indicates balanced participation.
 
 **Smart money**
-Congress added three members to MSFT, reinforcing tech‑heavy momentum. Insider METC (Ramaco Resources, Inc.) bought $49.97 K at $5.57 on 2026‑12‑10, a 5.7/12‑score signal that may lift Broadcom and Coherent. The insider purchase in Ramaco Resources signals confidence in the semiconductor cycle, potentially boosting Broadcom and Coherent. The insider activity may also influence downstream technology stocks.
+Congress added three members to MSFT, reinforcing tech‑heavy momentum. The insider purchase signals confidence in the semiconductor cycle, potentially boosting downstream technology stocks.
 
 **Crypto**
-BTC traded at $46,630.00, down 1.60 % 24 h, while ETH was $1,439.88, down 1.45 % 24 h. Crypto Fear & Greed stood at 5 (Extreme Fear), BTC dominance 54.1 %. Standout movers included BTW (+78.67 %) and PEARL (+11.33 %) in the top‑100 gainer list. Bitcoin’s decline was offset by a surge in altcoins, with BTW leading the gains. Altcoin gains suggest a bullish trend in the crypto market.
+BTC traded at $46,840.00, down 0.30 % 24 h, while ETH was $1,446.24, down 0.23 % 24 h. Crypto Fear & Greed stood at 5 (Extreme Fear), BTC dominance 54.1 %. Standout movers included BTW (+71.97 %) and PEARL (+13.10 %) in the top‑100 gainer list. Bitcoin’s decline was offset by a surge in altcoins, with BTW leading the gains. Altcoin gains suggest a bullish trend in the crypto market.
 
 **Watch next**
 1. Whether VIX 23.25 holds above 23.20 as a support for the S&P 500.  
-2. Whether Consumer Discretionary stays above 0.92 % to sustain the mixed regime.  
-3. Keep an eye on VIX for support and oil for a rebound.
+2.
+3.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,7 +33,7 @@ BTC traded at $46,630.00, down 1.60 % 24 h, while ETH was $1,439.88, down 1.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 46,753.00 | -0.34% | +0.70% | -36.82% |
+| Bitcoin | 46,844.00 | -0.53% | +0.91% | -36.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,8 +55,11 @@ BTC traded at $46,630.00, down 1.60 % 24 h, while ETH was $1,439.88, down 1.
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · INTC +2.57%
 
-## 🟢 Insider Buys (0 new, 35 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Gold Reserve files complaint against UAE-owned company to defend Venezuela mine](https://seekingalpha.com/news/4681899-gold-reserve-files-complaint-against-uae-owned-company-to-defend-venezuela-mine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
