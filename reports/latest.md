@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:46 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:48 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -25,37 +25,38 @@ BTC traded at $46,761.00, down 1.91 % 24 h, while ETH was $1,439.59, down 2.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,110.76 | +0.91% | -2.55% | -6.68% |
-| Nasdaq | 23,683.12 | +1.49% | -2.08% | -7.00% |
-| Dow | 49,313.88 | +0.34% | -2.85% | -6.04% |
-| Russell 2000 | 2,662.70 | +0.36% | -3.97% | -6.45% |
-| VIX | 22.89 | -12.73% | +5.63% | +30.87% |
-| 10Y Yield | 4.89 | -0.81% | -2.65% | -2.18% |
-| Dollar Index | 105.54 | -0.12% | +0.61% | +2.55% |
-| Gold | 3,746.40 | +0.02% | -0.98% | -6.35% |
-| Oil (WTI) | 77.23 | -5.71% | -7.12% | -10.75% |
-| Bitcoin | 46,782.00 | -1.43% | +0.76% | -36.78% |
+| S&P 500 | 7,109.89 | +0.90% | -2.57% | -6.69% |
+| Nasdaq | 23,682.16 | +1.49% | -2.09% | -7.01% |
+| Dow | 49,314.59 | +0.34% | -2.85% | -6.04% |
+| Russell 2000 | 2,662.46 | +0.36% | -3.98% | -6.46% |
+| VIX | 22.90 | -12.70% | +5.68% | +30.93% |
+| 10Y Yield | 4.89 | -0.85% | -2.69% | -2.22% |
+| Dollar Index | 105.54 | -0.13% | +0.61% | +2.55% |
+| Gold | 3,748.00 | +0.06% | -0.93% | -6.31% |
+| Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
+| Bitcoin | 46,781.00 | -1.38% | +0.81% | -36.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 351.02 | +8.79% | +10.67% | +1.68% |
-| META | 687.25 | +5.84% | +9.84% | +9.30% |
-| XOM | 153.62 | -4.59% | -5.35% | -7.85% |
-| NVDA | 128.33 | +2.20% | -7.55% | -26.13% |
-| GOOGL | 268.17 | -1.40% | -6.03% | -8.61% |
-| AMZN | 253.26 | +1.35% | -0.49% | -4.85% |
-| TSLA | 350.52 | +0.76% | -14.64% | -10.32% |
-| JPM | 303.84 | +0.22% | -4.41% | -11.52% |
-| BRK-B | 562.49 | -0.19% | -3.34% | -4.38% |
-| PLTR | 180.65 | -0.12% | +1.53% | +4.79% |
-| AAPL | 341.54 | +0.03% | -1.25% | -3.96% |
+| AVGO | 350.76 | +8.71% | +10.59% | +1.60% |
+| META | 686.28 | +5.69% | +9.68% | +9.15% |
+| XOM | 153.59 | -4.61% | -5.37% | -7.87% |
+| NVDA | 128.32 | +2.19% | -7.56% | -26.14% |
+| GOOGL | 268.00 | -1.46% | -6.09% | -8.67% |
+| AMZN | 253.28 | +1.36% | -0.49% | -4.84% |
+| TSLA | 351.04 | +0.91% | -14.52% | -10.18% |
+| JPM | 303.88 | +0.23% | -4.40% | -11.51% |
+| BRK-B | 562.44 | -0.20% | -3.35% | -4.39% |
+| MSFT | 442.15 | +0.12% | -1.74% | -15.16% |
+| PLTR | 180.66 | -0.11% | +1.54% | +4.79% |
+| AAPL | 341.68 | +0.07% | -1.21% | -3.92% |
 
-**Top gainers:** ULCC +18.22% · AGLT +14.46% · MMYT +12.62% · VSEC +12.41% · ALK +11.59% · ALGT +11.40% · UAL +10.59% · AAL +10.28%
-**Top losers:** GME -14.90% · FIZZ -11.34% · PTEN -8.62% · IREN -8.44% · SSL -8.52% · NOG -8.30% · HP -7.93% · DELL -7.80%
-**Most active:** NVDA +2.20% · AES +0.00% · SNDK +0.98% · SPCX +1.70% · IREN -8.44% · NIO +7.38% · AAL +10.28% · HBAN -2.73%
+**Top gainers:** ULCC +17.83% · AGLT +14.90% · MMYT +12.62% · VSEC +12.24% · ALK +11.67% · ALGT +11.46% · UAL +10.43% · AAL +10.11%
+**Top losers:** GME -15.16% · FIZZ -11.94% · PTEN -8.67% · SSL -8.52% · IREN -8.49% · NOG -8.30% · HP -7.88% · DELL -7.79%
+**Most active:** NVDA +2.19% · AES +0.00% · SNDK +0.95% · SPCX +1.61% · IREN -8.48% · NIO +7.24% · AAL +10.11% · HBAN -2.73%
 
-## 🟢 Insider Buys (1 new, 27 filings checked)
+## 🟢 Insider Buys (1 new, 31 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [SF](https://www.sec.gov/Archives/edgar/data/1203674/000119312526494199/0001193125-26-494199-index.htm) | Kruszewski Ronald J | Chief Executive Officer, Director | $1.00M | 5.8 | +0.8% | 2026-12-11 |
@@ -63,6 +64,7 @@ BTC traded at $46,761.00, down 1.91 % 24 h, while ETH was $1,439.59, down 2.
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
+- [Serve Robotics and T-Mobile enter a physical AI partnership](https://seekingalpha.com/news/4681593-serve-robotics-and-t-mobile-enter-a-physical-ai-partnership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SA Asks: Is now a good time to buy McDonald's stock?](https://seekingalpha.com/news/4681355-sa-asks-is-now-a-good-time-to-buy-mcdonalds-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Affirm Holdings climbs 8% following RBC upgrade to Outperform](https://seekingalpha.com/news/4681792-affirm-holdings-climbs-8-following-rbc-upgrade-to-outperform?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
