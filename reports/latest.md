@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:16 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:18 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,38 +24,38 @@ BTC traded at $46,521.00, down 2.06% 24h, while ETH was $1,436.30, down 1.76% 24
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,091.16 | +0.63% | -2.82% | -6.93% |
-| Nasdaq | 23,568.06 | +1.00% | -2.56% | -7.45% |
-| Dow | 49,334.51 | +0.38% | -2.81% | -6.01% |
-| Russell 2000 | 2,663.24 | +0.38% | -3.96% | -6.43% |
-| VIX | 23.85 | -9.07% | +10.06% | +36.36% |
+| S&P 500 | 7,098.47 | +0.74% | -2.72% | -6.84% |
+| Nasdaq | 23,594.35 | +1.11% | -2.45% | -7.35% |
+| Dow | 49,386.16 | +0.48% | -2.71% | -5.91% |
+| Russell 2000 | 2,662.94 | +0.37% | -3.97% | -6.44% |
+| VIX | 23.88 | -8.96% | +10.20% | +36.54% |
 | 10Y Yield | 4.87 | -1.18% | -3.01% | -2.54% |
 | Dollar Index | 105.45 | -0.21% | +0.52% | +2.47% |
-| Gold | 3,714.80 | -0.83% | -1.81% | -7.14% |
+| Gold | 3,719.20 | -0.71% | -1.69% | -7.03% |
 | Oil (WTI) | 76.84 | -6.19% | -7.59% | -11.20% |
-| Bitcoin | 46,577.00 | -1.80% | +0.63% | -36.86% |
+| Bitcoin | 46,684.00 | -1.72% | +0.77% | -36.77% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 344.17 | +6.67% | +8.51% | -0.30% |
-| XOM | 152.62 | -5.21% | -5.96% | -8.45% |
-| META | 679.26 | +4.61% | +8.56% | +8.03% |
-| GOOGL | 266.49 | -2.02% | -6.62% | -9.19% |
-| AMZN | 254.40 | +1.80% | -0.05% | -4.42% |
-| PLTR | 178.56 | -1.28% | +0.36% | +3.57% |
-| JPM | 306.39 | +1.06% | -3.60% | -10.77% |
-| TSLA | 344.79 | -0.89% | -16.04% | -11.78% |
-| NVDA | 126.06 | +0.39% | -9.18% | -27.44% |
-| AAPL | 340.12 | -0.38% | -1.66% | -4.36% |
-| BRK-B | 563.80 | +0.04% | -3.12% | -4.15% |
-| MSFT | 441.41 | -0.04% | -1.91% | -15.30% |
+| AVGO | 344.36 | +6.73% | +8.57% | -0.25% |
+| XOM | 152.38 | -5.36% | -6.11% | -8.60% |
+| META | 680.59 | +4.81% | +8.77% | +8.24% |
+| AMZN | 254.80 | +1.96% | +0.11% | -4.27% |
+| GOOGL | 267.14 | -1.78% | -6.40% | -8.97% |
+| JPM | 306.52 | +1.10% | -3.56% | -10.74% |
+| PLTR | 179.08 | -0.99% | +0.65% | +3.87% |
+| TSLA | 345.02 | -0.82% | -15.98% | -11.72% |
+| NVDA | 126.32 | +0.60% | -9.00% | -27.29% |
+| AAPL | 340.48 | -0.28% | -1.56% | -4.26% |
+| MSFT | 441.98 | +0.09% | -1.78% | -15.19% |
+| BRK-B | 563.85 | +0.05% | -3.11% | -4.15% |
 
-**Top gainers:** ULCC +16.09% · ALK +12.86% · ALGT +11.38% · CORT +10.77% · UAL +9.89% · VSEC +9.56% · LTM +9.75% · AAL +9.22%
-**Top losers:** PL -10.56% · GME -9.59% · IREN -8.41% · SSL -8.48% · DELL -7.49% · FIZZ -7.62% · CRGY -7.70% · TALO -7.98%
-**Most active:** NVDA +0.39% · AES +0.00% · SNDK +0.68% · IREN -8.41% · SPCX +1.46% · NIO +5.24% · ANT +2.31% · AAL +9.22%
+**Top gainers:** ULCC +16.36% · ALK +12.71% · ALGT +11.64% · CORT +10.45% · UAL +10.18% · LTM +9.57% · VSEC +9.51% · AAL +9.43%
+**Top losers:** PL -10.44% · GME -9.12% · SSL -8.66% · IREN -8.16% · TALO -8.18% · CRGY -7.70% · FIZZ -7.65% · DELL -7.12%
+**Most active:** NVDA +0.59% · AES +0.00% · SNDK +0.90% · IREN -8.15% · SPCX +1.49% · NIO +5.25% · ANT +2.36% · AAL +9.43%
 
-## 🟢 Insider Buys (1 new, 20 filings checked)
+## 🟢 Insider Buys (1 new, 23 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [USCB](https://www.sec.gov/Archives/edgar/data/1901637/000143774926039448/0001437749-26-039448-index.htm) | Rodriguez Ramon A | Director | $54.57K | 4.5 | +25.0% | 2026-12-09 |
@@ -63,13 +63,13 @@ BTC traded at $46,521.00, down 2.06% 24h, while ETH was $1,436.30, down 1.76% 24
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [Oil tumbles to a four-month low on Iran de-escalation hopes](https://seekingalpha.com/news/4681727-oil-tumbles-to-a-four-month-low-on-iran-de-escalation-hopes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Frontier Group Holdings gains 16% to a new 52-week high](https://seekingalpha.com/news/4681703-frontier-group-holdings-gains-16-percent-to-a-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dell retreats 7% as it rebounds from Thursday](https://seekingalpha.com/news/4681689-dell-retreats-7-as-it-rebounds-from-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Johnson Outdoors plunges 24% following Q4 earnings and revenue miss](https://seekingalpha.com/news/4681702-johnson-outdoors-plunges-24-following-q4-earnings-and-revenue-miss?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProFrac Holding sinks 11% amid energy-sector weakness](https://seekingalpha.com/news/4681719-profrac-holding-sinks-11-percent-amid-energy-sector-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Li Auto climbs nearly 8% alongside gains in Chinese EV peers](https://seekingalpha.com/news/4681716-li-auto-climbs-nearly-8-alongside-gains-in-chinese-ev-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust NIFTY 50 Equal Weight ETF declares $1.5054 dividend](https://seekingalpha.com/news/4681732-first-trust-nifty-50-equal-weight-etf-declares-1_5054-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Qfin Holdings gains 12% as fintech peers trade higher](https://seekingalpha.com/news/4681718-qfin-holdings-gains-12-percent-as-fintech-peers-trade-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chaince Digital Holdings gains 10% as shares rebound from recent losses](https://seekingalpha.com/news/4681704-chaince-digital-holdings-gains-10-percent-as-shares-rebound-from-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Indxx Innovative Transaction & Process ETF declares $0.2576 dividend](https://seekingalpha.com/news/4681735-first-trust-indxx-innovative-transaction-and-process-etf-declares-0_2576-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Coinbase reports delays on some wire transfer, direct deposit transactions](https://seekingalpha.com/news/4681730-coinbase-reports-delays-on-some-wire-transfer-direct-deposit-transactions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [LATAM Airlines Group picks up 9% as airline peers gain](https://seekingalpha.com/news/4681708-latam-airlines-group-picks-up-9-percent-as-airline-peers-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Indxx Global Natural Resources Income ETF declares $0.1321 dividend](https://seekingalpha.com/news/4681734-first-trust-indxx-global-natural-resources-income-etf-declares-0_1321-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MediaAlpha drops 13%, continuing to reverse recent gains](https://seekingalpha.com/news/4681706-mediaalpha-drops-13-continuing-to-reverse-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.](https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories)
 - [U.S. hemp THC restrictions take effect after shoppers rush to stock up](https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html)
 - [Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts](https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html)
