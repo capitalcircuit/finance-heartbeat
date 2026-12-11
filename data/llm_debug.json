@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-10T19:57:50.776823-05:00",
+ "time_et": "2026-12-10T20:34:45.179795-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,28 +8,26 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 390,
-   "prompt_tokens": 3711,
-   "out_tokens": 670,
+   "secs": 369,
+   "prompt_tokens": 3881,
+   "out_tokens": 558,
    "done_reason": "stop",
-   "content_chars": 1979,
-   "thinking_chars": 221
+   "content_chars": 1663,
+   "thinking_chars": 245
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 433,
-   "prompt_tokens": 3795,
-   "out_tokens": 916,
+   "secs": 379,
+   "prompt_tokens": 3849,
+   "out_tokens": 684,
    "done_reason": "stop",
-   "content_chars": 1827,
-   "thinking_chars": 926
+   "content_chars": 1652,
+   "thinking_chars": 513
   },
   {
-   "fact_check_dropped": [
-    "Insider buying added a $582.22\u202fK stake in BKV Corp at $11.64 on 2026\u201112\u201109, scoring 6.8/12, and a $70.60\u202fK stake in MOBI at $17.65 on 2026\u201112\u201109, also scoring 6.8/12."
-   ]
+   "fact_check_dropped": []
   }
  ]
 }
