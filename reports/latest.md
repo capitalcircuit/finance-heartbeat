@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:58 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,45 +24,46 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,090.08 | +0.62% | -2.84% | -6.95% |
-| Nasdaq | 23,562.91 | +0.98% | -2.58% | -7.47% |
-| Dow | 49,374.26 | +0.46% | -2.73% | -5.93% |
-| Russell 2000 | 2,662.21 | +0.35% | -3.99% | -6.47% |
-| VIX | 24.32 | -7.28% | +12.23% | +39.05% |
-| 10Y Yield | 4.86 | -1.34% | -3.17% | -2.70% |
-| Dollar Index | 105.44 | -0.22% | +0.51% | +2.45% |
-| Gold | 3,716.50 | -0.78% | -1.77% | -7.10% |
-| Oil (WTI) | 76.68 | -6.39% | -7.78% | -11.38% |
-| Bitcoin | 46,791.00 | -0.96% | +0.62% | -36.87% |
+| S&P 500 | 7,084.81 | +0.54% | -2.91% | -7.02% |
+| Nasdaq | 23,544.77 | +0.90% | -2.65% | -7.54% |
+| Dow | 49,311.68 | +0.33% | -2.85% | -6.05% |
+| Russell 2000 | 2,665.14 | +0.46% | -3.89% | -6.36% |
+| VIX | 24.04 | -8.35% | +10.94% | +37.45% |
+| 10Y Yield | 4.87 | -1.14% | -2.97% | -2.50% |
+| Dollar Index | 105.44 | -0.21% | +0.52% | +2.46% |
+| Gold | 3,720.30 | -0.68% | -1.67% | -7.00% |
+| Oil (WTI) | 76.89 | -6.13% | -7.53% | -11.14% |
+| Bitcoin | 46,646.00 | -1.40% | +0.44% | -36.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 344.24 | +6.69% | +8.53% | -0.28% |
-| XOM | 152.52 | -5.27% | -6.03% | -8.51% |
-| META | 679.38 | +4.63% | +8.58% | +8.05% |
-| AMZN | 255.53 | +2.26% | +0.40% | -4.00% |
-| GOOGL | 267.04 | -1.82% | -6.43% | -9.00% |
-| JPM | 306.74 | +1.17% | -3.50% | -10.67% |
-| PLTR | 178.91 | -1.08% | +0.56% | +3.78% |
-| TSLA | 345.74 | -0.61% | -15.81% | -11.54% |
-| AAPL | 339.64 | -0.52% | -1.80% | -4.50% |
-| MSFT | 442.04 | +0.10% | -1.77% | -15.18% |
-| NVDA | 125.69 | +0.10% | -9.45% | -27.65% |
-| BRK-B | 564.04 | +0.09% | -3.08% | -4.11% |
+| AVGO | 343.79 | +6.55% | +8.39% | -0.41% |
+| XOM | 152.80 | -5.10% | -5.85% | -8.34% |
+| META | 681.28 | +4.92% | +8.88% | +8.35% |
+| AMZN | 254.99 | +2.04% | +0.18% | -4.20% |
+| GOOGL | 266.90 | -1.87% | -6.48% | -9.05% |
+| PLTR | 178.56 | -1.28% | +0.36% | +3.57% |
+| JPM | 306.40 | +1.06% | -3.60% | -10.77% |
+| TSLA | 345.05 | -0.81% | -15.97% | -11.72% |
+| AAPL | 339.71 | -0.50% | -1.78% | -4.48% |
+| NVDA | 125.22 | -0.27% | -9.79% | -27.92% |
+| MSFT | 441.07 | -0.12% | -1.98% | -15.36% |
+| BRK-B | 563.67 | +0.02% | -3.14% | -4.18% |
 
-**Top gainers:** ULCC +16.02% · ALK +13.41% · ALGT +12.64% · VSEC +10.83% · UAL +10.52% · CORT +9.68% · AAL +9.99% · LTM +9.12%
-**Top losers:** PL -9.83% · GME -9.34% · SSL -8.75% · FIZZ -8.08% · IREN -7.71% · CRGY -7.57% · PTEN -7.51% · MTDR -7.28%
-**Most active:** NVDA +0.10% · AES +0.00% · SNDK -0.36% · IREN -7.71% · SPCX +2.06% · ANT +3.26% · NIO +4.72% · AAL +10.03%
+**Top gainers:** ULCC +15.70% · ALK +12.61% · ALGT +11.99% · VSEC +10.00% · UAL +10.04% · CORT +9.77% · AAL +9.52% · LTM +9.24%
+**Top losers:** PL -10.72% · GME -9.43% · IREN -8.54% · SSL -8.40% · FIZZ -7.81% · CRGY -7.22% · PTEN -7.17% · TALO -7.40%
+**Most active:** NVDA -0.27% · AES +0.00% · SNDK -0.25% · IREN -8.54% · SPCX +1.47% · ANT +2.93% · NIO +4.85% · AAL +9.52%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 12 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Ace Green Holdings tumbles 30%, extending from recent declines](https://seekingalpha.com/news/4681699-ace-green-holdings-tumbles-30-extending-from-recent-declines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Elroy Air advances 14% as shares rebound from a monthly slump](https://seekingalpha.com/news/4681700-elroy-air-advances-14-percent-as-shares-rebound-from-a-monthly-slump?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tripadvisor climbs 8%, rebounding after a three-day decline](https://seekingalpha.com/news/4681696-tripadvisor-climbs-8-rebounding-after-a-three-day-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lennox declares $1.36 dividend](https://seekingalpha.com/news/4681698-lennox-declares-1_36-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Southwest Airlines adds 9% as shares rebound from recent weakness](https://seekingalpha.com/news/4681685-southwest-airlines-adds-9-percent-as-shares-rebound-from-recent-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BioAge Labs climbs 14%, extending three-day gains](https://seekingalpha.com/news/4681720-bioage-labs-climbs-14-extending-three-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Horizon Quantum gains 14%, rebounding after a stretch of declines](https://seekingalpha.com/news/4681717-horizon-quantum-gains-14-percent-rebounding-after-a-stretch-of-declines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Quantum Space advances 11%, extending Thursday's gains](https://seekingalpha.com/news/4681715-quantum-space-advances-11-extending-thursdays-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [United Airlines Holdings advances 11% amid easing oil prices and market stabilization](https://seekingalpha.com/news/4681684-united-airlines-holdings-advances-11-percent-amid-easing-oil-prices-and-market-stabilization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
