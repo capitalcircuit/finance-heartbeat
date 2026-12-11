@@ -311,3 +311,8 @@ claude                            # then say: "continue from CLAUDE.md"
   (they're not in the evidence, so they always failed); (4) the page shows the brief's age and a note when it's > 150 min old.
   The real fix for quality is a stronger model (see Next steps 3); the checker also still misses some errors (e.g. SKYD as
   "defensive", insider "3.56x volume").
+- 2026-12-11: **Institution pages have a P&L chart** (owner: "show a graph of fund profits and losses like a stock would").
+  `instChart()` values the top 60 13F positions (by value; shares as reported) with /api/chart history and plots $ P&L
+  with a hover crosshair, vs the same money in the S&P 500 (^GSPC). Ranges: 1D (5-min, from previous close), 5D, 1M,
+  "Since <quarter end>" (default; starts at the 13F valuation date), 6M, 1Y. Each view fetches up to 61 price histories,
+  8 at a time (edge-cached). Broad index managers are only partly covered (BlackRock top 60 = 55% of value); the note says so.

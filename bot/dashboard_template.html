@@ -317,6 +317,14 @@
   .brief-card{padding:22px 24px}
   .kicker-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .kicker{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .ic-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:2px 0 10px}
+  .ic-head .big{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums} .ic-head .vs{font-size:13px;color:var(--muted)}
+  .ic-box{position:relative;user-select:none} .ic-box svg{display:block;overflow:visible}
+  .ic-box text{fill:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+  .ic-tip{position:absolute;top:6px;pointer-events:none;background:var(--panel2);border:1px solid var(--line2);border-radius:8px;padding:7px 10px;
+    font-size:12px;line-height:1.5;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:3}
+  .ic-tip b{font-variant-numeric:tabular-nums} .ic-key{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}
+  .ic-key i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
   .stale-note{margin:8px 0 4px;padding:7px 10px;border-left:3px solid var(--gold,#e7c36a);background:var(--panel2);font-size:12.5px;color:var(--muted)}
   .ai-tag{margin-left:auto;font-size:11px;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:2px 9px;cursor:help}
   .lede{font-size:19px;line-height:1.45;font-weight:600;color:var(--strong);letter-spacing:-.01em;margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
@@ -1757,6 +1765,7 @@ async function instShow(sl) {
   el.innerHTML = pageHead("Institution · Form 13F", d.name, `SEC filer: ${esc(d.sec_name)} · CIK ${d.cik} · quarter ended ${isoDay(d.period)}, filed ${isoDay(d.filed)}`, ["#inst", "All institutions"])
     + `<div class="card">${statRow([["Reported value", bigUsd(d.value)], ["Positions", d.count.toLocaleString("en-US")], ["Est. P&L today", '<span id="inst-pnl">–</span>'],
       ["New positions", d.prev_period ? d.new : "–"], ["Sold out", d.prev_period ? d.exits : "–"]])}<div class="sub" id="inst-pnl-n" style="margin-top:6px"></div></div>
+    <div class="card"><h2>Portfolio profit &amp; loss <span class="tag">reported positions at market prices · vs the same money in the S&amp;P 500</span></h2><div id="inst-chart"></div></div>
     <div class="card"><h2>Top holdings today <span class="tag">size = position value · color = today's move · live</span></h2><div id="inst-heat"></div></div>
     <div class="card"><div class="seg" id="inst-tabs"><button class="on" data-k="h">Holdings</button><button data-k="buys">Recent purchases</button><button data-k="sells">Recent sales</button></div>
       <div class="scroll" style="max-height:70vh"><table id="inst-table"></table></div>
@@ -1783,8 +1792,93 @@ async function instShow(sl) {
       d.prev_period ? "No changes." : "Only one filing so far, so there's nothing to compare yet.");
   };
   $("inst-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("inst-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); tab(b.dataset.k); });
-  tab("h"); draw();
+  tab("h"); draw(); instChart(d, $("inst-chart"));
   LQ.sub("inst", heatItems.map(x => x.t).slice(0, 120), draw);
+}
+
+// ---------- institution P&L chart: the 13F positions (shares held as reported) valued over time, like a stock chart ----------
+const IC_MAX = 60;  // price histories fetched per view: the biggest positions (edge-cached, so repeat views are instant)
+let icRange = "Q", icTok = 0;
+async function instChart(d, box) {
+  if (!box) return;
+  const qd = new Date(d.period + "T12:00:00Z"), qLab = `Since ${qd.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" })}`;
+  const R = { "1D": ["1d", "5m"], "5D": ["5d", "30m"], "1M": ["3mo", "1d", 31], Q: ["1y", "1d", 0, qLab], "6M": ["1y", "1d", 183], "1Y": ["2y", "1d", 366] };
+  if (!R[icRange]) icRange = "Q";
+  const [r, iv, span] = R[icRange], intra = iv.endsWith("m"), tok = ++icTok;
+  box.innerHTML = `<div class="tabs" id="ic-r">${Object.entries(R).map(([k, x]) => `<button data-k="${k}" class="${k === icRange ? "on" : ""}">${x[3] || k}</button>`).join("")}</div>
+    <div class="ic-head" id="ic-head"><span class="sub">Loading prices for the top holdings…</span></div><div class="ic-box" id="ic-box"><div class="skel" style="height:300px"></div></div>
+    <div class="ic-key" id="ic-key"></div><div class="note" id="ic-note"></div>`;
+  box.querySelectorAll("#ic-r button").forEach(b => b.onclick = () => { icRange = b.dataset.k; instChart(d, box); });
+  const pos = d.h.filter(h => h.t && h.sh > 0).sort((a, b) => b.v - a.v).slice(0, IC_MAX);
+  const syms = [...pos.map(h => h.t), "^GSPC"], got = new Array(syms.length).fill(null);
+  let next = 0;  // fetch 8 at a time
+  await Promise.all(Array.from({ length: 8 }, async () => { while (next < syms.length) { const i = next++;
+    try { got[i] = await getChart(syms[i], r, false, iv); } catch (e) {} } }));
+  if (tok !== icTok || !box.isConnected) return;
+  const spx = got.pop(), ok = pos.map((h, i) => [h, got[i]]).filter(([, c]) => c && c.c && c.c.length);
+  if (!ok.length) { $("ic-box").innerHTML = `<div class="empty">Price history isn't available right now.</div>`; $("ic-head").innerHTML = ""; return; }
+  // time grid: the S&P 500's bars (regular hours), else the biggest holding's
+  const key = t => intra ? Math.round(t / 60) : new Date(t * 1000).toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const grid = (spx && spx.t.length > 1 ? spx : ok[0][1]).t;
+  let cut = 0;
+  if (span) { const c0 = grid[grid.length - 1] - span * 86400; while (cut < grid.length - 2 && grid[cut] < c0) cut++; }
+  else if (icRange === "Q") { while (cut < grid.length - 2 && key(grid[cut]) < d.period) cut++; }  // start at the quarter-end close (the 13F's valuation date)
+  const T = grid.slice(cut);
+  if (T.length < 2) { $("ic-box").innerHTML = `<div class="empty">Not enough price history for this range yet.</div>`; return; }
+  const fill = c => { const m = new Map(); c.t.forEach((t, i) => m.set(key(t), c.c[i])); let last = c.c[0];
+    // carry the last price forward; before a stock's first bar use its first price
+    const pre = grid.slice(0, cut + 1).map(t => m.get(key(t))).filter(v => v != null); if (pre.length) last = pre[pre.length - 1];
+    return T.map(t => { const v = m.get(key(t)); if (v != null) last = v; return last; }); };
+  const series = ok.map(([h, c]) => ({ h, px: fill(c), base: icRange === "1D" && c.meta?.prevClose ? c.meta.prevClose : null }));
+  const V = T.map((_, i) => series.reduce((a, x) => a + x.h.sh * x.px[i], 0));
+  const V0 = icRange === "1D" ? series.reduce((a, x) => a + x.h.sh * (x.base ?? x.px[0]), 0) : V[0];
+  const P = V.map(v => v - V0);
+  const sp = spx && spx.t.length > 1 ? fill(spx) : null, s0 = sp && (icRange === "1D" && spx.meta?.prevClose ? spx.meta.prevClose : sp[0]);
+  const B = sp ? sp.map(v => V0 * (v / s0 - 1)) : null;
+  const cov = ok.reduce((a, [h]) => a + h.v, 0) / d.value * 100, pN = P[P.length - 1], rN = pN / V0 * 100;
+  const sign = v => (v >= 0 ? "+" : "−"), up = pN >= 0;
+  $("ic-head").innerHTML = `<span class="big ${up ? "up" : "down"}">${sign(pN)}${bigUsd(Math.abs(pN))}</span><span class="${up ? "up" : "down"}" style="font-weight:600">${sgn(rN)}</span>
+    <span class="sub">${icRange === "1D" ? "today" : icRange === "Q" ? "since " + qLab.slice(6) : "over " + icRange}</span>
+    ${B ? `<span class="vs">S&amp;P 500, same money: <b class="${B[B.length - 1] >= 0 ? "up" : "down"}">${sign(B[B.length - 1])}${bigUsd(Math.abs(B[B.length - 1]))}</b> · ${pN >= B[B.length - 1] ? "ahead by" : "behind by"} ${bigUsd(Math.abs(pN - B[B.length - 1]))}</span>` : ""}`;
+  $("ic-key").innerHTML = `<span><i style="background:${up ? "var(--up)" : "var(--down)"}"></i>This portfolio</span>${B ? `<span><i style="background:#f5b942"></i>Same money in the S&amp;P 500</span>` : ""}`;
+  $("ic-note").innerHTML = `Top ${ok.length} positions by value (${cov.toFixed(0)}% of the reported ${bigUsd(d.value)}), with share counts held as reported for the quarter ended ${isoDay(d.period)}.
+    ${!intra && key(T[0]) < d.period ? "Before that date the line shows how those positions would have done, not the fund's actual history. " : ""}It's an estimate: 13F shows only long U.S. stock and ETF positions, and the fund may have traded since.`;
+  const tf = t => intra ? (icRange === "1D" ? new Date(t * 1000).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" })
+      : new Date(t * 1000).toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }))
+    : new Date(t * 1000).toLocaleDateString("en-US", { month: "short", day: "numeric", ...(icRange === "1Y" ? { year: "2-digit" } : {}), timeZone: "America/New_York" });
+  const el = $("ic-box");
+  const draw = () => {
+    const W = Math.max(300, el.clientWidth || 700), H = 300, PR = 74, PT = 10, PB = 24, w = W - PR, h = H - PT - PB, N = T.length;
+    const all = [...P, ...(B || []), 0], lo0 = Math.min(...all), hi0 = Math.max(...all), pad = (hi0 - lo0 || Math.abs(V0) * .01 || 1) * .08;
+    const lo = lo0 - pad, hi = hi0 + pad, X = i => i / (N - 1) * w, Y = v => PT + (hi - v) / (hi - lo) * h;
+    const path = a => a.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join("");
+    const col = up ? "var(--up)" : "var(--down)", z = Y(0).toFixed(1);
+    const step = (() => { const raw = (hi - lo) / Math.max(3, Math.round(h / 55)), m = 10 ** Math.floor(Math.log10(raw)); return [1, 2, 2.5, 5, 10].map(k => k * m).find(k => k >= raw); })();
+    let yt = ""; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step)
+      yt += `<line x1="0" x2="${w}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" stroke="var(--line)" stroke-width="1"/><text x="${w + 8}" y="${(Y(v) + 4).toFixed(1)}">${Math.abs(v) < step / 2 ? "$0" : sign(v) + bigUsd(Math.abs(v))}</text>`;
+    let xt = ""; const nx = Math.max(2, Math.min(6, Math.floor(w / 120)));
+    for (let k = 0; k < nx; k++) { const i = Math.round(k / (nx - 1) * (N - 1)); xt += `<text x="${X(i).toFixed(1)}" y="${H - 6}" text-anchor="${k === 0 ? "start" : k === nx - 1 ? "end" : "middle"}">${tf(T[i])}</text>`; }
+    el.innerHTML = `<svg width="${W}" height="${H}" role="img" aria-label="${esc(d.name)} portfolio profit and loss">
+      <defs><clipPath id="ic-ca"><rect x="0" y="0" width="${w}" height="${z}"/></clipPath><clipPath id="ic-cb"><rect x="0" y="${z}" width="${w}" height="${H}"/></clipPath></defs>
+      ${yt}<line x1="0" x2="${w}" y1="${z}" y2="${z}" stroke="var(--muted)" stroke-dasharray="3 4" stroke-width="1"/>
+      <path d="${path(P)}L${X(N - 1).toFixed(1)},${z}L0,${z}Z" fill="var(--up)" opacity=".16" clip-path="url(#ic-ca)"/>
+      <path d="${path(P)}L${X(N - 1).toFixed(1)},${z}L0,${z}Z" fill="var(--down)" opacity=".16" clip-path="url(#ic-cb)"/>
+      ${B ? `<path d="${path(B)}" fill="none" stroke="#f5b942" stroke-width="1.5" opacity=".9"/>` : ""}
+      <path d="${path(P)}" fill="none" stroke="${col}" stroke-width="2"/>${xt}
+      <g id="ic-x" visibility="hidden"><line id="ic-xl" y1="${PT}" y2="${PT + h}" stroke="var(--muted)" stroke-width="1"/><circle id="ic-xd" r="4" fill="${col}" stroke="var(--panel)" stroke-width="2"/></g>
+      <rect id="ic-hit" x="0" y="0" width="${w}" height="${H - PB}" fill="transparent"/></svg><div class="ic-tip" id="ic-tip" hidden></div>`;
+    const hit = $("ic-hit"), tip = $("ic-tip"), g = $("ic-x");
+    const move = ev => { const bx = hit.getBoundingClientRect(), i = Math.max(0, Math.min(N - 1, Math.round((ev.clientX - bx.left) / bx.width * (N - 1)))), x = X(i);
+      g.setAttribute("visibility", "visible"); $("ic-xl").setAttribute("x1", x); $("ic-xl").setAttribute("x2", x); $("ic-xd").setAttribute("cx", x); $("ic-xd").setAttribute("cy", Y(P[i]));
+      tip.hidden = false;
+      tip.innerHTML = `<div class="sub">${tf(T[i])}${intra ? "" : ", " + new Date(T[i] * 1000).getFullYear()}</div><div>Portfolio: <b class="${P[i] >= 0 ? "up" : "down"}">${sign(P[i])}${bigUsd(Math.abs(P[i]))} (${sgn(P[i] / V0 * 100)})</b></div>
+        ${B ? `<div>S&amp;P 500: <b class="${B[i] >= 0 ? "up" : "down"}">${sign(B[i])}${bigUsd(Math.abs(B[i]))}</b></div>` : ""}<div class="sub">Value ${bigUsd(V[i])}</div>`;
+      tip.style.left = Math.min(Math.max(0, x + 12), W - tip.offsetWidth - 4) + "px"; };
+    hit.addEventListener("pointermove", move); hit.addEventListener("pointerdown", move);
+    hit.addEventListener("pointerleave", () => { g.setAttribute("visibility", "hidden"); tip.hidden = true; });
+  };
+  draw();
+  if (typeof ResizeObserver === "function") { let lw = el.clientWidth; new ResizeObserver(() => { if (el.isConnected && el.clientWidth !== lw) { lw = el.clientWidth; draw(); } }).observe(el); }
 }
 async function instList(el) {
   document.title = "Institutional investors (13F) · Capital Circuit";
