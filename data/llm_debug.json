@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T12:00:53.206297-05:00",
+ "time_et": "2026-12-11T12:18:52.183925-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,32 +8,28 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 398,
-   "prompt_tokens": 4004,
-   "out_tokens": 666,
+   "secs": 250,
+   "prompt_tokens": 4039,
+   "out_tokens": 806,
    "done_reason": "stop",
-   "content_chars": 1679,
-   "thinking_chars": 311
+   "content_chars": 1674,
+   "thinking_chars": 918
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 429,
-   "prompt_tokens": 4067,
-   "out_tokens": 863,
+   "secs": 260,
+   "prompt_tokens": 4058,
+   "out_tokens": 1090,
    "done_reason": "stop",
-   "content_chars": 1505,
-   "thinking_chars": 881
+   "content_chars": 1956,
+   "thinking_chars": 1344
   },
   {
    "fact_check_dropped": [
-    "S&P\u202f500 closed at 7,103.25, up 0.80\u202f% from yesterday, while the 10\u2011year yield slipped to 4.88\u202f% and VIX settled at 23.53, creating a risk\u2011on backdrop that favored Consumer Discretionary (+2.36\u202f%) and Energy (\u20113.51\u202f%).",
-    "Monitor the 10\u2011year yield at 4.88\u202f% for a potential rebound.  "
+    "Broadcom (AVGO) added 7.14\u202f% to the tech mix, while Dell (DELL) fell 6.76\u202f% and Principal Financial (PFG) slid 6.30\u202f%."
    ]
-  },
-  {
-   "bottom_line": "from facts"
   }
  ]
 }
