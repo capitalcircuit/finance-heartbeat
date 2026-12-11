@@ -133,6 +133,10 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-11: 📁 Portfolio tab (`#portfolio`): simulated portfolios like Yahoo's, NO accounts: saved in the visitor's browser
+  (localStorage "cc-portfolios-v1"), with Export/Import JSON to back up or move devices. Buy/sell trades (any symbol; price
+  auto-fills live, or the close on a past date), average-cost basis, realized gains, live prices every 60 s, allocation bar,
+  and a performance chart vs the same cash flows into the S&P 500. Syncing across devices would need accounts (not built).
 - 2026-12-11: Stock pages show 📰 news, 💵 dividends (yield, rate, ex-date, pay date, next ex-date estimated from past spacing
   and labeled so, frequency, payout, 5y avg, history), 📅 earnings (next date, confirmed/estimated, EPS + revenue estimates, last 4
   quarters beat/miss), 🎯 valuation & analysts, 🏢 about. Source: `functions/api/info.js` (Yahoo quoteSummary via a cookie+crumb

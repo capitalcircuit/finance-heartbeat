@@ -90,6 +90,12 @@
   .big2{font-size:24px;font-weight:700;letter-spacing:-.01em} .note{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.4}
   .soon{color:var(--gold);font-weight:600} .mini{width:100%;font-size:12.5px;margin-top:10px;border-collapse:collapse}
   .mini td{padding:4px 0;border-bottom:1px solid var(--line)} .mini td.r{text-align:right}
+  .pf-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .pf-bar select,.pf-form select{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px;font-size:14px}
+  .pf-btn{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px}
+  .pf-btn:hover{border-color:var(--accent)} .pf-btn.danger:hover{border-color:var(--down);color:var(--down)}
+  .pf-alloc{display:flex;height:12px;border-radius:999px;overflow:hidden;margin-top:12px;background:var(--line)}
+  .pf-alloc div{height:100%} .pf-x{background:none;border:0;color:var(--muted);cursor:pointer;font-size:15px} .pf-x:hover{color:var(--down)}
   .fresh{margin-left:auto;background:var(--up-bg);color:var(--up);border:1px solid var(--up);border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer}
   .nav{flex-wrap:wrap}
   .sofi-top{display:flex;gap:18px;flex-wrap:wrap;align-items:stretch} .sofi-top>div{flex:1 1 420px}
@@ -175,7 +181,7 @@
   </header>
 
   <div class="tape" id="tape"></div>
-  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="index">📊 Index Funds</button><button data-v="markets">🌐 Markets</button><button data-v="sofi">🏦 SoFi</button></div>
+  <div class="nav"><button data-v="stocks" class="on">📈 Stocks</button><button data-v="crypto">₿ Crypto</button><button data-v="funds">💼 Funds</button><button data-v="index">📊 Index Funds</button><button data-v="portfolio">📁 Portfolio</button><button data-v="markets">🌐 Markets</button><button data-v="sofi">🏦 SoFi</button></div>
 
 <section class="view on" id="view-stocks">
   <div class="strip" id="strip"></div>
@@ -317,6 +323,39 @@
       <li><b>Yield</b> is trailing income from dividends or interest, as a % of price.</li>
       <li>Past performance does not predict future returns. Not financial advice.</li></ul></div>
   </div>
+</section>
+
+<section class="view" id="view-portfolio">
+  <div class="card" style="margin-bottom:16px">
+    <div class="pf-bar">
+      <h2 style="margin:0">📁 Simulated Portfolio</h2>
+      <select id="pf-sel" aria-label="Choose portfolio"></select>
+      <button class="pf-btn" id="pf-new">＋ New</button><button class="pf-btn" id="pf-ren">Rename</button>
+      <button class="pf-btn" id="pf-exp">⬇ Export</button><label class="pf-btn">⬆ Import<input type="file" id="pf-imp" accept="application/json" hidden></label>
+      <button class="pf-btn danger" id="pf-del">Delete</button>
+    </div>
+    <div class="sub" style="margin-top:6px">Practice with pretend money. Saved only in this browser on this device: use Export to back it up or move it. Prices update every minute.</div>
+  </div>
+  <div class="strip" id="pf-strip"></div>
+  <div class="grid g2" style="margin-bottom:16px">
+    <div class="card"><h2>➕ Add a trade</h2>
+      <div class="calc pf-form">
+        <label style="flex:1 1 150px">Symbol<input id="pf-sym" list="pf-syms" placeholder="AAPL, VOO, BTC-USD…" autocomplete="off" spellcheck="false"></label>
+        <label>Buy / Sell<select id="pf-side"><option value="buy">Buy</option><option value="sell">Sell</option></select></label>
+        <label>Shares<input id="pf-qty" type="number" min="0" step="any" value="10"></label>
+        <label>Price ($)<input id="pf-px" type="number" min="0" step="any" placeholder="live"></label>
+        <label>Date<input id="pf-date" type="date"></label>
+      </div>
+      <datalist id="pf-syms"></datalist>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><button class="sofi-cta" id="pf-add" style="border:0;cursor:pointer;padding:10px 18px">Add trade</button>
+        <span class="sub" id="pf-msg"></span></div>
+    </div>
+    <div class="card"><h2>📈 Performance <span class="tag" id="pf-perf-tag">vs the same money in the S&amp;P 500</span></h2><div id="pf-chart"><div class="empty">Add a trade to see your performance.</div></div></div>
+  </div>
+  <div class="card" style="margin-bottom:16px"><h2>📋 Holdings <span class="tag">click a symbol for its chart, news and dividends</span></h2>
+    <div class="scroll"><table id="pf-table"></table></div><div id="pf-alloc" class="pf-alloc"></div></div>
+  <div class="card"><h2>🧾 Trade history</h2><div class="scroll"><table id="pf-tx"></table></div>
+    <div class="note">Simulated trades only, no real money. Dividends, fees and taxes aren't included. Not financial advice.</div></div>
 </section>
 
 <section class="view" id="view-markets">
@@ -1052,6 +1091,158 @@ async function loadInfo(sym, isCoin, name) {
   if (!j.detailed) $("pg-val").insertAdjacentHTML("beforeend", `<div class="note">Some details are temporarily unavailable.</div>`);
 }
 
+// ---------- simulated portfolio (saved in this browser only) ----------
+const PF_KEY = "cc-portfolios-v1";
+const pfLoad = () => { try { const v = JSON.parse(localStorage.getItem(PF_KEY)); if (v && Array.isArray(v.list) && v.list.length) return v; } catch (e) {} return null; };
+let PF = pfLoad() || { v: 1, active: "p1", list: [{ id: "p1", name: "My Portfolio", tx: [] }] };
+const pfSave = () => { try { localStorage.setItem(PF_KEY, JSON.stringify(PF)); } catch (e) { $("pf-msg").textContent = "Couldn't save in this browser (private mode?). Use Export to keep it."; } };
+const pfCur = () => PF.list.find(p => p.id === PF.active) || PF.list[0];
+const pfId = () => Math.random().toString(36).slice(2, 9);
+const today = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+const QUOTES = {};  // sym -> {price, prev, name, t}
+async function pfQuote(s, fresh) {
+  if (!fresh && QUOTES[s] && Date.now() - QUOTES[s].t < 55e3) return QUOTES[s];
+  const d = await getChart(s, "1d", true), m = d.meta || {};
+  return QUOTES[s] = { price: m.price ?? d.c[d.c.length - 1], prev: m.prevClose, name: m.name, t: Date.now() };
+}
+function pfPositions(tx) {
+  const pos = {}; let realized = 0;
+  for (const t of [...tx].sort((a, b) => a.date.localeCompare(b.date) || a.n - b.n)) {
+    const p = pos[t.sym] ||= { sym: t.sym, qty: 0, cost: 0, realized: 0 };
+    if (t.side === "buy") { p.qty += t.qty; p.cost += t.qty * t.price; }
+    else { const avg = p.qty ? p.cost / p.qty : 0, q = Math.min(t.qty, p.qty); const g = q * (t.price - avg);
+      p.realized += g; realized += g; p.cost -= q * avg; p.qty -= q; if (p.qty < 1e-9) { p.qty = 0; p.cost = 0; } }
+  }
+  return { pos: Object.values(pos), realized };
+}
+const PAL = ["#60a5fa", "#22c55e", "#f5b942", "#a78bfa", "#f472b6", "#2dd4bf", "#fb923c", "#94a3b8", "#e879f9", "#4ade80"];
+async function pfRender(freshQuotes) {
+  const P = pfCur();
+  $("pf-sel").innerHTML = PF.list.map(p => `<option value="${p.id}"${p.id === P.id ? " selected" : ""}>${esc(p.name)}</option>`).join("");
+  const { pos, realized } = pfPositions(P.tx), open = pos.filter(p => p.qty > 0);
+  await Promise.all(open.map(p => pfQuote(p.sym, freshQuotes).catch(() => null)));
+  let value = 0, cost = 0, day = 0;
+  for (const p of open) { const q = QUOTES[p.sym]; p.price = q?.price; p.prev = q?.prev; p.name = q?.name;
+    p.value = p.price != null ? p.qty * p.price : null; p.avg = p.cost / p.qty;
+    p.gain = p.value != null ? p.value - p.cost : null; p.gainPct = p.gain != null && p.cost ? p.gain / p.cost * 100 : null;
+    p.dayChg = p.price != null && p.prev ? p.qty * (p.price - p.prev) : null; p.dayPct = p.prev ? (p.price / p.prev - 1) * 100 : null;
+    value += p.value || 0; cost += p.cost; day += p.dayChg || 0; }
+  open.forEach(p => p.weight = value ? (p.value || 0) / value * 100 : 0);
+  const sgn = v => (v >= 0 ? "+" : "−") + "$" + Math.abs(v).toLocaleString(undefined, { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+  const tile = (n, v, sub) => `<div class="tick"><div class="n">${n}</div><div class="v">${v}</div>${sub || ""}</div>`;
+  $("pf-strip").innerHTML = tile("Value", money(value)) + tile("Today", `<span class="${day >= 0 ? "up" : "down"}">${sgn(day)}</span>`, value - day ? pct(day / (value - day) * 100) : "")
+    + tile("Total gain", `<span class="${value - cost >= 0 ? "up" : "down"}">${sgn(value - cost)}</span>`, cost ? pct((value - cost) / cost * 100) : "")
+    + tile("Cost basis", money(cost)) + tile("Realized gains", `<span class="${realized >= 0 ? "up" : "down"}">${sgn(realized)}</span>`, `<span class="sub">from sales</span>`);
+  table($("pf-table"), [
+    {k: "sym", t: "Symbol", f: p => `${sym(p.sym)}<div class="nm" style="max-width:200px">${esc(p.name || "")}</div>`},
+    {k: "qty", t: "Shares", r: 1, f: p => (+p.qty.toFixed(6)).toLocaleString()},
+    {k: "avg", t: "Avg cost", r: 1, f: p => money(p.avg)},
+    {k: "price", t: "Price", r: 1, f: p => money(p.price)},
+    {k: "dayChg", t: "Today", r: 1, f: p => p.dayChg == null ? "–" : `<span class="${p.dayChg >= 0 ? "up" : "down"}">${sgn(p.dayChg)}</span> ${pct(p.dayPct)}`},
+    {k: "value", t: "Value", r: 1, f: p => money(p.value)},
+    {k: "gain", t: "Total gain", r: 1, f: p => p.gain == null ? "–" : `<span class="${p.gain >= 0 ? "up" : "down"}">${sgn(p.gain)}</span> ${pct(p.gainPct)}`},
+    {k: "weight", t: "Weight", r: 1, f: p => p.weight.toFixed(1) + "%"},
+  ], open.sort((a, b) => (b.value || 0) - (a.value || 0)), "No holdings yet. Add a trade above, for example 10 shares of VOO.");
+  $("pf-alloc").innerHTML = open.map((p, i) => `<div title="${esc(p.sym)} ${p.weight.toFixed(1)}%" style="width:${p.weight}%;background:${PAL[i % PAL.length]}"></div>`).join("");
+  $("pf-alloc").hidden = !open.length;
+  const txs = [...P.tx].sort((a, b) => b.date.localeCompare(a.date) || b.n - a.n);
+  $("pf-tx").innerHTML = txs.length ? "<thead><tr><th>Date</th><th>Trade</th><th class='r'>Shares</th><th class='r'>Price</th><th class='r'>Amount</th><th></th></tr></thead><tbody>" +
+    txs.map(t => `<tr><td>${esc(t.date)}</td><td><span class="pill ${t.side === "buy" ? "up" : "down"}">${t.side === "buy" ? "Buy" : "Sell"}</span> ${sym(t.sym)}</td>
+      <td class="r">${(+t.qty).toLocaleString()}</td><td class="r">${money(t.price)}</td><td class="r">${money(t.qty * t.price)}</td>
+      <td class="r"><button class="pf-x" data-id="${t.id}" title="Delete this trade">✕</button></td></tr>`).join("") + "</tbody>"
+    : `<tr><td class="empty">No trades yet.</td></tr>`;
+  $("pf-tx").querySelectorAll(".pf-x").forEach(b => b.onclick = () => { if (!confirm("Delete this trade?")) return;
+    P.tx = P.tx.filter(t => t.id !== b.dataset.id); pfSave(); pfRender(); });
+  pfChart(P);
+}
+async function pfChart(P) {
+  const box = $("pf-chart");
+  if (!P.tx.length) { box.innerHTML = `<div class="empty">Add a trade to see your performance.</div>`; return; }
+  const syms = [...new Set(P.tx.map(t => t.sym))], start = P.tx.map(t => t.date).sort()[0];
+  let H;
+  try { H = await Promise.all([...syms, "^GSPC"].map(s => getChart(s, "2y"))); } catch (e) { box.innerHTML = `<div class="empty">Chart unavailable right now.</div>`; return; }
+  if (pfCur() !== P) return;
+  const day = t => new Date(t * 1000).toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const series = H.map(h => { const m = new Map(); h.t.forEach((t, i) => m.set(day(t), h.c[i])); return m; });
+  const spx = series[series.length - 1], dates = [...spx.keys()].filter(d => d >= start);
+  if (dates.length < 2) { box.innerHTML = `<div class="empty">The chart starts after your first full trading day.</div>`; return; }
+  const last = series.map(() => null), qty = {}, txs = [...P.tx].sort((a, b) => a.date.localeCompare(b.date) || a.n - b.n);
+  let k = 0, spxUnits = 0, invested = 0; const V = [], S = [], I = [];
+  for (const d of dates) {
+    series.forEach((m, i) => { if (m.has(d)) last[i] = m.get(d); });
+    while (k < txs.length && txs[k].date <= d) {
+      const t = txs[k++], amt = t.qty * t.price, px = last[series.length - 1];
+      if (t.side === "buy") { qty[t.sym] = (qty[t.sym] || 0) + t.qty; invested += amt; if (px) spxUnits += amt / px; }
+      else { const q = Math.min(t.qty, qty[t.sym] || 0); qty[t.sym] = (qty[t.sym] || 0) - q; invested -= q * t.price; if (px) spxUnits = Math.max(0, spxUnits - q * t.price / px); }
+    }
+    let v = 0; syms.forEach((s, i) => { v += (qty[s] || 0) * (last[i] ?? 0); });
+    V.push(v); S.push(spxUnits * (last[series.length - 1] || 0)); I.push(invested);
+  }
+  const W = 640, Ht = 220, all = [...V, ...S, ...I].filter(x => x > 0), lo = Math.min(...all) * .97, hi = Math.max(...all) * 1.03;
+  const X = i => (i / (dates.length - 1) * W).toFixed(1), Y = v => (Ht - (v - lo) / ((hi - lo) || 1) * Ht).toFixed(1);
+  const line = (a, c, dash) => `<polyline fill="none" stroke="${c}" stroke-width="2" ${dash ? 'stroke-dasharray="4 4"' : ""} points="${a.map((v, i) => X(i) + "," + Y(v)).join(" ")}"/>`;
+  const vN = V[V.length - 1], sN = S[S.length - 1];
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${Ht}" width="100%" height="${Ht}" preserveAspectRatio="none" role="img" aria-label="Portfolio value over time">
+      ${line(I, "var(--muted)", 1)}${line(S, "#f5b942")}${line(V, vN >= sN ? "var(--up)" : "var(--accent)")}</svg>
+    <div class="sub" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:6px">
+      <span><b style="color:${vN >= sN ? "var(--up)" : "var(--accent)"}">━</b> Your portfolio ${money(vN, 0)}</span>
+      <span><b style="color:#f5b942">━</b> Same money in the S&amp;P 500 ${money(sN, 0)}</span>
+      <span><b>┅</b> Net money put in (buys minus sales) ${money(I[I.length - 1], 0)}</span></div>
+    <div class="note">${vN >= sN ? "You're ahead of" : "You're behind"} the S&amp;P 500 by ${money(Math.abs(vN - sN), 0)} since ${esc(start)}. Daily closes; today's live prices are in the table.</div>`;
+}
+$("pf-date").value = today(); $("pf-date").max = today();
+$("pf-sym").addEventListener("input", () => {
+  const q = $("pf-sym").value.trim();
+  $("pf-syms").innerHTML = q ? qLocal(q).map(r => `<option value="${esc(r.s.startsWith("c:") ? r.s.slice(2) + "-USD" : r.s)}">${esc(r.n)}</option>`).join("") : "";
+});
+$("pf-sym").addEventListener("change", async () => {
+  const s = $("pf-sym").value.trim().toUpperCase(); if (!s) return;
+  $("pf-sym").value = s; $("pf-msg").textContent = "Getting live price…";
+  try { const q = await pfQuote(s, true); $("pf-px").value = (+q.price).toFixed(q.price < 2 ? 4 : 2); $("pf-msg").textContent = `${q.name || s}: live price filled in.`; }
+  catch (e) { $("pf-msg").textContent = `Couldn't find "${s}". Check the ticker (crypto looks like BTC-USD).`; }
+});
+$("pf-date").addEventListener("change", async () => {  // past date: fill that day's closing price
+  const s = $("pf-sym").value.trim().toUpperCase(), d = $("pf-date").value; if (!s || !d || d >= today()) return;
+  try { const h = await getChart(s, "2y"); let px = null;
+    h.t.forEach((t, i) => { if (new Date(t * 1000).toLocaleDateString("en-CA", { timeZone: "America/New_York" }) <= d) px = h.c[i]; });
+    if (px != null) { $("pf-px").value = (+px).toFixed(px < 2 ? 4 : 2); $("pf-msg").textContent = `Closing price on ${d} filled in.`; } } catch (e) {}
+});
+$("pf-add").onclick = async () => {
+  const P = pfCur(), s = $("pf-sym").value.trim().toUpperCase(), side = $("pf-side").value, qty = parseFloat($("pf-qty").value), date = $("pf-date").value || today();
+  let price = parseFloat($("pf-px").value);
+  if (!/^[A-Z0-9.\-^=]{1,20}$/.test(s)) return $("pf-msg").textContent = "Enter a ticker, e.g. AAPL, VOO or BTC-USD.";
+  if (!(qty > 0)) return $("pf-msg").textContent = "Enter how many shares.";
+  if (date > today()) return $("pf-msg").textContent = "The date can't be in the future.";
+  if (!(price > 0)) { try { price = (await pfQuote(s, true)).price; } catch (e) { return $("pf-msg").textContent = `Couldn't find "${s}".`; } }
+  if (side === "sell") { const held = (pfPositions(P.tx.filter(t => t.date <= date)).pos.find(p => p.sym === s) || {}).qty || 0;
+    if (qty > held + 1e-9) return $("pf-msg").textContent = `You only held ${(+held.toFixed(6))} ${s} on ${date}.`; }
+  P.tx.push({ id: pfId(), n: Date.now(), sym: s, side, qty, price: +price, date });
+  pfSave(); $("pf-msg").textContent = `${side === "buy" ? "Bought" : "Sold"} ${qty} ${s} at ${money(price)}.`;
+  $("pf-sym").value = ""; $("pf-px").value = ""; pfRender();
+};
+$("pf-sel").onchange = () => { PF.active = $("pf-sel").value; pfSave(); pfRender(); };
+$("pf-new").onclick = () => { const n = (prompt("Name for the new portfolio:", `Portfolio ${PF.list.length + 1}`) || "").trim().slice(0, 40); if (!n) return;
+  const p = { id: pfId(), name: n, tx: [] }; PF.list.push(p); PF.active = p.id; pfSave(); pfRender(); };
+$("pf-ren").onclick = () => { const P = pfCur(), n = (prompt("Rename portfolio:", P.name) || "").trim().slice(0, 40); if (n) { P.name = n; pfSave(); pfRender(); } };
+$("pf-del").onclick = () => { const P = pfCur(); if (!confirm(`Delete "${P.name}" and all its trades? This can't be undone.`)) return;
+  PF.list = PF.list.filter(p => p !== P); if (!PF.list.length) PF.list.push({ id: pfId(), name: "My Portfolio", tx: [] });
+  PF.active = PF.list[0].id; pfSave(); pfRender(); };
+$("pf-exp").onclick = () => { const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(PF, null, 1)], { type: "application/json" }));
+  a.download = `capital-circuit-portfolios-${today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
+$("pf-imp").onchange = async () => {
+  const f = $("pf-imp").files[0]; if (!f) return;
+  try { const v = JSON.parse(await f.text());
+    const ok = v && Array.isArray(v.list) && v.list.every(p => p && typeof p.name === "string" && Array.isArray(p.tx) && p.tx.every(t =>
+      /^[A-Z0-9.\-^=]{1,20}$/.test(t.sym) && (t.side === "buy" || t.side === "sell") && t.qty > 0 && t.price > 0 && /^\d{4}-\d{2}-\d{2}$/.test(t.date)));
+    if (!ok) throw 0;
+    v.list.forEach(p => { p.id = pfId(); p.name = p.name.slice(0, 40); p.tx.forEach((t, i) => { t.id = pfId(); t.n = t.n || i; }); PF.list.push(p); });
+    PF.active = v.list[0].id; pfSave(); pfRender(); $("pf-msg").textContent = `Imported ${v.list.length} portfolio(s).`;
+  } catch (e) { alert("That file isn't a Capital Circuit portfolio export."); }
+  $("pf-imp").value = "";
+};
+let pfTimer = null;
+
 // ---------- stock search: instant from today's data, then any ticker worldwide via /api/search ----------
 const SX = [];  // [symbol, name, type, d1]
 {
@@ -1140,13 +1331,15 @@ function show(v) {
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
   if (v === "markets") loadMarkets();
   if (v === "sofi") sofiStock();
+  clearInterval(pfTimer);
+  if (v === "portfolio") { pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const m = h.match(/^([sc])\/(.+)$/);
   if (m) return openPage(m[1], m[2].toUpperCase());
   closePage();
-  show(["crypto", "funds", "index", "markets", "sofi"].includes(h) ? h : "stocks");
+  show(["crypto", "funds", "index", "portfolio", "markets", "sofi"].includes(h) ? h : "stocks");
 }
 document.querySelectorAll(".nav button").forEach(b => b.onclick = () => { location.hash = b.dataset.v === "stocks" ? "" : b.dataset.v; });
 window.addEventListener("hashchange", route);
