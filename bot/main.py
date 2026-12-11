@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import calendar_data, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
+from . import calendar_data, fundamentals, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -81,6 +81,18 @@ def main():
     buys = signals.rank_buys(buys, ctx, cl_t)
     huge = signals.rank_buys([dict(e) for e in recent], ctx, cl_t)[:150]
 
+    # Financial statements (SEC XBRL, refreshed once a day) + screener rows
+    fin = step("financial statements (SEC)", lambda: fundamentals.run([x["symbol"] for x in scr.get("all", [])], ROOT / "docs" / "fin"), {})
+    ins_t = {e["ticker"] for e in huge} | cl_t
+    r2 = lambda v: round(v, 2) if isinstance(v, float) else v
+    fscreen = []
+    for x in scr.get("all", []):
+        f = fin.get(x["symbol"])
+        rt = fundamentals.ratios(f, x.get("price")) if f else {}
+        fscreen.append({"s": x["symbol"], "n": x.get("name"), "sec": x.get("sector"), "p": x.get("price"), "d1": r2(x.get("d1")),
+                        "m1": r2(x.get("m1")), "m3": r2(x.get("m3")), "hi": r2(x.get("off_high")), "ins": x["symbol"] in ins_t,
+                        **{k: (round(v) if k in ("cap", "rev") and v else r2(v)) for k, v in rt.items()}})
+
     facts = signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
     repo = os.environ.get("GITHUB_REPOSITORY", "")
@@ -106,7 +118,7 @@ def main():
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
         "crypto": cx, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
-        "calendar": cal, "curve": curve,
+        "calendar": cal, "curve": curve, "fscreen": fscreen,
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
     }
     step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", payload), None)

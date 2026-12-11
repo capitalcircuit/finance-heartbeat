@@ -133,6 +133,24 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-11: Financial statements (`bot/fundamentals.py`): SEC XBRL companyfacts for every S&P 500 company, refreshed once a day
+  (age check on docs/fin/_index.json, ~1 min), written to docs/fin/TICKER.json (6 fiscal years + 8 quarters: income, balance
+  sheet, cash flow). Rules learned the hard way: the tag a company uses NOW leads (older tags only fill gaps); for revenue the
+  largest current tag wins (RFCC is often a component: URI, INVH, AMT); banks = InterestIncomeExpenseNet + NoninterestIncome;
+  Q4 = FY minus Q1-Q3; Q4 EPS = Q4 net income / shares; TTM EPS = TTM net income / latest diluted shares (split-proof, e.g.
+  BKNG 25:1); dividend yield = dividends paid / market cap; share counts < 1e5 are in millions (MCD); stale (>450 d) or
+  wildly different (>3x vs diluted) cover-page share counts are ignored (FOX, BKNG); XOM falls back to its old CIK 34088.
+  Caps < $1B are treated as bad data. HONA and VYLR have no SEC data yet.
+- 2026-12-11: 🔎 Stock Screener tab (`#screener`, command EQS): payload "fscreen" (one row per S&P 500 stock: price moves +
+  P/E, P/S, revenue growth, margins, ROE, debt/equity, FCF yield, dividend yield, insider-buying flag); presets + custom filters,
+  saved in localStorage "cc-screener-v1". Stock pages: Financial statements card (FA) and Ownership card (HDS; Yahoo
+  quoteSummary institutionOwnership/majorHoldersBreakdown, derived from 13F; needs replacing before monetizing, like all Yahoo data).
+- 2026-12-11: Professional design pass (owner: "very professional, not vibe coded"): no emoji anywhere on the site (SVG line icons
+  in menus, ISO country codes instead of flags, ✓/✗ marks), flat surfaces, 10px radius, restrained palette, accounting-style
+  statements (parentheses for negatives, units in the header), tabular numbers. Phone header = one slim bar (logo, search
+  button, ☰) opening a full-width menu panel (the old two-row nav took a third of the screen). Market strip tiles link to charts.
+  Layout is checked with real screenshots: Playwright (Node) + Chromium in the scratchpad; the 5 missing system libraries come from
+  `apt-get download` + `dpkg-deb -x` with LD_LIBRARY_PATH (no sudo).
 - 2026-12-11: SEO: `functions/stock/[sym].js` serves /stock/TICKER (the normal app via env.ASSETS, rewritten with
   HTMLRewriter: unique title/description/canonical/OG/Twitter tags, WebPage+Breadcrumb+Corporation JSON-LD, and a visible
   text overview card with price, cap, P/E, dividend, next earnings, about and news from /api/info). Lowercase → 301; unknown

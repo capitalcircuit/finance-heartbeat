@@ -27,8 +27,9 @@ export async function onRequestGet(ctx) {
   const hit = await cache.match(key);
   if (hit) return hit;
 
-  const [page, d] = await Promise.all([
+  const [page, d, fin] = await Promise.all([
     env.ASSETS.fetch(new URL("/", url)),
+    env.ASSETS.fetch(new URL(`/fin/${encodeURIComponent(sym)}.json`, url)).then(r => r.ok ? r.json() : null).catch(() => null),
     info({ request: new Request(`${SITE}/api/info?s=${encodeURIComponent(sym)}`), waitUntil: p => ctx.waitUntil(p) })
       .then(r => r.ok ? r.json() : null).catch(() => null),
   ]);
@@ -48,6 +49,8 @@ export async function onRequestGet(ctx) {
     ["Dividend yield", dv.yield ? `${(dv.yield * 100).toFixed(2)}%` : null], ["Annual dividend", dv.rate ? `$${dv.rate.toFixed(2)}` : null],
     ["Next ex-dividend", dv.exDate && dv.exDate > now ? day(dv.exDate) : dv.nextEx ? `~${day(dv.nextEx.date)} (estimate)` : null],
     ["Next earnings", nextErn ? `${day(nextErn)}${er.estimated ? " (estimate)" : ""}` : null],
+    ["Revenue (trailing 12 months)", usd(fin?.ttm?.revenue)], ["Net income (trailing 12 months)", usd(fin?.ttm?.netinc)],
+    ["Free cash flow (trailing 12 months)", usd(fin?.ttm?.fcf)],
     ["EPS estimate", er.eps?.avg != null ? `$${er.eps.avg.toFixed(2)}` : null],
     ["Analysts", d?.analysts?.rating ? `${d.analysts.rating} · ${d.analysts.count} analysts · target $${(d.analysts.target || 0).toFixed(2)}` : null],
     ["Sector", [pr.sector, pr.industry].filter(Boolean).join(" · ") || null]].filter(r => r[1]);

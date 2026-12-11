@@ -4,7 +4,7 @@
 // a short company profile. Yahoo data fetched server-side, compacted, and cached at Cloudflare's edge.
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
 const TTL = 900; // 15 min: news and estimates don't change faster than that
-const MODULES = "price,summaryDetail,calendarEvents,defaultKeyStatistics,financialData,earnings,assetProfile,fundProfile";
+const MODULES = "price,summaryDetail,calendarEvents,defaultKeyStatistics,financialData,earnings,assetProfile,fundProfile,institutionOwnership,fundOwnership,majorHoldersBreakdown";
 
 const json = (obj, status = 200, ttl = TTL) =>
   new Response(JSON.stringify(obj), {
@@ -85,7 +85,7 @@ export async function onRequestGet({ request, waitUntil }) {
   const sym = (params.get("s") || "").toUpperCase().replace(/[^A-Z0-9.\-^=]/g, "").slice(0, 20);
   if (!sym) return json({ error: "bad request" }, 400, 60);
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__info1/${sym}`);
+  const key = new Request(`https://capitalcircuit.org/__info2/${sym}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -146,6 +146,17 @@ export async function onRequestGet({ request, waitUntil }) {
       about: (ap.longBusinessSummary || fp.categoryName || "").slice(0, 700) || null,
       family: fp.family || null,
     },
+    ownership: (() => {
+      const mh = q?.majorHoldersBreakdown || {};
+      const holders = (list) => (list || []).slice(0, 10).map((h) => ({
+        name: h.organization, pct: raw(h.pctHeld), shares: raw(h.position), value: raw(h.value), change: raw(h.pctChange), date: raw(h.reportDate),
+      })).filter((h) => h.name);
+      return {
+        insiders: raw(mh.insidersPercentHeld), institutions: raw(mh.institutionsPercentHeld),
+        floatInstitutions: raw(mh.institutionsFloatPercentHeld), count: raw(mh.institutionsCount),
+        top: holders(q?.institutionOwnership?.ownershipList), funds: holders(q?.fundOwnership?.ownershipList),
+      };
+    })(),
     detailed: !!q, // false = Yahoo's detailed data was unavailable; news + dividend history still shown
   };
   const res = json(out, 200, q ? TTL : 120);
