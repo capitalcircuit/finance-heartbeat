@@ -75,3 +75,33 @@ Verification:
    APTV 2024-11-19 -> 12-19 +9.40%, INTU 2022-04-27 -> 05-11 -14.84%: exact matches.
 4. Outliers: 13 daily moves > 50% since 2016, all real events (2020 oil crash, PG&E, meme spikes...). Trimming the top
    and bottom 1% changes averages by at most ~0.2 points (e.g. 15-20% below, 30 days: +3.12% -> +2.94%).
+
+## Balance sheet x oversold (2016-12 to 2026-11): `backtest_balance.py`
+Point-in-time SEC XBRL data (`fetch_balance_history.py`): on each signal day, the latest balance sheet FILED before that day
+(latest quarter) and the latest fiscal-year cash flow/profit. Banks, insurers and most REITs (no current assets) are a separate
+group. Same events and returns as backtest_oversold.py. Coverage: ~72-80% of stock-days have each item.
+
+"Down 15%+ in 30 days" (4,490 events; typical stock +0.35% / +0.70% / +1.48% over 1w / 2w / 30d):
+
+| Filter | Events | 1 week | 2 weeks | 30 days | Worst 10% (30d) |
+|---|---|---|---|---|---|
+| All | 4,490 | -0.02% | +0.27% | +2.73% | -12.3% |
+| Strong (FCF+, profitable, debt/equity < 1, current ratio 1.2+) | 1,248 | +0.19% | +0.36% | +2.60% | -10.7% |
+| Weak (fails 2+ of those 4) | 961 | -0.08% | +0.30% | +3.36% | -13.2% |
+| Positive free cash flow | 3,319 | +0.26% | +0.53% | +2.84% | -11.0% |
+| Negative free cash flow | 468 | -0.22% | +0.19% | +4.10% | -16.0% |
+| Unprofitable last year | 569 | +0.86% | +0.66% | +4.45% | -14.8% |
+| Current ratio 1.5+ | 1,847 | +0.48% | +0.67% | +3.27% | -12.2% |
+| Liabilities < 50% of assets | 1,175 | +0.69% | +1.02% | +3.42% | -11.0% |
+| Banks / insurers / REITs | 560 | -1.30% | -1.02% | +1.34% | -15.3% |
+
+Reading:
+- No balance-sheet filter reliably raised the AVERAGE bounce. Strong balance sheets bounced about the same as the rest
+  (t < 1 vs the average stock); weak and loss-making companies bounced MORE on average, but with deeper losses in the bad
+  cases (worst 10%: -15/-16% vs -11%). That is extra risk, not an edge, and survivorship bias inflates it most: loss-making
+  companies that are in today's S&P 500 are, by construction, the ones that made it.
+- What a strong balance sheet did do: smaller losses in the bad cases (worst 10% about 1.5-5 points better) and a less
+  negative first week.
+- Liquidity (current ratio 1.5+, liabilities < 50% of assets) looked better (+3.3/+3.4% vs +2.7%), but the split test kills
+  it: 2016-12..2021-06 +4.0% vs +1.8%; 2021-07..2026 +2.8% vs +3.2% (no edge in the recent half).
+- Banks/insurers/REITs bounced least, almost all because of 2020 (147 events, -3.5%); outside 2020 and 2023 they averaged +3.4%.

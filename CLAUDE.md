@@ -342,3 +342,7 @@ claude                            # then say: "continue from CLAUDE.md"
   bot/signal_stats.json`. Math triple-checked (independent loop version `research/verify_oversold.py` matches all 24 rows;
   raw-price spot checks exact). Deep sell-offs keep falling in week 1 (20%+ below avg: -2.85% avg) and bounce by day 30.
   Stock pages show a 3-column table per active rule; the "Historical edge" badge is about the 30-day result.
+- 2026-12-11: Balance sheet x oversold backtest (`research/backtest_balance.py` + `fetch_balance_history.py`, point-in-time SEC
+  XBRL by FILED date). Result: no balance-sheet filter reliably improves the average bounce (liquidity looked good in 2016-21 but
+  not 2021-26); strong balance sheets mainly cut the bad tail (worst 10% ~1.5-5 points better). Weak/loss-making stocks bounce
+  more on average with deeper losses (and survivorship bias flatters them most). Nothing changed on the site for this yet.
