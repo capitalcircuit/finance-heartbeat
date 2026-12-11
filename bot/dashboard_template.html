@@ -514,7 +514,7 @@ for (const c of ((D.crypto || {}).coins || [])) allCoinsEarly[c.symbol] ||= c;
 const RANGES = {"1D": {r: "1d"}, "5D": {r: "5d"}, "1M": {r: "3mo", show: 22}, "6M": {r: "1y", show: 126},
                 "1Y": {r: "2y", show: 252}, "5Y": {r: "5y", show: 260}};
 const chartCache = {};
-const LIVE = {"1d": 60e3, "5d": 120e3};   // intraday data re-fetched this often while visible
+const LIVE = {"1d": 60e3, "5d": 60e3};   // intraday data re-fetched this often while visible
 const getChart = (s, r, fresh) => (fresh ? chartCache[s + "|" + r] = null : 0, chartCache[s + "|" + r] ||= fetch(`/api/chart?s=${encodeURIComponent(s)}&r=${r}`)
   .then(x => x.ok ? x.json() : Promise.reject(new Error(String(x.status)))).catch(e => { chartCache[s + "|" + r] = null; throw e; }));
 const sma = (a, n) => { const o = Array(a.length).fill(null); let s = 0;
@@ -538,7 +538,7 @@ function fmtT(t, intra, wk) {
   return d.toLocaleDateString("en-US", wk ? {month: "short", year: "2-digit"} : {month: "short", day: "numeric", year: "2-digit"});
 }
 
-const CH = {sym: null, label: null, range: "6M", type: "candle", ind: {sma20: false, sma50: true, sma200: true, vol: true, rsi: false}};
+const CH = {sym: null, label: null, range: "1D", type: "candle", ind: {sma20: false, sma50: true, sma200: true, vol: true, rsi: false}};
 
 function chartToolbar() {
   const b = (grp, k, lab, on) => `<button data-g="${grp}" data-k="${k}" class="${on ? "on" : ""}">${lab}</button>`;
@@ -664,6 +664,7 @@ function drawChart(box, d) {
   const chg = (d.c[N - 1] / base - 1) * 100;
   $("ch-head").innerHTML = `<span class="big">${fmtP(d.meta?.price ?? d.c[N - 1])}</span> <span class="sub">${esc(d.meta?.currency || "")}</span>
     ${pct(chg)} <span class="sub">${CH.range === "1D" ? "today" : "over " + CH.range}</span>
+    <span class="sub">· ${({"5m": "5-min", "15m": "15-min", "1d": "daily", "1wk": "weekly"})[d.i] || esc(d.i)} candles</span>
     ${LIVE[RANGES[CH.range].r] ? `<span class="live">● LIVE</span>` : ""}
     <span class="sub" style="margin-left:auto">as of ${d.meta?.time ? new Date(d.meta.time * 1000).toLocaleTimeString("en-US", {hour: "numeric", minute: "2-digit", timeZone: "America/New_York"}) + " ET" : "–"}</span>`;
 

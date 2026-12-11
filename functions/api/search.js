@@ -32,7 +32,7 @@ export async function onRequestGet({ request, waitUntil }) {
   if (!data) return json({ results: [], error: "search unavailable" }, 502, 30);
 
   const results = (data.quotes || [])
-    .filter((x) => x.symbol && TYPES[x.quoteType] && (x.quoteType !== "CRYPTOCURRENCY" || /-USD$/.test(x.symbol)))
+    .filter((x) => x.symbol && TYPES[x.quoteType] && (x.quoteType !== "CRYPTOCURRENCY" || (/^[A-Z0-9]{2,8}-USD$/.test(x.symbol) && !/\d{4,}/.test(x.symbol))))
     .map((x) => ({
       s: x.symbol, n: x.longname || x.shortname || x.symbol, t: TYPES[x.quoteType], x: x.exchDisp || "",
       us: !/\.[A-Z]{1,3}$/.test(x.symbol) || x.quoteType === "CRYPTOCURRENCY", // no foreign suffix like .TO or .DE

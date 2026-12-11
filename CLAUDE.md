@@ -133,6 +133,8 @@ claude                            # then say: "continue from CLAUDE.md"
   same ticker/sector/index/asset the sentence names (rounding allowed); otherwise the sentence is removed and logged under
   `fact_check_dropped` in data/llm_debug.json. Empty sections are removed. If the Bottom line goes or <60 words remain, nothing is
   published and the page keeps the last checked brief. Limitation: a right number pinned to the wrong claim can still get through.
+- 2026-12-11: 5-minute charts: 1D and 5D both use 5-min candles (chart.js, edge cache 60 s, page refetches every 60 s);
+  stock pages open on 1D by default; the chart header names the candle size. Cache key now __chart3.
 - 2026-12-10: Stock search in the header (`/` focuses it). Instant matches from today's data (payload "names" = S&P 500 names,
   plus funds, indices, coins), then any ticker via `functions/api/search.js` (Yahoo search, server-side, edge-cached 1 day;
   US listings first; crypto only -USD). Picking a result opens #s/TICKER or #c/COIN; any Yahoo symbol gets a chart.

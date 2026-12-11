@@ -3,7 +3,7 @@
 // format and caches it at Cloudflare's edge so repeat views are instant and cheap.
 const RANGES = {
   "1d": { range: "1d", interval: "5m", ttl: 60 },
-  "5d": { range: "5d", interval: "15m", ttl: 300 },
+  "5d": { range: "5d", interval: "5m", ttl: 60 },   // 5-minute candles, refreshed every minute
   "3mo": { range: "3mo", interval: "1d", ttl: 900 },
   "1y": { range: "1y", interval: "1d", ttl: 900 },
   "2y": { range: "2y", interval: "1d", ttl: 1800 },
@@ -24,7 +24,7 @@ export async function onRequestGet({ request, waitUntil }) {
   if (!sym || !cfg) return json({ error: "bad request" }, 400);
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__chart2/${sym}/${cfg.range}`);  // __chart2: prevClose fix (2026-12-10)
+  const key = new Request(`https://capitalcircuit.org/__chart3/${sym}/${cfg.range}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
   const hit = await cache.match(key);
   if (hit) return hit;
 
