@@ -1,5 +1,5 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 6:16 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 6:26 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
 _(written Fri 5:55 PM ET)_
@@ -33,7 +33,7 @@ BTC traded at $46,840.00, down 0.30 % 24 h, while ETH was $1,446.24, down 0.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 46,844.00 | -0.53% | +0.91% | -36.69% |
+| Bitcoin | 46,839.00 | -0.70% | +0.90% | -36.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,13 +53,22 @@ BTC traded at $46,840.00, down 0.30 % 24 h, while ETH was $1,446.24, down 0.
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
-**Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · INTC +2.57%
+**Most active:** NVDA +1.56% · ANT +4.68% · HBAN -6.65% · SPCX +3.98% · SNDK +0.18% · AAL +9.31% · SHOP +10.31% · INTC +2.57%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 14 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [OIG](https://www.sec.gov/Archives/edgar/data/2124472/000162828026078692/0001628280-26-078692-index.htm) | Deutsch Robert V | Director | $100.50K | 4.0 | +40.0% | 2026-12-09 |
+| [ECF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000531/0001510281-26-000531-index.htm) | Saba Capital Management, L.P. | 10% Owner | $183.47K | 0.8 | +0.9% | 2026-12-10 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+
+## 🔴 Large Insider Sells
+- [NAVN](https://www.sec.gov/Archives/edgar/data/1912810/000123191926001712/0001231919-26-001712-index.htm) Lightspeed Venture Partners Select Ii, L.P. & Lightspeed General Partner Select  (10% Owner): $11.73M @ $31.87
+- [NAVN](https://www.sec.gov/Archives/edgar/data/1980478/000123191926001711/0001231919-26-001711-index.htm) Lightspeed Venture Partners X, L.P. & Lightspeed General Partner X, L.P. & Light (10% Owner): $11.73M @ $31.87
 
 ## 📰 Headlines
-- [Gold Reserve files complaint against UAE-owned company to defend Venezuela mine](https://seekingalpha.com/news/4681899-gold-reserve-files-complaint-against-uae-owned-company-to-defend-venezuela-mine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff](https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
