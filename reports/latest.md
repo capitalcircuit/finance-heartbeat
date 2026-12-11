@@ -1,69 +1,70 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:36 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Fri 12:56 PM ET)_
+_(written Fri 01:24 PM ET)_
 
 **Bottom line**
-Market regime risk-on: S&P 500 +0.88%, breadth 336/503 up (67%), VIX 23.4 (-10.67%), defensives vs cyclicals -0.08 pts. Best sector Consumer Discretionary +2.11%; worst Energy -3.93%.
+Risk‑on momentum lifted the S&P 500 to 7,102.88, up 0.80%, while 331 of 502 stocks advanced, a 66 % breadth gain. The 10‑year yield eased to 4.88 %, supporting airlines and tech.
 
 **Market**
-The 10‑year yield slipped 6 bp to 4.87 %, easing cost pressure for airlines and tech firms. Consumer discretionary led the rally with a 2.11 % gain, while energy lagged 3.93 % below. Nasdaq climbed 1.38 % to 23,657.10, and Russell 2000 edged 0.47 % to 2,665.56. Thematic ETFs gained 1.18 %, sectors 0.69 %, core index 0.72 %, bonds & cash 0.24 %, gold & commodities ‑0.44 %, mutual funds ‑0.75 %, crypto ETFs ‑0.83 %. Top gainer UAL jumped 10.88 % on a rally in airline stocks; LUV and DAL followed with 8.57 % and 8.53 % gains, respectively. The rally was supported by a 2.11 % rise in consumer discretionary, driven by gains in retail and automotive sectors, while energy lagged 3.93 % below due to weaker oil prices.
+VIX settled at 23.11, signaling moderate fear, and the 10‑year yield helped lift the breadth. Consumer Discretionary led the rally with a 1.85 % gain; Energy lagged 4.02 % below. Nasdaq rose 1.34 % to 23,646.17, Russell 2000 edged 0.48 % to 2,665.66. Gold moved +0.80 % to 3,746.70, and WTI fell 5.73 % to 77.22, easing fuel costs for airlines. United Airlines (UAL) led the day with a 10.68 % jump, followed by Delta (DAL) at 8.28 % and Southwest (LUV) at 7.77 %, reflecting a rally in airline stocks. Thematic ETFs gained 1.10 %, Core Index 0.68 %, Sectors 0.66 %, Bonds & Cash 0.22 %, Gold & Commodities –0.41 %, Mutual Funds –0.75 %, Crypto ETFs –1.25 %.
 
 **Smart money**
-Congress added three members to MSFT (John J Mr McGuire, Maria Elvira Salazar, Michael Rulli), two to AAPL (Ed Case, Maria Elvira Salazar), and two to MRVL (Harriet Hageman, Maria Elvira Salazar), reinforcing tech‑heavy momentum.
+Insider buying in QCRH (QCR Holdings Inc) by Griesemer John F added $181.02 K at $90.51 on 2026‑12‑10, a 4.0/12‑score signal for the tech‑heavy sector. Congress added three members to MSFT (John J Mr McGuire, Maria Elvira Salazar, Michael Rulli), two to AAPL (Ed Case, Maria Elvira Salazar), and two to MRVL (Harriet Hageman, Maria Elvira Salazar), reinforcing tech‑heavy momentum.
 
 **Crypto**
-BTC traded at $46,968.00, down 1.28 % 24 h, while ETH was $1,446.54, down 1.72 % 24 h. Crypto Fear & Greed stood at 5 (Extreme Fear), BTC dominance 54.2 %. Crypto ETFs IBIT fell 0.73 % today, ETHA fell 1.24 % today, while the top‑100 gainer BTW surged 70.91 % 24 h. Trending coins include ZEC, BTW, PREDICT, BTC, PENGU, EVAA.
+BTC traded at $46,761.00, down 1.91 % 24 h, while ETH was $1,439.59, down 2.23 % 24 h. Crypto Fear & Greed stood at 5 (Extreme Fear), BTC dominance 54.2 %. Crypto ETFs IBIT fell 1.16 % today, ETHA fell 1.66 % today, while the top‑100 gainer BTW surged 68.21 % 24 h. The rally was driven by a 68.21 % surge in BTW, the largest gainer in the crypto space, and a 11.42 % rise in LTC, adding depth to the sector. Trending coins include PREDICT, PENGU, BTC, BTW, ZEC, EVAA.
 
 **Watch next**
-1. Monitor the 23.43 VIX level for volatility spikes.  
+1. Monitor the 23.11 VIX level for volatility spikes.  
 2. Track UAL (United Airlines Holdings) for a potential 10‑day swing.  
-3. Watch the 4.87 % 10‑year yield for a possible 6‑point shift.
+3. Watch the 4.88 % 10‑year yield for a possible 6‑point shift.  
+4. Keep an eye on the 1.85 % gain in Consumer Discretionary, which could signal a breakout for the sector, and monitor the 4.02 % decline in Energy for potential support.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,110.35 | +0.91% | -2.56% | -6.68% |
-| Nasdaq | 23,682.73 | +1.49% | -2.08% | -7.00% |
-| Dow | 49,320.09 | +0.35% | -2.84% | -6.03% |
-| Russell 2000 | 2,663.77 | +0.40% | -3.94% | -6.41% |
-| VIX | 23.13 | -11.82% | +6.74% | +32.25% |
-| 10Y Yield | 4.88 | -0.89% | -2.73% | -2.26% |
-| Dollar Index | 105.55 | -0.11% | +0.62% | +2.57% |
-| Gold | 3,745.30 | -0.01% | -1.00% | -6.38% |
-| Oil (WTI) | 77.13 | -5.84% | -7.24% | -10.86% |
-| Bitcoin | 46,785.00 | -1.37% | +0.76% | -36.78% |
+| S&P 500 | 7,110.76 | +0.91% | -2.55% | -6.68% |
+| Nasdaq | 23,683.12 | +1.49% | -2.08% | -7.00% |
+| Dow | 49,313.88 | +0.34% | -2.85% | -6.04% |
+| Russell 2000 | 2,662.70 | +0.36% | -3.97% | -6.45% |
+| VIX | 22.89 | -12.73% | +5.63% | +30.87% |
+| 10Y Yield | 4.89 | -0.81% | -2.65% | -2.18% |
+| Dollar Index | 105.54 | -0.12% | +0.61% | +2.55% |
+| Gold | 3,746.40 | +0.02% | -0.98% | -6.35% |
+| Oil (WTI) | 77.23 | -5.71% | -7.12% | -10.75% |
+| Bitcoin | 46,782.00 | -1.43% | +0.76% | -36.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 351.60 | +8.97% | +10.85% | +1.85% |
-| META | 686.60 | +5.74% | +9.73% | +9.20% |
-| XOM | 153.46 | -4.69% | -5.45% | -7.95% |
-| NVDA | 128.35 | +2.21% | -7.54% | -26.12% |
-| GOOGL | 268.15 | -1.41% | -6.04% | -8.62% |
-| AMZN | 253.11 | +1.29% | -0.55% | -4.91% |
-| JPM | 304.06 | +0.29% | -4.34% | -11.45% |
-| BRK-B | 562.11 | -0.26% | -3.41% | -4.44% |
-| PLTR | 180.44 | -0.23% | +1.42% | +4.67% |
-| MSFT | 442.11 | +0.12% | -1.75% | -15.16% |
-| TSLA | 348.17 | +0.09% | -15.21% | -10.92% |
-| AAPL | 341.32 | -0.03% | -1.32% | -4.02% |
+| AVGO | 351.02 | +8.79% | +10.67% | +1.68% |
+| META | 687.25 | +5.84% | +9.84% | +9.30% |
+| XOM | 153.62 | -4.59% | -5.35% | -7.85% |
+| NVDA | 128.33 | +2.20% | -7.55% | -26.13% |
+| GOOGL | 268.17 | -1.40% | -6.03% | -8.61% |
+| AMZN | 253.26 | +1.35% | -0.49% | -4.85% |
+| TSLA | 350.52 | +0.76% | -14.64% | -10.32% |
+| JPM | 303.84 | +0.22% | -4.41% | -11.52% |
+| BRK-B | 562.49 | -0.19% | -3.34% | -4.38% |
+| PLTR | 180.65 | -0.12% | +1.53% | +4.79% |
+| AAPL | 341.54 | +0.03% | -1.25% | -3.96% |
 
-**Top gainers:** ULCC +18.93% · AGLT +14.33% · MMYT +12.39% · VSEC +12.05% · ALK +11.79% · ALGT +11.49% · UAL +10.85% · AAL +10.56%
-**Top losers:** GME -14.74% · FIZZ -10.12% · PTEN -8.87% · SSL -8.69% · IREN -8.39% · NOG -8.30% · HP -8.39% · DELL -8.12%
-**Most active:** NVDA +2.21% · AES +0.00% · SNDK +0.77% · SPCX +2.06% · IREN -8.39% · NIO +6.97% · AAL +10.56% · HBAN -2.77%
+**Top gainers:** ULCC +18.22% · AGLT +14.46% · MMYT +12.62% · VSEC +12.41% · ALK +11.59% · ALGT +11.40% · UAL +10.59% · AAL +10.28%
+**Top losers:** GME -14.90% · FIZZ -11.34% · PTEN -8.62% · IREN -8.44% · SSL -8.52% · NOG -8.30% · HP -7.93% · DELL -7.80%
+**Most active:** NVDA +2.20% · AES +0.00% · SNDK +0.98% · SPCX +1.70% · IREN -8.44% · NIO +7.38% · AAL +10.28% · HBAN -2.73%
 
-## 🟢 Insider Buys (0 new, 72 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 27 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [SF](https://www.sec.gov/Archives/edgar/data/1203674/000119312526494199/0001193125-26-494199-index.htm) | Kruszewski Ronald J | Chief Executive Officer, Director | $1.00M | 5.8 | +0.8% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds](https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories)
-- [Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?](https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories)
-- [HP set to continue seven straight sessions of losses](https://seekingalpha.com/news/4681791-hp-set-to-continue-seven-straight-sessions-of-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Starbucks' winning year faces a rough week; $105 looms as resistance](https://seekingalpha.com/news/4681784-starbucks-winning-year-faces-a-rough-week-105-looms-as-resistance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fanatics continues to expand with sports betting now live in Arkansas](https://seekingalpha.com/news/4681790-fanatics-continues-to-expand-with-sports-betting-now-live-in-arkansas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SA Asks: Is now a good time to buy McDonald's stock?](https://seekingalpha.com/news/4681355-sa-asks-is-now-a-good-time-to-buy-mcdonalds-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Affirm Holdings climbs 8% following RBC upgrade to Outperform](https://seekingalpha.com/news/4681792-affirm-holdings-climbs-8-following-rbc-upgrade-to-outperform?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
