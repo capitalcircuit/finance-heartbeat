@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:46 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,48 +24,50 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,036.67 | -0.14% | -3.57% | -7.65% |
-| Nasdaq | 23,298.67 | -0.15% | -3.67% | -8.51% |
-| Dow | 49,078.29 | -0.14% | -3.31% | -6.49% |
-| Russell 2000 | 2,649.82 | -0.12% | -4.44% | -6.90% |
-| VIX | 25.86 | -1.41% | +19.34% | +47.86% |
+| S&P 500 | 7,052.96 | +0.09% | -3.35% | -7.43% |
+| Nasdaq | 23,396.97 | +0.27% | -3.27% | -8.13% |
+| Dow | 49,169.56 | +0.04% | -3.13% | -6.32% |
+| Russell 2000 | 2,650.43 | -0.10% | -4.42% | -6.88% |
+| VIX | 25.94 | -1.11% | +19.70% | +48.31% |
 | 10Y Yield | 4.88 | -1.01% | -2.85% | -2.38% |
-| Dollar Index | 105.33 | -0.33% | +0.41% | +2.35% |
-| Gold | 3,739.00 | -0.18% | -1.17% | -6.54% |
-| Oil (WTI) | 76.92 | -6.09% | -7.49% | -11.11% |
-| Bitcoin | 45,933.00 | -4.74% | -1.07% | -37.93% |
+| Dollar Index | 105.37 | -0.29% | +0.45% | +2.39% |
+| Gold | 3,735.50 | -0.27% | -1.26% | -6.62% |
+| Oil (WTI) | 76.36 | -6.78% | -8.17% | -11.75% |
+| Bitcoin | 45,799.00 | -4.98% | -1.30% | -38.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 153.82 | -4.47% | -5.22% | -7.73% |
-| PLTR | 175.24 | -3.11% | -1.51% | +1.65% |
-| GOOGL | 264.62 | -2.71% | -7.28% | -9.83% |
-| AVGO | 331.25 | +2.66% | +4.43% | -4.05% |
-| META | 664.56 | +2.34% | +6.21% | +5.69% |
-| MSFT | 436.86 | -1.07% | -2.92% | -16.17% |
-| NVDA | 124.53 | -0.83% | -10.29% | -28.32% |
-| AMZN | 251.38 | +0.59% | -1.24% | -5.56% |
-| TSLA | 346.16 | -0.49% | -15.70% | -11.43% |
-| BRK-B | 561.36 | -0.39% | -3.54% | -4.57% |
-| AAPL | 340.53 | -0.26% | -1.54% | -4.25% |
-| JPM | 302.58 | -0.20% | -4.80% | -11.88% |
+| XOM | 153.27 | -4.81% | -5.56% | -8.06% |
+| AVGO | 335.29 | +3.91% | +5.71% | -2.88% |
+| META | 673.67 | +3.75% | +7.67% | +7.14% |
+| PLTR | 176.11 | -2.63% | -1.02% | +2.15% |
+| GOOGL | 264.91 | -2.60% | -7.18% | -9.73% |
+| AMZN | 252.22 | +0.93% | -0.90% | -5.24% |
+| MSFT | 438.19 | -0.77% | -2.62% | -15.91% |
+| BRK-B | 561.72 | -0.33% | -3.48% | -4.51% |
+| TSLA | 347.13 | -0.21% | -15.47% | -11.18% |
+| AAPL | 340.74 | -0.20% | -1.48% | -4.19% |
+| NVDA | 125.40 | -0.14% | -9.66% | -27.82% |
+| JPM | 303.19 | +0.00% | -4.61% | -11.71% |
 
-**Top gainers:** CORT +10.60% · ULCC +9.25% · ALGT +8.41% · LI +8.36% · ALK +7.99% · BIDU +6.62% · LUV +6.67% · DUOL +6.49%
-**Top losers:** PL -13.47% · GME -11.97% · PTEN -9.69% · SSL -8.99% · TDW -7.26% · CRGY -8.09% · DELL -7.78% · APA -7.96%
-**Most active:** AES +0.00% · NVDA -0.81% · SNDK -1.22% · NIO +7.38% · ANT -0.43% · IREN -4.51% · SPCX -1.57% · HBAN -5.10%
+**Top gainers:** ALK +9.87% · ULCC +9.38% · CORT +8.89% · LI +8.12% · ALGT +8.10% · LUV +7.70% · UAL +7.59% · VSEC +6.81%
+**Top losers:** PL -14.15% · GME -11.72% · FIZZ -11.16% · PTEN -9.30% · SSL -8.77% · APA -8.39% · CRGY -8.24% · TDW -7.34%
+**Most active:** AES +0.00% · NVDA -0.08% · SNDK -0.08% · ANT +1.38% · IREN -7.24% · NIO +4.81% · SPCX -0.24% · HBAN -3.54%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 11 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [YPF](https://www.sec.gov/Archives/edgar/data/2119346/000129281426005520/0001292814-26-005520-index.htm) | Marin Horacio Daniel | Board Chairman and CEO, Director | $90.83K | 5.2 | +2.0% | 2026-12-09 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [Imperial Brands gains amid report Japan Tobacco may make offer by end of year](https://seekingalpha.com/news/4681662-imperial-brands-gains-amid-report-japan-tobacco-may-make-offer-by-end-of-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust SSI Strategic Convertible Securities ETF declares $0.045 dividend](https://seekingalpha.com/news/4681665-first-trust-ssi-strategic-convertible-securities-etf-declares-0_045-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Piper Sandler downgrades Netflix to Neutral, cuts PT to $70](https://seekingalpha.com/news/4681602-piper-sandler-downgrades-netflix-to-neutral-cuts-pt-to-70?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Your boss is buying lunch. Is it rude to order a $54 lobster salad?](https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories)
-- [First Trust Senior Loan Fund declares $0.225 dividend](https://seekingalpha.com/news/4681663-first-trust-senior-loan-fund-declares-0_225-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Meridian Holdings extends $3M common stock repurchase program to December 2027](https://seekingalpha.com/news/4681661-meridian-holdings-extends-3m-common-stock-repurchase-program-to-december-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings](https://seekingalpha.com/news/4681105-2026s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Swiss lower house delays UBS capital rule vote to March next year - report](https://seekingalpha.com/news/4681659-swiss-lower-house-delays-ubs-capital-rule-vote-to-march-next-year---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pardee Resources Company declares $10.00 special dividend](https://seekingalpha.com/news/4681667-pardee-resources-company-declares-1000-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Abbott Laboratories raises dividend by 6.3% to $0.67](https://seekingalpha.com/news/4681666-abbott-laboratories-raises-dividend-by-63-to-067?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Companies including American Express, McCormick warn of ongoing Principal benefits disruptions](https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html)
+- [Senate set to take up funding bill, hours before government shutdown deadline](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
