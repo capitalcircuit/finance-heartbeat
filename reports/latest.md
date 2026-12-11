@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 02:26 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 02:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,43 +24,42 @@ BTC traded at $46,808.00, down 1.47 % 24 h, while ETH was $1,446.64, down 1.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,086.81 | +0.57% | -2.88% | -6.99% |
-| Nasdaq | 23,591.25 | +1.10% | -2.46% | -7.36% |
-| Dow | 49,169.22 | +0.04% | -3.14% | -6.32% |
-| Russell 2000 | 2,658.11 | +0.19% | -4.14% | -6.61% |
-| VIX | 23.30 | -11.17% | +7.52% | +33.22% |
-| 10Y Yield | 4.89 | -0.77% | -2.61% | -2.14% |
-| Dollar Index | 105.53 | -0.13% | +0.60% | +2.55% |
-| Gold | 3,744.80 | -0.03% | -1.02% | -6.39% |
-| Oil (WTI) | 77.25 | -5.69% | -7.10% | -10.72% |
-| Bitcoin | 46,656.00 | -1.77% | +0.45% | -36.97% |
+| S&P 500 | 7,093.13 | +0.66% | -2.79% | -6.91% |
+| Nasdaq | 23,634.90 | +1.29% | -2.28% | -7.19% |
+| Dow | 49,183.66 | +0.07% | -3.11% | -6.29% |
+| Russell 2000 | 2,655.80 | +0.10% | -4.22% | -6.69% |
+| VIX | 23.43 | -10.67% | +8.12% | +33.96% |
+| 10Y Yield | 4.88 | -0.89% | -2.73% | -2.26% |
+| Dollar Index | 105.52 | -0.14% | +0.59% | +2.53% |
+| Gold | 3,739.20 | -0.18% | -1.17% | -6.53% |
+| Oil (WTI) | 77.21 | -5.74% | -7.14% | -10.77% |
+| Bitcoin | 46,644.00 | -1.58% | +0.46% | -36.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 349.80 | +8.41% | +10.28% | +1.33% |
-| META | 681.40 | +4.94% | +8.90% | +8.37% |
-| XOM | 153.59 | -4.61% | -5.37% | -7.87% |
-| NVDA | 127.84 | +1.81% | -7.90% | -26.41% |
-| GOOGL | 267.21 | -1.75% | -6.37% | -8.94% |
-| AMZN | 252.10 | +0.88% | -0.95% | -5.29% |
-| PLTR | 179.61 | -0.70% | +0.95% | +4.18% |
-| TSLA | 350.01 | +0.62% | -14.77% | -10.45% |
-| BRK-B | 562.57 | -0.17% | -3.33% | -4.36% |
-| AAPL | 340.90 | -0.16% | -1.44% | -4.14% |
-| JPM | 302.99 | -0.06% | -4.68% | -11.77% |
+| AVGO | 351.05 | +8.80% | +10.68% | +1.69% |
+| META | 684.01 | +5.34% | +9.32% | +8.79% |
+| XOM | 153.34 | -4.76% | -5.52% | -8.02% |
+| NVDA | 128.59 | +2.41% | -7.36% | -25.98% |
+| GOOGL | 268.02 | -1.46% | -6.09% | -8.67% |
+| AMZN | 252.38 | +1.00% | -0.84% | -5.18% |
+| TSLA | 350.64 | +0.80% | -14.61% | -10.29% |
+| PLTR | 180.31 | -0.31% | +1.34% | +4.59% |
+| BRK-B | 562.26 | -0.23% | -3.38% | -4.42% |
+| AAPL | 340.91 | -0.15% | -1.43% | -4.14% |
+| MSFT | 440.93 | -0.15% | -2.02% | -15.39% |
+| JPM | 302.91 | -0.09% | -4.70% | -11.79% |
 
-**Top gainers:** ULCC +17.27% · TRLN +15.86% · AGLT +13.32% · ALK +11.58% · ALGT +11.28% · VSEC +11.25% · MMYT +10.81% · UAL +10.32%
-**Top losers:** GME -15.76% · FIZZ -11.10% · IREN -10.25% · PTEN -8.96% · DELL -8.84% · NOG -8.86% · SSL -8.61% · HP -8.51%
-**Most active:** NVDA +1.82% · AES +0.00% · SNDK +0.32% · SPCX +1.07% · AAL +9.77% · HBAN -4.85% · IREN -10.25% · NIO +6.57%
+**Top gainers:** ULCC +16.58% · TRLN +15.71% · AGLT +14.24% · VSEC +12.03% · ALK +11.07% · ALGT +11.04% · MMYT +10.64% · SEZL +10.45%
+**Top losers:** GME -15.22% · FIZZ -11.90% · IREN -9.79% · PTEN -9.45% · NOG -9.14% · SSL -8.78% · HP -8.80% · DELL -8.46%
+**Most active:** NVDA +2.41% · HBAN -5.61% · AES +0.00% · SNDK +1.13% · SPCX +1.00% · AAL +9.69% · IREN -9.79% · NIO +6.85%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Meta soars in a tough week for the market. What's going right there](https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html)
-- [OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version](https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds](https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories)
+- [Veradermics gains new Overweight at Piper on lead hair-loss therapy](https://seekingalpha.com/news/4681806-veradermics-stock-gains-new-overweight-piper?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
