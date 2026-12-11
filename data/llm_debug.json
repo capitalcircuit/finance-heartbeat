@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T16:05:32.839866-05:00",
+ "time_et": "2026-12-11T16:25:16.134619-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,26 +8,29 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 437,
-   "prompt_tokens": 4509,
-   "out_tokens": 649,
+   "secs": 454,
+   "prompt_tokens": 4227,
+   "out_tokens": 661,
    "done_reason": "stop",
-   "content_chars": 1672,
-   "thinking_chars": 286
+   "content_chars": 1675,
+   "thinking_chars": 305
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 404,
-   "prompt_tokens": 4394,
-   "out_tokens": 643,
+   "secs": 539,
+   "prompt_tokens": 4123,
+   "out_tokens": 1147,
    "done_reason": "stop",
-   "content_chars": 1669,
-   "thinking_chars": 226
+   "content_chars": 1547,
+   "thinking_chars": 1360
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "Insider buying highlighted BMNM (BIMINI CAPITAL MANAGEMENT, INC.) \u2013 Haas G Hunter Iv purchased $46.94\u202fK at $2.73 on 2026\u201112\u201110, adding 1.2\u202f% stake, score 5.7/12.",
+    "Whether oil (WTI) rebounds above 77.08 to lift airline shares.  "
+   ]
   }
  ]
 }
