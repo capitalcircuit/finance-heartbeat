@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:48 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:55 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -25,48 +25,45 @@ BTC traded at $46,761.00, down 1.91 % 24 h, while ETH was $1,439.59, down 2.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,109.89 | +0.90% | -2.57% | -6.69% |
-| Nasdaq | 23,682.16 | +1.49% | -2.09% | -7.01% |
-| Dow | 49,314.59 | +0.34% | -2.85% | -6.04% |
-| Russell 2000 | 2,662.46 | +0.36% | -3.98% | -6.46% |
-| VIX | 22.90 | -12.70% | +5.68% | +30.93% |
+| S&P 500 | 7,105.29 | +0.83% | -2.63% | -6.75% |
+| Nasdaq | 23,671.88 | +1.45% | -2.13% | -7.05% |
+| Dow | 49,273.18 | +0.25% | -2.93% | -6.12% |
+| Russell 2000 | 2,662.84 | +0.37% | -3.97% | -6.44% |
+| VIX | 22.82 | -13.00% | +5.31% | +30.47% |
 | 10Y Yield | 4.89 | -0.85% | -2.69% | -2.22% |
-| Dollar Index | 105.54 | -0.13% | +0.61% | +2.55% |
-| Gold | 3,748.00 | +0.06% | -0.93% | -6.31% |
-| Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 46,781.00 | -1.38% | +0.81% | -36.75% |
+| Dollar Index | 105.53 | -0.13% | +0.60% | +2.55% |
+| Gold | 3,747.60 | +0.05% | -0.94% | -6.32% |
+| Oil (WTI) | 77.19 | -5.76% | -7.17% | -10.79% |
+| Bitcoin | 46,746.00 | -1.36% | +0.74% | -36.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 350.76 | +8.71% | +10.59% | +1.60% |
-| META | 686.28 | +5.69% | +9.68% | +9.15% |
-| XOM | 153.59 | -4.61% | -5.37% | -7.87% |
-| NVDA | 128.32 | +2.19% | -7.56% | -26.14% |
-| GOOGL | 268.00 | -1.46% | -6.09% | -8.67% |
-| AMZN | 253.28 | +1.36% | -0.49% | -4.84% |
-| TSLA | 351.04 | +0.91% | -14.52% | -10.18% |
-| JPM | 303.88 | +0.23% | -4.40% | -11.51% |
-| BRK-B | 562.44 | -0.20% | -3.35% | -4.39% |
-| MSFT | 442.15 | +0.12% | -1.74% | -15.16% |
-| PLTR | 180.66 | -0.11% | +1.54% | +4.79% |
-| AAPL | 341.68 | +0.07% | -1.21% | -3.92% |
+| AVGO | 352.48 | +9.24% | +11.13% | +2.10% |
+| META | 685.73 | +5.60% | +9.59% | +9.06% |
+| XOM | 153.87 | -4.43% | -5.19% | -7.70% |
+| NVDA | 128.17 | +2.07% | -7.67% | -26.22% |
+| GOOGL | 267.87 | -1.51% | -6.14% | -8.72% |
+| AMZN | 252.99 | +1.24% | -0.60% | -4.95% |
+| TSLA | 350.45 | +0.74% | -14.66% | -10.33% |
+| PLTR | 179.54 | -0.73% | +0.91% | +4.14% |
+| BRK-B | 562.26 | -0.23% | -3.38% | -4.42% |
+| JPM | 303.65 | +0.16% | -4.47% | -11.57% |
+| MSFT | 441.89 | +0.07% | -1.80% | -15.21% |
+| AAPL | 341.47 | +0.01% | -1.27% | -3.98% |
 
-**Top gainers:** ULCC +17.83% · AGLT +14.90% · MMYT +12.62% · VSEC +12.24% · ALK +11.67% · ALGT +11.46% · UAL +10.43% · AAL +10.11%
-**Top losers:** GME -15.16% · FIZZ -11.94% · PTEN -8.67% · SSL -8.52% · IREN -8.49% · NOG -8.30% · HP -7.88% · DELL -7.79%
-**Most active:** NVDA +2.19% · AES +0.00% · SNDK +0.95% · SPCX +1.61% · IREN -8.48% · NIO +7.24% · AAL +10.11% · HBAN -2.73%
+**Top gainers:** ULCC +17.89% · AGLT +15.22% · MMYT +11.85% · ALK +11.75% · VSEC +11.23% · ALGT +11.23% · MAAS +11.48% · UAL +10.39%
+**Top losers:** GME -14.87% · FIZZ -11.56% · IREN -9.06% · PTEN -8.82% · SSL -8.41% · NOG -8.26% · HP -7.80% · DELL -7.76%
+**Most active:** NVDA +2.07% · AES +0.00% · SNDK +1.01% · SPCX +1.57% · IREN -9.06% · NIO +7.58% · AAL +9.98% · HBAN -2.92%
 
-## 🟢 Insider Buys (1 new, 31 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [SF](https://www.sec.gov/Archives/edgar/data/1203674/000119312526494199/0001193125-26-494199-index.htm) | Kruszewski Ronald J | Chief Executive Officer, Director | $1.00M | 5.8 | +0.8% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 2 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Serve Robotics and T-Mobile enter a physical AI partnership](https://seekingalpha.com/news/4681593-serve-robotics-and-t-mobile-enter-a-physical-ai-partnership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SA Asks: Is now a good time to buy McDonald's stock?](https://seekingalpha.com/news/4681355-sa-asks-is-now-a-good-time-to-buy-mcdonalds-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Affirm Holdings climbs 8% following RBC upgrade to Outperform](https://seekingalpha.com/news/4681792-affirm-holdings-climbs-8-following-rbc-upgrade-to-outperform?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron Technology climbs 7% as semiconductor stocks move higher](https://seekingalpha.com/news/4681793-micron-technology-climbs-7-percent-as-semiconductor-stocks-move-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue](https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html)
+- [Medtronic weighs exiting lower-growth segments in China: Reuters](https://seekingalpha.com/news/4681798-medtronic-weighs-exiting-lower-growth-china-units?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [National Beverage drops 12% as Q2 EPS misses estimates](https://seekingalpha.com/news/4681796-national-beverage-drops-12-as-q2-eps-misses-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
