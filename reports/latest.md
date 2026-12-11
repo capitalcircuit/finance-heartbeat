@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:23 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -30,10 +30,10 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.62 | -0.05% | +0.68% | +2.63% |
-| Gold | 3,675.00 | -1.89% | -2.86% | -8.14% |
-| Oil (WTI) | 79.71 | -2.69% | -4.14% | -7.88% |
-| Bitcoin | 46,700.00 | -4.24% | +8.41% | -36.95% |
+| Dollar Index | 105.62 | -0.04% | +0.69% | +2.64% |
+| Gold | 3,672.50 | -1.96% | -2.93% | -8.20% |
+| Oil (WTI) | 79.68 | -2.72% | -4.17% | -7.92% |
+| Bitcoin | 46,686.00 | -3.96% | +8.45% | -36.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,6 +57,9 @@ Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Edison lifts dividend by 6% to $0.93](https://seekingalpha.com/news/4681473-edison-lifts-dividend-by-6-to-093?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
