@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 4:26 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 4:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,12 @@ BTC traded at $46,442.00, down 1.86 % 24 h, while ETH was $1,434.96, down 1.
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.01% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.32% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
-| VIX | 23.30 | -11.17% | +7.52% | +33.22% |
+| VIX | 23.25 | -11.36% | +7.29% | +32.93% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.48 | -0.18% | +0.56% | +2.50% |
-| Gold | 3,747.40 | +0.04% | -0.95% | -6.33% |
-| Oil (WTI) | 77.02 | -5.97% | -7.37% | -10.99% |
-| Bitcoin | 46,667.00 | -1.28% | +0.50% | -36.94% |
+| Dollar Index | 105.48 | -0.18% | +0.55% | +2.50% |
+| Gold | 3,748.90 | +0.08% | -0.91% | -6.29% |
+| Oil (WTI) | 76.97 | -6.03% | -7.43% | -11.05% |
+| Bitcoin | 46,751.00 | -1.53% | +0.72% | -36.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,21 +53,27 @@ BTC traded at $46,442.00, down 1.86 % 24 h, while ETH was $1,434.96, down 1.
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
-**Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · IREN -12.23%
+**Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · AAL +9.31% · SNDK +0.18% · IREN -12.23% · INTC +2.57%
 
-## 🟢 Insider Buys (1 new, 59 filings checked)
+## 🟢 Insider Buys (1 new, 52 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BMNM](https://www.sec.gov/Archives/edgar/data/1432283/000143774926039513/0001437749-26-039513-index.htm) | Haas G Hunter Iv | 10% Owner, Chief Financial Officer, Director | $46.94K | 3.2 | +1.2% | 2026-12-10 |
+| [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000051/0002119764-26-000051-index.htm) | Elsztain Alejandro Gustavo | Director | $52.40K | 3.7 | +2.6% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
+## 🔴 Large Insider Sells
+- [SARO](https://www.sec.gov/Archives/edgar/data/2035691/000149315226056429/0001493152-26-056429-index.htm) Carlyle Group Inc. & Carlyle Holdings I Gp Inc. & Carlyle Holdings I Gp Sub L.L. (10% Owner): $452.45M @ $28.54
+- [BV](https://www.sec.gov/Archives/edgar/data/1743848/000114036126047840/0001140361-26-047840-index.htm) Kkr Brightview Aggregator L.P. & Kkr Brightview Aggregator Gp Llc & Kkr North Am (10% Owner): $194.44M @ $9.03
+- [AMRX](https://www.sec.gov/Archives/edgar/data/1738701/000162828026078654/0001628280-26-078654-index.htm) Patel Chirag K. (Director, President & Co-CEO): $35.90M @ $22.28
+
 ## 📰 Headlines
-- [Caleres declares $0.07 dividend](https://seekingalpha.com/news/4681875-caleres-declares-0_07-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Asana slumps 8% amid declines among software peers](https://seekingalpha.com/news/4681871-asana-slumps-8-amid-declines-among-software-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nasdaq slips nearly 3% for the week despite Friday gains](https://seekingalpha.com/news/4681861-nasdaq-slips-nearly-3-for-the-week-despite-friday-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TPG RE Finance Trust declares $0.24 dividend](https://seekingalpha.com/news/4681867-tpg-re-finance-trust-declares-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nexstar Media falls as court extends pause on Tegna deal (update)](https://seekingalpha.com/news/4681825-nexstar-media-falls-as-court-extends-paause-on-tegna-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Blackstone senior floating rate declares $0.084 dividend](https://seekingalpha.com/news/4681884-blackstone-senior-floating-rate-declares-0_084-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Blackstone Senior Floating Rate Term Fund declares $0.075 dividend](https://seekingalpha.com/news/4681882-blackstone-senior-floating-rate-term-fund-declares-0_075-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Blackstone Long-Short Credit Income Fund declares $0.081 dividend](https://seekingalpha.com/news/4681880-blackstone-long-short-credit-income-fund-declares-0_081-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’](https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories)
+- [Kaixin to acquire 83.17% of Shizong County Yida Natural Gas](https://seekingalpha.com/news/4681856-kaixin-to-acquire-8317-of-shizong-county-yida-natural-gas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘A curious case SOX bullishness’ and Q4 options expiry could reverse stocks to the upside, says SA Analyst](https://seekingalpha.com/news/4681876-a-curious-case-sox-bullishness-and-q4-options-expiry-could-reverse-stocks-to-the-upside-says-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
