@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:17 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,12 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 26.14 | -0.34% | +20.63% | +49.46% |
-| 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.17 | -0.48% | +0.26% | +2.19% |
-| Gold | 3,741.00 | -0.13% | -1.12% | -6.49% |
-| Oil (WTI) | 78.22 | -4.50% | -5.93% | -9.60% |
-| Bitcoin | 46,764.00 | -3.54% | +0.71% | -36.81% |
+| VIX | 26.10 | -0.50% | +20.44% | +49.23% |
+| 10Y Yield | 4.93 | -0.16% | -2.90% | -1.38% |
+| Dollar Index | 105.22 | -0.42% | +0.31% | +2.25% |
+| Gold | 3,746.90 | +0.03% | -0.96% | -6.34% |
+| Oil (WTI) | 77.99 | -4.79% | -6.21% | -9.87% |
+| Bitcoin | 46,745.00 | -3.53% | +0.72% | -36.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,6 +43,7 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | MSFT | 441.60 | -3.56% | -5.46% | -15.26% |
 | AAPL | 341.43 | -3.08% | -1.56% | -3.99% |
 | JPM | 303.18 | -3.04% | -5.52% | -11.71% |
+| AMZN | 249.89 | -2.97% | -3.44% | -6.12% |
 | AVGO | 322.66 | +1.99% | -6.23% | -6.53% |
 | XOM | 161.01 | -1.41% | -0.22% | -3.42% |
 | BRK-B | 563.55 | -1.39% | -1.90% | -4.20% |
@@ -53,15 +54,12 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Citi joins global lenders expanding in India - report](https://seekingalpha.com/news/4681580-citi-joins-global-lenders-expanding-in-india---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Price of Nvidia black market chips may actually be underreported, Wedbush says](https://seekingalpha.com/news/4681582-price-of-nvidia-black-market-chips-may-actually-be-underreported-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OFS Credit Core NII of $0.23, net investment income of $8.1M](https://seekingalpha.com/news/4681591-ofs-credit-core-nii-of-023-net-investment-income-of-81m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RH points to high mortgage rates and tariffs as major headwinds](https://seekingalpha.com/news/4681585-rh-points-to-high-mortgage-rates-and-tariffs-as-major-headwinds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [NASDAQ 7HANDL Index ETF declares $0.1255 dividend](https://seekingalpha.com/news/4681590-nasdaq-7handl-index-etf-declares-0_1255-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corcept says FDA extended review period for hormonal disorder therapy](https://seekingalpha.com/news/4681597-corcept-stock-rises-despite-fda-review-delay?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Agilysys to buy Kappture POS to broaden global sports and entertainment push](https://seekingalpha.com/news/4681534-agilysys-to-buy-kappture-pos-to-broaden-global-sports-and-entertainment-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
