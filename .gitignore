@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .env
 data/payload.json
+research/hl_data/
+research/bn_data/
+research/bn_data_1h/
+research/hl_data_1h/
+research/bn_data_5m/

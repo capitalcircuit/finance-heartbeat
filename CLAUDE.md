@@ -377,3 +377,8 @@ claude                            # then say: "continue from CLAUDE.md"
   SPY's 200-day value next to the S&P 500 index, "Data as of" -> "Lists updated". Still open from that review: About /
   Methodology / Disclaimer / Privacy / Contact pages, "Savings" referral out of the main menu, shorter "Why:" lines in
   Market Movers, sidebar declutter, phone overflow check (headless screenshot showed the brief running off the right edge).
+- 2026-12-11: **Crypto perps edge search for Hyperliquid**. ~100 tests, see `research/RESULTS_CRYPTO.md`. Only two survived: BTC+ETH funding
+  carry (~4-8%/yr, low drawdown) and daily trend on BTC+ETH (MA40-60, long/cash). Crash bounce failed on Hyperliquid; grids are a
+  bar-resolution artifact; every 5/15-minute strategy lost after costs. Data dirs research/{hl,bn}_data* are gitignored
+  (re-download with the fetch scripts; Hyperliquid API pacing 2.4 s/call, only the last 5000 candles per interval).
+
