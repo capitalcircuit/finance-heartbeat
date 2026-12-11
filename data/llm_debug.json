@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T14:30:48.706345-05:00",
+ "time_et": "2026-12-11T14:55:53.898269-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,29 +8,26 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 378,
-   "prompt_tokens": 4002,
-   "out_tokens": 795,
+   "secs": 354,
+   "prompt_tokens": 4037,
+   "out_tokens": 671,
    "done_reason": "stop",
-   "content_chars": 1999,
-   "thinking_chars": 596
+   "content_chars": 1797,
+   "thinking_chars": 206
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 379,
-   "prompt_tokens": 4136,
-   "out_tokens": 903,
+   "secs": 325,
+   "prompt_tokens": 4127,
+   "out_tokens": 659,
    "done_reason": "stop",
-   "content_chars": 1823,
-   "thinking_chars": 711
+   "content_chars": 1797,
+   "thinking_chars": 148
   },
   {
-   "fact_check_dropped": [
-    "Insider activity in MSFT suggests a potential rally in the software sector, while the recent volume spike at HBAN (3.4\u00d7) indicates growing interest in banking equities.",
-    "The upcoming earnings release of AVGO on 2027\u201101\u201115."
-   ]
+   "fact_check_dropped": []
   }
  ]
 }
