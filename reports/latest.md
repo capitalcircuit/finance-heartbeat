@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:52 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,51 +24,39 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,082.40 | +0.51% | -2.94% | -7.05% |
-| Nasdaq | 23,529.51 | +0.84% | -2.72% | -7.60% |
-| Dow | 49,352.95 | +0.42% | -2.77% | -5.97% |
-| Russell 2000 | 2,659.19 | +0.23% | -4.10% | -6.57% |
-| VIX | 24.53 | -6.48% | +13.20% | +40.25% |
-| 10Y Yield | 4.86 | -1.46% | -3.29% | -2.82% |
+| S&P 500 | 7,092.46 | +0.65% | -2.80% | -6.92% |
+| Nasdaq | 23,578.78 | +1.05% | -2.51% | -7.41% |
+| Dow | 49,388.08 | +0.49% | -2.70% | -5.90% |
+| Russell 2000 | 2,660.80 | +0.29% | -4.04% | -6.52% |
+| VIX | 24.27 | -7.47% | +12.00% | +38.77% |
+| 10Y Yield | 4.86 | -1.34% | -3.17% | -2.70% |
 | Dollar Index | 105.42 | -0.23% | +0.50% | +2.44% |
-| Gold | 3,722.00 | -0.64% | -1.62% | -6.96% |
-| Oil (WTI) | 76.47 | -6.64% | -8.03% | -11.63% |
-| Bitcoin | 46,456.00 | -2.13% | +0.32% | -37.05% |
+| Gold | 3,720.10 | -0.69% | -1.67% | -7.01% |
+| Oil (WTI) | 76.76 | -6.29% | -7.68% | -11.29% |
+| Bitcoin | 46,793.00 | -1.37% | +0.92% | -36.68% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 341.65 | +5.89% | +7.72% | -1.03% |
-| XOM | 152.78 | -5.11% | -5.87% | -8.36% |
-| META | 676.75 | +4.22% | +8.16% | +7.63% |
-| GOOGL | 266.25 | -2.11% | -6.71% | -9.27% |
-| AMZN | 254.75 | +1.94% | +0.09% | -4.29% |
-| PLTR | 178.59 | -1.26% | +0.38% | +3.59% |
-| JPM | 306.54 | +1.11% | -3.56% | -10.73% |
-| AAPL | 339.35 | -0.61% | -1.89% | -4.58% |
-| TSLA | 345.88 | -0.57% | -15.77% | -11.50% |
-| NVDA | 125.44 | -0.11% | -9.64% | -27.80% |
-| MSFT | 441.19 | -0.09% | -1.96% | -15.34% |
-| BRK-B | 563.69 | +0.03% | -3.14% | -4.17% |
+| AVGO | 345.11 | +6.96% | +8.81% | -0.03% |
+| XOM | 152.65 | -5.19% | -5.95% | -8.43% |
+| META | 677.57 | +4.35% | +8.29% | +7.76% |
+| AMZN | 255.46 | +2.23% | +0.37% | -4.02% |
+| GOOGL | 267.07 | -1.81% | -6.42% | -8.99% |
+| JPM | 306.94 | +1.24% | -3.43% | -10.62% |
+| PLTR | 179.27 | -0.88% | +0.76% | +3.99% |
+| AAPL | 339.53 | -0.56% | -1.83% | -4.53% |
+| TSLA | 346.57 | -0.37% | -15.60% | -11.33% |
+| NVDA | 125.83 | +0.21% | -9.35% | -27.57% |
+| MSFT | 442.01 | +0.09% | -1.77% | -15.18% |
+| BRK-B | 563.70 | +0.03% | -3.14% | -4.17% |
 
-**Top gainers:** ULCC +16.34% · ALK +13.99% · ALGT +13.00% · VSEC +11.08% · UAL +10.33% · AAL +9.86% · LTM +9.16% · LUV +9.27%
-**Top losers:** GME -9.41% · SSL -8.84% · IREN -7.75% · FIZZ -8.23% · PTEN -7.32% · PL -7.65% · APA -7.14% · CRGY -7.17%
-**Most active:** NVDA -0.11% · AES +0.00% · SNDK -0.19% · IREN -7.75% · SPCX +1.98% · ANT +3.11% · NIO +4.33% · AAL +9.86%
+**Top gainers:** ULCC +16.65% · ALK +13.90% · ALGT +13.20% · VSEC +10.92% · UAL +10.55% · AAL +9.90% · CORT +9.60% · LUV +9.28%
+**Top losers:** PL -9.43% · GME -8.98% · SSL -8.57% · FIZZ -7.41% · PTEN -7.36% · APA -7.27% · CRGY -7.14% · TALO -6.95%
+**Most active:** NVDA +0.17% · AES +0.00% · SNDK +0.22% · IREN -6.95% · SPCX +2.23% · ANT +3.18% · NIO +4.72% · AAL +9.90%
 
-## 🟢 Insider Buys (3 new, 4 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BORR](https://www.sec.gov/Archives/edgar/data/2118679/000162828026078546/0001628280-26-078546-index.htm) | Vaaler Magnus | Chief Financial Officer | $913.00K | 6.0 | +222.6% | 2026-12-09 |
-| [BHRB](https://www.sec.gov/Archives/edgar/data/1964476/000196447626000006/0001964476-26-000006-index.htm) | Riojas Jose David | Director | $67.25K | 5.3 | +8.0% | 2026-12-11 |
-| [DGICA](https://www.sec.gov/Archives/edgar/data/935596/000093559626000037/0000935596-26-000037-index.htm) | Donegal Mutual Insurance Co | 10% Owner | $176.94K | 1.5 | +0.1% | 2026-12-09 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
-
-## 🔥 Cluster Buys (2+ insiders, recent)
-- **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
-
-## 📰 Headlines
-- [Congress looks poised to avert a government shutdown — but get ready for more budget battles next year](https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories)
+## 🟢 Insider Buys (0 new, 1 filings checked)
+_No new open-market insider buys above threshold._
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
