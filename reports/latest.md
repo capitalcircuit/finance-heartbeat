@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:46 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 11:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,53 +24,47 @@ BTC traded at $46,756.00, down 1.73% 24h, while ETH was $1,444.16, down 1.66% 24
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,100.28 | +0.76% | -2.70% | -6.81% |
-| Nasdaq | 23,588.53 | +1.09% | -2.47% | -7.37% |
-| Dow | 49,408.21 | +0.53% | -2.66% | -5.86% |
-| Russell 2000 | 2,670.80 | +0.67% | -3.68% | -6.16% |
-| VIX | 23.18 | -11.63% | +6.97% | +32.53% |
-| 10Y Yield | 4.88 | -1.05% | -2.89% | -2.42% |
-| Dollar Index | 105.48 | -0.18% | +0.55% | +2.49% |
-| Gold | 3,733.60 | -0.33% | -1.31% | -6.67% |
-| Oil (WTI) | 77.23 | -5.71% | -7.12% | -10.75% |
-| Bitcoin | 46,593.00 | -1.98% | +0.19% | -37.14% |
+| S&P 500 | 7,106.70 | +0.85% | -2.61% | -6.73% |
+| Nasdaq | 23,628.97 | +1.26% | -2.31% | -7.21% |
+| Dow | 49,425.68 | +0.56% | -2.63% | -5.83% |
+| Russell 2000 | 2,672.39 | +0.73% | -3.63% | -6.11% |
+| VIX | 23.35 | -10.98% | +7.75% | +33.50% |
+| 10Y Yield | 4.87 | -1.14% | -2.97% | -2.50% |
+| Dollar Index | 105.45 | -0.21% | +0.52% | +2.46% |
+| Gold | 3,733.20 | -0.34% | -1.32% | -6.68% |
+| Oil (WTI) | 77.31 | -5.62% | -7.02% | -10.66% |
+| Bitcoin | 46,451.00 | -2.61% | +0.64% | -36.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 343.31 | +6.40% | +8.24% | -0.55% |
-| XOM | 152.67 | -5.18% | -5.93% | -8.42% |
-| META | 681.85 | +5.01% | +8.97% | +8.44% |
-| AMZN | 253.94 | +1.62% | -0.23% | -4.59% |
-| GOOGL | 267.61 | -1.61% | -6.23% | -8.81% |
-| TSLA | 345.28 | -0.74% | -15.92% | -11.66% |
-| PLTR | 179.58 | -0.71% | +0.93% | +4.16% |
-| JPM | 305.28 | +0.69% | -3.95% | -11.10% |
-| AAPL | 340.02 | -0.41% | -1.69% | -4.39% |
-| NVDA | 125.91 | +0.27% | -9.29% | -27.52% |
-| MSFT | 440.43 | -0.26% | -2.13% | -15.49% |
-| BRK-B | 562.66 | -0.16% | -3.31% | -4.35% |
+| AVGO | 344.04 | +6.63% | +8.47% | -0.34% |
+| META | 683.78 | +5.30% | +9.28% | +8.75% |
+| XOM | 152.66 | -5.18% | -5.94% | -8.42% |
+| AMZN | 254.01 | +1.65% | -0.20% | -4.57% |
+| GOOGL | 268.56 | -1.26% | -5.90% | -8.48% |
+| TSLA | 345.15 | -0.78% | -15.95% | -11.69% |
+| JPM | 305.43 | +0.74% | -3.91% | -11.05% |
+| PLTR | 179.80 | -0.59% | +1.05% | +4.29% |
+| BRK-B | 561.74 | -0.32% | -3.47% | -4.50% |
+| AAPL | 340.36 | -0.31% | -1.59% | -4.30% |
+| MSFT | 440.61 | -0.23% | -2.09% | -15.45% |
 
-**Top gainers:** ULCC +18.01% · ALK +12.82% · ALGT +13.38% · UAL +11.06% · VSEC +10.43% · LSCC +10.55% · LTM +10.31% · AAL +9.81%
-**Top losers:** GME -11.58% · IREN -9.13% · SSL -8.26% · PL -8.58% · FIZZ -7.60% · DELL -7.20% · PTEN -7.32% · NOG -7.14%
-**Most active:** NVDA +0.28% · AES +0.00% · SNDK +0.08% · SPCX +0.90% · IREN -9.13% · NIO +5.31% · HBAN -2.18% · ANT +1.13%
+**Top gainers:** ULCC +18.12% · ALGT +13.50% · ALK +12.92% · UAL +11.18% · LTM +10.30% · VSEC +10.23% · LSCC +10.40% · AAL +9.98%
+**Top losers:** GME -11.77% · IREN -8.59% · SSL -8.24% · PTEN -7.66% · PL -7.22% · HP -7.11% · NOG -7.10% · FIZZ -7.12%
+**Most active:** NVDA +0.74% · AES +0.00% · SNDK +0.94% · SPCX +1.22% · IREN -8.59% · NIO +4.82% · HBAN -1.88% · ANT +1.81%
 
-## 🟢 Insider Buys (3 new, 14 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [RRBI](https://www.sec.gov/Archives/edgar/data/1915471/000191547126000004/0001915471-26-000004-index.htm) | Crowell Michael D. | Director | $95.31K | 3.7 | +7.0% | 2026-12-09 |
-| [NTB](https://www.sec.gov/Archives/edgar/data/1829065/000165324226000188/0001653242-26-000188-index.htm) | Lynch Mark T | Director | $156.30K | 2.9 | +1.2% | 2026-12-10 |
-| [XBIT](https://www.sec.gov/Archives/edgar/data/2088590/000119312526494073/0001193125-26-494073-index.htm) | Kuendig Thomas Martin | Director | $56.59K | 2.8 | +5.9% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 16 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’](https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories)
-- [Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'](https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html)
-- [Sasol retreats 9%, falling 22% over one month](https://seekingalpha.com/news/4681701-sasol-retreats-9-falling-22-over-one-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [GameStop drops 10% amid filing for share sales of up to 600M shares](https://seekingalpha.com/news/4681693-gamestop-drops-10-amid-filing-for-share-sales-of-up-to-600m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ascendis granted EU nod for achondroplasia therapy](https://seekingalpha.com/news/4681742-ascendis-wins-eu-nod-achondroplasia-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Brighthouse Financial loses 13% amid Moody's debt downgrade](https://seekingalpha.com/news/4681692-brighthouse-financial-loses-13-percent-amid-moodys-debt-downgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sports shocker: Netflix may have the next two Men's World Cups behind a paywall](https://seekingalpha.com/news/4681743-sports-shocker-netflix-may-have-the-next-two-mens-world-cups-behind-a-paywall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Allegiant Travel climbs 13% as airline peers rally](https://seekingalpha.com/news/4681697-allegiant-travel-climbs-13-percent-as-airline-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ryanair Holdings climbs 9% as airline peers also move higher](https://seekingalpha.com/news/4681710-ryanair-holdings-climbs-9-percent-as-airline-peers-also-move-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JetBlue Airways gains 15% as airline peers also climb](https://seekingalpha.com/news/4681694-jetblue-airways-gains-15-percent-as-airline-peers-also-climb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Baidu climbs 8% a day after announcing inaugural cash dividend](https://seekingalpha.com/news/4681723-baidu-climbs-8-percent-a-day-after-announcing-inaugural-cash-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Southwest Airlines adds 9% alongside gains among airline peers](https://seekingalpha.com/news/4681714-southwest-airlines-adds-9-percent-alongside-gains-among-airline-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Asset managers'  AUM slides amid volatile markets, some outflows](https://seekingalpha.com/news/4681724-asset-managers-aum-slides-amid-volatile-markets-some-outflows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
