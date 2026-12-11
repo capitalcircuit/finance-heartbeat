@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:56 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:58 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,39 +24,45 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,092.46 | +0.65% | -2.80% | -6.92% |
-| Nasdaq | 23,578.78 | +1.05% | -2.51% | -7.41% |
-| Dow | 49,388.08 | +0.49% | -2.70% | -5.90% |
-| Russell 2000 | 2,660.80 | +0.29% | -4.04% | -6.52% |
-| VIX | 24.27 | -7.47% | +12.00% | +38.77% |
+| S&P 500 | 7,090.08 | +0.62% | -2.84% | -6.95% |
+| Nasdaq | 23,562.91 | +0.98% | -2.58% | -7.47% |
+| Dow | 49,374.26 | +0.46% | -2.73% | -5.93% |
+| Russell 2000 | 2,662.21 | +0.35% | -3.99% | -6.47% |
+| VIX | 24.32 | -7.28% | +12.23% | +39.05% |
 | 10Y Yield | 4.86 | -1.34% | -3.17% | -2.70% |
-| Dollar Index | 105.42 | -0.23% | +0.50% | +2.44% |
-| Gold | 3,720.10 | -0.69% | -1.67% | -7.01% |
-| Oil (WTI) | 76.76 | -6.29% | -7.68% | -11.29% |
-| Bitcoin | 46,793.00 | -1.37% | +0.92% | -36.68% |
+| Dollar Index | 105.44 | -0.22% | +0.51% | +2.45% |
+| Gold | 3,716.50 | -0.78% | -1.77% | -7.10% |
+| Oil (WTI) | 76.68 | -6.39% | -7.78% | -11.38% |
+| Bitcoin | 46,791.00 | -0.96% | +0.62% | -36.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 345.11 | +6.96% | +8.81% | -0.03% |
-| XOM | 152.65 | -5.19% | -5.95% | -8.43% |
-| META | 677.57 | +4.35% | +8.29% | +7.76% |
-| AMZN | 255.46 | +2.23% | +0.37% | -4.02% |
-| GOOGL | 267.07 | -1.81% | -6.42% | -8.99% |
-| JPM | 306.94 | +1.24% | -3.43% | -10.62% |
-| PLTR | 179.27 | -0.88% | +0.76% | +3.99% |
-| AAPL | 339.53 | -0.56% | -1.83% | -4.53% |
-| TSLA | 346.57 | -0.37% | -15.60% | -11.33% |
-| NVDA | 125.83 | +0.21% | -9.35% | -27.57% |
-| MSFT | 442.01 | +0.09% | -1.77% | -15.18% |
-| BRK-B | 563.70 | +0.03% | -3.14% | -4.17% |
+| AVGO | 344.24 | +6.69% | +8.53% | -0.28% |
+| XOM | 152.52 | -5.27% | -6.03% | -8.51% |
+| META | 679.38 | +4.63% | +8.58% | +8.05% |
+| AMZN | 255.53 | +2.26% | +0.40% | -4.00% |
+| GOOGL | 267.04 | -1.82% | -6.43% | -9.00% |
+| JPM | 306.74 | +1.17% | -3.50% | -10.67% |
+| PLTR | 178.91 | -1.08% | +0.56% | +3.78% |
+| TSLA | 345.74 | -0.61% | -15.81% | -11.54% |
+| AAPL | 339.64 | -0.52% | -1.80% | -4.50% |
+| MSFT | 442.04 | +0.10% | -1.77% | -15.18% |
+| NVDA | 125.69 | +0.10% | -9.45% | -27.65% |
+| BRK-B | 564.04 | +0.09% | -3.08% | -4.11% |
 
-**Top gainers:** ULCC +16.65% · ALK +13.90% · ALGT +13.20% · VSEC +10.92% · UAL +10.55% · AAL +9.90% · CORT +9.60% · LUV +9.28%
-**Top losers:** PL -9.43% · GME -8.98% · SSL -8.57% · FIZZ -7.41% · PTEN -7.36% · APA -7.27% · CRGY -7.14% · TALO -6.95%
-**Most active:** NVDA +0.17% · AES +0.00% · SNDK +0.22% · IREN -6.95% · SPCX +2.23% · ANT +3.18% · NIO +4.72% · AAL +9.90%
+**Top gainers:** ULCC +16.02% · ALK +13.41% · ALGT +12.64% · VSEC +10.83% · UAL +10.52% · CORT +9.68% · AAL +9.99% · LTM +9.12%
+**Top losers:** PL -9.83% · GME -9.34% · SSL -8.75% · FIZZ -8.08% · IREN -7.71% · CRGY -7.57% · PTEN -7.51% · MTDR -7.28%
+**Most active:** NVDA +0.10% · AES +0.00% · SNDK -0.36% · IREN -7.71% · SPCX +2.06% · ANT +3.26% · NIO +4.72% · AAL +10.03%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Ace Green Holdings tumbles 30%, extending from recent declines](https://seekingalpha.com/news/4681699-ace-green-holdings-tumbles-30-extending-from-recent-declines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Elroy Air advances 14% as shares rebound from a monthly slump](https://seekingalpha.com/news/4681700-elroy-air-advances-14-percent-as-shares-rebound-from-a-monthly-slump?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tripadvisor climbs 8%, rebounding after a three-day decline](https://seekingalpha.com/news/4681696-tripadvisor-climbs-8-rebounding-after-a-three-day-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lennox declares $1.36 dividend](https://seekingalpha.com/news/4681698-lennox-declares-1_36-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
