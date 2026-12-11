@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:56 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 01:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,44 +24,42 @@ BTC traded at $46,686.00, down 1.97 % 24 h, while ETH was $1,438.28, down 2.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,106.54 | +0.85% | -2.61% | -6.73% |
-| Nasdaq | 23,651.86 | +1.36% | -2.21% | -7.12% |
-| Dow | 49,339.82 | +0.39% | -2.80% | -6.00% |
-| Russell 2000 | 2,665.18 | +0.46% | -3.88% | -6.36% |
-| VIX | 23.39 | -10.83% | +7.94% | +33.73% |
-| 10Y Yield | 4.88 | -1.10% | -2.93% | -2.46% |
-| Dollar Index | 105.53 | -0.13% | +0.60% | +2.55% |
-| Gold | 3,738.10 | -0.21% | -1.19% | -6.56% |
-| Oil (WTI) | 77.10 | -5.87% | -7.28% | -10.90% |
-| Bitcoin | 46,995.00 | -1.10% | +1.14% | -36.54% |
+| S&P 500 | 7,103.66 | +0.81% | -2.65% | -6.77% |
+| Nasdaq | 23,637.06 | +1.30% | -2.27% | -7.18% |
+| Dow | 49,315.27 | +0.34% | -2.85% | -6.04% |
+| Russell 2000 | 2,667.09 | +0.53% | -3.82% | -6.29% |
+| VIX | 23.19 | -11.59% | +7.01% | +32.59% |
+| 10Y Yield | 4.88 | -1.01% | -2.85% | -2.38% |
+| Dollar Index | 105.56 | -0.11% | +0.62% | +2.57% |
+| Gold | 3,740.20 | -0.15% | -1.14% | -6.51% |
+| Oil (WTI) | 77.35 | -5.57% | -6.98% | -10.61% |
+| Bitcoin | 46,945.00 | -0.97% | +1.04% | -36.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 347.50 | +7.70% | +9.56% | +0.66% |
-| META | 685.78 | +5.61% | +9.60% | +9.07% |
-| XOM | 152.69 | -5.17% | -5.92% | -8.41% |
-| NVDA | 127.37 | +1.43% | -8.24% | -26.69% |
-| GOOGL | 268.12 | -1.42% | -6.05% | -8.63% |
-| AMZN | 253.31 | +1.37% | -0.48% | -4.83% |
-| TSLA | 345.50 | -0.68% | -15.87% | -11.60% |
-| PLTR | 180.03 | -0.46% | +1.19% | +4.43% |
-| BRK-B | 561.84 | -0.30% | -3.46% | -4.49% |
-| JPM | 303.94 | +0.25% | -4.37% | -11.49% |
-| MSFT | 442.00 | +0.09% | -1.78% | -15.18% |
-| AAPL | 341.70 | +0.08% | -1.21% | -3.92% |
+| AVGO | 348.49 | +8.01% | +9.87% | +0.95% |
+| META | 683.34 | +5.24% | +9.21% | +8.68% |
+| XOM | 153.00 | -4.97% | -5.73% | -8.22% |
+| NVDA | 127.56 | +1.58% | -8.11% | -26.58% |
+| GOOGL | 267.99 | -1.47% | -6.10% | -8.68% |
+| AMZN | 252.84 | +1.18% | -0.66% | -5.01% |
+| PLTR | 179.46 | -0.78% | +0.87% | +4.10% |
+| TSLA | 345.36 | -0.72% | -15.90% | -11.64% |
+| BRK-B | 562.26 | -0.23% | -3.38% | -4.42% |
+| JPM | 303.70 | +0.17% | -4.45% | -11.56% |
+| MSFT | 441.84 | +0.05% | -1.81% | -15.22% |
+| AAPL | 341.31 | -0.03% | -1.32% | -4.03% |
 
-**Top gainers:** ULCC +17.70% · AGLT +12.15% · MMYT +12.57% · ALK +12.38% · ALGT +12.08% · VSEC +11.82% · UAL +10.85% · LSCC +10.58%
-**Top losers:** GME -14.62% · IREN -9.67% · SSL -8.82% · PTEN -8.77% · HP -8.14% · NOG -8.12% · VG -7.81% · CRGY -7.80%
-**Most active:** NVDA +1.44% · AES +0.00% · SNDK +0.19% · SPCX +0.57% · NIO +6.82% · IREN -9.68% · HBAN -2.99% · AAL +9.98%
+**Top gainers:** ULCC +17.45% · MMYT +12.41% · ALK +12.02% · ALGT +11.64% · VSEC +11.61% · AGLT +11.50% · UAL +10.49% · AAL +9.64%
+**Top losers:** GME -15.44% · IREN -9.39% · PTEN -8.82% · SSL -8.74% · NOG -7.99% · HP -7.97% · CRGY -7.80% · INSW -7.59%
+**Most active:** NVDA +1.58% · AES +0.00% · SNDK +0.62% · SPCX +0.69% · NIO +6.85% · IREN -9.39% · HBAN -3.18% · AAL +9.64%
 
-## 🟢 Insider Buys (0 new, 49 filings checked)
+## 🟢 Insider Buys (0 new, 44 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans](https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories)
-- [Lisa Cook lawyer questions DOJ's role in Trump committee's hearing](https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html)
-- [Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’](https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html)
+- [What made the Fed change its tune on inflation — and start talking tough about raising rates](https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
