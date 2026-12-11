@@ -1,33 +1,38 @@
 {
- "time_et": "2026-12-11T07:20:26.738802-05:00",
- "kind": "daily",
- "ok": true,
- "result": null,
+ "time_et": "2026-12-11T08:22:16.265252-05:00",
+ "kind": "premarket",
+ "ok": false,
+ "result": "ollama: fact-check rejected the brief (4 sentences with numbers not in the data)",
  "calls": [
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
-   "kind": "daily",
+   "kind": "premarket",
    "think": "low",
-   "secs": 515,
-   "prompt_tokens": 3799,
-   "out_tokens": 1135,
+   "secs": 462,
+   "prompt_tokens": 4645,
+   "out_tokens": 686,
    "done_reason": "stop",
-   "content_chars": 1836,
-   "thinking_chars": 2160
+   "content_chars": 1763,
+   "thinking_chars": 183
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 418,
-   "prompt_tokens": 3832,
-   "out_tokens": 797,
+   "secs": 539,
+   "prompt_tokens": 4674,
+   "out_tokens": 1038,
    "done_reason": "stop",
-   "content_chars": 1619,
-   "thinking_chars": 985
+   "content_chars": 1671,
+   "thinking_chars": 1015
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "S&P\u202f500 futures sit at 7,050.50, nudging the open up 0.04% as the 10\u2011year yield holds at 4.93% and VIX stays near 26.2, a risk\u2011off backdrop that favors defensive names like SKYD and CPRT.",
+    "Key earnings to watch include JPM at 08:30\u202fET and AMZN at 08:30\u202fET, both scheduled before the open.",
+    "The top\u2011100 gainer, BTW, surged 67.79% over 24\u202fh, while PIEVERSE and ALGO added 6.30% and 6.28% respectively.",
+    "Keep an eye on SKYD and CPRT as they continue to lead defensive gains."
+   ]
   }
  ]
 }
