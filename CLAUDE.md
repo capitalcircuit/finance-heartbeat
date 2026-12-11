@@ -259,4 +259,10 @@ claude                            # then say: "continue from CLAUDE.md"
   "hl": dark teal, mint accent, coin pages get a market stats bar (price, 24h/7d/30d, volume, cap, rank, from ATH). The rest of the
   site keeps the light/dark theme. Chart candle/volume colors now use var(--up)/var(--down). Only the look is borrowed: no names,
   logos or branding of either company appear on the site.
+- 2026-12-11: Design v4 "editorial" (owner: "look like a real project, not AI coded"): white page (dark #101215), sections separated
+  by a 2px top rule instead of boxed cards (scoped to `:root:not([data-skin])`, so the terminal/exchange skins keep their panels),
+  Source Serif 4 for page titles, section titles and the brief's lead; Inter for UI/numbers. Every view gets a page heading
+  (VHEAD map + viewHead(); views with their own ent-head hide it). New flat logo (navy square, white "C", green dot; brand/logo.svg,
+  PNGs via `brand/make_icons.py docs`), one-color wordmark. Copy de-hyped: nav "SoFi" -> "Savings", SoFi page = "Sponsored ·
+  referral" + plain description + "Open an account"; filler "·" subtitles trimmed; "Capital Circuit signals" -> "Signals".
 

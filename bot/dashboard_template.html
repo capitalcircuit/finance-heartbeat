@@ -16,7 +16,7 @@
 <link rel="apple-touch-icon" href="/icon-180.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
 <meta name="apple-mobile-web-app-title" content="Capital Circuit">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Capital Circuit">
@@ -228,7 +228,7 @@
   .fcols{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:24px} .fcols b{display:block;color:var(--text);margin-bottom:8px;font-size:13px}
   .fcols a{display:block;color:var(--muted);text-decoration:none;padding:3px 0;font-size:13px} .fcols a:hover{color:var(--text)}
   .fcols p{margin:6px 0 0;max-width:340px;line-height:1.5}
-  .fbrand{font-size:18px;font-weight:800;color:var(--text);letter-spacing:-.02em} .fbrand span,.brand h1 span{background:linear-gradient(90deg,#60a5fa,#22c55e);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .fbrand{font-size:18px;font-weight:800;color:var(--text);letter-spacing:-.02em} .fbrand span,.brand h1 span{background:none;-webkit-background-clip:text;background-clip:text;color:transparent}
   .fine{margin:22px 0 0;font-size:11.5px;line-height:1.6;color:#6b7893}
   #page{background:rgba(5,8,14,.9)} .pg-head .x{transition:border-color .15s} .pg-head .x:hover{border-color:var(--accent)}
   @media (max-width:980px){
@@ -512,6 +512,70 @@
     .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:16px} .tabs::-webkit-scrollbar{display:none} .tabs button{flex:none;white-space:nowrap}
     #stable th:nth-child(2),#stable td:nth-child(2){display:none} }
 
+  /* ================= v4 editorial layout (all views except the terminal / exchange skins) =================
+     White page, sections divided by rules instead of boxed cards, serif page titles, Inter for UI and numbers. */
+  :root{--rule:#15181d;--bg:#ffffff;--panel:#ffffff;--panel2:#f3f4f6;--line:#e4e6ea;--line2:#cfd3da;--glass:rgba(255,255,255,.94);
+    --serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  :root[data-theme="dark"]{--rule:#5a6170;--bg:#101215;--panel:#101215;--panel2:#191c21;--line:#262a31;--line2:#343a44;--glass:rgba(16,18,21,.94)}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--rule:#5a6170;--bg:#101215;--panel:#101215;--panel2:#191c21;--line:#262a31;
+    --line2:#343a44;--glass:rgba(16,18,21,.94)}}
+  body{font-family:var(--sans);font-size:14px;font-feature-settings:"tnum" 0,"cv11"}
+  td,.chg,.num,.v,.big,.lbv{font-variant-numeric:tabular-nums}
+  .wordmark{font:700 19px/1 var(--sans);letter-spacing:-.02em;color:var(--strong);white-space:nowrap}
+  .brand img{border-radius:7px!important;box-shadow:none!important;width:30px;height:30px}
+  .fbrand{font:700 17px var(--sans);letter-spacing:-.02em;color:var(--strong)}
+  .nv-sofi{color:inherit} .nv-sofi:hover{color:var(--text);background:var(--hover)}
+  .topbar{border-bottom:1px solid var(--line)}
+  /* page heading */
+  .subbar{align-items:flex-end;margin:22px 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .vh h1{font:700 34px/1.1 var(--serif);letter-spacing:-.01em;margin:0;color:var(--strong)}
+  .vh p{margin:6px 0 0;color:var(--muted);font-size:14.5px}
+  .vh[hidden]+.vmeta{margin-left:auto}
+  .vmeta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end;text-align:right}
+  .vmeta #updated{font-size:12.5px;color:var(--muted)}
+  .ent-head h1{font-family:var(--serif)!important;font-size:34px!important;font-weight:700}
+  .kicker,.sofi-kicker,.ent-head .kicker{letter-spacing:.06em}
+  /* sections: rules, not boxes */
+  :root:not([data-skin]) .view .card,:root:not([data-skin]) .home .card{background:transparent;border:0;border-top:2px solid var(--rule);border-radius:0;
+    box-shadow:none;padding:12px 0 4px}
+  :root:not([data-skin]) .view .card h2{font:700 19px/1.2 var(--serif);color:var(--strong);margin:0 0 12px;letter-spacing:0}
+  :root:not([data-skin]) .view .card h2 .tag{font:400 12.5px var(--sans);color:var(--muted)}
+  :root:not([data-skin]) .grid{gap:28px 36px} :root:not([data-skin]) .home{gap:36px} .home-rail{min-width:0}
+  :root:not([data-skin]) .home-main>.card,:root:not([data-skin]) .home-main>.grid,:root:not([data-skin]) .home-rail>*{margin-bottom:30px}
+  :root:not([data-skin]) .view>.card,:root:not([data-skin]) .view>.grid{margin-bottom:30px!important}
+  /* brief reads like an article */
+  .brief-card .kicker-row{margin-bottom:6px} .brief-card .kicker{font:700 11.5px var(--sans);letter-spacing:.08em}
+  .lede{font:600 22px/1.35 var(--serif)!important;color:var(--strong);border-bottom:1px solid var(--line)!important}
+  .bsec p,.watch li{font-size:15px;line-height:1.6}
+  .ai-tag{border:0!important;padding:0!important;font-size:12px}
+  /* index strip: ruled row */
+  :root:not([data-skin]) .strip{background:none!important;border:0!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;
+    border-radius:0!important;box-shadow:none!important;margin:0 0 26px}
+  :root:not([data-skin]) .strip .tick{padding:10px 14px 10px 0!important;margin-right:14px;border-right:1px solid var(--line)!important}
+  .strip .tick .v{font-size:16px!important} :root:not([data-skin]) .strip .tick:last-child{border-right:0!important;margin-right:0}
+  /* tables */
+  :root:not([data-skin]) th{border-bottom:1px solid var(--line2)!important;font-weight:600!important;font-size:11.5px!important;color:var(--muted)!important}
+  :root:not([data-skin]) .view td{padding-top:10px;padding-bottom:10px}
+  :root:not([data-skin]) tbody tr:hover td{background:var(--hover)}
+  /* controls */
+  :root:not([data-skin]) .seg{border-radius:6px} :root:not([data-skin]) .seg button{border-radius:5px}
+  :root:not([data-skin]) input,:root:not([data-skin]) select,:root:not([data-skin]) .eq-sel,:root:not([data-skin]) .pf-in{border-radius:6px}
+  .chip2,.badge,.lbl{border-radius:4px}
+  /* signals panel: flat */
+  .sig-card .regime,.sstats div{background:var(--panel2)!important;border:0!important;border-radius:6px!important}
+  /* SoFi: plain, clearly labeled */
+  .sofi-hero .sofi-h{font:700 30px/1.15 var(--serif)!important;letter-spacing:0}
+  .sofi-kicker{color:var(--muted)!important;font-size:11.5px;font-weight:600;text-transform:uppercase}
+  .sofi-pts{display:grid!important;grid-template-columns:repeat(2,minmax(0,max-content));gap:4px 28px;padding:0 0 0 18px;margin:12px 0 16px}
+  .sofi-pts li{color:var(--soft);font-size:14px}
+  .sofi-cta{border-radius:6px!important;background:var(--strong)!important;color:var(--bg)!important;box-shadow:none!important;font-weight:600}
+  .home-rail .sofi-band{border-radius:6px!important}
+  .home-rail .sofi-band .sb-go{background:var(--strong)!important;color:var(--bg)!important}
+  .sofi-stock{border-radius:6px!important}
+  /* footer */
+  .foot{border-top:2px solid var(--rule)!important}
+  @media (max-width:640px){ .vh h1{font-size:27px} .subbar{flex-direction:column;align-items:flex-start;margin-top:14px}
+    .vmeta{justify-content:flex-start;text-align:left} .lede{font-size:19px!important} .sofi-pts{grid-template-columns:1fr} }
   /* ================= Page skins: terminal (stock pages) and exchange (crypto tab + coin pages) ================= */
   :root[data-skin="term"]{--bg:#000;--panel:#000;--panel2:#111;--line:#2a2a2a;--line2:#3a3a3a;--text:#e4e4e4;--muted:#8f8f8f;--strong:#fff;
     --soft:#cfcfcf;--hover:rgba(255,159,26,.08);--mark:#fff;--tip:rgba(10,10,10,.97);--glass:rgba(0,0,0,.94);--accent:#ff9f1a;--amber:#ffb340;
@@ -570,7 +634,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <div class="topbar"><div class="topin">
   <a class="brand" href="#" aria-label="Capital Circuit home"><img src="/logo.svg" alt="" width="38" height="38">
-    <h1>Capital <span>Circuit</span></h1></a>
+    <span class="wordmark">Capital Circuit</span></a>
   <button class="tb-btn" id="tb-search" aria-label="Search" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
   <button class="tb-btn" id="tb-menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span class="i-open"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="i-close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span></button>
   <nav class="nav" id="nav" aria-label="Main">
@@ -599,7 +663,7 @@
         <a role="menuitem" href="#portfolio/wl"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/></svg></span><div><b>Watchlist</b><small>Stocks you follow, next earnings &amp; dividends</small></div></a>
         <a role="menuitem" href="#sofi"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span><div><b>High-Yield Savings</b><small>Earn more on your cash with SoFi</small></div></a>
       </div></div>
-    <a class="nv nv-sofi" href="#sofi" data-g="sofi">SoFi</a>
+    <a class="nv nv-sofi" href="#sofi" data-g="sofi">Savings</a>
   </nav>
     <button class="tb-btn theme-btn" id="theme-btn" aria-label="Switch light or dark mode" title="Light / dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <div class="srch" id="srch">
@@ -609,8 +673,9 @@
     </div>
 </div></div>
 <div class="wrap" id="main">
-  <div class="subbar"><div><div class="sub" id="updated"></div><div class="livebadge" id="livebadge"></div></div>
-    <button id="fresh" class="fresh" hidden>New data · refresh</button>
+  <div class="subbar"><div class="vh" id="vh"><h1 id="vh-t">Markets today</h1><p id="vh-d"></p></div>
+    <div class="vmeta"><div class="livebadge" id="livebadge"></div><div class="sub" id="updated"></div>
+    <button id="fresh" class="fresh" hidden>New data · refresh</button></div>
     <div class="bw"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div></div>
 
   <div class="tape" id="tape"></div>
@@ -646,7 +711,7 @@
         <details class="allsig"><summary>All signals</summary><ul class="facts" id="facts"></ul></details></section>
       <a class="sofi-band" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">
     <span class="sb-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span>
-    <span class="sb-txt"><b>Put your cash to work</b> A SoFi high-yield savings account pays many times what a typical bank savings account pays, with no account fees.</span>
+    <span class="sb-txt"><b>High-yield savings</b> A SoFi high-yield savings account pays many times what a typical bank savings account pays, with no account fees.</span>
     <span class="sb-go">Open SoFi →</span><span class="sb-ad">Sponsored · referral</span></a>
       <div class="card" id="stocks-news"><h2>Headlines</h2><ul class="news" id="news"></ul></div>
       <div hidden><div class="heat" id="heat"></div></div>
@@ -675,7 +740,7 @@
 <section class="view" id="view-funds">
   <div class="strip" id="fstrip"></div>
   <div class="card" style="margin-bottom:16px">
-    <h2>ETF &amp; Mutual Fund Screener <span class="tag">click a fund for its chart · lower expense ratio = more of the return stays with you</span></h2>
+    <h2>ETF &amp; Mutual Fund Screener </h2>
     <div class="tabs" id="ftabs"></div>
     <div class="scroll"><table id="ftable"></table></div>
   </div>
@@ -693,13 +758,12 @@
 <section class="view" id="view-sofi">
   <div class="card sofi-hero" style="margin-bottom:16px">
     <div class="sofi-top"><div>
-    <div class="sofi-kicker">CAPITAL CIRCUIT PICK FOR YOUR CASH</div>
-    <h2 class="sofi-h">Stop letting your cash sit in a near-zero savings account.</h2>
-    <p>Cash in a regular bank savings account earns close to nothing. A SoFi high-yield savings account pays many times more
-      on the same money, has no monthly fees or minimum balance, is FDIC insured, and you can move your money any time.
-      It takes about 5 minutes to open.</p>
-    <div class="sofi-pts"><span>✓ High APY with direct deposit</span><span>✓ No account fees</span><span>✓ FDIC insured</span><span>✓ Paycheck up to 2 days early</span></div>
-    <a class="sofi-cta" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">Open a SoFi account with our referral link →</a>
+    <div class="sofi-kicker">Sponsored · referral</div>
+    <h2 class="sofi-h">SoFi Checking and Savings</h2>
+    <p>Most bank savings accounts pay very little interest. SoFi's savings account pays a much higher rate, charges no monthly
+      fees, has no minimum balance and is FDIC insured. Opening an account takes a few minutes.</p>
+    <ul class="sofi-pts"><li>Higher APY with direct deposit</li><li>No account fees</li><li>FDIC insured</li><li>Paycheck up to 2 days early</li></ul>
+    <a class="sofi-cta" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">Open an account</a>
     </div>
     <a class="sofi-stock" id="sofi-stock" href="#s/SOFI" title="SoFi Technologies stock: chart, news, earnings">
       <div class="sub">SoFi Technologies stock</div><div class="ss-top"><b>SOFI</b><span id="ss-px">–</span><span id="ss-ch"></span></div>
@@ -817,26 +881,26 @@
 <section class="view" id="view-leaders"><div id="ld-body" class="entpage"></div></section>
 
 <section class="view" id="view-calendar">
-  <div class="card" style="margin-bottom:16px"><h2>Market Calendar <span class="tag">next 5 trading days · earnings, dividends, economic data</span></h2><div class="tabs" id="cal-days" style="margin:0"></div></div>
+  <div class="card" style="margin-bottom:16px"><h2>Market Calendar </h2><div class="tabs" id="cal-days" style="margin:0"></div></div>
   <div class="card" style="margin-bottom:16px" id="calendar-ern"><h2>Earnings <span class="tag" id="cal-ern-tag">companies worth $2B+ and the ones we track</span></h2><div class="scroll"><table id="cal-ern"></table></div></div>
   <div class="grid g2">
-    <div class="card" id="calendar-dvd"><h2>Ex-Dividend Dates <span class="tag">own shares before this day to get the payment</span></h2><div class="scroll"><table id="cal-dvd"></table></div></div>
-    <div class="card" id="calendar-eco"><h2>Economic Calendar <span class="tag">ECO · times in ET</span></h2><div class="scroll"><table id="cal-eco"></table></div></div>
+    <div class="card" id="calendar-dvd"><h2>Ex-Dividend Dates </h2><div class="scroll"><table id="cal-dvd"></table></div></div>
+    <div class="card" id="calendar-eco"><h2>Economic Calendar <span class="tag">Times ET</span></h2><div class="scroll"><table id="cal-eco"></table></div></div>
   </div>
 </section>
 
 <section class="view" id="view-markets">
   <div class="grid g2" style="margin-bottom:16px">
-    <div class="card" id="markets-wei"><h2>World Indexes <span class="tag">WEI · live · click any index for its chart</span></h2><div class="scroll"><table id="wei" class="wei"></table></div></div>
-    <div class="card" id="markets-gc"><h2>US Treasury Yield Curve <span class="tag">GC · official U.S. Treasury data</span></h2><div id="gc"></div></div>
+    <div class="card" id="markets-wei"><h2>World Indexes <span class="tag">Live</span></h2><div class="scroll"><table id="wei" class="wei"></table></div></div>
+    <div class="card" id="markets-gc"><h2>US Treasury Yield Curve <span class="tag">U.S. Treasury</span></h2><div id="gc"></div></div>
   </div>
-  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 Heatmap <span class="tag">every stock by sector · color = today's move · live</span></h2><div id="heat-sp"></div></div>
+  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 Heatmap <span class="tag">Today's move, by sector</span></h2><div id="heat-sp"></div></div>
   <div class="card"><h2>Crypto Heatmap <span class="tag">top 60 · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
 </section>
 
   <footer class="foot">
     <div class="fcols">
-      <div><div class="fbrand">Capital <span>Circuit</span></div><p>Free market intelligence: live prices, insider and Congress trades, calendars, funds and tools. Built for everyday investors.</p></div>
+      <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
       <div><b>Markets</b><a href="#">Overview</a><a href="#markets/wei">World &amp; Rates</a><a href="#markets/heat">Heatmaps</a><a href="#calendar">Calendar</a></div>
       <div><b>Invest</b><a href="#screener">Stock Screener</a><a href="#funds">Funds &amp; ETFs</a><a href="#index">Index Funds</a><a href="#crypto">Crypto</a></div>
       <div><b>My Money</b><a href="#portfolio">Portfolio</a><a href="#portfolio/wl">Watchlist</a><a href="#sofi">High-Yield Savings</a></div>
@@ -859,7 +923,7 @@
       <div class="card" style="margin-bottom:16px" id="pg-fin-card"><h2>Financial statements <span class="tag" id="fin-tag">SEC 10-K &amp; 10-Q filings</span></h2>
         <div class="seg-row"><div class="seg" id="fin-st"></div><div class="seg" id="fin-per"></div></div>
         <div id="fin-chart"></div><div class="scroll fin-wrap"><table id="fin-table" class="fin"></table></div><div class="note" id="fin-note"></div></div>
-      <div class="card" style="margin-bottom:16px" id="pg-comp-card"><h2>Compare <span class="tag">COMP · % change from the same start date</span></h2>
+      <div class="card" style="margin-bottom:16px" id="pg-comp-card"><h2>Compare </h2>
         <div class="pf-bar"><input id="cmp-in" class="pf-in" placeholder="Add up to 3 tickers: MSFT, QQQ…" autocomplete="off" spellcheck="false">
           <div class="tabs" id="cmp-r" style="margin:0"></div></div><div id="cmp-chart" style="margin-top:10px"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-news-card"><h2>Latest News <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
@@ -932,7 +996,7 @@ function md(s) {  // tiny, safe markdown: **bold**, bullets, paragraphs
 }
 
 // ---------- render ----------
-$("updated").textContent = `Market Heartbeat · updated ${D.time_label}`;
+$("updated").textContent = `Data as of ${String(D.time_label || "").split("· ").pop()}`;
 const S = D.screener || {};
 if (S.count) {
   $("breadthTxt").innerHTML = `Breadth: <span class="up">${S.advancers} up</span> · <span class="down">${S.decliners} down</span> of ${S.count}`;
@@ -1019,7 +1083,7 @@ const scCols = [
   {k: "m3", t: "3M", r: 1, f: r => pct(r.m3)},
   {k: "off_high", t: "vs 52w High", r: 1, f: r => pct(r.off_high)},
   {k: "rel_vol", t: "Rel. vol", r: 1, f: r => (r.rel_vol >= 2 ? `<b>${r.rel_vol}×</b>` : `${r.rel_vol ?? "–"}×`)},
-  {t: "30 days", r: 1, f: r => spark(r.spark)},
+  {t: "30D", r: 1, f: r => spark(r.spark)},
 ];
 $("scount").textContent = S.count ? `S&P 500 · ${S.count} stocks` : "";
 tabs($("stabs"), [
@@ -1902,6 +1966,21 @@ let lastView = "stocks";
 let PG_KIND = null;
 const FKEYS = [["GP", "", "Chart"], ["DES", "about", "Profile"], ["FA", "fin", "Financials"], ["ERN", "ern", "Earnings"], ["DVD", "dvd", "Dividends"],
   ["ANR", "val", "Analysts"], ["HDS", "own", "Holders"], ["SI", "short", "Short int."], ["CN", "news", "News"], ["COMP", "comp", "Compare"]];
+const VHEAD = {
+  stocks: ["Markets today", () => new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" })],
+  markets: ["World markets", "Global stock indexes, U.S. Treasury yields and the S&P 500 by sector."],
+  calendar: ["Calendar", "Earnings, ex-dividend dates and economic releases for the week ahead."],
+  screener: ["Stock screener", "Filter the S&P 500 by valuation, growth, profitability and income."],
+  funds: ["Funds & ETFs", "Returns, costs and yields for widely held ETFs and mutual funds."],
+  index: ["Index funds", "Funds that track the same index, compared on cost."],
+  crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
+  portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
+  sofi: ["High-yield savings", "How a high-yield savings account compares with a regular one."],
+};
+function viewHead(v) {  // views with their own page heading (institutions, Congress, sectors, leaderboards) hide this one
+  const h = VHEAD[v]; $("vh").hidden = !h; if (!h) return;
+  $("vh-t").textContent = h[0]; $("vh-d").textContent = typeof h[1] === "function" ? h[1]() : h[1];
+}
 function setSkin() {
   const sk = PG_KIND === "s" ? "term" : PG_KIND === "c" || (!PG_KIND && lastView === "crypto") ? "hl" : "";
   if (sk) document.documentElement.dataset.skin = sk; else delete document.documentElement.dataset.skin;
@@ -1912,7 +1991,7 @@ function openPage(kind, t) {
   $("pg-logo").innerHTML = isCoin && r && r.image ? `<img src="${esc(r.image)}" width="40" height="40" style="border-radius:50%">` : "";
   $("pg-title").textContent = t.replace(/^\^/, "");
   $("pg-sub").textContent = (r && r.name) || (isCoin ? "Crypto" : "");
-  $("pg-ours").innerHTML = `<h2>Capital Circuit signals</h2>` + (isCoin ? ourCoin(r) : ourStock(t));
+  $("pg-ours").innerHTML = `<h2>Signals</h2>` + (isCoin ? ourCoin(r) : ourStock(t));
   PG_KIND = isCoin ? "c" : "s"; setSkin();
   $("pg-title").dataset.kind = isCoin ? "" : t.startsWith("^") ? "Index" : r && (r.fund_cat || r.category) ? "US Fund" : "US Equity";
   $("pg-fkeys").innerHTML = isCoin ? "" : FKEYS.filter(f => !t.startsWith("^") || ["GP", "CN", "COMP"].includes(f[0])).map(([k, sec, lbl]) => `<a href="#s/${encodeURIComponent(t)}${sec ? "/" + sec : ""}" data-sec="${sec}"><b>${k}</b>${lbl}</a>`).join("");
@@ -2665,7 +2744,7 @@ function show(v) {
   else LQ.unsub("heat");
   if (v !== "inst") LQ.unsub("inst"); if (v !== "politicians") LQ.unsub("pol"); if (v !== "sector") LQ.unsub("sec");
   if (v === "crypto") cxStart(); else cxStop();
-  setSkin();
+  setSkin(); viewHead(v);
   if (v === "sofi") sofiStock();
   clearInterval(pfTimer);
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
