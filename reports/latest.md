@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:06 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 12:10 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,41 +24,39 @@ BTC traded at $46,592.00, down 2.07 % 24 h, while ETH was $1,439.33, down 1.
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,100.94 | +0.77% | -2.69% | -6.80% |
-| Nasdaq | 23,609.39 | +1.18% | -2.39% | -7.29% |
-| Dow | 49,382.35 | +0.48% | -2.72% | -5.91% |
-| Russell 2000 | 2,670.31 | +0.65% | -3.70% | -6.18% |
-| VIX | 23.84 | -9.11% | +10.01% | +36.31% |
-| 10Y Yield | 4.87 | -1.22% | -3.05% | -2.58% |
-| Dollar Index | 105.44 | -0.22% | +0.51% | +2.46% |
-| Gold | 3,736.30 | -0.25% | -1.24% | -6.60% |
-| Bitcoin | 46,779.00 | -1.80% | +0.83% | -36.73% |
+| S&P 500 | 7,112.78 | +0.94% | -2.53% | -6.65% |
+| Nasdaq | 23,666.92 | +1.43% | -2.15% | -7.07% |
+| Dow | 49,430.63 | +0.57% | -2.62% | -5.82% |
+| Russell 2000 | 2,671.52 | +0.70% | -3.66% | -6.14% |
+| VIX | 23.61 | -9.99% | +8.95% | +34.99% |
+| 10Y Yield | 4.87 | -1.18% | -3.01% | -2.54% |
+| Dollar Index | 105.44 | -0.21% | +0.52% | +2.46% |
+| Gold | 3,740.90 | -0.13% | -1.12% | -6.49% |
+| Oil (WTI) | 77.36 | -5.55% | -6.96% | -10.60% |
+| Bitcoin | 46,885.00 | -1.30% | +1.27% | -36.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 344.42 | +6.74% | +8.59% | -0.23% |
-| XOM | 152.66 | -5.19% | -5.94% | -8.43% |
-| META | 682.64 | +5.13% | +9.10% | +8.57% |
-| GOOGL | 268.01 | -1.46% | -6.09% | -8.67% |
-| AMZN | 253.53 | +1.46% | -0.39% | -4.75% |
-| PLTR | 179.09 | -0.98% | +0.66% | +3.88% |
-| JPM | 305.28 | +0.69% | -3.95% | -11.10% |
-| TSLA | 346.19 | -0.48% | -15.70% | -11.43% |
-| AAPL | 340.02 | -0.41% | -1.69% | -4.39% |
-| BRK-B | 561.49 | -0.37% | -3.52% | -4.55% |
-| NVDA | 125.99 | +0.34% | -9.23% | -27.48% |
-| MSFT | 440.37 | -0.28% | -2.14% | -15.50% |
+| AVGO | 346.57 | +7.41% | +9.27% | +0.39% |
+| META | 684.92 | +5.48% | +9.46% | +8.93% |
+| XOM | 152.61 | -5.22% | -5.97% | -8.46% |
+| AMZN | 254.12 | +1.69% | -0.16% | -4.53% |
+| GOOGL | 268.91 | -1.13% | -5.77% | -8.36% |
+| NVDA | 126.59 | +0.82% | -8.80% | -27.13% |
+| JPM | 305.40 | +0.73% | -3.92% | -11.06% |
+| PLTR | 179.65 | -0.68% | +0.97% | +4.20% |
+| BRK-B | 561.83 | -0.31% | -3.46% | -4.49% |
+| AAPL | 340.88 | -0.16% | -1.44% | -4.15% |
+| MSFT | 441.55 | -0.01% | -1.88% | -15.27% |
+| TSLA | 347.87 | -0.00% | -15.29% | -11.00% |
 
-**Top gainers:** ULCC +17.91% · ALGT +13.48% · ALK +12.61% · UAL +10.97% · MMYT +10.43% · VSEC +10.54% · LTM +10.17% · AAL +9.81%
-**Top losers:** GME -13.00% · IREN -8.91% · SSL -8.52% · PTEN -8.33% · HP -7.80% · CRGY -7.29% · NOG -7.37% · TALO -6.82%
-**Most active:** NVDA +0.35% · AES +0.00% · SNDK +0.62% · SPCX +1.31% · IREN -8.91% · NIO +5.24% · HBAN -2.81% · ANT +1.68%
+**Top gainers:** ULCC +18.24% · ALGT +13.43% · ALK +13.21% · UAL +11.25% · MMYT +10.60% · VSEC +10.54% · LTM +10.45% · AAL +10.07%
+**Top losers:** GME -12.37% · IREN -8.37% · SSL -8.57% · PTEN -8.28% · HP -7.68% · CRGY -7.46% · NOG -7.47% · TALO -6.88%
+**Most active:** NVDA +0.82% · AES +0.00% · SNDK +1.30% · SPCX +1.70% · IREN -8.37% · NIO +5.44% · HBAN -2.62% · ANT +2.37%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
-
-## 📰 Headlines
-- [VSE advances 10%, recovering previous session's losses](https://seekingalpha.com/news/4681695-vse-advances-10-recovering-previous-sessions-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
