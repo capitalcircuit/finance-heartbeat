@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:06 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,43 +24,50 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,041.15 | -0.08% | -3.51% | -7.59% |
-| Nasdaq | 23,354.78 | +0.09% | -3.44% | -8.29% |
-| Dow | 49,135.02 | -0.03% | -3.20% | -6.39% |
-| Russell 2000 | 2,644.06 | -0.34% | -4.65% | -7.10% |
-| VIX | 25.71 | -1.98% | +18.64% | +47.00% |
-| 10Y Yield | 4.88 | -1.01% | -2.85% | -2.38% |
-| Dollar Index | 105.46 | -0.20% | +0.53% | +2.48% |
-| Gold | 3,719.00 | -0.72% | -1.70% | -7.04% |
-| Oil (WTI) | 76.21 | -6.96% | -8.35% | -11.93% |
+| S&P 500 | 7,043.89 | -0.04% | -3.47% | -7.55% |
+| Nasdaq | 23,367.92 | +0.14% | -3.39% | -8.24% |
+| Dow | 49,183.04 | +0.07% | -3.11% | -6.29% |
+| Russell 2000 | 2,637.36 | -0.59% | -4.89% | -7.34% |
+| VIX | 26.12 | -0.42% | +20.54% | +49.34% |
+| 10Y Yield | 4.87 | -1.30% | -3.13% | -2.66% |
+| Dollar Index | 105.44 | -0.22% | +0.51% | +2.46% |
+| Gold | 3,712.10 | -0.90% | -1.88% | -7.21% |
+| Oil (WTI) | 75.71 | -7.57% | -8.95% | -12.50% |
+| Bitcoin | 45,911.00 | -3.92% | -1.23% | -38.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 153.01 | -4.97% | -5.72% | -8.21% |
-| META | 670.89 | +3.32% | +7.22% | +6.70% |
-| AVGO | 333.03 | +3.21% | +5.00% | -3.53% |
-| GOOGL | 264.53 | -2.74% | -7.31% | -9.86% |
-| PLTR | 176.96 | -2.16% | -0.54% | +2.64% |
-| MSFT | 438.28 | -0.75% | -2.60% | -15.90% |
-| AMZN | 251.62 | +0.69% | -1.14% | -5.46% |
-| NVDA | 124.74 | -0.66% | -10.14% | -28.20% |
-| AAPL | 339.86 | -0.46% | -1.74% | -4.44% |
-| BRK-B | 561.55 | -0.35% | -3.51% | -4.54% |
-| JPM | 303.84 | +0.22% | -4.41% | -11.52% |
-| TSLA | 347.17 | -0.20% | -15.46% | -11.17% |
+| XOM | 152.57 | -5.24% | -5.99% | -8.48% |
+| META | 670.03 | +3.19% | +7.08% | +6.56% |
+| GOOGL | 264.02 | -2.92% | -7.49% | -10.03% |
+| AVGO | 332.00 | +2.89% | +4.67% | -3.83% |
+| PLTR | 177.14 | -2.06% | -0.44% | +2.75% |
+| AMZN | 252.16 | +0.91% | -0.93% | -5.26% |
+| AAPL | 338.56 | -0.84% | -2.11% | -4.80% |
+| JPM | 305.48 | +0.76% | -3.89% | -11.04% |
+| MSFT | 438.98 | -0.59% | -2.45% | -15.76% |
+| NVDA | 124.92 | -0.52% | -10.01% | -28.10% |
+| TSLA | 346.38 | -0.43% | -15.65% | -11.38% |
+| BRK-B | 561.99 | -0.28% | -3.43% | -4.46% |
 
-**Top gainers:** ALK +10.61% · CORT +10.29% · ULCC +10.42% · ALGT +8.77% · VSEC +7.85% · LI +7.79% · UAL +7.94% · LUV +7.62%
-**Top losers:** PL -12.99% · FIZZ -10.78% · GME -10.57% · SSL -9.92% · PTEN -9.34% · IREN -9.72% · APA -8.02% · WULF -8.99%
-**Most active:** AES +0.00% · NVDA -0.67% · SNDK -2.00% · IREN -9.97% · ANT +1.24% · NIO +5.23% · SPCX +0.29% · CIFR -6.50%
+**Top gainers:** ALK +11.42% · ULCC +11.55% · DNTH +8.79% · CORT +9.23% · ALGT +8.80% · VSEC +7.95% · UAL +7.93% · LUV +7.91%
+**Top losers:** PL -10.40% · FIZZ -10.63% · GME -10.31% · SSL -9.84% · IREN -9.39% · PTEN -9.21% · DELL -8.82% · WULF -8.55%
+**Most active:** AES +0.00% · NVDA -0.48% · SNDK -1.54% · IREN -9.39% · SPCX +0.50% · ANT +2.20% · NIO +3.93% · CIFR -7.11%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 17 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [FRST](https://www.sec.gov/Archives/edgar/data/1828079/000119312526493995/0001193125-26-493995-index.htm) | Diaz Deborah | Director | $37.18K | 3.3 | +12.5% | 2026-12-09 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 📰 Headlines
-- [Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider](https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html)
-- [I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?](https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories)
-- [U.S. stocks on track to end week with losses amid inflation and AI funding fears](https://seekingalpha.com/news/4681664-sp500-dow-jones-nasdaq-composite-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Unisync GAAP EPS of C$0.23, revenue of C$94.3M](https://seekingalpha.com/news/4681673-unisync-gaap-eps-of-c023-revenue-of-c943m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [EnWave GAAP EPS of -C$0.01, revenue of C$0.81M](https://seekingalpha.com/news/4681671-enwave-gaap-eps-of-c001-revenue-of-c081m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GLP-1 economy: How weight-loss drugs are reshaping spending habits](https://seekingalpha.com/news/4681636-glp-1-economy-consumer-spending-habits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- ['Definitely possible' that the Fed was late in hiking, Chicago Fed's Goolsbee](https://seekingalpha.com/news/4681660-definitely-possible-that-the-fed-was-late-in-hiking-chicago-feds-goolsbee?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?](https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
