@@ -1,11 +1,18 @@
-"""Oversold S&P 500 stocks over the last 10 years: what happened in the next 30 days?
+"""Oversold S&P 500 stocks over the last 10 years: what happened over the next 5, 10 and 21 trading days?
 
-Usage: python research/backtest_oversold.py prices.pkl [out.json]
+Usage: python research/backtest_oversold.py prices.pkl [out.json] [site_stats.json]
 
-Events: the first day a stock meets an oversold rule (it must not have met it in the previous 21 trading days, so one
-sell-off counts once). Entry = the close of the NEXT trading day (the signal is only known at the close). Outcome = return
-over the following 21 trading days (~30 calendar days), raw, vs SPY and vs the average S&P 500 stock. t-stats are clustered
-by month. Window: signals from 2016-12 through 2026-11 (10 years).
+Definitions (all on daily closes adjusted for splits and dividends, so returns include dividends):
+- 30-day average = mean of the last 30 closes, today included.
+- "down X% in 30 days" = close vs the close 21 trading days earlier (21 trading days ~ 30 calendar days).
+- RSI(14) = Wilder's RSI (smoothing 1/14).
+- Event = the first day a stock meets a rule; it must not have met that rule on any of the previous 21 trading days, so
+  one sell-off counts once. The same events are used for every horizon.
+- Entry = the close of the NEXT trading day (the signal is only known after today's close). Exit = the close H trading
+  days after entry. H = 5 (~1 week), 10 (~2 weeks), 21 (~30 calendar days).
+- Compared with SPY over the same days and with the average S&P 500 stock over the same days.
+- t-stat = mean of monthly averages of (return - average stock) / standard error, so 50 stocks firing in one crash count once.
+Window: signal dates 2016-12-01 onward, as far as each horizon's exit allows.
 """
 import json
 import sys
@@ -17,86 +24,91 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from backtest_signals import load, rsi, tstat  # noqa: E402
 
-H = 21
-START, END = pd.Timestamp("2016-12-01"), None
+HS = (5, 10, 21)
+COOL = 21
+START = pd.Timestamp("2016-12-01")
 
 
-def main(path, out=None):
-    C, V, spy, sec = load(path)
-    idx = C.index
+def rule_masks(C, spy):
     ma30 = C.rolling(30).mean()
-    below30 = C / ma30 - 1                                     # % vs the 30-day average
+    b30 = C / ma30 - 1
     R14 = rsi(C)
-    d30 = C / C.shift(21) - 1                                  # last ~30 days' return
-    z20 = (C - C.rolling(20).mean()) / C.rolling(20).std()
-    up200 = C > C.rolling(200).mean()                          # the stock's own long trend
-    mkt_up = spy > spy.rolling(200).mean()                     # market regime
-
-    # entry next close, exit H days later
-    ent = C.shift(-1)
-    fwd = C.shift(-1 - H) / ent - 1
-    spy_fwd = spy.shift(-1 - H) / spy.shift(-1) - 1
-    avg_fwd = fwd.mean(axis=1)
-
-    rules = {
-        "5-10% below 30-day avg": (below30 <= -0.05) & (below30 > -0.10),
-        "10-15% below 30-day avg": (below30 <= -0.10) & (below30 > -0.15),
-        "15-20% below 30-day avg": (below30 <= -0.15) & (below30 > -0.20),
-        "20%+ below 30-day avg": below30 <= -0.20,
+    d30 = C / C.shift(21) - 1
+    return {
+        "5-10% below 30-day avg": (b30 <= -0.05) & (b30 > -0.10),
+        "10-15% below 30-day avg": (b30 <= -0.10) & (b30 > -0.15),
+        "15-20% below 30-day avg": (b30 <= -0.15) & (b30 > -0.20),
+        "20%+ below 30-day avg": b30 <= -0.20,
         "RSI(14) < 30": R14 < 30,
         "RSI(14) < 20": R14 < 20,
         "down 15%+ in 30 days": d30 <= -0.15,
         "down 25%+ in 30 days": d30 <= -0.25,
-        "2 sd below 20-day avg": z20 <= -2,
-        "10%+ below 30d avg, stock in uptrend": (below30 <= -0.10) & up200,
-        "10%+ below 30d avg, stock in downtrend": (below30 <= -0.10) & ~up200 & C.rolling(200).mean().notna(),
-        "RSI<30 + market in uptrend": (R14 < 30).mul(mkt_up, axis=0).astype(bool),
-        "RSI<30 + market in downtrend": (R14 < 30).mul(~mkt_up & spy.rolling(200).mean().notna(), axis=0).astype(bool),
     }
-    # baseline: every stock on every 21st day (what "any S&P 500 stock" did)
-    win = (idx >= START) & (idx <= (idx[-2 - H] if END is None else END))
-    base_days = idx[win][::H]
-    bf = fwd.loc[base_days].stack().dropna()
-    print(f"Signals {idx[win][0].date()} .. {idx[win][-1].date()}, {C.shape[1]} stocks, next {H} trading days (~30 calendar days)")
-    print(f"Baseline, any S&P 500 stock: avg {bf.mean()*100:+.2f}%, median {bf.median()*100:+.2f}%, up {(bf>0).mean()*100:.1f}% of the time\n")
 
-    hdr = f"{'oversold rule':40} {'events':>6} {'avg 30d':>8} {'median':>7} {'% up':>6} {'beat SPY':>9} {'vs SPY':>7} {'beat avg stk':>12} {'vs avg':>7} {'t':>6} {'worst 10%':>9}"
-    print(hdr)
-    res = {}
-    Cv, fv, sv, av = C.values, fwd.values, spy_fwd.values, avg_fwd.values
-    for name, m in rules.items():
-        m = m.fillna(False).astype(bool)
-        first = m & ~m.shift(1, fill_value=False).rolling(H, min_periods=1).max().astype(bool)  # new trigger only
-        ii, kk = np.nonzero(first.values & win[:, None])
-        rows = [(idx[i], fv[i, k], sv[i], av[i]) for i, k in zip(ii, kk) if not np.isnan(fv[i, k])]
-        if not rows:
-            continue
-        E = pd.DataFrame(rows, columns=["date", "f", "spy", "avg"])
-        E["vs_spy"], E["vs_avg"] = E.f - E.spy, E.f - E.avg
-        per_m = E.groupby(E.date.dt.to_period("M")).vs_avg.mean()
-        r = dict(n=len(E), avg=E.f.mean(), med=E.f.median(), up=(E.f > 0).mean(), beat_spy=(E.vs_spy > 0).mean(),
-                 vs_spy=E.vs_spy.mean(), beat_avg=(E.vs_avg > 0).mean(), vs_avg=E.vs_avg.mean(), t=tstat(per_m),
-                 p10=E.f.quantile(0.10), p90=E.f.quantile(0.90))
-        res[name] = r
-        print(f"{name:40} {r['n']:6d} {r['avg']*100:+7.2f}% {r['med']*100:+6.2f}% {r['up']*100:5.1f}% {r['beat_spy']*100:8.1f}% "
-              f"{r['vs_spy']*100:+6.2f}% {r['beat_avg']*100:11.1f}% {r['vs_avg']*100:+6.2f}% {r['t']:+6.2f} {r['p10']*100:+8.1f}%")
-    # by year for the main rule
-    print("\nBy year, '10%+ below 30-day avg' (all of them):")
-    m = (below30 <= -0.10).fillna(False)
-    first = m & ~m.shift(1, fill_value=False).rolling(H, min_periods=1).max().astype(bool)
-    ii, kk = np.nonzero(first.values & win[:, None])
-    E = pd.DataFrame([(idx[i], fv[i, k], fv[i, k] - av[i], fv[i, k] - sv[i]) for i, k in zip(ii, kk) if not np.isnan(fv[i, k])],
-                     columns=["date", "f", "vs_avg", "vs_spy"])
-    by = E.groupby(E.date.dt.year).agg(n=("f", "size"), avg=("f", "mean"), up=("f", lambda x: (x > 0).mean()),
-                                       vs_avg=("vs_avg", "mean"), vs_spy=("vs_spy", "mean"))
-    for y, r in by.iterrows():
-        print(f"  {y}: {int(r.n):5d} events  avg {r.avg*100:+6.2f}%  up {r.up*100:5.1f}%  vs avg stock {r.vs_avg*100:+6.2f}%  vs SPY {r.vs_spy*100:+6.2f}%")
-    print("\nCaveat: today's S&P 500 members only. Stocks that kept falling and were dropped from the index are missing, which"
-          " flatters buying beaten-down stocks. Treat positive results as an upper bound.")
+
+def first_triggers(m):
+    """True on days the rule holds and did not hold on any of the previous COOL days."""
+    m = m.fillna(False).astype(bool)
+    prev = m.shift(1, fill_value=False).astype(float).rolling(COOL, min_periods=1).max() > 0
+    return m & ~prev
+
+
+def stats(f, sp, av, dates):
+    E = pd.DataFrame({"date": dates, "f": f, "vs_spy": f - sp, "vs_avg": f - av})
+    per_m = E.groupby(E.date.dt.to_period("M")).vs_avg.mean()
+    return dict(n=len(E), avg=E.f.mean(), med=E.f.median(), up=(E.f > 0).mean(), beat_spy=(E.vs_spy > 0).mean(),
+                vs_spy=E.vs_spy.mean(), beat_avg=(E.vs_avg > 0).mean(), vs_avg=E.vs_avg.mean(), t=tstat(per_m),
+                p10=E.f.quantile(0.10), p90=E.f.quantile(0.90))
+
+
+def events(C, spy, H):
+    """Forward returns (entry next close, exit H days later) for every stock-day; SPY and average-stock comparisons."""
+    ent = C.shift(-1)
+    fwd = C.shift(-1 - H) / ent - 1
+    spy_fwd = spy.shift(-1 - H) / spy.shift(-1) - 1
+    return fwd, spy_fwd, fwd.mean(axis=1)
+
+
+def main(path, out=None, site=None):
+    C, V, spy, sec = load(path)
+    idx = C.index
+    masks = rule_masks(C, spy)
+    trig = {k: first_triggers(m) for k, m in masks.items()}
+    res = {k: {} for k in masks}
+    base = {}
+    print(f"Data {idx[0].date()} .. {idx[-1].date()}, {C.shape[1]} stocks; signals from {START.date()}\n")
+    for H in HS:
+        fwd, spy_fwd, avg_fwd = events(C, spy, H)
+        last_ok = len(idx) - 2 - H                       # entry i+1, exit i+1+H must exist
+        win = (idx >= START) & (np.arange(len(idx)) <= last_ok)
+        bd = idx[win][::5]
+        bf = fwd.loc[bd].stack().dropna()
+        base[H] = dict(avg=bf.mean(), med=bf.median(), up=(bf > 0).mean(), n=len(bf))
+        print(f"=== next {H} trading days ===  typical S&P 500 stock: avg {bf.mean()*100:+.2f}%, median {bf.median()*100:+.2f}%, "
+              f"up {(bf>0).mean()*100:.1f}%  (signals {idx[win][0].date()} .. {idx[win][-1].date()})")
+        print(f"{'rule':28} {'events':>6} {'avg':>7} {'median':>7} {'% up':>6} {'beat SPY':>8} {'vs avg':>7} {'t':>6} {'worst10%':>8} {'best10%':>8}")
+        fv, sv, av = fwd.values, spy_fwd.values, avg_fwd.values
+        for k, tm in trig.items():
+            ii, kk = np.nonzero(tm.values & win[:, None])
+            ok = ~np.isnan(fv[ii, kk])
+            ii, kk = ii[ok], kk[ok]
+            r = stats(fv[ii, kk], sv[ii], av[ii], idx[ii])
+            res[k][H] = r
+            print(f"{k:28} {r['n']:6d} {r['avg']*100:+6.2f}% {r['med']*100:+6.2f}% {r['up']*100:5.1f}% {r['beat_spy']*100:7.1f}% "
+                  f"{r['vs_avg']*100:+6.2f}% {r['t']:+6.2f} {r['p10']*100:+7.1f}% {r['p90']*100:+7.1f}%")
+        print()
     if out:
-        json.dump({"horizon": H, "start": str(idx[win][0].date()), "baseline": {"avg": bf.mean(), "med": bf.median(), "up": (bf > 0).mean()},
-                   "rules": res, "by_year": by.reset_index().to_dict("records")}, open(out, "w"), indent=1, default=float)
+        json.dump({"horizons": HS, "start": str(START.date()), "baseline": base, "rules": res}, open(out, "w"), indent=1, default=float)
+    if site:  # compact numbers for the website (bot/signal_stats.json)
+        p = lambda v: round(float(v) * 100, 2)
+        S = {"source": "research/backtest_oversold.py on today's S&P 500 members", "period": f"{START.date()} to {idx[-1].date()}",
+             "horizons": {"5": "1 week", "10": "2 weeks", "21": "30 days"},
+             "baseline": {str(H): {"avg": p(b["avg"]), "med": p(b["med"]), "up": p(b["up"])} for H, b in base.items()},
+             "rules": {k: {str(H): {"n": int(r["n"]), "avg": p(r["avg"]), "med": p(r["med"]), "up": p(r["up"]), "beat_spy": p(r["beat_spy"]),
+                                    "vs_avg": p(r["vs_avg"]), "t": round(float(r["t"]), 2), "p10": p(r["p10"])} for H, r in v.items()}
+                       for k, v in res.items()}}
+        json.dump(S, open(site, "w"), indent=1)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
+    main(sys.argv[1], *(sys.argv[2:4]))

@@ -337,3 +337,8 @@ claude                            # then say: "continue from CLAUDE.md"
   stock pages show "Oversold check" (readings + each active rule's backtest record from `bot/signal_stats.json`, badge
   "Historical edge" only if t >= 2.5 and > +0.2% vs the average stock); screener preset "Oversold" (b30 < -10; renamed from "Oversold (backtested)" at the owner's request)
   and columns vs 30D avg / RSI. Wording rule: show the record (avg, % up, beat SPY, worst 10%), never "buy".
+- 2026-12-11: Oversold stats now cover 1 week / 2 weeks / 30 days (5/10/21 trading days, same events);
+  `bot/signal_stats.json` = rules[rule][H] + baseline[H], written by `research/backtest_oversold.py prices.pkl out.json
+  bot/signal_stats.json`. Math triple-checked (independent loop version `research/verify_oversold.py` matches all 24 rows;
+  raw-price spot checks exact). Deep sell-offs keep falling in week 1 (20%+ below avg: -2.85% avg) and bounce by day 30.
+  Stock pages show a 3-column table per active rule; the "Historical edge" badge is about the 30-day result.

@@ -319,6 +319,8 @@
   .kicker{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
   .ms-stars{color:#f5b942;letter-spacing:1px;white-space:nowrap;font-size:13px} .ms-stars i{font-style:normal;color:var(--line2)}
   .sigx{margin:10px 0 0;padding:9px 0 0;border-top:1px solid var(--line)} .sigx .badge{margin-left:6px}
+  .sigt{width:100%;max-width:620px;margin:8px 0 4px;font-size:12.5px;border-collapse:collapse} .sigt th,.sigt td{padding:4px 8px 4px 0;border-bottom:1px solid var(--hover)}
+  .sigt th{font-weight:600;color:var(--muted);text-align:left} .sigt .r{text-align:right} .sigt tr.sub td{color:var(--muted)}
   .ic-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:2px 0 10px}
   .ic-head .big{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums} .ic-head .vs{font-size:13px;color:var(--muted)}
   .ic-box{position:relative;user-select:none} .ic-box svg{display:block;overflow:visible}
@@ -2178,22 +2180,30 @@ const SIG_LABEL = { "5-10% below 30-day avg": "5–10% below its 30-day average"
   "15-20% below 30-day avg": "15–20% below its 30-day average", "20%+ below 30-day avg": "20% or more below its 30-day average",
   "RSI(14) < 30": "RSI under 30", "RSI(14) < 20": "RSI under 20", "down 15%+ in 30 days": "Down 15% or more in 30 days", "down 25%+ in 30 days": "Down 25% or more in 30 days" };
 function sigCheck(t) {
-  const f = FSMAP[t], st = D.sigstats; if (!f || !st || f.b30 == null) return "";
-  const act = [], b = f.b30, B = st.baseline, p2 = v => (v >= 0 ? "+" : "") + v.toFixed(2) + "%";
+  const f = FSMAP[t], st = D.sigstats; if (!f || !st || f.b30 == null || !st.baseline || !st.baseline["21"]) return "";
+  const act = [], b = f.b30, B = st.baseline, HZ = ["5", "10", "21"], p2 = v => (v >= 0 ? "+" : "") + v.toFixed(2) + "%";
   if (b <= -20) act.push("20%+ below 30-day avg"); else if (b <= -15) act.push("15-20% below 30-day avg");
   else if (b <= -10) act.push("10-15% below 30-day avg"); else if (b <= -5) act.push("5-10% below 30-day avg");
   if (f.m1 != null) { if (f.m1 <= -25) act.push("down 25%+ in 30 days"); else if (f.m1 <= -15) act.push("down 15%+ in 30 days"); }
   if (f.rsi != null) { if (f.rsi < 20) act.push("RSI(14) < 20"); else if (f.rsi < 30) act.push("RSI(14) < 30"); }
   const rd = `<div class="kv"><b>vs 30-day average</b><span>${sg(f.b30)}</span><b>RSI (14)</b><span>${f.rsi == null ? "–" : f.rsi.toFixed(0) + (f.rsi < 30 ? " · oversold" : f.rsi > 70 ? " · overbought" : "")}</span>
     <b>Last 30 days</b><span>${sg(f.m1)}</span><b>vs 200-day average</b><span>${sg(f.t200)}${f.t200 == null ? "" : f.t200 >= 0 ? " · uptrend" : " · downtrend"}</span></div>`;
-  const rows = act.map(k => { const s = st.rules[k]; if (!s) return "";
+  const cell = v => `<b class="${v >= 0 ? "up" : "down"}">${p2(v)}</b>`;
+  const rows = act.map(k => { const R = st.rules[k]; if (!R || !R["21"]) return ""; const s = R["21"];
     const edge = s.t >= 2.5 && s.vs_avg > 0.2;
-    return `<div class="sigx"><div><b>${esc(SIG_LABEL[k] || k)}</b> <span class="badge ${edge ? "up" : ""}" title="${edge ? `Beat the average stock by ${p2(s.vs_avg)} a month, statistically significant (t = ${s.t})` : `Not reliably better than the average stock (t = ${s.t})`}">${edge ? "Historical edge" : "No proven edge"}</span></div>
-      <div class="sub">Next 30 days, ${s.n.toLocaleString("en-US")} past cases: average <b class="${s.avg >= 0 ? "up" : "down"}">${p2(s.avg)}</b> (median ${p2(s.med)}), up ${s.up.toFixed(0)}% of the time,
-        beat the S&amp;P 500 ${s.beat_spy.toFixed(0)}% of the time. Worst 10%: <b class="down">${p2(s.p10)}</b> or worse.</div></div>`; }).join("");
-  return `<div class="sub" style="margin:-2px 0 8px">Oversold check: today's readings, and what each setup did over the next 30 days in a 10-year backtest</div>${rd}
-    ${rows || `<p class="sub" style="margin:10px 0 0">No oversold setup for ${esc(t)} today (it would need to be 5%+ below its 30-day average, down 15%+ in 30 days, or RSI under 30).</p>`}
-    <p class="sub" style="margin:10px 0 0">For comparison, a typical S&amp;P 500 stock: ${p2(B.avg)} on average over 30 days, up ${B.up.toFixed(0)}% of the time.
+    return `<div class="sigx"><div><b>${esc(SIG_LABEL[k] || k)}</b> <span class="badge ${edge ? "up" : ""}" title="${edge ? `Over 30 days, beat the average stock by ${p2(s.vs_avg)}, statistically significant (t = ${s.t})` : `Over 30 days, not reliably better than the average stock (t = ${s.t})`}">${edge ? "Historical edge (30 days)" : "No proven edge"}</span></div>
+      <table class="sigt"><thead><tr><th>What happened next</th>${HZ.map(h => `<th class="r">${esc(st.horizons[h])}</th>`).join("")}</tr></thead><tbody>
+        <tr><td>Average return</td>${HZ.map(h => `<td class="r">${cell(R[h].avg)}</td>`).join("")}</tr>
+        <tr><td>Median return</td>${HZ.map(h => `<td class="r">${cell(R[h].med)}</td>`).join("")}</tr>
+        <tr><td>Went up</td>${HZ.map(h => `<td class="r">${R[h].up.toFixed(0)}%</td>`).join("")}</tr>
+        <tr><td>Beat the S&amp;P 500</td>${HZ.map(h => `<td class="r">${R[h].beat_spy.toFixed(0)}%</td>`).join("")}</tr>
+        <tr><td>Worst 10% of cases lost at least</td>${HZ.map(h => `<td class="r"><b class="down">${p2(R[h].p10)}</b></td>`).join("")}</tr>
+        <tr class="sub"><td>Typical S&amp;P 500 stock, average</td>${HZ.map(h => `<td class="r">${p2(B[h].avg)}</td>`).join("")}</tr>
+      </tbody></table><div class="sub">${s.n.toLocaleString("en-US")} past cases.</div></div>`; }).join("");
+  return `<div class="sub" style="margin:-2px 0 8px">Oversold check: today's readings, and what stocks in the same setup did next over the last 10 years</div>${rd}
+    ${rows || `<p class="sub" style="margin:10px 0 0">No oversold setup for ${esc(t)} today (it would need to be 5%+ below its 30-day average, down 15%+ in 30 days, or RSI under 30).
+      A typical S&amp;P 500 stock averaged ${p2(B["5"].avg)} over 1 week, ${p2(B["10"].avg)} over 2 weeks and ${p2(B["21"].avg)} over 30 days.</p>`}
+    <p class="sub" style="margin:10px 0 0">Bought at the close the day after the signal; 1 week = 5 trading days, 2 weeks = 10, 30 days = 21. Returns include dividends.
       Tested ${esc(st.period)} on today's S&amp;P 500 members, so stocks that dropped out of the index are missing and results are likely a little too good.
       Past patterns, not a forecast or advice.</p><div style="margin:14px 0 12px;border-top:1px solid var(--line)"></div>`;
 }

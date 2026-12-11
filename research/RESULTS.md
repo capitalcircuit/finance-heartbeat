@@ -48,3 +48,30 @@ stock, statistically significantly (t >= 2.5), but only beat the S&P 500 about h
 12-16%. RSI alone had no edge. 2020 (COVID) was the exception: these signals averaged -3.7%. Survivorship bias (today's members
 only) flatters exactly this kind of signal, so the true edge is smaller than shown. The site's "Signal check" uses these
 numbers (`bot/signal_stats.json`); rerun the script and regenerate that file to refresh them.
+
+## Update 2026-12-11: 1 week, 2 weeks, 30 days, and a triple check of the math
+`backtest_oversold.py` now reports 5, 10 and 21 trading days for the SAME events, and writes `bot/signal_stats.json`.
+
+| Rule | Events | Avg 1 week | Avg 2 weeks | Avg 30 days | Median 1w / 2w / 30d | Up 1w / 2w / 30d |
+|---|---|---|---|---|---|---|
+| Typical S&P 500 stock | | +0.35% | +0.70% | +1.48% | +0.35 / +0.69 / +1.37% | 54 / 56 / 57% |
+| 5-10% below 30-day avg | 12,379 | +0.55% | +0.64% | +1.85% | +0.60 / +0.77 / +1.66% | 56 / 56 / 58% |
+| 10-15% below 30-day avg | 5,412 | +0.29% | +0.34% | +2.28% | +0.52 / +1.05 / +2.30% | 54 / 56 / 60% |
+| 15-20% below 30-day avg | 2,274 | -0.88% | -0.37% | +3.12% | +0.38 / +0.87 / +3.25% | 52 / 53 / 61% |
+| 20%+ below 30-day avg | 1,070 | -2.85% | -1.28% | +3.50% | -1.27 / +0.08 / +3.59% | 45 / 50 / 60% |
+| RSI(14) < 30 | 7,065 | +0.57% | +0.40% | +1.69% | +0.66 / +0.84 / +1.88% | 57 / 56 / 59% |
+| RSI(14) < 20 | 1,007 | -0.61% | -1.20% | +1.62% | +0.43 / +0.60 / +2.52% | 54 / 53 / 62% |
+| down 15%+ in 30 days | 4,523 | -0.02% | +0.27% | +2.73% | +0.72 / +1.18 / +2.81% | 55 / 56 / 60% |
+| down 25%+ in 30 days | 1,246 | -1.71% | +0.07% | +4.81% | -0.11 / +1.56 / +4.28% | 50 / 55 / 61% |
+
+(Event counts are for the 1-week horizon; 30-day counts are slightly lower because the last month can't be scored yet.)
+Reading: the deeper the sell-off, the more it kept falling in the first week, and the bounce came in weeks 3-4.
+
+Verification:
+1. Code review: entry at the next close (no look-ahead), exit index checked, same events for all horizons.
+2. `verify_oversold.py` recomputes everything with plain Python loops per stock (own 30-day average, own Wilder RSI,
+   own cooldown, own forward returns): all 24 rows (8 rules x 3 horizons) match to the shown decimals.
+3. Spot checks against raw (unadjusted) Yahoo closes fetched separately: CRM 2021-03-04 -> 04-05 +7.29%,
+   APTV 2024-11-19 -> 12-19 +9.40%, INTU 2022-04-27 -> 05-11 -14.84%: exact matches.
+4. Outliers: 13 daily moves > 50% since 2016, all real events (2020 oil crash, PG&E, meme spikes...). Trimming the top
+   and bottom 1% changes averages by at most ~0.2 points (e.g. 15-20% below, 30 days: +3.12% -> +2.94%).
