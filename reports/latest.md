@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:56 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,50 +24,43 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,052.96 | +0.09% | -3.35% | -7.43% |
-| Nasdaq | 23,396.97 | +0.27% | -3.27% | -8.13% |
-| Dow | 49,169.56 | +0.04% | -3.13% | -6.32% |
-| Russell 2000 | 2,650.43 | -0.10% | -4.42% | -6.88% |
-| VIX | 25.94 | -1.11% | +19.70% | +48.31% |
+| S&P 500 | 7,041.15 | -0.08% | -3.51% | -7.59% |
+| Nasdaq | 23,354.78 | +0.09% | -3.44% | -8.29% |
+| Dow | 49,135.02 | -0.03% | -3.20% | -6.39% |
+| Russell 2000 | 2,644.06 | -0.34% | -4.65% | -7.10% |
+| VIX | 25.71 | -1.98% | +18.64% | +47.00% |
 | 10Y Yield | 4.88 | -1.01% | -2.85% | -2.38% |
-| Dollar Index | 105.37 | -0.29% | +0.45% | +2.39% |
-| Gold | 3,735.50 | -0.27% | -1.26% | -6.62% |
-| Oil (WTI) | 76.36 | -6.78% | -8.17% | -11.75% |
-| Bitcoin | 45,799.00 | -4.98% | -1.30% | -38.07% |
+| Dollar Index | 105.46 | -0.20% | +0.53% | +2.48% |
+| Gold | 3,719.00 | -0.72% | -1.70% | -7.04% |
+| Oil (WTI) | 76.21 | -6.96% | -8.35% | -11.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 153.27 | -4.81% | -5.56% | -8.06% |
-| AVGO | 335.29 | +3.91% | +5.71% | -2.88% |
-| META | 673.67 | +3.75% | +7.67% | +7.14% |
-| PLTR | 176.11 | -2.63% | -1.02% | +2.15% |
-| GOOGL | 264.91 | -2.60% | -7.18% | -9.73% |
-| AMZN | 252.22 | +0.93% | -0.90% | -5.24% |
-| MSFT | 438.19 | -0.77% | -2.62% | -15.91% |
-| BRK-B | 561.72 | -0.33% | -3.48% | -4.51% |
-| TSLA | 347.13 | -0.21% | -15.47% | -11.18% |
-| AAPL | 340.74 | -0.20% | -1.48% | -4.19% |
-| NVDA | 125.40 | -0.14% | -9.66% | -27.82% |
-| JPM | 303.19 | +0.00% | -4.61% | -11.71% |
+| XOM | 153.01 | -4.97% | -5.72% | -8.21% |
+| META | 670.89 | +3.32% | +7.22% | +6.70% |
+| AVGO | 333.03 | +3.21% | +5.00% | -3.53% |
+| GOOGL | 264.53 | -2.74% | -7.31% | -9.86% |
+| PLTR | 176.96 | -2.16% | -0.54% | +2.64% |
+| MSFT | 438.28 | -0.75% | -2.60% | -15.90% |
+| AMZN | 251.62 | +0.69% | -1.14% | -5.46% |
+| NVDA | 124.74 | -0.66% | -10.14% | -28.20% |
+| AAPL | 339.86 | -0.46% | -1.74% | -4.44% |
+| BRK-B | 561.55 | -0.35% | -3.51% | -4.54% |
+| JPM | 303.84 | +0.22% | -4.41% | -11.52% |
+| TSLA | 347.17 | -0.20% | -15.46% | -11.17% |
 
-**Top gainers:** ALK +9.87% · ULCC +9.38% · CORT +8.89% · LI +8.12% · ALGT +8.10% · LUV +7.70% · UAL +7.59% · VSEC +6.81%
-**Top losers:** PL -14.15% · GME -11.72% · FIZZ -11.16% · PTEN -9.30% · SSL -8.77% · APA -8.39% · CRGY -8.24% · TDW -7.34%
-**Most active:** AES +0.00% · NVDA -0.08% · SNDK -0.08% · ANT +1.38% · IREN -7.24% · NIO +4.81% · SPCX -0.24% · HBAN -3.54%
+**Top gainers:** ALK +10.61% · CORT +10.29% · ULCC +10.42% · ALGT +8.77% · VSEC +7.85% · LI +7.79% · UAL +7.94% · LUV +7.62%
+**Top losers:** PL -12.99% · FIZZ -10.78% · GME -10.57% · SSL -9.92% · PTEN -9.34% · IREN -9.72% · APA -8.02% · WULF -8.99%
+**Most active:** AES +0.00% · NVDA -0.67% · SNDK -2.00% · IREN -9.97% · ANT +1.24% · NIO +5.23% · SPCX +0.29% · CIFR -6.50%
 
-## 🟢 Insider Buys (1 new, 11 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [YPF](https://www.sec.gov/Archives/edgar/data/2119346/000129281426005520/0001292814-26-005520-index.htm) | Marin Horacio Daniel | Board Chairman and CEO, Director | $90.83K | 5.2 | +2.0% | 2026-12-09 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 14 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Swiss lower house delays UBS capital rule vote to March next year - report](https://seekingalpha.com/news/4681659-swiss-lower-house-delays-ubs-capital-rule-vote-to-march-next-year---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pardee Resources Company declares $10.00 special dividend](https://seekingalpha.com/news/4681667-pardee-resources-company-declares-1000-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Abbott Laboratories raises dividend by 6.3% to $0.67](https://seekingalpha.com/news/4681666-abbott-laboratories-raises-dividend-by-63-to-067?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Companies including American Express, McCormick warn of ongoing Principal benefits disruptions](https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html)
-- [Senate set to take up funding bill, hours before government shutdown deadline](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html)
+- [Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider](https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html)
+- [I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?](https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories)
+- [U.S. stocks on track to end week with losses amid inflation and AI funding fears](https://seekingalpha.com/news/4681664-sp500-dow-jones-nasdaq-composite-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
