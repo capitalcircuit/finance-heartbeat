@@ -23,11 +23,11 @@ export async function onRequestGet(ctx) {
   if (!OK.test(sym)) return env.ASSETS.fetch(new URL("/", url));
   if (raw !== sym) return Response.redirect(`${SITE}/stock/${encodeURIComponent(sym)}`, 301);
 
-  const cache = caches.default, key = new Request(`${SITE}/__stockpage1/${sym}`);
+  const cache = caches.default, key = new Request(`${SITE}/__stockpage2/${sym}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
-  const [page, d, fin] = await Promise.all([
+  const [page, fin, d] = await Promise.all([
     env.ASSETS.fetch(new URL("/", url)),
     env.ASSETS.fetch(new URL(`/fin/${encodeURIComponent(sym)}.json`, url)).then(r => r.ok ? r.json() : null).catch(() => null),
     info({ request: new Request(`${SITE}/api/info?s=${encodeURIComponent(sym)}`), waitUntil: p => ctx.waitUntil(p) })

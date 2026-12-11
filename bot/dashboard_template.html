@@ -1917,7 +1917,7 @@ document.querySelectorAll(".dd").forEach(dd => {
   });
 });
 document.addEventListener("click", () => closeMenus());
-// phone header: ☰ opens the full menu, 🔍 opens the search row
+// phone header: the menu button opens the full menu, the search button opens the search row
 const setNav = o => { document.body.classList.toggle("nav-open", o); $("tb-menu").setAttribute("aria-expanded", String(o)); if (o) setSrch(false); };
 const setSrch = o => { document.body.classList.toggle("srch-open", o); $("tb-search").setAttribute("aria-expanded", String(o)); };
 $("tb-menu").addEventListener("click", e => { e.stopPropagation(); setNav(!document.body.classList.contains("nav-open")); });
