@@ -2993,19 +2993,33 @@ document.addEventListener("keydown", e => {
 });
 
 // ---------- live updates: new AI brief appears by itself; new data offers a refresh ----------
-let briefSeen = D.ai_time || "";
-async function poll() {
-  const get = f => fetch(`/${f}?t=${Date.now()}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
-  const [a, v] = await Promise.all([get("ai.json"), get("version.json")]);
+// Polling is kept light (each poll is a Cloudflare Functions request; the free plan allows 100k a day for the whole site):
+// nothing while the tab is hidden; version.json every 2 min and ai.json every 5 min while visible; every 10 min after
+// 30 min without any interaction (dashboards left open on a second screen).
+let briefSeen = D.ai_time || "", lastAct = Date.now(), hiddenAt = 0, lastV = 0, lastA = 0;
+["pointerdown", "keydown", "wheel", "touchstart"].forEach(ev => addEventListener(ev, () => { lastAct = Date.now(); }, { passive: true }));
+const getLive = f => fetch(`/${f}?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+async function poll(force) {
+  if (document.hidden || !location.protocol.startsWith("http")) return;
+  const now = Date.now(), idle = now - lastAct > 30 * 60e3;
+  const vEvery = idle ? 10 * 60e3 : 2 * 60e3, aEvery = idle ? 10 * 60e3 : 5 * 60e3;
+  const wantV = force || now - lastV >= vEvery, wantA = force || now - lastA >= aEvery;
+  if (!wantV && !wantA) return;
+  if (wantV) lastV = now; if (wantA) lastA = now;
+  const [a, v] = await Promise.all([wantA ? getLive("ai.json") : null, wantV ? getLive("version.json") : null]);
   if (a && a.ai && a.time_label !== briefSeen) { briefSeen = a.time_label; showBrief(a.ai, a.ai_crypto, a.time_label, a.kind, a.source, a.time); }
   if (v && D.version && v.version > D.version) {
-    if (document.hidden) location.reload();          // not looking: refresh quietly
+    if (force === "back") location.reload();          // came back after a while: just show the fresh page
     else { $("fresh").hidden = false; $("fresh").textContent = `New data (${v.time_label.split("· ").pop()}) · refresh`; }
   }
 }
 $("fresh").onclick = () => location.reload();
-document.addEventListener("visibilitychange", () => { if (!document.hidden) poll(); });
-poll(); setInterval(poll, 60000);
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) { hiddenAt = Date.now(); return; }
+  lastAct = Date.now();
+  if (hiddenAt && Date.now() - hiddenAt > 60e3) poll(Date.now() - hiddenAt > 5 * 60e3 ? "back" : true);
+});
+setTimeout(() => poll(), 2 * 60e3); setInterval(() => poll(), 30e3);
 
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {

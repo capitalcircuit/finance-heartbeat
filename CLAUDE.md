@@ -352,3 +352,11 @@ claude                            # then say: "continue from CLAUDE.md"
 - 2026-12-11: RSI rules (`research/backtest_rsi.py`): on stocks every RSI rule lost to an equal-weight hold. On SPY (no
   survivorship bias, 2009-2026) RSI(2) < 10 dips did bounce (~2.4x an average day, both halves), but in the market 12% of the
   time, so far below buy and hold in total. Trend filter (SPY > 200-day) = smaller drawdowns, lower return.
+- 2026-12-11: **Traffic check + lighter polling** (owner pasted 24h Cloudflare stats: 89.9k requests, 75k of them Functions =
+  close to the free 100k/day Functions limit; /ai.json + /version.json = 48k; two IPs = 79%, one of them the owner's home IP).
+  Cause: every tab polled both files every 60 s even when hidden, and hidden tabs reloaded the whole page on each data run.
+  Now: no polling while hidden; on return, one check (reload if away > 5 min and data changed); version.json every 2 min and
+  ai.json every 5 min while visible; every 10 min after 30 min without interaction. Service worker v2 caches only pages and
+  static files (it was storing every ?t= poll forever). 503s come from /api/quote and /api/coins when Yahoo/CoinGecko fail.
+  AdSense: not now (data licensing for commercial use, little real traffic, owner's own tabs = invalid-traffic risk, no
+  privacy/about/contact pages, only / + /stock/* pages are indexable).

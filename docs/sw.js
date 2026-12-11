@@ -1,17 +1,22 @@
 // Network first, so the dashboard is always fresh; falls back to the last copy when offline.
-const CACHE = "capital-circuit-v1";
+// Only pages and static files are kept (never API answers or the bot's polled JSON), so the cache stays small.
+const CACHE = "capital-circuit-v2";
 self.addEventListener("install", () => self.skipWaiting());
-self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
+self.addEventListener("activate", (e) => e.waitUntil(
+  caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
+));
 self.addEventListener("fetch", (e) => {
-  const req = e.request;
-  if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
+  const req = e.request, url = new URL(req.url);
+  if (req.method !== "GET" || url.origin !== location.origin) return;
+  const keep = req.mode === "navigate" || (!url.search && /\.(png|svg|ico|webmanifest|css|js)$/.test(url.pathname));
+  if (!keep) return;                       // APIs and polled JSON go straight to the network
+  const key = req.mode === "navigate" ? url.origin + url.pathname : req;
   e.respondWith(
     fetch(req)
       .then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(req, copy));
+        if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(key, copy)); }
         return res;
       })
-      .catch(() => caches.match(req).then((r) => r || caches.match("/")))
+      .catch(() => caches.match(key).then((r) => r || caches.match("/")))
   );
 });
