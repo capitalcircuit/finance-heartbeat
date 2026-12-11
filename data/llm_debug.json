@@ -1,37 +1,39 @@
 {
- "time_et": "2026-12-11T09:57:43.641770-05:00",
+ "time_et": "2026-12-11T10:25:24.202225-05:00",
  "kind": "hourly",
  "ok": false,
- "result": "ollama: fact-check rejected the brief (4 sentences with numbers not in the data)",
+ "result": "ollama: fact-check rejected the brief (6 sentences with numbers not in the data)",
  "calls": [
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 238,
-   "prompt_tokens": 3709,
-   "out_tokens": 690,
+   "secs": 340,
+   "prompt_tokens": 3696,
+   "out_tokens": 718,
    "done_reason": "stop",
-   "content_chars": 2039,
-   "thinking_chars": 210
+   "content_chars": 1968,
+   "thinking_chars": 282
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 219,
+   "secs": 315,
    "prompt_tokens": 3817,
-   "out_tokens": 678,
+   "out_tokens": 688,
    "done_reason": "stop",
-   "content_chars": 2047,
-   "thinking_chars": 154
+   "content_chars": 1967,
+   "thinking_chars": 147
   },
   {
    "fact_check_dropped": [
-    "S&P\u202f500 closed 0.09% higher at 7,052.71, a 2.91% lift from the prior brief, while the 10\u2011year yield slipped to 4.88% and VIX settled at 25.90, setting a risk\u2011off backdrop that favored Consumer Discretionary (+1.63%) and Energy (-4.28%).",
-    "The 5.2/12 score highlights YPF\u2019s potential to drive sector gains, while the new MSFT holdings may lift the Information Technology sector\u2019s 0.09% rise.",
-    "The top\u2011100 gainer BTW (+70.23%) and PIEVERSE (+7.87%) suggest a bullish trend in niche coins, while the trending coins BTC, AT, PREDICT, PENGU, ZEC, and TAO may offer short\u2011term play.",
-    "Watch the performance of LUV and UAL as they continue to lead Consumer Discretionary gains."
+    "The S&P\u202f500 climbed 0.18% to 7,058.93, a 0.18\u2011point lift from the 7,046.57 level in the prior brief, while the 10\u2011year yield slipped to 4.86% from 4.93%, setting a new risk\u2011off backdrop that favors consumer discretionary and energy names.",
+    "The 10\u2011year yield 4.86% (-7\u202fbp) and VIX 25.6 (-2.21%) created a risk\u2011off environment that lifted consumer discretionary +1.97% and energy down 4.31%.",
+    "Gold & Commodities fell 1.20% to 3,755.80, and Crypto ETFs IBIT -2.19% and ETHA -2.30% reflected a shift toward risk\u2011off assets.",
+    "Insider buying in ADBE at 3.56\u00d7 normal volume and SKYD at 2.42\u00d7 normal volume signals a bullish tilt; both trades exceeded 2\u00d7 volume and align with the sector\u2019s upside.",
+    "The best insider signal this run is MSFT, scoring 12/12 for its 3.56\u00d7 volume and the 4.86% yield dip that supports tech gains.",
+    "Watch the performance of UAL and LUV as they continue to lead consumer discretionary gains."
    ]
   }
  ]
