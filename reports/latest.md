@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:36 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 09:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,53 +24,48 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,063.90 | +0.25% | -3.20% | -7.29% |
-| Nasdaq | 23,410.89 | +0.33% | -3.21% | -8.07% |
-| Dow | 49,251.29 | +0.21% | -2.97% | -6.16% |
-| Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 26.00 | -0.88% | +19.98% | +48.66% |
+| S&P 500 | 7,036.67 | -0.14% | -3.57% | -7.65% |
+| Nasdaq | 23,298.67 | -0.15% | -3.67% | -8.51% |
+| Dow | 49,078.29 | -0.14% | -3.31% | -6.49% |
+| Russell 2000 | 2,649.82 | -0.12% | -4.44% | -6.90% |
+| VIX | 25.86 | -1.41% | +19.34% | +47.86% |
 | 10Y Yield | 4.88 | -1.01% | -2.85% | -2.38% |
-| Dollar Index | 105.31 | -0.34% | +0.40% | +2.34% |
-| Gold | 3,749.60 | +0.10% | -0.89% | -6.27% |
-| Oil (WTI) | 77.23 | -5.71% | -7.12% | -10.75% |
-| Bitcoin | 46,484.00 | -3.62% | -0.12% | -37.33% |
+| Dollar Index | 105.33 | -0.33% | +0.41% | +2.35% |
+| Gold | 3,739.00 | -0.18% | -1.17% | -6.54% |
+| Oil (WTI) | 76.92 | -6.09% | -7.49% | -11.11% |
+| Bitcoin | 45,933.00 | -4.74% | -1.07% | -37.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 153.96 | -4.38% | -5.14% | -7.65% |
-| AVGO | 335.45 | +3.97% | +5.76% | -2.83% |
-| PLTR | 175.13 | -3.17% | -1.57% | +1.58% |
-| META | 667.99 | +2.87% | +6.76% | +6.24% |
-| GOOGL | 267.92 | -1.49% | -6.12% | -8.70% |
-| TSLA | 352.53 | +1.34% | -14.15% | -9.80% |
-| AMZN | 252.64 | +1.10% | -0.74% | -5.08% |
-| MSFT | 440.51 | -0.25% | -2.11% | -15.47% |
-| NVDA | 125.27 | -0.24% | -9.75% | -27.89% |
-| AAPL | 342.23 | +0.23% | -1.05% | -3.77% |
-| BRK-B | 564.84 | +0.23% | -2.94% | -3.98% |
-| JPM | 303.74 | +0.19% | -4.44% | -11.55% |
+| XOM | 153.82 | -4.47% | -5.22% | -7.73% |
+| PLTR | 175.24 | -3.11% | -1.51% | +1.65% |
+| GOOGL | 264.62 | -2.71% | -7.28% | -9.83% |
+| AVGO | 331.25 | +2.66% | +4.43% | -4.05% |
+| META | 664.56 | +2.34% | +6.21% | +5.69% |
+| MSFT | 436.86 | -1.07% | -2.92% | -16.17% |
+| NVDA | 124.53 | -0.83% | -10.29% | -28.32% |
+| AMZN | 251.38 | +0.59% | -1.24% | -5.56% |
+| TSLA | 346.16 | -0.49% | -15.70% | -11.43% |
+| BRK-B | 561.36 | -0.39% | -3.54% | -4.57% |
+| AAPL | 340.53 | -0.26% | -1.54% | -4.25% |
+| JPM | 302.58 | -0.20% | -4.80% | -11.88% |
 
-**Top gainers:** CORT +13.32% · ULCC +9.89% · LI +8.64% · ALK +8.30% · UAL +6.86% · RYAAY +6.52% · LTM +5.80% · BIDU +5.83%
-**Top losers:** GME -12.92% · PL -12.90% · SSL -9.06% · DELL -8.70% · PTEN -8.43% · TDW -7.56% · APA -7.39% · TALO -6.71%
-**Most active:** AES +0.00% · NVDA -0.24% · SNDK -0.95% · ANT -0.43% · NIO +7.41% · SPCX -1.13% · IREN -2.97% · INTC +0.21%
+**Top gainers:** CORT +10.60% · ULCC +9.25% · ALGT +8.41% · LI +8.36% · ALK +7.99% · BIDU +6.62% · LUV +6.67% · DUOL +6.49%
+**Top losers:** PL -13.47% · GME -11.97% · PTEN -9.69% · SSL -8.99% · TDW -7.26% · CRGY -8.09% · DELL -7.78% · APA -7.96%
+**Most active:** AES +0.00% · NVDA -0.81% · SNDK -1.22% · NIO +7.38% · ANT -0.43% · IREN -4.51% · SPCX -1.57% · HBAN -5.10%
 
-## 🟢 Insider Buys (1 new, 11 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [MPB](https://www.sec.gov/Archives/edgar/data/1511696/000151169626000012/0001511696-26-000012-index.htm) | Abel Robert A | Director | $32.00K | 2.3 | +3.6% | 2026-12-09 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 8 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [American Vanguard receives non-compliance notice from NYSE](https://seekingalpha.com/news/4681621-american-vanguard-receives-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stock market mixed even as inflation worries linger](https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oracle Q2 earnings on deck: Cloud revenue, cash burn in focus](https://seekingalpha.com/news/4681656-oracle-q2-earnings-on-deck-cloud-revenue-cash-burn-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?](https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories)
-- [First Trust Municipal High Income ETF declares $0.18 dividend](https://seekingalpha.com/news/4681658-first-trust-municipal-high-income-etf-declares-0_18-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Who is Gadi Eisenkot, Israel’s new prime minister?](https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html)
-- [Affirm Holdings upgraded to Outperform at RBC on confidence in medium-term targets](https://seekingalpha.com/news/4681605-affirm-holdings-upgraded-to-outperform-at-rbc-on-confidence-in-medium-term-targets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Multi-Asset Diversified Income Idx Fd ETF declares $0.0942 dividend](https://seekingalpha.com/news/4681657-first-trust-multi-asset-diversified-income-idx-fd-etf-declares-0_0942-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Imperial Brands gains amid report Japan Tobacco may make offer by end of year](https://seekingalpha.com/news/4681662-imperial-brands-gains-amid-report-japan-tobacco-may-make-offer-by-end-of-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust SSI Strategic Convertible Securities ETF declares $0.045 dividend](https://seekingalpha.com/news/4681665-first-trust-ssi-strategic-convertible-securities-etf-declares-0_045-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Piper Sandler downgrades Netflix to Neutral, cuts PT to $70](https://seekingalpha.com/news/4681602-piper-sandler-downgrades-netflix-to-neutral-cuts-pt-to-70?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Your boss is buying lunch. Is it rude to order a $54 lobster salad?](https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories)
+- [First Trust Senior Loan Fund declares $0.225 dividend](https://seekingalpha.com/news/4681663-first-trust-senior-loan-fund-declares-0_225-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Meridian Holdings extends $3M common stock repurchase program to December 2027](https://seekingalpha.com/news/4681661-meridian-holdings-extends-3m-common-stock-repurchase-program-to-december-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings](https://seekingalpha.com/news/4681105-2026s-biggest-ipos-spacex-anthropic-and-a-year-of-mega-listings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
