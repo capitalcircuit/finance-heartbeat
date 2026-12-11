@@ -52,6 +52,7 @@ def main():
     now_et = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York"))
 
     mkt = step("market", lambda: market.snapshot(cfg), {})
+    mgauge = step("S&P 500 dip check + trend line", market.spy_gauge, None)
     buys, sells, clusters, checked = step("insiders (SEC EDGAR)", lambda: insiders.fetch(cfg, state), ([], [], [], 0))
     heads = step("news", lambda: news.fetch(cfg, state), [])
     scr = step("screener (S&P 500)", lambda: screener.run(cfg), {})
@@ -149,6 +150,7 @@ def main():
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
         "sigstats": json.loads((ROOT / "bot" / "signal_stats.json").read_text()),
+        "mgauge": mgauge, "mstats": json.loads((ROOT / "bot" / "market_stats.json").read_text()),
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
     }
     step("dashboard", lambda: dashboard.render(ROOT / "docs" / "index.html", payload), None)

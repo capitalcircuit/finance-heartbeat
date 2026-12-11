@@ -363,4 +363,6 @@ claude                            # then say: "continue from CLAUDE.md"
 - 2026-12-11: Market dip / trend research on SPY since 1993 (`research/backtest_market_dip.py`): RSI(2) < 10 in an uptrend ->
   next week +0.57% vs +0.23% typical (t 3.1), holds in 1993-2008, 2009-17, 2018-26; classic exit +0.48% per trade, 72% wins,
   2.6 days. Below the 200-day line: similar average return but ~2x the swings and bad months twice as bad (risk gauge only).
-  Not on the site yet (offered to the owner).
+  ON THE SITE (2026-12-11): Market Signals panel "S&P 500 dip check" + "Trend" (market.spy_gauge() -> payload mgauge;
+  record = bot/market_stats.json from that script). Dip shown today and for 4 trading days after; uptrend dips get the
+  1w/2w/1m table, downtrend dips the "no reliable bounce" record. Intraday reading labeled provisional until the close.

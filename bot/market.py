@@ -44,3 +44,31 @@ def movers():
         except Exception as e:
             print(f"  movers {key} failed: {e}")
     return out
+
+
+def spy_gauge():
+    """S&P 500 (SPY) dip check and trend line for the Market Signals panel. The record behind it is research/
+    backtest_market_dip.py -> bot/market_stats.json. RSI(2) uses Wilder smoothing on dividend-adjusted closes, like the backtest."""
+    h = yf.Ticker("SPY").history(period="2y", auto_adjust=True)
+    c = h["Close"].dropna()
+    q = quotes.get(["SPY"]).get("SPY")
+    c, _ = quotes.patch(c, None, q)
+    if len(c) < 210:
+        return None
+    d = c.diff()
+    up = d.clip(lower=0).ewm(alpha=0.5, adjust=False).mean()
+    dn = (-d.clip(upper=0)).ewm(alpha=0.5, adjust=False).mean()
+    r2 = (100 - 100 / (1 + up / dn.replace(0, float("nan")))).fillna(100)
+    ma200 = c.rolling(200).mean()
+    dips = [i for i in range(len(c) - 260, len(c)) if r2.iloc[i] < 10 and r2.iloc[i - 1] >= 10]
+    last_dip = c.index[dips[-1]] if dips else None
+    since = len(c) - 1 - dips[-1] if dips else None
+    return {
+        "price": round(float(c.iloc[-1]), 2), "rsi2": round(float(r2.iloc[-1]), 1),
+        "ma200": round(float(ma200.iloc[-1]), 2), "vs200": round((float(c.iloc[-1]) / float(ma200.iloc[-1]) - 1) * 100, 2),
+        "above": bool(c.iloc[-1] > ma200.iloc[-1]),
+        "last_dip": f"{last_dip:%Y-%m-%d}" if last_dip is not None else None, "days_since_dip": since,
+        "last_dip_up": bool(c.iloc[dips[-1]] > ma200.iloc[dips[-1]]) if dips else None,
+        "dips_1y": sum(1 for i in dips if i >= len(c) - 252),
+        "live": bool(q and q.get("state") == "REGULAR"),
+    }

@@ -344,6 +344,8 @@
   .sig-card h2{margin-bottom:10px}
   .regime{display:flex;align-items:baseline;gap:10px;padding:10px 12px;border-radius:8px;margin-bottom:10px;border:1px solid var(--line)}
   .regime span{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)} .regime b{font-size:18px}
+  .mg{font-size:13px;line-height:1.5;margin:2px 0 6px} .mgb{color:var(--soft);margin-top:3px} .mgn{font-size:11.5px;color:var(--muted);margin:2px 0 8px}
+  .mgt{width:100%;margin:6px 0 2px;font-size:12px;border-collapse:collapse} .mgt th{font-weight:600;color:var(--muted);text-align:right;padding:2px 0 2px 6px} .mgt th:first-child,.mgt td:first-child{text-align:left;padding-left:0} .mgt td{text-align:right;padding:2px 0 2px 6px;border-top:1px solid var(--line)}
   .r-off{background:rgba(229,72,77,.08);border-color:rgba(229,72,77,.3)} .r-off b{color:var(--down)}
   .r-on{background:rgba(31,179,107,.08);border-color:rgba(31,179,107,.3)} .r-on b{color:var(--up)} .r-mix b{color:var(--gold)}
   .sstats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:4px}
@@ -1096,6 +1098,34 @@ function showBrief(ai, aiCrypto, when, kind, source, iso) {
 showBrief(D.ai, null, D.ai_time, D.ai_kind, D.ai_source, D.ai_iso);
 $("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).join("") || `<li class="empty">No signals.</li>`;
 // Market Signals panel: structured, from the same data
+// S&P 500 dip check (RSI(2) < 10) + trend line (200-day average); record from research/backtest_market_dip.py (bot/market_stats.json)
+function gaugeHTML() {
+  const G = D.mgauge, M = D.mstats; if (!G || !M || !M.dip || !M.trend) return "";
+  const p2 = v => (v >= 0 ? "+" : "") + v.toFixed(2) + "%", fmtD = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  const B = M.dip["All days (baseline)"], U = M.dip["Dip, above 200-day avg (uptrend)"], W = M.dip["Dip, below 200-day avg (downtrend)"];
+  const TA = M.trend["Above 200-day avg"], TB = M.trend["Below 200-day avg"], yrs = (M.period || "").slice(0, 4);
+  const dipNow = G.rsi2 < 10, recent = !dipNow && G.days_since_dip != null && G.days_since_dip <= 4;
+  const upDip = dipNow ? G.above : G.last_dip_up;
+  const tbl = `<table class="mgt"><tr><th></th><th>1 week</th><th>2 weeks</th><th>1 month</th></tr>
+    <tr><td>After an uptrend dip</td>${["5", "10", "21"].map(h => `<td class="up">${p2(U[h].avg)}</td>`).join("")}</tr>
+    <tr><td>Any week/month</td>${["5", "10", "21"].map(h => `<td>${p2(B[h].avg)}</td>`).join("")}</tr></table>`;
+  let state, body;
+  if (dipNow || recent) {
+    state = dipNow ? `<b class="down">Dip ${G.live ? "so far today" : "today"}</b>` : `<b>Dip on ${fmtD(G.last_dip)}</b> <span class="sub">${G.days_since_dip} trading day${G.days_since_dip === 1 ? "" : "s"} ago</span>`;
+    body = upDip
+      ? `In an uptrend. Since ${yrs}, the week after a dip like this averaged ${p2(U["5"].avg)}, vs ${p2(B["5"].avg)} for any week (${U["5"].n} cases; up ${U["21"].up.toFixed(0)}% of the time after a month).${tbl}`
+      : `In a downtrend (below the 200-day average). Since ${yrs}, dips in a downtrend had no reliable bounce: the next month averaged ${p2(W["21"].avg)}, about the same as any month (${p2(B["21"].avg)}), and was up ${W["21"].up.toFixed(0)}% of the time (${W["21"].n} cases).`;
+  } else {
+    state = `<b>No dip</b> <span class="sub">RSI(2) ${G.rsi2.toFixed(0)}; a dip is under 10${G.last_dip ? ` · last ${fmtD(G.last_dip)}` : ""}</span>`;
+    body = `When the S&amp;P 500 dips in an uptrend, the next week has averaged ${p2(U["5"].avg)}, vs ${p2(B["5"].avg)} for any week (${U["5"].n} cases since ${yrs}).`;
+  }
+  const trend = G.above
+    ? `<b class="up">${Math.abs(G.vs200).toFixed(1)}% above</b> its 200-day average (${num(G.ma200)}). <span class="sub">Calmer conditions: since ${yrs}, swings above this line were about half as big as below it; the worst 10% of months fell ${Math.abs(TA.p10).toFixed(1)}% or more.</span>`
+    : `<b class="down">${Math.abs(G.vs200).toFixed(1)}% below</b> its 200-day average (${num(G.ma200)}). <span class="sub">Bumpier conditions: since ${yrs}, below this line the market swung about twice as much and the worst 10% of months fell ${Math.abs(TB.p10).toFixed(1)}% or more (vs ${Math.abs(TA.p10).toFixed(1)}% above it). Average returns were not lower.</span>`;
+  return `<div class="sh">S&amp;P 500 dip check</div><div class="mg">${state}<div class="mgb">${body}</div></div>
+    <div class="sh">Trend</div><div class="mg">S&amp;P 500 is ${trend}</div>
+    <div class="mgn" title="RSI(2) is a 2-day relative strength index; a dip = it closes under 10. Uptrend = above the 200-day average. Bought at the next close; SPY with dividends, ${esc(M.period || "")}. During market hours the reading uses today's price so far; the signal counts at the close.">SPY with dividends, ${yrs}–${(M.period || "").slice(-10, -6)}. ${dipNow && G.live ? "Today's reading is provisional until the close. " : ""}Past patterns, not a forecast or advice.</div>`;
+}
 (function signals() {
   const f0 = (D.facts || []).find(f => /^Regime:/.test(f)) || "", reg = ((f0.match(/^Regime:\s*([A-Z\-]+)/) || [])[1] || "MIXED").toUpperCase();
   const idx = Object.fromEntries((D.indices || []).map(r => [r.name, r])), SS = D.screener || {};
@@ -1111,6 +1141,7 @@ $("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).
   const adv = SS.advancers || 0, dec = SS.decliners || 0;
   $("signals").innerHTML = `<div class="regime ${/OFF/.test(reg) ? "r-off" : /ON/.test(reg) ? "r-on" : "r-mix"}"><span>Regime</span><b>${esc(reg.replace("-", " ").toLowerCase().replace(/^\w/, c => c.toUpperCase()))}</b></div>
     <div class="sstats">${st("S&P 500", idx["S&P 500"])}${st("VIX", idx["VIX"])}${st("10Y yield", idx["10Y Yield"], 2, "%")}</div>
+    ${gaugeHTML()}
     ${SS.count ? `<div class="sh">Breadth <span class="sub">${adv} up · ${dec} down</span></div><div class="bbar"><i style="width:${(adv / SS.count * 100).toFixed(1)}%"></i></div>` : ""}
     ${secs.length ? `<div class="sh">Sectors today <a class="sub" href="#sector">All sectors</a></div>${secs.map(secRow).join("")}` : ""}
     ${(SS.gainers || []).length ? `<div class="sh">Leaders</div>${SS.gainers.slice(0, 3).map(mover).join("")}<div class="sh">Laggards</div>${(SS.losers || []).slice(0, 3).map(mover).join("")}` : ""}
