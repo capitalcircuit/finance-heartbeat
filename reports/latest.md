@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 10, 2026 09:27 PM ET
+# 📈 Finance Heartbeat — Thu Dec 10, 2026 10:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Thu 08:34 PM ET)_
+_(written Thu 09:29 PM ET)_
 
 **Bottom line**
-Risk‑off sentiment pushed the S&P 500 down 2.91% to 7,046.57, while the 10‑year yield slipped to 4.93% and VIX climbed to 26.23, creating a volatile backdrop that favors defensive sectors.
+Risk‑off sentiment pushed the S&P 500 down 2.91% to 7,046.57, while the 10‑year yield slipped to 4.93% and VIX climbed to 26.23, setting a volatile backdrop that favors defensive sectors.
 
 **Market**
-The S&P 500 fell 2.91% as breadth 245 up / 258 down, with Consumer Staples down 0.91% and Information Technology up 0.99%. VIX 26.23 (+26.53%) and the 10‑year yield 4.93% (-1 bp) set the risk‑off backdrop. Gold slid 3.12% to 3,683.30, while the Dollar Index rose 0.93% to 105.62. Nasdaq lagged 3.03% to 23,334.34, and the Russell 2000 slipped 2.99% to 2,653.03. Materials led the sector move with +1.27%, while Consumer Staples lagged by –0.91%. The 10‑year yield’s dip and VIX’s rise created a risk‑off environment that benefited defensive stocks like MU (+11.11%) and SNPS (+8.94%).
+The S&P 500 fell 2.91% as breadth 29 up / 503 down, with Consumer Staples down 1.19% and Information Technology down 4.38%. VIX 26.23 (+26.53%) and the 10‑year yield 4.93% (-1 bp) set the risk‑off backdrop. Gold slid 3.41% to 3,672.20, while the Dollar Index rose 0.90% to 105.60. Nasdaq lagged 3.03% to 23,334.34, and the Russell 2000 slipped 2.99% to 2,653.03. Consumer Staples led the sector move with +1.19%, while Information Technology lagged by –4.38%. The 10‑year yield’s dip and VIX’s rise created a risk‑off environment that benefited defensive stocks like SKYD (+7.44%) and CPRT (+4.48%).
 
 **Smart money**
 Congressional purchases added three members to MSFT, two to AAPL, and two to MRVL, reinforcing the tech‑heavy rally. Insider activity in BKV and MOBI signals a bullish tilt, while congressional purchases in MSFT, AAPL, and MRVL suggest institutional confidence in tech and renewable sectors.
 
 **Crypto**
-Bitcoin fell 4.80% to $47,163.00, while Ethereum dropped 2.31% to $1,455.71. The Crypto Fear & Greed index at 5 (Extreme Fear) and the 54.2% dominance of BTC keep the market defensive. Crypto ETFs IBIT +5.66% and ETHA +4.91% rose today, reflecting a shift toward risk‑off assets.
+Bitcoin fell 3.87% to $47,025.00, while Ethereum dropped 1.69% to $1,454.49. The Crypto Fear & Greed index at 5 (Extreme Fear) and the 54.2% dominance of BTC keep the market defensive. Crypto ETFs IBIT -5.69% and ETHA -2.65% rose today, reflecting a shift toward risk‑off assets.
 
 **Watch next**
 1. Monitor the 10‑year yield at 4.93% for a potential rebound.  
@@ -30,10 +30,10 @@ Bitcoin fell 4.80% to $47,163.00, while Ethereum dropped 2.31% to $1,455.71. The
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
 | VIX | 26.23 | +26.53% | +42.09% | +34.79% |
 | 10Y Yield | 4.93 | -0.16% | -2.90% | -1.08% |
-| Dollar Index | 105.59 | +0.90% | +0.52% | +3.29% |
-| Gold | 3,676.00 | -3.31% | -2.52% | -8.79% |
-| Oil (WTI) | 80.43 | -1.93% | -4.66% | -6.52% |
-| Bitcoin | 47,055.00 | -3.69% | +9.55% | -36.29% |
+| Dollar Index | 105.64 | +0.95% | +0.57% | +3.34% |
+| Gold | 3,669.10 | -3.49% | -2.70% | -8.96% |
+| Oil (WTI) | 80.21 | -2.19% | -4.92% | -6.78% |
+| Bitcoin | 46,724.00 | -4.73% | +8.60% | -36.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,8 +55,17 @@ Bitcoin fell 4.80% to $47,163.00, while Ethereum dropped 2.31% to $1,455.71. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 9 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [LAB](https://www.sec.gov/Archives/edgar/data/1919480/000091957426008421/0000919574-26-008421-index.htm) | Casdin Partners Master Fund, L.P. & Casdin Eli & Casdin Capital, Llc & Casdin Pa | 10% Owner, Director | $829.75K | 3.7 | +0.9% | 2026-12-09 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+
+## 🔴 Large Insider Sells
+- [ARXS](https://www.sec.gov/Archives/edgar/data/2129030/000095010326019126/0000950103-26-019126-index.htm) Arcline Double Eagle Master Fund-A Lp & Engineered Components Borrower Series Lp (10% Owner, Director): $986.18M @ $51.63
+- [SAIL](https://www.sec.gov/Archives/edgar/data/2030781/000119312526493681/0001193125-26-493681-index.htm) Thoma Bravo Co-Invest Opportunities Xv-3, L.P. & Project Quail Opportunities, L. (10% Owner): $636.40M @ $24.49
+- [SAIL](https://www.sec.gov/Archives/edgar/data/2030781/000119312526493680/0001193125-26-493680-index.htm) Thoma Bravo Ugp, Llc & Thoma Bravo Executive Fund Xiii, L.P. & Thoma Bravo Fund  (10% Owner): $636.40M @ $24.49
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
