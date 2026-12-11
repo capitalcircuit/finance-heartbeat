@@ -9,7 +9,7 @@ then commit and push (`git add CLAUDE.md && git commit -m "notes: ..." && git pu
 Never write tokens, passwords, emails or other secrets into this file or anywhere in the repo, because the repo is PUBLIC.
 
 ## What it is
-A free market bot. GitHub Actions runs it on a schedule. It writes `docs/index.html` (a dark dashboard served by
+A free market bot. GitHub Actions runs it on a schedule. It writes `docs/index.html` (a light/dark dashboard served by
 Cloudflare Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY/MM/DD/HHMM-ET.md` and `data/*.json`.
 - **Screener:** S&P 500 + watchlist (gainers, losers, 5D, 1M momentum, near 52w high, unusual volume, sectors, breadth)
 - **Insider trades:** SEC EDGAR Form 4 open-market buys and sells, a 30-day "huge buys" list, cluster buys (2+ insiders in 14 days)
@@ -36,7 +36,7 @@ Cloudflare Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY
 `setup-local.sh` sets up a local run with the 4B model + cron. Local runs don't push.
 Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m bot --no-llm`
 
-## Status (2026-12-11: live prices + after hours shipped; earlier notes below from end of 2026-12-10, work PC; owner continuing from home PC)
+## Status (2026-12-11: design v3 (light default + dark toggle) shipped; live prices + after hours shipped; earlier notes below from end of 2026-12-10, work PC; owner continuing from home PC)
 - **Hosting moved GitHub Pages → Cloudflare Pages (done 2026-12-10).** nameservers at Porkbun switched to
   annabel/ricardo.ns.cloudflare.com; DNSSEC off. Pages project **capitalcircuit** = https://capitalcircuit.pages.dev
   (repo finance-heartbeat, branch main, output `docs`, no build command, watch paths `docs/*` + `functions/*`).
@@ -244,3 +244,13 @@ claude                            # then say: "continue from CLAUDE.md"
   edge cache 30 s), polled every 30 s only while the tab is open.
 - 2026-12-11: Scheduling moved to a Cloudflare Worker cron (`cron/worker.js`): GitHub's schedule never fired on this repo (0 scheduled
   runs; workflows active). The GitHub cron lines stay as a harmless backup (concurrency groups prevent pile-ups).
+- 2026-12-11: Design v3 (owner's friend said it looked "AI-made"; goal: look like Yahoo/WSJ/Finviz/Koyfin). Light theme by default,
+  dark via the moon button or the system setting (localStorage "cc-theme"; tokens --bg/--panel/--text/--strong/--soft/--hover/--mark
+  in the "Design system v3" block at the end of <style>; never hard-code #fff/dark colors, except white text on colored tiles: .ht,
+  .sec-tile, .cx-mono). Removed AI-template tells: gradient glow background, colored pill badges on every %, the scrolling tape,
+  the ad-style SoFi banner (now a quiet "Sponsored · referral" box in the right rail), uppercase headers, boxed tabs (now underline
+  tabs), empty "No data" cards (hidden instead). Home = main column (brief, Market Movers, Insider Buying, Congress) + right rail
+  (Market Signals with all sectors, SoFi, headlines). Index row = one bordered strip (swipeable row on phones). Heatmap colors =
+  Finviz-style solid grey->green/red. Stock pages are full pages on the site background (no dark overlay). Dates "Dec 10",
+  Congress amounts "$1K–$15K", SEC all-caps names title-cased (niceName).
+
