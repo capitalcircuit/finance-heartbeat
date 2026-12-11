@@ -105,3 +105,24 @@ Reading:
 - Liquidity (current ratio 1.5+, liabilities < 50% of assets) looked better (+3.3/+3.4% vs +2.7%), but the split test kills
   it: 2016-12..2021-06 +4.0% vs +1.8%; 2021-07..2026 +2.8% vs +3.2% (no edge in the recent half).
 - Banks/insurers/REITs bounced least, almost all because of 2020 (147 events, -3.5%); outside 2020 and 2023 they averaged +3.4%.
+
+## Trading the rules as portfolios, 10 years: `backtest_portfolio.py`
+Every signal bought at the next close, held 21 trading days, open positions equal-weighted, 0.10% per trade, cash when empty.
+2016-12-01 .. 2026-12-11. Per-year returns:
+
+| Strategy | Per year | Volatility | Worst drop | 2016-12..2021-06 | 2021-07..2026-12 |
+|---|---|---|---|---|---|
+| SPY buy and hold | +14.2% | 18% | -34% | +17.9% | +11.1% |
+| Equal-weight S&P 500 (same stocks; same survivorship bias) | +17.7% | 19% | -38% | +22.6% | +13.8% |
+| 10%+ below 30-day avg | +21.6% | 26% | -48% | +37.1% | +9.9% |
+| down 15%+ in 30 days | +29.7% | 27% | -45% | +54.5% | +12.0% |
+| down 15%+ + strong balance sheet | +9.7% | 28% | -44% | +14.0% | +6.2% |
+| down 25%+ in 30 days | +36.2% | 45% | -75% | +55.5% | +21.9% |
+| RSI(14) < 30 | +14.3% | 23% | -42% | | |
+(+ positive FCF: 10%+ below +16.5%, down 15%+ +24.5%, down 25%+ +14.9%; + strong balance sheet: all 8-14%.)
+
+Reading: the whole outperformance came from 2016-2021. Since mid-2021 the 10%/15% rules LOST to simply holding the same
+stocks equal-weighted, with ~1.5x the volatility. Survivorship bias is largest in the early years (today's members were picked
+partly for surviving and rising since then), which is exactly where the edge sits, so the early numbers are not trustworthy.
+"down 25%+" still beat in the recent half, but with a -75% worst drop and -45% in 2022: not a usable strategy.
+Balance-sheet filters made every portfolio WORSE (quality stocks' dips bounce less). Conclusion: no proven, tradable edge.

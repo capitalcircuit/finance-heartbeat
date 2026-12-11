@@ -346,3 +346,6 @@ claude                            # then say: "continue from CLAUDE.md"
   XBRL by FILED date). Result: no balance-sheet filter reliably improves the average bounce (liquidity looked good in 2016-21 but
   not 2021-26); strong balance sheets mainly cut the bad tail (worst 10% ~1.5-5 points better). Weak/loss-making stocks bounce
   more on average with deeper losses (and survivorship bias flatters them most). Nothing changed on the site for this yet.
+- 2026-12-11: Portfolio backtest of the oversold rules (`research/backtest_portfolio.py`): big returns 2016-21 (survivorship-
+  inflated), but since 2021-07 the 10%/15% rules trailed an equal-weight hold of the same stocks with ~1.5x the volatility;
+  balance-sheet filters made every version worse. Conclusion told to owner: no proven tradable edge; don't sell it as a strategy.
