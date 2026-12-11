@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:36 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 08:43 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,11 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 | Nasdaq | 23,334.34 | -3.03% | -5.81% | -8.37% |
 | Dow | 49,148.59 | -3.13% | -3.93% | -6.36% |
 | Russell 2000 | 2,653.03 | -2.99% | -4.52% | -6.79% |
-| VIX | 25.77 | -1.75% | +18.92% | +47.34% |
-| 10Y Yield | 4.90 | -0.49% | -2.33% | -1.86% |
-| Dollar Index | 105.24 | -0.41% | +0.32% | +2.26% |
-| Gold | 3,749.50 | +0.10% | -0.89% | -6.27% |
-| Oil (WTI) | 77.96 | -4.82% | -6.24% | -9.90% |
-| Bitcoin | 46,661.00 | -3.04% | +0.56% | -36.90% |
+| VIX | 25.76 | -1.79% | +18.87% | +47.28% |
+| 10Y Yield | 4.91 | -0.45% | -2.29% | -1.82% |
+| Dollar Index | 105.23 | -0.42% | +0.32% | +2.26% |
+| Oil (WTI) | 77.47 | -5.42% | -6.83% | -10.47% |
+| Bitcoin | 46,684.00 | -2.82% | +0.66% | -36.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,17 +54,14 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 **Top losers:** BIRK -23.05% · UEC -15.83% · TEM -12.37% · POWL -11.98% · INIO -11.62% · CIEN -11.61% · SBSW -11.32% · WRBY -10.98%
 **Most active:** NVDA -5.46% · NIO +7.36% · SPCX +0.90% · SNDK -8.55% · ANT -1.92% · INTC -7.42% · AES +0.00% · NOK -5.63%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Centene's Magnolia Health opens first foster care center in Mississipp](https://seekingalpha.com/news/4681603-centenes-magnolia-health-opens-first-foster-care-center-in-mississipp?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Goldman Sachs considers scaling back junior banker hires due to AI - report](https://seekingalpha.com/news/4681594-goldman-sachs-considers-scaling-back-junior-banker-hires-due-to-ai---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [UBS sees narrowing window for encryption upgrades as AI advances](https://seekingalpha.com/news/4681601-ubs-sees-narrowing-window-for-encryption-upgrades-as-ai-advances?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds](https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html)
-- [NewGen Global prices $1.5M registered direct offering](https://seekingalpha.com/news/4681598-newgen-global-prices-1_5m-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bill Gates warns of cyberattacks 'every week’ in the next year as AI capabilities expand](https://seekingalpha.com/news/4681586-bill-gates-warns-of-cyberattacks-every-week-in-the-next-year-as-ai-capabilities-expand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pedro Resources announces 10 for 1 share consolidation & $2.5M private placement offering](https://seekingalpha.com/news/4681592-pedro-resources-announces-10-for-1-share-consolidation-25m-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dividend Roundup: Pfizer, Broadcom, Dell, Salesforce, and more](https://seekingalpha.com/news/4681600-dividend-roundup-pfizer-broadcom-dell-salesforce-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wells Fargo assumes coverage of five Canadian banks](https://seekingalpha.com/news/4681595-wells-fargo-assumes-coverage-of-five-canadian-banks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Thistle Resources wins TSX nod for Little River Gold acquisition](https://seekingalpha.com/news/4681604-thistle-resources-wins-tsx-nod-for-little-river-gold-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Inside Texas’ AI data-center boom: 286 projects and zero customers](https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
