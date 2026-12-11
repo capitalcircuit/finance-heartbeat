@@ -253,4 +253,10 @@ claude                            # then say: "continue from CLAUDE.md"
   (Market Signals with all sectors, SoFi, headlines). Index row = one bordered strip (swipeable row on phones). Heatmap colors =
   Finviz-style solid grey->green/red. Stock pages are full pages on the site background (no dark overlay). Dates "Dec 10",
   Congress amounts "$1K–$15K", SEC all-caps names title-cased (niceName).
+- 2026-12-11: Page skins (owner: "like Bloomberg for stocks, like Hyperliquid for crypto"): `html[data-skin]` set by setSkin() from
+  PG_KIND / lastView. Stock pages = "term": black, amber headers, monospace, square corners, function-key row (GP DES FA ERN DVD ANR
+  HDS SI CN COMP -> #s/SYM/<section>; indexes only GP CN COMP), title suffix US Equity / US Fund / Index. Crypto tab + coin pages =
+  "hl": dark teal, mint accent, coin pages get a market stats bar (price, 24h/7d/30d, volume, cap, rank, from ATH). The rest of the
+  site keeps the light/dark theme. Chart candle/volume colors now use var(--up)/var(--down). Only the look is borrowed: no names,
+  logos or branding of either company appear on the site.
 

@@ -511,6 +511,59 @@
     .strip .tick .v{font-size:14px} #updated{font-size:12px} .card{padding:14px}
     .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:16px} .tabs::-webkit-scrollbar{display:none} .tabs button{flex:none;white-space:nowrap}
     #stable th:nth-child(2),#stable td:nth-child(2){display:none} }
+
+  /* ================= Page skins: terminal (stock pages) and exchange (crypto tab + coin pages) ================= */
+  :root[data-skin="term"]{--bg:#000;--panel:#000;--panel2:#111;--line:#2a2a2a;--line2:#3a3a3a;--text:#e4e4e4;--muted:#8f8f8f;--strong:#fff;
+    --soft:#cfcfcf;--hover:rgba(255,159,26,.08);--mark:#fff;--tip:rgba(10,10,10,.97);--glass:rgba(0,0,0,.94);--accent:#ff9f1a;--amber:#ffb340;
+    --up:#2fd47a;--down:#ff4b4b;--up-bg:rgba(47,212,122,.12);--down-bg:rgba(255,75,75,.12);--gold:#ffb340;--radius:0px;--shadow:none;color-scheme:dark}
+  :root[data-skin="hl"]{--bg:#071014;--panel:#0d181d;--panel2:#13222a;--line:#1d2c33;--line2:#2a3c44;--text:#f2fbfa;--muted:#8aa09d;--strong:#fff;
+    --soft:#c9d8d6;--hover:rgba(80,210,193,.06);--mark:#f2fbfa;--tip:rgba(10,20,24,.97);--glass:rgba(7,16,20,.92);--accent:#50d2c1;
+    --up:#24c08f;--down:#ed6a82;--up-bg:rgba(36,192,143,.12);--down-bg:rgba(237,106,130,.12);--gold:#e7c36a;--radius:10px;--shadow:none;color-scheme:dark}
+  :root[data-skin] body{background:var(--bg)}
+
+  /* ---- terminal ---- */
+  :root[data-skin="term"] #page .pg{font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:12.5px;max-width:1480px}
+  :root[data-skin="term"] #page .card{border:1px solid var(--line);border-radius:0;padding:10px 12px;background:#000}
+  :root[data-skin="term"] #page .card h2{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);
+    border-bottom:1px solid var(--line);padding-bottom:7px;margin:-2px 0 9px}
+  :root[data-skin="term"] #page .card h2 .tag{color:#6f6f6f;letter-spacing:.02em;text-transform:none;font-weight:400}
+  :root[data-skin="term"] #page .pg-grid{gap:8px} :root[data-skin="term"] #page .pg-grid .card{margin-bottom:8px!important}
+  :root[data-skin="term"] #page .pg-head{margin-bottom:8px;padding:8px 10px;border:1px solid var(--line);background:#0b0b0b}
+  :root[data-skin="term"] #page .pg-head h2{font-size:20px;color:#fff;letter-spacing:.02em}
+  :root[data-skin="term"] #page .pg-head h2::after{content:attr(data-kind);margin-left:8px;color:var(--amber);font-size:13px;font-weight:600;letter-spacing:.04em}
+  :root[data-skin="term"] #page .x{border-radius:0!important;background:#111;border-color:#3a3a3a;color:#e4e4e4;font-family:inherit}
+  :root[data-skin="term"] #page .big{font-size:30px;color:#fff;font-weight:700}
+  :root[data-skin="term"] #page .ctb button,:root[data-skin="term"] #page .seg button{border-radius:0!important;font-family:inherit}
+  :root[data-skin="term"] #page .seg button.on{background:var(--accent)!important;color:#000!important;box-shadow:none}
+  :root[data-skin="term"] #page .ctb button.on{background:#1c1c1c!important;color:var(--amber)!important;box-shadow:inset 0 -2px 0 var(--amber)!important}
+  :root[data-skin="term"] #page .seg{border-radius:0;background:#111}
+  :root[data-skin="term"] #page td,:root[data-skin="term"] #page th{padding-top:5px;padding-bottom:5px}
+  :root[data-skin="term"] #page .sub,:root[data-skin="term"] #page .nm{color:#8f8f8f}
+  :root[data-skin="term"] #page .mstate,:root[data-skin="term"] #page .card *{border-radius:0!important}
+  .fkeys{display:none}
+  :root[data-skin="term"] #page .fkeys{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}
+  .fkeys a{font:700 11.5px/1 "SFMono-Regular",Menlo,Consolas,monospace;letter-spacing:.04em;text-decoration:none;padding:6px 8px;
+    background:#1a1a1a;color:#ffb340;border:1px solid #333;white-space:nowrap}
+  .fkeys a b{color:#000;background:#ffb340;padding:1px 4px;margin-right:6px} .fkeys a:hover{border-color:#ffb340;color:#fff}
+
+  /* ---- exchange ---- */
+  :root[data-skin="hl"] .card,:root[data-skin="hl"] .cx-o,:root[data-skin="hl"] .cx-card,:root[data-skin="hl"] .cx-mv{background:var(--panel);border-color:var(--line)}
+  :root[data-skin="hl"] .seg{background:var(--bg);border:1px solid var(--line)} :root[data-skin="hl"] .seg button.on{background:var(--panel2);color:var(--accent);box-shadow:none}
+  :root[data-skin="hl"] .tabs button.on{color:var(--accent)!important}
+  :root[data-skin="hl"] .chg,:root[data-skin="hl"] td,:root[data-skin="hl"] .num{font-variant-numeric:tabular-nums}
+  :root[data-skin="hl"] .subbar .sub{color:var(--muted)}
+  :root[data-skin="hl"] #page .pg-head h2{font-size:22px}
+  :root[data-skin="hl"] #page .x{background:var(--panel2);border-color:var(--line2);color:var(--text)}
+  :root[data-skin="hl"] #page .ctb button.on{background:var(--panel2)!important;color:var(--accent)!important;border-color:var(--accent)!important}
+  :root[data-skin="hl"] input,:root[data-skin="hl"] .eq-sel{background:var(--bg);border-color:var(--line);color:var(--text)}
+  :root[data-skin="hl"] .cx-chk input{accent-color:var(--accent)}
+  .mbar{display:none}
+  :root[data-skin="hl"] #page .mbar{display:flex;flex-wrap:wrap;gap:0;margin:0 0 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .mbar div{padding:10px 16px;border-right:1px solid var(--line);min-width:0} .mbar div:last-child{border-right:0}
+  .mbar>div>span{display:block;font-size:11.5px;color:var(--muted);border-bottom:1px dashed var(--line2);width:max-content;margin-bottom:3px}
+  .mbar b{font-size:14px;font-weight:600;color:var(--strong);font-variant-numeric:tabular-nums}
+  @media (max-width:640px){ .mbar div{flex:1 0 45%;border-bottom:1px solid var(--line)}
+    :root[data-skin="term"] #page .fkeys{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none} .fkeys a{flex:none} :root[data-skin="term"] #page .pg-head h2::after{content:""} }
 </style>
 </head>
 <body>
@@ -797,9 +850,11 @@
 <div id="page"><div class="pg">
   <div class="pg-head"><div id="pg-logo"></div><div><h2 id="pg-title"></h2><div class="sub" id="pg-sub"></div></div>
     <button class="x star" id="pg-star" title="Add to your watchlist">☆ Watch</button><button class="x" id="pg-close">✕ Close</button></div>
+  <nav class="fkeys" id="pg-fkeys" aria-label="Sections"></nav>
+  <div class="mbar" id="pg-mbar"></div>
   <div class="pg-grid">
     <div>
-      <div class="card" style="padding:0;margin-bottom:16px"><div id="pg-chart"></div></div>
+      <div class="card" style="padding:0;margin-bottom:16px" id="pg-chart-card"><div id="pg-chart"></div></div>
       <div class="card" id="pg-ours" style="margin-bottom:16px"></div>
       <div class="card" style="margin-bottom:16px" id="pg-fin-card"><h2>Financial statements <span class="tag" id="fin-tag">SEC 10-K &amp; 10-Q filings</span></h2>
         <div class="seg-row"><div class="seg" id="fin-st"></div><div class="seg" id="fin-per"></div></div>
@@ -1279,7 +1334,7 @@ function drawChart(box, d) {
   const pad = (hi - lo) * 0.06 || hi * 0.01; lo -= pad; hi += pad;
   const cw = (W - PR) / n, X = i => (i - n0 + 0.5) * cw, Y = v => 8 + (hi - v) / (hi - lo) * (PH - 16);
   const up = d.c[N - 1] >= (intra && CH.range === "1D" && d.meta?.prevClose ? d.meta.prevClose : d.c[n0]);
-  const col = up ? "#22c55e" : "#ef4444";
+  const col = up ? "var(--up)" : "var(--down)";
   let g = "";
   // grid + price labels
   for (let k = 0; k <= 5; k++) {
@@ -1299,13 +1354,13 @@ function drawChart(box, d) {
     let mv = 0; for (let i = n0; i < N; i++) mv = Math.max(mv, d.v[i] || 0);
     if (mv > 0) for (let i = n0; i < N; i++) {
       const h = (d.v[i] || 0) / mv * 60;
-      g += `<rect x="${X(i) - cw * 0.4}" y="${PH - h}" width="${Math.max(1, cw * 0.8)}" height="${h}" fill="${d.c[i] >= d.o[i] ? "#22c55e" : "#ef4444"}" opacity=".22"/>`;
+      g += `<rect x="${X(i) - cw * 0.4}" y="${PH - h}" width="${Math.max(1, cw * 0.8)}" height="${h}" fill="${d.c[i] >= d.o[i] ? "var(--up)" : "var(--down)"}" opacity=".22"/>`;
     }
   }
   // price
   if (CH.type === "candle") {
     for (let i = n0; i < N; i++) {
-      const o = d.o[i] ?? d.c[i], c = d.c[i], h = d.h[i] ?? c, l = d.l[i] ?? c, cc = c >= o ? "#22c55e" : "#ef4444";
+      const o = d.o[i] ?? d.c[i], c = d.c[i], h = d.h[i] ?? c, l = d.l[i] ?? c, cc = c >= o ? "var(--up)" : "var(--down)";
       const bw = Math.max(1, cw * 0.62), top = Y(Math.max(o, c)), bh = Math.max(1, Math.abs(Y(o) - Y(c)));
       g += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y(h)}" y2="${Y(l)}" stroke="${cc}" stroke-width="1"/>
             <rect x="${X(i) - bw / 2}" y="${top}" width="${bw}" height="${bh}" fill="${cc}"/>`;
@@ -1843,6 +1898,14 @@ function ourCoin(c) {
 }
 
 let lastView = "stocks";
+// Stock pages use a terminal look; the crypto tab and coin pages use an exchange look. Everything else follows the site theme.
+let PG_KIND = null;
+const FKEYS = [["GP", "", "Chart"], ["DES", "about", "Profile"], ["FA", "fin", "Financials"], ["ERN", "ern", "Earnings"], ["DVD", "dvd", "Dividends"],
+  ["ANR", "val", "Analysts"], ["HDS", "own", "Holders"], ["SI", "short", "Short int."], ["CN", "news", "News"], ["COMP", "comp", "Compare"]];
+function setSkin() {
+  const sk = PG_KIND === "s" ? "term" : PG_KIND === "c" || (!PG_KIND && lastView === "crypto") ? "hl" : "";
+  if (sk) document.documentElement.dataset.skin = sk; else delete document.documentElement.dataset.skin;
+}
 function openPage(kind, t) {
   const isCoin = kind === "c";
   const r = isCoin ? allCoins[t] : allStocks[t];
@@ -1850,6 +1913,12 @@ function openPage(kind, t) {
   $("pg-title").textContent = t.replace(/^\^/, "");
   $("pg-sub").textContent = (r && r.name) || (isCoin ? "Crypto" : "");
   $("pg-ours").innerHTML = `<h2>Capital Circuit signals</h2>` + (isCoin ? ourCoin(r) : ourStock(t));
+  PG_KIND = isCoin ? "c" : "s"; setSkin();
+  $("pg-title").dataset.kind = isCoin ? "" : t.startsWith("^") ? "Index" : r && (r.fund_cat || r.category) ? "US Fund" : "US Equity";
+  $("pg-fkeys").innerHTML = isCoin ? "" : FKEYS.filter(f => !t.startsWith("^") || ["GP", "CN", "COMP"].includes(f[0])).map(([k, sec, lbl]) => `<a href="#s/${encodeURIComponent(t)}${sec ? "/" + sec : ""}" data-sec="${sec}"><b>${k}</b>${lbl}</a>`).join("");
+  $("pg-mbar").innerHTML = isCoin && r ? [["Price", "$" + fmtP(r.price)], ["24h change", pct(r.d1)], ["7d change", pct(r.d7)], ["30d change", pct(r.m1)],
+    ["24h volume", usd(r.volume)], ["Market cap", usd(r.mcap)], ["Rank", "#" + (r.rank ?? "–")], ["From all-time high", pct(r.ath_off)]]
+    .map(([a, b]) => `<div><span>${a}</span><b>${b}</b></div>`).join("") : "";
   CH.sym = isCoin ? t + "-USD" : t; CH.label = t;
   $("page").classList.add("on"); $("page").scrollTop = 0; document.body.style.overflow = "hidden";
   document.title = `${t} · Capital Circuit`;
@@ -1860,7 +1929,7 @@ function openPage(kind, t) {
   getChart(CH.sym, "2y").then(d => { if (!$("pg-sub").textContent && d.meta?.name) $("pg-sub").textContent = d.meta.name; }).catch(() => {});
 }
 function closePage() {
-  $("page").classList.remove("on"); document.body.style.overflow = "";
+  PG_KIND = null; $("page").classList.remove("on"); setSkin(); document.body.style.overflow = "";
   CH.sym = null; CH.d = null; LQ.unsub("page"); clearTimeout(liveTimer); ["pg-chart", "pg-stats", "pg-tech"].forEach(id => $(id).innerHTML = "");
   document.title = "Capital Circuit · Market Heartbeat";
 }
@@ -2596,6 +2665,7 @@ function show(v) {
   else LQ.unsub("heat");
   if (v !== "inst") LQ.unsub("inst"); if (v !== "politicians") LQ.unsub("pol"); if (v !== "sector") LQ.unsub("sec");
   if (v === "crypto") cxStart(); else cxStop();
+  setSkin();
   if (v === "sofi") sofiStock();
   clearInterval(pfTimer);
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
