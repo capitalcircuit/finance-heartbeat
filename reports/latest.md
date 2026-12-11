@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:30 AM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:33 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,45 +24,44 @@ Bitcoin fell 2.76% to $46,875.00, while Ethereum dropped 1.03% to $1,456.51. The
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,067.65 | +0.30% | -3.14% | -7.24% |
-| Nasdaq | 23,463.85 | +0.56% | -2.99% | -7.86% |
-| Dow | 49,275.51 | +0.26% | -2.93% | -6.12% |
-| Russell 2000 | 2,649.19 | -0.14% | -4.46% | -6.92% |
-| VIX | 25.40 | -3.16% | +17.21% | +45.23% |
-| 10Y Yield | 4.87 | -1.26% | -3.09% | -2.62% |
-| Dollar Index | 105.44 | -0.22% | +0.51% | +2.45% |
-| Gold | 3,708.00 | -1.01% | -1.99% | -7.31% |
-| Oil (WTI) | 76.24 | -6.92% | -8.31% | -11.89% |
-| Bitcoin | 46,134.00 | -3.01% | -0.44% | -37.53% |
+| Nasdaq | 23,515.77 | +0.78% | -2.77% | -7.66% |
+| Dow | 49,337.07 | +0.38% | -2.80% | -6.00% |
+| Russell 2000 | 2,649.94 | -0.12% | -4.43% | -6.90% |
+| VIX | 25.41 | -3.13% | +17.26% | +45.28% |
+| 10Y Yield | 4.86 | -1.42% | -3.25% | -2.78% |
+| Dollar Index | 105.43 | -0.23% | +0.50% | +2.44% |
+| Gold | 3,716.20 | -0.79% | -1.77% | -7.11% |
+| Oil (WTI) | 76.39 | -6.74% | -8.13% | -11.72% |
+| Bitcoin | 46,285.00 | -2.28% | -0.38% | -37.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 152.56 | -5.25% | -6.00% | -8.49% |
-| AVGO | 336.55 | +4.30% | +6.11% | -2.51% |
-| META | 675.39 | +4.01% | +7.94% | +7.41% |
-| GOOGL | 265.50 | -2.38% | -6.97% | -9.52% |
-| PLTR | 177.44 | -1.90% | -0.27% | +2.92% |
-| AMZN | 253.80 | +1.56% | -0.28% | -4.65% |
-| JPM | 306.26 | +1.02% | -3.65% | -10.81% |
-| AAPL | 339.05 | -0.70% | -1.97% | -4.66% |
-| MSFT | 439.24 | -0.53% | -2.39% | -15.71% |
-| NVDA | 125.05 | -0.42% | -9.92% | -28.02% |
-| BRK-B | 562.62 | -0.17% | -3.32% | -4.36% |
-| TSLA | 347.31 | -0.16% | -15.42% | -11.14% |
+| XOM | 152.39 | -5.35% | -6.11% | -8.59% |
+| AVGO | 337.62 | +4.64% | +6.44% | -2.20% |
+| META | 677.74 | +4.37% | +8.32% | +7.79% |
+| GOOGL | 266.15 | -2.14% | -6.74% | -9.30% |
+| AMZN | 254.49 | +1.84% | -0.01% | -4.39% |
+| PLTR | 178.33 | -1.40% | +0.23% | +3.44% |
+| JPM | 306.63 | +1.14% | -3.53% | -10.70% |
+| AAPL | 339.88 | -0.45% | -1.73% | -4.43% |
+| MSFT | 439.83 | -0.40% | -2.26% | -15.60% |
+| TSLA | 346.89 | -0.28% | -15.53% | -11.25% |
+| NVDA | 125.73 | +0.13% | -9.42% | -27.63% |
+| BRK-B | 563.00 | -0.10% | -3.26% | -4.29% |
 
-**Top gainers:** ULCC +15.03% · ALK +13.83% · ALGT +13.01% · VSEC +9.65% · UAL +10.19% · LUV +9.29% · AAL +9.35% · LTM +8.94%
-**Top losers:** GME -10.34% · SSL -9.84% · FIZZ -9.95% · PL -9.10% · PTEN -8.38% · CRGY -8.53% · DELL -8.05% · APA -8.28%
-**Most active:** NVDA -0.41% · AES +0.00% · SNDK +0.73% · IREN -7.58% · SPCX +0.92% · ANT +3.14% · NIO +4.03% · CIFR -3.79%
+**Top gainers:** ULCC +15.71% · ALK +14.22% · ALGT +13.32% · UAL +11.10% · VSEC +10.50% · AAL +9.90% · LUV +9.82% · LTM +9.08%
+**Top losers:** FIZZ -10.19% · GME -10.03% · SSL -9.67% · PL -9.02% · CRGY -8.14% · PTEN -8.28% · APA -8.12% · MTDR -7.67%
+**Most active:** NVDA +0.13% · AES +0.00% · SNDK +1.02% · IREN -7.79% · SPCX +1.30% · ANT +3.49% · NIO +4.23% · CIFR -3.73%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [First Trust Eurozone AlphaDEX® ETF declares $0.3592 dividend](https://seekingalpha.com/news/4681681-first-trust-eurozone-alphadex-etf-declares-0_3592-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Europe AlphaDEX Fund ETF declares $0.3398 dividend](https://seekingalpha.com/news/4681680-first-trust-europe-alphadex-fund-etf-declares-0_3398-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Enhanced Equity Income Fund declares $0.425 dividend](https://seekingalpha.com/news/4681678-first-trust-enhanced-equity-income-fund-declares-0_425-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Emerging Markets Sm Cap AlphaDEX Fund ETF declares $0.3413 dividend](https://seekingalpha.com/news/4681677-first-trust-emerging-markets-sm-cap-alphadex-fund-etf-declares-0_3413-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic co-founder Brown confirms donation of shares to Trump accounts](https://seekingalpha.com/news/4681679-anthropic-co-founder-brown-confirms-donation-of-shares-to-trump-accounts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Germany AlphaDEX® Fund declares $2.4021 dividend](https://seekingalpha.com/news/4681683-first-trust-germany-alphadex-fund-declares-2_4021-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Suja Life gains after PE owner says evaluating take-private](https://seekingalpha.com/news/4681676-suja-life-gains-after-pe-owner-says-evaluating-take-private?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.](https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
