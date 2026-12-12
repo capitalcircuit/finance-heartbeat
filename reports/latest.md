@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 9:56 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,12 @@ BTC traded at $47,332.00, up 0.51 % 24 h, while ETH was $1,454.76, up 0.13�
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.01% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.32% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
-| VIX | 23.25 | -11.36% | +7.29% | +32.93% |
+| VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 47,361.00 | +1.25% | +2.08% | -33.59% |
+| Bitcoin | 47,433.00 | +2.09% | +2.13% | -33.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -41,7 +41,6 @@ BTC traded at $47,332.00, up 0.51 % 24 h, while ETH was $1,454.76, up 0.13�
 | AVGO | 350.80 | +8.72% | +10.60% | -3.72% |
 | META | 687.34 | +5.85% | +9.85% | +10.22% |
 | XOM | 152.54 | -5.26% | -6.01% | -10.15% |
-| NVDA | 127.53 | +1.56% | -8.13% | -23.26% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -9.99% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
@@ -55,7 +54,7 @@ BTC traded at $47,332.00, up 0.51 % 24 h, while ETH was $1,454.76, up 0.13�
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ---
