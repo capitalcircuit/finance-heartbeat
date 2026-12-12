@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 2:16 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 2:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Sat 1:40 AM ET)_
+_(written Sat 2:03 AM ET)_
 
 **Bottom line**
-S&P 500 closed at **7,066.17**, up **0.28 %**. Breadth 242/503 up, VIX 23.2, oil fell **5.75 %** to **77.20**, UAL jumped **10.81 %** to **113.19**.
+S&P 500 closed at **7,066.17**, up **0.28 %**; breadth 242/503 up, VIX 23.2, oil fell **5.75 %** to **77.20**, UAL surged **10.81 %** to **113.19**.
 
 **Market**
-Mixed‑regime momentum persisted, with **48 % breadth** (242/503 up) and VIX 23.2; Nasdaq rose **1.09 %** to **23,587.96**, Russell 2000 slipped **0.26 %** to **2,646.16**, oil fell **5.75 %** to **77.20**, lifting airline shares and energizing the energy sector. Consumer Discretionary jumped **0.94 %**, followed by Industrials **0.84 %** and Information Technology **0.81 %**. Top gainer UAL closed at **113.19** (+10.81 %) after a sharp plunge in oil prices; other airlines up too (LUV **6.84 %**, DAL **6.76 %**). Tech stocks rallied, with AVGO **8.72 %** and COHR **6.96 %** adding strength. Energy stocks fell, with DELL down **8.85 %** and PFG down **8.63 %**. Unusual volume was strongest in HBAN (5.98×) and RCL (5.31×).
+Mixed‑regime momentum persisted: 48 % breadth (242/503 up) and VIX 23.2. Nasdaq rose **1.09 %** to **23,587.96**, Russell 2000 slipped **0.26 %** to **2,646.16**, oil fell **5.75 %** to **77.20**, lifting airline shares and energizing the energy sector. Consumer Discretionary jumped **0.94 %**, followed by Industrials **0.84 %** and Information Technology **0.81 %**. Top gainer UAL closed at **113.19** (+10.81 %) after a sharp plunge in oil prices; other airlines up too (LUV **6.84 %**, DAL **6.76 %**). Tech stocks rallied, with AVGO **8.72 %** and COHR **6.96 %** adding strength. Energy stocks fell, with DELL down **8.85 %** and PFG down **8.63 %**. Unusual volume was strongest in HBAN (5.98×) and RCL (5.31×).
 
 **Smart money**
 Congressional activity added three members to MSFT, reinforcing tech‑heavy momentum. Insider buying this run scored **8** for MSFT, with purchases by John J Mr McGuire, Maria Elvira Salazar, and Michael Rulli, signaling confidence in the company’s growth trajectory. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
 
 **Crypto**
-BTC traded at **47,547.00**, up **1.71 %** 24 h, ETH at **1,461.00**, up **1.00 %** 24 h. Crypto Fear & Greed 7, BTC dominance 54.3 %. Crypto ETFs IBIT fell **1.78 %** and ETHA fell **1.96 %** today, but the top‑100 gainer PI **11.76 %** and OKB **9.66 %** indicate a bullish trend in the altcoin space. Trending coins PENGU, EVAA, BTW, SOL, BTC, PEARL keep momentum high.
+BTC traded at **47,557.00**, up **1.64 %** 24 h, ETH at **1,461.39**, up **0.98 %** 24 h. Crypto Fear & Greed 7, BTC dominance 54.3 %. Crypto ETFs IBIT fell **1.78 %** and ETHA fell **1.96 %** today, but the top‑100 gainer PI **12.10 %** and OKB **8.66 %** indicate a bullish trend in the altcoin space. Trending coins PENGU, EVAA, BTW, SOL, BTC, PEARL keep momentum high.
 
 **Watch next**
 Whether VIX 23.2 holds above **23.20** after the oil dip.
@@ -31,7 +31,7 @@ Whether VIX 23.2 holds above **23.20** after the oil dip.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,602.00 | +1.69% | +0.41% | -33.28% |
+| Bitcoin | 47,627.00 | +1.66% | +0.37% | -33.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
