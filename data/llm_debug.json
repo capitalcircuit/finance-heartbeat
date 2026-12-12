@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-12T13:55:20.412070-05:00",
+ "time_et": "2026-12-12T15:55:58.348276-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,23 +8,34 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 222,
-   "prompt_tokens": 4192,
-   "out_tokens": 580,
+   "secs": 494,
+   "prompt_tokens": 4184,
+   "out_tokens": 608,
    "done_reason": "stop",
-   "content_chars": 1473,
-   "thinking_chars": 328
+   "content_chars": 1472,
+   "thinking_chars": 465
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 192,
-   "prompt_tokens": 4003,
-   "out_tokens": 566,
+   "secs": 1120,
+   "prompt_tokens": 3993,
+   "out_tokens": 3000,
+   "done_reason": "length",
+   "content_chars": 0,
+   "thinking_chars": 7901
+  },
+  {
+   "model": "huihui_ai/gpt-oss-abliterated:20b",
+   "kind": "review",
+   "think": "low",
+   "secs": 141,
+   "prompt_tokens": 3993,
+   "out_tokens": 533,
    "done_reason": "stop",
-   "content_chars": 1473,
-   "thinking_chars": 206
+   "content_chars": 1471,
+   "thinking_chars": 108
   },
   {
    "fact_check_dropped": []
