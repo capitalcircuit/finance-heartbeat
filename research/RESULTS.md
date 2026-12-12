@@ -169,3 +169,36 @@ Trend line, every day 1993-2026:
 Reading: below the 200-day line, returns were NOT reliably lower (lower in 1993-2008, higher since 2009, when sharp V-shaped
 rebounds happened below the line), but the market swung about twice as much and the bad months were twice as bad. It is a
 risk gauge, not a sell signal.
+
+## Perpetual futures ("perps"), 2026-12-12
+Data: `fetch_perps.py` (Deribit BTC/ETH hourly funding since 2019-05; Hyperliquid 4-hour candles). Binance, Bybit and BitMEX refuse
+US connections and were not used.
+
+### Shorting meme coins after a strong run: `backtest_meme_short.py` (checked by `verify_meme_short.py`: 4 configurations match exactly)
+41 Hyperliquid meme listings incl. delisted ones; short after +20% in 24 h ($1M+ volume), out after 7 days at the latest, 0.10% per
+side. FUNDING NOT INCLUDED in these numbers. Most of the data is mid-2024 onward, a period when most meme coins fell.
+
+| Target | Stop | Trades | Won | Avg per trade | Avg loss | Worst |
+|---|---|---|---|---|---|---|
+| 3% | none | 794 | 95% | +0.55% | -42% | -294% |
+| 5% | none | 681 | 91% | +0.68% | -41% | -294% |
+| 10% | none | 535 | 82% | +1.52% | -35% | -294% |
+| 5% | 10% | 967 | 65-71% | -0.42% to +0.43% | -10% | -10% |
+| 5% | 20% | 872 | 80-82% | -0.06% to +0.31% | -20% | -20% |
+| 10% | 20% | 757 | 68-69% | +0.37% to +0.65% | -19% | -20% |
+Ranges: stop first vs target first when one candle touches both (4-hour candles can't tell).
+Yardstick, shorting the same coins at any time: target 5% no stop +0.68%, target 10% no stop +1.12%. The pump itself adds little.
+Against the short first (5% target, no stop): +10% in 35% of trades, +20% in 20%, +50% in 5.6%, +100% in 1.8%.
+Leverage (isolated, 3% target): liquidated 2x 5%, 3x 8-9%, 5x 15-19%, 10x 28-49% of trades; average result negative from 3x up.
+$1,000 account, 5 slots, no stop: 10% of balance per trade -> $1,067-1,733 with a 53-69% drop on the way; 25%+ per trade -> wiped out.
+Waiting for the rollover (4 h close under the previous low) did not help.
+
+### BTC and ETH, 2019-05..2026-12: `backtest_perps.py`
+- Funding carry (hold coin, short perp): BTC +7.5%/yr, ETH +5.6%/yr on average, but only +1.7% / +1.2% in the last 12 months;
+  negative in 2022 (BTC -2.3%, ETH -6.1%). Ignores exchange risk.
+- Extreme funding as a contrarian signal: no. After very HIGH funding prices rose MORE than usual (BTC +6.6% vs +4.0% over 30 days),
+  nearly all in the first half.
+- Trend (long above the average, else flat; costs + funding included), per year: BTC 50-day +43%, 28-day momentum +47%, 200-day +24%,
+  vs holding +28%; ETH 50-day +67%, 28-day +57%, 200-day +42%, vs holding +34%. Worst drops -41..-68% vs -77/-80%. Every long/flat
+  version beat holding in the second half; which length is best is luck. Also going SHORT below the average mostly made it worse.
+- Cross-coin funding carry: not run yet (data still downloading).

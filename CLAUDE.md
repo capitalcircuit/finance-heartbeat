@@ -400,3 +400,7 @@ claude                            # then say: "continue from CLAUDE.md"
   average from Hyperliquid candles (1 request, cached 30 min, localStorage "cc-btc-trend2"), days since the last cross, and a link
   to the matching backtest. Owner picked BTC 50-day trend (spot, 1x, long/cash) as the long-term strategy: the only one that held
   up in all the research; on perps funding ate over half the profit, so spot is the plan. Shown as a record, not advice.
+- 2026-12-12: Perps research (`research/fetch_perps.py`, `backtest_perps.py`, `backtest_meme_short.py`; RESULTS.md). Shorting meme
+  pumps with small targets: wins 91-95% of trades but rare losses up to ~3x the position eat it; liquidated often from 3x leverage.
+  BTC/ETH: trend filter (long/flat) cut drops and held up in both halves; funding carry real but ~1-2% in the last year; funding is
+  not a contrarian signal. Pending: meme funding, cross-coin carry. Not on the site.
