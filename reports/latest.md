@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 7:36 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 7:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ BTC traded at $46,862.00, down 0.46 % 24 h, while ETH was $1,445.32, down 0.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 47,213.00 | +0.67% | +1.82% | -33.76% |
+| Bitcoin | 47,207.00 | +0.36% | +1.70% | -33.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,12 +55,8 @@ BTC traded at $46,862.00, down 0.46 % 24 h, while ETH was $1,445.32, down 0.
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · ANT +4.68% · HBAN -6.65% · SPCX +3.98% · AAL +9.31% · SNDK +0.18% · SHOP +10.31% · INTC +2.57%
 
-## 🟢 Insider Buys (1 new, 1 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [JOF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000535/0001510281-26-000535-index.htm) | Saba Capital Management, L.P. | 10% Owner | $492.85K | 1.2 | +1.7% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 3 filings checked)
+_No new open-market insider buys above threshold._
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
