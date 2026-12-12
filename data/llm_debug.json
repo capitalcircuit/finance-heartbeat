@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T22:55:02.716128-05:00",
+ "time_et": "2026-12-11T23:54:46.472353-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,27 +8,27 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 417,
-   "prompt_tokens": 4063,
-   "out_tokens": 572,
+   "secs": 464,
+   "prompt_tokens": 4026,
+   "out_tokens": 939,
    "done_reason": "stop",
-   "content_chars": 1544,
-   "thinking_chars": 315
+   "content_chars": 1838,
+   "thinking_chars": 1159
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 366,
-   "prompt_tokens": 3870,
-   "out_tokens": 524,
+   "secs": 354,
+   "prompt_tokens": 3911,
+   "out_tokens": 606,
    "done_reason": "stop",
-   "content_chars": 1545,
-   "thinking_chars": 72
+   "content_chars": 1813,
+   "thinking_chars": 137
   },
   {
    "fact_check_dropped": [
-    "Gold edged 0.20\u202f% to 3,753.40, and the Dollar Index slipped 0.17\u202f% to 105.49, confirming balanced participation across sectors.  "
+    "The 10\u2011year Treasury yield at **4.88\u202f%** and dollar index at **105.49** support the upside, while gold at **3,753.40** and crypto at **47,645.00** add breadth."
    ]
   }
  ]
