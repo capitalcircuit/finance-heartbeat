@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,116.00 | +3.33% | +1.47% | -32.58% |
+| Bitcoin | 48,079.00 | +3.57% | +1.46% | -32.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,11 +57,6 @@ Will Broadcom continue its 8.72 % rally into the next week?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
-
-## 📰 Headlines
-- [Congress avoided a government shutdown — but get ready for new budget battles next year](https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories)
-- [I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?](https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories)
-- [Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports](https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
