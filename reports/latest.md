@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 1:36 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 1:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,708.00 | +2.01% | +0.54% | -33.19% |
+| Bitcoin | 47,694.00 | +1.95% | +0.65% | -33.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -46,7 +46,6 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
-| BRK-B | 560.72 | -0.50% | -3.65% | -4.94% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.89% |
 | TSLA | 349.17 | +0.37% | -14.97% | -12.15% |
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
@@ -57,9 +56,6 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
-
-## 📰 Headlines
-- [Trump to dine with Xi after G20 summit next week](https://seekingalpha.com/news/4681913-trump-to-dine-with-xi-after-g20-summit-next-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
