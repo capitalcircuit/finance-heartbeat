@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T23:54:46.472353-05:00",
+ "time_et": "2026-12-12T00:54:58.320890-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,28 +8,26 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 464,
-   "prompt_tokens": 4026,
-   "out_tokens": 939,
+   "secs": 423,
+   "prompt_tokens": 4083,
+   "out_tokens": 735,
    "done_reason": "stop",
-   "content_chars": 1838,
-   "thinking_chars": 1159
+   "content_chars": 1654,
+   "thinking_chars": 690
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 354,
-   "prompt_tokens": 3911,
-   "out_tokens": 606,
+   "secs": 406,
+   "prompt_tokens": 3908,
+   "out_tokens": 805,
    "done_reason": "stop",
-   "content_chars": 1813,
-   "thinking_chars": 137
+   "content_chars": 2026,
+   "thinking_chars": 479
   },
   {
-   "fact_check_dropped": [
-    "The 10\u2011year Treasury yield at **4.88\u202f%** and dollar index at **105.49** support the upside, while gold at **3,753.40** and crypto at **47,645.00** add breadth."
-   ]
+   "fact_check_dropped": []
   }
  ]
 }
