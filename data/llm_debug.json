@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T21:56:00.827946-05:00",
+ "time_et": "2026-12-11T22:55:02.716128-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,26 +8,28 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 353,
-   "prompt_tokens": 4000,
-   "out_tokens": 575,
+   "secs": 417,
+   "prompt_tokens": 4063,
+   "out_tokens": 572,
    "done_reason": "stop",
    "content_chars": 1544,
-   "thinking_chars": 334
+   "thinking_chars": 315
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 288,
-   "prompt_tokens": 3807,
-   "out_tokens": 530,
+   "secs": 366,
+   "prompt_tokens": 3870,
+   "out_tokens": 524,
    "done_reason": "stop",
-   "content_chars": 1544,
-   "thinking_chars": 108
+   "content_chars": 1545,
+   "thinking_chars": 72
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "Gold edged 0.20\u202f% to 3,753.40, and the Dollar Index slipped 0.17\u202f% to 105.49, confirming balanced participation across sectors.  "
+   ]
   }
  ]
 }
