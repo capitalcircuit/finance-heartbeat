@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 1:46 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 1:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,7 +24,6 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,066.17 | +0.28% | -3.16% | -6.93% |
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.01% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.32% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
@@ -33,7 +32,7 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,694.00 | +1.95% | +0.65% | -33.12% |
+| Bitcoin | 47,680.00 | +1.96% | +0.63% | -33.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -46,6 +45,7 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
+| BRK-B | 560.72 | -0.50% | -3.65% | -4.94% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.89% |
 | TSLA | 349.17 | +0.37% | -14.97% | -12.15% |
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
