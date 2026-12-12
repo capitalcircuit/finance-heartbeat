@@ -28,7 +28,7 @@ export async function onRequestGet(ctx) {
   if (!OK.test(sym)) return asset(env, url, "index.html");
   if (raw !== sym) return Response.redirect(`${SITE}/stock/${encodeURIComponent(sym)}`, 301);
 
-  const cache = caches.default, key = new Request(`${SITE}/__stockpage2/${sym}`);
+  const cache = caches.default, key = new Request(`${SITE}/__stockpage3/${sym}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -83,6 +83,7 @@ export async function onRequestGet(ctx) {
     .on('meta[name="twitter:title"]', new Attr("content", title))
     .on('meta[name="twitter:description"]', new Attr("content", desc))
     .on('link[rel="canonical"]', new Attr("href", canon))
+    .on("h1#vh-t", new Text(`${name} (${sym})`))
     .on('script#ld-site', new Remove())
     .on("head", new Append(`<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`))
     .on("footer.foot", new Before(card));

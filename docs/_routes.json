@@ -1,5 +1,31 @@
 {
   "version": 1,
-  "include": ["/", "/index.html", "/version.json", "/ai.json", "/short.json", "/congress.json", "/sitemap.xml", "/fin/*", "/inst/*", "/api/*", "/stock/*"],
+  "include": [
+    "/",
+    "/index.html",
+    "/version.json",
+    "/ai.json",
+    "/short.json",
+    "/congress.json",
+    "/sitemap.xml",
+    "/fin/*",
+    "/inst/*",
+    "/api/*",
+    "/stock/*",
+    "/seo/*",
+    "/congress-trades",
+    "/congress-trades/*",
+    "/institutions",
+    "/institutions/*",
+    "/insider-buying",
+    "/signal-scorecard",
+    "/earnings-calendar",
+    "/crypto",
+    "/heatmap",
+    "/index-funds",
+    "/etf-screener",
+    "/stock-screener",
+    "/about"
+  ],
   "exclude": []
 }

@@ -441,3 +441,12 @@ claude                            # then say: "continue from CLAUDE.md"
   a data source or any tracking). Still open: a contact address (owner must choose one), CoinGecko 503s on /api/coins (backup only).
 - 2026-12-12: Top menus rebuilt (owner: "not smooth, goes out and on"). Cause: hover opened the menu and the click that followed toggled it
   shut. Now mouse hover opens after 80 ms, a click pins it open, moving to the next tab swaps without a fade, leaving closes after 300 ms.
+- 2026-12-12: **SEO: real addresses for the app's sections** (owner: "optimize in SEO, how can we get more traffic"). Before, only / and
+  /stock/* could be indexed; everything else sat behind a #. `bot/seo.py` (called by dashboard.render) writes docs/seo/<key>.json and
+  sitemap.xml (~298 pages + stocks): /congress-trades[/member], /institutions[/slug], /insider-buying, /signal-scorecard, /earnings-calendar,
+  /crypto, /heatmap, /index-funds, /etf-screener, /stock-screener, /about. `functions/_page.js` puts title, description, canonical, JSON-LD and a
+  readable text section (`#seo`) into the normal page; `<meta name="cc-route">` tells the app which view to open. The app keeps its # routes
+  but shows the real address (PATHS/routePath/pathRoute in the template). NEW SECTION = add it to seo.sections(), PATHS,
+  functions/[section].js and docs/_routes.json. Members with < 3 trades get no page. docs/404.html makes unknown addresses real 404s.
+  Share image docs/og.png. www and pages.dev are NOT redirected (portfolios live in each address's localStorage and would seem lost);
+  the canonical tag covers duplicates. Owner still to do: Google Search Console + Bing Webmaster Tools.

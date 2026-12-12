@@ -1,0 +1,39 @@
+// Real addresses for the app's sections, House members and institutions (/crypto, /congress-trades/nancy-pelosi, ...).
+// Serves the normal app page with that page's own title, description, canonical URL, heading and readable text, prepared by
+// bot/seo.py (docs/seo/<key>.json on the live branch). <meta name="cc-route"> tells the app which view to open.
+import { liveFile, liveSha } from "./_live.js";
+
+const SITE = "https://capitalcircuit.org";
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const asset = async (env, url, path) => { try { const r = await liveFile(path); if (r) return r; } catch (e) {}
+  return env.ASSETS.fetch(new URL("/" + (path === "index.html" ? "" : path), url)); };
+const attr = (a, v) => ({ element(e) { e.setAttribute(a, v); } });
+const text = (v) => ({ element(e) { e.setInnerContent(v); } });
+
+export async function servePage(ctx, key) {
+  const url = new URL(ctx.request.url);
+  if (!/^[a-z0-9-]{1,120}$/.test(key)) return ctx.next();
+  if (url.pathname !== "/" && url.pathname.endsWith("/")) return Response.redirect(SITE + url.pathname.replace(/\/+$/, ""), 301);
+  const sha = await liveSha().catch(() => "docs"), cache = caches.default, ck = new Request(`${SITE}/__page1/${sha}/${key}`);
+  const hit = await cache.match(ck);
+  if (hit) return hit;
+  const [page, meta] = await Promise.all([asset(ctx.env, url, "index.html"), asset(ctx.env, url, `seo/${key}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
+  if (!meta) { const r = await ctx.env.ASSETS.fetch(new URL("/404", url)); return new Response(r.body, { status: 404, headers: { "content-type": "text/html; charset=utf-8" } }); }
+  const canon = SITE + meta.path, parts = meta.path.split("/").filter(Boolean);
+  const crumbs = [["Capital Circuit", SITE + "/"], ...(parts.length > 1 ? [[parts[0] === "institutions" ? "Institutional holdings" : "Congress stock trades", `${SITE}/${parts[0]}`]] : []), [meta.h1, canon]];
+  const ld = { "@context": "https://schema.org", "@type": "WebPage", "@id": canon, url: canon, name: meta.title, description: meta.desc, dateModified: meta.mod,
+    isPartOf: { "@id": `${SITE}/#website` }, breadcrumb: { "@type": "BreadcrumbList", itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) } };
+  const out = new HTMLRewriter()
+    .on("title", text(meta.title))
+    .on('meta[name="description"]', attr("content", meta.desc))
+    .on('meta[property="og:title"]', attr("content", meta.title)).on('meta[property="og:description"]', attr("content", meta.desc)).on('meta[property="og:url"]', attr("content", canon))
+    .on('meta[name="twitter:title"]', attr("content", meta.title)).on('meta[name="twitter:description"]', attr("content", meta.desc))
+    .on('link[rel="canonical"]', attr("href", canon))
+    .on("h1#vh-t", text(meta.h1))
+    .on("head", { element(e) { e.append(`<meta name="cc-route" content="${esc(meta.route)}"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`, { html: true }); } })
+    .on("footer.foot", { element(e) { if (meta.html) e.before(`<section class="card seo-card" id="seo"><h2>${esc(meta.h1)}</h2>${meta.html}</section>`, { html: true }); } })
+    .transform(page);
+  const res = new Response(out.body, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=60" } });
+  ctx.waitUntil(cache.put(ck, new Response(res.clone().body, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=600" } })));
+  return res;
+}
