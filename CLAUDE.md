@@ -404,3 +404,14 @@ claude                            # then say: "continue from CLAUDE.md"
   pumps with small targets: wins 91-95% of trades but rare losses up to ~3x the position eat it; liquidated often from 3x leverage.
   BTC/ETH: trend filter (long/flat) cut drops and held up in both halves; funding carry real but ~1-2% in the last year; funding is
   not a contrarian signal. Pending: meme funding, cross-coin carry. Not on the site.
+- 2026-12-12: **Niche decided: "public-record signals, with proof"** (owner: "figure out our niche, see what Finviz/Bloomberg have and I don't,
+  and add it"). Bloomberg (~$32K/yr) sells data + network, Finviz Elite (~$40/mo) real-time + alerts + exports, Quiver (~$25-30/mo) Congress/
+  insider data. Our difference: we publish whether signals work, failures included. Added:
+  (1) **Signal Scorecard** `#evidence` (command TEST; data `bot/evidence.json` -> payload "evidence"; EDIT THAT FILE when a test is added or
+  changes, numbers must match research/RESULTS*.md); "Does it work?" links from Insider Buying, Congress, watchlist.
+  (2) **"What's new on your stocks"** on the watchlist (`wlEvents`/`wlNews`): insider buys, Congress, earnings, ex-div, +-4% moves, oversold,
+  near high; "New" tracked in localStorage "cc-wl-seen-v1"; count chip in the page header. In-page only, no email/push (needs accounts).
+  (3) Screener: "Congress buying" filter, more fields, saved screens ("cc-screens-v1"), share links (#screener/f=pe~<~15&sec=..&ins=1&con=1).
+  Stock-page badge "Historical edge" -> "Mixed record" (links to the scorecard). CSV export deliberately NOT added: redistributing Yahoo data.
+  New test: copying House trades after disclosure shows no edge (`research/backtest_congress.py`). Gaps left: email/push alerts, stocks
+  outside the S&P 500, licensed real-time data.

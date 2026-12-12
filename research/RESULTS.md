@@ -202,3 +202,18 @@ Waiting for the rollover (4 h close under the previous low) did not help.
   vs holding +28%; ETH 50-day +67%, 28-day +57%, 200-day +42%, vs holding +34%. Worst drops -41..-68% vs -77/-80%. Every long/flat
   version beat holding in the second half; which length is best is luck. Also going SHORT below the average mostly made it worse.
 - Cross-coin funding carry: not run yet (data still downloading).
+
+## Copying Congress trades: `backtest_congress.py` (2026-12-12)
+U.S. House disclosures filed 2024-12-19 .. 2026-12-10, S&P 500 stocks, 3,758 events, 79 members, median disclosure lag 26 days. Entry: first close
+after the filing date.
+
+| Signal | Held | Cases | Avg | SPY | vs avg stock | Beat SPY | t |
+|---|---|---|---|---|---|---|---|
+| All buys | 1 month | 1,591 | +2.36% | +2.11% | +0.10% | 47% | 0.6 |
+| All buys | 3 months | 1,538 | +6.07% | +6.17% | -0.30% | 43% | -0.5 |
+| All buys | 6 months | 1,440 | +12.12% | +12.54% | -1.66% | 40% | -0.7 |
+| 2+ members in 30 days | 1 month | 528 | +3.25% | +2.94% | +0.34% | 49% | 0.1 |
+| $50K+ buys | 3 months | 74 | +8.67% | +6.06% | +3.53% | 51% | 0.3 |
+| All sells | 1 month | 2,059 | +1.76% | +1.71% | -0.12% | 46% | -0.3 |
+No reliable edge in buys, sells, clusters or large buys. Limits: two years, House only, a few members make up much of the sample
+(top two = 34% of buys), today's S&P 500 members.

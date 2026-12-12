@@ -662,6 +662,14 @@
   .ctb .lsw{display:inline-block;width:8px;height:2px;margin-right:5px;vertical-align:middle;border-radius:1px}
   .lv{color:var(--text);font-weight:600}
 
+  /* ---- Signal scorecard (#evidence), watchlist news, saved screens ---- */
+  .ev-lead{font-size:17px;line-height:1.5;margin:0 0 14px;max-width:72ch} .ev{display:grid;grid-template-columns:minmax(170px,1fr) minmax(0,2fr) minmax(170px,1fr);gap:6px 24px;padding:16px 0;border-top:1px solid var(--line)}
+  .ev h3{margin:0 0 3px;font-size:15.5px;color:var(--strong)} .ev p{margin:0 0 5px;line-height:1.5;font-size:14px} .ev .ev-w{color:var(--soft)} .ev-n{font-variant-numeric:tabular-nums} .ev-n b{font-size:19px;color:var(--strong)}
+  .ev-v{display:inline-block;font-weight:600;font-size:13px;margin-bottom:3px} .ev-v.mix{color:var(--accent)} .ev-v.todo{color:var(--muted)} .ev.hit{background:var(--hover);box-shadow:0 0 0 8px var(--hover)}
+  .ev-how{margin:0;padding-left:18px;line-height:1.6;font-size:14px;max-width:80ch} .ev-l{font-size:12.5px;font-weight:400;color:var(--accent);white-space:nowrap;letter-spacing:0;text-transform:none;font-family:Inter,system-ui,sans-serif}
+  .wl-chip{font-size:13px;color:var(--accent)} .wln{margin:4px 0 16px} .wln-h{font-weight:600;margin-bottom:4px} .wln-r{display:grid;grid-template-columns:62px 88px minmax(0,1fr) auto 52px;gap:10px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px} .wln-k{color:var(--muted);font-size:12.5px}
+  .eq-saved{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px} .eq-saved:empty{display:none} .scr-c{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:6px} .scr-c button:first-child{background:none;border:0;color:var(--text);font:inherit;font-size:12.5px;padding:5px 4px 5px 10px;cursor:pointer}
+  @media(max-width:760px){.ev{grid-template-columns:1fr} .wln-r{grid-template-columns:56px 1fr auto} .wln-t{grid-column:1/-1;grid-row:2} .wln-r .ev-l{grid-column:1/-1}}
   /* ---- Perp backtester (#backtest, code in docs/backtest.js) ---- */
   .bt-presets{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:13px;color:var(--muted)}
   .bt-presets button{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:5px 11px;font:inherit;font-size:12.5px;cursor:pointer}
@@ -745,6 +753,7 @@
     <div class="dd"><button class="nv" data-g="invest" aria-haspopup="true" aria-expanded="false">Invest <i>▾</i></button>
       <div class="menu" role="menu">
         <a role="menuitem" href="#screener"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg></span><div><b>Stock Screener</b><small>Filter the S&amp;P 500 by value, growth, yield</small></div></a>
+        <a role="menuitem" href="#evidence"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM15 5.5h3V21H6V5.5h3M9 13l2 2 4-4.5"/></svg></span><div><b>Signal Scorecard</b><small>Which popular signals work, and which don't</small></div></a>
         <a role="menuitem" href="#leaders"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><div><b>Leaderboards</b><small>Best balance sheets, cash flow, margins</small></div></a>
         <a role="menuitem" href="#inst"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/></svg></span><div><b>Institutions</b><small>What BlackRock, Vanguard &amp; 200 more own</small></div></a>
         <a role="menuitem" href="#politicians"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M6 21V11M10 21V11M14 21V11M18 21V11M3 11h18L12 4z"/></svg></span><div><b>Congress Portfolios</b><small>Members' disclosed trades and positions</small></div></a>
@@ -771,6 +780,7 @@
 <div class="wrap" id="main">
   <div class="subbar"><div class="vh" id="vh"><h1 id="vh-t">Markets today</h1><p id="vh-d"></p></div>
     <div class="vmeta"><div class="livebadge" id="livebadge"></div><div class="sub" id="updated"></div>
+    <a id="wl-chip" class="wl-chip" href="#portfolio/wl" hidden></a>
     <button id="fresh" class="fresh" hidden>New data · refresh</button></div>
     <div class="bw"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div></div>
 
@@ -793,9 +803,9 @@
         <div class="tabs" id="stabs"></div>
         <div class="scroll"><table id="stable"></table></div>
       </div>
-      <div class="card"><h2>Insider Buying <span class="tag">SEC Form 4 · last 30 days</span></h2>
+      <div class="card"><h2>Insider Buying <span class="tag">SEC Form 4 · last 30 days</span> <a class="ev-l" href="#evidence/insider">Does following it work?</a></h2>
         <div class="scroll"><table id="buys"></table></div></div>
-      <div class="card"><h2>Congress Trades <span class="tag">House disclosures</span></h2>
+      <div class="card"><h2>Congress Trades <span class="tag">House disclosures</span> <a class="ev-l" href="#evidence/congress">Does copying it work?</a></h2>
         <div class="tabs" id="ctabs"></div>
         <div class="scroll"><table id="congress"></table></div></div>
       <div class="grid g2" id="ins-extra">
@@ -942,6 +952,7 @@
   <div class="card" style="margin-bottom:16px" id="portfolio-wl"><h2>Watchlist <span class="tag">follow stocks without buying · tap ☆ Watch on any stock page</span></h2>
     <div class="pf-bar" style="margin-bottom:10px"><input id="wl-add" list="pf-syms" placeholder="Add a ticker, e.g. MSFT" autocomplete="off" spellcheck="false" class="pf-in">
       <button class="pf-btn" id="wl-add-btn">＋ Add</button><span class="sub" id="wl-msg"></span></div>
+    <div id="wl-news"></div>
     <div class="scroll"><table id="wl-table"></table></div></div>
   <div class="strip" id="pf-strip"></div>
   <div class="grid g2" style="margin-bottom:16px">
@@ -969,7 +980,8 @@
   <div class="card" style="margin-bottom:16px"><h2>Stock Screener <span class="tag" id="eq-count"></span></h2>
     <div class="seg seg-wrap" id="eq-presets"></div>
     <div id="eq-filters" class="eq-filters"></div>
-    <div class="pf-bar"><select id="eq-sector" class="eq-sel"></select><button class="pf-btn" id="eq-addf">+ Add filter</button><button class="pf-btn" id="eq-reset">Reset</button></div>
+    <div class="pf-bar"><select id="eq-sector" class="eq-sel"></select><button class="pf-btn" id="eq-addf">+ Add filter</button><button class="pf-btn" id="eq-reset">Reset</button><button class="pf-btn" id="eq-save">Save screen</button><button class="pf-btn" id="eq-share">Copy link</button><span class="sub" id="eq-msg" role="status"></span></div>
+    <div class="eq-saved" id="eq-saved"></div>
   </div>
   <div class="card"><div class="scroll" style="max-height:72vh"><table id="eq-table"></table></div>
     <div class="note">S&amp;P 500 companies. Fundamentals are trailing twelve months from SEC 10-K and 10-Q filings, refreshed daily; prices are from the latest run.
@@ -981,6 +993,7 @@
 <section class="view" id="view-sector"><div id="sec-body" class="entpage"></div></section>
 <section class="view" id="view-leaders"><div id="ld-body" class="entpage"></div></section>
 
+<section class="view" id="view-evidence"><div id="ev-root"></div></section>
 <section class="view" id="view-backtest"><div id="bt-root"></div></section>
 
 <section class="view" id="view-calendar">
@@ -1005,7 +1018,7 @@
     <div class="fcols">
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
       <div><b>Markets</b><a href="#">Overview</a><a href="#markets/wei">World &amp; Rates</a><a href="#markets/heat">Heatmaps</a><a href="#calendar">Calendar</a></div>
-      <div><b>Invest</b><a href="#screener">Stock Screener</a><a href="#funds">Funds &amp; ETFs</a><a href="#index">Index Funds</a><a href="#crypto">Crypto</a><a href="#backtest">Perp Backtester</a></div>
+      <div><b>Invest</b><a href="#screener">Stock Screener</a><a href="#evidence">Signal Scorecard</a><a href="#funds">Funds &amp; ETFs</a><a href="#index">Index Funds</a><a href="#crypto">Crypto</a><a href="#backtest">Perp Backtester</a></div>
       <div><b>My Money</b><a href="#portfolio">Portfolio</a><a href="#portfolio/wl">Watchlist</a><a href="#sofi">High-Yield Savings</a></div>
     </div>
     <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · U.S. Treasury · Nasdaq · Yahoo Finance · CoinGecko · alternative.me · public RSS. Prices may be delayed.
@@ -2083,7 +2096,7 @@ async function polShow(sl) {
   const C = await getJSON("/congress.json");
   if (!C) { el.innerHTML = `<div class="card empty">Congress portfolio data arrives with the next update.</div>`; return; }
   const note = `<div class="note">From STOCK Act periodic transaction reports filed with the Clerk of the House (last 2 years). Members report trades in dollar ranges, up to 45 days late;
-    amounts here use the middle of each range. "Estimated position" = disclosed buys minus sells, so stock owned before the window, in funds, or never traded isn't included. It is not their full portfolio.</div>`;
+    amounts here use the middle of each range. "Estimated position" = disclosed buys minus sells, so stock owned before the window, in funds, or never traded isn't included. It is not their full portfolio. <a href="#evidence/congress">Does copying these trades work? See our test.</a></div>`;
   if (!sl) {
     document.title = "Congress stock portfolios · Capital Circuit";
     const tick = {};
@@ -2341,7 +2354,7 @@ function sigCheck(t) {
   const cell = v => `<b class="${v >= 0 ? "up" : "down"}">${p2(v)}</b>`;
   const rows = act.map(k => { const R = st.rules[k]; if (!R || !R["21"]) return ""; const s = R["21"];
     const edge = s.t >= 2.5 && s.vs_avg > 0.2;
-    return `<div class="sigx"><div><b>${esc(SIG_LABEL[k] || k)}</b> <span class="badge ${edge ? "up" : ""}" title="${edge ? `Over 30 days, beat the average stock by ${p2(s.vs_avg)}, statistically significant (t = ${s.t})` : `Over 30 days, not reliably better than the average stock (t = ${s.t})`}">${edge ? "Historical edge (30 days)" : "No proven edge"}</span></div>
+    return `<div class="sigx"><div><b>${esc(SIG_LABEL[k] || k)}</b> <a href="#evidence/${/^RSI/.test(k) ? "rsi" : "oversold"}" class="badge" title="${edge ? `Over 30 days, beat the average stock by ${p2(s.vs_avg)}, but mostly before mid-2021; as a strategy it has trailed holding the same stocks since` : `Over 30 days, not reliably better than the average stock (t = ${s.t})`}">${edge ? "Mixed record" : "No proven edge"}</a></div>
       <table class="sigt"><thead><tr><th>What happened next</th>${HZ.map(h => `<th class="r">${esc(st.horizons[h])}</th>`).join("")}</tr></thead><tbody>
         <tr><td>Average return</td>${HZ.map(h => `<td class="r">${cell(R[h].avg)}</td>`).join("")}</tr>
         <tr><td>Median return</td>${HZ.map(h => `<td class="r">${cell(R[h].med)}</td>`).join("")}</tr>
@@ -2395,6 +2408,7 @@ const VHEAD = {
   index: ["Index funds", "Funds that track the same index, compared on cost."],
   crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
   backtest: ["Perp backtester", "Test a trading rule on Hyperliquid perpetual futures with real prices, fees and hourly funding."],
+  evidence: ["Signal scorecard", "Popular trading signals, tested on real prices. We publish the ones that fail too."],
   portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
   sofi: ["High-yield savings", "How a high-yield savings account compares with a regular one."],
 };
@@ -2913,7 +2927,8 @@ const EQ = (D.fscreen || []).slice().sort((a, b) => (b.cap || 0) - (a.cap || 0))
 const EQF = [["cap", "Market cap ($B)"], ["pe", "P/E ratio"], ["ps", "Price / sales"], ["rev_g", "Revenue growth % (1 yr)"], ["gm", "Gross margin %"],
   ["om", "Operating margin %"], ["nm", "Net margin %"], ["roe", "Return on equity %"], ["de", "Debt / equity"], ["fcf_y", "Free cash flow yield %"],
   ["dy", "Dividend yield %"], ["d1", "Change today %"], ["m1", "1-month change %"], ["m3", "3-month change %"], ["hi", "% from 52-week high"],
-  ["b30", "% vs 30-day average"], ["rsi", "RSI (14)"], ["t200", "% vs 200-day average"]];
+  ["b30", "% vs 30-day average"], ["rsi", "RSI (14)"], ["t200", "% vs 200-day average"],
+  ["rv", "Relative volume (×)"], ["cr", "Current ratio"], ["roa", "Return on assets %"], ["m6", "6-month change %"]].filter(([k]) => !D.fscreen?.length || k === "cap" || D.fscreen.some(r => r[k] != null));
 const EQP = {
   "Value": [["pe", "<", 15], ["fcf_y", ">", 5]], "Dividend income": [["dy", ">", 3], ["pe", "<", 25]],
   "Quality growth": [["rev_g", ">", 10], ["om", ">", 20], ["roe", ">", 15]], "Profitable & cheap": [["nm", ">", 10], ["pe", "<", 20]],
@@ -2924,9 +2939,30 @@ const eqSave = () => { try { localStorage.setItem("cc-screener-v1", JSON.stringi
 const eqVal = (r, k) => r[k] == null ? null : k === "cap" ? r[k] / 1e9 : r[k];
 const f1 = (v, d = 1, sfx = "") => v == null ? '<span class="sub">–</span>' : v.toFixed(d) + sfx;
 const sg = (v, d = 1) => v == null ? '<span class="sub">–</span>' : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v.toFixed(d)}%</span>`;
+// stocks a House member disclosed buying in the last 45 days
+const CGB = (() => { const c = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10); return new Set((D.congress || []).filter(x => x.type === "BUY" && x.filed >= c).map(x => (x.ticker || "").replace(".", "-"))); })();
+const SCR_KEY = "cc-screens-v1";
+let SCR = (() => { try { const v = JSON.parse(localStorage.getItem(SCR_KEY)); return Array.isArray(v) ? v.filter(x => x && typeof x.n === "string" && typeof x.q === "string").slice(0, 20) : []; } catch (e) { return []; } })();
+const scrSave = () => { try { localStorage.setItem(SCR_KEY, JSON.stringify(SCR)); } catch (e) {} };
+const scrPack = () => new URLSearchParams(Object.entries({ f: EQS.f.filter(f => f[2] !== "" && !isNaN(+f[2])).map(f => f.join("~")).join(","), sec: EQS.sector, ins: EQS.ins ? 1 : "", con: EQS.con ? 1 : "" }).filter(([, v]) => v)).toString();
+function scrOpen(q) {
+  const u = new URLSearchParams(q), ok = new Set(EQF.map(x => x[0]));
+  EQS = { f: (u.get("f") || "").split(",").map(x => x.split("~")).filter(f => f.length === 3 && ok.has(f[0]) && (f[1] === "<" || f[1] === ">") && f[2] !== "" && isFinite(+f[2])).slice(0, 12).map(f => [f[0], f[1], +f[2]]),
+    sector: EQ.some(r => r.sec === u.get("sec")) ? u.get("sec") : "", ins: u.get("ins") === "1", con: u.get("con") === "1", preset: "" };
+  eqSave(); eqDraw();
+}
+function scrLink(q) { if (q) { scrOpen(q); history.replaceState(null, "", location.pathname + "#screener"); } }   // #screener/f=pe~<~15&sec=...
+function scrDraw() {
+  $("eq-saved").innerHTML = SCR.length ? `<span class="sub">Saved:</span>` + SCR.map((x, i) => `<span class="scr-c"><button data-i="${i}">${esc(x.n)}</button><button class="pf-x" data-x="${i}" aria-label="Delete ${esc(x.n)}">✕</button></span>`).join("") : "";
+  $("eq-saved").querySelectorAll("[data-i]").forEach(b => b.onclick = () => scrOpen(SCR[+b.dataset.i].q));
+  $("eq-saved").querySelectorAll("[data-x]").forEach(b => b.onclick = () => { SCR.splice(+b.dataset.x, 1); scrSave(); scrDraw(); });
+}
+$("eq-save").onclick = () => { const q = scrPack(); if (!q) return $("eq-msg").textContent = "Add a filter first."; const n = (prompt("Name this screen:", EQS.preset || "My screen") || "").trim().slice(0, 40); if (!n) return;
+  SCR = [...SCR.filter(x => x.n !== n), { n, q }].slice(-20); scrSave(); scrDraw(); $("eq-msg").textContent = "Saved in this browser."; };
+$("eq-share").onclick = async () => { const u = location.origin + "/#screener/" + scrPack(); try { await navigator.clipboard.writeText(u); $("eq-msg").textContent = "Link copied."; } catch (e) { prompt("Copy this link:", u); } };
 function eqRun() {
   const act = EQS.f.filter(([, , v]) => v !== "" && v != null && !isNaN(+v));
-  const rows = EQ.filter(r => (!EQS.sector || r.sec === EQS.sector) && (!EQS.ins || r.ins) &&
+  const rows = EQ.filter(r => (!EQS.sector || r.sec === EQS.sector) && (!EQS.ins || r.ins) && (!EQS.con || CGB.has(r.s)) &&
     act.every(([k, op, v]) => { const x = eqVal(r, k); return x != null && (op === ">" ? x > +v : x < +v); }));
   $("eq-count").textContent = EQ.length ? `${rows.length} of ${EQ.length} stocks` : "";
   table($("eq-table"), [
@@ -2950,9 +2986,9 @@ function eqRun() {
 }
 function eqDraw() {
   $("eq-presets").innerHTML = Object.keys(EQP).map(p => `<button class="${EQS.preset === p ? "on" : ""}" data-p="${esc(p)}">${esc(p)}</button>`).join("") +
-    `<button class="${EQS.ins ? "on" : ""}" data-ins="1">Insider buying</button>`;
+    `<button class="${EQS.ins ? "on" : ""}" data-ins="1">Insider buying</button><button class="${EQS.con ? "on" : ""}" data-con="1" title="A House member disclosed a purchase in the last 45 days">Congress buying</button>`;
   $("eq-presets").querySelectorAll("button").forEach(b => b.onclick = () => {
-    if (b.dataset.ins) EQS.ins = !EQS.ins;
+    if (b.dataset.ins) EQS.ins = !EQS.ins; else if (b.dataset.con) EQS.con = !EQS.con;
     else if (EQS.preset === b.dataset.p) { EQS.preset = ""; EQS.f = []; }
     else { EQS.preset = b.dataset.p; EQS.f = EQP[b.dataset.p].map(x => [...x]); }
     eqSave(); eqDraw(); });
@@ -2970,8 +3006,8 @@ function eqDraw() {
 }
 $("eq-sector").onchange = () => { EQS.sector = $("eq-sector").value; eqSave(); eqRun(); };
 $("eq-addf").onclick = () => { EQS.f.push(["pe", "<", ""]); EQS.preset = ""; eqSave(); eqDraw(); $("eq-filters").querySelector(".eq-f:last-child .eq-v")?.focus(); };
-$("eq-reset").onclick = () => { EQS = { f: [], sector: "", ins: false, preset: "" }; eqSave(); eqDraw(); };
-eqDraw();
+$("eq-reset").onclick = () => { EQS = { f: [], sector: "", ins: false, con: false, preset: "" }; eqSave(); eqDraw(); };
+eqDraw(); scrDraw();
 
 // ---------- COMP: compare chart on stock pages ----------
 const CMP = { syms: [], range: "1Y" };
@@ -3015,7 +3051,41 @@ const getInfo = s => (INFO[s] && Date.now() - INFO[s].t < 9e5) ? INFO[s].p : (IN
 function pgStar() { const on = WL.includes(CH.sym); $("pg-star").classList.toggle("on", on); $("pg-star").textContent = on ? "★ Watching" : "☆ Watch"; }
 $("pg-star").onclick = () => { const s = CH.sym; if (!s) return; WL = WL.includes(s) ? WL.filter(x => x !== s) : [...WL, s].slice(-50); wlSave(); pgStar(); };
 const wlLink = s => { const b = s.replace(/-USD$/, ""); return s.endsWith("-USD") && allCoins[b] ? "#c/" + b : "#s/" + encodeURIComponent(s); };
+// What happened on the stocks you follow, from public filings and today's prices; "new" = not shown on this device before
+const WLN_KEY = "cc-wl-seen-v1";
+const wlSeen = () => { try { const v = JSON.parse(localStorage.getItem(WLN_KEY)); return new Set(Array.isArray(v) ? v : []); } catch (e) { return new Set(); } };
+function wlEvents() {
+  const E = [], W = new Set(WL), ago = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10), td = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const sd = new Date(td + "T12:00:00Z"); while ([0, 6].includes(sd.getUTCDay())) sd.setUTCDate(sd.getUTCDate() - 1);
+  const ses = sd.toISOString().slice(0, 10);                      // latest trading day (weekends count as Friday)
+  const add = (s, d, kind, txt, ev, id) => E.push({ s, d, kind, txt, ev, id: id || `${kind}|${s}|${d}|${txt}` });
+  for (const x of D.huge_buys || []) if (W.has(x.ticker) && x.date >= ago(30)) add(x.ticker, x.date, "Insider buy", `${esc(niceName(x.owner))} bought ${usd(x.value)}`, "insider");
+  const cg = new Set();
+  for (const x of D.congress || []) if (W.has(x.ticker) && x.filed >= ago(45)) { const k = [x.ticker, x.politician, x.type, x.filed].join("|"); if (cg.has(k)) continue; cg.add(k);
+    add(x.ticker, x.filed, "Congress", `${esc(x.politician)} disclosed a ${x.type === "BUY" ? "purchase" : "sale"} (${esc(x.amount)})`, "congress"); }
+  for (const x of (D.calendar || {}).earnings || []) if (W.has(x.symbol) && x.date >= td) add(x.symbol, x.date, "Earnings", `Reports ${x.date === td ? "today" : "on " + fDay(x.date)}${x.time ? ", " + esc(x.time.toLowerCase()) : ""}`, "");
+  for (const x of (D.calendar || {}).dividends || []) if (W.has(x.symbol) && x.date >= td) add(x.symbol, x.date, "Dividend", `Ex-dividend ${x.date === td ? "today" : "on " + fDay(x.date)}`, "");
+  for (const s of WL) { const f = FSMAP[s]; if (!f) continue;
+    if (f.d1 != null && Math.abs(f.d1) >= 4) add(s, ses, "Big move", `${f.d1 > 0 ? "Up" : "Down"} ${Math.abs(f.d1).toFixed(1)}% in the latest session`, "", `move|${s}|${ses}|${f.d1 > 0}`);
+    if (f.m1 != null && f.m1 <= -15) add(s, ses, "Oversold", `Down ${Math.abs(f.m1).toFixed(0)}% in 30 days`, "oversold", `os|${s}|${td.slice(0, 7)}`);
+    if (f.hi != null && f.hi > -1) add(s, ses, "Near high", "Within 1% of its 52-week high", "", `hi|${s}|${td.slice(0, 7)}`); }
+  return E.sort((a, b) => b.d.localeCompare(a.d));
+}
+const fDay = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+function wlChip() { const el = $("wl-chip"), seen = wlSeen(), n = WL.length ? wlEvents().filter(e => !seen.has(e.id)).length : 0;
+  el.hidden = !n; el.textContent = `${n} new on your watchlist`; }
+let wlFresh = new Set();
+function wlNews() {
+  const el = $("wl-news"); if (!WL.length) { el.innerHTML = ""; return; }
+  const E = wlEvents(), seen = wlSeen(); E.forEach(e => { if (!seen.has(e.id)) wlFresh.add(e.id); });
+  try { localStorage.setItem(WLN_KEY, JSON.stringify([...new Set([...E.map(e => e.id), ...seen])].slice(0, 600))); } catch (e) {}
+  E.sort((a, b) => wlFresh.has(b.id) - wlFresh.has(a.id) || b.d.localeCompare(a.d));
+  el.innerHTML = `<div class="wln"><div class="wln-h">What's new on your stocks</div>${E.length ? E.slice(0, 25).map(e => `<div class="wln-r"><a class="sym" href="${wlLink(e.s)}">${esc(e.s)}</a><span class="wln-k">${e.kind}</span>
+    <span class="wln-t">${e.txt}${wlFresh.has(e.id) ? ' <span class="badge">New</span>' : ""}</span>${e.ev ? `<a class="ev-l" href="#evidence/${e.ev}">Does it work?</a>` : "<span></span>"}<span class="sub">${fDay(e.d)}</span></div>`).join("")
+    : `<div class="sub">Nothing to report. Insider buys, Congress trades, earnings, ex-dividend dates and big moves on S&amp;P 500 stocks you follow show up here.</div>`}</div>`;
+}
 async function wlRender() {
+  wlNews();
   if (!WL.length) { $("wl-table").innerHTML = `<tr><td class="empty">Your watchlist is empty. Add a ticker above or tap ☆ Watch on any stock page.</td></tr>`; return; }
   const rows = await Promise.all(WL.map(async s => { const [q, i] = await Promise.all([pfQuote(s).catch(() => null), getInfo(s)]); const now = Date.now() / 1000;
     const nx = (i?.earnings?.next || []).find(t => t > now - 86400), dv = i?.dividend || {};
@@ -3048,7 +3118,7 @@ const CMDS = {
   ECO: ["calendar/eco", "Economic calendar"], ERN: ["calendar/ern", "Earnings calendar"], EVTS: ["calendar/ern", "Earnings calendar"],
   DVD: ["calendar/dvd", "Ex-dividend calendar"], TOP: ["stocks/news", "Top headlines"], NEWS: ["stocks/news", "Top headlines"],
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
-  WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
+  TEST: ["evidence", "Signal scorecard: what works"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
   INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "SoFi savings"],
 };
 const SFN = { GP: ["", "Chart"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
@@ -3172,10 +3242,32 @@ document.addEventListener("visibilitychange", () => {
 });
 setTimeout(() => poll(), 2 * 60e3); setInterval(() => poll(), 30e3);
 
+// ---------- Signal scorecard: bot/evidence.json (numbers from research/RESULTS*.md) ----------
+const EV_V = { held: ["Held up", "up"], mixed: ["Mixed", "mix"], none: ["No edge", "down"], todo: ["Not tested yet", "todo"] };
+let evF = "";
+function evShow(id) {
+  const X = D.evidence, el = $("ev-root"); if (!X) { el.innerHTML = `<div class="card empty">The scorecard arrives with the next update.</div>`; return; }
+  if (id) evF = "";
+  const cnt = k => X.items.filter(x => x.v === k).length, tested = X.items.length - cnt("todo"), L = X.items.filter(x => !evF || x.v === evF);
+  el.innerHTML = `<div class="card"><p class="ev-lead">We tested ${tested} popular signals. <b>${cnt("held")} held up, ${cnt("mixed")} were mixed and ${cnt("none")} showed no edge.</b> None of the stock-picking signals reliably beat simply holding the market.</p>
+    <div class="seg seg-wrap" id="ev-f">${[["", "All"], ...Object.entries(EV_V).map(([k, v]) => [k, v[0]])].map(([k, t]) => `<button class="${evF === k ? "on" : ""}" data-k="${k}">${t} (${k ? cnt(k) : X.items.length})</button>`).join("")}</div>
+    <div class="ev-list">${L.map(x => `<article class="ev" id="ev-${x.id}"><div class="ev-m"><h3>${esc(x.name)}</h3><div class="sub">${esc(x.kind)}${x.n ? " · " + esc(x.n) : ""}</div></div>
+      <div class="ev-b"><p>${esc(x.what)}</p><p class="ev-w">${esc(x.why)} <a href="${esc(x.go)}">See it on the site</a></p></div>
+      <div class="ev-n"><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span>${x.got ? `<div><b>${esc(x.got)}</b>${x.vs ? ` <span class="sub">vs ${esc(x.vs)}</span>` : ""}</div><div class="sub">${esc(x.unit)}</div>` : ""}</div></article>`).join("")}</div></div>
+    <div class="card"><h2>How we test</h2><ul class="ev-how"><li>A signal is only acted on after it is public: the next day's close for stocks, and the day after disclosure for Congress trades.</li>
+      <li>Every result is compared with doing nothing clever: holding the same stocks, coin or index over the same days.</li>
+      <li>"Held up" means it worked in separate time periods, not just on average. "No edge" means it did not reliably beat the comparison.</li>
+      <li>Stock tests use today's S&amp;P 500 companies, so companies that failed and left the index are missing. That makes the results look a little better than they really were. The index tests don't have this problem.</li>
+      <li>Past results don't predict future returns. This is research, not financial advice. Last updated ${fDay(X.updated)}, ${X.updated.slice(0, 4)}.</li></ul></div>`;
+  $("ev-f").querySelectorAll("button").forEach(b => b.onclick = () => { evF = b.dataset.k; evShow(""); });
+  document.title = "Signal scorecard: which trading signals work · Capital Circuit";
+  const t = id && document.getElementById("ev-" + id); if (t) { t.classList.add("hit"); setTimeout(() => t.scrollIntoView({ block: "center" }), 60); }
+}
+
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", backtest: "invest", portfolio: "money", sofi: "money" }[v];
+  const grp = { inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", backtest: "invest", evidence: "invest", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
@@ -3183,13 +3275,13 @@ function show(v) {
   else LQ.unsub("heat");
   if (v !== "inst") LQ.unsub("inst"); if (v !== "politicians") LQ.unsub("pol"); if (v !== "sector") LQ.unsub("sec");
   if (v === "crypto") cxStart(); else cxStop();
-  setSkin(); viewHead(v);
+  setSkin(); viewHead(v); if (v !== "portfolio") wlChip();
   if (v === "sofi") sofiStock();
   clearInterval(pfTimer);
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 let lastShown = null;
-const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "backtest"];
+const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "backtest", "evidence"];
 // The backtester's code is loaded only when its page opens (docs/backtest.js, served as a static file).
 let btLoading = null;
 function btShow(arg) {
@@ -3198,7 +3290,7 @@ function btShow(arg) {
     sc.onerror = () => { btLoading = null; no(); }; document.head.appendChild(sc); });
   btLoading.then(() => window.BTX.show(arg), () => { $("bt-root").innerHTML = '<div class="card">Couldn\'t load the backtester. Check your connection and reload.</div>'; });
 }
-const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, backtest: btShow };
+const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, backtest: btShow, evidence: evShow, screener: scrLink };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const m = h.match(/^([sc])\/([^/]+)(?:\/(\w+)(?:\/(.+))?)?$/);

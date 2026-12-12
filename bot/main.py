@@ -149,6 +149,7 @@ def main():
         "crypto": cx, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
+        "evidence": json.loads((ROOT / "bot" / "evidence.json").read_text()),
         "sigstats": json.loads((ROOT / "bot" / "signal_stats.json").read_text()),
         "mgauge": mgauge, "mstats": json.loads((ROOT / "bot" / "market_stats.json").read_text()),
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
