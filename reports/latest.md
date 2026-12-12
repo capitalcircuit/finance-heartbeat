@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 6:16 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 6:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will AVGO continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,753.00 | +2.01% | +0.75% | -33.05% |
+| Bitcoin | 47,732.00 | +1.75% | +0.68% | -33.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
