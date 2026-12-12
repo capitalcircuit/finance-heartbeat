@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-12T10:56:39.646476-05:00",
+ "time_et": "2026-12-12T11:55:19.576137-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,28 +8,31 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 240,
-   "prompt_tokens": 4167,
-   "out_tokens": 592,
+   "secs": 437,
+   "prompt_tokens": 4148,
+   "out_tokens": 632,
    "done_reason": "stop",
-   "content_chars": 1503,
-   "thinking_chars": 342
+   "content_chars": 1548,
+   "thinking_chars": 418
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 216,
-   "prompt_tokens": 3984,
-   "out_tokens": 596,
+   "secs": 398,
+   "prompt_tokens": 3988,
+   "out_tokens": 626,
    "done_reason": "stop",
-   "content_chars": 1508,
-   "thinking_chars": 235
+   "content_chars": 1554,
+   "thinking_chars": 254
   },
   {
    "fact_check_dropped": [
-    "Will United Airlines stay above 113.19 after its 10.81\u202f% jump on cheaper fuel?  "
+    "S&P\u202f500 climbs 0.28% to 7,066.17, breadth 242/503 up (48%), VIX 23.25, 10\u2011year yield 4.88% \u2013 a mixed\u2011regime rally that favors discretionary and tech stocks, with oil\u2019s 5.75% drop lifting UAL to 10.81% and AVGO to 8.72%."
    ]
+  },
+  {
+   "bottom_line": "from facts"
   }
  ]
 }
