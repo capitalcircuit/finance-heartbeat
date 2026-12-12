@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 5:28 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 5:32 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Sat 4:54 PM ET)_
+_(written Sat 5:15 PM ET)_
 
 **Bottom line**
-S&P 500 rises 0.28 % to 7,066.17, breadth 242/503 up, VIX 23.2, and oil drops 5.75 % to 77.20, boosting the airline cluster and Consumer Discretionary’s 0.94 % gain.
+On Friday the S&P 500 climbed 0.28 % to 7,066.17, breadth 241 up / 502 down, VIX 23.25, and oil fell 5.75 % to 77.20, lifting the airline cluster and Consumer Discretionary’s 0.94 % gain.
 
 **Market**
 The 10‑year yield slipped 5 bp to 4.88 %, while the dollar index edged 0.57 % to 105.49. Consumer Discretionary led the day with +0.94 %, Energy lagged at –4.67 %. Oil (WTI) fell 5.75 % to 77.20, lifting Southwest (+6.84 %) and Delta (+6.76 %) and strengthening the airline cluster. ETF activity shows IBIT down 1.78 % and ETHA down 1.96 % today, with Thematic +0.65 %, Mutual Funds +0.40 %, Core Index +0.13 %, Bonds & Cash +0.11 %, Sectors –0.10 %, Gold & Commodities –0.67 %, Crypto ETFs –1.80 %.
 
 **Smart money**
-Three members bought MSFT, reinforcing tech‑heavy momentum. Insider buying this run scored 8 for MSFT, with purchases by John J Mr McGuire, Maria Elvira Salazar, and Michael Rulli. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
+Three members bought MSFT, reinforcing tech‑heavy momentum. Insider buying this run scored 8 for MSFT, with purchases by John J McGuire, Maria Elvira Salazar, and Michael Rulli. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
 
 **Crypto**
-Crypto Fear & Greed 7 and BTC dominance 54.5 % set a bullish backdrop. BTC closed at 47,997.00 (+2.73 % 24 h) and ETH at 1,467.25 (+1.62 % 24 h). Trending coins BTC, PONS, HYPE, BTW, PENGU, LIT keep momentum high, with QNT leading the top‑100 gainer at 13.20 % 24 h.
+BTC is at 47,994.00 (+3.04 % 24 h) and ETH at 1,467.64 (+1.97 % 24 h). Trending coins BTC, PONS, PENGU, ZRO, HYPE, BTW keep momentum high, with QNT leading the top‑100 gainer at 10.35 % 24 h.
 
 **Watch next**
-Will VIX 23.2 hold above 23.20 a day after the oil dip?  
-Will Broadcom continue its 8.72 % rally into the next week?  
-Will UAL maintain its 10.81 % gain as fuel costs stay low?
+- Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
+- Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
+- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,7 +33,7 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,113.00 | +2.95% | +1.49% | -32.57% |
+| Bitcoin | 48,091.00 | +2.89% | +1.41% | -32.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
