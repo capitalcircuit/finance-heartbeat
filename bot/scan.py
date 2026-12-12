@@ -32,7 +32,7 @@ NOT_COMMON = re.compile(r"\b(warrants?|rights?|units?|preferred|preference|deben
 GICS = {"Technology": "Information Technology", "Financial Services": "Financials", "Finance": "Financials", "Consumer Cyclical": "Consumer Discretionary",
         "Consumer Defensive": "Consumer Staples", "Healthcare": "Health Care", "Basic Materials": "Materials", "Telecommunications": "Communication Services"}
 SUFFIX = re.compile(r"\s+(Common Stock|Class [A-Z]|Ordinary Shares?|Common Shares?|American Depositary|ADS|Depositary|\(|Subordinate|Series [A-Z]).*$", re.I)
-PER_RUN = 250             # company lookups per run: Yahoo blocks an address that asks for thousands in a row (seen 2026-12-12)
+PER_RUN = 600             # company lookups per run: Yahoo blocks an address that asks for thousands in a row (seen 2026-12-12)
 BASE_V, STATS_V = 1, 1     # bump when base() / one_stats() gain fields
 num = lambda v: float(re.sub(r"[$,%]", "", str(v or "")) or 0)
 

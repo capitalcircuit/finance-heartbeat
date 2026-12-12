@@ -457,7 +457,7 @@ claude                            # then say: "continue from CLAUDE.md"
   200k"). `bot/scan.py` runs LAST in the data workflow (SKIP_SCAN=1 in the AI workflow): ~3,300 US stocks x ~100 metrics -> docs/scan.json (screener),
   docs/scan/<letter>.json (stock-page "Trading stats" card), docs/scan_state.json (working state, on the `live` branch, never served). Universe = Nasdaq's stock list, once a day.
   Yahoo quotes every run; daily candles boiled down to a "base" per stock after each session (base "a" = up to the day before, "b" = including the
-  session, for the next day) and today's bar is added to it; company stats rolling, 250 lookups per run (thousands in a row got the address blocked, HTTP 429).
+  session, for the next day) and today's bar is added to it; company stats rolling, 600 lookups per run (thousands in a row got the address blocked, HTTP 429).
   VWAP + opening range only for the 200 busiest stocks. Piotroski, Altman, ROIC, accruals, 3-year growth: S&P 500 only (SEC; fundamentals IDX_VERSION 3 adds
   retained earnings). Relative volume is adjusted for the time of day with VOL_CURVE (measured by research/volume_curve.py; first 10 min = empty).
   Technicals checked against plain pandas: research/verify_scan.py, 264 of 276 match, the rest are definition differences.

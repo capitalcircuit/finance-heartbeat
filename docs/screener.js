@@ -271,7 +271,7 @@ window.SCN = (() => {
       <label class="sc-find">${ico("find", 15)}<input id="sc-q" placeholder="Find a metric, e.g. float" autocomplete="off" aria-label="Find a metric"></label>
       <div id="sc-uni"></div><div id="sc-cats"></div></aside>
     <div class="sc-main"><div class="sc-bar1"><div class="sc-count" id="sc-count" role="status"></div><button class="sc-b sc-mob" data-a="open">${ico("sl")} Filters</button>
-        <div class="sc-act"><button class="sc-b" data-a="save">Save<span class="sc-wd">&nbsp;screen</span></button><button class="sc-b" data-a="link">Copy link</button>
+        <div class="sc-act"><button class="sc-b" data-a="save"><span>Save<span class="sc-wd"> screen</span></span></button><button class="sc-b" data-a="link">Copy link</button>
         <div class="sc-seg" role="group" aria-label="Layout"><button data-lay="table" title="Table" aria-label="Table">${ico("table")}</button><button data-lay="grid" title="Charts" aria-label="Charts">${ico("grid")}</button></div></div></div>
       <div class="sc-chips" id="sc-chips"></div>
       <div class="sc-views" id="sc-views"></div><div class="sc-pick" id="sc-pick" hidden></div>
