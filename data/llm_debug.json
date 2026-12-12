@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T20:55:03.153639-05:00",
+ "time_et": "2026-12-11T21:56:00.827946-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,29 +8,26 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 337,
-   "prompt_tokens": 3969,
-   "out_tokens": 641,
+   "secs": 353,
+   "prompt_tokens": 4000,
+   "out_tokens": 575,
    "done_reason": "stop",
-   "content_chars": 1680,
-   "thinking_chars": 437
+   "content_chars": 1544,
+   "thinking_chars": 334
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 291,
-   "prompt_tokens": 3816,
-   "out_tokens": 575,
+   "secs": 288,
+   "prompt_tokens": 3807,
+   "out_tokens": 530,
    "done_reason": "stop",
-   "content_chars": 1658,
-   "thinking_chars": 154
+   "content_chars": 1544,
+   "thinking_chars": 108
   },
   {
-   "fact_check_dropped": [
-    "Oil (WTI) fell 6.06\u202f% to 76.95, energizing the Energy sector and lifting airline shares UAL (+10.81\u202f%) and LUV (+6.84\u202f%) higher.",
-    "Insider buying this run produced no high\u2011score signals, but the 5.98x average volume on HBAN (+6.65\u202f%) and 5.31x on RCL (+1.37\u202f%) suggest strong institutional interest in the energy and consumer sectors."
-   ]
+   "fact_check_dropped": []
   }
  ]
 }
