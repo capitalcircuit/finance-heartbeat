@@ -1,33 +1,36 @@
 {
- "time_et": "2026-12-11T18:41:01.307730-05:00",
- "kind": "daily",
+ "time_et": "2026-12-11T19:55:18.645620-05:00",
+ "kind": "hourly",
  "ok": true,
  "result": null,
  "calls": [
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
-   "kind": "daily",
+   "kind": "hourly",
    "think": "low",
-   "secs": 341,
-   "prompt_tokens": 4008,
-   "out_tokens": 582,
+   "secs": 262,
+   "prompt_tokens": 4105,
+   "out_tokens": 796,
    "done_reason": "stop",
-   "content_chars": 1669,
-   "thinking_chars": 324
+   "content_chars": 1770,
+   "thinking_chars": 1025
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 305,
-   "prompt_tokens": 3819,
-   "out_tokens": 638,
+   "secs": 223,
+   "prompt_tokens": 3948,
+   "out_tokens": 774,
    "done_reason": "stop",
-   "content_chars": 1669,
-   "thinking_chars": 434
+   "content_chars": 1647,
+   "thinking_chars": 688
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "The S&P\u202f500 closed at 7,066.17, up 0.28\u202f% with 242 of 503 stocks advancing\u201448\u202f% breadth\u2014while oil slid 6.06\u202f% to 76.95, lifting Consumer Discretionary 0.92\u202f% and United Airlines 10.81\u202f%.",
+    "Insider buying at HBAN (5.98x) and RCL (5.31x) also hints at a shift toward higher\u2011volume plays."
+   ]
   }
  ]
 }
