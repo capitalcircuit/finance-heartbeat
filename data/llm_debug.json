@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-12T11:55:19.576137-05:00",
+ "time_et": "2026-12-12T12:50:04.962050-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,31 +8,26 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 437,
-   "prompt_tokens": 4148,
-   "out_tokens": 632,
+   "secs": 422,
+   "prompt_tokens": 4199,
+   "out_tokens": 586,
    "done_reason": "stop",
-   "content_chars": 1548,
-   "thinking_chars": 418
+   "content_chars": 1563,
+   "thinking_chars": 278
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 398,
-   "prompt_tokens": 3988,
-   "out_tokens": 626,
+   "secs": 384,
+   "prompt_tokens": 4024,
+   "out_tokens": 576,
    "done_reason": "stop",
-   "content_chars": 1554,
-   "thinking_chars": 254
+   "content_chars": 1464,
+   "thinking_chars": 221
   },
   {
-   "fact_check_dropped": [
-    "S&P\u202f500 climbs 0.28% to 7,066.17, breadth 242/503 up (48%), VIX 23.25, 10\u2011year yield 4.88% \u2013 a mixed\u2011regime rally that favors discretionary and tech stocks, with oil\u2019s 5.75% drop lifting UAL to 10.81% and AVGO to 8.72%."
-   ]
-  },
-  {
-   "bottom_line": "from facts"
+   "fact_check_dropped": []
   }
  ]
 }
