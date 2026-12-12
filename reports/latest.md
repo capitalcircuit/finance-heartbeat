@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:06 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Fri 8:55 PM ET)_
+_(written Fri 9:56 PM ET)_
 
 **Bottom line**
-The S&P 500 surged 0.28 % to 7,066.17, driven by a 0.92 % jump in Consumer Discretionary and a 4.88 % 10‑year Treasury yield, positioning the index for a steady climb.
+The S&P 500 closed at 7,066.17, up 0.28 % as Consumer Discretionary rose 0.94 % and the 10‑year Treasury yield settled at 4.88 %.
 
 **Market**
-Mixed regime persisted as the 48 % breadth (242/503 up) and VIX 23.25 steadied the index. Nasdaq climbed 1.09 % to 23,587.96, while Russell 2000 slipped 0.26 % to 2,646.16. Tech‑heavy momentum from insider activity kept the index buoyant, with AVGO (+8.72 %) and MU (+6.62 %) leading the Information Technology rally. Gold edged 0.20 % to 3,753.40, and the Dollar Index slipped 0.17 % to 105.49, confirming balanced participation across sectors.
+Mixed regime persisted with 48 % breadth (242/503 up) and VIX 23.25 steadying the index. Nasdaq gained 1.09 % to 23,587.96 while Russell 2000 slipped 0.26 % to 2,646.16. Oil (WTI) fell 6.06 % to 76.95, lifting airline shares and energizing the energy sector. Consumer Discretionary led the rally with a 0.94 % jump, followed by Industrials at 0.84 % and Information Technology at 0.81 %. Gold edged 0.20 % to 3,753.40, and the Dollar Index slipped 0.17 % to 105.49, confirming balanced participation across sectors.
 
 **Smart money**
-Congress added three members to MSFT, reinforcing tech‑heavy momentum.
+Congress added three members to MSFT, reinforcing tech‑heavy momentum. Insider buying this run was routine, but the 3 members’ purchases of MSFT (John J Mr McGuire, Maria Elvira Salazar, Michael Rulli) signal confidence in the company’s growth trajectory.
 
 **Crypto**
-BTC traded at $47,332.00, up 0.51 % 24 h, while ETH was $1,454.76, up 0.13 % 24 h. Crypto Fear & Greed stood at 7 (Extreme Fear), BTC dominance 54.3 %. Crypto ETFs IBIT and ETHA fell 1.78 % and 1.96 % respectively, but the top‑100 gainer BTW (+59.58 %) and PEARL (+12.38 %) indicate a bullish trend in the altcoin space.
+BTC traded at $47,369.00, up 1.25 % 24 h, while ETH was $1,454.27, up 0.41 % 24 h. Crypto Fear & Greed stood at 7 (Extreme Fear), BTC dominance 54.3 %. Crypto ETFs IBIT fell 1.78 % and ETHA fell 1.96 % today, but the top‑100 gainer BTW (+49.80 %) and PEARL (+11.43 %) indicate a bullish trend in the altcoin space.
 
 **Watch next**
 1. Whether VIX 23.25 holds above 23.20 as a support for the S&P 500.  
@@ -33,7 +33,7 @@ BTC traded at $47,332.00, up 0.51 % 24 h, while ETH was $1,454.76, up 0.13�
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 47,433.00 | +2.09% | +2.13% | -33.56% |
+| Bitcoin | 47,410.00 | +2.03% | +2.17% | -33.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -41,6 +41,7 @@ BTC traded at $47,332.00, up 0.51 % 24 h, while ETH was $1,454.76, up 0.13�
 | AVGO | 350.80 | +8.72% | +10.60% | -3.72% |
 | META | 687.34 | +5.85% | +9.85% | +10.22% |
 | XOM | 152.54 | -5.26% | -6.01% | -10.15% |
+| NVDA | 127.53 | +1.56% | -8.13% | -23.26% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -9.99% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
