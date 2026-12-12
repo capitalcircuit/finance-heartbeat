@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 3:56 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 4:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -24,6 +24,7 @@ Whether the 10Y yield at **4.88 %** will support
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,066.17 | +0.28% | -3.16% | -6.93% |
+| Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.01% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.32% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
 | VIX | 23.25 | -11.36% | +7.29% | +32.93% |
@@ -31,7 +32,7 @@ Whether the 10Y yield at **4.88 %** will support
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,514.00 | +2.13% | +0.23% | -33.41% |
+| Bitcoin | 47,559.00 | +2.52% | +0.37% | -33.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,7 +51,7 @@ Whether the 10Y yield at **4.88 %** will support
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
-**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · SSL -10.18% · CIFR -10.30% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
+**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
