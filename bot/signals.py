@@ -6,6 +6,7 @@ explain things here and hand the model short, verified FACTS.
 import math
 import re
 
+from .congress import clean_name
 from .util import fmt_pct, fmt_usd
 
 DEFENSIVE = {"Utilities", "Consumer Staples", "Health Care", "Real Estate"}
@@ -283,10 +284,10 @@ def facts(mkt, scr, buys, clusters, cg_new, cg_log, crypto, headlines):
             multi.setdefault(t["ticker"], set()).add(t["politician"])
     multi = sorted(((k, v) for k, v in multi.items() if len(v) >= 2), key=lambda kv: -len(kv[1]))
     for k, v in multi[:3]:
-        F.append(f"Congress: {len(v)} members bought {k} recently ({', '.join(sorted(v)[:4])}).")
+        F.append(f"Congress: {len(v)} members bought {k} recently ({', '.join(sorted(clean_name(x) for x in v)[:4])}).")
     big = [t for t in cg_new if t["amount_low"] >= 250001]
     for t in big[:3]:
-        F.append(f"Congress large trade: {t['politician']} {t['type']} {t['ticker']} {t['amount']} (traded {t['date']}).")
+        F.append(f"Congress large trade: {clean_name(t['politician'])} {t['type']} {t['ticker']} {t['amount']} (traded {t['date']}).")
     if not multi and not big:
         F.append("Congress: no multi-member buys or trades over $250K in the new filings - routine only.")
 
@@ -307,5 +308,5 @@ def facts(mkt, scr, buys, clusters, cg_new, cg_log, crypto, headlines):
     for c in (crypto.get("losers") or [])[:2]:
         F.append(f"Crypto top-100 loser: {c['symbol']} {fmt_pct(c['d1'])} 24h.")
     if crypto.get("trending"):
-        F.append("Trending coins: " + ", ".join(t["symbol"] for t in crypto["trending"][:6]) + ".")
+        F.append("Trending coins: " + ", ".join(list(dict.fromkeys(t["symbol"] for t in crypto["trending"]))[:6]) + ".")
     return F

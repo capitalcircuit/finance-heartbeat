@@ -11,6 +11,11 @@ from datetime import datetime, timedelta
 
 from .util import http
 
+
+def clean_name(n):
+    """House filings put the title in the middle: 'John J Mr McGuire' -> 'John J McGuire' (for display; stored names are unchanged)."""
+    return re.sub(r"\b(?:Mr|Mrs|Ms|Dr|Hon)\.? (?=\S)", "", n or "")
+
 HOUSE_ZIP = "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{y}FD.zip"
 HOUSE_PDF = "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{y}/{doc}.pdf"
 TYPE = {"P": "BUY", "S": "SELL", "S (PARTIAL)": "SELL", "E": "EXCHANGE"}

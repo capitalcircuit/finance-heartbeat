@@ -127,6 +127,9 @@ def main():
             "d1": {**{x["symbol"]: x["d1"] for x in scr.get("all", []) if x.get("d1") is not None},
                    **{x["sector"]: x["d1"] for x in scr.get("sectors", [])},
                    **{r["symbol"]: r["d1"] for r in (fd or {}).get("all", []) if r.get("d1") is not None}}}
+    meta["cal"] = {"earnings": [e for e in (cal or {}).get("earnings", []) if (e.get("cap") or 0) >= 2e10],
+                   "economy": [e for e in (cal or {}).get("economy", []) if e.get("country") == "United States"]}
+    meta["members"] = sorted({congress.clean_name(t["politician"]).lower() for t in cg_log if t.get("politician")})
     if pm:  # a pre-market brief talks about pre-market moves: check up/down claims against those, not yesterday's
         meta["d1"] = premarket.meta_moves(pm)
     skip_ai = args.no_llm or args.phase == "data"
@@ -224,6 +227,7 @@ def run_ai_phase(args, cfg):
     source = "ai"
     if not ai:  # never leave an old brief up: publish one written by code from the facts (always accurate, always fresh)
         ai, source = llm.facts_brief(pl["facts"]), "facts"
+        ai = ai and llm.with_watch(ai, p.get("meta"), pl["kind"])
         print(f"  AI brief failed; publishing the facts summary instead ({model})")
     if ai:
         AI_JSON.write_text(json.dumps({

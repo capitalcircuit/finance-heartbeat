@@ -77,10 +77,29 @@ def _dividends(day, known):
     return sorted(out, key=lambda x: (not x["known"], x["symbol"]))[:40]
 
 
-def _economy(day):
+def _eco_shift(today):
+    """Nasdaq files each economic event under the day AFTER it happens (seen 2026-12: jobless claims on Friday, 3-month bill
+    auctions on Tuesday, Baker Hughes rig counts on Saturday). Checked on every run from last week's fixed-weekday
+    events, so the dates stay right if Nasdaq ever corrects it. Returns 1 (late by a day) or 0."""
+    fixed = {"Initial Jobless Claims": 3, "3-Month Bill Auction": 0, "U.S. Baker Hughes Oil Rig Count": 4}   # usual weekday, Monday = 0
+    days = [today - timedelta(days=k) for k in range(1, 8)]
+    with ThreadPoolExecutor(4) as ex:
+        rows = list(ex.map(lambda d: _get("economicevents", d), days))
+    late = ontime = 0
+    for d, rs in zip(days, rows):
+        for name, wd in fixed.items():
+            if any((r.get("eventName") or "").strip() == name for r in rs):
+                late += d.weekday() == (wd + 1) % 7
+                ontime += d.weekday() == wd
+    if not late and not ontime:
+        print("  economic calendar: couldn't confirm the day shift, assuming 1")
+    return 0 if ontime > late else 1
+
+
+def _economy(day, shift=1):
     out = []
-    for r in _get("economicevents", day):
-        if r.get("country") not in ECO_COUNTRIES or "OPEC Crude" in (r.get("eventName") or "").replace("oil", "Oil"):
+    for r in _get("economicevents", day + timedelta(days=shift)):
+        if r.get("country") not in ECO_COUNTRIES or "CFTC" in (r.get("eventName") or "") or "OPEC Crude" in (r.get("eventName") or "").replace("oil", "Oil"):
             continue  # skip the dozen per-country OPEC production lines
         clean = lambda v: (v or "").replace("&nbsp;", "").strip() or None
         # Nasdaq labels the time "gmt", but it's US Eastern (CPI shows 08:30)
@@ -103,7 +122,8 @@ def calendars(known_symbols, days=5):
     with ThreadPoolExecutor(6) as ex:
         ern = list(ex.map(lambda d: _earnings(d, known), ds))
         dvd = list(ex.map(lambda d: _dividends(d, known), ds))
-        eco = list(ex.map(_economy, ds))
+        shift = _eco_shift(ds[0])
+        eco = list(ex.map(lambda d: _economy(d, shift), ds))
     return {"days": [d.isoformat() for d in ds],
             "earnings": [x for day in ern for x in day], "dividends": [x for day in dvd for x in day],
             "economy": [x for day in eco for x in day]}

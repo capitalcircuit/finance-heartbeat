@@ -33,6 +33,9 @@ SYSTEM = (
     "- Plain words a reader can check. Breadth is a share of stocks ('263 of 503 stocks rose'), never a 'breadth gain'. "
     "Never write 'fear-to-risk shift', 'risk-on/off shift', 'momentum was driven by', 'reinforcing', 'tailwind', 'headwind'.\n"
     "- Skip anything that moved 0.00% or that the FACTS don't call notable; don't list every category.\n"
+    "- Members of Congress are NOT insiders: insiders are a company's own officers, directors and large owners.\n"
+    "- Fear & Greed runs from 0 (extreme fear) to 100 (extreme greed): under 45 is fear and is never 'bullish'.\n"
+    "- Don't recite fund categories or lists of trending coins.\n"
     "- Congress: 'three House members disclosed MSFT purchases', never 'Congress added members to MSFT'.\n"
     "- VIX is a fear gauge, not a price level for stocks: never call it support or resistance."
 )
@@ -41,6 +44,12 @@ LIVE_SESSION = (
     "TIMING: this brief is written DURING the regular U.S. session (it is {now} ET; the market closes at 4:00 PM). "
     "Nothing has closed yet: NEVER write closed, settled, ended, finished or 'on the day' for U.S. stocks, indexes, "
     "the VIX or yields. Write 'is up 0.4%', 'was trading at 7,085', 'so far today'.\n"
+)
+
+CLOSED_SESSION = (
+    "TIMING: it is {now}. U.S. stock markets are CLOSED. All stock, index, VIX, yield and commodity moves are from {last}'s "
+    "session: write them in the past tense and name the day ('On {last}, the S&P 500 rose 0.3%'), never 'today'. "
+    "Crypto trades all weekend, so crypto moves are current.\n"
 )
 
 FORMAT = (
@@ -169,6 +178,7 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
         context += (f"\n\nPREVIOUS BRIEF ({previous.get('time', 'earlier')}), for context only - say what CHANGED since it "
                     f"(new signals, moves that extended or reversed); do not repeat it, and NEVER quote its numbers or "
                     f"compare against them (they can't be checked; use only numbers from FACTS and DATA):\n{previous['text'][:1800]}")
+    weekend = weekend_label() if kind in ("hourly", "daily") else None
     live = None if kind in ("premarket", "overnight", "daily") else session_open()
     errors = []
     for p in order:
@@ -179,6 +189,8 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
             fmt = {"premarket": PREMARKET_FORMAT, "overnight": OVERNIGHT_FORMAT}.get(kind, FORMAT)
             if live:
                 fmt = LIVE_SESSION.format(now=live) + fmt
+            elif weekend:
+                fmt = CLOSED_SESSION.format(now=weekend, last="Friday") + fmt
             draft, model = call(SYSTEM, f"{fmt}\n\n{context}", llm, kind)
             print(f"  draft written by {model} ({len(draft.split())} words); reviewing...")
             try:
@@ -189,6 +201,9 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
                 print(f"  review pass failed, keeping draft: {e}")
             if live:
                 draft = live_wording(draft)
+            elif weekend:
+                draft = past_tense(draft)
+            draft = crypto_wording(draft)
             clean, dropped = verify(draft, evidence, meta)
             DEBUG.append({"fact_check_dropped": dropped})
             if dropped:
@@ -200,7 +215,7 @@ def brief(facts, data_text, cfg, kind="hourly", previous=None, meta=None):
             if "**Bottom line**" not in clean or len(clean.split()) < 60:
                 # too much was made up: publish nothing, so the page keeps the last checked brief
                 raise RuntimeError(f"fact-check rejected the brief ({len(dropped)} sentences with numbers not in the data)")
-            return clean, model
+            return with_watch(clean, meta, kind), model
         except Exception as e:
             errors.append(f"{p}: {e}")
     return None, "; ".join(errors) or "no LLM available"
@@ -214,6 +229,74 @@ def session_open(now=None):
     if now.weekday() >= 5 or not (9 * 60 + 30 <= now.hour * 60 + now.minute < 16 * 60):
         return None
     return now.strftime("%-I:%M %p")
+
+
+def weekend_label(now=None):
+    """'Saturday, 3:55 PM ET' on a weekend, else None."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    now = now or datetime.now(ZoneInfo("America/New_York"))
+    return now.strftime("%A, %-I:%M %p ET") if now.weekday() >= 5 else None
+
+
+_PAST = {"rises": "rose", "gains": "gained", "climbs": "climbed", "jumps": "jumped", "drops": "dropped", "falls": "fell", "slips": "slipped",
+         "slides": "slid", "adds": "added", "loses": "lost", "sinks": "sank", "declines": "declined", "advances": "advanced"}
+
+
+def past_tense(md):
+    """Weekend briefs describe Friday: 'rises 0.28%' -> 'rose 0.28%' (only right before a number, so nouns are left alone)."""
+    return re.sub(r"\b(" + "|".join(_PAST) + r")(?=\s+(?:by\s+)?[+\-−$]?\d)", lambda m: _PAST[m.group(1)], md)
+
+
+def crypto_wording(md):
+    """Coins trade around the clock, so they never 'close': 'BTC closed at 47,810' -> 'BTC is at 47,810'."""
+    return re.sub(r"\b(BTC|ETH|SOL|Bitcoin|Ether|Ethereum|Solana) (?:closed|settled|ended|finished)(?: the day)? at\b", r"\1 is at", md)
+
+
+_BIG_ECON = re.compile(r"\b(CPI|PPI|PCE|Nonfarm Payrolls|Unemployment Rate|Fed Interest Rate Decision|FOMC (?:Statement|Press Conference|Economic Projections|"
+                       r"Meeting Minutes)|Retail Sales|GDP|Initial Jobless Claims|ISM \w+ PMI|ISM Manufacturing PMI)\b")
+
+
+def watch_items(meta, now=None):
+    """Up to 3 real upcoming events from the calendars: the biggest earnings report and the next major U.S. releases."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    now = now or datetime.now(ZoneInfo("America/New_York"))
+    cal, key, out = (meta or {}).get("cal") or {}, now.strftime("%Y-%m-%d %H:%M"), []
+    day = lambda d: "Today" if d == key[:10] else datetime.strptime(d, "%Y-%m-%d").strftime("%A")
+    clock = lambda t: datetime.strptime(t, "%H:%M").strftime("%-I:%M %p ET")
+    cut = {"Before open": "09:30", "After close": "16:00"}
+    ern = [e for e in cal.get("earnings", []) if (e.get("cap") or 0) >= 2e10 and f"{e['date']} {cut.get(e.get('time'), '16:00')}" > key]
+    ern = sorted(ern, key=lambda e: (e["date"], -e["cap"]))
+    eco = [e for e in cal.get("economy", []) if re.match(r"\d{1,2}:\d{2}$", e.get("et") or "") and _BIG_ECON.search(e.get("event") or "")
+           and f"{e['date']} {e['et']:0>5}" > key]
+    seen, slots = set(), {}
+    for e in sorted(eco, key=lambda e: (e["date"], f"{e['et']:0>5}")):   # one line per release time: CPI and Core CPI come out together
+        slots.setdefault((e["date"], e["et"]), []).append(e)
+    def eco_line(k):
+        names = list(dict.fromkeys(x["event"].strip() for x in slots[k]))[:2]
+        exp = next((x for x in slots[k] if x.get("consensus")), None)
+        tail = f"; economists expect {exp['event'].strip()} of {exp['consensus']} (previous {exp['previous']})" if exp and exp.get("previous") else ""
+        return (k[0], f"{day(k[0])}, {clock(k[1])}: {' and '.join(names)}{tail}.")
+    for e in ern[:3]:
+        if e["symbol"] in seen:
+            continue
+        seen.add(e["symbol"])
+        when = {"Before open": "before the open", "After close": "after the close"}.get(e.get("time"), "")
+        est = e.get("eps_est")
+        tail = f"; analysts expect EPS of {'-' if est < 0 else ''}${abs(est):.2f}" if est is not None else ""
+        out.append((e["date"], f"{day(e['date'])}{' ' + when if when else ''}: {e['name']} ({e['symbol']}) reports earnings{tail}."))
+    lines = sorted([eco_line(k) for k in list(slots)[:2]] + out[:max(1, 3 - min(2, len(slots)))], key=lambda x: x[0])
+    return [x[1] for x in lines[:3]]
+
+
+def with_watch(md, meta, kind):
+    """'Watch next' comes from the calendars (real events with dates), not from the model's guesses."""
+    if kind == "premarket":
+        return md
+    items = watch_items(meta)
+    body = re.split(r"(?m)^\s*\*\*Watch next\*\*", md)[0].rstrip() if items else md
+    return body + ("\n\n**Watch next**\n" + "\n".join(f"- {x}" for x in items) if items else "")
 
 
 _CLOSE_WORDS = [  # end-of-day wording -> intraday wording (the session is still open)
@@ -346,6 +429,14 @@ def meaning_errors(sent, meta):
         return []
     sec, d1 = meta.get("sector", {}), meta.get("d1", {})
     errs = []
+    m = re.search(r"Fear\s*(?:&|and)\s*Greed\D{0,30}?(\d{1,3})", sent, re.I)
+    if m and int(m.group(1)) < 45 and re.search(r"\b(bullish|optimis\w+|upbeat|greedy|euphori\w+)\b", sent, re.I):
+        errs.append(f"Fear & Greed {m.group(1)} called bullish")
+    if m and int(m.group(1)) > 55 and re.search(r"\b(bearish|pessimis\w+|panic|fearful)\b", sent, re.I):
+        errs.append(f"Fear & Greed {m.group(1)} called bearish")
+    # members of Congress are not company insiders, and only insider buys are scored
+    if re.search(r"\binsiders?\b|\bscored?\b", sent, re.I) and any(x in sent.lower() for x in meta.get("members", [])):
+        errs.append("a member of Congress described as an insider")
     for clause in _CLAUSE.split(sent):
         if not clause or len(clause) < 4:
             continue

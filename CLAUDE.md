@@ -426,3 +426,16 @@ claude                            # then say: "continue from CLAUDE.md"
   CoinGecko from the browser every 2 min, /api/coins only as backup. Sockets close 30 s after the tab is hidden. On coin pages the live
   price overrides /api/quote through LQ.live. Also fixed: page changes re-asked /api/quote nonstop while a symbol was failing or unknown
   (now once a minute per symbol). Before charging money: check Coinbase's and Hyperliquid's market-data terms, like Yahoo's.
+- 2026-12-12: **Perp Backtester REMOVED** (owner asked to consider it). It was off-niche (a Hyperliquid tool on a public-records stock site),
+  invited curve-fitting, and our tested results already live on the Signal Scorecard. Code is in git before this commit (docs/backtest.js);
+  old #backtest links go to #evidence. Earlier log entries that mention it are history.
+- 2026-12-12: **Site-wide audit fixes.** (1) ECONOMIC CALENDAR WAS ONE DAY LATE: Nasdaq files each event under the day after it happens
+  (claims on Friday, bill auctions on Tuesday); `calendar_data._eco_shift()` re-checks this every run from fixed-weekday events. Earnings
+  dates are not shifted (match Yahoo). CFTC rows dropped. (2) Brief: `meaning_errors` now rejects "Fear & Greed 7 ... bullish" and members of
+  Congress called insiders (meta["members"]); coins never "closed"; weekend briefs use Friday/past tense (CLOSED_SESSION, past_tense);
+  **Watch next is written by code** from the calendars (`watch_items`, meta["cal"]), not by the model. (3) `.vh[hidden]` was overridden by
+  display:flex, so Congress/Institutions/Sector/Leaders showed the previous page's title. (4) Phones: tables in .scroll show 10 rows + "Show
+  all" (`clipRows`); home went from ~17,000 to ~6,900 px. (5) BTC trend card quotes the scorecard's record (it said -33% worst drop, the
+  scorecard 57%). (6) Congress: duplicate rows merged (x2), "John J Mr McGuire" cleaned for display (`clean_name`/`cleanMember`), real company
+  names instead of "Common Stock". (7) New `#about` page: sources, how the brief is checked, privacy, disclaimer (keep it true when adding
+  a data source or any tracking). Still open: a contact address (owner must choose one), CoinGecko 503s on /api/coins (backup only).
