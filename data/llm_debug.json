@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-12T16:54:37.813401-05:00",
+ "time_et": "2026-12-12T17:15:38.657067-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,26 +8,28 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 435,
-   "prompt_tokens": 4181,
-   "out_tokens": 745,
+   "secs": 450,
+   "prompt_tokens": 4306,
+   "out_tokens": 605,
    "done_reason": "stop",
-   "content_chars": 1471,
-   "thinking_chars": 824
+   "content_chars": 1479,
+   "thinking_chars": 440
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 413,
-   "prompt_tokens": 3990,
-   "out_tokens": 805,
+   "secs": 496,
+   "prompt_tokens": 3971,
+   "out_tokens": 986,
    "done_reason": "stop",
-   "content_chars": 1464,
-   "thinking_chars": 782
+   "content_chars": 1484,
+   "thinking_chars": 1276
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "Crypto Fear & Greed 7 and BTC dominance 54.5\u202f% set a bullish backdrop."
+   ]
   }
  ]
 }
