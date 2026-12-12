@@ -388,4 +388,15 @@ claude                            # then say: "continue from CLAUDE.md"
   in one period, -70 to -100% in the other). xyz (HIP-3) funding carry (`xyz_carry.py`, data since 2026-01 only): portfolio
   looks like +38%/yr, but it comes from NATGAS/oil (funding likely pays for the futures roll a real hedge would pay) and
   pre-IPO names (UNITREE, CXMT: no hedge exists); hedgeable US stocks/ETFs alone = -0.5%/yr out-of-sample. Not a strategy.
-
+- 2026-12-11: **Perp Backtester** (`#backtest`, Invest menu; `docs/backtest.js`, loaded lazily by the page). Runs in the visitor's
+  browser on Hyperliquid's public API (CORS open): daily candles + real hourly funding (cached per 500-hour window in
+  localStorage "cc-bt-f1:<coin>"), main + xyz markets incl. delisted. Strategies: hold, short, MA trend, breakout, fade/follow
+  big moves, short fading coins, hedged funding carry (constant leverage, spot leg, realistic liquidation loss). Costs = fee
+  (0.045%, xyz 0.09%) + slippage by volume; liquidation on daily high/low. Benchmark = "hold perp" (pays funding: BTC hold perp
+  -55% since 2023-05 while BTC rose). Verdict lines check both halves, trade count, drawdown, fees, and warn after 8+ runs.
+  Requests are throttled (400 ms apart, 2 at a time, backoff on 429): the API limit is per IP (~1200 weight/min) and testing
+  from the owner's connection hit it once. Keep automated tests minimal.
+- 2026-12-11: **BTC trend signal card** on the Crypto tab (`cxTrend()` in the template): last completed daily close vs 50-day
+  average from Hyperliquid candles (1 request, cached 30 min, localStorage "cc-btc-trend2"), days since the last cross, and a link
+  to the matching backtest. Owner picked BTC 50-day trend (spot, 1x, long/cash) as the long-term strategy: the only one that held
+  up in all the research; on perps funding ate over half the profit, so spot is the plan. Shown as a record, not advice.

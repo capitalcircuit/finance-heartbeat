@@ -661,6 +661,68 @@
     :root[data-skin="term"] #page .fkeys{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none} .fkeys a{flex:none} :root[data-skin="term"] #page .pg-head h2::after{content:""} }
   .ctb .lsw{display:inline-block;width:8px;height:2px;margin-right:5px;vertical-align:middle;border-radius:1px}
   .lv{color:var(--text);font-weight:600}
+
+  /* ---- Perp backtester (#backtest, code in docs/backtest.js) ---- */
+  .bt-presets{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:13px;color:var(--muted)}
+  .bt-presets button{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:5px 11px;font:inherit;font-size:12.5px;cursor:pointer}
+  .bt-presets button:hover{border-color:var(--accent);color:var(--accent)}
+  .bt-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px;align-items:start}
+  .bt-form{display:flex;flex-direction:column;gap:10px;position:sticky;top:76px}
+  .bt-form label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);font-weight:500}
+  .bt-form label b{color:var(--text)} .bt-form .eq-sel{width:100%;box-sizing:border-box}
+  .bt-form input[type=range]{accent-color:var(--accent);width:100%}
+  .bt-lab{font-size:12px;color:var(--muted);font-weight:500;margin-bottom:-4px}
+  .bt-per{display:flex} .bt-per button{flex:1;padding:5px 0}
+  .bt-dates{display:flex;gap:6px} .bt-dates[hidden]{display:none}
+  .bt-params{display:grid;grid-template-columns:1fr 1fr;gap:8px} .bt-params label:has(select){grid-column:1/-1}
+  .bt-row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+  .bt-desc{margin:-4px 0 0;font-size:12.5px;color:var(--soft);line-height:1.45}
+  .bt-mkt{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--muted);margin-top:-4px;font-variant-numeric:tabular-nums}
+  .bt-run{background:var(--accent);color:#04201b;border:0;border-radius:8px;padding:10px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+  .bt-run:disabled{opacity:.55;cursor:wait}
+  .bt-status{font-size:12.5px;color:var(--muted);min-height:16px}
+  .bt-out{display:flex;flex-direction:column;gap:14px;min-width:0} .bt-out>.card{margin:0}
+  .bt-empty{color:var(--muted);padding:40px 24px;text-align:center}
+  .bt-head{display:flex;justify-content:space-between;gap:12px;align-items:center} .bt-head h2{margin:0} .bt-head p{margin:4px 0 0;font-size:12.5px;color:var(--muted)}
+  .bt-copy{background:var(--panel2);border:1px solid var(--line2);color:var(--text);border-radius:8px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer;flex:none}
+  .bt-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .bt-k{background:var(--panel);padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+  .bt-k span{font-size:11.5px;color:var(--muted)} .bt-k b{font-size:20px;font-variant-numeric:tabular-nums;color:var(--strong);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bt-k b.up{color:var(--up)} .bt-k b.down{color:var(--down)} .bt-k small{font-size:11.5px;color:var(--muted)}
+  .bt-verdict{display:flex;flex-direction:column;gap:7px} .bt-v{margin:0;display:flex;gap:9px;font-size:13.5px;line-height:1.45}
+  .bt-v i{flex:none;width:8px;height:8px;border-radius:50%;margin-top:6px;background:var(--muted)}
+  .bt-v.good i{background:var(--up)} .bt-v.bad i{background:var(--down)} .bt-v.warn i{background:var(--gold)}
+  .bt-now{margin:4px 0 0;font-size:12.5px;color:var(--muted)} .bt-now b{color:var(--text)}
+  .bt-chart-h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap} .bt-chart-h h2{margin:0}
+  .bt-legend{display:flex;gap:12px;align-items:center;font-size:12px;color:var(--muted)}
+  .bt-l1::before,.bt-l2::before{content:"";display:inline-block;width:14px;height:2px;vertical-align:middle;margin-right:5px;background:var(--accent)}
+  .bt-l2::before{background:none;border-top:2px dashed var(--muted)}
+  .bt-chart{position:relative;margin-top:8px}
+  .bt-grid line,.bt-grid{stroke:var(--line);stroke-width:1} .bt-base{stroke:var(--line2);stroke-dasharray:3 3}
+  .bt-ax{fill:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+  .bt-line{fill:none;stroke:var(--accent);stroke-width:1.8} .bt-bench{fill:none;stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 3;opacity:.8}
+  .bt-cross{stroke:var(--line2)} .bt-dotc{fill:var(--accent)}
+  .bt-tip{position:absolute;top:8px;background:var(--tip);border:1px solid var(--line2);border-radius:8px;padding:8px 10px;font-size:12px;display:flex;flex-direction:column;gap:2px;pointer-events:none;min-width:150px}
+  .bt-tip[hidden]{display:none} .bt-form label[hidden]{display:none} .bt-tip span{display:flex;justify-content:space-between;gap:12px;color:var(--muted)} .bt-tip i{font-style:normal;color:var(--text);font-variant-numeric:tabular-nums}
+  .bt-tip i.up{color:var(--up)} .bt-tip i.down{color:var(--down)}
+  .bt-pos{margin:2px 0 0} .bt-pos svg{display:block;background:var(--panel2);border-radius:2px}
+  .bt-pl{fill:var(--up);opacity:.75} .bt-ps{fill:var(--down);opacity:.75}
+  .bt-ddc{margin-top:6px} .bt-dda{fill:var(--down-bg);stroke:var(--down);stroke-width:1}
+  .bt-t{width:100%;font-size:13px} .bt-t th{text-align:left;font-weight:500;color:var(--muted);font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line)}
+  .bt-t td{padding:6px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums} .bt-t td.up{color:var(--up)} .bt-t td.down,.bt-t .down{color:var(--down)}
+  .bt-t .bt-sum td{font-weight:600}
+  .bt-side{font-size:11.5px;font-weight:600;padding:2px 7px;border-radius:4px} .bt-side.up{background:var(--up-bg);color:var(--up)} .bt-side.down{background:var(--down-bg);color:var(--down)}
+  .bt-split{margin:0}
+  .bt-about{margin-top:16px} .bt-about ul{margin:6px 0 14px;padding-left:18px;font-size:13.5px;line-height:1.55;color:var(--soft)} .bt-about li{margin-bottom:4px}
+  .bt-find{font-size:13.5px;line-height:1.55;color:var(--soft);margin:6px 0}
+  @media (max-width:900px){ .bt-grid{grid-template-columns:1fr} .bt-form{position:static} .bt-kpis{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  /* BTC trend signal (Crypto tab) */
+  .cx-trend{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line2);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+  .cx-trend.on{border-left-color:var(--up)} .cx-trend.off{border-left-color:var(--down)}
+  .ct-main{display:flex;flex-direction:column;gap:2px;min-width:200px} .ct-k{font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+  .ct-v{font-size:22px;font-weight:700} .cx-trend.on .ct-v{color:var(--up)} .cx-trend.off .ct-v{color:var(--down)}
+  .ct-nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)} .ct-nums b{display:block;color:var(--text);font-size:14px;font-variant-numeric:tabular-nums}
+  .ct-note{flex:1 1 260px;font-size:12.5px;color:var(--muted);line-height:1.45} .ct-note a{color:var(--text);font-weight:600}
 </style>
 </head>
 <body>
@@ -689,6 +751,7 @@
         <a role="menuitem" href="#funds"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg></span><div><b>Funds &amp; ETFs</b><small>Screener: returns, fees, yield</small></div></a>
         <a role="menuitem" href="#index"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M11 20V5M17 20v-7M3 20h18"/></svg></span><div><b>Index Funds</b><small>Same index, lowest fee wins</small></div></a>
         <a role="menuitem" href="#crypto"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5h3.8a2.2 2.2 0 0 1 0 4.5H9.5zm0 4.5h4.3a2.2 2.2 0 0 1 0 4.5H9.5zM9.5 6v12"/></svg></span><div><b>Crypto</b><small>Top 100 coins, sentiment, movers</small></div></a>
+        <a role="menuitem" href="#backtest"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/><path d="M17 7h3v3"/></svg></span><div><b>Perp Backtester</b><small>Test trading rules with real fees and funding</small></div></a>
       </div></div>
     <div class="dd"><button class="nv" data-g="money" aria-haspopup="true" aria-expanded="false">My Money <i>▾</i></button>
       <div class="menu" role="menu">
@@ -756,6 +819,7 @@
 
 <section class="view" id="view-crypto">
   <div class="cx-hero" id="cx-hero"></div>
+  <div class="cx-trend" id="cx-trend" hidden></div>
   <div class="cx-over" id="cx-over"></div>
   <div class="cx-movers" id="cx-movers"></div>
   <div class="card cx-mkts">
@@ -917,6 +981,8 @@
 <section class="view" id="view-sector"><div id="sec-body" class="entpage"></div></section>
 <section class="view" id="view-leaders"><div id="ld-body" class="entpage"></div></section>
 
+<section class="view" id="view-backtest"><div id="bt-root"></div></section>
+
 <section class="view" id="view-calendar">
   <div class="card" style="margin-bottom:16px"><h2>Market Calendar </h2><div class="tabs" id="cal-days" style="margin:0"></div></div>
   <div class="card" style="margin-bottom:16px" id="calendar-ern"><h2>Earnings <span class="tag" id="cal-ern-tag">companies worth $2B+ and the ones we track</span></h2><div class="scroll"><table id="cal-ern"></table></div></div>
@@ -939,7 +1005,7 @@
     <div class="fcols">
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
       <div><b>Markets</b><a href="#">Overview</a><a href="#markets/wei">World &amp; Rates</a><a href="#markets/heat">Heatmaps</a><a href="#calendar">Calendar</a></div>
-      <div><b>Invest</b><a href="#screener">Stock Screener</a><a href="#funds">Funds &amp; ETFs</a><a href="#index">Index Funds</a><a href="#crypto">Crypto</a></div>
+      <div><b>Invest</b><a href="#screener">Stock Screener</a><a href="#funds">Funds &amp; ETFs</a><a href="#index">Index Funds</a><a href="#crypto">Crypto</a><a href="#backtest">Perp Backtester</a></div>
       <div><b>My Money</b><a href="#portfolio">Portfolio</a><a href="#portfolio/wl">Watchlist</a><a href="#sofi">High-Yield Savings</a></div>
     </div>
     <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · U.S. Treasury · Nasdaq · Yahoo Finance · CoinGecko · alternative.me · public RSS. Prices may be delayed.
@@ -1355,7 +1421,42 @@ async function cxPoll() {
   }
   CX.timer = setTimeout(cxPoll, 30e3);
 }
-const cxStart = () => { if (!CX.timer) cxPoll(); }, cxStop = () => { clearTimeout(CX.timer); CX.timer = null; };
+// ---- BTC 50-day trend signal: daily closes from Hyperliquid (one request, cached 30 min in this browser) ----
+async function cxTrend() {
+  const el = $("cx-trend"), KEY = "cc-btc-trend2";
+  let bars;
+  try {
+    const c = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (c && Date.now() - c.at < 30 * 60e3) bars = c.bars;
+  } catch (e) {}
+  if (!bars) {
+    try {
+      const end = Date.now(), r = await fetch("https://api.hyperliquid.xyz/info", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ type: "candleSnapshot", req: { coin: "BTC", interval: "1d", startTime: end - 400 * 864e5, endTime: end } }) });
+      if (!r.ok) throw 0;
+      const day = Math.floor(end / 864e5) * 864e5;   // keep completed UTC days only
+      bars = (await r.json()).filter(b => b.t < day).map(b => [b.t, +b.c]);
+      localStorage.setItem(KEY, JSON.stringify({ at: Date.now(), bars }));
+    } catch (e) { return; }   // leave the card hidden
+  }
+  if (bars.length < 51) return;
+  const sma = i => bars.slice(i - 49, i + 1).reduce((a, b) => a + b[1], 0) / 50;
+  const n = bars.length - 1, px = bars[n][1], ma = sma(n), on = px > ma;
+  let k = n; while (k > 49 && (bars[k][1] > sma(k)) === on) k--;
+  const since = k > 49 ? n - k : null, gap = (px / ma - 1) * 100;
+  const fmt = v => "$" + Math.round(v).toLocaleString("en-US");
+  const d = new Date(bars[n][0]).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+  el.className = "cx-trend " + (on ? "on" : "off");
+  el.innerHTML = `<div class="ct-main"><span class="ct-k">BTC TREND SIGNAL · 50-DAY</span><span class="ct-v">${on ? "Above: trend up" : "Below: trend down"}</span></div>
+    <div class="ct-nums"><span>Close ${esc(d)}<b>${fmt(px)}</b></span><span>50-day average<b>${fmt(ma)}</b></span>
+      <span>Gap<b class="${gap >= 0 ? "up" : "down"}">${gap >= 0 ? "+" : ""}${gap.toFixed(1)}%</b></span>
+      <span>${on ? "Above" : "Below"} for<b>${since == null ? "50+ days" : since + (since === 1 ? " day" : " days")}</b></span></div>
+    <div class="ct-note">The rule: hold Bitcoin while its daily close is above the 50-day average, hold cash while below.
+      Since 2023 it beat holding, with a worst drop of about −33% and many small losing trades. Past results, not advice.
+      <a href="#backtest/c=BTC&s=trend&fast=1&slow=50&mode=lc&per=all">See the backtest</a></div>`;
+  el.hidden = false;
+}
+const cxStart = () => { if (!CX.timer) cxPoll(); cxTrend(); }, cxStop = () => { clearTimeout(CX.timer); CX.timer = null; };
 cxDraw();
 const cfacts = (D.facts || []).filter(f => /^(Crypto|BTC|ETH|SOL|Trending|IBIT|ETHA)/.test(f));
 $("cbrief").innerHTML = D.ai_crypto ? briefHTML(D.ai_crypto)
@@ -2293,6 +2394,7 @@ const VHEAD = {
   funds: ["Funds & ETFs", "Returns, costs and yields for widely held ETFs and mutual funds."],
   index: ["Index funds", "Funds that track the same index, compared on cost."],
   crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
+  backtest: ["Perp backtester", "Test a trading rule on Hyperliquid perpetual futures with real prices, fees and hourly funding."],
   portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
   sofi: ["High-yield savings", "How a high-yield savings account compares with a regular one."],
 };
@@ -2301,7 +2403,7 @@ function viewHead(v) {  // views with their own page heading (institutions, Cong
   $("vh-t").textContent = h[0]; $("vh-d").textContent = typeof h[1] === "function" ? h[1]() : h[1];
 }
 function setSkin() {
-  const sk = PG_KIND === "s" ? "term" : PG_KIND === "c" || (!PG_KIND && lastView === "crypto") ? "hl" : "";
+  const sk = PG_KIND === "s" ? "term" : PG_KIND === "c" || (!PG_KIND && (lastView === "crypto" || lastView === "backtest")) ? "hl" : "";
   if (sk) document.documentElement.dataset.skin = sk; else delete document.documentElement.dataset.skin;
 }
 function openPage(kind, t) {
@@ -3073,7 +3175,7 @@ setTimeout(() => poll(), 2 * 60e3); setInterval(() => poll(), 30e3);
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", portfolio: "money", sofi: "money" }[v];
+  const grp = { inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", backtest: "invest", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
@@ -3087,8 +3189,16 @@ function show(v) {
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 let lastShown = null;
-const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders"];
-const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow };
+const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "backtest"];
+// The backtester's code is loaded only when its page opens (docs/backtest.js, served as a static file).
+let btLoading = null;
+function btShow(arg) {
+  if (window.BTX) return window.BTX.show(arg);
+  if (!btLoading) btLoading = new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "/backtest.js?v=1"; sc.onload = ok;
+    sc.onerror = () => { btLoading = null; no(); }; document.head.appendChild(sc); });
+  btLoading.then(() => window.BTX.show(arg), () => { $("bt-root").innerHTML = '<div class="card">Couldn\'t load the backtester. Check your connection and reload.</div>'; });
+}
+const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, backtest: btShow };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   const m = h.match(/^([sc])\/([^/]+)(?:\/(\w+)(?:\/(.+))?)?$/);
