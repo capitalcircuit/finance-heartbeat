@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:36 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Sat 6:55 AM ET)_
+_(written Sat 7:31 AM ET)_
 
 **Bottom line**
-The Nasdaq rose 1.09 % to 23,587.96, powered by UAL’s 10.81 % surge and AVGO’s 8.72 % rally; oil fell 5.75 % to 77.20, boosting airlines and tech names.
+Market regime mixed: S&P 500 +0.28%, breadth 242/503 up (48%), VIX 23.2 (-11.36%), defensives vs cyclicals -0.27 pts. Best sector Consumer Discretionary +0.94%; worst Energy -4.67%.
 
 **Market**
-VIX 23.2 and breadth 241/502 up (48 %) anchored the mixed‑regime day. The 10‑year yield slipped 5 bp to 4.88 %. Consumer Discretionary gained 0.94 %, Energy dropped 4.67 %, and the dollar index edged 0.57 % to 105.49. Gold slipped 0.06 % to 3,743.70. UAL’s 10.81 % jump led the Nasdaq, followed by AVGO’s 8.72 % lift and COHR’s 6.96 % rise. Cheaper fuel lifted LUV (+6.84 %) and DAL (+6.76 %) as well, reinforcing the airline cluster.
+VIX 23.25 and breadth 242/503 up (48 %) anchored the mixed‑regime day. The 10‑year yield slipped 5 bp to 4.88 %. Consumer Discretionary gained 0.94 %, Energy dropped 4.67 %, and the dollar index edged 0.57 % to 105.49. Gold slipped 0.06 % to 3,743.70. Cheaper fuel lifted Southwest (+6.84 %) and Delta (+6.76 %) as well, reinforcing the airline cluster.
 
 **Smart money**
 Three members bought MSFT, reinforcing tech‑heavy momentum. Insider buying this run scored 8 for MSFT, with purchases by John J Mr McGuire, Maria Elvira Salazar, and Michael Rulli. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
 
 **Crypto**
-Crypto Fear & Greed 7 and BTC dominance 54.3 % set a bullish backdrop. BTC closed at 47,687.00 (+1.82 % 24 h) and ETH at 1,463.63 (+0.42 % 24 h). The iShares Bitcoin Trust ETF (IBIT) fell 1.78 % today, while the iShares Ethereum Trust ETF (ETHA) fell 1.96 % today. Trending coins BTC, BTW, PEARL, EVAA, RIVER, XRP keep momentum high, with PEARL leading the top‑100 gainer at 9.85 % 24 h.
+Crypto Fear & Greed 7 and BTC dominance 54.3 % set a bullish backdrop. BTC closed at 47,627.00 (+1.74 % 24 h) and ETH at 1,463.83 (+0.73 % 24 h). The iShares Bitcoin Trust ETF (IBIT) fell 1.78 % today, while the iShares Ethereum Trust ETF (ETHA) fell 1.96 % today. Trending coins BTC, PEARL, SOL, PONS, SLC, EVAA keep momentum high, with PEARL leading the top‑100 gainer at 10.48 % 24 h.
 
 **Watch next**
-Will VIX 23.2 hold above 23.20 a day after the oil dip?  
-Will UAL stay above 113.19 after its 10.81 % jump on cheaper fuel?  
-Will AVGO continue its 8.72 % rally into the next week?
+Will VIX 23.25 hold above 23.20 a day after the oil dip?  
+Will United Airlines stay above 113.19 after its 10.81 % jump on cheaper fuel?  
+Will Broadcom continue its 8.72 % rally into the next week?
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,7 +33,7 @@ Will AVGO continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,713.00 | +1.97% | +0.48% | -33.24% |
+| Bitcoin | 47,619.00 | +2.05% | +0.44% | -33.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,15 +52,11 @@ Will AVGO continue its 8.72 % rally into the next week?
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
-**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · SSL -10.18% · CIFR -10.30% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
+**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
-
-## 📰 Headlines
-- [Why Vegas casinos are betting on 3:2 blackjack again](https://seekingalpha.com/news/4681828-why-vegas-casinos-are-betting-on-32-blackjack-again?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Congress avoided a government shutdown — but get ready for more budget battles next year](https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
