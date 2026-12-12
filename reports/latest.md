@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 11:16 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 11:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -25,13 +25,14 @@ Will Broadcom continue its 8.72 % rally into the next week?
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,066.17 | +0.28% | -3.16% | -6.93% |
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.01% |
+| Dow | 48,993.88 | -0.31% | -3.48% | -6.32% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
 | VIX | 23.25 | -11.36% | +7.29% | +32.93% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,176.00 | +3.42% | +1.64% | -32.47% |
+| Bitcoin | 48,202.00 | +2.86% | +1.62% | -32.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,9 +56,6 @@ Will Broadcom continue its 8.72 % rally into the next week?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
-
-## 📰 Headlines
-- [Beam updates Phase 1/2 trial data for sickle cell disease therapy](https://seekingalpha.com/news/4681910-beam-updates-data-sickle-cell-disease-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
