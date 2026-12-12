@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 4:57 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 5:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,049.00 | +2.87% | +1.28% | -32.71% |
+| Bitcoin | 48,014.00 | +2.90% | +1.23% | -32.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,6 +57,9 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Trump signs funding bill to avoid government shutdown](https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
