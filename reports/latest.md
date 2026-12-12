@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:16 PM ET
+# 📈 Finance Heartbeat — Fri Dec 11, 2026 10:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ BTC traded at $47,369.00, up 1.25 % 24 h, while ETH was $1,454.27, up 0.41�
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,753.40 | +0.20% | -0.79% | -6.18% |
 | Oil (WTI) | 76.95 | -6.06% | -7.46% | -11.07% |
-| Bitcoin | 47,410.00 | +2.03% | +2.17% | -33.54% |
+| Bitcoin | 47,389.00 | +1.68% | +2.13% | -33.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
