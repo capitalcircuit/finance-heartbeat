@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 5:16 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 5:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Whether AVGO continues its 8.72 % rally into the next week.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,645.00 | +1.54% | +0.46% | -33.25% |
+| Bitcoin | 47,713.00 | +1.88% | +0.64% | -33.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,6 +43,7 @@ Whether AVGO continues its 8.72 % rally into the next week.
 | XOM | 152.54 | -5.26% | -6.01% | -10.15% |
 | NVDA | 127.53 | +1.56% | -8.13% | -23.26% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -9.99% |
+| AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.94% |
