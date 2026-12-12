@@ -67,6 +67,7 @@ jobs:
       - name: Restore published files
         run: git fetch -q --depth=1 origin live && git archive FETCH_HEAD | tar -x -C docs || echo "no live branch yet"
       - name: Gather numbers (not published)
+        env: { SKIP_SCAN: "1" }   # the market scanner belongs to the data workflow
         run: python -m bot --phase data --no-notify
       - name: Wait for model
         if: env.USE_VENICE != 'true'

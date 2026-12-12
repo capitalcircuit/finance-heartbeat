@@ -25,7 +25,9 @@
     "/index-funds",
     "/etf-screener",
     "/stock-screener",
-    "/about"
+    "/about",
+    "/scan.json",
+    "/scan/*"
   ],
   "exclude": []
 }

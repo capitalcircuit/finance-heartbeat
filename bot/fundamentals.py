@@ -43,13 +43,14 @@ CONCEPTS = {
     "liab": ["Liabilities"],
     "ltdebt": ["LongTermDebtNoncurrent", "LongTermDebt", "LongTermDebtAndCapitalLeaseObligations"],
     "equity": ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"],
+    "retained": ["RetainedEarningsAccumulatedDeficit"],
     "ocf": ["NetCashProvidedByUsedInOperatingActivities", "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"],
     "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
     "buyback": ["PaymentsForRepurchaseOfCommonStock"],
     "divpaid": ["PaymentsOfDividends", "PaymentsOfDividendsCommonStock"],
     "dps": ["CommonStockDividendsPerShareDeclared", "CommonStockDividendsPerShareCashPaid"],
 }
-INSTANT = {"cash", "cur_assets", "assets", "cur_liab", "liab", "ltdebt", "equity"}
+INSTANT = {"cash", "cur_assets", "assets", "cur_liab", "liab", "ltdebt", "equity", "retained"}
 NO_DERIVE = {"shares", "eps"}  # an average share count can't be turned into Q4 by subtraction (EPS/DPS Q4 = FY minus 3 quarters, as data vendors do)
 UNIT = {"eps": "USD/shares", "dps": "USD/shares", "shares": "shares"}
 # Berkshire reports per Class A share; one B share = 1/1500 of an A share
@@ -213,7 +214,7 @@ def parse(facts, sym):
         "netinc": ttm("netinc"), "eps": eps_ttm / div if eps_ttm is not None else None, "ocf": ttm("ocf"), "capex": ttm("capex"),
         "fcf": ttm("fcf"), "divpaid": ttm("divpaid"), "dps": (ttm("dps") / div) if ttm("dps") is not None else None,
         "equity": last("equity"), "ltdebt": last("ltdebt"), "cash": last("cash"), "assets": last("assets"),
-        "cur_assets": last("cur_assets"), "cur_liab": last("cur_liab"), "liab": last("liab"), "buyback": ttm("buyback"),
+        "cur_assets": last("cur_assets"), "cur_liab": last("cur_liab"), "liab": last("liab"), "buyback": ttm("buyback"), "retained": last("retained"),
     }
     return {"symbol": sym, "name": facts.get("entityName"), "cik": facts.get("cik"), "annual": annual, "quarterly": quarterly,
             "ttm": t, "shares_out": shares_out, "per_share_div": div}
@@ -302,7 +303,7 @@ def _sec(url):
     return json.loads(http(url, dict(HDR), timeout=60))
 
 
-IDX_VERSION = 2  # bump when the TTM summary gains fields, so the next run refreshes everything
+IDX_VERSION = 3  # bump when the TTM summary gains fields, so the next run refreshes everything
 
 
 def run(symbols, out_dir, max_age_h=20, force=False):

@@ -181,9 +181,14 @@ def sections(P, cong, inst, known, names):
     add("etf-screener", "funds", "ETF & Mutual Fund Screener: Returns, Fees and Yields", "ETF and fund screener",
         "Compare widely held ETFs and mutual funds by return, expense ratio, yield and size. Free, no sign-up.",
         table(["Fund", "Name", "Expense ratio", "Size", "1 year"], [frow(f) for f in sorted(F.values(), key=lambda f: -(f.get("aum") or 0))[:60]]))
-    add("stock-screener", "screener", "Free S&P 500 Stock Screener: Valuation, Growth, Dividends & Insider Buying", "S&P 500 stock screener",
-        "Filter all S&P 500 stocks by P/E, growth, margins, dividend yield, RSI, insider buying and Congress trades. Free, no sign-up.",
-        "<h3>All S&amp;P 500 stocks</h3><p>" + " · ".join(f'<a href="/stock/{quote(s, safe="")}">{esc(n)} ({esc(s)})</a>' for s, n in sorted(names.items(), key=lambda x: x[1])) + "</p>")
+    add("stock-screener", "screener", "Free Stock Screener for Day Trading, Swing Trading & Investing", "Stock screener",
+        "Screen about 3,300 U.S. stocks on 100 measures: gap, relative volume, float, short interest, RSI, trend, valuation, quality and insider buying. Free.",
+        "<h3>Day trading</h3><p>Gap at the open, relative volume adjusted for the time of day, float and float traded, average true range, distance from VWAP, opening-range breaks, "
+        "and pre-market and after-hours moves.</p><h3>Swing trading</h3><p>Relative strength rank, trend template, distance from the 20, 50, 150 and 200-day averages, 20-day breakouts, RSI, ADX, "
+        "MACD, Bollinger bands and volatility contraction.</p><h3>Funds and long-term investing</h3><p>EV/EBITDA, free cash flow yield, return on invested capital, Piotroski F-score, Altman Z-score, accruals, "
+        "estimate changes, 12-month momentum, beta, and value, quality, growth, momentum and stability scores.</p><h3>Smart money</h3><p>Insider purchases, House members' disclosed trades, and "
+        "whether large 13F managers are adding or cutting.</p>"
+        "<h3>S&amp;P 500 stocks</h3><p>" + " · ".join(f'<a href="/stock/{quote(s, safe="")}">{esc(n)} ({esc(s)})</a>' for s, n in sorted(names.items(), key=lambda x: x[1])) + "</p>")
     add("about", "about", "About Capital Circuit: Data Sources, Methods & Privacy", "About this site",
         "Where Capital Circuit's market data comes from, how the AI market brief is checked, and what we store.", "")
     return S

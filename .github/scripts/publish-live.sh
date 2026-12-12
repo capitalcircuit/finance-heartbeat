@@ -6,6 +6,8 @@
 # Usage: publish-live.sh <label> <paths relative to docs/...>
 set -u
 label=$1; shift
+# git add fails for ALL paths if one is missing, so leave out files this run didn't produce
+keep=(); for f in "$@"; do [ -e "docs/$f" ] && keep+=("$f") || echo "live: $f not there, skipped"; done; set -- "${keep[@]}"
 if [ -n "${GITHUB_ACTIONS:-}" ]; then
   git config user.name "finance-heartbeat[bot]"
   git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

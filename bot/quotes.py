@@ -74,6 +74,14 @@ def get(symbols):
     return out
 
 
+def raw(symbols):
+    """{symbol: Yahoo's full quote record}, for the market scanner (every field: open, high, low, averages, estimates...)."""
+    symbols = list(dict.fromkeys(symbols))
+    _session()
+    with ThreadPoolExecutor(6) as ex:
+        return {x["symbol"]: x for res in ex.map(_safe, [symbols[i:i + 100] for i in range(0, len(symbols), 100)]) for x in res}
+
+
 def _safe(chunk):
     try:
         return _batch(chunk)

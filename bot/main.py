@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, screener, signals
+from . import calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, scan, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -178,6 +178,9 @@ def main():
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         Path(summary).write_text(md)
     print(f"✔ report: {rel_report}  ({len(buys)} buys, {len(clusters)} clusters, model={model})")
+    if not os.environ.get("SKIP_SCAN"):   # last, so a slow or blocked data source can't touch the rest of the site
+        step("market scanner", lambda: scan.run(ROOT / "docs", {x["symbol"]: (x.get("name"), x["sector"]) for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")},
+                                                huge, cg_log), None)
     if args.phase == "data":  # event alerts go out with the data; the daily wrap waits for the AI brief
         reasons = [r for r in reasons if r != "daily wrap"]
     send_alert(args, reasons, site, ai, buys, clusters)

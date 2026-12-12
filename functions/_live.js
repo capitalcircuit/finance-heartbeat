@@ -38,7 +38,7 @@ export async function liveFile(path, maxAge = 0) {
 // Paths the bot publishes, and how long browsers may keep them
 export function livePath(pathname) {
   if (pathname === "/" || pathname === "/index.html") return ["index.html", 0];
-  const m = pathname.match(/^\/(version\.json|ai\.json|short\.json|congress\.json|sitemap\.xml|(?:fin|inst|seo)\/[A-Za-z0-9._\-^=]+\.json)$/);
+  const m = pathname.match(/^\/(version\.json|ai\.json|short\.json|congress\.json|scan\.json|sitemap\.xml|(?:fin|inst|seo|scan)\/[A-Za-z0-9._\-^=]+\.json)$/);
   if (!m) return null;
   return [m[1], /^(fin|inst|seo)\//.test(m[1]) || m[1] === "sitemap.xml" ? 300 : 0];
 }

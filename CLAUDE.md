@@ -453,3 +453,15 @@ claude                            # then say: "continue from CLAUDE.md"
 - 2026-12-12: Brief check fix: the model writes narrow no-break spaces (U+202F) inside names and numbers, so name-based checks missed them
   (House members called insiders got published). `llm.tidy()` now normalizes the text before `verify()`, and rewrites breadth as "N of M stocks
   rose" (it had published "241 up / 502 down" for 241 of 502).
+- 2026-12-12: **Market scanner + new stock screener** (owner: "all of the metrics day traders, swing traders and hedge funds use ... look like someone spent
+  200k"). `bot/scan.py` runs LAST in the data workflow (SKIP_SCAN=1 in the AI workflow): ~3,300 US stocks x ~100 metrics -> docs/scan.json (screener),
+  docs/scan/<letter>.json (stock-page "Trading stats" card), docs/scan_state.json (working state, on the `live` branch, never served). Universe = Nasdaq's stock list, once a day.
+  Yahoo quotes every run; daily candles boiled down to a "base" per stock after each session (base "a" = up to the day before, "b" = including the
+  session, for the next day) and today's bar is added to it; company stats rolling, 250 lookups per run (thousands in a row got the address blocked, HTTP 429).
+  VWAP + opening range only for the 200 busiest stocks. Piotroski, Altman, ROIC, accruals, 3-year growth: S&P 500 only (SEC; fundamentals IDX_VERSION 3 adds
+  retained earnings). Relative volume is adjusted for the time of day with VOL_CURVE (measured by research/volume_curve.py; first 10 min = empty).
+  Technicals checked against plain pandas: research/verify_scan.py, 264 of 276 match, the rest are definition differences.
+  Page = `docs/screener.js` (window.SCN; bump ?v= in scLoad()): metrics M, ready-made screens P, column sets VIEWS. Old links/saved screens still open.
+  A missing value never matches a filter. Thresholds are commonly published ones; the page says screens are not predictions and links to the scorecard.
+  publish-live.sh now skips missing files (one missing path made git add drop ALL of them). Not available for free: real-time (undelayed) data, Level 2/order book,
+  options flow, intraday scans by the second.
