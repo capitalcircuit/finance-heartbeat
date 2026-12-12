@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 6:16 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 6:26 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Sat 5:36 PM ET)_
+_(written Sat 6:14 PM ET)_
 
 **Bottom line**
-On Friday the S&P 500 climbed 0.28 % to 7,066.17, breadth 242 up / 261 down, VIX 23.25, and oil fell 5.75 % to 77.20, lifting the airline cluster and Consumer Discretionary’s 0.94 % gain.
+The S&P 500 closed 0.28% higher at 7,066.17, 242 of 503 stocks rose, VIX 23.2, and oil fell 5.75% to 77.20, lifting the airline cluster and Consumer Discretionary’s 0.94% gain.
 
 **Market**
-The 10‑year yield slipped 5 bp to 4.88 %, while the dollar index edged 0.57 % to 105.49. Consumer Discretionary led the day with +0.94 %, Energy lagged at –4.67 %. Oil (WTI) fell 5.75 % to 77.20, lifting Southwest (+6.84 %) and Delta (+6.76 %) and strengthening the airline cluster. Top gainers included United Airlines (UAL) +10.81 %, Broadcom (AVGO) +8.72 %, Coherent Corp. (COHR) +6.96 %, and Southwest (LUV) +6.84 %. Bottom losers were Dell Technologies (DELL) –8.85 %, Principal Financial Group (PFG) –8.63 %, APA Corp. (APA) –8.26 %, and Halliburton (HAL) –7.97 %. Unusual volume was strongest for HBAN at 5.98× and RCL at 5.31×. ETF activity shows IBIT down 1.78 % and ETHA down 1.96 % today, with Thematic +0.65 %, Mutual Funds +0.40 %, Core Index +0.13 %, Bonds & Cash +0.11 %, Sectors –0.10 %, Gold & Commodities –0.67 %, Crypto ETFs –1.80 %.
+The 10-year yield slipped 5 bp to 4.88%, while the dollar index edged 0.57% to 105.49. Consumer Discretionary led the day with +0.94%, Energy lagged at –4.67%. Oil (WTI) fell 5.75% to 77.20, lifting Southwest (+6.84%) and Delta (+6.76%) and strengthening the airline cluster. Top gainers included United Airlines (UAL) +10.81%, Broadcom (AVGO) +8.72%, Coherent Corp. (COHR) +6.96%, and Southwest (LUV) +6.84%. Bottom losers were Dell Technologies (DELL) –8.85%, Principal Financial Group (PFG) –8.63%, APA Corp. (APA) –8.26%, and Halliburton (HAL) –7.97%. Unusual volume was strongest for HBAN at 5.98× and RCL at 5.31×. ETF activity shows IBIT down 1.78% and ETHA down 1.96% today, with Thematic +0.65%, Mutual Funds +0.40%, Core Index +0.13%, Bonds & Cash +0.11%, Sectors –0.10%, Gold & Commodities –0.67%, Crypto ETFs –1.80%.
 
 **Smart money**
-Three members bought MSFT, reinforcing tech‑heavy momentum. Insider buying this run scored 8 for MSFT, with purchases by John J McGuire, Maria Elvira Salazar, and Michael Rulli. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
+Three members bought MSFT, reinforcing tech-heavy momentum. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
 
 **Crypto**
-BTC is at 48,086.00 (+2.88 % 24 h), ETH at 1,469.70 (+1.80 % 24 h). Trending coins BTC, PENGU, LIT, ZRO, PONS, SUI keep momentum high, with QNT leading the top‑100 gainer at 9.18 % 24 h.
+BTC is at 47,799.00 (+2.11% 24 h), ETH at 1,462.45 (+1.19% 24 h). Trending coins BTC, PONS, EVAA, PENGU, ZRO, ZEC, AVAX keep momentum high, with QNT leading the top-100 gainer at 9.99% 24 h.
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -33,7 +33,7 @@ BTC is at 48,086.00 (+2.88 % 24 h), ETH at 1,469.70 (+1.80 % 24 h). Tren
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,581.00 | +1.42% | +0.03% | -33.54% |
+| Bitcoin | 47,504.00 | +1.40% | +0.10% | -33.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,6 +45,7 @@ BTC is at 48,086.00 (+2.88 % 24 h), ETH at 1,469.70 (+1.80 % 24 h). Tren
 | GOOGL | 268.85 | -1.15% | -5.80% | -9.99% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
+| PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.94% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.89% |
 | TSLA | 349.17 | +0.37% | -14.97% | -12.15% |
