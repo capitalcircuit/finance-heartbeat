@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-12T17:36:04.996244-05:00",
+ "time_et": "2026-12-12T18:14:23.196634-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,28 +8,29 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 1047,
-   "prompt_tokens": 4408,
-   "out_tokens": 2526,
+   "secs": 288,
+   "prompt_tokens": 4502,
+   "out_tokens": 716,
    "done_reason": "stop",
-   "content_chars": 1543,
-   "thinking_chars": 7050
+   "content_chars": 1821,
+   "thinking_chars": 302
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 890,
-   "prompt_tokens": 4098,
-   "out_tokens": 2244,
+   "secs": 263,
+   "prompt_tokens": 4306,
+   "out_tokens": 878,
    "done_reason": "stop",
-   "content_chars": 1961,
-   "thinking_chars": 4799
+   "content_chars": 1822,
+   "thinking_chars": 688
   },
   {
    "fact_check_dropped": [
-    "Tuesday, 8:30\u202fAM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).  ",
-    "Wednesday, 8:30\u202fAM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).  "
+    "Insider buying this run scored 8 for MSFT, with purchases by John J McGuire, Maria Elvira Salazar, and Michael Rulli.",
+    "- Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).  ",
+    "- Wednesday, 8:30 AM ET: Core Retail Sales."
    ]
   }
  ]
