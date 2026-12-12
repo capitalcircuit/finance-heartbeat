@@ -416,3 +416,13 @@ claude                            # then say: "continue from CLAUDE.md"
   Stock-page badge "Historical edge" -> "Mixed record" (links to the scorecard). CSV export deliberately NOT added: redistributing Yahoo data.
   New test: copying House trades after disclosure shows no edge (`research/backtest_congress.py`). Gaps left: email/push alerts, stocks
   outside the S&P 500, licensed real-time data.
+- 2026-12-12: **Live crypto chart + exchange prices** (owner: "crypto chart looks bad, update real pricing"). Cause: `/api/coins` answered
+  503 every time (CoinGecko blocks Cloudflare's shared IPs), so the "live" Crypto tab showed the bot's last run, and coin charts were Yahoo,
+  once a minute. Now `docs/coinchart.js` (window.CCX, loaded only on #crypto and #c/COIN; bump `?v=` in ccLoad() when it changes) connects
+  the visitor's browser straight to Coinbase (spot: REST candles + `matches`/`ticker`/`ticker_batch` WebSocket, no key) and
+  Hyperliquid (perps: candles, trades, allMids, funding/open interest). Canvas chart: 1m-1W, pan/zoom, MA/EMA/VWAP/RSI, log, full
+  screen, live trades, candle countdown, Spot/Perp switch; settings in localStorage "cc-lc-v1". Coins on neither exchange keep the
+  Yahoo chart. A coin is matched by ticker AND price within 20% (different coins share tickers). Board data (market cap, 1h/7d, sparklines) =
+  CoinGecko from the browser every 2 min, /api/coins only as backup. Sockets close 30 s after the tab is hidden. On coin pages the live
+  price overrides /api/quote through LQ.live. Also fixed: page changes re-asked /api/quote nonstop while a symbol was failing or unknown
+  (now once a minute per symbol). Before charging money: check Coinbase's and Hyperliquid's market-data terms, like Yahoo's.

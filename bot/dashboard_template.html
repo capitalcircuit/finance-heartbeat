@@ -724,8 +724,16 @@
   .bt-about{margin-top:16px} .bt-about ul{margin:6px 0 14px;padding-left:18px;font-size:13.5px;line-height:1.55;color:var(--soft)} .bt-about li{margin-bottom:4px}
   .bt-find{font-size:13.5px;line-height:1.55;color:var(--soft);margin:6px 0}
   @media (max-width:900px){ .bt-grid{grid-template-columns:1fr} .bt-form{position:static} .bt-kpis{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  /* live coin picker + chart (docs/coinchart.js brings its own styles) */
+  .cx-picks{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin-bottom:10px}
+  .cx-pick{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px;color:var(--text);font:inherit;cursor:pointer;min-width:0}
+  .cx-pick:hover{border-color:var(--line2)} .cx-pick.on{border-color:var(--teal);background:var(--hover)} .cx-pick:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .cx-pick b{font-size:13px} .cx-pick .cp-c{font-size:12px;float:right;font-weight:600;font-variant-numeric:tabular-nums} .cx-pick .cp-p{grid-column:1/3;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--strong)}
+  #pg-chart .lc{border:0;margin:0;border-radius:inherit}
+  @media(max-width:1100px){.cx-picks{display:flex;overflow-x:auto;scrollbar-width:none;padding:2px 0} .cx-pick{flex:0 0 138px}}
   /* BTC trend signal (Crypto tab) */
   .cx-trend{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line2);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+  .cx-trend[hidden]{display:none}
   .cx-trend.on{border-left-color:var(--up)} .cx-trend.off{border-left-color:var(--down)}
   .ct-main{display:flex;flex-direction:column;gap:2px;min-width:200px} .ct-k{font-size:11.5px;color:var(--muted);letter-spacing:.04em}
   .ct-v{font-size:22px;font-weight:700} .cx-trend.on .ct-v{color:var(--up)} .cx-trend.off .ct-v{color:var(--down)}
@@ -828,7 +836,8 @@
 </section>
 
 <section class="view" id="view-crypto">
-  <div class="cx-hero" id="cx-hero"></div>
+  <div class="cx-picks" id="cx-hero" role="group" aria-label="Coin shown in the chart"></div>
+  <div id="cx-live"></div>
   <div class="cx-trend" id="cx-trend" hidden></div>
   <div class="cx-over" id="cx-over"></div>
   <div class="cx-movers" id="cx-movers"></div>
@@ -1344,7 +1353,7 @@ const G = C.global || {}, F = C.fng;
 const fngColor = v => v < 25 ? "var(--down)" : v < 45 ? "#f97316" : v < 55 ? "var(--gold)" : "var(--up)";
 // ---- exchange-style crypto board: live from /api/coins every 30 s while the tab is open ----
 const CX = { rows: (C.coins || []).map(c => ({ s: c.symbol, n: c.name, id: c.id, img: c.image, r: c.rank, p: c.price, h1: c.h1, d1: c.d1, d7: c.d7,
-  mc: c.mcap, v: c.volume, hi: null, lo: null, ath: c.ath_off, spark: c.spark || [] })), tab: "all", hide: true, q: "", prev: {}, timer: null, live: 0 };
+  mc: c.mcap, v: c.volume, hi: null, lo: null, ath: c.ath_off, spark: c.spark || [] })), tab: "all", pick: "BTC", hide: true, q: "", prev: {}, timer: null, live: 0 };
 const STABLE_RE = /\b(usd|dollar|euro|eur|treasury|t-?bills?|money market|fund|heloc|gold|stable)\b|^usd|usd$/i;
 const isStable = c => ["USDT", "USDC", "DAI", "USDE", "USDS", "FDUSD", "PYUSD", "TUSD", "USD1", "USDD", "RLUSD", "USDG", "BUIDL", "USTB", "JAAA", "XAUT", "PAXG", "EURC", "GHO", "USD0", "BFUSD", "USDF", "OUSD", "USYC", "USDY", "U"].includes(c.s)
   || (Math.abs(c.d7 ?? 9) < 1.2 && Math.abs(c.d1 ?? 9) < 0.8 && STABLE_RE.test(c.n + " " + c.s)) || /^wrapped |staked |^w(btc|eth)$|^steth$/i.test(c.n + "|" + c.s)
@@ -1373,11 +1382,9 @@ function fngGauge(v, label) {
 function cxDraw() {
   const rows = CX.rows, byS = Object.fromEntries(rows.map(c => [c.s, c])), real = rows.filter(c => !isStable(c));
   // hero cards
-  $("cx-hero").innerHTML = ["BTC", "ETH", "SOL"].map(k => byS[k]).filter(Boolean).map(c => `<a class="cx-card" href="#c/${c.s}">
-    <div class="cx-ch">${cIcon(c, 32)}<div><b>${esc(c.n)}</b><span>${esc(c.s)}/USD</span></div><span class="cx-pill ${(c.d1 ?? 0) >= 0 ? "up" : "down"}">${(c.d1 ?? 0) >= 0 ? "▲" : "▼"} ${Math.abs(c.d1 ?? 0).toFixed(2)}%</span></div>
-    <div class="cx-big ${flash(c)}">${cpx(c.p)}</div>
-    ${areaSpark(c.spark, 300, 70, (c.d7 ?? 0) >= 0)}
-    <div class="cx-meta"><span>24h vol <b>${usd(c.v)}</b></span><span>7d ${chg(c.d7)}</span>${c.hi ? `<span>H <b>${cpx(c.hi)}</b> L <b>${cpx(c.lo)}</b></span>` : `<span>Mkt cap <b>${usd(c.mc)}</b></span>`}</div></a>`).join("");
+  const picks = ["BTC", "ETH", "SOL", "XRP", "HYPE", "BNB", "DOGE", "ZEC"].filter(k => byS[k]); if (!picks.includes(CX.pick) && byS[CX.pick]) picks[picks.length - 1] = CX.pick;
+  $("cx-hero").innerHTML = picks.map(k => { const c = byS[k]; return `<button class="cx-pick ${k === CX.pick ? "on" : ""}" data-k="${k}" aria-pressed="${k === CX.pick}">${cIcon(c, 20)}<span><b>${k}</b><span class="cp-c" data-cxc="${k}">${chg(c.d1)}</span></span><span class="cp-p" data-cxp="${k}">${cpx(c.p)}</span></button>`; }).join("");
+  $("cx-hero").querySelectorAll("button").forEach(b => b.onclick = () => { CX.pick = b.dataset.k; $("cx-hero").querySelectorAll("button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }); cxChart(); });
   // overview
   const tot = G.mcap || rows.reduce((a, c) => a + (c.mc || 0), 0), btcD = G.btc_dom ?? (byS.BTC?.mc / tot * 100), ethD = G.eth_dom ?? (byS.ETH?.mc / tot * 100);
   const up = real.filter(c => (c.d1 ?? 0) > 0).length;
@@ -1388,7 +1395,7 @@ function cxDraw() {
     <div class="cx-o"><span>Breadth (24h)</span><b><span class="up">${up}</span> <small class="sub">up</small> · <span class="down">${real.length - up}</span> <small class="sub">down</small></b><div class="bbar"><i style="width:${(up / (real.length || 1) * 100).toFixed(1)}%"></i></div></div>
     ${F ? `<div class="cx-o cx-fng"><span>Fear &amp; Greed</span>${fngGauge(F.value, F.label)}</div>` : ""}`;
   // movers
-  const list = (title, arr, val) => `<div class="cx-mv"><h3>${title}</h3>${arr.map(c => `<a href="#c/${encodeURIComponent(c.s)}">${cIcon(c, 22)}<b>${esc(c.s)}</b><span class="sub cx-mn">${esc(c.n)}</span><span class="cx-mp">${cpx(c.p)}</span>${val(c)}</a>`).join("") || '<div class="sub">–</div>'}</div>`;
+  const list = (title, arr, val) => `<div class="cx-mv"><h3>${title}</h3>${arr.map(c => `<a href="#c/${encodeURIComponent(c.s)}">${cIcon(c, 22)}<b>${esc(c.s)}</b><span class="sub cx-mn">${esc(c.n)}</span><span class="cx-mp" data-cxp="${esc(c.s)}">${cpx(c.p)}</span>${val(c)}</a>`).join("") || '<div class="sub">–</div>'}</div>`;
   const by = (k, d) => real.filter(c => c[k] != null).sort((a, b) => (b[k] - a[k]) * d);
   const trend = (C.trending || []).slice(0, 5).map(t => ({ s: t.symbol, n: t.name, img: t.image, p: byS[t.symbol]?.p, d1: t.d1 }));
   $("cx-movers").innerHTML = list("Top gainers · 24h", by("d1", 1).slice(0, 5), c => chg(c.d1)) + list("Top losers · 24h", by("d1", -1).slice(0, 5), c => chg(c.d1))
@@ -1405,11 +1412,11 @@ function cxTable() {
   table($("cx-table"), [
     {k: "r", t: "#", r: 1, f: c => `<span class="sub">${c.r ?? ""}</span>`},
     {k: "s", t: "Coin", f: c => `<a class="cx-coin" href="#c/${encodeURIComponent(c.s)}">${cIcon(c, 26)}<span><b>${esc(c.s)}</b><small>${esc(c.n)}</small></span></a>`},
-    {k: "p", t: "Price", r: 1, f: c => `<span class="cx-px ${flash(c)}">${cpx(c.p)}</span>`},
+    {k: "p", t: "Price", r: 1, f: c => `<span class="cx-px ${flash(c)}" data-cxp="${esc(c.s)}">${cpx(c.p)}</span>`},
     {k: "h1", t: "1h", r: 1, f: c => chg(c.h1)},
-    {k: "d1", t: "24h", r: 1, f: c => chg(c.d1)},
+    {k: "d1", t: "24h", r: 1, f: c => `<span data-cxc="${esc(c.s)}">${chg(c.d1)}</span>`},
     {k: "d7", t: "7d", r: 1, f: c => chg(c.d7)},
-    {t: "24h range", f: c => rangeBar(c)},
+    {t: "24h range", f: c => `<span data-cxr="${esc(c.s)}">${rangeBar(c)}</span>`},
     {k: "v", t: "Volume (24h)", r: 1, f: c => usd(c.v)},
     {k: "mc", t: "Market cap", r: 1, f: c => usd(c.mc)},
     {t: "Last 7 days", r: 1, f: c => areaSpark(c.spark, 120, 34, (c.d7 ?? 0) >= 0)},
@@ -1419,20 +1426,53 @@ $("cx-tabs").innerHTML = [["all", "All"], ["gain", "Gainers"], ["lose", "Losers"
 $("cx-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("cx-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); CX.tab = b.dataset.k; cxTable(); });
 $("cx-stable").onchange = e => { CX.hide = e.target.checked; cxTable(); };
 $("cx-q").oninput = e => { CX.q = e.target.value; cxTable(); };
+// Market caps, 1h/7d changes and 7-day lines: CoinGecko, asked from the visitor's browser (it blocks Cloudflare's shared
+// servers, so /api/coins is only the backup). Prices between polls come from the exchanges (docs/coinchart.js).
+async function cxBoard() {
+  try {
+    const r = await fetch("https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=true&price_change_percentage=1h,24h,7d");
+    if (r.ok) return (await r.json()).map(c => ({ s: String(c.symbol || "").toUpperCase(), n: c.name, id: c.id, img: c.image, r: c.market_cap_rank, p: c.current_price,
+      h1: c.price_change_percentage_1h_in_currency, d1: c.price_change_percentage_24h_in_currency, d7: c.price_change_percentage_7d_in_currency, mc: c.market_cap, v: c.total_volume,
+      hi: c.high_24h, lo: c.low_24h, ath: c.ath_change_percentage, spark: (c.sparkline_in_7d?.price || []).filter((_, i, a) => i % 3 === 0 || i === a.length - 1) }));
+  } catch (e) {}
+  return fetch("/api/coins").then(r => r.ok ? r.json() : null).then(j => j?.c || null).catch(() => null);
+}
 async function cxPoll() {
-  clearTimeout(CX.timer);
-  if (!document.hidden && location.protocol.startsWith("http")) {
-    const j = await fetch("/api/coins").then(r => r.ok ? r.json() : null).catch(() => null);
-    if (j?.c?.length) {
-      CX.prev = Object.fromEntries(CX.rows.map(c => [c.id, c.p]));
-      const old = Object.fromEntries(CX.rows.map(c => [c.id, c]));
-      CX.rows = j.c.map(c => { const o = old[c.id]; const spark = (o?.spark || []).slice(); if (spark.length) spark[spark.length - 1] = c.p; return { ...c, spark }; });
-      CX.live = j.time;
-      $("cx-note").textContent = `Top 100 coins by market cap. Live from CoinGecko, updated ${new Date(j.time * 1000).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", second: "2-digit" })}; refreshes every 30 seconds while this page is open.`;
-      cxDraw();
-    }
+  clearTimeout(CX.timer); CX.timer = setTimeout(cxPoll, 120e3);
+  if (document.hidden || !location.protocol.startsWith("http")) return;
+  const rows = await cxBoard();
+  if (!CX.timer || !rows?.length) return;
+  CX.prev = Object.fromEntries(CX.rows.map(c => [c.id, c.p]));
+  const old = Object.fromEntries(CX.rows.map(c => [c.id, c]));
+  CX.rows = rows.map(c => ({ ...c, spark: c.spark?.length ? c.spark : old[c.id]?.spark || [] }));
+  cxLive(CX.q0 || {}, true); CX.board = Date.now();
+  cxDraw(); cxNote();
+}
+function cxNote() {
+  const n = Object.keys(CX.q0 || {}).length, t = new Date(CX.board || Date.parse(D.generated || "") || Date.now());
+  $("cx-note").textContent = `Top 100 coins by market cap. ${n ? `${n} coins update live from Coinbase or Hyperliquid; the rest, plus` : "Prices,"} market caps, volumes and 7-day moves are from CoinGecko${CX.board ? ", updated " + t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : ""}.`;
+}
+// exchange quotes {BTC: {p, d1, hi, lo}} -> rows, and (unless quiet) the numbers on screen
+function cxLive(q, quiet) {
+  CX.q0 = { ...(CX.q0 || {}), ...q };
+  const seen = new Set();
+  for (const c of CX.rows) { const x = q[c.s]; if (!x || seen.has(c.s)) continue; seen.add(c.s);
+    const was = c.p; c.p = x.p; if (x.d1 != null) c.d1 = x.d1; if (x.hi) { c.hi = x.hi; c.lo = x.lo; }
+    if (quiet) continue;
+    const k = CSS.escape(c.s), t = cpx(c.p);
+    document.querySelectorAll(`#view-crypto [data-cxp="${k}"]`).forEach(el => { if (el.textContent === t) return; el.textContent = t; el.classList.remove("fl-up", "fl-dn"); void el.offsetWidth; el.classList.add(c.p >= was ? "fl-up" : "fl-dn"); });
+    document.querySelectorAll(`#view-crypto [data-cxc="${k}"]`).forEach(el => { const h = chg(c.d1); if (el.dataset.h !== h) { el.dataset.h = h; el.innerHTML = h; } });
+    if (x.hi) document.querySelectorAll(`#view-crypto [data-cxr="${k}"]`).forEach(el => { el.innerHTML = rangeBar(c); });
   }
-  CX.timer = setTimeout(cxPoll, 30e3);
+  if (!quiet) cxNote();
+}
+// The live chart's code is loaded only when a crypto page opens (docs/coinchart.js, a static file).
+let ccLoading = null;
+const ccLoad = () => window.CCX ? Promise.resolve() : ccLoading ||= new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "/coinchart.js?v=1"; sc.onload = ok;
+  sc.onerror = () => { ccLoading = null; no(new Error("load")); }; document.head.appendChild(sc); });
+function cxChart() {
+  const c = CX.rows.find(x => x.s === CX.pick); if (!c || !window.CCX) return;
+  CCX.mount($("cx-live"), c.s, { name: c.n, img: c.img, ref: c.p, fallback: () => { $("cx-live").innerHTML = '<div class="card">No live chart for this coin right now.</div>'; } });
 }
 // ---- BTC 50-day trend signal: daily closes from Hyperliquid (one request, cached 30 min in this browser) ----
 async function cxTrend() {
@@ -1469,7 +1509,10 @@ async function cxTrend() {
       <a href="#backtest/c=BTC&s=trend&fast=1&slow=50&mode=lc&per=all">See the backtest</a></div>`;
   el.hidden = false;
 }
-const cxStart = () => { if (!CX.timer) cxPoll(); cxTrend(); }, cxStop = () => { clearTimeout(CX.timer); CX.timer = null; };
+const cxStart = () => {
+  cxTrend(); if (CX.timer) return; cxPoll();
+  ccLoad().then(() => { if (!CX.timer || PG_KIND) return; cxChart(); CCX.feed.watch(CX.rows.filter(c => !isStable(c)).map(c => ({ s: c.s, p: c.p })), q => cxLive(q)); }, () => {});
+}, cxStop = () => { clearTimeout(CX.timer); CX.timer = null; if (window.CCX) { CCX.feed.stop(); CCX.unmount(); } };
 cxDraw();
 const cfacts = (D.facts || []).filter(f => /^(Crypto|BTC|ETH|SOL|Trending|IBIT|ETHA)/.test(f));
 $("cbrief").innerHTML = D.ai_crypto ? briefHTML(D.ai_crypto)
@@ -1756,11 +1799,11 @@ async function loadStats() {
   const lo52 = m.low52 ?? Math.min(...c.slice(-252)), hi52 = m.high52 ?? Math.max(...c.slice(-252));
   const pos = hi52 > lo52 ? (last - lo52) / (hi52 - lo52) * 100 : 50;
   $("pg-stats").innerHTML = `<div class="kv">
-    <b>Price</b><span>${fmtP(m.price ?? last)} ${esc(m.currency || "")}</span>
+    <b>Price</b><span><span${PG_KIND === "c" ? ` data-lp="${esc(sym)}"` : ""}>${fmtP(m.price ?? last)}</span> ${esc(m.currency || "")}</span>
     <b>Previous close</b><span>${fmtP(m.prevClose)}</span>
     <b>Day range</b><span>${fmtP(m.dayLow)} – ${fmtP(m.dayHigh)}</span>
     <b>Volume</b><span>${fmtV(m.volume)}</span>
-    <b>Exchange</b><span>${esc(m.exchange || "–")}</span></div>
+    ${PG_KIND === "c" ? "" : `<b>Exchange</b><span>${esc(m.exchange || "–")}</span>`}</div>
     <div style="margin-top:12px" class="sub">52-week range</div>
     <div class="rng"><div style="left:${Math.min(100, Math.max(0, pos)).toFixed(1)}%"></div></div>
     <div class="sub" style="display:flex;justify-content:space-between"><span>${fmtP(lo52)}</span><span>${pos.toFixed(0)}% of range</span><span>${fmtP(hi52)}</span></div>`;
@@ -1796,7 +1839,7 @@ async function loadStats() {
 // ---------- Live quotes: one batched feed (/api/quote) updates every price on screen ----------
 // Elements opt in with data-lp="SYM" (price; data-f = num|money), data-lc="SYM" (change; data-f = plain|arrow|pill)
 // and data-lx="SYM" (pre-market / after-hours line). Polls every 15 s from 4 AM to 8 PM ET on weekdays, else every 60 s.
-const LQ = { data: {}, subs: new Map(), timer: null, last: 0, busy: false };
+const LQ = { data: {}, live: {}, asked: {}, tried: 0, subs: new Map(), timer: null, last: 0, busy: false };
 const etParts = () => Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", hour12: false }).formatToParts(new Date()).map(x => [x.type, x.value]));
 const busyHours = () => { const p = etParts(); return !["Sat", "Sun"].includes(p.weekday) && +p.hour >= 4 && +p.hour < 20; };
 function extQ(q) {
@@ -1836,10 +1879,10 @@ async function lqPoll() {
   clearTimeout(LQ.timer);
   if (!document.hidden && location.protocol.startsWith("http") && !LQ.busy) {
     LQ.busy = true;
-    const syms = lqSymbols(), chunks = [];
+    const syms = lqSymbols(), chunks = []; LQ.tried = Date.now(); for (const x of syms) LQ.asked[x] = LQ.tried;
     for (let i = 0; i < syms.length; i += 50) chunks.push(syms.slice(i, i + 50));
     const res = await Promise.all(chunks.map(c => fetch(`/api/quote?s=${encodeURIComponent(c.join(","))}`).then(r => r.ok ? r.json() : null).catch(() => null)));
-    let got = false; for (const r of res) if (r?.q) { Object.assign(LQ.data, r.q); got = true; }
+    let got = false; for (const r of res) if (r?.q) { Object.assign(LQ.data, r.q, LQ.live); got = true; }
     LQ.busy = false;
     if (got) { LQ.last = Date.now(); lqApply(); LQ.subs.forEach(v => { try { v.fn(); } catch (e) {} }); }
   }
@@ -1847,11 +1890,13 @@ async function lqPoll() {
 }
 LQ.sub = (key, syms, fn) => { LQ.subs.set(key, { syms, fn }); if (syms.some(x => !LQ.data[x])) LQ.kick(); else fn(); };
 LQ.unsub = key => LQ.subs.delete(key);
-LQ.kick = () => { if (Date.now() - LQ.last > 2500) { clearTimeout(LQ.timer); LQ.timer = setTimeout(lqPoll, 120); } };
+LQ.kick = () => { if (Date.now() - Math.max(LQ.last, LQ.tried) > 2500) { clearTimeout(LQ.timer); LQ.timer = setTimeout(lqPoll, 120); } };
 document.addEventListener("visibilitychange", () => { if (!document.hidden) LQ.kick(); });
 // new prices appear when tables redraw or views change: fill them from what we have, fetch the rest
 let lqMo = null;
-new MutationObserver(() => { clearTimeout(lqMo); lqMo = setTimeout(() => { lqApply(); if (lqSymbols().some(x => !LQ.data[x])) LQ.kick(); }, 80); })
+// (a symbol that just failed or doesn't exist is asked again at most once a minute; the live crypto chart's own updates are ignored)
+new MutationObserver(ms => { if (ms.every(m => m.target.closest?.(".lc"))) return;
+  clearTimeout(lqMo); lqMo = setTimeout(() => { lqApply(); if (lqSymbols().some(x => !LQ.data[x] && Date.now() - (LQ.asked[x] || 0) > 60e3)) LQ.kick(); }, 80); })
   .observe(document.body, { childList: true, subtree: true });
 window.addEventListener("hashchange", () => setTimeout(LQ.kick, 150));
 setTimeout(lqPoll, 300);
@@ -2390,7 +2435,7 @@ function ourStock(t) {
 }
 function ourCoin(c) {
   if (!c) return `<div class="empty">Not in today's top 100.</div>`;
-  return `<div class="kv"><b>Price</b><span>${cprice(c.price)}</span><b>1h / 24h / 7d / 30d</b><span>${pct(c.h1)} ${pct(c.d1)} ${pct(c.d7)} ${pct(c.m1)}</span>
+  return `<div class="kv"><b>1h / 24h / 7d / 30d</b><span>${pct(c.h1)} ${pct(c.d1)} ${pct(c.d7)} ${pct(c.m1)}</span>
     <b>Market cap</b><span>${usd(c.mcap)}${c.rank ? " · #" + c.rank : ""}</span><b>24h volume</b><span>${usd(c.volume)}</span><b>vs all-time high</b><span>${pct(c.ath_off)}</span></div>`;
 }
 
@@ -2430,7 +2475,7 @@ function openPage(kind, t) {
   PG_KIND = isCoin ? "c" : "s"; setSkin();
   $("pg-title").dataset.kind = isCoin ? "" : t.startsWith("^") ? "Index" : r && (r.fund_cat || r.category) ? "US Fund" : "US Equity";
   $("pg-fkeys").innerHTML = isCoin ? "" : FKEYS.filter(f => !t.startsWith("^") || ["GP", "CN", "COMP"].includes(f[0])).map(([k, sec, lbl]) => `<a href="#s/${encodeURIComponent(t)}${sec ? "/" + sec : ""}" data-sec="${sec}"><b>${k}</b>${lbl}</a>`).join("");
-  $("pg-mbar").innerHTML = isCoin && r ? [["Price", "$" + fmtP(r.price)], ["24h change", pct(r.d1)], ["7d change", pct(r.d7)], ["30d change", pct(r.m1)],
+  $("pg-mbar").innerHTML = isCoin && r ? [["Price", `$<span data-lp="${esc(t)}-USD">${fmtP(r.price)}</span>`], ["24h change", `<span data-lc="${esc(t)}-USD">${pct(r.d1)}</span>`], ["7d change", pct(r.d7)], ["30d change", pct(r.m1)],
     ["24h volume", usd(r.volume)], ["Market cap", usd(r.mcap)], ["Rank", "#" + (r.rank ?? "–")], ["From all-time high", pct(r.ath_off)]]
     .map(([a, b]) => `<div><span>${a}</span><b>${b}</b></div>`).join("") : "";
   CH.sym = isCoin ? t + "-USD" : t; CH.label = t;
@@ -2439,10 +2484,23 @@ function openPage(kind, t) {
   CMP.syms = []; $("cmp-in").value = ""; pgStar(); loadCompare();
   CH.d = null; LQ.sub("page", [CH.sym], drawHead);
   loadFin(isCoin ? null : t);
-  loadChart(); loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
+  cxStop(); LQ.live = {};
+  if (isCoin) coinChart(t, r); else loadChart();
+  loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
   getChart(CH.sym, "2y").then(d => { if (!$("pg-sub").textContent && d.meta?.name) $("pg-sub").textContent = d.meta.name; }).catch(() => {});
 }
+// coin pages: live exchange chart; coins that trade on neither exchange keep the ordinary chart
+function coinChart(t, r) {
+  const ok = () => PG_KIND === "c" && CH.label === t, plain = () => { if (ok()) loadChart(); };
+  $("pg-chart").innerHTML = '<div class="empty">Loading chart…</div>';
+  ccLoad().then(() => { if (!ok()) return; let at = 0;
+    CCX.mount($("pg-chart"), t, { name: r?.name || t, img: r?.image, ref: r?.price, fallback: plain, onPrice: q => {   // the same live price everywhere on the page
+      LQ.live[t + "-USD"] = LQ.data[t + "-USD"] = { price: q.p, pct: q.d1, time: Math.floor(Date.now() / 1000), state: "24H", type: "CRYPTOCURRENCY" };
+      if (Date.now() - at > 900) { at = Date.now(); lqApply(); } } });
+  }, plain);
+}
 function closePage() {
+  if (PG_KIND === "c" && window.CCX) CCX.unmount(); LQ.live = {};
   PG_KIND = null; $("page").classList.remove("on"); setSkin(); document.body.style.overflow = "";
   CH.sym = null; CH.d = null; LQ.unsub("page"); clearTimeout(liveTimer); ["pg-chart", "pg-stats", "pg-tech"].forEach(id => $(id).innerHTML = "");
   document.title = "Capital Circuit · Market Heartbeat";
