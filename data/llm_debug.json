@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-12T02:55:29.135066-05:00",
+ "time_et": "2026-12-12T03:55:21.473372-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,29 +8,28 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 448,
-   "prompt_tokens": 4149,
-   "out_tokens": 702,
-   "done_reason": "stop",
-   "content_chars": 1903,
-   "thinking_chars": 303
+   "secs": 595,
+   "prompt_tokens": 4145,
+   "out_tokens": 3000,
+   "done_reason": "length",
+   "content_chars": 336,
+   "thinking_chars": 8141
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 1012,
-   "prompt_tokens": 4085,
-   "out_tokens": 3000,
-   "done_reason": "length",
-   "content_chars": 2212,
-   "thinking_chars": 6026
+   "secs": 200,
+   "prompt_tokens": 3592,
+   "out_tokens": 620,
+   "done_reason": "stop",
+   "content_chars": 1814,
+   "thinking_chars": 145
   },
   {
    "fact_check_dropped": [
-    "BTC traded at **47,557.00**, up **1.64\u202f%** 24\u202fh, ETH at **1,461.39**, up **0.98\u202f%** 24\u202fh.",
-    "Crypto ETFs IBIT fell **1.78\u202f%** and ETHA fell **1.96\u202f%** today, but the top\u2011100 gainer PI **12.10\u202f%** and OKB **8.66\u202f%** indicate a bullish trend in the altcoin space.",
-    "Whether UAL holds above **$110** after its 10.81\u202f% jump on cheaper fuel.  "
+    "Real Estate gained **0.39\u202f%**, Health Care **0.09\u202f%**, Materials **0.02\u202f%**, Consumer Staples **\u20130.56\u202f%**, Utilities **\u20132.59\u202f%**, Energy **\u20134.67\u202f%**.",
+    "Unusual volume was strongest in HBAN (5.98\u00d7) and RCL (5.31\u00d7); it also spiked in APA (5.07\u00d7) and HAL (5.07\u00d7)."
    ]
   }
  ]
