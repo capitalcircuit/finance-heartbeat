@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 12:26 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 12:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,878.00 | +2.55% | +0.90% | -32.95% |
+| Bitcoin | 47,920.00 | +2.43% | +1.09% | -32.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,7 +43,6 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | XOM | 152.54 | -5.26% | -6.01% | -10.15% |
 | NVDA | 127.53 | +1.56% | -8.13% | -23.26% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -9.99% |
-| AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.94% |
@@ -57,6 +56,10 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?](https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories)
+- [Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers](https://seekingalpha.com/news/4681912-ryanair-wizz-air-jet2-report-data-breaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
