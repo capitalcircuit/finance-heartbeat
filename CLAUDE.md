@@ -439,3 +439,5 @@ claude                            # then say: "continue from CLAUDE.md"
   scorecard 57%). (6) Congress: duplicate rows merged (x2), "John J Mr McGuire" cleaned for display (`clean_name`/`cleanMember`), real company
   names instead of "Common Stock". (7) New `#about` page: sources, how the brief is checked, privacy, disclaimer (keep it true when adding
   a data source or any tracking). Still open: a contact address (owner must choose one), CoinGecko 503s on /api/coins (backup only).
+- 2026-12-12: Top menus rebuilt (owner: "not smooth, goes out and on"). Cause: hover opened the menu and the click that followed toggled it
+  shut. Now mouse hover opens after 80 ms, a click pins it open, moving to the next tab swaps without a fade, leaving closes after 300 ms.

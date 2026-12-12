@@ -212,7 +212,8 @@
   .menu{position:absolute;top:calc(100% + 8px);left:0;min-width:300px;padding:6px;border-radius:14px;background:rgba(18,25,40,.98);
     border:1px solid var(--hover);box-shadow:0 24px 60px rgba(0,0,0,.55);opacity:0;visibility:hidden;transform:translateY(-6px);
     transition:opacity .16s,transform .16s,visibility .16s;z-index:45}
-  .menu::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+  .menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+  .nav.swap .menu{transition:none}
   .dd.open .menu{opacity:1;visibility:visible;transform:none}
   .menu a{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:10px;color:var(--text);text-decoration:none}
   .menu a:hover,.menu a:focus-visible{background:rgba(96,165,250,.12);outline:none}
@@ -3338,15 +3339,23 @@ function route() {
   if (DETAIL[v]) { DETAIL[v](h.slice(v.length + 1) || ""); return; }
   if (sec) setTimeout(() => document.getElementById(`${v}-${sec}`)?.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
 }
-// dropdown menus: click/tap to open, hover on desktop, arrow keys + Esc on keyboard
-const closeMenus = (except) => document.querySelectorAll(".dd.open").forEach(dd => { if (dd !== except) { dd.classList.remove("open"); dd.querySelector("button").setAttribute("aria-expanded", "false"); } });
-const hoverOK = !!window.matchMedia?.("(hover: hover) and (pointer: fine)").matches;
+// dropdown menus. Mouse: hover opens after a short pause, sliding to the next tab swaps menus without fading, leaving closes after a
+// grace period; a click keeps the menu open (it never closes the one hover just opened). Touch: tap toggles. Keyboard: arrows + Esc.
+let ddOpenT = 0, ddCloseT = 0, ddPinned = null;
+const closeMenus = (except) => { clearTimeout(ddOpenT); clearTimeout(ddCloseT); if (ddPinned !== except) ddPinned = null;
+  document.querySelectorAll(".dd.open").forEach(dd => { if (dd !== except) { dd.classList.remove("open"); dd.querySelector("button").setAttribute("aria-expanded", "false"); } }); };
 document.querySelectorAll(".dd").forEach(dd => {
-  const b = dd.querySelector("button"), items = [...dd.querySelectorAll(".menu a")];
-  const set = o => { closeMenus(dd); dd.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); };
-  b.addEventListener("click", e => { e.stopPropagation(); const o = !dd.classList.contains("open"); set(o); if (o && e.detail === 0) items[0].focus(); });
+  const b = dd.querySelector("button"), items = [...dd.querySelectorAll(".menu a")], isOpen = () => dd.classList.contains("open");
+  const set = o => { const swap = o && !!document.querySelector(".dd.open"); $("nav").classList.toggle("swap", swap); closeMenus(dd); if (!o) ddPinned = null;
+    dd.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); };
+  let viaMouse = false;
+  b.addEventListener("pointerdown", e => { viaMouse = e.pointerType === "mouse"; });
+  b.addEventListener("click", e => { e.stopPropagation(); const key = e.detail === 0, mouse = viaMouse && !key;
+    if (isOpen() && !(mouse && ddPinned !== dd)) return set(false);
+    set(true); ddPinned = dd; if (key) items[0].focus(); });
   b.addEventListener("keydown", e => { if (e.key === "ArrowDown") { e.preventDefault(); set(true); items[0].focus(); } });
-  if (hoverOK) { let t; dd.addEventListener("mouseenter", () => { clearTimeout(t); set(true); }); dd.addEventListener("mouseleave", () => { t = setTimeout(() => set(false), 160); }); }
+  dd.addEventListener("pointerenter", e => { if (e.pointerType !== "mouse") return; clearTimeout(ddCloseT); clearTimeout(ddOpenT); if (!isOpen()) ddOpenT = setTimeout(() => set(true), 80); });
+  dd.addEventListener("pointerleave", e => { if (e.pointerType !== "mouse") return; clearTimeout(ddOpenT); if (ddPinned !== dd) { clearTimeout(ddCloseT); ddCloseT = setTimeout(() => closeMenus(), 300); } });
   dd.querySelector(".menu").addEventListener("keydown", e => {
     const i = items.indexOf(document.activeElement);
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); items[(i + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length].focus(); }
