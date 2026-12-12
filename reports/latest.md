@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 5:55 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 5:59 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -31,8 +31,9 @@ BTC is at 47,994.00 (+3.04 % 24 h) and ETH at 1,467.64 (+1.97 % 24 h). T
 | VIX | 23.25 | -11.36% | +7.29% | +32.93% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
+| Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,046.00 | +2.63% | +1.35% | -32.66% |
+| Bitcoin | 48,070.00 | +2.70% | +1.34% | -32.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
