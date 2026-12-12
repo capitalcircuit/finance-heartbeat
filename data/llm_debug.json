@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-11T19:55:18.645620-05:00",
+ "time_et": "2026-12-11T20:55:03.153639-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,28 +8,28 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 262,
-   "prompt_tokens": 4105,
-   "out_tokens": 796,
+   "secs": 337,
+   "prompt_tokens": 3969,
+   "out_tokens": 641,
    "done_reason": "stop",
-   "content_chars": 1770,
-   "thinking_chars": 1025
+   "content_chars": 1680,
+   "thinking_chars": 437
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 223,
-   "prompt_tokens": 3948,
-   "out_tokens": 774,
+   "secs": 291,
+   "prompt_tokens": 3816,
+   "out_tokens": 575,
    "done_reason": "stop",
-   "content_chars": 1647,
-   "thinking_chars": 688
+   "content_chars": 1658,
+   "thinking_chars": 154
   },
   {
    "fact_check_dropped": [
-    "The S&P\u202f500 closed at 7,066.17, up 0.28\u202f% with 242 of 503 stocks advancing\u201448\u202f% breadth\u2014while oil slid 6.06\u202f% to 76.95, lifting Consumer Discretionary 0.92\u202f% and United Airlines 10.81\u202f%.",
-    "Insider buying at HBAN (5.98x) and RCL (5.31x) also hints at a shift toward higher\u2011volume plays."
+    "Oil (WTI) fell 6.06\u202f% to 76.95, energizing the Energy sector and lifting airline shares UAL (+10.81\u202f%) and LUV (+6.84\u202f%) higher.",
+    "Insider buying this run produced no high\u2011score signals, but the 5.98x average volume on HBAN (+6.65\u202f%) and 5.31x on RCL (+1.37\u202f%) suggest strong institutional interest in the energy and consumer sectors."
    ]
   }
  ]
