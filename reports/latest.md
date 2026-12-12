@@ -1,5 +1,5 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:16 AM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:19 AM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
 _(written Sat 6:55 AM ET)_
@@ -33,7 +33,7 @@ Will AVGO continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,670.00 | +1.73% | +0.53% | -33.21% |
+| Bitcoin | 47,658.00 | +1.66% | +0.57% | -33.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,16 +52,11 @@ Will AVGO continue its 8.72 % rally into the next week?
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
-**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · SSL -10.18% · CIFR -10.30% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
+**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
-
-## 📰 Headlines
-- [Why the largest used car auction in the U.S. isn't worried about Carvana](https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html)
-- ['Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres](https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html)
-- [Cyberattack onslaught has companies shuffling staff and racing to hire](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
