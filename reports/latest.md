@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 4:56 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 5:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -31,7 +31,7 @@ Whether VIX 23.2 holds above **23.20** a
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,601.00 | +1.69% | +0.45% | -33.26% |
+| Bitcoin | 47,640.00 | +1.61% | +0.54% | -33.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -46,7 +46,6 @@ Whether VIX 23.2 holds above **23.20** a
 | PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.94% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.89% |
-| TSLA | 349.17 | +0.37% | -14.97% | -12.15% |
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
