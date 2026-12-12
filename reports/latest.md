@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 6:49 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 6:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Sat 6:14 PM ET)_
+_(written Sat 6:40 PM ET)_
 
 **Bottom line**
-The S&P 500 closed 0.28% higher at 7,066.17, 242 of 503 stocks rose, VIX 23.2, and oil fell 5.75% to 77.20, lifting the airline cluster and Consumer Discretionary’s 0.94% gain.
+The S&P 500 closed 0.28% higher at 7,066.17, with 242 of 503 stocks advancing; VIX ticked 23.25, oil slid 5.75% to 77.20, and Consumer Discretionary gained 0.94%.
 
 **Market**
-The 10-year yield slipped 5 bp to 4.88%, while the dollar index edged 0.57% to 105.49. Consumer Discretionary led the day with +0.94%, Energy lagged at –4.67%. Oil (WTI) fell 5.75% to 77.20, lifting Southwest (+6.84%) and Delta (+6.76%) and strengthening the airline cluster. Top gainers included United Airlines (UAL) +10.81%, Broadcom (AVGO) +8.72%, Coherent Corp. (COHR) +6.96%, and Southwest (LUV) +6.84%. Bottom losers were Dell Technologies (DELL) –8.85%, Principal Financial Group (PFG) –8.63%, APA Corp. (APA) –8.26%, and Halliburton (HAL) –7.97%. Unusual volume was strongest for HBAN at 5.98× and RCL at 5.31×. ETF activity shows IBIT down 1.78% and ETHA down 1.96% today, with Thematic +0.65%, Mutual Funds +0.40%, Core Index +0.13%, Bonds & Cash +0.11%, Sectors –0.10%, Gold & Commodities –0.67%, Crypto ETFs –1.80%.
+The 10-year yield slipped 5 bp to 4.88%, while the dollar index edged 0.57% to 105.49. Consumer Discretionary led the day with +0.94%, Energy lagged at –4.67%. Oil (WTI) fell 5.75% to 77.20, lifting United Airlines (UAL) +10.81%, Southwest (LUV) +6.84%, and Delta (DAL) +6.76% and strengthening the airline cluster. Broadcom (AVGO) +8.72% and Coherent Corp. (COHR) +6.96% added momentum to Information Technology. Unusual volume was strongest for HBAN at 5.98× and RCL at 5.31×. ETF activity shows IBIT down 1.78% and ETHA down 1.96% today, with Thematic +0.65%, Mutual Funds +0.40%, Core Index +0.13%, Bonds & Cash +0.11%, Sectors –0.10%, Gold & Commodities –0.67%, Crypto ETFs –1.80%.
 
 **Smart money**
 Three members bought MSFT, reinforcing tech-heavy momentum. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
 
 **Crypto**
-BTC is at 47,799.00 (+2.11% 24 h), ETH at 1,462.45 (+1.19% 24 h). Trending coins BTC, PONS, EVAA, PENGU, ZRO, ZEC, AVAX keep momentum high, with QNT leading the top-100 gainer at 9.99% 24 h.
+BTC is at 47,555.00 (+1.48% 24 h), ETH at 1,457.23 (+0.82% 24 h). Trending coins BTC, PONS, PENGU, SOL, QNT, PEARL, VVV keep momentum high, with QNT leading the top-100 gainer at 7.44% 24 h.
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -33,7 +33,7 @@ BTC is at 47,799.00 (+2.11% 24 h), ETH at 1,462.45 (+1.19% 24 h). Trending coins
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,555.00 | +1.30% | +0.34% | -20.85% |
+| Bitcoin | 47,632.00 | +1.39% | +0.43% | -20.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
