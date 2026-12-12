@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 1:46 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 1:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ BTC traded at **$47,508.00**, up **1.83 %** 24 h, while ETH was **$1,458.33*
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,528.00 | +1.42% | +2.37% | -33.41% |
+| Bitcoin | 47,590.00 | +1.59% | +2.48% | -33.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,11 +52,15 @@ BTC traded at **$47,508.00**, up **1.83 %** 24 h, while ETH was **$1,458.33*
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
-**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
+**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · SSL -10.18% · CIFR -10.30% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Europe is betting on homegrown energy startups to power its AI ambitions](https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html)
+- [A pro-business mayor is shaking up France’s presidential race](https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
