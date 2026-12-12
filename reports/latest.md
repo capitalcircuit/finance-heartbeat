@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:56 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 8:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,684.00 | +2.01% | +0.74% | -33.06% |
+| Bitcoin | 47,716.00 | +2.33% | +0.76% | -33.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -42,7 +42,6 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | META | 687.34 | +5.85% | +9.85% | +10.22% |
 | XOM | 152.54 | -5.26% | -6.01% | -10.15% |
 | NVDA | 127.53 | +1.56% | -8.13% | -23.26% |
-| GOOGL | 268.85 | -1.15% | -5.80% | -9.99% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
@@ -57,6 +56,14 @@ Will Broadcom continue its 8.72 % rally into the next week?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows](https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html)
+- [CrowdStrike, Palo Alto Networks among Jefferies' top cybersecurity stocks for 2027](https://seekingalpha.com/news/4681599-crowdstrike-palo-alto-networks-among-jefferies-top-cybersecurity-stocks-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Snowflake receives 'top pick' designation among software for 2027: BTIG](https://seekingalpha.com/news/4681295-snowflake-receives-top-pick-designation-among-software-for-2027-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go](https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html)
+- [16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day](https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html)
+- [Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit](https://seekingalpha.com/news/4681906-anthropic-join-nasdaq-100-coreweave-exit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
