@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 3:16 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 3:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -25,6 +25,7 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,066.17 | +0.28% | -3.16% | -6.93% |
+| Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.01% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.32% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
 | VIX | 23.25 | -11.36% | +7.29% | +32.93% |
@@ -32,7 +33,7 @@ Will UAL maintain its 10.81 % gain as fuel costs stay low?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,760.00 | +2.72% | +0.77% | -33.05% |
+| Bitcoin | 47,789.00 | +2.79% | +0.85% | -32.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
