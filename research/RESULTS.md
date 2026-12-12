@@ -176,21 +176,22 @@ US connections and were not used.
 
 ### Shorting meme coins after a strong run: `backtest_meme_short.py` (checked by `verify_meme_short.py`: 4 configurations match exactly)
 41 Hyperliquid meme listings incl. delisted ones; short after +20% in 24 h ($1M+ volume), out after 7 days at the latest, 0.10% per
-side. FUNDING NOT INCLUDED in these numbers. Most of the data is mid-2024 onward, a period when most meme coins fell.
+side, real hourly funding included (recomputed from the raw rows: exact match; 6 coins lack it for their first days or weeks, counted as 0). Most of the data is mid-2024 onward, a period when most meme coins fell.
 
 | Target | Stop | Trades | Won | Avg per trade | Avg loss | Worst |
 |---|---|---|---|---|---|---|
-| 3% | none | 794 | 95% | +0.55% | -42% | -294% |
-| 5% | none | 681 | 91% | +0.68% | -41% | -294% |
-| 10% | none | 535 | 82% | +1.52% | -35% | -294% |
-| 5% | 10% | 967 | 65-71% | -0.42% to +0.43% | -10% | -10% |
-| 5% | 20% | 872 | 80-82% | -0.06% to +0.31% | -20% | -20% |
-| 10% | 20% | 757 | 68-69% | +0.37% to +0.65% | -19% | -20% |
+| 3% | none | 794 | 94% | +0.57% | -38% | -294% |
+| 5% | none | 681 | 90% | +0.70% | -38% | -294% |
+| 10% | none | 535 | 82% | +1.59% | -35% | -294% |
+| 5% | 10% | 967 | 65-71% | -0.42% to +0.43% | -10% | -12% |
+| 5% | 20% | 872 | 80-82% | -0.08% to +0.30% | -20% | -25% |
+| 10% | 20% | 757 | 68-69% | +0.38% to +0.66% | -19% | -25% |
 Ranges: stop first vs target first when one candle touches both (4-hour candles can't tell).
-Yardstick, shorting the same coins at any time: target 5% no stop +0.68%, target 10% no stop +1.12%. The pump itself adds little.
+Yardstick, shorting the same coins at any time: target 5% no stop +0.73%, target 10% no stop +1.20%. The pump itself adds little.
+Funding: shorts RECEIVED +0.02% per trade on average (5% target) and paid in 17% of trades; worst single trade -15.3%. It changes nothing.
 Against the short first (5% target, no stop): +10% in 35% of trades, +20% in 20%, +50% in 5.6%, +100% in 1.8%.
-Leverage (isolated, 3% target): liquidated 2x 5%, 3x 8-9%, 5x 15-19%, 10x 28-49% of trades; average result negative from 3x up.
-$1,000 account, 5 slots, no stop: 10% of balance per trade -> $1,067-1,733 with a 53-69% drop on the way; 25%+ per trade -> wiped out.
+Leverage (isolated, 3% target): liquidated 2x 5%, 3x 8-9%, 5x 15-19%, 10x 28-49% of trades; average result about zero at 2x, negative from 3x up.
+$1,000 account, 5 slots, no stop: 10% of balance per trade -> $1,072-1,753 with a 53-69% drop on the way; 25%+ per trade -> wiped out.
 Waiting for the rollover (4 h close under the previous low) did not help.
 
 ### BTC and ETH, 2019-05..2026-12: `backtest_perps.py`
@@ -201,7 +202,9 @@ Waiting for the rollover (4 h close under the previous low) did not help.
 - Trend (long above the average, else flat; costs + funding included), per year: BTC 50-day +43%, 28-day momentum +47%, 200-day +24%,
   vs holding +28%; ETH 50-day +67%, 28-day +57%, 200-day +42%, vs holding +34%. Worst drops -41..-68% vs -77/-80%. Every long/flat
   version beat holding in the second half; which length is best is luck. Also going SHORT below the average mostly made it worse.
-- Cross-coin funding carry: not run yet (data still downloading).
+- Cross-coin funding carry (Hyperliquid, 30 first-listed coins incl. delisted, 2023-05..2026-12, weekly: short the 30% with the highest
+  7-day funding, long the 30% with the lowest, 0.10% per side): NO edge. Funding +21.4%/yr, price moves -29.0%, costs -8.0%, net
+  -15.6%/yr (halves -43.4% / +12.0%, t -0.8), worst losing stretch -124% of one side's size. High-funding coins kept rising.
 
 ## Copying Congress trades: `backtest_congress.py` (2026-12-12)
 U.S. House disclosures filed 2024-12-19 .. 2026-12-10, S&P 500 stocks, 3,758 events, 79 members, median disclosure lag 26 days. Entry: first close

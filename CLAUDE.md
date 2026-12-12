@@ -403,7 +403,8 @@ claude                            # then say: "continue from CLAUDE.md"
 - 2026-12-12: Perps research (`research/fetch_perps.py`, `backtest_perps.py`, `backtest_meme_short.py`; RESULTS.md). Shorting meme
   pumps with small targets: wins 91-95% of trades but rare losses up to ~3x the position eat it; liquidated often from 3x leverage.
   BTC/ETH: trend filter (long/flat) cut drops and held up in both halves; funding carry real but ~1-2% in the last year; funding is
-  not a contrarian signal. Pending: meme funding, cross-coin carry. Not on the site.
+  not a contrarian signal. Funding added 2026-12-12: no change (+0.02%
+  per trade). Cross-coin carry on 30 Hyperliquid coins: no edge (-15.6%/yr net). Meme result is on the Signal Scorecard.
 - 2026-12-12: **Niche decided: "public-record signals, with proof"** (owner: "figure out our niche, see what Finviz/Bloomberg have and I don't,
   and add it"). Bloomberg (~$32K/yr) sells data + network, Finviz Elite (~$40/mo) real-time + alerts + exports, Quiver (~$25-30/mo) Congress/
   insider data. Our difference: we publish whether signals work, failures included. Added:
