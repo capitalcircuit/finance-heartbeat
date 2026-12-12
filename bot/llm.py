@@ -459,9 +459,21 @@ def meaning_errors(sent, meta):
     return errs
 
 
+def tidy(md, context):
+    """Plain spaces and hyphens (the model writes 'Elvira\\u202fSalazar', '0.28\\u202f%', which hid names from the checks), and
+    breadth as 'N of M stocks rose' (it once read the data's '241/502 up' as '241 up / 502 down')."""
+    md = re.sub(r"[\u00a0\u2007\u2009\u202f]", " ", md).replace("\u2011", "-")
+    md = re.sub(r"(\d) %", r"\1%", md)
+    for n, m in set(re.findall(r"\b(\d+)/(\d+) up\b", context)):
+        said = f"{n} of {m} stocks rose"
+        md = re.sub(rf"\b(?:(?:market )?breadth (?:was |at |of )?)?{n}(?: up)? ?(?:/|,|and|to|vs\.?) ?{m} (?:down|up)\b", said, md, flags=re.I)
+    return md
+
+
 def verify(md, context, meta=None):
     """Drops sentences whose numbers aren't in the data, or that mislabel a stock's sector or get a move's direction
     wrong (meta = {"sector": {ticker: sector}, "d1": {ticker or sector: % today}}). Returns (clean_md, dropped)."""
+    md = tidy(md, context)
     lines = context.splitlines()
     all_nums = _nums(context)
     dropped, out = [], []

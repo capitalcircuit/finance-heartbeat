@@ -450,3 +450,6 @@ claude                            # then say: "continue from CLAUDE.md"
   functions/[section].js and docs/_routes.json. Members with < 3 trades get no page. docs/404.html makes unknown addresses real 404s.
   Share image docs/og.png. www and pages.dev are NOT redirected (portfolios live in each address's localStorage and would seem lost);
   the canonical tag covers duplicates. Owner still to do: Google Search Console + Bing Webmaster Tools.
+- 2026-12-12: Brief check fix: the model writes narrow no-break spaces (U+202F) inside names and numbers, so name-based checks missed them
+  (House members called insiders got published). `llm.tidy()` now normalizes the text before `verify()`, and rewrites breadth as "N of M stocks
+  rose" (it had published "241 up / 502 down" for 241 of 502).
