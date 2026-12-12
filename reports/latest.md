@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 8:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,821.00 | +2.26% | +0.85% | -32.99% |
+| Bitcoin | 47,883.00 | +2.61% | +0.88% | -32.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,11 +52,16 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
-**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
+**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · SSL -10.18% · CIFR -10.30% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?](https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories)
+- [Eli Lilly's Foundayo obesity pill approved in U.S. for diabetes](https://seekingalpha.com/news/4681907-eli-lillys-foundayo-approved-us-diabetes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The next stock-market winners are already revealing themselves. Here’s where to look.](https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
