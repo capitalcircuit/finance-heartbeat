@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-12T08:54:51.794037-05:00",
+ "time_et": "2026-12-12T09:55:31.211996-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,26 +8,32 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 646,
-   "prompt_tokens": 4178,
-   "out_tokens": 1593,
+   "secs": 551,
+   "prompt_tokens": 4190,
+   "out_tokens": 1043,
    "done_reason": "stop",
-   "content_chars": 1493,
-   "thinking_chars": 3557
+   "content_chars": 1589,
+   "thinking_chars": 1608
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 359,
-   "prompt_tokens": 3997,
-   "out_tokens": 570,
+   "secs": 438,
+   "prompt_tokens": 4044,
+   "out_tokens": 742,
    "done_reason": "stop",
-   "content_chars": 1434,
-   "thinking_chars": 195
+   "content_chars": 1591,
+   "thinking_chars": 557
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "S&P\u202f500 climbs 0.28\u202f% to 7,066.17, breadth 242/503 up (48\u202f%), VIX 23.25, and 10\u2011year yield 4.88\u202f% support a mixed\u2011regime day, with oil dipping 5.75\u202f% to 77.20 lifting the airline cluster.",
+    "VIX 23.25 and breadth 242/503 up (48\u202f%) anchored the move."
+   ]
+  },
+  {
+   "bottom_line": "from facts"
   }
  ]
 }
