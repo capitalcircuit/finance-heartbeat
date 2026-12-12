@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 10:16 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 10:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -28,12 +28,11 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.01% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.32% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -5.46% |
-| VIX | 23.25 | -11.36% | +7.29% | +32.93% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,099.00 | +4.80% | +1.45% | -32.59% |
+| Bitcoin | 48,164.00 | +4.23% | +1.54% | -32.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,8 +58,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus](https://seekingalpha.com/news/4681878-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Notable analyst calls this week: Netflix, Target and Uber among top picks](https://seekingalpha.com/news/4681668-notable-analyst-calls-this-week-netflix-target-and-uber-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg](https://seekingalpha.com/news/4681909-scaramucci-says-bitcoin-slide-can-hit-30k?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
