@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 12:26 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 12:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -32,8 +32,8 @@ BTC traded at **47,645.00**, up **1.96 %** 24 h, while ETH was **1,461.87**,
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
-| Oil (WTI) | 76.95 | -6.06% | -7.46% | -13.29% |
-| Bitcoin | 47,496.00 | +1.73% | +2.38% | -33.40% |
+| Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
+| Bitcoin | 47,494.00 | +1.76% | +2.42% | -33.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +52,7 @@ BTC traded at **47,645.00**, up **1.96 %** 24 h, while ETH was **1,461.87**,
 | JPM | 302.90 | -0.09% | -4.70% | -11.64% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
-**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · SSL -10.18% · CIFR -10.30% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
+**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
