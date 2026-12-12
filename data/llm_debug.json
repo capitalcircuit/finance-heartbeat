@@ -1,5 +1,5 @@
 {
- "time_et": "2026-12-12T00:54:58.320890-05:00",
+ "time_et": "2026-12-12T01:40:38.510605-05:00",
  "kind": "hourly",
  "ok": true,
  "result": null,
@@ -8,26 +8,29 @@
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "hourly",
    "think": "low",
-   "secs": 423,
-   "prompt_tokens": 4083,
-   "out_tokens": 735,
+   "secs": 694,
+   "prompt_tokens": 4154,
+   "out_tokens": 1813,
    "done_reason": "stop",
-   "content_chars": 1654,
-   "thinking_chars": 690
+   "content_chars": 1902,
+   "thinking_chars": 4114
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 406,
-   "prompt_tokens": 3908,
-   "out_tokens": 805,
+   "secs": 396,
+   "prompt_tokens": 4091,
+   "out_tokens": 702,
    "done_reason": "stop",
-   "content_chars": 2026,
-   "thinking_chars": 479
+   "content_chars": 1895,
+   "thinking_chars": 182
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "Whether UAL stays above **113.00** after its **10.81\u202f%** jump on cheaper fuel.  ",
+    "Whether BTC climbs above **47,600** after its **1.71\u202f%** surge."
+   ]
   }
  ]
 }
