@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 9:06 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Sat 7:54 AM ET)_
+_(written Sat 8:54 AM ET)_
 
 **Bottom line**
 S&P 500 climbs 0.28 % to 7,066.17, breadth 242/503 up (48 %), VIX 23.25, and 10‑year yield 4.88 % support a mixed‑regime day.
 
 **Market**
-VIX 23.25 and breadth 242/503 up (48 %) anchored the move. The 10‑year yield slipped 5 bp to 4.88 %. Consumer Discretionary gained 0.94 %, Energy fell 4.67 %, and the dollar index edged 0.57 % to 105.49. Gold slipped 0.06 % to 3,743.70. Cheaper fuel lifted Southwest (+6.84 %) and Delta (+6.76 %) as well, reinforcing the airline cluster.
+VIX 23.25 and breadth 242/503 up (48 %) anchored the move. The 10‑year yield slipped 5 bp to 4.88 %. Consumer Discretionary gained 0.94 %, Energy fell 4.67 %, and the dollar index edged 0.57 % to 105.49. Oil (WTI) moved –5.75 % to 77.20, lifting Southwest (+6.84 %) and Delta (+6.76 %) as well, reinforcing the airline cluster. Gold slipped 0.06 % to 3,743.70.
 
 **Smart money**
 Three members bought MSFT, reinforcing tech‑heavy momentum. Insider buying this run scored 8 for MSFT, with purchases by John J Mr McGuire, Maria Elvira Salazar, and Michael Rulli. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
 
 **Crypto**
-Crypto Fear & Greed 7 and BTC dominance 54.3 % set a bullish backdrop. BTC closed at 47,697.00 (+2.09 % 24 h) and ETH at 1,465.23 (+0.98 % 24 h). The iShares Bitcoin Trust ETF (IBIT) fell 1.78 % today, while the iShares Ethereum Trust ETF (ETHA) fell 1.96 % today. Trending coins BTC, PEARL, SOL, BTW, PONS, and EVAA keep momentum high, with PEARL leading the top‑100 gainer at 10.40 % 24 h.
+Crypto Fear & Greed 7 and BTC dominance 54.4 % set a bullish backdrop. BTC closed at 47,839.00 (+2.63 % 24 h) and ETH at 1,467.29 (+1.51 % 24 h). The iShares Bitcoin Trust ETF (IBIT) fell 1.78 % today, while the iShares Ethereum Trust ETF (ETHA) fell 1.96 % today. Trending coins BTC, PONS, XRP, BTW, SOL, PEARL keep momentum high, with PEARL leading the top‑100 gainer at 15.04 % 24 h.
 
 **Watch next**
 Will VIX 23.25 hold above 23.20 a day after the oil dip?  
@@ -33,7 +33,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,900.00 | +3.05% | +1.19% | -32.76% |
+| Bitcoin | 47,989.00 | +3.23% | +1.33% | -32.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,9 +57,6 @@ Will Broadcom continue its 8.72 % rally into the next week?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
-
-## 📰 Headlines
-- [Vanda announces FDA rejection of skin disorder drug](https://seekingalpha.com/news/4681908-vanda-gets-fda-rejection-skin-disorder-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
