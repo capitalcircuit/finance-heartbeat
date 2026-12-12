@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 3:26 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 3:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -32,7 +32,7 @@ Whether the 10Y yield at **4.88 %** will support
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,511.00 | +2.62% | +0.25% | -33.39% |
+| Bitcoin | 47,445.00 | +1.42% | +0.10% | -33.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
