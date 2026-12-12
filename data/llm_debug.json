@@ -1,33 +1,39 @@
 {
- "time_et": "2026-12-12T06:55:23.243657-05:00",
- "kind": "hourly",
+ "time_et": "2026-12-12T07:31:16.199729-05:00",
+ "kind": "daily",
  "ok": true,
  "result": null,
  "calls": [
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
-   "kind": "hourly",
+   "kind": "daily",
    "think": "low",
-   "secs": 363,
-   "prompt_tokens": 4183,
-   "out_tokens": 585,
+   "secs": 404,
+   "prompt_tokens": 4152,
+   "out_tokens": 579,
    "done_reason": "stop",
-   "content_chars": 1522,
-   "thinking_chars": 246
+   "content_chars": 1514,
+   "thinking_chars": 251
   },
   {
    "model": "huihui_ai/gpt-oss-abliterated:20b",
    "kind": "review",
    "think": "low",
-   "secs": 322,
-   "prompt_tokens": 4012,
-   "out_tokens": 562,
+   "secs": 406,
+   "prompt_tokens": 3977,
+   "out_tokens": 739,
    "done_reason": "stop",
-   "content_chars": 1511,
-   "thinking_chars": 170
+   "content_chars": 1569,
+   "thinking_chars": 565
   },
   {
-   "fact_check_dropped": []
+   "fact_check_dropped": [
+    "The Nasdaq climbed 1.09\u202f% to 23,587.96, led by United Airlines\u2019 10.81\u202f% surge and Broadcom\u2019s 8.72\u202f% rally; oil fell 5.75\u202f% to 77.20, lifting airlines and tech names.",
+    "United Airlines\u2019 10.81\u202f% jump led the Nasdaq, followed by Broadcom\u2019s 8.72\u202f% lift and Coherent\u2019s 6.96\u202f% rise."
+   ]
+  },
+  {
+   "bottom_line": "from facts"
   }
  ]
 }
