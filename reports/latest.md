@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 10:06 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 10:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Sat 8:54 AM ET)_
+_(written Sat 9:55 AM ET)_
 
 **Bottom line**
-S&P 500 climbs 0.28 % to 7,066.17, breadth 242/503 up (48 %), VIX 23.25, and 10‑year yield 4.88 % support a mixed‑regime day.
+Market regime mixed: S&P 500 +0.28%, breadth 242/502 up (48%), VIX 23.2 (-11.36%), defensives vs cyclicals -0.27 pts. Best sector Consumer Discretionary +0.94%; worst Energy -4.67%.
 
 **Market**
-VIX 23.25 and breadth 242/503 up (48 %) anchored the move. The 10‑year yield slipped 5 bp to 4.88 %. Consumer Discretionary gained 0.94 %, Energy fell 4.67 %, and the dollar index edged 0.57 % to 105.49. Oil (WTI) moved –5.75 % to 77.20, lifting Southwest (+6.84 %) and Delta (+6.76 %) as well, reinforcing the airline cluster. Gold slipped 0.06 % to 3,743.70.
+The 10‑year yield slipped 5 bp to 4.88 %, while the dollar index edged 0.57 % to 105.49. Consumer Discretionary gained 0.94 %, Energy fell 4.67 %, and gold slipped 0.06 % to 3,743.70. Oil (WTI) moved –5.75 % to 77.20, lifting Southwest (+6.84 %) and Delta (+6.76 %) as well, reinforcing the airline cluster. ETF activity shows IBIT down 1.78 % and ETHA down 1.96 % today, with Thematic +0.65 %, Mutual Funds +0.40 %, Core Index +0.13 %, Bonds & Cash +0.11 %, Sectors –0.10 %, Gold & Commodities –0.67 %, Crypto ETFs –1.80 %.
 
 **Smart money**
 Three members bought MSFT, reinforcing tech‑heavy momentum. Insider buying this run scored 8 for MSFT, with purchases by John J Mr McGuire, Maria Elvira Salazar, and Michael Rulli. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
 
 **Crypto**
-Crypto Fear & Greed 7 and BTC dominance 54.4 % set a bullish backdrop. BTC closed at 47,839.00 (+2.63 % 24 h) and ETH at 1,467.29 (+1.51 % 24 h). The iShares Bitcoin Trust ETF (IBIT) fell 1.78 % today, while the iShares Ethereum Trust ETF (ETHA) fell 1.96 % today. Trending coins BTC, PONS, XRP, BTW, SOL, PEARL keep momentum high, with PEARL leading the top‑100 gainer at 15.04 % 24 h.
+Crypto Fear & Greed 7 and BTC dominance 54.5 % set a bullish backdrop. BTC closed at 48,076.00 (+4.96 % 24 h) and ETH at 1,473.56 (+3.96 % 24 h). Trending coins BTC, PONS, PI, HYPE, PEPE, BTW keep momentum high, with PEARL leading the top‑100 gainer at 11.66 % 24 h.
 
 **Watch next**
 Will VIX 23.25 hold above 23.20 a day after the oil dip?  
@@ -33,7 +33,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,079.00 | +5.10% | +1.48% | -32.57% |
+| Bitcoin | 48,099.00 | +4.80% | +1.45% | -32.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,8 +59,8 @@ Will Broadcom continue its 8.72 % rally into the next week?
 _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
-- [Large banks, Principal Financial, IREN, Brighthouse lead losers: week's financials wrap](https://seekingalpha.com/news/4681826-large-banks-principal-financial-iren-brighthouse-lead-losers-weeks-financials-wrap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all](https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html)
+- [Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus](https://seekingalpha.com/news/4681878-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Notable analyst calls this week: Netflix, Target and Uber among top picks](https://seekingalpha.com/news/4681668-notable-analyst-calls-this-week-netflix-target-and-uber-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
