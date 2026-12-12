@@ -1,24 +1,23 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 10:56 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 11:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
-_(written Sat 9:55 AM ET)_
+_(written Sat 10:56 AM ET)_
 
 **Bottom line**
-Market regime mixed: S&P 500 +0.28%, breadth 242/502 up (48%), VIX 23.2 (-11.36%), defensives vs cyclicals -0.27 pts. Best sector Consumer Discretionary +0.94%; worst Energy -4.67%.
+S&P 500 up 0.28% to 7,066.17, breadth 242/502 up (48%), VIX 23.25, 10‑year yield 4.88% – a mixed‑regime rally that favors discretionary and tech stocks.
 
 **Market**
-The 10‑year yield slipped 5 bp to 4.88 %, while the dollar index edged 0.57 % to 105.49. Consumer Discretionary gained 0.94 %, Energy fell 4.67 %, and gold slipped 0.06 % to 3,743.70. Oil (WTI) moved –5.75 % to 77.20, lifting Southwest (+6.84 %) and Delta (+6.76 %) as well, reinforcing the airline cluster. ETF activity shows IBIT down 1.78 % and ETHA down 1.96 % today, with Thematic +0.65 %, Mutual Funds +0.40 %, Core Index +0.13 %, Bonds & Cash +0.11 %, Sectors –0.10 %, Gold & Commodities –0.67 %, Crypto ETFs –1.80 %.
+The 10‑year yield slipped 5 bp to 4.88 %, while the dollar index edged 0.57 % to 105.49. Consumer Discretionary led the day with +0.94%, Energy lagged at –4.67%, and gold slipped 0.06 % to 3,743.70. Oil (WTI) fell 5.75 % to 77.20, lifting Southwest (+6.84 %) and Delta (+6.76 %) and strengthening the airline cluster. ETF activity shows IBIT down 1.78 % and ETHA down 1.96 % today, with Thematic +0.65 %, Mutual Funds +0.40 %, Core Index +0.13 %, Bonds & Cash +0.11 %, Sectors –0.10 %, Gold & Commodities –0.67 %, Crypto ETFs –1.80 %.
 
 **Smart money**
 Three members bought MSFT, reinforcing tech‑heavy momentum. Insider buying this run scored 8 for MSFT, with purchases by John J Mr McGuire, Maria Elvira Salazar, and Michael Rulli. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
 
 **Crypto**
-Crypto Fear & Greed 7 and BTC dominance 54.5 % set a bullish backdrop. BTC closed at 48,076.00 (+4.96 % 24 h) and ETH at 1,473.56 (+3.96 % 24 h). Trending coins BTC, PONS, PI, HYPE, PEPE, BTW keep momentum high, with PEARL leading the top‑100 gainer at 11.66 % 24 h.
+Crypto Fear & Greed 7 and BTC dominance 54.5 % set a bullish backdrop. BTC closed at 48,117.00 (+2.80 % 24 h) and ETH at 1,473.55 (+2.20 % 24 h). Trending coins BTC, PENGU, QTC, SOL, ZEC, EVAA keep momentum high, with PEARL leading the top‑100 gainer at 11.65 % 24 h.
 
 **Watch next**
 Will VIX 23.25 hold above 23.20 a day after the oil dip?  
-Will United Airlines stay above 113.19 after its 10.81 % jump on cheaper fuel?  
 Will Broadcom continue its 8.72 % rally into the next week?
 
 ## Market
@@ -33,7 +32,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,119.00 | +2.57% | +1.47% | -32.58% |
+| Bitcoin | 48,130.00 | +3.30% | +1.52% | -32.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,6 +56,9 @@ Will Broadcom continue its 8.72 % rally into the next week?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Insider trades: Tesla, Target, Kinder Morgan among notable names](https://seekingalpha.com/news/4681797-insider-trades-tesla-target-kinder-morgan-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
