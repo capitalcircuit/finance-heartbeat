@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 2:26 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 2:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -31,7 +31,7 @@ Whether VIX 23.2 holds above **23.20** after the oil dip.
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,627.00 | +1.66% | +0.37% | -33.31% |
+| Bitcoin | 47,504.00 | +1.87% | +0.26% | -33.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
