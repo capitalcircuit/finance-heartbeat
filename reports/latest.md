@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:26 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will AVGO continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,683.00 | +1.88% | +0.48% | -33.24% |
+| Bitcoin | 47,713.00 | +1.97% | +0.48% | -33.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,6 +43,7 @@ Will AVGO continue its 8.72 % rally into the next week?
 | XOM | 152.54 | -5.26% | -6.01% | -10.15% |
 | NVDA | 127.53 | +1.56% | -8.13% | -23.26% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -9.99% |
+| AMZN | 252.39 | +1.00% | -0.84% | -5.63% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.57% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.81% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.94% |
@@ -56,6 +57,10 @@ Will AVGO continue its 8.72 % rally into the next week?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Why Vegas casinos are betting on 3:2 blackjack again](https://seekingalpha.com/news/4681828-why-vegas-casinos-are-betting-on-32-blackjack-again?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Congress avoided a government shutdown — but get ready for more budget battles next year](https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
