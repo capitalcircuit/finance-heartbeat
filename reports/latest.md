@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 9:56 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 10:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -33,7 +33,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 48,063.00 | +4.88% | +1.30% | -32.69% |
+| Bitcoin | 48,079.00 | +5.10% | +1.48% | -32.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,6 +57,10 @@ Will Broadcom continue its 8.72 % rally into the next week?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Large banks, Principal Financial, IREN, Brighthouse lead losers: week's financials wrap](https://seekingalpha.com/news/4681826-large-banks-principal-financial-iren-brighthouse-lead-losers-weeks-financials-wrap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all](https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
