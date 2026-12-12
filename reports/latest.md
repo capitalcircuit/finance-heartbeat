@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 11:56 AM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 12:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## 🧠 AI Brief
@@ -32,7 +32,7 @@ Will Broadcom continue its 8.72 % rally into the next week?
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.25% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -3.64% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -13.00% |
-| Bitcoin | 47,962.00 | +2.82% | +1.20% | -32.76% |
+| Bitcoin | 47,884.00 | +2.32% | +1.10% | -32.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,6 +56,9 @@ Will Broadcom continue its 8.72 % rally into the next week?
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 📰 Headlines
+- [Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation](https://seekingalpha.com/news/4681877-real-estate-stocks-decline-on-fed-rate-hike-2027-could-see-slowing-housing-inflation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
