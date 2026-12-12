@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0d0f13">
+<meta name="theme-color" content="#0b0c0e">
 <script>try{var t=localStorage.getItem("cc-theme");document.documentElement.dataset.theme=(t==="light"||t==="dark")?t:"dark"}catch(e){}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Capital Circuit: Free Live Stock Market Dashboard, Insider Trades &amp; Earnings Calendar</title>
@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="/icon-180.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <meta name="apple-mobile-web-app-title" content="Capital Circuit">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Capital Circuit">
@@ -611,38 +611,32 @@
   @media (max-width:640px){ .vh h1{font-size:27px} .subbar{flex-direction:column;align-items:flex-start;margin-top:14px}
     .vmeta{justify-content:flex-start;text-align:left} .lede{font-size:19px!important} .sofi-pts{grid-template-columns:1fr} }
   /* ================= Page skins: terminal (stock pages) and exchange (crypto tab + coin pages) ================= */
-  :root[data-skin="term"]{--bg:#000;--panel:#000;--panel2:#111;--line:#2a2a2a;--line2:#3a3a3a;--text:#e4e4e4;--muted:#8f8f8f;--strong:#fff;
-    --soft:#cfcfcf;--hover:rgba(255,159,26,.08);--mark:#fff;--tip:rgba(10,10,10,.97);--glass:rgba(0,0,0,.94);--accent:#ff9f1a;--amber:#ffb340;
-    --up:#2fd47a;--down:#ff4b4b;--up-bg:rgba(47,212,122,.12);--down-bg:rgba(255,75,75,.12);--gold:#ffb340;--radius:0px;--shadow:none;color-scheme:dark}
-  :root[data-skin="hl"]{--bg:#071014;--panel:#0d181d;--panel2:#13222a;--line:#1d2c33;--line2:#2a3c44;--text:#f2fbfa;--muted:#8aa09d;--strong:#fff;
-    --soft:#c9d8d6;--hover:rgba(80,210,193,.06);--mark:#f2fbfa;--tip:rgba(10,20,24,.97);--glass:rgba(7,16,20,.92);--accent:#50d2c1;
-    --up:#24c08f;--down:#ed6a82;--up-bg:rgba(36,192,143,.12);--down-bg:rgba(237,106,130,.12);--gold:#e7c36a;--radius:10px;--shadow:none;color-scheme:dark}
   :root[data-skin] body{background:var(--bg)}
 
   /* ---- terminal ---- */
-  :root[data-skin="term"] #page .pg{font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:12.5px;max-width:1480px}
-  :root[data-skin="term"] #page .card{border:1px solid var(--line);border-radius:0;padding:10px 12px;background:#000}
+  :root[data-skin="term"] #page .pg{font-family:var(--sans);font-size:12.5px;max-width:1480px}
+  :root[data-skin="term"] #page .card{border:1px solid var(--line);border-radius:0;padding:10px 12px;background:var(--bg)}
   :root[data-skin="term"] #page .card h2{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);
     border-bottom:1px solid var(--line);padding-bottom:7px;margin:-2px 0 9px}
-  :root[data-skin="term"] #page .card h2 .tag{color:#6f6f6f;letter-spacing:.02em;text-transform:none;font-weight:400}
+  :root[data-skin="term"] #page .card h2 .tag{color:var(--muted);letter-spacing:.02em;text-transform:none;font-weight:400}
   :root[data-skin="term"] #page .pg-grid{gap:8px} :root[data-skin="term"] #page .pg-grid .card{margin-bottom:8px!important}
-  :root[data-skin="term"] #page .pg-head{margin-bottom:8px;padding:8px 10px;border:1px solid var(--line);background:#0b0b0b}
-  :root[data-skin="term"] #page .pg-head h2{font-size:20px;color:#fff;letter-spacing:.02em}
+  :root[data-skin="term"] #page .pg-head{margin-bottom:8px;padding:8px 10px;border:1px solid var(--line);background:none}
+  :root[data-skin="term"] #page .pg-head h2{font-size:20px;color:var(--strong);letter-spacing:.02em}
   :root[data-skin="term"] #page .pg-head h2::after{content:attr(data-kind);margin-left:8px;color:var(--amber);font-size:13px;font-weight:600;letter-spacing:.04em}
-  :root[data-skin="term"] #page .x{border-radius:0!important;background:#111;border-color:#3a3a3a;color:#e4e4e4;font-family:inherit}
-  :root[data-skin="term"] #page .big{font-size:30px;color:#fff;font-weight:700}
+  :root[data-skin="term"] #page .x{border-radius:0!important;background:var(--panel2);border-color:var(--line2);color:var(--text);font-family:inherit}
+  :root[data-skin="term"] #page .big{font-size:30px;color:var(--strong);font-weight:700}
   :root[data-skin="term"] #page .ctb button,:root[data-skin="term"] #page .seg button{border-radius:0!important;font-family:inherit}
-  :root[data-skin="term"] #page .seg button.on{background:var(--accent)!important;color:#000!important;box-shadow:none}
-  :root[data-skin="term"] #page .ctb button.on{background:#1c1c1c!important;color:var(--amber)!important;box-shadow:inset 0 -2px 0 var(--amber)!important}
-  :root[data-skin="term"] #page .seg{border-radius:0;background:#111}
+  :root[data-skin="term"] #page .seg button.on{background:var(--accent)!important;color:var(--strong)!important;box-shadow:none}
+  :root[data-skin="term"] #page .ctb button.on{background:var(--panel2)!important;color:var(--amber)!important;box-shadow:inset 0 -2px 0 var(--amber)!important}
+  :root[data-skin="term"] #page .seg{border-radius:0;background:var(--panel2)}
   :root[data-skin="term"] #page td,:root[data-skin="term"] #page th{padding-top:5px;padding-bottom:5px}
-  :root[data-skin="term"] #page .sub,:root[data-skin="term"] #page .nm{color:#8f8f8f}
+  :root[data-skin="term"] #page .sub,:root[data-skin="term"] #page .nm{color:var(--muted)}
   :root[data-skin="term"] #page .mstate,:root[data-skin="term"] #page .card *{border-radius:0!important}
   .fkeys{display:none}
   :root[data-skin="term"] #page .fkeys{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}
   .fkeys a{font:700 11.5px/1 "SFMono-Regular",Menlo,Consolas,monospace;letter-spacing:.04em;text-decoration:none;padding:6px 8px;
     background:#1a1a1a;color:#ffb340;border:1px solid #333;white-space:nowrap}
-  .fkeys a b{color:#000;background:#ffb340;padding:1px 4px;margin-right:6px} .fkeys a:hover{border-color:#ffb340;color:#fff}
+  .fkeys a b{color:#000;background:#ffb340;padding:1px 4px;margin-right:6px} .fkeys a:hover{border-color:#ffb340;color:var(--strong)}
 
   /* ---- exchange ---- */
   :root[data-skin="hl"] .card,:root[data-skin="hl"] .cx-o,:root[data-skin="hl"] .cx-card,:root[data-skin="hl"] .cx-mv{background:var(--panel);border-color:var(--line)}
@@ -694,6 +688,86 @@
   .ct-v{font-size:22px;font-weight:700} .cx-trend.on .ct-v{color:var(--up)} .cx-trend.off .ct-v{color:var(--down)}
   .ct-nums{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)} .ct-nums b{display:block;color:var(--text);font-size:14px;font-variant-numeric:tabular-nums}
   .ct-note{flex:1 1 260px;font-size:12.5px;color:var(--muted);line-height:1.45} .ct-note a{color:var(--text);font-weight:600}
+  /* ================= v5 research desk: ONE look for every page =================
+     IBM Plex Sans for text, Plex Mono for figures, square corners, hairlines, one accent. Color on numbers means direction, nothing else.
+     This block wins over the older ones above. New UI: use the tokens, no boxes inside boxes, no pills, no gradients. */
+  :root,:root[data-skin]{--sans:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--serif:var(--sans);--mono:"IBM Plex Mono","SFMono-Regular",Menlo,Consolas,monospace;
+    --bg:#fff;--panel:#fff;--panel2:#f4f4f2;--card:#fff;--line:#e3e3df;--line2:#c9c9c3;--rule:#9b9b94;--text:#22242a;--soft:#3a3d45;--muted:#686c74;--strong:#0b0c0e;--mark:#22242a;
+    --hover:rgba(20,20,10,.035);--glass:#fff;--tip:#fff;--accent:#8a5a00;--amber:#8a5a00;--teal:#8a5a00;--gold:#8a5a00;--up:#14794a;--down:#b8323a;--up-bg:rgba(20,121,74,.09);--down-bg:rgba(184,50,58,.08);
+    --radius:0px;--shadow:none;color-scheme:light}
+  :root[data-theme="dark"],:root[data-theme="dark"][data-skin]{--bg:#0b0c0e;--panel:#0b0c0e;--panel2:#15171a;--card:#0b0c0e;--line:#1f2226;--line2:#32363c;--rule:#4a4f57;--text:#d3d6da;--soft:#bfc3c9;--muted:#8b9099;
+    --strong:#f1f2f4;--mark:#f1f2f4;--hover:rgba(255,255,255,.035);--glass:#0b0c0e;--tip:#101214;--accent:#d8a548;--amber:#d8a548;--teal:#d8a548;--gold:#d8a548;--up:#45a874;--down:#dc6166;
+    --up-bg:rgba(69,168,116,.12);--down-bg:rgba(220,97,102,.12);color-scheme:dark}
+  body,button,input,select{font-family:var(--sans)} body{font-size:13px;font-feature-settings:normal}
+  .topbar *,.wrap *,#page *{border-radius:0!important}
+  .wrap .cx-ic,#page .cx-ic,.wrap .lc-id img,#page .lc-id img,.wrap .lc-st i,#page .lc-st i,#page .pg-head img{border-radius:50%!important}
+  td.r,.big,.num,.mon td,.kv2 b,.sv,.cx-px,.cx-mp,.cp-p,.cp-c,.lc-px,.lc-kv b,.lc-tr,.statrow b,.cx-o>b,.ct-nums b,.mbar b{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .chg,.up,.down{font-weight:500} .view.on{animation:none}
+  .fl-up,.fl-dn{animation-duration:.6s}
+  @keyframes flup{from{background:var(--up-bg)}to{background:transparent}} @keyframes fldn{from{background:var(--down-bg)}to{background:transparent}}
+  /* header */
+  .topin{min-height:46px!important;padding-top:4px!important;padding-bottom:4px!important} .brand img{width:22px!important;height:22px!important} .wordmark{font:600 15px/1 var(--sans);letter-spacing:-.01em}
+  .nav .nv{font-size:13px;font-weight:500} .theme-btn{width:30px;height:30px} .srch input{font-size:13px;padding-top:6px!important;padding-bottom:6px!important}
+  .menu{background:var(--panel);border:1px solid var(--line2);box-shadow:0 8px 20px rgba(0,0,0,.22);padding:4px 0;min-width:270px} .menu .mi{display:none} .menu a{padding:7px 14px} .menu a:hover,.menu a:focus-visible{background:var(--hover)}
+  .menu b{font-size:13px;font-weight:500} .menu small{font-size:11.5px}
+  /* page heading + sections */
+  .subbar{margin:14px 0 14px;padding-bottom:10px;align-items:baseline} .vh h1,.ent-head h1{font:600 19px/1.25 var(--sans)!important;letter-spacing:-.01em} .vh p{margin:0;font-size:13px}
+  .lb{background:none!important;font-weight:500;padding-right:0}
+  .kicker,.sofi-kicker,.ent-head .kicker,.brief-card .kicker{font:600 13px var(--sans);letter-spacing:0;text-transform:none;color:var(--strong)} .ent-head .kicker{font-weight:400;color:var(--muted)!important}
+  :root:not([data-skin]) .view .card,:root:not([data-skin]) .home .card{border-top:1px solid var(--rule);padding:9px 0 2px}
+  :root:not([data-skin]) .view .card h2{font:600 13px/1.4 var(--sans);margin:0 0 8px} :root:not([data-skin]) .view .card h2 .tag{font:400 12px var(--sans)}
+  :root:not([data-skin]) .home{gap:28px;grid-template-columns:minmax(0,1fr) 330px} :root:not([data-skin]) .home-main>.card,:root:not([data-skin]) .home-main>.grid,:root:not([data-skin]) .home-rail>*{margin-bottom:22px}
+  :root:not([data-skin]) .view>.card,:root:not([data-skin]) .view>.grid{margin-bottom:22px!important} :root:not([data-skin]) .grid{gap:22px 28px}
+  .sh{font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--strong);margin:16px 0 4px}
+  /* tables */
+  :root:not([data-skin]) th{font-size:11.5px!important;font-weight:500!important;padding-top:5px;padding-bottom:5px} :root:not([data-skin]) .view td{padding-top:5px;padding-bottom:5px;font-size:12.5px} td .nm{font-size:11.5px} .sym{font-weight:600}
+  .tabs{gap:16px} .tabs button{font-size:12.5px;padding:4px 0 6px!important;border-bottom-width:1px!important}
+  .seg{background:none;border:1px solid var(--line2);padding:0;gap:0} .seg button{font-size:12px;padding:5px 10px} .seg button.on{background:var(--panel2)!important;color:var(--strong)!important;box-shadow:none!important} .seg-wrap{border:0;gap:0 16px} .seg-wrap button{border:0!important;background:none!important;padding:4px 0;border-bottom:1px solid transparent!important} .seg-wrap button.on{border-bottom-color:var(--accent)!important}
+  .badge,.lbl{background:none!important;border:0!important;padding:0!important;font-size:11.5px;font-weight:500} .badge{color:var(--muted);margin-left:6px} .badge.up{color:var(--up)} .badge.down{color:var(--down)} .score{background:none!important;padding:0!important}
+  .statrow.wide,.statrow{gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)} .statrow.wide>div,.statrow div{background:none;border:0;padding:7px 12px 7px 0} .statrow.wide>div>span{text-transform:none;letter-spacing:0;font-size:11.5px} .statrow.wide b{font-size:14px;font-weight:500}
+  .wbar,.bbar,.cx-dbar{height:3px!important} .sbar{height:7px;background:none}
+  /* cross-asset monitor */
+  .mon{width:100%;border-collapse:collapse;margin-bottom:22px} .mon th{text-align:right} .mon th:first-child,.mon td:first-child{text-align:left} .mon td{text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+  .mon td:first-child{font-family:var(--sans);letter-spacing:0} .mon td a{color:var(--strong);text-decoration:none} .mon td a:hover{color:var(--accent)} .mon .ext{font:400 11px var(--sans);display:inline;margin-left:8px}
+  .mon .z2{color:var(--strong);font-weight:600} .rg52{display:inline-block;position:relative;width:74px;height:1px;background:var(--line2);vertical-align:middle;margin-right:8px} .rg52 i{position:absolute;top:-4px;width:2px;height:9px;background:var(--mark)}
+  /* brief: plain note */
+  .brief-card{padding-bottom:0!important} .kicker-row{margin-bottom:6px} .lede{font:600 15px/1.45 var(--sans)!important;margin:0 0 4px;padding-bottom:10px;max-width:90ch}
+  .bsec{grid-template-columns:96px minmax(0,1fr);padding:9px 0} .bsec h3{font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;margin-top:1px} .bsec p,.watch li{font-size:13px;line-height:1.55;color:var(--text);max-width:88ch}
+  .brief-card .num{font:inherit;letter-spacing:0;color:inherit} .brief-card .tk,.facts .tk{color:var(--strong);font-weight:600;border:0;text-decoration:none} .brief-card .tk:hover,.facts .tk:hover{color:var(--accent)}
+  .watch li{padding:0 0 3px 18px} .watch li::before{background:none;color:var(--muted);font-weight:400;font-size:12px;width:auto;height:auto;display:block;top:1px} .ai-tag{font-size:11.5px;color:var(--muted)}
+  .why{font-size:11.5px!important;line-height:1.35;color:var(--muted);max-width:250px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .why-m{display:none}
+  /* conditions panel */
+  .kv2{display:grid;grid-template-columns:1fr auto;font-size:12.5px} .kv2>*{padding:3px 0;border-bottom:1px solid var(--line)} .kv2 span{color:var(--muted)} .kv2 b{font-weight:500;color:var(--strong);text-align:right}
+  .kv2 b.up{color:var(--up)} .kv2 b.down{color:var(--down)} .kv2 a{color:inherit;text-decoration:none} .kv2 a:hover{color:var(--accent)}
+  .mgt th{font-weight:500;font-size:11.5px!important} .mgt td{font-family:var(--mono);font-size:12px!important;padding:3px 0 3px 6px!important} .mgt td:first-child{font-family:var(--sans)} .mgt tr.now td{color:var(--strong);background:var(--hover)} .mgn{font-size:11.5px;line-height:1.45;margin-top:6px}
+  .srow{padding:2px 0} .home-rail .sofi-band{background:none!important;border:1px solid var(--line)!important;padding:10px 12px} .home-rail .sofi-band .sb-go{background:none!important;color:var(--accent)!important;padding:0;margin-top:4px;font-weight:500}
+  /* scorecard */
+  .evt{width:100%} .evt td{vertical-align:top;padding-top:10px!important;padding-bottom:10px!important} .evt td:first-child{max-width:560px;white-space:normal} .evt h3{margin:0 0 2px;font-size:13px;font-weight:600} .evt h3 a{color:var(--strong);text-decoration:none} .evt h3 a:hover{color:var(--accent)}
+  .evt p{margin:0;line-height:1.5;max-width:74ch} .evt p+p{color:var(--muted)} .evt .m{max-width:180px;white-space:normal;color:var(--muted);line-height:1.4} .evt tr.hit td{background:var(--hover)} .ev-lead{font-size:13.5px} .ev-how{font-size:13px} .ev-v{font-size:12.5px;margin:0;white-space:nowrap}
+  /* stock and coin pages */
+  .fkeys a{font:500 12px/1 var(--sans);letter-spacing:0;background:none;color:var(--soft);border:0;padding:6px 14px 6px 0} .fkeys a b{font-family:var(--mono);font-weight:500;background:none;color:var(--accent);padding:0;margin-right:5px} .fkeys a:hover{color:var(--strong)}
+  :root[data-skin] #page .pg-head h2{font-size:19px;font-weight:600;letter-spacing:-.01em} :root[data-skin="term"] #page .big{font-size:26px;font-weight:500} .lc-px{font-size:26px!important;font-weight:500!important}
+  :root[data-skin] #page .card h2{font:600 13px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--strong)} #page .kv{font-family:var(--mono);letter-spacing:-.02em} #page .kv>*:nth-child(odd){font-family:var(--sans);letter-spacing:0} #page .ctb button{font-family:var(--sans)}
+  .cx-range div{background:var(--line2)!important;opacity:1;height:2px!important} .cx-range i{top:-3px!important;width:2px!important;height:8px!important}
+  /* crypto: joined cells, not cards */
+  .cx-picks{gap:0;border:1px solid var(--line)} .cx-pick{border:0;border-right:1px solid var(--line)} .cx-pick:last-child{border-right:0} .cx-pick.on{box-shadow:inset 0 -2px 0 var(--accent)} .cx-pick .cp-p{font-size:13.5px;font-weight:500}
+  .cx-over,.cx-movers{gap:0;border:1px solid var(--line)} .cx-o,.cx-mv{border:0;border-right:1px solid var(--line)} .cx-o:last-child,.cx-mv:last-child{border-right:0} .cx-o>span{text-transform:none;letter-spacing:0;font-size:12px} .cx-o>b{font-size:15px;font-weight:500} .cx-mv h3{letter-spacing:0;font-weight:600}
+  .cx-trend{border:1px solid var(--line)!important;padding:10px 14px} .ct-k{letter-spacing:0} .ct-v{font-size:15px;font-weight:600}
+  .foot{border-top:1px solid var(--rule)!important}
+  @media (max-width:1060px){:root:not([data-skin]) .home{grid-template-columns:minmax(0,1fr)}}
+  @media (max-width:760px){ .evt thead{display:none} .evt tr{display:grid;grid-template-columns:auto auto 1fr;gap:2px 14px;padding:10px 0;border-bottom:1px solid var(--line)} .evt td{border:0!important;padding:0!important;text-align:left!important} .evt td:first-child{grid-column:1/-1} .evt .m{max-width:none;grid-column:1/-1} }
+  @media (max-width:640px){ .mon .o{display:none} .bsec{grid-template-columns:1fr;gap:2px} .why-m{display:block;white-space:normal;max-width:210px} .cx-mv{border-right:0;border-bottom:1px solid var(--line)} .subbar{margin-top:10px} .vh p{margin-top:3px} }
+  /* the site header stays on stock and coin pages */
+  .topbar{z-index:60} #page{top:47px} #page .pg{padding-top:12px} .pg-head .star{margin-left:auto!important} .pg-head .x{font-size:12px;font-weight:500;padding:6px 10px;margin-left:0} :root[data-skin] #page .pg-head{border:0;padding:0;margin-bottom:6px}
+  .subbar:has(.vh[hidden]){border:0;padding:0;margin-bottom:-20px;position:relative;z-index:1} .subbar:has(.vh[hidden]) .vmeta{margin-left:auto} .ent-head .kicker{display:none} .vmeta{align-items:baseline}
+  .evt td:first-child{width:48%;max-width:none}
+  @media (max-width:980px){#page{top:57px} .subbar:has(.vh[hidden]){margin-bottom:8px}}
+  .rng,.fgbar{background:var(--line2)!important;height:2px!important} .rng div{top:-4px;width:2px;height:10px} #pg-tech .fng{font-size:14px;font-weight:600} #pg-logo:empty{display:none} td.r{white-space:nowrap}
+  .topbar .sofi-band,.wrap a.sofi-band.sofi-band,.home-rail .sofi-band.sofi-band{border-radius:0!important} .ct-k{font-size:12px}
+  @media (max-width:760px){.evt td:first-child{width:auto}}
+  .ev-l{font-family:var(--sans)} .nav>.nv.on{background:none!important}
+  @media (max-width:760px){.evt td:nth-child(3)::before{content:"Result ";font-family:var(--sans);color:var(--muted)} .evt td:nth-child(4)::before{content:"Benchmark ";font-family:var(--sans);color:var(--muted)}}
+  @media (max-width:640px){.why-m{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
 </style>
 </head>
 <body>
@@ -715,7 +789,7 @@
       </div></div>
     <div class="dd"><button class="nv" data-g="invest" aria-haspopup="true" aria-expanded="false">Invest <i>▾</i></button>
       <div class="menu" role="menu">
-        <a role="menuitem" href="/stock-screener"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg></span><div><b>Stock Screener</b><small>Filter the S&amp;P 500 by value, growth, yield</small></div></a>
+        <a role="menuitem" href="/stock-screener"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg></span><div><b>Stock Screener</b><small>3,300 U.S. stocks, 114 measures</small></div></a>
         <a role="menuitem" href="/signal-scorecard"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM15 5.5h3V21H6V5.5h3M9 13l2 2 4-4.5"/></svg></span><div><b>Signal Scorecard</b><small>Which popular signals work, and which don't</small></div></a>
         <a role="menuitem" href="#leaders"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><div><b>Leaderboards</b><small>Best balance sheets, cash flow, margins</small></div></a>
         <a role="menuitem" href="/institutions"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/></svg></span><div><b>Institutions</b><small>What BlackRock, Vanguard &amp; 200 more own</small></div></a>
@@ -749,34 +823,34 @@
   <div class="tape" id="tape"></div>
 
 <section class="view on" id="view-stocks">
-  <div class="strip" id="strip"></div>
-
+  
 
   <div class="home">
     <div class="home-main">
+      <div class="scroll" style="max-height:none"><table class="mon" id="strip"></table></div>
       <article class="card brief-card">
-        <div class="kicker-row"><span class="kicker" id="brief-kind">Market Brief</span><span class="sub" id="brief-time"></span>
-          <span class="ai-tag" id="ai-tag" title="Written by AI from the data on this page. Every number is checked against that data before it is published.">AI-written · fact-checked</span></div>
+        <div class="kicker-row"><span class="kicker" id="brief-kind">Market brief</span><span class="sub" id="brief-time"></span>
+          <span class="ai-tag" id="ai-tag" title="Written by AI from the data on this page. Every number is checked against that data before it is published.">AI draft, figures checked by code</span></div>
         <div class="stale-note" id="brief-stale" hidden></div>
         <div id="brief"></div>
       </article>
       <div class="card">
-        <h2>Market Movers <span class="tag" id="scount"></span></h2>
+        <h2>Movers <span class="tag" id="scount"></span></h2>
         <div class="tabs" id="stabs"></div>
         <div class="scroll"><table id="stable"></table></div>
       </div>
-      <div class="card" id="stocks-insiders"><h2>Insider Buying <span class="tag">SEC Form 4 · last 30 days</span> <a class="ev-l" href="#evidence/insider">Does following it work?</a></h2>
+      <div class="card" id="stocks-insiders"><h2>Insider buying <span class="tag">SEC Form 4 · last 30 days</span> <a class="ev-l" href="#evidence/insider">Does following it work?</a></h2>
         <div class="scroll"><table id="buys"></table></div></div>
-      <div class="card"><h2>Congress Trades <span class="tag">House disclosures</span> <a class="ev-l" href="#evidence/congress">Does copying it work?</a></h2>
+      <div class="card"><h2>Congress trades <span class="tag">House disclosures</span> <a class="ev-l" href="#evidence/congress">Does copying it work?</a></h2>
         <div class="tabs" id="ctabs"></div>
         <div class="scroll"><table id="congress"></table></div></div>
       <div class="grid g2" id="ins-extra">
-        <div class="card" id="clusters-card"><h2>Cluster Buys <span class="tag">2+ insiders in 14 days</span></h2><table id="clusters"></table></div>
-        <div class="card" id="sells-card"><h2>Large Insider Sales</h2><table id="sells"></table></div>
+        <div class="card" id="clusters-card"><h2>Cluster buys <span class="tag">2+ insiders in 14 days</span></h2><table id="clusters"></table></div>
+        <div class="card" id="sells-card"><h2>Large insider sales</h2><table id="sells"></table></div>
       </div>
     </div>
     <aside class="home-rail">
-      <section class="card sig-card"><h2>Market Signals</h2><div id="signals"></div>
+      <section class="card sig-card"><h2>S&amp;P 500 conditions</h2><div id="signals"></div>
         <details class="allsig"><summary>All signals</summary><ul class="facts" id="facts"></ul></details></section>
       <a class="sofi-band" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">
     <span class="sb-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span>
@@ -803,21 +877,21 @@
     <div class="note" id="cx-note">Top 100 coins by market cap. Prices update live every 30 seconds from CoinGecko while this page is open.</div>
   </div>
   <div class="grid g2" style="margin-top:16px">
-    <div class="card"><h2>Crypto Take</h2><div class="brief" id="cbrief"></div></div>
-    <div class="card"><h2>Crypto Headlines</h2><ul class="news" id="cnews"></ul></div>
+    <div class="card"><h2>Crypto take</h2><div class="brief" id="cbrief"></div></div>
+    <div class="card"><h2>Crypto headlines</h2><ul class="news" id="cnews"></ul></div>
   </div>
 </section>
 
 <section class="view" id="view-funds">
   <div class="strip" id="fstrip"></div>
   <div class="card" style="margin-bottom:16px">
-    <h2>ETF &amp; Mutual Fund Screener </h2>
+    <h2>ETF &amp; mutual fund screener </h2>
     <div class="tabs" id="ftabs"></div>
     <div class="scroll"><table id="ftable"></table></div>
   </div>
   <div class="grid g2">
-    <div class="card"><h2>Fund News <span class="tag">funds that moved most today</span></h2><ul class="news" id="fnews"></ul></div>
-    <div class="card"><h2>ℹ️ How to read this</h2><ul class="facts">
+    <div class="card"><h2>Fund news <span class="tag">funds that moved most today</span></h2><ul class="news" id="fnews"></ul></div>
+    <div class="card"><h2>How to read this</h2><ul class="facts">
       <li><b>Expense ratio</b>: yearly fee. 0.03% = $3 a year per $10,000. Index funds are usually the cheapest.</li>
       <li><b>Yield</b>: trailing income (dividends/interest) as a % of price. 4% or more is shown in green.</li>
       <li><b>5Y / yr</b>: average yearly return over the last 5 years.</li>
@@ -874,7 +948,7 @@
 
 <section class="view" id="view-index">
   <div class="card" style="margin-bottom:16px">
-    <h2>Index Funds <span class="tag">grouped by the index they track · click a fund for its chart</span></h2>
+    <h2>Index funds <span class="tag">grouped by the index they track · click a fund for its chart</span></h2>
     <p class="sub" style="margin:0 0 12px;max-width:820px">Funds that track the same index hold the same stocks, so their returns are almost identical.
       The biggest difference is the <b style="color:var(--text)">expense ratio</b> (the yearly fee). <span style="color:var(--up)">★ Lowest cost</span> marks the cheapest fund in each group.</p>
     <div class="tabs" id="itabs"></div>
@@ -890,7 +964,7 @@
       </div>
       <div class="scroll"><table id="ix-out"></table></div>
       <div class="sub" style="margin-top:8px">Example return only; real returns vary and can be negative. Fees are taken every year, so small differences compound.</div></div>
-    <div class="card"><h2>ℹ️ Index fund basics</h2><ul class="facts">
+    <div class="card"><h2>Index fund basics</h2><ul class="facts">
       <li><b>ETF vs mutual fund</b>: same idea. ETFs trade all day like a stock; mutual funds price once after the close and may need a minimum to start.</li>
       <li><b>Expense ratio</b>: 0.03% = $3 a year per $10,000. Cheaper is better when funds track the same index.</li>
       <li><b>S&amp;P 500</b> = 500 large US companies. <b>Total US Market</b> adds mid and small companies (about 3,500+ stocks).</li>
@@ -909,7 +983,7 @@
     <div class="scroll"><table id="wl-table"></table></div></div>
   <div class="card" style="margin-bottom:16px">
     <div class="pf-bar">
-      <h2 style="margin:0">Simulated Portfolio</h2>
+      <h2 style="margin:0">Simulated portfolio</h2>
       <select id="pf-sel" aria-label="Choose portfolio"></select>
       <button class="pf-btn" id="pf-new">New</button><button class="pf-btn" id="pf-ren">Rename</button>
       <button class="pf-btn" id="pf-exp">Export</button><label class="pf-btn">Import<input type="file" id="pf-imp" accept="application/json" hidden></label>
@@ -949,21 +1023,21 @@
 <section class="view" id="view-evidence"><div id="ev-root"></div></section>
 
 <section class="view" id="view-calendar">
-  <div class="card" style="margin-bottom:16px"><h2>Market Calendar </h2><div class="tabs" id="cal-days" style="margin:0"></div></div>
+  <div class="card" style="margin-bottom:16px"><h2>Market calendar </h2><div class="tabs" id="cal-days" style="margin:0"></div></div>
   <div class="card" style="margin-bottom:16px" id="calendar-ern"><h2>Earnings <span class="tag" id="cal-ern-tag">companies worth $2B+ and the ones we track</span></h2><div class="scroll"><table id="cal-ern"></table></div></div>
   <div class="grid g2">
-    <div class="card" id="calendar-dvd"><h2>Ex-Dividend Dates </h2><div class="scroll"><table id="cal-dvd"></table></div></div>
-    <div class="card" id="calendar-eco"><h2>Economic Calendar <span class="tag">Times ET</span></h2><div class="scroll"><table id="cal-eco"></table></div></div>
+    <div class="card" id="calendar-dvd"><h2>Ex-Dividend dates </h2><div class="scroll"><table id="cal-dvd"></table></div></div>
+    <div class="card" id="calendar-eco"><h2>Economic calendar <span class="tag">Times ET</span></h2><div class="scroll"><table id="cal-eco"></table></div></div>
   </div>
 </section>
 
 <section class="view" id="view-markets">
   <div class="grid g2" style="margin-bottom:16px">
-    <div class="card" id="markets-wei"><h2>World Indexes <span class="tag">Live</span></h2><div class="scroll"><table id="wei" class="wei"></table></div></div>
-    <div class="card" id="markets-gc"><h2>US Treasury Yield Curve <span class="tag">U.S. Treasury</span></h2><div id="gc"></div></div>
+    <div class="card" id="markets-wei"><h2>World indexes <span class="tag">Live</span></h2><div class="scroll"><table id="wei" class="wei"></table></div></div>
+    <div class="card" id="markets-gc"><h2>U.S. Treasury yield curve <span class="tag">U.S. Treasury</span></h2><div id="gc"></div></div>
   </div>
-  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 Heatmap <span class="tag">size = market cap · color = today's move · grouped by sector</span></h2><div id="heat-sp"></div><div class="tm-legend" id="heat-legend"></div></div>
-  <div class="card"><h2>Crypto Heatmap <span class="tag">top 60 coins (excl. stablecoins) · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
+  <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 heatmap <span class="tag">size = market cap · color = today's move · grouped by sector</span></h2><div id="heat-sp"></div><div class="tm-legend" id="heat-legend"></div></div>
+  <div class="card"><h2>Crypto heatmap <span class="tag">top 60 coins (excl. stablecoins) · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
 </section>
 
 <section class="view" id="view-about"><div class="about">
@@ -976,7 +1050,7 @@
     <li><b>Live crypto prices:</b> Coinbase (spot) and Hyperliquid (perpetual futures). Market values and rankings: CoinGecko.</li>
     <li><b>Treasury yields:</b> U.S. Treasury. <b>Calendars:</b> Nasdaq. <b>Crypto Fear &amp; Greed:</b> alternative.me. <b>Short sale volume:</b> FINRA.</li></ul>
     <p>Lists refresh about every 10 minutes. Mistakes in the source data can show up here, so check the original filing before relying on a number.</p></div>
-  <div class="card" id="about-brief"><h2>How the Market Brief is written</h2><p>An AI model drafts the brief from the same data you see on this page. Code then checks each sentence and removes it if a number isn't in the data, a move goes the wrong way, or a claim contradicts the source. If too little survives, we publish a plain summary built directly from the data, labeled "Auto summary".</p>
+  <div class="card" id="about-brief"><h2>How the market brief is written</h2><p>An AI model drafts the brief from the same data you see on this page. Code then checks each sentence and removes it if a number isn't in the data, a move goes the wrong way, or a claim contradicts the source. If too little survives, we publish a plain summary built directly from the data, labeled "Auto summary".</p>
     <p>The checks don't catch everything. Treat the brief as a starting point.</p></div>
   <div class="card" id="about-privacy"><h2>Privacy</h2><ul>
     <li>We don't ask for your name or email, and there are no accounts.</li>
@@ -1017,18 +1091,18 @@
       <div class="card" style="margin-bottom:16px" id="pg-comp-card"><h2>Compare </h2>
         <div class="pf-bar"><input id="cmp-in" class="pf-in" placeholder="Add up to 3 tickers: MSFT, QQQ…" autocomplete="off" spellcheck="false">
           <div class="tabs" id="cmp-r" style="margin:0"></div></div><div id="cmp-chart" style="margin-top:10px"></div></div>
-      <div class="card" style="margin-bottom:16px" id="pg-news-card"><h2>Latest News <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
+      <div class="card" style="margin-bottom:16px" id="pg-news-card"><h2>Latest news <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
       <div class="card" id="pg-about-card"><h2>About</h2><div id="pg-about"></div></div>
     </div>
     <div>
-      <div class="card" style="margin-bottom:16px"><h2>Key Stats</h2><div id="pg-stats"></div></div>
+      <div class="card" style="margin-bottom:16px"><h2>Key stats</h2><div id="pg-stats"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-scan-card" hidden><h2>Trading stats <span class="tag" id="pg-scan-d"></span></h2><div id="pg-scan"></div><div class="note">Hover a name for what it means. <a href="/stock-screener">Screen all stocks on these</a></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-div-card"><h2>Dividends</h2><div id="pg-div"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-earn-card"><h2>Earnings</h2><div id="pg-earn"></div></div>
-      <div class="card" style="margin-bottom:16px" id="pg-val-card"><h2>Valuation &amp; Analysts</h2><div id="pg-val"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-val-card"><h2>Valuation &amp; analysts</h2><div id="pg-val"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-short-card" hidden><h2>Short interest <span class="tag">FINRA</span></h2><div id="pg-short"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-own-card"><h2>Ownership <span class="tag">13F filings</span></h2><div id="pg-own"></div></div>
-      <div class="card"><h2>Technical Snapshot</h2><div id="pg-tech"></div></div>
+      <div class="card"><h2>Technical snapshot</h2><div id="pg-tech"></div></div>
     </div>
   </div>
 </div></div>
@@ -1049,7 +1123,7 @@ function spark(a) {
   const w = 90, h = 26, mn = Math.min(...a), mx = Math.max(...a), r = mx - mn || 1;
   const pts = a.map((v, i) => `${(i/(a.length-1)*w).toFixed(1)},${(h - (v-mn)/r*h).toFixed(1)}`).join(" ");
   const c = a[a.length-1] >= a[0] ? "var(--up)" : "var(--down)";
-  return `<svg class="spark" width="${w}" height="${h}"><polyline fill="none" stroke="${c}" stroke-width="1.6" points="${pts}"/></svg>`;
+  return `<svg class="spark" width="${w}" height="${h}"><polyline fill="none" stroke="${c}" stroke-width="1.1" points="${pts}"/></svg>`;
 }
 
 // phones: long tables show 10 rows and a "Show all" button (CSS decides, so wider screens are unaffected)
@@ -1123,8 +1197,14 @@ if (S.count) {
   $("breadthBar").style.width = (S.advancers / S.count * 100).toFixed(1) + "%";
 }
 const tickHref = s => s === "BTC-USD" ? "#c/BTC" : s === "ETH-USD" ? "#c/ETH" : "#s/" + encodeURIComponent(s);
-$("strip").innerHTML = (D.indices || []).map(r =>
-  `<a class="tick" href="${tickHref(r.symbol)}" title="Open the ${esc(r.name)} chart"><div class="n">${esc(r.name)}</div><div class="v" data-lp="${esc(r.symbol)}" data-f="num">${num(r.last)}</div><span data-lc="${esc(r.symbol)}">${pct(r.d1)}</span> <span class="sub">5D ${r.d5 == null ? "–" : (r.d5 >= 0 ? "+" : "") + r.d5.toFixed(1) + "%"}</span><div class="ext" data-lx="${esc(r.symbol)}"></div></a>`).join("");
+// Cross-asset monitor. z = today's move / st. dev. of the prior 60 daily moves; vol = 20-day, annualized; 52w = place in the 1-year range
+const zTxt = (v, sd) => v == null || !sd ? "–" : `<span class="${Math.abs(v / sd) >= 2 ? "z2" : ""}">${Math.abs(v / sd) < .05 ? "" : v < 0 ? "−" : "+"}${Math.abs(v / sd).toFixed(1)}</span>`;
+const bpTxt = (px, v) => { const b = (px - px / (1 + v / 100)) * 100; return `<span class="chg">${b < 0 ? "−" : "+"}${Math.abs(b).toFixed(1)} bp</span>`; };
+$("strip").innerHTML = `<thead><tr><th>Cross-asset</th><th>Last</th><th>1D</th><th title="Today's move divided by the standard deviation of the prior 60 daily moves. Beyond ±2 is unusual.">1D z-score</th><th>5D</th><th class="o">1M</th><th class="o" title="20-day realized volatility, annualized">Vol 20D</th><th class="o" title="Where the price sits between its 1-year low (0) and high (100)">52W range</th></tr></thead><tbody>` + (D.indices || []).map(r => {
+  const y = r.symbol === "^TNX", S1 = esc(r.symbol), m = v => v == null ? "–" : y ? bpTxt(r.last, v) : pct(v);
+  return `<tr><td><a href="${tickHref(r.symbol)}">${esc(r.name)}</a><span class="ext" data-lx="${S1}"></span></td><td><span data-lp="${S1}" data-f="px2">${px2(r.last)}</span></td><td><span data-lc="${S1}"${y ? ' data-f="bp"' : ""}>${m(r.d1)}</span></td>
+    <td><span data-lc="${S1}" data-f="z" data-sd="${r.sd60 || ""}">${zTxt(r.d1, r.sd60)}</span></td><td>${m(r.d5)}</td><td class="o">${m(r.m1)}</td><td class="o">${r.vol20 == null ? "–" : r.vol20.toFixed(0) + "%"}</td>
+    <td class="o">${r.pos52 == null ? "–" : `<span class="rg52"><i style="left:${r.pos52}%"></i></span>${String(Math.round(r.pos52)).padStart(3, " ")}`}</td></tr>`; }).join("") + "</tbody>";
 
 // Brief layout: lead sentence, labeled sections, numbered watch list; colored numbers and clickable tickers
 const KNOWN = new Set([...(D.names || []).map(x => x[0]), ...((D.funds || {}).all || []).map(x => x.symbol), ...((D.crypto || {}).coins || []).map(c => c.symbol)]);
@@ -1167,10 +1247,10 @@ function briefAge() {  // "· 12 min ago", plus a note when the brief is old (pr
 setInterval(briefAge, 60000);
 function showBrief(ai, aiCrypto, when, kind, source, iso) {
   const auto = source === "facts";
-  $("ai-tag").textContent = auto ? "Auto summary · from the data" : "AI-written · fact-checked";
+  $("ai-tag").textContent = auto ? "Generated from the data" : "AI draft, figures checked by code";
   $("ai-tag").title = auto ? "Written by code directly from the data on this page (the AI draft didn't pass the fact-check this time)."
     : "Written by AI from the data on this page. Every number is checked against that data before it is published.";
-  $("brief-kind").textContent = ai ? ({premarket: "Pre-Market Brief", overnight: "Overnight Brief"})[kind] || "Market Brief" : "Market Brief";
+  $("brief-kind").textContent = ai ? ({premarket: "Pre-market brief", overnight: "Overnight brief"})[kind] || "Market brief" : "Market brief";
   $("brief").innerHTML = ai ? briefHTML(ai)
     : `<p class="lede">Today's brief is being written. Here are the signals computed from the data so far.</p><ul class="facts">${(D.facts || []).slice(0, 6).map(f => `<li>${richText(esc(f))}</li>`).join("")}</ul>`;
   briefWhen = ai ? (when ? when.replace(/^(\w{3}) 0?/, "$1 · ") : "") : "";
@@ -1184,52 +1264,33 @@ $("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).
 // S&P 500 dip check (RSI(2) < 10) + trend line (200-day average); record from research/backtest_market_dip.py (bot/market_stats.json)
 function gaugeHTML() {
   const G = D.mgauge, M = D.mstats; if (!G || !M || !M.dip || !M.trend) return "";
-  const p2 = v => (v >= 0 ? "+" : "") + v.toFixed(2) + "%", fmtD = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
-  const B = M.dip["All days (baseline)"], U = M.dip["Dip, above 200-day avg (uptrend)"], W = M.dip["Dip, below 200-day avg (downtrend)"];
-  const TA = M.trend["Above 200-day avg"], TB = M.trend["Below 200-day avg"], yrs = (M.period || "").slice(0, 4);
-  const dipNow = G.rsi2 < 10, recent = !dipNow && G.days_since_dip != null && G.days_since_dip <= 4;
-  const upDip = dipNow ? G.above : G.last_dip_up;
-  const tbl = `<table class="mgt"><tr><th></th><th>1 week</th><th>2 weeks</th><th>1 month</th></tr>
-    <tr><td>After an uptrend dip</td>${["5", "10", "21"].map(h => `<td class="up">${p2(U[h].avg)}</td>`).join("")}</tr>
-    <tr><td>Any week/month</td>${["5", "10", "21"].map(h => `<td>${p2(B[h].avg)}</td>`).join("")}</tr></table>`;
-  let state, body;
-  if (dipNow || recent) {
-    state = dipNow ? `<b class="down">Dip ${G.live ? "so far today" : "today"}</b>` : `<b>Dip on ${fmtD(G.last_dip)}</b> <span class="sub">${G.days_since_dip} trading day${G.days_since_dip === 1 ? "" : "s"} ago</span>`;
-    body = upDip
-      ? `In an uptrend. Since ${yrs}, the week after a dip like this averaged ${p2(U["5"].avg)}, vs ${p2(B["5"].avg)} for any week (${U["5"].n} cases; up ${U["21"].up.toFixed(0)}% of the time after a month).${tbl}`
-      : `In a downtrend (below the 200-day average). Since ${yrs}, dips in a downtrend had no reliable bounce: the next month averaged ${p2(W["21"].avg)}, about the same as any month (${p2(B["21"].avg)}), and was up ${W["21"].up.toFixed(0)}% of the time (${W["21"].n} cases).`;
-  } else {
-    state = `<b>No dip</b> <span class="sub">RSI(2) ${G.rsi2.toFixed(0)}; a dip is under 10${G.last_dip ? ` · last ${fmtD(G.last_dip)}` : ""}</span>`;
-    body = `When the S&amp;P 500 dips in an uptrend, the next week has averaged ${p2(U["5"].avg)}, vs ${p2(B["5"].avg)} for any week (${U["5"].n} cases since ${yrs}).`;
-  }
-  const trend = G.above
-    ? `<b class="up">${Math.abs(G.vs200).toFixed(1)}% above</b> its 200-day average. <span class="sub">Calmer conditions: since ${yrs}, swings above this line were about half as big as below it; the worst 10% of months fell ${Math.abs(TA.p10).toFixed(1)}% or more.</span>`
-    : `<b class="down">${Math.abs(G.vs200).toFixed(1)}% below</b> its 200-day average. <span class="sub">Bumpier conditions: since ${yrs}, below this line the market swung about twice as much and the worst 10% of months fell ${Math.abs(TB.p10).toFixed(1)}% or more (vs ${Math.abs(TA.p10).toFixed(1)}% above it). Average returns were not lower.</span>`;
-  return `<div class="sh">S&amp;P 500 dip check</div><div class="mg">${state}<div class="mgb">${body}</div></div>
-    <div class="sh">Trend</div><div class="mg">S&amp;P 500 is ${trend}</div>
-    <div class="mgn" title="RSI(2) is a 2-day relative strength index; a dip = it closes under 10. Uptrend = above the 200-day average. Bought at the next close; SPY with dividends, ${esc(M.period || "")}. During market hours the reading uses today's price so far; the signal counts at the close.">SPY with dividends, ${yrs}–${(M.period || "").slice(-10, -6)}. ${dipNow && G.live ? "Today's reading is provisional until the close. " : ""}Past patterns, not a forecast or advice.</div>`;
+  const p2 = v => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(2), yrs = (M.period || "").slice(0, 4), yre = (M.period || "").slice(-10, -6);
+  const fmtD = d => new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  const TA = M.trend["Above 200-day avg"], TB = M.trend["Below 200-day avg"], dipNow = G.rsi2 < 10, active = dipNow || (G.days_since_dip != null && G.days_since_dip <= 4), upDip = dipNow ? G.above : G.last_dip_up;
+  const row = (t, k, on) => { const x = M.dip[k]; return `<tr class="${on ? "now" : ""}"><td>${t}</td>${["5", "10", "21"].map(h => `<td>${p2(x[h].avg)}</td>`).join("")}<td>${x["21"].up.toFixed(0)}</td><td>${x["5"].n.toLocaleString("en-US")}</td></tr>`; };
+  return { rows: `<span>vs 200-day average</span><b class="${G.above ? "up" : "down"}">${G.vs200 >= 0 ? "+" : "−"}${Math.abs(G.vs200).toFixed(1)}%</b><span>RSI(2)${G.live ? ", provisional" : ""}</span><b>${G.rsi2.toFixed(1)}</b>
+    ${G.last_dip ? `<span>Last RSI(2) close under 10</span><b>${fmtD(G.last_dip)}${G.days_since_dip != null ? ` (${G.days_since_dip}d)` : ""}</b>` : ""}`,
+    table: `<div class="sh">Return after RSI(2) &lt; 10, %</div><table class="mgt"><tr><th>SPY, ${yrs}–${yre}</th><th>5D</th><th>10D</th><th>21D</th><th title="Share of cases up after 21 days">% up</th><th>n</th></tr>
+      ${row("Above 200D", "Dip, above 200-day avg (uptrend)", active && upDip)}${row("Below 200D", "Dip, below 200-day avg (downtrend)", active && !upDip)}${row("All days", "All days (baseline)")}</table>
+      <div class="mgn">${active ? "Shaded row applies now. " : ""}Mean total return from the next close. Below the 200-day average the worst 10% of months lost ${Math.abs(TB.p10).toFixed(1)}% or more, against ${Math.abs(TA.p10).toFixed(1)}% above it. Historical, not a forecast.</div>` };
 }
 (function signals() {
   const f0 = (D.facts || []).find(f => /^Regime:/.test(f)) || "", reg = ((f0.match(/^Regime:\s*([A-Z\-]+)/) || [])[1] || "MIXED").toUpperCase();
   const idx = Object.fromEntries((D.indices || []).map(r => [r.name, r])), SS = D.screener || {};
-  const st = (n, r, dp = 2, sfx = "") => r ? `<div><span>${n}</span><b data-lp="${esc(r.symbol)}" data-f="num">${num(r.last)}${sfx}</b><span data-lc="${esc(r.symbol)}" data-f="plain">${sgn(r.d1)}</span></div>` : "";
   const secs = (SS.sectors || []).slice().sort((a, b) => b.d1 - a.d1), mx = Math.max(0.5, ...secs.map(x => Math.abs(x.d1)));
   const secRow = x => `<a class="srow" href="#sector/${encodeURIComponent(x.sector)}"><span class="sn">${esc(x.sector)}</span><span class="sbar"><i class="${x.d1 >= 0 ? "pos" : "neg"}" style="width:${(Math.abs(x.d1) / mx * 50).toFixed(1)}%"></i></span><span class="${x.d1 >= 0 ? "up" : "down"} sv">${sgn(x.d1)}</span></a>`;
-  const mover = r => `<a class="mrow" href="#s/${encodeURIComponent(r.symbol)}"><b>${esc(r.symbol)}</b><span class="mn">${esc(r.name || "")}</span>${r.rel_vol >= 2 ? `<span class="badge">${r.rel_vol.toFixed(1)}× vol</span>` : ""}<span class="${r.d1 >= 0 ? "up" : "down"}">${sgn(r.d1)}</span></a>${r.why ? `<div class="mwhy" title="Reasons are built by code from today's data (prices, oil, sectors, volume, earnings calendar, insider filings, headlines). Not AI.">${esc(r.why.join(" · "))}</div>` : ""}`;
   const cut = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10), cg = {};
   for (const t of D.congress || []) if (t.type === "BUY" && t.ticker && t.date >= cut) (cg[t.ticker] ||= new Set()).add(t.politician);
-  const smart = [...Object.entries(cg).filter(([, v]) => v.size >= 2).sort((a, b) => b[1].size - a[1].size).slice(0, 4).map(([t, v]) => `<a class="chip2" href="#s/${encodeURIComponent(t)}"><b>${esc(t)}</b> ${v.size} members of Congress bought</a>`),
-    ...(D.clusters || []).slice(0, 3).map(c => `<a class="chip2" href="#s/${encodeURIComponent(c.ticker)}"><b>${esc(c.ticker)}</b> ${c.insiders} insiders bought ${usd(c.total)}</a>`)];
+  const smart = [...Object.entries(cg).filter(([, v]) => v.size >= 2).sort((a, b) => b[1].size - a[1].size).slice(0, 4).map(([t, v]) => `<span><a href="#s/${encodeURIComponent(t)}">${esc(t)}</a></span><b>${v.size} House members</b>`),
+    ...(D.clusters || []).slice(0, 3).map(c => `<span><a href="#s/${encodeURIComponent(c.ticker)}">${esc(c.ticker)}</a></span><b>${c.insiders} insiders, ${usd(c.total)}</b>`)];
   const fg = (D.crypto || {}).fng;
   const adv = SS.advancers || 0, dec = SS.decliners || 0;
-  $("signals").innerHTML = `<div class="regime ${/OFF/.test(reg) ? "r-off" : /ON/.test(reg) ? "r-on" : "r-mix"}"><span>Regime</span><b>${esc(reg.replace("-", " ").toLowerCase().replace(/^\w/, c => c.toUpperCase()))}</b></div>
-    <div class="sstats">${st("S&P 500", idx["S&P 500"])}${st("VIX", idx["VIX"])}${st("10Y yield", idx["10Y Yield"], 2, "%")}</div>
-    ${gaugeHTML()}
-    ${SS.count ? `<div class="sh">Breadth <span class="sub">${adv} up · ${dec} down</span></div><div class="bbar"><i style="width:${(adv / SS.count * 100).toFixed(1)}%"></i></div>` : ""}
-    ${secs.length ? `<div class="sh">Sectors today <a class="sub" href="#sector">All sectors</a></div>${secs.map(secRow).join("")}` : ""}
-    ${(SS.gainers || []).length ? `<div class="sh">Leaders</div>${SS.gainers.slice(0, 3).map(mover).join("")}<div class="sh">Laggards</div>${(SS.losers || []).slice(0, 3).map(mover).join("")}` : ""}
-    ${smart.length ? `<div class="sh">Smart money</div><div class="chips2">${smart.join("")}</div>` : ""}
-    ${fg ? `<div class="sh">Crypto sentiment <span class="sub">Fear &amp; Greed</span></div><div class="fgbar"><i style="left:${fg.value}%"></i></div><div class="fgl"><span>Extreme fear</span><b>${fg.value} · ${esc(fg.label)}</b><span>Extreme greed</span></div>` : ""}`;
+  const g = gaugeHTML() || { rows: "", table: "" };
+  $("signals").innerHTML = `<div class="kv2"><span title="From today's index, VIX, rate and breadth moves">Regime</span><b>${esc(reg.replace("-", " ").toLowerCase().replace(/^\w/, c => c.toUpperCase()))}</b>${g.rows}
+    ${SS.count ? `<span>Advancing / declining</span><b>${adv} / ${dec}</b>` : ""}${fg ? `<span>Crypto Fear &amp; Greed</span><b>${fg.value} ${esc(fg.label.toLowerCase())}</b>` : ""}</div>
+    ${g.table}
+    ${secs.length ? `<div class="sh">Sectors, 1D <a class="sub" href="#sector">All sectors</a></div>${secs.map(secRow).join("")}` : ""}
+    ${smart.length ? `<div class="sh">Bought by several insiders or members, 30D</div><div class="kv2">${smart.join("")}</div>` : ""}`;
 })();
 
 $("heat").innerHTML = (S.sectors || []).map(s => {
@@ -1239,8 +1300,8 @@ $("heat").innerHTML = (S.sectors || []).map(s => {
 }).join("") || `<div class="empty">No sector data.</div>`;
 
 const scCols = [
-  {k: "symbol", t: "Company", f: r => `${sym(r.symbol)}<div class="nm"${r.news ? ` title="${esc(r.news.title)}"` : ""}>${esc(r.name)}</div>${r.why ? `<div class="why" style="min-width:190px;max-width:240px">Why: ${esc(r.why[0])}</div>` : ""}`},
-  {k: "sector", t: "Sector", f: r => `<span class="sub sec-c">${esc(r.sector)}</span>`},
+  {k: "symbol", t: "Company", f: r => `${sym(r.symbol)}<div class="nm"${r.news ? ` title="${esc(r.news.title)}"` : ""}>${esc(r.name)}</div>${r.why ? `<div class="why why-m">${esc(r.why[0])}</div>` : ""}`},
+  {k: "sector", t: "Sector / likely driver", f: r => `${esc(r.sector)}${r.why ? `<div class="why" title="${esc(r.why.join(" · "))}">${esc(r.why[0])}</div>` : ""}`},
   {k: "price", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.symbol)}" >${px2(r.price)}</span>`},
   {k: "d1", t: "1D", r: 1, f: r => `<span data-lc="${esc(r.symbol)}">${pct(r.d1)}</span>`},
   {k: "d5", t: "5D", r: 1, f: r => pct(r.d5)},
@@ -1252,9 +1313,9 @@ const scCols = [
 ];
 $("scount").textContent = S.count ? `S&P 500 · ${S.count} stocks` : "";
 tabs($("stabs"), [
-  {label: "Top Gainers", key: "gainers"}, {label: "Top Losers", key: "losers"},
-  {label: "Week Winners", key: "week_winners"}, {label: "1-Month Momentum", key: "month_momentum"},
-  {label: "Near 52-Week High", key: "near_highs"}, {label: "Unusual Volume", key: "unusual_volume"},
+  {label: "Gainers", key: "gainers"}, {label: "Losers", key: "losers"},
+  {label: "5D leaders", key: "week_winners"}, {label: "1M leaders", key: "month_momentum"},
+  {label: "Near 52W high", key: "near_highs"}, {label: "Unusual volume", key: "unusual_volume"},
   {label: "Watchlist", key: "watchlist"},
 ], d => table($("stable"), scCols, S[d.key], "Screener data not available yet."));
 
@@ -1351,14 +1412,6 @@ function areaSpark(arr, w, h, up) {
 }
 const rangeBar = c => c.hi && c.lo && c.hi > c.lo ? `<div class="cx-range" title="24h low ${cpx(c.lo)} · high ${cpx(c.hi)}"><span>${cpx(c.lo)}</span><div><i style="left:${Math.max(0, Math.min(100, (c.p - c.lo) / (c.hi - c.lo) * 100)).toFixed(1)}%"></i></div><span>${cpx(c.hi)}</span></div>` : '<span class="sub">–</span>';
 const flash = c => { const o = CX.prev[c.id]; return o == null || o === c.p ? "" : c.p > o ? "fl-up" : "fl-dn"; };
-function fngGauge(v, label) {
-  const seg = [["#e5484d", 0, 25], ["#f97316", 25, 45], ["#d4a23a", 45, 55], ["#7ccf5d", 55, 75], ["#1fb36b", 75, 100]];
-  const pt = (t, r) => [60 + r * Math.cos(Math.PI * (1 - t / 100)), 60 - r * Math.sin(Math.PI * (1 - t / 100))];
-  const arc = ([col, a, b]) => { const [x1, y1] = pt(a + .8, 48), [x2, y2] = pt(b - .8, 48); return `<path d="M${x1.toFixed(1)},${y1.toFixed(1)} A48,48 0 0 1 ${x2.toFixed(1)},${y2.toFixed(1)}" stroke="${col}" stroke-width="9" fill="none" stroke-linecap="round"/>`; };
-  const [nx, ny] = pt(v, 38);
-  return `<svg viewBox="0 0 120 68" class="cx-gauge">${seg.map(arc).join("")}<line x1="60" y1="60" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" style="stroke:var(--mark)" stroke-width="2.5" stroke-linecap="round"/><circle cx="60" cy="60" r="4" style="fill:var(--mark)"/></svg>
-    <div class="cx-gv"><b style="color:${fngColor(v)}">${v}</b><span>${esc(label)}</span></div>`;
-}
 function cxDraw() {
   const rows = CX.rows, byS = Object.fromEntries(rows.map(c => [c.s, c])), real = rows.filter(c => !isStable(c));
   // hero cards
@@ -1370,10 +1423,10 @@ function cxDraw() {
   const up = real.filter(c => (c.d1 ?? 0) > 0).length;
   $("cx-over").innerHTML = `<div class="cx-o"><span>Total market cap</span><b>${usd(tot)}</b>${G.mcap_d1 != null ? chg(G.mcap_d1) : ""}</div>
     <div class="cx-o"><span>24h volume</span><b>${usd(G.volume || rows.reduce((a, c) => a + (c.v || 0), 0))}</b><small class="sub">all coins</small></div>
-    <div class="cx-o cx-dom"><span>Dominance</span><div class="cx-dbar"><i style="width:${btcD.toFixed(1)}%;background:#f7931a"></i><i style="width:${ethD.toFixed(1)}%;background:#627eea"></i></div>
-      <small><b style="color:#f7931a">BTC ${btcD.toFixed(1)}%</b> · <b style="color:#8ea2f2">ETH ${ethD.toFixed(1)}%</b> · others ${(100 - btcD - ethD).toFixed(1)}%</small></div>
+    <div class="cx-o cx-dom"><span>Dominance</span><div class="cx-dbar"><i style="width:${btcD.toFixed(1)}%;background:var(--text)"></i><i style="width:${ethD.toFixed(1)}%;background:var(--muted)"></i></div>
+      <small><b>BTC ${btcD.toFixed(1)}%</b> · <b>ETH ${ethD.toFixed(1)}%</b> · others ${(100 - btcD - ethD).toFixed(1)}%</small></div>
     <div class="cx-o"><span>Breadth (24h)</span><b><span class="up">${up}</span> <small class="sub">up</small> · <span class="down">${real.length - up}</span> <small class="sub">down</small></b><div class="bbar"><i style="width:${(up / (real.length || 1) * 100).toFixed(1)}%"></i></div></div>
-    ${F ? `<div class="cx-o cx-fng"><span>Fear &amp; Greed</span>${fngGauge(F.value, F.label)}</div>` : ""}`;
+    ${F ? `<div class="cx-o"><span>Fear &amp; Greed, 0–100</span><b>${F.value}</b><small class="sub">${esc(F.label)}</small></div>` : ""}`;
   // movers
   const list = (title, arr, val) => `<div class="cx-mv"><h3>${title}</h3>${arr.map(c => `<a href="#c/${encodeURIComponent(c.s)}">${cIcon(c, 22)}<b>${esc(c.s)}</b><span class="sub cx-mn">${esc(c.n)}</span><span class="cx-mp" data-cxp="${esc(c.s)}">${cpx(c.p)}</span>${val(c)}</a>`).join("") || '<div class="sub">–</div>'}</div>`;
   const by = (k, d) => real.filter(c => c[k] != null).sort((a, b) => (b[k] - a[k]) * d);
@@ -1481,7 +1534,7 @@ async function cxTrend() {
   const d = new Date(bars[n][0]).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
   const rec = (D.evidence?.items || []).find(x => x.id === "btctrend");
   el.className = "cx-trend " + (on ? "on" : "off");
-  el.innerHTML = `<div class="ct-main"><span class="ct-k">BTC TREND SIGNAL · 50-DAY</span><span class="ct-v">${on ? "Above: trend up" : "Below: trend down"}</span></div>
+  el.innerHTML = `<div class="ct-main"><span class="ct-k">Bitcoin 50-day trend rule</span><span class="ct-v">${on ? "Above: trend up" : "Below: trend down"}</span></div>
     <div class="ct-nums"><span>Close ${esc(d)}<b>${fmt(px)}</b></span><span>50-day average<b>${fmt(ma)}</b></span>
       <span>Gap<b class="${gap >= 0 ? "up" : "down"}">${gap >= 0 ? "+" : ""}${gap.toFixed(1)}%</b></span>
       <span>${on ? "Above" : "Below"} for<b>${since == null ? "50+ days" : since + (since === 1 ? " day" : " days")}</b></span></div>
@@ -1694,7 +1747,7 @@ function drawChart(box, d) {
   }
   // time labels
   const step = Math.max(1, Math.round(n / 6));
-  for (let i = n0; i < N; i += step) if (X(i) > 46 && X(i) < W - PR - 30) g += `<text x="${X(i)}" y="${H - 6}" class="axl" text-anchor="middle">${fmtT(d.t[i], intra, wk)}</text>`;
+  for (let i = n0; i < N; i += step * (W < 520 && intra ? 2 : 1)) if (X(i) > 46 && X(i) < W - PR - 30) g += `<text x="${X(i)}" y="${H - 6}" class="axl" text-anchor="middle">${fmtT(d.t[i], intra, wk)}</text>`;
   // pre-market / after-hours bars sit on a shaded background
   const inReg = i => d.reg.some(([a, b]) => d.t[i] >= a && d.t[i] < b);
   const hasExt = intra && d.reg && d.reg.length && d.t.filter((t, i) => i >= n0 && !inReg(i)).length > 2;
@@ -1839,12 +1892,12 @@ const lqSet = (el, html) => { if (el.dataset.h !== html) { el.dataset.h = html; 
 function lqApply() {
   document.querySelectorAll("[data-lp]").forEach(el => { const q = LQ.data[el.dataset.lp]; if (q?.price == null) return;
     const old = parseFloat(el.dataset.v);
-    lqSet(el, el.dataset.f === "money" ? money(q.price) : el.dataset.f === "num" ? num(q.price) : fmtP(q.price));
+    lqSet(el, el.dataset.f === "money" ? money(q.price) : el.dataset.f === "num" ? num(q.price) : el.dataset.f === "px2" ? px2(q.price) : fmtP(q.price));
     if (!isNaN(old) && old !== q.price) { el.classList.remove("fl-up", "fl-dn"); void el.offsetWidth; el.classList.add(q.price > old ? "fl-up" : "fl-dn"); }
     el.dataset.v = q.price; });
   document.querySelectorAll("[data-lc]").forEach(el => { const q = LQ.data[el.dataset.lc]; if (q?.pct == null) return;
     const v = q.pct, f = el.dataset.f;
-    lqSet(el, f === "plain" ? `<span class="${v >= 0 ? "up" : "down"}">${sgn(v)}</span>` : f === "arrow" ? `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "▲ " : "▼ "}${Math.abs(v).toFixed(2)}%</span>` : pct(v)); });
+    lqSet(el, f === "z" ? zTxt(v, +el.dataset.sd) : f === "bp" ? bpTxt(q.price, v) : f === "plain" ? `<span class="${v >= 0 ? "up" : "down"}">${sgn(v)}</span>` : f === "arrow" ? `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "▲ " : "▼ "}${Math.abs(v).toFixed(2)}%</span>` : pct(v)); });
   document.querySelectorAll("[data-lx]").forEach(el => { const x = extQ(LQ.data[el.dataset.lx]);
     lqSet(el, x ? `<span class="ext-l">${x.label}</span> ${fmtP(x.price)} <span class="${x.pct >= 0 ? "up" : "down"}">${sgn(x.pct)}</span>` : ""); });
   const m = LQ.data["^GSPC"], st = stateLabel(m), b = $("livebadge");
@@ -2323,8 +2376,8 @@ async function drawShort(sym0, S0) {
 // ---------- own heatmaps (Markets tab) ----------
 let marketsLoaded = false;
 function heatColor(v) {  // Finviz-style solid scale: neutral grey -> green / red, readable with white text on any theme
-  if (v == null) return "rgb(92,99,112)";
-  const a = Math.pow(Math.min(Math.abs(v) / 3, 1), 0.75), base = [78, 84, 96], to = v >= 0 ? [18, 140, 78] : [204, 44, 50];
+  if (v == null) return "rgb(60,63,69)";
+  const a = Math.pow(Math.min(Math.abs(v) / 3, 1), 0.75), base = [52, 55, 61], to = v >= 0 ? [32, 122, 78] : [168, 52, 58];
   return `rgb(${base.map((b, i) => Math.round(b + (to[i] - b) * a)).join(",")})`;
 }
 // S&P 500 heatmap: sectors sized by total market cap, stocks by market cap; today's move from the live feed, else the last run
@@ -2434,12 +2487,12 @@ const VHEAD = {
     return d + (/^S(at|un)/.test(d) ? ". U.S. stocks are closed; moves are from the last session." : ""); }],
   markets: ["World markets", "Global stock indexes, U.S. Treasury yields and the S&P 500 by sector."],
   calendar: ["Calendar", "Earnings, ex-dividend dates and economic releases for the week ahead."],
-  screener: ["Stock screener", "About 3,300 U.S. stocks and 100 measures, for day trading, swing trading and long-term investing."],
+  screener: ["Stock screener", "3,300 U.S. stocks, 114 measures."],
   funds: ["Funds & ETFs", "Returns, costs and yields for widely held ETFs and mutual funds."],
   index: ["Index funds", "Funds that track the same index, compared on cost."],
   crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
   about: ["About this site", "Where the numbers come from, how the brief is checked, and what we store."],
-  evidence: ["Signal scorecard", "Popular trading signals, tested on real prices. We publish the ones that fail too."],
+  evidence: ["Signal scorecard", "Published trading signals, backtested. Failures included."],
   portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
   sofi: ["High-yield savings", "How a high-yield savings account compares with a regular one."],
 };
@@ -2448,7 +2501,7 @@ function viewHead(v) {  // views with their own page heading (institutions, Cong
   $("vh-t").textContent = h[0]; $("vh-d").textContent = typeof h[1] === "function" ? h[1]() : h[1];
 }
 function setSkin() {
-  const sk = PG_KIND === "s" ? "term" : PG_KIND === "c" || (!PG_KIND && lastView === "crypto") ? "hl" : "";
+  const sk = PG_KIND === "s" ? "term" : PG_KIND === "c" ? "hl" : "";
   if (sk) document.documentElement.dataset.skin = sk; else delete document.documentElement.dataset.skin;
 }
 function openPage(kind, t) {
@@ -2852,7 +2905,7 @@ function drawCurve() {
   const T = C.tenors, W = 640, H = 230, pad = 34, vals = cs.flatMap(c => c.y).filter(v => v != null);
   const lo = Math.floor((Math.min(...vals) - .15) * 4) / 4, hi = Math.ceil((Math.max(...vals) + .15) * 4) / 4;
   const X = i => pad + i * (W - pad - 10) / (T.length - 1), Y = v => 10 + (hi - v) / (hi - lo) * (H - 40);
-  const col = ["var(--accent)", "var(--muted)", "#f5b942"], dash = ["", "4 4", "2 5"];
+  const col = ["var(--accent)", "var(--muted)", "#6f93b8"], dash = ["", "4 4", "2 5"];
   const grid = []; for (let v = lo; v <= hi + 1e-9; v += .25) grid.push(`<line x1="${pad}" x2="${W - 10}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pad - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="10" fill="var(--muted)">${v.toFixed(2)}</text>`);
   const lines = cs.map((c, k) => `<polyline fill="none" stroke="${col[k]}" stroke-width="${k ? 1.6 : 2.6}" stroke-dasharray="${dash[k]}" points="${c.y.map((v, i) => v == null ? "" : X(i) + "," + Y(v)).join(" ")}"/>`).join("");
   const dots = cs[0].y.map((v, i) => v == null ? "" : `<circle cx="${X(i)}" cy="${Y(v)}" r="3.2" fill="var(--accent)"/>`).join("");
@@ -3226,9 +3279,8 @@ function evShow(id) {
   const cnt = k => X.items.filter(x => x.v === k).length, tested = X.items.length - cnt("todo"), L = X.items.filter(x => !evF || x.v === evF);
   el.innerHTML = `<div class="card"><p class="ev-lead">We tested ${tested} popular signals. <b>${cnt("held")} held up, ${cnt("mixed")} were mixed and ${cnt("none")} showed no edge.</b> None of the stock-picking signals reliably beat simply holding the market.</p>
     <div class="seg seg-wrap" id="ev-f">${[["", "All"], ...Object.entries(EV_V).map(([k, v]) => [k, v[0]])].map(([k, t]) => `<button class="${evF === k ? "on" : ""}" data-k="${k}">${t} (${k ? cnt(k) : X.items.length})</button>`).join("")}</div>
-    <div class="ev-list">${L.map(x => `<article class="ev" id="ev-${x.id}"><div class="ev-m"><h3>${esc(x.name)}</h3><div class="sub">${esc(x.kind)}${x.n ? " · " + esc(x.n) : ""}</div></div>
-      <div class="ev-b"><p>${esc(x.what)}</p><p class="ev-w">${esc(x.why)} <a href="${esc(x.go)}">See it on the site</a></p></div>
-      <div class="ev-n"><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span>${x.got ? `<div><b>${esc(x.got)}</b>${x.vs ? ` <span class="sub">vs ${esc(x.vs)}</span>` : ""}</div><div class="sub">${esc(x.unit)}</div>` : ""}</div></article>`).join("")}</div></div>
+    <table class="evt"><thead><tr><th>Signal</th><th>Sample</th><th class="r">Result</th><th class="r">Benchmark</th><th>Measure</th><th>Verdict</th></tr></thead><tbody>${L.map(x => `<tr id="ev-${x.id}"><td><h3><a href="${esc(x.go)}">${esc(x.name)}</a></h3><p>${esc(x.what)}</p><p>${esc(x.why)}</p></td>
+      <td class="m">${esc(x.kind)}${x.n ? "<br>" + esc(x.n) : ""}</td><td class="r">${esc(x.got || "–")}</td><td class="r">${esc(x.vs || "–")}</td><td class="m">${esc(x.unit || "")}</td><td><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span></td></tr>`).join("")}</tbody></table></div>
     <div class="card"><h2>How we test</h2><ul class="ev-how"><li>A signal is only acted on after it is public: the next day's close for stocks, and the day after disclosure for Congress trades.</li>
       <li>Every result is compared with doing nothing clever: holding the same stocks, coin or index over the same days.</li>
       <li>"Held up" means it worked in separate time periods, not just on average. "No edge" means it did not reliably beat the comparison.</li>

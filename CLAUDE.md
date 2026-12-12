@@ -465,3 +465,10 @@ claude                            # then say: "continue from CLAUDE.md"
   A missing value never matches a filter. Thresholds are commonly published ones; the page says screens are not predictions and links to the scorecard.
   publish-live.sh now skips missing files (one missing path made git add drop ALL of them). Not available for free: real-time (undelayed) data, Level 2/order book,
   options flow, intraday scans by the second.
+- 2026-12-12: **Design v5 "research desk"** (owner: "look less AI coded, more professional, like a quant created it"). ONE look for every page: the orange terminal and
+  teal exchange color skins are gone (`data-skin` now only changes layout on stock/coin pages; the Crypto tab has none). IBM Plex Sans for text, Plex Mono for figures, square corners,
+  hairlines, one amber accent; green/red only means direction. Rules live in the last CSS block of the template ("v5 research desk"), which wins over v3/v4.
+  Don't bring back: serif headings, pills, gradients, icon menus, boxed stat tiles, gauges, colored numbers inside the brief.
+  Home: the index tiles became a cross-asset table (`market._stats`: 1D z-score vs 60-day st. dev., 20-day vol, 1-year range position; 10Y changes in bp; 1M = 21 sessions);
+  "Market Signals" became "S&P 500 conditions" (key-value rows + RSI(2) forward-return table with n); Leaders/Laggards removed there (same as Movers).
+  Scorecard is a table (result, benchmark, sample, verdict). The site header stays visible on stock/coin pages. The AI disclosure stays, quieter: "AI draft, figures checked by code".

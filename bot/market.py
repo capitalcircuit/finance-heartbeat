@@ -9,20 +9,33 @@ def _changes(close):
         return None
     last = float(close.iloc[-1])
     pct = lambda n: (last / float(close.iloc[-1 - n]) - 1) * 100 if len(close) > n else None
-    return {"last": last, "d1": pct(1), "d5": pct(5), "m1": (last / float(close.iloc[0]) - 1) * 100}
+    return {"last": last, "d1": pct(1), "d5": pct(5), "m1": pct(21)}
+
+
+def _stats(close, per_year):
+    """Monitor table: st. dev. of the 60 daily moves before today, 20-day realized vol (annualized), place in the 1-year range (0-100)."""
+    r = close.dropna().pct_change().dropna() * 100
+    if len(r) < 62:
+        return {}
+    lo, hi, last = float(close.min()), float(close.max()), float(close.iloc[-1])
+    return {"sd60": round(float(r.iloc[-61:-1].std()), 4), "vol20": round(float(r.iloc[-20:].std()) * per_year ** 0.5, 1),
+            "pos52": round((last - lo) / (hi - lo) * 100, 1) if hi > lo else None}
 
 
 def snapshot(cfg):
     names = dict(cfg["indices"])
     names.update({s: s for s in cfg["watchlist"]})
     syms = list(dict.fromkeys(names.values()))
-    df = yf.download(syms, period="1mo", interval="1d", group_by="ticker",
+    df = yf.download(syms, period="1y", interval="1d", group_by="ticker",
                      progress=False, auto_adjust=False, threads=True)
     rows = {"indices": [], "watchlist": []}
     qs = quotes.get(syms)
     for label, sym in names.items():
         try:
-            c = _changes(quotes.patch(df[sym]["Close"].dropna(), None, qs.get(sym))[0])
+            close = quotes.patch(df[sym]["Close"].dropna(), None, qs.get(sym))[0]
+            c = _changes(close)
+            if c:
+                c.update(_stats(close, 365 if sym.endswith("-USD") else 252))
         except KeyError:
             c = None
         if c:
