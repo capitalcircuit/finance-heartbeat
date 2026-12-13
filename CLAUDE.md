@@ -493,3 +493,8 @@ claude                            # then say: "continue from CLAUDE.md"
   questions answered from the data, statements by year, similar companies. FAQPage/Article JSON-LD uses the same words as the page. `"q"` in bot/evidence.json = the question shown on /signal-scorecard.
   dashboard.render escapes `href="${` in the page's code (crawlers took it for links). docs/llms.txt: update when sections change. New page /oversold-stocks (route screener/oversold, menu Invest), same tested rule, with its record.
   Owner to do: Bing Webmaster Tools, check Cloudflare "Block AI bots" stays off, get mentions elsewhere.
+- 2026-12-12: **Coin prices = Hyperliquid, 1:1** (owner: "crypto being 1:1 with real pricing on hyperliquid"). Charts open on the Hyperliquid perp (setting "m: 2" in cc-lc-v1 resets old "spot" defaults; Coinbase spot is a switch and the
+  fallback for coins Hyperliquid doesn't list). The crypto table and every other BTC/ETH/... on the site (`coinSync()` -> `CCX.live`) use the mark price from the per-coin `activeAssetCtx` channel: pushed every second; `allMids` only
+  comes every ~12 s, don't use it. `useCtx()` shares one subscription per coin. `hlDec()` = Hyperliquid's rounding. Coin key stats/technicals/1Y compare come from Hyperliquid daily candles (`CCX.hist`). Checked: 601 of 601 hourly candles
+  identical on BTC, SOL, DOGE, PEPE. Market caps, volumes and 7-day moves in the table are still CoinGecko (Hyperliquid has none for the whole market).
+  Stocks: `liveBar()` moves the newest candle with each live quote (15 s in market hours); /api/quote now sends open/high/low/vol/tz; chart cache 30 s intraday, 5 min daily; prices under $1 keep 6 significant digits.

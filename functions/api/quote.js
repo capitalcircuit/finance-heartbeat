@@ -9,7 +9,7 @@ const COINS = { BTC: "bitcoin", ETH: "ethereum", SOL: "solana", XRP: "ripple", B
   TRX: "tron", AVAX: "avalanche-2", LINK: "chainlink", DOT: "polkadot", LTC: "litecoin", BCH: "bitcoin-cash", XLM: "stellar", SHIB: "shiba-inu" };
 const json = (obj, status = 200, ttl = 15) => new Response(JSON.stringify(obj), {
   status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": `public, max-age=${ttl}` } });
-const n = (v) => (v == null || Number.isNaN(+v) ? null : Math.round(+v * 10000) / 10000);
+const n = (v) => (v == null || Number.isNaN(+v) ? null : Math.abs(+v) < 1 ? +(+v).toPrecision(6) : Math.round(+v * 10000) / 10000);   // small coins need more than 4 decimals
 
 async function yahoo(syms, cache) {
   for (const fresh of [false, true]) {
@@ -39,7 +39,7 @@ export async function onRequestGet({ request, waitUntil }) {
   if (!syms.length) return json({ error: "bad request" }, 400, 60);
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__quote1/${[...syms].sort().join(",")}`);
+  const key = new Request(`https://capitalcircuit.org/__quote2/${[...syms].sort().join(",")}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -52,7 +52,8 @@ export async function onRequestGet({ request, waitUntil }) {
     const side = (p, c, pc, t) => (p != null ? { price: n(p), chg: n(c), pct: n(pc), time: t ?? null } : null);
     q[x.symbol] = {
       price: n(x.regularMarketPrice), chg: n(x.regularMarketChange), pct: n(x.regularMarketChangePercent), prev: n(x.regularMarketPreviousClose),
-      time: x.regularMarketTime ?? null, state: x.marketState || null, type: x.quoteType || null, name: x.shortName || x.longName || null,
+      time: x.regularMarketTime ?? null, state: x.marketState || null, type: x.quoteType || null, tz: x.exchangeTimezoneName || null,
+      open: n(x.regularMarketOpen), high: n(x.regularMarketDayHigh), low: n(x.regularMarketDayLow), vol: x.regularMarketVolume ?? null, name: x.shortName || x.longName || null,
       pre: side(x.preMarketPrice, x.preMarketChange, x.preMarketChangePercent, x.preMarketTime),
       post: side(x.postMarketPrice, x.postMarketChange, x.postMarketChangePercent, x.postMarketTime),
     };

@@ -2,11 +2,11 @@
 // Fetches price history server-side (browsers can't call the source directly), trims it to a compact
 // format and caches it at Cloudflare's edge so repeat views are instant and cheap.
 const RANGES = {
-  "1d": { range: "1d", interval: "5m", ttl: 60, ext: true },
-  "5d": { range: "5d", interval: "5m", ttl: 60, ext: true },   // 5-minute candles incl. pre-market & after hours, refreshed every minute
-  "3mo": { range: "3mo", interval: "1d", ttl: 900 },
-  "1y": { range: "1y", interval: "1d", ttl: 900 },
-  "2y": { range: "2y", interval: "1d", ttl: 1800 },
+  "1d": { range: "1d", interval: "5m", ttl: 30, ext: true },
+  "5d": { range: "5d", interval: "5m", ttl: 30, ext: true },   // 5-minute candles incl. pre-market & after hours, refreshed every minute
+  "3mo": { range: "3mo", interval: "1d", ttl: 300 },
+  "1y": { range: "1y", interval: "1d", ttl: 300 },
+  "2y": { range: "2y", interval: "1d", ttl: 300 },
   "5y": { range: "5y", interval: "1wk", ttl: 3600 },
 };
 // candle sizes the chart may ask for on each range (?i=), Yahoo's names. Intraday under 1h only exists for the last 60 days.
@@ -29,10 +29,10 @@ export async function onRequestGet({ request, waitUntil }) {
   if (!sym || !base) return json({ error: "bad request" }, 400);
   const iv = url.searchParams.get("i");
   if (iv && !ALLOWED[r].includes(iv)) return json({ error: "bad interval" }, 400);
-  const cfg = iv ? { ...base, interval: iv, ext: base.ext && iv.endsWith("m"), ttl: iv.endsWith("m") ? 60 : base.ttl } : base;
+  const cfg = iv ? { ...base, interval: iv, ext: base.ext && iv.endsWith("m"), ttl: iv.endsWith("m") ? 30 : base.ttl } : base;
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__chart4/${sym}/${cfg.range}/${cfg.interval}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
+  const key = new Request(`https://capitalcircuit.org/__chart5/${sym}/${cfg.range}/${cfg.interval}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -49,7 +49,7 @@ export async function onRequestGet({ request, waitUntil }) {
 
   const q = res0.indicators?.quote?.[0] || {};
   const m = res0.meta || {};
-  const r2 = (v) => (v == null ? null : Math.round(v * 10000) / 10000);
+  const r2 = (v) => (v == null ? null : Math.abs(v) < 1 ? +v.toPrecision(6) : Math.round(v * 10000) / 10000);
   const out = { s: sym, i: cfg.interval, t: [], o: [], h: [], l: [], c: [], v: [] };
   res0.timestamp.forEach((t, k) => {
     if (q.close?.[k] == null) return; // skip empty bars

@@ -1,6 +1,7 @@
 /* Capital Circuit live crypto: exchange price feed + chart. Loaded only on the Crypto tab and coin pages.
-   Spot = Coinbase Exchange public REST/WebSocket (USD pairs). Perp = Hyperliquid public REST/WebSocket.
-   window.CCX = { mount(host, sym, opts), unmount(), feed: { watch(rows, onQuotes), stop() } }
+   Default = Hyperliquid perpetuals (public REST/WebSocket), priced and rounded as on Hyperliquid; Coinbase spot is the switch and the fallback.
+   window.CCX = { mount(host, sym, opts), unmount(), feed: { watch(rows, onQuotes), stop() },
+                  live: { set(rows, onQuotes) }, hist(sym, ref, days) }
    Own canvas drawing, no libraries. Uses nothing from the page except CSS variables. */
 (() => {
 "use strict";
@@ -12,6 +13,8 @@ const decs = p => { p = Math.abs(p); return p >= 10 || !p ? 2 : p >= 1 ? 3 : Mat
 const fp = (p, d) => p == null || !isFinite(p) ? "–" : (+p).toLocaleString("en-US", { minimumFractionDigits: d ?? decs(p), maximumFractionDigits: d ?? decs(p) });
 const big = v => { if (v == null || !isFinite(v)) return "–"; for (const [d, s] of [[1e12, "T"], [1e9, "B"], [1e6, "M"], [1e3, "K"]]) if (Math.abs(v) >= d) return (v / d).toFixed(2) + s; return v >= 1 ? v.toFixed(2) : v.toPrecision(3); };
 const pc = (v, d = 2) => v == null || !isFinite(v) ? "–" : (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(d) + "%";
+// Hyperliquid's own rounding: 5 significant figures, at most 6 - szDecimals decimals, whole numbers always allowed
+const hlDec = (p, h) => Math.max(0, Math.min(6 - h.sz, 4 - Math.floor(Math.log10(p * h.k || 1)))) + (h.k > 1 ? 3 : 0);
 const near = (a, b) => !b || !a || Math.abs(a / b - 1) < 0.2;   // same ticker, different coin? the price gives it away
 
 async function getJSON(url, body) {
@@ -35,9 +38,9 @@ class Sock {
     clearTimeout(this.timer);
     const ws = this.ws = new WebSocket(this.url);
     ws.onopen = () => { if (this.ws !== ws) return; this.wait = 1000; this.state(true, this.was); this.was = true;
-      this.subs.forEach(s => this.send(this.subMsg("subscribe", s)));
-      if (this.ping) this.pt = setInterval(() => this.send(this.ping), 45e3); };
-    ws.onmessage = e => { if (this.ws !== ws) return; let m; try { m = JSON.parse(e.data); } catch (x) { return; } this.onMsg(m); };
+      this.subs.forEach(s => this.send(this.subMsg("subscribe", s))); this.heard = Date.now();
+      if (this.ping) this.pt = setInterval(() => { if (Date.now() - this.heard > 45e3) { const w = this.ws; this.drop(); try { w.close(); } catch (e) {} this.open(); } else this.send(this.ping); }, 20e3); };   // a silent line is a dead line
+    ws.onmessage = e => { if (this.ws !== ws) return; this.heard = Date.now(); let m; try { m = JSON.parse(e.data); } catch (x) { return; } this.onMsg(m); };
     ws.onclose = () => { if (this.ws !== ws) return; this.drop(); this.timer = setTimeout(() => this.open(), this.wait); this.wait = Math.min(30e3, this.wait * 2); };
   }
   drop() { clearInterval(this.pt); this.ws = null; if (this.up) this.state(false); }
@@ -46,6 +49,14 @@ class Sock {
 const cbOn = new Set(), hlOn = new Set();
 const cb = new Sock(CBWS, (type, s) => ({ type, channels: s }), m => cbOn.forEach(f => f(m)));
 const hl = new Sock(HLWS, (method, subscription) => ({ method, subscription }), m => hlOn.forEach(f => f(m)), { method: "ping" });
+// Mark price, 24h-ago price, funding and open interest per coin, pushed every second (Hyperliquid's all-prices channel only sends every ~12 s).
+// Chart, table and the rest of the site share one subscription per coin.
+const ctxUse = new Map();   // coin -> who uses it
+function useCtx(who, coins) {
+  const want = new Set(coins);
+  for (const [c, u] of ctxUse) if (u.has(who) && !want.has(c)) { u.delete(who); if (!u.size) { ctxUse.delete(c); hl.del("x:" + c); } }
+  for (const c of want) { if (!ctxUse.has(c)) { ctxUse.set(c, new Set()); hl.set("x:" + c, { type: "activeAssetCtx", coin: c }); } ctxUse.get(c).add(who); }
+}
 let hideT = 0;
 document.addEventListener("visibilitychange", () => {
   clearTimeout(hideT);
@@ -69,14 +80,40 @@ function perps() {   // Hyperliquid perps: price 24h ago, funding, open interest
   return ctxP = getJSON(HL, { type: "metaAndAssetCtxs" }).then(([m, c]) => {
     const o = {};
     m.universe.forEach((u, i) => { if (u.isDelisted || !c[i]) return; const k = /^k[A-Z]/.test(u.name) ? 1000 : 1, x = c[i];
-      o[k > 1 ? u.name.slice(1) : u.name] = { coin: u.name, k, px: +(x.midPx ?? x.markPx) / k, prev: +x.prevDayPx / k, fund: +x.funding, oi: +x.openInterest * +x.markPx, vol: +x.dayNtlVlm, lev: u.maxLeverage }; });
+      o[k > 1 ? u.name.slice(1) : u.name] = { coin: u.name, k, sz: u.szDecimals, px: +(x.midPx ?? x.markPx) / k, prev: +x.prevDayPx / k, fund: +x.funding, oi: +x.openInterest * +x.markPx, vol: +x.dayNtlVlm, lev: u.maxLeverage }; });
     return o;
   }).catch(() => { ctxP = null; return {}; });
 }
 
-/* ---------- board feed: live quotes for many coins ---------- */
+const hlQ = (v, h) => { const d = hlDec(v, h); return { p: +v.toFixed(d), tx: fp(v, d) }; };
+const ctxQ = (x, h) => { const v = +x.markPx / h.k, o = +x.prevDayPx / h.k; return { ...hlQ(v, h), d1: o ? (v / o - 1) * 100 : null }; };
+/* ---------- the same prices for the rest of the site (home, watchlist, portfolio) ---------- */
+const live = (() => {
+  let map = {}, fn = null, key = "", buf = {}, timer = 0;   // map: exchange name -> {s, h}
+  hlOn.add(m => { if (m.channel !== "activeAssetCtx" || !fn) return; const e = map[m.data.coin]; if (!e) return; buf[e.s] = ctxQ(m.data.ctx, e.h);
+    timer ||= setTimeout(() => { timer = 0; const o = buf; buf = {}; if (fn) fn(o); }, 250); });
+  async function set(rows, f) {   // rows: [{s, p}], p = a reference price
+    const k = rows.map(r => r.s).sort().join(); fn = f; if (k === key) return; key = k;
+    const H = rows.length ? await perps() : {}; if (k !== key) return;
+    if (rows.length && !Object.keys(H).length) { key = ""; return; }   // Hyperliquid didn't answer: the next call tries again
+    map = {}; for (const r of rows) if (H[r.s] && near(H[r.s].px, r.p)) map[H[r.s].coin] = { s: r.s, h: H[r.s] };
+    useCtx("site", Object.keys(map));
+  }
+  return { set };
+})();
+// daily history in /api/chart's format, so coin statistics use the same market as the chart
+async function hist(sym, ref, days) {
+  const h = (await perps())[sym]; if (!h || !near(h.px, ref)) return null;
+  const now = Math.floor(Date.now() / 1000), b = await hlCandles(h, "1d", now, days); if (b.length < 30) return null;
+  const L = b[b.length - 1], y = b.slice(-365), r = v => +v.toPrecision(8);
+  return { s: sym + "-USD", i: "1d", t: b.map(x => x.t), o: b.map(x => r(x.o)), h: b.map(x => r(x.h)), l: b.map(x => r(x.l)), c: b.map(x => r(x.c)), v: b.map(x => Math.round(x.v * x.c)),
+    meta: { currency: "USD", exchange: "Hyperliquid", type: "CRYPTOCURRENCY", price: r(L.c), prevClose: r(b[b.length - 2].c), dayHigh: r(L.h), dayLow: r(L.l), volume: Math.round(L.v * L.c),
+      high52: r(Math.max(...y.map(x => x.h))), low52: r(Math.min(...y.map(x => x.l))), time: now } };
+}
+
+/* ---------- board feed: live quotes for many coins, Hyperliquid first, Coinbase for coins it doesn't list ---------- */
 const feed = (() => {
-  let cbMap = {}, hlMap = {}, cb1 = null, gen = 0, timer = 0, ctxTimer = 0, Q = {}, dirty = new Set();
+  let cbMap = {}, hlMap = {}, cb1 = null, gen = 0, timer = 0, Q = {}, dirty = new Set();
   const flush = () => { if (dirty.size && cb1) { const d = {}; dirty.forEach(s => d[s] = Q[s]); dirty.clear(); cb1(d); } };
   const put = (s, q) => { Q[s] = { ...Q[s], ...q, t: Date.now() }; dirty.add(s); };
   cbOn.add(m => {
@@ -85,24 +122,21 @@ const feed = (() => {
     if (!near(p, ref.p)) return;
     put(ref.s, { p, d1: o ? (p / o - 1) * 100 : null, hi: +m.high_24h, lo: +m.low_24h, src: "Coinbase" });
   });
-  hlOn.add(m => {
-    if (m.channel !== "allMids" || !cb1) return;
-    for (const s in hlMap) { const h = hlMap[s], v = +m.data.mids[h.coin] / h.k; if (v && v !== Q[s]?.p) put(s, { p: v, d1: h.prev ? (v / h.prev - 1) * 100 : null, src: "Hyperliquid" }); }
-  });
+  hlOn.add(m => { if (m.channel !== "activeAssetCtx" || !cb1) return; const e = hlMap[m.data.coin]; if (!e) return;
+    const q = ctxQ(m.data.ctx, e.h); if (q.p !== Q[e.s]?.p) put(e.s, { ...q, src: "Hyperliquid" }); });
   async function watch(rows, fn) {   // rows: [{s, p}] with a reference price
-    const g = ++gen; cb1 = fn; clearInterval(timer); clearInterval(ctxTimer);
+    const g = ++gen; cb1 = fn; clearInterval(timer);
     const [P, H] = await Promise.all([products(), perps()]);
     if (g !== gen) return;
     cbMap = {}; hlMap = {}; const seen = new Set();
     for (const r of rows) { if (seen.has(r.s)) continue; seen.add(r.s);
-      if (P.has(r.s)) cbMap[r.s + "-USD"] = r; else if (H[r.s] && near(H[r.s].px, r.p)) hlMap[r.s] = H[r.s]; }
+      if (H[r.s] && near(H[r.s].px, r.p)) hlMap[H[r.s].coin] = { s: r.s, h: H[r.s] }; else if (P.has(r.s)) cbMap[r.s + "-USD"] = r; }
     const ids = Object.keys(cbMap).sort();
-    if (ids.length) cb.set("board", [{ name: "ticker_batch", product_ids: ids }]);
-    if (Object.keys(hlMap).length) hl.set("board", { type: "allMids" });
+    if (ids.length) cb.set("board", [{ name: "ticker_batch", product_ids: ids }]); else cb.del("board");
+    useCtx("board", Object.keys(hlMap));
     timer = setInterval(flush, 1000);
-    ctxTimer = setInterval(async () => { if (document.hidden) return; const h = await perps(); for (const s in hlMap) if (h[s]) hlMap[s] = h[s]; }, 120e3);
   }
-  function stop() { gen++; cb1 = null; clearInterval(timer); clearInterval(ctxTimer); cb.del("board"); hl.del("board"); }
+  function stop() { gen++; cb1 = null; clearInterval(timer); cb.del("board"); useCtx("board", []); }
   return { watch, stop, get quotes() { return Q; } };
 })();
 
@@ -174,7 +208,7 @@ class Chart {
   constructor(host, sym, o) {
     Object.assign(this, { host, sym, o, raw: [], bars: [], trades: [], gen: 0, off: 0, bw: 7, hover: null, ptr: new Map(), dead: false, more: true, stat: {} });
     const P = store.get("cc-lc-v1") || {};
-    this.P = { iv: IV[P.iv] ? P.iv : "1h", type: P.type === "line" ? "line" : "candle", log: !!P.log, src: P.src === "perp" ? "perp" : "spot", on: { ma50: true, vol: true, ...(P.on || {}) } };
+    this.P = { iv: IV[P.iv] ? P.iv : "1h", type: P.type === "line" ? "line" : "candle", log: !!P.log, src: P.m === 2 && P.src === "spot" ? "spot" : "perp", m: 2, on: { ma50: true, vol: true, ...(P.on || {}) } };
     if (!document.getElementById("lc-css")) { const s = document.createElement("style"); s.id = "lc-css"; s.textContent = CSS; document.head.appendChild(s); }
     this.ui();
     this.onCb = m => this.cbMsg(m); this.onHl = m => this.hlMsg(m);
@@ -199,7 +233,7 @@ class Chart {
       <details class="lc-m"><summary>Indicators</summary><div>${Object.entries(LINES).map(([k, [l, c]]) => `<label><input type="checkbox" data-k="${k}" ${P.on[k] ? "checked" : ""}>${l}<i style="background:${c}"></i></label>`).join("")}
         <label><input type="checkbox" data-k="vol" ${P.on.vol ? "checked" : ""}>Volume</label><label><input type="checkbox" data-k="rsi" ${P.on.rsi ? "checked" : ""}>RSI 14</label></div></details>
       <div class="lc-g">${b("log", "1", "Log", P.log, "Logarithmic price scale")}${b("z", "-", "−", 0, "Zoom out")}${b("z", "+", "+", 0, "Zoom in")}${document.fullscreenEnabled ? b("fs", "1", '<svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 5V1h4M9 1h4v4M13 9v4H9M5 13H1V9"/></svg>', 0, "Full screen") : ""}</div>
-      <div class="lc-g lc-sp" role="group" aria-label="Market">${b("src", "spot", "Spot", 0)}${b("src", "perp", "Perp", 0)}</div></div>
+      <div class="lc-g lc-sp" role="group" aria-label="Market">${b("src", "perp", "Hyperliquid", 0)}${b("src", "spot", "Coinbase spot", 0)}</div></div>
       <div class="lc-body"><div class="lc-plot"><canvas tabindex="0" role="img" aria-label="${esc(this.sym)} price chart. Arrow keys move, plus and minus zoom."></canvas><div class="lc-ohlc"></div><div class="lc-msg">Loading chart…</div><button class="lc-latest" hidden>Latest ›</button></div>
       <div class="lc-side"><div class="lc-kv"></div><h4 class="lc-trh" style="margin:0">Latest trades</h4><div class="lc-tr"></div></div></div>
       <div class="lc-ft"></div></div>`;
@@ -224,6 +258,7 @@ class Chart {
     c.ondblclick = () => { this.off = 0; this.bw = 7; this.paint(); };
     c.onkeydown = e => { const k = e.key; if (k === "ArrowLeft") this.pan(this.off + 10); else if (k === "ArrowRight") this.pan(this.off - 10); else if (k === "+" || k === "=") this.zoomTo(this.bw * 1.25); else if (k === "-") this.zoomTo(this.bw / 1.25); else return; e.preventDefault(); };
   }
+  dp(p) { return this.src === "perp" && this.h && p ? hlDec(p, this.h) : decs(p); }   // decimals shown
   gap() { const a = [...this.ptr.values()]; return a.length === 2 ? Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y) : 0; }
   pan(v) { this.off = Math.max(0, Math.min(Math.max(0, this.bars.length - 20), v)); this.paint(); this.maybeMore(); }
   zoomTo(v) { this.bw = Math.max(1.5, Math.min(40, v)); this.pan(this.off); }
@@ -239,11 +274,12 @@ class Chart {
   pick() { this.src = this.P.src === "perp" && this.h ? "perp" : this.prod ? "spot" : "perp"; this.last = null; this.stat = {}; this.trades = []; this.marks(); this.side(); this.foot(); }
   foot() {
     this.q(".lc-pair").textContent = this.src === "spot" ? `${this.sym}/USD · spot` : `${this.sym} · perpetual future`;
-    this.q(".lc-ft").textContent = (this.src === "spot" ? "Prices: Coinbase spot trades, streamed as they happen. Volume is Coinbase only." : "Prices: Hyperliquid perpetual futures, streamed as they happen. A perp can trade slightly above or below the coin itself.")
+    this.q(".lc-ft").textContent = (this.src === "spot" ? "Prices: Coinbase spot trades, streamed as they happen. Volume is Coinbase only." : "Prices and candles: Hyperliquid perpetual futures, streamed from the exchange as they happen. A perp can trade slightly above or below the coin itself.")
       + " Drag to move, Ctrl + scroll or pinch to zoom, double-click to reset. Times are your local time; daily candles close at midnight UTC.";
   }
   async start() {
-    const [P, H] = await Promise.all([products(), perps()]);
+    let [P, H] = await Promise.all([products(), perps()]);
+    if (!Object.keys(H).length) { await new Promise(r => setTimeout(r, 1500)); H = await perps(); }
     if (this.dead) return;
     this.prod = P.has(this.sym) ? this.sym + "-USD" : null;
     this.h = H[this.sym] && near(H[this.sym].px, this.o.ref) ? H[this.sym] : null;
@@ -295,8 +331,8 @@ class Chart {
   }
   roll() { const k = bucket(Date.now() / 1000, IV[this.P.iv][0]); if (this.k0 && k !== this.k0) setTimeout(() => this.refresh(), 6000); this.k0 = k; }
   sub() {
-    if (this.src === "spot") { hl.del("c1"); hl.del("c2"); cb.set("chart", [{ name: "matches", product_ids: [this.prod] }, { name: "ticker", product_ids: [this.prod] }]); }
-    else { cb.del("chart"); hl.set("c1", { type: "candle", coin: this.h.coin, interval: this.P.iv }); hl.set("c2", { type: "trades", coin: this.h.coin }); }
+    if (this.src === "spot") { hl.del("c1"); hl.del("c2"); useCtx("chart", []); cb.set("chart", [{ name: "matches", product_ids: [this.prod] }, { name: "ticker", product_ids: [this.prod] }]); }
+    else { cb.del("chart"); hl.set("c1", { type: "candle", coin: this.h.coin, interval: this.P.iv }); hl.set("c2", { type: "trades", coin: this.h.coin }); useCtx("chart", [this.h.coin]); }
     this.status(); this.perpStats();
   }
   status() { const up = this.src === "perp" ? hl.up : cb.up, el = this.q(".lc-st"); if (!el) return; el.classList.toggle("on", up); el.lastElementChild.textContent = up ? `Live · ${this.src === "perp" ? "Hyperliquid" : "Coinbase"}` : "Reconnecting…"; }
@@ -317,25 +353,28 @@ class Chart {
     if (this.src !== "perp" || !this.h) return; const k = this.h.k;
     if (m.channel === "candle" && m.data.s === this.h.coin && m.data.i === this.P.iv && this.raw.length) { const b = hlBar(m.data, k), l = this.raw[this.raw.length - 1];
       if (b.t === l.t) Object.assign(l, b); else if (b.t > l.t) { this.raw.push(b); if (this.off > 0) this.off++; } this.price(b.c); }
+    else if (m.channel === "activeAssetCtx" && m.data.coin === this.h.coin) { const x = m.data.ctx;   // mark price, funding, open interest, volume: pushed by the exchange
+      Object.assign(this.h, { mark: +x.markPx / k, orc: +x.oraclePx / k, prev: +x.prevDayPx / k, fund: +x.funding, oi: +x.openInterest * +x.markPx, vol: +x.dayNtlVlm }); this.stat = { ...this.stat, o: this.h.prev, v: this.h.vol }; if (this.last) this.price(this.last); }
     else if (m.channel === "trades") { for (const x of m.data) if (x.coin === this.h.coin) this.trade(x.px / k, x.sz * k, x.time / 1000, x.side === "B"); }
   }
-  async perpStats() { if (!this.h) return; const H = await perps(); if (this.dead || !H[this.sym]) return; this.h = H[this.sym]; if (this.src === "perp") this.stat = { ...this.stat, o: this.h.prev, v: this.h.vol }; this.side(); }
+  async perpStats() { if (!this.h) return; const H = await perps(); if (this.dead || !H[this.sym]) return; this.h = { ...this.h, ...H[this.sym] }; if (this.src === "perp") this.stat = { ...this.stat, o: this.h.prev, v: this.h.vol }; this.side(); }
   price(p) { this.was = this.last; this.last = p; if (!this.raf) this.raf = setTimeout(() => { this.raf = 0; if (!this.dead) { this.head(); this.side(); this.paint(); } }, 150); }
   head() {
     const p = this.last, el = this.q(".lc-px"), o = this.stat.o, c = o ? (p / o - 1) * 100 : null;
-    const t = "$" + fp(p); if (el.textContent !== t) { el.className = "lc-px " + (this.shown && p < this.shown ? "d" : "u"); clearTimeout(this.ft); this.ft = setTimeout(() => { el.className = "lc-px"; }, 250); el.textContent = t; this.shown = p; }
-    if (c != null) this.q(".lc-ch").innerHTML = `<span class="${c >= 0 ? "up" : "down"}">${c >= 0 ? "+" : "−"}$${fp(Math.abs(p - o), decs(p))} (${pc(c)})</span><small>24h</small>`;
-    if (this.o.onPrice && c != null) this.o.onPrice({ p, d1: c, hi: this.stat.hi, lo: this.stat.lo });
+    const t = "$" + fp(p, this.dp(p)); if (el.textContent !== t) { el.className = "lc-px " + (this.shown && p < this.shown ? "d" : "u"); clearTimeout(this.ft); this.ft = setTimeout(() => { el.className = "lc-px"; }, 250); el.textContent = t; this.shown = p; }
+    if (c != null) this.q(".lc-ch").innerHTML = `<span class="${c >= 0 ? "up" : "down"}">${c >= 0 ? "+" : "−"}$${fp(Math.abs(p - o), this.dp(p))} (${pc(c)})</span><small>24h</small>`;
+    if (this.o.onPrice && c != null) this.o.onPrice({ p, tx: fp(p, this.dp(p)), d1: c, hi: this.stat.hi, lo: this.stat.lo });
   }
   side() {
     const s = this.stat, h = this.h, r = [];
     if (s.hi) r.push(["24h high", "$" + fp(s.hi)], ["24h low", "$" + fp(s.lo)]);
     if (s.v) r.push([`24h volume`, "$" + big(s.v)]);
     if (s.bid && s.ask) r.push(["Spread", pc((s.ask / s.bid - 1) * 100, 3).replace("+", "")]);
-    if (h) { const y = h.fund * 24 * 365 * 100; r.push(["Perp funding", `<span title="Yearly rate. Positive: longs pay shorts.">${pc(y, 1)}/yr</span>`], ["Open interest", "$" + big(h.oi)]);
+    if (h && this.src === "perp" && h.mark) r.push(["Mark price", "$" + fp(h.mark, this.dp(h.mark))], ["Oracle price", "$" + fp(h.orc, this.dp(h.orc))]);
+    if (h) { const y = h.fund * 24 * 365 * 100; r.push(["Funding, hourly", `<span title="About ${pc(y, 1)} a year at this rate. Positive: longs pay shorts.">${pc(h.fund * 100, 4)}</span>`], ["Open interest", "$" + big(h.oi)]);
       if (this.src === "spot" && this.last) r.push(["Perp vs spot", pc((h.px / this.last - 1) * 100)]); if (this.src === "perp") r.push(["Max leverage", h.lev + "x"]); }
     const H = r.map(([a, b]) => `<span>${a}</span><b>${b}</b>`).join(""), kv = this.q(".lc-kv"); if (kv.dataset.h !== H) { kv.dataset.h = H; kv.innerHTML = H; }
-    this.q(".lc-tr").innerHTML = this.trades.slice(0, 30).map(t => `<div><span class="${t.buy ? "up" : "down"}">${fp(t.p)}</span><span>$${t.p * t.s >= 1000 ? big(t.p * t.s) : (t.p * t.s).toFixed(0)}</span><span>${new Date(t.t * 1000).toLocaleTimeString("en-GB")}</span></div>`).join("") || '<span style="color:var(--muted)">Waiting for trades…</span>';
+    this.q(".lc-tr").innerHTML = this.trades.slice(0, 30).map(t => `<div><span class="${t.buy ? "up" : "down"}">${fp(t.p, this.dp(t.p))}</span><span>$${t.p * t.s >= 1000 ? big(t.p * t.s) : (t.p * t.s).toFixed(0)}</span><span>${new Date(t.t * 1000).toLocaleTimeString("en-GB")}</span></div>`).join("") || '<span style="color:var(--muted)">Waiting for trades…</span>';
   }
   paint() { if (this.pf) return; this.pf = requestAnimationFrame(() => { this.pf = 0; if (!this.dead) this.draw(); }); }
   colors() { if (this.col) return this.col; const s = getComputedStyle(this.q(".lc")), v = (n, d) => s.getPropertyValue(n).trim() || d;
@@ -345,7 +384,7 @@ class Chart {
     if (cv.width !== Math.round(W * r) || cv.height !== Math.round(H * r)) { cv.width = Math.round(W * r); cv.height = Math.round(H * r); }
     const x = cv.getContext("2d"), C = this.colors(), B = this.bars, N = B.length, P = this.P; x.setTransform(r, 0, 0, r, 0, 0); x.clearRect(0, 0, W, H); if (N < 2) { this.q(".lc-ohlc").innerHTML = ""; return; }
     const font = (w = 400) => `${w} 11px ${C.font}`; x.font = font(600);
-    const tf = IV[P.iv][0], AX = Math.ceil(x.measureText(fp(B[N - 1].c * 1.1)).width) + 18, TH = 24, RH = P.on.rsi ? Math.min(96, H * 0.2) : 0, PW = W - AX, PH = H - TH - RH, bw = this.bw;
+    const tf = IV[P.iv][0], AX = Math.ceil(x.measureText(fp(B[N - 1].c * 1.1, this.dp(B[N - 1].c))).width) + 18, TH = 24, RH = P.on.rsi ? Math.min(96, H * 0.2) : 0, PW = W - AX, PH = H - TH - RH, bw = this.bw;
     const iEnd = N - 1 - this.off, X = i => PW - 14 - bw / 2 - (iEnd - i) * bw, a = Math.max(0, Math.floor(iEnd - (PW - 14) / bw)), b = Math.min(N - 1, Math.ceil(iEnd + 14 / bw));
     const L = Object.keys(LINES).filter(k => P.on[k] && !(k === "vwap" && tf > 3600)).map(k => [k, LINES[k][2](B)]);
     let lo = Infinity, hi = -Infinity, li = a, hii = a, mv = 0;
@@ -355,7 +394,7 @@ class Chart {
     for (const [, v] of L) for (let i = a; i <= b; i++) if (v[i] != null) { if (v[i] < lo && v[i] > rawLo - span * 0.35) lo = v[i]; if (v[i] > hi && v[i] < rawHi + span * 0.35) hi = v[i]; }
     const f = P.log && lo > 0 ? Math.log : v => v, inv = P.log && lo > 0 ? Math.exp : v => v, f0 = f(lo), f1 = f(hi), top = Math.max(46, this.q(".lc-ohlc").offsetHeight + 26), bot = P.on.vol ? PH * 0.17 : 18;
     const Y = v => top + (f1 - f(v)) / (f1 - f0 || 1) * (PH - top - bot), Yi = y => inv(f1 - (y - top) / (PH - top - bot) * (f1 - f0 || 1));
-    const tagY = Math.max(10, Math.min(PH - 22, Y(B[N - 1].c))) + 6, pxD = decs(B[N - 1].c), hline = (y, c, d) => { x.strokeStyle = c; x.setLineDash(d || []); x.beginPath(); x.moveTo(0, Math.round(y) + .5); x.lineTo(PW, Math.round(y) + .5); x.stroke(); x.setLineDash([]); };
+    const tagY = Math.max(10, Math.min(PH - 22, Y(B[N - 1].c))) + 6, pxD = this.dp(B[N - 1].c), hline = (y, c, d) => { x.strokeStyle = c; x.setLineDash(d || []); x.beginPath(); x.moveTo(0, Math.round(y) + .5); x.lineTo(PW, Math.round(y) + .5); x.stroke(); x.setLineDash([]); };
     x.lineWidth = 1; x.textBaseline = "middle"; x.font = font();
     // price grid on round numbers
     const vT = Yi(0), vB = Yi(PH), raw = (vT - vB) / Math.max(3, PH / 62), e = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map(m => m * e).find(m => m >= raw), td = Math.min(12, Math.max(0, -Math.floor(Math.log10(st) + 1e-9) + (Math.abs(st / e - 2.5) < .01 ? 1 : 0)));
@@ -408,11 +447,11 @@ class Chart {
     this.q(".lc-latest").hidden = this.off < 5;
   }
   destroy() {
-    this.dead = true; this.gen++; cbOn.delete(this.onCb); hlOn.delete(this.onHl); cb.listeners.delete(this.onUp); hl.listeners.delete(this.onUp); cb.del("chart"); hl.del("c1"); hl.del("c2");
+    this.dead = true; this.gen++; cbOn.delete(this.onCb); hlOn.delete(this.onHl); cb.listeners.delete(this.onUp); hl.listeners.delete(this.onUp); cb.del("chart"); hl.del("c1"); hl.del("c2"); useCtx("chart", []);
     clearInterval(this.tick); clearInterval(this.statT); clearTimeout(this.raf); clearTimeout(this.ft); this.ro.disconnect(); this.mo.disconnect(); document.removeEventListener("click", this.docClick); this.host.innerHTML = "";
   }
 }
 function mount(host, sym, opts = {}) { if (cur && cur.host === host && cur.sym === sym) return cur; unmount(); return cur = new Chart(host, sym, opts); }
 function unmount() { if (cur) { const c = cur; cur = null; c.destroy(); } }
-window.CCX = { mount, unmount, feed, get chart() { return cur; } };
+window.CCX = { mount, unmount, feed, live, hist, get chart() { return cur; } };
 })();
