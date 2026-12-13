@@ -39,7 +39,7 @@ export async function liveFile(path, maxAge = 0) {
 export function livePath(pathname) {
   if (/^\/(app\.js|app\.css|data\.js)$/.test(pathname)) return [pathname.slice(1), 86400];   // always asked for with ?v=<content>
   if (pathname === "/" || pathname === "/index.html") return ["index.html", 0];
-  const m = pathname.match(/^\/(version\.json|ai\.json|short\.json|congress\.json|gov\.json|insiders\.json|filings\.json|options\.json|scan\.json|sitemap\.xml|(?:fin|inst|seo|scan|smart)\/[A-Za-z0-9._\-^=]+\.json)$/);
+  const m = pathname.match(/^\/(version\.json|ai\.json|short\.json|congress\.json|gov\.json|insiders\.json|filings\.json|options\.json|flow\.json|scan\.json|sitemap\.xml|(?:fin|inst|seo|scan|smart)\/[A-Za-z0-9._\-^=]+\.json)$/);
   if (!m) return null;
   return [m[1], /^(fin|inst|seo)\//.test(m[1]) || m[1] === "sitemap.xml" ? 300 : 0];
 }
