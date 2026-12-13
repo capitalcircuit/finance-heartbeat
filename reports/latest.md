@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 8:56 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -15,7 +15,7 @@ VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
 Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (earnings or outlook news); HAL −7.97% (oil −5.75%).
-Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.0×.
+Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.1×.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,898 (+0.13% in 24h, −31.1% in 30 days); Ether $1,480 (+0.84% in 24h, −24.8% in 30 days).
-Total market value $1.78T (−2.26%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,822 (−0.29% in 24h, −30.8% in 30 days); Ether $1,480 (+0.59% in 24h, −24.4% in 30 days).
+Total market value $1.77T (−2.46%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.78T (−2.26%); Bitcoin share 54.4%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,898.00 | +0.13% | +1.13% | -29.91% |
+| Bitcoin | 47,822.00 | -0.29% | +1.06% | -29.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,6 +109,12 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Affordable defensive stocks with earnings on the upswing - Goldman](https://seekingalpha.com/news/4681921-affordable-defensive-stocks-with-earnings-on-the-upswing-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus](https://seekingalpha.com/news/4681883-global-top-stories-this-week-broadcoms-ai-boom-rate-hike-avgo-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Russia’s $10B Tether network highlights stablecoin regulatory risks](https://seekingalpha.com/news/4681920-russia-s-10-billion-tether-network-highlights-stablecoin-regulatory-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.](https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
