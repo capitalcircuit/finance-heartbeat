@@ -3016,7 +3016,7 @@ function finDraw() {
 const f1 = (v, d = 1, sfx = "") => v == null ? '<span class="sub">–</span>' : v.toFixed(d) + sfx;
 const sg = (v, d = 1) => v == null ? '<span class="sub">–</span>' : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v.toFixed(d)}%</span>`;
 let scLoading = null;
-const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=2"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
+const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=3"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
 async function scanCard(t) {   // stock pages: trading stats from the market scanner
   const c = $("pg-scan-card"); c.hidden = true; if (!t || !/^[A-Z]/.test(t)) return;
   const j = await getJSON(`/scan/${t[0]}.json`), r = j?.r?.[t]; if (!r || CH.sym !== t) return;

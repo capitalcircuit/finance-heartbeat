@@ -478,3 +478,5 @@ claude                            # then say: "continue from CLAUDE.md"
   because open pages poll it), so it refreshes every ~10 min. The daily-wrap alert now goes out with the data run. `heartbeat-ai.yml` skips itself unless the repo variable USE_AI_BRIEF is "true"
   (the Cloudflare timer still pings it, harmless). If the AI is ever switched back on, the page must say so again. llm.py stays for watch_items/split_crypto. No AI is used anywhere on the site now.
   Also fixed: Bitcoin "1M" in the home table was 21 calendar days; now 30.
+- 2026-12-12: Screener "Oversold" had drifted from the tested rule (it used RSI < 30, which showed no edge, on all 3,300 stocks). Now "Oversold (tested)" = S&P 500 + down 15%+ in 21
+  trading days, exactly the backtested rule, with its record in the description (incl. trailing buy-and-hold since mid-2021); "Oversold, all stocks" is labeled untested.

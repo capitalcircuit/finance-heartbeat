@@ -7,6 +7,7 @@ window.SCN = (() => {
     "Valuation", "Growth & estimates", "Profitability", "Financial strength", "Dividends", "Smart money", "Risk", "Scores"];
   const M = {
     p: ["Price", "Price", 0, "$", "Latest trade.", [["$1–10", 1, 10], ["$10–50", 10, 50], ["Over $20", 20, null]]],
+    sp: ["In the S&P 500", "S&P 500", 0, ["No", "Yes"], "Member of the S&P 500 index.", [["Yes", 1, 1]]],
     cap: ["Market value", "Mkt cap", 0, "$b", "Share price × shares outstanding.", [["Small: $300M–2B", 3e8, 2e9], ["Mid: $2–10B", 2e9, 1e10], ["Large: $10B+", 1e10, null], ["Mega: $200B+", 2e11, null]]],
     adv: ["Dollars traded per day (20-day avg)", "Avg $ vol", 0, "$b", "How much money changes hands on a normal day. Low numbers mean it can be hard to get in and out.", [["$5M+", 5e6, null], ["$20M+", 2e7, null], ["$100M+", 1e8, null]]],
     av: ["Shares traded per day (20-day avg)", "Avg vol", 0, "#", "Average daily share volume over the last 20 days.", [["500K+", 5e5, null], ["2M+", 2e6, null]]],
@@ -147,7 +148,9 @@ window.SCN = (() => {
       ["MACD crossed up", "Crossed above its signal line today, above the 50-day average", { mx: [1, 1], t50: [0], adv: [5e6] }, "rs"],
       ["Volatility squeeze", "Bollinger bands under 6% wide", { bw: [null, 6], adv: [2e7], atrp: [1] }, "bw", 1],
       ["Narrowest day in 7", "Quiet day in an uptrend", { nr7: [1, 1], t50: [0], rs: [70], adv: [1e7] }, "rs"],
-      ["Oversold", "10%+ below the 30-day average, RSI under 30", { b30: [null, -10], rsi: [null, 30], adv: [5e6] }, "rsi", 1],
+      // the rule from research/backtest_oversold.py + backtest_portfolio.py: keep it identical to the tested one (S&P 500, 21-day change <= -15%, no RSI)
+      ["Oversold (tested)", "S&P 500, down 15%+ in 30 days. 2016–2026: next 30 days averaged +2.7% vs +1.5%, but trailed holding since mid-2021", { sp: [1, 1], m1: [null, -15] }, "m1", 1],
+      ["Oversold, all stocks", "Same 15%+ drop, $1B+ companies. Not tested outside the S&P 500", { m1: [null, -15], cap: [1e9], adv: [5e6] }, "m1", 1],
       ["Earnings this week", "Report due within 7 days", { ed: [0, 7], cap: [1e9] }, "ed", 1],
       ["Strong downtrend", "ADX 25+, below the 50 and 200-day averages", { adx: [25], t50: [null, 0], t200: [null, 0], adv: [1e7] }, "adx"],
     ],
