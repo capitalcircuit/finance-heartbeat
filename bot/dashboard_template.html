@@ -786,6 +786,8 @@
 .sc-h a,.sc-w a,.note a,.evt summary { color:var(--strong)!important; text-decoration:underline; text-decoration-color:var(--line2); text-underline-offset:3px } .sc-h td { padding-top:5px!important; padding-bottom:5px!important } .sc-h .ev-v { font-size:12.5px; margin:0 } .sc-w { margin:10px 0 0; line-height:1.5; font-size:13px }
 .evt details { margin-top:4px; font-size:12.5px } .evt summary { cursor:pointer; color:var(--muted); text-decoration:underline }
 .rd { margin:0 0 10px } .rd>div { display:grid; grid-template-columns:150px 1fr; gap:2px 14px; padding:5px 0; border-bottom:1px solid var(--line2) } .rd dt { font-size:12px } .rd dd { margin:0; font-weight:600; font-size:13px } .rd dd .sub { font-weight:400 } .term { color:var(--muted); text-decoration:underline dotted; text-underline-offset:3px } .rd-h { display:inline-block; width:52px; text-align:left; margin-left:4px } #pg-read { margin:0; font-size:14px; line-height:1.55; max-width:78ch } #rd-def { margin-top:10px; font-size:12.5px } #rd-def summary { cursor:pointer; color:var(--muted) } #rd-def ul { margin:8px 0 0; padding-left:18px } #rd-def li { margin:0 0 6px } @media (max-width:600px) { .rd>div { grid-template-columns:1fr } }
+.cx-dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--up); margin-right:6px } html[data-view="crypto"] .subbar .upd-stocks { display:none!important } .cx-pick { border-bottom:1px solid var(--line) } @media (max-width:640px) { #cx-table.clip tbody tr:nth-child(n+11):nth-child(-n+30) { display:table-row } }
+.cx-jump { background:none; border:0; color:var(--strong); font:inherit; padding:8px 4px; margin-left:10px; cursor:pointer; text-decoration:underline; text-underline-offset:3px } .cx-mkts { scroll-margin-top:60px } @media (max-width:640px) { .cx-any { display:flex; align-items:center; justify-content:space-between } .cx-any label { font-size:0 } .cx-any select { margin-left:0!important; font-size:16px } }
 .cx-any { margin:0 0 10px; font-size:12.5px; color:var(--muted) } .cx-any select { margin-left:8px; max-width:240px }
 .flw { margin:0 0 10px; font-size:13px; line-height:1.5 } .flw a { color:inherit; text-underline-offset:3px } @media (max-width:760px) { .evt.fln tbody td::before { content:none!important } .evt.fln tbody tr { display:grid!important; grid-template-columns:1fr auto; gap:6px 14px } .evt.fln tbody td { display:block; width:auto!important } .evt.fln tbody td:first-child, .evt.fln tbody td:last-child { grid-column:1/-1 } .evt.fln td:nth-child(3)>.sub:first-child { display:none } .evt.fln td:last-child p { margin:0 } .evt.fln td:last-child br { display:none } .evt.fln td:nth-child(3):has(.nm)::after { content:"last 4 weeks"; display:block; font-size:11px; color:var(--muted) } } .fl-on { color:var(--accent) } .fl-t { line-height:1.9 }
 .pub-s { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px 18px; margin:0 0 6px } .pub-s dt { font-size:11.5px; color:var(--muted) } .pub-s dd { margin:0; font-weight:600; font-size:13px } #pg-smart h3 { margin:14px 0 4px; font-size:13px } #pg-smart section { scroll-margin-top:70px }
@@ -841,6 +843,7 @@
         <a role="menuitem" href="/watchlist"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/></svg></span><div><b>Watchlist</b><small>Stocks you follow, next earnings &amp; dividends</small></div></a>
         <a role="menuitem" href="/savings"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span><div><b>High-Yield Savings</b><small>Earn more on your cash with SoFi</small></div></a>
       </div></div>
+    <a class="nv" href="/crypto" data-g="crypto">Crypto</a>
     <a class="nv nv-sofi" href="/savings" data-g="sofi">Savings</a>
   </nav>
     <button class="tb-btn theme-btn" id="theme-btn" aria-label="Switch light or dark mode" title="Light / dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
@@ -852,7 +855,7 @@
 </div></div>
 <div class="wrap" id="main">
   <div class="subbar"><div class="vh" id="vh"><h1 id="vh-t">Markets today</h1><p id="vh-d"></p></div>
-    <div class="vmeta"><div class="livebadge" id="livebadge"></div><div class="sub" id="updated"></div>
+    <div class="vmeta"><div class="livebadge upd-stocks" id="livebadge"></div><div class="sub upd-stocks" id="updated"></div>
     <a id="wl-chip" class="wl-chip" href="/watchlist" hidden></a>
     <button id="fresh" class="fresh" hidden>New data · refresh</button></div>
     <div class="bw"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div></div>
@@ -899,18 +902,19 @@
 
 <section class="view" id="view-crypto">
   <div class="cx-picks" id="cx-hero" role="group" aria-label="Coin shown in the chart"></div>
-  <div class="cx-any"><label>Chart another coin <select class="eq-sel" id="cx-more"></select></label></div>
+  <div class="cx-any"><label>Chart another coin <select class="eq-sel" id="cx-more"></select></label> <button type="button" class="cx-jump" onclick="document.querySelector('.cx-mkts').scrollIntoView({block:'start'})">All coins ↓</button></div>
   <div id="cx-live"></div>
-  <div class="cx-trend" id="cx-trend" hidden></div>
-  <div class="cx-over" id="cx-over"></div>
-  <div class="cx-movers" id="cx-movers"></div>
   <div class="card cx-mkts">
+    <h2>All coins <span class="tag" id="cx-live-at"></span></h2>
     <div class="cx-bar"><div class="seg" id="cx-tabs"></div>
-      <div class="cx-tools"><label class="cx-chk"><input type="checkbox" id="cx-stable" checked> Hide stablecoins &amp; tokenized funds</label>
+      <div class="cx-tools"><label class="cx-chk"><input type="checkbox" id="cx-stable" checked> Hide smaller stablecoins &amp; tokenized funds</label>
         <input id="cx-q" class="eq-sel" placeholder="Search coins" autocomplete="off"></div></div>
     <div class="scroll" style="max-height:78vh"><table id="cx-table" class="cxt"></table></div>
     <div class="note" id="cx-note">Top 100 coins by market cap. Prices update while this page is open.</div>
   </div>
+  <div class="cx-trend" id="cx-trend" hidden></div>
+  <div class="cx-over" id="cx-over"></div>
+  <div class="cx-movers" id="cx-movers"></div>
   <div class="grid g2" style="margin-top:16px">
     <div class="card"><h2>Crypto take</h2><div class="brief" id="cbrief"></div></div>
     <div class="card"><h2>Crypto headlines</h2><ul class="news" id="cnews"></ul></div>
@@ -1107,7 +1111,7 @@
     <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
     <li><b>Dec 13, 2026</b> IPO calendar: companies waiting to go public now come from their own SEC filings, with price range, size and status, instead of only deals that already have a date.</li>
-    <li><b>Dec 13, 2026</b> Crypto: any of the top 100 coins can be charted on the Crypto page. Coins that Hyperliquid and Coinbase don't list now use Gate.io, or CoinGecko once a minute. If one source stops answering, the chart moves to the next.</li>
+    <li><b>Dec 13, 2026</b> Crypto: Crypto has its own menu, the full coin list sits right under the chart, and any of the top 100 coins can be charted. Coins that Hyperliquid and Coinbase don't list now use Gate.io, or CoinGecko once a minute. If one source stops answering, the chart moves to the next.</li>
     <li><b>Dec 13, 2026</b> New pages: Signals Now (what is firing and what worked lately), Earnings Reactions, and Public Flow (buying against similar companies, who is behind the activity, and reporting delays). Stock pages show how the stock moved after past reports.</li>
     <li><b>Dec 13, 2026</b> Scorecard: tested earnings surprises and the trend labels on stock pages. No edge in either.</li>
     <li><b>Dec 13, 2026</b> Stock and fund pages now start with a short summary, and show the trend and how it is changing, signal-to-noise for four horizons, strength against the S&amp;P 500, and whether options look cheap.</li>
@@ -1497,7 +1501,7 @@ const flash = c => { const o = CX.prev[c.id]; return o == null || o === c.p ? ""
 function cxDraw() {
   const rows = CX.rows, byS = Object.fromEntries(rows.map(c => [c.s, c])), real = rows.filter(c => !isStable(c));
   // hero cards
-  const picks = ["BTC", "ETH", "SOL", "XRP", "HYPE", "BNB", "DOGE", "ZEC"].filter(k => byS[k]); if (!picks.includes(CX.pick) && byS[CX.pick]) picks[picks.length - 1] = CX.pick;
+  const picks = ["BTC", "ETH", "BNB", "XRP", "SOL", "TRX", "HYPE", "ZEC", "DOGE", "XMR", "LINK", "ADA", "XLM", "BCH", "LTC", "AVAX", "SUI", "UNI"].filter(k => byS[k]).sort((a, b) => (byS[a].r || 999) - (byS[b].r || 999)).slice(0, 16); if (!picks.includes(CX.pick) && byS[CX.pick]) picks[picks.length - 1] = CX.pick;
   if (document.activeElement !== $("cx-more")) $("cx-more").innerHTML = real.slice().sort((a, b) => (a.r || 999) - (b.r || 999)).map(c => `<option value="${esc(c.s)}" ${c.s === CX.pick ? "selected" : ""}>${esc(c.s)} · ${esc(c.n)}</option>`).join("");
   $("cx-hero").innerHTML = picks.map(k => { const c = byS[k]; return `<button class="cx-pick ${k === CX.pick ? "on" : ""}" data-k="${k}" aria-pressed="${k === CX.pick}">${cIcon(c, 20)}<span><b>${k}</b><span class="cp-c" data-cxc="${k}">${chg(c.d1)}</span></span><span class="cp-p" data-cxp="${k}">${cpt(c)}</span></button>`; }).join("");
   $("cx-hero").querySelectorAll("button").forEach(b => b.onclick = () => { CX.pick = b.dataset.k; $("cx-hero").querySelectorAll("button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }); $("cx-more").value = CX.pick; cxChart(); });
@@ -1520,9 +1524,9 @@ function cxDraw() {
   cxTable();
 }
 function cxTable() {
-  let rows = CX.rows.filter(c => !CX.hide || !isStable(c));
+  let rows = CX.rows.filter(c => !CX.hide || !isStable(c) || (CX.tab === "all" || CX.tab === "vol") && /^USD[TC]$/.test(c.s));   // Tether and USDC are among the largest coins: always listed
   const q = CX.q.trim().toLowerCase();
-  if (q) rows = rows.filter(c => (c.s + " " + c.n).toLowerCase().includes(q));
+  if (q) rows = CX.rows.filter(c => (c.s + " " + c.n).toLowerCase().includes(q));
   const sorts = { all: (a, b) => (a.r || 999) - (b.r || 999), gain: (a, b) => (b.d1 ?? -1e9) - (a.d1 ?? -1e9), lose: (a, b) => (a.d1 ?? 1e9) - (b.d1 ?? 1e9),
     vol: (a, b) => (b.v || 0) - (a.v || 0), week: (a, b) => (b.d7 ?? -1e9) - (a.d7 ?? -1e9) };
   rows = rows.slice().sort(sorts[CX.tab]);
@@ -1583,7 +1587,7 @@ function cxLive(q, quiet) {
     document.querySelectorAll(`#view-crypto [data-cxc="${k}"]`).forEach(el => { const h = chg(c.d1); if (el.dataset.h !== h) { el.dataset.h = h; el.innerHTML = h; } });
     if (x.hi) document.querySelectorAll(`#view-crypto [data-cxr="${k}"]`).forEach(el => { el.innerHTML = rangeBar(c); });
   }
-  if (!quiet) cxNote();
+  if (!quiet) { cxNote(); $("cx-live-at").innerHTML = `<i class="cx-dot"></i>Live · ${new Date().toLocaleTimeString("en-US")}`; }
 }
 // The live chart's code is loaded only when a crypto page opens (docs/coinchart.js, a static file).
 let ccLoading = null;
@@ -2918,7 +2922,7 @@ const VHEAD = {
   portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
   sofi: ["High-yield savings", "How a high-yield savings account compares with a regular one."],
 };
-function viewHead(v) {  // views with their own page heading (institutions, Congress, sectors, leaderboards) hide this one
+function viewHead(v) { document.documentElement.dataset.view = v;  // views with their own page heading (institutions, Congress, sectors, leaderboards) hide this one
   const h = VHEAD[v]; $("vh").hidden = !h; if (!h) return;
   $("vh-t").textContent = h[0]; $("vh-d").textContent = typeof h[1] === "function" ? h[1]() : h[1];
 }
@@ -3803,7 +3807,7 @@ function evShow(id) {
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", evidence: "invest", portfolio: "money", sofi: "money" }[v];
+  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", evidence: "invest", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
