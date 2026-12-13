@@ -785,6 +785,7 @@
 .drv .sub,.why .sub { font-size:inherit } .rk { font-weight:600; margin-right:3px } .rk-common,.rk-company { color:var(--strong) } .rk-group,.rk-clue { color:var(--muted) }
 .sc-h a,.sc-w a,.note a,.evt summary { color:var(--strong)!important; text-decoration:underline; text-decoration-color:var(--line2); text-underline-offset:3px } .sc-h td { padding-top:5px!important; padding-bottom:5px!important } .sc-h .ev-v { font-size:12.5px; margin:0 } .sc-w { margin:10px 0 0; line-height:1.5; font-size:13px }
 .evt details { margin-top:4px; font-size:12.5px } .evt summary { cursor:pointer; color:var(--muted); text-decoration:underline }
+.rd { margin:0 0 10px } .rd>div { display:grid; grid-template-columns:150px 1fr; gap:2px 14px; padding:5px 0; border-bottom:1px solid var(--line2) } .rd dt { font-size:12px } .rd dd { margin:0; font-weight:600; font-size:13px } .rd dd .sub { font-weight:400 } .term { color:var(--muted); text-decoration:underline dotted; text-underline-offset:3px } .rd-h { display:inline-block; width:52px; text-align:left; margin-left:4px } #pg-read { margin:0; font-size:14px; line-height:1.55; max-width:78ch } #rd-def { margin-top:10px; font-size:12.5px } #rd-def summary { cursor:pointer; color:var(--muted) } #rd-def ul { margin:8px 0 0; padding-left:18px } #rd-def li { margin:0 0 6px } @media (max-width:600px) { .rd>div { grid-template-columns:1fr } }
 .pub-s { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px 18px; margin:0 0 6px } .pub-s dt { font-size:11.5px; color:var(--muted) } .pub-s dd { margin:0; font-weight:600; font-size:13px } #pg-smart h3 { margin:14px 0 4px; font-size:13px } #pg-smart section { scroll-margin-top:70px }
 .chg li { margin-bottom:6px }
 .optc .cs { text-align:center!important } .optc td.k,.optc th.k { background:var(--panel2); padding:0 10px } .optc tr.atm td { background:var(--hover) } #pg-opt h3 { margin:14px 0 4px; font-size:13px } #fil-k { margin-bottom:12px } #fil-body [hidden] { display:none!important }
@@ -1096,6 +1097,7 @@
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 13, 2026</b> Stock and fund pages now start with a short summary, and show the trend and how it is changing, signal-to-noise for four horizons, strength against the S&amp;P 500, and whether options look cheap.</li>
     <li><b>Dec 13, 2026</b> Added senators' stock trades, with two years of history.</li>
     <li><b>Dec 13, 2026</b> Fixed: the Bank of America page showed Bank of Nova Scotia's holdings. The same House member could appear twice under two spellings. Long company names were cut off. Every section has its own address, and pages load only what they need.</li>
     <li><b>Dec 12, 2026</b> New: options chains and options activity, activist stakes (13D/13G), 8-K company news, an IPO calendar, and a tester that runs simple rules on any ticker.</li>
@@ -1142,7 +1144,9 @@
   <div class="mbar" id="pg-mbar"></div>
   <div class="pg-grid">
     <div>
+      <div class="card" style="margin-bottom:16px" id="pg-read-card" hidden><h2>Summary <span class="tag" id="pg-read-d"></span></h2><p id="pg-read"></p></div>
       <div class="card" style="padding:0;margin-bottom:16px" id="pg-chart-card"><div id="pg-chart"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-sig-card" hidden><h2>Trend and signal-to-noise <span class="tag" id="pg-sig-d"></span></h2><div id="pg-sig"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-scan-card" hidden><h2>Statistics <span class="tag" id="pg-scan-d"></span></h2><div id="pg-scan"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-smart-card" hidden><h2>Insiders, Congress and institutions <span class="tag">public records</span></h2><div id="pg-smart"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-opt-card" hidden><h2>Options <span class="tag" id="pg-opt-d"></span></h2><div id="pg-opt"></div></div>
@@ -1978,14 +1982,13 @@ async function loadStats() {
   const checks = [
     [s50 != null && last > s50, `Price ${last > s50 ? "above" : "below"} 50-day average`, s50 != null],
     [s200 != null && last > s200, `Price ${last > s200 ? "above" : "below"} 200-day average`, s200 != null],
-    [s50 != null && s200 != null && s50 > s200, s50 > s200 ? "50-day above 200-day (uptrend)" : "50-day below 200-day (downtrend)", s50 != null && s200 != null],
+    [s50 != null && s200 != null && s50 > s200, s50 > s200 ? "50-day above 200-day average" : "50-day below 200-day average", s50 != null && s200 != null],
     [hist > 0, `MACD momentum ${hist > 0 ? "rising" : "falling"}`, true],
     [m3 != null && m3 > 0, `3-month return ${m3 == null ? "–" : (m3 >= 0 ? "+" : "") + m3.toFixed(1) + "%"}`, m3 != null],
   ].filter(x => x[2]);
   const score = checks.filter(x => x[0]).length, tot = checks.length;
-  const label = score / tot >= 0.8 ? ["Strong uptrend", "var(--up)"] : score / tot >= 0.5 ? ["Mixed", "var(--gold)"] : ["Downtrend", "var(--down)"];
   const rsiNote = r == null ? "" : r >= 70 ? "overbought (stretched)" : r <= 30 ? "oversold (washed out)" : "neutral";
-  $("pg-tech").innerHTML = `<div class="fng" style="color:${label[1]}">${label[0]}</div><div class="sub">${score} of ${tot} trend checks positive</div>
+  $("pg-tech").innerHTML = `<div class="fng">${score} of ${tot} checks positive</div>
     <ul class="facts" style="list-style:none;padding:0;margin-top:10px">${checks.map(x => `<li><span class="ck ${x[0] ? "up" : "down"}">${x[0] ? "&#10003;" : "&#10007;"}</span> ${x[1]}</li>`).join("")}
     ${r != null ? `<li>RSI ${r.toFixed(0)}: ${rsiNote}</li>` : ""}</ul>
     <div class="sub" style="margin-top:8px">Computed from daily prices. A trend description, not a recommendation.</div>`;
@@ -2390,6 +2393,31 @@ async function pgSmart(t) {
   if (x.e || x.w) H.push(`<section id="pub-sec"><h3>SEC filings <a class="ev-l" href="#filings">All companies</a></h3>` + (x.w ? T([["Filed"], ["Holder"], ["Form"], ["Stake", 1], ["Source"]], x.w.slice(0, 8).map(r => [isoDay(r[0]), esc(r[1]), (r[2] === "D" ? "13D" : "13G") + (r[3] ? ", update" : ""), r[4] + "%", filing(SEC_URL(r[6]))])) : "")
     + (x.e ? T([["Filed"], ["Company news (8-K)"], ["Source"]], x.e.slice(0, 8).map(r => [isoDay(r[0]), esc(k8Txt(r[1])), filing(SEC_URL(r[2]))])) : "") + "</section>");
   $("pg-smart").innerHTML = H.join(""); c.hidden = false;
+}
+
+// ---------- stock pages: summary, signal-to-noise, trend, strength against the S&P 500, options note (docs/stockread.js) ----------
+let rdLoading = null;
+const rdLoad = () => window.SRD ? Promise.resolve() : rdLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/stockread.js?v=1"; x.onload = ok; x.onerror = () => { rdLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
+async function pgRead(t) {
+  const rc = $("pg-read-card"), sc = $("pg-sig-card"); rc.hidden = sc.hidden = true; if (!t || /=/.test(t)) return;
+  rc.hidden = sc.hidden = false; $("pg-read").innerHTML = '<span class="skel" style="display:block;height:42px"></span>'; $("pg-sig").innerHTML = '<div class="skel" style="height:260px"></div>'; $("pg-read-d").textContent = $("pg-sig-d").textContent = "";
+  const bench = !/^(SPY|\^GSPC)$/.test(t), [d, b] = await Promise.all([getChart(t, "2y").catch(() => null), bench ? getChart("SPY", "2y").catch(() => null) : null, rdLoad().catch(() => {})]); if (CH.sym !== t) return;
+  const c = d && (d.a || d.c); if (!window.SRD || !c || c.length < 22) { rc.hidden = sc.hidden = true; return; }
+  const still = SRD.still(c), S = SRD.sn(c), tr = still ? null : SRD.trend(c), R = still || !b ? null : SRD.rs(d.t, c, b.t, b.a || b.c), L = still ? ["This fund barely moves in price, so trend and signal-to-noise say little about it."] : SRD.read(esc(t[0] === "^" ? allStocks[t]?.name || "This index" : t), S, tr, R);
+  rc.hidden = L.length < 2 && !still; $("pg-read").innerHTML = L.join(" "); $("pg-read-d").textContent = "what the price did, not a forecast"; $("pg-sig-d").textContent = "daily closes, dividends included";
+  const term = s => `<a href="#" class="term" data-t="1">${s}</a>`, num = v => `<span class="${v >= 0 ? "up" : "down"}">${SRD.p1(v)}</span>`, how = s => Math.abs(s) < 1 ? "noise" : Math.abs(s) < 2 ? "notable" : "strong";
+  const line = (k, v, id) => `<div${id ? ` id="${id}"` : ""}><dt>${k}</dt><dd>${v}</dd></div>`;
+  $("pg-sig").innerHTML = `<dl class="rd">${tr ? line(term("Trend"), `${SRD.DIR[tr.dir]} · ${SRD.turn(tr)}${tr.way ? ` <span class="sub">(${SRD.wk(tr.weeks)}, ${tr.size})</span>` : ""}`) : ""}${R ? line(term("Against the S&amp;P 500"), `${R.label} <span class="sub">(${SRD.p1(R.m6).replace("%", "")} points over 6 months, ${SRD.p1(R.m1).replace("%", "")} over 1 month)</span>`) : ""}</dl>
+    <table class="mini"><thead><tr><th>Horizon</th><th class="r">Return</th><th class="r">Volatility</th><th class="r" style="padding-right:64px">${term("S/N")}</th></tr></thead><tbody>${S.map(x => `<tr><td>${x.name}</td>${x.r == null ? '<td class="r">–</td><td class="r">–</td><td class="r">–</td>' : `<td class="r">${num(x.r)}</td><td class="r">±${x.v.toFixed(1)}%</td><td class="r">${x.s == null || still ? "–" : `<b>${x.s < 0 ? "−" : ""}${Math.abs(x.s).toFixed(1)}</b> <span class="sub rd-h">${how(x.s)}</span>`}</td>`}</tr>`).join("")}</tbody></table>
+    <details id="rd-def"><summary>What these mean</summary><ul><li><b>S/N (signal-to-noise)</b> is the return divided by the volatility: the usual size of a move over that many days. Below 1 is ordinary noise. If prices moved at random, about 1 in 3 readings would be past 1 and 1 in 20 past 2.</li>
+      <li><b>Trend</b> is the slope of the last 13 weeks of prices. It counts as up or down only when it is steeper than random moves would usually give.</li><li><b>Accelerating, slowing, easing, recovering and losing momentum</b> say how that slope is changing (its second derivative), for how many weeks, and whether the change is faint, moderate or strong.</li>
+      <li><b>Against the S&amp;P 500</b> is the return minus SPY's. Improving: behind or level over six months, ahead over the last month. Weakening is the reverse. Leading and lagging mean the same side on both.</li>
+      <li><b>Options, when shown,</b> compare what options expiring in about a month are priced for with how much the stock moved in the last three months. Puts cost more than calls on most stocks. Upcoming earnings make options look expensive.</li></ul></details>
+    <div class="note">None of this says where the price goes next. <a href="#evidence">Signals we have tested are on the Scorecard.</a></div>`;
+  $("pg-sig").querySelectorAll(".term").forEach(a => a.onclick = e => { e.preventDefault(); e.stopPropagation(); $("rd-def").open = true; $("rd-def").scrollIntoView({ behavior: "smooth", block: "nearest" }); });
+  if (still || /^\^|\./.test(t)) return;
+  const J = await getJSON(`/api/options?s=${encodeURIComponent(t)}&n=1`), o = SRD.opt(J?.n, SRD.vol63(c)); if (CH.sym !== t || !o) return;
+  $("pg-sig").querySelector(".rd").insertAdjacentHTML("beforeend", line(term("Options"), `${o.price}${o.skew ? ` · ${o.skew}` : ""} <span class="sub">(priced for ${J.n.iv.toFixed(0)}% a year to ${optDay(J.n.d)}, stock moved ${o.rv.toFixed(0)}%)</span>`));
 }
 
 // ---------- options (functions/api/options.js, about 15 minutes delayed) ----------
@@ -2872,7 +2900,7 @@ function openPage(kind, t) {
   cxStop(); LQ.live = {};
   if (isCoin) coinChart(t, r); else loadChart();
   if (!isCoin && !t.startsWith("^")) try { localStorage.setItem(RC_KEY, JSON.stringify([t, ...recents().filter(x => x !== t)].slice(0, 8))); } catch (e) {}
-  scanCard(isCoin ? null : t); pgSmart(isCoin ? null : t); pgOpt(isCoin ? null : t); loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
+  pgRead(isCoin ? null : t); scanCard(isCoin ? null : t); pgSmart(isCoin ? null : t); pgOpt(isCoin ? null : t); loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
   getChart(CH.sym, "2y").then(d => { if (!$("pg-sub").textContent && d.meta?.name) $("pg-sub").textContent = d.meta.name; }).catch(() => {});
 }
 // coin pages: live exchange chart; coins that trade on neither exchange keep the ordinary chart
