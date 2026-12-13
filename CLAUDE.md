@@ -487,3 +487,9 @@ claude                            # then say: "continue from CLAUDE.md"
   (banks, reimbursed revenue) or stale foreign tags (dropped: newest fiscal year older than 550 days). Scores (Piotroski etc.) outside the S&P 500 only if SEC and Yahoo revenue are within ~30%.
   (3) Watchlist on the home page; paste many tickers or import a CSV with a Symbol/Ticker column (`wlParse`/`wlBulk`), limit 100, read in the browser only. (4) Sitemap covers every scanned stock worth $300M+.
   `--teal` is blue again: it is the second series in charts and must never equal `--accent`. Gaps left: alerts by email/push and accounts, real-time licensed prices, options data.
+- 2026-12-12: **Readable for AI crawlers + Oversold page** (owner pasted an AI-visibility checklist; asked twice where Oversold went). Checked: GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, CCBot, bingbot user agents all get
+  200 with the full page. `<section id="seo">` now sits FIRST in <body>: the home page is filled by `seo.home()` at render time (removed by the app, which shows the same data), other pages by the functions
+  (`section()` in functions/_faq.js); the app moves it to the bottom (`SEO_ROUTE`), on stock pages inside `#page`. Text must stay visible to people and equal to what crawlers get (no cloaking). Stock pages: dated summary,
+  questions answered from the data, statements by year, similar companies. FAQPage/Article JSON-LD uses the same words as the page. `"q"` in bot/evidence.json = the question shown on /signal-scorecard.
+  dashboard.render escapes `href="${` in the page's code (crawlers took it for links). docs/llms.txt: update when sections change. New page /oversold-stocks (route screener/oversold, menu Invest), same tested rule, with its record.
+  Owner to do: Bing Webmaster Tools, check Cloudflare "Block AI bots" stays off, get mentions elsewhere.

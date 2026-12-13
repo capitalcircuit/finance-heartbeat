@@ -126,15 +126,23 @@ def sections(P, cong, inst, known, names):
     today = date.today().isoformat()
     S = {}
 
-    def add(key, route, title, h1, desc, html):
-        S[key] = {"path": f"/{key}", "route": route, "title": title + BRAND, "h1": h1, "desc": desc, "html": html, "mod": today}
+    def add(key, route, title, h1, desc, html, **more):
+        S[key] = {"path": f"/{key}", "route": route, "title": title + BRAND, "h1": h1, "desc": desc, "html": html, "mod": today, **more}
+    ev = P.get("evidence") or {}
+    E = ev.get("items") or []
+    V = {"held": "Held up", "mixed": "Mixed", "none": "No edge", "todo": "Not tested yet"}
+    SAY = {"held": "Yes, in our tests.", "mixed": "Only partly.", "none": "No, not in our tests.", "todo": "We haven't tested this yet."}
+    res = lambda x: "" if not x.get("got") else f" Result: {x['got']} vs {x['vs']} ({x['unit']}; {x['n']})." if x.get("vs") else f" Result: {x['got']} {x['unit']} ({x['n']})."
+    qa = [[x["q"], f"{SAY[x['v']]} The rule: {x['what'][0].lower() + x['what'][1:]}{res(x)} {x['why']}"] for x in E if x.get("q")]
     buys = P.get("huge_buys") or []
     add("insider-buying", "stocks/insiders", "Insider Buying Today: Latest Large Purchases by CEOs, CFOs & Directors", "Insider buying",
         "The largest recent stock purchases by company executives and directors, from SEC Form 4 filings. Updated through the day, free.",
         "<p>Company officers, directors and large owners must report stock trades to the SEC within two business days. These are the largest open-market "
         "purchases from the last 30 days.</p>" + table(["Date", "Stock", "Company", "Insider", "Role", "Bought"],
         [[day(e["date"]), stock(e["ticker"], known), esc(e.get("issuer") or ""), esc(person(e.get("owner"))), esc(e.get("roles") or ""), usd(e.get("value"))] for e in buys[:30]])
-        + '<p class="note">We tested whether following insider purchases works: <a href="/signal-scorecard">see the result</a>.</p>')
+        + '<p class="note">We tested whether following insider purchases works: <a href="/signal-scorecard">see the result</a>.</p>',
+        faq=[["What is insider buying?", "Insider buying is when a company's officers, directors or owners of more than 10% buy its stock with their own money. They must report it to the SEC on Form 4 within two business days."],
+             *([[q, a] for q, a in qa if q == "Does following insider buying work?"])])
     latest = sorted(cong.get("trades", []), key=lambda t: (t["f"], t["d"]), reverse=True)[:25]
     slugs = {p["name"]: p["slug"] for p in cong.get("people", [])}
     link = lambda n: (f'<a href="/congress-trades/{slugs[n]}">{esc(clean_name(n))}</a>' if f"congress-{slugs.get(n)}" in inst else esc(clean_name(n)))
@@ -143,17 +151,21 @@ def sections(P, cong, inst, known, names):
         f"See what U.S. House members are buying and selling. Latest disclosed trades for {len(ppl)} members, with dates and amounts. Free.",
         "<p>Members of the U.S. House must disclose stock trades within 45 days. These are the latest reports, followed by a page for each member.</p>"
         + table(["Filed", "Traded", "Member", "Stock", "Type", "Amount"], [[day(t["f"]), day(t["d"]), link(t["p"]), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in latest])
-        + "<h3>Trades by member</h3><p>" + " · ".join(f'<a href="{inst["congress-" + p["slug"]]["path"]}">{esc(clean_name(p["name"]))}</a>' for p in sorted(ppl, key=lambda p: p["name"])) + "</p>")
+        + "<h3>Trades by member</h3><p>" + " · ".join(f'<a href="{inst["congress-" + p["slug"]]["path"]}">{esc(clean_name(p["name"]))}</a>' for p in sorted(ppl, key=lambda p: p["name"])) + "</p>",
+        faq=[["How soon must members of Congress report stock trades?", "Within 30 days of learning about a trade and no later than 45 days after it. Amounts are reported as ranges, such as $1,001 to $15,000."],
+             ["Does this include the Senate?", "No. These trades come from the Clerk of the House, so they cover U.S. House members only."],
+             *([[q, a] for q, a in qa if q == "Does copying Congress stock trades work?"])])
     ins = [v for k, v in inst.items() if k.startswith("inst-")]
     add("institutions", "inst", "Institutional Holdings: What BlackRock, Vanguard & Other Big Investors Own", "Institutional holdings",
         f"Stock holdings, purchases and sales of {len(ins)} large investment managers, from their quarterly SEC 13F filings. Free.",
         f"<p>Managers with over $100 million in U.S. stocks report their holdings to the SEC every quarter on Form 13F. Choose a manager to see its largest positions and what changed.</p><p>"
         + " · ".join(f'<a href="{v["path"]}">{esc(v["h1"].removesuffix(" stock holdings"))}</a>' for v in ins) + "</p>")
-    E = (P.get("evidence") or {}).get("items") or []
-    V = {"held": "Held up", "mixed": "Mixed", "none": "No edge", "todo": "Not tested yet"}
-    add("signal-scorecard", "evidence", "Do Trading Signals Work? Insider Buying, Congress Trades, RSI & More, Tested", "Signal scorecard",
+    add("signal-scorecard", "evidence", "Do Trading Signals Work? Insider Buying, Congress Trades, RSI & More, Tested", "Which trading signals work?",
         "We tested popular trading signals on real prices, including insider buying, copying Congress, RSI and chart setups. See what held up and what didn't.",
-        "".join(f"<h3>{esc(x['name'])}: {V[x['v']]}</h3><p>{esc(x['what'])} {esc(x['why'])}" + (f" Result: {esc(x['got'])}" + (f" vs {esc(x['vs'])}" if x.get("vs") else "") + f" ({esc(x['unit'])})." if x.get("got") else "") + "</p>" for x in E))
+        f"<p>We tested {sum(x['v'] != 'todo' for x in E)} popular trading signals on historical prices. {sum(x['v'] == 'held' for x in E)} held up, {sum(x['v'] == 'mixed' for x in E)} had mixed results and "
+        f"{sum(x['v'] == 'none' for x in E)} showed no edge. Last updated {day(ev.get('updated'))}. Past results don't predict future returns.</p>"
+        + table(["Signal", "Result", "Compared with", "What was measured", "Sample", "Verdict"], [[esc(x["name"]), esc(x.get("got") or "–"), esc(x.get("vs") or "–"), esc(x.get("unit") or "–"), esc(x.get("n") or "–"), V[x["v"]]] for x in E]),
+        faq=qa, article=ev.get("updated"))
     ern = (P.get("calendar") or {}).get("earnings") or []
     add("earnings-calendar", "calendar", "Earnings Calendar This Week: Dates, Times & EPS Estimates", "Earnings calendar",
         "Companies reporting earnings over the next five trading days, with report times and EPS estimates, plus ex-dividend dates and economic releases.",
@@ -189,9 +201,51 @@ def sections(P, cong, inst, known, names):
         "estimate changes, 12-month momentum, beta, and value, quality, growth, momentum and stability scores.</p><h3>Smart money</h3><p>Insider purchases, House members' disclosed trades, and "
         "whether large 13F managers are adding or cutting.</p>"
         "<h3>S&amp;P 500 stocks</h3><p>" + " · ".join(f'<a href="/stock/{quote(s, safe="")}">{esc(n)} ({esc(s)})</a>' for s, n in sorted(names.items(), key=lambda x: x[1])) + "</p>")
+    r, b = ((P.get("sigstats") or {}).get(k) or {} for k in ("rules", "baseline"))
+    r, b = (r.get("down 15%+ in 30 days") or {}).get("21"), b.get("21")
+    low = sorted((x for x in P.get("fscreen") or [] if x.get("m1") is not None and x["m1"] <= -15), key=lambda x: x["m1"])
+    if r and b:
+        rec = (f"From 2016 to 2026 there were {r['n']:,} cases. Over the next 30 days they gained {r['avg']}% on average, against {b['avg']}% for any S&P 500 stock, and {r['up']:.0f}% of them rose. "
+               f"The worst tenth lost more than {abs(r['p10']):.0f}%.")
+        add("oversold-stocks", "screener/oversold", "Oversold S&P 500 Stocks Today: Down 15%+ in 30 Days, With the Track Record", "Oversold S&P 500 stocks",
+            f"{len(low)} S&P 500 stocks are down 15% or more in 30 days. See the list, and what happened next in {r['n']:,} past cases.",
+            f"<p>{len(low)} S&amp;P 500 stocks are down 15% or more over the last 30 days, as of {day(today)}. {esc(rec)}</p>" + table(["Stock", "Company", "Price", "30 days", "1 day"],
+            [[stock(x["s"], known), esc(x["n"]), f"${x['p']:,.2f}", pc(x["m1"]), pc(x.get("d1"))] for x in low[:60]]),
+            faq=[["Do oversold stocks bounce back?", f"On average a little more than other stocks, but not reliably. {rec} The test uses today's S&P 500 members, which makes past results look better than they were."],
+                 ["Is buying oversold stocks a good strategy?", "It has not been lately. Buying every S&P 500 stock that fell 15% or more returned 12.0% a year from mid-2021 to 2026, against 13.8% for holding the same stocks."]])
     add("about", "about", "About Capital Circuit: Data Sources, Methods & Privacy", "About this site",
         "Where Capital Circuit's market data comes from, how the market brief is written, and what we store.", "")
     return S
+
+
+def home(P):
+    """The home page's facts as plain HTML, for readers without JavaScript (most AI crawlers). The app removes it and shows the same data."""
+    known = {s for s, _ in P.get("names") or []}
+    pc = lambda v: "–" if v is None else f"{v:+.2f}%".replace("-", "−")
+    # yields move in basis points, not percent
+    mv = lambda x, k: pc(x.get(k)) if "yield" not in x["name"].lower() or x.get(k) is None else f"{(x['last'] - x['last'] / (1 + x[k] / 100)) * 100:+.0f} bp".replace("-", "−")
+    out = [f"<h2>Stock market today</h2><p>Updated {esc(P.get('time_label') or '')}. Moves are from the latest U.S. session.</p>"]
+    for line in (P.get("ai") or "").split("\n"):
+        if line.strip():
+            h = re.fullmatch(r"\*\*(.+?)\*\*", line.strip())
+            out.append(f"<h3>{esc(h[1])}</h3>" if h else f"<p>{esc(line.replace('**', '').strip())}</p>")
+    out.append("<h3>Markets</h3>" + table(["Market", "Last", "1 day", "5 days", "1 month"],
+               [[esc(x["name"]), f"{x['last']:,.2f}", *(mv(x, k) for k in ("d1", "d5", "m1"))] for x in P.get("indices") or [] if x.get("last") is not None]))
+    S = P.get("screener") or {}
+    for k, t in (("gainers", "Biggest S&amp;P 500 gainers today"), ("losers", "Biggest S&amp;P 500 losers today")):
+        if S.get(k):
+            out.append(f"<h3>{t}</h3>" + table(["Stock", "Company", "Price", "1 day", "Likely driver"], [[stock(x["symbol"], known), esc(x["name"]), f"${x['price']:,.2f}", pc(x["d1"]), esc((x.get("why") or ["–"])[0])] for x in S[k][:8]]))
+    if P.get("huge_buys"):
+        out.append("<h3>Latest insider buying</h3>" + table(["Date", "Stock", "Insider", "Bought"], [[day(e["date"]), stock(e["ticker"], known), esc(person(e.get("owner"))), usd(e.get("value"))] for e in P["huge_buys"][:8]]))
+    if P.get("congress"):
+        out.append("<h3>Latest Congress trades</h3>" + table(["Filed", "Member", "Stock", "Type", "Amount"], [[day(t["filed"]), esc(clean_name(t["politician"])), stock(t["ticker"], known), esc(t["type"].title()), esc(t["amount"])] for t in P["congress"][:8]]))
+    out.append("<h3>More on Capital Circuit</h3><p>Capital Circuit is a free market research site built on public records. No account is needed.</p><ul>" + "".join(f'<li><a href="{u}">{t}</a>: {d}</li>' for u, t, d in (
+        ("/signal-scorecard", "Signal scorecard", "popular trading signals tested on real prices, including the ones that fail"),
+        ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what U.S. House members disclosed"),
+        ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 100 measures"),
+        ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),
+        ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
+    return "".join(out)
 
 
 def scanned(docs, floor=3e8):

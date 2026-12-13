@@ -25,6 +25,7 @@
     "/index-funds",
     "/etf-screener",
     "/stock-screener",
+    "/oversold-stocks",
     "/about",
     "/scan.json",
     "/scan/*"

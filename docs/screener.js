@@ -261,7 +261,7 @@ window.SCN = (() => {
     sel = -1; shown = 60;
   }
   function changed(keep) { if (!keep) S.pre = ""; save(KEY, S); run(); draw(); }
-  const cols = () => { const base = S.view === "Custom" ? ls(COLKEY, VIEWS.Overview.split(" ")).filter(k => M[k] || k === "k" || k === "sec") : VIEWS[S.view].split(" "); return [...base, ...Object.keys(S.f).filter(k => !base.includes(k) && k !== "p")]; };
+  const cols = () => { const base = S.view === "Custom" ? ls(COLKEY, VIEWS.Overview.split(" ")).filter(k => M[k] || k === "k" || k === "sec") : VIEWS[S.view].split(" "); return [...base, ...Object.keys(S.f).filter(k => !base.includes(k) && k !== "p" && k !== "sp")]; };
 
   // ---------- drawing
   const ICON = { x: "M6 6l12 12M18 6L6 18", chev: "M9 6l6 6-6 6", table: "M4 6h16M4 12h16M4 18h16", grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z", find: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4", sl: "M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M8 14v6" };
@@ -415,7 +415,9 @@ window.SCN = (() => {
   }
   function mount(el, q) {
     if (!mounted || root !== el) { root = el; S = { ...blank(), ...ls(KEY, {}) }; S.f = Object.fromEntries(Object.entries(S.f || {}).filter(([k, v]) => M[k] && Array.isArray(v))); if (!VIEWS[S.view] && S.view !== "Custom") S.view = "Overview"; if (!P[S.mode]) S.mode = S.mode === "My screens" ? S.mode : "Day trading"; css(); frame(); mounted = true; }
-    if (q) { unpack(q); save(KEY, S); } run(); draw(); load();
+    if (q === "oversold") { S.mode = Object.keys(P).find(m => P[m].some(x => x[0] === "Oversold (tested)")); const x = P[S.mode].find(x => x[0] === "Oversold (tested)");
+      Object.assign(S, { f: norm(x[2]), pre: x[0], sort: [x[3], x[4] || -1], uni: "all", sec: [], ind: "", view: "Overview" }); save(KEY, S); }
+    else if (q) { unpack(q); save(KEY, S); } run(); draw(); load();
     clearInterval(timer); timer = setInterval(() => { if (!document.hidden && root.offsetParent) load(); }, 300e3);
   }
   function css() {

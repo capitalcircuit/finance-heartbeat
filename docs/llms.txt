@@ -1,0 +1,24 @@
+# Capital Circuit
+
+> Free market research site built on public records: SEC insider filings, U.S. House stock disclosures, 13F fund holdings, company financial statements and market prices. It also tests popular trading signals on historical prices and publishes the results, including the ones that fail. No account needed. General information, not financial advice.
+
+Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minutes. Every page below is readable without JavaScript.
+
+## Main pages
+- [Stock market today](https://capitalcircuit.org/): index levels, movers with likely drivers, sector moves, latest filings
+- [Signal scorecard](https://capitalcircuit.org/signal-scorecard): which trading signals held up in tests, with samples and benchmarks
+- [Insider buying](https://capitalcircuit.org/insider-buying): large open-market purchases by officers and directors (SEC Form 4)
+- [Congress stock trades](https://capitalcircuit.org/congress-trades): trades disclosed by U.S. House members, with a page per member. No Senate data
+- [Institutional holdings](https://capitalcircuit.org/institutions): 13F holdings of large managers, with a page per manager
+- [Earnings calendar](https://capitalcircuit.org/earnings-calendar): companies reporting over the next five trading days
+- [Stock screener](https://capitalcircuit.org/stock-screener): about 3,300 U.S. stocks on about 100 measures
+- [Oversold stocks](https://capitalcircuit.org/oversold-stocks): S&P 500 stocks down 15%+ in 30 days, with what happened next in past cases
+- [Index funds](https://capitalcircuit.org/index-funds) and [ETF screener](https://capitalcircuit.org/etf-screener): fees, size, returns
+- [About](https://capitalcircuit.org/about): data sources, methods, limits and privacy
+
+## Stock pages
+- Address: https://capitalcircuit.org/stock/TICKER, for example https://capitalcircuit.org/stock/AAPL
+- Each has price, performance, valuation, earnings date, dividend, revenue by fiscal year, similar companies and news
+
+## Full list
+- [Sitemap](https://capitalcircuit.org/sitemap.xml)
