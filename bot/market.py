@@ -62,6 +62,17 @@ def movers():
     return out
 
 
+def closes(stocks):
+    """One table of daily closes (dividend-adjusted): the screener's S&P 500 stocks plus SPY, on SPY's trading days."""
+    import pandas as pd
+    s = yf.Ticker("SPY").history(period="1y", auto_adjust=True)["Close"].dropna()
+    s, _ = quotes.patch(s, None, quotes.get(["SPY"]).get("SPY"))
+    day = lambda x: x.set_axis([d.strftime("%Y-%m-%d") for d in x.index])
+    C = pd.DataFrame({t: day(c)[lambda y: ~y.index.duplicated(keep="last")] for t, c in {**stocks, "SPY": s}.items()}).reindex([d.strftime("%Y-%m-%d") for d in s.index])
+    C.index = pd.to_datetime(C.index)
+    return C if C.shape[1] > 400 else None
+
+
 def spy_gauge():
     """S&P 500 (SPY) dip check and trend line for the Market Signals panel. The record behind it is research/
     backtest_market_dip.py -> bot/market_stats.json. RSI(2) uses Wilder smoothing on dividend-adjusted closes, like the backtest."""

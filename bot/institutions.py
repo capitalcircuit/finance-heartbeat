@@ -318,9 +318,9 @@ def fix_splits(out_dir):
             dv = h["dv"] if "dv" in h else (d * h["v"] / h["sh"] if h["sh"] else -h["v"])
             m = M.setdefault(t, {"t": t, "n": h["n"], "up": 0, "dn": 0, "new": 0, "out": 0, "dv": 0, "top": []})
             m["up" if d > 0 else "dn"] += 1
-            m["new"] += not ps; m["out"] += not h["sh"]; m["dv"] += dv; m["top"].append([p.stem, J["name"], round(dv)])
+            m["new"] += not ps; m["out"] += not h["sh"]; m["dv"] += dv; m["ab"] = m.get("ab", 0) + abs(dv); m["top"].append([p.stem, J["name"], round(dv)])
     for m in M.values():
-        m["dv"] = round(m["dv"]); m["top"] = sorted(m["top"], key=lambda x: -abs(x[2]))[:6]
+        m["dv"], m["ab"] = round(m["dv"]), round(m["ab"]); m["top"] = sorted(m["top"], key=lambda x: -abs(x[2]))[:6]
     out = {"period": per, "managers": sum(J["period"] == per for J in files.values()), "splits": found.get(per) or {t: k for J in files.values() for t, k in (J.get("adj") or {}).items()}, "m": M}
     (Path(out_dir) / "_moves.json").write_text(json.dumps(out, separators=(",", ":")))
     return out

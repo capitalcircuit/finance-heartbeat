@@ -19,7 +19,11 @@ def universe(cfg):
     return info
 
 
+CLOSES = {}   # daily closes of the last run, S&P 500 members only, for bot/flow.py
+
+
 def run(cfg):
+    CLOSES.clear()
     info = universe(cfg)
     syms = list(info)
     df = yf.download(syms, period="1y", interval="1d", group_by="ticker",
@@ -35,6 +39,8 @@ def run(cfg):
         if len(d) < 30:
             continue
         c, v = quotes.patch(d["Close"], d["Volume"], qs.get(s))
+        if info[s]["sector"] != "Watchlist":
+            CLOSES[s] = c
         last = float(c.iloc[-1])
         ch = lambda n: round((last / float(c.iloc[-1 - n]) - 1) * 100, 2) if len(c) > n else None
         hi = float(c.max())

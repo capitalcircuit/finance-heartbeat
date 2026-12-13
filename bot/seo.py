@@ -176,6 +176,36 @@ def sections(P, cong, inst, known, names):
         f"{sum(x['v'] == 'none' for x in E)} showed no edge. Last updated {day(ev.get('updated'))}. Past results don't predict future returns.</p>"
         + table(["Signal", "Result", "Compared with", "What was measured", "Sample", "Verdict"], [[f'<span id="evidence/{x["id"]}">{esc(x["name"])}</span>', esc(x.get("got") or "–"), esc(x.get("vs") or "–"), esc(x.get("unit") or "–"), esc(x.get("n") or "–"), V[x["v"]]] for x in E]),
         faq=qa, article=ev.get("updated"))
+    Fl = P.get("flow") or {}
+    pt = lambda v: "–" if v is None else f"{'+' if v >= 0 else '−'}{abs(v):.1f}"
+    if Fl.get("sig"):
+        nm = {x["id"]: x for x in E}
+        rows = [[f'<a href="/signal-scorecard#evidence/{k}">{esc(nm[k]["name"])}</a>', "Firing" if m["on"] else "Not firing", esc(m["t"]), "–", V[nm[k]["v"]]] for k, m in Fl["mk"].items() if k in nm] \
+            + [[f'<a href="/signal-scorecard#evidence/{k}">{esc(nm[k]["name"])}</a>', "Firing" if x["n"] else "Not firing", (f"{x['n']} stock{'s' if x['n'] != 1 else ''}: " if x["n"] else "") + ", ".join(stock(t, known) for t in x["now"][:6]), pt(x["wk"].get("ex")), V[nm[k]["v"]]] for k, x in Fl["sig"].items() if k in nm]
+        add("signals-now", "now", "Trading Signals Firing Today: RSI, Insider Buying, Congress & More", "Signals now",
+            "Which popular trading signals are firing today, how they did over the last four weeks, and whether they held up in long tests. Updated through the day, free.",
+            f"<p>Each signal below was tested on years of prices. The table shows whether its rule is met now (prices to {day(Fl['day'])}), how the last four weeks of cases did against the average S&amp;P 500 stock, in percentage points, and the long-run verdict. A few weeks is mostly luck.</p>"
+            + table(["Signal", "Now", "Detail", "Last 4 weeks", "Long-run test"], rows))
+        e = Fl["ern"]
+        add("earnings-reactions", "react", "How Stocks Move After Earnings: Reactions by Company", "Earnings reactions",
+            f"How S&P 500 stocks moved after {e['n']:,} earnings reports: the day itself, the next month and the next three months, for beats and misses.",
+            "<p>Moves after earnings reports of today's S&amp;P 500 companies. The day's move is the stock's own. The months after are compared with the S&amp;P 500, in percentage points.</p>"
+            + table(["Result", "Reports", "Move that day", "Next month", "Next 3 months"], [[esc(r[0]), f"{r[1]:,}", pt(r[2]) + "%", pt(r[4]), pt(r[6])] for r in e["b"]])
+            + "<h3>Newest reports</h3>" + table(["Stock", "Company", "Reacted", "EPS", "Estimate", "Move that day"], [[stock(r[0], known), esc(r[1] or ""), day(r[2]), f"{r[4]:.2f}", f"{r[3]:.2f}", pt(r[6]) + "%"] for r in e["last"][:30]])
+            + "<h3>Biggest typical moves</h3>" + table(["Stock", "Company", "Typical move", "Reports"], [[stock(r[0], known), esc(r[1] or ""), f"±{r[2]:.1f}%", str(r[3])] for r in e["typ"][:20]]))
+        add("public-flow", "flow", "Insider & Congress Buying Compared With Similar Companies", "Public flow",
+            "Companies where insiders or members of Congress are buying, next to a similar company where nobody is. From SEC and congressional filings, free.",
+            "<p>Each row pairs a company whose officers and directors, or several members of Congress, have been buying with the closest company in the same industry that has no such buying. RS is price strength over the past year, 1 to 99.</p>"
+            + table(["Bought", "Insiders, 90 days", "Congress members buying", "RS", "Similar, no buying", "RS", "Industry"], [[stock(r["a"][0], known), usd(r["ins"]) if r["ins"] else "–", str(r["cb"] or "–"), str(r["a"][3]), stock(r["b"][0], known), str(r["b"][3]), esc(r["ind"])] for r in Fl["div"][:40]]))
+        g = Fl["lag"]
+        add("disclosure-delays", "flow/lag", "How Late Are Insider & Congress Trade Reports?", "Disclosure delays",
+            "How many days insiders and members of Congress take to report their stock trades, by month, with the latest reports. From official filings.",
+            f"<p>Insiders must report trades within two business days and members of Congress within 45 days. In the last 30 days {g['now']['f4'][1]}% of {g['now']['f4'][0]:,} insider reports came later than that, and {g['now']['con'][2]} of {g['now']['con'][0]} Congress reports included a trade more than 45 days old. Corrected reports and extensions can look late.</p>"
+            + table(["Month filed", "Form 4s", "Late", "Congress reports", "Typical delay, days", "Over 45 days"], [[m[0], f"{m[1]:,}", f"{m[2]:.1f}%", str(m[3]), str(m[4] if m[4] is not None else "–"), "–" if m[5] is None else f"{m[5]}%"] for m in reversed(g["mo"])]))
+    bad = [x for x in E if x["v"] == "none"]
+    add("failed-signals", "evidence/none", "Trading Signals That Don't Work: Every One We Tested and Rejected", "Failed signals",
+        f"{len(bad)} popular trading signals that showed no edge in our tests, with the sample, the result and how each was tested.",
+        f"<p>We publish the tests that fail. These {len(bad)} signals did not reliably beat their comparison. Past results don't predict future returns.</p>" + "".join(f'<h3>{esc(x["name"])}</h3><p>{esc(x["what"])} Result: {esc(x["got"])}{" vs " + esc(x["vs"]) if x.get("vs") else ""} ({esc(x["unit"])}; {esc(x["n"])}). {esc(x["why"])}</p>' for x in bad), article=ev.get("updated"))
     eps = lambda v: "–" if v is None else f"{'−' if v < 0 else ''}${abs(v):.2f}"
     ern = (P.get("calendar") or {}).get("earnings") or []
     add("earnings-calendar", "calendar", "Earnings Calendar This Week: Dates, Times & EPS Estimates", "Earnings calendar",
@@ -325,6 +355,8 @@ def home(P):
         out.append("<h3>Latest Congress trades</h3>" + table(["Filed", "Member", "Stock", "Type", "Amount"], [[day(t["filed"]), esc(clean_name(t["politician"])), stock(t["ticker"], known), esc(t["type"].title()), esc(t["amount"])] for t in P["congress"][:8]]))
     out.append("<h3>More on Capital Circuit</h3><p>Capital Circuit is a free market research site built on public records. No account is needed.</p><ul>" + "".join(f'<li><a href="{u}">{t}</a>: {d}</li>' for u, t, d in (
         ("/signal-scorecard", "Signal scorecard", "popular trading signals tested on real prices, including the ones that fail"),
+        ("/signals-now", "Signals now", "which tested signals are firing today"), ("/failed-signals", "Failed signals", "the ones that showed no edge"), ("/earnings-reactions", "Earnings reactions", "how stocks move after they report"),
+        ("/public-flow", "Public flow", "insider and Congress buying compared with similar companies"), ("/disclosure-delays", "Disclosure delays", "how late trades are reported"),
         ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what House members and senators disclosed"),
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
         ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/activist-stakes", "Activist stakes", "new 13D and 13G filings above 5%"), ("/8-k-filings", "8-K filings", "company news reported to the SEC"), ("/ipo-calendar", "IPO calendar", "expected, priced and newly filed"), ("/options-activity", "Options activity", "put/call ratios and unusual contracts"), ("/strategy-tester", "Rule tester", "backtest a rule on any ticker"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 100 measures"),
@@ -373,6 +405,8 @@ def build(docs, P):
     known = set(names) | set(funds)
     cong = json.loads((docs / "congress.json").read_text()) if (docs / "congress.json").exists() else {}
     P = {**P, "scanned": scanned(docs), "scanned_all": scanned(docs, 0)}
+    if (docs / "flow.json").exists():
+        P["flow"] = json.loads((docs / "flow.json").read_text())   # from the previous run, about 10 minutes old
     known |= set(P["scanned_all"])
     names = {**scan_names(docs), **names}
     if (docs / "gov.json").exists():

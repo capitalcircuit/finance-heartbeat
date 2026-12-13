@@ -10,7 +10,7 @@ def _read(p):
     return json.loads(p.read_text()) if p.exists() else {}
 
 
-def run(docs):
+def run(docs, react=None):
     docs = Path(docs)
     I, C, M, G, S = (_read(docs / f) for f in ("insiders.json", "congress.json", "inst/_moves.json", "gov.json", "scan.json"))
     L = _read(docs / "filings.json")
@@ -35,6 +35,11 @@ def run(docs):
     for r in L.get("own", []):
         if len(out.get(r[1], {}).get("w", ())) < 12:
             add(r[1], "w", [r[0], *r[3:]])
+    for t, L in ((react or {}).get("q") or {}).items():   # earnings reactions, see bot/reactions.py
+        if L:
+            out.setdefault(t, {})["r"] = L
+    for t, p in ((react or {}).get("p") or {}).items():
+        out.setdefault(t, {})["rp"] = p
     folder = docs / "smart"
     folder.mkdir(exist_ok=True)
     by = {}
