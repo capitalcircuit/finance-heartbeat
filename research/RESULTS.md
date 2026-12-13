@@ -272,3 +272,17 @@ With Hyperliquid's maintenance margin (half of 1/max leverage; most of these coi
 - Public records, ALL company sizes, one year, vs IWM after spread costs (`backtest_public_records.py`): insider buys $100K+ -0.6% a month (t -0.8), small companies -2.3%; CEO/CFO buys -1.1%; 3+ insiders -0.6%; Senate buys +1.6% (t 1.2, and +0.5% without one senator's 566 purchases); House buys -0.6%.
   New 13D stakes -6.4% in a month, but only six months of filings, 140 cases, and acquired companies have no prices in the free data, which hides the winners. Don't publish it or trade on it; retest with a year or more.
   Limits: one year is short, and tickers without prices (about 11%) are left out.
+
+## 2026-12-13: after a big gain candle, `fetch_big_candle.py` + `backtest_big_candle.py`
+919 Binance USDT perpetuals incl. delisted, hourly, 2023-12..2026-11, $2M+ traded in 24 h, entry next hour's open, 0.15% per side, real funding. Average per trade, % (t from weekly averages):
+
+| Candle | Trades (24 h) | Short 1h | 4h | 24h | 72h | Long 24h | Long 72h |
+|---|---|---|---|---|---|---|---|
+| +5% to 10% | 29,541 | -0.33 | -0.49 | -0.59 (t -2.7) | -1.08 | 0.00 | +0.56 (t 1.0) |
+| +10% to 20% | 6,679 | -0.24 | -0.40 | -0.51 (t -0.3) | -0.84 | -0.09 | +0.63 (t 0.6) |
+| over +20% | 1,589 | -0.66 | -0.65 | -0.15 (t -0.2) | -1.26 | -0.18 | +1.38 (t 0.4) |
+| any hour | 378,791 | -0.27 | -0.29 | -0.25 | -0.16 | -0.34 | -0.43 |
+
+10%+, 24 h short: won 62%, avg win 13%, avg loss 23%; 32% ran 20%+ against it first, 10% 50%+, 3.3% doubled; shorts paid 0.79% funding on average; stops of 5-30% did not help (-0.27..-0.40%). Isolated 1x/2x/3x: wiped out 3.5% / 11% / 19%.
+The Hyperliquid lead (+3.9%, 212 trades, May-Dec 2026) is confirmed for that period (+3.75% here on the same coins since May 18) but those coins lost -6.4% (2023, few trades), -2.4% (2024) and -1.2% (2025): it was the period, not an edge.
+Best cut by volume ($10-50M: +0.69%, t 2.0) is one of about 40 looked at. Separate second implementation: 6,679 of 6,679 trades identical.
