@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 3:46 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 3:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,977 (+0.46% in 24h, −30.4% in 30 days); Ether $1,478 (+1.03% in 24h, −24.0% in 30 days).
-Total market value $1.75T (−3.87%); Bitcoin share 55.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,957 (+0.30% in 24h, −30.4% in 30 days); Ether $1,478 (+0.99% in 24h, −24.0% in 30 days).
+Total market value $1.74T (−3.90%); Bitcoin share 55.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.75T (−3.87%); Bitcoin share 55.3%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,977.00 | +0.46% | +1.35% | -29.76% |
+| Bitcoin | 47,957.00 | +0.30% | +1.41% | -29.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,6 +109,9 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Microsoft’s Brad Smith urges Congress to accelerate AI regulation amid threats](https://seekingalpha.com/news/4681948-microsoft-s-brad-smith-urges-congress-to-accelerate-ai-regulation-amid-threats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
