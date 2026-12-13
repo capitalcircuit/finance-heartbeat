@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 9:28 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 9:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -22,7 +22,7 @@ Largest insider purchases, 30 days: UTI, $32.52M; SKYD, $11.00M.
 House purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,917 (+1.05% in 24h, −32.7% in 30 days); Ether $1,468 (+0.88% in 24h, −27.0% in 30 days).
+Bitcoin $47,892 (+1.01% in 24h, −32.7% in 30 days); Ether $1,468 (+0.85% in 24h, −27.0% in 30 days).
 Total market value $1.77T (−2.07%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -42,7 +42,7 @@ Total market value $1.77T (−2.07%); Bitcoin share 54.4%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,917.00 | +1.05% | +1.09% | -32.83% |
+| Bitcoin | 47,892.00 | +1.01% | +1.00% | -32.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
