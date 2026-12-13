@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 2:56 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 3:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,950 (+0.38% in 24h, −30.4% in 30 days); Ether $1,477 (+0.91% in 24h, −23.7% in 30 days).
-Total market value $1.74T (−3.79%); Bitcoin share 55.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,912 (+0.29% in 24h, −30.4% in 30 days); Ether $1,475 (+0.80% in 24h, −24.0% in 30 days).
+Total market value $1.74T (−3.94%); Bitcoin share 55.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.74T (−3.79%); Bitcoin share 55.2%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,950.00 | +0.38% | +1.38% | -29.74% |
+| Bitcoin | 47,912.00 | +0.29% | +1.29% | -29.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
