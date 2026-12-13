@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 12:46 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 12:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,880 (+0.02% in 24h, −30.8% in 30 days); Ether $1,476 (+0.87% in 24h, −24.0% in 30 days).
-Total market value $1.74T (−4.39%); Bitcoin share 55.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,896 (−0.05% in 24h, −30.8% in 30 days); Ether $1,476 (+0.80% in 24h, −24.0% in 30 days).
+Total market value $1.74T (−4.37%); Bitcoin share 55.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,15 +43,15 @@ Total market value $1.74T (−4.39%); Bitcoin share 55.2%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,880.00 | +0.02% | +1.25% | -29.83% |
+| Bitcoin | 47,896.00 | -0.05% | +1.19% | -29.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
 | META | 687.34 | +5.85% | +9.85% | +9.32% |
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
 | NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
+| GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
@@ -110,9 +110,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Vance calls on all Fortune 100 CEOs to support Trump Accounts](https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html)
-- [Key deals this week: Magnum, Imperial Brands, Bristol Myers, Ovintiv, and more](https://seekingalpha.com/news/4681935-key-deals-this-week-magnum-imperial-brands-bristol-myers-ovintiv-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Warsh killed the Fed put. Here's how that changes our approach to stocks](https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html)
+- [Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes](https://seekingalpha.com/news/4681936-fed-s-kashkari-reaffirms-commitment-to-curbing-inflation-after-rate-hikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rigel’s experimental blood disorder drug reduces transfusion dependence in early-stage study](https://seekingalpha.com/news/4681934-rigel-s-experimental-blood-disorder-drug-reduces-transfusion-dependence-in-early-stage-study?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
