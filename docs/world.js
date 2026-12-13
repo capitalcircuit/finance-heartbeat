@@ -16,7 +16,7 @@ window.WLD = (() => {
   const px = r => { const v = live(r)?.price ?? r.p; return usdOn() && r.up ? v * r.up / r.p : v; };
   function ret(r, k) {
     const q = live(r), u = usdOn() && r.ur;
-    if (k === "d1" && !u) return q?.pct ?? (r.p / r.ref.d1 - 1) * 100;
+    if (k === "d1" && !u) return (r.g === "com" ? q?.pct || null : q?.pct) ?? (r.p / r.ref.d1 - 1) * 100;
     const b = (u || r.ref)[k]; return b ? (px(r) / b - 1) * 100 : null;
   }
   const M = { hi: r => ((live(r)?.price ?? r.p) / Math.max(r.hi, live(r)?.price ?? 0) - 1) * 100, pos: r => { const v = live(r)?.price ?? r.p, h = Math.max(r.hi, v), l = Math.min(r.lo, v); return h > l ? (v - l) / (h - l) * 100 : 50; },

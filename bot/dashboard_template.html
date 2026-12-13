@@ -808,6 +808,13 @@
   .recap{margin:0 0 16px} .recap .brief-card{border:0!important;padding:0!important} .recap .lede{border:0;padding:0;margin:0;max-width:none;font-weight:500!important} .recap-m{display:flex;align-items:baseline;gap:4px;font-size:12px} .recap-m .cx-jump{font-size:12px;padding:4px 6px;margin:0} .recap #brief-rest{border:0;margin-top:6px}
   .hm2{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:16px;margin-bottom:24px} .hm2 h2{font:600 13px/1.4 var(--sans);margin:0 0 6px;display:flex;justify-content:space-between;color:var(--strong)} .hm2 h2 a{color:inherit;text-decoration:none} .hm2 h2 a:hover{color:var(--accent)} .hm2 h2 .tag{font:400 12px var(--sans)}
   @media (max-width:760px){.hm2{grid-template-columns:minmax(0,1fr)}}
+  .cx-big{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:0 0 8px;font-size:12px} .cx-big[hidden]{display:none} .cx-big .note{flex-basis:100%;margin:0}
+  /* scoreboard */
+  .sb-b{margin:0 0 16px;border-top:1px solid var(--line)} .sb-n{background:none;border:0;color:var(--muted);font-size:18px;cursor:pointer;align-self:stretch;width:22px;padding:0} .sb-n:hover{color:var(--strong)} .sb-n[hidden]{display:none} .st.sc{flex-basis:96px} .sb-r{display:grid;grid-template-columns:96px minmax(0,1fr) auto;border-bottom:1px solid var(--line);align-items:center} .sb-r h2{font:500 12px/1.25 var(--sans);margin:0;color:var(--muted)} .sb-r h2 small{display:block;font-size:10.5px}
+  .sb-l{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:2px 0} .sb-l::-webkit-scrollbar{display:none}
+  .st{flex:1 0 121px;display:grid;grid-template-columns:1fr auto;gap:1px 6px;padding:5px 8px;background:var(--panel2);text-decoration:none;color:var(--text);font-size:12px;line-height:1.3;border-left:2px solid var(--line2)} .st:hover{filter:brightness(1.15)} .st b{grid-column:1/-1;font-weight:600;color:var(--strong);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .st span,.st i{font-family:var(--mono);font-style:normal;font-size:11.5px;letter-spacing:-.03em} .st>i{font-weight:500} .st.u{background:var(--up-bg);border-color:var(--up)} .st.u>i{color:var(--up)} .st.d{background:var(--down-bg);border-color:var(--down)} .st.d>i{color:var(--down)} .st.sc>i{grid-column:1/-1}
+  @media (max-width:760px){.sb-r{grid-template-columns:minmax(0,1fr)} .sb-n{display:none} .sb-r h2{padding-top:5px} .sb-r h2 small{display:inline;margin-left:6px} .st{flex-basis:118px}}
 </style>
 </head>
 <body>
@@ -876,6 +883,7 @@
 <!--VIEWS--><section class="view on" id="view-stocks">
   
 
+  <div class="sb-b" id="board"></div>
   <article class="recap">
     <div id="brief" class="brief-card"></div>
     <div class="recap-m"><span class="sub"><span id="brief-kind">Market brief</span> <span id="brief-time"></span></span><button type="button" class="cx-jump" id="brief-tg" aria-expanded="false" aria-controls="brief-rest">Full brief</button></div>
@@ -925,6 +933,7 @@
     <div class="cx-bar"><div class="seg" id="cx-tabs"></div>
       <div class="cx-tools"><label class="cx-chk"><input type="checkbox" id="cx-stable" checked> Hide smaller stablecoins &amp; tokenized funds</label>
         <input id="cx-q" class="eq-sel" placeholder="Search coins and perps" aria-label="Search coins and perps" autocomplete="off"></div></div>
+    <div class="cx-big" id="cx-big" hidden></div>
     <div class="scroll" style="max-height:78vh"><table id="cx-table" class="cxt"></table></div>
     <button type="button" class="cx-jump" id="cx-moreb" onclick="CX.max += 200; cxTable(); cxFeed()" hidden></button>
     <div class="note" id="cx-note">The 1,000 largest coins by market cap. Prices update while this page is open.</div>
@@ -1125,7 +1134,7 @@
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
-    <li><b>Dec 13, 2026</b> Home page: a one-sentence recap and large S&amp;P 500 and crypto heatmaps at the top. The full brief opens with one click.</li>
+    <li><b>Dec 13, 2026</b> Home page: a scoreboard (indexes, big stocks, crypto, sectors, commodities, farm futures, grocery prices), a one-sentence recap, and large S&amp;P 500 and crypto heatmaps at the top. The full brief opens with one click.</li>
     <li><b>Dec 13, 2026</b> World markets: 39 stock indexes, 12 exchange rates and 11 commodities with returns from one day to five years, in local currency or U.S. dollars, trend and risk figures, and a chart that compares any of them. Treasury yields have a table of changes.</li>
     <li><b>Dec 13, 2026</b> Search finds every Hyperliquid perpetual future, also by pair name ("INIT-USDC"). The Crypto page has a list of all of them with funding, open interest and volume, and its coin list now covers the 1,000 largest coins instead of 100.</li>
     <li><b>Dec 13, 2026</b> IPO calendar: companies waiting to go public now come from their own SEC filings, with price range, size and status, instead of only deals that already have a date.</li>
@@ -1499,7 +1508,7 @@ const coin = c => `<div class="coin">${c.image ? `<img src="${esc(c.image)}" alt
 const G = C.global || {}, F = C.fng;
 const fngColor = v => v < 25 ? "var(--down)" : v < 45 ? "#f97316" : v < 55 ? "var(--gold)" : "var(--up)";
 // ---- exchange-style crypto board: live from /api/coins every 30 s while the tab is open ----
-const CX = { perp: [], rest: [], max: 100, rows: (C.coins || []).map(c => ({ s: c.symbol, n: c.name, id: c.id, img: c.image, r: c.rank, p: c.price, h1: c.h1, d1: c.d1, d7: c.d7,
+const CX = { big: 0, perp: [], rest: [], max: 100, rows: (C.coins || []).map(c => ({ s: c.symbol, n: c.name, id: c.id, img: c.image, r: c.rank, p: c.price, h1: c.h1, d1: c.d1, d7: c.d7,
   mc: c.mcap, v: c.volume, hi: null, lo: null, ath: c.ath_off, spark: c.spark || [] })), tab: "all", pick: "BTC", hide: true, q: "", prev: {}, timer: null, live: 0 };
 const STABLE_RE = /\b(usd|dollar|euro|eur|treasury|t-?bills?|money market|fund|heloc|gold|stable)\b|^usd|usd$/i;
 const isStable = c => ["USDT", "USDC", "DAI", "USDE", "USDS", "FDUSD", "PYUSD", "TUSD", "USD1", "USDD", "RLUSD", "USDG", "BUIDL", "USTB", "JAAA", "XAUT", "PAXG", "EURC", "GHO", "USD0", "BFUSD", "USDF", "OUSD", "USYC", "USDY", "U"].includes(c.s)
@@ -1548,10 +1557,31 @@ function cxDraw() {
 async function cxPerps() {
   await ccLoad().catch(() => {}); const H = window.CCX ? await CCX.perps() : {}, L = Object.entries(H);
   if (L.length) { const im = Object.fromEntries(CX.rows.map(c => [c.s, c.img])), q = CX.q0 || {};
-    CX.perp = L.map(([s, h]) => ({ s, n: PERP[s]?.n || s, img: im[s], p: q[s]?.p ?? h.px, tx: q[s]?.tx, d1: h.prev ? (h.px / h.prev - 1) * 100 : null, v: h.vol, f: h.fund * 100, oi: h.oi, lev: h.lev })); }
+    CX.perp = L.map(([s, h]) => ({ s, n: PERP[s]?.n || s, img: im[s], p: q[s]?.p ?? h.px, tx: q[s]?.tx, d1: h.prev ? (h.px / h.prev - 1) * 100 : null, v: h.vol, f: h.fund * 100, oi: h.oi, lev: h.lev, hc: PERP[s]?.hc })); }
   if (CX.tab === "perp") cxTable(); cxFeed();
 }
+// biggest hourly gain of the last 24 hours: closed candles from the bot's hourly scan, plus the hour that is running now (live price against the last hourly close)
+function bigGain(c) {
+  const h = c.hc, now = Date.now() / 1000; if (!h) return null;
+  const L = h[2].filter(x => now - x[0] < 25 * 3600).map(([t, g, cl]) => ({ t, g, cl })); if (now - h[0] < 3600 && h[1] && c.p) { const g = (c.p / h[1] - 1) * 100; if (g >= 5) L.push({ t: h[0], g, cl: null }); }
+  return L.sort((a, b) => b.g - a.g)[0] || null;
+}
+const agoH = t => { const h = Math.max(0, Math.round((Date.now() / 1000 - t) / 3600 - 1)); return h < 1 ? "last hour" : h + " h ago"; };
+function cxBig(on) {   // the filter's buttons and the test result
+  const el = $("cx-big"); el.hidden = !on; if (!on) return; const T = (D.evidence.items || []).find(x => x.id === "bigcandle");
+  el.innerHTML = `<div class="seg">${[[0, "All perps"], [5, "+5% hour"], [10, "+10% hour"], [20, "+20% hour"]].map(([k, n]) => `<button type="button" class="${CX.big === k ? "on" : ""}" aria-pressed="${CX.big === k}" data-k="${k}">${n}</button>`).join("")}</div><span class="sub">a gain that big within one hour, in the last 24 hours</span>`
+    + (CX.big && T ? `<p class="note">${esc(T.short || T.why)} <a href="#evidence/bigcandle">How we tested it</a></p>` : "");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => { CX.big = +b.dataset.k; cxTable(); });
+}
 function cxPerpTable(rows) {
+  if (CX.big) { rows = rows.map(c => ({ ...c, bg: bigGain(c) })).filter(c => c.bg && c.bg.g >= CX.big).map(c => ({ ...c, g: c.bg.g, gt: c.bg.t, since: c.bg.cl ? (c.p / c.bg.cl - 1) * 100 : null })).sort((a, b) => b.gt - a.gt);
+    return table($("cx-table"), [
+      {k: "s", t: "Perp", f: c => `<a class="cx-coin" href="#c/${encodeURIComponent(c.s)}">${cIcon(c, 26)}<span><b>${esc(c.s)}-USDC</b><small>${esc(c.n === c.s ? "" : c.n)}</small></span></a>`},
+      {k: "g", t: "Biggest hour", r: 1, f: c => chg(c.g, 1)}, {k: "gt", t: "When", r: 1, f: c => `<span class="sub">${c.bg.cl ? agoH(c.gt) : "running now"}</span>`},
+      {k: "since", t: "Since then", r: 1, f: c => chg(c.since, 1)},
+      {k: "p", t: "Price", r: 1, f: c => `<span class="cx-px" data-cxp="${esc(c.s)}">${cpt(c)}</span>`}, {k: "d1", t: "24h", r: 1, f: c => `<span data-cxc="${esc(c.s)}">${chg(c.d1)}</span>`},
+      {k: "v", t: "Volume (24h)", r: 1, f: c => usd(c.v)}, {k: "f", t: "Funding, 1h", r: 1, f: c => chg(c.f, 4)}, {k: "lev", t: "Max leverage", r: 1, f: c => c.lev ? c.lev + "x" : "–"},
+    ], rows, `No perp with $250K+ daily volume gained ${CX.big}% within one hour in the last 24 hours.`); }
   table($("cx-table"), [
     {k: "s", t: "Perp", f: c => `<a class="cx-coin" href="#c/${encodeURIComponent(c.s)}">${cIcon(c, 26)}<span><b>${esc(c.s)}-USDC</b><small>${esc(c.n === c.s ? "" : c.n)}</small></span></a>`},
     {k: "p", t: "Price", r: 1, f: c => `<span class="cx-px" data-cxp="${esc(c.s)}">${cpt(c)}</span>`},
@@ -1566,7 +1596,7 @@ function cxPerpTable(rows) {
 const cxAll = () => { const h = new Set(CX.rows.map(c => c.s)); return [...CX.rows, ...CX.rest.filter(c => !h.has(c.s))]; };
 function cxTable() {
   const all = cxAll(), pr = qPair(CX.q), pq = (pr || CX.q.trim()).toLowerCase(), hit = c => pr ? c.s === pr : (c.s + " " + c.n).toLowerCase().includes(pq);
-  $("cx-moreb").hidden = true; if (CX.tab === "perp" || pq && !all.some(hit) && CX.perp.some(hit)) { cxNote(); return cxPerpTable(CX.perp.filter(c => !pq || hit(c)).sort((a, b) => (b.v || 0) - (a.v || 0))); }
+  cxBig(CX.tab === "perp"); $("cx-moreb").hidden = true; if (CX.tab === "perp" || pq && !all.some(hit) && CX.perp.some(hit)) { cxNote(); return cxPerpTable(CX.perp.filter(c => !pq || hit(c)).sort((a, b) => (b.v || 0) - (a.v || 0))); }
   let rows = all.filter(c => !CX.hide || !isStable(c) || (CX.tab === "all" || CX.tab === "vol") && /^USD[TC]$/.test(c.s));   // Tether and USDC are among the largest coins: always listed
   const q = pq; if (q) rows = all.filter(hit);
   if (CX.tab !== "all" && CX.tab !== "vol" && !q) rows = rows.filter(c => (c.v || 0) >= 1e6);   // movers: leave out coins that barely trade
@@ -1587,8 +1617,8 @@ function cxTable() {
     {t: "Last 7 days", r: 1, f: c => areaSpark(c.spark, 120, 34, (c.d7 ?? 0) >= 0)},
   ], rows, q ? "No coin matches that search." : "Crypto data not available this run.");
 }
-$("cx-tabs").innerHTML = [["all", "All"], ["gain", "Gainers"], ["lose", "Losers"], ["vol", "Top volume"], ["week", "7-day winners"], ["perp", "Hyperliquid perps"]].map(([k, t], i) => `<button class="${i ? "" : "on"}" data-k="${k}">${t}</button>`).join("");
-$("cx-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("cx-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); CX.tab = b.dataset.k; CX.max = 100; $("cx-table").parentElement.scrollTop = 0; cxTable(); cxNote(); if (CX.tab === "perp") cxPerps(); else cxFeed(); });
+$("cx-tabs").innerHTML = [["all", "All"], ["gain", "Gainers"], ["lose", "Losers"], ["vol", "Top volume"], ["week", "7-day winners"], ["perp", "Hyperliquid perps"], ["big", "Big gain candles"]].map(([k, t], i) => `<button class="${i ? "" : "on"}" data-k="${k}">${t}</button>`).join("");
+$("cx-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("cx-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); CX.tab = b.dataset.k; CX.big = 0; if (CX.tab === "big") { CX.tab = "perp"; CX.big = 10; } CX.max = 100; $("cx-table").parentElement.scrollTop = 0; cxTable(); cxNote(); if (CX.tab === "perp") cxPerps(); else cxFeed(); });
 $("cx-stable").onchange = e => { CX.hide = e.target.checked; cxTable(); };
 $("cx-q").oninput = e => { CX.q = e.target.value; cxTable(); clearTimeout(CX.qt); CX.qt = setTimeout(cxFeed, 600); };
 // Market caps, 1h/7d changes and 7-day lines: CoinGecko, asked from the visitor's browser (it blocks Cloudflare's shared
@@ -2881,10 +2911,24 @@ function heatCX(host, hf) {
   tmInto(host, (W, H) => squarify(coins, 0, 0, W, H).map(r => { const c = r.it.c, d = LQ.data[c.symbol + "-USD"]?.pct ?? c.d1;
     return tmTile(r, c.symbol, d, `#c/${encodeURIComponent(c.symbol)}`, `${c.symbol}${c.name ? " · " + c.name : ""} · 24h ${pct2(d)} · ${bigUsd(c.mcap)}`); }).join(""), hf);
 }
-// home page: both maps side by side. Live quotes only for the 100 largest stocks and the coins Hyperliquid streams (each quote request counts against the free limit); the rest come from the last update
+// scoreboard: one line per group, green up, red down; prices go live through the data-lp / data-lc attributes
+(function board() {
+  const B = D.board || {}, I = Object.fromEntries((D.indices || []).map(r => [r.symbol, r])), ix = ["^GSPC", "^IXIC", "^DJI", "^RUT", "^VIX", "^TNX", "DX-Y.NYB"].map(s => I[s]).filter(Boolean).map(r => [r.symbol, r.name, r.last, r.d1]);
+  const coins = (C.coins || []).filter(c => c.mcap > 0 && !/USD|^DAI$|_/i.test(c.symbol) && !isStable({ s: c.symbol, n: c.name, d7: c.d7, d1: c.d1 })).slice(0, 16).map(c => [c.symbol + "-USD", c.symbol, c.price, c.d1]);
+  const sg = v => v == null ? "" : v > 0 ? "u" : v < 0 ? "d" : "", tile = ([s, n, v, d, fix]) => fix ? `<a class="st ${sg(d)}" href="#s/${encodeURIComponent(s)}"><b>${esc(n)}</b><span>${fmtP(v)}</span><i>${sgn(d)}</i></a>` : `<a class="st ${sg(d)}" href="${s.endsWith("-USD") ? "#c/" + encodeURIComponent(s.slice(0, -4)) : "#s/" + encodeURIComponent(s)}" data-st="${esc(s)}"><b>${esc(n)}</b><span data-lp="${esc(s)}">${fmtP(v)}</span><i data-lc="${esc(s)}" data-f="${s === "^TNX" ? "bp" : "plain"}">${s === "^TNX" ? bpTxt(v, d) : sgn(d)}</i></a>`;
+  const G = [["Indexes", [...ix, ...(B.fut || [])].map(tile)], ["Big stocks", (B.big || []).map(tile)], ["Crypto", coins.map(tile)],
+    ["Sectors", (S.sectors || []).slice().sort((a, b) => b.d1 - a.d1).map(x => `<a class="st sc ${sg(x.d1)}" href="#sector/${encodeURIComponent(x.sector)}"><b>${esc(x.sector.replace("Information Technology", "Technology").replace("Communication Services", "Communication").replace("Consumer Discretionary", "Cons. discretionary").replace("Consumer Staples", "Cons. staples"))}</b><i>${sgn(x.d1)}</i></a>`)],
+    ["Energy, metals", (B.raw || []).map(tile)], ["Farm futures", (B.farm || []).map(tile)],
+    ["Groceries", (B.shop || []).map(([n, v, m, y, d]) => `<a class="st ${sg(m)}" href="/world-markets" title="U.S. average price in ${new Date(d + "-15T12:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })}, change from the month before${y == null ? "" : `; ${sgn(y)} from a year earlier`}. Source: Bureau of Labor Statistics"><b>${esc(n)}</b><span>$${v.toFixed(2)}</span><i>${m >= 0 ? "+" : "−"}${Math.abs(m).toFixed(1)}%</i></a>`), "monthly"]];
+  $("board").innerHTML = G.filter(g => g[1].length).map(([h, L, s]) => `<div class="sb-r"><h2>${h}${s ? `<small>${s}</small>` : ""}</h2><div class="sb-l">${L.join("")}</div><button type="button" class="sb-n" aria-label="More ${esc(h.toLowerCase())}">›</button></div>`).join("");
+  $("board").querySelectorAll(".sb-n").forEach(b => { const l = b.previousElementSibling; b.onclick = () => l.scrollBy({ left: l.scrollLeft + l.clientWidth >= l.scrollWidth - 4 ? -l.scrollWidth : l.clientWidth * .8, behavior: "smooth" });
+    const set = () => { b.hidden = l.scrollWidth <= l.clientWidth + 4; b.textContent = l.scrollLeft + l.clientWidth >= l.scrollWidth - 4 ? "‹" : "›"; }; l.onscroll = set; new ResizeObserver(set).observe(l); });
+})();
+const boardTint = () => document.querySelectorAll("#board [data-st]").forEach(a => { const v = LQ.data[a.dataset.st]?.pct; if (v == null) return; a.classList.toggle("u", v > 0); a.classList.toggle("d", v < 0); });
+// home page: both maps side by side. Live quotes only for the 60 largest stocks and the coins Hyperliquid streams (each quote request counts against the free limit); the rest come from the last update
 function homeHeat() {
   const h = w => innerWidth < 760 ? w * 1.15 : Math.min(Math.max(innerHeight * .68, 460), 700), q = LQ.data["^GSPC"], d = q?.time ? new Date(q.time * 1000) : null, z = { timeZone: "America/New_York" };
-  heatSP($("home-heat-sp"), h); heatCX($("home-heat-cx"), h);
+  boardTint(); heatSP($("home-heat-sp"), h); heatCX($("home-heat-cx"), h);
   if (d) $("hm-sp-t").textContent = d.toLocaleDateString("en-US", z) === new Date().toLocaleDateString("en-US", z) ? "today" : d.toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric", ...z });
 }
 
@@ -2897,7 +2941,7 @@ for (const r of fAll) allStocks[r.symbol] ||= {...r, sector: r.fund_cat || r.cat
 const allCoins = {};
 for (const k of ["coins", "trending"]) for (const c of (C[k] || [])) allCoins[c.symbol] ||= c;
 // every perpetual future on Hyperliquid, also the small coins outside the top 100
-const PERP = Object.fromEntries((D.perps || []).map(([s, n, p, d1, v, f, oi, lev]) => [s, { s, n: n || s, p, d1, v, f, oi, lev }]));
+const PERP = Object.fromEntries((D.perps || []).map(([s, n, p, d1, v, f, oi, lev, hc]) => [s, { s, n: n || s, p, d1, v, f, oi, lev, hc }]));
 CX.perp = Object.values(PERP).map(x => ({ ...x }));
 // the 1,000 largest coins (docs/coins.json, every data run), loaded when the Crypto page, the search box or a smaller coin's page needs them
 let mcP = null, mcDone = false;
@@ -3382,7 +3426,7 @@ $("bk-imp").onchange = async () => { const f = $("bk-imp").files[0]; if (!f) ret
     E.forEach(([k, v]) => localStorage.setItem(k, v)); location.reload(); } catch (e) { $("bk-msg").textContent = "That file isn't a Capital Circuit backup."; } finally { $("bk-imp").value = ""; } };
 
 // ---------- World markets: docs/world.js + world.json ----------
-let wmP = null; const wmLoad = () => wmP ||= new Promise((ok, no) => { const s = document.createElement("script"); s.src = "/world.js?v=1"; s.onload = ok; s.onerror = () => { wmP = null; no(); }; document.head.append(s); });
+let wmP = null; const wmLoad = () => wmP ||= new Promise((ok, no) => { const s = document.createElement("script"); s.src = "/world.js?v=2"; s.onload = ok; s.onerror = () => { wmP = null; no(); }; document.head.append(s); });
 async function loadWEI() {
   const el = $("markets-wei"); if (!el.innerHTML) el.innerHTML = '<div class="card"><h2>World markets</h2><div class="skel" style="height:420px"></div></div>';
   const [J] = await Promise.all([getJSON("/world.json"), wmLoad().catch(() => {})]);
@@ -3876,7 +3920,7 @@ function show(v) {
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
   if (v === "markets") { loadMarkets(); loadWEI(); drawCurve(); LQ.sub("heat", (D.heat || []).map(x => x[0]), drawHeat); }
   else if (v === "stocks") { const cap = {}; for (const r of (D.fscreen || [])) cap[r.s] = r.cap || 0;
-    homeHeat(); LQ.sub("heat", [...(D.heat || []).map(x => x[0]).sort((a, b) => (cap[b] || 0) - (cap[a] || 0)).slice(0, 100), ...(C.coins || []).filter(c => PERP[c.symbol]).slice(0, 35).map(c => c.symbol + "-USD")], homeHeat); }
+    homeHeat(); LQ.sub("heat", [...(D.heat || []).map(x => x[0]).sort((a, b) => (cap[b] || 0) - (cap[a] || 0)).slice(0, 60), ...(C.coins || []).filter(c => PERP[c.symbol]).slice(0, 35).map(c => c.symbol + "-USD")], homeHeat); }
   else LQ.unsub("heat");
   if (v !== "inst") LQ.unsub("inst"); if (v !== "politicians") LQ.unsub("pol"); if (v !== "sector") LQ.unsub("sec");
   if (v === "crypto") cxStart(); else cxStop();

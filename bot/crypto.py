@@ -1,5 +1,6 @@
 """Crypto market data: CoinGecko public API (no key), Fear & Greed index, crypto news RSS."""
 import json
+import re
 import time
 
 from .util import http
@@ -107,8 +108,37 @@ def perps(data_dir):
         for s in R:
             names.setdefault(s, s)
     rows = sorted(([s, names.get(s, s), *v] for s, v in R.items()), key=lambda r: -r[4])
-    p.write_text(json.dumps({"day": day, "names": names, "rows": rows}, separators=(",", ":"), ensure_ascii=False))
+    big = _big_candles(old.get("big") or {}, rows, {s: ("k" + s, 1000) for s in R if any(u["name"] == "k" + s for u in m["universe"])})
+    rows = [[*r, big["c"].get(r[0])] for r in rows]
+    p.write_text(json.dumps({"day": day, "names": names, "big": big, "rows": rows}, separators=(",", ":"), ensure_ascii=False))
     return rows
+
+
+def _big_candles(old, rows, kilo, floor=250e3):
+    """Hourly candles that closed 5%+ above their open in the last 24 hours, for perps with $250K+ daily volume. Once an hour (one request per coin, 60 a minute allowed).
+    {"h": last full hour, "c": {symbol: [hour of the last close, that close, [[candle start, gain %, close], ...]]}}"""
+    now = int(time.time()); hour = now // 3600 * 3600
+    if old.get("h") == hour - 3600:
+        return old
+    C, bad = {}, 0
+    for r in rows:
+        if r[4] < floor:
+            continue
+        coin, k = kilo.get(r[0], (r[0], 1))
+        try:
+            b = json.loads(http("https://api.hyperliquid.xyz/info", data={"type": "candleSnapshot", "req": {"coin": coin, "interval": "1h", "startTime": (hour - 24 * 3600) * 1000, "endTime": (hour - 1) * 1000}}, timeout=15, retries=2))
+        except Exception as e:
+            bad += 1
+            if bad > 5:
+                print(f"  big candles: stopped, {str(e)[:60]}"); return old or {"h": 0, "c": {}}
+            continue
+        time.sleep(1.05)
+        b = [x for x in b if x["T"] < hour * 1000 + 5]
+        if b:
+            sig = lambda v: float(f"{float(v) / k:.6g}")
+            C[r[0]] = [b[-1]["t"] // 1000 + 3600, sig(b[-1]["c"]), [[x["t"] // 1000, round((float(x["c"]) / float(x["o"]) - 1) * 100, 2), sig(x["c"])] for x in b if float(x["c"]) >= 1.05 * float(x["o"])]]
+    print(f"  big candles: {len(C)} perps checked, {sum(bool(v[2]) for v in C.values())} with a +5% hour")
+    return {"h": hour - 3600, "c": C}
 
 
 def more(docs):
@@ -121,15 +151,21 @@ def more(docs):
         old = []
     pre, out, seen = "https://coin-images.coingecko.com/coins/images/", [], set()
     r = lambda v, d=2: None if v is None else round(v, d)
+    token = re.compile(r"xstock|bstock|tokenized|robinhood token|\(ondo", re.I)   # shares and funds wrapped in a token: not coins, and they share tickers with the real stocks
     for page in range(1, 5):
+        path = f"/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page={page}&price_change_percentage=1h,24h,7d,30d"
         try:
-            time.sleep(4)
+            time.sleep(5)
+            try:
+                J = _get(path)
+            except Exception:
+                time.sleep(45); J = _get(path)   # the free limit is per minute
             L = [[(c.get("symbol") or "").upper(), c.get("name"), c.get("id"), (c.get("image") or "").replace(pre, "").split("?")[0], c.get("market_cap_rank"), c.get("current_price") and float(f"{c['current_price']:.6g}"),
                   *(r(c.get(f"price_change_percentage_{k}_in_currency")) for k in ("1h", "24h", "7d", "30d")), r(c.get("ath_change_percentage"), 1), r(c.get("market_cap"), 0), r(c.get("total_volume"), 0)]
-                 for c in _get(f"/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page={page}&price_change_percentage=1h,24h,7d,30d")]
+                 for c in J if not token.search(c.get("name") or "")]
         except Exception as e:
             print(f"  coins page {page}: {str(e)[:80]}")
-            L = old[(page - 1) * 250:page * 250]
+            L = [x for x in old if (page - 1) * 250 < (x[4] or 0) <= page * 250]
         for x in L:
             if x[0] and x[5] and x[0] not in seen and all(ch.isalnum() or ch in "._-$" for ch in x[0]):
                 seen.add(x[0]); out.append(x)
