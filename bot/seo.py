@@ -312,7 +312,7 @@ def sections(P, cong, inst, known, names):
         t3 = lambda L, h: table(["Company", "Price", "Raising", h], [[name(r), esc("$" + r["p"]) if r["p"] else "–", usd(r["v"]) if r["v"] else "–", day(r["d"])] for r in L[:40]])
         add("ipo-calendar", "filings/ipo", "IPO Calendar: Upcoming IPOs, Recent Pricings & New Filings", "IPO calendar",
             "Expected U.S. IPOs, recently priced deals and companies that just filed to go public, with price and size. SPACs included. Free.",
-            ("<h3>Expected</h3>" + t3(I["upcoming"], "Expected") if I["upcoming"] else "<p>No IPO dates are set right now.</p>") + "<h3>Recently priced</h3>" + t3(I["priced"], "Priced") + "<h3>New filings to go public</h3>" + t3(I["filed"], "Filed"))
+            ("<h3>Expected</h3>" + t3(I["upcoming"], "Expected") if I.get("upcoming") else "") + ipo_wait(I.get("pend") or [], src) + "<h3>Recently priced</h3>" + t3(I["priced"], "Priced") + "<h3>New filings to go public</h3>" + t3(I["filed"], "Filed"))
     O = P.get("options") or {}
     if O.get("rows"):
         R = sorted(O["rows"], key=lambda r: -(r["cv"] + r["pv"]))
@@ -363,6 +363,18 @@ def home(P):
         ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),
         ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/sectors", "Sectors", "performance of the 11 S&amp;P 500 sectors"), ("/leaderboards", "Leaderboards", "S&amp;P 500 companies ranked by dividends, margins and more"), ("/world-markets", "World markets", "indexes, rates, commodities"), ("/watchlist", "Watchlist", "saved in your browser"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
     return "".join(out)
+
+
+def ipo_wait(L, src):
+    """Companies waiting to list (bot/ipos.py): those with a date, an exchange registration or a price range first."""
+    if not L:
+        return ""
+    p2 = lambda v: f"${v:g}" if v == int(v) else f"${v:.2f}"
+    rng = lambda r: r.get("lo") and r["lo"] != r["hi"]
+    st = lambda r: ("Week of " if r.get("wk") else "") + day(r["w"]) if r.get("w") else f"Registered with exchange {day(r['a'])}" if r.get("a") else "Price range set" if rng(r) else "No date or price range yet"
+    near = [r for r in L if r.get("w") or r.get("a") or rng(r)]
+    return (f"<h3>Waiting to go public</h3><p>{len(L)} companies have filed with the SEC for a first listing on a U.S. exchange and are not trading yet. {len(near)} have an expected date, a price range or an exchange registration. Dates often slip.</p>"
+            + table(["Company", "Status", "Price", "Raising", "Exchange", "Source"], [[esc(r["n"]) + (f" ({esc(r['s'])})" if r.get("s") else ""), st(r), (p2(r["lo"]) + ("–" + p2(r["hi"]) if rng(r) else "")) if r.get("lo") else "–", usd(r["v"]) if r.get("v") else "–", esc(r.get("x") or "–"), src(r["ref"]) if r.get("ref") else "–"] for r in near + [r for r in L if r not in near]]))
 
 
 def scanned(docs, floor=3e8):

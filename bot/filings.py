@@ -1,7 +1,7 @@
 """SEC filings other than Form 4 and 13F, plus the IPO calendar -> docs/filings.json (on the `live` branch; like insiders.json it is also the bot's memory).
   ev  = 8-K company news, 30 days: [filed, ticker, company, [item codes], "cik/accession"]
   own = 13D (activist or intends to influence) and 13G (passive) stakes over 5%, 180 days: [filed, ticker, company, holder, "D"|"G", amended, % of class, shares, "cik/accession"]
-  ipo = {priced, upcoming, filed, withdrawn} from Nasdaq's calendar
+  ipo = {priced, upcoming, filed, withdrawn} from Nasdaq's calendar, pend = companies waiting to list (ipos.py)
 Lists come from the SEC's full-text search index (has tickers and 8-K item numbers), stakes from each filing's own XML."""
 import json
 import re
@@ -9,6 +9,7 @@ import time
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import urlencode
 
+from . import ipos
 from .insiders import UA
 from .util import http
 
@@ -121,9 +122,17 @@ def run(docs, budget=60, tickers=None):
         J["through"]["own"] = today.isoformat()
     if time.time() - J.get("ipo_at", 0) > 6 * 3600:
         try:
-            J["ipo"] = _ipos(); J["ipo_at"] = int(time.time())
+            J["ipo"] = {**_ipos(), "pend": J["ipo"].get("pend") or []}; J["ipo_at"] = int(time.time())
         except Exception as e:
             print("  IPO calendar:", e)
+    if time.time() - J.get("pend_at", 0) > 3 * 3600:
+        try:
+            S = json.loads((docs / "scan.json").read_text()) if (docs / "scan.json").exists() else {"cols": ["s"], "rows": []}
+            k = S["cols"].index("s"); traded = {r[k] for r in S["rows"]} | {r["s"] for r in J["ipo"].get("priced") or []}
+            if not ipos.run(J, _search, _name, traded):
+                J["pend_at"] = int(time.time())
+        except Exception as e:
+            print("  IPOs waiting:", e)
     J["ev"] = sorted((r for r in J["ev"] if r[0] >= day(EV_DAYS)), key=lambda r: r[0], reverse=True)
     J["own"] = sorted((r for r in J["own"] if r[0] >= day(OWN_DAYS)), key=lambda r: r[0], reverse=True)
     p.write_text(json.dumps(J, separators=(",", ":"), ensure_ascii=False))
