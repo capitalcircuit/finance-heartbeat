@@ -143,32 +143,27 @@ def _big_candles(old, rows, kilo, floor=250e3):
 
 def more(docs):
     """The 1,000 largest coins -> docs/coins.json: [symbol, name, id, image, rank, price, 1h, 24h, 7d, 30d, % from all-time high, market cap, volume].
-    One ticker = one coin (the largest). If CoinGecko refuses a page, that part keeps its previous rows."""
+    One page of 250 per data run, the one that has waited longest (four in a row got refused, HTTP 429), so every coin is at most about 40 minutes old. One ticker = one coin (the largest)."""
     p = docs / "coins.json"
     try:
-        old = json.loads(p.read_text())["c"]
+        J = json.loads(p.read_text()); old, at = J["c"], J.get("at") or {}
     except Exception:
-        old = []
-    pre, out, seen = "https://coin-images.coingecko.com/coins/images/", [], set()
-    r = lambda v, d=2: None if v is None else round(v, d)
+        old, at = [], {}
+    pre, r = "https://coin-images.coingecko.com/coins/images/", lambda v, d=2: None if v is None else round(v, d)
     token = re.compile(r"xstock|bstock|tokenized|robinhood token|\(ondo", re.I)   # shares and funds wrapped in a token: not coins, and they share tickers with the real stocks
-    for page in range(1, 5):
-        path = f"/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page={page}&price_change_percentage=1h,24h,7d,30d"
-        try:
-            time.sleep(5)
-            try:
-                J = _get(path)
-            except Exception:
-                time.sleep(45); J = _get(path)   # the free limit is per minute
-            L = [[(c.get("symbol") or "").upper(), c.get("name"), c.get("id"), (c.get("image") or "").replace(pre, "").split("?")[0], c.get("market_cap_rank"), c.get("current_price") and float(f"{c['current_price']:.6g}"),
-                  *(r(c.get(f"price_change_percentage_{k}_in_currency")) for k in ("1h", "24h", "7d", "30d")), r(c.get("ath_change_percentage"), 1), r(c.get("market_cap"), 0), r(c.get("total_volume"), 0)]
-                 for c in J if not token.search(c.get("name") or "")]
-        except Exception as e:
-            print(f"  coins page {page}: {str(e)[:80]}")
-            L = [x for x in old if (page - 1) * 250 < (x[4] or 0) <= page * 250]
-        for x in L:
-            if x[0] and x[5] and x[0] not in seen and all(ch.isalnum() or ch in "._-$" for ch in x[0]):
-                seen.add(x[0]); out.append(x)
-    if len(out) > 400:
-        p.write_text(json.dumps({"ts": int(time.time()), "c": out}, separators=(",", ":"), ensure_ascii=False))
-    print(f"  coins: {len(out)}")
+    page = min(range(1, 5), key=lambda k: (at.get(str(k), 0), k))
+    time.sleep(5)
+    try:
+        G = _get(f"/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page={page}&price_change_percentage=1h,24h,7d,30d")
+    except Exception as e:
+        return print(f"  coins page {page}: {str(e)[:80]}, keeping the last list")
+    new = [[(c.get("symbol") or "").upper(), c.get("name"), c.get("id"), (c.get("image") or "").replace(pre, "").split("?")[0], c.get("market_cap_rank"), c.get("current_price") and float(f"{c['current_price']:.6g}"),
+            *(r(c.get(f"price_change_percentage_{k}_in_currency")) for k in ("1h", "24h", "7d", "30d")), r(c.get("ath_change_percentage"), 1), r(c.get("market_cap"), 0), r(c.get("total_volume"), 0)]
+           for c in G if not token.search(c.get("name") or "")]
+    ids, lo, hi = {x[2] for x in new}, (page - 1) * 250, page * 250
+    out, seen = [], set()
+    for x in sorted(new + [x for x in old if x[2] not in ids and not lo < (x[4] or 9e9) <= hi and not token.search(x[1] or "")], key=lambda x: x[4] or 9e9):
+        if x[0] and x[5] and x[0] not in seen and all(ch.isalnum() or ch in "._-$" for ch in x[0]):
+            seen.add(x[0]); out.append(x)
+    p.write_text(json.dumps({"ts": int(time.time()), "at": {**at, str(page): int(time.time())}, "c": out}, separators=(",", ":"), ensure_ascii=False))
+    print(f"  coins: {len(out)}, page {page} refreshed")

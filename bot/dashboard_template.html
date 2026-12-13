@@ -1648,7 +1648,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && CX
 function cxNote() {
   if (CX.tab === "perp") { $("cx-note").textContent = `All ${CX.perp.length} perpetual futures on Hyperliquid's main exchange, by 24-hour volume. Prices are the mark price, live. Funding is paid every hour: plus means longs pay shorts. The yearly figure assumes this hour's rate stays the same, which it rarely does.`; return; }
   const n = Object.keys(CX.q0 || {}).length, t = new Date(CX.board || Date.parse(D.generated || "") || Date.now());
-  $("cx-note").textContent = `The ${cxAll().length.toLocaleString("en-US")} largest coins by market cap. ${n ? `${n} coins update live from Hyperliquid (Coinbase or Gate.io for coins it doesn't list); the rest, plus` : "Prices,"} market caps, volumes and 7-day moves are from CoinGecko. Coins outside the top 100 that no exchange feed covers are refreshed about every 10 minutes. When two coins share a ticker, the larger one is listed. Top 100${CX.board ? " updated " + t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : ""}.`;
+  $("cx-note").textContent = `The ${cxAll().length.toLocaleString("en-US")} largest coins by market cap. ${n ? `${n} coins update live from Hyperliquid (Coinbase or Gate.io for coins it doesn't list); the rest, plus` : "Prices,"} market caps, volumes and 7-day moves are from CoinGecko. Coins outside the top 100 that no exchange feed covers are refreshed about every 40 minutes. When two coins share a ticker, the larger one is listed. Top 100${CX.board ? " updated " + t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : ""}.`;
 }
 // exchange quotes {BTC: {p, d1, hi, lo}} -> rows, and (unless quiet) the numbers on screen
 function cxLive(q, quiet) {
