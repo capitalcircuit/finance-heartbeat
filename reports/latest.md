@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 8:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,773 (−0.10% in 24h, −31.1% in 30 days); Ether $1,474 (+0.45% in 24h, −24.8% in 30 days).
-Total market value $1.77T (−2.69%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,754 (−0.15% in 24h, −31.1% in 30 days); Ether $1,474 (+0.40% in 24h, −24.8% in 30 days).
+Total market value $1.77T (−2.67%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.77T (−2.69%); Bitcoin share 54.3%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,773.00 | -0.10% | +0.97% | -30.03% |
+| Bitcoin | 47,754.00 | -0.15% | +1.06% | -29.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,6 +109,11 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows](https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html)
+- [AI is changing how shoppers find gifts this holiday season](https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html)
+- [Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’](https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
