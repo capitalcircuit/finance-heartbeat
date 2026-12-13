@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:56 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 10:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -10,7 +10,7 @@ Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.
 The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
 **Volatility**
-The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
+VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,919 (−0.24% in 24h, −30.8% in 30 days); Ether $1,481 (+0.65% in 24h, −24.4% in 30 days).
-Total market value $1.77T (−2.47%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,953 (−0.33% in 24h, −31.0% in 30 days); Ether $1,482 (+0.61% in 24h, −24.7% in 30 days).
+Total market value $1.77T (−2.45%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -38,11 +38,12 @@ Total market value $1.77T (−2.47%); Bitcoin share 54.3%; Fear & Greed index 7,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
+| VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,919.00 | -0.24% | +1.32% | -29.79% |
+| Bitcoin | 47,953.00 | -0.33% | +1.38% | -29.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -110,8 +111,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Stocks sidestepping AI-driven volatility - Goldman](https://seekingalpha.com/news/4681927-stocks-sidestepping-ai-driven-volatility-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ahead of G20, Vance presses corporate leaders to share AI-driven wealth with workers](https://seekingalpha.com/news/4681926-ahead-of-g20-vance-presses-corporate-leaders-to-share-ai-driven-wealth-with-workers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all](https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html)
+- [Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories)
+- [Icahn Enterprises faces mounting financial pressure as $1.4B debt payment looms](https://seekingalpha.com/news/4681928-icahn-enterprises-faces-mounting-financial-pressure-as-1_4b-debt-payment-looms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
