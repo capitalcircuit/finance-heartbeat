@@ -151,48 +151,51 @@ def explain_movers(scr, mkt, cal, buys, today):
         ins.setdefault(b.get("ticker"), b)
     pool = (scr.get("gainers") or [])[:15] + (scr.get("losers") or [])[:15]
     n = 0
-    for r in (scr.get("gainers") or [])[:8] + (scr.get("losers") or [])[:8]:
+    for r in (scr.get("gainers") or [])[:15] + (scr.get("losers") or [])[:15]:
         d, up, why = r.get("d1") or 0, (r.get("d1") or 0) >= 0, []
+        rules = []   # [kind, short form for the table]: kind = company / common / group / clue
         grp, sec = _group(r.get("name")), r.get("sector")
         if r["symbol"] in earn:
-            why.append("reported earnings before the open today")
+            why.append("reported earnings before the open today"); rules.append(["company", "Earnings today"])
         t = (r.get("news") or {}).get("title") or ""
         names_it = bool(re.search(rf"\b{re.escape(r['symbol'])}\b", t)) or any(
             w.lower() in t.lower() for w in re.findall(r"[A-Za-z]{4,}", r.get("name") or "")[:1])
         if t and names_it and not why:  # only a headline that names the company counts as its reason
             kind = next((k for pat, k in _NEWS_KIND if re.search(pat, t, re.I)), None)
             why.append(kind or f'in the news: "{t[:90]}{"…" if len(t) > 90 else ""}"')
+            rules.append(["company" if kind else "clue", f"Headline: {kind}" if kind else "Headline names it"])
         if oil is not None and abs(oil) >= 2:
             if grp in ("airlines", "cruise lines") and (oil < 0) == up:
-                why.append(f"oil {fmt_pct(oil)}: {'cheaper' if oil < 0 else 'pricier'} fuel")
+                why.append(f"oil {fmt_pct(oil)}: {'cheaper' if oil < 0 else 'pricier'} fuel"); rules.append(["common", f"Oil {fmt_pct(oil)} → {grp} {'+' if up else '−'}"])
             elif sec == "Energy" and (oil > 0) == up:
-                why.append(f"oil {fmt_pct(oil)} today")
+                why.append(f"oil {fmt_pct(oil)} today"); rules.append(["common", f"Oil {fmt_pct(oil)} → energy {'+' if up else '−'}"])
         if bp is not None and abs(bp) >= 8 and sec in ("Real Estate", "Utilities") and (bp < 0) == up:
-            why.append(f"10Y yield {bp:+.0f} bp (rate-sensitive)")
+            why.append(f"10Y yield {bp:+.0f} bp (rate-sensitive)"); rules.append(["common", f"10Y yield {bp:+.0f} bp → {sec} {'+' if up else '−'}"])
         if r["symbol"] in _CRYPTO and btc is not None and abs(btc) >= 3 and (btc > 0) == up:
-            why.append(f"Bitcoin {fmt_pct(btc)}")
+            why.append(f"Bitcoin {fmt_pct(btc)}"); rules.append(["common", f"Bitcoin {fmt_pct(btc)} → crypto stocks {'+' if up else '−'}"])
         peers = [p for p in pool if p is not r and abs(p.get("d1") or 0) >= 3 and ((p.get("d1") or 0) >= 0) == up
                  and (_group(p.get("name")) == grp if grp else p.get("sector") == sec)][:2]
         if peers:
             who = ", ".join(f"{p['symbol']} {fmt_pct(p['d1'])}" for p in peers)
-            why.append(f"other {grp or (sec or 'sector').lower() + ' stocks'} {'up' if up else 'down'} too ({who})")
+            why.append(f"other {grp or (sec or 'sector').lower() + ' stocks'} {'up' if up else 'down'} too ({who})"); rules.append(["group", f"{(grp or sec or 'Sector')[:1].upper() + (grp or sec or 'Sector')[1:]} moving together: {', '.join(p['symbol'] for p in peers)}"])
         elif sec in sect and abs(sect[sec]) >= 1 and (sect[sec] >= 0) == up:
-            why.append(f"{sec} sector {fmt_pct(sect[sec])} today")
+            why.append(f"{sec} sector {fmt_pct(sect[sec])} today"); rules.append(["group", f"{sec} sector {fmt_pct(sect[sec])}"])
         if (r.get("rel_vol") or 0) >= 2:
-            why.append(f"{r['rel_vol']:.1f}x normal volume")
+            why.append(f"{r['rel_vol']:.1f}x normal volume"); rules.append(["clue", f"{r['rel_vol']:.1f}x normal volume"])
         m1, hi = r.get("m1"), r.get("off_high")
         if up and m1 is not None and m1 <= -15:
-            why.append(f"rebound after a {m1:.0f}% month")
+            why.append(f"rebound after a {m1:.0f}% month"); rules.append(["clue", f"Rebound after a {m1:.0f}% month"])
         elif not up and m1 is not None and m1 >= 20:
-            why.append(f"giving back part of a +{m1:.0f}% month")
+            why.append(f"giving back part of a +{m1:.0f}% month"); rules.append(["clue", f"Giving back a +{m1:.0f}% month"])
         elif up and hi is not None and hi >= -1:
-            why.append("at a 52-week high")
+            why.append("at a 52-week high"); rules.append(["clue", "At a 52-week high"])
         b = ins.get(r["symbol"])
         if b and up:
-            why.append(f"insider bought {fmt_usd(b['value'])} on {b['date']}")
+            why.append(f"insider bought {fmt_usd(b['value'])} on {b['date']}"); rules.append(["clue", f"Insider bought {fmt_usd(b['value'])}"])
         if not why:
             why.append("no clear driver in our news or data yet")
-        r["why"] = why[:3]
+        r["why"], r["rules"] = why[:3], sorted(rules, key=lambda x: ("company", "common", "group", "clue").index(x[0]))[:3]
+        r["head"] = t[:140] if t and names_it else None
         n += 1
     return n
 

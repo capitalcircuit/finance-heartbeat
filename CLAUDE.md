@@ -59,7 +59,7 @@ Run locally: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - Separate repo `capitalcircuit/wsl-dotfiles` (private) holds the WSL/bash setup and desktop shortcut.
 
 - **2026-12-10 21:30 UTC: capitalcircuit.org is served by Cloudflare Pages** (server: cloudflare; /api/chart works on the domain).
-- Site has NO outbound links (owner's request): headlines and filings are shown as plain text. Charts on 1D/5D and the
+- Site has NO outbound links (owner's request; since 2026-12-12 links to official SEC/House filings are the exception): headlines are shown as plain text. Charts on 1D/5D and the
   ticker tape refresh live every 60 s from /api/chart (edge cache 60 s).
 
 ## Next steps
@@ -503,3 +503,12 @@ claude                            # then say: "continue from CLAUDE.md"
   latest 12 months whose defense data are complete (`_window`: they arrive ~90 days late; a fiscal year missing its September showed Lockheed -25% instead of +26%), latest $25M+ actions. Company names -> tickers is a hand-made
   table with ownership dates (`_T`): update it after mergers and spin-offs; national labs are left out on purpose. War.gov posts contracts the same day but blocks automated readers (403): don't work around it.
   Funds tab has a "Defense" category (ITA, XAR, PPA, SHLD).
+- 2026-12-12: **Outside review worked through** (owner pasted a long review + roadmap). Bugs found on the way: clusters, insider sales and headlines were only shown for the 10-min run that found them; `seen_accessions` dropped random
+  ids; 13F share counts weren't split-adjusted, so CRWD 4:1, APH 2:1, MNST 2:1 looked like billions of buying (`institutions.fix_splits`).
+  (1) **Insider Trades** `#insiders` = /insider-buying (INS): docs/insiders.json = one year of buys >= $25K and sales >= $2M. It lives on the `live` branch and IS THE BOT'S MEMORY: never delete it there. First fill: research/backfill_insiders.py (SEC quarterly
+  zips + daily filings). `catch_up()` reads the SEC daily index for missed filings. A cluster = 2+ separate officers/directors in 14 days; filings sharing a name count as one (`parties()`, same in the page). Absurd prices are dropped.
+  (2) Stock pages: "Insiders, Congress and institutions" from docs/smart/<letter>.json (`bot/smart.py`). (3) Congress: searchable trades with "Reported after". (4) Institutions: most bought/sold from docs/inst/_moves.json.
+  (5) Scorecard on the home page + 1/3/5-year columns (bot/evidence_recent.json) + "how" text per test; new test: cluster buys, no edge. (6) Movers show the rule that fired and its kind (company/common/group/clue; `explain_movers` rules).
+  (7) Ctrl K / "/" opens a menu (recent stocks, pages); plain words work ("earnings", "nvda insiders"). (8) Backup file for everything in the browser (Portfolio page). (9) About: "How we decide what to show" + Changes: ADD A LINE there when something visible changes.
+  **Outbound links**: still none, except SoFi and now links to the ORIGINAL OFFICIAL FILINGS (SEC, House Clerk), which the review asked for. CSV download only for public records, never Yahoo data.
+  Not done: Senate (terms of use: owner must decide), alerts, accounts, two-stock comparison page.

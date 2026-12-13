@@ -6,10 +6,10 @@ Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minu
 
 ## Main pages
 - [Stock market today](https://capitalcircuit.org/): index levels, movers with likely drivers, sector moves, latest filings
-- [Signal scorecard](https://capitalcircuit.org/signal-scorecard): which trading signals held up in tests, with samples and benchmarks
-- [Insider buying](https://capitalcircuit.org/insider-buying): large open-market purchases by officers and directors (SEC Form 4)
-- [Congress stock trades](https://capitalcircuit.org/congress-trades): trades disclosed by U.S. House members, with a page per member. No Senate data
-- [Institutional holdings](https://capitalcircuit.org/institutions): 13F holdings of large managers, with a page per manager
+- [Signal scorecard](https://capitalcircuit.org/signal-scorecard): which trading signals held up in tests, with samples, benchmarks, results for the last 1, 3 and 5 years and the test method
+- [Insider buying](https://capitalcircuit.org/insider-buying): one year of SEC Form 4 trades: cluster buys (2+ insiders within 14 days), purchases of $25K+, sales of $2M+
+- [Congress stock trades](https://capitalcircuit.org/congress-trades): trades disclosed by U.S. House members, with days from trade to report and a page per member. No Senate data
+- [Institutional holdings](https://capitalcircuit.org/institutions): 13F holdings of large managers, what they bought and sold last quarter, with a page per manager
 - [Earnings calendar](https://capitalcircuit.org/earnings-calendar): companies reporting over the next five trading days
 - [Stock screener](https://capitalcircuit.org/stock-screener): about 3,300 U.S. stocks on about 100 measures
 - [Oversold stocks](https://capitalcircuit.org/oversold-stocks): S&P 500 stocks down 15%+ in 30 days, with what happened next in past cases
@@ -19,7 +19,7 @@ Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minu
 
 ## Stock pages
 - Address: https://capitalcircuit.org/stock/TICKER, for example https://capitalcircuit.org/stock/AAPL
-- Each has price, performance, valuation, earnings date, dividend, revenue by fiscal year, similar companies and news
+- Each has price, performance, valuation, earnings date, dividend, revenue by fiscal year, similar companies, insider and Congress trades, and news
 
 ## Full list
 - [Sitemap](https://capitalcircuit.org/sitemap.xml)

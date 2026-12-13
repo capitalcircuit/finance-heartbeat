@@ -2,11 +2,11 @@ import argparse
 import json
 import os
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import brief as briefing, calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, funds, insiders, llm, market, news, notify, report, scan, screener, signals
+from . import brief as briefing, calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -53,7 +53,7 @@ def main():
 
     mkt = step("market", lambda: market.snapshot(cfg), {})
     mgauge = step("S&P 500 dip check + trend line", market.spy_gauge, None)
-    buys, sells, clusters, checked = step("insiders (SEC EDGAR)", lambda: insiders.fetch(cfg, state), ([], [], [], 0))
+    buys, sells, clusters, checked = step("insiders (SEC EDGAR)", lambda: insiders.fetch(cfg, state, ROOT / "docs" / "insiders.json"), ([], [], [], 0))
     heads = step("news", lambda: news.fetch(cfg, state), [])
     scr = step("screener (S&P 500)", lambda: screener.run(cfg), {})
     step("mover news", lambda: signals.mover_news(scr), 0)
@@ -69,7 +69,7 @@ def main():
     known = [x["symbol"] for x in scr.get("all", [])] + [r["symbol"] for r in (fd or {}).get("all", [])]
     cal = step("calendars (earnings, dividends, economy)", lambda: calendar_data.calendars(known), {})
     curve = step("Treasury yield curve", calendar_data.yield_curve, {})
-    step("why movers moved (rules, no AI)", lambda: signals.explain_movers(scr, mkt, cal, buys, f"{now_et:%Y-%m-%d}"), 0)
+    step("why movers moved (rules, no AI)", lambda: signals.explain_movers(scr, mkt, cal, [e for e in state.get("buy_log", []) if (e.get("date") or "") >= (now_et - timedelta(days=14)).date().isoformat()], f"{now_et:%Y-%m-%d}"), 0)
     # The brief follows the clock (ET): 6 PM-6 AM before a trading day = overnight sum-up (Asia, Europe, futures, overseas news);
     # 6:00-9:30 AM weekdays = pre-market (futures, pre-market movers, today's calendar); otherwise the normal brief.
     # The evening daily wrap always stays a daily wrap.
@@ -86,7 +86,7 @@ def main():
 
     # Score insider buys (this run + last 30 days) with price context
     cutoff30 = datetime.fromordinal(now_et.date().toordinal() - 30).date().isoformat()
-    recent = [e for e in state.get("buy_log", []) if "url" in e and (e.get("date") or "") >= cutoff30]
+    recent = [e for e in state.get("buy_log", []) if (e.get("date") or "") >= cutoff30]
     cl_t = {c["ticker"] for c in clusters}
     ctx = step("price context", lambda: signals.price_context([e["ticker"] for e in buys + recent], scr), {})
     buys = signals.rank_buys(buys, ctx, cl_t)
@@ -111,6 +111,7 @@ def main():
     universe = [(x["symbol"], x.get("name"), x.get("price")) for x in scr.get("all", [])] + \
                [(x["symbol"], x.get("name"), x.get("price")) for x in (fd or {}).get("all", [])]
     step("institutions (SEC 13F)", lambda: institutions.run(universe, ROOT / "docs" / "inst", ROOT / "data" / "inst_cusip.json", stock_syms), None)
+    step("13F: stock splits + what managers bought and sold", lambda: institutions.fix_splits(ROOT / "docs" / "inst"), None)
     hist = step("congress history", lambda: congress.history(cg_new_all, ROOT / "data" / "congress_history.json"), [])
     step("congress portfolios", lambda: congress.portfolios(hist, ROOT / "docs" / "congress.json"), None)
     step("government contractors (USAspending)", lambda: contractors.run(ROOT / "docs"), None)
@@ -120,7 +121,8 @@ def main():
     text = report.data_text(mkt, buys, sells, clusters, heads, scr, cg_new)
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     site = cfg.get("site_url") or (f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/" if "/" in repo else "")
-    reasons = alert_reasons(args.kind, cfg, mkt, buys, clusters, cg_new)
+    fresh = [c for c in clusters if c.get("fresh")]   # alerts: only clusters someone joined in this run
+    reasons = alert_reasons(args.kind, cfg, mkt, buys, fresh, cg_new)
     rel_report = f"reports/{now_et:%Y/%m/%d}/{now_et:%H%M}-ET.md"
 
     # what the fact-check needs to catch wrong sector labels and wrong up/down claims
@@ -155,12 +157,12 @@ def main():
         "ai_time": prev and prev["time"], "ai_kind": prev and prev.get("kind"), "facts": facts,
         "ai_source": prev and prev.get("source", "ai"), "ai_iso": prev and prev.get("iso"),
         "indices": mkt.get("indices", []), "screener": {k: v for k, v in scr.items() if k != "all"},
-        "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": heads,
+        "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": state.get("news_log", heads)[:15],
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
         "crypto": cx, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
-        "evidence": json.loads((ROOT / "bot" / "evidence.json").read_text()),
+        "evidence": {**json.loads((ROOT / "bot" / "evidence.json").read_text()), "recent": json.loads((ROOT / "bot" / "evidence_recent.json").read_text())},
         "sigstats": json.loads((ROOT / "bot" / "signal_stats.json").read_text()),
         "mgauge": mgauge, "mstats": json.loads((ROOT / "bot" / "market_stats.json").read_text()),
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
@@ -182,14 +184,15 @@ def main():
     # hand-off for the AI phase (not committed; see .gitignore)
     (ROOT / "data" / "payload.json").write_text(json.dumps(
         {"payload": payload, "text": text, "report": rel_report, "reasons": reasons, "site": site,
-         "buys": buys[:8], "clusters": clusters, "meta": meta}, default=str))
+         "buys": buys[:8], "clusters": fresh, "meta": meta}, default=str))
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         Path(summary).write_text(md)
     print(f"✔ report: {rel_report}  ({len(buys)} buys, {len(clusters)} clusters, model={model})")
     if not os.environ.get("SKIP_SCAN"):   # last, so a slow or blocked data source can't touch the rest of the site
         step("market scanner", lambda: scan.run(ROOT / "docs", {x["symbol"]: (x.get("name"), x["sector"]) for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")},
                                                 huge, cg_log), None)
-    send_alert(args, reasons, site, ai, buys, clusters)
+    step("public records per stock", lambda: smart.run(ROOT / "docs"), None)
+    send_alert(args, reasons, site, ai, buys, fresh)
 
 
 def alert_reasons(kind, cfg, mkt, buys, clusters, cg_new):

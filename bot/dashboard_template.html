@@ -779,6 +779,17 @@
   .hw-e{font-size:12px;line-height:1.45;padding:3px 0;color:var(--soft)} #home-wl .mini{width:100%} #home-wl p{margin:0 0 4px;line-height:1.5} .hw-m:empty{display:none} .hw-m{margin-top:5px} label.pf-btn{cursor:pointer}
   @media (max-width:640px){.snap{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px} .sn,.sn>span{font-size:11.5px}}
 .gov-w { display:block; max-width:420px; min-width:200px; white-space:normal; }
+.flt { display:flex; flex-wrap:wrap; gap:10px 12px; margin:4px 0 10px } .flt label { display:flex; flex-direction:column; gap:3px; font-size:11.5px; color:var(--muted) } .flt .eq-sel { min-width:130px; font-size:13px; padding:6px 8px }
+.flt-n { display:flex; justify-content:space-between; align-items:center; margin:0 0 6px } .src { font-size:11.5px; text-decoration:underline; color:var(--muted) }
+.drv { font-size:11.5px; line-height:1.5; margin-top:2px; max-width:430px; white-space:normal } .drv-h { color:var(--muted); overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical }
+.drv .sub,.why .sub { font-size:inherit } .rk { font-weight:600; margin-right:3px } .rk-common,.rk-company { color:var(--strong) } .rk-group,.rk-clue { color:var(--muted) }
+.sc-h a,.sc-w a,.note a,.evt summary { color:var(--strong)!important; text-decoration:underline; text-decoration-color:var(--line2); text-underline-offset:3px } .sc-h td { padding-top:5px!important; padding-bottom:5px!important } .sc-h .ev-v { font-size:12.5px; margin:0 } .sc-w { margin:10px 0 0; line-height:1.5; font-size:13px }
+.evt details { margin-top:4px; font-size:12.5px } .evt summary { cursor:pointer; color:var(--muted); text-decoration:underline }
+.pub-s { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px 18px; margin:0 0 6px } .pub-s dt { font-size:11.5px; color:var(--muted) } .pub-s dd { margin:0; font-weight:600; font-size:13px } #pg-smart h3 { margin:14px 0 4px; font-size:13px } #pg-smart section { scroll-margin-top:70px }
+.chg li { margin-bottom:6px }
+#pg-smart td a,#im-t td a:not(.sym),#pg-smart h3 a { color:var(--strong); text-decoration:underline; text-decoration-color:var(--line2); text-underline-offset:3px } #pg-smart td + td,#pg-smart th + th { padding-left:12px!important }
+#pg-smart td:last-child,#pg-smart th:last-child { padding-left:14px!important }
+@media (max-width:640px) { .flt { display:grid; grid-template-columns:1fr 1fr } .flt .eq-sel { min-width:0; width:100%; padding:9px 8px; font-size:16px } .sc-h .o { display:none } .drv { max-width:260px } #in-t td,#ct-t td { padding-top:9px; padding-bottom:9px } #in-t td:first-child,#ct-t td:first-child { position:sticky; left:0; background:var(--bg); z-index:1 } }
 </style>
 </head>
 <body>
@@ -805,6 +816,7 @@
         <a role="menuitem" href="/oversold-stocks"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6 7 4-4 8 9M21 12v6h-6"/></svg></span><div><b>Oversold Stocks</b><small>S&amp;P 500 stocks down 15%+ in 30 days</small></div></a>
         <a role="menuitem" href="/signal-scorecard"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM15 5.5h3V21H6V5.5h3M9 13l2 2 4-4.5"/></svg></span><div><b>Signal Scorecard</b><small>Which popular signals work, and which don't</small></div></a>
         <a role="menuitem" href="#leaders"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><div><b>Leaderboards</b><small>Best balance sheets, cash flow, margins</small></div></a>
+        <a role="menuitem" href="/insider-buying"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M16 5l2 2 4-4"/></svg></span><div><b>Insider Trades</b><small>Cluster buys, largest buys and sales</small></div></a>
         <a role="menuitem" href="/institutions"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/></svg></span><div><b>Institutions</b><small>What BlackRock, Vanguard &amp; 200 more own</small></div></a>
         <a role="menuitem" href="/congress-trades"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M6 21V11M10 21V11M14 21V11M18 21V11M3 11h18L12 4z"/></svg></span><div><b>Congress Portfolios</b><small>Members' disclosed trades and positions</small></div></a>
         <a role="menuitem" href="/government-contractors"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Government Contractors</b><small>Boeing, Lockheed and others by contract dollars</small></div></a>
@@ -822,7 +834,7 @@
   </nav>
     <button class="tb-btn theme-btn" id="theme-btn" aria-label="Switch light or dark mode" title="Light / dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <div class="srch" id="srch">
-      <input id="q" type="search" placeholder="Search stocks, ETFs, coins…" title="Search, or type a command such as HELP" autocomplete="off" spellcheck="false"
+      <input id="q" type="search" placeholder="Search or jump to… (Ctrl K)" title="Search a stock, or type where you want to go: insiders, earnings, AAPL insiders" autocomplete="off" spellcheck="false"
         aria-label="Search stocks, ETFs and crypto" role="combobox" aria-expanded="false" aria-controls="qres">
       <div class="qres" id="qres" role="listbox" hidden></div>
     </div>
@@ -847,20 +859,17 @@
         <div class="stale-note" id="brief-stale" hidden></div>
         <div id="brief"></div>
       </article>
+      <div class="card" id="home-sc"></div>
       <div class="card">
         <h2>Movers <span class="tag" id="scount"></span></h2>
         <div class="tabs" id="stabs"></div>
         <div class="scroll"><table id="stable"></table></div>
       </div>
-      <div class="card" id="stocks-insiders"><h2>Insider buying <span class="tag">SEC Form 4 · last 30 days</span> <a class="ev-l" href="#evidence/insider">Does following it work?</a></h2>
-        <div class="scroll"><table id="buys"></table></div></div>
-      <div class="card"><h2>Congress trades <span class="tag">House disclosures</span> <a class="ev-l" href="#evidence/congress">Does copying it work?</a></h2>
+      <div class="card" id="stocks-insiders"><h2>Insider trades <span class="tag">SEC Form 4</span> <a class="ev-l" href="#insiders">All trades and filters</a></h2>
+        <div class="tabs" id="itabs"></div><div class="scroll"><table id="buys"></table></div></div>
+      <div class="card"><h2>Congress trades <span class="tag">House disclosures, up to 45 days late</span> <a class="ev-l" href="#politicians">All trades and filters</a></h2>
         <div class="tabs" id="ctabs"></div>
         <div class="scroll"><table id="congress"></table></div></div>
-      <div class="grid g2" id="ins-extra">
-        <div class="card" id="clusters-card"><h2>Cluster buys <span class="tag">2+ insiders in 14 days</span></h2><table id="clusters"></table></div>
-        <div class="card" id="sells-card"><h2>Large insider sales</h2><table id="sells"></table></div>
-      </div>
     </div>
     <aside class="home-rail">
       <section class="card"><h2>Your watchlist <a class="ev-l" href="#portfolio/wl">Open</a></h2><div id="home-wl"></div></section>
@@ -1004,6 +1013,7 @@
       <button class="pf-btn danger" id="pf-del">Delete</button>
     </div>
     <div class="sub" style="margin-top:6px">Practice with pretend money. Saved only in this browser on this device: use Export to back it up or move it. Prices update every minute.</div>
+    <div class="sub" style="margin-top:8px">Everything you save here lives only on this device: portfolios, watchlist, saved screens and chart settings. <button class="pf-btn" id="bk-exp">Download a backup</button> <label class="pf-btn">Restore a backup<input type="file" id="bk-imp" accept="application/json" hidden></label> <span id="bk-msg"></span></div>
   </div>
   <div class="strip" id="pf-strip"></div>
   <div class="grid g2" style="margin-bottom:16px">
@@ -1032,6 +1042,7 @@
 <section class="view" id="view-inst"><div id="inst-body" class="entpage"></div></section>
 <section class="view" id="view-politicians"><div id="pol-body" class="entpage"></div></section>
 <section class="view" id="view-sector"><div id="sec-body" class="entpage"></div></section>
+<section class="view" id="view-insiders"><div id="ins-body"></div></section>
 <section class="view" id="view-gov"><div id="gov-body"></div></section>
 <section class="view" id="view-leaders"><div id="ld-body" class="entpage"></div></section>
 
@@ -1066,7 +1077,20 @@
     <li><b>Live crypto prices and charts:</b> Hyperliquid (perpetual futures), and Coinbase (spot) for coins it doesn't list. Market values and rankings: CoinGecko.</li>
     <li><b>Treasury yields:</b> U.S. Treasury. <b>Calendars:</b> Nasdaq. <b>Crypto Fear &amp; Greed:</b> alternative.me. <b>Short sale volume:</b> FINRA.</li></ul>
     <p>Lists refresh about every 10 minutes. Mistakes in the source data can show up here, so check the original filing before relying on a number.</p></div>
-  <div class="card" id="about-brief"><h2>How the market brief is written</h2><p>The brief is generated by our own code from the same data you see on this page, and rewritten with each data update. It states what moved and by how much. The reasons shown next to movers come from fixed rules, such as a large oil move for airlines, so they are likely drivers, not confirmed causes.</p></div>
+  <div class="card" id="about-brief"><h2>How the market brief is written</h2><p>The brief is generated by our own code from the same data you see on this page, and rewritten with each data update. It states what moved and by how much. The reasons shown next to movers come from fixed rules, such as a large oil move for airlines, so they are likely drivers, not confirmed causes. Each has a label: <b>Company news</b> (earnings or a headline about the company), <b>Common driver</b> (oil, interest rates or Bitcoin moved, and this kind of stock usually follows), <b>Group move</b> (similar stocks moved too) or <b>Clue</b> (unusual volume or a rebound, which doesn't explain the move).</p></div>
+  <div class="card" id="about-choices"><h2>How we decide what to show</h2><ul>
+    <li><b>Public records first.</b> If a filing exists, we use the filing and link to it.</li>
+    <li><b>Show the delay.</b> Congress reports can be 45 days old, 13F filings 45 days after the quarter, defense contracts 90 days. The page says so next to the numbers.</li>
+    <li><b>Test it, then publish the result either way.</b> A popular signal can have a page here even when our test says it doesn't work. The page has to say that.</li>
+    <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
+    <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
+  <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 12, 2026</b> New Insider Trades page with one year of history and filters. Congress trades can be searched and show how late each report was. Links to the original filings.</li>
+    <li><b>Dec 12, 2026</b> Fixed: cluster buys and large insider sales disappeared minutes after they were found. Stock splits were counted as purchases by institutions (CrowdStrike, Amphenol and Monster Beverage last quarter).</li>
+    <li><b>Dec 12, 2026</b> Scorecard on the home page, with results for the last 1, 3 and 5 years and how each test was done. Added a test of cluster buys: no edge.</li>
+    <li><b>Dec 12, 2026</b> Government contractors page, and a test of buying after contract wins: no reliable edge.</li>
+    <li><b>Dec 12, 2026</b> Coin prices and charts now come straight from Hyperliquid.</li>
+    <li><b>Dec 12, 2026</b> The market brief is written by fixed rules instead of an AI model.</li></ul></div>
   <div class="card" id="about-privacy"><h2>Privacy</h2><ul>
     <li>We don't ask for your name or email, and there are no accounts.</li>
     <li>Your portfolio, watchlist, saved screens and chart settings are stored only in your browser. Clearing your browser data deletes them.</li>
@@ -1083,7 +1107,7 @@
       <div><b>Markets</b><a href="/">Overview</a><a href="#markets/wei">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a></div>
       <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Signal Scorecard</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
       <div><b>My Money</b><a href="#portfolio">Portfolio</a><a href="#portfolio/wl">Watchlist</a><a href="#sofi">High-Yield Savings</a></div>
-      <div><b>About</b><a href="/about">About &amp; data sources</a><a href="#about/brief">How the brief works</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
+      <div><b>About</b><a href="/about">About &amp; data sources</a><a href="#about/brief">How the brief works</a><a href="#about/changes">Changes</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
     </div>
     <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · USAspending.gov · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · CoinGecko · alternative.me · public RSS. Prices may be delayed.
       Not financial advice; for information and education only. The SoFi links are referral links: Capital Circuit may get a bonus. Not affiliated with SoFi.
@@ -1100,6 +1124,7 @@
     <div>
       <div class="card" style="padding:0;margin-bottom:16px" id="pg-chart-card"><div id="pg-chart"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-scan-card" hidden><h2>Statistics <span class="tag" id="pg-scan-d"></span></h2><div id="pg-scan"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-smart-card" hidden><h2>Insiders, Congress and institutions <span class="tag">public records</span></h2><div id="pg-smart"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-news-card"><h2>Latest news <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
       <div class="card" style="margin-bottom:16px" id="pg-peer-card" hidden><h2>Similar companies <span class="tag" id="pg-peer-d"></span></h2><div class="scroll"><table id="pg-peers"></table></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-fin-card"><h2>Financial statements <span class="tag" id="fin-tag">SEC 10-K &amp; 10-Q filings</span></h2>
@@ -1311,9 +1336,13 @@ $("heat").innerHTML = (S.sectors || []).map(s => {
   return `<a href="#sector/${encodeURIComponent(s.sector)}" style="background:${bg}" title="Open the ${esc(s.sector)} sector">${esc(s.sector)}<b>${s.d1 >= 0 ? "+" : ""}${s.d1.toFixed(2)}%</b><span class="sub">5D ${s.d5 >= 0 ? "+" : ""}${s.d5.toFixed(1)}%</span></a>`;
 }).join("") || `<div class="empty">No sector data.</div>`;
 
+// which rule fired for a mover, and what kind of evidence it is (signals.explain_movers)
+const RULE_K = { company: ["Company news", "Earnings or a headline about this company"], common: ["Common driver", "A market move that usually moves this kind of stock"], group: ["Group move", "Similar stocks moved the same way, the cause is not known"], clue: ["Clue", "Goes with the move but doesn't explain it"] };
+const ruleTxt = r => !r.rules ? esc((r.why || [])[0] || "") : !r.rules.length ? '<span class="sub">No driver found in our data</span>' : r.rules.every(x => x[1] === "Headline names it") ? '<span class="rk rk-clue">Clue</span> in the news:'
+  : r.rules.filter(([k, t]) => t !== "Headline names it").slice(0, 2).map(([k, t], i) => `<span class="${i ? "sub" : ""}"><span class="rk rk-${k}" title="${RULE_K[k][1]}">${RULE_K[k][0]}</span> ${esc(t)}</span>`).join("<br>");
 const scCols = [
-  {k: "symbol", t: "Company", f: r => `${sym(r.symbol)}<div class="nm"${r.news ? ` title="${esc(r.news.title)}"` : ""}>${esc(r.name)}</div>${r.why ? `<div class="why why-m">${esc(r.why[0])}</div>` : ""}`},
-  {k: "sector", t: "Sector / likely driver", f: r => `${esc(r.sector)}${r.why ? `<div class="why" title="${esc(r.why.join(" · "))}">${esc(r.why[0])}</div>` : ""}`},
+  {k: "symbol", t: "Company", f: r => `${sym(r.symbol)}<div class="nm"${r.news ? ` title="${esc(r.news.title)}"` : ""}>${esc(r.name)}</div>${r.why ? `<div class="why why-m">${ruleTxt(r)}</div>` : ""}`},
+  {k: "sector", t: "Sector / likely driver", f: r => `${esc(r.sector)}${r.why ? `<div class="drv">${ruleTxt(r)}${r.head ? `<div class="drv-h" title="${esc(r.head)}">${esc(r.head)}</div>` : ""}</div>` : ""}`},
   {k: "price", t: "Price", r: 1, f: r => `<span data-lp="${esc(r.symbol)}" >${px2(r.price)}</span>`},
   {k: "d1", t: "1D", r: 1, f: r => `<span data-lc="${esc(r.symbol)}">${pct(r.d1)}</span>`},
   {k: "d5", t: "5D", r: 1, f: r => pct(r.d5)},
@@ -1344,25 +1373,38 @@ const roleBadges = e => {
   if (e.planned_10b5_1) b.push('<span class="badge plan">10b5-1</span>');
   return b.join("");
 };
-table($("buys"), [
+const buyCols = [
   {k: "ticker", t: "Ticker", f: e => `${sym(e.ticker)}<div class="nm">${esc(niceName(e.issuer))}</div>`},
   {k: "owner", t: "Insider", f: e => `${esc(personName(e.owner))}${roleBadges(e)}<div class="nm">${esc(roleText(e.roles))}</div>`},
   {k: "value", t: "Value", r: 1, f: e => `<b class="up">${usd(e.value)}</b>`},
   {k: "score", t: "Signal", r: 1, f: e => scoreBadge(e.score)},
   {k: "stake_change_pct", t: "Stake Δ", r: 1, f: e => e.stake_change_pct ? `+${e.stake_change_pct}%` : "–"},
   {k: "date", t: "Date", r: 1, f: e => `<span class="sub nowrap" title="${esc((e.why || []).slice(1).join(" · "))}">${shortDate(e.date)}</span>`},
-], D.huge_buys, "No large insider buys logged yet — the list fills up as the bot runs.");
+];
+const clWho = (c, n) => (c.who || []).filter((w, i, a) => a.findIndex(x => x[0] === w[0]) === i).slice(0, n).map(w => `${ownTxt(w[0])} <span class="sub">${usd(w[2])}</span>`).join(", ");
+const clCols = [
+  {k: "ticker", t: "Ticker", f: c => `${sym(c.ticker)}<div class="nm">${esc(niceName(c.issuer))}</div>`},
+  {k: "insiders", t: "Insiders", r: 1, f: c => `<b>${c.insiders}</b>`}, {k: "total", t: "Total bought", r: 1, f: c => `<b class="up">${usd(c.total)}</b>`},
+  {t: "Who", f: c => `<span class="gov-w">${clWho(c, 3)}</span>`}, {k: "last", t: "Latest", r: 1, f: c => `<span class="sub nowrap">${c.last ? shortDate(c.last) : ""}</span>`}];
+const inSizes = { k: "value", t: "Value", r: 1, f: e => `<b class="down">${usd(e.value)}</b>` };
+tabs($("itabs"), [
+  ...((D.clusters || []).length ? [{label: "Cluster buys, 14 days", cols: clCols, rows: D.clusters.slice(0, 15)}] : []),
+  {label: "Largest buys, 30 days", cols: buyCols, rows: [...(D.huge_buys || [])].sort((a, b) => b.value - a.value).slice(0, 15)},
+  {label: "Largest sales, 30 days", cols: [buyCols[0], buyCols[1], inSizes, buyCols[5]], rows: (D.sells || []).slice(0, 15)},
+], d => table($("buys"), d.cols, d.rows, "None in this period."));
 
+const lagDays = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5), lagTxt = n => n == null || isNaN(n) ? "–" : `<span class="nowrap${n > 45 ? " down" : " sub"}" title="${n > 45 ? "Later than the 45-day limit" : "Days between the trade and the public report"}">${n} day${n === 1 ? "" : "s"}</span>`;
 // same member, stock, day and size filed more than once = one row with a count
 const CO_NAME = Object.fromEntries(D.names || []), cleanMember = n => (n || "").replace(/\b(Mr|Mrs|Ms|Dr|Hon)\.? (?=\S)/g, "").replace(/\b([A-Z]) /g, "$1. ");
 const cgAsset = t => CO_NAME[t.ticker] || (/^(common |capital )?(stock|shares?|units?|limited partnership units|ordinary shares|class [a-c].*)$/i.test((t.asset || "").trim()) ? "" : t.asset);
-const cg = Object.values((D.congress || []).reduce((m, t) => { const k = [t.politician, t.ticker, t.type, t.date, t.amount, t.owner].join("|"); m[k] ? m[k].n++ : m[k] = { ...t, n: 1 }; return m; }, {}));
+const cg = Object.values((D.congress || []).reduce((m, t) => { const k = [t.politician, t.ticker, t.type, t.date, t.amount, t.owner].join("|"); m[k] ? m[k].n++ : m[k] = { ...t, n: 1, lag: lagDays(t.date, t.filed) }; return m; }, {}));
 const cgCols = [
   {k: "politician", t: "Member", f: t => `${esc(cleanMember(t.politician))}<div class="nm">${esc(t.chamber)} ${esc(t.district)}${t.owner && t.owner !== "Self" ? " · " + esc(t.owner) : ""}</div>`},
   {k: "ticker", t: "Ticker", f: t => `${sym(t.ticker)}<div class="nm">${esc(cgAsset(t))}</div>`},
   {k: "type", t: "Type", f: t => `<span class="lbl ${t.type === "BUY" ? "up" : t.type === "SELL" ? "down" : ""}">${t.type === "BUY" ? "Buy" : t.type === "SELL" ? "Sell" : esc(t.type)}</span>${t.n > 1 ? ` <span class="sub">×${t.n}</span>` : ""}`},
   {k: "amount_low", t: "Amount", r: 1, f: t => `<span class="nowrap">${esc(String(t.amount).replace(/\$([\d,]+)/g, (m, n) => "$" + shortAmt(+n.replace(/,/g, ""))).replace(/\s*-\s*/, "–"))}</span>`},
   {k: "date", t: "Traded", r: 1, f: t => `<span class="sub nowrap">${shortDate(t.date)}</span>`},
+  {k: "lag", t: "Reported after", r: 1, f: t => lagTxt(t.lag)},
 ];
 const topCg = Object.values(cg.filter(t => t.type === "BUY").reduce((m, t) => {
   const x = m[t.ticker] ||= {ticker: t.ticker, asset: t.asset, buys: 0, members: new Set(), min_total: 0};
@@ -1378,22 +1420,9 @@ tabs($("ctabs"), [
     {k: "min_total", t: "Min. Total", r: 1, f: x => usd(x.min_total)}]},
 ], d => table($("congress"), d.cols, d.rows(), "No congressional trades logged yet."));
 
-table($("clusters"), [
-  {k: "ticker", t: "Ticker", f: c => `${sym(c.ticker)}<div class="nm">${esc(niceName(c.issuer))}</div>`},
-  {k: "insiders", t: "Insiders", r: 1, f: c => c.insiders},
-  {k: "total", t: "Total", r: 1, f: c => `<b class="up">${usd(c.total)}</b>`},
-], D.clusters, "No cluster buys right now.");
-table($("sells"), [
-  {k: "ticker", t: "Ticker", f: e => sym(e.ticker)},
-  {k: "owner", t: "Insider", f: e => `${esc(personName(e.owner))}<div class="nm">${esc(roleText(e.roles))}</div>`},
-  {k: "value", t: "Value", r: 1, f: e => `<b class="down">${usd(e.value)}</b>`},
-], D.sells, "No big sells this run.");
 $("news").innerHTML = (D.news || []).map(n => `<li>${esc(n.title)}</li>`).join("");
 // sections with nothing to show are hidden rather than shown empty
 if (!(D.news || []).length) $("stocks-news").hidden = true;
-if (!(D.clusters || []).length) $("clusters-card").hidden = true;
-if (!(D.sells || []).length) $("sells-card").hidden = true;
-if ($("clusters-card").hidden && $("sells-card").hidden) $("ins-extra").hidden = true;
 
 // ---------- crypto ----------
 const C = D.crypto || {};
@@ -1941,7 +1970,9 @@ function lqApply() {
   document.querySelectorAll("[data-lx]").forEach(el => { const x = extQ(LQ.data[el.dataset.lx]);
     lqSet(el, x ? `<span class="ext-l">${x.label}</span> ${fmtP(x.price)} <span class="${x.pct >= 0 ? "up" : "down"}">${sgn(x.pct)}</span>` : ""); });
   const m = LQ.data["^GSPC"], st = stateLabel(m), b = $("livebadge");
-  if (b && LQ.last) b.innerHTML = `<span class="lb ${st?.c || "open"}">${st ? st.t : "Live"}</span><span class="sub">prices live · ${new Date(LQ.last).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", second: "2-digit", timeZone: "America/New_York" })} ET</span>`;
+  if (b && LQ.last) { const ms = m?.time ? m.time * 1000 : LQ.last, z = { timeZone: "America/New_York" }, open = st?.c === "open" || /open/i.test(st?.t || "");
+    const at = new Date(ms).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", ...z }), dd = new Date(ms).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", ...z });
+    b.innerHTML = `<span class="lb ${st?.c || "open"}">${st ? st.t : "Live"}</span><span class="sub" title="Stock prices come from Yahoo Finance and can be up to 15 minutes behind the exchange. Crypto is live from Hyperliquid.">${open ? `Stocks as of ${at} ET, up to 15 min delayed` : `Stocks: close of ${dd}`} · crypto live</span>`; }
 }
 function lqSymbols() {
   const set = new Set(["^GSPC"]);
@@ -2195,7 +2226,9 @@ async function instList(el) {
   const rows = Object.entries(ix.inst).filter(([, m]) => m.acc && m.value).map(([sl, m]) => ({ sl, ...m, cites: Object.entries(ix.counts || {}).reduce((a, [n, c]) => a + (ix.names[n] === sl ? c : 0), 0) }))
     .sort((a, b) => b.value - a.value);
   el.innerHTML = pageHead("Smart money", "Institutional investors", `${rows.length} asset managers that are top-10 holders of S&amp;P 500 stocks, from their latest SEC Form 13F`, ["#", "Overview"])
-    + `<div class="card"><div class="pf-bar"><input class="eq-sel" id="inst-q" placeholder="Filter by name…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="inst-list"></table></div>
+    + `<div class="card" id="im-card" hidden><h2>What large managers did last quarter <span class="tag" id="im-d"></span></h2><div class="seg seg-wrap" id="im-k"><button class="on" data-k="up">Bought most</button><button data-k="dn">Sold most</button><button data-k="nu">Most managers adding</button><button data-k="nd">Most managers cutting</button></div><div class="scroll"><table id="im-t"></table></div>
+      <div class="note">Share changes between the last two 13F filings, valued at the quarter-end price. Stock splits are adjusted for. Changes of 2% or less are ignored. Filings arrive up to 45 days after the quarter, so this is history, not current trading.</div></div>
+      <div class="card"><h2>Managers</h2><div class="pf-bar"><input class="eq-sel" id="inst-q" placeholder="Filter by name…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="inst-list"></table></div>
       <div class="note">13F reports are filed quarterly, up to 45 days after the quarter ends, and list long U.S. stock positions only.</div></div>`;
   const draw = () => { const q = ($("inst-q").value || "").toLowerCase();
     table($("inst-list"), [
@@ -2208,6 +2241,12 @@ async function instList(el) {
     ], rows.filter(m => !q || (m.name + " " + (m.sec_name || "")).toLowerCase().includes(q)));
   };
   $("inst-q").oninput = draw; draw();
+  const M = await getJSON("/inst/_moves.json"); if (!M || !M.m || !$("im-card")) return;
+  const V = Object.values(M.m).filter(m => m.up + m.dn >= 5); $("im-card").hidden = false; $("im-d").textContent = `${M.managers} managers · quarter ended ${isoDay(M.period)}`;
+  const im = k => table($("im-t"), [{k: "t", t: "Stock", f: m => `${sym(m.t)}<div class="nm">${esc(NAME[m.t] || m.n || "")}</div>`}, {k: "dv", t: "Net change", r: 1, f: m => `<span class="${m.dv >= 0 ? "up" : "down"}">${m.dv >= 0 ? "+" : "−"}${bigUsd(Math.abs(m.dv))}</span>`}, {k: "up", t: "Added", r: 1, f: m => m.up}, {k: "dn", t: "Cut", r: 1, f: m => m.dn},
+    {k: "new", t: "New positions", r: 1, f: m => m.new || "–"}, {t: "Largest change", f: m => { const [s, n, d] = m.top[0]; return `<a href="#inst/${encodeURIComponent(s)}">${esc(n)}</a> <span class="sub">${d > 0 ? "+" : "−"}${bigUsd(Math.abs(d))}</span>`; }}],
+    [...V].sort(k === "up" ? (a, b) => b.dv - a.dv : k === "dn" ? (a, b) => a.dv - b.dv : k === "nu" ? (a, b) => (b.up - b.dn) - (a.up - a.dn) : (a, b) => (b.dn - b.up) - (a.dn - a.up)).slice(0, 25));
+  $("im-k").querySelectorAll("button").forEach(b => b.onclick = () => { $("im-k").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); im(b.dataset.k); }); im("up");
 }
 // stock page: holder names link to the institution's page
 function linkHolders() {
@@ -2215,6 +2254,79 @@ function linkHolders() {
     const sl = await instSlug(td.dataset.n); td.removeAttribute("data-n");
     if (sl) td.innerHTML = `<a class="own-link" href="#inst/${encodeURIComponent(sl)}">${td.innerHTML}</a>`;
   });
+}
+
+// ---------- insider trades (docs/insiders.json: one year of Form 4 purchases of $25K+ and sales of $2M+) ----------
+const SEC_URL = a => { const [c, acc] = String(a).split("/"); return acc ? `https://www.sec.gov/Archives/edgar/data/${c}/${acc.replace(/-/g, "")}/${acc}-index.htm` : ""; };
+const CLERK_URL = u => `https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${u}.pdf`;
+const filing = (u, t = "Filing") => u ? `<a class="src" href="${u}" target="_blank" rel="noopener" title="Open the official filing">${t}</a>` : "";
+const isOfficer = r => (r || "").split(",").some(x => !["10% Owner", "Insider", "Other", ""].includes(x.trim())), isTop = r => /chief exec|\bceo\b|chief fin|\bcfo\b|president/i.test((r || "").replace(/vice president/gi, ""));
+function parties(L) { let G = []; for (const o of new Set(L)) { const N = new Set(o.split(" & ").map(x => x.trim().toLowerCase()).filter(x => x.length > 3)), hit = G.filter(g => [...N].some(n => g.has(n)));   // funds that file together in different combinations are one buyer
+  G = G.filter(g => !hit.includes(g)); hit.forEach(g => g.forEach(n => N.add(n))); G.push(N); } return G.length; }
+function ownTxt(o) { const P = String(o || "").split(" & "); return esc(personName(P[0])) + (P.length > 1 ? ` <span class="sub" title="${esc(personName(o))}">and ${P.length - 1} related</span>` : ""); }
+const csvSave = (name, head, rows) => { const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`, a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([[head, ...rows].map(r => r.map(q).join(",")).join("\n")], { type: "text/csv" })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5e3); };
+async function insShow() {
+  const el = $("ins-body"); if (el.dataset.ok) return;
+  el.innerHTML = `<div class="card"><div class="skel" style="height:300px"></div></div>`;
+  const J = await getJSON("/insiders.json");
+  if (!J || !J.rows) { el.innerHTML = `<div class="card empty">Insider data arrives with the next update.</div>`; return; }
+  el.dataset.ok = 1;
+  const A = J.rows.map(r => { const o = {}; J.cols.forEach((c, i) => { o[c] = r[i]; }); const k = (J.tk || {})[o.t] || []; o.n = k[0] || niceName(o.n); o.sec = k[1] || ""; o.cap = k[2] || null; o.lag = o.f ? lagDays(o.d, o.f) : null; return o; });
+  const opt = (id, lab, L) => `<label>${lab}<select class="eq-sel" id="${id}">${L.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}</select></label>`;
+  el.innerHTML = `<div class="card"><div class="seg seg-wrap" id="in-k">${[["cl", "Cluster buys"], ["big", "Largest buys"], ["new", "Latest buys"], ["s", "Sales"]].map(([k, t], i) => `<button class="${i ? "" : "on"}" data-k="${k}">${t}</button>`).join("")}</div>
+      <div class="flt">${opt("in-p", "Period", [[14, "14 days"], [30, "30 days"], [90, "3 months"], [366, "1 year"]])}
+        ${opt("in-w", "Who", [["o", "Officers and directors"], ["t", "CEO, CFO, president"], ["", "Everyone, incl. large owners"]])}
+        ${opt("in-v", "At least", [[0, "Any size"], [1e5, "$100K"], [5e5, "$500K"], [1e6, "$1M"], [5e6, "$5M"]])}
+        ${opt("in-s", "Sector", [["", "All sectors"], ...[...new Set(A.map(x => x.sec).filter(Boolean))].sort().map(x => [x, x])])}
+        ${opt("in-c", "Company size", [["", "Any size"], ["2e9:", "$2B or more"], ["1e10:", "$10B or more"], [":2e9", "Under $2B"], [":3e8", "Under $300M"]])}
+        <label>Company or person<input class="eq-sel" id="in-q" placeholder="CLF, Goncalves…" autocomplete="off"></label></div>
+      <div class="flt-n"><span class="sub" id="in-n"></span><button class="pf-btn" id="in-csv">Download CSV</button></div>
+      <div class="scroll" style="max-height:75vh"><table id="in-t"></table></div>
+      <div class="note">Insiders must report trades within two business days. This list has open-market purchases of $25,000 or more and sales of $2 million or more from the last year. Sales are often planned months ahead or done for taxes, so they say less than purchases.
+        <a href="#evidence/cluster">Do cluster buys work? Not in our test of S&amp;P 500 stocks.</a></div></div>`;
+  let k = "cl", shown = [];
+  const draw = () => {
+    const p = +$("in-p").value, cut = new Date(Date.now() - p * 864e5).toISOString().slice(0, 10), w = $("in-w").value, v = +$("in-v").value, se = $("in-s").value, [lo, hi] = ($("in-c").value || ":").split(":"), q = $("in-q").value.trim().toLowerCase();
+    let R = A.filter(x => x.ty === (k === "s" ? "S" : "B") && x.d >= cut && (!w || (w === "o" ? isOfficer(x.r) : isTop(x.r))) && (!se || x.sec === se) && (!lo || x.cap >= +lo) && (!hi || (x.cap && x.cap < +hi)) && (!q || x.t.toLowerCase() === q || (x.n + " " + x.o + " " + personName(x.o)).toLowerCase().includes(q)));
+    const name = x => `${sym(x.t)}<div class="nm">${esc(x.n)}</div>`, size = {k: "cap", t: "Market cap", r: 1, f: x => x.cap ? bigUsd(x.cap) : "–"};
+    if (k === "cl") {   // two or more people buying the same stock within 14 days of each other
+      const by = {}; for (const x of R) (by[x.t] ||= []).push(x); const C = [];
+      for (const [t, L] of Object.entries(by)) { let best = null; L.sort((a, b) => a.d < b.d ? -1 : 1);
+        for (let i = 0; i < L.length; i++) { const W = L.filter((x, j) => j >= i && lagDays(L[i].d, x.d) <= 14), nw = parties(W.map(x => x.o)); if (nw >= 2 && (!best || nw >= best.nw)) best = { nw, W }; }
+        if (best) { const by2 = {}; best.W.forEach(x => { by2[x.o] = (by2[x.o] || 0) + x.v; }); const tot = best.W.reduce((a, x) => a + x.v, 0); if (tot >= v) C.push({ ...best.W[0], nw: best.nw, v: tot, last: best.W.at(-1).d, who: Object.entries(by2).sort((a, b) => b[1] - a[1]) }); } }
+      shown = C.sort((a, b) => b.last < a.last ? -1 : b.last > a.last ? 1 : b.nw - a.nw || b.v - a.v);
+      if (p <= 30) shown.sort((a, b) => b.nw - a.nw || b.v - a.v);
+      table($("in-t"), [{k: "t", t: "Company", f: name}, {k: "nw", t: "Insiders", r: 1, f: x => `<b>${x.nw}</b>`}, {k: "v", t: "Total bought", r: 1, f: x => `<b class="up">${usd(x.v)}</b>`},
+        {t: "Who", f: x => `<span class="gov-w">${x.who.slice(0, 4).map(([o, u]) => `${ownTxt(o)} <span class="sub">${usd(u)}</span>`).join(", ")}${x.who.length > 4 ? ` and ${x.who.length - 4} more` : ""}</span>`},
+        {k: "last", t: "Latest buy", r: 1, f: x => `<span class="sub nowrap">${isoDay(x.last)}</span>`}, size, {k: "sec", t: "Sector", f: x => `<span class="sub">${esc(x.sec || "–")}</span>`}], shown, "No cluster buys match these filters.");
+    } else {
+      shown = R.filter(x => x.v >= v).sort((a, b) => k === "big" || k === "s" ? b.v - a.v : (b.f || b.d) < (a.f || a.d) ? -1 : (b.f || b.d) > (a.f || a.d) ? 1 : b.v - a.v).slice(0, 400);
+      table($("in-t"), [{k: "t", t: "Company", f: name}, {k: "o", t: "Insider", f: x => `${ownTxt(x.o)}${x.pl ? ' <span class="badge plan" title="Planned in advance under rule 10b5-1">planned</span>' : ""}<div class="nm">${esc(roleText(x.r))}</div>`},
+        {k: "v", t: k === "s" ? "Sold" : "Bought", r: 1, f: x => `<b class="${k === "s" ? "down" : "up"}">${usd(x.v)}</b><div class="nm">at $${x.px.toLocaleString("en-US")}</div>`}, {k: "st", t: "Change in stake", r: 1, f: x => x.st == null ? "–" : x.st > 999 ? "10x+" : (k === "s" ? "−" : "+") + x.st + "%"},
+        {k: "d", t: "Traded", r: 1, f: x => `<span class="sub nowrap">${isoDay(x.d)}</span>`}, {k: "lag", t: "Reported after", r: 1, f: x => x.lag == null ? "–" : `<span class="sub nowrap">${x.lag} day${x.lag === 1 ? "" : "s"}</span>`}, size, {k: "sec", t: "Sector", f: x => `<span class="sub">${esc(x.sec || "–")}</span>`}, {t: "Source", f: x => filing(SEC_URL(x.a))}], shown, "No trades match these filters.");
+    }
+    $("in-n").textContent = `${shown.length}${k !== "cl" && shown.length === 400 ? "+" : ""} ${k === "cl" ? "companies" : "trades"}`;
+  };
+  $("in-k").querySelectorAll("button").forEach(b => b.onclick = () => { $("in-k").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); k = b.dataset.k; $("in-p").value = k === "cl" ? 14 : 30; draw(); });
+  ["in-p", "in-w", "in-v", "in-s", "in-c"].forEach(i => { $(i).onchange = draw; }); $("in-q").oninput = draw;
+  $("in-csv").onclick = () => k === "cl" ? csvSave("cluster-buys.csv", ["ticker", "company", "insiders", "total_usd", "latest", "who"], shown.map(x => [x.t, x.n, x.nw, x.v, x.last, x.who.map(([o]) => personName(o)).join("; ")]))
+    : csvSave("insider-trades.csv", ["type", "ticker", "company", "insider", "role", "value_usd", "price", "shares", "traded", "reported", "filing"], shown.map(x => [x.ty === "S" ? "sale" : "purchase", x.t, x.n, personName(x.o), x.r, x.v, x.px, x.sh, x.d, x.f, SEC_URL(x.a)]));
+  draw();
+}
+// ---------- stock pages: everything public records say about one company (docs/smart/<letter>.json) ----------
+async function pgSmart(t) {
+  const c = $("pg-smart-card"); c.hidden = true; if (!t || !/^[A-Z]/.test(t)) return;
+  const J = await getJSON(`/smart/${t[0]}.json`), x = J?.s?.[t]; if (!x || CH.sym !== t) return;
+  const B = (x.i || []).filter(r => r[0] === "B"), Sl = (x.i || []).filter(r => r[0] === "S"), sec = (id, h, more, body) => `<section id="${id}"><h3>${h}${more ? ` <a class="ev-l" href="${more[0]}">${more[1]}</a>` : ""}</h3>${body}</section>`;
+  const nb = new Set(B.map(r => r[1])).size, cg = x.c || [], q = x.q, H = [];
+  H.push(`<dl class="pub-s">${[["Insider buys, 1 year", x.i ? `${B.length} by ${nb} ${nb === 1 ? "person" : "people"}` : "none"], ["Insider sales of $2M+, 1 year", Sl.length || "none"], ["House trades, 2 years", cg.length ? `${cg.filter(r => r[0] === "BUY").length} buys, ${cg.filter(r => r[0] === "SELL").length} sells` : "none"],
+    ["Large managers last quarter", q ? `${q.up} added, ${q.dn} cut` : "no data"], x.g ? ["Government contracts", `${bigUsd(x.g.c)} in 12 months`] : null].filter(Boolean).map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>`);
+  const T = (head, rows) => `<div class="scroll"><table class="mini"><thead><tr>${head.map(h => `<th class="${h[1] ? "r" : ""}">${h[0]}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((v, i) => `<td class="${head[i][1] ? "r" : ""}">${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  if (x.i) H.push(sec("pub-ins", "Insider trades", ["#insiders", "All companies"], T([["Traded"], ["Insider"], ["Type"], ["Value", 1], ["Price", 1], ["Source"]], x.i.slice(0, 12).map(r => [isoDay(r[8]), `${ownTxt(r[1])}<div class="nm">${esc(roleText(r[2]))}</div>`, r[0] === "B" ? '<span class="up">Buy</span>' : `<span class="down">Sell</span>${r[7] ? ' <span class="sub">planned</span>' : ""}`, usd(r[3]), "$" + r[4].toLocaleString("en-US"), filing(SEC_URL(r[10]))]))));
+  if (cg.length) H.push(sec("pub-cg", "House members' trades", ["#politicians", "All members"], T([["Traded"], ["Member"], ["Type"], ["Amount", 1], ["Reported after", 1], ["Source"]], cg.slice(0, 12).map(r => [isoDay(r[3]), esc(cleanMember(r[1])), r[0] === "BUY" ? '<span class="up">Buy</span>' : r[0] === "SELL" ? '<span class="down">Sell</span>' : esc(r[0]), esc(r[2]), lagTxt(lagDays(r[3], r[4])), filing(r[5] ? CLERK_URL(r[5]) : "")]))));
+  if (q && q.top.length) H.push(sec("pub-13f", "Biggest changes by large managers", ["#inst", "All managers"], T([["Manager"], ["Est. change", 1]], q.top.map(([s, n, d]) => [`<a href="#inst/${encodeURIComponent(s)}">${esc(n)}</a>`, `<span class="${d > 0 ? "up" : "down"}">${d > 0 ? "+" : "−"}${bigUsd(Math.abs(d))}</span>`])) + `<div class="note">From 13F filings for the quarter ended ${isoDay(J.period)}, ${J.managers} managers. Stock splits are adjusted for.</div>`));
+  $("pg-smart").innerHTML = H.join(""); c.hidden = false;
 }
 
 // ---------- government contractors (docs/gov.json, from USAspending.gov) ----------
@@ -2268,7 +2380,11 @@ async function polShow(sl) {
     const most = Object.values(tick).filter(x => x.net > 0).sort((a, b) => b.who - a.who || b.net - a.net).slice(0, 40);
     el.innerHTML = pageHead("Smart money", "Congress portfolios", `${C.people.length} House members · ${C.trades.length.toLocaleString("en-US")} disclosed trades`, ["#", "Overview"])
       + `<div class="card"><h2>Most held by members <span class="tag">size = estimated net buying · color = today's move</span></h2><div id="pol-heat"></div></div>
-      <div class="card"><div class="pf-bar"><input class="eq-sel" id="pol-q" placeholder="Filter by name or state…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="pol-list"></table></div>${note}</div>`;
+      <div class="card"><h2>Latest trades <span class="tag">two years of reports</span></h2><div class="flt"><label>Type<select class="eq-sel" id="ct-y"><option value="">Buys and sells</option><option value="BUY">Buys</option><option value="SELL">Sells</option></select></label>
+        <label>At least<select class="eq-sel" id="ct-v"><option value="0">Any size</option><option value="15001">$15K</option><option value="50001">$50K</option><option value="100001">$100K</option><option value="250001">$250K</option><option value="1000001">$1M</option></select></label>
+        <label>Member or ticker<input class="eq-sel" id="ct-q" placeholder="Pelosi, NVDA…" autocomplete="off"></label></div><div class="flt-n"><span class="sub" id="ct-n"></span><button class="pf-btn" id="ct-csv">Download CSV</button></div>
+        <div class="scroll" style="max-height:60vh"><table id="ct-t"></table></div><div class="note">"Reported after" is the time between the trade and the public report. The law allows 45 days; later ones are marked red. Senate trades aren't included yet.</div></div>
+      <div class="card"><h2>Members</h2><div class="pf-bar"><input class="eq-sel" id="pol-q" placeholder="Filter by name or state…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="pol-list"></table></div>${note}</div>`;
     const drawHeat = () => heatInto($("pol-heat"), most.filter(x => PRICE[x.t] || LQ.data[x.t]).map(x => ({ t: x.t, w: x.net, who: x.who })), x => `${x.who} members, ~${bigUsd(x.w)} net`);
     drawHeat(); LQ.sub("pol", most.map(x => x.t), drawHeat);
     const draw = () => { const q = ($("pol-q").value || "").toLowerCase();
@@ -2282,7 +2398,19 @@ async function polShow(sl) {
         {k: "last", t: "Last filing", r: 1, f: p => `<span class="sub">${isoDay(p.last)}</span>`},
       ], C.people.filter(p => !q || (p.name + " " + p.district).toLowerCase().includes(q)));
     };
-    $("pol-q").oninput = draw; draw(); return;
+    $("pol-q").oninput = draw; draw();
+    const SL = Object.fromEntries(C.people.map(p => [p.name, p.slug])), low = a => +((a || "").match(/[\d,]+/) || ["0"])[0].replace(/,/g, ""), seenT = new Set();
+    const CT = C.trades.filter(t => { const k = [t.p, t.t, t.ty, t.d, t.amt, t.o].join("|"); return !seenT.has(k) && seenT.add(k); }).map(t => ({ ...t, lo: low(t.amt), lag: lagDays(t.d, t.f) })).sort((a, b) => (b.f + b.d).localeCompare(a.f + a.d));
+    let cur = [];
+    const ct = () => { const y = $("ct-y").value, v = +$("ct-v").value, q = $("ct-q").value.trim().toLowerCase();
+      cur = CT.filter(t => (!y || t.ty === y) && t.lo >= v && (!q || (t.t || "").toLowerCase() === q || t.p.toLowerCase().includes(q)));
+      $("ct-n").textContent = `${cur.length.toLocaleString("en-US")} trades${cur.length > 300 ? ", newest 300 shown" : ""}`;
+      table($("ct-t"), [{k: "p", t: "Member", f: t => `<a class="sym" href="#politicians/${encodeURIComponent(SL[t.p] || "")}">${esc(cleanMember(t.p))}</a>${t.o && t.o !== "Self" ? `<div class="nm">${esc(t.o)}</div>` : ""}`}, {k: "t", t: "Stock", f: t => `${sym(t.t)}<div class="nm">${esc(NAME[t.t] || t.a || "")}</div>`},
+        {k: "ty", t: "Type", f: t => `<span class="${t.ty === "BUY" ? "up" : t.ty === "SELL" ? "down" : ""}">${t.ty === "BUY" ? "Buy" : t.ty === "SELL" ? "Sell" : esc(t.ty)}</span>`}, {k: "lo", t: "Amount", r: 1, f: t => `<span class="nowrap">${esc(String(t.amt).replace(/\$([\d,]+)/g, (m, n) => "$" + shortAmt(+n.replace(/,/g, ""))).replace(/\s*-\s*/, "–"))}</span>`},
+        {k: "d", t: "Traded", r: 1, f: t => `<span class="sub nowrap">${isoDay(t.d)}</span>`}, {k: "f", t: "Reported", r: 1, f: t => `<span class="sub nowrap">${isoDay(t.f)}</span>`}, {k: "lag", t: "Reported after", r: 1, f: t => lagTxt(t.lag)}, {k: "r", t: "Since buy", r: 1, f: t => sg(t.r)}, {t: "Source", f: t => filing(t.u && CLERK_URL(t.u))}], cur.slice(0, 300), "No trades match."); };
+    $("ct-y").onchange = $("ct-v").onchange = $("ct-q").oninput = ct; ct();
+    $("ct-csv").onclick = () => csvSave("house-trades.csv", ["member", "owner", "ticker", "asset", "type", "amount", "traded", "reported", "filing"], cur.map(t => [cleanMember(t.p), t.o, t.t, t.a, t.ty, t.amt, t.d, t.f, t.u ? CLERK_URL(t.u) : ""]));
+    return;
   }
   const p = C.people.find(x => x.slug === sl);
   if (!p) { el.innerHTML = `<div class="card empty">No disclosed trades for this member.</div>`; return; }
@@ -2308,7 +2436,7 @@ async function polShow(sl) {
       {k: "mv", t: "Today", r: 1, f: q => sg(mvNow(q.t), 2)},
     ], p.pos.map(q => ({ ...q, mv: mvNow(q.t) })))
     : table($("pol-table"), [
-      {k: "d", t: "Traded", f: t => `${isoDay(t.d)}<div class="nm">filed ${isoDay(t.f)}</div>`},
+      {k: "d", t: "Traded", f: t => `${isoDay(t.d)}<div class="nm">reported after ${lagDays(t.d, t.f)} days ${filing(t.u && CLERK_URL(t.u))}</div>`},
       {k: "t", t: "Stock", f: t => `${sym(t.t)}<div class="nm">${esc(t.a)}</div>`},
       {k: "ty", t: "Type", f: t => `<span class="badge ${t.ty === "BUY" ? "up" : t.ty === "SELL" ? "down" : ""}">${esc(t.ty)}</span>`},
       {k: "amt", t: "Amount", f: t => `<span class="sub">${esc(t.amt)}</span>`},
@@ -2541,15 +2669,6 @@ function ourStock(t) {
     <b>vs 52-week high</b><span>${pct(r.off_high)}</span><b>Relative volume</b><span>${r.rel_vol ?? "–"}×</span><b>Sector</b><span>${esc(r.sector || "–")}</span></div>`);
   if (r.news) L.push(`<p style="margin:12px 0 0"><b>${esc(r.news.title)}</b><br><span class="sub">${esc(r.news.summary || "")}</span>
     ${r.news.source ? `<br><span class="sub">via ${esc(r.news.source)}</span>` : ""}</p>`);
-  const ib = (D.huge_buys || []).filter(e => e.ticker === t), is = (D.sells || []).filter(e => e.ticker === t);
-  if (ib.length) L.push(`<h2 style="margin-top:16px">Insider buys (30 days)</h2>` + ib.map(e =>
-    `<div style="margin:6px 0">${scoreBadge(e.score)} <b>${esc(personName(e.owner))}</b> <span class="sub">${esc(roleText(e.roles))}</span> · <b class="up">${usd(e.value)}</b> @ ${num(e.avg_price)} · ${esc(e.date)}
-     <div class="why">${esc((e.why || []).slice(1).join(" · "))} · SEC Form 4</div></div>`).join(""));
-  if (is.length) L.push(`<h2 style="margin-top:16px">Big insider sells</h2>` + is.map(e =>
-    `<div>${esc(personName(e.owner))} <span class="sub">${esc(roleText(e.roles))}</span> · <b class="down">${usd(e.value)}</b> · ${esc(e.date)}</div>`).join(""));
-  const cg = (D.congress || []).filter(x => x.ticker === t);
-  if (cg.length) L.push(`<h2 style="margin-top:16px">Congress trades</h2>` + cg.slice(0, 12).map(x =>
-    `<div style="margin:4px 0"><span class="pill ${x.type === "BUY" ? "up" : "down"}">${esc(x.type)}</span> ${esc(cleanMember(x.politician))} <span class="sub">${esc(x.district)}${x.owner !== "Self" ? " · " + esc(x.owner) : ""}</span> · ${esc(x.amount)} · ${esc(x.date)}</div>`).join(""));
   return L.join("") || `<div class="empty">No signals for ${esc(t)} right now.</div>`;
 }
 function ourCoin(c) {
@@ -2566,7 +2685,7 @@ let lastView = "stocks";
 // Stock pages use a terminal look; the crypto tab and coin pages use an exchange look. Everything else follows the site theme.
 let PG_KIND = null;
 const FKEYS = [["GP", "", "Chart"], ["DES", "about", "Profile"], ["FA", "fin", "Financials"], ["ERN", "ern", "Earnings"], ["DVD", "dvd", "Dividends"],
-  ["ANR", "val", "Analysts"], ["HDS", "own", "Holders"], ["SI", "short", "Short int."], ["CN", "news", "News"], ["COMP", "comp", "Compare"]];
+  ["ANR", "val", "Analysts"], ["INS", "ins", "Insiders"], ["CG", "cg", "Congress"], ["HDS", "own", "Holders"], ["SI", "short", "Short int."], ["CN", "news", "News"], ["COMP", "comp", "Compare"]];
 const VHEAD = {
   stocks: ["Markets today", () => { const d = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" });
     return d + (/^S(at|un)/.test(d) ? ". U.S. stocks are closed; moves are from the last session." : ""); }],
@@ -2577,6 +2696,7 @@ const VHEAD = {
   index: ["Index funds", "Funds that track the same index, compared on cost."],
   crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
   about: ["About this site", "Where the numbers come from, how the brief is written, and what we store."],
+  insiders: ["Insider trades", "Stock bought and sold by company officers, directors and large owners, from SEC Form 4 filings. One year of history."],
   gov: ["Government contractors", "Listed companies ranked by U.S. government contract dollars, with their latest large awards."],
   evidence: ["Signal scorecard", "Published trading signals, backtested. Failures included."],
   portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
@@ -2612,7 +2732,8 @@ function openPage(kind, t) {
   loadFin(isCoin ? null : t);
   cxStop(); LQ.live = {};
   if (isCoin) coinChart(t, r); else loadChart();
-  scanCard(isCoin ? null : t); loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
+  if (!isCoin && !t.startsWith("^")) try { localStorage.setItem(RC_KEY, JSON.stringify([t, ...recents().filter(x => x !== t)].slice(0, 8))); } catch (e) {}
+  scanCard(isCoin ? null : t); pgSmart(isCoin ? null : t); loadStats(); loadInfo(isCoin ? t + "-USD" : t, isCoin, r && r.name);
   getChart(CH.sym, "2y").then(d => { if (!$("pg-sub").textContent && d.meta?.name) $("pg-sub").textContent = d.meta.name; }).catch(() => {});
 }
 // coin pages: live exchange chart; coins that trade on neither exchange keep the ordinary chart
@@ -2963,6 +3084,14 @@ $("pf-imp").onchange = async () => {
   $("pf-imp").value = "";
 };
 let pfTimer = null;
+// one file with everything this site keeps in the browser
+const BK = /^cc-(portfolios|watchlist|screens|scan|scan-cols|screener|chart-ind|chart-iv|lc|theme)(-v\d+)?$/;
+$("bk-exp").onclick = () => { const v = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (BK.test(k)) v[k] = localStorage.getItem(k); }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify({ site: "capitalcircuit.org", saved: new Date().toISOString(), data: v })], { type: "application/json" })); a.download = "capital-circuit-backup.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5e3); };
+$("bk-imp").onchange = async () => { const f = $("bk-imp").files[0]; if (!f) return;
+  try { const j = JSON.parse(await f.text()), E = Object.entries(j.data || {}).filter(([k, v]) => BK.test(k) && typeof v === "string"); if (j.site !== "capitalcircuit.org" || !E.length) throw 0;
+    E.forEach(([k, v]) => { if (k !== "cc-theme") JSON.parse(v); }); if (!confirm("Replace what is saved in this browser with the backup?")) return;
+    E.forEach(([k, v]) => localStorage.setItem(k, v)); location.reload(); } catch (e) { $("bk-msg").textContent = "That file isn't a Capital Circuit backup."; } finally { $("bk-imp").value = ""; } };
 
 // ---------- WEI: world equity indices (live from our chart feed) ----------
 const WEI = [
@@ -3273,10 +3402,11 @@ const CMDS = {
   ECO: ["calendar/eco", "Economic calendar"], ERN: ["calendar/ern", "Earnings calendar"], EVTS: ["calendar/ern", "Earnings calendar"],
   DVD: ["calendar/dvd", "Ex-dividend calendar"], TOP: ["stocks/news", "Top headlines"], NEWS: ["stocks/news", "Top headlines"],
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
+  INS: ["insiders", "Insider trades"], CG: ["politicians", "Congress trades"], INST: ["inst", "Institutional investors (13F)"], OVER: ["screener/oversold", "Oversold S&P 500 stocks"], SECT: ["sector", "Sectors"], LEAD: ["leaders", "Leaderboards"], HOME: ["stocks", "Market overview"], ABOUT: ["about", "About, sources and changes"],
   GOV: ["gov", "Government contractors"], TEST: ["evidence", "Signal scorecard: what works"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
   INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "SoFi savings"],
 };
-const SFN = { GP: ["", "Chart"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
+const SFN = { GP: ["", "Chart"], INS: ["ins", "Insider trades"], CG: ["cg", "Congress trades"], "13F": ["inst", "Changes by large managers"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
   EE: ["ern", "Earnings estimates"], FA: ["fin", "Financial statements"], HDS: ["own", "Institutional holders"], ANR: ["val", "Analyst ratings"], RV: ["val", "Valuation"], COMP: ["comp", "Compare"] };
 function qCmds(q) {
   const t = q.trim().toUpperCase().split(/\s+/).filter(Boolean);
@@ -3284,6 +3414,12 @@ function qCmds(q) {
   const it = (code, label, go) => ({ cmd: 1, s: code, n: label, t: "Command", go });
   if (t[0] === "HELP" || t[0] === "?") return [...Object.entries(CMDS).filter(([k], i, a) => a.findIndex(x => x[1][0] === CMDS[k][0]) === i).map(([k, [g, l]]) => it(k, l, g)),
     it("AAPL DVD", "Any ticker + DVD, ERN, FA, HDS, DES, CN, GP", "s/AAPL/dvd"), it("AAPL COMP MSFT", "Compare tickers", "s/AAPL/comp/MSFT")];
+  // plain words: "insiders", "earnings", "nvda insiders"
+  const W = [[/^INSIDERS?$/, "ins", "Insider trades"], [/^(CONGRESS|HOUSE)$/, "cg", "Congress trades"], [/^(INSTITUTIONS?|13F|FUNDS?)$/, "inst", "Changes by large managers"], [/^EARNINGS?$/, "ern", "Earnings"], [/^DIVIDENDS?$/, "dvd", "Dividends"], [/^NEWS$/, "news", "News"],
+    [/^(FINANCIALS?|REVENUE|INCOME)$/, "fin", "Financial statements"], [/^(ANALYSTS?|VALUATION|TARGET)$/, "val", "Valuation and analysts"], [/^SHORT$/, "short", "Short interest"], [/^(HOLDERS|OWNERSHIP|OWNERS)$/, "own", "Institutional holders"]];
+  if (t.length === 2) { const w = W.find(([re]) => re.test(t[1])); if (w && /^[A-Z0-9.\-^=]{1,12}$/.test(t[0])) return [it(`${t[0]} ${t[1]}`, `${w[2]}: ${t[0]}`, `s/${encodeURIComponent(t[0])}/${w[1]}`)]; }
+  if (t.length === 1 && !CMDS[t[0]] && t[0].length >= 2 && allStocks[t[0]] && !t[0].startsWith("^")) return [];
+  if (!CMDS[t[0]] && q.trim().length >= 3) { const Q = q.trim().toLowerCase().replace(/s$/, ""), seenG = new Set(), hit = Object.entries(CMDS).filter(([, [g, l]]) => (" " + l.toLowerCase()).includes(" " + Q) && !seenG.has(g) && seenG.add(g)).slice(0, 4); if (hit.length) return hit.map(([k, [g, l]]) => it(k, l, g)); }
   if (t.length === 1 && CMDS[t[0]]) return [it(t[0], CMDS[t[0]][1], CMDS[t[0]][0])];
   if (t.length >= 2 && SFN[t[1]] && /^[A-Z0-9.\-^=]{1,20}$/.test(t[0])) {
     const [sec, l] = SFN[t[1]], extra = t.slice(2).filter(x => /^[A-Z0-9.\-^=]{1,20}$/.test(x)).slice(0, 3).join(",");
@@ -3292,9 +3428,10 @@ function qCmds(q) {
   }
   return [];
 }
-const PG_SEC = { short: "pg-short-card", si: "pg-short-card", fin: "pg-fin-card", own: "pg-own-card", dvd: "pg-div-card", ern: "pg-earn-card", val: "pg-val-card", about: "pg-about-card", news: "pg-news-card", comp: "pg-comp-card" };
+const PG_SEC = { ins: "pub-ins", cg: "pub-cg", inst: "pub-13f", short: "pg-short-card", si: "pg-short-card", fin: "pg-fin-card", own: "pg-own-card", dvd: "pg-div-card", ern: "pg-earn-card", val: "pg-val-card", about: "pg-about-card", news: "pg-news-card", comp: "pg-comp-card" };
 function pgFocus(sec, extra) {
   if (sec === "comp" && extra) { CMP.syms = extra.split(",").slice(0, 3); $("cmp-in").value = CMP.syms.join(", "); loadCompare(); }
+  if (/^(ins|cg|inst)$/.test(sec)) { let n = 0; const go = () => { const e = $(PG_SEC[sec]) || (n > 12 && $("pg-smart-card")); if (e) e.scrollIntoView({ behavior: "smooth", block: "start" }); else if (n++ < 14) setTimeout(go, 250); }; setTimeout(go, 250); return; }
   const el = $(PG_SEC[sec]); if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 250);
 }
 
@@ -3341,7 +3478,7 @@ function qGo(r) {
 }
 $("q").addEventListener("input", () => {
   const q = $("q").value.trim(); qSel = -1; clearTimeout(qTimer);
-  if (!q) return qClose();
+  if (!q) return qMenu();
   const local = qLocal(q); qRender(local, null, true);
   qTimer = setTimeout(async () => {
     let remote = [];
@@ -3363,9 +3500,22 @@ $("q").addEventListener("keydown", e => {
   } else if (e.key === "Escape") { qClose(); $("q").blur(); }
 });
 $("q").addEventListener("blur", () => setTimeout(qClose, 120));
-$("q").addEventListener("focus", () => { if ($("q").value.trim()) $("q").dispatchEvent(new Event("input")); });
+// empty box: recent stocks and the main pages, plus shortcuts for the stock that is open
+const RC_KEY = "cc-recent-v1", recents = () => { try { return JSON.parse(localStorage.getItem(RC_KEY)) || []; } catch (e) { return []; } };
+function qMenu() {
+  const it = (s, n, go, ty = "Page") => ({ cmd: 1, s, n, go, ty }), t = PG_KIND === "s" && CH.sym && !CH.sym.startsWith("^") ? CH.sym : null, G = [];
+  if (t) G.push([t, [["ins", "Insider trades"], ["cg", "Congress trades"], ["inst", "Changes by large managers"], ["ern", "Earnings"], ["fin", "Financial statements"], ["news", "News"]].map(([k, l]) => it(t, l, `s/${encodeURIComponent(t)}/${k}`, ""))]);
+  const rc = recents().filter(x => x !== t).slice(0, 5); if (rc.length) G.push(["Recent", rc.map(x => it(x, NAME[x] || "", "s/" + encodeURIComponent(x), ""))]);
+  G.push(["Go to", ["INS", "CG", "INST", "GOV", "TEST", "EQS", "OVER", "ERN", "HEAT", "WL", "PORT", "CRYPTO"].map(k => it(k, CMDS[k][1], CMDS[k][0], ""))]);
+  qItems = G.flatMap(g => g[1]); let i = -1;
+  $("qres").innerHTML = G.map(([h, L]) => `<div class="qhead">${esc(h)}</div>` + L.map(r => { i++; return `<div class="qr" role="option" data-i="${i}"><span class="cmdk">${esc(r.s)}</span><span class="nm2">${esc(r.n)}</span></div>`; }).join("")).join("") + `<div class="qhead">Arrow keys and Enter to open. Try "AAPL insiders" or "earnings". Type HELP for all codes.</div>`;
+  $("qres").hidden = false; $("q").setAttribute("aria-expanded", "true");
+  $("qres").querySelectorAll(".qr").forEach(el => el.onmousedown = e => { e.preventDefault(); qGo(qItems[+el.dataset.i]); });
+}
+$("q").addEventListener("focus", () => { if ($("q").value.trim()) $("q").dispatchEvent(new Event("input")); else qMenu(); });
 document.addEventListener("keydown", e => {
-  if (e.key === "/" && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); $("q").focus(); }
+  if ((e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) { e.preventDefault();
+    if (!$("q").offsetParent) $("tb-search")?.click(); $("q").focus(); $("q").select(); if (!$("q").value.trim()) qMenu(); }
 });
 
 // ---------- live updates: new brief appears by itself; new data offers a refresh ----------
@@ -3400,14 +3550,27 @@ setTimeout(() => poll(), 2 * 60e3); setInterval(() => poll(), 30e3);
 // ---------- Signal scorecard: bot/evidence.json (numbers from research/RESULTS*.md) ----------
 const EV_V = { held: ["Held up", "up"], mixed: ["Mixed", "mix"], none: ["No edge", "down"], todo: ["Not tested yet", "todo"] };
 let evF = "";
+// extra return over the S&P 500 in the month after a signal, for signals of the last 1, 3 and 5 years (research/scorecard_recent.py)
+const evRec = (id, y) => ((D.evidence.recent || {}).rows || {})[id]?.[y], evNum = r => r ? `<span class="${r.ex >= 0 ? "up" : "down"}" title="${r.n.toLocaleString("en-US")} cases, ${r.beat}% beat the S&amp;P 500">${r.ex >= 0 ? "+" : "−"}${Math.abs(r.ex).toFixed(1)}</span>` : '<span class="sub">–</span>';
+(function homeSC() {   // home page: what worked and what didn't
+  const X = D.evidence, el = $("home-sc"); if (!X) { el.hidden = true; return; }
+  const by = Object.fromEntries(X.items.map(x => [x.id, x])), L = ["dip", "trend200", "btctrend", "oversold", "insider", "cluster", "congress", "contracts", "rsi", "setups"].map(k => by[k]).filter(Boolean);
+  const T = X.items.filter(x => x.v !== "todo"), wk = T[Math.floor((Date.now() / 864e5 + 3) / 7) % T.length], n = k => T.filter(x => x.v === k).length;
+  el.innerHTML = `<h2>Do popular signals work? <span class="tag">${T.length} tested: ${n("held")} held up, ${n("mixed")} mixed, ${n("none")} no edge</span> <a class="ev-l" href="#evidence">Full scorecard</a></h2>
+    <div class="scroll"><table class="sc-h"><thead><tr><th>Signal</th><th>Verdict</th><th class="r">Last year</th><th class="r o">3 years</th><th class="r">5 years</th></tr></thead><tbody>${L.map(x =>
+      `<tr><td><a href="#evidence/${x.id}">${esc(x.name)}</a></td><td><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span></td>${X.recent?.rows[x.id] ? ["1", "3", "5"].map(y => `<td class="r${y === "3" ? " o" : ""}">${evNum(evRec(x.id, y))}</td>`).join("") : `<td class="r sub" colspan="3" title="${esc(x.unit)}">${esc(x.got)}${x.vs ? " vs " + esc(x.vs) : ""}</td>`}</tr>`).join("")}</tbody></table></div>
+    <div class="note">Year columns: average return in the month after a signal, minus the S&amp;P 500, in percentage points. ${X.recent ? `Any of the same stocks on any day: ${["1", "5"].map(y => evNum(evRec("_any", y)) + (y === "1" ? " over the last year, " : " over 5 years")).join("")}, so a signal has to beat that.` : ""}</div>
+    <p class="sc-w"><b>Popular idea this week: ${esc(wk.name)}.</b> ${esc(wk.what)} ${wk.got ? `Result: ${esc(wk.got)}${wk.vs ? " against " + esc(wk.vs) : ""} (${esc(wk.unit)}).` : ""} <a href="#evidence/${wk.id}">How we tested it</a></p>`;
+})();
 function evShow(id) {
   const X = D.evidence, el = $("ev-root"); if (!X) { el.innerHTML = `<div class="card empty">The scorecard arrives with the next update.</div>`; return; }
   if (id) evF = "";
   const cnt = k => X.items.filter(x => x.v === k).length, tested = X.items.length - cnt("todo"), L = X.items.filter(x => !evF || x.v === evF);
   el.innerHTML = `<div class="card"><p class="ev-lead">We tested ${tested} popular signals. <b>${cnt("held")} held up, ${cnt("mixed")} were mixed and ${cnt("none")} showed no edge.</b> None of the stock-picking signals reliably beat simply holding the market.</p>
     <div class="seg seg-wrap" id="ev-f">${[["", "All"], ...Object.entries(EV_V).map(([k, v]) => [k, v[0]])].map(([k, t]) => `<button class="${evF === k ? "on" : ""}" data-k="${k}">${t} (${k ? cnt(k) : X.items.length})</button>`).join("")}</div>
-    <table class="evt"><thead><tr><th>Signal</th><th>Sample</th><th class="r">Result</th><th class="r">Benchmark</th><th>Measure</th><th>Verdict</th></tr></thead><tbody>${L.map(x => `<tr id="ev-${x.id}"><td><h3><a href="${esc(x.go)}">${esc(x.name)}</a></h3><p>${esc(x.what)}</p><p>${esc(x.why)}</p></td>
-      <td class="m">${esc(x.kind)}${x.n ? "<br>" + esc(x.n) : ""}</td><td class="r">${esc(x.got || "–")}</td><td class="r">${esc(x.vs || "–")}</td><td class="m">${esc(x.unit || "")}</td><td><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span></td></tr>`).join("")}</tbody></table></div>
+    <div class="scroll" style="max-height:none"><table class="evt" data-noclip="1"><thead><tr><th>Signal</th><th>Sample</th><th class="r">Result</th><th class="r">Benchmark</th><th>Measure</th><th class="r" title="Extra return over the S&amp;P 500 in the month after a signal, percentage points">1 yr</th><th class="r">3 yrs</th><th class="r">5 yrs</th><th>Verdict</th></tr></thead><tbody>${L.map(x => `<tr id="ev-${x.id}"><td><h3><a href="${esc(x.go)}">${esc(x.name)}</a></h3><p>${esc(x.what)}</p><p>${esc(x.why)}</p>${x.how && x.v !== "todo" ? `<details${x.id === id ? " open" : ""}><summary>How it was tested</summary><p>${esc(x.how)}</p></details>` : ""}</td>
+      <td class="m">${esc(x.kind)}${x.n ? "<br>" + esc(x.n) : ""}</td><td class="r">${esc(x.got || "–")}</td><td class="r">${esc(x.vs || "–")}</td><td class="m">${esc(x.unit || "")}</td>${["1", "3", "5"].map(y => `<td class="r">${evNum(evRec(x.id, y))}</td>`).join("")}<td><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span></td></tr>`).join("")}</tbody></table></div>
+      <div class="note">1, 3 and 5 yrs: average return in the month after a signal minus the S&amp;P 500, in percentage points, for signals from that period. The same stocks on any day: ${["1", "3", "5"].map(y => evNum(evRec("_any", y))).join(", ")}. A dash means the signal isn't about single stocks or there isn't enough history.</div></div>
     <div class="card"><h2>How we test</h2><ul class="ev-how"><li>A signal is only acted on after it is public: the next day's close for stocks, and the day after disclosure for Congress trades.</li>
       <li>Every result is compared with doing nothing clever: holding the same stocks, coin or index over the same days.</li>
       <li>"Held up" means it worked in separate time periods, not just on average. "No edge" means it did not reliably beat the comparison.</li>
@@ -3421,7 +3584,7 @@ function evShow(id) {
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { gov: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", evidence: "invest", portfolio: "money", sofi: "money" }[v];
+  const grp = { insiders: "invest", gov: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", evidence: "invest", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
@@ -3435,10 +3598,10 @@ function show(v) {
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 let lastShown = null;
-const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "about"];
-const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, evidence: evShow, screener: scrShow };
+const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "about"];
+const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, insiders: insShow, evidence: evShow, screener: scrShow };
 // Real addresses for the main views (served by functions/_page.js, so they can be shared, bookmarked and found by search engines).
-const PATHS = { "screener/oversold": "/oversold-stocks", "stocks/insiders": "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar",
+const PATHS = { "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar",
   crypto: "/crypto", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
 const pathRoute = p => { p = p.replace(/\/+$/, "") || "/"; const s = p.match(/^\/stock\/([^/]+)$/); if (s) return "s/" + s[1];
   const d = p.match(/^\/(congress-trades|institutions)\/([a-z0-9-]+)$/); if (d) return (d[1] === "institutions" ? "inst/" : "politicians/") + d[2];

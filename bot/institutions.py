@@ -236,6 +236,71 @@ def build(cik, sec_name, yname, cur, prev, match, now, before):
     }
 
 
+SPLITS = (2, 3, 4, 5, 6, 7, 8, 10, 15, 20, 25, 50, 1.5)
+
+
+def fix_splits(out_dir):
+    """A stock split between two filings looks like every manager bought. If at least 5 managers, and nearly half of all holders, show the same split-like ratio of new to
+    old shares, the old count is multiplied by it. Also writes _moves.json: what the managers we follow bought and sold most last quarter."""
+    from statistics import median
+    files = {p: json.loads(p.read_text()) for p in Path(out_dir).glob("[a-z0-9]*.json")}
+    parts = lambda J: J.get("h", []) + J.get("buys", []) + J.get("sells", [])
+    R = {}
+    for J in files.values():
+        if not J.get("adj"):
+            for t, r in {h["t"]: h["sh"] / h["psh"] for h in parts(J) if h.get("t") and h.get("sh") and h.get("psh")}.items():
+                R.setdefault((J["period"], t), []).append(r)
+    found = {}
+    for (per, t), rs in R.items():
+        m = median(rs)
+        for k in (*SPLITS, *(1 / x for x in SPLITS)):
+            if len(rs) >= 5 and abs(m / k - 1) < .03 and sum(abs(r / k - 1) < .1 for r in rs) / len(rs) >= .45:
+                found.setdefault(per, {})[t] = k
+    for p, J in files.items():
+        F = J.get("adj") is None and found.get(J["period"]) or {}
+        hit = {h["t"] for h in parts(J) if h.get("t") in F}
+        if not hit:
+            continue
+        for h in parts(J):
+            if h.get("t") in hit and h.get("psh"):
+                h["psh"] = round(h["psh"] * F[h["t"]])
+        moves = {}
+        for h in J["buys"] + J["sells"] + [x for x in J["h"] if x.get("t") in hit]:
+            if h.get("t") in hit:
+                d = h["sh"] - (h["psh"] or 0)
+                if not h["sh"] or not h["v"] or abs(d) < 1:
+                    continue
+                h = {**{k: v for k, v in h.items() if k != "w"}, "dv": round(d * h["v"] / h["sh"]), "kind": "new" if not h["psh"] else "add" if d > 0 else "cut"}
+            moves[h.get("cu") or h["n"]] = h
+        J["buys"] = sorted((m for m in moves.values() if m["dv"] > 0), key=lambda m: -m["dv"])[:60]
+        J["sells"] = sorted((m for m in moves.values() if m["dv"] < 0), key=lambda m: m["dv"])[:60]
+        J["adj"] = {t: F[t] for t in hit}
+        p.write_text(json.dumps(J, separators=(",", ":")))
+    # what the managers did, stock by stock (latest quarter only)
+    per = max((J["period"] for J in files.values()), default="")
+    M = {}
+    for p, J in files.items():
+        if J["period"] != per or not J.get("prev_period"):
+            continue
+        done = {}
+        for h in J["h"] + J["buys"] + J["sells"]:
+            if h.get("t"):
+                done[h["t"]] = h
+        for t, h in done.items():
+            d, ps = h["sh"] - (h.get("psh") or 0), h.get("psh") or 0
+            if ps and abs(d) / ps <= .02:
+                continue
+            dv = h["dv"] if "dv" in h else (d * h["v"] / h["sh"] if h["sh"] else -h["v"])
+            m = M.setdefault(t, {"t": t, "n": h["n"], "up": 0, "dn": 0, "new": 0, "out": 0, "dv": 0, "top": []})
+            m["up" if d > 0 else "dn"] += 1
+            m["new"] += not ps; m["out"] += not h["sh"]; m["dv"] += dv; m["top"].append([p.stem, J["name"], round(dv)])
+    for m in M.values():
+        m["dv"] = round(m["dv"]); m["top"] = sorted(m["top"], key=lambda x: -abs(x[2]))[:6]
+    out = {"period": per, "managers": sum(J["period"] == per for J in files.values()), "splits": found.get(per) or {t: k for J in files.values() for t, k in (J.get("adj") or {}).items()}, "m": M}
+    (Path(out_dir) / "_moves.json").write_text(json.dumps(out, separators=(",", ":")))
+    return out
+
+
 def run(universe, out_dir, cusip_path, stock_symbols, budget_s=150, refresh_days=7):
     out_dir, cusip_path = Path(out_dir), Path(cusip_path)
     out_dir.mkdir(parents=True, exist_ok=True)

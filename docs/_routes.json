@@ -8,6 +8,8 @@
     "/short.json",
     "/congress.json",
     "/gov.json",
+    "/insiders.json",
+    "/smart/*",
     "/sitemap.xml",
     "/fin/*",
     "/inst/*",

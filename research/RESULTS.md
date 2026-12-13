@@ -235,3 +235,33 @@ USAspending.gov contract actions of $25M+, 2009-10 .. 2026-12: 45,220 actions, $
 No reliable edge. The "1%+" row is the best of 27 cuts, fades by month three, isn't there for the larger 5%+ awards, and shrinks against a defense ETF.
 Owning the top contractors (equal weight, yearly, 2011-2026, no costs): top 10 15.0%/yr, top 20 15.2%, SPY 13.3%, ITA 14.7%, PPA 15.6%: about the same as a defense ETF, and
 flattered because bought-out or failed contractors are missing. Civilian awards reach the database days later, so real entries would be slightly later than tested.
+
+## Signals over the last 1, 3 and 5 years: `scorecard_recent.py` (2026-12-12)
+Average return in the next month (21 trading days) after a signal, minus the S&P 500 (SPY), in percentage points. S&P 500 stocks, first close after the signal is public,
+one case per stock per 21 days. These are the year columns on the Signal Scorecard (`bot/evidence_recent.json`; rerun the script now and then).
+
+| Signal | 1 year | 3 years | 5 years |
+|---|---|---|---|
+| Down 15%+ in 30 days | +2.13 | +1.26 | +1.26 |
+| RSI under 30 | +1.18 | +0.27 | +0.03 |
+| Insider buying | +0.09 | +0.16 | +0.17 |
+| Cluster buys (2+ officers or directors in 14 days) | -0.71 | +0.19 | +0.41 |
+| House members' buys | +0.55 | | |
+| Government contracts $25M+ | +1.64 | +0.31 | +0.85 |
+| Any of these stocks, any day | +0.76 | +0.20 | +0.20 |
+
+Cluster buys: 361 cases 2021-2026, 49% beat SPY, the same as any stock on any day. No edge. Today's S&P 500 members only, so all rows look a little too good.
+
+### Shorting pumps for a quick 3%: `backtest_pump_fade.py` (2026-12-12)
+171 Hyperliquid coins (majors left out), hourly candles 2026-05-17..2026-12-11, $2M+ 24 h volume, entry next hour's open, 0.15% per side, no funding.
+
+| Short after +20% in 24 h, target 3% | Trades | Won | Avg | Avg loss | Worst |
+|---|---|---|---|---|---|
+| Out after 4 hours at the latest | 1,358 | 72% | -0.06% | -6.8% | -67% |
+| Out after 72 hours, no stop | 799 | 94% | +1.03% (t 1.5) | -24% | -178% |
+| 72 hours, stop 5% | 1,537 | 61% | -0.40% | -5.3% | -5% |
+| 72 hours, stop 10% | 1,264 | 78% | -0.12% | -10.2% | -10% |
+| 72 hours, stop 20% | 1,027 | 89.5% | +0.50% (t 2.4) | -18.2% | -20% |
+
+With Hyperliquid's maintenance margin (half of 1/max leverage; most of these coins allow 3x): liquidated 1.3% of trades at 1x, 6.4% at 2x, 12.4% at 3x, 23% at 5x; average per trade
++0.5%, -1.8%, -5.6%, -13% of margin. The 20%-stop row is the best of 56 cuts and the 2024-26 meme test above found about zero for a similar rule, so it is not proof of an edge.

@@ -133,24 +133,28 @@ def sections(P, cong, inst, known, names):
     V = {"held": "Held up", "mixed": "Mixed", "none": "No edge", "todo": "Not tested yet"}
     SAY = {"held": "Yes, in our tests.", "mixed": "Only partly.", "none": "No, not in our tests.", "todo": "We haven't tested this yet."}
     res = lambda x: "" if not x.get("got") else f" Result: {x['got']} vs {x['vs']} ({x['unit']}; {x['n']})." if x.get("vs") else f" Result: {x['got']} {x['unit']} ({x['n']})."
-    qa = [[x["q"], f"{SAY[x['v']]} The rule: {x['what'][0].lower() + x['what'][1:]}{res(x)} {x['why']}"] for x in E if x.get("q")]
-    buys = P.get("huge_buys") or []
-    add("insider-buying", "stocks/insiders", "Insider Buying Today: Latest Large Purchases by CEOs, CFOs & Directors", "Insider buying",
+    qa = [[x["q"], f"{SAY[x['v']]} The rule: {x['what'][0].lower() + x['what'][1:]}{res(x)} {x['why']}{' How we tested it: ' + x['how'] if x.get('how') else ''}"] for x in E if x.get("q")]
+    buys = sorted(P.get("huge_buys") or [], key=lambda e: -(e.get("value") or 0))
+    ins_ok = known | set(P.get("scanned") or [])
+    add("insider-buying", "insiders", "Insider Buying Today: Cluster Buys & Large Purchases by CEOs, CFOs & Directors", "Insider buying",
         "The largest recent stock purchases by company executives and directors, from SEC Form 4 filings. Updated through the day, free.",
         "<p>Company officers, directors and large owners must report stock trades to the SEC within two business days. These are the largest open-market "
-        "purchases from the last 30 days.</p>" + table(["Date", "Stock", "Company", "Insider", "Role", "Bought"],
+        "purchases from the last 30 days.</p>"
+        + ("<h3>Cluster buys: two or more insiders within 14 days</h3>" + table(["Stock", "Company", "Insiders", "Total bought", "Latest"], [[stock(c["ticker"], ins_ok), esc(c["issuer"]), str(c["insiders"]), usd(c["total"]), day(c.get("last"))] for c in (P.get("clusters") or [])[:20]]) + "<h3>Largest purchases</h3>" if P.get("clusters") else "")
+        + table(["Date", "Stock", "Company", "Insider", "Role", "Bought"],
         [[day(e["date"]), stock(e["ticker"], known), esc(e.get("issuer") or ""), esc(person(e.get("owner"))), esc(e.get("roles") or ""), usd(e.get("value"))] for e in buys[:30]])
         + '<p class="note">We tested whether following insider purchases works: <a href="/signal-scorecard">see the result</a>.</p>',
         faq=[["What is insider buying?", "Insider buying is when a company's officers, directors or owners of more than 10% buy its stock with their own money. They must report it to the SEC on Form 4 within two business days."],
-             *([[q, a] for q, a in qa if q == "Does following insider buying work?"])])
+             *([[q, a] for q, a in qa if q in ("Does following insider buying work?", "Do cluster buys by several insiders work?")])])
     latest = sorted(cong.get("trades", []), key=lambda t: (t["f"], t["d"]), reverse=True)[:25]
+    latest = list({(t["p"], t["t"], t["ty"], t["d"], t["amt"], t.get("o")): t for t in reversed(latest)}.values())[::-1]   # the same trade reported twice
     slugs = {p["name"]: p["slug"] for p in cong.get("people", [])}
     link = lambda n: (f'<a href="/congress-trades/{slugs[n]}">{esc(clean_name(n))}</a>' if f"congress-{slugs.get(n)}" in inst else esc(clean_name(n)))
     ppl = [p for p in cong.get("people", []) if f"congress-{p['slug']}" in inst]
     add("congress-trades", "politicians", "Congress Stock Trades: Latest Buys & Sells by House Members", "Congress stock trades",
         f"See what U.S. House members are buying and selling. Latest disclosed trades for {len(ppl)} members, with dates and amounts. Free.",
         "<p>Members of the U.S. House must disclose stock trades within 45 days. These are the latest reports, followed by a page for each member.</p>"
-        + table(["Filed", "Traded", "Member", "Stock", "Type", "Amount"], [[day(t["f"]), day(t["d"]), link(t["p"]), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in latest])
+        + table(["Filed", "Traded", "Days to report", "Member", "Stock", "Type", "Amount"], [[day(t["f"]), day(t["d"]), str((date.fromisoformat(t["f"]) - date.fromisoformat(t["d"])).days), link(t["p"]), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in latest])
         + "<h3>Trades by member</h3><p>" + " · ".join(f'<a href="{inst["congress-" + p["slug"]]["path"]}">{esc(clean_name(p["name"]))}</a>' for p in sorted(ppl, key=lambda p: p["name"])) + "</p>",
         faq=[["How soon must members of Congress report stock trades?", "Within 30 days of learning about a trade and no later than 45 days after it. Amounts are reported as ranges, such as $1,001 to $15,000."],
              ["Does this include the Senate?", "No. These trades come from the Clerk of the House, so they cover U.S. House members only."],
@@ -282,6 +286,7 @@ def build(docs, P):
     funds = [f["symbol"] for f in (P.get("funds") or {}).get("all", []) if f.get("symbol")]
     known = set(names) | set(funds)
     cong = json.loads((docs / "congress.json").read_text()) if (docs / "congress.json").exists() else {}
+    P = {**P, "scanned": scanned(docs)}
     if (docs / "gov.json").exists():
         P = {**P, "gov": json.loads((docs / "gov.json").read_text())}
     try:   # the trading day the prices belong to (the runner's own date is UTC, and markets close at weekends)

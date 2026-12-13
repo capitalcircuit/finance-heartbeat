@@ -1,14 +1,15 @@
 """Headlines from free finance RSS feeds."""
 import email.utils
 import hashlib
+import time
 import xml.etree.ElementTree as ET
 
 from .util import http
 
 
 def fetch(cfg, state, limit=15, feeds=None, key="seen_news"):
-    seen = set(state.get(key, []))
-    items = []
+    seen = dict.fromkeys(state.get(key, []))
+    items, every = [], {}
     for url in feeds or cfg["news_feeds"]:
         try:
             root = ET.fromstring(http(url, timeout=20))
@@ -21,14 +22,17 @@ def fetch(cfg, state, limit=15, feeds=None, key="seen_news"):
             if not title:
                 continue
             h = hashlib.sha1(title.lower().encode()).hexdigest()[:12]
-            if h in seen:
-                continue
-            seen.add(h)
             try:
                 ts = email.utils.parsedate_to_datetime(it.findtext("pubDate")).timestamp()
             except Exception:
                 ts = 0
-            items.append({"title": title, "link": link, "ts": ts})
+            every[h] = {"title": title, "link": link, "ts": ts}
+            if h not in seen:
+                seen[h] = 1; items.append(every[h])
     state[key] = list(seen)[-3000:]
     items.sort(key=lambda i: -i["ts"])
+    if key == "seen_news":   # the page shows the latest headlines, not only the ones that are new in this run
+        cut = time.time() - 3 * 86400
+        log = {i["title"].lower(): i for i in [*state.get("news_log", []), *every.values()] if i["ts"] > cut}
+        state["news_log"] = sorted(log.values(), key=lambda i: -i["ts"])[:40]
     return items[:limit]

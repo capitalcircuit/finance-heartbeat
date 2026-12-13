@@ -1,9 +1,10 @@
 """Insider trades from SEC EDGAR Form 4 filings (official, free)."""
+import json
 import os
 import re
 import time
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from .util import http
 
@@ -106,41 +107,131 @@ def parse_form4(text, acc, url):
     return events
 
 
-def fetch(cfg, state):
-    """Return (new_buys, big_sells, clusters, filings_checked)."""
+# ---------------- the one-year log (docs/insiders.json, published on the `live` branch; it is also the bot's own memory) ----------------
+COLS = ["ty", "t", "n", "o", "r", "v", "px", "sh", "st", "pl", "d", "f", "a"]   # type, ticker, issuer, owner, roles, value, price, shares, stake %, 10b5-1 plan, traded, filed, accession
+KEEP_DAYS, MIN_BUY, MIN_SELL = 366, 25_000, 2_000_000
+INDEX = "https://www.sec.gov/Archives/edgar/daily-index/{y}/QTR{q}/"
+
+
+def row(e):
+    return [e["type"][0], e["ticker"].replace(".", "-").replace("/", "-"), e["issuer"], e["owner"], e["roles"], e["value"], e["avg_price"], e["shares"], e["stake_change_pct"],
+            int(e["planned_10b5_1"]), e["date"], e.get("filed") or "", f"{int(m[1])}/{e['accession']}" if (m := re.search(r"edgar/data/(\d+)/", e["url"])) else e["accession"]]
+
+
+def load_log(path):
+    J = json.loads(path.read_text()) if path.exists() else {}
+    return J if J.get("cols") == COLS else {"cols": COLS, "days": [], "rows": []}
+
+
+def add_rows(J, events, today=None):
+    """Add events, skipping ones we have and the same purchase reported by two related owners (a fund and its manager). Newest first, one year."""
+    today = today or datetime.now(timezone.utc).date()
+    have, accs = {}, {(r[0], r[12].split("/")[-1]) for r in J["rows"]}
+    for r in J["rows"]:
+        have.setdefault((r[0], r[1], r[10], r[7]), []).append(r)
+    for e in events:
+        r = row(e)
+        if r[5] < (MIN_BUY if r[0] == "B" else MIN_SELL) or not re.fullmatch(r"[A-Z][A-Z0-9\-]{0,9}", r[1]) or not r[10] or (r[0], e["accession"]) in accs:
+            continue
+        if r[5] > 5e10 or (r[6] > 20_000 and r[1] != "BRK-A"):
+            continue   # typing errors in the price (the total entered as the price per share)
+        twin = have.setdefault((r[0], r[1], r[10], r[7]), [])
+        if any(x[3] == r[3] or ((not is_person(x[4]) or not is_person(r[4])) and abs(x[6] - r[6]) < .02) for x in twin):
+            continue
+        if r[11] and not (0 <= (date.fromisoformat(r[11]) - date.fromisoformat(r[10])).days <= 400):
+            continue   # typing errors in the trade date
+        twin.append(r); accs.add((r[0], e["accession"])); J["rows"].append(r)
+    cut = (today - timedelta(days=KEEP_DAYS)).isoformat()
+    J["rows"] = sorted((r for r in J["rows"] if (r[11] or r[10]) >= cut), key=lambda r: (r[11] or r[10], r[5]), reverse=True)
+
+
+def is_person(roles):
+    """Officer or director, as opposed to a fund that only owns more than 10%."""
+    return any(x.strip() not in ("10% Owner", "Insider", "Other", "") for x in roles.split(","))
+
+
+def parties(owners):
+    """How many separate buyers: filings that share a name (a fund family reporting in different combinations) are one."""
+    groups = []
+    for o in owners:
+        names = {x.strip().lower() for x in o.split(" & ") if len(x.strip()) > 3}
+        hit = [g for g in groups if g & names]
+        groups = [g for g in groups if not g & names] + [set().union(names, *hit)]
+    return len(groups)
+
+
+def find_clusters(rows, days, today=None):
+    """Stocks that 2+ officers or directors bought within the last `days`. Joint filings count once."""
+    cut = ((today or datetime.now(timezone.utc).date()) - timedelta(days=days)).isoformat()
+    by = {}
+    for r in rows:
+        if r[0] == "B" and r[10] >= cut and is_person(r[4]):
+            by.setdefault(r[1], []).append(r)
+    out = [{"ticker": t, "issuer": rs[0][2], "insiders": parties({r[3] for r in rs}), "total": sum(r[5] for r in rs), "last": max(r[10] for r in rs),
+            "who": [[r[3], r[4], r[5], r[10]] for r in sorted(rs, key=lambda r: -r[5])[:6]]} for t, rs in by.items() if parties({r[3] for r in rs}) >= 2]
+    return sorted(out, key=lambda c: (-c["insiders"], -c["total"]))
+
+
+def catch_up(J, seen, budget_s=45, back=12):
+    """The live feed shows only the newest few hundred filings, so a busy evening can slip past it. The SEC's daily index lists all of them."""
+    start, today, out, n = time.time(), datetime.now(timezone.utc).date(), [], 0
+    for k in range(back, 0, -1):
+        d = today - timedelta(days=k)
+        if d.weekday() > 4 or d.isoformat() in J["days"] or time.time() - start > budget_s:
+            continue
+        try:
+            txt = http(INDEX.format(y=d.year, q=(d.month + 2) // 3) + f"form.{d:%Y%m%d}.idx", {"User-Agent": UA}, timeout=30, retries=1).decode("utf-8", "replace")
+        except Exception:
+            continue   # a holiday, or not posted yet
+        left = {}
+        for line in txt.splitlines():
+            f = line.split()
+            if len(f) > 4 and f[0] == "4":
+                left.setdefault(f[-1].split("/")[-1][:-4], "https://www.sec.gov/Archives/" + f[-1])
+        for acc, url in left.items():
+            if acc in seen:
+                continue
+            if time.time() - start > budget_s:
+                break
+            try:
+                out += [{**e, "filed": d.isoformat()} for e in parse_form4(_get(url), acc, url)]
+            except Exception as e:
+                print(f"  skip {acc}: {e}")
+            seen[acc] = 1; n += 1
+        else:
+            J["days"] = (J["days"] + [d.isoformat()])[-30:]
+    if n:
+        print(f"  insiders: {n} filings caught up from the daily index")
+    return out
+
+
+def fetch(cfg, state, path):
+    """Return (new_buys, big sales of the last 30 days, clusters, filings_checked). clusters: c["fresh"] = someone bought in this run."""
     icfg = cfg["insider"]
-    seen = set(state.get("seen_accessions", []))
+    J = load_log(path)
+    seen = dict.fromkeys(state.get("seen_accessions", []))
     filings = [f for f in recent_filings(icfg["max_filings_per_run"] * 2) if f[0] not in seen]
     filings = filings[: icfg["max_filings_per_run"]]
 
     events = []
-    for acc, url, _ in filings:
+    for acc, url, at in filings:
         try:
-            events += parse_form4(_get(url), acc, url)
+            events += [{**e, "filed": at[:10]} for e in parse_form4(_get(url), acc, url)]
         except Exception as e:  # one bad filing never stops the run
             print(f"  skip {acc}: {e}")
-        seen.add(acc)
-    state["seen_accessions"] = list(seen)[-5000:]
+        seen[acc] = 1
+    late = catch_up(J, seen)
+    state["seen_accessions"] = list(seen)[-12000:]
+    add_rows(J, events + late)
+    path.write_text(json.dumps(J, separators=(",", ":")))
 
-    buys = sorted((e for e in events if e["type"] == "BUY" and e["value"] >= icfg["min_buy_usd"]),
-                  key=lambda e: -e["value"])
-    sells = sorted((e for e in events if e["type"] == "SELL" and e["value"] >= icfg["big_sell_usd"]),
-                   key=lambda e: -e["value"])
-
-    # Rolling buy log -> cluster buys (2+ different insiders buying the same stock recently)
-    keep = (datetime.now(timezone.utc) - timedelta(days=45)).date().isoformat()
-    log = [e for e in state.get("buy_log", []) if e["date"] >= keep] + buys
-    state["buy_log"] = log[-5000:]
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=icfg["cluster_days"])).date().isoformat()
-    by_ticker = {}
-    for e in (e for e in log if e["date"] >= cutoff):
-        by_ticker.setdefault(e["ticker"], []).append(e)
-    new_tickers = {e["ticker"] for e in buys}
-    clusters = []
-    for t, es in by_ticker.items():
-        owners = {e["owner"] for e in es}
-        if t in new_tickers and len(owners) >= 2:
-            clusters.append({"ticker": t, "issuer": es[0]["issuer"], "insiders": len(owners),
-                             "total": sum(e["value"] for e in es)})
-    clusters.sort(key=lambda c: -c["total"])
+    buys = sorted((e for e in events if e["type"] == "BUY" and e["value"] >= icfg["min_buy_usd"]), key=lambda e: -e["value"])
+    ago = lambda n: (datetime.now(timezone.utc) - timedelta(days=n)).date().isoformat()
+    as_event = lambda r: {"accession": r[12].split("/")[-1], "cik": r[12].split("/")[0], "ticker": r[1], "issuer": r[2], "owner": r[3], "roles": r[4], "type": "BUY" if r[0] == "B" else "SELL",
+                          "value": r[5], "avg_price": r[6], "shares": r[7], "stake_change_pct": r[8], "planned_10b5_1": bool(r[9]), "date": r[10], "filed": r[11],
+                          "url": "https://www.sec.gov/Archives/edgar/data/{}/{}/{}-index.htm".format(r[12].split("/")[0], r[12].split("/")[-1].replace("-", ""), r[12].split("/")[-1])}
+    state["buy_log"] = [as_event(r) for r in J["rows"] if r[0] == "B" and r[10] >= ago(30)]
+    sells = sorted((as_event(r) for r in J["rows"] if r[0] == "S" and r[10] >= ago(30) and r[5] >= icfg["big_sell_usd"]), key=lambda e: -e["value"])[:40]
+    fresh = {e["ticker"].replace(".", "-") for e in buys}
+    clusters = [{**c, "fresh": c["ticker"] in fresh} for c in find_clusters(J["rows"], icfg["cluster_days"])]
     return buys, sells, clusters, len(filings)

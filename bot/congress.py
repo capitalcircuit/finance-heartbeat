@@ -160,7 +160,7 @@ def portfolios(hist, out_path, max_age_h=20):
     if out_path.exists():
         old = json.loads(out_path.read_text())
         age = (datetime.now() - datetime.fromisoformat(old["updated"])).total_seconds() / 3600
-        if age < max_age_h and old.get("n") == len(hist):
+        if age < max_age_h and old.get("n") == len(hist) and "u" in (old.get("trades") or [{}])[0]:
             return old
     hist = [{**t, "ticker": (t.get("ticker") or "").replace(".", "-")} for t in hist]  # BRK.B -> BRK-B (Yahoo + our links)
     tick = sorted({t["ticker"] for t in hist if t.get("ticker") and t.get("asset_type", "ST") == "ST"})
@@ -213,7 +213,7 @@ def portfolios(hist, out_path, max_age_h=20):
         rows.append(p)
     rows.sort(key=lambda p: -p["vol"])
     trades = [{"p": t["politician"], "t": t["ticker"], "a": t.get("asset", "")[:50], "ty": t["type"], "d": t["date"], "f": t["filed"],
-               "amt": t["amount"], "o": t.get("owner", ""), "r": ret(t["ticker"], t["date"]) if t["type"] == "BUY" else None} for t in hist]
+               "amt": t["amount"], "o": t.get("owner", ""), "u": (re.search(r"ptr-pdfs/(\d+/\d+)\.pdf", t.get("url") or "") or [0, None])[1], "r": ret(t["ticker"], t["date"]) if t["type"] == "BUY" else None} for t in hist]
     out = {"updated": datetime.now().isoformat(timespec="seconds"), "n": len(hist), "people": rows, "trades": trades}
     out_path.write_text(json.dumps(out, separators=(",", ":")))
     print(f"  congress portfolios: {len(rows)} members, {len(hist)} trades, {len(px)} priced tickers")
