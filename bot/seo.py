@@ -203,13 +203,14 @@ def sections(P, cong, inst, known, names):
         "<h3>S&amp;P 500 stocks</h3><p>" + " · ".join(f'<a href="/stock/{quote(s, safe="")}">{esc(n)} ({esc(s)})</a>' for s, n in sorted(names.items(), key=lambda x: x[1])) + "</p>")
     r, b = ((P.get("sigstats") or {}).get(k) or {} for k in ("rules", "baseline"))
     r, b = (r.get("down 15%+ in 30 days") or {}).get("21"), b.get("21")
+    sess = f", as of {day(P['sess'])}" if P.get("sess") else ""
     low = sorted((x for x in P.get("fscreen") or [] if x.get("m1") is not None and x["m1"] <= -15), key=lambda x: x["m1"])
     if r and b:
         rec = (f"From 2016 to 2026 there were {r['n']:,} cases. Over the next 30 days they gained {r['avg']}% on average, against {b['avg']}% for any S&P 500 stock, and {r['up']:.0f}% of them rose. "
                f"The worst tenth lost more than {abs(r['p10']):.0f}%.")
         add("oversold-stocks", "screener/oversold", "Oversold S&P 500 Stocks Today: Down 15%+ in 30 Days, With the Track Record", "Oversold S&P 500 stocks",
             f"{len(low)} S&P 500 stocks are down 15% or more in 30 days. See the list, and what happened next in {r['n']:,} past cases.",
-            f"<p>{len(low)} S&amp;P 500 stocks are down 15% or more over the last 30 days, as of {day(today)}. {esc(rec)}</p>" + table(["Stock", "Company", "Price", "30 days", "1 day"],
+            f"<p>{len(low)} S&amp;P 500 stocks are down 15% or more over the last 30 days{sess}. {esc(rec)}</p>" + table(["Stock", "Company", "Price", "30 days", "1 day"],
             [[stock(x["s"], known), esc(x["n"]), f"${x['p']:,.2f}", pc(x["m1"]), pc(x.get("d1"))] for x in low[:60]]),
             faq=[["Do oversold stocks bounce back?", f"On average a little more than other stocks, but not reliably. {rec} The test uses today's S&P 500 members, which makes past results look better than they were."],
                  ["Is buying oversold stocks a good strategy?", "It has not been lately. Buying every S&P 500 stock that fell 15% or more returned 12.0% a year from mid-2021 to 2026, against 13.8% for holding the same stocks."]])
@@ -265,6 +266,10 @@ def build(docs, P):
     funds = [f["symbol"] for f in (P.get("funds") or {}).get("all", []) if f.get("symbol")]
     known = set(names) | set(funds)
     cong = json.loads((docs / "congress.json").read_text()) if (docs / "congress.json").exists() else {}
+    try:   # the trading day the prices belong to (the runner's own date is UTC, and markets close at weekends)
+        P = {**P, "sess": json.loads((docs / "scan" / "A.json").read_text())["sess"]}
+    except Exception:
+        pass
     pages = dict(members(cong, known, names))
     pages.update(institutions(docs / "inst", known))
     pages.update(sections(P, cong, pages, known, names))
