@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 3:16 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 3:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -14,7 +14,7 @@ VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. 
 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
-Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (oil −5.75%); HAL −7.97% (oil −5.75%).
+Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (earnings or outlook news); HAL −7.97% (oil −5.75%).
 Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.0×.
 
 **Filings**
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $48,535 (+2.45% in 24h, −29.6% in 30 days); Ether $1,491 (+2.29% in 24h, −23.0% in 30 days).
-Total market value $1.79T (−1.02%); Bitcoin share 54.6%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $48,445 (+1.93% in 24h, −29.6% in 30 days); Ether $1,488 (+1.81% in 24h, −23.0% in 30 days).
+Total market value $1.79T (−1.12%); Bitcoin share 54.5%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.79T (−1.02%); Bitcoin share 54.6%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 48,535.00 | +2.45% | +2.57% | -28.92% |
+| Bitcoin | 48,445.00 | +1.93% | +2.40% | -29.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
