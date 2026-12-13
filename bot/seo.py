@@ -230,7 +230,7 @@ def sections(P, cong, inst, known, names):
         lv = lambda r, v: "–" if not r.get("lv") else f"{r['lv'] * (1 + v / 100):,.{0 if r['lv'] >= 1000 else 2}f}"
         add("market-expectations", "calendar/expect", "Fed Rate Odds & Expected Market Ranges: What Markets Expect", "What markets expect",
             f"Odds for the next Fed decision from futures prices, and likely ranges for the S&P 500, Bitcoin, gold and oil from option prices.",
-            f"<p>For the Fed decision on {day(n['d'])}, futures prices imply a {pr(n['step'][0])} chance of a cut, {pr(n['step'][1])} of no change and {pr(n['step'][2])} of a hike. The target range is now {rg(F['lo'], F['hi'])}.</p>" +
+            f"<p>For the Fed decision on {day(n['d'])}, futures prices imply these odds: cut {pr(n['step'][0])}, no change {pr(n['step'][1])}, hike {pr(n['step'][2])}. The target range is now {rg(F['lo'], F['hi'])}.</p>" +
             table(["Meeting", "Expected rate after", "Most likely range", "Lower than now", "Same as now", "Higher than now"], [[day(r["d"]), f"{r['r']:.2f}%", f"{rg(r['best'][0], r['best'][1])} ({r['best'][2]}%)", *map(pr, r["vs"])] for r in F["rows"]]) +
             (f"<h3>One-month price ranges from options</h3>" + table(["Market", "Likely range", "Down 5% or more", "Up 5% or more"], [[esc(r["n"]), f"{lv(r, r['e']['m']['lo'])} to {lv(r, r['e']['m']['hi'])}", pr(r["e"]["m"]["p"][1]), pr(r["e"]["m"]["p"][2])] for r in Q["rows"] if r["e"].get("m")]) if Q.get("rows") else "") +
             "<p>These are odds implied by prices, not forecasts.</p>")
