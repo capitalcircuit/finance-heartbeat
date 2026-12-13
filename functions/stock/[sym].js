@@ -33,7 +33,7 @@ export async function onRequestGet(ctx) {
   if (!OK.test(sym)) return asset(env, url, "index.html");
   if (raw !== sym) return Response.redirect(`${SITE}/stock/${encodeURIComponent(sym)}`, 301);
 
-  const cache = caches.default, key = new Request(`${SITE}/__stockpage5/${sym}`);
+  const cache = caches.default, key = new Request(`${SITE}/__stockpage6/${sym}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -66,7 +66,7 @@ export async function onRequestGet(ctx) {
     ["Operating margin", pct(st.om, false)], ["Return on equity", pct(st.roe, false)], ["Beta", st.beta != null ? st.beta.toFixed(2) : null], ["14-day RSI", st.rsi != null ? st.rsi.toFixed(0) : null],
     ["Short interest (% of float)", pct(st.sf, false)], ["Dividend yield", dv.yield ? `${(dv.yield * 100).toFixed(2)}%` : null], ["Annual dividend", dv.rate ? px(dv.rate) : null],
     ["Next ex-dividend", dv.exDate && dv.exDate > now ? day(dv.exDate) : dv.nextEx ? `~${day(dv.nextEx.date)} (estimate)` : null],
-    ["Next earnings", nextErn ? `${day(nextErn)}${er.estimated ? " (estimate)" : ""}` : null], ["EPS estimate", er.eps?.avg != null ? `${er.eps.avg < 0 ? "−" : ""}$${Math.abs(er.eps.avg).toFixed(2)}` : null],
+    ["Next earnings", nextErn ? `${day(nextErn)}${er.estimated ? " (estimate)" : ""}` : null], [`EPS estimate${er.quarter ? ` (${er.quarter})` : " (next report)"}`, er.eps?.avg != null ? `${er.eps.avg < 0 ? "−" : ""}$${Math.abs(er.eps.avg).toFixed(2)}` : null],
     ["Analysts", an.rating && an.target ? `${an.rating} · ${an.count} analysts · target ${px(an.target)}` : null], ["Sector", [pr.sector, pr.industry].filter(Boolean).join(" · ") || null]].filter(r => r[1]);
   const when = asOf ? ` as of ${asOf}` : "", moved = (x) => `${x < 0 ? "down" : "up"} ${pct(Math.abs(x), false)}`, short = name.replace(/,? (Inc|Corp|Corporation|Co|Ltd|plc|Company)\.?$/i, "");
   const lead = price != null ? `${name} (${sym}) ${kind === "coin" ? "" : kind + " "}was ${px(price)}${when}${st.d1 != null ? `, ${moved(st.d1)} on the day` : ""}${st.y1 != null ? ` and ${moved(st.y1)} over one year` : ""}.${

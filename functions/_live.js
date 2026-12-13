@@ -4,7 +4,7 @@
 // files are fetched by commit hash, which never changes, so they can be cached for a day.
 // If anything fails, the copy in docs/ is served instead.
 const REPO = "capitalcircuit/finance-heartbeat";
-const TYPES = { html: "text/html; charset=utf-8", json: "application/json; charset=utf-8", xml: "application/xml; charset=utf-8" };
+const TYPES = { html: "text/html; charset=utf-8", json: "application/json; charset=utf-8", xml: "application/xml; charset=utf-8", js: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8" };
 let memo = { sha: null, at: 0 };
 
 export async function liveSha() {
@@ -37,6 +37,7 @@ export async function liveFile(path, maxAge = 0) {
 
 // Paths the bot publishes, and how long browsers may keep them
 export function livePath(pathname) {
+  if (/^\/(app\.js|app\.css|data\.js)$/.test(pathname)) return [pathname.slice(1), 86400];   // always asked for with ?v=<content>
   if (pathname === "/" || pathname === "/index.html") return ["index.html", 0];
   const m = pathname.match(/^\/(version\.json|ai\.json|short\.json|congress\.json|gov\.json|insiders\.json|filings\.json|options\.json|scan\.json|sitemap\.xml|(?:fin|inst|seo|scan|smart)\/[A-Za-z0-9._\-^=]+\.json)$/);
   if (!m) return null;

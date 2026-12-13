@@ -85,7 +85,7 @@ export async function onRequestGet({ request, waitUntil }) {
   const sym = (params.get("s") || "").toUpperCase().replace(/[^A-Z0-9.\-^=]/g, "").slice(0, 20);
   if (!sym) return json({ error: "bad request" }, 400, 60);
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__info3/${sym}`);
+  const key = new Request(`https://capitalcircuit.org/__info4/${sym}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -121,6 +121,7 @@ export async function onRequestGet({ request, waitUntil }) {
     earnings: {
       next: (E.earningsDate || []).map(raw).filter(Boolean),
       estimated: !!E.isEarningsDateEstimate,
+      quarter: ((c) => c?.currentQuarterEstimateDate && c.currentQuarterEstimateYear ? `${c.currentQuarterEstimateDate} ${c.currentQuarterEstimateYear}` : null)(q?.earnings?.earningsChart),   // the calendar quarter the estimates are for
       eps: { avg: raw(E.earningsAverage), low: raw(E.earningsLow), high: raw(E.earningsHigh) },
       revenue: { avg: raw(E.revenueAverage), low: raw(E.revenueLow), high: raw(E.revenueHigh) },
       history: (q?.earnings?.earningsChart?.quarterly || []).slice(-4).map((x) => ({

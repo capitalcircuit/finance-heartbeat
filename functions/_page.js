@@ -15,7 +15,7 @@ export async function servePage(ctx, key) {
   const url = new URL(ctx.request.url);
   if (!/^[a-z0-9-]{1,120}$/.test(key)) return ctx.next();
   if (url.pathname !== "/" && url.pathname.endsWith("/")) return Response.redirect(SITE + url.pathname.replace(/\/+$/, ""), 301);
-  const sha = await liveSha().catch(() => "docs"), cache = caches.default, ck = new Request(`${SITE}/__page2/${sha}/${key}`);
+  const sha = await liveSha().catch(() => "docs"), cache = caches.default, ck = new Request(`${SITE}/__page3/${sha}/${key}`);
   const hit = await cache.match(ck);
   if (hit) return hit;
   const [page, meta] = await Promise.all([asset(ctx.env, url, "index.html"), asset(ctx.env, url, `seo/${key}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
