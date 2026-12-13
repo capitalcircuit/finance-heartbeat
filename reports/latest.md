@@ -1,20 +1,29 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:05 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
-## 🧠 AI Brief
-_(written Sat 6:40 PM ET)_
-
+## Market brief
 **Bottom line**
-The S&P 500 closed 0.28% higher at 7,066.17, with 242 of 503 stocks advancing; VIX ticked 23.25, oil slid 5.75% to 77.20, and Consumer Discretionary gained 0.94%.
+The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
 
 **Market**
-The 10-year yield slipped 5 bp to 4.88%, while the dollar index edged 0.57% to 105.49. Consumer Discretionary led the day with +0.94%, Energy lagged at –4.67%. Oil (WTI) fell 5.75% to 77.20, lifting United Airlines (UAL) +10.81%, Southwest (LUV) +6.84%, and Delta (DAL) +6.76% and strengthening the airline cluster. Broadcom (AVGO) +8.72% and Coherent Corp. (COHR) +6.96% added momentum to Information Technology. Unusual volume was strongest for HBAN at 5.98× and RCL at 5.31×. ETF activity shows IBIT down 1.78% and ETHA down 1.96% today, with Thematic +0.65%, Mutual Funds +0.40%, Core Index +0.13%, Bonds & Cash +0.11%, Sectors –0.10%, Gold & Commodities –0.67%, Crypto ETFs –1.80%.
+Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
+The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
-**Smart money**
-Three members bought MSFT, reinforcing tech-heavy momentum. AAPL and MRVL also received recent congressional buys, adding depth to the tech cluster.
+**Volatility**
+VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
+
+**Movers**
+Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
+Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (oil −5.75%); HAL −7.97% (oil −5.75%).
+Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.0×.
+
+**Filings**
+Largest insider purchases, 30 days: UTI, $32.52M; SKYD, $11.00M.
+House purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-BTC is at 47,555.00 (+1.48% 24 h), ETH at 1,457.23 (+0.82% 24 h). Trending coins BTC, PONS, PENGU, SOL, QNT, PEARL, VVV keep momentum high, with QNT leading the top-100 gainer at 7.44% 24 h.
+Bitcoin $47,609 (+1.38% in 24h, −33.3% in 30 days); Ether $1,458 (+0.57% in 24h, −27.5% in 30 days).
+Total market value $1.76T (−1.64%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -33,7 +42,7 @@ BTC is at 47,555.00 (+1.48% 24 h), ETH at 1,457.23 (+0.82% 24 h). Trending coins
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,632.00 | +1.39% | +0.43% | -20.78% |
+| Bitcoin | 47,609.00 | +1.38% | +0.43% | -33.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
