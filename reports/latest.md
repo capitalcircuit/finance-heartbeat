@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 10:56 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 11:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
 
 **Market**
-Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
+Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
 The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
 **Volatility**
@@ -15,7 +15,7 @@ VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
 Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (earnings or outlook news); HAL −7.97% (oil −5.75%).
-Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.1×.
+Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.0×.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,770 (−0.65% in 24h, −31.0% in 30 days); Ether $1,480 (+0.55% in 24h, −24.7% in 30 days).
-Total market value $1.74T (−4.44%); Bitcoin share 55.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,758 (−0.78% in 24h, −30.6% in 30 days); Ether $1,477 (+0.25% in 24h, −24.0% in 30 days).
+Total market value $1.74T (−4.45%); Bitcoin share 55.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -40,10 +40,9 @@ Total market value $1.74T (−4.44%); Bitcoin share 55.2%; Fear & Greed index 7,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,770.00 | -0.65% | +1.07% | -29.96% |
+| Bitcoin | 47,758.00 | -0.78% | +0.91% | -30.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -111,8 +110,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [J&J’s Imaavy sustains anemia treatment benefits, reduces steroid use](https://seekingalpha.com/news/4681930-jjs-imaavy-sustains-anemia-treatment-benefits-reduces-steroid-use?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html)
+- [The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse](https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html)
+- [The 'Cloud 9' havens where investors are hiding from AI risk - BofA](https://seekingalpha.com/news/4681929-the-cloud-9-havens-where-investors-are-hiding-from-ai-risk-bofa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
