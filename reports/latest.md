@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:16 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: UTI, $32.52M; SKYD, $11.00M.
 House purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,633 (+1.08% in 24h, −33.3% in 30 days); Ether $1,459 (+0.60% in 24h, −27.5% in 30 days).
-Total market value $1.76T (−1.92%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,733 (+1.02% in 24h, −33.3% in 30 days); Ether $1,463 (+0.70% in 24h, −27.5% in 30 days).
+Total market value $1.76T (−1.82%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -42,7 +42,7 @@ Total market value $1.76T (−1.92%); Bitcoin share 54.4%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,633.00 | +1.08% | +0.53% | -33.20% |
+| Bitcoin | 47,733.00 | +1.02% | +0.67% | -33.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
