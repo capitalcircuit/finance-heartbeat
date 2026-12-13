@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 10:54 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 10:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,7 +23,7 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,771 (−0.73% in 24h, −31.0% in 30 days); Ether $1,480 (+0.44% in 24h, −24.7% in 30 days).
+Bitcoin $47,770 (−0.65% in 24h, −31.0% in 30 days); Ether $1,480 (+0.55% in 24h, −24.7% in 30 days).
 Total market value $1.74T (−4.44%); Bitcoin share 55.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -43,7 +43,7 @@ Total market value $1.74T (−4.44%); Bitcoin share 55.2%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,771.00 | -0.73% | +0.96% | -30.03% |
+| Bitcoin | 47,770.00 | -0.65% | +1.07% | -29.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -111,6 +111,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
+- [J&J’s Imaavy sustains anemia treatment benefits, reduces steroid use](https://seekingalpha.com/news/4681930-jjs-imaavy-sustains-anemia-treatment-benefits-reduces-steroid-use?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html)
 
 ---
