@@ -480,3 +480,10 @@ claude                            # then say: "continue from CLAUDE.md"
   Also fixed: Bitcoin "1M" in the home table was 21 calendar days; now 30.
 - 2026-12-12: Screener "Oversold" had drifted from the tested rule (it used RSI < 30, which showed no edge, on all 3,300 stocks). Now "Oversold (tested)" = S&P 500 + down 15%+ in 21
   trading days, exactly the backtested rule, with its record in the description (incl. trailing buy-and-hold since mid-2021); "Oversold, all stocks" is labeled untested.
+- 2026-12-12: **Stock pages + watchlist to replace Finviz/Yahoo for everyday use** (owner: "allow for maximum amount of users ... replace whatever site they use"). (1) "Statistics" grid (56 figures,
+  `SCN.snap` in docs/screener.js, from docs/scan/<letter>.json) and "Similar companies" (`scan.peers()`: same industry, at most 12x larger/smaller, filled from the sector) on every scanned stock; news moved up,
+  empty Signals box hidden. (2) SEC statements outside the S&P 500: `fundamentals.more()`, 200 per data run (US first, biggest first), refreshed weekly, companies without usable data retried after 30 days;
+  state docs/fin/_more.json. Foreign filers that report under IFRS (TSM, SONY...) have none. Check on 107 random small caps: 88 within 5% of Yahoo's revenue, the rest mostly different definitions
+  (banks, reimbursed revenue) or stale foreign tags (dropped: newest fiscal year older than 550 days). Scores (Piotroski etc.) outside the S&P 500 only if SEC and Yahoo revenue are within ~30%.
+  (3) Watchlist on the home page; paste many tickers or import a CSV with a Symbol/Ticker column (`wlParse`/`wlBulk`), limit 100, read in the browser only. (4) Sitemap covers every scanned stock worth $300M+.
+  `--teal` is blue again: it is the second series in charts and must never equal `--accent`. Gaps left: alerts by email/push and accounts, real-time licensed prices, options data.

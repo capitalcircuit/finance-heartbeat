@@ -342,3 +342,42 @@ def run(symbols, out_dir, max_age_h=20, force=False):
                                     "symbols": sorted(ttm), "missing": missing, "ttm": ttm}, separators=(",", ":")))
     print(f"  financials: {len(ttm)} companies, {len(missing)} missing")
     return ttm
+
+
+MAX_AGE_DAYS = 550   # the newest fiscal year must have ended within this: some foreign filers stopped tagging years ago
+
+
+def more(symbols, out_dir, n=200, now=None):
+    """Statements for stocks outside the S&P 500, a few per run (each file is megabytes): new names first, then the oldest copies,
+    weekly; companies without usable SEC data are asked again after 30 days. State: docs/fin/_more.json {symbol: [date, 1 or 0]}."""
+    out_dir, now = Path(out_dir), now or date.today()
+    sp = out_dir / "_more.json"
+    S = json.loads(sp.read_text()) if sp.exists() else {}
+    due = lambda s: s not in S or (now - date.fromisoformat(S[s][0])).days >= (7 if S[s][1] else 30)
+    todo = sorted((s for s in symbols if due(s)), key=lambda s: S.get(s, ["", 0])[0])[:n]   # stable: keeps the caller's order (biggest first)
+    if not todo:
+        return
+    cik = {v["ticker"].upper().replace(".", "-"): int(v["cik_str"]) for v in _sec("https://www.sec.gov/files/company_tickers.json").values()}
+
+    def one(sym):
+        c = cik.get(sym)
+        if not c:
+            return sym, 0
+        try:
+            f = parse(_sec(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{c:010d}.json"), sym)
+        except Exception as e:
+            return sym, 0 if "404" in str(e) else None   # None = try again next run
+        p = out_dir / f"{sym}.json"
+        if not f or (now - date.fromisoformat(f["annual"]["ends"][-1])).days > MAX_AGE_DAYS or not (f["ttm"].get("revenue") or f["ttm"].get("netinc")):
+            p.unlink(missing_ok=True)
+            return sym, 0
+        p.write_text(json.dumps(f, separators=(",", ":")))
+        return sym, 1
+
+    with ThreadPoolExecutor(6) as ex:
+        res = list(ex.map(one, todo))
+    for s, ok in res:
+        if ok is not None:
+            S[s] = [now.isoformat(), ok]
+    sp.write_text(json.dumps(S, separators=(",", ":")))
+    print(f"  more financials: {sum(1 for _, ok in res if ok)} of {len(todo)} refreshed, {sum(v[1] for v in S.values())} companies outside the S&P 500")

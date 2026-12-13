@@ -692,10 +692,10 @@
      This block wins over the older ones above. New UI: use the tokens, no boxes inside boxes, no pills, no gradients. */
   :root,:root[data-skin]{--sans:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--serif:var(--sans);--mono:"IBM Plex Mono","SFMono-Regular",Menlo,Consolas,monospace;
     --bg:#fff;--panel:#fff;--panel2:#f4f4f2;--card:#fff;--line:#e3e3df;--line2:#c9c9c3;--rule:#9b9b94;--text:#22242a;--soft:#3a3d45;--muted:#686c74;--strong:#0b0c0e;--mark:#22242a;
-    --hover:rgba(20,20,10,.035);--glass:#fff;--tip:#fff;--accent:#8a5a00;--amber:#8a5a00;--teal:#8a5a00;--gold:#8a5a00;--up:#14794a;--down:#b8323a;--up-bg:rgba(20,121,74,.09);--down-bg:rgba(184,50,58,.08);
+    --hover:rgba(20,20,10,.035);--glass:#fff;--tip:#fff;--accent:#8a5a00;--amber:#8a5a00;--teal:#2f6690;--gold:#8a5a00;--up:#14794a;--down:#b8323a;--up-bg:rgba(20,121,74,.09);--down-bg:rgba(184,50,58,.08);
     --radius:0px;--shadow:none;color-scheme:light}
   :root[data-theme="dark"],:root[data-theme="dark"][data-skin]{--bg:#0b0c0e;--panel:#0b0c0e;--panel2:#15171a;--card:#0b0c0e;--line:#1f2226;--line2:#32363c;--rule:#4a4f57;--text:#d3d6da;--soft:#bfc3c9;--muted:#8b9099;
-    --strong:#f1f2f4;--mark:#f1f2f4;--hover:rgba(255,255,255,.035);--glass:#0b0c0e;--tip:#101214;--accent:#d8a548;--amber:#d8a548;--teal:#d8a548;--gold:#d8a548;--up:#45a874;--down:#dc6166;
+    --strong:#f1f2f4;--mark:#f1f2f4;--hover:rgba(255,255,255,.035);--glass:#0b0c0e;--tip:#101214;--accent:#d8a548;--amber:#d8a548;--teal:#6f9fc8;--gold:#d8a548;--up:#45a874;--down:#dc6166;
     --up-bg:rgba(69,168,116,.12);--down-bg:rgba(220,97,102,.12);color-scheme:dark}
   body,button,input,select{font-family:var(--sans)} body{font-size:13px;font-feature-settings:normal}
   .topbar *,.wrap *,#page *{border-radius:0!important}
@@ -767,6 +767,15 @@
   .ev-l{font-family:var(--sans)} .nav>.nv.on{background:none!important}
   @media (max-width:760px){.evt td:nth-child(3)::before{content:"Result ";font-family:var(--sans);color:var(--muted)} .evt td:nth-child(4)::before{content:"Benchmark ";font-family:var(--sans);color:var(--muted)}}
   @media (max-width:640px){.why-m{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
+  #page .big2{font-size:16px;font-weight:600;letter-spacing:0;margin-bottom:4px} #page h2 a:not(.sym),#home-wl p a,.snsc a{color:var(--soft);text-decoration:underline;text-underline-offset:3px}
+  #pg-scan-d .ht-tip{white-space:nowrap} @media (hover:none){#pg-scan-d .ht-tip{display:none}}
+  /* stock page: statistics grid */
+  .snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:14px 26px} .snap h3,.snsc h3{font-size:12px;font-weight:600;color:var(--strong);margin:0 0 3px} .sn{display:grid;grid-template-columns:1fr auto;font-size:12px}
+  .sn>*{padding:3px 0;border-bottom:1px solid var(--line);white-space:nowrap} .sn b{font-weight:400;color:var(--muted);overflow:hidden;text-overflow:ellipsis;cursor:help} .sn>span{font-family:var(--mono);letter-spacing:-.02em;text-align:right;color:var(--strong)} .sn i{color:var(--line2);font-style:normal}
+  .snsc{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:12px;color:var(--muted);margin-top:12px} .snsc h3{flex-basis:100%} .snsc b{font-family:var(--mono);font-weight:500;color:var(--strong)}
+  .hw-f{display:flex;gap:6px;margin-top:8px} .hw-f input{flex:1;min-width:0;background:none;border:1px solid var(--line2);color:var(--text);padding:6px 8px;font-size:12.5px} .hw-f button{background:none;border:1px solid var(--line2);color:var(--text);padding:6px 12px;font-size:12.5px;cursor:pointer} .hw-f button:hover{border-color:var(--muted)}
+  .hw-e{font-size:12px;line-height:1.45;padding:3px 0;color:var(--soft)} #home-wl .mini{width:100%} #home-wl p{margin:0 0 4px;line-height:1.5} .hw-m:empty{display:none} .hw-m{margin-top:5px} label.pf-btn{cursor:pointer}
+  @media (max-width:640px){.snap{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px} .sn,.sn>span{font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -848,6 +857,7 @@
       </div>
     </div>
     <aside class="home-rail">
+      <section class="card"><h2>Your watchlist <a class="ev-l" href="#portfolio/wl">Open</a></h2><div id="home-wl"></div></section>
       <section class="card sig-card"><h2>S&amp;P 500 conditions</h2><div id="signals"></div>
         <details class="allsig"><summary>All signals</summary><ul class="facts" id="facts"></ul></details></section>
       <a class="sofi-band" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">
@@ -975,8 +985,8 @@
 
 <section class="view" id="view-portfolio">
   <div class="card" style="margin-bottom:16px" id="portfolio-wl"><h2>Watchlist <span class="tag">follow stocks without buying · tap ☆ Watch on any stock page</span></h2>
-    <div class="pf-bar" style="margin-bottom:10px"><input id="wl-add" list="pf-syms" placeholder="Add a ticker, e.g. MSFT" autocomplete="off" spellcheck="false" class="pf-in">
-      <button class="pf-btn" id="wl-add-btn">Add</button><span class="sub" id="wl-msg"></span></div>
+    <div class="pf-bar" style="margin-bottom:10px"><input id="wl-add" list="pf-syms" placeholder="Add or paste tickers: MSFT, VOO, BTC-USD" autocomplete="off" spellcheck="false" class="pf-in">
+      <button class="pf-btn" id="wl-add-btn">Add</button><label class="pf-btn" title="A CSV file with a Symbol or Ticker column, such as a portfolio or watchlist export">Import CSV<input type="file" id="wl-file" accept=".csv,.txt,text/csv,text/plain" hidden></label><span class="sub" id="wl-msg"></span></div>
     <div id="wl-news"></div>
     <div class="scroll"><table id="wl-table"></table></div></div>
   <div class="card" style="margin-bottom:16px">
@@ -1081,22 +1091,23 @@
   <div class="pg-grid">
     <div>
       <div class="card" style="padding:0;margin-bottom:16px" id="pg-chart-card"><div id="pg-chart"></div></div>
-      <div class="card" id="pg-ours" style="margin-bottom:16px"></div>
+      <div class="card" style="margin-bottom:16px" id="pg-scan-card" hidden><h2>Statistics <span class="tag" id="pg-scan-d"></span></h2><div id="pg-scan"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-news-card"><h2>Latest news <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
+      <div class="card" style="margin-bottom:16px" id="pg-peer-card" hidden><h2>Similar companies <span class="tag" id="pg-peer-d"></span></h2><div class="scroll"><table id="pg-peers"></table></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-fin-card"><h2>Financial statements <span class="tag" id="fin-tag">SEC 10-K &amp; 10-Q filings</span></h2>
         <div class="seg-row"><div class="seg" id="fin-st"></div><div class="seg" id="fin-per"></div></div>
         <div id="fin-chart"></div><div class="scroll fin-wrap"><table id="fin-table" class="fin"></table></div><div class="note" id="fin-note"></div></div>
+      <div class="card" id="pg-ours" style="margin-bottom:16px"></div>
       <div class="card" style="margin-bottom:16px" id="pg-comp-card"><h2>Compare </h2>
         <div class="pf-bar"><input id="cmp-in" class="pf-in" placeholder="Add up to 3 tickers: MSFT, QQQ…" autocomplete="off" spellcheck="false">
           <div class="tabs" id="cmp-r" style="margin:0"></div></div><div id="cmp-chart" style="margin-top:10px"></div></div>
-      <div class="card" style="margin-bottom:16px" id="pg-news-card"><h2>Latest news <span class="tag" id="pg-news-tag"></span></h2><ul class="news pgnews" id="pg-news"></ul></div>
       <div class="card" id="pg-about-card"><h2>About</h2><div id="pg-about"></div></div>
     </div>
     <div>
       <div class="card" style="margin-bottom:16px"><h2>Key stats</h2><div id="pg-stats"></div></div>
-      <div class="card" style="margin-bottom:16px" id="pg-scan-card" hidden><h2>Trading stats <span class="tag" id="pg-scan-d"></span></h2><div id="pg-scan"></div><div class="note">Hover a name for what it means. <a href="/stock-screener">Screen all stocks on these</a></div></div>
-      <div class="card" style="margin-bottom:16px" id="pg-div-card"><h2>Dividends</h2><div id="pg-div"></div></div>
-      <div class="card" style="margin-bottom:16px" id="pg-earn-card"><h2>Earnings</h2><div id="pg-earn"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-val-card"><h2>Valuation &amp; analysts</h2><div id="pg-val"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-earn-card"><h2>Earnings</h2><div id="pg-earn"></div></div>
+      <div class="card" style="margin-bottom:16px" id="pg-div-card"><h2>Dividends</h2><div id="pg-div"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-short-card" hidden><h2>Short interest <span class="tag">FINRA</span></h2><div id="pg-short"></div></div>
       <div class="card" style="margin-bottom:16px" id="pg-own-card"><h2>Ownership <span class="tag">13F filings</span></h2><div id="pg-own"></div></div>
       <div class="card"><h2>Technical snapshot</h2><div id="pg-tech"></div></div>
@@ -2114,7 +2125,7 @@ async function instChart(d, box) {
       ${yt}<line x1="0" x2="${w}" y1="${z}" y2="${z}" stroke="var(--muted)" stroke-dasharray="3 4" stroke-width="1"/>
       <path d="${path(P)}L${X(N - 1).toFixed(1)},${z}L0,${z}Z" fill="var(--up)" opacity=".16" clip-path="url(#ic-ca)"/>
       <path d="${path(P)}L${X(N - 1).toFixed(1)},${z}L0,${z}Z" fill="var(--down)" opacity=".16" clip-path="url(#ic-cb)"/>
-      ${B ? `<path d="${path(B)}" fill="none" stroke="#f5b942" stroke-width="1.5" opacity=".9"/>` : ""}
+      ${B ? `<path d="${path(B)}" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>` : ""}
       <path d="${path(P)}" fill="none" stroke="${col}" stroke-width="2"/>${xt}
       <g id="ic-x" visibility="hidden"><line id="ic-xl" y1="${PT}" y2="${PT + h}" stroke="var(--muted)" stroke-width="1"/><circle id="ic-xd" r="4" fill="${col}" stroke="var(--panel)" stroke-width="2"/></g>
       <rect id="ic-hit" x="0" y="0" width="${w}" height="${H - PB}" fill="transparent"/></svg><div class="ic-tip" id="ic-tip" hidden></div>`;
@@ -2504,6 +2515,7 @@ function openPage(kind, t) {
   $("pg-title").textContent = t.replace(/^\^/, "");
   $("pg-sub").textContent = (r && r.name) || (isCoin ? "Crypto" : "");
   $("pg-ours").innerHTML = `<h2>Signals</h2>` + (isCoin ? ourCoin(r) : ourStock(t));
+  $("pg-ours").hidden = !isCoin && !!$("pg-ours").querySelector(":scope > .empty");
   PG_KIND = isCoin ? "c" : "s"; setSkin();
   $("pg-title").dataset.kind = isCoin ? "" : t.startsWith("^") ? "Index" : r && (r.fund_cat || r.category) ? "US Fund" : "US Equity";
   $("pg-fkeys").innerHTML = isCoin ? "" : FKEYS.filter(f => !t.startsWith("^") || ["GP", "CN", "COMP"].includes(f[0])).map(([k, sec, lbl]) => `<a href="#s/${encodeURIComponent(t)}${sec ? "/" + sec : ""}" data-sec="${sec}"><b>${k}</b>${lbl}</a>`).join("");
@@ -2630,7 +2642,7 @@ async function loadInfo(sym, isCoin, name) {
   // News (plain text: the site doesn't send visitors away)
   $("pg-news").innerHTML = (j.news || []).map(n => `<li><div class="t">${esc(n.title)}</div>
     <span class="sub">${esc(n.source || "")} · ${n.time ? ago(n.time) : ""}</span>
-    <div>${(n.tickers || []).filter(t => t !== sym).slice(0, 4).map(t => `<a class="chip" href="#s/${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}</div></li>`).join("")
+    <div>${(n.tickers || []).filter(t => t !== sym && !t.startsWith("^")).slice(0, 4).map(t => `<a class="chip" href="#s/${encodeURIComponent(t)}">${esc(t)}</a>`).join("")}</div></li>`).join("")
     || `<li class="empty">No recent news${fund ? " for this fund (funds rarely make headlines)" : ""}.</li>`;
   $("pg-news-tag").textContent = j.news?.length ? `${j.news.length} latest headlines` : "";
 
@@ -3001,14 +3013,14 @@ function finDraw() {
   // chart: two series as grouped bars
   const S = def.chart.map(([k, t]) => [t, (P.rows[k] || []).map(v => v == null ? null : v)]).filter(([, v]) => v.some(x => x != null));
   const all = S.flatMap(([, v]) => v).filter(v => v != null), hi = Math.max(0, ...all), lo = Math.min(0, ...all);
-  const W = 640, H = 170, top = 8, bot = 22, Y = v => top + (hi - v) / ((hi - lo) || 1) * (H - top - bot), bw = (W - 40) / n, cw = Math.min(26, (bw - 10) / Math.max(1, S.length));
+  const W = Math.max(320, $("fin-chart").clientWidth || 640), H = 190, L = 58, top = 8, bot = 22, Y = v => top + (hi - v) / ((hi - lo) || 1) * (H - top - bot), bw = (W - L) / n, cw = Math.min(30, (bw - 10) / Math.max(1, S.length));
   const colr = ["var(--accent)", "var(--teal)"];
-  const bars = S.map(([t, v], si) => v.map((x, i) => { if (x == null) return ""; const y0 = Y(0), y = Y(x), cx = 40 + i * bw + bw / 2 - (S.length * cw) / 2 + si * cw;
-    return `<rect x="${cx.toFixed(1)}" y="${Math.min(y, y0).toFixed(1)}" width="${(cw - 3).toFixed(1)}" height="${Math.max(1, Math.abs(y0 - y)).toFixed(1)}" rx="2" fill="${x < 0 ? "var(--down)" : colr[si]}"><title>${esc(t)} ${esc(P.labels[i])}: ${bigUsd(x)}</title></rect>`; }).join("")).join("");
-  const gl = [hi, (hi + lo) / 2, lo].filter((v, i, a) => a.indexOf(v) === i).map(v => `<line x1="40" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="34" y="${Y(v) + 3}" text-anchor="end" class="axl">${bigUsd(v).replace(".00", "")}</text>`).join("");
-  const xl = P.labels.map((l, i) => `<text x="${40 + i * bw + bw / 2}" y="${H - 6}" text-anchor="middle" class="axl">${esc(l)}</text>`).join("");
+  const bars = S.map(([t, v], si) => v.map((x, i) => { if (x == null) return ""; const y0 = Y(0), y = Y(x), cx = L + i * bw + bw / 2 - (S.length * cw) / 2 + si * cw;
+    return `<rect x="${cx.toFixed(1)}" y="${Math.min(y, y0).toFixed(1)}" width="${(cw - 3).toFixed(1)}" height="${Math.max(1, Math.abs(y0 - y)).toFixed(1)}" rx="2" fill="${x < 0 ? "var(--down)" : colr[si]}"><title>${esc(t)} ${esc(P.labels[i])}: ${sUsd(x)}</title></rect>`; }).join("")).join("");
+  const gl = [hi, (hi + lo) / 2, lo].filter((v, i, a) => a.indexOf(v) === i).map(v => `<line x1="${L}" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L - 8}" y="${Y(v) + 3}" text-anchor="end" class="axl">${sUsd(v).replace(".00", "")}</text>`).join("");
+  const xl = P.labels.map((l, i) => `<text x="${L + i * bw + bw / 2}" y="${H - 6}" text-anchor="middle" class="axl">${esc(l)}</text>`).join("");
   $("fin-chart").innerHTML = S.length ? `<div class="legend">${S.map(([t], i) => `<span><i style="background:${colr[i]}"></i>${esc(t)}</span>`).join("")}</div>
-    <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(def.t)} chart">${gl}<line x1="40" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--muted)" stroke-opacity=".4"/>${bars}${xl}</svg>` : "";
+    <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(def.t)} chart">${gl}<line x1="${L}" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--muted)" stroke-opacity=".4"/>${bars}${xl}</svg>` : "";
   $("fin-note").innerHTML = `As reported to the SEC by ${esc(d.name || FIN.sym)}. ${FIN.per === "quarterly" ? "Fourth quarters are derived as full year minus the first three quarters. " : ""}Amounts in USD ${unit}; per-share values in dollars; diluted shares in millions. Fiscal years are labeled by the year they end. Negative values in parentheses.`;
 }
 
@@ -3016,16 +3028,24 @@ function finDraw() {
 const f1 = (v, d = 1, sfx = "") => v == null ? '<span class="sub">–</span>' : v.toFixed(d) + sfx;
 const sg = (v, d = 1) => v == null ? '<span class="sub">–</span>' : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v.toFixed(d)}%</span>`;
 let scLoading = null;
-const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=3"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
-async function scanCard(t) {   // stock pages: trading stats from the market scanner
-  const c = $("pg-scan-card"); c.hidden = true; if (!t || !/^[A-Z]/.test(t)) return;
+const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=4"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
+async function scanCard(t) {   // stock pages: statistics grid + similar companies, from the market scanner
+  const c = $("pg-scan-card"), pc = $("pg-peer-card"); c.hidden = pc.hidden = true; if (!t || !/^[A-Z]/.test(t)) return;
   const j = await getJSON(`/scan/${t[0]}.json`), r = j?.r?.[t]; if (!r || CH.sym !== t) return;
   await scLoad().catch(() => {}); if (!window.SCN || CH.sym !== t) return;
-  $("pg-scan").innerHTML = SCN.card(r); $("pg-scan-d").textContent = isoDay(j.sess); c.hidden = false;
+  $("pg-scan").innerHTML = SCN.snap(r); $("pg-scan-d").innerHTML = `as of ${isoDay(j.sess)}<span class="ht-tip"> · hover a label for its definition</span>`; c.hidden = false;
+  if (!r.pr?.length) return;
+  const row = x => ({ s: x[0], n: x[1], cap: x[2], pe: x[3], fpe: x[4], rg: x[5], om: x[6], y1: x[7], rs: x[8] }), me = row([t, r.n || $("pg-sub").textContent || t, r.cap, r.pe, r.fpe, r.rg, r.om, r.y1, r.rs]);
+  const n1 = v => v == null ? "–" : v.toFixed(1), sp = v => v == null ? "–" : `<span class="${v >= 0 ? "up" : "down"}">${sgn(v).replace(/(\.\d)\d%/, "$1%")}</span>`;
+  table($("pg-peers"), [
+    {k: "s", t: "Company", f: x => `${x.s === t ? `<b>${esc(x.s)}</b>` : sym(x.s)}<div class="nm">${esc(x.n)}</div>`}, {k: "cap", t: "Mkt cap", r: 1, f: x => usd(x.cap)}, {k: "pe", t: "P/E", r: 1, f: x => n1(x.pe)},
+    {k: "fpe", t: "Fwd P/E", r: 1, f: x => n1(x.fpe)}, {k: "rg", t: "Sales growth", r: 1, f: x => sp(x.rg)}, {k: "om", t: "Op. margin", r: 1, f: x => x.om == null ? "–" : x.om.toFixed(1) + "%"},
+    {k: "y1", t: "1 year", r: 1, f: x => sp(x.y1)}, {k: "rs", t: "RS rank", r: 1, f: x => x.rs ?? "–"}], [me, ...r.pr.map(row)]);
+  $("pg-peer-d").innerHTML = `closest in size, same industry or sector · <a href="#s/${encodeURIComponent(t)}/comp/${r.pr.slice(0, 3).map(x => x[0]).join(",")}">compare on a chart</a>`; pc.hidden = false;
 }
 function scrShow(q) {   // #screener/f=gap~>~4&... opens a shared screen
   const el = $("sc-root"); if (!window.SCN) el.innerHTML = `<div class="skel" style="height:420px"></div>`;
-  scLoad().then(() => { SCN.watch = { list: () => WL, toggle: s => { WL = WL.includes(s) ? WL.filter(x => x !== s) : [...WL, s].slice(-50); wlSave(); } };
+  scLoad().then(() => { SCN.watch = { list: () => WL, toggle: s => { WL = WL.includes(s) ? WL.filter(x => x !== s) : [...WL, s].slice(-100); wlSave(); } };
     SCN.mount(el, q); if (q) history.replaceState(null, "", location.pathname + "#screener"); },
     () => { el.innerHTML = `<div class="card empty">The screener didn't load. <a href="/stock-screener">Reload the page</a> to try again.</div>`; });
 }
@@ -3051,11 +3071,11 @@ async function loadCompare() {
   const vals = norm.flat().filter(v => v != null), lo = Math.min(0, ...vals), hi = Math.max(0, ...vals);
   const W = 640, H = 220, X = i => (i / (dates.length - 1) * W).toFixed(1), Y = v => (8 + (hi - v) / ((hi - lo) || 1) * (H - 16)).toFixed(1);
   const col = ["var(--accent)", "#22c55e", "#f472b6", "#a78bfa", "#f5b942"];
-  const lines = norm.map((a, k) => a ? `<polyline fill="none" stroke="${list[k] === "^GSPC" ? "#f5b942" : col[k]}" stroke-width="${k ? 1.7 : 2.6}" ${list[k] === "^GSPC" ? 'stroke-dasharray="5 4"' : ""}
+  const lines = norm.map((a, k) => a ? `<polyline fill="none" stroke="${list[k] === "^GSPC" ? "var(--muted)" : col[k]}" stroke-width="${k ? 1.7 : 2.6}" ${list[k] === "^GSPC" ? 'stroke-dasharray="5 4"' : ""}
     points="${a.map((v, i) => v == null ? "" : X(i) + "," + Y(v)).join(" ")}"/>` : "").join("");
   $("cmp-chart").innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" preserveAspectRatio="none"><line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>${lines}</svg>
     <div class="sub" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px">${list.map((s, k) => { const a = norm[k], e = a ? a.filter(v => v != null).pop() : null;
-      return `<span><b style="color:${s === "^GSPC" ? "#f5b942" : col[k]}">━</b> ${esc(s === "^GSPC" ? "S&P 500" : s.replace(/^\^/, ""))} ${e == null ? "<span class='sub'>n/a</span>" : pct(e)}</span>`; }).join("")}</div>
+      return `<span><b style="color:${s === "^GSPC" ? "var(--muted)" : col[k]}">━</b> ${esc(s === "^GSPC" ? "S&P 500" : s.replace(/^\^/, ""))} ${e == null ? "<span class='sub'>n/a</span>" : pct(e)}</span>`; }).join("")}</div>
     <div class="note">Price change only (dividends not included), from ${esc(dates[0])}.</div>`;
 }
 $("cmp-in").addEventListener("change", () => {
@@ -3065,12 +3085,12 @@ $("cmp-in").addEventListener("change", () => {
 
 // ---------- Watchlist (saved in this browser) ----------
 const WL_KEY = "cc-watchlist-v1";
-let WL = (() => { try { const v = JSON.parse(localStorage.getItem(WL_KEY)); return Array.isArray(v) ? v.filter(s => /^[A-Z0-9.\-^=]{1,20}$/.test(s)).slice(0, 50) : []; } catch (e) { return []; } })();
+let WL = (() => { try { const v = JSON.parse(localStorage.getItem(WL_KEY)); return Array.isArray(v) ? v.filter(s => /^[A-Z0-9.\-^=]{1,20}$/.test(s)).slice(0, 100) : []; } catch (e) { return []; } })();
 const wlSave = () => { try { localStorage.setItem(WL_KEY, JSON.stringify(WL)); } catch (e) {} };
 const INFO = {};
 const getInfo = s => (INFO[s] && Date.now() - INFO[s].t < 9e5) ? INFO[s].p : (INFO[s] = { t: Date.now(), p: fetch(`/api/info?s=${encodeURIComponent(s)}`).then(r => r.ok ? r.json() : null).catch(() => null) }).p;
 function pgStar() { const on = WL.includes(CH.sym); $("pg-star").classList.toggle("on", on); $("pg-star").textContent = on ? "★ Watching" : "☆ Watch"; }
-$("pg-star").onclick = () => { const s = CH.sym; if (!s) return; WL = WL.includes(s) ? WL.filter(x => x !== s) : [...WL, s].slice(-50); wlSave(); pgStar(); };
+$("pg-star").onclick = () => { const s = CH.sym; if (!s) return; WL = WL.includes(s) ? WL.filter(x => x !== s) : [...WL, s].slice(-100); wlSave(); pgStar(); };
 const wlLink = s => { const b = s.replace(/-USD$/, ""); return s.endsWith("-USD") && allCoins[b] ? "#c/" + b : "#s/" + encodeURIComponent(s); };
 // What happened on the stocks you follow, from public filings and today's prices; "new" = not shown on this device before
 const WLN_KEY = "cc-wl-seen-v1";
@@ -3123,12 +3143,40 @@ async function wlRender() {
   ], rows, "");
   $("wl-table").querySelectorAll(".pf-x").forEach(b => b.onclick = () => { WL = WL.filter(x => x !== b.dataset.s); wlSave(); wlRender(); });
 }
-const wlAdd = async () => {
-  const s = $("wl-add").value.trim().toUpperCase(); if (!/^[A-Z0-9.\-^=]{1,20}$/.test(s)) return $("wl-msg").textContent = "Enter a ticker, e.g. MSFT.";
-  if (WL.includes(s)) return $("wl-msg").textContent = `${s} is already on your watchlist.`;
-  try { await pfQuote(s, true); } catch (e) { return $("wl-msg").textContent = `Couldn't find "${s}".`; }
-  WL.push(s); wlSave(); $("wl-add").value = ""; $("wl-msg").textContent = `Added ${s}.`; wlRender();
-};
+// Tickers from pasted text or a CSV exported from another site: uses the Symbol/Ticker column when there is one
+function wlParse(txt) {
+  const L = String(txt).replace(/^\uFEFF/, "").split(/\r?\n/).filter(l => l.trim()), cut = l => l.split(/[,;\t]/).map(x => x.trim().replace(/^"|"$/g, ""));
+  const hi = L.findIndex(l => cut(l).some(x => /^(symbol|ticker)s?$/i.test(x))), c = hi >= 0 ? cut(L[hi]).findIndex(x => /^(symbol|ticker)s?$/i.test(x)) : -1;
+  const raw = c >= 0 && L.length > hi + 1 ? L.slice(hi + 1).map(l => cut(l)[c] || "") : L.join(" ").split(/[\s,;]+/);
+  return [...new Set(raw.map(x => x.replace(/^\$/, "").toUpperCase().replace(/^(BRK|BF)[.\/ ]([AB])$/, "$1-$2")).filter(x => /^[A-Z0-9^][A-Z0-9.\-^=]{0,19}$/.test(x) && /[A-Z]/.test(x)))];
+}
+async function wlBulk(txt, msg) {
+  const all = wlParse(txt), T = all.filter(s => !WL.includes(s)).slice(0, Math.max(0, 100 - WL.length));
+  if (!all.length) return msg("No tickers found. Try: AAPL, MSFT, VOO"), 0;
+  if (!T.length) return msg(WL.length >= 100 ? "Your watchlist is full (100)." : "Already on your watchlist."), 0;
+  msg("Checking…"); const ok = [], kept = {};
+  for (let i = 0; i < T.length; i += 50) {
+    const j = await fetch("/api/quote?s=" + encodeURIComponent(T.slice(i, i + 50).join(","))).then(r => r.ok ? r.json() : null).catch(() => null), q = j?.q || j?.quotes || j;
+    if (!q || q.error) return msg("Prices are unavailable right now. Please try again in a minute."), 0;
+    for (const s of T.slice(i, i + 50)) if (q[s]?.price != null) { ok.push(s); kept[s] = q[s]; }
+  }
+  const bad = T.filter(s => !ok.includes(s)); WL = [...WL, ...ok]; Object.assign(LQ.data, kept); wlSave(); homeWL(); wlChip();
+  msg(`${ok.length ? `Added ${ok.length === 1 ? ok[0] : ok.length + " symbols"}.` : ""}${bad.length ? ` Not found: ${bad.slice(0, 6).join(", ")}${bad.length > 6 ? "…" : ""}.` : ""}`.trim()); return ok.length;
+}
+const wlAdd = async () => { if (await wlBulk($("wl-add").value, t => $("wl-msg").textContent = t)) { $("wl-add").value = ""; wlRender(); } };
+$("wl-file").onchange = async e => { const f = e.target.files[0]; e.target.value = ""; if (!f) return; if (f.size > 2e6) return $("wl-msg").textContent = "That file is too large."; if (await wlBulk(await f.text(), t => $("wl-msg").textContent = t)) wlRender(); };
+// home page: your list first
+function homeWL() {
+  const el = $("home-wl"); if (!el) return;
+  const form = `<form class="hw-f"><input aria-label="Add tickers" placeholder="${WL.length ? "Add tickers" : "AAPL, MSFT, VOO"}" autocomplete="off" spellcheck="false"><button>Add</button></form><div class="sub hw-m" role="status"></div>`;
+  const E = WL.length ? wlEvents().slice(0, 4) : [];
+  el.innerHTML = WL.length ? `<table class="mini">${WL.slice(0, 12).map(s => `<tr><td><a class="sym" href="${wlLink(s)}">${esc(s)}</a></td><td class="r"><span data-lp="${esc(s)}">–</span></td><td class="r"><span data-lc="${esc(s)}">–</span></td></tr>`).join("")}</table>
+      ${E.length ? `<div class="sh">News on your stocks</div>${E.map(e => `<div class="hw-e"><a class="sym" href="${wlLink(e.s)}">${esc(e.s)}</a> ${e.txt} <span class="sub">${fDay(e.d)}</span></div>`).join("")}` : ""}${form}`
+    : `<p class="sub">Paste your tickers to follow them here. No account needed; the list stays in this browser.</p>${form}<p class="sub">Have a list elsewhere? <a href="#portfolio/wl">Import a CSV file</a>.</p>`;
+  const f = el.querySelector("form"), i = f.querySelector("input"); f.onsubmit = e => { e.preventDefault(); wlBulk(i.value, t => { const m = el.querySelector(".hw-m"); if (m) m.textContent = t; }); };
+  if (typeof lqApply === "function") lqApply();
+}
+homeWL(); window.addEventListener("hashchange", homeWL); window.addEventListener("storage", e => { if (e.key === WL_KEY) { try { WL = JSON.parse(e.newValue) || []; } catch (x) {} homeWL(); } });
 $("wl-add-btn").onclick = wlAdd; $("wl-add").addEventListener("keydown", e => { if (e.key === "Enter") wlAdd(); });
 $("wl-add").addEventListener("input", () => { const q = $("wl-add").value.trim();
   $("pf-syms").innerHTML = q ? qLocal(q).map(r => `<option value="${esc(r.s.startsWith("c:") ? r.s.slice(2) + "-USD" : r.s)}">${esc(r.n)}</option>`).join("") : ""; });

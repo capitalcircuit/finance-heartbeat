@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 import numpy as np
 
-from . import quotes
+from . import fundamentals, quotes
 from .util import http
 
 ET = ZoneInfo("America/New_York")
@@ -458,6 +458,33 @@ def scores(rows):
             del r[k]
 
 
+def peers(rows, n=6):
+    """{symbol: [[symbol, name, cap, P/E, forward P/E, revenue growth, operating margin, 1-year change, RS rank], ...]}: the closest
+    companies by market value in the same industry, at most 12x larger or smaller; if fewer than 4, filled up from the same sector."""
+    groups, out = {}, {}
+    for r in rows:
+        if r.get("cap"):
+            for k in ("ind", "sec"):
+                if r.get(k):
+                    groups.setdefault((k, r[k]), []).append(r)
+    for r in rows:
+        if not r.get("cap"):
+            continue
+        seen, best = {r["n"].split()[0].lower()}, []   # first word of the name: one share class per company
+        for k, wide in (("ind", 12), ("sec", 12), ("sec", 100)):
+            if k == "sec" and len(best) >= 4:
+                break
+            for x in sorted(groups.get((k, r.get(k))) or [], key=lambda x: abs(math.log(x["cap"] / r["cap"]))):
+                if len(best) >= n or abs(math.log(x["cap"] / r["cap"])) > math.log(wide):
+                    break
+                if x["s"] != r["s"] and x["n"].split()[0].lower() not in seen:
+                    seen.add(x["n"].split()[0].lower())
+                    best.append(x)
+        if best:
+            out[r["s"]] = [[x.get(k) for k in ("s", "n", "cap", "pe", "fpe", "rg", "om", "y1", "rs")] for x in sorted(best, key=lambda x: -x["cap"])]
+    return out
+
+
 WHOLE = {"cap", "v", "dv", "av", "adv", "fl"}
 
 
@@ -505,11 +532,20 @@ def run(docs, sp, buys=(), congress=(), budget=(100, 40)):
                     R[s]["orb"] = 1 if p > i["oh"] else -1 if p < i["ol"] else 0
     except Exception as e:
         print(f"  scan: no intraday data ({e})")
-    for s in sp:
+    try:
+        fundamentals.more([r["s"] for r in sorted(rows, key=lambda r: (r.get("co") != "United States", -(r.get("cap") or 0))) if not r["sp"] and "fund" not in (r.get("ind") or "").lower()], docs / "fin")
+    except Exception as e:
+        print(f"  scan: no new statements ({e})")
+    for s in R:
         f = docs / "fin" / f"{s}.json"
-        if s in R and f.exists():
+        if f.exists():
             try:
-                R[s].update(sec_scores(json.loads(f.read_text()), R[s].get("cap"), R[s]["sec"], st.get(s, {}).get("debt"), st.get(s, {}).get("cash")))
+                F = json.loads(f.read_text())
+                rev, y = F["ttm"].get("revenue"), st.get(s, {})
+                # outside the S&P 500: no scores if our SEC revenue and the quote provider's are far apart (wrong tag, other currency)
+                if s not in sp and not (rev and y.get("rev") and y.get("cur", "USD") == "USD" and 0.75 < rev / y["rev"] < 1.33):
+                    continue
+                R[s].update(sec_scores(F, R[s].get("cap"), R[s]["sec"], st.get(s, {}).get("debt"), st.get(s, {}).get("cash")))
             except Exception as e:
                 print(f"  scan SEC {s}: {type(e).__name__} {e}")
     for e in buys:
@@ -540,7 +576,9 @@ def run(docs, sp, buys=(), congress=(), budget=(100, 40)):
                                                 "stats": sum(1 for s in live if st.get(s)), "cols": cols, "rows": [[r.get(k) for k in cols] for r in rows]}, separators=(",", ":"), ensure_ascii=False))
     by = {}   # one small file per first letter, for the stock pages
     for r in rows:
-        by.setdefault(r["s"][0], {})[r["s"]] = {k: z for k, z in r.items() if z is not None and k not in ("s", "n", "k", "ind", "co")}
+        by.setdefault(r["s"][0], {})[r["s"]] = {k: z for k, z in r.items() if z is not None and k not in ("s", "k", "ind", "co")}
+    for s, p in peers(rows).items():
+        by[s[0]][s]["pr"] = p
     (docs / "scan").mkdir(exist_ok=True)
     for a, d in by.items():
         (docs / "scan" / f"{a}.json").write_text(json.dumps({"sess": sess, "r": d}, separators=(",", ":")))

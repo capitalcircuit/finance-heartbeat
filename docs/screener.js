@@ -85,7 +85,7 @@ window.SCN = (() => {
     fg: ["Expected earnings growth", "Exp growth", 9, "%+", "Analysts' estimate for next year versus this year.", [["10%+", 10, null], ["20%+", 20, null]]],
     er: ["Estimate change in 30 days", "Est. change", 9, "%+", "How much analysts moved this year's earnings estimate in the last month.", [["Raised 2%+", 2, null], ["Cut 2%+", null, -2]]],
     su: ["Last earnings surprise", "Surprise", 9, "%+", "Reported earnings per share versus the estimate.", [["Beat by 5%+", 5, null], ["Missed", null, 0]]],
-    r3: ["Revenue growth, 3 years", "Rev 3Y", 9, "%+", "Average per year, from annual reports. S&P 500 only.", [["10%+", 10, null]]],
+    r3: ["Revenue growth, 3 years", "Rev 3Y", 9, "%+", "Average per year, from annual reports. From SEC filings, for companies that file them.", [["10%+", 10, null]]],
     ed: ["Days until earnings", "Earnings in", 9, "d", "Next report date; many are estimates until the company confirms.", [["Within 7 days", 0, 7], ["More than 14 days away", 14, null]]],
     gm: ["Gross margin", "Gross mgn", 10, "%", "What is left of each sales dollar after direct costs.", [["40%+", 40, null], ["60%+", 60, null]]],
     om: ["Operating margin", "Op margin", 10, "%", "Profit from the business itself ÷ revenue, latest quarter.", [["10%+", 10, null], ["20%+", 20, null]]],
@@ -93,16 +93,16 @@ window.SCN = (() => {
     em: ["EBITDA margin", "EBITDA mgn", 10, "%", "Operating cash earnings ÷ revenue.", [["20%+", 20, null]]],
     roe: ["Return on equity", "ROE", 10, "%", "Net income ÷ shareholders' equity.", [["15%+", 15, null], ["25%+", 25, null]]],
     roa: ["Return on assets", "ROA", 10, "%", "Return earned on everything the company owns.", [["5%+", 5, null], ["10%+", 10, null]]],
-    ri: ["Return on invested capital", "ROIC", 10, "%", "After-tax operating profit ÷ equity plus debt minus cash. S&P 500 only, not shown for financials, real estate or utilities.", [["10%+", 10, null], ["20%+", 20, null]]],
-    ga: ["Gross profit / assets", "GP/Assets", 10, "%", "A quality measure from academic research (Novy-Marx). S&P 500 only.", [["33%+", 33, null]]],
+    ri: ["Return on invested capital", "ROIC", 10, "%", "After-tax operating profit ÷ equity plus debt minus cash. Not shown for financials, real estate or utilities.", [["10%+", 10, null], ["20%+", 20, null]]],
+    ga: ["Gross profit / assets", "GP/Assets", 10, "%", "A quality measure from academic research (Novy-Marx). From SEC filings, for companies that file them.", [["33%+", 33, null]]],
     de: ["Debt / equity", "Debt/Eq", 11, "x", "Total debt ÷ shareholders' equity.", [["Under 0.5", null, 0.5], ["Under 1", null, 1]]],
     nd: ["Net debt / EBITDA", "ND/EBITDA", 11, "x", "Years of operating cash earnings needed to pay off debt. Negative means more cash than debt.", [["Net cash", null, 0], ["Under 2", null, 2]]],
     cr: ["Current ratio", "Current", 11, "x", "Short-term assets ÷ short-term bills.", [["1.5+", 1.5, null]]],
     qr: ["Quick ratio", "Quick", 11, "x", "Like the current ratio, without inventory.", [["1+", 1, null]]],
-    fs: ["Piotroski F-score", "F-score", 11, "n/9", "9 yes/no checks on profit, debt and efficiency from annual reports. 8–9 is strong, 0–2 weak. S&P 500 only.", [["8 or 9", 8, null], ["3 or less", null, 3]]],
-    az: ["Altman Z-score", "Altman Z", 11, "n1", "Bankruptcy-risk formula. Above 3 is considered safe, under 1.8 at risk. S&P 500 only, not shown for financials, real estate or utilities.", [["Safe: 3+", 3, null], ["At risk: under 1.8", null, 1.8]]],
-    ac: ["Accruals (% of assets)", "Accruals", 11, "%+", "Profit not backed by cash. Lower is better quality. S&P 500 only.", [["Negative", null, 0]]],
-    shc: ["Share count, change in a year", "Shares chg", 11, "%+", "Negative means the company is buying back stock. S&P 500 only.", [["Shrinking 1%+", null, -1], ["Growing 3%+", 3, null]]],
+    fs: ["Piotroski F-score", "F-score", 11, "n/9", "9 yes/no checks on profit, debt and efficiency from annual reports. 8–9 is strong, 0–2 weak. From SEC filings, for companies that file them.", [["8 or 9", 8, null], ["3 or less", null, 3]]],
+    az: ["Altman Z-score", "Altman Z", 11, "n1", "Bankruptcy-risk formula. Above 3 is considered safe, under 1.8 at risk. Not shown for financials, real estate or utilities.", [["Safe: 3+", 3, null], ["At risk: under 1.8", null, 1.8]]],
+    ac: ["Accruals (% of assets)", "Accruals", 11, "%+", "Profit not backed by cash. Lower is better quality. From SEC filings, for companies that file them.", [["Negative", null, 0]]],
+    shc: ["Share count, change in a year", "Shares chg", 11, "%+", "Negative means the company is buying back stock. From SEC filings, for companies that file them.", [["Shrinking 1%+", null, -1], ["Growing 3%+", 3, null]]],
     dy: ["Dividend yield", "Div yield", 12, "%", "Yearly dividend ÷ price. Very high yields often mean a cut is expected.", [["2%+", 2, null], ["3–8%", 3, 8]]],
     ib: ["Insider buying, 30 days", "Insider $", 13, "$b", "Open-market purchases by executives, directors and large owners (SEC Form 4).", [["Any", 1, null], ["$100K+", 1e5, null], ["$1M+", 1e6, null]]],
     inb: ["Insiders who bought", "Insiders", 13, "n", "How many different insiders bought in the last 30 days.", [["2 or more", 2, null]]],
@@ -455,5 +455,11 @@ body:has(#view-screener.on) .topin{max-width:1720px}
   // "Trading stats" card on stock pages: the same numbers, for one stock
   const CARD = [["Today", "rv gap chgo vw orb ft"], ["Daily range", "atr atrp adr rat"], ["Trend", "rs tt t20 t50 t200 adx b20"], ["Float and shorts", "fl sf dtc ssc"], ["Risk", "beta vol1 iv dd"], ["Quality", "fs az ri nd er"], ["Scores (1–99)", "fa fv fq fgr fm flv"]];
   const card = r => CARD.map(([t, ks]) => { const k = ks.split(" ").filter(x => r[x] != null); return k.length ? `<h3 class="tsh">${t}</h3><div class="kv">${k.map(x => `<b title="${esc(M[x][4])}">${esc(M[x][0])}</b><span>${M[x][3] === "%+" ? `<span class="${r[x] > 0 ? "up" : r[x] < 0 ? "down" : ""}">${txt(x, r[x])}</span>` : txt(x, r[x])}</span>`).join("")}</div>` : ""; }).join("");
-  return { mount, card, metrics: M, presets: P, watch: { list: () => [], toggle: () => {} } };
+  // stock pages: one dense grid with the numbers people look up first
+  const SNAP = [["Valuation", "cap pe fpe peg ps pb ee"], ["Growth", "rg r3 eg fg su er ed"], ["Profitability", "gm om nm roe roa ri fy"], ["Financial health", "de cr nd fs az shc dy"],
+    ["Performance", "w1 m1 m3 m6 ytd y1 rs"], ["Technical", "t20 t50 t200 rsi hi lo tt"], ["Trading", "rv av atrp vol1 beta gap vw"], ["Shares", "fl ih nh sf dtc ssc up"]];
+  const snCell = (r, x) => `<b title="${esc(M[x][0] + ". " + M[x][4])}">${esc(M[x][1])}</b><span>${r[x] == null ? '<i>–</i>' : M[x][3] === "%+" ? `<span class="${r[x] > 0 ? "up" : r[x] < 0 ? "down" : ""}">${txt(x, r[x])}</span>` : txt(x, r[x])}</span>`;
+  const snap = r => `<div class="snap">${SNAP.map(([t, ks]) => `<div><h3>${t}</h3><div class="sn">${ks.split(" ").map(x => snCell(r, x)).join("")}</div></div>`).join("")}</div>
+    ${r.fa != null || r.fv != null ? `<div class="snsc"><h3>Rank against all stocks, 1–99</h3>${"fa fv fq fgr fm flv".split(" ").map(x => `<span title="${esc(M[x][4])}">${esc(M[x][0].replace(" score", ""))} <b>${r[x] ?? "–"}</b></span>`).join("")}</div>` : ""}`;
+  return { mount, card, snap, metrics: M, presets: P, watch: { list: () => [], toggle: () => {} } };
 })();

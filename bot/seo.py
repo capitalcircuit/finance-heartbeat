@@ -194,6 +194,16 @@ def sections(P, cong, inst, known, names):
     return S
 
 
+def scanned(docs, floor=3e8):
+    """Stocks from the last market scan worth $300M or more (their pages have a chart, statistics, peers and news)."""
+    try:
+        J = json.loads((docs / "scan.json").read_text())
+        s, c = J["cols"].index("s"), J["cols"].index("cap")
+        return [r[s] for r in J["rows"] if (r[c] or 0) >= floor]
+    except Exception:
+        return []
+
+
 def build(docs, P):
     docs, out = Path(docs), Path(docs) / "seo"
     out.mkdir(parents=True, exist_ok=True)
@@ -210,7 +220,7 @@ def build(docs, P):
         if f.stem not in pages:
             f.unlink()
     today = date.today().isoformat()
-    urls = [("/", today)] + [(v["path"], v["mod"]) for v in pages.values()] + [(f"/stock/{quote(s, safe='')}", today) for s in dict.fromkeys([*names, *funds])]
+    urls = [("/", today)] + [(v["path"], v["mod"]) for v in pages.values()] + [(f"/stock/{quote(s, safe='')}", today) for s in dict.fromkeys([*names, *funds, *scanned(docs)])]
     (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls) + "</urlset>\n")
     print(f"  seo: {len(pages)} pages, {len(urls)} sitemap entries")
