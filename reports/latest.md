@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:36 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 7:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: UTI, $32.52M; SKYD, $11.00M.
 House purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,737 (+1.08% in 24h, −33.3% in 30 days); Ether $1,463 (+0.73% in 24h, −27.5% in 30 days).
-Total market value $1.76T (−1.67%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,719 (+1.08% in 24h, −33.3% in 30 days); Ether $1,463 (+0.72% in 24h, −27.5% in 30 days).
+Total market value $1.76T (−1.68%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -42,7 +42,7 @@ Total market value $1.76T (−1.67%); Bitcoin share 54.4%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,737.00 | +1.08% | +0.65% | -33.12% |
+| Bitcoin | 47,719.00 | +1.08% | +0.70% | -33.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,6 @@ Total market value $1.76T (−1.67%); Bitcoin share 54.4%; Fear & Greed index 7,
 | PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.59% |
-| TSLA | 349.17 | +0.37% | -14.97% | -10.66% |
 | JPM | 302.90 | -0.09% | -4.70% | -11.79% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
