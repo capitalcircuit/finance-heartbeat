@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 5:16 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 5:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -15,7 +15,7 @@ VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
 Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (earnings or outlook news); HAL −7.97% (oil −5.75%).
-Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.0×.
+Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.1×.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $48,010 (+0.77% in 24h, −29.8% in 30 days); Ether $1,483 (+1.39% in 24h, −23.0% in 30 days).
-Total market value $1.77T (−2.06%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,907 (+0.42% in 24h, −29.8% in 30 days); Ether $1,480 (+1.17% in 24h, −23.0% in 30 days).
+Total market value $1.78T (−1.97%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.77T (−2.06%); Bitcoin share 54.3%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 48,010.00 | +0.77% | +1.57% | -29.61% |
+| Bitcoin | 47,907.00 | +0.42% | +1.24% | -29.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,6 @@ Total market value $1.77T (−2.06%); Bitcoin share 54.3%; Fear & Greed index 7,
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
 | NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
-| AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
