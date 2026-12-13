@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 8:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -15,15 +15,15 @@ VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
 Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (oil −5.75%); HAL −7.97% (oil −5.75%).
-Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.0×.
+Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.1×.
 
 **Filings**
 Largest insider purchases, 30 days: UTI, $32.52M; SKYD, $11.00M.
 House purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,808 (+0.86% in 24h, −33.1% in 30 days); Ether $1,465 (+0.63% in 24h, −27.5% in 30 days).
-Total market value $1.77T (−1.88%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,803 (+0.82% in 24h, −33.1% in 30 days); Ether $1,465 (+0.59% in 24h, −27.5% in 30 days).
+Total market value $1.77T (−1.90%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -42,7 +42,7 @@ Total market value $1.77T (−1.88%); Bitcoin share 54.4%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,808.00 | +0.86% | +0.82% | -33.01% |
+| Bitcoin | 47,803.00 | +0.82% | +0.89% | -32.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
