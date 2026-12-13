@@ -804,6 +804,10 @@
   .wleg button{background:none;border:0;color:var(--muted);cursor:pointer;padding:0 6px;font-size:14px} #wm-ch{position:relative;touch-action:pan-y} #wm-ch svg{display:block} .wtip{position:absolute;top:8px;background:var(--tip);border:1px solid var(--line2);padding:7px 10px;font-size:12px;pointer-events:none;white-space:nowrap} .wtip div{display:flex;align-items:center} .wtip span{margin-left:auto;padding-left:14px;font-family:var(--mono)}
   .gcx{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px;align-items:start} .gcx .wmt th{cursor:default} .wsp2 td{color:var(--soft)}
   @media (max-width:760px){.gcx{grid-template-columns:minmax(0,1fr)} .wper{margin-left:0} .wmt td,.wmt th{padding-left:6px!important;padding-right:4px!important} .wmt td:first-child,.wmt th:first-child{padding-left:0!important} #wm-t td:first-child{white-space:normal} #wm-t .wc{display:block;margin:0} #wm-t .wg td:first-child{white-space:nowrap;max-width:90px;overflow:visible}}
+  /* home: one-sentence recap, then the two heatmaps */
+  .recap{margin:0 0 16px} .recap .brief-card{border:0!important;padding:0!important} .recap .lede{border:0;padding:0;margin:0;max-width:none;font-weight:500!important} .recap-m{display:flex;align-items:baseline;gap:4px;font-size:12px} .recap-m .cx-jump{font-size:12px;padding:4px 6px;margin:0} .recap #brief-rest{border:0;margin-top:6px}
+  .hm2{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:16px;margin-bottom:24px} .hm2 h2{font:600 13px/1.4 var(--sans);margin:0 0 6px;display:flex;justify-content:space-between;color:var(--strong)} .hm2 h2 a{color:inherit;text-decoration:none} .hm2 h2 a:hover{color:var(--accent)} .hm2 h2 .tag{font:400 12px var(--sans)}
+  @media (max-width:760px){.hm2{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -872,14 +876,19 @@
 <!--VIEWS--><section class="view on" id="view-stocks">
   
 
+  <article class="recap">
+    <div id="brief" class="brief-card"></div>
+    <div class="recap-m"><span class="sub"><span id="brief-kind">Market brief</span> <span id="brief-time"></span></span><button type="button" class="cx-jump" id="brief-tg" aria-expanded="false" aria-controls="brief-rest">Full brief</button></div>
+    <div class="stale-note" id="brief-stale" hidden></div>
+    <div id="brief-rest" class="brief-card" hidden></div>
+  </article>
+  <div class="hm2">
+    <section><h2><a href="/heatmap">S&amp;P 500</a> <span class="tag" id="hm-sp-t"></span></h2><div id="home-heat-sp"></div></section>
+    <section><h2><a href="/crypto">Crypto</a> <span class="tag">24 hours</span></h2><div id="home-heat-cx"></div></section>
+  </div>
   <div class="home">
     <div class="home-main">
       <div class="scroll" style="max-height:none"><table class="mon" id="strip"></table></div>
-      <article class="card brief-card">
-        <div class="kicker-row"><span class="kicker" id="brief-kind">Market brief</span><span class="sub" id="brief-time"></span></div>
-        <div class="stale-note" id="brief-stale" hidden></div>
-        <div id="brief"></div>
-      </article>
       <div class="card" id="home-sc"></div>
       <div class="card">
         <h2>Movers <span class="tag" id="scount"></span></h2>
@@ -1116,6 +1125,7 @@
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 13, 2026</b> Home page: a one-sentence recap and large S&amp;P 500 and crypto heatmaps at the top. The full brief opens with one click.</li>
     <li><b>Dec 13, 2026</b> World markets: 39 stock indexes, 12 exchange rates and 11 commodities with returns from one day to five years, in local currency or U.S. dollars, trend and risk figures, and a chart that compares any of them. Treasury yields have a table of changes.</li>
     <li><b>Dec 13, 2026</b> Search finds every Hyperliquid perpetual future, also by pair name ("INIT-USDC"). The Crypto page has a list of all of them with funding, open interest and volume, and its coin list now covers the 1,000 largest coins instead of 100.</li>
     <li><b>Dec 13, 2026</b> IPO calendar: companies waiting to go public now come from their own SEC filings, with price range, size and status, instead of only deals that already have a date.</li>
@@ -1340,13 +1350,16 @@ function briefAge() {  // "· 12 min ago", plus a note when the brief is old (pr
 setInterval(briefAge, 60000);
 function showBrief(ai, aiCrypto, when, kind, source, iso) {
   $("brief-kind").textContent = ai ? ({premarket: "Pre-market brief", overnight: "Overnight brief"})[kind] || "Market brief" : "Market brief";
-  $("brief").innerHTML = ai ? briefHTML(ai)
+  const bx = document.createElement("div"); bx.innerHTML = ai ? briefHTML(ai) : ""; const ld = bx.querySelector(".lede") || bx.firstElementChild; ld?.remove();   // the top of the page shows one sentence, the rest opens on request
+  $("brief-rest").innerHTML = bx.innerHTML; $("brief-tg").hidden = !bx.innerHTML;
+  $("brief").innerHTML = ai ? ld?.outerHTML || ""
     : `<p class="lede">Today's brief is being written. Here are the signals computed from the data so far.</p><ul class="facts">${(D.facts || []).slice(0, 6).map(f => `<li>${richText(esc(f))}</li>`).join("")}</ul>`;
   briefWhen = ai ? (when ? when.replace(/^(\w{3}) 0?/, "$1 · ") : "") : "";
   briefAt = ai && iso && !isNaN(Date.parse(iso)) ? Date.parse(iso) : null;
   $("brief-time").textContent = briefWhen; $("brief-stale").hidden = true; briefAge();
   if (ai && aiCrypto) $("cbrief").innerHTML = briefHTML(aiCrypto);
 }
+$("brief-tg").onclick = () => { const r = $("brief-rest"), o = r.hidden; r.hidden = !o; $("brief-tg").textContent = o ? "Close brief" : "Full brief"; $("brief-tg").setAttribute("aria-expanded", String(o)); };
 showBrief(D.ai, null, D.ai_time, D.ai_kind, D.ai_source, D.ai_iso);
 $("facts").innerHTML = (D.facts || []).map(f => `<li>${richText(esc(f))}</li>`).join("") || `<li class="empty">No signals.</li>`;
 // Market Signals panel: structured, from the same data
@@ -2840,30 +2853,39 @@ function heatColor(v) {  // Finviz-style solid scale: neutral grey -> green / re
   return `rgb(${base.map((b, i) => Math.round(b + (to[i] - b) * a)).join(",")})`;
 }
 // S&P 500 heatmap: sectors sized by total market cap, stocks by market cap; today's move from the live feed, else the last run
-function drawHeat() {
+function drawHeat() { heatSP($("heat-sp"), w => w < 640 ? w * 1.5 : Math.min(Math.max(w * 0.6, 460), 820)); }
+function heatSP(host, hf) {
   const cap = {}; for (const r of (D.fscreen || [])) if (r.cap > 0) cap[r.s] = r.cap;
   const minCap = Math.min(...Object.values(cap), 1e9), bySec = {};
   for (const [s, sec, d1] of (D.heat || [])) { const q = LQ.data[s]; (bySec[sec] ||= []).push({ s, d: q?.pct ?? d1, v: cap[s] || minCap }); }
   const secs = Object.entries(bySec).map(([k, st]) => { st.sort((a, b) => b.v - a.v); const m = st.filter(x => x.d != null);
     return { k, st, v: st.reduce((a, x) => a + x.v, 0), avg: m.length ? m.reduce((a, x) => a + x.d, 0) / m.length : null }; }).sort((a, b) => b.v - a.v);
-  if (!secs.length) { $("heat-sp").innerHTML = `<div class="empty">No heatmap data this run.</div>`; return; }
-  tmInto($("heat-sp"), (W, H) => squarify(secs, 0, 0, W + 3, H + 3).map(r => {
+  if (!secs.length) { host.innerHTML = `<div class="empty">No heatmap data this run.</div>`; return; }
+  tmInto(host, (W, H) => squarify(secs, 0, 0, W + 3, H + 3).map(r => {
     const g = r.it, hd = r.h > 56 && r.w > 64 ? 18 : 0, iw = r.w - 3, ih = r.h - 3 - hd;  // 3px gutter between sectors
     const head = hd ? `<a class="tm-h" href="#sector/${encodeURIComponent(g.k)}" style="left:${r.x.toFixed(1)}px;top:${r.y.toFixed(1)}px;width:${iw.toFixed(1)}px;height:${hd}px" title="${esc(g.k)}: average move ${pct2(g.avg)}"><span>${esc(g.k)}</span><i class="${(g.avg || 0) >= 0 ? "up" : "down"}">${pct2(g.avg)}</i></a>` : "";
     return head + squarify(g.st, r.x, r.y + hd, iw, ih).map(q => tmTile(q, q.it.s, q.it.d, `#s/${encodeURIComponent(q.it.s)}`,
       `${q.it.s}${NAME[q.it.s] ? " · " + NAME[q.it.s] : ""} · ${g.k} · ${pct2(q.it.d)} · ${bigUsd(q.it.v)}`)).join("");
-  }).join(""), w => w < 640 ? w * 1.5 : Math.min(Math.max(w * 0.6, 460), 820));
+  }).join(""), hf);
 }
 function loadMarkets() {
   if (marketsLoaded) return; marketsLoaded = true;
   drawHeat();
   $("heat-legend").innerHTML = `<em>Today's move</em>` + [-3, -2, -1, 0, 1, 2, 3].map(v => `<span style="background:${heatColor(v)}">${v > 0 ? "+" : ""}${v}%</span>`).join("");
+  heatCX($("heat-cx"), w => w < 640 ? w * 1.1 : Math.min(Math.max(w * 0.45, 360), 600));
+}
+function heatCX(host, hf) {
   const stable = c => /USD|^DAI$|^USYC$|^EURC$|_/i.test(c.symbol || "") || /\bdollar\b|usd/i.test(c.name || "");  // pegged coins hide the moves
   const coins = (C.coins || []).filter(c => c.mcap > 0 && !stable(c)).slice(0, 60).sort((a, b) => b.mcap - a.mcap).map(c => ({ c, v: c.mcap }));
-  if (!coins.length) { $("heat-cx").innerHTML = `<div class="empty">No coin data this run.</div>`; return; }
-  tmInto($("heat-cx"), (W, H) => squarify(coins, 0, 0, W, H).map(r => { const c = r.it.c;
-    return tmTile(r, c.symbol, c.d1, `#c/${encodeURIComponent(c.symbol)}`, `${c.symbol}${c.name ? " · " + c.name : ""} · 24h ${pct2(c.d1)} · ${bigUsd(c.mcap)}`); }).join(""),
-    w => w < 640 ? w * 1.1 : Math.min(Math.max(w * 0.45, 360), 600));
+  if (!coins.length) { host.innerHTML = `<div class="empty">No coin data this run.</div>`; return; }
+  tmInto(host, (W, H) => squarify(coins, 0, 0, W, H).map(r => { const c = r.it.c, d = LQ.data[c.symbol + "-USD"]?.pct ?? c.d1;
+    return tmTile(r, c.symbol, d, `#c/${encodeURIComponent(c.symbol)}`, `${c.symbol}${c.name ? " · " + c.name : ""} · 24h ${pct2(d)} · ${bigUsd(c.mcap)}`); }).join(""), hf);
+}
+// home page: both maps side by side. Live quotes only for the 100 largest stocks and the coins Hyperliquid streams (each quote request counts against the free limit); the rest come from the last update
+function homeHeat() {
+  const h = w => innerWidth < 760 ? w * 1.15 : Math.min(Math.max(innerHeight * .68, 460), 700), q = LQ.data["^GSPC"], d = q?.time ? new Date(q.time * 1000) : null, z = { timeZone: "America/New_York" };
+  heatSP($("home-heat-sp"), h); heatCX($("home-heat-cx"), h);
+  if (d) $("hm-sp-t").textContent = d.toLocaleDateString("en-US", z) === new Date().toLocaleDateString("en-US", z) ? "today" : d.toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric", ...z });
 }
 
 // ---------- stock / coin page ----------
@@ -3853,6 +3875,8 @@ function show(v) {
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
   if (v === "markets") { loadMarkets(); loadWEI(); drawCurve(); LQ.sub("heat", (D.heat || []).map(x => x[0]), drawHeat); }
+  else if (v === "stocks") { const cap = {}; for (const r of (D.fscreen || [])) cap[r.s] = r.cap || 0;
+    homeHeat(); LQ.sub("heat", [...(D.heat || []).map(x => x[0]).sort((a, b) => (cap[b] || 0) - (cap[a] || 0)).slice(0, 100), ...(C.coins || []).filter(c => PERP[c.symbol]).slice(0, 35).map(c => c.symbol + "-USD")], homeHeat); }
   else LQ.unsub("heat");
   if (v !== "inst") LQ.unsub("inst"); if (v !== "politicians") LQ.unsub("pol"); if (v !== "sector") LQ.unsub("sec");
   if (v === "crypto") cxStart(); else cxStop();
