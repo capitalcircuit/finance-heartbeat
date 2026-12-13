@@ -225,7 +225,7 @@
       "why": "It won 62% of the time, but the average loss (23%) was much bigger than the average win (13%), and 3% of the coins doubled first. Buying after such a candle didn't work either.",
       "short": "Tested on 8,268 candles of +10% or more since December 2023: shorting for 24 hours won 62% of the time but lost 0.44% per trade on average, because a third of the coins first rose another 20% or more. Buying lost money too. So this list shows what is moving, not what to trade.",
       "go": "#crypto",
-      "how": "919 Binance perpetual futures, including delisted ones, hourly candles from December 2023 to November 2026, with $2 million or more traded in the last 24 hours. Enter at the next hour's open, 0.15% cost per side plus the real funding. Candles of 5–10%, 10–20% and over 20%, held 1, 4, 24 and 72 hours, short and long: none had a reliable profit. A shorter test on Hyperliquid (May to December 2026) had shown +3.9% per trade; on the same coins the three years before, it lost money."
+      "how": "919 Binance perpetual futures, including delisted ones, hourly candles from December 2023 to November 2026, with $2 million or more traded in the last 24 hours. Enter at the next hour's open, 0.15% cost per side plus the real funding. Candles of 5–10%, 10–20% and over 20%, held 1, 4, 24 and 72 hours, short and long: none had a reliable profit. A shorter test on Hyperliquid (May to December 2026) had shown +3.9% per trade; on the same coins it lost money in 2024 and in 2025."
     },
     {
       "id": "daytrade",
