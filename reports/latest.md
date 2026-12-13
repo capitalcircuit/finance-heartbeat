@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:46 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -10,7 +10,7 @@ Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.
 The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
 **Volatility**
-VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
+The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,909 (−0.34% in 24h, −30.8% in 30 days); Ether $1,482 (+0.65% in 24h, −24.4% in 30 days).
-Total market value $1.77T (−2.44%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,919 (−0.24% in 24h, −30.8% in 30 days); Ether $1,481 (+0.65% in 24h, −24.4% in 30 days).
+Total market value $1.77T (−2.47%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -38,17 +38,17 @@ Total market value $1.77T (−2.44%); Bitcoin share 54.3%; Fear & Greed index 7,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,909.00 | -0.34% | +1.30% | -29.80% |
+| Bitcoin | 47,919.00 | -0.24% | +1.32% | -29.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
+| META | 687.34 | +5.85% | +9.85% | +9.32% |
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
 | NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
@@ -110,7 +110,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Armani is said to near deal to sell 15% stake by year-end](https://seekingalpha.com/news/4681925-armani-is-said-to-near-deal-to-sell-15-percent-stake-by-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stocks sidestepping AI-driven volatility - Goldman](https://seekingalpha.com/news/4681927-stocks-sidestepping-ai-driven-volatility-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ahead of G20, Vance presses corporate leaders to share AI-driven wealth with workers](https://seekingalpha.com/news/4681926-ahead-of-g20-vance-presses-corporate-leaders-to-share-ai-driven-wealth-with-workers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
