@@ -33,7 +33,7 @@ export async function onRequestGet({ request, waitUntil }) {
   const cfg = iv ? { ...base, interval: iv, ext: base.ext && iv.endsWith("m"), ttl: iv.endsWith("m") ? 30 : base.ttl } : base;
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__chart5/${sym}/${cfg.range}/${cfg.interval}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
+  const key = new Request(`https://capitalcircuit.org/__chart6/${sym}/${cfg.range}/${cfg.interval}`);  // bump the version to drop old cached data (3: 5D = 5-min candles)
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -57,11 +57,13 @@ export async function onRequestGet({ request, waitUntil }) {
     res0.timestamp.forEach((t, k) => { if (q.close?.[k] > 0) { lite.t.push(t); lite.c.push(r2(q.close[k])); lite.a.push(r2(adj?.[k] > 0 ? adj[k] : q.close[k])); } });
     const res = json(lite, 200, cfg.ttl); waitUntil(cache.put(key, res.clone())); return res;
   }
+  const two = cfg.range === "2y" && cfg.interval === "1d" ? res0.indicators?.adjclose?.[0]?.adjclose : null; if (two) out.a = [];
   res0.timestamp.forEach((t, k) => {
     if (q.close?.[k] == null) return; // skip empty bars
     out.t.push(t);
     out.o.push(r2(q.open[k])); out.h.push(r2(q.high[k])); out.l.push(r2(q.low[k])); out.c.push(r2(q.close[k]));
     out.v.push(q.volume?.[k] ?? 0);
+    if (two) out.a.push(r2(two[k] > 0 ? two[k] : q.close[k]));   // close adjusted for dividends, for returns
   });
   // Yesterday's close. Yahoo's chartPreviousClose is the close BEFORE THE WHOLE RANGE (2 years ago on a 2y chart),
   // so it's only right for the 1-day range. For daily bars, use the bar before today's.

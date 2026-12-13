@@ -30,15 +30,39 @@ function stats(e, px) {
   return { d: e.d, cv: sum(e.c, 4), pv: sum(e.p, 4), co: sum(e.c, 5), po: sum(e.p, 5), k, mv: st && px ? r(st / px * 100, 2) : null, iv: iv.length ? r(iv.reduce((a, b) => a + b) / iv.length, 1) : null };
 }
 
+// For the one-line note on stock pages (?n=1): implied volatility of the monthly expiry nearest 30 days, worked out from bid/ask midpoints (Black 1976, forward price
+// from put-call parity): at the money, and for the put and the call with a 25% delta. Null when quotes are missing or wide or the expiry is thin.
+const N = (x) => { const t = 1 / (1 + 0.2316419 * Math.abs(x)), d = 0.3989422804 * Math.exp(-x * x / 2), p = d * t * (0.31938153 + t * (-0.356563782 + t * (1.781477937 + t * (-1.821255978 + t * 1.330274429)))); return x > 0 ? 1 - p : p; };
+const b76 = (F, K, T, v, call) => { const s = v * Math.sqrt(T), a = Math.log(F / K) / s + s / 2, D = Math.exp(-0.04 * T); return call ? D * (F * N(a) - K * N(a - s)) : D * (K * N(s - a) - F * N(-a)); };
+export function note(e, px, at) {
+  const T = (e.d + 72000 - at) / 31557600, ok = (x) => x && x[2] > 0 && x[3] >= x[2] && (x[3] - x[2] <= 0.3 * (x[2] + x[3]) / 2 || x[3] - x[2] <= 0.1), m = (x) => (x[2] + x[3]) / 2;
+  const oi = [...e.c, ...e.p].reduce((s, x) => s + (x[5] || 0), 0); if (!(px > 0) || T < 0.02 || oi < 1000) return null;
+  const P = Object.fromEntries(e.p.map((x) => [x[0], x])), both = e.c.filter((c) => ok(c) && ok(P[c[0]])).sort((a, b) => Math.abs(a[0] - px) - Math.abs(b[0] - px)); if (!both.length || Math.abs(both[0][0] / px - 1) > 0.05) return null;
+  const K0 = both[0][0], F = K0 + (m(both[0]) - m(P[K0])) * Math.exp(0.04 * T); if (Math.abs(F / px - 1) > 0.05) return null;
+  const iv = (x, call) => { let lo = 0.01, hi = 5; const v = m(x); if (v <= b76(F, x[0], T, lo, call) || v >= b76(F, x[0], T, hi, call)) return null; for (let i = 0; i < 50; i++) { const h = (lo + hi) / 2; if (b76(F, x[0], T, h, call) < v) lo = h; else hi = h; } return (lo + hi) / 2; };
+  const a = [iv(both[0], true), iv(P[K0], false)]; if (a.some((v) => v == null)) return null; const atm = (a[0] + a[1]) / 2;
+  const wing = (L, call) => { const X = L.filter((x) => ok(x) && (call ? x[0] > F : x[0] < F)).map((x) => { const v = iv(x, call); if (!v) return null; const s = v * Math.sqrt(T), d = N(Math.log(F / x[0]) / s + s / 2); return [call ? d : 1 - d, v]; }).filter(Boolean).sort((p, q) => p[0] - q[0]);
+    const i = X.findIndex((p) => p[0] >= 0.25); if (i < 1 || X[i][0] - X[i - 1][0] > 0.2) return null; const [p, q] = [X[i - 1], X[i]]; return p[1] + (q[1] - p[1]) * (0.25 - p[0]) / (q[0] - p[0]); };
+  const pc = (v) => v == null ? null : r(v * 100, 1);
+  return { d: e.d, iv: pc(atm), piv: pc(wing(e.p, false)), civ: pc(wing(e.c, true)), oi };
+}
+
 export async function onRequestGet({ request, waitUntil }) {
   const q = new URL(request.url).searchParams, sym = (q.get("s") || "").toUpperCase().replace(/[^A-Z0-9.\-^]/g, "").slice(0, 12), d = /^\d{9,11}$/.test(q.get("d") || "") ? +q.get("d") : null;
   if (!sym) return json({ error: "bad request" }, 400, 60);
-  const cache = caches.default, key = new Request(`https://capitalcircuit.org/__options1/${sym}/${d || ""}`), hit = await cache.match(key);
+  const one = q.get("n") === "1" && !d;
+  const cache = caches.default, key = new Request(`https://capitalcircuit.org/__options1/${sym}/${one ? "note" : d || ""}`), hit = await cache.match(key);
   if (hit) return hit;
   const a = await chain(sym, cache, d);
   if (!a) return json({ error: "unavailable" }, 503, 20);
   const px = a.quote?.regularMarketPrice ?? null, E = a.expirationDates || [];
   if (!E.length || !a.options?.length) { const res = json({ s: sym, none: 1 }, 200, 3600); waitUntil(cache.put(key, res.clone())); return res; }
+  if (one) {
+    const at = a.quote?.regularMarketTime || Math.floor(Date.now() / 1000), off = (x) => Math.abs(x - at - 30 * 86400), near = E.filter((x) => x - at > 14 * 86400 && x - at < 75 * 86400).sort((x, y) => off(x) - off(y));
+    const monthly = (x) => { const t = new Date(x * 1000); return t.getUTCDate() >= 15 && t.getUTCDate() <= 21 && t.getUTCDay() === 5; }, best = near.find(monthly) ?? near[0];   // monthly expiries trade much more than weekly ones
+    const c = !best ? null : best === a.options[0].expirationDate ? a : await chain(sym, cache, best).catch(() => null);
+    const n = c?.options?.length ? note(pack(c.options[0]), px, at) : null, res = json({ s: sym, n }, 200, n ? 1800 : 600); waitUntil(cache.put(key, res.clone())); return res;
+  }
   const out = { s: sym, px, t: a.quote?.regularMarketTime ?? null, at: Math.floor(Date.now() / 1000), e: pack(a.options[0]) };
   if (!d) {
     const more = (await Promise.all(E.slice(1, 6).map((x) => chain(sym, cache, x).catch(() => null)))).filter((x) => x?.options?.length).map((x) => pack(x.options[0])), all = [out.e, ...more];
