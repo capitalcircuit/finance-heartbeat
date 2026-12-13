@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 11:49 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 11:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
 
 **Market**
-Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
+Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
 The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
 **Volatility**
@@ -23,7 +23,7 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 House purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,995 (+0.82% in 24h, −31.7% in 30 days); Ether $1,474 (+0.83% in 24h, −26.1% in 30 days).
+Bitcoin $48,052 (+0.86% in 24h, −31.7% in 30 days); Ether $1,474 (+0.89% in 24h, −26.1% in 30 days).
 Total market value $1.77T (−1.92%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -39,11 +39,10 @@ Total market value $1.77T (−1.92%); Bitcoin share 54.4%; Fear & Greed index 7,
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
-| 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,995.00 | +0.82% | +1.31% | -32.68% |
+| Bitcoin | 48,052.00 | +0.86% | +1.40% | -32.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
