@@ -265,3 +265,10 @@ Cluster buys: 361 cases 2021-2026, 49% beat SPY, the same as any stock on any da
 
 With Hyperliquid's maintenance margin (half of 1/max leverage; most of these coins allow 3x): liquidated 1.3% of trades at 1x, 6.4% at 2x, 12.4% at 3x, 23% at 5x; average per trade
 +0.5%, -1.8%, -5.6%, -13% of margin. The 20%-stop row is the best of 56 cuts and the 2024-26 meme test above found about zero for a similar rule, so it is not proof of an edge.
+
+## 2026-12-13: earnings surprises, trend labels, public records in companies of all sizes
+- Earnings surprises (`backtest_pead.py`, 25,826 reports 2013-26): top fifth of beats +0.66% vs the average stock over 63 days after costs, t 1.2 (2014-17 +0.1, 2018-21 +0.1, 2022-26 +1.7). Any beat -0.27%. No edge.
+- Stock page labels (`backtest_trend_labels.py`, 152 dates 2014-26): 14 labels x 2 horizons, best t 2.0. No edge.
+- Public records, ALL company sizes, one year, vs IWM after spread costs (`backtest_public_records.py`): insider buys $100K+ -0.6% a month (t -0.8), small companies -2.3%; CEO/CFO buys -1.1%; 3+ insiders -0.6%; Senate buys +1.6% (t 1.2, and +0.5% without one senator's 566 purchases); House buys -0.6%.
+  New 13D stakes -6.4% in a month, but only six months of filings, 140 cases, and acquired companies have no prices in the free data, which hides the winners. Don't publish it or trade on it; retest with a year or more.
+  Limits: one year is short, and tickers without prices (about 11%) are left out.

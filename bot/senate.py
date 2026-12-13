@@ -99,6 +99,7 @@ def trades(page, r, state=""):
 
 def fetch(seen, days=30, max_new=40):
     """Trades in reports not in `seen` (ids are added to it). Paper reports are scans and can't be read; they are only counted."""
+    fetch.refused = False
     site, new, paper, read, where = Site(), [], 0, 0, None
     for r in [r for r in site.reports(days) if r["id"] not in seen][:max_new]:
         if r["paper"]:
@@ -112,6 +113,8 @@ def fetch(seen, days=30, max_new=40):
             last = re.sub(r",? (Jr|Sr|III|II)\.?$", "", r["name"])
             rows = trades(site.get(r["path"]), r, FORMER.get(r["name"]) or next((st for n, st in where.items() if (" " + last).endswith(" " + n)), ""))
         except Exception as e:
+            if getattr(e, "code", 0) in (401, 403, 429):   # refused: stop asking, keep what was read; congress.fetch waits a day
+                print(f"  senate: refused ({e.code}), stopping"); fetch.refused = True; break
             print(f"  senate report {r['id']} skipped: {e}"); continue
         if "amend" in r["title"].lower():   # an amended report repeats the trades of the first one
             k = lambda t: (t["politician"], t["ticker"], t["date"], t["type"], t["amount"], t["owner"])

@@ -117,8 +117,12 @@ def fetch(state, days=30, max_new=40):
                 old_senate = s
             else:
                 new += s
+            if senate.fetch.refused:
+                state["senate_at"] += 86400
         except Exception as e:
             print(f"  senate skipped: {e}")
+            if not first:   # try again in an hour; if the site refused us, in a day
+                state["senate_at"] = int(datetime.now().timestamp()) + (86400 if getattr(e, "code", 0) in (401, 403, 429) else 0)
     print(f"  congress: {scanned} new filings, {parsed} with readable trades, {len(new)} trades")
 
     state["seen_congress"] = sorted(seen)[-5000:]
