@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 2:06 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 2:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -10,7 +10,7 @@ Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.
 The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
 **Volatility**
-VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
+The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $48,367 (+1.68% in 24h, −29.0% in 30 days); Ether $1,486 (+1.71% in 24h, −22.2% in 30 days).
-Total market value $1.78T (−1.30%); Bitcoin share 54.5%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $48,434 (+1.75% in 24h, −29.0% in 30 days); Ether $1,488 (+1.77% in 24h, −22.2% in 30 days).
+Total market value $1.78T (−1.45%); Bitcoin share 54.5%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -38,12 +38,11 @@ Total market value $1.78T (−1.30%); Bitcoin share 54.5%; Fear & Greed index 7,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 48,367.00 | +1.68% | +2.25% | -29.14% |
+| Bitcoin | 48,434.00 | +1.75% | +2.45% | -29.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
