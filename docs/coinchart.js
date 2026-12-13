@@ -540,5 +540,5 @@ class Chart {
 }
 function mount(host, sym, opts = {}) { if (cur && cur.host === host && cur.sym === sym) return cur; unmount(); return cur = new Chart(host, sym, opts); }
 function unmount() { if (cur) { const c = cur; cur = null; c.destroy(); } }
-window.CCX = { mount, unmount, feed, live, hist, get chart() { return cur; } };
+window.CCX = { mount, unmount, feed, live, hist, perps, get chart() { return cur; } };
 })();

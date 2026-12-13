@@ -61,6 +61,7 @@ def main():
     cg_new, cg_log = step("congress trades (House + Senate)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
     cg_new_all = list(cg_new)
     cx = step("crypto (CoinGecko)", lambda: crypto.fetch(cfg), {})
+    perps = step("Hyperliquid perps", lambda: crypto.perps(ROOT / "data"), [])
     fd = step("funds (ETFs & mutual funds)", lambda: funds.run(cfg), {})
     # One Bitcoin number everywhere: CoinGecko's rolling 24h (Yahoo's daily bar resets at midnight UTC)
     btc = next((c for c in (cx or {}).get("coins", []) if c.get("symbol") == "BTC"), None)
@@ -163,7 +164,7 @@ def main():
         "indices": mkt.get("indices", []), "screener": {k: v for k, v in scr.items() if k != "all"},
         "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": state.get("news_log", heads)[:15],
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
-        "crypto": cx, "crypto_news": cx_news, "funds": fd,
+        "crypto": cx, "perps": perps, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
         "evidence": {**json.loads((ROOT / "bot" / "evidence.json").read_text()), "recent": json.loads((ROOT / "bot" / "evidence_recent.json").read_text())},

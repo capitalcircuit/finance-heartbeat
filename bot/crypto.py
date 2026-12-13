@@ -65,3 +65,47 @@ def fetch(cfg):
     except Exception as e:
         print(f"  fear&greed failed: {e}")
     return out
+
+
+def perps(data_dir):
+    """Every perpetual future on Hyperliquid: [symbol, name, price, 24h %, 24h volume, hourly funding %, open interest $, max leverage], busiest first.
+    Names come from CoinGecko (top 750 by market value, same ticker AND price within 10%), looked up once a day. Keeps the last list when Hyperliquid doesn't answer."""
+    import time
+    from datetime import date
+    p = data_dir / "perps.json"
+    try:
+        old = json.loads(p.read_text())
+    except Exception:
+        old = {"day": "", "names": {}, "rows": []}
+    try:
+        m, ctx = json.loads(http("https://api.hyperliquid.xyz/info", data={"type": "metaAndAssetCtxs"}, timeout=20))
+    except Exception as e:
+        print(f"  hyperliquid perps: {str(e)[:80]}")
+        return old["rows"]
+    R = {}
+    for u, x in zip(m["universe"], ctx):
+        if u.get("isDelisted") or not float(x.get("markPx") or 0):
+            continue
+        k = 1000 if len(u["name"]) > 1 and u["name"][0] == "k" and u["name"][1].isupper() else 1
+        px, prev = float(x["markPx"]), float(x.get("prevDayPx") or 0)
+        R[u["name"][1:] if k > 1 else u["name"]] = [float(f"{px / k:.6g}"), round((px / prev - 1) * 100, 2) if prev else None, round(float(x["dayNtlVlm"])),
+                                                     round(float(x["funding"]) * 100, 5), round(float(x["openInterest"]) * px), u.get("maxLeverage")]
+    names, day = old["names"], old["day"]
+    if day != date.today().isoformat() or any(s not in names for s in R):
+        for page in (1, 2, 3):
+            try:
+                for c in _get(f"/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page={page}"):
+                    s = (c.get("symbol") or "").upper()
+                    if s in R and c.get("current_price") and abs(c["current_price"] / R[s][0] - 1) < .1:
+                        names[s] = c["name"] if names.get(s) in (None, s) or page == 1 else names[s]
+            except Exception as e:
+                print(f"  perp names: {str(e)[:80]}")
+                break
+            time.sleep(3)
+        else:
+            day = date.today().isoformat()
+        for s in R:
+            names.setdefault(s, s)
+    rows = sorted(([s, names.get(s, s), *v] for s, v in R.items()), key=lambda r: -r[4])
+    p.write_text(json.dumps({"day": day, "names": names, "rows": rows}, separators=(",", ":"), ensure_ascii=False))
+    return rows
