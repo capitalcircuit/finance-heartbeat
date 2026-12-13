@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 2:46 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 2:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
 
 **Market**
-Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
+Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
 The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
 **Volatility**
@@ -15,7 +15,7 @@ VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. 
 **Movers**
 Up: UAL +10.81% (oil −5.75%: cheaper fuel); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (oil −5.75%: cheaper fuel).
 Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (oil −5.75%); HAL −7.97% (oil −5.75%).
-Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.0×.
+Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.1×.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $48,604 (+2.22% in 24h, −29.0% in 30 days); Ether $1,493 (+2.22% in 24h, −22.2% in 30 days).
-Total market value $1.79T (−1.20%); Bitcoin share 54.5%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $48,612 (+2.42% in 24h, −29.0% in 30 days); Ether $1,493 (+2.34% in 24h, −22.2% in 30 days).
+Total market value $1.79T (−1.11%); Bitcoin share 54.6%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -39,11 +39,10 @@ Total market value $1.79T (−1.20%); Bitcoin share 54.5%; Fear & Greed index 7,
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
-| 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 48,604.00 | +2.22% | +2.72% | -28.82% |
+| Bitcoin | 48,612.00 | +2.42% | +2.82% | -28.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
