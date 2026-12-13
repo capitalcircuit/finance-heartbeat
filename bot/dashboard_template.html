@@ -939,6 +939,7 @@
     <button type="button" class="cx-jump" id="cx-moreb" onclick="CX.max += 200; cxTable(); cxFeed()" hidden></button>
     <div class="note" id="cx-note">The 1,000 largest coins by market cap. Prices update while this page is open.</div>
   </div>
+  <div class="card cx-ref" id="cx-ref" hidden></div>
   <div class="cx-trend" id="cx-trend" hidden></div>
   <div class="cx-over" id="cx-over"></div>
   <div class="cx-movers" id="cx-movers"></div>
@@ -1136,7 +1137,7 @@
     <li><b>Show the delay.</b> Congress reports can be 45 days old, 13F filings 45 days after the quarter, defense contracts 90 days. The page says so next to the numbers.</li>
     <li><b>Test it, then publish the result either way.</b> A popular signal can have a page here even when our test says it doesn't work. The page has to say that.</li>
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
-    <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
+    <li><b>No paid placement.</b> The only paid links are the SoFi and Hyperliquid referrals, and they are labeled. The Hyperliquid link is hidden in the United States and other restricted places.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
     <li><b>Dec 13, 2026</b> New on the Calendar: What markets expect. Odds for each Fed meeting from futures prices, and likely price ranges for stocks, Bitcoin, Ether, gold, oil and bonds from option prices. Scorecard: eight well-known investing methods tested against simply holding the S&amp;P 500.</li>
     <li><b>Dec 13, 2026</b> Home page: a scoreboard (indexes, big stocks, crypto, sectors, commodities, farm futures, grocery prices), a one-sentence recap, and large S&amp;P 500 and crypto heatmaps at the top. The full brief opens with one click.</li>
@@ -1167,9 +1168,10 @@
     <li>Your portfolio, watchlist, saved screens and chart settings are stored only in your browser. Clearing your browser data deletes them.</li>
     <li>The site is hosted by Cloudflare, which processes technical data such as your IP address to deliver pages and block abuse.</li>
     <li>Fonts load from Google. For live coin prices your browser connects directly to Hyperliquid, and on crypto pages also to Coinbase, Gate.io and CoinGecko. These companies can see your IP address.</li>
-    <li>If you open the SoFi referral link, SoFi's own privacy policy applies.</li></ul></div>
+    <li>If you open the SoFi referral link, SoFi's own privacy policy applies.</li>
+    <li>The Crypto page checks which country you are visiting from, using Cloudflare, to decide whether to show the Hyperliquid referral link. We don't store it.</li></ul></div>
   <div class="card" id="about-disclaimer"><h2>Not financial advice</h2><p>Everything here is general information for education. It isn't a recommendation to buy or sell anything and doesn't take your situation into account. Investing can lose money, and past results don't predict future returns.</p>
-    <p>The SoFi links are paid referrals: Capital Circuit may receive a bonus if you open an account. Capital Circuit isn't affiliated with SoFi or with any data provider named here.</p></div>
+    <p>The SoFi links are paid referrals: Capital Circuit may receive a bonus if you open an account. The Hyperliquid link is one too: Capital Circuit receives a share of the trading fees of people who join through it. Capital Circuit isn't affiliated with SoFi, Hyperliquid or any other data provider named here.</p></div>
 </div></section>
 <!--/VIEWS-->
   <footer class="foot">
@@ -1557,6 +1559,17 @@ function cxDraw() {
   $("cx-movers").innerHTML = list("Top gainers · 24h", by("d1", 1).slice(0, 5), c => chg(c.d1)) + list("Top losers · 24h", by("d1", -1).slice(0, 5), c => chg(c.d1))
     + list("Highest volume", by("v", 1).slice(0, 5), c => `<span class="sub">${usd(c.v)}</span>`) + list("Trending", trend, c => chg(c.d1));
   cxTable();
+}
+// Hyperliquid referral: the server sends the link only to visitors outside the US and other restricted places
+async function cxRef() {
+  if (cxRef.done) return; cxRef.done = 1;
+  try {
+    const r = await fetch("/api/partner", { cache: "no-store" }), u = r.ok ? (await r.json()).hl : "", el = $("cx-ref");
+    if (!u || !u.startsWith("https://app.hyperliquid.xyz/join/")) return;
+    el.innerHTML = `<div class="sub">Sponsored · referral</div><p style="margin:6px 0"><b>Hyperliquid</b> is the exchange behind most live coin prices here. <a href="${esc(u)}" target="_blank" rel="sponsored noopener">Open Hyperliquid</a></p>
+      <div class="sub">Capital Circuit earns a share of the trading fees you pay if you join through this link, and you get a small fee discount. Perpetual futures use leverage and you can lose everything you put in. Not available to people in the United States, Ontario and other restricted places. Not financial advice.</div>`;
+    el.hidden = false;
+  } catch (e) { cxRef.done = 0; }
 }
 // Hyperliquid perps: the bot's list first, then the exchange's own figures once a minute while the list is open
 async function cxPerps() {
@@ -3950,7 +3963,7 @@ function show(v) {
     homeHeat(); LQ.sub("heat", [...(D.heat || []).map(x => x[0]).sort((a, b) => (cap[b] || 0) - (cap[a] || 0)).slice(0, 60), ...(C.coins || []).filter(c => PERP[c.symbol]).slice(0, 35).map(c => c.symbol + "-USD")], homeHeat); }
   else LQ.unsub("heat");
   if (v !== "inst") LQ.unsub("inst"); if (v !== "politicians") LQ.unsub("pol"); if (v !== "sector") LQ.unsub("sec");
-  if (v === "crypto") cxStart(); else cxStop();
+  if (v === "crypto") { cxStart(); cxRef(); } else cxStop();
   setSkin(); viewHead(v); if (v !== "portfolio") wlChip();
   if (v === "sofi") sofiStock();
   clearInterval(pfTimer);
