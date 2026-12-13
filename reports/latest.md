@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,866 (−0.50% in 24h, −30.8% in 30 days); Ether $1,480 (+0.46% in 24h, −24.4% in 30 days).
-Total market value $1.77T (−2.58%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,888 (−0.43% in 24h, −30.8% in 30 days); Ether $1,481 (+0.51% in 24h, −24.4% in 30 days).
+Total market value $1.77T (−2.43%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.77T (−2.58%); Bitcoin share 54.3%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,866.00 | -0.50% | +1.30% | -29.80% |
+| Bitcoin | 47,888.00 | -0.43% | +1.25% | -29.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -111,7 +111,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Anthropic’s early investor calls for AI training pause as market pressures mount](https://seekingalpha.com/news/4681922-anthropic-s-early-investor-calls-for-ai-training-pause-as-market-pressures-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Exxon nears approval of $45B LNG expansion in Mozambique, Papua New Guinea](https://seekingalpha.com/news/4681924-exxon-nears-approval-of-45b-lng-expansion-in-mozambique-papua-new-guinea?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘Dunesday’ could deliver record $500M weekend for movie theaters](https://seekingalpha.com/news/4681923-dunesday-could-deliver-record-500m-weekend-for-movie-theaters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
