@@ -53,7 +53,7 @@ def fetch(cfg):
         print(f"  crypto global failed: {e}")
     try:
         out["trending"] = [{"symbol": (t["item"].get("symbol") or "").upper(), "name": t["item"].get("name"),
-                            "rank": t["item"].get("market_cap_rank"), "image": t["item"].get("small"),
+                            "rank": t["item"].get("market_cap_rank"), "image": t["item"].get("small"), "p": (t["item"].get("data") or {}).get("price"),
                             "d1": ((t["item"].get("data") or {}).get("price_change_percentage_24h") or {}).get("usd")}
                            for t in _get("/search/trending")["coins"][:12]]
     except Exception as e:

@@ -233,6 +233,41 @@ def sections(P, cong, inst, known, names):
             faq=[["Which stocks get the most money from the U.S. government?", f"In {per}: {tops}. These are contract dollars, not grants or benefit payments."],
                  *([["Which companies depend most on government contracts?", "Compared with their yearly sales: " + ", ".join(f"{x['n']} ({x['sh']:.0f}%)" for x in dep[:6]) + ". Contracts are often paid out over several years, so this is a rough guide."]] if dep else []),
                  *([[q, a] for q, a in qa if q == "Do stocks go up after winning a government contract?"])])
+    F, sm = P.get("filings") or {}, ins_ok
+    if F.get("own"):
+        big = [r for r in F["own"] if r[4] == "D"]
+        src = lambda ref: (lambda c, a: f'<a href="https://www.sec.gov/Archives/edgar/data/{c}/{a.replace("-", "")}/{a}-index.htm" rel="noopener">Filing</a>')(*ref.split("/"))
+        add("activist-stakes", "filings", "Activist Stakes: Latest 13D & 13G Filings Over 5%", "Activist stakes and 13D filings",
+            "Investors who just disclosed a stake above 5% in a U.S. company, from SEC 13D and 13G filings. Holder, size and link to the filing. Free.",
+            "<p>Anyone who passes 5% of a company's shares must report it to the SEC. A 13D is for holders who may try to influence the company; a 13G is for passive holders.</p>"
+            + table(["Filed", "Stock", "Company", "Holder", "Stake", "Form", "Source"], [[day(r[0]), stock(r[1], sm), esc(r[2]), esc(r[3]), f"{r[6]:g}%", "Update" if r[5] else "New stake", src(r[8])] for r in big[:50]]),
+            faq=[["What is a 13D filing?", "A report to the SEC by anyone who owns more than 5% of a company's shares and may try to influence it. Activist investors use it. It is due within five business days of passing 5%."],
+                 ["What is the difference between a 13D and a 13G?", "Both report stakes above 5%. A 13G is a shorter form for passive holders such as index fund managers. A 13D is for holders who may push for change."]])
+        from .filings import K8
+        add("8-k-filings", "filings/ev", "Latest 8-K Filings: Company News Reported to the SEC", "Latest 8-K filings",
+            "Major company events filed with the SEC in the last 30 days: deals, executive changes, layoffs, bankruptcies and more, in plain words. Free.",
+            "<p>U.S. companies must report important events on Form 8-K within four business days.</p>"
+            + table(["Filed", "Stock", "Company", "What happened", "Source"], [[day(r[0]), stock(r[1], sm), esc(r[2]), esc("; ".join(K8[i] for i in r[3] if i in K8)), src(r[4])] for r in [r for r in F["ev"] if any(i in K8 and i[0] != "7" and i != "8.01" for i in r[3])][:50]]))
+    if any((F.get("ipo") or {}).values()):
+        I, name = F["ipo"], lambda r: esc(r["n"]) + (f" ({esc(r['s'])})" if r["s"] else "")
+        t3 = lambda L, h: table(["Company", "Price", "Raising", h], [[name(r), esc("$" + r["p"]) if r["p"] else "–", usd(r["v"]) if r["v"] else "–", day(r["d"])] for r in L[:40]])
+        add("ipo-calendar", "filings/ipo", "IPO Calendar: Upcoming IPOs, Recent Pricings & New Filings", "IPO calendar",
+            "Expected U.S. IPOs, recently priced deals and companies that just filed to go public, with price and size. SPACs included. Free.",
+            ("<h3>Expected</h3>" + t3(I["upcoming"], "Expected") if I["upcoming"] else "<p>No IPO dates are set right now.</p>") + "<h3>Recently priced</h3>" + t3(I["priced"], "Priced") + "<h3>New filings to go public</h3>" + t3(I["filed"], "Filed"))
+    O = P.get("options") or {}
+    if O.get("rows"):
+        R = sorted(O["rows"], key=lambda r: -(r["cv"] + r["pv"]))
+        add("options-activity", "options", "Options Activity: Put/Call Ratios & Unusual Options Volume", "Options activity",
+            f"Put/call ratios, implied volatility and expected moves for the {len(R)} most traded stocks and ETFs, plus contracts trading above their open interest. Free.",
+            f"<p>Figures for {day(O.get('traded') or O['day'])}, after the close. Across these names, {O['pcv']} puts traded for every call.</p>"
+            + table(["Stock", "Contracts traded", "Put/call by volume", "Implied volatility", "Expected move"], [[stock(r["s"], sm), f"{r['cv'] + r['pv']:,}", f"{r['pv'] / r['cv']:.2f}" if r["cv"] else "–", f"{r['iv']:.0f}%" if r["iv"] else "–", f"±{r['mv']:.1f}% by {day(r['md'])}" if r["mv"] else "–"] for r in R[:60]])
+            + "<h3>Contracts trading above their open interest</h3>" + table(["Stock", "Contract", "Volume", "Open interest", "Estimated value"], [[stock(u[0], sm), f"{day(u[2])} ${u[3]:g} {'call' if u[1] == 'C' else 'put'}", f"{u[5]:,}", f"{u[6]:,}", usd(u[8])] for u in O["u"][:30]]),
+            faq=[["What does unusual options volume mean?", "More contracts traded in a day than were open that morning, so many are new positions. The public data doesn't show whether they were bought or sold, so it isn't proof of a bet on a rise or fall."],
+                 ["What is the put/call ratio?", "Puts traded divided by calls traded. Above 1 means more puts than calls. Many puts are bought as insurance, so a high ratio is not a clear sell signal."]])
+    add("strategy-tester", "tester", "Free Strategy Tester: Backtest a Trading Rule on Any Stock", "Rule tester",
+        "Backtest moving averages, RSI, breakouts and dip buying on any stock, ETF or coin, with costs, worst drop and a comparison to buy and hold. Free, no sign-up.",
+        "<p>Pick a ticker and a rule. The page shows the return per year, worst drop, number of trades and result in each half of the period, next to simply holding. Signals are traded at the next day's close and every trade has a cost.</p>",
+        faq=[["Does a good backtest mean a strategy will work?", "No. With enough tries some setting always looks good by chance. Check that it beat holding in both halves of the period, over many trades and on several tickers."]])
     add("about", "about", "About Capital Circuit: Data Sources, Methods & Privacy", "About this site",
         "Where Capital Circuit's market data comes from, how the market brief is written, and what we store.", "")
     return S
@@ -263,7 +298,7 @@ def home(P):
         ("/signal-scorecard", "Signal scorecard", "popular trading signals tested on real prices, including the ones that fail"),
         ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what U.S. House members disclosed"),
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
-        ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 100 measures"),
+        ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/activist-stakes", "Activist stakes", "new 13D and 13G filings above 5%"), ("/8-k-filings", "8-K filings", "company news reported to the SEC"), ("/ipo-calendar", "IPO calendar", "expected, priced and newly filed"), ("/options-activity", "Options activity", "put/call ratios and unusual contracts"), ("/strategy-tester", "Rule tester", "backtest a rule on any ticker"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 100 measures"),
         ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),
         ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
     return "".join(out)
@@ -289,6 +324,9 @@ def build(docs, P):
     P = {**P, "scanned": scanned(docs)}
     if (docs / "gov.json").exists():
         P = {**P, "gov": json.loads((docs / "gov.json").read_text())}
+    for k in ("filings", "options"):
+        if (docs / f"{k}.json").exists():
+            P = {**P, k: json.loads((docs / f"{k}.json").read_text())}
     try:   # the trading day the prices belong to (the runner's own date is UTC, and markets close at weekends)
         P = {**P, "sess": json.loads((docs / "scan" / "A.json").read_text())["sess"]}
     except Exception:

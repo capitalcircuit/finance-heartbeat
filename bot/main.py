@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import brief as briefing, calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart
+from . import brief as briefing, calendar_data, options, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -114,6 +114,7 @@ def main():
     step("13F: stock splits + what managers bought and sold", lambda: institutions.fix_splits(ROOT / "docs" / "inst"), None)
     hist = step("congress history", lambda: congress.history(cg_new_all, ROOT / "data" / "congress_history.json"), [])
     step("congress portfolios", lambda: congress.portfolios(hist, ROOT / "docs" / "congress.json"), None)
+    step("SEC filings: 8-K, 13D/13G, IPOs", lambda: filings.run(ROOT / "docs"), None)
     step("government contractors (USAspending)", lambda: contractors.run(ROOT / "docs"), None)
     step("short volume (FINRA)", lambda: shorts.run([u[0] for u in universe], ROOT / "docs" / "short.json"), None)
 
@@ -191,6 +192,7 @@ def main():
     if not os.environ.get("SKIP_SCAN"):   # last, so a slow or blocked data source can't touch the rest of the site
         step("market scanner", lambda: scan.run(ROOT / "docs", {x["symbol"]: (x.get("name"), x["sector"]) for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")},
                                                 huge, cg_log), None)
+        step("options activity", lambda: options.run(ROOT / "docs", [(x["symbol"], x.get("dollar_vol")) for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")]), None)
     step("public records per stock", lambda: smart.run(ROOT / "docs"), None)
     send_alert(args, reasons, site, ai, buys, fresh)
 

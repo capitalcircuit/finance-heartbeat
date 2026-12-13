@@ -1,4 +1,4 @@
-"""Public records per stock for the stock pages: docs/smart/<first letter>.json = {TICKER: {i: insider trades, c: House trades, q: 13F managers last quarter, g: government contracts}}.
+"""Public records per stock for the stock pages: docs/smart/<first letter>.json = {TICKER: {i: insider trades, c: House trades, q: 13F managers last quarter, g: government contracts, e: 8-K filings, w: 13D/13G stakes}}.
 Built from the files the other modules publish, so a stock page loads one small file instead of four big ones. Also adds company name, sector and size to docs/insiders.json."""
 import json
 from pathlib import Path
@@ -13,6 +13,7 @@ def _read(p):
 def run(docs):
     docs = Path(docs)
     I, C, M, G, S = (_read(docs / f) for f in ("insiders.json", "congress.json", "inst/_moves.json", "gov.json", "scan.json"))
+    L = _read(docs / "filings.json")
     if I.get("rows") and S.get("rows"):   # a price 50 times today's is a typing error in the filing
         px = {r[S["cols"].index("s")]: r[S["cols"].index("p")] for r in S["rows"]}
         I["rows"] = [r for r in I["rows"] if not px.get(r[1]) or r[6] < 50 * px[r[1]]]
@@ -28,6 +29,12 @@ def run(docs):
         out.setdefault(t, {})["q"] = {k: m[k] for k in ("up", "dn", "new", "out", "dv", "top")}
     for x in G.get("co", []):
         out.setdefault(x["t"], {})["g"] = {"c": x["c"], "p": x["p"], "sh": x["sh"]}
+    for r in L.get("ev", []):
+        if len(out.get(r[1], {}).get("e", ())) < 12:
+            add(r[1], "e", [r[0], r[3], r[4]])
+    for r in L.get("own", []):
+        if len(out.get(r[1], {}).get("w", ())) < 12:
+            add(r[1], "w", [r[0], *r[3:]])
     folder = docs / "smart"
     folder.mkdir(exist_ok=True)
     by = {}

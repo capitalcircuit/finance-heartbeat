@@ -8,11 +8,12 @@ const RANGES = {
   "1y": { range: "1y", interval: "1d", ttl: 300 },
   "2y": { range: "2y", interval: "1d", ttl: 300 },
   "5y": { range: "5y", interval: "1wk", ttl: 3600 },
+  "all": { range: "all", interval: "1d", ttl: 21600 },   // every daily close since listing, for the rule tester
 };
 // candle sizes the chart may ask for on each range (?i=), Yahoo's names. Intraday under 1h only exists for the last 60 days.
 const ALLOWED = {
   "1d": ["1m", "2m", "5m", "15m", "30m", "60m"], "5d": ["5m", "15m", "30m", "60m"], "3mo": ["60m", "1d"],
-  "1y": ["1d", "1wk"], "2y": ["1d", "1wk"], "5y": ["1wk", "1mo"],
+  "1y": ["1d", "1wk"], "2y": ["1d", "1wk"], "5y": ["1wk", "1mo"], "all": ["1d"],
 };
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
 
@@ -39,7 +40,7 @@ export async function onRequestGet({ request, waitUntil }) {
   let data = null;
   for (const host of ["query1", "query2"]) {
     const r = await fetch(
-      `https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=${cfg.range}&interval=${cfg.interval}&includePrePost=${cfg.ext ? "true" : "false"}`,
+      `https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?${cfg.range === "all" ? `period1=0&period2=${Math.floor(Date.now() / 1000)}` : `range=${cfg.range}`}&interval=${cfg.interval}&includePrePost=${cfg.ext ? "true" : "false"}`,
       { headers: { "User-Agent": UA, Accept: "application/json" } },
     );
     if (r.ok) { data = await r.json(); break; }
@@ -48,9 +49,14 @@ export async function onRequestGet({ request, waitUntil }) {
   if (!res0 || !res0.timestamp) return json({ error: "not found", symbol: sym }, 404, 300);
 
   const q = res0.indicators?.quote?.[0] || {};
-  const m = res0.meta || {};
+  const m = res0.meta || {}, adj = cfg.range === "all" ? res0.indicators?.adjclose?.[0]?.adjclose : null;
   const r2 = (v) => (v == null ? null : Math.abs(v) < 1 ? +v.toPrecision(6) : Math.round(v * 10000) / 10000);
   const out = { s: sym, i: cfg.interval, t: [], o: [], h: [], l: [], c: [], v: [] };
+  if (cfg.range === "all") {   // only dates and closes adjusted for splits and dividends
+    const lite = { s: sym, i: "1d", t: [], c: [], a: [], name: m.longName || m.shortName || sym };
+    res0.timestamp.forEach((t, k) => { if (q.close?.[k] > 0) { lite.t.push(t); lite.c.push(r2(q.close[k])); lite.a.push(r2(adj?.[k] > 0 ? adj[k] : q.close[k])); } });
+    const res = json(lite, 200, cfg.ttl); waitUntil(cache.put(key, res.clone())); return res;
+  }
   res0.timestamp.forEach((t, k) => {
     if (q.close?.[k] == null) return; // skip empty bars
     out.t.push(t);

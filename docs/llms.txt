@@ -13,6 +13,11 @@ Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minu
 - [Earnings calendar](https://capitalcircuit.org/earnings-calendar): companies reporting over the next five trading days
 - [Stock screener](https://capitalcircuit.org/stock-screener): about 3,300 U.S. stocks on about 100 measures
 - [Oversold stocks](https://capitalcircuit.org/oversold-stocks): S&P 500 stocks down 15%+ in 30 days, with what happened next in past cases
+- [Activist stakes](https://capitalcircuit.org/activist-stakes): 13D and 13G filings, holders above 5% of a company
+- [8-K filings](https://capitalcircuit.org/8-k-filings): company news reported to the SEC in the last 30 days, in plain words
+- [IPO calendar](https://capitalcircuit.org/ipo-calendar): expected, priced and newly filed U.S. IPOs
+- [Options activity](https://capitalcircuit.org/options-activity): put/call ratios, implied volatility and contracts trading above open interest
+- [Strategy tester](https://capitalcircuit.org/strategy-tester): backtest a simple rule on any ticker against holding it
 - [Government contractors](https://capitalcircuit.org/government-contractors): listed companies ranked by U.S. government contract dollars, share of sales, and the latest large awards (USAspending.gov)
 - [Index funds](https://capitalcircuit.org/index-funds) and [ETF screener](https://capitalcircuit.org/etf-screener): fees, size, returns
 - [About](https://capitalcircuit.org/about): data sources, methods, limits and privacy

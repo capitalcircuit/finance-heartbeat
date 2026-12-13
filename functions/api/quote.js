@@ -39,7 +39,7 @@ export async function onRequestGet({ request, waitUntil }) {
   if (!syms.length) return json({ error: "bad request" }, 400, 60);
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__quote2/${[...syms].sort().join(",")}`);
+  const key = new Request(`https://capitalcircuit.org/__quote3/${[...syms].sort().join(",")}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -52,7 +52,7 @@ export async function onRequestGet({ request, waitUntil }) {
     const side = (p, c, pc, t) => (p != null ? { price: n(p), chg: n(c), pct: n(pc), time: t ?? null } : null);
     q[x.symbol] = {
       price: n(x.regularMarketPrice), chg: n(x.regularMarketChange), pct: n(x.regularMarketChangePercent), prev: n(x.regularMarketPreviousClose),
-      time: x.regularMarketTime ?? null, state: x.marketState || null, type: x.quoteType || null, tz: x.exchangeTimezoneName || null,
+      time: x.regularMarketTime ?? null, state: x.marketState || null, type: x.quoteType || null, tz: x.exchangeTimezoneName || null, dly: x.exchangeDataDelayedBy ?? null, src: x.quoteSourceName || null,
       open: n(x.regularMarketOpen), high: n(x.regularMarketDayHigh), low: n(x.regularMarketDayLow), vol: x.regularMarketVolume ?? null, name: x.shortName || x.longName || null,
       pre: side(x.preMarketPrice, x.preMarketChange, x.preMarketChangePercent, x.preMarketTime),
       post: side(x.postMarketPrice, x.postMarketChange, x.postMarketChangePercent, x.postMarketTime),

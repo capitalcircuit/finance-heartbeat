@@ -33,7 +33,7 @@ export async function onRequestGet(ctx) {
   if (!OK.test(sym)) return asset(env, url, "index.html");
   if (raw !== sym) return Response.redirect(`${SITE}/stock/${encodeURIComponent(sym)}`, 301);
 
-  const cache = caches.default, key = new Request(`${SITE}/__stockpage4/${sym}`);
+  const cache = caches.default, key = new Request(`${SITE}/__stockpage5/${sym}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -46,16 +46,17 @@ export async function onRequestGet(ctx) {
   ]);
   const known = d && d.name;
   const name = known ? d.name : sym, canon = `${SITE}/stock/${encodeURIComponent(sym)}`;
-  const isFund = d && /ETF|MUTUALFUND/.test(d.type || ""), kind = isFund ? "fund" : "stock";
+  const isCoin = d?.type === "CRYPTOCURRENCY" || /^[A-Z0-9]+-USD$/.test(sym);
+  const isFund = isCoin || (d && /ETF|MUTUALFUND/.test(d.type || "")), kind = isCoin ? "coin" : isFund ? "fund" : "stock";   // a coin, like a fund, has no company figures
   const st = shard?.r?.[sym] || {}, asOf = isoDay(st.p != null ? shard.sess : null);   // statistics from the last market scan
   const price = st.p ?? d?.analysts?.price, v = d?.valuation || {}, dv = d?.dividend || {}, er = d?.earnings || {}, pr = d?.profile || {};
   const now = Date.now() / 1000, nextErn = (er.next || []).find(t => t > now - 86400);
 
-  const title = `${name} (${sym}) ${isFund ? "Price, Fees & Holdings" : "Stock Price, Dividends & Earnings Date"} | Capital Circuit`;
+  const title = `${name} (${sym}) ${isCoin ? "Price Today, Live Chart & News" : isFund ? "Price, Fees & Holdings" : "Stock Price, Dividends & Earnings Date"} | Capital Circuit`;
   const bits = [price != null && `${sym} trades near $${price.toFixed(2)}`, v.marketCap && `market cap ${usd(v.marketCap)}`,
     v.pe && `P/E ${v.pe.toFixed(1)}`, dv.yield && `dividend yield ${(dv.yield * 100).toFixed(2)}%`,
     nextErn && `next earnings ${er.estimated ? "around " : ""}${day(nextErn)}`].filter(Boolean);
-  const desc = `${name} (${sym}) live chart, news${isFund ? ", fees and dividends" : ", dividends and earnings"}${bits.length ? ": " + bits.join(", ") : ""}. Free, no sign-up.`.slice(0, 300);
+  const desc = `${name} (${sym}) live chart, news${isCoin ? " and market value" : isFund ? ", fees and dividends" : ", dividends and earnings"}${bits.length ? ": " + bits.join(", ") : ""}. Free, no sign-up.`.slice(0, 300);
 
   const A = fin?.annual, rev = A?.rows?.revenue || [], ni = A?.rows?.netinc || [], k = (A?.labels?.length || 0) - 1;
   const g1 = k > 0 && rev[k] != null && rev[k - 1] > 0 ? (rev[k] / rev[k - 1] - 1) * 100 : null, cap = st.cap ?? v.marketCap, pe = st.pe ?? v.pe, an = d?.analysts || {};
@@ -68,10 +69,10 @@ export async function onRequestGet(ctx) {
     ["Next earnings", nextErn ? `${day(nextErn)}${er.estimated ? " (estimate)" : ""}` : null], ["EPS estimate", er.eps?.avg != null ? `${er.eps.avg < 0 ? "−" : ""}$${Math.abs(er.eps.avg).toFixed(2)}` : null],
     ["Analysts", an.rating && an.target ? `${an.rating} · ${an.count} analysts · target ${px(an.target)}` : null], ["Sector", [pr.sector, pr.industry].filter(Boolean).join(" · ") || null]].filter(r => r[1]);
   const when = asOf ? ` as of ${asOf}` : "", moved = (x) => `${x < 0 ? "down" : "up"} ${pct(Math.abs(x), false)}`, short = name.replace(/,? (Inc|Corp|Corporation|Co|Ltd|plc|Company)\.?$/i, "");
-  const lead = price != null ? `${name} (${sym}) ${isFund ? "fund" : "stock"} was ${px(price)}${when}${st.d1 != null ? `, ${moved(st.d1)} on the day` : ""}${st.y1 != null ? ` and ${moved(st.y1)} over one year` : ""}.${
-    cap ? ` The company is worth ${usd(cap)}${pe ? ` and trades at ${pe.toFixed(1)} times its last 12 months of earnings` : ""}.` : ""}` : "";
+  const lead = price != null ? `${name} (${sym}) ${kind === "coin" ? "" : kind + " "}was ${px(price)}${when}${st.d1 != null ? `, ${moved(st.d1)} on the day` : ""}${st.y1 != null ? ` and ${moved(st.y1)} over one year` : ""}.${
+    cap ? isCoin ? ` All coins in circulation are worth ${usd(cap)}.` : ` The company is worth ${usd(cap)}${pe ? ` and trades at ${pe.toFixed(1)} times its last 12 months of earnings` : ""}.` : ""}` : "";
   const peers = (st.pr || []).slice(0, 6), qa = [];
-  if (price != null) qa.push([`What is the ${sym} ${kind} price?`, `${sym} was ${px(price)}${when}${st.d1 != null ? `, ${moved(st.d1)} on the day` : ""}. Prices can be delayed by up to 15 minutes.`]);
+  if (price != null) qa.push([`What is the ${sym} ${kind} price?`, `${sym} was ${px(price)}${when}${st.d1 != null ? `, ${moved(st.d1)} on the day` : ""}. ${isCoin ? "The chart on this page is live." : "Prices can be delayed by up to 15 minutes."}`]);
   if (st.ytd != null && st.y1 != null) qa.push([`How has ${sym} stock performed this year?`, `${short} stock is ${moved(st.ytd)} year to date and ${moved(st.y1)} over the past 12 months${when}${st.hi != null ? `. It is ${pct(Math.abs(st.hi), false)} below its 52-week high` : ""}.`]);
   if (!isFund && cap) qa.push([`What is ${short}${/s$/i.test(short) ? "'" : "'s"} market cap${pe ? " and P/E ratio" : ""}?`, `${short} has a market value of ${usd(cap)}${pe ? ` and a P/E ratio of ${pe.toFixed(1)}${st.fpe ? ` (${st.fpe.toFixed(1)} on expected earnings)` : ""}` : ""}${when}.`]);
   if (nextErn) qa.push([`When does ${short} report earnings next?`, `${er.estimated ? `The expected date is ${day(nextErn)}. It is an estimate, not confirmed by the company` : `${short} is scheduled to report on ${day(nextErn)}`}.${er.eps?.avg != null ? ` Analysts expect earnings of ${er.eps.avg < 0 ? "−" : ""}$${Math.abs(er.eps.avg).toFixed(2)} per share.` : ""}`]);
