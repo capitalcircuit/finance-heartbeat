@@ -77,7 +77,7 @@ def members(cong, known, names):
         top = ", ".join(q["t"] for q in held[:3])
         last = tr[0]
         verb = {"BUY": "a purchase", "SELL": "a sale"}.get(last["ty"], "a trade")
-        html = (f"<p>{esc(n)} (U.S. House, {esc(dist)}) disclosed {p['trades']} stock trades in the last two years: {p['buys']} buys and {p['sells']} sells, "
+        html = (f"<p>{esc(n)} (U.S. {esc(p.get("chamber") or "House")}{", " + esc(dist) if dist else ""}) disclosed {p['trades']} stock trades in the last two years: {p['buys']} buys and {p['sells']} sells, "
                 f"worth roughly {usd(p['vol'])} at the middle of the reported ranges. The latest was {verb} of {esc(names.get(last['t']) or last['t'])} "
                 f"on {day(last['d'])}, filed {day(last['f'])}.</p>"
                 f"<h3>Latest disclosed trades</h3>" + table(["Traded", "Filed", "Stock", "Type", "Amount"],
@@ -85,13 +85,13 @@ def members(cong, known, names):
         if held:
             html += "<h3>Largest estimated net purchases</h3>" + table(["Stock", "Company", "Estimated net bought", "Last trade"],
                     [[stock(q["t"], known), esc(names.get(q["t"], "")), usd(q["net"]), day(q["last"])] for q in held])
-        html += ('<p class="note">Source: periodic transaction reports filed with the Clerk of the House. Amounts are ranges, reports can come 45 days after '
-                 'the trade, and this is not a full portfolio. <a href="/congress-trades">All House members</a> · '
+        html += (f'<p class="note">Source: periodic transaction reports filed with the {"U.S. Senate" if p.get("chamber") == "Senate" else "Clerk of the House"}. Amounts are ranges, reports can come 45 days after '
+                 'the trade, and this is not a full portfolio. <a href="/congress-trades">All members of Congress</a> · '
                  '<a href="/signal-scorecard#evidence/congress">Does copying Congress trades work?</a></p>')
         yield f"congress-{p['slug']}", {
             "path": f"/congress-trades/{p['slug']}", "route": f"politicians/{p['slug']}", "title": f"{n} Stock Trades and Disclosed Buys & Sells{BRAND}",
             "h1": f"{n} stock trades", "mod": str(p["last"])[:10],
-            "desc": f"{n} ({dist}) disclosed {p['trades']} stock trades in two years: {p['buys']} buys, {p['sells']} sells."
+            "desc": f"{n}{f' ({dist})' if dist else ''} disclosed {p['trades']} stock trades in two years: {p['buys']} buys, {p['sells']} sells."
                     + (f" Largest net purchases: {top}." if top else "") + " Dates, amounts and filings, free.", "html": html}
 
 
@@ -156,13 +156,13 @@ def sections(P, cong, inst, known, names):
     slugs = {p["name"]: p["slug"] for p in cong.get("people", [])}
     link = lambda n: (f'<a href="/congress-trades/{slugs[n]}">{esc(clean_name(n))}</a>' if f"congress-{slugs.get(n)}" in inst else esc(clean_name(n)))
     ppl = [p for p in cong.get("people", []) if f"congress-{p['slug']}" in inst]
-    add("congress-trades", "politicians", "Congress Stock Trades: Latest Buys & Sells by House Members", "Congress stock trades",
-        f"See what U.S. House members are buying and selling. Latest disclosed trades for {len(ppl)} members, with dates and amounts. Free.",
-        "<p>Members of the U.S. House must disclose stock trades within 45 days. These are the latest reports, followed by a page for each member.</p>"
+    add("congress-trades", "politicians", "Congress Stock Trades: Latest Buys & Sells by House Members and Senators", "Congress stock trades",
+        f"See what members of Congress are buying and selling. Latest disclosed trades for {len(ppl)} members, with dates and amounts. Free.",
+        "<p>Members of the U.S. House and Senate must disclose stock trades within 45 days. These are the latest reports, followed by a page for each member.</p>"
         + table(["Filed", "Traded", "Days to report", "Member", "Stock", "Type", "Amount"], [[day(t["f"]), day(t["d"]), str((date.fromisoformat(t["f"]) - date.fromisoformat(t["d"])).days), link(t["p"]), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in latest])
         + "<h3>Trades by member</h3><p>" + " · ".join(f'<a href="{inst["congress-" + p["slug"]]["path"]}">{esc(clean_name(p["name"]))}</a>' for p in sorted(ppl, key=lambda p: p["name"])) + "</p>",
         faq=[["How soon must members of Congress report stock trades?", "Within 30 days of learning about a trade and no later than 45 days after it. Amounts are reported as ranges, such as $1,001 to $15,000."],
-             ["Does this include the Senate?", "No. These trades come from the Clerk of the House, so they cover U.S. House members only."],
+             ["Does this include the Senate?", "Yes, since December 13, 2026. House trades come from the Clerk of the House and Senate trades from the Senate's disclosure site. Senators' paper reports are scans and are not included."],
              *([[q, a] for q, a in qa if q == "Does copying Congress stock trades work?"])])
     ins = [v for k, v in inst.items() if k.startswith("inst-")]
     add("institutions", "inst", "Institutional Holdings: What BlackRock, Vanguard & Other Big Investors Own", "Institutional holdings",
@@ -209,7 +209,7 @@ def sections(P, cong, inst, known, names):
         (P.get("scr_html") or "") + "<h3>Day trading</h3><p>Gap at the open, relative volume adjusted for the time of day, float and float traded, average true range, distance from VWAP, opening-range breaks, "
         "and pre-market and after-hours moves.</p><h3>Swing trading</h3><p>Relative strength rank, trend template, distance from the 20, 50, 150 and 200-day averages, 20-day breakouts, RSI, ADX, "
         "MACD, Bollinger bands and volatility contraction.</p><h3>Funds and long-term investing</h3><p>EV/EBITDA, free cash flow yield, return on invested capital, Piotroski F-score, Altman Z-score, accruals, "
-        "estimate changes, 12-month momentum, beta, and value, quality, growth, momentum and stability scores.</p><h3>Smart money</h3><p>Insider purchases, House members' disclosed trades, and "
+        "estimate changes, 12-month momentum, beta, and value, quality, growth, momentum and stability scores.</p><h3>Smart money</h3><p>Insider purchases, disclosed trades by members of Congress, and "
         "whether large 13F managers are adding or cutting.</p>"
         "<h3>S&amp;P 500 stocks</h3><p>" + " · ".join(f'<a href="/stock/{quote(s, safe="")}">{esc(n)} ({esc(s)})</a>' for s, n in sorted((x for x in P.get("names") or []), key=lambda x: x[1])) + "</p>")
     r, b = ((P.get("sigstats") or {}).get(k) or {} for k in ("rules", "baseline"))
@@ -242,7 +242,7 @@ def sections(P, cong, inst, known, names):
         "<p>Enter trades for any stock, fund or coin. The page shows cost, value, gains, and how the same money would have done in the S&amp;P 500. Everything is stored in your own browser, and you can save a backup file.</p>")
     add("watchlist", "portfolio/wl", "Free Stock Watchlist With Insider Trades, Earnings & News", "Stock watchlist",
         "Follow up to 100 tickers with live prices, next earnings, insider buys and Congress trades. No account: it is saved in your browser.",
-        "<p>Paste your tickers or import a CSV file. The page shows prices, next earnings and dividends, and what is new on your stocks: insider buys, House members' trades and large moves.</p>")
+        "<p>Paste your tickers or import a CSV file. The page shows prices, next earnings and dividends, and what is new on your stocks: insider buys, trades by members of Congress and large moves.</p>")
     add("savings", "sofi", "High-Yield Savings Calculator: Compare Savings Account Rates", "High-yield savings",
         "See how much more a high-yield savings account pays than a regular one. Includes a labeled SoFi referral link.",
         "<p><b>Sponsored · referral.</b> This page contains a SoFi referral link: Capital Circuit may get a bonus if you open an account. SoFi sets its rates and terms, and Capital Circuit is not affiliated with SoFi.</p>"
@@ -325,7 +325,7 @@ def home(P):
         out.append("<h3>Latest Congress trades</h3>" + table(["Filed", "Member", "Stock", "Type", "Amount"], [[day(t["filed"]), esc(clean_name(t["politician"])), stock(t["ticker"], known), esc(t["type"].title()), esc(t["amount"])] for t in P["congress"][:8]]))
     out.append("<h3>More on Capital Circuit</h3><p>Capital Circuit is a free market research site built on public records. No account is needed.</p><ul>" + "".join(f'<li><a href="{u}">{t}</a>: {d}</li>' for u, t, d in (
         ("/signal-scorecard", "Signal scorecard", "popular trading signals tested on real prices, including the ones that fail"),
-        ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what U.S. House members disclosed"),
+        ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what House members and senators disclosed"),
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
         ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/activist-stakes", "Activist stakes", "new 13D and 13G filings above 5%"), ("/8-k-filings", "8-K filings", "company news reported to the SEC"), ("/ipo-calendar", "IPO calendar", "expected, priced and newly filed"), ("/options-activity", "Options activity", "put/call ratios and unusual contracts"), ("/strategy-tester", "Rule tester", "backtest a rule on any ticker"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 100 measures"),
         ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),

@@ -872,7 +872,7 @@
       </div>
       <div class="card" id="stocks-insiders"><h2>Insider trades <span class="tag">SEC Form 4</span> <a class="ev-l" href="#insiders">All trades and filters</a></h2>
         <div class="tabs" id="itabs"></div><div class="scroll"><table id="buys"></table></div></div>
-      <div class="card"><h2>Congress trades <span class="tag">House disclosures, up to 45 days late</span> <a class="ev-l" href="#politicians">All trades and filters</a></h2>
+      <div class="card"><h2>Congress trades <span class="tag">House and Senate, up to 45 days late</span> <a class="ev-l" href="#politicians">All trades and filters</a></h2>
         <div class="tabs" id="ctabs"></div>
         <div class="scroll"><table id="congress"></table></div></div>
     </div>
@@ -1078,11 +1078,11 @@
 </section>
 
 <section class="view" id="view-about"><div class="about">
-  <div class="card"><h2>What this is</h2><p>Capital Circuit is a free market dashboard built on public records: company insider filings, U.S. House stock disclosures, fund holdings, company financial statements and market prices. No account is needed.</p>
+  <div class="card"><h2>What this is</h2><p>Capital Circuit is a free market dashboard built on public records: company insider filings, stock trades by members of Congress, fund holdings, company financial statements and market prices. No account is needed.</p>
     <p>We also test popular trading signals on real prices and publish the results on the <a href="#evidence">Signal Scorecard</a>, including the ones that fail.</p></div>
   <div class="card" id="about-data"><h2>Where the data comes from</h2><ul>
     <li><b>Insider trades, financial statements, fund holdings:</b> filings with the U.S. Securities and Exchange Commission (SEC EDGAR).</li>
-    <li><b>Congress trades:</b> House Clerk disclosures. Members have up to 45 days to report, amounts are ranges, and Senate trades aren't included.</li>
+    <li><b>Congress trades:</b> Clerk of the House and the Senate's disclosure site, checked about once an hour. Members have up to 45 days to report, and amounts are ranges. A few senators file on paper; those scans can't be read here.</li>
     <li><b>Government contracts:</b> USAspending.gov. We match contractor names to listed companies ourselves, so some subsidiaries can be missing. Defense contracts arrive about 90 days late.</li>
     <li><b>Stock, fund and index prices, news and analyst data:</b> Yahoo Finance. Prices can be delayed.</li>
     <li><b>Live crypto prices and charts:</b> Hyperliquid (perpetual futures), and Coinbase (spot) for coins it doesn't list. Market values and rankings: CoinGecko.</li>
@@ -1096,6 +1096,7 @@
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 13, 2026</b> Added senators' stock trades, with two years of history.</li>
     <li><b>Dec 13, 2026</b> Fixed: the Bank of America page showed Bank of Nova Scotia's holdings. The same House member could appear twice under two spellings. Long company names were cut off. Every section has its own address, and pages load only what they need.</li>
     <li><b>Dec 12, 2026</b> New: options chains and options activity, activist stakes (13D/13G), 8-K company news, an IPO calendar, and a tester that runs simple rules on any ticker.</li>
     <li><b>Dec 12, 2026</b> Charts have MACD, Bollinger Bands, trend lines and price levels. Quotes say whether they are real-time or delayed. Fixed: coin pages opened as company pages.</li>
@@ -1108,7 +1109,7 @@
     <li><b>Dec 11, 2026</b> Added SEC financial statements, institutional holdings, House members' portfolios, the portfolio and watchlist, the calendar, and the first signal tests. Fixed: daily moves could show the day before.</li>
     <li><b>Dec 10, 2026</b> Site launched.</li></ul></div>
   <div class="card" id="about-next"><h2>What's next</h2><ul>
-    <li>Senate stock trades, if the Senate's terms of use allow it.</li><li>Alerts for your watchlist.</li><li>More signals on the scorecard, starting with earnings surprises.</li></ul>
+    <li>Alerts for your watchlist.</li><li>More signals on the scorecard, starting with earnings surprises.</li></ul>
     <p>These are plans, not promises, and have no dates.</p></div>
   <div class="card" id="about-privacy"><h2>Privacy</h2><ul>
     <li>We don't ask for your name or email, and there are no accounts.</li>
@@ -1128,7 +1129,7 @@
       <div><b>My Money</b><a href="/portfolio">Portfolio</a><a href="/watchlist">Watchlist</a><a href="/savings">High-Yield Savings</a></div>
       <div><b>About</b><a href="/about">About &amp; data sources</a><a href="#about/brief">How the brief works</a><a href="#about/changes">Changes</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
     </div>
-    <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · USAspending.gov · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · CoinGecko · alternative.me · public RSS. Prices may be delayed.
+    <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · U.S. Senate · USAspending.gov · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · CoinGecko · alternative.me · public RSS. Prices may be delayed.
       Not financial advice; for information and education only. Paid links are marked "Sponsored · referral".
       Charts drawn by Capital Circuit. Tip: press <span class="cmdk">/</span> and type <span class="cmdk">HELP</span> for commands.</p>
   </footer>
@@ -1339,7 +1340,7 @@ function gaugeHTML() {
   const secRow = x => `<a class="srow" href="#sector/${encodeURIComponent(x.sector)}"><span class="sn">${esc(x.sector)}</span><span class="sbar"><i class="${x.d1 >= 0 ? "pos" : "neg"}" style="width:${(Math.abs(x.d1) / mx * 50).toFixed(1)}%"></i></span><span class="${x.d1 >= 0 ? "up" : "down"} sv">${sgn(x.d1)}</span></a>`;
   const cut = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10), cg = {};
   for (const t of D.congress || []) if (t.type === "BUY" && t.ticker && t.date >= cut) (cg[t.ticker] ||= new Set()).add(t.politician);
-  const smart = [...Object.entries(cg).filter(([, v]) => v.size >= 2).sort((a, b) => b[1].size - a[1].size).slice(0, 4).map(([t, v]) => `<span><a href="#s/${encodeURIComponent(t)}">${esc(t)}</a></span><b>${v.size} House members</b>`),
+  const smart = [...Object.entries(cg).filter(([, v]) => v.size >= 2).sort((a, b) => b[1].size - a[1].size).slice(0, 4).map(([t, v]) => `<span><a href="#s/${encodeURIComponent(t)}">${esc(t)}</a></span><b>${v.size} members</b>`),
     ...(D.clusters || []).slice(0, 3).map(c => `<span><a href="#s/${encodeURIComponent(c.ticker)}">${esc(c.ticker)}</a></span><b>${c.insiders} insiders, ${usd(c.total)}</b>`)];
   const fg = (D.crypto || {}).fng;
   const adv = SS.advancers || 0, dec = SS.decliners || 0;
@@ -1414,7 +1415,7 @@ tabs($("itabs"), [
   {label: "Largest sales, 30 days", cols: [buyCols[0], buyCols[1], inSizes, buyCols[5]], rows: (D.sells || []).slice(0, 15)},
 ], d => table($("buys"), d.cols, d.rows, "None in this period."));
 
-const lagDays = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5), lagTxt = n => n == null || isNaN(n) ? "–" : `<span class="nowrap${n > 45 ? " down" : " sub"}" title="${n > 45 ? "Later than the 45-day limit" : "Days between the trade and the public report"}">${n} day${n === 1 ? "" : "s"}</span>`;
+const lagDays = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5), lagTxt = n => n == null || isNaN(n) ? "–" : `<span class="nowrap${n > 45 ? " down" : " sub"}" title="${n > 45 ? "More than 45 days after the trade. Some filers get extensions" : "Days between the trade and the public report"}">${n} day${n === 1 ? "" : "s"}</span>`;
 // same member, stock, day and size filed more than once = one row with a count
 const CO_NAME = Object.fromEntries(D.names || []), cleanMember = n => (n || "").replace(/\b(Mr|Mrs|Ms|Dr|Hon)\.? (?=\S)/g, "").replace(/\b([A-Z]) /g, "$1. ");
 const cgAsset = t => CO_NAME[t.ticker] || (/^(common |capital )?(stock|shares?|units?|limited partnership units|ordinary shares|class [a-c].*)$/i.test((t.asset || "").trim()) ? "" : t.asset);
@@ -2318,7 +2319,7 @@ function linkHolders() {
 
 // ---------- insider trades (docs/insiders.json: one year of Form 4 purchases of $25K+ and sales of $2M+) ----------
 const SEC_URL = a => { const [c, acc] = String(a).split("/"); return acc ? `https://www.sec.gov/Archives/edgar/data/${c}/${acc.replace(/-/g, "")}/${acc}-index.htm` : ""; };
-const CLERK_URL = u => `https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${u}.pdf`;
+const CLERK_URL = u => /^ptr\//.test(u) ? `https://efdsearch.senate.gov/search/view/${u}/` : `https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${u}.pdf`;   // Senate : House
 const filing = (u, t = "Filing") => u ? `<a class="src" href="${u}" target="_blank" rel="noopener" title="Open the official filing">${t}</a>` : "";
 const isOfficer = r => (r || "").split(",").some(x => !["10% Owner", "Insider", "Other", ""].includes(x.trim())), isTop = r => /chief exec|\bceo\b|chief fin|\bcfo\b|president/i.test((r || "").replace(/vice president/gi, ""));
 function parties(L) { let G = []; for (const o of new Set(L)) { const N = new Set(o.split(" & ").map(x => x.trim().toLowerCase()).filter(x => x.length > 3)), hit = G.filter(g => [...N].some(n => g.has(n)));   // funds that file together in different combinations are one buyer
@@ -2380,11 +2381,11 @@ async function pgSmart(t) {
   const J = await getJSON(`/smart/${t[0]}.json`), x = J?.s?.[t]; if (!x || CH.sym !== t) return;
   const B = (x.i || []).filter(r => r[0] === "B"), Sl = (x.i || []).filter(r => r[0] === "S"), sec = (id, h, more, body) => `<section id="${id}"><h3>${h}${more ? ` <a class="ev-l" href="${more[0]}">${more[1]}</a>` : ""}</h3>${body}</section>`;
   const nb = new Set(B.map(r => r[1])).size, cg = x.c || [], q = x.q, H = [];
-  H.push(`<dl class="pub-s">${[["Insider buys, 1 year", B.length ? `${B.length} by ${nb} ${nb === 1 ? "person" : "people"}` : "none"], ["Insider sales of $2M+, 1 year", Sl.length || "none"], ["House trades, 2 years", cg.length ? `${cg.filter(r => r[0] === "BUY").length} buys, ${cg.filter(r => r[0] === "SELL").length} sells` : "none"],
+  H.push(`<dl class="pub-s">${[["Insider buys, 1 year", B.length ? `${B.length} by ${nb} ${nb === 1 ? "person" : "people"}` : "none"], ["Insider sales of $2M+, 1 year", Sl.length || "none"], ["Congress trades, 2 years", cg.length ? `${cg.filter(r => r[0] === "BUY").length} buys, ${cg.filter(r => r[0] === "SELL").length} sells` : "none"],
     ["Large managers last quarter", q ? `${q.up} added, ${q.dn} cut` : "no data"], x.g ? ["Government contracts", `${bigUsd(x.g.c)} in 12 months`] : null].filter(Boolean).map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>`);
   const T = (head, rows) => `<div class="scroll"><table class="mini"><thead><tr>${head.map(h => `<th class="${h[1] ? "r" : ""}">${h[0]}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((v, i) => `<td class="${head[i][1] ? "r" : ""}">${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
   if (x.i) H.push(sec("pub-ins", "Insider trades", ["#insiders", "All companies"], T([["Traded"], ["Insider"], ["Type"], ["Value", 1], ["Price", 1], ["Source"]], x.i.slice(0, 12).map(r => [isoDay(r[8]), `${ownTxt(r[1])}<div class="nm">${esc(roleText(r[2]))}</div>`, r[0] === "B" ? '<span class="up">Buy</span>' : `<span class="down">Sell</span>${r[7] ? ' <span class="sub">planned</span>' : ""}`, usd(r[3]), "$" + r[4].toLocaleString("en-US"), filing(SEC_URL(r[10]))]))));
-  if (cg.length) H.push(sec("pub-cg", "House members' trades", ["#politicians", "All members"], T([["Traded"], ["Member"], ["Type"], ["Amount", 1], ["Reported after", 1], ["Source"]], cg.slice(0, 12).map(r => [isoDay(r[3]), esc(cleanMember(r[1])), r[0] === "BUY" ? '<span class="up">Buy</span>' : r[0] === "SELL" ? '<span class="down">Sell</span>' : esc(r[0]), esc(r[2]), lagTxt(lagDays(r[3], r[4])), filing(r[5] ? CLERK_URL(r[5]) : "")]))));
+  if (cg.length) H.push(sec("pub-cg", "Congress members' trades", ["#politicians", "All members"], T([["Traded"], ["Member"], ["Type"], ["Amount", 1], ["Reported after", 1], ["Source"]], cg.slice(0, 12).map(r => [isoDay(r[3]), esc(cleanMember(r[1])), r[0] === "BUY" ? '<span class="up">Buy</span>' : r[0] === "SELL" ? '<span class="down">Sell</span>' : esc(r[0]), esc(r[2]), lagTxt(lagDays(r[3], r[4])), filing(r[5] ? CLERK_URL(r[5]) : "")]))));
   if (q && q.top.length) H.push(sec("pub-13f", "Biggest changes by large managers", ["#inst", "All managers"], T([["Manager"], ["Est. change", 1]], q.top.map(([s, n, d]) => [`<a href="#inst/${encodeURIComponent(s)}">${esc(n)}</a>`, `<span class="${d > 0 ? "up" : "down"}">${d > 0 ? "+" : "−"}${bigUsd(Math.abs(d))}</span>`])) + `<div class="note">From 13F filings for the quarter ended ${isoDay(J.period)}, ${J.managers} managers. Stock splits are adjusted for.</div>`));
   if (x.e || x.w) H.push(`<section id="pub-sec"><h3>SEC filings <a class="ev-l" href="#filings">All companies</a></h3>` + (x.w ? T([["Filed"], ["Holder"], ["Form"], ["Stake", 1], ["Source"]], x.w.slice(0, 8).map(r => [isoDay(r[0]), esc(r[1]), (r[2] === "D" ? "13D" : "13G") + (r[3] ? ", update" : ""), r[4] + "%", filing(SEC_URL(r[6]))])) : "")
     + (x.e ? T([["Filed"], ["Company news (8-K)"], ["Source"]], x.e.slice(0, 8).map(r => [isoDay(r[0]), esc(k8Txt(r[1])), filing(SEC_URL(r[2]))])) : "") + "</section>");
@@ -2504,19 +2505,19 @@ async function polShow(sl) {
   el.innerHTML = `<div class="card"><div class="skel" style="height:240px"></div></div>`;
   const C = await getJSON("/congress.json");
   if (!C) { el.innerHTML = `<div class="card empty">Congress portfolio data arrives with the next update.</div>`; return; }
-  const note = `<div class="note">From STOCK Act periodic transaction reports filed with the Clerk of the House (last 2 years). Members report trades in dollar ranges, up to 45 days late;
+  const note = `<div class="note">From STOCK Act periodic transaction reports filed with the Clerk of the House and the Senate (last 2 years). Members report trades in dollar ranges, up to 45 days late;
     amounts here use the middle of each range. "Estimated position" = disclosed buys minus sells, so stock owned before the window, in funds, or never traded isn't included. It is not their full portfolio. <a href="#evidence/congress">Does copying these trades work? See our test.</a></div>`;
   if (!sl) {
     setTitle("Congress stock portfolios · Capital Circuit");
     const tick = {};
     for (const p of C.people) for (const q of p.pos) { const x = tick[q.t] ||= { t: q.t, net: 0, who: 0 }; x.net += q.net; if (q.net > 0) x.who++; }
     const most = Object.values(tick).filter(x => x.net > 0).sort((a, b) => b.who - a.who || b.net - a.net).slice(0, 40);
-    el.innerHTML = pageHead("Smart money", "Congress portfolios", `${C.people.length} House members · ${C.trades.length.toLocaleString("en-US")} disclosed trades`, ["#", "Overview"])
+    el.innerHTML = pageHead("Smart money", "Congress portfolios", `${C.people.filter(p => p.chamber !== "Senate").length} House members and ${C.people.filter(p => p.chamber === "Senate").length} senators · ${C.trades.length.toLocaleString("en-US")} disclosed trades`, ["#", "Overview"])
       + `<div class="card"><h2>Most held by members <span class="tag">size = estimated net buying · color = today's move</span></h2><div id="pol-heat"></div></div>
-      <div class="card"><h2>Latest trades <span class="tag">two years of reports</span></h2><div class="flt"><label>Type<select class="eq-sel" id="ct-y"><option value="">Buys and sells</option><option value="BUY">Buys</option><option value="SELL">Sells</option></select></label>
+      <div class="card"><h2>Latest trades <span class="tag">two years of reports</span></h2><div class="flt"><label>Chamber<select class="eq-sel" id="ct-h"><option value="">House and Senate</option><option>House</option><option>Senate</option></select></label><label>Type<select class="eq-sel" id="ct-y"><option value="">Buys and sells</option><option value="BUY">Buys</option><option value="SELL">Sells</option></select></label>
         <label>At least<select class="eq-sel" id="ct-v"><option value="0">Any size</option><option value="15001">$15K</option><option value="50001">$50K</option><option value="100001">$100K</option><option value="250001">$250K</option><option value="1000001">$1M</option></select></label>
         <label>Member or ticker<input class="eq-sel" id="ct-q" placeholder="Pelosi, NVDA…" autocomplete="off"></label></div><div class="flt-n"><span class="sub" id="ct-n"></span><button class="pf-btn" id="ct-csv">Download CSV</button></div>
-        <div class="scroll" style="max-height:60vh"><table id="ct-t"></table></div><div class="note">"Reported after" is the time between the trade and the public report. The law allows 45 days; later ones are marked red. Senate trades aren't included yet.</div></div>
+        <div class="scroll" style="max-height:60vh"><table id="ct-t"></table></div><div class="note">"Reported after" is the time between the trade and the public report. The usual limit is 45 days; longer gaps are marked red, though some filers get extensions. Senate reports open on the Senate's site, which asks you to accept its terms first. Senators' reports filed on paper are scans we can't read, so those trades are missing.</div></div>
       <div class="card"><h2>Members</h2><div class="pf-bar"><input class="eq-sel" id="pol-q" placeholder="Filter by name or state…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="pol-list"></table></div>${note}</div>`;
     const drawHeat = () => heatInto($("pol-heat"), most.filter(x => PRICE[x.t] || LQ.data[x.t]).map(x => ({ t: x.t, w: x.net, who: x.who })), x => `${x.who} members, ~${bigUsd(x.w)} net`);
     drawHeat(); LQ.sub("pol", most.map(x => x.t), drawHeat);
@@ -2529,20 +2530,20 @@ async function polShow(sl) {
         {k: "est", t: "Est. holdings", r: 1, f: p => p.est ? "~" + bigUsd(p.est) : "–"},
         {t: "Top positions", f: p => p.pos.filter(q => q.net > 0).slice(0, 4).map(q => sym(q.t)).join(" ")},
         {k: "last", t: "Last filing", r: 1, f: p => `<span class="sub">${isoDay(p.last)}</span>`},
-      ], C.people.filter(p => !q || (p.name + " " + p.district).toLowerCase().includes(q)));
+      ], C.people.filter(p => !q || (p.name + " " + p.district + " " + p.chamber).toLowerCase().includes(q)));
     };
     $("pol-q").oninput = draw; draw();
-    const SL = Object.fromEntries(C.people.map(p => [p.name, p.slug])), low = a => +((a || "").match(/[\d,]+/) || ["0"])[0].replace(/,/g, ""), seenT = new Set();
+    const CH_OF = Object.fromEntries(C.people.map(p => [p.name, p.chamber])), SL = Object.fromEntries(C.people.map(p => [p.name, p.slug])), low = a => +((a || "").match(/[\d,]+/) || ["0"])[0].replace(/,/g, ""), seenT = new Set();
     const CT = C.trades.filter(t => { const k = [t.p, t.t, t.ty, t.d, t.amt, t.o].join("|"); return !seenT.has(k) && seenT.add(k); }).map(t => ({ ...t, lo: low(t.amt), lag: lagDays(t.d, t.f) })).sort((a, b) => (b.f + b.d).localeCompare(a.f + a.d));
     let cur = [];
     const ct = () => { const y = $("ct-y").value, v = +$("ct-v").value, q = $("ct-q").value.trim().toLowerCase();
-      cur = CT.filter(t => (!y || t.ty === y) && t.lo >= v && (!q || (t.t || "").toLowerCase() === q || t.p.toLowerCase().includes(q)));
+      const h = $("ct-h").value; cur = CT.filter(t => (!h || CH_OF[t.p] === h) && (!y || t.ty === y) && t.lo >= v && (!q || (t.t || "").toLowerCase() === q || t.p.toLowerCase().includes(q)));
       $("ct-n").textContent = `${cur.length.toLocaleString("en-US")} trades${cur.length > 300 ? ", newest 300 shown" : ""}`;
-      table($("ct-t"), [{k: "p", t: "Member", f: t => `<a class="sym" href="#politicians/${encodeURIComponent(SL[t.p] || "")}">${esc(cleanMember(t.p))}</a>${t.o && t.o !== "Self" ? `<div class="nm">${esc(t.o)}</div>` : ""}`}, {k: "t", t: "Stock", f: t => `${sym(t.t)}<div class="nm">${esc(NAME[t.t] || t.a || "")}</div>`},
+      table($("ct-t"), [{k: "p", t: "Member", f: t => `<a class="sym" href="#politicians/${encodeURIComponent(SL[t.p] || "")}">${esc(cleanMember(t.p))}</a><div class="nm">${esc(CH_OF[t.p] || "")}${t.o && t.o !== "Self" ? " · " + esc(t.o) : ""}</div>`}, {k: "t", t: "Stock", f: t => `${sym(t.t)}<div class="nm">${esc(NAME[t.t] || t.a || "")}</div>`},
         {k: "ty", t: "Type", f: t => `<span class="${t.ty === "BUY" ? "up" : t.ty === "SELL" ? "down" : ""}">${t.ty === "BUY" ? "Buy" : t.ty === "SELL" ? "Sell" : esc(t.ty)}</span>`}, {k: "lo", t: "Amount", r: 1, f: t => `<span class="nowrap">${esc(String(t.amt).replace(/\$([\d,]+)/g, (m, n) => "$" + shortAmt(+n.replace(/,/g, ""))).replace(/\s*-\s*/, "–"))}</span>`},
         {k: "d", t: "Traded", r: 1, f: t => `<span class="sub nowrap">${isoDay(t.d)}</span>`}, {k: "f", t: "Reported", r: 1, f: t => `<span class="sub nowrap">${isoDay(t.f)}</span>`}, {k: "lag", t: "Reported after", r: 1, f: t => lagTxt(t.lag)}, {k: "r", t: "Since buy", r: 1, f: t => sg(t.r)}, {t: "Source", f: t => filing(t.u && CLERK_URL(t.u))}], cur.slice(0, 300), "No trades match."); };
-    $("ct-y").onchange = $("ct-v").onchange = $("ct-q").oninput = ct; ct();
-    $("ct-csv").onclick = () => csvSave("house-trades.csv", ["member", "owner", "ticker", "asset", "type", "amount", "traded", "reported", "filing"], cur.map(t => [cleanMember(t.p), t.o, t.t, t.a, t.ty, t.amt, t.d, t.f, t.u ? CLERK_URL(t.u) : ""]));
+    $("ct-h").onchange = $("ct-y").onchange = $("ct-v").onchange = $("ct-q").oninput = ct; ct();
+    $("ct-csv").onclick = () => csvSave("congress-trades.csv", ["member", "chamber", "owner", "ticker", "asset", "type", "amount", "traded", "reported", "filing"], cur.map(t => [cleanMember(t.p), CH_OF[t.p], t.o, t.t, t.a, t.ty, t.amt, t.d, t.f, t.u ? CLERK_URL(t.u) : ""]));
     return;
   }
   const p = C.people.find(x => x.slug === sl);
@@ -3379,7 +3380,7 @@ function finDraw() {
 const f1 = (v, d = 1, sfx = "") => v == null ? '<span class="sub">–</span>' : v.toFixed(d) + sfx;
 const sg = (v, d = 1) => v == null ? '<span class="sub">–</span>' : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v.toFixed(d)}%</span>`;
 let scLoading = null;
-const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=5"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
+const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=6"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
 async function scanCard(t) {   // stock pages: statistics grid + similar companies, from the market scanner
   const c = $("pg-scan-card"), pc = $("pg-peer-card"); c.hidden = pc.hidden = true; if (!t || !/^[A-Z]/.test(t)) return;
   const j = await getJSON(`/scan/${t[0]}.json`), r = j?.r?.[t]; if (!r || CH.sym !== t) return;

@@ -57,7 +57,7 @@ def main():
     heads = step("news", lambda: news.fetch(cfg, state), [])
     scr = step("screener (S&P 500)", lambda: screener.run(cfg), {})
     step("mover news", lambda: signals.mover_news(scr), 0)
-    cg_new, cg_log = step("congress trades (House)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
+    cg_new, cg_log = step("congress trades (House + Senate)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
     cg_new_all = list(cg_new)
     cx = step("crypto (CoinGecko)", lambda: crypto.fetch(cfg), {})
     fd = step("funds (ETFs & mutual funds)", lambda: funds.run(cfg), {})

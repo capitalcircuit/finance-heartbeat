@@ -1,4 +1,4 @@
-"""Politician stock trades from OFFICIAL U.S. House disclosures (free, public, no login).
+"""Politician stock trades from OFFICIAL U.S. House disclosures (free, public, no login); the Senate part is in senate.py.
 
 Source: Clerk of the House periodic transaction reports (PTRs) - disclosures-clerk.house.gov
 The STOCK Act allows up to 45 days to disclose, so trades are always somewhat delayed.
@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 from datetime import datetime, timedelta
 
+from . import senate
 from .util import http
 
 
@@ -105,11 +106,24 @@ def fetch(state, days=30, max_new=40):
                 print(f"  house PTR {f['doc']} skipped: {e}")
     except Exception as e:
         print(f"  house index failed: {e}")
+    # the Senate, at most once an hour; the first time four months, so the recent lists start complete (and those aren't announced as new)
+    old_senate = []
+    if datetime.now().timestamp() - state.get("senate_at", 0) > 3300:
+        first = "senate_at" not in state
+        try:
+            s = senate.fetch(seen, 120 if first else days, 80 if first else max_new)
+            state["senate_at"] = int(datetime.now().timestamp())
+            if first:
+                old_senate = s
+            else:
+                new += s
+        except Exception as e:
+            print(f"  senate skipped: {e}")
     print(f"  congress: {scanned} new filings, {parsed} with readable trades, {len(new)} trades")
 
-    state["seen_congress"] = list(seen)[-5000:]
+    state["seen_congress"] = sorted(seen)[-5000:]
     cutoff = (datetime.now() - timedelta(days=120)).date().isoformat()
-    state["congress_log"] = [t for t in state.get("congress_log", []) if t["filed"] >= cutoff] + new
+    state["congress_log"] = [t for t in state.get("congress_log", []) if t["filed"] >= cutoff] + new + old_senate
     new.sort(key=lambda t: (-t["amount_low"], t["date"]))
     return new, state["congress_log"]
 
@@ -133,7 +147,9 @@ def history(new, path):
     h = json.loads(path.read_text()) if path.exists() else []
     key = lambda t: (t["url"], t["ticker"], t["date"], t["type"], t["amount"], t["owner"])
     have = {key(t) for t in h}
-    h += [t for t in new if key(t) not in have]
+    same = lambda t: (t["politician"], t["ticker"], t["date"], t["type"], t["amount"], t["owner"])
+    known = {same(t) for t in h}   # an amended Senate report ("am") repeats the first one
+    h += [t for t in new if key(t) not in have and not (t.get("am") and same(t) in known)]
     cut = (datetime.now() - timedelta(days=HIST_DAYS)).date().isoformat()
     h = sorted((t for t in h if t["date"] >= cut), key=lambda t: (t["filed"], t["date"]), reverse=True)
     path.write_text(json.dumps(h, separators=(",", ":")))
@@ -175,7 +191,7 @@ def portfolios(hist, out_path, max_age_h=20):
     if out_path.exists():
         old = json.loads(out_path.read_text())
         age = (datetime.now() - datetime.fromisoformat(old["updated"])).total_seconds() / 3600
-        if age < max_age_h and old.get("n") == len(hist) and old.get("v") == 2:
+        if age < max_age_h and old.get("n") == len(hist) and old.get("v") == 3:
             return old
     who = canonical(hist)
     hist = [{**t, "politician": who.get(t["politician"], t["politician"]), "ticker": (t.get("ticker") or "").replace(".", "-")} for t in hist]  # BRK.B -> BRK-B (Yahoo + our links)
@@ -229,8 +245,8 @@ def portfolios(hist, out_path, max_age_h=20):
         rows.append(p)
     rows.sort(key=lambda p: -p["vol"])
     trades = [{"p": t["politician"], "t": t["ticker"], "a": t.get("asset", "")[:90], "ty": t["type"], "d": t["date"], "f": t["filed"],
-               "amt": t["amount"], "o": t.get("owner", ""), "u": (re.search(r"ptr-pdfs/(\d+/\d+)\.pdf", t.get("url") or "") or [0, None])[1], "r": ret(t["ticker"], t["date"]) if t["type"] == "BUY" else None} for t in hist]
-    out = {"updated": datetime.now().isoformat(timespec="seconds"), "v": 2, "n": len(hist), "people": rows, "trades": trades}
+               "amt": t["amount"], "o": t.get("owner", ""), "u": (re.search(r"ptr-pdfs/(\d+/\d+)\.pdf", t.get("url") or "") or re.search(r"senate\.gov/search/view/(ptr/[0-9a-f-]+)", t.get("url") or "") or [0, None])[1], "r": ret(t["ticker"], t["date"]) if t["type"] == "BUY" else None} for t in hist]
+    out = {"updated": datetime.now().isoformat(timespec="seconds"), "v": 3, "n": len(hist), "people": rows, "trades": trades}
     out_path.write_text(json.dumps(out, separators=(",", ":")))
     print(f"  congress portfolios: {len(rows)} members, {len(hist)} trades, {len(px)} priced tickers")
     return out

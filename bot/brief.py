@@ -100,7 +100,7 @@ def _filings(huge, clusters, cg_log, clean):
             m.setdefault(t["ticker"], set()).add(clean(t["politician"]))
     m = sorted(((k, len(v)) for k, v in m.items() if len(v) >= 2), key=lambda x: (-x[1], x[0]))[:4]
     if m:
-        out.append("House purchases by more than one member, 90 days: " + ", ".join(f"{k} ({n})" for k, n in m) + ".")
+        out.append("Congress purchases by more than one member, 90 days: " + ", ".join(f"{k} ({n})" for k, n in m) + ".")
     return out
 
 
