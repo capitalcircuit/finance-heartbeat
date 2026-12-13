@@ -224,6 +224,16 @@ def sections(P, cong, inst, known, names):
         f"<p>We publish the tests that fail. These {len(bad)} signals did not reliably beat their comparison. Past results don't predict future returns.</p>" + "".join(f'<h3>{esc(x["name"])}</h3><p>{esc(x["what"])} Result: {esc(x["got"])}{" vs " + esc(x["vs"]) if x.get("vs") else ""} ({esc(x["unit"])}; {esc(x["n"])}). {esc(x["why"])}</p>' for x in bad), article=ev.get("updated"))
     eps = lambda v: "–" if v is None else f"{'−' if v < 0 else ''}${abs(v):.2f}"
     ern = (P.get("calendar") or {}).get("earnings") or []
+    X = P.get("expect") or {}; F, Q = X.get("fed") or {}, X.get("opt") or {}
+    if F.get("rows"):
+        n = F["rows"][0]; pr = lambda v: "under 1%" if v < 1 else "over 99%" if v > 99 else f"{v}%"; rg = lambda a, b: f"{a:.2f}–{b:.2f}%"
+        lv = lambda r, v: "–" if not r.get("lv") else f"{r['lv'] * (1 + v / 100):,.{0 if r['lv'] >= 1000 else 2}f}"
+        add("market-expectations", "calendar/expect", "Fed Rate Odds & Expected Market Ranges: What Markets Expect", "What markets expect",
+            f"Odds for the next Fed decision from futures prices, and likely ranges for the S&P 500, Bitcoin, gold and oil from option prices.",
+            f"<p>For the Fed decision on {day(n['d'])}, futures prices imply a {pr(n['step'][0])} chance of a cut, {pr(n['step'][1])} of no change and {pr(n['step'][2])} of a hike. The target range is now {rg(F['lo'], F['hi'])}.</p>" +
+            table(["Meeting", "Expected rate after", "Most likely range", "Lower than now", "Same as now", "Higher than now"], [[day(r["d"]), f"{r['r']:.2f}%", f"{rg(r['best'][0], r['best'][1])} ({r['best'][2]}%)", *map(pr, r["vs"])] for r in F["rows"]]) +
+            (f"<h3>One-month price ranges from options</h3>" + table(["Market", "Likely range", "Down 5% or more", "Up 5% or more"], [[esc(r["n"]), f"{lv(r, r['e']['m']['lo'])} to {lv(r, r['e']['m']['hi'])}", pr(r["e"]["m"]["p"][1]), pr(r["e"]["m"]["p"][2])] for r in Q["rows"] if r["e"].get("m")]) if Q.get("rows") else "") +
+            "<p>These are odds implied by prices, not forecasts.</p>")
     add("earnings-calendar", "calendar", "Earnings Calendar This Week: Dates, Times & EPS Estimates", "Earnings calendar",
         "Companies reporting earnings over the next five trading days, with report times and EPS estimates, plus ex-dividend dates and economic releases.",
         "<p>Companies worth $2 billion or more that are due to report over the next five trading days.</p>" + table(["Date", "Stock", "Company", "When", "Fiscal quarter", "EPS estimate", "Same quarter last year"],

@@ -286,3 +286,26 @@ With Hyperliquid's maintenance margin (half of 1/max leverage; most of these coi
 10%+, 24 h short: won 62%, avg win 13%, avg loss 23%; 32% ran 20%+ against it first, 10% 50%+, 3.3% doubled; shorts paid 0.79% funding on average; stops of 5-30% did not help (-0.27..-0.40%). Isolated 1x/2x/3x: wiped out 3.5% / 11% / 19%.
 The Hyperliquid lead (+3.9%, 212 trades, May-Dec 2026) is confirmed for that period (+3.75% here on the same coins since May 18) but those coins lost -6.4% (2023, few trades), -2.4% (2024) and -1.2% (2025): it was the period, not an edge.
 Best cut by volume ($10-50M: +0.69%, t 2.0) is one of about 40 looked at. Separate second implementation: 6,679 of 6,679 trades identical.
+
+## 2026-12-13: well-known methods on indexes and ETFs, `backtest_methods.py`
+About 40 rules and events, dividends included, 0.05% per side, T-bill interest when out. None beat simply holding by more than luck (best t of daily difference among rules without hindsight: 1.9, short VIX, see below).
+
+| Method | Since | Per year | Holding | Worst drop | Holding |
+|---|---|---|---|---|---|
+| S&P 500 only above 10-month average | 1993 | 10.4% | 10.5% | -24% | -55% |
+| Stocks / long bonds / gold, a third each | 2005 | 8.4-8.8% | 10.5% | -23% | -55% |
+| 60% stocks, 20% Treasuries, 20% gold | 2004 | 9.6% | 10.5% | -32% | -55% |
+| Sell S&P 500 puts (Cboe PUT index) | 1996 | 8.2% | 9.8% | -37% | -55% |
+| 2x S&P 500 (SSO) only above 200-day average | 2006 | 13.6% | 10.8% | -40% | -55% |
+| Dual momentum | 2003 | 8.9% | 10.8% | -36% | -55% |
+| Top 3 sectors, 12-month | 1999 | 8.8% | 9.0% (9 sectors) | -45% | -53% |
+| November to April only | 1993 | 7.8% | 10.5% | -36% | -55% |
+| Last + first 3 days of the month | 1993 | 4.5% | 10.5% | -18% | -55% |
+| Overnight only, 0.02% per round trip | 1993 | 4.7% (10.1% without costs) | 10.5% | -39% | -55% |
+
+SSO rule: higher return because of leverage, not skill (Sharpe 0.59 vs 0.54, t 0.8). 90% stocks + 10% Bitcoin: 18.1% vs 12.9% since 2014, but that is hindsight about Bitcoin.
+Short VIX (SVXY while VIX < VIX3M): +26% a year since 2011 but depends on the cut-off: since March 2018 +10.3% at 1.00, -0.1% at 0.95, -4.1% at 0.90 (S&P 500 13.4%); it left at the last close before an 88% two-day loss.
+Fed decision day: +0.34% in 1994-2010, +0.06% since 2015 (any day +0.05%). VIX above 30 or 40, 10% and 20% drops: next-month and next-year returns positive, not different from an average period (few cases).
+VIX-implied one-month range (1 sd): S&P 500 stayed inside 84% of the time (68% expected).
+Checked with separate code: SPY trend 10.35% / -24.3%; thirds mix 8.43% / -23.0% (monthly rebalancing in dollars).
+Prediction markets were not backtested: the Kalshi and Polymarket terms don't allow collecting their data for this.

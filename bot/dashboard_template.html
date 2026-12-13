@@ -815,6 +815,7 @@
   .st{flex:1 0 121px;display:grid;grid-template-columns:1fr auto;gap:1px 6px;padding:5px 8px;background:var(--panel2);text-decoration:none;color:var(--text);font-size:12px;line-height:1.3;border-left:2px solid var(--line2)} .st:hover{filter:brightness(1.15)} .st b{grid-column:1/-1;font-weight:600;color:var(--strong);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .st span,.st i{font-family:var(--mono);font-style:normal;font-size:11.5px;letter-spacing:-.03em} .st>i{font-weight:500} .st.u{background:var(--up-bg);border-color:var(--up)} .st.u>i{color:var(--up)} .st.d{background:var(--down-bg);border-color:var(--down)} .st.d>i{color:var(--down)} .st.sc>i{grid-column:1/-1}
   @media (max-width:760px){.sb-r{grid-template-columns:minmax(0,1fr)} .sb-n{display:none} .sb-r h2{padding-top:5px} .sb-r h2 small{display:inline;margin-left:6px} .st{flex-basis:118px}}
+  .xp h3{font-size:14px;margin:14px 0 8px} .xp-b{display:grid;gap:6px;max-width:560px;margin-bottom:10px} .xp-b>div{display:grid;grid-template-columns:84px 1fr 48px;gap:10px;align-items:center;font-size:13px} .xp-b i{height:14px;background:var(--panel2);display:block} .xp-b em{display:block;height:100%;background:var(--teal)} .xp-b b{font-family:var(--mono);text-align:right}
 </style>
 </head>
 <body>
@@ -832,7 +833,7 @@
         <a role="menuitem" href="/world-markets"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>World &amp; Rates</b><small>Global indexes · Treasury yield curve</small></div></a>
         <a role="menuitem" href="/heatmap"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><div><b>Heatmaps</b><small>Every S&amp;P 500 stock and top coins</small></div></a>
         <a role="menuitem" href="/sectors"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9l7.8 4.5"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Sectors</b><small>Heatmap, biggest stocks, volume, news</small></div></a>
-        <a role="menuitem" href="/earnings-calendar"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Calendar</b><small>Earnings · ex-dividends · economic data</small></div></a>
+        <a role="menuitem" href="/earnings-calendar"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Calendar</b><small>Fed odds · earnings · dividends · economic data</small></div></a>
         <a role="menuitem" href="#stocks/news"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5M8 16h3"/></svg></span><div><b>Headlines</b><small>Market news and movers</small></div></a>
       </div></div>
     <div class="dd"><button class="nv" data-g="invest" aria-haspopup="true" aria-expanded="false">Invest <i>▾</i></button>
@@ -1100,6 +1101,9 @@
 <section class="view" id="view-flow"><div id="fl-flow-body"></div></section>
 
 <section class="view" id="view-calendar">
+  <div class="card xp" id="calendar-expect" style="margin-bottom:16px"><h2>What markets expect <span class="tag" id="xp-as"></span></h2>
+    <div id="xp-fed"></div>
+    <div id="xp-opt"><h3>Price ranges from options</h3><div class="tabs" id="xp-tabs" style="margin:0 0 8px"></div><div class="scroll"><table id="xp-t"></table></div><p class="sub" id="xp-n"></p></div></div>
   <div class="card" style="margin-bottom:16px"><h2>Market calendar </h2><div class="tabs" id="cal-days" style="margin:0"></div></div>
   <div class="card" style="margin-bottom:16px" id="calendar-ern"><h2>Earnings <span class="tag" id="cal-ern-tag">companies worth $2B+ and the ones we track</span></h2><div class="scroll"><table id="cal-ern"></table></div></div>
   <div class="grid g2">
@@ -1124,7 +1128,7 @@
     <li><b>Government contracts:</b> USAspending.gov. We match contractor names to listed companies ourselves, so some subsidiaries can be missing. Defense contracts arrive about 90 days late.</li>
     <li><b>Stock, fund and index prices, news and analyst data:</b> Yahoo Finance. Prices can be delayed.</li>
     <li><b>Live crypto prices and charts:</b> Hyperliquid (perpetual futures), then Coinbase and Gate.io (spot) for coins it doesn't list, then CoinGecko's average price. Market values and rankings: CoinGecko.</li>
-    <li><b>Treasury yields:</b> U.S. Treasury. <b>Calendars and IPOs:</b> Nasdaq. <b>Company news, 13D and 13G stakes:</b> SEC EDGAR, within about 10 minutes to a few hours of filing. <b>Options:</b> Yahoo Finance, about 15 minutes delayed; the activity page is updated once a day after the close. <b>Crypto Fear &amp; Greed:</b> alternative.me. <b>Short sale volume:</b> FINRA.</li></ul>
+    <li><b>Treasury yields:</b> U.S. Treasury. <b>Calendars and IPOs:</b> Nasdaq. <b>Company news, 13D and 13G stakes:</b> SEC EDGAR, within about 10 minutes to a few hours of filing. <b>Options:</b> Yahoo Finance, about 15 minutes delayed; the activity page is updated once a day after the close. <b>Crypto Fear &amp; Greed:</b> alternative.me. <b>Short sale volume:</b> FINRA.</li><li><b>What markets expect:</b> Fed odds are worked out from 30-day fed funds futures and the New York Fed's overnight rate; price ranges from option prices. The methods are the commonly published ones.</li></ul>
     <p>Lists refresh about every 10 minutes. Mistakes in the source data can show up here, so check the original filing before relying on a number.</p></div>
   <div class="card" id="about-brief"><h2>How the market brief is written</h2><p>The brief is generated by our own code from the same data you see on this page, and rewritten with each data update. It states what moved and by how much. The reasons shown next to movers come from fixed rules, such as a large oil move for airlines, so they are likely drivers, not confirmed causes. Each has a label: <b>Company news</b> (earnings or a headline about the company), <b>Common driver</b> (oil, interest rates or Bitcoin moved, and this kind of stock usually follows), <b>Group move</b> (similar stocks moved too) or <b>Clue</b> (unusual volume or a rebound, which doesn't explain the move).</p></div>
   <div class="card" id="about-choices"><h2>How we decide what to show</h2><ul>
@@ -1134,6 +1138,7 @@
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 13, 2026</b> New on the Calendar: What markets expect. Odds for each Fed meeting from futures prices, and likely price ranges for stocks, Bitcoin, Ether, gold, oil and bonds from option prices. Scorecard: eight well-known investing methods tested against simply holding the S&amp;P 500.</li>
     <li><b>Dec 13, 2026</b> Home page: a scoreboard (indexes, big stocks, crypto, sectors, commodities, farm futures, grocery prices), a one-sentence recap, and large S&amp;P 500 and crypto heatmaps at the top. The full brief opens with one click.</li>
     <li><b>Dec 13, 2026</b> World markets: 39 stock indexes, 12 exchange rates and 11 commodities with returns from one day to five years, in local currency or U.S. dollars, trend and risk figures, and a chart that compares any of them. Treasury yields have a table of changes.</li>
     <li><b>Dec 13, 2026</b> Search finds every Hyperliquid perpetual future, also by pair name ("INIT-USDC"). The Crypto page has a list of all of them with funding, open interest and volume, and its coin list now covers the 1,000 largest coins instead of 100.</li>
@@ -1170,7 +1175,7 @@
   <footer class="foot">
     <div class="fcols">
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
-      <div><b>Markets</b><a href="/">Overview</a><a href="/world-markets">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a></div>
+      <div><b>Markets</b><a href="/">Overview</a><a href="/world-markets">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a><a href="/market-expectations">What Markets Expect</a></div>
       <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Signal Scorecard</a><a href="/signals-now">Signals Now</a><a href="/failed-signals">Failed Signals</a><a href="/earnings-reactions">Earnings Reactions</a><a href="/public-flow">Public Flow</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
       <div><b>My Money</b><a href="/portfolio">Portfolio</a><a href="/watchlist">Watchlist</a><a href="/savings">High-Yield Savings</a></div>
       <div><b>About</b><a href="/about">About &amp; data sources</a><a href="#about/brief">How the brief works</a><a href="#about/changes">Changes</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
@@ -3013,7 +3018,7 @@ const VHEAD = {
   stocks: ["Markets today", () => { const d = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" });
     return d + (/^S(at|un)/.test(d) ? ". U.S. stocks are closed; moves are from the last session." : ""); }],
   markets: ["World markets", "Stock indexes, currencies, commodities and U.S. Treasury yields, from one day to five years."],
-  calendar: ["Calendar", "Earnings, ex-dividend dates and economic releases for the week ahead."],
+  calendar: ["Calendar", "What markets expect, then earnings, ex-dividend dates and economic releases for the week ahead."],
   screener: ["Stock screener", "About 3,300 U.S. stocks, 114 measures."],
   funds: ["Funds & ETFs", "Returns, costs and yields for widely held ETFs and mutual funds."],
   index: ["Index funds", "Funds that track the same index, compared on cost."],
@@ -3457,6 +3462,28 @@ function drawCurve() {
 }
 
 // ---------- Calendar: earnings, ex-dividends, economy ----------
+// what markets expect: Fed odds (fed funds futures) and price ranges (options), worked out by bot/expect.py
+(function expectations() {
+  const X = D.expect || {}, F = X.fed, Q = X.opt, box = $("calendar-expect"); if (!F?.rows?.length && !Q?.rows?.length) { box.hidden = true; return; }
+  const when = t => new Date(t * 1000).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET";
+  const dl = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }), pc = v => v < 1 ? "<1%" : v > 99 ? ">99%" : v + "%", rg = (a, b) => `${a.toFixed(2)}–${b.toFixed(2)}%`;
+  if (F?.rows?.length) { const n = F.rows[0], names = ["Cut", "No change", "Hike"];
+    $("xp-fed").innerHTML = `<h3>Fed decision on ${dl(n.d)}</h3><div class="xp-b">${names.map((x, i) => `<div><span>${x}</span><i><em style="width:${n.step[i]}%"></em></i><b>${pc(n.step[i])}</b></div>`).join("")}</div>
+      <p class="sub">The Fed's target range is now ${rg(F.lo, F.hi)}. The later columns compare with today's range.</p><div class="scroll"><table id="xp-f"></table></div><p class="sub">Worked out from 30-day fed funds futures, prices of ${when(F.ts)}.</p>`;
+    table($("xp-f"), [{ k: "d", t: "Meeting", f: r => `<span class="nowrap">${dl(r.d)}</span>` }, { k: "r", t: "Expected rate after", r: 1, f: r => r.r.toFixed(2) + "%" }, { k: "best", t: "Most likely range", r: 1, f: r => `${rg(r.best[0], r.best[1])} <span class="sub">${r.best[2]}%</span>` },
+      ...["Lower than now", "Same as now", "Higher than now"].map((t, i) => ({ k: "v" + i, t, r: 1, f: r => pc(r.vs[i]) }))], F.rows, "");
+  } else $("xp-fed").hidden = true;
+  if (Q?.rows?.length) { const L = [["w", "This week"], ["m", "1 month"], ["q", "3 months"]].filter(([k]) => Q.rows.some(r => r.e[k]));
+    const lv = (r, v) => { if (!r.lv) return ""; const x = r.lv * (1 + v / 100); return x.toLocaleString("en-US", { maximumFractionDigits: x >= 1000 ? 0 : 2, minimumFractionDigits: x >= 1000 ? 0 : 2 }); }, sv = v => (v < 0 ? "−" : "+") + Math.abs(v).toFixed(1) + "%";
+    tabs($("xp-tabs"), L.map(([k, t]) => ({ label: `${t} <span class="sub">· to ${dl(Q.ex[k] || Q.rows.find(r => r.e[k]).e[k].d).replace(/, \d{4}$/, "")}</span>`, k })), ({ k }) => table($("xp-t"), [
+      { k: "n", t: "Market", f: r => `<a class="sym" href="#s/${r.s}">${esc(r.n)}</a>` }, { k: "lv", t: "Price then", r: 1, f: r => lv(r, 0) || "–" },
+      { k: "lo", t: "Likely range", r: 1, f: r => `<span class="nowrap">${lv(r, r.e[k].lo)} – ${lv(r, r.e[k].hi)}</span><div class="sub nowrap">${sv(r.e[k].lo)} to ${sv(r.e[k].hi)}</div>` },
+      ...["Down 10%+", "Down 5%+", "Up 5%+", "Up 10%+"].map((t, i) => ({ k: "p" + i, t, r: 1, f: r => pc(r.e[k].p[i]) }))], Q.rows.filter(r => r.e[k]), ""));
+    $("xp-n").innerHTML = `"Likely range": option prices put about a 2 in 3 chance on finishing inside it. The other columns are the chance of finishing that far from the price at the time, ${when(Math.max(...Q.rows.map(r => r.ts)))}. Bitcoin and Ether come from options on their funds (IBIT, ETHA).
+      These are prices people pay, not forecasts. Options usually overstate moves: since 1993 the S&P 500 stayed inside the one-month range implied by the VIX 84% of the time, where 68% would be expected.`;
+  } else $("xp-opt").hidden = true;
+  const ts = Math.max(F?.ts || 0, ...(Q?.rows || []).map(r => r.ts)); $("xp-as").textContent = ts ? "as of " + when(ts) : "";
+})();
 const CAL = D.calendar || {};
 const FLAG = { "United States": "US", "Euro Zone": "EU", "China": "CN", "Japan": "JP", "United Kingdom": "GB", "Germany": "DE", "Canada": "CA" };
 function calDay(day) {
@@ -3719,7 +3746,7 @@ $("wl-add").addEventListener("input", () => { const q = $("wl-add").value.trim()
 // ---------- Command bar (Bloomberg-style mnemonics in the search box) ----------
 const CMDS = {
   WEI: ["markets/wei", "World equity indexes"], GC: ["markets/gc", "US Treasury yield curve"], CURVE: ["markets/gc", "US Treasury yield curve"],
-  ECO: ["calendar/eco", "Economic calendar"], ERN: ["calendar/ern", "Earnings calendar"], EVTS: ["calendar/ern", "Earnings calendar"],
+  FED: ["calendar/expect", "What markets expect: Fed odds and price ranges"], ECO: ["calendar/eco", "Economic calendar"], ERN: ["calendar/ern", "Earnings calendar"], EVTS: ["calendar/ern", "Earnings calendar"],
   DVD: ["calendar/dvd", "Ex-dividend calendar"], TOP: ["stocks/news", "Top headlines"], NEWS: ["stocks/news", "Top headlines"],
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
   INS: ["insiders", "Insider trades"], CG: ["politicians", "Congress trades"], INST: ["inst", "Institutional investors (13F)"], OVER: ["screener/oversold", "Oversold S&P 500 stocks"], SECT: ["sector", "Sectors"], LEAD: ["leaders", "Leaderboards"], HOME: ["stocks", "Market overview"], ABOUT: ["about", "About, sources and changes"],
@@ -3933,7 +3960,7 @@ let lastShown = null;
 const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "now", "react", "flow", "about"];
 const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, now: a => flShow("now", a), react: a => flShow("react", a), flow: a => flShow("flow", a), insiders: insShow, evidence: evShow, screener: scrShow };
 // Real addresses for the main views (served by functions/_page.js, so they can be shared, bookmarked and found by search engines).
-const PATHS = { sofi: "/savings", portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", now: "/signals-now", react: "/earnings-reactions", "flow/lag": "/disclosure-delays", flow: "/public-flow", "evidence/none": "/failed-signals", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar",
+const PATHS = { sofi: "/savings", portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", now: "/signals-now", react: "/earnings-reactions", "flow/lag": "/disclosure-delays", flow: "/public-flow", "evidence/none": "/failed-signals", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar", "calendar/expect": "/market-expectations",
   crypto: "/crypto", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
 const pathRoute = p => { p = p.replace(/\/+$/, "") || "/"; const s = p.match(/^\/stock\/([^/]+)$/); if (s) return "s/" + s[1];
   const d = p.match(/^\/(congress-trades|institutions)\/([a-z0-9-]+)$/); if (d) return (d[1] === "institutions" ? "inst/" : "politicians/") + d[2];

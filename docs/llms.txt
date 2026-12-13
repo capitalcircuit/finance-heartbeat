@@ -10,6 +10,7 @@ Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minu
 - [Insider buying](https://capitalcircuit.org/insider-buying): one year of SEC Form 4 trades: cluster buys (2+ insiders within 14 days), purchases of $25K+, sales of $2M+
 - [Congress stock trades](https://capitalcircuit.org/congress-trades): trades disclosed by U.S. House members and senators, with days from trade to report and a page per member
 - [Institutional holdings](https://capitalcircuit.org/institutions): 13F holdings of large managers, what they bought and sold last quarter, with a page per manager
+- [What markets expect](https://capitalcircuit.org/market-expectations): Fed decision odds from futures prices, likely price ranges from options
 - [Earnings calendar](https://capitalcircuit.org/earnings-calendar): companies reporting over the next five trading days
 - [Stock screener](https://capitalcircuit.org/stock-screener): about 3,300 U.S. stocks on 114 measures
 - [Oversold stocks](https://capitalcircuit.org/oversold-stocks): S&P 500 stocks down 15%+ in 30 days, with what happened next in past cases

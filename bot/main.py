@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import board, brief as briefing, calendar_data, flow, options, reactions, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart, world
+from . import board, expect, brief as briefing, calendar_data, flow, options, reactions, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart, world
 from .util import http
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -157,6 +157,7 @@ def main():
     version = now_et.isoformat(timespec="seconds")
 
     md = report.markdown(now_et, args.kind, ai or (prev and f"_(written {prev['time']})_\n\n{prev['text']}"), mkt, buys, sells, clusters, heads, checked, cg_new, site)
+    exp_d = step("what markets expect", lambda: expect.build(ROOT / "data"), {})
     board_d = step("scoreboard", lambda: board.build(ROOT / "data", fscreen), {})
     payload = {
         "time_label": f"{now_et:%a %b %-d, %Y · %-I:%M %p} ET", "kind": kind,
@@ -166,7 +167,7 @@ def main():
         "indices": mkt.get("indices", []), "screener": {k: v for k, v in scr.items() if k != "all"},
         "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": state.get("news_log", heads)[:15],
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
-        "board": board_d, "crypto": cx, "perps": perps, "crypto_news": cx_news, "funds": fd,
+        "board": board_d, "expect": {k: exp_d[k] for k in ("fed", "opt") if exp_d.get(k)}, "crypto": cx, "perps": perps, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
         "evidence": {**json.loads((ROOT / "bot" / "evidence.json").read_text()), "recent": json.loads((ROOT / "bot" / "evidence_recent.json").read_text())},
