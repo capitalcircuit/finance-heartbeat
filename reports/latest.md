@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 11:43 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 11:47 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,7 +23,7 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,543 (−1.17% in 24h, −30.6% in 30 days); Ether $1,466 (−0.19% in 24h, −24.0% in 30 days).
+Bitcoin $47,583 (−1.10% in 24h, −30.6% in 30 days); Ether $1,468 (−0.06% in 24h, −24.0% in 30 days).
 Total market value $1.73T (−4.99%); Bitcoin share 55.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -43,7 +43,7 @@ Total market value $1.73T (−4.99%); Bitcoin share 55.2%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,543.00 | -1.17% | +0.60% | -30.29% |
+| Bitcoin | 47,583.00 | -1.10% | +0.59% | -30.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +54,6 @@ Total market value $1.73T (−4.99%); Bitcoin share 55.2%; Fear & Greed index 7,
 | NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
-| AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.59% |
