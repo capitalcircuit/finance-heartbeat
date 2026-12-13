@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 8:46 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,957 (+0.20% in 24h, −31.1% in 30 days); Ether $1,481 (+0.87% in 24h, −24.8% in 30 days).
-Total market value $1.78T (−2.45%); Bitcoin share 54.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,898 (+0.13% in 24h, −31.1% in 30 days); Ether $1,480 (+0.84% in 24h, −24.8% in 30 days).
+Total market value $1.78T (−2.26%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.78T (−2.45%); Bitcoin share 54.3%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,957.00 | +0.20% | +1.36% | -29.76% |
+| Bitcoin | 47,898.00 | +0.13% | +1.13% | -29.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,10 +109,6 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html)
-- [Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market](https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
