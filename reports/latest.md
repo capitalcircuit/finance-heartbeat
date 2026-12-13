@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 1:48 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 1:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
 
 **Market**
-Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
+Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
 The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
 **Volatility**
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $48,026 (+0.71% in 24h, −30.2% in 30 days); Ether $1,478 (+1.30% in 24h, −23.4% in 30 days).
-Total market value $1.75T (−3.99%); Bitcoin share 55.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $48,015 (+0.70% in 24h, −30.2% in 30 days); Ether $1,479 (+1.38% in 24h, −23.4% in 30 days).
+Total market value $1.74T (−4.01%); Bitcoin share 55.3%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -39,15 +39,17 @@ Total market value $1.75T (−3.99%); Bitcoin share 55.3%; Fear & Greed index 7,
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
+| 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 48,026.00 | +0.71% | +1.53% | -29.64% |
+| Bitcoin | 48,015.00 | +0.70% | +1.52% | -29.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
+| META | 687.34 | +5.85% | +9.85% | +9.32% |
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
 | NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
