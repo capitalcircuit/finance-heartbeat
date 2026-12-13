@@ -54,7 +54,7 @@ def movers():
     for key in ("day_gainers", "day_losers", "most_actives"):
         try:
             res = yf.screen(key, count=8)
-            out[key] = [{"symbol": q.get("symbol"), "name": (q.get("shortName") or "")[:30],
+            out[key] = [{"symbol": q.get("symbol"), "name": (q.get("shortName") or "")[:90],
                          "price": q.get("regularMarketPrice"),
                          "chg": q.get("regularMarketChangePercent")} for q in res.get("quotes", [])]
         except Exception as e:

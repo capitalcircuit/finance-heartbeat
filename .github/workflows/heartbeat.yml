@@ -55,5 +55,5 @@ jobs:
         run: python -m bot --phase data
       - name: Publish data (site files -> live branch, bot state -> main)
         run: |
-          .github/scripts/publish-live.sh data index.html version.json ai.json sitemap.xml short.json congress.json gov.json insiders.json filings.json options.json smart fin inst seo scan scan.json scan_state.json
+          .github/scripts/publish-live.sh data index.html app.js app.css data.js version.json ai.json sitemap.xml short.json congress.json gov.json insiders.json filings.json options.json smart fin inst seo scan scan.json scan_state.json
           .github/scripts/save.sh data reports data

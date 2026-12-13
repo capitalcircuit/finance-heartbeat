@@ -14,7 +14,22 @@ from .util import http
 
 def clean_name(n):
     """House filings put the title in the middle: 'John J Mr McGuire' -> 'John J McGuire' (for display; stored names are unchanged)."""
-    return re.sub(r"\b(?:Mr|Mrs|Ms|Dr|Hon)\.? (?=\S)", "", n or "")
+    n = re.sub(r",?\s*\b(?:MD|M\.D\.|FACS|DDS|PhD|DVM)\b,?", "", re.sub(r"\b(?:Mr|Mrs|Ms|Dr|Hon)\.? (?=\S)", "", n or ""), flags=re.I)
+    n = re.sub(r"\b(\w+)( \1)+\b", r"\1", re.sub(r"\s+", " ", n)).strip()   # "Scott Scott Franklin"
+    n = re.sub(r"(?<= )([A-Z])(?= )", r"\1.", n)
+    return {"Robert For Onder": "Robert Onder"}.get(n, n)
+
+
+def canonical(trades):
+    """{name as filed: one name per person}: 'John J Mr McGuire' and 'John McGuire' (same state) are the same member."""
+    G = {}
+    for t in trades:
+        c = clean_name(t.get("politician"))
+        w = re.sub(r",? (Jr|Sr|II|III|IV)\.?$", "", c).split()
+        if w:
+            G.setdefault((w[0], w[-1], (t.get("district") or "")[:2]), {})[t["politician"]] = c
+    return {raw: min(g.values(), key=lambda c: (len(c), c)) for g in G.values() for raw in g}
+
 
 HOUSE_ZIP = "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/{y}FD.zip"
 HOUSE_PDF = "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{y}/{doc}.pdf"
@@ -160,9 +175,10 @@ def portfolios(hist, out_path, max_age_h=20):
     if out_path.exists():
         old = json.loads(out_path.read_text())
         age = (datetime.now() - datetime.fromisoformat(old["updated"])).total_seconds() / 3600
-        if age < max_age_h and old.get("n") == len(hist) and "u" in (old.get("trades") or [{}])[0]:
+        if age < max_age_h and old.get("n") == len(hist) and old.get("v") == 2:
             return old
-    hist = [{**t, "ticker": (t.get("ticker") or "").replace(".", "-")} for t in hist]  # BRK.B -> BRK-B (Yahoo + our links)
+    who = canonical(hist)
+    hist = [{**t, "politician": who.get(t["politician"], t["politician"]), "ticker": (t.get("ticker") or "").replace(".", "-")} for t in hist]  # BRK.B -> BRK-B (Yahoo + our links)
     tick = sorted({t["ticker"] for t in hist if t.get("ticker") and t.get("asset_type", "ST") == "ST"})
     px = {}
     if tick:
@@ -196,7 +212,7 @@ def portfolios(hist, out_path, max_age_h=20):
         if t["type"] not in ("BUY", "SELL"):
             continue
         p["buys" if t["type"] == "BUY" else "sells"] += 1
-        q = p["pos"].setdefault(t["ticker"], {"t": t["ticker"], "a": t.get("asset", "")[:50], "net": 0.0, "b": 0, "s": 0, "first": t["date"], "last": t["date"]})
+        q = p["pos"].setdefault(t["ticker"], {"t": t["ticker"], "a": t.get("asset", "")[:90], "net": 0.0, "b": 0, "s": 0, "first": t["date"], "last": t["date"]})
         q["net"] += m if t["type"] == "BUY" else -m
         q["b" if t["type"] == "BUY" else "s"] += 1
         q["first"], q["last"] = min(q["first"], t["date"]), max(q["last"], t["date"])
@@ -212,9 +228,9 @@ def portfolios(hist, out_path, max_age_h=20):
         p["vol"] = round(p["vol"])
         rows.append(p)
     rows.sort(key=lambda p: -p["vol"])
-    trades = [{"p": t["politician"], "t": t["ticker"], "a": t.get("asset", "")[:50], "ty": t["type"], "d": t["date"], "f": t["filed"],
+    trades = [{"p": t["politician"], "t": t["ticker"], "a": t.get("asset", "")[:90], "ty": t["type"], "d": t["date"], "f": t["filed"],
                "amt": t["amount"], "o": t.get("owner", ""), "u": (re.search(r"ptr-pdfs/(\d+/\d+)\.pdf", t.get("url") or "") or [0, None])[1], "r": ret(t["ticker"], t["date"]) if t["type"] == "BUY" else None} for t in hist]
-    out = {"updated": datetime.now().isoformat(timespec="seconds"), "n": len(hist), "people": rows, "trades": trades}
+    out = {"updated": datetime.now().isoformat(timespec="seconds"), "v": 2, "n": len(hist), "people": rows, "trades": trades}
     out_path.write_text(json.dumps(out, separators=(",", ":")))
     print(f"  congress portfolios: {len(rows)} members, {len(hist)} trades, {len(px)} priced tickers")
     return out

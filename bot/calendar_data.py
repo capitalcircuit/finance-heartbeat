@@ -57,7 +57,7 @@ def _earnings(day, known):
         cap = _money(r.get("marketCap"))
         if not r.get("symbol") or (cap or 0) < 2e9 and r["symbol"] not in known:
             continue  # skip micro-caps unless we track them
-        out.append({"date": day.isoformat(), "symbol": r["symbol"], "name": (r.get("name") or "")[:40], "cap": cap,
+        out.append({"date": day.isoformat(), "symbol": r["symbol"], "name": (r.get("name") or "")[:90], "cap": cap,
                     "time": {"time-pre-market": "Before open", "time-after-hours": "After close"}.get(r.get("time"), "Time not set"),
                     "eps_est": _money(r.get("epsForecast")), "eps_last_year": _money(r.get("lastYearEPS")),
                     "quarter": r.get("fiscalQuarterEnding"), "n_est": r.get("noOfEsts")})
@@ -70,7 +70,7 @@ def _dividends(day, known):
         sym = r.get("symbol")
         if not sym:
             continue
-        out.append({"date": day.isoformat(), "symbol": sym, "name": (r.get("companyName") or "")[:44],
+        out.append({"date": day.isoformat(), "symbol": sym, "name": (r.get("companyName") or "")[:90],
                     "amount": r.get("dividend_Rate"), "annual": r.get("indicated_Annual_Dividend"),
                     "pay": r.get("payment_Date"), "record": r.get("record_Date"), "known": sym in known})
     # companies we track first, then the rest

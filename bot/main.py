@@ -83,6 +83,8 @@ def main():
     cg_cut = datetime.fromordinal(now_et.date().toordinal() - cfg.get("congress_max_age_days", 90)).date().isoformat()
     cg_new = [t for t in cg_new if t["date"] >= cg_cut]
     cg_log = [t for t in cg_log if t["date"] >= cg_cut]
+    who = congress.canonical(cg_log)
+    cg_log = [{**t, "politician": who.get(t.get("politician"), t.get("politician"))} for t in cg_log]
 
     # Score insider buys (this run + last 30 days) with price context
     cutoff30 = datetime.fromordinal(now_et.date().toordinal() - 30).date().isoformat()

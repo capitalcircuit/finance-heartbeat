@@ -45,7 +45,7 @@ def run(cfg):
         rsi14 = 100 - 100 / (1 + up_ / dn_) if dn_ > 0 else 100.0
         sd20 = float(c.iloc[-20:].std())
         stocks.append({
-            "symbol": s, "name": info[s]["name"][:32], "sector": info[s]["sector"], "price": round(last, 2),
+            "symbol": s, "name": info[s]["name"][:90], "sector": info[s]["sector"], "price": round(last, 2),
             "d1": ch(1), "d5": ch(5), "m1": ch(21), "m3": ch(63), "ytd_ish": ch(len(c) - 1),
             "off_high": round((last / hi - 1) * 100, 2), "rel_vol": round(float(v.iloc[-1]) / avg_vol, 2),
             "dollar_vol": round(float(v.iloc[-1]) * last), "mcap": (qs.get(s) or {}).get("mcap"),

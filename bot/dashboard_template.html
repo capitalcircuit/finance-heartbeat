@@ -769,7 +769,7 @@
   @media (max-width:640px){.why-m{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}
   #page .big2{font-size:16px;font-weight:600;letter-spacing:0;margin-bottom:4px} #page h2 a:not(.sym),#home-wl p a,.snsc a{color:var(--soft);text-decoration:underline;text-underline-offset:3px}
   #pg-scan-d .ht-tip{white-space:nowrap} @media (hover:none){#pg-scan-d .ht-tip{display:none}}
-  .js #seo:not(.in){display:none} #page #seo{margin:16px 0 0}   /* text for readers without JavaScript; the app moves it to the bottom */
+  .js #seo:not(.in){display:none} #seo a{color:var(--accent)} #seo td a{color:var(--strong)} #page #seo{margin:16px 0 0}   /* text for readers without JavaScript; the app moves it to the bottom */
   .sc-lead{max-width:900px;line-height:1.6;color:var(--soft);margin:0 0 18px} .sc-lead b{color:var(--strong)} .sc-lead a{color:var(--accent)}
   /* stock page: statistics grid */
   .snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:14px 26px} .snap h3,.snsc h3{font-size:12px;font-weight:600;color:var(--strong);margin:0 0 3px} .sn{display:grid;grid-template-columns:1fr auto;font-size:12px}
@@ -806,9 +806,9 @@
     <a class="nv" href="/" data-g="overview">Overview</a>
     <div class="dd"><button class="nv" data-g="markets" aria-haspopup="true" aria-expanded="false">Markets <i>▾</i></button>
       <div class="menu" role="menu">
-        <a role="menuitem" href="#markets/wei"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>World &amp; Rates</b><small>Global indexes · Treasury yield curve</small></div></a>
+        <a role="menuitem" href="/world-markets"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>World &amp; Rates</b><small>Global indexes · Treasury yield curve</small></div></a>
         <a role="menuitem" href="/heatmap"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><div><b>Heatmaps</b><small>Every S&amp;P 500 stock and top coins</small></div></a>
-        <a role="menuitem" href="#sector"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9l7.8 4.5"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Sectors</b><small>Heatmap, biggest stocks, volume, news</small></div></a>
+        <a role="menuitem" href="/sectors"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9l7.8 4.5"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Sectors</b><small>Heatmap, biggest stocks, volume, news</small></div></a>
         <a role="menuitem" href="/earnings-calendar"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Calendar</b><small>Earnings · ex-dividends · economic data</small></div></a>
         <a role="menuitem" href="#stocks/news"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5M8 16h3"/></svg></span><div><b>Headlines</b><small>Market news and movers</small></div></a>
       </div></div>
@@ -818,7 +818,7 @@
         <a role="menuitem" href="/oversold-stocks"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6 7 4-4 8 9M21 12v6h-6"/></svg></span><div><b>Oversold Stocks</b><small>S&amp;P 500 stocks down 15%+ in 30 days</small></div></a>
         <a role="menuitem" href="/signal-scorecard"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM15 5.5h3V21H6V5.5h3M9 13l2 2 4-4.5"/></svg></span><div><b>Signal Scorecard</b><small>Which popular signals work, and which don't</small></div></a>
         <a role="menuitem" href="/strategy-tester"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Rule Tester</b><small>Backtest a rule on any ticker</small></div></a>
-        <a role="menuitem" href="#leaders"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><div><b>Leaderboards</b><small>Best balance sheets, cash flow, margins</small></div></a>
+        <a role="menuitem" href="/leaderboards"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><div><b>Leaderboards</b><small>Best balance sheets, cash flow, margins</small></div></a>
         <a role="menuitem" href="/insider-buying"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M16 5l2 2 4-4"/></svg></span><div><b>Insider Trades</b><small>Cluster buys, largest buys and sales</small></div></a>
         <a role="menuitem" href="/institutions"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/></svg></span><div><b>Institutions</b><small>What BlackRock, Vanguard &amp; 200 more own</small></div></a>
         <a role="menuitem" href="/congress-trades"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M6 21V11M10 21V11M14 21V11M18 21V11M3 11h18L12 4z"/></svg></span><div><b>Congress Portfolios</b><small>Members' disclosed trades and positions</small></div></a>
@@ -831,11 +831,11 @@
       </div></div>
     <div class="dd"><button class="nv" data-g="money" aria-haspopup="true" aria-expanded="false">My Money <i>▾</i></button>
       <div class="menu" role="menu">
-        <a role="menuitem" href="#portfolio"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9h9"/><path d="M21 12a9 9 0 1 1-9-9"/></svg></span><div><b>Portfolio</b><small>Simulated trades, live gains</small></div></a>
-        <a role="menuitem" href="#portfolio/wl"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/></svg></span><div><b>Watchlist</b><small>Stocks you follow, next earnings &amp; dividends</small></div></a>
-        <a role="menuitem" href="#sofi"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span><div><b>High-Yield Savings</b><small>Earn more on your cash with SoFi</small></div></a>
+        <a role="menuitem" href="/portfolio"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9h9"/><path d="M21 12a9 9 0 1 1-9-9"/></svg></span><div><b>Portfolio</b><small>Simulated trades, live gains</small></div></a>
+        <a role="menuitem" href="/watchlist"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/></svg></span><div><b>Watchlist</b><small>Stocks you follow, next earnings &amp; dividends</small></div></a>
+        <a role="menuitem" href="/savings"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span><div><b>High-Yield Savings</b><small>Earn more on your cash with SoFi</small></div></a>
       </div></div>
-    <a class="nv nv-sofi" href="#sofi" data-g="sofi">Savings</a>
+    <a class="nv nv-sofi" href="/savings" data-g="sofi">Savings</a>
   </nav>
     <button class="tb-btn theme-btn" id="theme-btn" aria-label="Switch light or dark mode" title="Light / dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <div class="srch" id="srch">
@@ -847,13 +847,13 @@
 <div class="wrap" id="main">
   <div class="subbar"><div class="vh" id="vh"><h1 id="vh-t">Markets today</h1><p id="vh-d"></p></div>
     <div class="vmeta"><div class="livebadge" id="livebadge"></div><div class="sub" id="updated"></div>
-    <a id="wl-chip" class="wl-chip" href="#portfolio/wl" hidden></a>
+    <a id="wl-chip" class="wl-chip" href="/watchlist" hidden></a>
     <button id="fresh" class="fresh" hidden>New data · refresh</button></div>
     <div class="bw"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div></div>
 
   <div class="tape" id="tape"></div>
 
-<section class="view on" id="view-stocks">
+<!--VIEWS--><section class="view on" id="view-stocks">
   
 
   <div class="home">
@@ -877,7 +877,7 @@
         <div class="scroll"><table id="congress"></table></div></div>
     </div>
     <aside class="home-rail">
-      <section class="card"><h2>Your watchlist <a class="ev-l" href="#portfolio/wl">Open</a></h2><div id="home-wl"></div></section>
+      <section class="card"><h2>Your watchlist <a class="ev-l" href="/watchlist">Open</a></h2><div id="home-wl"></div></section>
       <section class="card sig-card"><h2>S&amp;P 500 conditions</h2><div id="signals"></div>
         <details class="allsig"><summary>All signals</summary><ul class="facts" id="facts"></ul></details></section>
       <a class="sofi-band" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">
@@ -915,6 +915,9 @@
   <div class="card" style="margin-bottom:16px">
     <h2>ETF &amp; mutual fund screener </h2>
     <div class="tabs" id="ftabs"></div>
+    <div class="flt" id="fflt"><label>Fund<input class="eq-sel" id="ff-q" placeholder="Name or ticker…"></label><label>Kind<select class="eq-sel" id="ff-k"><option value="">ETFs and mutual funds</option><option value="ETF">ETFs</option><option value="MUTUALFUND">Mutual funds</option></select></label>
+      <label>Yearly fee<select class="eq-sel" id="ff-e"><option value="">Any</option><option value="0.05">0.05% or less</option><option value="0.1">0.10% or less</option><option value="0.25">0.25% or less</option><option value="0.5">0.50% or less</option></select></label><label>Yield<select class="eq-sel" id="ff-y"><option value="">Any</option><option value="1">1% or more</option><option value="2">2% or more</option><option value="4">4% or more</option></select></label>
+      <label>5-year return<select class="eq-sel" id="ff-r"><option value="">Any</option><option value="5">5%+ a year</option><option value="10">10%+ a year</option><option value="15">15%+ a year</option></select></label><label>Size<select class="eq-sel" id="ff-s"><option value="">Any</option><option value="1e9">$1B+</option><option value="1e10">$10B+</option><option value="1e11">$100B+</option></select></label></div><div class="sub" id="ff-n"></div>
     <div class="scroll"><table id="ftable"></table></div>
   </div>
   <div class="grid g2">
@@ -995,7 +998,7 @@
     <div class="card"><h2>Index fund basics</h2><ul class="facts">
       <li><b>ETF vs mutual fund</b>: same idea. ETFs trade all day like a stock; mutual funds price once after the close and may need a minimum to start.</li>
       <li><b>Expense ratio</b>: 0.03% = $3 a year per $10,000. Cheaper is better when funds track the same index.</li>
-      <li><b>S&amp;P 500</b> = 500 large US companies. <b>Total US Market</b> adds mid and small companies (about 3,500+ stocks).</li>
+      <li><b>S&amp;P 500</b> = 500 large US companies. <b>Total US Market</b> adds mid and small companies (about 3,500 in these funds).</li>
       <li><b>Size</b> is the whole fund. Vanguard reports the same total for its ETF and mutual fund share classes.</li>
       <li><b>Yield</b> is trailing income from dividends or interest, as a % of price.</li>
       <li><b>Morningstar</b> is Morningstar's Overall Rating (1 to 5 stars, risk-adjusted returns against similar funds). Only mutual funds have it in our free data.</li>
@@ -1071,7 +1074,7 @@
     <div class="card" id="markets-gc"><h2>U.S. Treasury yield curve <span class="tag">U.S. Treasury</span></h2><div id="gc"></div></div>
   </div>
   <div class="card" style="margin-bottom:16px" id="markets-heat"><h2>S&amp;P 500 heatmap <span class="tag">size = market cap · color = today's move · grouped by sector</span></h2><div id="heat-sp"></div><div class="tm-legend" id="heat-legend"></div></div>
-  <div class="card"><h2>Crypto heatmap <span class="tag">top 60 coins (excl. stablecoins) · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
+  <div class="card"><h2>Crypto heatmap <span class="tag">the 60 largest of the top 100, without stablecoins · size = market cap · color = 24h move</span></h2><div id="heat-cx"></div></div>
 </section>
 
 <section class="view" id="view-about"><div class="about">
@@ -1093,14 +1096,20 @@
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
-    <li><b>Dec 13, 2026</b> New: options chains and options activity, activist stakes (13D/13G), 8-K company news, an IPO calendar, and a tester that runs simple rules on any ticker.</li>
-    <li><b>Dec 13, 2026</b> Charts have MACD, Bollinger Bands, trend lines and price levels. Quotes say whether they are real-time or delayed. Fixed: coin pages opened as company pages.</li>
+    <li><b>Dec 13, 2026</b> Fixed: the Bank of America page showed Bank of Nova Scotia's holdings. The same House member could appear twice under two spellings. Long company names were cut off. Every section has its own address, and pages load only what they need.</li>
+    <li><b>Dec 12, 2026</b> New: options chains and options activity, activist stakes (13D/13G), 8-K company news, an IPO calendar, and a tester that runs simple rules on any ticker.</li>
+    <li><b>Dec 12, 2026</b> Charts have MACD, Bollinger Bands, trend lines and price levels. Quotes say whether they are real-time or delayed. Fixed: coin pages opened as company pages.</li>
     <li><b>Dec 12, 2026</b> New Insider Trades page with one year of history and filters. Congress trades can be searched and show how late each report was. Links to the original filings.</li>
     <li><b>Dec 12, 2026</b> Fixed: cluster buys and large insider sales disappeared minutes after they were found. Stock splits were counted as purchases by institutions (CrowdStrike, Amphenol and Monster Beverage last quarter).</li>
     <li><b>Dec 12, 2026</b> Scorecard on the home page, with results for the last 1, 3 and 5 years and how each test was done. Added a test of cluster buys: no edge.</li>
     <li><b>Dec 12, 2026</b> Government contractors page, and a test of buying after contract wins: no reliable edge.</li>
     <li><b>Dec 12, 2026</b> Coin prices and charts now come straight from Hyperliquid.</li>
-    <li><b>Dec 12, 2026</b> The market brief is written by fixed rules instead of an AI model.</li></ul></div>
+    <li><b>Dec 12, 2026</b> The market brief is written by fixed rules instead of an AI model.</li>
+    <li><b>Dec 11, 2026</b> Added SEC financial statements, institutional holdings, House members' portfolios, the portfolio and watchlist, the calendar, and the first signal tests. Fixed: daily moves could show the day before.</li>
+    <li><b>Dec 10, 2026</b> Site launched.</li></ul></div>
+  <div class="card" id="about-next"><h2>What's next</h2><ul>
+    <li>Senate stock trades, if the Senate's terms of use allow it.</li><li>Alerts for your watchlist.</li><li>More signals on the scorecard, starting with earnings surprises.</li></ul>
+    <p>These are plans, not promises, and have no dates.</p></div>
   <div class="card" id="about-privacy"><h2>Privacy</h2><ul>
     <li>We don't ask for your name or email, and there are no accounts.</li>
     <li>Your portfolio, watchlist, saved screens and chart settings are stored only in your browser. Clearing your browser data deletes them.</li>
@@ -1110,22 +1119,22 @@
   <div class="card" id="about-disclaimer"><h2>Not financial advice</h2><p>Everything here is general information for education. It isn't a recommendation to buy or sell anything and doesn't take your situation into account. Investing can lose money, and past results don't predict future returns.</p>
     <p>The SoFi links are paid referrals: Capital Circuit may receive a bonus if you open an account. Capital Circuit isn't affiliated with SoFi or with any data provider named here.</p></div>
 </div></section>
-
+<!--/VIEWS-->
   <footer class="foot">
     <div class="fcols">
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
-      <div><b>Markets</b><a href="/">Overview</a><a href="#markets/wei">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a></div>
+      <div><b>Markets</b><a href="/">Overview</a><a href="/world-markets">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a></div>
       <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Signal Scorecard</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
-      <div><b>My Money</b><a href="#portfolio">Portfolio</a><a href="#portfolio/wl">Watchlist</a><a href="#sofi">High-Yield Savings</a></div>
+      <div><b>My Money</b><a href="/portfolio">Portfolio</a><a href="/watchlist">Watchlist</a><a href="/savings">High-Yield Savings</a></div>
       <div><b>About</b><a href="/about">About &amp; data sources</a><a href="#about/brief">How the brief works</a><a href="#about/changes">Changes</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
     </div>
     <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · USAspending.gov · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · CoinGecko · alternative.me · public RSS. Prices may be delayed.
-      Not financial advice; for information and education only. The SoFi links are referral links: Capital Circuit may get a bonus. Not affiliated with SoFi.
+      Not financial advice; for information and education only. Paid links are marked "Sponsored · referral".
       Charts drawn by Capital Circuit. Tip: press <span class="cmdk">/</span> and type <span class="cmdk">HELP</span> for commands.</p>
   </footer>
 </div>
 
-<div id="page"><div class="pg">
+<!--PAGE--><div id="page"><div class="pg">
   <div class="pg-head"><div id="pg-logo"></div><div><h2 id="pg-title"></h2><div class="sub" id="pg-sub"></div></div>
     <button class="x star" id="pg-star" title="Add to your watchlist">☆ Watch</button><button class="x" id="pg-close">✕ Close</button></div>
   <nav class="fkeys" id="pg-fkeys" aria-label="Sections"></nav>
@@ -1157,7 +1166,7 @@
       <div class="card"><h2>Technical snapshot</h2><div id="pg-tech"></div></div>
     </div>
   </div>
-</div></div>
+</div></div><!--/PAGE-->
 
 <script>
 const D = /*__DATA__*/null;
@@ -1168,6 +1177,7 @@ const pct = v => v == null ? '<span class="sub">–</span>'
   : `<span class="chg ${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(2)}%</span>`;
 const usd = v => { v = +v || 0; for (const [d, s] of [[1e12,"T"],[1e9,"B"],[1e6,"M"],[1e3,"K"]]) if (Math.abs(v) >= d) return "$" + (v/d).toFixed(v/d >= 100 ? 0 : 1) + s; return "$" + v.toFixed(0); };
 const num = v => v == null ? "–" : (+v).toLocaleString(undefined, {maximumFractionDigits: 2});
+document.addEventListener("pointerover", e => { const x = e.target.closest?.(".nm,.nm2,.cx-mn"); if (x && !x.title && x.scrollWidth > x.clientWidth) x.title = x.textContent.trim(); });
 const sym = s => `<a class="sym" href="#s/${encodeURIComponent(s)}">${esc(s)}</a>`;
 
 function spark(a) {
@@ -1337,7 +1347,7 @@ function gaugeHTML() {
   $("signals").innerHTML = `<div class="kv2"><span title="From today's index, VIX, rate and breadth moves">Regime</span><b>${esc(reg.replace("-", " ").toLowerCase().replace(/^\w/, c => c.toUpperCase()))}</b>${g.rows}
     ${SS.count ? `<span>Advancing / declining</span><b>${adv} / ${dec}</b>` : ""}${fg ? `<span>Crypto Fear &amp; Greed</span><b>${fg.value} ${esc(fg.label.toLowerCase())}</b>` : ""}</div>
     ${g.table}
-    ${secs.length ? `<div class="sh">Sectors, 1D <a class="sub" href="#sector">All sectors</a></div>${secs.map(secRow).join("")}` : ""}
+    ${secs.length ? `<div class="sh">Sectors, 1D <a class="sub" href="/sectors">All sectors</a></div>${secs.map(secRow).join("")}` : ""}
     ${smart.length ? `<div class="sh">Bought by several insiders or members, 30D</div><div class="kv2">${smart.join("")}</div>` : ""}`;
 })();
 
@@ -1631,13 +1641,21 @@ const fCols = [
   {k: "r5", t: "5Y / yr", r: 1, f: r => r.r5 == null ? "–" : pct(r.r5)},
   {k: "ms", t: "Morningstar", r: 1, f: fStars},
 ];
-const fAll = FD.all || [];
+const fAll = FD.all || [], FF = { d: null };
+// a filter looks through every fund, not only the tab's short list; a missing value never matches
+function fDraw() {
+  const v = i => $(i).value.trim(), q = v("ff-q").toLowerCase(), k = v("ff-k"), e = v("ff-e"), y = v("ff-y"), r5 = v("ff-r"), s = v("ff-s"), on = q || k || e || y || r5 || s;
+  const base = (on && FF.d.top ? FF.d.sort([...fAll]) : FF.d.rows()) || [], L = base.filter(r => (!q || (r.symbol + " " + r.name).toLowerCase().includes(q)) && (!k || (r.type || "ETF") === k) && (!e || (r.expense != null && r.expense <= +e)) && (!y || r.yield >= +y) && (!r5 || r.r5 >= +r5) && (!s || r.aum >= +s));
+  $("ff-n").textContent = on ? `${L.length} of ${base.length} funds` : ""; table($("ftable"), fCols, L, on ? "No fund matches these filters." : "Fund data not available this run.");
+}
+const fBy_ = (k, d = -1) => L => L.sort((a, b) => ((a[k] ?? (d < 0 ? -1e9 : 1e9)) - (b[k] ?? (d < 0 ? -1e9 : 1e9))) * d);
 tabs($("ftabs"), [
-  {label: "Best 1 Month", rows: () => FD.best_1m}, {label: "Best 1 Year", rows: () => FD.best_1y},
-  {label: "Best YTD", rows: () => FD.best_ytd}, {label: "Lowest Cost", rows: () => FD.lowest_cost},
-  {label: "Highest Yield", rows: () => FD.top_yield},
+  {label: "Best 1 Month", top: 1, sort: fBy_("m1"), rows: () => FD.best_1m}, {label: "Best 1 Year", top: 1, sort: fBy_("y1"), rows: () => FD.best_1y},
+  {label: "Best YTD", top: 1, sort: fBy_("ytd"), rows: () => FD.best_ytd}, {label: "Lowest Cost", top: 1, sort: fBy_("expense", 1), rows: () => FD.lowest_cost},
+  {label: "Highest Yield", top: 1, sort: fBy_("yield"), rows: () => FD.top_yield},
   ...(FD.categories || []).map(c => ({label: c, rows: () => fAll.filter(r => r.category === c)})),
-], d => table($("ftable"), fCols, d.rows(), "Fund data not available this run."));
+], d => { FF.d = d; fDraw(); });
+["ff-q", "ff-k", "ff-e", "ff-y", "ff-r", "ff-s"].forEach(i => $(i).addEventListener("input", fDraw));
 $("fnews").innerHTML = fAll.filter(r => r.news).map(r =>
   `<li><a href="#s/${encodeURIComponent(r.symbol)}"><b>${esc(r.symbol)}</b> ${pct(r.d1)} ${esc(r.news.title)}</a></li>`).join("") || `<li class="empty">No fund news today.</li>`;
 
@@ -2461,7 +2479,7 @@ async function govShow() {
       <div class="scroll"><table id="gov-a"></table></div>
       <div class="note">"Change" means money added to an existing contract. Defense contracts are published about 90 days after signing${G.dod_to ? ` (latest here: ${isoDay(G.dod_to)})` : ""}; other agencies take a few days.</div></div>
     ${F.length ? `<div class="card"><h2>Defense ETFs</h2><div class="scroll"><table id="gov-e"></table></div><div class="note">Funds that hold many defense companies at once. They move with government budgets, and they can fall further than the market: in early 2020 ITA dropped 51%, the S&amp;P 500 34%.</div></div>` : ""}
-    <div class="card"><h2>Does buying after a contract win work?</h2><p><b>No reliable edge.</b> We tested 4,545 new contracts of $25 million or more since 2009. The stocks beat the S&amp;P 500 over the next month 50% of the time, by 0.3 points on average, and the extra return was gone after three months. <a href="#evidence/contracts">See the scorecard.</a></p></div>`;
+    <div class="card"><h2>Does buying after a contract win work?</h2><p><b>No reliable edge.</b> We tested 4,545 new contracts of $25 million or more since 2009. The stocks beat the S&amp;P 500 over the next month 50% of the time, by 0.3 points on average, and the extra return was gone after three months. <a href="#evidence/contracts">See the scorecard.</a> The test covers 77 companies, more than the list above, because it goes back to 2009 and includes companies that had few or no contracts in the latest 12 months.</p></div>`;
   const draw = () => { const q = $("gov-q").value.trim().toLowerCase();
     table($("gov-t"), [
       {k: "t", t: "Company", f: x => `${sym(x.t)}<div class="nm">${esc(x.n)}</div>`},
@@ -2806,7 +2824,7 @@ const VHEAD = {
     return d + (/^S(at|un)/.test(d) ? ". U.S. stocks are closed; moves are from the last session." : ""); }],
   markets: ["World markets", "Global stock indexes, U.S. Treasury yields and the S&P 500 by sector."],
   calendar: ["Calendar", "Earnings, ex-dividend dates and economic releases for the week ahead."],
-  screener: ["Stock screener", "3,300 U.S. stocks, 114 measures."],
+  screener: ["Stock screener", "About 3,300 U.S. stocks, 114 measures."],
   funds: ["Funds & ETFs", "Returns, costs and yields for widely held ETFs and mutual funds."],
   index: ["Index funds", "Funds that track the same index, compared on cost."],
   crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
@@ -2898,7 +2916,7 @@ async function sofiStock() {
         <polyline points="${pts}" fill="none" stroke="${(ch ?? 0) >= 0 ? "var(--up)" : "var(--down)"}" stroke-width="2"/></svg>`;
     }
     $("ss-meta").textContent = `Today · 5-min · as of ${m.time ? new Date(m.time * 1000).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/New_York" }) + " ET" : "–"}`;
-  } catch (e) { $("ss-meta").textContent = "Live price unavailable right now."; }
+  } catch (e) { const r = (D.fscreen || []).find(x => x.s === "SOFI"); if (r) { $("ss-px").textContent = "$" + r.p.toFixed(2); $("ss-ch").innerHTML = pct(r.d1); } $("ss-meta").textContent = "Live price unavailable right now. Open the stock page for the latest."; }
 }
 sofiCalc();
 
@@ -2918,6 +2936,7 @@ const ixCols = [
   {k: "m1", t: "1M", r: 1, f: r => pct(r.m1)},
   {k: "ytd", t: "YTD", r: 1, f: r => pct(r.ytd)},
   {k: "y1", t: "1Y", r: 1, f: r => pct(r.y1)},
+  {k: "r5", t: "5Y / yr", r: 1, f: r => r.r5 == null ? "–" : pct(r.r5)},
   {k: "yield", t: "Yield", r: 1, f: fYield},
   {k: "ms", t: "Morningstar", r: 1, f: fStars},
 ];
@@ -3010,7 +3029,7 @@ async function loadInfo(sym, isCoin, name) {
     const nx = (E.next || []).find(t => t > Date.now() / 1000 - 86400);
     $("pg-earn").innerHTML = (nx ? `<div class="big2">${fDate(nx)}</div><div class="${daysTo(nx) <= 14 ? "soon" : "sub"}">${rel(nx)}${E.estimated ? " · date estimated, not confirmed" : " · confirmed"}</div>` : `<div class="sub">No upcoming date announced.</div>`)
       + kv([
-        ["EPS estimate", E.eps?.avg != null ? `${money(E.eps.avg)} <span class="sub">(range ${money(E.eps.low)} – ${money(E.eps.high)})</span>` : null],
+        [`EPS estimate${E.quarter ? `, ${E.quarter}` : ""}`, E.eps?.avg != null ? `${money(E.eps.avg)} <span class="sub">(range ${money(E.eps.low)} – ${money(E.eps.high)})</span>` : null],
         ["Revenue estimate", E.revenue?.avg != null ? `${usd(E.revenue.avg)} <span class="sub">(${usd(E.revenue.low)} – ${usd(E.revenue.high)})</span>` : null],
       ])
       + ((E.history || []).length ? `<table class="mini"><tbody><tr class="sub"><td>Quarter</td><td class="r">Actual EPS</td><td class="r">Estimate</td><td class="r">Result</td></tr>${E.history.slice().reverse().map(h =>
@@ -3377,8 +3396,8 @@ async function scanCard(t) {   // stock pages: statistics grid + similar compani
 }
 function scrShow(q) {   // #screener/f=gap~>~4&... opens a shared screen
   const r = (D.sigstats?.rules || {})["down 15%+ in 30 days"]?.["21"], b = D.sigstats?.baseline?.["21"], L = $("sc-lead"); L.hidden = q !== "oversold" || !r;
-  if (!L.hidden) L.innerHTML = `<b>Oversold: S&amp;P 500 stocks down 15% or more in 30 days.</b> Since 2016, stocks like these gained ${r.avg}% on average over the next 30 days, against ${b.avg}% for any stock, and ${Math.round(r.up)}% of them rose.
-    About 4 in 10 fell, and the worst tenth lost more than ${Math.abs(r.p10).toFixed(0)}%. Buying them as a strategy has trailed simply holding the same stocks since mid-2021. <a href="/signal-scorecard">See the full test</a>`;
+  if (!L.hidden) L.innerHTML = `<b>Scorecard verdict: ${EV_V[(D.evidence?.items || []).find(x => x.id === "oversold")?.v || "mixed"][0].toLowerCase()}. Buying these stocks has trailed simply holding the same stocks since mid-2021.</b> <a href="#evidence/oversold">See the full test</a><br>
+    The list shows S&amp;P 500 stocks down 15% or more in 30 days. About 4 in 10 kept falling over the next 30 days, and the worst tenth lost more than ${Math.abs(r.p10).toFixed(0)}%. The average was a gain of ${r.avg}%, against ${b.avg}% for any stock, but most of that edge came before mid-2021.`;
   const el = $("sc-root"); if (!window.SCN) el.innerHTML = `<div class="skel" style="height:420px"></div>`;
   scLoad().then(() => { SCN.watch = { list: () => WL, toggle: s => { WL = WL.includes(s) ? WL.filter(x => x !== s) : [...WL, s].slice(-100); wlSave(); } };
     SCN.mount(el, q); if (q && q !== "oversold") history.replaceState(null, "", location.pathname + "#screener"); },
@@ -3507,7 +3526,7 @@ function homeWL() {
   const E = WL.length ? wlEvents().slice(0, 4) : [];
   el.innerHTML = WL.length ? `<table class="mini">${WL.slice(0, 12).map(s => `<tr><td><a class="sym" href="${wlLink(s)}">${esc(s)}</a></td><td class="r"><span data-lp="${esc(s)}">–</span></td><td class="r"><span data-lc="${esc(s)}">–</span></td></tr>`).join("")}</table>
       ${E.length ? `<div class="sh">News on your stocks</div>${E.map(e => `<div class="hw-e"><a class="sym" href="${wlLink(e.s)}">${esc(e.s)}</a> ${e.txt} <span class="sub">${fDay(e.d)}</span></div>`).join("")}` : ""}${form}`
-    : `<p class="sub">Paste your tickers to follow them here. No account needed; the list stays in this browser.</p>${form}<p class="sub">Have a list elsewhere? <a href="#portfolio/wl">Import a CSV file</a>.</p>`;
+    : `<p class="sub">Paste your tickers to follow them here. No account needed; the list stays in this browser.</p>${form}<p class="sub">Have a list elsewhere? <a href="/watchlist">Import a CSV file</a>.</p>`;
   const f = el.querySelector("form"), i = f.querySelector("input"); f.onsubmit = e => { e.preventDefault(); wlBulk(i.value, t => { const m = el.querySelector(".hw-m"); if (m) m.textContent = t; }); };
   if (typeof lqApply === "function") lqApply();
 }
@@ -3721,7 +3740,7 @@ let lastShown = null;
 const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "about"];
 const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, insiders: insShow, evidence: evShow, screener: scrShow };
 // Real addresses for the main views (served by functions/_page.js, so they can be shared, bookmarked and found by search engines).
-const PATHS = { "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar",
+const PATHS = { sofi: "/savings", portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar",
   crypto: "/crypto", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
 const pathRoute = p => { p = p.replace(/\/+$/, "") || "/"; const s = p.match(/^\/stock\/([^/]+)$/); if (s) return "s/" + s[1];
   const d = p.match(/^\/(congress-trades|institutions)\/([a-z0-9-]+)$/); if (d) return (d[1] === "institutions" ? "inst/" : "politicians/") + d[2];
@@ -3733,7 +3752,7 @@ const SEO_ROUTE = PAGE_ROUTE ?? decodeURIComponent(pathRoute(location.pathname) 
   else { if (/^s\//.test(SEO_ROUTE)) document.querySelector("#page .pg").append(x); else document.querySelector("footer.foot").before(x); x.classList.add("in"); } } }
 // plain clicks on our own addresses switch the view without a page load; Ctrl/middle click opens the real page
 document.addEventListener("click", e => { const a = e.target.closest('a[href^="/"]'); if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || a.target) return;
-  const r = pathRoute(new URL(a.href).pathname); if (r == null) return; e.preventDefault(); closeMenus(); setNav(false);
+  const u = new URL(a.href), r = pathRoute(u.pathname) == null ? null : decodeURIComponent(u.hash.slice(1)) || pathRoute(u.pathname); if (r == null) return; e.preventDefault(); closeMenus(); setNav(false);
   if (location.hash.slice(1) === r) route(); else location.hash = r; });
 function route() {
   const h = decodeURIComponent(location.hash.slice(1)), np = routePath(h); lastRoute = h;

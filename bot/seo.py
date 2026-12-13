@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from .congress import clean_name
+from .institutions import tidy
 
 SITE = "https://capitalcircuit.org"
 BRAND = " | Capital Circuit"
@@ -86,7 +87,7 @@ def members(cong, known, names):
                     [[stock(q["t"], known), esc(names.get(q["t"], "")), usd(q["net"]), day(q["last"])] for q in held])
         html += ('<p class="note">Source: periodic transaction reports filed with the Clerk of the House. Amounts are ranges, reports can come 45 days after '
                  'the trade, and this is not a full portfolio. <a href="/congress-trades">All House members</a> · '
-                 '<a href="/signal-scorecard">Does copying Congress trades work?</a></p>')
+                 '<a href="/signal-scorecard#evidence/congress">Does copying Congress trades work?</a></p>')
         yield f"congress-{p['slug']}", {
             "path": f"/congress-trades/{p['slug']}", "route": f"politicians/{p['slug']}", "title": f"{n} Stock Trades and Disclosed Buys & Sells{BRAND}",
             "h1": f"{n} stock trades", "mod": str(p["last"])[:10],
@@ -94,7 +95,7 @@ def members(cong, known, names):
                     + (f" Largest net purchases: {top}." if top else "") + " Dates, amounts and filings, free.", "html": html}
 
 
-def institutions(inst_dir, known):
+def institutions(inst_dir, known, names):
     idx = json.loads((inst_dir / "_index.json").read_text())["inst"] if (inst_dir / "_index.json").exists() else {}
     for slug, m in idx.items():
         f = inst_dir / f"{slug}.json"
@@ -103,11 +104,11 @@ def institutions(inst_dir, known):
         x = json.loads(f.read_text())
         if not x.get("h"):
             continue
-        n, q = re.sub(r"\bBlackrock\b", "BlackRock", re.sub(r"\bJpmorgan\b", "JPMorgan", x["name"])), _quarter(x["period"])
-        row = lambda r: [stock(r["t"], known), esc(r["n"]), usd(r.get("dv"))]
+        n, q = tidy(x["name"]), _quarter(x["period"])
+        row = lambda r: [stock(r["t"], known), esc(names.get(r["t"]) or r["n"]), usd(r.get("dv"))]
         html = (f"<p>{esc(n)} reported {usd(x['value'])} in {x['count']:,} U.S. stock positions as of {day(x['period'])}, in a 13F filed {day(x['filed'])}. "
                 f"It opened {x.get('new') or 0:,} new positions and closed {x.get('exits') or 0:,} compared with the quarter before.</p><h3>Largest holdings</h3>"
-                + table(["Stock", "Company", "Value", "Share of portfolio"], [[stock(h["t"], known), esc(h["n"]), usd(h["v"]), f"{h['w']:.1f}%"] for h in x["h"][:20]]))
+                + table(["Stock", "Company", "Value", "Share of portfolio"], [[stock(h["t"], known), esc(names.get(h["t"]) or h["n"]), usd(h["v"]), f"{h['w']:.1f}%"] for h in x["h"][:20]]))
         if x.get("buys"):
             html += "<h3>Biggest purchases last quarter</h3>" + table(["Stock", "Company", "Change in value"], [row(r) for r in x["buys"][:8]])
         if x.get("sells"):
@@ -117,7 +118,7 @@ def institutions(inst_dir, known):
         top = ", ".join(h["t"] for h in x["h"][:3] if h.get("t"))
         yield f"inst-{slug}", {
             "path": f"/institutions/{slug}", "route": f"inst/{slug}", "title": f"{n} Stock Holdings, {q} 13F: Top Positions, Buys & Sells{BRAND}",
-            "h1": f"{n} stock holdings", "mod": x["filed"],
+            "h1": f"{n} stock holdings", "mod": x["filed"], "val": x["value"], "cnt": x["count"], "per": x["period"], "tops": [h["t"] for h in x["h"][:3] if h.get("t")],
             "desc": f"{n} held {usd(x['value'])} in {x['count']:,} U.S. stock positions ({q} 13F). Top holdings: {top}. See what it bought and sold.", "html": html}
 
 
@@ -126,7 +127,11 @@ def sections(P, cong, inst, known, names):
     today = date.today().isoformat()
     S = {}
 
+    stamp = f'<p class="note">Updated {esc(P.get("time_label") or "")}.</p>' if P.get("time_label") else ""
+
     def add(key, route, title, h1, desc, html, **more):
+        if "<table" in html:
+            html = stamp + html
         S[key] = {"path": f"/{key}", "route": route, "title": title + BRAND, "h1": h1, "desc": desc, "html": html, "mod": today, **more}
     ev = P.get("evidence") or {}
     E = ev.get("items") or []
@@ -135,7 +140,7 @@ def sections(P, cong, inst, known, names):
     res = lambda x: "" if not x.get("got") else f" Result: {x['got']} vs {x['vs']} ({x['unit']}; {x['n']})." if x.get("vs") else f" Result: {x['got']} {x['unit']} ({x['n']})."
     qa = [[x["q"], f"{SAY[x['v']]} The rule: {x['what'][0].lower() + x['what'][1:]}{res(x)} {x['why']}{' How we tested it: ' + x['how'] if x.get('how') else ''}"] for x in E if x.get("q")]
     buys = sorted(P.get("huge_buys") or [], key=lambda e: -(e.get("value") or 0))
-    ins_ok = known | set(P.get("scanned") or [])
+    ins_ok = known = known | set(P.get("scanned_all") or [])
     add("insider-buying", "insiders", "Insider Buying Today: Cluster Buys & Large Purchases by CEOs, CFOs & Directors", "Insider buying",
         "The largest recent stock purchases by company executives and directors, from SEC Form 4 filings. Updated through the day, free.",
         "<p>Company officers, directors and large owners must report stock trades to the SEC within two business days. These are the largest open-market "
@@ -143,7 +148,7 @@ def sections(P, cong, inst, known, names):
         + ("<h3>Cluster buys: two or more insiders within 14 days</h3>" + table(["Stock", "Company", "Insiders", "Total bought", "Latest"], [[stock(c["ticker"], ins_ok), esc(c["issuer"]), str(c["insiders"]), usd(c["total"]), day(c.get("last"))] for c in (P.get("clusters") or [])[:20]]) + "<h3>Largest purchases</h3>" if P.get("clusters") else "")
         + table(["Date", "Stock", "Company", "Insider", "Role", "Bought"],
         [[day(e["date"]), stock(e["ticker"], known), esc(e.get("issuer") or ""), esc(person(e.get("owner"))), esc(e.get("roles") or ""), usd(e.get("value"))] for e in buys[:30]])
-        + '<p class="note">We tested whether following insider purchases works: <a href="/signal-scorecard">see the result</a>.</p>',
+        + '<p class="note">We tested whether following insider purchases works: <a href="/signal-scorecard#evidence/insider">see the result</a>.</p>',
         faq=[["What is insider buying?", "Insider buying is when a company's officers, directors or owners of more than 10% buy its stock with their own money. They must report it to the SEC on Form 4 within two business days."],
              *([[q, a] for q, a in qa if q in ("Does following insider buying work?", "Do cluster buys by several insiders work?")])])
     latest = sorted(cong.get("trades", []), key=lambda t: (t["f"], t["d"]), reverse=True)[:25]
@@ -162,49 +167,51 @@ def sections(P, cong, inst, known, names):
     ins = [v for k, v in inst.items() if k.startswith("inst-")]
     add("institutions", "inst", "Institutional Holdings: What BlackRock, Vanguard & Other Big Investors Own", "Institutional holdings",
         f"Stock holdings, purchases and sales of {len(ins)} large investment managers, from their quarterly SEC 13F filings. Free.",
-        f"<p>Managers with over $100 million in U.S. stocks report their holdings to the SEC every quarter on Form 13F. Choose a manager to see its largest positions and what changed.</p><p>"
-        + " · ".join(f'<a href="{v["path"]}">{esc(v["h1"].removesuffix(" stock holdings"))}</a>' for v in ins) + "</p>")
+        "<p>Managers with over $100 million in U.S. stocks report their holdings to the SEC every quarter on Form 13F. Choose a manager to see its largest positions and what changed. "
+        "Some groups report through several companies (T. Rowe Price, Mitsubishi UFJ, Vanguard and Capital Group, for example); each files its own report, so each has its own page.</p>"
+        + table(["Manager", "Reported value", "Positions", "Quarter ended", "Largest holdings"], [[f'<a href="{v["path"]}">{esc(v["h1"].removesuffix(" stock holdings"))}</a>', usd(v["val"]), f"{v['cnt']:,}", day(v["per"]), ", ".join(stock(t, known) for t in v["tops"])] for v in sorted(ins, key=lambda v: -v["val"])]))
     add("signal-scorecard", "evidence", "Do Trading Signals Work? Insider Buying, Congress Trades, RSI & More, Tested", "Which trading signals work?",
         "We tested popular trading signals on real prices, including insider buying, copying Congress, RSI and chart setups. See what held up and what didn't.",
         f"<p>We tested {sum(x['v'] != 'todo' for x in E)} popular trading signals on historical prices. {sum(x['v'] == 'held' for x in E)} held up, {sum(x['v'] == 'mixed' for x in E)} had mixed results and "
         f"{sum(x['v'] == 'none' for x in E)} showed no edge. Last updated {day(ev.get('updated'))}. Past results don't predict future returns.</p>"
-        + table(["Signal", "Result", "Compared with", "What was measured", "Sample", "Verdict"], [[esc(x["name"]), esc(x.get("got") or "–"), esc(x.get("vs") or "–"), esc(x.get("unit") or "–"), esc(x.get("n") or "–"), V[x["v"]]] for x in E]),
+        + table(["Signal", "Result", "Compared with", "What was measured", "Sample", "Verdict"], [[f'<span id="evidence/{x["id"]}">{esc(x["name"])}</span>', esc(x.get("got") or "–"), esc(x.get("vs") or "–"), esc(x.get("unit") or "–"), esc(x.get("n") or "–"), V[x["v"]]] for x in E]),
         faq=qa, article=ev.get("updated"))
+    eps = lambda v: "–" if v is None else f"{'−' if v < 0 else ''}${abs(v):.2f}"
     ern = (P.get("calendar") or {}).get("earnings") or []
     add("earnings-calendar", "calendar", "Earnings Calendar This Week: Dates, Times & EPS Estimates", "Earnings calendar",
         "Companies reporting earnings over the next five trading days, with report times and EPS estimates, plus ex-dividend dates and economic releases.",
-        "<p>Companies worth $2 billion or more that are due to report over the next five trading days.</p>" + table(["Date", "Stock", "Company", "When", "EPS estimate"],
-        [[day(e["date"]), stock(e["symbol"], known), esc(e["name"]), esc(e["time"]), "–" if e.get("eps_est") is None else f"{'−' if e['eps_est'] < 0 else ''}${abs(e['eps_est']):.2f}"] for e in ern[:60]]))
+        "<p>Companies worth $2 billion or more that are due to report over the next five trading days.</p>" + table(["Date", "Stock", "Company", "When", "Fiscal quarter", "EPS estimate", "Same quarter last year"],
+        [[day(e["date"]), stock(e["symbol"], known), esc(e["name"]), esc(e["time"]), esc(e.get("quarter") or "–"), eps(e.get("eps_est")), eps(e.get("eps_last_year"))] for e in ern[:60]]))
     coins = (P.get("crypto") or {}).get("coins") or []
     px = lambda v: "–" if v is None else f"${v:,.2f}" if v >= 1 else f"${v:.4g}"
     pc = lambda v: "–" if v is None else f"{v:+.2f}%"
     add("crypto", "crypto", "Live Crypto Prices & Charts: Bitcoin, Ethereum, Solana and the Top 100", "Live crypto prices",
         "Live Bitcoin, Ethereum and top-100 crypto prices with candlestick charts, 24-hour moves, funding rates and Fear & Greed. Free, no sign-up.",
         "<p>The largest coins by market value. The chart above streams live prices; this table shows the last update.</p>" + table(["#", "Coin", "Price", "24h", "7d", "Market cap"],
-        [[str(c.get("rank") or ""), f"{esc(c['name'])} ({esc(c['symbol'])})", px(c.get("price")), pc(c.get("d1")), pc(c.get("d7")), usd(c.get("mcap"))] for c in coins[:50]]))
+        [[str(c.get("rank") or ""), f"{esc(c['name'])} ({esc(c['symbol'])})", px(c.get("price")), pc(c.get("d1")), pc(c.get("d7")), usd(c.get("mcap"))] for c in coins[:100]]))
     secs = (P.get("screener") or {}).get("sectors") or []
     add("heatmap", "markets/heat", "S&P 500 Heatmap: Stocks by Sector, Size and Daily Move", "S&P 500 heatmap",
         "S&P 500 heat map grouped by sector, sized by market value and colored by the day's move, with world indexes and the Treasury yield curve.",
         "<p>How each S&amp;P 500 sector moved in the latest session.</p>" + table(["Sector", "1 day", "5 days"], [[esc(s["sector"]), pc(s.get("d1")), pc(s.get("d5"))] for s in secs]))
     F = {f["symbol"]: f for f in (P.get("funds") or {}).get("all", [])}
     fee = lambda f: "–" if f.get("expense") is None else f"{float(f['expense']):.2f}%"
-    frow = lambda f: [stock(f["symbol"], known), esc(f.get("name") or ""), fee(f), usd(f.get("aum")), pc(f.get("y1"))]
+    frow = lambda f: [stock(f["symbol"], known), esc(f.get("name") or ""), fee(f), usd(f.get("aum")), pc(f.get("y1")), pc(f.get("r5")), "–" if f.get("yield") is None else f"{f['yield']:.2f}%", "★" * int(f["ms"]) if f.get("ms") else "–"]
     grp = (P.get("funds") or {}).get("index_groups") or {}
     add("index-funds", "index", "Cheapest Index Funds Compared: S&P 500, Total Market, Nasdaq-100 & More", "Index funds compared by cost",
         "Compare index funds that track the same index by expense ratio, size and return, and see what fees cost you over time.",
-        "".join(f"<h3>{esc(g)}</h3>" + table(["Fund", "Name", "Expense ratio", "Size", "1 year"],
+        "".join(f"<h3>{esc(g)}</h3>" + table(["Fund", "Name", "Expense ratio", "Size", "1 year", "5 years, per year", "Yield", "Morningstar"],
                 [frow(f) for f in sorted((F[s] for s in syms if s in F), key=lambda f: 9 if f.get("expense") is None else float(f["expense"]))]) for g, syms in grp.items()))
     add("etf-screener", "funds", "ETF & Mutual Fund Screener: Returns, Fees and Yields", "ETF and fund screener",
         "Compare widely held ETFs and mutual funds by return, expense ratio, yield and size. Free, no sign-up.",
-        table(["Fund", "Name", "Expense ratio", "Size", "1 year"], [frow(f) for f in sorted(F.values(), key=lambda f: -(f.get("aum") or 0))[:60]]))
+        "<p>Morningstar ratings are only available for mutual funds in our data. The app version of this page has filters for fee, yield, 5-year return and size.</p>" + table(["Fund", "Name", "Expense ratio", "Size", "1 year", "5 years, per year", "Yield", "Morningstar"], [frow(f) for f in sorted(F.values(), key=lambda f: -(f.get("aum") or 0))[:60]]))
     add("stock-screener", "screener", "Free Stock Screener for Day Trading, Swing Trading & Investing", "Stock screener",
-        "Screen about 3,300 U.S. stocks on 100 measures: gap, relative volume, float, short interest, RSI, trend, valuation, quality and insider buying. Free.",
-        "<h3>Day trading</h3><p>Gap at the open, relative volume adjusted for the time of day, float and float traded, average true range, distance from VWAP, opening-range breaks, "
+        f"Screen about {P.get('scr_n') or 3300:,} U.S. stocks on 114 measures: gap, relative volume, float, short interest, RSI, trend, valuation, quality and insider buying. Free.",
+        (P.get("scr_html") or "") + "<h3>Day trading</h3><p>Gap at the open, relative volume adjusted for the time of day, float and float traded, average true range, distance from VWAP, opening-range breaks, "
         "and pre-market and after-hours moves.</p><h3>Swing trading</h3><p>Relative strength rank, trend template, distance from the 20, 50, 150 and 200-day averages, 20-day breakouts, RSI, ADX, "
         "MACD, Bollinger bands and volatility contraction.</p><h3>Funds and long-term investing</h3><p>EV/EBITDA, free cash flow yield, return on invested capital, Piotroski F-score, Altman Z-score, accruals, "
         "estimate changes, 12-month momentum, beta, and value, quality, growth, momentum and stability scores.</p><h3>Smart money</h3><p>Insider purchases, House members' disclosed trades, and "
         "whether large 13F managers are adding or cutting.</p>"
-        "<h3>S&amp;P 500 stocks</h3><p>" + " · ".join(f'<a href="/stock/{quote(s, safe="")}">{esc(n)} ({esc(s)})</a>' for s, n in sorted(names.items(), key=lambda x: x[1])) + "</p>")
+        "<h3>S&amp;P 500 stocks</h3><p>" + " · ".join(f'<a href="/stock/{quote(s, safe="")}">{esc(n)} ({esc(s)})</a>' for s, n in sorted((x for x in P.get("names") or []), key=lambda x: x[1])) + "</p>")
     r, b = ((P.get("sigstats") or {}).get(k) or {} for k in ("rules", "baseline"))
     r, b = (r.get("down 15%+ in 30 days") or {}).get("21"), b.get("21")
     sess = f", as of {day(P['sess'])}" if P.get("sess") else ""
@@ -214,10 +221,32 @@ def sections(P, cong, inst, known, names):
                f"The worst tenth lost more than {abs(r['p10']):.0f}%.")
         add("oversold-stocks", "screener/oversold", "Oversold S&P 500 Stocks Today: Down 15%+ in 30 Days, With the Track Record", "Oversold S&P 500 stocks",
             f"{len(low)} S&P 500 stocks are down 15% or more in 30 days. See the list, and what happened next in {r['n']:,} past cases.",
+            f'<p><b>Scorecard verdict: {V[next((x["v"] for x in E if x["id"] == "oversold"), "mixed")].lower()}. Buying these stocks has trailed simply holding the same stocks since mid-2021</b> (12.0% a year against 13.8%). <a href="/signal-scorecard#evidence/oversold">See the test</a></p>'
             f"<p>{len(low)} S&amp;P 500 stocks are down 15% or more over the last 30 days{sess}. {esc(rec)}</p>" + table(["Stock", "Company", "Price", "30 days", "1 day"],
             [[stock(x["s"], known), esc(x["n"]), f"${x['p']:,.2f}", pc(x["m1"]), pc(x.get("d1"))] for x in low[:60]]),
             faq=[["Do oversold stocks bounce back?", f"On average a little more than other stocks, but not reliably. {rec} The test uses today's S&P 500 members, which makes past results look better than they were."],
                  ["Is buying oversold stocks a good strategy?", "It has not been lately. Buying every S&P 500 stock that fell 15% or more returned 12.0% a year from mid-2021 to 2026, against 13.8% for holding the same stocks."]])
+    best = lambda k, rev=True, n=25: sorted((x for x in P.get("fscreen") or [] if x.get(k) is not None), key=lambda x: x[k], reverse=rev)[:n]
+    add("sectors", "sector", "Stock Market Sectors Today: Performance of All 11 S&P 500 Sectors", "Stock market sectors",
+        "How each S&P 500 sector is doing today and over five days, with the stocks, heatmap and news for each sector in the app. Free.",
+        "<p>The S&amp;P 500 is split into 11 sectors. Open one for its heatmap, biggest movers and news.</p>" + table(["Sector", "Stocks", "1 day", "5 days"], [[esc(x["sector"]), str(x.get("count") or "–"), pc(x.get("d1")), pc(x.get("d5"))] for x in secs]))
+    add("leaderboards", "leaders", "S&P 500 Leaderboards: Biggest Dividends, Best Margins, Cash Flow & More", "S&P 500 leaderboards",
+        "S&P 500 companies ranked by dividend yield, return on equity, free cash flow yield, margins and more, from SEC filings. Free.",
+        "<p>The app has 17 rankings. Two of them:</p><h3>Highest dividend yield</h3>" + table(["Stock", "Company", "Dividend yield"], [[stock(x["s"], known), esc(x["n"]), f"{x['dy']:.2f}%"] for x in best("dy")])
+        + "<h3>Highest net margin</h3>" + table(["Stock", "Company", "Net margin"], [[stock(x["s"], known), esc(x["n"]), f"{x['nm']:.1f}%"] for x in best("nm")]))
+    add("world-markets", "markets/wei", "World Stock Markets, Treasury Yields & S&P 500 Heatmap", "World markets",
+        "Global stock indexes, the U.S. Treasury yield curve, commodities and currencies on one page. Free.",
+        "<p>Moves are from each market's latest session.</p>" + table(["Market", "Last", "1 day", "5 days", "1 month"], [[esc(x["name"]), f"{x['last']:,.2f}", pc(x.get("d1")), pc(x.get("d5")), pc(x.get("m1"))] for x in P.get("indices") or [] if x.get("last") is not None]))
+    add("portfolio", "portfolio", "Free Portfolio Tracker: No Account, Saved in Your Browser", "Portfolio tracker",
+        "Track a stock, fund or crypto portfolio with live prices, gains and a comparison to the S&P 500. No account: it is saved in your browser.",
+        "<p>Enter trades for any stock, fund or coin. The page shows cost, value, gains, and how the same money would have done in the S&amp;P 500. Everything is stored in your own browser, and you can save a backup file.</p>")
+    add("watchlist", "portfolio/wl", "Free Stock Watchlist With Insider Trades, Earnings & News", "Stock watchlist",
+        "Follow up to 100 tickers with live prices, next earnings, insider buys and Congress trades. No account: it is saved in your browser.",
+        "<p>Paste your tickers or import a CSV file. The page shows prices, next earnings and dividends, and what is new on your stocks: insider buys, House members' trades and large moves.</p>")
+    add("savings", "sofi", "High-Yield Savings Calculator: Compare Savings Account Rates", "High-yield savings",
+        "See how much more a high-yield savings account pays than a regular one. Includes a labeled SoFi referral link.",
+        "<p><b>Sponsored · referral.</b> This page contains a SoFi referral link: Capital Circuit may get a bonus if you open an account. SoFi sets its rates and terms, and Capital Circuit is not affiliated with SoFi.</p>"
+        "<p>The calculator compares what a balance earns in a year at two interest rates that you enter.</p>")
     g = P.get("gov") or {}
     if g.get("co"):
         G, gk = g["co"], {x["t"] for x in g["co"]}
@@ -300,7 +329,7 @@ def home(P):
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
         ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/activist-stakes", "Activist stakes", "new 13D and 13G filings above 5%"), ("/8-k-filings", "8-K filings", "company news reported to the SEC"), ("/ipo-calendar", "IPO calendar", "expected, priced and newly filed"), ("/options-activity", "Options activity", "put/call ratios and unusual contracts"), ("/strategy-tester", "Rule tester", "backtest a rule on any ticker"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 100 measures"),
         ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),
-        ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
+        ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/sectors", "Sectors", "performance of the 11 S&amp;P 500 sectors"), ("/leaderboards", "Leaderboards", "S&amp;P 500 companies ranked by dividends, margins and more"), ("/world-markets", "World markets", "indexes, rates, commodities"), ("/watchlist", "Watchlist", "saved in your browser"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
     return "".join(out)
 
 
@@ -314,6 +343,28 @@ def scanned(docs, floor=3e8):
         return []
 
 
+def scan_names(docs):
+    try:
+        J = json.loads((docs / "scan.json").read_text())
+        s, n = J["cols"].index("s"), J["cols"].index("n")
+        return {r[s]: r[n] for r in J["rows"]}
+    except Exception:
+        return {}
+
+
+def screener_table(docs, known):
+    """The 100 largest stocks from the last scan, so the screener page shows results before any code has run."""
+    try:
+        J = json.loads((Path(docs) / "scan.json").read_text())
+        rows = [dict(zip(J["cols"], r)) for r in J["rows"]]
+    except Exception:
+        return "", 0, 0
+    pc, f1 = (lambda v: "–" if v is None else f"{v:+.1f}%"), (lambda v: "–" if v is None else f"{v:.1f}")
+    rows.sort(key=lambda r: -(r.get("cap") or 0))
+    return ("<h3>100 largest of the stocks in the screener</h3>" + table(["Stock", "Company", "Price", "1 day", "1 month", "1 year", "Market cap", "P/E", "RSI"],
+            [[stock(r["s"], known), esc(r["n"]), f"${r['p']:,.2f}", pc(r.get("d1")), pc(r.get("m1")), pc(r.get("y1")), usd(r.get("cap")), f1(r.get("pe")), "–" if r.get("rsi") is None else f"{r['rsi']:.0f}"] for r in rows[:100]]), len(rows), 0)
+
+
 def build(docs, P):
     docs, out = Path(docs), Path(docs) / "seo"
     out.mkdir(parents=True, exist_ok=True)
@@ -321,7 +372,9 @@ def build(docs, P):
     funds = [f["symbol"] for f in (P.get("funds") or {}).get("all", []) if f.get("symbol")]
     known = set(names) | set(funds)
     cong = json.loads((docs / "congress.json").read_text()) if (docs / "congress.json").exists() else {}
-    P = {**P, "scanned": scanned(docs)}
+    P = {**P, "scanned": scanned(docs), "scanned_all": scanned(docs, 0)}
+    known |= set(P["scanned_all"])
+    names = {**scan_names(docs), **names}
     if (docs / "gov.json").exists():
         P = {**P, "gov": json.loads((docs / "gov.json").read_text())}
     for k in ("filings", "options"):
@@ -331,8 +384,10 @@ def build(docs, P):
         P = {**P, "sess": json.loads((docs / "scan" / "A.json").read_text())["sess"]}
     except Exception:
         pass
+    html, n, _ = screener_table(docs, known)
+    P = {**P, "scr_html": html, "scr_n": round(n, -2)}
     pages = dict(members(cong, known, names))
-    pages.update(institutions(docs / "inst", known))
+    pages.update(institutions(docs / "inst", known, names))
     pages.update(sections(P, cong, pages, known, names))
     for k, v in pages.items():
         (out / f"{k}.json").write_text(json.dumps(v, separators=(",", ":")))
@@ -340,6 +395,7 @@ def build(docs, P):
         if f.stem not in pages:
             f.unlink()
     today = date.today().isoformat()
+    names = {s: n for s, n in P.get("names") or []}
     urls = [("/", today)] + [(v["path"], v["mod"]) for v in pages.values()] + [(f"/stock/{quote(s, safe='')}", today) for s in dict.fromkeys([*names, *funds, *scanned(docs)])]
     (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls) + "</urlset>\n")

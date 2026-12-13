@@ -59,7 +59,7 @@ def _info(sym):
         y = i["dividendYield"] / 100
     ms = i.get("morningStarOverallRating")  # Yahoo only has it for mutual funds, not ETFs
     return sym, {
-        "name": (i.get("longName") or i.get("shortName") or sym)[:46],
+        "name": (i.get("longName") or i.get("shortName") or sym)[:90],
         "expense": i.get("netExpenseRatio"),  # already in percent, e.g. 0.03 = 0.03%
         "aum": i.get("totalAssets"),
         "yield": round(y * 100, 2) if y is not None else None,

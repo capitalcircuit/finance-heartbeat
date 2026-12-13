@@ -31,7 +31,7 @@ NOT_COMMON = re.compile(r"\b(warrants?|rights?|units?|preferred|preference|deben
                         r"(municipal|income|bond|credit|opportunit\w+|equity|dividend|high yield|term) (fund|trust)|closed.end|etf|etn)\b", re.I)
 GICS = {"Technology": "Information Technology", "Financial Services": "Financials", "Finance": "Financials", "Consumer Cyclical": "Consumer Discretionary",
         "Consumer Defensive": "Consumer Staples", "Healthcare": "Health Care", "Basic Materials": "Materials", "Telecommunications": "Communication Services"}
-SUFFIX = re.compile(r"\s+(Common Stock|Class [A-Z]|Ordinary Shares?|Common Shares?|American Depositary|ADS|Depositary|\(|Subordinate|Series [A-Z]).*$", re.I)
+SUFFIX = re.compile(r"\s+(New York Registry|NY Registry|(Un)?spon?s\w+|Sponos\w+|ADRs?\b|Common Stock|Class [A-Z]|Ordinary Shares?|Common Shares?|American Depositary|ADS|Depositary|\(|Subordinate|Series [A-Z]).*$", re.I)
 PER_RUN = 600             # company lookups per run: Yahoo blocks an address that asks for thousands in a row (seen 2026-12-12)
 BASE_V, STATS_V = 1, 1     # bump when base() / one_stats() gain fields
 num = lambda v: float(re.sub(r"[$,%]", "", str(v or "")) or 0)
@@ -53,7 +53,7 @@ def universe(sp):
         dv = px * num(r["volume"])
         s = s.replace("/", "-")
         if s in sp or (px >= 1 and ((cap >= 3e8 and dv >= 5e5) or (cap >= 2e7 and dv >= 3e6))):
-            out[s] = [SUFFIX.sub("", n).strip(" ,-")[:40] or s, GICS.get(r["sector"], r["sector"] or ""), r["industry"] or "", r["country"] or ""]
+            out[s] = [SUFFIX.sub("", n).strip(" ,-")[:90] or s, GICS.get(r["sector"], r["sector"] or ""), r["industry"] or "", r["country"] or ""]
     if len(out) < 1500:
         raise RuntimeError(f"universe looks wrong: {len(out)} stocks")
     for s, (n, sec) in sp.items():

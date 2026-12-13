@@ -33,8 +33,32 @@ STOP = {"INC", "INCORPORATED", "CORP", "CORPORATION", "CO", "COMPANY", "LTD", "L
         "CL", "CLASS", "COM", "OF", "AND", "TR", "TRUST", "SHS", "ORD", "COMMON", "STOCK", "STK", "CAP", "A", "B", "C"}
 CLASS_OF = {"GOOGL": "A", "GOOG": "C", "FOXA": "A", "FOX": "B", "NWSA": "A", "NWS": "B", "BRK-B": "B"}
 # SEC's name search ranks bank subsidiaries and trusts above these holding companies
-FIXED_CIK = {"JPMORGAN CHASE AND": 19617, "MORGAN STANLEY": 895421, "WELLS FARGO AND": 72971}
+FIXED_CIK = {"BANK AMERICA": 70858, "BANK OF AMERICA": 70858, "JPMORGAN CHASE AND": 19617, "MORGAN STANLEY": 895421, "WELLS FARGO AND": 72971}
 MGR_STOP = {"INC", "LLC", "LP", "LLP", "LTD", "CORP", "CORPORATION", "CO", "COMPANY", "THE", "L", "P", "PLC", "SA", "AG", "N", "A"}
+
+
+GENERIC = {"BANK", "OF", "CAPITAL", "MANAGEMENT", "ASSET", "INVESTMENT", "INVESTMENTS", "FINANCIAL", "GROUP", "PARTNERS", "ADVISORS", "HOLDINGS", "INSURANCE", "TRUST", "GLOBAL", "FUND", "LIFE", "AND"}
+
+
+def tidy(name):
+    """One way of writing manager names: no SEC state codes, no shouting, "Price (T.Rowe) Associates Inc" the usual way round."""
+    n = re.sub(r"\s+", " ", re.sub(r"\s*(/[A-Z]{2,3}/?|\\\\)\s*$", "", name or "")).strip()
+    n = {"Price (T.Rowe) Associates Inc": "T. Rowe Price Associates, Inc.", "Shaw D.E. & Co., Inc.": "D. E. Shaw & Co., Inc.", "Blackrock Inc.": "BlackRock, Inc.", "FMR, LLC": "FMR LLC (Fidelity)"}.get(n, n)
+    if n.startswith("UBS AM, a distinct"):
+        return "UBS Asset Management Americas LLC"
+    small = {"of", "the", "and", "de"}
+    keep = {"LLC", "LP", "LLP", "L.P.", "L.P", "PLC", "AG", "AB", "SA", "SE", "UK", "US", "USA", "HK", "JPMORGAN", "BAMCO", "AQR", "ARK", "UBS", "PNC", "CIBC", "TCI", "XN", "LSV", "WCM", "GTCR", "DZ", "FMR", "FIL", "MUFG", "NORGES", "APG", "ECP", "CAS", "SRS", "ATLAS", "D1", "IM", "IX", "BB", "SEI", "MFS", "II", "III", "UFJ", "SC"}
+    out = []
+    for i, w in enumerate(n.split(" ")):
+        b = w.strip(",.()")
+        if b.upper() in {"LLC", "LP", "LLP", "PLC", "AG", "AB", "SA", "SE"}:
+            w = w.replace(b, b.upper())
+        elif b.upper() == "JPMORGAN":
+            w = w.replace(b, "JPMorgan")
+        elif b.isupper() and len(b) > 2 and b.upper() not in keep | {"GMBH"} or b in ("NORGES", "LTD", "INC", "CO") or b.isupper() and b.lower() in small:
+            w = w.replace(b, b.lower() if i and b.lower() in small else b.capitalize())
+        out.append(w)
+    return re.sub(r"\bL P$", "L.P.", " ".join(out)).replace("&CO", "& Co").replace("Apg ", "APG ").replace("Dz Bank ", "DZ BANK ").replace("Sc Us (ttgp)", "SC US (TTGP)").replace("Srs ", "SRS ").replace("Bb ", "BB ")
 
 
 def norm(s, stop=STOP):
@@ -101,7 +125,8 @@ def resolve(name):
             continue
         cands = sorted(hits[:8], key=lambda h: -len(want & set(norm(h["_source"].get("entity", ""), MGR_STOP))))
         for h in cands:
-            if not want & set(norm(h["_source"].get("entity", ""), MGR_STOP)):
+            have = set(norm(h["_source"].get("entity", ""), MGR_STOP))
+            if len(want & have) < max(1, .6 * len(want)) or want & have <= GENERIC:   # "Bank of America" is not "Bank of Nova Scotia"
                 continue
             try:
                 sec_name, f = _filings(int(h["_id"]))
@@ -212,7 +237,7 @@ def build(cik, sec_name, yname, cur, prev, match, now, before):
     hold = []
     for cu, r in now.items():
         p = before.get(cu)
-        hold.append({"t": r["t"], "n": r["n"].title()[:40], "cu": r["cu"], "sh": round(r["sh"]), "v": round(r["v"]),
+        hold.append({"t": r["t"], "n": r["n"].title()[:90], "cu": r["cu"], "sh": round(r["sh"]), "v": round(r["v"]),
                      "w": round(r["v"] / total * 100, 3), "psh": round(p["sh"]) if p else 0})
     hold.sort(key=lambda h: -h["v"])
     price_now = lambda h: h["v"] / h["sh"] if h["sh"] else 0
@@ -223,7 +248,7 @@ def build(cik, sec_name, yname, cur, prev, match, now, before):
             moves.append({**h, "dv": round(d * price_now(h)), "kind": "new" if not h["psh"] else "add" if d > 0 else "cut"})
     for cu, p in before.items():
         if cu not in now:
-            moves.append({"t": p["t"], "n": p["n"].title()[:40], "cu": p["cu"], "sh": 0, "v": 0, "psh": round(p["sh"]),
+            moves.append({"t": p["t"], "n": p["n"].title()[:90], "cu": p["cu"], "sh": 0, "v": 0, "psh": round(p["sh"]),
                           "dv": -round(p["v"]), "kind": "exit"})
     buys = sorted((m for m in moves if m["dv"] > 0), key=lambda m: -m["dv"])[:60]
     sells = sorted((m for m in moves if m["dv"] < 0), key=lambda m: m["dv"])[:60]
@@ -310,6 +335,18 @@ def run(universe, out_dir, cusip_path, stock_symbols, budget_s=150, refresh_days
     start = time.time()
 
     # 1. weekly: which managers (by Yahoo name) and their SEC filer
+    for sl, m in list(idx["inst"].items()):
+        if sl.startswith("bank-of-america") and m.get("cik") == 9631:   # matched to Bank of Nova Scotia until 2026-12-13
+            del idx["inst"][sl]
+            (out_dir / f"{sl}.json").unlink(missing_ok=True)
+            idx["names"] = {k: v for k, v in idx.get("names", {}).items() if v != sl}
+        elif m["name"] != tidy(m["name"]):
+            m["name"] = tidy(m["name"])
+            f = out_dir / f"{sl}.json"
+            if f.exists():
+                J = json.loads(f.read_text())
+                J["name"] = m["name"]
+                f.write_text(json.dumps(J, separators=(",", ":")))
     disc = idx.get("discovered")
     if not disc or (now - datetime.fromisoformat(disc)).days >= refresh_days:
         counts = discover(stock_symbols)
@@ -329,7 +366,7 @@ def run(universe, out_dir, cusip_path, stock_symbols, budget_s=150, refresh_days
         sl = same or slug(yname)
         names[yname] = sl
         if not same:
-            idx["inst"][sl] = {"name": yname, "sec_name": sec_name, "cik": cik, "acc": None, "checked": None}
+            idx["inst"][sl] = {"name": tidy(yname), "sec_name": sec_name, "cik": cik, "acc": None, "checked": None}
 
     # 2. holdings: managers with a new filing (checked at most daily), most-cited first, within the time budget
     known = json.loads(cusip_path.read_text()) if cusip_path.exists() else {}
