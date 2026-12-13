@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 5:56 AM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 6:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,709 (+0.07% in 24h, −29.8% in 30 days); Ether $1,473 (+0.74% in 24h, −23.0% in 30 days).
-Total market value $1.77T (−2.55%); Bitcoin share 54.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,657 (+0.05% in 24h, −30.9% in 30 days); Ether $1,472 (+0.72% in 24h, −24.1% in 30 days).
+Total market value $1.76T (−2.56%); Bitcoin share 54.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -43,7 +43,7 @@ Total market value $1.77T (−2.55%); Bitcoin share 54.2%; Fear & Greed index 7,
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
 | Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,709.00 | +0.07% | +0.85% | -30.11% |
+| Bitcoin | 47,657.00 | +0.05% | +0.78% | -30.16% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,6 +57,7 @@ Total market value $1.77T (−2.55%); Bitcoin share 54.2%; Fear & Greed index 7,
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
+| MSFT | 439.91 | -0.38% | -2.24% | -15.59% |
 | TSLA | 349.17 | +0.37% | -14.97% | -10.66% |
 | JPM | 302.90 | -0.09% | -4.70% | -11.79% |
 
