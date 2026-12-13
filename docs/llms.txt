@@ -13,6 +13,7 @@ Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minu
 - [Earnings calendar](https://capitalcircuit.org/earnings-calendar): companies reporting over the next five trading days
 - [Stock screener](https://capitalcircuit.org/stock-screener): about 3,300 U.S. stocks on about 100 measures
 - [Oversold stocks](https://capitalcircuit.org/oversold-stocks): S&P 500 stocks down 15%+ in 30 days, with what happened next in past cases
+- [Government contractors](https://capitalcircuit.org/government-contractors): listed companies ranked by U.S. government contract dollars, share of sales, and the latest large awards (USAspending.gov)
 - [Index funds](https://capitalcircuit.org/index-funds) and [ETF screener](https://capitalcircuit.org/etf-screener): fees, size, returns
 - [About](https://capitalcircuit.org/about): data sources, methods, limits and privacy
 

@@ -778,6 +778,7 @@
   .hw-f{display:flex;gap:6px;margin-top:8px} .hw-f input{flex:1;min-width:0;background:none;border:1px solid var(--line2);color:var(--text);padding:6px 8px;font-size:12.5px} .hw-f button{background:none;border:1px solid var(--line2);color:var(--text);padding:6px 12px;font-size:12.5px;cursor:pointer} .hw-f button:hover{border-color:var(--muted)}
   .hw-e{font-size:12px;line-height:1.45;padding:3px 0;color:var(--soft)} #home-wl .mini{width:100%} #home-wl p{margin:0 0 4px;line-height:1.5} .hw-m:empty{display:none} .hw-m{margin-top:5px} label.pf-btn{cursor:pointer}
   @media (max-width:640px){.snap{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px} .sn,.sn>span{font-size:11.5px}}
+.gov-w { display:block; max-width:420px; min-width:200px; white-space:normal; }
 </style>
 </head>
 <body>
@@ -806,6 +807,7 @@
         <a role="menuitem" href="#leaders"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><div><b>Leaderboards</b><small>Best balance sheets, cash flow, margins</small></div></a>
         <a role="menuitem" href="/institutions"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/></svg></span><div><b>Institutions</b><small>What BlackRock, Vanguard &amp; 200 more own</small></div></a>
         <a role="menuitem" href="/congress-trades"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16M6 21V11M10 21V11M14 21V11M18 21V11M3 11h18L12 4z"/></svg></span><div><b>Congress Portfolios</b><small>Members' disclosed trades and positions</small></div></a>
+        <a role="menuitem" href="/government-contractors"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Government Contractors</b><small>Boeing, Lockheed and others by contract dollars</small></div></a>
         <a role="menuitem" href="/etf-screener"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg></span><div><b>Funds &amp; ETFs</b><small>Screener: returns, fees, yield</small></div></a>
         <a role="menuitem" href="/index-funds"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M11 20V5M17 20v-7M3 20h18"/></svg></span><div><b>Index Funds</b><small>Same index, lowest fee wins</small></div></a>
         <a role="menuitem" href="/crypto"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5h3.8a2.2 2.2 0 0 1 0 4.5H9.5zm0 4.5h4.3a2.2 2.2 0 0 1 0 4.5H9.5zM9.5 6v12"/></svg></span><div><b>Crypto</b><small>Top 100 coins, sentiment, movers</small></div></a>
@@ -1030,6 +1032,7 @@
 <section class="view" id="view-inst"><div id="inst-body" class="entpage"></div></section>
 <section class="view" id="view-politicians"><div id="pol-body" class="entpage"></div></section>
 <section class="view" id="view-sector"><div id="sec-body" class="entpage"></div></section>
+<section class="view" id="view-gov"><div id="gov-body"></div></section>
 <section class="view" id="view-leaders"><div id="ld-body" class="entpage"></div></section>
 
 <section class="view" id="view-evidence"><div id="ev-root"></div></section>
@@ -1058,6 +1061,7 @@
   <div class="card" id="about-data"><h2>Where the data comes from</h2><ul>
     <li><b>Insider trades, financial statements, fund holdings:</b> filings with the U.S. Securities and Exchange Commission (SEC EDGAR).</li>
     <li><b>Congress trades:</b> House Clerk disclosures. Members have up to 45 days to report, amounts are ranges, and Senate trades aren't included.</li>
+    <li><b>Government contracts:</b> USAspending.gov. We match contractor names to listed companies ourselves, so some subsidiaries can be missing. Defense contracts arrive about 90 days late.</li>
     <li><b>Stock, fund and index prices, news and analyst data:</b> Yahoo Finance. Prices can be delayed.</li>
     <li><b>Live crypto prices and charts:</b> Hyperliquid (perpetual futures), and Coinbase (spot) for coins it doesn't list. Market values and rankings: CoinGecko.</li>
     <li><b>Treasury yields:</b> U.S. Treasury. <b>Calendars:</b> Nasdaq. <b>Crypto Fear &amp; Greed:</b> alternative.me. <b>Short sale volume:</b> FINRA.</li></ul>
@@ -1077,11 +1081,11 @@
     <div class="fcols">
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
       <div><b>Markets</b><a href="/">Overview</a><a href="#markets/wei">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a></div>
-      <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Signal Scorecard</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
+      <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Signal Scorecard</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
       <div><b>My Money</b><a href="#portfolio">Portfolio</a><a href="#portfolio/wl">Watchlist</a><a href="#sofi">High-Yield Savings</a></div>
       <div><b>About</b><a href="/about">About &amp; data sources</a><a href="#about/brief">How the brief works</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
     </div>
-    <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · CoinGecko · alternative.me · public RSS. Prices may be delayed.
+    <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · USAspending.gov · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · CoinGecko · alternative.me · public RSS. Prices may be delayed.
       Not financial advice; for information and education only. The SoFi links are referral links: Capital Circuit may get a bonus. Not affiliated with SoFi.
       Charts drawn by Capital Circuit. Tip: press <span class="cmdk">/</span> and type <span class="cmdk">HELP</span> for commands.</p>
   </footer>
@@ -2213,6 +2217,42 @@ function linkHolders() {
   });
 }
 
+// ---------- government contractors (docs/gov.json, from USAspending.gov) ----------
+async function govShow() {
+  const el = $("gov-body"); if (el.dataset.ok) return;
+  el.innerHTML = `<div class="card"><div class="skel" style="height:240px"></div></div>`;
+  const G = await getJSON("/gov.json");
+  if (!G) { el.innerHTML = `<div class="card empty">Contract data arrives with the next update.</div>`; return; }
+  el.dataset.ok = 1;
+  const nm = Object.fromEntries(G.co.map(x => [x.t, x.n])), live = t => `<span data-lc="${esc(t)}">${pct(TODAY[t] ?? null)}</span>`;
+  const mon = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" }), co = G.co.map(x => ({ ...x, g: x.p && x.p >= 1e8 ? (x.c / x.p - 1) * 100 : null }));
+  const F = ((D.funds || {}).all || []).filter(f => f.category === "Defense");
+  el.innerHTML = `<div class="card"><h2>Largest listed contractors <span class="tag">${co.length} companies · ${mon(G.from)} – ${mon(G.to)}</span></h2>
+      <div class="pf-bar"><input class="eq-sel" id="gov-q" placeholder="Filter by company or ticker…" style="min-width:220px"></div><div class="scroll"><table id="gov-t"></table></div>
+      <div class="note">Contract dollars the government committed in those 12 months, less cancellations, compared with the 12 months before. Grants and benefit payments aren't included. Contracts often pay out over several years, so the share of sales is a rough guide to how much a company depends on the government. The period ends where defense contracts, published about 90 days late, are complete.</div></div>
+    <div class="card"><h2>Latest contracts of $25M+</h2><div class="seg seg-wrap" id="gov-f"><button class="on" data-k="">All</button><button data-k="new">New contracts</button><button data-k="dod">Defense</button><button data-k="civ">Other agencies</button></div>
+      <div class="scroll"><table id="gov-a"></table></div>
+      <div class="note">"Change" means money added to an existing contract. Defense contracts are published about 90 days after signing${G.dod_to ? ` (latest here: ${isoDay(G.dod_to)})` : ""}; other agencies take a few days.</div></div>
+    ${F.length ? `<div class="card"><h2>Defense ETFs</h2><div class="scroll"><table id="gov-e"></table></div><div class="note">Funds that hold many defense companies at once. They move with government budgets, and they can fall further than the market: in early 2020 ITA dropped 51%, the S&amp;P 500 34%.</div></div>` : ""}
+    <div class="card"><h2>Does buying after a contract win work?</h2><p><b>No reliable edge.</b> We tested 4,545 new contracts of $25 million or more since 2009. The stocks beat the S&amp;P 500 over the next month 50% of the time, by 0.3 points on average, and the extra return was gone after three months. <a href="#evidence/contracts">See the scorecard.</a></p></div>`;
+  const draw = () => { const q = $("gov-q").value.trim().toLowerCase();
+    table($("gov-t"), [
+      {k: "t", t: "Company", f: x => `${sym(x.t)}<div class="nm">${esc(x.n)}</div>`},
+      {k: "c", t: "Contracts, 12 months", r: 1, f: x => bigUsd(x.c)}, {k: "p", t: "Year before", r: 1, f: x => x.p ? bigUsd(x.p) : "–"}, {k: "g", t: "Change", r: 1, f: x => x.g == null ? "–" : x.g > 400 ? "5x+" : pct(x.g)},
+      {k: "sh", t: "Vs yearly sales", r: 1, f: x => x.sh == null ? "–" : x.sh < 1 ? "<1%" : x.sh.toFixed(0) + "%"}, {k: "cap", t: "Market cap", r: 1, f: x => bigUsd(x.cap)}, {t: "Today", r: 1, f: x => live(x.t)},
+    ], co.filter(x => !q || (x.t + " " + x.n).toLowerCase().includes(q)), "No match."); };
+  $("gov-q").oninput = draw; draw();
+  const aw = k => table($("gov-a"), [
+    {k: "d", t: "Signed", f: x => `<span class="sub">${isoDay(x.d)}</span>`}, {k: "t", t: "Company", f: x => `${sym(x.t)}<div class="nm">${esc(nm[x.t] || "")}</div>`}, {k: "a", t: "Amount", r: 1, f: x => bigUsd(x.a)},
+    {t: "Type", f: x => x.new ? "New" : "Change"}, {k: "ag", t: "Agency", f: x => esc(x.ag)}, {t: "For", f: x => `<span class="sub gov-w">${esc(x.w)}</span>`},
+  ], G.aw.filter(x => !k || (k === "new" ? x.new : k === "dod" ? x.dod : !x.dod)));
+  $("gov-f").querySelectorAll("button").forEach(b => b.onclick = () => { $("gov-f").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); aw(b.dataset.k); }); aw("");
+  if (F.length) table($("gov-e"), [
+    {k: "symbol", t: "Fund", f: f => `${sym(f.symbol)}<div class="nm">${esc(f.name || "")}</div>`}, {k: "expense", t: "Yearly fee", r: 1, f: f => f.expense == null ? "–" : f.expense.toFixed(2) + "%"}, {k: "aum", t: "Size", r: 1, f: f => bigUsd(f.aum)},
+    {k: "ytd", t: "This year", r: 1, f: f => pct(f.ytd)}, {k: "y1", t: "1 year", r: 1, f: f => pct(f.y1)}, {k: "r5", t: "5 years, a year", r: 1, f: f => pct(f.r5)}, {k: "d1", t: "Today", r: 1, f: f => `<span data-lc="${esc(f.symbol)}">${pct(f.d1)}</span>`},
+  ], F);
+}
+
 // ---------- Congress portfolios ----------
 async function polShow(sl) {
   const el = $("pol-body"); LQ.unsub("pol");
@@ -2537,6 +2577,7 @@ const VHEAD = {
   index: ["Index funds", "Funds that track the same index, compared on cost."],
   crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
   about: ["About this site", "Where the numbers come from, how the brief is written, and what we store."],
+  gov: ["Government contractors", "Listed companies ranked by U.S. government contract dollars, with their latest large awards."],
   evidence: ["Signal scorecard", "Published trading signals, backtested. Failures included."],
   portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
   sofi: ["High-yield savings", "How a high-yield savings account compares with a regular one."],
@@ -3232,7 +3273,7 @@ const CMDS = {
   ECO: ["calendar/eco", "Economic calendar"], ERN: ["calendar/ern", "Earnings calendar"], EVTS: ["calendar/ern", "Earnings calendar"],
   DVD: ["calendar/dvd", "Ex-dividend calendar"], TOP: ["stocks/news", "Top headlines"], NEWS: ["stocks/news", "Top headlines"],
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
-  TEST: ["evidence", "Signal scorecard: what works"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
+  GOV: ["gov", "Government contractors"], TEST: ["evidence", "Signal scorecard: what works"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
   INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "SoFi savings"],
 };
 const SFN = { GP: ["", "Chart"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
@@ -3380,7 +3421,7 @@ function evShow(id) {
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", evidence: "invest", portfolio: "money", sofi: "money" }[v];
+  const grp = { gov: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "invest", evidence: "invest", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
@@ -3394,10 +3435,10 @@ function show(v) {
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 let lastShown = null;
-const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "about"];
-const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, evidence: evShow, screener: scrShow };
+const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "about"];
+const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, evidence: evShow, screener: scrShow };
 // Real addresses for the main views (served by functions/_page.js, so they can be shared, bookmarked and found by search engines).
-const PATHS = { "screener/oversold": "/oversold-stocks", "stocks/insiders": "/insider-buying", politicians: "/congress-trades", inst: "/institutions", evidence: "/signal-scorecard", calendar: "/earnings-calendar",
+const PATHS = { "screener/oversold": "/oversold-stocks", "stocks/insiders": "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar",
   crypto: "/crypto", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
 const pathRoute = p => { p = p.replace(/\/+$/, "") || "/"; const s = p.match(/^\/stock\/([^/]+)$/); if (s) return "s/" + s[1];
   const d = p.match(/^\/(congress-trades|institutions)\/([a-z0-9-]+)$/); if (d) return (d[1] === "institutions" ? "inst/" : "politicians/") + d[2];

@@ -214,6 +214,21 @@ def sections(P, cong, inst, known, names):
             [[stock(x["s"], known), esc(x["n"]), f"${x['p']:,.2f}", pc(x["m1"]), pc(x.get("d1"))] for x in low[:60]]),
             faq=[["Do oversold stocks bounce back?", f"On average a little more than other stocks, but not reliably. {rec} The test uses today's S&P 500 members, which makes past results look better than they were."],
                  ["Is buying oversold stocks a good strategy?", "It has not been lately. Buying every S&P 500 stock that fell 15% or more returned 12.0% a year from mid-2021 to 2026, against 13.8% for holding the same stocks."]])
+    g = P.get("gov") or {}
+    if g.get("co"):
+        G, gk = g["co"], {x["t"] for x in g["co"]}
+        per = f"the 12 months to {datetime.strptime(g['to'], '%Y-%m-%d'):%B %Y}"
+        tops = ", ".join(f"{x['n']} ({usd(x['c'])})" for x in G[:5])
+        dep = sorted((x for x in G if x.get("sh") and x["sh"] >= 25), key=lambda x: -x["sh"])
+        add("government-contractors", "gov", "Largest Government Contractors: Stocks Ranked by U.S. Contract Dollars", "Government contractor stocks",
+            f"{len(G)} listed companies ranked by U.S. government contract dollars, with share of sales, latest large awards and defense ETFs. Free.",
+            f"<p>The U.S. government's largest listed contractors in {per} were {esc(tops)}. Figures are contract dollars committed, from USAspending.gov.</p>"
+            + table(["Stock", "Company", "Contracts, 12 months", "Year before", "Compared with yearly sales"], [[stock(x["t"], gk), esc(x["n"]), usd(x["c"]), usd(x["p"]) if x.get("p") else "–", f"{x['sh']:.0f}%" if x.get("sh") else "–"] for x in G])
+            + "<h3>Latest large contracts</h3>" + table(["Date", "Stock", "Amount", "Agency", "For"], [[day(x["d"]), stock(x["t"], gk), usd(x["a"]), esc(x["ag"]), esc(x["w"])] for x in g["aw"][:25]])
+            + '<p class="note">Defense Department contracts reach this database about 90 days late, so the ranking ends at the last complete month; other agencies take a few days.</p>',
+            faq=[["Which stocks get the most money from the U.S. government?", f"In {per}: {tops}. These are contract dollars, not grants or benefit payments."],
+                 *([["Which companies depend most on government contracts?", "Compared with their yearly sales: " + ", ".join(f"{x['n']} ({x['sh']:.0f}%)" for x in dep[:6]) + ". Contracts are often paid out over several years, so this is a rough guide."]] if dep else []),
+                 *([[q, a] for q, a in qa if q == "Do stocks go up after winning a government contract?"])])
     add("about", "about", "About Capital Circuit: Data Sources, Methods & Privacy", "About this site",
         "Where Capital Circuit's market data comes from, how the market brief is written, and what we store.", "")
     return S
@@ -243,6 +258,7 @@ def home(P):
     out.append("<h3>More on Capital Circuit</h3><p>Capital Circuit is a free market research site built on public records. No account is needed.</p><ul>" + "".join(f'<li><a href="{u}">{t}</a>: {d}</li>' for u, t, d in (
         ("/signal-scorecard", "Signal scorecard", "popular trading signals tested on real prices, including the ones that fail"),
         ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what U.S. House members disclosed"),
+        ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
         ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 100 measures"),
         ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),
         ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
@@ -266,6 +282,8 @@ def build(docs, P):
     funds = [f["symbol"] for f in (P.get("funds") or {}).get("all", []) if f.get("symbol")]
     known = set(names) | set(funds)
     cong = json.loads((docs / "congress.json").read_text()) if (docs / "congress.json").exists() else {}
+    if (docs / "gov.json").exists():
+        P = {**P, "gov": json.loads((docs / "gov.json").read_text())}
     try:   # the trading day the prices belong to (the runner's own date is UTC, and markets close at weekends)
         P = {**P, "sess": json.loads((docs / "scan" / "A.json").read_text())["sess"]}
     except Exception:

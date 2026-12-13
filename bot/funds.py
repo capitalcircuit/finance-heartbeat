@@ -16,7 +16,8 @@ INFO_MAX_AGE = timedelta(hours=20)
 # Edit freely: category -> tickers. Mutual funds work too (e.g. FXAIX).
 FUNDS = {
     "Core Index": ["VOO", "SPY", "IVV", "VTI", "QQQ", "VUG", "VTV", "SCHD", "IWM", "VXUS", "VEA", "VWO", "DIA", "RSP"],
-    "Sectors": ["XLK", "SMH", "XLF", "XLE", "XLV", "XLY", "XLP", "XLI", "XLB", "XLU", "XLRE", "XLC", "ITA", "KRE"],
+    "Sectors": ["XLK", "SMH", "XLF", "XLE", "XLV", "XLY", "XLP", "XLI", "XLB", "XLU", "XLRE", "XLC", "KRE"],
+    "Defense": ["ITA", "XAR", "PPA", "SHLD"],
     "Bonds & Cash": ["SGOV", "BIL", "SHY", "IEF", "TLT", "BND", "AGG", "TIP", "LQD", "HYG", "MUB", "JEPI"],
     "Gold & Commodities": ["GLD", "IAU", "SLV", "GDX", "USO", "DBC", "CPER", "URA"],
     "Crypto ETFs": ["IBIT", "FBTC", "GBTC", "ARKB", "BITB", "ETHA", "FETH", "BITO"],

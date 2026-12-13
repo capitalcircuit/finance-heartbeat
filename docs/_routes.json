@@ -7,6 +7,7 @@
     "/ai.json",
     "/short.json",
     "/congress.json",
+    "/gov.json",
     "/sitemap.xml",
     "/fin/*",
     "/inst/*",
@@ -26,6 +27,7 @@
     "/etf-screener",
     "/stock-screener",
     "/oversold-stocks",
+    "/government-contractors",
     "/about",
     "/scan.json",
     "/scan/*"

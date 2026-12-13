@@ -498,3 +498,8 @@ claude                            # then say: "continue from CLAUDE.md"
   comes every ~12 s, don't use it. `useCtx()` shares one subscription per coin. `hlDec()` = Hyperliquid's rounding. Coin key stats/technicals/1Y compare come from Hyperliquid daily candles (`CCX.hist`). Checked: 601 of 601 hourly candles
   identical on BTC, SOL, DOGE, PEPE. Market caps, volumes and 7-day moves in the table are still CoinGecko (Hyperliquid has none for the whole market).
   Stocks: `liveBar()` moves the newest candle with each live quote (15 s in market hours); /api/quote now sends open/high/low/vol/tz; chart cache 30 s intraday, 5 min daily; prices under $1 keep 6 significant digits.
+- 2026-12-12: **Government Contractors page** `#gov` = /government-contractors (menu Invest, command GOV; owner asked for defense/government stocks and funds, "test then potentially build"). Test first: buying after a contract win
+  has no reliable edge (research/RESULTS.md; on the scorecard as "contracts"), so the page is information, not a signal. `bot/contractors.py` -> docs/gov.json once a day from USAspending.gov: contract dollars per listed company for the
+  latest 12 months whose defense data are complete (`_window`: they arrive ~90 days late; a fiscal year missing its September showed Lockheed -25% instead of +26%), latest $25M+ actions. Company names -> tickers is a hand-made
+  table with ownership dates (`_T`): update it after mergers and spin-offs; national labs are left out on purpose. War.gov posts contracts the same day but blocks automated readers (403): don't work around it.
+  Funds tab has a "Defense" category (ITA, XAR, PPA, SHLD).

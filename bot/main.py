@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import brief as briefing, calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, scan, screener, signals
+from . import brief as briefing, calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, funds, insiders, llm, market, news, notify, report, scan, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
@@ -113,6 +113,7 @@ def main():
     step("institutions (SEC 13F)", lambda: institutions.run(universe, ROOT / "docs" / "inst", ROOT / "data" / "inst_cusip.json", stock_syms), None)
     hist = step("congress history", lambda: congress.history(cg_new_all, ROOT / "data" / "congress_history.json"), [])
     step("congress portfolios", lambda: congress.portfolios(hist, ROOT / "docs" / "congress.json"), None)
+    step("government contractors (USAspending)", lambda: contractors.run(ROOT / "docs"), None)
     step("short volume (FINRA)", lambda: shorts.run([u[0] for u in universe], ROOT / "docs" / "short.json"), None)
 
     facts = overnight.facts(on) + premarket.facts(pm) + signals.facts(mkt, scr, buys, clusters, cg_new, cg_log, cx, heads + cx_news) + funds.facts(fd)

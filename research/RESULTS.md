@@ -220,3 +220,18 @@ after the filing date.
 | All sells | 1 month | 2,059 | +1.76% | +1.71% | -0.12% | 46% | -0.3 |
 No reliable edge in buys, sells, clusters or large buys. Limits: two years, House only, a few members make up much of the sample
 (top two = 34% of buys), today's S&P 500 members.
+
+## Buying after a big government contract: `fetch_contracts.py`, `backtest_contracts.py` (2026-12-12)
+USAspending.gov contract actions of $25M+, 2009-10 .. 2026-12: 45,220 actions, $4.7T; 53% of the dollars matched to 78 stocks listed today. Entry: first close after signing.
+
+| Group | Held | Cases | Avg | SPY | vs SPY | Beat SPY | t | vs ITA (defense names) |
+|---|---|---|---|---|---|---|---|---|
+| New contracts, $25M+ | 1 month | 4,545 | +1.72% | +1.40% | +0.32% | 50% | 1.9 | +0.19% (t 2.0) |
+| New contracts, $25M+ | 3 months | 4,527 | +3.92% | +3.94% | -0.02% | 49% | 0.5 | -0.39% |
+| New contracts, $1B+ | 1 month | 119 | +2.68% | +1.83% | +0.85% | 53% | 0.4 | +0.77% (t 0.6) |
+| Worth 1%+ of the company | 1 month | 624 | +2.54% | +1.66% | +0.88% | 55% | 3.0 | +0.56% (t 1.3) |
+| Worth 5%+ of the company | 1 month | 83 | +1.31% | +1.49% | -0.19% | 55% | -0.1 | -0.06% |
+
+No reliable edge. The "1%+" row is the best of 27 cuts, fades by month three, isn't there for the larger 5%+ awards, and shrinks against a defense ETF.
+Owning the top contractors (equal weight, yearly, 2011-2026, no costs): top 10 15.0%/yr, top 20 15.2%, SPY 13.3%, ITA 14.7%, PPA 15.6%: about the same as a defense ETF, and
+flattered because bought-out or failed contractors are missing. Civilian awards reach the database days later, so real entries would be slightly later than tested.
