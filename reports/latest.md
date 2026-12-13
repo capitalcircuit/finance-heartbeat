@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 12, 2026 8:38 PM ET
+# 📈 Finance Heartbeat — Sat Dec 12, 2026 8:42 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
 
 **Market**
-Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.49 (−0.17%); WTI crude 77.20 (−5.75%).
+Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.49 (−0.17%); gold 3,743.70 (−0.06%); WTI crude 77.20 (−5.75%).
 The outlier across assets is WTI crude: −5.75%, a 2.1 standard deviation move.
 
 **Volatility**
@@ -22,7 +22,7 @@ Largest insider purchases, 30 days: UTI, $32.52M; SKYD, $11.00M.
 House purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,811 (+0.90% in 24h, −33.1% in 30 days); Ether $1,465 (+0.64% in 24h, −27.5% in 30 days).
+Bitcoin $47,784 (+0.81% in 24h, −33.1% in 30 days); Ether $1,464 (+0.61% in 24h, −27.5% in 30 days).
 Total market value $1.77T (−1.88%); Bitcoin share 54.4%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -40,8 +40,9 @@ Total market value $1.77T (−1.88%); Bitcoin share 54.4%; Fear & Greed index 7,
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.49 | -0.17% | +0.57% | +2.51% |
+| Gold | 3,743.70 | -0.06% | -1.05% | -6.42% |
 | Oil (WTI) | 77.20 | -5.75% | -7.16% | -10.78% |
-| Bitcoin | 47,811.00 | +0.90% | +0.85% | -32.99% |
+| Bitcoin | 47,784.00 | +0.81% | +0.84% | -33.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,6 +55,7 @@ Total market value $1.77T (−1.88%); Bitcoin share 54.4%; Fear & Greed index 7,
 | AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
+| BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.59% |
 | TSLA | 349.17 | +0.37% | -14.97% | -10.66% |
 | JPM | 302.90 | -0.09% | -4.70% | -11.79% |
