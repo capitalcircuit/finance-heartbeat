@@ -190,7 +190,7 @@ def sections(P, cong, inst, known, names):
         "whether large 13F managers are adding or cutting.</p>"
         "<h3>S&amp;P 500 stocks</h3><p>" + " · ".join(f'<a href="/stock/{quote(s, safe="")}">{esc(n)} ({esc(s)})</a>' for s, n in sorted(names.items(), key=lambda x: x[1])) + "</p>")
     add("about", "about", "About Capital Circuit: Data Sources, Methods & Privacy", "About this site",
-        "Where Capital Circuit's market data comes from, how the AI market brief is checked, and what we store.", "")
+        "Where Capital Circuit's market data comes from, how the market brief is written, and what we store.", "")
     return S
 
 

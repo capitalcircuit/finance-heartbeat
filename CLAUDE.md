@@ -15,7 +15,8 @@ Cloudflare Pages at capitalcircuit.org), plus `reports/latest.md`, `reports/YYYY
 - **Insider trades:** SEC EDGAR Form 4 open-market buys and sells, a 30-day "huge buys" list, cluster buys (2+ insiders in 14 days)
 - **Congress trades:** U.S. House Clerk PTR PDFs, parsed with pypdf
 - **Market:** indices, VIX, 10Y, DXY, gold, oil, BTC via yfinance; headlines from MarketWatch, CNBC and Seeking Alpha RSS
-- **AI brief:** `huihui_ai/gpt-oss-abliterated:20b` (fallback `qwen3-abliterated:14b`) via Ollama inside the Actions runner (free, no limits).
+- **Market brief:** since 2026-12-12 written by CODE (`bot/brief.py`) in the data run, no AI. The rest of this bullet describes the retired AI brief.
+- **AI brief (retired):** `huihui_ai/gpt-oss-abliterated:20b` (fallback `qwen3-abliterated:14b`) via Ollama inside the Actions runner (free, no limits).
   `signals.py` computes FACTS first (regime, insider scores 0-12, per-ticker Yahoo news for movers, Congress multi-member buys,
   crypto). The model writes from FACTS, then a second review pass fact-checks the draft. The model name is never shown on the site.
 - **Crypto tab:** `crypto.py` (CoinGecko public API, alternative.me Fear & Greed, crypto RSS). Dashboard has Stocks / Crypto tabs (`#crypto`). Optional
@@ -472,3 +473,8 @@ claude                            # then say: "continue from CLAUDE.md"
   Home: the index tiles became a cross-asset table (`market._stats`: 1D z-score vs 60-day st. dev., 20-day vol, 1-year range position; 10Y changes in bp; 1M = 21 sessions);
   "Market Signals" became "S&P 500 conditions" (key-value rows + RSI(2) forward-return table with n); Leaders/Laggards removed there (same as Movers).
   Scorecard is a table (result, benchmark, sample, verdict). The site header stays visible on stock/coin pages. The AI disclosure stays, quieter: "AI draft, figures checked by code".
+- 2026-12-12: **AI brief retired; the brief is written by code** (owner: "hide the ai"). Instead of hiding the label on an AI text (misleading), `bot/brief.py` builds the brief from
+  templates filled with this run's numbers (regular live/closed, pre-market, overnight), so there is nothing to label. It runs inside every data run (docs/ai.json, source "code"; file name kept
+  because open pages poll it), so it refreshes every ~10 min. The daily-wrap alert now goes out with the data run. `heartbeat-ai.yml` skips itself unless the repo variable USE_AI_BRIEF is "true"
+  (the Cloudflare timer still pings it, harmless). If the AI is ever switched back on, the page must say so again. llm.py stays for watch_items/split_crypto. No AI is used anywhere on the site now.
+  Also fixed: Bitcoin "1M" in the home table was 21 calendar days; now 30.

@@ -1,16 +1,8 @@
 name: Finance Heartbeat AI
 
-# AI brief only. Gathers fresh numbers (not published: the data workflow owns the dashboard), writes the brief
-# with the free local model, and commits just docs/ai.json, which the open page picks up within a minute.
+# RETIRED 2026-12-12: the market brief is now written by code in the data workflow (bot/brief.py).
+# The Cloudflare timer still starts this workflow; the job below skips itself unless the repo variable USE_AI_BRIEF is "true".
 on:
-  schedule:
-    # Every 30 min, Mon-Fri 13:20-21:50 UTC (~10 min per run)
-    - cron: "20,50 13-21 * * 1-5"
-    # Daily wrap, after the data workflow's 23:15 run
-    - cron: "35 23 * * *"
-  push:
-    branches: [main]
-    paths: [".github/workflows/heartbeat-ai.yml", "bot/llm.py", "bot/signals.py", "bot/main.py"]
   workflow_dispatch:
     inputs:
       kind:
@@ -29,6 +21,7 @@ concurrency:
 
 jobs:
   ai:
+    if: vars.USE_AI_BRIEF == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:

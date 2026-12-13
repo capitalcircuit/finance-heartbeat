@@ -10,11 +10,10 @@ A free, always-on market bot. It runs on GitHub Actions and publishes a dashboar
 - **Market heartbeat:** indices, VIX, yields, dollar, gold, oil, bitcoin, and headlines
 - **Crypto tab:** top 100 coins, 24h/7d/30d movers, trending coins, total market cap, BTC dominance, Fear & Greed, crypto headlines
 - **Key signals:** computed by code (market regime, insider signal scores 0-12, why each mover moved, Congress multi-member buys)
-- **AI brief:** a free abliterated **gpt-oss-20b** model running inside the GitHub runner. It writes from the computed signals, then a second pass fact-checks the draft. No API key and no limits.
+- **Market brief:** written by code from the computed numbers (`bot/brief.py`), refreshed with every data run
 
 **Schedule:** data every 10 minutes during US market hours and hourly otherwise (weekends too), plus a daily wrap at about
-6:15pm ET (`heartbeat.yml`). The AI brief is a separate workflow (`heartbeat-ai.yml`, every 30 minutes in market hours) that
-writes `docs/ai.json`, and the open page picks up new briefs and new data by itself.
+6:15pm ET (`heartbeat.yml`). The open page picks up new briefs and new data by itself.
 
 ## Setup (one time)
 1. The repo must be **public**. Public repos get unlimited free Actions minutes.
@@ -30,9 +29,6 @@ writes `docs/ai.json`, and the open page picks up new briefs and new data by its
 |---|---|---|
 | `DISCORD_WEBHOOK_URL` | secret | Sends alerts to a Discord channel |
 | `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID` | secrets | Sends alerts to Telegram |
-| `VENICE_API_KEY` | secret | Uses Venice AI instead of the free local model (Venice may charge API credits) |
-| `OLLAMA_MODEL` | variable | Changes the free model (default `huihui_ai/gpt-oss-abliterated:20b`) |
-| `OLLAMA_FALLBACK` | variable | Used if the main model fails (default `huihui_ai/qwen3-abliterated:14b`) |
 | `SEC_USER_AGENT` | variable | SEC asks bots to identify themselves, e.g. `MyBot contact@example.com` |
 
 Edit `config.json` to change the watchlist, alert thresholds, news feeds or minimum buy size.

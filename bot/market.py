@@ -36,6 +36,9 @@ def snapshot(cfg):
             c = _changes(close)
             if c:
                 c.update(_stats(close, 365 if sym.endswith("-USD") else 252))
+                if sym.endswith("-USD") and len(close.dropna()) > 30:  # coins trade every day: a month is 30 bars, not 21
+                    x = close.dropna()
+                    c["m1"] = (float(x.iloc[-1]) / float(x.iloc[-31]) - 1) * 100
         except KeyError:
             c = None
         if c:

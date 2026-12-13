@@ -6,11 +6,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, scan, screener, signals
+from . import brief as briefing, calendar_data, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, crypto, dashboard, funds, insiders, llm, market, news, notify, report, scan, screener, signals
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "data" / "state.json"
-AI_JSON = ROOT / "docs" / "ai.json"  # latest AI brief; the page loads it live, so the brief never waits for (or overwrites) data
+AI_JSON = ROOT / "docs" / "ai.json"  # latest market brief (bot/brief.py); open pages pick it up live
 
 
 def last_brief(state):
@@ -136,7 +136,14 @@ def main():
     prev = last_brief(state)
     ai, model = (None, "skipped") if skip_ai else step(
         "AI brief", lambda: llm.brief(facts, text, cfg, kind, prev, meta), (None, "error"))
-    if ai:
+    if skip_ai and not args.no_llm:  # the published brief is written by code from this run's numbers (bot/brief.py), not by a model
+        txt = step("market brief", lambda: briefing.write(mkt, scr, cx, mgauge, huge, clusters, cg_log, meta, on, pm, congress.clean_name), None)
+        if txt:
+            lab, iso = f"{now_et:%a %-I:%M %p} ET", now_et.isoformat(timespec="seconds")
+            ai, model = txt, "code"
+            prev = {"time": lab, "text": txt, "crypto": llm.split_crypto(txt), "kind": kind, "source": "code", "iso": iso}
+            AI_JSON.write_text(json.dumps({"time_label": lab, "time": iso, "kind": kind, "ai": txt, "ai_crypto": prev["crypto"], "source": "code"}))
+    elif ai:
         state["last_brief"] = prev = {"time": f"{now_et:%a %-I:%M %p} ET", "text": ai, "crypto": llm.split_crypto(ai), "kind": kind}
     version = now_et.isoformat(timespec="seconds")
 
@@ -181,8 +188,6 @@ def main():
     if not os.environ.get("SKIP_SCAN"):   # last, so a slow or blocked data source can't touch the rest of the site
         step("market scanner", lambda: scan.run(ROOT / "docs", {x["symbol"]: (x.get("name"), x["sector"]) for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")},
                                                 huge, cg_log), None)
-    if args.phase == "data":  # event alerts go out with the data; the daily wrap waits for the AI brief
-        reasons = [r for r in reasons if r != "daily wrap"]
     send_alert(args, reasons, site, ai, buys, clusters)
 
 

@@ -44,9 +44,9 @@ def markdown(when_et, kind, ai, mkt, buys, sells, clusters, news, checked, congr
     L = [f"# 📈 Finance Heartbeat — {when_et:%a %b %-d, %Y %-I:%M %p} ET", f"_{kind} run_"
          + (f" · **[Open the dashboard]({site})**" if site else ""), ""]
     if ai:
-        L += ["## 🧠 AI Brief", ai, ""]
+        L += ["## Market brief", ai, ""]
     else:
-        L += ["> AI brief unavailable this run. Raw data below.", ""]
+        L += ["> Market brief unavailable this run. Raw data below.", ""]
 
     if mkt.get("indices"):
         L += ["## Market", "| | Last | 1D | 5D | 1M |", "|---|---:|---:|---:|---:|"]
