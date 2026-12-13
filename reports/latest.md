@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 6:26 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 6:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
 
 **Market**
-Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.48 (−0.02%); gold 3,751.00 (+0.19%); WTI crude 77.22 (+0.03%).
+Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.50 (−0.01%); gold 3,756.00 (+0.33%); WTI crude 77.25 (+0.06%).
 
 **Volatility**
 VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,689 (+0.47% in 24h, −30.0% in 30 days); Ether $1,473 (+1.29% in 24h, −23.5% in 30 days).
-Total market value $1.74T (−4.67%); Bitcoin share 55.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,705 (+0.33% in 24h, −30.0% in 30 days); Ether $1,472 (+1.04% in 24h, −23.5% in 30 days).
+Total market value $1.74T (−4.68%); Bitcoin share 55.2%; Fear & Greed index 7, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -39,10 +39,10 @@ Total market value $1.74T (−4.67%); Bitcoin share 55.2%; Fear & Greed index 7,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.48 | -0.02% | +0.81% | +2.24% |
-| Gold | 3,751.00 | +0.19% | -0.89% | -3.46% |
-| Oil (WTI) | 77.22 | +0.03% | -5.36% | -12.98% |
-| Bitcoin | 47,689.00 | +0.47% | +0.86% | -30.10% |
+| Dollar Index | 105.50 | -0.01% | +0.82% | +2.26% |
+| Gold | 3,756.00 | +0.33% | -0.76% | -3.33% |
+| Oil (WTI) | 77.25 | +0.06% | -5.32% | -12.95% |
+| Bitcoin | 47,705.00 | +0.33% | +0.86% | -30.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -108,6 +108,10 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks](https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html)
+- [South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal](https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
