@@ -156,4 +156,6 @@ def yield_curve():
         return older[-1] if older else None
 
     curves = [("Today", latest), ("1 month ago", back(30)), ("1 year ago", back(365))]
-    return {"tenors": TENORS, "curves": [{"label": l, "date": r[0].isoformat(), "y": r[1]} for l, r in curves if r]}
+    prev = [("1 day", rows[-2] if len(rows) > 1 else None), ("1 week", back(7)), ("1 month", back(30)), ("3 months", back(91)), ("This year", next((r for r in reversed(rows) if r[0].year < latest[0].year), None)), ("1 year", back(365))]
+    pack = lambda L: [{"label": l, "date": r[0].isoformat(), "y": r[1]} for l, r in L if r]
+    return {"tenors": TENORS, "curves": pack(curves), "back": pack(prev)}

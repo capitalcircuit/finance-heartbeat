@@ -109,3 +109,30 @@ def perps(data_dir):
     rows = sorted(([s, names.get(s, s), *v] for s, v in R.items()), key=lambda r: -r[4])
     p.write_text(json.dumps({"day": day, "names": names, "rows": rows}, separators=(",", ":"), ensure_ascii=False))
     return rows
+
+
+def more(docs):
+    """The 1,000 largest coins -> docs/coins.json: [symbol, name, id, image, rank, price, 1h, 24h, 7d, 30d, % from all-time high, market cap, volume].
+    One ticker = one coin (the largest). If CoinGecko refuses a page, that part keeps its previous rows."""
+    p = docs / "coins.json"
+    try:
+        old = json.loads(p.read_text())["c"]
+    except Exception:
+        old = []
+    pre, out, seen = "https://coin-images.coingecko.com/coins/images/", [], set()
+    r = lambda v, d=2: None if v is None else round(v, d)
+    for page in range(1, 5):
+        try:
+            time.sleep(4)
+            L = [[(c.get("symbol") or "").upper(), c.get("name"), c.get("id"), (c.get("image") or "").replace(pre, "").split("?")[0], c.get("market_cap_rank"), c.get("current_price") and float(f"{c['current_price']:.6g}"),
+                  *(r(c.get(f"price_change_percentage_{k}_in_currency")) for k in ("1h", "24h", "7d", "30d")), r(c.get("ath_change_percentage"), 1), r(c.get("market_cap"), 0), r(c.get("total_volume"), 0)]
+                 for c in _get(f"/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page={page}&price_change_percentage=1h,24h,7d,30d")]
+        except Exception as e:
+            print(f"  coins page {page}: {str(e)[:80]}")
+            L = old[(page - 1) * 250:page * 250]
+        for x in L:
+            if x[0] and x[5] and x[0] not in seen and all(ch.isalnum() or ch in "._-$" for ch in x[0]):
+                seen.add(x[0]); out.append(x)
+    if len(out) > 400:
+        p.write_text(json.dumps({"ts": int(time.time()), "c": out}, separators=(",", ":"), ensure_ascii=False))
+    print(f"  coins: {len(out)}")

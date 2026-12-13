@@ -122,6 +122,22 @@ def institutions(inst_dir, known, names):
             "desc": f"{n} held {usd(x['value'])} in {x['count']:,} U.S. stock positions ({q} 13F). Top holdings: {top}. See what it bought and sold.", "html": html}
 
 
+def _world(P):
+    """World markets in words and one table (bot/world.py, from the previous run)."""
+    W = (P.get("world") or {}).get("rows") or []
+    f = lambda r, k: None if not r["ref"].get(k) else (r["p"] / r["ref"][k] - 1) * 100
+    t = lambda v: "–" if v is None else f"{v:+.1f}%".replace("-", "−")
+    I = [r for r in W if r["g"] == "index" and r["r"] != "World" and f(r, "ytd") is not None]
+    if not I:
+        return "<p>Stock indexes, currencies, commodities and Treasury yields.</p>"
+    b = sorted(I, key=lambda r: -f(r, "ytd")); up = sum(f(r, "ytd") > 0 for r in I)
+    say = lambda r: f"{esc(r['n'])} in {esc(r['cty'])} ({t(f(r, 'ytd'))})"
+    head = f"<p>{up} of {len(I)} stock indexes are up this year in their own currency. Best: {say(b[0])} and {say(b[1])}. Worst: {say(b[-1])} and {say(b[-2])}.</p>"
+    K = [("d1", "1 day"), ("m1", "1 month"), ("ytd", "This year"), ("y1", "1 year"), ("y5", "5 years")]
+    mk = lambda G, n: table([n, "Last", *(x for _, x in K)], [[esc(r["n"] + (f", {r['cty']}" if r.get("cty") else "")), f"{r['p']:,.4f}" if r["g"] == "fx" and r["p"] < 20 else f"{r['p']:,.2f}", *(t(f(r, k)) for k, _ in K)] for r in W if r["g"] == G])
+    return head + "<h3>Stock indexes</h3>" + mk("index", "Index") + "<h3>Currencies</h3>" + mk("fx", "Pair") + "<h3>Commodities</h3>" + mk("com", "Commodity")
+
+
 def sections(P, cong, inst, known, names):
     """The main pages. inst / cong = the pages already built, so the lists link to pages that exist."""
     today = date.today().isoformat()
@@ -265,8 +281,8 @@ def sections(P, cong, inst, known, names):
         "<p>The app has 17 rankings. Two of them:</p><h3>Highest dividend yield</h3>" + table(["Stock", "Company", "Dividend yield"], [[stock(x["s"], known), esc(x["n"]), f"{x['dy']:.2f}%"] for x in best("dy")])
         + "<h3>Highest net margin</h3>" + table(["Stock", "Company", "Net margin"], [[stock(x["s"], known), esc(x["n"]), f"{x['nm']:.1f}%"] for x in best("nm")]))
     add("world-markets", "markets/wei", "World Stock Markets, Treasury Yields & S&P 500 Heatmap", "World markets",
-        "Global stock indexes, the U.S. Treasury yield curve, commodities and currencies on one page. Free.",
-        "<p>Moves are from each market's latest session.</p>" + table(["Market", "Last", "1 day", "5 days", "1 month"], [[esc(x["name"]), f"{x['last']:,.2f}", pc(x.get("d1")), pc(x.get("d5")), pc(x.get("m1"))] for x in P.get("indices") or [] if x.get("last") is not None]))
+        "39 world stock indexes with returns from 1 day to 5 years in local currency or U.S. dollars, plus currencies, commodities and Treasury yields. Free.",
+        _world(P))
     add("portfolio", "portfolio", "Free Portfolio Tracker: No Account, Saved in Your Browser", "Portfolio tracker",
         "Track a stock, fund or crypto portfolio with live prices, gains and a comparison to the S&P 500. No account: it is saved in your browser.",
         "<p>Enter trades for any stock, fund or coin. The page shows cost, value, gains, and how the same money would have done in the S&amp;P 500. Everything is stored in your own browser, and you can save a backup file.</p>")
@@ -417,6 +433,8 @@ def build(docs, P):
     known = set(names) | set(funds)
     cong = json.loads((docs / "congress.json").read_text()) if (docs / "congress.json").exists() else {}
     P = {**P, "scanned": scanned(docs), "scanned_all": scanned(docs, 0)}
+    if (docs / "world.json").exists():
+        P["world"] = json.loads((docs / "world.json").read_text())   # from the previous run
     if (docs / "flow.json").exists():
         P["flow"] = json.loads((docs / "flow.json").read_text())   # from the previous run, about 10 minutes old
     known |= set(P["scanned_all"])

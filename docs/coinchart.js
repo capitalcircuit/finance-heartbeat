@@ -150,7 +150,7 @@ const feed = (() => {
     if (g !== gen) return;
     cbMap = {}; hlMap = {}; gtMap = {}; const seen = new Set();
     for (const r of rows) { if (seen.has(r.s)) continue; seen.add(r.s);
-      if (H[r.s] && near(H[r.s].px, r.p)) hlMap[H[r.s].coin] = { s: r.s, h: H[r.s] }; else if (P.has(r.s)) cbMap[r.s + "-USD"] = r; else if (r.p && /^[A-Z0-9]+$/.test(r.s)) gtMap[r.s + "_USDT"] = r; }
+      if (H[r.s] && near(H[r.s].px, r.p)) hlMap[H[r.s].coin] = { s: r.s, h: H[r.s] }; else if (P.has(r.s)) cbMap[r.s + "-USD"] = r; else if (!r.x && r.p && /^[A-Z0-9]+$/.test(r.s)) gtMap[r.s + "_USDT"] = r; }
     const ids = Object.keys(cbMap).sort();
     if (ids.length) cb.set("board", [{ name: "ticker_batch", product_ids: ids }]); else cb.del("board");
     useCtx("board", Object.keys(hlMap)); useGt("board", Object.keys(gtMap));

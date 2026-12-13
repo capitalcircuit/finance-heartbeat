@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import brief as briefing, calendar_data, flow, options, reactions, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart
+from . import brief as briefing, calendar_data, flow, options, reactions, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart, world
 from .util import http
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -61,6 +61,7 @@ def main():
     cg_new, cg_log = step("congress trades (House + Senate)", lambda: congress.fetch(state), ([], state.get("congress_log", [])))
     cg_new_all = list(cg_new)
     cx = step("crypto (CoinGecko)", lambda: crypto.fetch(cfg), {})
+    step("1,000 largest coins", lambda: crypto.more(ROOT / "docs"), None)
     perps = step("Hyperliquid perps", lambda: crypto.perps(ROOT / "data"), [])
     fd = step("funds (ETFs & mutual funds)", lambda: funds.run(cfg), {})
     # One Bitcoin number everywhere: CoinGecko's rolling 24h (Yahoo's daily bar resets at midnight UTC)
@@ -200,6 +201,7 @@ def main():
     closes = step("S&P 500 closes", lambda: market.closes(screener.CLOSES), None)
     react = {} if closes is None else step("earnings reactions", lambda: reactions.run(ROOT / "docs" / "earnings_hist.json", closes, cal), {})
     if closes is not None:
+        step("world markets", lambda: world.run(ROOT / "docs"), None)
         step("signals now + public flow", lambda: flow.run(ROOT / "docs", closes, mgauge, cx, react, http), None)
     step("public records per stock", lambda: smart.run(ROOT / "docs", react), None)
     send_alert(args, reasons, site, ai, buys, fresh)

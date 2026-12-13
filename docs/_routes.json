@@ -35,6 +35,8 @@
     "/public-flow",
     "/disclosure-delays",
     "/flow.json",
+    "/world.json",
+    "/coins.json",
     "/earnings-calendar",
     "/crypto",
     "/heatmap",
