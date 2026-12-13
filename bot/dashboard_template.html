@@ -786,6 +786,7 @@
 .sc-h a,.sc-w a,.note a,.evt summary { color:var(--strong)!important; text-decoration:underline; text-decoration-color:var(--line2); text-underline-offset:3px } .sc-h td { padding-top:5px!important; padding-bottom:5px!important } .sc-h .ev-v { font-size:12.5px; margin:0 } .sc-w { margin:10px 0 0; line-height:1.5; font-size:13px }
 .evt details { margin-top:4px; font-size:12.5px } .evt summary { cursor:pointer; color:var(--muted); text-decoration:underline }
 .rd { margin:0 0 10px } .rd>div { display:grid; grid-template-columns:150px 1fr; gap:2px 14px; padding:5px 0; border-bottom:1px solid var(--line2) } .rd dt { font-size:12px } .rd dd { margin:0; font-weight:600; font-size:13px } .rd dd .sub { font-weight:400 } .term { color:var(--muted); text-decoration:underline dotted; text-underline-offset:3px } .rd-h { display:inline-block; width:52px; text-align:left; margin-left:4px } #pg-read { margin:0; font-size:14px; line-height:1.55; max-width:78ch } #rd-def { margin-top:10px; font-size:12.5px } #rd-def summary { cursor:pointer; color:var(--muted) } #rd-def ul { margin:8px 0 0; padding-left:18px } #rd-def li { margin:0 0 6px } @media (max-width:600px) { .rd>div { grid-template-columns:1fr } }
+.cx-any { margin:0 0 10px; font-size:12.5px; color:var(--muted) } .cx-any select { margin-left:8px; max-width:240px }
 .flw { margin:0 0 10px; font-size:13px; line-height:1.5 } .flw a { color:inherit; text-underline-offset:3px } @media (max-width:760px) { .evt.fln tbody td::before { content:none!important } .evt.fln tbody tr { display:grid!important; grid-template-columns:1fr auto; gap:6px 14px } .evt.fln tbody td { display:block; width:auto!important } .evt.fln tbody td:first-child, .evt.fln tbody td:last-child { grid-column:1/-1 } .evt.fln td:nth-child(3)>.sub:first-child { display:none } .evt.fln td:last-child p { margin:0 } .evt.fln td:last-child br { display:none } .evt.fln td:nth-child(3):has(.nm)::after { content:"last 4 weeks"; display:block; font-size:11px; color:var(--muted) } } .fl-on { color:var(--accent) } .fl-t { line-height:1.9 }
 .pub-s { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px 18px; margin:0 0 6px } .pub-s dt { font-size:11.5px; color:var(--muted) } .pub-s dd { margin:0; font-weight:600; font-size:13px } #pg-smart h3 { margin:14px 0 4px; font-size:13px } #pg-smart section { scroll-margin-top:70px }
 .chg li { margin-bottom:6px }
@@ -898,6 +899,7 @@
 
 <section class="view" id="view-crypto">
   <div class="cx-picks" id="cx-hero" role="group" aria-label="Coin shown in the chart"></div>
+  <div class="cx-any"><label>Chart another coin <select class="eq-sel" id="cx-more"></select></label></div>
   <div id="cx-live"></div>
   <div class="cx-trend" id="cx-trend" hidden></div>
   <div class="cx-over" id="cx-over"></div>
@@ -907,7 +909,7 @@
       <div class="cx-tools"><label class="cx-chk"><input type="checkbox" id="cx-stable" checked> Hide stablecoins &amp; tokenized funds</label>
         <input id="cx-q" class="eq-sel" placeholder="Search coins" autocomplete="off"></div></div>
     <div class="scroll" style="max-height:78vh"><table id="cx-table" class="cxt"></table></div>
-    <div class="note" id="cx-note">Top 100 coins by market cap. Prices update live every 30 seconds from CoinGecko while this page is open.</div>
+    <div class="note" id="cx-note">Top 100 coins by market cap. Prices update while this page is open.</div>
   </div>
   <div class="grid g2" style="margin-top:16px">
     <div class="card"><h2>Crypto take</h2><div class="brief" id="cbrief"></div></div>
@@ -1093,7 +1095,7 @@
     <li><b>Congress trades:</b> Clerk of the House and the Senate's disclosure site, checked about once an hour. Members have up to 45 days to report, and amounts are ranges. A few senators file on paper; those scans can't be read here.</li>
     <li><b>Government contracts:</b> USAspending.gov. We match contractor names to listed companies ourselves, so some subsidiaries can be missing. Defense contracts arrive about 90 days late.</li>
     <li><b>Stock, fund and index prices, news and analyst data:</b> Yahoo Finance. Prices can be delayed.</li>
-    <li><b>Live crypto prices and charts:</b> Hyperliquid (perpetual futures), and Coinbase (spot) for coins it doesn't list. Market values and rankings: CoinGecko.</li>
+    <li><b>Live crypto prices and charts:</b> Hyperliquid (perpetual futures), then Coinbase and Gate.io (spot) for coins it doesn't list, then CoinGecko's average price. Market values and rankings: CoinGecko.</li>
     <li><b>Treasury yields:</b> U.S. Treasury. <b>Calendars and IPOs:</b> Nasdaq. <b>Company news, 13D and 13G stakes:</b> SEC EDGAR, within about 10 minutes to a few hours of filing. <b>Options:</b> Yahoo Finance, about 15 minutes delayed; the activity page is updated once a day after the close. <b>Crypto Fear &amp; Greed:</b> alternative.me. <b>Short sale volume:</b> FINRA.</li></ul>
     <p>Lists refresh about every 10 minutes. Mistakes in the source data can show up here, so check the original filing before relying on a number.</p></div>
   <div class="card" id="about-brief"><h2>How the market brief is written</h2><p>The brief is generated by our own code from the same data you see on this page, and rewritten with each data update. It states what moved and by how much. The reasons shown next to movers come from fixed rules, such as a large oil move for airlines, so they are likely drivers, not confirmed causes. Each has a label: <b>Company news</b> (earnings or a headline about the company), <b>Common driver</b> (oil, interest rates or Bitcoin moved, and this kind of stock usually follows), <b>Group move</b> (similar stocks moved too) or <b>Clue</b> (unusual volume or a rebound, which doesn't explain the move).</p></div>
@@ -1104,6 +1106,7 @@
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid link is the SoFi referral, and it is labeled.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 13, 2026</b> Crypto: any of the top 100 coins can be charted on the Crypto page. Coins that Hyperliquid and Coinbase don't list now use Gate.io, or CoinGecko once a minute. If one source stops answering, the chart moves to the next.</li>
     <li><b>Dec 13, 2026</b> New pages: Signals Now (what is firing and what worked lately), Earnings Reactions, and Public Flow (buying against similar companies, who is behind the activity, and reporting delays). Stock pages show how the stock moved after past reports.</li>
     <li><b>Dec 13, 2026</b> Scorecard: tested earnings surprises and the trend labels on stock pages. No edge in either.</li>
     <li><b>Dec 13, 2026</b> Stock and fund pages now start with a short summary, and show the trend and how it is changing, signal-to-noise for four horizons, strength against the S&amp;P 500, and whether options look cheap.</li>
@@ -1126,7 +1129,7 @@
     <li>We don't ask for your name or email, and there are no accounts.</li>
     <li>Your portfolio, watchlist, saved screens and chart settings are stored only in your browser. Clearing your browser data deletes them.</li>
     <li>The site is hosted by Cloudflare, which processes technical data such as your IP address to deliver pages and block abuse.</li>
-    <li>Fonts load from Google. For live coin prices your browser connects directly to Hyperliquid, and on crypto pages also to Coinbase and CoinGecko. These companies can see your IP address.</li>
+    <li>Fonts load from Google. For live coin prices your browser connects directly to Hyperliquid, and on crypto pages also to Coinbase, Gate.io and CoinGecko. These companies can see your IP address.</li>
     <li>If you open the SoFi referral link, SoFi's own privacy policy applies.</li></ul></div>
   <div class="card" id="about-disclaimer"><h2>Not financial advice</h2><p>Everything here is general information for education. It isn't a recommendation to buy or sell anything and doesn't take your situation into account. Investing can lose money, and past results don't predict future returns.</p>
     <p>The SoFi links are paid referrals: Capital Circuit may receive a bonus if you open an account. Capital Circuit isn't affiliated with SoFi or with any data provider named here.</p></div>
@@ -1140,7 +1143,7 @@
       <div><b>My Money</b><a href="/portfolio">Portfolio</a><a href="/watchlist">Watchlist</a><a href="/savings">High-Yield Savings</a></div>
       <div><b>About</b><a href="/about">About &amp; data sources</a><a href="#about/brief">How the brief works</a><a href="#about/changes">Changes</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
     </div>
-    <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · U.S. Senate · USAspending.gov · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · CoinGecko · alternative.me · public RSS. Prices may be delayed.
+    <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · U.S. Senate · USAspending.gov · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · Gate.io · CoinGecko · alternative.me · public RSS. Prices may be delayed.
       Not financial advice; for information and education only. Paid links are marked "Sponsored · referral".
       Charts drawn by Capital Circuit. Tip: press <span class="cmdk">/</span> and type <span class="cmdk">HELP</span> for commands.</p>
   </footer>
@@ -1494,8 +1497,10 @@ function cxDraw() {
   const rows = CX.rows, byS = Object.fromEntries(rows.map(c => [c.s, c])), real = rows.filter(c => !isStable(c));
   // hero cards
   const picks = ["BTC", "ETH", "SOL", "XRP", "HYPE", "BNB", "DOGE", "ZEC"].filter(k => byS[k]); if (!picks.includes(CX.pick) && byS[CX.pick]) picks[picks.length - 1] = CX.pick;
+  if (document.activeElement !== $("cx-more")) $("cx-more").innerHTML = real.slice().sort((a, b) => (a.r || 999) - (b.r || 999)).map(c => `<option value="${esc(c.s)}" ${c.s === CX.pick ? "selected" : ""}>${esc(c.s)} · ${esc(c.n)}</option>`).join("");
   $("cx-hero").innerHTML = picks.map(k => { const c = byS[k]; return `<button class="cx-pick ${k === CX.pick ? "on" : ""}" data-k="${k}" aria-pressed="${k === CX.pick}">${cIcon(c, 20)}<span><b>${k}</b><span class="cp-c" data-cxc="${k}">${chg(c.d1)}</span></span><span class="cp-p" data-cxp="${k}">${cpt(c)}</span></button>`; }).join("");
-  $("cx-hero").querySelectorAll("button").forEach(b => b.onclick = () => { CX.pick = b.dataset.k; $("cx-hero").querySelectorAll("button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }); cxChart(); });
+  $("cx-hero").querySelectorAll("button").forEach(b => b.onclick = () => { CX.pick = b.dataset.k; $("cx-hero").querySelectorAll("button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); }); $("cx-more").value = CX.pick; cxChart(); });
+  $("cx-more").onchange = e => { CX.pick = e.target.value; e.target.blur(); cxDraw(); cxChart(); };
   // overview
   const tot = G.mcap || rows.reduce((a, c) => a + (c.mc || 0), 0), btcD = G.btc_dom ?? (byS.BTC?.mc / tot * 100), ethD = G.eth_dom ?? (byS.ETH?.mc / tot * 100);
   const up = real.filter(c => (c.d1 ?? 0) > 0).length;
@@ -1549,7 +1554,7 @@ async function cxBoard() {
   return fetch("/api/coins").then(r => r.ok ? r.json() : null).then(j => j?.c || null).catch(() => null);
 }
 async function cxPoll() {
-  clearTimeout(CX.timer); CX.timer = setTimeout(cxPoll, 120e3);
+  clearTimeout(CX.timer); CX.timer = setTimeout(cxPoll, 60e3);
   if (document.hidden || !location.protocol.startsWith("http")) return;
   const rows = await cxBoard();
   if (!CX.timer || !rows?.length) return;
@@ -1557,11 +1562,13 @@ async function cxPoll() {
   const old = Object.fromEntries(CX.rows.map(c => [c.id, c]));
   CX.rows = rows.map(c => ({ ...c, spark: c.spark?.length ? c.spark : old[c.id]?.spark || [] }));
   cxLive(CX.q0 || {}, true); CX.board = Date.now();
-  cxDraw(); cxNote();
+  cxDraw(); cxNote(); cxFeed();
 }
+const cxFeed = () => { if (window.CCX && CX.timer && !PG_KIND) CCX.feed.watch(CX.rows.filter(c => !isStable(c)).map(c => ({ s: c.s, p: c.p })), q => cxLive(q)); };   // again after each board update: new coins, fresh reference prices
+document.addEventListener("visibilitychange", () => { if (!document.hidden && CX.timer && Date.now() - (CX.board || 0) > 60e3) cxPoll(); });
 function cxNote() {
   const n = Object.keys(CX.q0 || {}).length, t = new Date(CX.board || Date.parse(D.generated || "") || Date.now());
-  $("cx-note").textContent = `Top 100 coins by market cap. ${n ? `${n} coins update live from Hyperliquid (Coinbase for coins it doesn't list); the rest, plus` : "Prices,"} market caps, volumes and 7-day moves are from CoinGecko${CX.board ? ", updated " + t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : ""}.`;
+  $("cx-note").textContent = `Top 100 coins by market cap. ${n ? `${n} coins update live from Hyperliquid (Coinbase or Gate.io for coins it doesn't list); the rest, plus` : "Prices,"} market caps, volumes and 7-day moves are from CoinGecko${CX.board ? ", updated " + t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : ""}.`;
 }
 // exchange quotes {BTC: {p, d1, hi, lo}} -> rows, and (unless quiet) the numbers on screen
 function cxLive(q, quiet) {
@@ -1579,11 +1586,11 @@ function cxLive(q, quiet) {
 }
 // The live chart's code is loaded only when a crypto page opens (docs/coinchart.js, a static file).
 let ccLoading = null;
-const ccLoad = () => window.CCX ? Promise.resolve() : ccLoading ||= new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "/coinchart.js?v=2"; sc.onload = ok;
+const ccLoad = () => window.CCX ? Promise.resolve() : ccLoading ||= new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "/coinchart.js?v=3"; sc.onload = ok;
   sc.onerror = () => { ccLoading = null; no(new Error("load")); }; document.head.appendChild(sc); });
 function cxChart() {
   const c = CX.rows.find(x => x.s === CX.pick); if (!c || !window.CCX) return;
-  CCX.mount($("cx-live"), c.s, { name: c.n, img: c.img, ref: c.p, fallback: () => { $("cx-live").innerHTML = '<div class="card">No live chart for this coin right now.</div>'; } });
+  CCX.mount($("cx-live"), c.s, { name: c.n, img: c.img, ref: c.p, id: c.id, fallback: () => { $("cx-live").innerHTML = '<div class="card">No live chart for this coin right now.</div>'; } });
 }
 // ---- BTC 50-day trend signal: daily closes from Hyperliquid (one request, cached 30 min in this browser) ----
 async function cxTrend() {
@@ -1622,7 +1629,7 @@ async function cxTrend() {
 }
 const cxStart = () => {
   cxTrend(); if (CX.timer) return; cxPoll();
-  ccLoad().then(() => { if (!CX.timer || PG_KIND) return; cxChart(); CCX.feed.watch(CX.rows.filter(c => !isStable(c)).map(c => ({ s: c.s, p: c.p })), q => cxLive(q)); }, () => {});
+  ccLoad().then(() => { if (!CX.timer || PG_KIND) return; cxChart(); cxFeed(); }, () => {});
 }, cxStop = () => { clearTimeout(CX.timer); CX.timer = null; if (window.CCX) { CCX.feed.stop(); CCX.unmount(); } };
 cxDraw();
 const cfacts = (D.facts || []).filter(f => /^(Crypto|BTC|ETH|SOL|Trending|IBIT|ETHA)/.test(f));
@@ -1691,9 +1698,9 @@ const startIdx = d => { const sp = RANGES[CH.range].span, N = d.t.length; if (!s
   const cut = d.t[N - 1] - sp * 86400; let i = 0; while (i < N - 2 && d.t[i] < cut) i++; return i; };
 const chartCache = {};
 const LIVE = {"1d": 60e3, "5d": 60e3};   // intraday data re-fetched this often while visible
-// coins: two years of daily prices come from Hyperliquid, like the chart; Yahoo when it has under a year of history or doesn't list the coin
+// coins: two years of daily prices come from Hyperliquid (Gate.io for coins it doesn't list), like the chart; Yahoo when it has under a year of history or neither lists the coin
 const coinHist = async s => { const b = s.replace(/-USD$/, ""), c = allCoins[b]; if (b === s || !c) return null;
-  try { await ccLoad(); const d = await CCX.hist(b, c.price, 730); return d && d.t.length >= 366 ? { ...d, meta: { ...d.meta, name: c.name } } : null; } catch (e) { return null; } };
+  try { await ccLoad(); const d = await CCX.hist(b, c.price, 730); return d && (d.t.length >= 366 || d.meta.exchange === "Gate.io") ? { ...d, meta: { ...d.meta, name: c.name } } : null; } catch (e) { return null; } };
 const getChart = (s, r, fresh, iv) => { if (r === "2y" && !iv && !fresh && s.endsWith("-USD")) return chartCache[s + "|hl"] ||= coinHist(s).then(d => d || getYahoo(s, r, fresh, iv)).catch(e => { chartCache[s + "|hl"] = null; throw e; });
   return getYahoo(s, r, fresh, iv); };
 const getYahoo = (s, r, fresh, iv) => { const k = s + "|" + r + "|" + (iv || "");
@@ -2945,7 +2952,7 @@ function coinChart(t, r) {
   const ok = () => PG_KIND === "c" && CH.label === t, plain = () => { if (ok()) loadChart(); };
   $("pg-chart").innerHTML = '<div class="empty">Loading chart…</div>';
   ccLoad().then(() => { if (!ok()) return; let at = 0;
-    CCX.mount($("pg-chart"), t, { name: r?.name || t, img: r?.image, ref: r?.price, fallback: plain, onPrice: q => {   // the same live price everywhere on the page
+    CCX.mount($("pg-chart"), t, { name: r?.name || t, img: r?.image, ref: r?.price, id: r?.id, swap: true, fallback: plain, onPrice: q => {   // the same live price everywhere on the page
       LQ.live[t + "-USD"] = LQ.data[t + "-USD"] = { price: q.p, tx: q.tx, pct: q.d1, time: Math.floor(Date.now() / 1000), state: "24H", type: "CRYPTOCURRENCY" };
       if (Date.now() - at > 900) { at = Date.now(); lqApply(); } } });
   }, plain);

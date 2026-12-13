@@ -1,11 +1,13 @@
 /* Capital Circuit live crypto: exchange price feed + chart. Loaded only on the Crypto tab and coin pages.
    Default = Hyperliquid perpetuals (public REST/WebSocket), priced and rounded as on Hyperliquid; Coinbase spot is the switch and the fallback.
+   Coins on neither: Gate.io spot; coins nowhere live: CoinGecko, asked once a minute. If one source fails the chart moves on to the next.
    window.CCX = { mount(host, sym, opts), unmount(), feed: { watch(rows, onQuotes), stop() },
                   live: { set(rows, onQuotes) }, hist(sym, ref, days) }
    Own canvas drawing, no libraries. Uses nothing from the page except CSS variables. */
 (() => {
 "use strict";
 const CB = "https://api.exchange.coinbase.com", CBWS = "wss://ws-feed.exchange.coinbase.com";
+const GT = "https://api.gateio.ws/api/v4/spot", GTWS = "wss://api.gateio.ws/ws/v4/", CG = "https://api.coingecko.com/api/v3", MINVOL = 2e4;   // Gate.io pairs trading under $20K a day are too thin to quote
 const HL = "https://api.hyperliquid.xyz/info", HLWS = "wss://api.hyperliquid.xyz/ws";
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -39,18 +41,27 @@ class Sock {
     const ws = this.ws = new WebSocket(this.url);
     ws.onopen = () => { if (this.ws !== ws) return; this.wait = 1000; this.state(true, this.was); this.was = true;
       this.subs.forEach(s => this.send(this.subMsg("subscribe", s))); this.heard = Date.now();
-      if (this.ping) this.pt = setInterval(() => { if (Date.now() - this.heard > 45e3) { const w = this.ws; this.drop(); try { w.close(); } catch (e) {} this.open(); } else this.send(this.ping); }, 20e3); };   // a silent line is a dead line
+      if (this.ping) this.pt = setInterval(() => { if (Date.now() - this.heard > 45e3) { const w = this.ws; this.drop(); try { w.close(); } catch (e) {} this.open(); } else this.send(typeof this.ping === "function" ? this.ping() : this.ping); }, 20e3); };   // a silent line is a dead line
     ws.onmessage = e => { if (this.ws !== ws) return; this.heard = Date.now(); let m; try { m = JSON.parse(e.data); } catch (x) { return; } this.onMsg(m); };
     ws.onclose = () => { if (this.ws !== ws) return; this.drop(); this.timer = setTimeout(() => this.open(), this.wait); this.wait = Math.min(30e3, this.wait * 2); };
   }
   drop() { clearInterval(this.pt); this.ws = null; if (this.up) this.state(false); }
   close() { clearTimeout(this.timer); const w = this.ws; this.drop(); if (w) w.close(); }
 }
-const cbOn = new Set(), hlOn = new Set();
+const cbOn = new Set(), hlOn = new Set(), gtOn = new Set();
 const cb = new Sock(CBWS, (type, s) => ({ type, channels: s }), m => cbOn.forEach(f => f(m)));
 const hl = new Sock(HLWS, (method, subscription) => ({ method, subscription }), m => hlOn.forEach(f => f(m)), { method: "ping" });
 // Mark price, 24h-ago price, funding and open interest per coin, pushed every second (Hyperliquid's all-prices channel only sends every ~12 s).
 // Chart, table and the rest of the site share one subscription per coin.
+const gtMsg = (channel, event, payload) => ({ time: Math.floor(Date.now() / 1000), channel, event, ...(payload ? { payload } : {}) });
+const gt = new Sock(GTWS, (type, s) => gtMsg(s.c, type, s.p), m => { if (m.event === "update" && m.result) gtOn.forEach(f => f(m.channel, m.result)); }, () => gtMsg("spot.ping", ""));
+const gtUse = new Map();   // pair -> who uses its ticker (chart and table can share one)
+function useGt(who, pairs) {
+  const want = new Set(pairs);
+  for (const [c, u] of gtUse) if (u.has(who) && !want.has(c)) { u.delete(who); if (!u.size) { gtUse.delete(c); gt.del("t:" + c); } }
+  for (const c of want) { if (!gtUse.has(c)) { gtUse.set(c, new Set()); gt.set("t:" + c, { c: "spot.tickers", p: [c] }); } gtUse.get(c).add(who); }
+}
+const gtTick = x => { const p = +x.last, c = +x.change_percentage; return { p, d1: isFinite(c) ? c : null, hi: +x.high_24h, lo: +x.low_24h, vol: +x.quote_volume, bid: +x.highest_bid, ask: +x.lowest_ask }; };
 const ctxUse = new Map();   // coin -> who uses it
 function useCtx(who, coins) {
   const want = new Set(coins);
@@ -60,8 +71,8 @@ function useCtx(who, coins) {
 let hideT = 0;
 document.addEventListener("visibilitychange", () => {
   clearTimeout(hideT);
-  if (document.hidden) hideT = setTimeout(() => { cb.close(); hl.close(); }, 30e3);
-  else { cb.open(); hl.open(); }
+  if (document.hidden) hideT = setTimeout(() => { cb.close(); hl.close(); gt.close(); }, 30e3);
+  else { cb.open(); hl.open(); gt.open(); }
 });
 
 /* ---------- what trades where ---------- */
@@ -103,17 +114,19 @@ const live = (() => {
 })();
 // daily history in /api/chart's format, so coin statistics use the same market as the chart
 async function hist(sym, ref, days) {
-  const h = (await perps())[sym]; if (!h || !near(h.px, ref)) return null;
-  const now = Math.floor(Date.now() / 1000), b = await hlCandles(h, "1d", now, days); if (b.length < 30) return null;
+  const h = (await perps())[sym], now = Math.floor(Date.now() / 1000); let b, ex = "Hyperliquid";
+  if (h && near(h.px, ref)) b = await hlCandles(h, "1d", now, days);
+  else { const q = await gtPair(sym, ref); if (!q) return null; b = await gtCandles(q, "1d", now, days); ex = "Gate.io"; }
+  if (b.length < 30) return null;
   const L = b[b.length - 1], y = b.slice(-365), r = v => +v.toPrecision(8);
   return { s: sym + "-USD", i: "1d", t: b.map(x => x.t), o: b.map(x => r(x.o)), h: b.map(x => r(x.h)), l: b.map(x => r(x.l)), c: b.map(x => r(x.c)), v: b.map(x => Math.round(x.v * x.c)),
-    meta: { currency: "USD", exchange: "Hyperliquid", type: "CRYPTOCURRENCY", price: r(L.c), prevClose: r(b[b.length - 2].c), dayHigh: r(L.h), dayLow: r(L.l), volume: Math.round(L.v * L.c),
+    meta: { currency: "USD", exchange: ex, type: "CRYPTOCURRENCY", price: r(L.c), prevClose: r(b[b.length - 2].c), dayHigh: r(L.h), dayLow: r(L.l), volume: Math.round(L.v * L.c),
       high52: r(Math.max(...y.map(x => x.h))), low52: r(Math.min(...y.map(x => x.l))), time: now } };
 }
 
 /* ---------- board feed: live quotes for many coins, Hyperliquid first, Coinbase for coins it doesn't list ---------- */
 const feed = (() => {
-  let cbMap = {}, hlMap = {}, cb1 = null, gen = 0, timer = 0, Q = {}, dirty = new Set();
+  let cbMap = {}, hlMap = {}, gtMap = {}, cb1 = null, gen = 0, timer = 0, downAt = 0, polled = 0, Q = {}, dirty = new Set();
   const flush = () => { if (dirty.size && cb1) { const d = {}; dirty.forEach(s => d[s] = Q[s]); dirty.clear(); cb1(d); } };
   const put = (s, q) => { Q[s] = { ...Q[s], ...q, t: Date.now() }; dirty.add(s); };
   cbOn.add(m => {
@@ -124,19 +137,26 @@ const feed = (() => {
   });
   hlOn.add(m => { if (m.channel !== "activeAssetCtx" || !cb1) return; const e = hlMap[m.data.coin]; if (!e) return;
     const q = ctxQ(m.data.ctx, e.h); if (q.p !== Q[e.s]?.p) put(e.s, { ...q, src: "Hyperliquid" }); });
+  gtOn.add((ch, x) => { const ref = ch === "spot.tickers" && cb1 && gtMap[x.currency_pair]; if (!ref) return; const q = gtTick(x);
+    if (q.vol >= MINVOL && near(q.p, ref.p)) put(ref.s, { p: q.p, d1: q.d1, hi: q.hi, lo: q.lo, src: "Gate.io" }); });
+  async function poll() {   // networks that block live streams: ask for prices every 30 s instead
+    if (hl.up || document.hidden || !Object.keys(hlMap).length) { downAt = 0; return; }
+    const n = Date.now(); downAt ||= n; if (n - downAt < 8e3 || n - polled < 30e3) return; polled = n;
+    const H = await perps(); for (const { s } of Object.values(hlMap)) if (H[s]) put(s, { ...hlQ(H[s].px, H[s]), d1: H[s].prev ? (H[s].px / H[s].prev - 1) * 100 : null, src: "Hyperliquid" });
+  }
   async function watch(rows, fn) {   // rows: [{s, p}] with a reference price
     const g = ++gen; cb1 = fn; clearInterval(timer);
     const [P, H] = await Promise.all([products(), perps()]);
     if (g !== gen) return;
-    cbMap = {}; hlMap = {}; const seen = new Set();
+    cbMap = {}; hlMap = {}; gtMap = {}; const seen = new Set();
     for (const r of rows) { if (seen.has(r.s)) continue; seen.add(r.s);
-      if (H[r.s] && near(H[r.s].px, r.p)) hlMap[H[r.s].coin] = { s: r.s, h: H[r.s] }; else if (P.has(r.s)) cbMap[r.s + "-USD"] = r; }
+      if (H[r.s] && near(H[r.s].px, r.p)) hlMap[H[r.s].coin] = { s: r.s, h: H[r.s] }; else if (P.has(r.s)) cbMap[r.s + "-USD"] = r; else if (r.p && /^[A-Z0-9]+$/.test(r.s)) gtMap[r.s + "_USDT"] = r; }
     const ids = Object.keys(cbMap).sort();
     if (ids.length) cb.set("board", [{ name: "ticker_batch", product_ids: ids }]); else cb.del("board");
-    useCtx("board", Object.keys(hlMap));
-    timer = setInterval(flush, 1000);
+    useCtx("board", Object.keys(hlMap)); useGt("board", Object.keys(gtMap));
+    timer = setInterval(() => { poll(); flush(); }, 1000);
   }
-  function stop() { gen++; cb1 = null; clearInterval(timer); cb.del("board"); useCtx("board", []); }
+  function stop() { gen++; cb1 = null; clearInterval(timer); cb.del("board"); useCtx("board", []); useGt("board", []); }
   return { watch, stop, get quotes() { return Q; } };
 })();
 
@@ -160,6 +180,27 @@ async function cbCandles(prod, gran, end, pages) {
 }
 const hlBar = (b, k) => ({ t: b.t / 1000, o: b.o / k, h: b.h / k, l: b.l / k, c: b.c / k, v: b.v * k });
 const hlCandles = async (h, iv, end, n) => (await getJSON(HL, { type: "candleSnapshot", req: { coin: h.coin, interval: iv, startTime: (end - n * IV[iv][0]) * 1000, endTime: end * 1000 } })).map(b => hlBar(b, h.k));
+
+// Gate.io spot (quoted in USDT, worth about a dollar). Weeks are built from days so they start on Monday.
+async function gtPair(sym, ref) {
+  if (!ref || !/^[A-Z0-9]+$/.test(sym)) return null;
+  try { const q = gtTick((await getJSON(`${GT}/tickers?currency_pair=${sym}_USDT`))[0]); return q.vol >= MINVOL && near(q.p, ref) ? sym + "_USDT" : null; } catch (e) { return null; }
+}
+const gtRaw = iv => iv === "1w" ? "1d" : iv;
+async function gtCandles(pair, iv, end, n) {
+  const g = gtRaw(iv), sec = IV[g][0], r = await getJSON(`${GT}/candlesticks?currency_pair=${pair}&interval=${g}&from=${end - Math.min(n, 999) * sec}&to=${end}`);
+  return r.map(b => ({ t: +b[0], o: +b[5], h: +b[3], l: +b[4], c: +b[2], v: +b[6] })).filter(b => b.t <= end);
+}
+// CoinGecko: price points (5 minutes for a day, hourly for 90 days, daily for a year) turned into bars; no volume per bar
+const cgRaw = sec => sec <= 900 ? 300 : sec <= 86400 ? 3600 : 86400;
+const cgMem = {};   // kept 15 minutes: CoinGecko allows only a few requests a minute, and the newest price is asked separately
+async function cgCandles(id, sec) {
+  const g = cgRaw(sec), key = id + g, m = cgMem[key], o = [];
+  if (!m || Date.now() - m.at > 9e5) try { cgMem[key] = { at: Date.now(), P: (await getJSON(`${CG}/coins/${encodeURIComponent(id)}/market_chart?vs_currency=usd&days=${g === 300 ? 1 : g === 3600 ? 90 : 365}`)).prices }; } catch (e) { if (!m) throw e; }
+  const P = cgMem[key].P;
+  for (const [ms, c] of P) { const t = bucket(ms / 1000, g), l = o[o.length - 1]; if (l && l.t === t) { l.h = Math.max(l.h, c); l.l = Math.min(l.l, c); l.c = c; } else { const q = l ? l.c : c; o.push({ t, o: q, h: Math.max(q, c), l: Math.min(q, c), c, v: 0 }); } }
+  return o;
+}
 
 /* ---------- indicators ---------- */
 const sma = (c, n) => { let s = 0; return c.map((v, i) => { s += v; if (i >= n) s -= c[i - n]; return i >= n - 1 ? s / n : null; }); };
@@ -211,13 +252,13 @@ class Chart {
     this.P = { iv: IV[P.iv] ? P.iv : "1h", type: P.type === "line" ? "line" : "candle", log: !!P.log, src: P.m === 2 && P.src === "spot" ? "spot" : "perp", m: 2, on: { ma50: true, vol: true, ...(P.on || {}) } };
     if (!document.getElementById("lc-css")) { const s = document.createElement("style"); s.id = "lc-css"; s.textContent = CSS; document.head.appendChild(s); }
     this.ui();
-    this.onCb = m => this.cbMsg(m); this.onHl = m => this.hlMsg(m);
+    this.bad = new Set(); this.onGt = (c, x) => this.gtMsg(c, x); gtOn.add(this.onGt); this.onCb = m => this.cbMsg(m); this.onHl = m => this.hlMsg(m);
     cbOn.add(this.onCb); hlOn.add(this.onHl);
     this.onUp = (up, re) => { this.status(); if (up && re) this.refresh(); };
-    cb.listeners.add(this.onUp); hl.listeners.add(this.onUp);
+    cb.listeners.add(this.onUp); hl.listeners.add(this.onUp); gt.listeners.add(this.onUp);
     this.ro = new ResizeObserver(() => this.paint()); this.ro.observe(this.q(".lc-plot"));
     this.mo = new MutationObserver(() => { this.col = null; this.paint(); }); this.mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "data-skin"] });
-    this.tick = setInterval(() => { if (!document.hidden && this.bars.length) { this.roll(); this.paint(); } }, 1000);
+    this.tick = setInterval(() => { if (!document.hidden && this.bars.length) { this.roll(); this.poll(); this.paint(); } }, 1000);
     this.statT = setInterval(() => { if (!document.hidden) this.perpStats(); }, 60e3);
     this.docClick = e => { const d = this.q(".lc-m"); if (d && d.open && !d.contains(e.target)) d.open = false; }; document.addEventListener("click", this.docClick);
     this.start();
@@ -233,7 +274,7 @@ class Chart {
       <details class="lc-m"><summary>Indicators</summary><div>${Object.entries(LINES).map(([k, [l, c]]) => `<label><input type="checkbox" data-k="${k}" ${P.on[k] ? "checked" : ""}>${l}<i style="background:${c}"></i></label>`).join("")}
         <label><input type="checkbox" data-k="vol" ${P.on.vol ? "checked" : ""}>Volume</label><label><input type="checkbox" data-k="rsi" ${P.on.rsi ? "checked" : ""}>RSI 14</label></div></details>
       <div class="lc-g">${b("log", "1", "Log", P.log, "Logarithmic price scale")}${b("z", "-", "−", 0, "Zoom out")}${b("z", "+", "+", 0, "Zoom in")}${document.fullscreenEnabled ? b("fs", "1", '<svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 5V1h4M9 1h4v4M13 9v4H9M5 13H1V9"/></svg>', 0, "Full screen") : ""}</div>
-      <div class="lc-g lc-sp" role="group" aria-label="Market">${b("src", "perp", "Hyperliquid", 0)}${b("src", "spot", "Coinbase spot", 0)}</div></div>
+      <div class="lc-g lc-sp" role="group" aria-label="Market">${b("src", "perp", "Hyperliquid", 0)}${b("src", "spot", "Coinbase spot", 0)}${b("src", "gate", "Gate.io spot", 0)}${b("src", "cg", "CoinGecko", 0)}</div></div>
       <div class="lc-body"><div class="lc-plot"><canvas tabindex="0" role="img" aria-label="${esc(this.sym)} price chart. Arrow keys move, plus and minus zoom."></canvas><div class="lc-ohlc"></div><div class="lc-msg">Loading chart…</div><button class="lc-latest" hidden>Latest ›</button></div>
       <div class="lc-side"><div class="lc-kv"></div><h4 class="lc-trh" style="margin:0">Latest trades</h4><div class="lc-tr"></div></div></div>
       <div class="lc-ft"></div></div>`;
@@ -269,12 +310,34 @@ class Chart {
     this.save(); this.marks();
     if (g === "iv") { this.off = 0; this.load(); } else if (g === "src") { this.pick(); this.off = 0; this.load(); } else this.paint();
   }
-  marks() { this.host.querySelectorAll(".lc-bar button").forEach(x => { const g = x.dataset.g, on = g === "log" ? this.P.log : g === "src" ? this.src === x.dataset.k : g === "iv" || g === "type" ? this.P[g] === x.dataset.k : false;
-    x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); if (g === "src") { x.disabled = x.dataset.k === "spot" ? !this.prod : !this.h; if (x.disabled) x.title = `${this.sym} has no ${x.dataset.k === "spot" ? "USD spot pair on Coinbase" : "perpetual future on Hyperliquid"}`; } }); }
-  pick() { this.src = this.P.src === "perp" && this.h ? "perp" : this.prod ? "spot" : "perp"; this.last = null; this.stat = {}; this.trades = []; this.marks(); this.side(); this.foot(); }
+  marks() { this.host.querySelectorAll(".lc-bar button").forEach(x => { const g = x.dataset.g, k = x.dataset.k, on = g === "log" ? this.P.log : g === "src" ? this.src === k : g === "iv" ? this.iv === k : g === "type" ? this.P.type === k : false;
+    x.classList.toggle("on", on); x.setAttribute("aria-pressed", on);
+    if (g === "iv" && k === "1m") x.disabled = this.src === "cg";   // CoinGecko's finest step is 5 minutes
+    if (g === "src") { const has = this.has(k); x.hidden = !has && k !== this.src && (k === "gate" || k === "cg"); x.disabled = !has; x.title = has ? "" : `${this.sym} has no ${k === "spot" ? "USD spot pair on Coinbase" : "perpetual future on Hyperliquid"}`; } }); }
+  has(k) { return !!(k === "perp" ? this.h : k === "spot" ? this.prod : k === "gate" ? this.pair : this.o.id && !this.h && !this.prod && !this.pair || k === "cg" && this.src === "cg"); }
+  get fine() { return this.src !== "perp"; }   // bars are built from finer candles (and from trades) everywhere but on Hyperliquid
+  get iv() { return this.src === "cg" && this.P.iv === "1m" ? "5m" : this.P.iv; }
+  get sec() { return IV[this.iv][0]; }
+  get gran() { return this.src === "spot" ? IV[this.iv][1] : this.src === "gate" ? IV[gtRaw(this.iv)][0] : this.src === "cg" ? cgRaw(this.sec) : this.sec; }
+  sock() { return { perp: hl, spot: cb, gate: gt }[this.src]; }
+  candles(end, how) {   // how: "new" chart, "more" history, "last" few
+    const pg = IV[this.iv][2];
+    if (this.src === "spot") return cbCandles(this.prod, this.gran, end, how === "last" ? 1 : how === "more" ? Math.max(2, pg) : pg);
+    if (this.src === "gate") return gtCandles(this.pair, this.iv, end, how === "last" ? 200 : 999);
+    if (this.src === "cg") return how === "more" ? Promise.resolve([]) : cgCandles(this.o.id, this.sec);
+    return hlCandles(this.h, this.iv, end, how === "last" ? 200 : how === "more" ? 1500 : 800);
+  }
+  pick() { const want = [this.P.src, "perp", "spot", "gate"].find(k => k !== "cg" && this.has(k) && !this.bad.has(k)); this.use(want || "cg"); }
+  use(k) { this.src = k; this.last = null; this.stat = {}; this.trades = []; this.heardAt = 0; this.marks(); this.side(); this.foot(); }
+  async next() {   // the source in use doesn't answer: try the next one
+    this.bad.add(this.src);
+    if (!this.pair && !this.bad.has("gate")) { this.pair = await gtPair(this.sym, this.o.ref); if (this.dead) return false; if (!this.pair) this.bad.add("gate"); }
+    const k = ["perp", "spot", "gate"].find(x => this.has(x) && !this.bad.has(x)) || (this.o.id && !this.bad.has("cg") ? "cg" : null);
+    if (!k) { this.bad.clear(); return false; } this.use(k); return true;
+  }
   foot() {
-    this.q(".lc-pair").textContent = this.src === "spot" ? `${this.sym}/USD · spot` : `${this.sym} · perpetual future`;
-    this.q(".lc-ft").textContent = (this.src === "spot" ? "Prices: Coinbase spot trades, streamed as they happen. Volume is Coinbase only." : "Prices and candles: Hyperliquid perpetual futures, streamed from the exchange as they happen. A perp can trade slightly above or below the coin itself.")
+    this.q(".lc-pair").textContent = { spot: `${this.sym}/USD · spot`, gate: `${this.sym}/USDT · spot`, cg: `${this.sym}/USD · average price` }[this.src] || `${this.sym} · perpetual future`;
+    this.q(".lc-ft").textContent = ({ spot: "Prices: Coinbase spot trades, streamed as they happen. Volume is Coinbase only.", gate: "Prices: Gate.io spot trades, streamed as they happen. Quoted in USDT, which is worth about one dollar. Volume is Gate.io only.", cg: "Prices: CoinGecko's average across exchanges, updated about once a minute. This coin has no live feed we can use, so candles are approximate and have no volume." }[this.src] || "Prices and candles: Hyperliquid perpetual futures, streamed from the exchange as they happen. A perp can trade slightly above or below the coin itself.")
       + " Drag to move, Ctrl + scroll or pinch to zoom, double-click to reset. Times are your local time; daily candles close at midnight UTC.";
   }
   async start() {
@@ -284,65 +347,89 @@ class Chart {
     this.prod = P.has(this.sym) ? this.sym + "-USD" : null;
     this.h = H[this.sym] && near(H[this.sym].px, this.o.ref) ? H[this.sym] : null;
     if (this.prod && this.o.ref) try { const s = await getJSON(`${CB}/products/${this.prod}/stats`); if (this.dead) return; if (!near(+s.last, this.o.ref)) this.prod = null; } catch (e) { if (this.dead) return; if (this.h) this.prod = null; }
-    if (!this.prod && !this.h) return this.fail();
+    if (!this.prod && !this.h) { this.pair = await gtPair(this.sym, this.o.ref); if (this.dead) return; if (!this.pair && !this.o.id) return this.fail(); }
     this.pick(); this.load();
   }
   fail() { const f = this.o.fallback; unmount(); if (f) f(); }
   async load() {
-    const g = ++this.gen, [sec, gran, pages] = IV[this.P.iv]; this.more = true; this.bars = []; this.raw = [];
+    const g = ++this.gen, sec = this.sec; this.more = true; this.bars = []; this.raw = [];
     const msg = this.q(".lc-msg"); msg.hidden = false; msg.textContent = "Loading chart…"; this.paint(); this.sub();
     try {
-      const now = Math.floor(Date.now() / 1000);
-      const raw = this.src === "spot" ? await cbCandles(this.prod, gran, now, pages) : await hlCandles(this.h, this.P.iv, now, 800);
+      const raw = await this.candles(Math.floor(Date.now() / 1000), "new");
       if (g !== this.gen || this.dead) return;
       if (raw.length < 2) throw new Error("empty");
-      this.raw = raw; this.bars = this.src === "spot" ? agg(raw, sec) : raw; msg.hidden = true; this.tried = 0;
+      this.raw = raw; this.bars = this.fine ? agg(raw, sec) : raw; msg.hidden = true; this.bad.clear();
       const l = this.bars[this.bars.length - 1]; if (!this.last) this.price(l.c);
       this.paint();
     } catch (e) {
       if (g !== this.gen || this.dead) return;
-      if (!this.tried && this.src === "spot" && this.h) { this.tried = 1; this.src = "perp"; this.marks(); this.foot(); return this.load(); }
-      msg.textContent = "Couldn't load prices from the exchange. Retrying…";
-      setTimeout(() => { if (g === this.gen && !this.dead) this.load(); }, 10e3);
+      if (await this.next()) { if (g === this.gen && !this.dead) this.load(); return; }
+      if (g !== this.gen || this.dead) return;
+      if (this.o.swap) return this.fail();   // the coin page has another chart to show
+      const only = this.src === "cg"; msg.textContent = only ? "CoinGecko is busy and no other source has this coin. Trying again shortly." : "None of the price sources is answering. Trying again every 10 seconds.";
+      setTimeout(() => { if (g === this.gen && !this.dead) { this.pick(); this.load(); } }, only ? 25e3 : 10e3);
     }
   }
   async maybeMore() {
     if (this.busy || !this.more || !this.bars.length) return;
     const w = this.cv.clientWidth / this.bw; if (this.bars.length - this.off - w > 60 || this.raw.length > 12000) return;
-    this.busy = true; const g = this.gen, [sec, gran, pages] = IV[this.P.iv], end = this.raw[0].t - (this.src === "spot" ? gran : sec);
+    this.busy = true; const g = this.gen;
     try {
-      const r = (this.src === "spot" ? await cbCandles(this.prod, gran, end, Math.max(2, pages)) : await hlCandles(this.h, this.P.iv, end, 1500)).filter(b => b.t < this.raw[0].t);
-      if (g === this.gen && !this.dead) { if (!r.length) this.more = false; else { this.raw = r.concat(this.raw); this.bars = this.src === "spot" ? agg(this.raw, sec) : this.raw; } this.paint(); }
+      const r = (await this.candles(this.raw[0].t - this.gran, "more")).filter(b => b.t < this.raw[0].t);
+      if (g === this.gen && !this.dead) { if (!r.length) this.more = false; else { this.raw = r.concat(this.raw); this.bars = this.fine ? agg(this.raw, this.sec) : this.raw; } this.paint(); }
     } catch (e) { this.more = false; setTimeout(() => { this.more = true; }, 15e3); }
     this.busy = false;
   }
-  async refresh() {   // re-read the newest candles: after a candle closes, or after the connection dropped
+  async refresh(quote) {   // re-read the newest candles: after a candle closes, after the connection dropped, or (quote) because there is no live stream
     if (!this.raw.length || this.dead) return;
-    const g = this.gen, [sec, gran] = IV[this.P.iv], now = Math.floor(Date.now() / 1000);
+    const g = this.gen;
     try {
-      const r = this.src === "spot" ? await cbCandles(this.prod, gran, now, 1) : await hlCandles(this.h, this.P.iv, now, 200);
+      const r = await this.candles(Math.floor(Date.now() / 1000), "last");
       if (g !== this.gen || this.dead || !r.length) return;
-      if (r[0].t > this.raw[this.raw.length - 1].t + gran) return this.load();   // away for longer than one page
+      if (r[0].t > this.raw[this.raw.length - 1].t + this.gran) return this.load();   // away for longer than one page
       const live = this.raw[this.raw.length - 1], keep = this.raw.filter(b => b.t < r[0].t), nl = r[r.length - 1];
       this.raw = keep.concat(r);
-      if (live.t > nl.t) this.raw.push(live); else if (live.t === nl.t && this.last) { nl.c = this.last; nl.h = Math.max(nl.h, nl.c); nl.l = Math.min(nl.l, nl.c); }
-      this.bars = this.src === "spot" ? agg(this.raw, sec) : this.raw; this.paint();
+      if (!quote) { if (live.t > nl.t) this.raw.push(live); else if (live.t === nl.t && this.last) { nl.c = this.last; nl.h = Math.max(nl.h, nl.c); nl.l = Math.min(nl.l, nl.c); } }
+      this.bars = this.fine ? agg(this.raw, this.sec) : this.raw; if (quote) this.price(nl.c); this.paint();
     } catch (e) {}
   }
-  roll() { const k = bucket(Date.now() / 1000, IV[this.P.iv][0]); if (this.k0 && k !== this.k0) setTimeout(() => this.refresh(), 6000); this.k0 = k; }
+  // no live stream (CoinGecko, or a network that blocks streams): ask for the price instead, so it never freezes
+  async poll() {
+    const n = Date.now(), k = this.sock(); if (this.polling || !this.raw.length) return;
+    if (k) { if (k.up) { if (this.downAt) { this.downAt = 0; this.status(); } return; } this.downAt ||= n; if (n - this.downAt < 8e3) return; }
+    if (n - (this.polled || 0) < (k ? 15e3 : 60e3)) return; this.polled = n; this.polling = true; const g = this.gen;
+    try {
+      if (k) { await this.refresh(true); if (this.src === "perp") await this.perpStats(); }
+      else { const x = (await getJSON(`${CG}/simple/price?ids=${encodeURIComponent(this.o.id)}&vs_currencies=usd&include_24hr_change=true&include_24hr_vol=true`))[this.o.id];
+        if (x && g === this.gen && !this.dead) { const c = x.usd_24h_change; this.stat = { o: c == null ? null : x.usd / (1 + c / 100), v: x.usd_24h_vol }; this.trade(x.usd, 0, n / 1000); } }
+      if (!this.dead) this.status();
+    } catch (e) {}
+    this.polling = false;
+  }
+  roll() { const k = bucket(Date.now() / 1000, this.sec); if (this.k0 && k !== this.k0 && this.src !== "cg") setTimeout(() => this.refresh(), 6000); this.k0 = k; }
   sub() {
-    if (this.src === "spot") { hl.del("c1"); hl.del("c2"); useCtx("chart", []); cb.set("chart", [{ name: "matches", product_ids: [this.prod] }, { name: "ticker", product_ids: [this.prod] }]); }
-    else { cb.del("chart"); hl.set("c1", { type: "candle", coin: this.h.coin, interval: this.P.iv }); hl.set("c2", { type: "trades", coin: this.h.coin }); useCtx("chart", [this.h.coin]); }
+    const k = this.src;
+    if (k !== "perp") { hl.del("c1"); hl.del("c2"); } if (k !== "spot") cb.del("chart"); if (k !== "gate") gt.del("chart");
+    useCtx("chart", k === "perp" ? [this.h.coin] : []); useGt("chart", k === "gate" ? [this.pair] : []);
+    if (k === "perp") { hl.set("c1", { type: "candle", coin: this.h.coin, interval: this.iv }); hl.set("c2", { type: "trades", coin: this.h.coin }); }
+    else if (k === "spot") cb.set("chart", [{ name: "matches", product_ids: [this.prod] }, { name: "ticker", product_ids: [this.prod] }]);
+    else if (k === "gate") gt.set("chart", { c: "spot.trades", p: [this.pair] }); else this.polled = 0;
     this.status(); this.perpStats();
   }
-  status() { const up = this.src === "perp" ? hl.up : cb.up, el = this.q(".lc-st"); if (!el) return; el.classList.toggle("on", up); el.lastElementChild.textContent = up ? `Live · ${this.src === "perp" ? "Hyperliquid" : "Coinbase"}` : "Reconnecting…"; }
+  status() { const k = this.sock(), el = this.q(".lc-st"); if (!el || !this.src) return; const name = { perp: "Hyperliquid", spot: "Coinbase", gate: "Gate.io" }[this.src], slow = k && !k.up && this.downAt && Date.now() - this.downAt > 8e3;
+    el.classList.toggle("on", !k || k.up); el.lastElementChild.textContent = !k ? "CoinGecko · every minute" : k.up ? `Live · ${name}` : slow ? `${name} · every 15 s` : "Connecting…"; }
   trade(p, s, t, buy) {
-    if (this.raw.length && t >= this.raw[this.raw.length - 1].t && this.src === "spot") {
+    if (this.raw.length && t >= this.raw[this.raw.length - 1].t && this.fine) {
       const add = (a, sec) => { const k = bucket(t, sec), l = a[a.length - 1]; if (k > l.t) a.push({ t: k, o: p, h: p, l: p, c: p, v: s }); else { l.c = p; l.h = Math.max(l.h, p); l.l = Math.min(l.l, p); l.v += s; } };
-      const [sec, gran] = IV[this.P.iv], n = this.bars.length; add(this.raw, gran); add(this.bars, sec); if (this.bars.length > n && this.off > 0) this.off++;
+      const n = this.bars.length; add(this.raw, this.gran); add(this.bars, this.sec); if (this.bars.length > n && this.off > 0) this.off++;
     }
     if (p * s >= 1) this.trades.unshift({ p, s, t, buy }); if (this.trades.length > 40) this.trades.length = 40;
     this.price(p);
+  }
+  gtMsg(c, x) {
+    if (this.src !== "gate" || x.currency_pair !== this.pair) return;
+    if (c === "spot.trades") this.trade(+x.price, +x.amount, +x.create_time_ms / 1000, x.side === "buy");
+    else if (c === "spot.tickers") { const q = gtTick(x); this.stat = { o: q.d1 == null ? null : q.p / (1 + q.d1 / 100), hi: q.hi, lo: q.lo, v: q.vol, bid: q.bid, ask: q.ask }; this.price(q.p); }
   }
   cbMsg(m) {
     if (this.src !== "spot" || m.product_id !== this.prod) return;
@@ -351,7 +438,7 @@ class Chart {
   }
   hlMsg(m) {
     if (this.src !== "perp" || !this.h) return; const k = this.h.k;
-    if (m.channel === "candle" && m.data.s === this.h.coin && m.data.i === this.P.iv && this.raw.length) { const b = hlBar(m.data, k), l = this.raw[this.raw.length - 1];
+    if (m.channel === "candle" && m.data.s === this.h.coin && m.data.i === this.iv && this.raw.length) { const b = hlBar(m.data, k), l = this.raw[this.raw.length - 1];
       if (b.t === l.t) Object.assign(l, b); else if (b.t > l.t) { this.raw.push(b); if (this.off > 0) this.off++; } this.price(b.c); }
     else if (m.channel === "activeAssetCtx" && m.data.coin === this.h.coin) { const x = m.data.ctx;   // mark price, funding, open interest, volume: pushed by the exchange
       Object.assign(this.h, { mark: +x.markPx / k, orc: +x.oraclePx / k, prev: +x.prevDayPx / k, fund: +x.funding, oi: +x.openInterest * +x.markPx, vol: +x.dayNtlVlm }); this.stat = { ...this.stat, o: this.h.prev, v: this.h.vol }; if (this.last) this.price(this.last); }
@@ -374,7 +461,7 @@ class Chart {
     if (h) { const y = h.fund * 24 * 365 * 100; r.push(["Funding, hourly", `<span title="About ${pc(y, 1)} a year at this rate. Positive: longs pay shorts.">${pc(h.fund * 100, 4)}</span>`], ["Open interest", "$" + big(h.oi)]);
       if (this.src === "spot" && this.last) r.push(["Perp vs spot", pc((h.px / this.last - 1) * 100)]); if (this.src === "perp") r.push(["Max leverage", h.lev + "x"]); }
     const H = r.map(([a, b]) => `<span>${a}</span><b>${b}</b>`).join(""), kv = this.q(".lc-kv"); if (kv.dataset.h !== H) { kv.dataset.h = H; kv.innerHTML = H; }
-    this.q(".lc-tr").innerHTML = this.trades.slice(0, 30).map(t => `<div><span class="${t.buy ? "up" : "down"}">${fp(t.p, this.dp(t.p))}</span><span>$${t.p * t.s >= 1000 ? big(t.p * t.s) : (t.p * t.s).toFixed(0)}</span><span>${new Date(t.t * 1000).toLocaleTimeString("en-GB")}</span></div>`).join("") || '<span style="color:var(--muted)">Waiting for trades…</span>';
+    this.q(".lc-tr").innerHTML = this.trades.slice(0, 30).map(t => `<div><span class="${t.buy ? "up" : "down"}">${fp(t.p, this.dp(t.p))}</span><span>$${t.p * t.s >= 1000 ? big(t.p * t.s) : (t.p * t.s).toFixed(0)}</span><span>${new Date(t.t * 1000).toLocaleTimeString("en-GB")}</span></div>`).join("") || `<span style="color:var(--muted)">${this.src === "cg" ? "No trade feed for this coin." : "Waiting for trades…"}</span>`;
   }
   paint() { if (this.pf) return; this.pf = requestAnimationFrame(() => { this.pf = 0; if (!this.dead) this.draw(); }); }
   colors() { if (this.col) return this.col; const s = getComputedStyle(this.q(".lc")), v = (n, d) => s.getPropertyValue(n).trim() || d;
@@ -384,7 +471,7 @@ class Chart {
     if (cv.width !== Math.round(W * r) || cv.height !== Math.round(H * r)) { cv.width = Math.round(W * r); cv.height = Math.round(H * r); }
     const x = cv.getContext("2d"), C = this.colors(), B = this.bars, N = B.length, P = this.P; x.setTransform(r, 0, 0, r, 0, 0); x.clearRect(0, 0, W, H); if (N < 2) { this.q(".lc-ohlc").innerHTML = ""; return; }
     const font = (w = 400) => `${w} 11px ${C.font}`; x.font = font(600);
-    const tf = IV[P.iv][0], AX = Math.ceil(x.measureText(fp(B[N - 1].c * 1.1, this.dp(B[N - 1].c))).width) + 18, TH = 24, RH = P.on.rsi ? Math.min(96, H * 0.2) : 0, PW = W - AX, PH = H - TH - RH, bw = this.bw;
+    const tf = this.sec, AX = Math.ceil(x.measureText(fp(B[N - 1].c * 1.1, this.dp(B[N - 1].c))).width) + 18, TH = 24, RH = P.on.rsi ? Math.min(96, H * 0.2) : 0, PW = W - AX, PH = H - TH - RH, bw = this.bw;
     const iEnd = N - 1 - this.off, X = i => PW - 14 - bw / 2 - (iEnd - i) * bw, a = Math.max(0, Math.floor(iEnd - (PW - 14) / bw)), b = Math.min(N - 1, Math.ceil(iEnd + 14 / bw));
     const L = Object.keys(LINES).filter(k => P.on[k] && !(k === "vwap" && tf > 3600)).map(k => [k, LINES[k][2](B)]);
     let lo = Infinity, hi = -Infinity, li = a, hii = a, mv = 0;
@@ -442,12 +529,12 @@ class Chart {
       if (h.y < PH) { hline(h.y, C.mut, [4, 4]); tag(fp(Yi(h.y), pxD), PW + 1, h.y, AX - 1); }
       const d = new Date(B[i].t * 1000), t = d.toLocaleString("en-US", day ? { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" } : { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }); x.font = font(600); const tw = x.measureText(t).width + 14; tag(t, Math.max(0, Math.min(PW - tw, cx - tw / 2)), H - TH / 2, tw); }
     const y = B[i], ch = i ? (y.c / B[i - 1].c - 1) * 100 : 0, cl = ch >= 0 ? "up" : "down";
-    this.q(".lc-ohlc").innerHTML = `<span>O <b>${fp(y.o, pxD)}</b></span><span>H <b>${fp(y.h, pxD)}</b></span><span>L <b>${fp(y.l, pxD)}</b></span><span>C <b>${fp(y.c, pxD)}</b></span><span class="${cl}">${pc(ch)}</span><span>Vol <b>${big(y.v)}</b></span><br>`
+    this.q(".lc-ohlc").innerHTML = `<span>O <b>${fp(y.o, pxD)}</b></span><span>H <b>${fp(y.h, pxD)}</b></span><span>L <b>${fp(y.l, pxD)}</b></span><span>C <b>${fp(y.c, pxD)}</b></span><span class="${cl}">${pc(ch)}</span>${this.src === "cg" ? "" : `<span>Vol <b>${big(y.v)}</b></span>`}<br>`
       + L.map(([k, v]) => `<span style="color:${LINES[k][1]}">${LINES[k][0]} ${fp(v[i], pxD)}</span>`).join("") + (rs ? `<span style="color:#c084fc">RSI ${rs[i] == null ? "–" : rs[i].toFixed(0)}</span>` : "");
     this.q(".lc-latest").hidden = this.off < 5;
   }
   destroy() {
-    this.dead = true; this.gen++; cbOn.delete(this.onCb); hlOn.delete(this.onHl); cb.listeners.delete(this.onUp); hl.listeners.delete(this.onUp); cb.del("chart"); hl.del("c1"); hl.del("c2"); useCtx("chart", []);
+    this.dead = true; this.gen++; cbOn.delete(this.onCb); hlOn.delete(this.onHl); gtOn.delete(this.onGt); gt.listeners.delete(this.onUp); gt.del("chart"); useGt("chart", []); cb.listeners.delete(this.onUp); hl.listeners.delete(this.onUp); cb.del("chart"); hl.del("c1"); hl.del("c2"); useCtx("chart", []);
     clearInterval(this.tick); clearInterval(this.statT); clearTimeout(this.raf); clearTimeout(this.ft); this.ro.disconnect(); this.mo.disconnect(); document.removeEventListener("click", this.docClick); this.host.innerHTML = "";
   }
 }
