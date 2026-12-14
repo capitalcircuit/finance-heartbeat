@@ -9,16 +9,28 @@ let memo = { sha: null, at: 0 };
 
 export async function liveSha() {
   if (memo.sha && Date.now() - memo.at < 10e3) return memo.sha;
-  const cache = caches.default, key = new Request("https://capitalcircuit.org/__livesha");
+  const cache = caches.default, key = new Request("https://capitalcircuit.org/__livesha"), last = new Request("https://capitalcircuit.org/__livesha_last");
   const hit = await cache.match(key);
   if (hit) { const sha = await hit.text(); memo = { sha, at: Date.now() }; return sha; }
-  const r = await fetch(`https://github.com/${REPO}.git/info/refs?service=git-upload-pack`, { headers: { "User-Agent": "git/2.43.0" } });
-  if (!r.ok) throw new Error(`refs ${r.status}`);
-  const m = (await r.text()).match(/([0-9a-f]{40}) refs\/heads\/live\b/);
-  if (!m) throw new Error("no live branch");
-  memo = { sha: m[1], at: Date.now() };
-  await cache.put(key, new Response(m[1], { headers: { "cache-control": "public, max-age=15" } }));
-  return m[1];
+  let sha = null;
+  for (let i = 0; !sha && i < 2; i++) {
+    try {
+      const r = await fetch(`https://github.com/${REPO}.git/info/refs?service=git-upload-pack`, { headers: { "User-Agent": "git/2.43.0" } });
+      if (r.ok) sha = ((await r.text()).match(/([0-9a-f]{40}) refs\/heads\/live\b/) || [])[1] || null;
+      else console.log("live branch lookup:", r.status);
+    } catch (e) { console.log("live branch lookup:", String(e)); }
+  }
+  // GitHub sometimes refuses this question for some seconds. The version we had a moment ago is right or 10 minutes old; without it every page would fall back to the old copy in docs/.
+  const keep = (k, v, age) => cache.put(k, new Response(v, { headers: { "cache-control": `public, max-age=${age}` } }));
+  if (sha) { await Promise.all([keep(key, sha, 15), keep(last, sha, 86400)]); }
+  else {
+    const old = await cache.match(last);
+    sha = (old && await old.text()) || memo.sha;
+    if (!sha) throw new Error("no live branch");
+    await keep(key, sha, 10);
+  }
+  memo = { sha, at: Date.now() };
+  return sha;
 }
 
 // Returns a Response for a file on the live branch (path without leading slash), or null if it isn't there.
