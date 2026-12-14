@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:48 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,682.90 (−1.62%); WTI crude 77.51 (+0.40%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,683.50 (−1.61%); WTI crude 77.41 (+0.27%).
 
 **Volatility**
 VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,423 (−2.93% in 24h, −29.2% in 30 days); Ether $1,426 (−3.28% in 24h, −22.0% in 30 days).
-Total market value $1.72T (−3.85%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,386 (−3.04% in 24h, −29.2% in 30 days); Ether $1,424 (−3.44% in 24h, −22.0% in 30 days).
+Total market value $1.73T (−3.77%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -39,10 +39,10 @@ Total market value $1.72T (−3.85%); Bitcoin share 54.0%; Fear & Greed index 6,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.93 | +0.40% | +1.24% | +2.68% |
-| Gold | 3,682.90 | -1.62% | -2.69% | -5.21% |
-| Oil (WTI) | 77.51 | +0.40% | -5.00% | -12.65% |
-| Bitcoin | 46,423.00 | -2.93% | -7.94% | -27.62% |
+| Dollar Index | 105.93 | +0.40% | +1.23% | +2.67% |
+| Gold | 3,683.50 | -1.61% | -2.68% | -5.19% |
+| Oil (WTI) | 77.41 | +0.27% | -5.12% | -12.77% |
+| Bitcoin | 46,386.00 | -3.04% | -7.93% | -27.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,15 +64,8 @@ Total market value $1.72T (−3.85%); Bitcoin share 54.0%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (4 new, 80 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [LOGC](https://www.sec.gov/Archives/edgar/data/2064307/000119312526496069/0001193125-26-496069-index.htm) | Levy Paul S | Director | $2.03M | 6.8 | +21.7% | 2026-12-11 |
-| [LOGC](https://www.sec.gov/Archives/edgar/data/2064307/000119312526496068/0001193125-26-496068-index.htm) | Ward Mark Joseph | Director, President | $261.74K | 5.9 |  | 2026-12-11 |
-| [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000053/0002119764-26-000053-index.htm) | Elsztain Alejandro Gustavo | Director | $36.19K | 2.8 | +1.7% | 2026-12-14 |
-| [MAA](https://www.sec.gov/Archives/edgar/data/1961416/000091259526000104/0000912595-26-000104-index.htm) | Mcgrath Sheila K. | Director | $52.34K | 1.7 |  | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 35 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -121,12 +114,11 @@ Total market value $1.72T (−3.85%); Bitcoin share 54.0%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Hawkishness has peaked for the Fed, says Morgan Stanley’s Mike Wilson](https://seekingalpha.com/news/4682374-hawkishness-has-peaked-for-the-fed-says-morgan-stanley-s-mike-wilson?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp](https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories)
-- [AT&T Inc. 4.750% PFD SER C declares $0.2969 dividend](https://seekingalpha.com/news/4682371-at-and-t-inc-4_750-percent-pfd-ser-c-declares-0_2969-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MillerKnoll drops 10%, adding to recent slide](https://seekingalpha.com/news/4682324-millerknoll-drops-10-adding-to-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Energy Services of America GAAP EPS of $0.10 misses by $0.08, revenue of $124.1M misses by $12.63M](https://seekingalpha.com/news/4682369-energy-services-of-america-gaap-eps-of-0_10-misses-by-0_08-revenue-of-124_1m-misses-by-12_63m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AT&T Inc. 5 DEP RP PFD A declares $0.3125 dividend](https://seekingalpha.com/news/4682368-at-and-t-inc-5-dep-rp-pfd-a-declares-0_3125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead](https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories)
+- [Mettler-Toledo CEO Patrick Kaltenbach steps down, Roland Rott to succeed](https://seekingalpha.com/news/4682372-mettler-toledo-ceo-patrick-kaltenbach-steps-down-roland-rott-to-succeed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Friedman Industries announces a new buyback of up to 1.08M shares](https://seekingalpha.com/news/4682376-friedman-industries-announces-a-new-buyback-of-up-to-108m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pentair raises quarterly dividend by 5.6% to  $0.285/share](https://seekingalpha.com/news/4682377-pentair-raises-quarterly-dividend-by-56-to-0285share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cloudflare climbs after landing $8.6B CPU computing deal; raises guidance](https://seekingalpha.com/news/4682362-cloudflare-climbs-after-landing-86b-cpu-computing-deal-raises-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
