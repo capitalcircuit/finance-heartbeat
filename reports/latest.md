@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.44%, Nasdaq 100 +0.25% and Dow +0.48%. In Asia, 6 of 8 indexes are higher, from Australia ASX 200 (−0.10%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.15%, Nasdaq 100 −0.21% and Dow +0.32%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.30%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex +0.00%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.30%.
 
 **Europe**
-Euro Stoxx 50 +0.33%; Germany DAX +0.25%; UK FTSE 100 +0.08%; France CAC 40 +0.29%.
+Euro Stoxx 50 +0.11%; Germany DAX +0.02%; UK FTSE 100 −0.05%; France CAC 40 +0.14%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.91 (+0.33%); Dollar-yuan (USD/CNY) 6.693 (+0.19%); Euro (EUR/USD) 1.076 (−0.28%); Oil (WTI) 78.38 (+1.53%); Gold 3,708.10 (−0.95%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.91 (+0.34%); Dollar-yuan (USD/CNY) 6.682 (+0.03%); Euro (EUR/USD) 1.076 (−0.26%); Oil (WTI) 78.21 (+1.31%); Gold 3,703.90 (−1.06%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
 China: New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears
-Global: Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her
+Global: BP agrees $3.6 billion deal to end more than 60 years of North Sea production
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $46,828 (−2.24% in 24h, −30.1% in 30 days); Ether $1,456 (−1.63% in 24h, −22.9% in 30 days).
-Total market value $1.71T (−6.33%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,831 (−1.86% in 24h, −30.1% in 30 days); Ether $1,456 (−1.24% in 24h, −22.9% in 30 days).
+Total market value $1.71T (−6.31%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,12 +36,12 @@ Total market value $1.71T (−6.33%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.08 | -0.73% | -0.77% | +19.59% |
+| VIX | 23.62 | +1.59% | +1.55% | +22.38% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.75 | +0.23% | +1.06% | +2.50% |
-| Gold | 3,707.90 | -0.96% | -2.03% | -4.57% |
-| Oil (WTI) | 78.35 | +1.49% | -3.97% | -11.71% |
-| Bitcoin | 46,828.00 | -2.24% | -6.97% | -26.86% |
+| Gold | 3,706.60 | -0.99% | -2.07% | -4.60% |
+| Oil (WTI) | 78.27 | +1.39% | -4.07% | -11.80% |
+| Bitcoin | 46,831.00 | -1.86% | -7.09% | -26.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,10 +109,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her](https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html)
-- [U.S. Treasury yields edge higher as investors weigh further rates hikes](https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html)
-- [Biggest stock movers Monday: ANT, RYTM, and more](https://seekingalpha.com/news/4682030-biggest-stock-movers-monday-ant-rytm-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?](https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories)
+- [Canada, India finalize landmark trade deal with tariff cuts and market access](https://seekingalpha.com/news/4681988-canada-india-finalize-landmark-trade-deal-with-tariff-cuts-and-market-access?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
