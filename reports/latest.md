@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.68%, Nasdaq 100 +0.59% and Dow +0.63%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.27%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.75%, Nasdaq 100 +0.70% and Dow +0.68%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.34%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.52%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.27%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.39%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.34%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.62 (+0.16%); Dollar-yuan (USD/CNY) 6.685 (+0.07%); Euro (EUR/USD) 1.078 (−0.10%); Oil (WTI) 77.78 (+0.75%); Gold 3,727.30 (−0.44%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.66 (+0.18%); Dollar-yuan (USD/CNY) 6.686 (+0.09%); Euro (EUR/USD) 1.078 (−0.14%); Oil (WTI) 77.78 (+0.75%); Gold 3,728.90 (−0.40%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Oasis sues former Nidec executives for $2.7 billion in damages
@@ -18,8 +18,8 @@ Global: Microsoft president warns lack of public trust could hold back AI innova
 Europe: Would you charge guests for a Christmas meal?
 
 **Crypto**
-Bitcoin $47,379 (−2.36% in 24h, −29.3% in 30 days); Ether $1,483 (−0.62% in 24h, −22.1% in 30 days).
-Total market value $1.73T (−5.76%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,342 (−2.64% in 24h, −29.3% in 30 days); Ether $1,482 (−0.82% in 24h, −22.1% in 30 days).
+Total market value $1.73T (−5.66%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -35,10 +35,10 @@ Total market value $1.73T (−5.76%); Bitcoin share 55.0%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.55 | +0.04% | +0.87% | +2.31% |
-| Gold | 3,728.60 | -0.40% | -1.48% | -4.03% |
-| Oil (WTI) | 77.79 | +0.76% | -4.66% | -12.34% |
-| Bitcoin | 47,379.00 | -2.36% | -5.86% | -25.99% |
+| Dollar Index | 105.59 | +0.08% | +0.91% | +2.35% |
+| Gold | 3,726.30 | -0.46% | -1.55% | -4.09% |
+| Oil (WTI) | 77.81 | +0.79% | -4.63% | -12.32% |
+| Bitcoin | 47,342.00 | -2.64% | -6.15% | -26.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -104,11 +104,6 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Ceconomy AG reports FY results; gives FY2027 outlook](https://seekingalpha.com/news/4681986-ceconomy-ag-reports-fy-results-gives-fy2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Keysight Technologies secures $40.3M Air Force diagnostic test kit contract](https://seekingalpha.com/news/4681977-keysight-technologies-secures-403m-air-force-diagnostic-test-kit-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oshkosh Corporation unit secures $152M U.S. Marine Corps contract for JLTV production and support](https://seekingalpha.com/news/4681982-oshkosh-corporation-unit-secures-152m-us-marine-corps-contract-for-jltv-production-and-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
