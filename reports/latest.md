@@ -1,33 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.20%, Nasdaq 100 −0.06% and Dow +0.30%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.30%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.22%, Nasdaq 100 −0.03%, Dow +0.32% and Russell 2000 +0.30%. Largest S&P 500 pre-market move: AMCR +4.44%.
 
-**Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.30%.
-
-**Europe**
-Euro Stoxx 50 +0.12%; Germany DAX −0.03%; UK FTSE 100 −0.05%; France CAC 40 +0.10%.
+**Movers**
+Up: AMCR +4.44%; COHR +4.06%; PFG +3.11%; WSM +2.92%; ORCL +2.65%; MRVL +2.49%.
+Down: HPQ −3.17%; FCX −2.35%; NEM −2.27%; GE −1.85%; BA −1.80%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.97 (+0.37%); Dollar-yuan (USD/CNY) 6.692 (+0.18%); Euro (EUR/USD) 1.077 (−0.23%); Oil (WTI) 78.41 (+1.57%); Gold 3,705.20 (−1.03%); 10-year Treasury yield 4.88%.
+Oil (WTI) 78.23 (+1.33%); Gold 3,701.10 (−1.14%); 10-year Treasury yield 4.88%; Dollar index 105.73 (+0.22%).
 
-**Headlines**
-Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
-China: New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears
-Global: India’s retail inflation jumps to 6.17% in November, undershooting forecasts
-Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
+**Overseas**
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.10%; Germany DAX −0.04%; UK FTSE 100 −0.10%.
+
+**Today**
+U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
+Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,874 (−1.75% in 24h, −30.1% in 30 days); Ether $1,456 (−1.19% in 24h, −22.9% in 30 days).
-Total market value $1.72T (−6.19%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
-
-**Watch next**
-- Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
-- Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
-- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+Bitcoin $46,865 (−1.67% in 24h, −30.4% in 30 days); Ether $1,454 (−1.20% in 24h, −23.9% in 30 days).
+Total market value $1.72T (−5.59%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,12 +30,12 @@ Total market value $1.72T (−6.19%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.86 | +2.62% | +2.58% | +23.63% |
+| VIX | 23.75 | +2.15% | +2.11% | +23.06% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.71 | +0.19% | +1.02% | +2.46% |
-| Gold | 3,708.10 | -0.95% | -2.03% | -4.56% |
-| Oil (WTI) | 78.36 | +1.50% | -3.96% | -11.70% |
-| Bitcoin | 46,874.00 | -1.75% | -7.15% | -27.00% |
+| Dollar Index | 105.71 | +0.19% | +1.03% | +2.47% |
+| Gold | 3,702.10 | -1.11% | -2.19% | -4.72% |
+| Oil (WTI) | 78.30 | +1.42% | -4.03% | -11.76% |
+| Bitcoin | 46,865.00 | -1.67% | -6.93% | -26.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +57,7 @@ Total market value $1.72T (−6.19%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -109,7 +103,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets](https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html)
+- [Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks](https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
