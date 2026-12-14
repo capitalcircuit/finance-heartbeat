@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:06 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:10 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.29% at 7,045.66, with 227 of 503 stocks higher. Utilities leads (+1.20%) and Materials lags (−0.97%).
+The S&P 500 is down 0.38% at 7,039.25, with 207 of 503 stocks higher. Utilities leads (+1.18%) and Materials lags (−0.98%).
 
 **Market**
-Nasdaq −0.09%, Dow −0.45% and Russell 2000 −0.25%. 10-year Treasury yield 4.85%, down 4 bp; dollar index 105.89 (+0.36%); gold 3,684.80 (−1.57%); WTI crude 77.60 (+0.52%).
+Nasdaq −0.22%, Dow −0.51% and Russell 2000 −0.27%. 10-year Treasury yield 4.85%, down 4 bp; dollar index 105.92 (+0.39%); gold 3,687.40 (−1.50%); WTI crude 77.69 (+0.63%).
 
 **Volatility**
-VIX 24.02 (+3.31%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.1% below its 200-day average; 2-day RSI 14.
+VIX 23.84 (+2.54%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.2% below its 200-day average; 2-day RSI 13.
 
 **Movers**
-Up: SKYD +11.69% (insider bought $11.00M on 2026-12-09); DDOG +8.33% (with other information technology stocks); INCY +6.62% (regulatory news); CEG +5.10% (with other utilities stocks).
-Down: BMY −7.54% (earnings or outlook news); CMG −7.46% (with other consumer discretionary stocks); TTWO −5.78% (with other communication services stocks); AFL −4.88%.
+Up: SKYD +11.47% (insider bought $11.00M on 2026-12-09); DDOG +8.26% (with other information technology stocks); INCY +6.45% (regulatory news); CEG +5.10% (with other utilities stocks).
+Down: BMY −7.85% (earnings or outlook news); CMG −7.50% (with other consumer discretionary stocks); TTWO −6.09% (with other communication services stocks); EXPE −5.00% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -21,7 +21,7 @@ Largest insider purchases, 30 days: LOOP, $3.23B; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,752 (−1.77% in 24h, −28.7% in 30 days); Ether $1,446 (−1.53% in 24h, −21.4% in 30 days).
+Bitcoin $46,708 (−1.92% in 24h, −28.7% in 30 days); Ether $1,446 (−1.56% in 24h, −21.4% in 30 days).
 Total market value $1.74T (−2.42%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -32,38 +32,38 @@ Total market value $1.74T (−2.42%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,045.66 | -0.29% | -2.45% | -7.20% |
-| Nasdaq | 23,566.26 | -0.09% | -1.09% | -7.10% |
-| Dow | 48,773.79 | -0.45% | -3.27% | -6.74% |
-| Russell 2000 | 2,639.43 | -0.25% | -3.15% | -5.70% |
-| VIX | 24.02 | +3.31% | +3.27% | +24.46% |
+| S&P 500 | 7,039.25 | -0.38% | -2.54% | -7.29% |
+| Nasdaq | 23,536.72 | -0.22% | -1.21% | -7.21% |
+| Dow | 48,744.16 | -0.51% | -3.32% | -6.79% |
+| Russell 2000 | 2,638.94 | -0.27% | -3.17% | -5.72% |
+| VIX | 23.84 | +2.54% | +2.49% | +23.52% |
 | 10Y Yield | 4.85 | -0.74% | -3.14% | -5.02% |
-| Dollar Index | 105.89 | +0.36% | +1.20% | +2.64% |
-| Gold | 3,684.80 | -1.57% | -2.64% | -5.16% |
-| Oil (WTI) | 77.60 | +0.52% | -4.89% | -12.55% |
-| Bitcoin | 46,752.00 | -1.77% | -7.41% | -27.20% |
+| Dollar Index | 105.92 | +0.39% | +1.22% | +2.67% |
+| Gold | 3,687.40 | -1.50% | -2.57% | -5.09% |
+| Oil (WTI) | 77.69 | +0.63% | -4.78% | -12.45% |
+| Bitcoin | 46,708.00 | -1.92% | -7.46% | -27.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 363.82 | +4.20% | -1.17% | -8.46% |
-| META | 668.52 | -2.74% | +2.75% | +7.20% |
-| JPM | 296.35 | -2.16% | -5.85% | -13.56% |
-| AAPL | 334.17 | -1.32% | -4.38% | -5.84% |
-| AVGO | 355.42 | +1.32% | +14.57% | -2.45% |
-| NVDA | 126.15 | -1.08% | -3.61% | -24.09% |
-| PLTR | 178.11 | -0.96% | +0.31% | +3.81% |
-| XOM | 151.23 | -0.86% | -6.73% | -10.93% |
-| MSFT | 436.17 | -0.85% | -4.88% | -16.60% |
-| GOOGL | 270.12 | +0.47% | -6.13% | -9.57% |
-| BRK-B | 562.68 | +0.35% | -2.36% | -4.60% |
-| AMZN | 253.19 | +0.32% | -0.81% | -5.33% |
+| TSLA | 362.56 | +3.83% | -1.51% | -8.78% |
+| META | 667.81 | -2.84% | +2.65% | +7.09% |
+| JPM | 294.76 | -2.69% | -6.36% | -14.02% |
+| AAPL | 333.94 | -1.39% | -4.44% | -5.90% |
+| NVDA | 125.82 | -1.34% | -3.86% | -24.29% |
+| MSFT | 435.56 | -0.99% | -5.02% | -16.72% |
+| PLTR | 178.16 | -0.93% | +0.34% | +3.83% |
+| AVGO | 354.06 | +0.93% | +14.13% | -2.83% |
+| XOM | 151.44 | -0.72% | -6.60% | -10.80% |
+| GOOGL | 270.01 | +0.43% | -6.17% | -9.60% |
+| BRK-B | 562.35 | +0.29% | -2.42% | -4.66% |
+| AMZN | 252.93 | +0.21% | -0.91% | -5.43% |
 
-**Top gainers:** ORKA +18.56% · BRVE +16.53% · IQMX +15.92% · PRM +15.79% · SKYD +11.76% · LYCA +11.48% · COAG +11.34% · KRSA +8.82%
-**Top losers:** USAR -15.41% · SLS -11.50% · HIMS -8.75% · GCT -8.13% · USLM -8.13% · BMY -7.52% · CMG -7.59% · PS -7.21%
-**Most active:** NVDA -1.10% · ANT +4.02% · SNDK +4.31% · SPCX +1.50% · NIO +3.99% · IREN -5.47% · STLA -7.34% · INTC -2.82%
+**Top gainers:** ORKA +18.06% · BRVE +17.68% · IQMX +16.83% · PRM +14.87% · COAG +11.56% · SKYD +11.40% · LYCA +10.70% · KRSA +9.03%
+**Top losers:** USAR -15.52% · SLS -11.71% · GCT -8.41% · HIMS -8.34% · USLM -8.10% · BMY -7.88% · PS -8.02% · CMG -7.45%
+**Most active:** NVDA -1.34% · ANT +3.86% · SNDK +3.70% · SPCX +1.29% · NIO +3.94% · IREN -6.05% · STLA -7.34% · INTC -3.20%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 16 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -109,6 +109,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
+- [Xanadu Quantum climbs nearly 12%; names Steve Manko CFO](https://seekingalpha.com/news/4682252-xanadu-quantum-climbs-nearly-12-names-steve-manko-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Google overhauls its Gemini AI agent to better compete with Muse and Dots](https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html)
 - [Samsung plans to start HBM4E production months ahead of schedule: report](https://seekingalpha.com/news/4682257-samsung-plans-to-start-hbm4e-production-months-ahead-of-schedule-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Aspen Neuroscience advances 10%, rebounding from previous session's slide](https://seekingalpha.com/news/4682250-aspen-neuroscience-advances-10-rebounding-from-previous-sessions-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SocGen plans to cut 229 jobs in France by 2028 end - report](https://seekingalpha.com/news/4682248-socgen-plans-to-cut-229-jobs-in-france-by-2028-end---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
