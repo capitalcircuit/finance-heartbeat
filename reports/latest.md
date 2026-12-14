@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.27%, Nasdaq 100 +0.07%, Dow +0.32% and Russell 2000 +0.34%. Largest S&P 500 pre-market move: AMCR +4.44%.
+U.S. index futures: S&P 500 +0.32%, Nasdaq 100 +0.13%, Dow +0.34% and Russell 2000 +0.39%. Largest S&P 500 pre-market move: AMCR +4.44%.
 
 **Movers**
-Up: AMCR +4.44%; COHR +3.67%; WSM +2.92%; PFG +2.63%; BKR +2.39%; ORCL +2.13%.
-Down: HPQ −2.96%; BA −2.41%; FCX −2.35%; LVS −2.23%; NEM −1.85%; GE −1.78%.
+Up: AMCR +4.44%; COHR +3.45%; WSM +2.92%; PFG +2.63%; BKR +2.39%; ORCL +2.33%.
+Down: HPQ −2.86%; LVS −2.23%; BA −2.20%; FCX −1.92%; NEM −1.85%; GE −1.78%.
 
 **Macro**
-Oil (WTI) 78.27 (+1.39%); Gold 3,708.30 (−0.95%); 10-year Treasury yield 4.88%; Dollar index 105.77 (+0.25%).
+Oil (WTI) 78.23 (+1.33%); Gold 3,708.00 (−0.95%); 10-year Treasury yield 4.88%; Dollar index 105.78 (+0.26%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.14%; Germany DAX +0.01%; UK FTSE 100 −0.04%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.16%; Germany DAX +0.06%; UK FTSE 100 +0.04%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,883 (−1.86% in 24h, −30.4% in 30 days); Ether $1,455 (−1.56% in 24h, −23.9% in 30 days).
-Total market value $1.71T (−5.60%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,854 (−1.92% in 24h, −30.4% in 30 days); Ether $1,455 (−1.61% in 24h, −23.9% in 30 days).
+Total market value $1.72T (−5.52%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.71T (−5.60%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.51 | +1.12% | +1.07% | +21.81% |
+| VIX | 23.52 | +1.16% | +1.12% | +21.87% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.77 | +0.24% | +1.08% | +2.52% |
-| Gold | 3,708.90 | -0.93% | -2.01% | -4.54% |
-| Oil (WTI) | 78.30 | +1.42% | -4.03% | -11.76% |
-| Bitcoin | 46,883.00 | -1.86% | -6.95% | -26.84% |
+| Dollar Index | 105.78 | +0.25% | +1.09% | +2.53% |
+| Gold | 3,709.30 | -0.92% | -1.99% | -4.53% |
+| Oil (WTI) | 78.24 | +1.35% | -4.11% | -11.83% |
+| Bitcoin | 46,854.00 | -1.92% | -7.14% | -26.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -103,11 +103,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event](https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories)
-- [AM Markets Need to Know: Chip tracking, AI risks, and more](https://seekingalpha.com/news/4682032-am-markets-need-to-know-chip-tracking-ai-risks-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [A divided world checks into Doral for the G20 summit](https://seekingalpha.com/news/4681990-a-divided-world-checks-into-doral-for-the-g20-summit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
-- [Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on](https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories)
+- [Wallbox names Javier Pujol as interim CFO](https://seekingalpha.com/news/4682037-wallbox-names-javier-pujol-as-interim-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aflac names Alan Tachikawa CFO; Max Brodén to step down](https://seekingalpha.com/news/4682033-aflac-names-alan-tachikawa-cfo-max-broden-to-step-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Townsquare Media receives NYSE listing compliance notice](https://seekingalpha.com/news/4682036-townsquare-media-receives-nyse-listing-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
