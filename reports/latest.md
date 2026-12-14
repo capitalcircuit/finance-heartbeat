@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.12%, Nasdaq 100 −0.06%, Dow +0.18% and Russell 2000 +0.33%. Largest S&P 500 pre-market move: BMY −7.23%.
+U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.03%, Dow +0.19% and Russell 2000 +0.33%. Largest S&P 500 pre-market move: BMY −6.89%.
 
 **Movers**
-Up: PFG +3.75%; SKYD +3.52%; WSM +2.92%; HBAN +2.53%; COHR +2.46%; BKR +2.39%.
-Down: BMY −7.23%; BA −3.71%; HPQ −2.86%; FCX −2.76%; GE −2.22%; AFL −2.00%.
+Up: SKYD +3.81%; PFG +3.75%; WSM +2.92%; COHR +2.46%; GEV +2.43%; VYLR +2.15%.
+Down: BMY −6.89%; BA −3.67%; FCX −3.20%; HPQ −2.50%; GE −2.48%; AFL −1.73%.
 
 **Macro**
-Oil (WTI) 77.77 (+0.74%); Gold 3,718.20 (−0.68%); 10-year Treasury yield 4.88%; Dollar index 105.80 (+0.28%).
+Oil (WTI) 77.81 (+0.79%); Gold 3,727.00 (−0.45%); 10-year Treasury yield 4.88%; Dollar index 105.78 (+0.26%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.15%; Germany DAX +0.23%; UK FTSE 100 −0.02%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.11%; Germany DAX +0.18%; UK FTSE 100 −0.03%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,819 (−1.97% in 24h, −30.4% in 30 days); Ether $1,450 (−1.67% in 24h, −24.0% in 30 days).
-Total market value $1.72T (−5.69%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,930 (−1.81% in 24h, −30.4% in 30 days); Ether $1,454 (−1.46% in 24h, −24.0% in 30 days).
+Total market value $1.72T (−5.53%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,11 +30,12 @@ Total market value $1.72T (−5.69%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.67 | +1.81% | +1.76% | +22.64% |
-| Dollar Index | 105.80 | +0.28% | +1.11% | +2.55% |
-| Gold | 3,719.40 | -0.65% | -1.73% | -4.27% |
-| Oil (WTI) | 77.83 | +0.82% | -4.61% | -12.29% |
-| Bitcoin | 46,819.00 | -1.97% | -7.11% | -26.97% |
+| VIX | 23.79 | +2.32% | +2.28% | +23.26% |
+| 10Y Yield | 4.88 | +0.00% | -2.42% | -4.31% |
+| Dollar Index | 105.79 | +0.26% | +1.10% | +2.54% |
+| Gold | 3,722.00 | -0.58% | -1.66% | -4.20% |
+| Oil (WTI) | 77.82 | +0.80% | -4.62% | -12.31% |
+| Bitcoin | 46,930.00 | -1.81% | -6.95% | -26.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +57,7 @@ Total market value $1.72T (−5.69%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -102,14 +103,10 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [MultiSensor AI stock surges on $1M share buyback plan](https://seekingalpha.com/news/4682095-multisensor-ai-stock-surges-on-1m-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hexcel gains after BMO upgrade on earnings growth prospects](https://seekingalpha.com/news/4682107-hexcel-gains-after-bmo-upgrade-on-earnings-growth-prospects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Arrowhead sells FDA priority review voucher for $210M](https://seekingalpha.com/news/4682088-arrowhead-sells-fda-priority-review-voucher-for-210m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chipotle names first AI Chief, rolls out predictive food preparation technology](https://seekingalpha.com/news/4682087-chipotle-names-first-ai-chief-rolls-out-predictive-food-preparation-technology?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Kratos secures $200M in additional hypersonic defense funding](https://seekingalpha.com/news/4682098-kratos-secures-200m-in-additional-hypersonic-defense-funding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Archer Aviation expands Korean Air partnership to include self-flying aircraft, defense](https://seekingalpha.com/news/4682105-archer-aviation-expands-korean-air-partnership-to-include-self-flying-aircraft-defense?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BTQ prices $30M registered direct offering](https://seekingalpha.com/news/4682100-btq-prices-us-30-million-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds](https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html)
+- [Boeing, GE Aerospace shares fall after 777X engine fix fails testing](https://seekingalpha.com/news/4682109-boeing-ge-aerospace-shares-fall-after-777x-engine-fix-fails-testing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI's next act belongs to hyperscalers, not neoclouds, says Cestrian's King](https://seekingalpha.com/news/4682059-ais-next-act-belongs-to-hyperscalers-not-neoclouds-says-cestrians-king?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF declares $0.012 dividend](https://seekingalpha.com/news/4682110-incomestkd-1x-bitcoin-and-1x-gold-premium-etf-declares-0_012-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF declares $0.019 dividend](https://seekingalpha.com/news/4682108-incomestkd-1x-us-stocks-and-1x-bitcoin-premium-etf-declares-0_019-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
