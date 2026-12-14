@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:06 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.43%, Nasdaq 100 +0.12% and Dow +0.49%. In Asia, 6 of 7 indexes are higher, from Australia ASX 200 (−0.07%) to Japan Nikkei 225 (+2.19%).
+U.S. index futures: S&P 500 +0.46%, Nasdaq 100 +0.17% and Dow +0.51%. In Asia, 6 of 7 indexes are higher, from Australia ASX 200 (−0.01%) to Japan Nikkei 225 (+1.81%).
 
 **Asia**
-Japan Nikkei 225 +2.19%; Hong Kong Hang Seng +0.34%; China Shanghai Composite +0.51%; China Shenzhen Component +1.59%; South Korea KOSPI +1.25%; Taiwan TAIEX +1.03%; Australia ASX 200 −0.07%.
+Japan Nikkei 225 +1.81%; Hong Kong Hang Seng +0.18%; China Shanghai Composite +0.26%; China Shenzhen Component +1.20%; South Korea KOSPI +1.17%; Taiwan TAIEX +0.95%; Australia ASX 200 −0.01%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.38 (+0.01%); Dollar-yuan (USD/CNY) 6.681 (+0.00%); Euro (EUR/USD) 1.078 (−0.11%); Oil (WTI) 77.51 (+0.40%); Gold 3,733.70 (−0.27%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.39 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.078 (−0.08%); Oil (WTI) 77.49 (+0.38%); Gold 3,727.30 (−0.44%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: ANA units halt member, other services over cyberattack attempts
@@ -18,8 +18,8 @@ Global: South Korea’s president tells CNBC now may be the ‘cheapest time’ 
 Europe: 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
 
 **Crypto**
-Bitcoin $47,163 (−1.47% in 24h, −30.8% in 30 days); Ether $1,459 (−0.52% in 24h, −24.3% in 30 days).
-Total market value $1.72T (−5.24%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,358 (−1.13% in 24h, −30.8% in 30 days); Ether $1,466 (−0.12% in 24h, −24.3% in 30 days).
+Total market value $1.73T (−5.16%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -35,10 +35,10 @@ Total market value $1.72T (−5.24%); Bitcoin share 55.0%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.54 | +0.03% | +0.86% | +2.30% |
-| Gold | 3,738.50 | -0.14% | -1.22% | -3.78% |
-| Oil (WTI) | 77.61 | +0.53% | -4.88% | -12.54% |
-| Bitcoin | 47,163.00 | -1.47% | -0.20% | -30.84% |
+| Dollar Index | 105.56 | +0.04% | +0.88% | +2.31% |
+| Gold | 3,728.10 | -0.42% | -1.50% | -4.05% |
+| Oil (WTI) | 77.48 | +0.36% | -5.04% | -12.69% |
+| Bitcoin | 47,358.00 | -1.13% | +0.20% | -30.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -104,9 +104,6 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [BP to sell U.K. North Sea business to Serica Energy in deal worth up to $3.6B](https://seekingalpha.com/news/4681953-bp-to-sell-u-k-north-sea-business-to-serica-energy-in-deal-worth-up-to-3_6b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
