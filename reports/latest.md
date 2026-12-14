@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.59% at 7,107.74, with 348 of 503 stocks higher. Information Technology leads (+1.31%) and Materials lags (−0.18%).
+The S&P 500 is up 0.75% at 7,119.23, with 319 of 503 stocks higher. Information Technology leads (+2.23%) and Consumer Discretionary lags (−0.07%).
 
 **Market**
-Nasdaq +0.86%, Dow +0.11% and Russell 2000 −0.26%. 10-year Treasury yield 4.87%, down 1 bp; dollar index 105.73 (+0.21%); gold 3,719.50 (−0.65%); WTI crude 77.74 (+0.70%).
+Nasdaq +1.26%, Dow +0.09% and Russell 2000 +0.56%. 10-year Treasury yield 4.87%, down 1 bp; dollar index 105.78 (+0.25%); gold 3,709.50 (−0.91%); WTI crude 78.13 (+1.20%).
 
 **Volatility**
-VIX 23.35 (+0.43%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 3.2% below its 200-day average; 2-day RSI 50.
+VIX 23.29 (+0.17%), below the S&P 500's 20-day realized volatility of 28.2%. The S&P 500 ETF (SPY) is 3.1% below its 200-day average; 2-day RSI 54.
 
 **Movers**
-Up: ANET +6.76% (with other information technology stocks); SNDK +6.47% (with other information technology stocks); COHR +6.20% (an analyst rating change); TSLA +6.03%.
-Down: BMY −10.65%; BA −5.51%; CMG −5.35% (with other consumer discretionary stocks); EG −3.51% (with other financials stocks).
+Up: DDOG +8.61% (with other information technology stocks); SNDK +8.52% (with other information technology stocks); SKYD +7.08% (insider bought $11.00M on 2026-12-09); MRVL +6.99% (with other information technology stocks).
+Down: BMY −8.41% (with other health care stocks); CMG −5.57% (with other consumer discretionary stocks); AFL −4.95%; BA −4.75%.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,810 (−2.24% in 24h, −29.9% in 30 days); Ether $1,456 (−1.66% in 24h, −23.4% in 30 days).
-Total market value $1.75T (−4.14%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,792 (−2.41% in 24h, −29.9% in 30 days); Ether $1,457 (−1.83% in 24h, −23.4% in 30 days).
+Total market value $1.74T (−4.24%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -32,38 +32,38 @@ Total market value $1.75T (−4.14%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,107.74 | +0.59% | -1.59% | -6.38% |
-| Nasdaq | 23,789.89 | +0.86% | -0.15% | -6.21% |
-| Dow | 49,050.02 | +0.11% | -2.72% | -6.21% |
-| Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.35 | +0.43% | +0.39% | +20.98% |
-| 10Y Yield | 4.87 | -0.20% | -2.62% | -4.51% |
-| Dollar Index | 105.73 | +0.21% | +1.04% | +2.48% |
-| Gold | 3,719.50 | -0.65% | -1.73% | -4.27% |
-| Oil (WTI) | 77.74 | +0.70% | -4.72% | -12.40% |
-| Bitcoin | 46,810.00 | -2.24% | -6.94% | -26.83% |
+| S&P 500 | 7,119.23 | +0.75% | -1.43% | -6.23% |
+| Nasdaq | 23,885.27 | +1.26% | +0.25% | -5.84% |
+| Dow | 49,039.27 | +0.09% | -2.74% | -6.23% |
+| Russell 2000 | 2,660.99 | +0.56% | -2.36% | -4.93% |
+| VIX | 23.29 | +0.17% | +0.13% | +20.67% |
+| 10Y Yield | 4.87 | -0.29% | -2.70% | -4.59% |
+| Dollar Index | 105.78 | +0.25% | +1.08% | +2.52% |
+| Gold | 3,709.50 | -0.91% | -1.99% | -4.52% |
+| Oil (WTI) | 78.13 | +1.20% | -4.24% | -11.96% |
+| Bitcoin | 46,792.00 | -2.41% | -7.31% | -27.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 368.55 | +5.55% | +0.12% | -7.27% |
-| AVGO | 363.34 | +3.57% | +17.12% | -0.28% |
-| GOOGL | 272.67 | +1.42% | -5.24% | -8.71% |
-| NVDA | 129.28 | +1.37% | -1.21% | -22.21% |
-| PLTR | 181.47 | +0.91% | +2.20% | +5.77% |
-| XOM | 153.42 | +0.58% | -5.38% | -9.64% |
-| BRK-B | 562.77 | +0.37% | -2.34% | -4.59% |
-| AAPL | 338.01 | -0.19% | -3.28% | -4.75% |
-| MSFT | 439.38 | -0.12% | -4.18% | -15.99% |
-| AMZN | 252.60 | +0.08% | -1.04% | -5.55% |
-| META | 686.87 | -0.07% | +5.57% | +10.14% |
-| JPM | 302.79 | -0.04% | -3.81% | -11.68% |
+| TSLA | 367.14 | +5.15% | -0.27% | -7.63% |
+| AVGO | 364.93 | +4.03% | +17.64% | +0.16% |
+| GOOGL | 274.59 | +2.14% | -4.57% | -8.07% |
+| NVDA | 129.20 | +1.31% | -1.28% | -22.26% |
+| PLTR | 181.51 | +0.93% | +2.22% | +5.79% |
+| AMZN | 254.57 | +0.87% | -0.27% | -4.81% |
+| MSFT | 442.58 | +0.61% | -3.49% | -15.38% |
+| XOM | 153.36 | +0.54% | -5.42% | -9.67% |
+| JPM | 302.15 | -0.25% | -4.01% | -11.86% |
+| META | 688.98 | +0.24% | +5.90% | +10.48% |
+| BRK-B | 561.99 | +0.23% | -2.48% | -4.72% |
+| AAPL | 338.83 | +0.05% | -3.04% | -4.52% |
 
-**Top gainers:** IQMX +17.99% · ORKA +18.52% · PRM +10.16% · LNC +7.14% · XE +8.37% · SNDK +6.56% · CTRI +5.78% · KEP +6.42%
-**Top losers:** USAR -13.56% · SLS -11.30% · BMY -10.32% · HIMS -4.07% · BA -5.64% · RDNT -4.73% · DINO +1.88% · CMG -5.17%
-**Most active:** NVDA +1.36% · ANT -1.07% · SNDK +6.56% · SPCX +2.01% · USAR -13.56% · STLA -2.11% · IREN +3.07% · NIO +6.13%
+**Top gainers:** ORKA +23.07% · IQMX +17.84% · PRM +12.92% · XE +11.45% · CRWV +9.11% · DDOG +8.61% · SNDK +8.78% · LNC +8.71%
+**Top losers:** USAR -11.83% · SLS -8.09% · BMY -8.54% · LKFT -7.23% · USLM -6.99% · AFL -5.19% · CMG -5.66% · BA -4.97%
+**Most active:** NVDA +1.32% · ANT +1.12% · SNDK +8.78% · SPCX +2.05% · STLA -2.99% · USAR -11.83% · IREN +3.52% · NIO +8.56%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -109,9 +109,11 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Atlanticus to acquire Axiom Bank, expects combined assets of $8.5B](https://seekingalpha.com/news/4682152-atlanticus-to-acquire-axiom-bank-expects-combined-assets-of-8_5b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stock market opens in green as Wall Street looks to rebound](https://seekingalpha.com/news/4682027-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [USA Rare Earth launches $300M stock offering, outlines fully funded $650M 2027 capital plan](https://seekingalpha.com/news/4682145-usa-rare-earth-launches-300m-stock-offering-outlines-fully-funded-650m-2027-capital-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [30 large-cap U.S. stocks with strong momentum heading into year-end](https://seekingalpha.com/news/4682031-30-large-cap-us-stocks-with-the-strongest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bank stocks trading lower can be worrying sign for markets, economy - report](https://seekingalpha.com/news/4682091-bank-stocks-worrying-sign-markets-economy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic inundated with positive initiations as it drives AI adoption across economy](https://seekingalpha.com/news/4682113-anthropic-inundated-with-positive-initiations-as-it-drives-ai-adoption-across-economy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Time to play some offense on the way to S&P 8,500 - HSBC](https://seekingalpha.com/news/4682154-time-to-play-some-offense-on-the-way-to-s-and-p-8500-hsbc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [J&J announces retirement of MedTech chief; adds vice chairman role for CFO](https://seekingalpha.com/news/4682153-jj-medtech-chief-retires?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
