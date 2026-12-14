@@ -1,28 +1,29 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:36 AM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:42 AM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.15%, Nasdaq 100 −0.21% and Dow +0.32%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.30%) to Japan Nikkei 225 (+1.94%).
+The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
 
-**Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.30%.
+**Market**
+Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.77 (+0.24%); gold 3,701.50 (−1.13%); WTI crude 78.26 (+1.37%).
 
-**Europe**
-Euro Stoxx 50 +0.11%; Germany DAX +0.02%; UK FTSE 100 −0.05%; France CAC 40 +0.14%.
+**Volatility**
+VIX 23.89 (+2.75%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
 
-**Macro**
-Dollar-yen (USD/JPY) 161.91 (+0.34%); Dollar-yuan (USD/CNY) 6.682 (+0.03%); Euro (EUR/USD) 1.076 (−0.26%); Oil (WTI) 78.21 (+1.31%); Gold 3,703.90 (−1.06%); 10-year Treasury yield 4.88%.
+**Movers**
+Up: UAL +10.81% (with other airlines); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (with other airlines).
+Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (earnings or outlook news); HAL −7.97% (with other energy stocks).
+Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.1×.
 
-**Headlines**
-Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
-China: New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears
-Global: BP agrees $3.6 billion deal to end more than 60 years of North Sea production
-Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
+**Filings**
+Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
+Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
+Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,831 (−1.86% in 24h, −30.1% in 30 days); Ether $1,456 (−1.24% in 24h, −22.9% in 30 days).
-Total market value $1.71T (−6.31%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,907 (−1.56% in 24h, −30.1% in 30 days); Ether $1,458 (−1.01% in 24h, −22.9% in 30 days).
+Total market value $1.72T (−6.19%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,12 +37,12 @@ Total market value $1.71T (−6.31%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.62 | +1.59% | +1.55% | +22.38% |
+| VIX | 23.89 | +2.75% | +2.71% | +23.78% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.75 | +0.23% | +1.06% | +2.50% |
-| Gold | 3,706.60 | -0.99% | -2.07% | -4.60% |
-| Oil (WTI) | 78.27 | +1.39% | -4.07% | -11.80% |
-| Bitcoin | 46,831.00 | -1.86% | -7.09% | -26.95% |
+| Dollar Index | 105.77 | +0.24% | +1.08% | +2.52% |
+| Gold | 3,701.50 | -1.13% | -2.20% | -4.73% |
+| Oil (WTI) | 78.26 | +1.37% | -4.08% | -11.81% |
+| Bitcoin | 46,907.00 | -1.56% | -6.97% | -26.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,9 +108,6 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Canada, India finalize landmark trade deal with tariff cuts and market access](https://seekingalpha.com/news/4681988-canada-india-finalize-landmark-trade-deal-with-tariff-cuts-and-market-access?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
