@@ -1,24 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 1:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 1:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.54%, Nasdaq 100 +0.32% and Dow +0.53%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.31%) to Japan Nikkei 225 (+1.87%).
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +0.39% and Dow +0.53%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.23%) to Japan Nikkei 225 (+1.98%).
 
 **Asia**
-Japan Nikkei 225 +1.87%; Hong Kong Hang Seng +0.37%; China Shanghai Composite +0.05%; China Shenzhen Component +0.39%; South Korea KOSPI +1.29%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.31%.
+Japan Nikkei 225 +1.98%; Hong Kong Hang Seng +0.37%; China Shanghai Composite +0.11%; China Shenzhen Component +0.45%; South Korea KOSPI +1.44%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.57 (+0.13%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.078 (−0.09%); Oil (WTI) 77.83 (+0.82%); Gold 3,734.40 (−0.25%); 10-year Treasury yield 4.88%.
+Euro (EUR/USD) 1.078 (−0.09%); Oil (WTI) 77.80 (+0.78%); Gold 3,727.30 (−0.44%); 10-year Treasury yield 4.88%.
 
 **Headlines**
-China: Buy Chinese gold miners’ shares, as metal will return to record levels, Goldman Sachs says
-Global: Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says
-Europe: Anthropic boss says 'we don't know how' AI models work
+Japan & Asia: <i>Tankan</i> shows business confidence at highest levels since 1991
+China: Great Wall Motor’s US$624 million rebate sends shares in Chinese carmakers higher
+Global: Meta outage disrupts Instagram, Facebook and WhatsApp
+Europe: Would you charge guests for a Christmas meal?
 
 **Crypto**
-Bitcoin $47,597 (−1.97% in 24h, −29.3% in 30 days); Ether $1,486 (−0.29% in 24h, −22.2% in 30 days).
-Total market value $1.74T (−5.42%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,469 (−2.20% in 24h, −29.3% in 30 days); Ether $1,483 (−0.50% in 24h, −22.2% in 30 days).
+Total market value $1.73T (−5.54%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -29,14 +30,15 @@ Total market value $1.74T (−5.42%); Bitcoin share 55.0%; Fear & Greed index 6,
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,066.17 | +0.28% | -3.16% | -7.26% |
+| Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.53 | +0.02% | +0.86% | +2.29% |
-| Gold | 3,733.50 | -0.27% | -1.36% | -3.91% |
-| Oil (WTI) | 77.81 | +0.79% | -4.63% | -12.32% |
-| Bitcoin | 47,597.00 | -1.97% | +0.53% | -30.33% |
+| Dollar Index | 105.55 | +0.04% | +0.87% | +2.31% |
+| Gold | 3,726.90 | -0.45% | -1.53% | -4.08% |
+| Oil (WTI) | 77.76 | +0.73% | -4.69% | -12.37% |
+| Bitcoin | 47,469.00 | -2.20% | +0.36% | -30.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -104,7 +106,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Boeing books 777-9 order from Vietnam’s Sun PhuQuoc airways](https://seekingalpha.com/news/4681968-boeing-books-777-9-order-from-vietnams-sun-phuquoc-airways?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Asian stocks rebound on tech recovery and lower oil ahead of Trump–Xi meeting](https://seekingalpha.com/news/4681962-asian-stocks-rebound-on-tech-recovery-and-lower-oil-ahead-of-trumpxi-meeting?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
