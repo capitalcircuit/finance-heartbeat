@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.64%, Nasdaq 100 +0.56% and Dow +0.60%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.28%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.59%, Nasdaq 100 +0.50% and Dow +1.41%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.28%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
 Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.28%.
 
 **Europe**
-Euro Stoxx 50 +0.18%; Germany DAX +0.21%; UK FTSE 100 −0.05%; France CAC 40 +0.22%.
+Euro Stoxx 50 +0.06%; Germany DAX +0.07%; UK FTSE 100 −0.09%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.72 (+0.22%); Dollar-yuan (USD/CNY) 6.687 (+0.10%); Euro (EUR/USD) 1.077 (−0.16%); Oil (WTI) 77.82 (+0.80%); Gold 3,711.50 (−0.86%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.79 (+0.26%); Dollar-yuan (USD/CNY) 6.689 (+0.13%); Euro (EUR/USD) 1.077 (−0.22%); Oil (WTI) 77.96 (+0.98%); Gold 3,710.50 (−0.89%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
@@ -21,8 +21,8 @@ Global: UK says it's ‘almost certain’ Russia was behind energy cyberattack
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $47,054 (−2.79% in 24h, −29.7% in 30 days); Ether $1,475 (−0.79% in 24h, −22.0% in 30 days).
-Total market value $1.72T (−6.44%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,946 (−3.04% in 24h, −29.7% in 30 days); Ether $1,473 (−0.98% in 24h, −22.0% in 30 days).
+Total market value $1.72T (−6.61%); Bitcoin share 54.8%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,12 +36,12 @@ Total market value $1.72T (−6.44%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 22.64 | -2.62% | -2.67% | +17.31% |
+| VIX | 22.92 | -1.42% | -1.46% | +18.76% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.67 | +0.15% | +0.98% | +2.42% |
-| Gold | 3,712.20 | -0.84% | -1.92% | -4.46% |
-| Oil (WTI) | 77.77 | +0.74% | -4.68% | -12.36% |
-| Bitcoin | 47,054.00 | -2.79% | -6.81% | -26.73% |
+| Dollar Index | 105.63 | +0.12% | +0.95% | +2.39% |
+| Gold | 3,713.80 | -0.80% | -1.88% | -4.41% |
+| Oil (WTI) | 77.87 | +0.87% | -4.56% | -12.25% |
+| Bitcoin | 46,946.00 | -3.04% | -6.92% | -26.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,6 +107,13 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Top Chinese officials step up warnings over AI investment risks - report](https://seekingalpha.com/news/4681957-top-chinese-officials-step-up-warnings-over-ai-investment-risks---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hongli Group GAAP EPS of $0.02, revenue of $13.04M](https://seekingalpha.com/news/4682011-hongli-group-gaap-eps-of-002-revenue-of-1304m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Everbright Digital Holding Limited GAAP EPS of -$0.47, revenue of $0.49M](https://seekingalpha.com/news/4682010-everbright-digital-holding-limited-gaap-eps-of--047-revenue-of-049m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Battery Mineral Resources Corp. reports Q3 results](https://seekingalpha.com/news/4682009-battery-mineral-resources-corp-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The Becker Milk Company Limited GAAP EPS of $0.17, revenue of $1.46M](https://seekingalpha.com/news/4681997-the-becker-milk-company-limited-gaap-eps-of-017-revenue-of-146m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
