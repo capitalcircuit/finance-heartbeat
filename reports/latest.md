@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.64% at 7,111.23, with 318 of 503 stocks higher. Information Technology leads (+1.85%) and Consumer Discretionary lags (−0.27%).
+The S&P 500 is up 0.61% at 7,109.55, with 304 of 503 stocks higher. Information Technology leads (+1.94%) and Consumer Discretionary lags (−0.49%).
 
 **Market**
-Nasdaq +1.03%, Dow +0.21% and Russell 2000 +0.58%. 10-year Treasury yield 4.89%, up 1 bp; dollar index 105.83 (+0.30%); gold 3,702.30 (−1.11%); WTI crude 78.17 (+1.26%).
+Nasdaq +1.03%, Dow +0.15% and Russell 2000 +0.50%. 10-year Treasury yield 4.90%, up 2 bp; dollar index 105.88 (+0.35%); gold 3,699.00 (−1.19%); WTI crude 77.99 (+1.02%).
 
 **Volatility**
-VIX 22.78 (−2.02%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 3.2% below its 200-day average; 2-day RSI 52.
+VIX 22.47 (−3.35%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 3.2% below its 200-day average; 2-day RSI 50.
 
 **Movers**
-Up: SKYD +9.88% (insider bought $11.00M on 2026-12-09); DDOG +9.30% (with other information technology stocks); SNDK +8.35% (with other information technology stocks); WDC +7.60% (with other information technology stocks).
-Down: BMY −7.11%; CMG −6.75% (with other consumer discretionary stocks); BA −5.40%; BBY −3.68% (with other consumer discretionary stocks).
+Up: DDOG +10.07% (with other information technology stocks); SKYD +9.77% (insider bought $11.00M on 2026-12-09); SNDK +8.49% (with other information technology stocks); WDC +7.12% (with other information technology stocks).
+Down: BMY −8.17% (with other health care stocks); CMG −7.59% (with other consumer discretionary stocks); BA −5.36%; EXPE −3.92% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,844 (−2.34% in 24h, −30.2% in 30 days); Ether $1,462 (−1.42% in 24h, −23.2% in 30 days).
-Total market value $1.74T (−2.71%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,108 (−1.69% in 24h, −30.2% in 30 days); Ether $1,468 (−0.94% in 24h, −23.2% in 30 days).
+Total market value $1.75T (−2.40%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -32,42 +32,39 @@ Total market value $1.74T (−2.71%); Bitcoin share 53.9%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,111.23 | +0.64% | -1.54% | -6.34% |
-| Nasdaq | 23,831.03 | +1.03% | +0.02% | -6.05% |
-| Dow | 49,098.06 | +0.21% | -2.62% | -6.12% |
-| Russell 2000 | 2,661.42 | +0.58% | -2.34% | -4.92% |
-| VIX | 22.78 | -2.02% | -2.06% | +18.03% |
-| 10Y Yield | 4.89 | +0.12% | -2.30% | -4.19% |
-| Dollar Index | 105.83 | +0.30% | +1.14% | +2.58% |
-| Gold | 3,702.30 | -1.11% | -2.18% | -4.71% |
-| Oil (WTI) | 78.17 | +1.26% | -4.19% | -11.91% |
-| Bitcoin | 46,844.00 | -2.34% | -6.85% | -26.76% |
+| S&P 500 | 7,109.55 | +0.61% | -1.56% | -6.36% |
+| Nasdaq | 23,830.93 | +1.03% | +0.02% | -6.05% |
+| Dow | 49,069.12 | +0.15% | -2.68% | -6.17% |
+| Russell 2000 | 2,659.51 | +0.50% | -2.41% | -4.99% |
+| VIX | 22.47 | -3.35% | -3.40% | +16.42% |
+| 10Y Yield | 4.90 | +0.33% | -2.10% | -4.00% |
+| Dollar Index | 105.88 | +0.35% | +1.19% | +2.63% |
+| Gold | 3,699.00 | -1.19% | -2.27% | -4.79% |
+| Oil (WTI) | 77.99 | +1.02% | -4.41% | -12.11% |
+| Bitcoin | 47,108.00 | -1.69% | -6.69% | -26.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 364.20 | +4.30% | -1.06% | -8.37% |
-| AVGO | 361.26 | +2.98% | +16.45% | -0.85% |
-| GOOGL | 273.37 | +1.68% | -5.00% | -8.48% |
-| AMZN | 255.76 | +1.34% | +0.20% | -4.37% |
-| PLTR | 181.59 | +0.98% | +2.27% | +5.83% |
-| JPM | 300.89 | -0.66% | -4.41% | -12.23% |
-| BRK-B | 563.17 | +0.44% | -2.27% | -4.52% |
-| MSFT | 438.68 | -0.28% | -4.34% | -16.12% |
-| NVDA | 127.75 | +0.18% | -2.38% | -23.13% |
-| XOM | 152.75 | +0.14% | -5.80% | -10.03% |
-| AAPL | 338.56 | -0.03% | -3.12% | -4.60% |
+| TSLA | 364.57 | +4.41% | -0.96% | -8.27% |
+| AVGO | 361.82 | +3.14% | +16.63% | -0.70% |
+| GOOGL | 273.15 | +1.60% | -5.07% | -8.55% |
+| PLTR | 182.42 | +1.44% | +2.74% | +6.32% |
+| JPM | 299.50 | -1.12% | -4.85% | -12.64% |
+| AMZN | 254.83 | +0.97% | -0.17% | -4.72% |
+| BRK-B | 564.02 | +0.59% | -2.13% | -4.38% |
+| META | 683.43 | -0.57% | +5.05% | +9.59% |
+| MSFT | 438.07 | -0.42% | -4.47% | -16.24% |
+| NVDA | 128.01 | +0.38% | -2.19% | -22.97% |
+| XOM | 152.43 | -0.07% | -5.99% | -10.22% |
+| AAPL | 338.57 | -0.02% | -3.12% | -4.60% |
 
-**Top gainers:** ORKA +23.55% · IQMX +15.81% · PRM +15.33% · LYCA +13.57% · XE +11.39% · CTRI +9.88% · LNC +9.21% · SKYD +9.42%
-**Top losers:** USAR -14.06% · SLS -9.54% · USLM -9.90% · LKFT -7.80% · BMY -7.30% · CMG -6.72% · HIMS -5.07% · BA -5.46%
-**Most active:** NVDA +0.17% · ANT +4.79% · SNDK +8.33% · SPCX +1.60% · NIO +7.24% · IREN +0.46% · USAR -14.06% · STLA -3.90%
+**Top gainers:** ORKA +22.97% · IQMX +19.12% · PRM +15.01% · LYCA +12.20% · XE +11.70% · DDOG +10.12% · LNC +9.96% · SKYD +9.80%
+**Top losers:** USAR -14.66% · SLS -10.02% · USLM -8.91% · BMY -8.07% · LKFT -8.11% · CMG -7.60% · HIMS -6.08% · VVX -5.78%
+**Most active:** NVDA +0.38% · ANT +4.39% · SNDK +8.26% · SPCX +1.35% · NIO +7.98% · IREN -0.33% · USAR -14.66% · STLA -3.84%
 
-## 🟢 Insider Buys (1 new, 10 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BBDC](https://www.sec.gov/Archives/edgar/data/1379785/000122520826009652/0001225208-26-009652-index.htm) | Mulhern Mark F | Director | $248.11K | 4.4 | +212.8% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 10 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -112,9 +109,10 @@ Total market value $1.74T (−2.71%); Bitcoin share 53.9%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Stellantis plans to idle nine North American plants to cut inventories, costs](https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html)
-- [KeyBanc Capital initiates coverage of 10 bitcoin miners](https://seekingalpha.com/news/4682156-keybanc-capital-initiates-coverage-of-10-bitcoin-miners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jefferies cools on Costco with the upside considered already priced in](https://seekingalpha.com/news/4682161-jefferies-cools-on-costco-with-the-upside-seen-as-already-priced-in?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Organigram Global Q4 Earnings Preview](https://seekingalpha.com/news/4682172-organigram-global-q4-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Saudi says crude production tumbled 12% in November amid escalating attacks](https://seekingalpha.com/news/4682157-saudi-says-crude-production-tumbled-12-in-november-amid-escalating-attacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oppenheimer sets S&P 500 2027 year-end target at $8,550](https://seekingalpha.com/news/4682164-oppenheimer-sets-s-and-p-500-2027-year-end-target-at-8550?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OpenAI scopes out new data center project in rural Texas](https://seekingalpha.com/news/4682158-openai-scopes-out-new-data-center-project-in-rural-texas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
