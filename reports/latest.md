@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.48%, Nasdaq 100 +0.31%, Dow +0.49% and Russell 2000 +0.56%. Largest S&P 500 pre-market move: AMCR +4.44%.
+U.S. index futures: S&P 500 +0.33%, Nasdaq 100 +0.16%, Dow +0.36% and Russell 2000 +0.46%. Largest S&P 500 pre-market move: BMY −7.86%.
 
 **Movers**
-Up: AMCR +4.44%; COHR +3.66%; GEV +2.94%; WSM +2.92%; BKR +2.39%; PFG +2.07%.
-Down: HPQ −2.92%; LVS −2.23%; BA −2.10%; GE −2.07%; FCX −1.90%; NEM −1.85%.
+Up: COHR +3.24%; WSM +2.92%; GEV +2.64%; BKR +2.39%; SKYD +2.20%; PFG +2.03%.
+Down: BMY −7.86%; BA −3.98%; GE −3.85%; HPQ −3.10%; FCX −2.40%; LVS −2.23%.
 
 **Macro**
-Oil (WTI) 78.11 (+1.18%); Gold 3,709.80 (−0.91%); 10-year Treasury yield 4.88%; Dollar index 105.82 (+0.29%).
+Oil (WTI) 78.13 (+1.20%); Gold 3,712.50 (−0.83%); 10-year Treasury yield 4.88%; Dollar index 105.79 (+0.27%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.23%; Germany DAX +0.17%; UK FTSE 100 +0.04%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.29%; Germany DAX +0.25%; UK FTSE 100 +0.08%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,890 (−1.68% in 24h, −30.4% in 30 days); Ether $1,454 (−1.41% in 24h, −23.9% in 30 days).
-Total market value $1.72T (−5.52%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,818 (−1.57% in 24h, −30.3% in 30 days); Ether $1,449 (−1.34% in 24h, −23.8% in 30 days).
+Total market value $1.71T (−5.64%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.72T (−5.52%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.29 | +0.17% | +0.13% | +20.67% |
+| VIX | 23.15 | -0.43% | -0.47% | +19.95% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.82 | +0.29% | +1.13% | +2.57% |
-| Gold | 3,708.90 | -0.93% | -2.01% | -4.54% |
-| Oil (WTI) | 78.24 | +1.35% | -4.11% | -11.83% |
-| Bitcoin | 46,890.00 | -1.68% | -6.91% | -26.81% |
+| Dollar Index | 105.81 | +0.29% | +1.12% | +2.56% |
+| Gold | 3,713.40 | -0.81% | -1.89% | -4.42% |
+| Oil (WTI) | 78.16 | +1.24% | -4.20% | -11.92% |
+| Bitcoin | 46,818.00 | -1.57% | -7.26% | -27.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,6 +45,7 @@ Total market value $1.72T (−5.52%); Bitcoin share 54.9%; Fear & Greed index 6,
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
 | NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
+| AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
@@ -56,7 +57,7 @@ Total market value $1.72T (−5.52%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -102,7 +103,11 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [U-Haul gains after being named one of Barron's top stock picks for 2027](https://seekingalpha.com/news/4682042-u-haul-gains-after-being-named-one-of-barrons-top-stock-picks-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fiat 500 production to fall far short of Stellantis' earlier plan](https://seekingalpha.com/news/4682044-fiat-500-production-to-fall-far-short-of-stellantis-earlier-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Legend Bio gains after early-stage trial data for lymphoma therapy](https://seekingalpha.com/news/4682048-legend-biotech-gains-data-lymphoma-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Somnigroup names Tyson Hagale CEO of Leggett & Platt](https://seekingalpha.com/news/4682045-somnigroup-names-tyson-hagale-ceo-of-leggett-platt?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rio Tinto bets $4 billion on copper growth despite AI jitters](https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html)
+- [Serbia investigating deadly blast at explosives factory; sabotage not ruled out](https://seekingalpha.com/news/4681989-serbia-investigating-deadly-blast-at-explosives-factory?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
