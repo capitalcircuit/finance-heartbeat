@@ -54,12 +54,6 @@ def stock(sym, known):
     return f'<a href="/stock/{quote(sym, safe="")}">{esc(sym)}</a>' if sym in known else esc(sym or "–")
 
 
-def lag(t):
-    """Days from a Congress trade to its report, and how far past the usual 45 that is (extensions exist, so never call it a violation)."""
-    n = (date.fromisoformat(t["f"]) - date.fromisoformat(t["d"])).days
-    return "Date error in the report" if n < 0 else f"{n} ({n - 45} past the usual 45)" if n > 45 else str(n)
-
-
 def table(head, rows):
     return ('<div class="scroll"><table class="mini"><thead><tr>' + "".join(f"<th>{h}</th>" for h in head) + "</tr></thead><tbody>"
             + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table></div>")
@@ -86,8 +80,8 @@ def members(cong, known, names):
         html = (f"<p>{esc(n)} (U.S. {esc(p.get("chamber") or "House")}{", " + esc(dist) if dist else ""}) disclosed {p['trades']} stock trades in the last two years: {p['buys']} buys and {p['sells']} sells, "
                 f"worth roughly {usd(p['vol'])} at the middle of the reported ranges. The latest was {verb} of {esc(names.get(last['t']) or last['t'])} "
                 f"on {day(last['d'])}, filed {day(last['f'])}.</p>"
-                f"<h3>Latest disclosed trades</h3>" + table(["Traded", "Filed", "Days to report", "Stock", "Type", "Amount"],
-                [[day(t["d"]), day(t["f"]), lag(t), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in tr[:20]]))
+                f"<h3>Latest disclosed trades</h3>" + table(["Traded", "Filed", "Stock", "Type", "Amount"],
+                [[day(t["d"]), day(t["f"]), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in tr[:20]]))
         if held:
             html += "<h3>Largest estimated net purchases</h3>" + table(["Stock", "Company", "Estimated net bought", "Last trade"],
                     [[stock(q["t"], known), esc(names.get(q["t"], "")), usd(q["net"]), day(q["last"])] for q in held])
@@ -181,7 +175,7 @@ def sections(P, cong, inst, known, names):
     add("congress-trades", "politicians", "Congress Stock Trades: Latest Buys & Sells by House Members and Senators", "Congress stock trades",
         f"See what members of Congress are buying and selling. Latest disclosed trades for {len(ppl)} members, with dates and amounts. Free.",
         "<p>Members of the U.S. House and Senate must disclose stock trades within 45 days. These are the latest reports, followed by a page for each member.</p>"
-        + table(["Filed", "Traded", "Days to report", "Member", "Stock", "Type", "Amount"], [[day(t["f"]), day(t["d"]), lag(t), link(t["p"]), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in latest])
+        + table(["Filed", "Traded", "Days to report", "Member", "Stock", "Type", "Amount"], [[day(t["f"]), day(t["d"]), str((date.fromisoformat(t["f"]) - date.fromisoformat(t["d"])).days), link(t["p"]), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in latest])
         + "<h3>Trades by member</h3><p>" + " · ".join(f'<a href="{inst["congress-" + p["slug"]]["path"]}">{esc(clean_name(p["name"]))}</a>' for p in sorted(ppl, key=lambda p: p["name"])) + "</p>",
         faq=[["How soon must members of Congress report stock trades?", "Within 30 days of learning about a trade and no later than 45 days after it. Amounts are reported as ranges, such as $1,001 to $15,000."],
              ["Does this include the Senate?", "Yes, since December 13, 2026. House trades come from the Clerk of the House and Senate trades from the Senate's disclosure site. Senators' paper reports are scans and are not included."],

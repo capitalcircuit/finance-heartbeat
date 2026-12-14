@@ -32,7 +32,7 @@ def data_text(mkt, buys, sells, clusters, news, scr=None, congress=None):
                                              + (f" ({x['rel_vol']}x vol)" if k == "unusual_volume" else "")
                                              for x in scr[k][:8]))
     if congress:
-        L.append("\nNEW CONGRESS TRADES (House and Senate, disclosed with lag):")
+        L.append("\nNEW CONGRESS TRADES (House, disclosed with lag):")
         L += [f"- {t['politician']} ({t['district']}, {t['owner']}): {t['type']} {t['ticker']} {t['amount']} on {t['date']}"
               for t in congress[:15]]
     L.append("\nHEADLINES:")
