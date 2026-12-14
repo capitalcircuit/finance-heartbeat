@@ -1,28 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:42 AM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:46 AM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
+U.S. index futures: S&P 500 +0.17%, Nasdaq 100 −0.14% and Dow +0.27%. In Asia, 6 of 8 indexes are higher, from Australia ASX 200 (−0.10%) to Japan Nikkei 225 (+1.94%).
 
-**Market**
-Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.77 (+0.24%); gold 3,701.50 (−1.13%); WTI crude 78.26 (+1.37%).
+**Asia**
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex +0.00%.
 
-**Volatility**
-VIX 23.89 (+2.75%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
+**Europe**
+Euro Stoxx 50 +0.06%; Germany DAX −0.08%; UK FTSE 100 −0.09%; France CAC 40 +0.05%.
 
-**Movers**
-Up: UAL +10.81% (with other airlines); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (with other airlines).
-Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (earnings or outlook news); HAL −7.97% (with other energy stocks).
-Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.1×.
+**Macro**
+Dollar-yen (USD/JPY) 161.94 (+0.36%); Dollar-yuan (USD/CNY) 6.693 (+0.19%); Euro (EUR/USD) 1.076 (−0.25%); Oil (WTI) 78.27 (+1.39%); Gold 3,699.30 (−1.19%); 10-year Treasury yield 4.88%.
 
-**Filings**
-Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
-Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
-Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
+**Headlines**
+Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
+China: New World shareholders face bitter pill as vote on US$3.2b debt rescue plan nears
+Global: India’s retail inflation jumps to 6.17% in November, undershooting forecasts
+Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $46,907 (−1.56% in 24h, −30.1% in 30 days); Ether $1,458 (−1.01% in 24h, −22.9% in 30 days).
+Bitcoin $46,915 (−1.54% in 24h, −30.1% in 30 days); Ether $1,458 (−1.02% in 24h, −22.9% in 30 days).
 Total market value $1.72T (−6.19%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -37,12 +36,12 @@ Total market value $1.72T (−6.19%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.89 | +2.75% | +2.71% | +23.78% |
+| VIX | 23.84 | +2.54% | +2.49% | +23.52% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.77 | +0.24% | +1.08% | +2.52% |
-| Gold | 3,701.50 | -1.13% | -2.20% | -4.73% |
-| Oil (WTI) | 78.26 | +1.37% | -4.08% | -11.81% |
-| Bitcoin | 46,907.00 | -1.56% | -6.97% | -26.86% |
+| Dollar Index | 105.75 | +0.23% | +1.06% | +2.50% |
+| Gold | 3,696.80 | -1.25% | -2.33% | -4.85% |
+| Oil (WTI) | 78.29 | +1.41% | -4.04% | -11.78% |
+| Bitcoin | 46,915.00 | -1.54% | -6.91% | -26.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
