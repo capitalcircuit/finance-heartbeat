@@ -792,7 +792,7 @@
 .pub-s { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px 18px; margin:0 0 6px } .pub-s dt { font-size:11.5px; color:var(--muted) } .pub-s dd { margin:0; font-weight:600; font-size:13px } #pg-smart h3 { margin:14px 0 4px; font-size:13px } #pg-smart section { scroll-margin-top:70px }
 .chg li { margin-bottom:6px }
 .optc .cs { text-align:center!important } .optc td.k,.optc th.k { background:var(--panel2); padding:0 10px } .optc tr.atm td { background:var(--hover) } #pg-opt h3 { margin:14px 0 4px; font-size:13px } #fil-k { margin-bottom:12px } #fil-body [hidden] { display:none!important }
-@media (max-width:640px) { .optc .o { display:none } }
+.optc .om { display:none } @media (max-width:640px) { .optc .o { display:none } .optc .om { display:table-cell } }
 #pg-smart td a,#im-t td a:not(.sym),#pg-smart h3 a { color:var(--strong); text-decoration:underline; text-decoration-color:var(--line2); text-underline-offset:3px } #pg-smart td + td,#pg-smart th + th { padding-left:12px!important }
 #pg-smart td:last-child,#pg-smart th:last-child { padding-left:14px!important }
 @media (max-width:640px) { .flt { display:grid; grid-template-columns:1fr 1fr } .flt .eq-sel { min-width:0; width:100%; padding:9px 8px; font-size:16px } .sc-h .o { display:none } .drv { max-width:260px } #in-t td,#ct-t td { padding-top:9px; padding-bottom:9px } #in-t td:first-child,#ct-t td:first-child { position:sticky; left:0; background:var(--bg); z-index:1 } }
@@ -806,6 +806,10 @@
   @media (max-width:760px){.gcx{grid-template-columns:minmax(0,1fr)} .wper{margin-left:0} .wmt td,.wmt th{padding-left:6px!important;padding-right:4px!important} .wmt td:first-child,.wmt th:first-child{padding-left:0!important} #wm-t td:first-child{white-space:normal} #wm-t .wc{display:block;margin:0} #wm-t .wg td:first-child{white-space:nowrap;max-width:90px;overflow:visible}}
   /* home: one-sentence recap, then the two heatmaps */
   .recap{margin:0 0 16px} .recap .brief-card{border:0!important;padding:0!important} .recap .lede{border:0;padding:0;margin:0;max-width:none;font-weight:500!important} .recap-m{display:flex;align-items:baseline;gap:4px;font-size:12px} .recap-m .cx-jump{font-size:12px;padding:4px 6px;margin:0} .recap #brief-rest{border:0;margin-top:6px}
+  .recap .lede{border:0!important}
+  /* small tables: headers and cells share the same side padding, so headings sit over their columns and neighbours never touch */
+  .mini th,.mini td{padding-left:0;padding-right:14px} .mini tr>:last-child{padding-right:0} .mini td a:not([class]){color:var(--strong)}
+  @media (max-width:640px){.mini th,.mini td{padding-right:8px}}
   .hm2{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:16px;margin-bottom:24px} .hm2 h2{font:600 13px/1.4 var(--sans);margin:0 0 6px;display:flex;justify-content:space-between;color:var(--strong)} .hm2 h2 a{color:inherit;text-decoration:none} .hm2 h2 a:hover{color:var(--accent)} .hm2 h2 .tag{font:400 12px var(--sans)}
   @media (max-width:760px){.hm2{grid-template-columns:minmax(0,1fr)}}
   .cx-big{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:0 0 8px;font-size:12px} .cx-big[hidden]{display:none} .cx-big .note{flex-basis:100%;margin:0}
@@ -1142,6 +1146,7 @@
     <li><b>Dec 13, 2026</b> New on the Calendar: What markets expect. Odds for each Fed meeting from futures prices, and likely price ranges for stocks, Bitcoin, Ether, gold, oil and bonds from option prices. Scorecard: eight well-known investing methods tested against simply holding the S&amp;P 500.</li>
     <li><b>Dec 13, 2026</b> Home page: a scoreboard (indexes, big stocks, crypto, sectors, commodities, farm futures, grocery prices), a one-sentence recap, and large S&amp;P 500 and crypto heatmaps at the top. The full brief opens with one click.</li>
     <li><b>Dec 13, 2026</b> World markets: 39 stock indexes, 12 exchange rates and 11 commodities with returns from one day to five years, in local currency or U.S. dollars, trend and risk figures, and a chart that compares any of them. Treasury yields have a table of changes.</li>
+    <li><b>Dec 14, 2026</b> Layout fixes: headings line up with their columns in small tables, percentages fit inside the heatmap tiles, the option chain reads correctly on phones, and more company names are filled in.</li>
     <li><b>Dec 13, 2026</b> Search finds every Hyperliquid perpetual future, also by pair name ("INIT-USDC"). The Crypto page has a list of all of them with funding, open interest and volume, and its coin list now covers the 1,000 largest coins instead of 100.</li>
     <li><b>Dec 13, 2026</b> IPO calendar: companies waiting to go public now come from their own SEC filings, with price range, size and status, instead of only deals that already have a date.</li>
     <li><b>Dec 13, 2026</b> Crypto: Crypto has its own menu, the full coin list sits right under the chart, and any of the top 100 coins can be charted. Coins that Hyperliquid and Coinbase don't list now use Gate.io, or CoinGecko once a minute. If one source stops answering, the chart moves to the next.</li>
@@ -1286,6 +1291,7 @@ const personName = raw => (raw || "").split(" & ").map(part => {
   if (ENTITY_RE.test(p) || p.includes(",")) return p;
   const w = p.split(/\s+/);
   if (w.length < 2) return p;
+  if (w.length > 2 && /^(jr|sr|ii|iii|iv)\.?$/i.test(w[1])) w.push(...w.splice(1, 1));   // "Sechan Ii Robert J": the suffix can follow the last name
   let suf = "";
   if (/^(jr|sr|ii|iii|iv|v)\.?$/i.test(w[w.length - 1])) {
     const x = w.pop().replace(/\.$/, "");
@@ -2233,7 +2239,8 @@ const pct2 = v => v == null ? "" : (v >= 0 ? "+" : "") + v.toFixed(2) + "%";
 function tmTile(r, t, v, href, title) {
   const fs = Math.min(26, r.w * 0.8 / (t.length * 0.62 + 0.4), r.h * 0.36);
   const lbl = fs >= 8 ? `<b style="font-size:${fs.toFixed(1)}px">${esc(t)}</b>` : "";
-  const pc = lbl && v != null && r.h >= fs * 2.3 && r.w >= 36 ? `<span style="font-size:${Math.max(8, fs * 0.6).toFixed(1)}px">${pct2(v)}</span>` : "";
+  const ps = Math.min(Math.max(8, fs * 0.6), (r.w - 6) / (pct2(v).length * 0.62));   // the percentage has to fit inside the tile
+  const pc = lbl && v != null && r.h >= fs * 2.3 && ps >= 7.5 ? `<span style="font-size:${ps.toFixed(1)}px">${pct2(v)}</span>` : "";
   return `<a class="tm" href="${href}" style="left:${r.x.toFixed(1)}px;top:${r.y.toFixed(1)}px;width:${r.w.toFixed(1)}px;height:${r.h.toFixed(1)}px;background:${heatColor(v)}" title="${esc(title)}">${lbl}${pc}</a>`;
 }
 const tmRO = typeof ResizeObserver === "function" ? new ResizeObserver(es => es.forEach(e => { if (e.target.clientWidth !== e.target._w) tmDraw(e.target); })) : null;
@@ -2571,7 +2578,7 @@ async function optLoad(t) {
     <h3>Option chain</h3><div class="pf-bar"><select class="eq-sel" id="opt-e" aria-label="Expiry">${J.x.map(x => `<option value="${x}">${optDay(x)}</option>`).join("")}</select></div><div id="opt-c"></div>`;
   const px = J.px, draw = e => { const K = [...new Set([...e.c, ...e.p].map(x => x[0]))].sort((a, b) => a - b), at = K.reduce((b, k, i) => Math.abs(k - px) < Math.abs(K[b] - px) ? i : b, 0), C = Object.fromEntries(e.c.map(x => [x[0], x])), P = Object.fromEntries(e.p.map(x => [x[0], x]));
     const all = $("opt-c").dataset.all === "1", L = all ? K : K.slice(Math.max(0, at - 8), at + 9), f = x => x ? `<td class="r">${x[2] || x[3] ? `${(x[2] ?? 0).toFixed(2)} / ${(x[3] ?? 0).toFixed(2)}` : "–"}</td><td class="r o">${cnt(x[4])}</td><td class="r o">${cnt(x[5])}</td><td class="r">${x[6] ? x[6].toFixed(0) + "%" : "–"}</td>` : '<td class="r">–</td><td class="r o">–</td><td class="r o">–</td><td class="r">–</td>';
-    $("opt-c").innerHTML = `<div class="scroll" style="max-height:${all ? "70vh" : "none"}"><table class="mini optc" data-noclip="1"><thead><tr><th colspan="4" class="cs">Calls</th><th></th><th colspan="4" class="cs">Puts</th></tr><tr>${'<th class="r">Bid / ask</th><th class="r o">Volume</th><th class="r o">Open int.</th><th class="r">IV</th><th class="r k">Strike</th>'}<th class="r">Bid / ask</th><th class="r o">Volume</th><th class="r o">Open int.</th><th class="r">IV</th></tr></thead><tbody>${L.map(k => `<tr class="${k === K[at] ? "atm" : ""}">${f(C[k])}<td class="r k"><b>${k}</b></td>${f(P[k])}</tr>`).join("")}</tbody></table></div>${K.length > 17 ? `<button class="more-rows" type="button">${all ? "Show strikes near the price" : `Show all ${K.length} strikes`}</button>` : ""}`;
+    $("opt-c").innerHTML = `<div class="scroll" style="max-height:${all ? "70vh" : "none"}"><table class="mini optc" data-noclip="1"><thead><tr><th colspan="4" class="cs o">Calls</th><th colspan="2" class="cs om">Calls</th><th></th><th colspan="4" class="cs o">Puts</th><th colspan="2" class="cs om">Puts</th></tr><tr>${'<th class="r">Bid / ask</th><th class="r o">Volume</th><th class="r o">Open int.</th><th class="r">IV</th><th class="r k">Strike</th>'}<th class="r">Bid / ask</th><th class="r o">Volume</th><th class="r o">Open int.</th><th class="r">IV</th></tr></thead><tbody>${L.map(k => `<tr class="${k === K[at] ? "atm" : ""}">${f(C[k])}<td class="r k"><b>${k}</b></td>${f(P[k])}</tr>`).join("")}</tbody></table></div>${K.length > 17 ? `<button class="more-rows" type="button">${all ? "Show strikes near the price" : `Show all ${K.length} strikes`}</button>` : ""}`;
     const b = $("opt-c").querySelector(".more-rows"); if (b) b.onclick = () => { $("opt-c").dataset.all = all ? "" : "1"; draw(e); }; };
   draw(J.e); $("opt-e").onchange = async () => { const d = +$("opt-e").value; if (d === J.e.d) return draw(J.e); $("opt-c").innerHTML = '<div class="skel" style="height:200px"></div>'; const X = await getJSON(`/api/options?s=${encodeURIComponent(t)}&d=${d}`); if (CH.sym !== t || +$("opt-e")?.value !== d) return; if (X?.e) draw(X.e); else $("opt-c").innerHTML = '<div class="sub">This expiry isn\'t available right now.</div>'; };
 }
@@ -2935,7 +2942,7 @@ function heatCX(host, hf) {
   const coins = (C.coins || []).filter(c => c.mcap > 0 && !/USD|^DAI$|_/i.test(c.symbol) && !isStable({ s: c.symbol, n: c.name, d7: c.d7, d1: c.d1 })).slice(0, 16).map(c => [c.symbol + "-USD", c.symbol, c.price, c.d1]);
   const sg = v => v == null ? "" : v > 0 ? "u" : v < 0 ? "d" : "", tile = ([s, n, v, d, fix]) => fix ? `<a class="st ${sg(d)}" href="#s/${encodeURIComponent(s)}"><b>${esc(n)}</b><span>${fmtP(v)}</span><i>${sgn(d)}</i></a>` : `<a class="st ${sg(d)}" href="${s.endsWith("-USD") ? "#c/" + encodeURIComponent(s.slice(0, -4)) : "#s/" + encodeURIComponent(s)}" data-st="${esc(s)}"><b>${esc(n)}</b><span data-lp="${esc(s)}">${fmtP(v)}</span><i data-lc="${esc(s)}" data-f="${s === "^TNX" ? "bp" : "plain"}">${s === "^TNX" ? bpTxt(v, d) : sgn(d)}</i></a>`;
   const G = [["Indexes", [...ix, ...(B.fut || [])].map(tile)], ["Big stocks", (B.big || []).map(tile)], ["Crypto", coins.map(tile)],
-    ["Sectors", (S.sectors || []).slice().sort((a, b) => b.d1 - a.d1).map(x => `<a class="st sc ${sg(x.d1)}" href="#sector/${encodeURIComponent(x.sector)}"><b>${esc(x.sector.replace("Information Technology", "Technology").replace("Communication Services", "Communication").replace("Consumer Discretionary", "Cons. discretionary").replace("Consumer Staples", "Cons. staples"))}</b><i>${sgn(x.d1)}</i></a>`)],
+    ["Sectors", (S.sectors || []).slice().sort((a, b) => b.d1 - a.d1).map(x => `<a class="st sc ${sg(x.d1)}" href="#sector/${encodeURIComponent(x.sector)}"><b>${esc(x.sector.replace("Information Technology", "Technology").replace("Communication Services", "Comm. svcs").replace("Consumer Discretionary", "Cons. discr.").replace("Consumer Staples", "Cons. staples"))}</b><i>${sgn(x.d1)}</i></a>`)],
     ["Energy, metals", (B.raw || []).map(tile)], ["Farm futures", (B.farm || []).map(tile)],
     ["Groceries", (B.shop || []).map(([n, v, m, y, d]) => `<a class="st ${sg(m)}" href="/world-markets" title="U.S. average price in ${new Date(d + "-15T12:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })}, change from the month before${y == null ? "" : `; ${sgn(y)} from a year earlier`}. Source: Bureau of Labor Statistics"><b>${esc(n)}</b><span>$${v.toFixed(2)}</span><i>${m >= 0 ? "+" : "−"}${Math.abs(m).toFixed(1)}%</i></a>`), "monthly"]];
   $("board").innerHTML = G.filter(g => g[1].length).map(([h, L, s]) => `<div class="sb-r"><h2>${h}${s ? `<small>${s}</small>` : ""}</h2><div class="sb-l">${L.join("")}</div><button type="button" class="sb-n" aria-label="More ${esc(h.toLowerCase())}">›</button></div>`).join("");

@@ -25,12 +25,28 @@ def person(raw):
     for p in (raw or "").split(" & "):
         w = p.split()
         if _ENTITY.search(p) or len(w) < 2:
-            out.append(p)
+            out.append(re.sub(r"\b(Llc|Lp|Plc)\b", lambda m: m[1].upper(), p))
             continue
+        if len(w) > 2 and re.fullmatch(r"(jr|sr|ii|iii|iv)\.?", w[1], re.I):   # "Sechan Ii Robert J"
+            w.append(w.pop(1))
         suf = w.pop() if re.fullmatch(r"(jr|sr|ii|iii|iv|v)\.?", w[-1], re.I) and len(w) > 2 else ""
         suf = (" " + (suf.strip(".").title() + "." if suf.lower().strip(".") in ("jr", "sr") else suf.upper())) if suf else ""
         out.append(" ".join([x.upper() + "." if len(x) == 1 else x for x in w[1:]] + [w[0]]) + suf)
     return " & ".join(out)
+
+
+def company(n):
+    """SEC names in capitals ('CLEVELAND-CLIFFS INC.') -> 'Cleveland-Cliffs Inc.' (same rule as niceName() in the page)."""
+    if not n or re.search("[a-z]", n):
+        return n or ""
+    n = re.sub(r"(^|[\s\-/&(.])([a-z])", lambda m: m[1] + m[2].upper(), n.lower())
+    return re.sub(r"\b(Llc|Lp|Plc|Sa|Nv|Ag|Reit|Etf|Usa|Us)\b", lambda m: m[1].upper(), n)
+
+
+def asset(n, sym):
+    """A company name from a Congress report, for stocks our lists don't cover; '' when the report only says 'Common Stock' or the ticker."""
+    n = re.sub(r"\s*\(" + re.escape(sym) + r"\)$|\s+-?\s*(?:Un)?spon?sored.*$|\s+(?:-\s*)?(?:Common Stock|ADR|Ordinary Shares)\b.*$", "", n or "", flags=re.I).strip(" -,")
+    return "" if n.upper() == sym or re.fullmatch(r"(?:(?:class )?[a-c] )?(?:common |capital )?(?:stock|shares?)|.?|corporation|(?:limited )?(?:partnership )?(?:interests|units)|.*depositary shares.*|.*voting shares.*", n, re.I) else company(n)
 
 
 def usd(v):
@@ -84,7 +100,7 @@ def members(cong, known, names):
                 [[day(t["d"]), day(t["f"]), stock(t["t"], known), esc(t["ty"].title()), esc(t["amt"])] for t in tr[:20]]))
         if held:
             html += "<h3>Largest estimated net purchases</h3>" + table(["Stock", "Company", "Estimated net bought", "Last trade"],
-                    [[stock(q["t"], known), esc(names.get(q["t"], "")), usd(q["net"]), day(q["last"])] for q in held])
+                    [[stock(q["t"], known), esc(names.get(q["t"]) or asset(q.get("a"), q["t"])), usd(q["net"]), day(q["last"])] for q in held])
         html += (f'<p class="note">Source: periodic transaction reports filed with the {"U.S. Senate" if p.get("chamber") == "Senate" else "Clerk of the House"}. Amounts are ranges, reports can come 45 days after '
                  'the trade, and this is not a full portfolio. <a href="/congress-trades">All members of Congress</a> · '
                  '<a href="/signal-scorecard#evidence/congress">Does copying Congress trades work?</a></p>')
@@ -161,9 +177,9 @@ def sections(P, cong, inst, known, names):
         "The largest recent stock purchases by company executives and directors, from SEC Form 4 filings. Updated through the day, free.",
         "<p>Company officers, directors and large owners must report stock trades to the SEC within two business days. These are the largest open-market "
         "purchases from the last 30 days.</p>"
-        + ("<h3>Cluster buys: two or more insiders within 14 days</h3>" + table(["Stock", "Company", "Insiders", "Total bought", "Latest"], [[stock(c["ticker"], ins_ok), esc(c["issuer"]), str(c["insiders"]), usd(c["total"]), day(c.get("last"))] for c in (P.get("clusters") or [])[:20]]) + "<h3>Largest purchases</h3>" if P.get("clusters") else "")
+        + ("<h3>Cluster buys: two or more insiders within 14 days</h3>" + table(["Stock", "Company", "Insiders", "Total bought", "Latest"], [[stock(c["ticker"], ins_ok), esc(names.get(c["ticker"]) or company(c["issuer"])), str(c["insiders"]), usd(c["total"]), day(c.get("last"))] for c in (P.get("clusters") or [])[:20]]) + "<h3>Largest purchases</h3>" if P.get("clusters") else "")
         + table(["Date", "Stock", "Company", "Insider", "Role", "Bought"],
-        [[day(e["date"]), stock(e["ticker"], known), esc(e.get("issuer") or ""), esc(person(e.get("owner"))), esc(e.get("roles") or ""), usd(e.get("value"))] for e in buys[:30]])
+        [[day(e["date"]), stock(e["ticker"], known), esc(names.get(e["ticker"]) or company(e.get("issuer"))), esc(person(e.get("owner"))), esc(e.get("roles") or ""), usd(e.get("value"))] for e in buys[:30]])
         + '<p class="note">We tested whether following insider purchases works: <a href="/signal-scorecard#evidence/insider">see the result</a>.</p>',
         faq=[["What is insider buying?", "Insider buying is when a company's officers, directors or owners of more than 10% buy its stock with their own money. They must report it to the SEC on Form 4 within two business days."],
              *([[q, a] for q, a in qa if q in ("Does following insider buying work?", "Do cluster buys by several insiders work?")])])
