@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 1:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 1:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.34% at 7,042.25, with 236 of 503 stocks higher. Utilities leads (+1.54%) and Consumer Discretionary lags (−0.76%).
+The S&P 500 is down 0.30% at 7,045.00, with 243 of 503 stocks higher. Utilities leads (+1.61%) and Consumer Discretionary lags (−0.81%).
 
 **Market**
-Nasdaq −0.18%, Dow −0.38% and Russell 2000 −0.65%. 10-year Treasury yield 4.85%, down 4 bp; dollar index 105.92 (+0.39%); gold 3,687.30 (−1.51%); WTI crude 77.91 (+0.92%).
+Nasdaq −0.16%, Dow −0.36% and Russell 2000 −0.47%. 10-year Treasury yield 4.85%, down 3 bp; dollar index 105.91 (+0.38%); gold 3,692.30 (−1.37%); WTI crude 78.01 (+1.05%).
 
 **Volatility**
-VIX 24.27 (+4.39%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.1% below its 200-day average; 2-day RSI 13.
+VIX 23.69 (+1.89%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.1% below its 200-day average; 2-day RSI 14.
 
 **Movers**
-Up: SKYD +11.40% (insider bought $4.16M on 2026-12-10); DDOG +7.63% (with other information technology stocks); CIEN +5.52% (with other information technology stocks); CEG +5.42% (with other utilities stocks).
-Down: BMY −9.20% (earnings or outlook news); TTWO −6.46% (with other communication services stocks); CMG −5.70% (with other consumer discretionary stocks); EXPE −4.21% (with other consumer discretionary stocks).
+Up: SKYD +10.98% (insider bought $4.16M on 2026-12-10); DDOG +7.68% (with other information technology stocks); CIEN +5.88% (with other information technology stocks); CEG +5.75% (with other utilities stocks).
+Down: BMY −9.57% (earnings or outlook news); TTWO −6.97% (with other communication services stocks); CMG −5.94% (with other consumer discretionary stocks); AFL −4.39%.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,677 (−2.83% in 24h, −28.7% in 30 days); Ether $1,445 (−2.19% in 24h, −21.1% in 30 days).
-Total market value $1.74T (−3.19%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,745 (−2.73% in 24h, −28.7% in 30 days); Ether $1,448 (−2.10% in 24h, −21.1% in 30 days).
+Total market value $1.74T (−2.98%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -32,43 +32,39 @@ Total market value $1.74T (−3.19%); Bitcoin share 53.9%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,042.25 | -0.34% | -2.50% | -7.25% |
-| Nasdaq | 23,544.79 | -0.18% | -1.18% | -7.18% |
-| Dow | 48,809.87 | -0.38% | -3.19% | -6.67% |
-| Russell 2000 | 2,628.97 | -0.65% | -3.53% | -6.08% |
-| VIX | 24.27 | +4.39% | +4.34% | +25.75% |
-| 10Y Yield | 4.85 | -0.78% | -3.18% | -5.06% |
-| Dollar Index | 105.92 | +0.39% | +1.22% | +2.66% |
-| Gold | 3,687.30 | -1.51% | -2.58% | -5.10% |
-| Oil (WTI) | 77.91 | +0.92% | -4.51% | -12.20% |
-| Bitcoin | 46,677.00 | -2.83% | -7.38% | -27.18% |
+| S&P 500 | 7,045.00 | -0.30% | -2.46% | -7.21% |
+| Nasdaq | 23,550.42 | -0.16% | -1.16% | -7.16% |
+| Dow | 48,815.87 | -0.36% | -3.18% | -6.66% |
+| Russell 2000 | 2,633.83 | -0.47% | -3.35% | -5.90% |
+| VIX | 23.69 | +1.89% | +1.85% | +22.75% |
+| 10Y Yield | 4.85 | -0.66% | -3.06% | -4.94% |
+| Dollar Index | 105.91 | +0.38% | +1.22% | +2.66% |
+| Gold | 3,692.30 | -1.37% | -2.44% | -4.97% |
+| Oil (WTI) | 78.01 | +1.05% | -4.39% | -12.09% |
+| Bitcoin | 46,745.00 | -2.73% | -7.43% | -27.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 365.54 | +4.69% | -0.70% | -8.03% |
-| META | 665.00 | -3.25% | +2.21% | +6.64% |
-| JPM | 295.82 | -2.34% | -6.02% | -13.71% |
-| MSFT | 432.39 | -1.71% | -5.71% | -17.32% |
-| AAPL | 333.59 | -1.49% | -4.54% | -6.00% |
-| NVDA | 125.68 | -1.45% | -3.97% | -24.38% |
-| PLTR | 177.34 | -1.39% | -0.13% | +3.35% |
-| AVGO | 354.38 | +1.02% | +14.24% | -2.74% |
-| AMZN | 254.25 | +0.74% | -0.39% | -4.93% |
-| BRK-B | 563.10 | +0.42% | -2.29% | -4.53% |
-| XOM | 151.91 | -0.41% | -6.32% | -10.53% |
-| GOOGL | 269.76 | +0.34% | -6.25% | -9.69% |
+| TSLA | 366.94 | +5.09% | -0.32% | -7.68% |
+| META | 664.47 | -3.33% | +2.13% | +6.55% |
+| JPM | 295.95 | -2.29% | -5.98% | -13.67% |
+| MSFT | 432.30 | -1.73% | -5.73% | -17.34% |
+| AAPL | 333.80 | -1.43% | -4.48% | -5.94% |
+| NVDA | 125.90 | -1.28% | -3.80% | -24.24% |
+| PLTR | 177.60 | -1.24% | +0.02% | +3.51% |
+| AVGO | 354.60 | +1.08% | +14.31% | -2.68% |
+| AMZN | 254.50 | +0.84% | -0.30% | -4.84% |
+| BRK-B | 563.49 | +0.49% | -2.22% | -4.47% |
+| XOM | 151.99 | -0.36% | -6.27% | -10.48% |
+| GOOGL | 269.19 | +0.13% | -6.45% | -9.88% |
 
-**Top gainers:** BRVE +21.79% · IQMX +18.48% · ORKA +18.01% · PRM +13.42% · SKYD +11.33% · LYCA +8.89% · XE +9.27% · LNC +8.15%
-**Top losers:** SLS -15.79% · USAR -14.97% · BMY -9.21% · USLM -8.59% · HIMS -8.29% · LKFT -8.25% · NWL -7.24% · CRSP -7.14%
-**Most active:** NVDA -1.44% · ANT +5.61% · SNDK +4.58% · SPCX +1.53% · NIO +5.70% · IREN -4.13% · STLA -7.20% · INTC -3.42%
+**Top gainers:** BRVE +18.82% · IQMX +18.16% · ORKA +17.09% · PRM +13.10% · SKYD +10.91% · XE +10.04% · LYCA +9.39% · LNC +8.12%
+**Top losers:** SLS -15.70% · USAR -15.13% · BMY -9.57% · LKFT -9.27% · USLM -9.07% · HIMS -8.25% · NWL -7.15% · CRSP -7.10%
+**Most active:** NVDA -1.28% · ANT +4.80% · SNDK +4.74% · SPCX +1.58% · NIO +5.69% · IREN -4.60% · STLA -7.34% · INTC -3.06%
 
-## 🟢 Insider Buys (1 new, 23 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [SKYD](https://www.sec.gov/Archives/edgar/data/2041610/000089534526000521/0000895345-26-000521-index.htm) | Cardinale Gerald J. | Director | $4.16M | 5.1 | +18.6% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 6 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -114,7 +110,8 @@ Total market value $1.74T (−3.19%); Bitcoin share 53.9%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
+- [Texas data centers could triple state electric grid demand and take up land nearly the size of Austin](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html)
+- [Why Bill Nygren says the S&P 500 should not be your only stock holding](https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
