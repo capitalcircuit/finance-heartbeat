@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 11:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.36% at 7,040.75, with 212 of 503 stocks higher. Utilities leads (+1.27%) and Materials lags (−1.07%).
+The S&P 500 is down 0.29% at 7,045.66, with 227 of 503 stocks higher. Utilities leads (+1.20%) and Materials lags (−0.97%).
 
 **Market**
-Nasdaq −0.15%, Dow −0.52% and Russell 2000 +0.08%. 10-year Treasury yield 4.87%, down 2 bp; dollar index 105.88 (+0.35%); gold 3,685.40 (−1.56%); WTI crude 77.94 (+0.96%).
+Nasdaq −0.09%, Dow −0.45% and Russell 2000 −0.25%. 10-year Treasury yield 4.85%, down 4 bp; dollar index 105.89 (+0.36%); gold 3,684.80 (−1.57%); WTI crude 77.60 (+0.52%).
 
 **Volatility**
-VIX 22.66 (−2.54%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.1% below its 200-day average; 2-day RSI 13.
+VIX 24.02 (+3.31%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.1% below its 200-day average; 2-day RSI 14.
 
 **Movers**
-Up: SKYD +11.05% (insider bought $11.00M on 2026-12-09); DDOG +8.58% (with other information technology stocks); INCY +6.52% (regulatory news); SNPS +5.40% (with other information technology stocks).
-Down: BMY −7.81% (earnings or outlook news); CMG −7.20% (with other consumer discretionary stocks); TTWO −5.75% (with other communication services stocks); EXPE −5.07% (with other consumer discretionary stocks).
+Up: SKYD +11.69% (insider bought $11.00M on 2026-12-09); DDOG +8.33% (with other information technology stocks); INCY +6.62% (regulatory news); CEG +5.10% (with other utilities stocks).
+Down: BMY −7.54% (earnings or outlook news); CMG −7.46% (with other consumer discretionary stocks); TTWO −5.78% (with other communication services stocks); AFL −4.88%.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: LOOP, $3.23B; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,679 (−2.01% in 24h, −28.7% in 30 days); Ether $1,442 (−1.87% in 24h, −21.3% in 30 days).
-Total market value $1.73T (−3.22%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,752 (−1.77% in 24h, −28.7% in 30 days); Ether $1,446 (−1.53% in 24h, −21.4% in 30 days).
+Total market value $1.74T (−2.42%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -32,38 +32,38 @@ Total market value $1.73T (−3.22%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,040.75 | -0.36% | -2.52% | -7.27% |
-| Nasdaq | 23,552.04 | -0.15% | -1.15% | -7.15% |
-| Dow | 48,739.09 | -0.52% | -3.33% | -6.80% |
-| Russell 2000 | 2,648.26 | +0.08% | -2.83% | -5.39% |
-| VIX | 22.66 | -2.54% | -2.58% | +17.41% |
-| 10Y Yield | 4.87 | -0.37% | -2.78% | -4.66% |
-| Dollar Index | 105.88 | +0.35% | +1.18% | +2.62% |
-| Gold | 3,685.40 | -1.56% | -2.63% | -5.15% |
-| Oil (WTI) | 77.94 | +0.96% | -4.47% | -12.17% |
-| Bitcoin | 46,679.00 | -2.01% | -7.31% | -27.12% |
+| S&P 500 | 7,045.66 | -0.29% | -2.45% | -7.20% |
+| Nasdaq | 23,566.26 | -0.09% | -1.09% | -7.10% |
+| Dow | 48,773.79 | -0.45% | -3.27% | -6.74% |
+| Russell 2000 | 2,639.43 | -0.25% | -3.15% | -5.70% |
+| VIX | 24.02 | +3.31% | +3.27% | +24.46% |
+| 10Y Yield | 4.85 | -0.74% | -3.14% | -5.02% |
+| Dollar Index | 105.89 | +0.36% | +1.20% | +2.64% |
+| Gold | 3,684.80 | -1.57% | -2.64% | -5.16% |
+| Oil (WTI) | 77.60 | +0.52% | -4.89% | -12.55% |
+| Bitcoin | 46,752.00 | -1.77% | -7.41% | -27.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 362.45 | +3.80% | -1.54% | -8.81% |
-| JPM | 295.93 | -2.30% | -5.99% | -13.68% |
-| META | 671.82 | -2.26% | +3.26% | +7.73% |
-| AAPL | 333.56 | -1.50% | -4.55% | -6.01% |
-| NVDA | 125.81 | -1.35% | -3.87% | -24.30% |
-| XOM | 150.86 | -1.10% | -6.96% | -11.14% |
-| PLTR | 177.85 | -1.10% | +0.16% | +3.65% |
-| MSFT | 435.38 | -1.03% | -5.06% | -16.75% |
-| AVGO | 353.55 | +0.78% | +13.97% | -2.97% |
-| AMZN | 253.58 | +0.47% | -0.66% | -5.18% |
-| BRK-B | 562.76 | +0.36% | -2.35% | -4.59% |
-| GOOGL | 269.19 | +0.13% | -6.45% | -9.88% |
+| TSLA | 363.82 | +4.20% | -1.17% | -8.46% |
+| META | 668.52 | -2.74% | +2.75% | +7.20% |
+| JPM | 296.35 | -2.16% | -5.85% | -13.56% |
+| AAPL | 334.17 | -1.32% | -4.38% | -5.84% |
+| AVGO | 355.42 | +1.32% | +14.57% | -2.45% |
+| NVDA | 126.15 | -1.08% | -3.61% | -24.09% |
+| PLTR | 178.11 | -0.96% | +0.31% | +3.81% |
+| XOM | 151.23 | -0.86% | -6.73% | -10.93% |
+| MSFT | 436.17 | -0.85% | -4.88% | -16.60% |
+| GOOGL | 270.12 | +0.47% | -6.13% | -9.57% |
+| BRK-B | 562.68 | +0.35% | -2.36% | -4.60% |
+| AMZN | 253.19 | +0.32% | -0.81% | -5.33% |
 
-**Top gainers:** ORKA +17.98% · BRVE +17.69% · IQMX +16.45% · PRM +15.38% · LYCA +12.39% · SKYD +10.98% · COAG +10.86% · XE +9.35%
-**Top losers:** SLS -11.99% · HIMS -8.83% · GCT -8.15% · USLM -7.63% · BMY -7.50% · CMG -7.19% · PS -6.77% · VVX -6.28%
-**Most active:** NVDA -1.33% · ANT +4.31% · SNDK +4.05% · SPCX +1.28% · NIO +5.32% · IREN -5.27% · STLA -7.34% · INTC -2.74%
+**Top gainers:** ORKA +18.56% · BRVE +16.53% · IQMX +15.92% · PRM +15.79% · SKYD +11.76% · LYCA +11.48% · COAG +11.34% · KRSA +8.82%
+**Top losers:** USAR -15.41% · SLS -11.50% · HIMS -8.75% · GCT -8.13% · USLM -8.13% · BMY -7.52% · CMG -7.59% · PS -7.21%
+**Most active:** NVDA -1.10% · ANT +4.02% · SNDK +4.31% · SPCX +1.50% · NIO +3.99% · IREN -5.47% · STLA -7.34% · INTC -2.82%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 12 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -109,9 +109,11 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Italy seeks $69M in additional funding for military space surveillance](https://seekingalpha.com/news/4682256-italy-seeks-69m-in-additional-funding-for-military-space-surveillance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Incyte rises after early-stage trial data for myelofibrosis therapy](https://seekingalpha.com/news/4682254-incyte-posts-trial-data-myelofibrosis-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [IBM's leadership position in quantum computing appears durable: Stifel](https://seekingalpha.com/news/4682246-ibms-leadership-position-in-quantum-computing-appears-durable-stifel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Samsung plans to start HBM4E production months ahead of schedule: report](https://seekingalpha.com/news/4682257-samsung-plans-to-start-hbm4e-production-months-ahead-of-schedule-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aspen Neuroscience advances 10%, rebounding from previous session's slide](https://seekingalpha.com/news/4682250-aspen-neuroscience-advances-10-rebounding-from-previous-sessions-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SocGen plans to cut 229 jobs in France by 2028 end - report](https://seekingalpha.com/news/4682248-socgen-plans-to-cut-229-jobs-in-france-by-2028-end---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. stocks reverse earlier gains, turn negative to start the week](https://seekingalpha.com/news/4682155-sp500-nasdaq-composite-dow-jones-wall-street-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Saudi Arabia is said to advance $24B F-35 purchase from Lockheed Martin](https://seekingalpha.com/news/4682258-saudi-arabia-is-said-to-advance-24b-fminus-35-purchase-from-lockheed-martin?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
