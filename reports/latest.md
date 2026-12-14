@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:10 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.06%, Dow +0.19% and Russell 2000 +0.30%. Largest S&P 500 pre-market move: BMY −7.69%.
+U.S. index futures: S&P 500 +0.21%, Nasdaq 100 +0.07%, Dow +0.25% and Russell 2000 +0.36%. Largest S&P 500 pre-market move: BMY −7.54%.
 
 **Movers**
-Up: PFG +3.75%; WSM +2.92%; SKYD +2.84%; PRU +2.62%; COHR +2.45%; BKR +2.39%.
-Down: BMY −7.69%; BA −3.54%; HPQ −3.03%; FCX −2.65%; GE −2.35%; CRWD −1.97%.
+Up: PFG +3.75%; SKYD +2.98%; WSM +2.92%; PRU +2.62%; BKR +2.39%; COHR +2.34%.
+Down: BMY −7.54%; BA −3.60%; HPQ −2.89%; FCX −2.65%; GE −2.21%; AFL −2.00%.
 
 **Macro**
-Oil (WTI) 77.78 (+0.75%); Gold 3,724.10 (−0.52%); 10-year Treasury yield 4.88%; Dollar index 105.78 (+0.26%).
+Oil (WTI) 77.83 (+0.82%); Gold 3,728.20 (−0.41%); 10-year Treasury yield 4.88%; Dollar index 105.80 (+0.28%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.20%; Germany DAX +0.28%; UK FTSE 100 −0.01%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.12%; Germany DAX +0.21%; UK FTSE 100 −0.09%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,747 (−1.96% in 24h, −30.4% in 30 days); Ether $1,448 (−1.63% in 24h, −24.0% in 30 days).
-Total market value $1.71T (−5.77%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,746 (−2.04% in 24h, −30.4% in 30 days); Ether $1,447 (−1.70% in 24h, −24.0% in 30 days).
+Total market value $1.71T (−5.89%); Bitcoin share 54.8%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.71T (−5.77%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.61 | +1.55% | +1.50% | +22.33% |
+| VIX | 23.65 | +1.72% | +1.68% | +22.54% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.78 | +0.25% | +1.09% | +2.53% |
-| Gold | 3,729.10 | -0.39% | -1.47% | -4.02% |
-| Oil (WTI) | 77.71 | +0.66% | -4.76% | -12.43% |
-| Bitcoin | 46,747.00 | -1.96% | -7.33% | -27.14% |
+| Dollar Index | 105.80 | +0.28% | +1.11% | +2.55% |
+| Gold | 3,727.50 | -0.43% | -1.51% | -4.06% |
+| Oil (WTI) | 77.78 | +0.75% | -4.67% | -12.35% |
+| Bitcoin | 46,746.00 | -2.04% | -7.33% | -27.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,13 +57,8 @@ Total market value $1.71T (−5.77%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (2 new, 4 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [QSI](https://www.sec.gov/Archives/edgar/data/1816431/000119312526495264/0001193125-26-495264-index.htm) | Kummeth Charles R. | Director | $981.55K | 6.0 | +117.0% | 2026-12-11 |
-| [VANI](https://www.sec.gov/Archives/edgar/data/1624919/000175392626002406/0001753926-26-002406-index.htm) | Williams Gregg | 10% Owner, Director | $83.55K | 0.4 | +0.1% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -108,9 +103,12 @@ Total market value $1.71T (−5.77%); Bitcoin share 54.9%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Nominate a company for CNBC's 15th annual Disruptor 50 list](https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html)
-- [Brighthouse Financial stock jumps after restarting sale process](https://seekingalpha.com/news/4682082-brighthouse-financial-stock-jumps-after-restarting-sale-process?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tokenwell Platforms plans a 1-for-12 reverse stock split in December](https://seekingalpha.com/news/4682084-tokenwell-platforms-plans-a-1-for-12-reverse-stock-split-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron likely to beat estimates amid strong contract pricing, Wedbush says](https://seekingalpha.com/news/4682085-micron-likely-to-beat-estimates-amid-strong-contract-pricing-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Datavault AI takes Biconomy to court to recover $50M–$60M in BTC](https://seekingalpha.com/news/4682089-datavault-ai-takes-biconomy-to-court-to-recover-50m60m-in-btc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.](https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories)
+- [Most undervalued consumer discretionary stocks to watch before year-end](https://seekingalpha.com/news/4682055-most-undervalued-consumer-discretionary-stocks-to-watch-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cabaletta Bio plunges after death linked to lead asset](https://seekingalpha.com/news/4682092-cabaletta-bio-plunges-patient-death?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [One Stop Systems buys Novi Space for $32M](https://seekingalpha.com/news/4682077-one-stop-systems-buys-novi-space-for-32m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
