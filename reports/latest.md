@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,10 +6,10 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.92 (+0.39%); gold 3,685.30 (−1.56%); WTI crude 77.60 (+0.52%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.92 (+0.39%); gold 3,683.30 (−1.61%); WTI crude 77.55 (+0.45%).
 
 **Volatility**
-VIX 24.50 (+5.38%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
+VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
 
 **Movers**
 Up: SKYD +9.63% (2.6x normal volume); DDOG +6.44% (with other information technology stocks); PCG +6.18% (with other utilities stocks); INCY +5.90%.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,357 (−3.31% in 24h, −29.2% in 30 days); Ether $1,422 (−3.83% in 24h, −22.0% in 30 days).
-Total market value $1.72T (−3.87%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,420 (−3.19% in 24h, −29.2% in 30 days); Ether $1,425 (−3.55% in 24h, −22.0% in 30 days).
+Total market value $1.73T (−3.69%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -37,12 +37,12 @@ Total market value $1.72T (−3.87%); Bitcoin share 54.0%; Fear & Greed index 6,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 24.50 | +5.38% | +5.33% | +26.94% |
+| VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.92 | +0.39% | +1.22% | +2.67% |
-| Gold | 3,685.30 | -1.56% | -2.63% | -5.15% |
-| Oil (WTI) | 77.60 | +0.52% | -4.89% | -12.55% |
-| Bitcoin | 46,357.00 | -3.31% | -8.10% | -27.75% |
+| Dollar Index | 105.92 | +0.39% | +1.22% | +2.66% |
+| Gold | 3,683.30 | -1.61% | -2.68% | -5.20% |
+| Oil (WTI) | 77.55 | +0.45% | -4.95% | -12.61% |
+| Bitcoin | 46,420.00 | -3.19% | -7.99% | -27.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,18 +58,19 @@ Total market value $1.72T (−3.87%); Bitcoin share 54.0%; Fear & Greed index 6,
 | GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
 | AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
 | AMZN | 253.28 | +0.35% | -0.78% | -5.29% |
-| BRK-B | 561.38 | +0.12% | -2.59% | -4.82% |
 
 **Top gainers:** BRVE +24.45% · IQMX +20.19% · ORKA +16.26% · MAAS +12.92% · PRM +11.50% · XE +10.30% · COAG +9.66% · SKYD +9.63%
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (3 new, 71 filings checked)
+## 🟢 Insider Buys (5 new, 79 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [ONEW](https://www.sec.gov/Archives/edgar/data/1887311/000177292126000086/0001772921-26-000086-index.htm) | Singleton Philip Austin Jr. & Auburn Owmh, Lllp & Singleton Asset Management, Ll | Director, Executive Chairman, Member of 10% Ownership Group, See Remarks | $90.14K | 5.0 | +1.5% | 2026-12-10 |
-| [CELC](https://www.sec.gov/Archives/edgar/data/1603454/000120233526000009/0001202335-26-000009-index.htm) | Gryska David W | Director | $85.00K | 4.4 | +142.2% | 2026-12-10 |
-| [BPRE](https://www.sec.gov/Archives/edgar/data/1551047/000139834426021794/0001398344-26-021794-index.htm) | Kamfar Ramin | Director | $68.97K | 2.3 | +0.2% | 2026-12-10 |
+| [ARAY](https://www.sec.gov/Archives/edgar/data/1186680/000121465926015425/0001214659-26-015425-index.htm) | Whitters Joseph E | Director | $100.58K | 4.5 | +138.1% | 2026-12-10 |
+| [UPST](https://www.sec.gov/Archives/edgar/data/2051703/000205170326000011/0002051703-26-000011-index.htm) | Bernard Peter J | Director | $164.68K | 4.2 |  | 2026-12-10 |
+| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526496033/0001193125-26-496033-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $197.65K | 3.8 | +3.8% | 2026-12-11 |
+| [TCBX](https://www.sec.gov/Archives/edgar/data/1891853/000119312526496034/0001193125-26-496034-index.htm) | Caraway Bart | Director, See Remarks | $49.77K | 3.2 | +0.9% | 2026-12-11 |
+| [MLP](https://www.sec.gov/Archives/edgar/data/1094581/000109458126000019/0001094581-26-000019-index.htm) | Case Stephen M | 10% Owner, Director | $56.56K | 1.3 |  | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -119,14 +120,14 @@ Total market value $1.72T (−3.87%); Bitcoin share 54.0%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Judge rules in favor of SoCal Edison in dispute over Eaton Fire damages](https://seekingalpha.com/news/4682338-judge-rules-in-favor-of-socal-edison-in-dispute-over-eaton-fire-damages?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [EPR Properties declares $0.31 dividend](https://seekingalpha.com/news/4682358-epr-properties-declares-0_31-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oracle in charts: Cloud services revenue grows 80% Y/Y in Q2](https://seekingalpha.com/news/4682348-oracle-in-charts-cloud-services-revenue-grows-80-yy-in-q2?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Electrovaya reports Q4 results](https://seekingalpha.com/news/4682357-electrovaya-reports-q4-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Mortgage Capital declares $0.12 dividend](https://seekingalpha.com/news/4682353-invesco-mortgage-capital-declares-0_12-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Take-Two Interactive Software loses 9% amid mixed views on GTA VI monetization](https://seekingalpha.com/news/4682323-take-two-interactive-software-loses-9-percent-amid-mixed-views-on-gta-vi-monetization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SB Financial Group joins Russell  3000® & 2000® index](https://seekingalpha.com/news/4682347-sb-financial-group-joins-russell-3000-2000-index?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Should you skip your employer's 401(k)? Here's what financial planners say](https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html)
+- [AT&T declares $0.2775 dividend](https://seekingalpha.com/news/4682367-at-and-t-declares-0_2775-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MindWalk GAAP EPS of -$0.10 misses by $0.04, revenue of $3.3M beats by $0.3M](https://seekingalpha.com/news/4682366-mindwalk-gaap-eps-of-0_10-misses-by-0_04-revenue-of-3_3m-beats-by-0_3m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Adient loses 9% to set new 52-week low](https://seekingalpha.com/news/4682327-adient-loses-9-to-set-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cummins sets new $3B share buyback plan](https://seekingalpha.com/news/4682356-cummins-sets-new-3b-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TechnipFMC names Matthew Toler as CFO](https://seekingalpha.com/news/4682350-technipfmc-names-matthew-toler-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dream Finders Homes drops 12% as homebuilder trade lower](https://seekingalpha.com/news/4682325-dream-finders-homes-drops-12-as-homebuilder-trade-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oracle’s shares jump after earnings beat and new cloud deals](https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories)
+- [Greystone Housing Impact declares $0.14 dividend](https://seekingalpha.com/news/4682365-greystone-housing-impact-declares-0_14-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
