@@ -1142,6 +1142,7 @@
     <li><b>Dec 13, 2026</b> New on the Calendar: What markets expect. Odds for each Fed meeting from futures prices, and likely price ranges for stocks, Bitcoin, Ether, gold, oil and bonds from option prices. Scorecard: eight well-known investing methods tested against simply holding the S&amp;P 500.</li>
     <li><b>Dec 13, 2026</b> Home page: a scoreboard (indexes, big stocks, crypto, sectors, commodities, farm futures, grocery prices), a one-sentence recap, and large S&amp;P 500 and crypto heatmaps at the top. The full brief opens with one click.</li>
     <li><b>Dec 13, 2026</b> World markets: 39 stock indexes, 12 exchange rates and 11 commodities with returns from one day to five years, in local currency or U.S. dollars, trend and risk figures, and a chart that compares any of them. Treasury yields have a table of changes.</li>
+    <li><b>Dec 14, 2026</b> Congress trades reported after more than 45 days now say how many days past the usual limit they came. Reports with impossible dates are marked as date errors.</li>
     <li><b>Dec 13, 2026</b> Search finds every Hyperliquid perpetual future, also by pair name ("INIT-USDC"). The Crypto page has a list of all of them with funding, open interest and volume, and its coin list now covers the 1,000 largest coins instead of 100.</li>
     <li><b>Dec 13, 2026</b> IPO calendar: companies waiting to go public now come from their own SEC filings, with price range, size and status, instead of only deals that already have a date.</li>
     <li><b>Dec 13, 2026</b> Crypto: Crypto has its own menu, the full coin list sits right under the chart, and any of the top 100 coins can be charted. Coins that Hyperliquid and Coinbase don't list now use Gate.io, or CoinGecko once a minute. If one source stops answering, the chart moves to the next.</li>
@@ -1474,7 +1475,10 @@ tabs($("itabs"), [
   {label: "Largest sales, 30 days", cols: [buyCols[0], buyCols[1], inSizes, buyCols[5]], rows: (D.sells || []).slice(0, 15)},
 ], d => table($("buys"), d.cols, d.rows, "None in this period."));
 
-const lagDays = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5), lagTxt = n => n == null || isNaN(n) ? "–" : `<span class="nowrap${n > 45 ? " down" : " sub"}" title="${n > 45 ? "More than 45 days after the trade. Some filers get extensions" : "Days between the trade and the public report"}">${n} day${n === 1 ? "" : "s"}</span>`;
+const lagDays = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5), lagPast = n => n > 45 ? `${n - 45} day${n === 46 ? "" : "s"} past the usual 45` : "",
+  lagTxt = n => n == null || isNaN(n) ? "–" : n < 0 ? `<span class="sub nowrap" title="The report gives a trade date later than the day it was filed, so one of the dates is probably a typing mistake">Date error</span>`
+    : `<span class="nowrap${n > 45 ? " down" : " sub"}" title="${n > 45 ? "More than 45 days after the trade. Some filers get extensions" : "Days between the trade and the public report"}">${n} day${n === 1 ? "" : "s"}</span>${n > 45 ? `<div class="nm" style="max-width:none">${lagPast(n)}</div>` : ""}`,
+  lagLine = n => isNaN(n) ? "" : n < 0 ? "date error in the report" : `reported after ${n} day${n === 1 ? "" : "s"}${n > 45 ? `, <span class="down" title="Some filers get extensions">${lagPast(n)}</span>` : ""}`;
 // same member, stock, day and size filed more than once = one row with a count
 const CO_NAME = Object.fromEntries(D.names || []), cleanMember = n => (n || "").replace(/\b(Mr|Mrs|Ms|Dr|Hon)\.? (?=\S)/g, "").replace(/\b([A-Z]) /g, "$1. ");
 const cgAsset = t => CO_NAME[t.ticker] || (/^(common |capital )?(stock|shares?|units?|limited partnership units|ordinary shares|class [a-c].*)$/i.test((t.asset || "").trim()) ? "" : t.asset);
@@ -2690,7 +2694,7 @@ async function polShow(sl) {
       <div class="card"><h2>Latest trades <span class="tag">two years of reports</span></h2><div class="flt"><label>Chamber<select class="eq-sel" id="ct-h"><option value="">House and Senate</option><option>House</option><option>Senate</option></select></label><label>Type<select class="eq-sel" id="ct-y"><option value="">Buys and sells</option><option value="BUY">Buys</option><option value="SELL">Sells</option></select></label>
         <label>At least<select class="eq-sel" id="ct-v"><option value="0">Any size</option><option value="15001">$15K</option><option value="50001">$50K</option><option value="100001">$100K</option><option value="250001">$250K</option><option value="1000001">$1M</option></select></label>
         <label>Member or ticker<input class="eq-sel" id="ct-q" placeholder="Pelosi, NVDA…" autocomplete="off"></label></div><div class="flt-n"><span class="sub" id="ct-n"></span><button class="pf-btn" id="ct-csv">Download CSV</button></div>
-        <div class="scroll" style="max-height:60vh"><table id="ct-t"></table></div><div class="note">"Reported after" is the time between the trade and the public report. The usual limit is 45 days; longer gaps are marked red, though some filers get extensions. Senate reports open on the Senate's site, which asks you to accept its terms first. Senators' reports filed on paper are scans we can't read, so those trades are missing.</div></div>
+        <div class="scroll" style="max-height:60vh"><table id="ct-t"></table></div><div class="note">"Reported after" is the time between the trade and the public report. The usual limit is 45 days; longer gaps are marked red with the number of days past it, though some filers get extensions. "Date error" means the report gives a trade date after its own filing date. Senate reports open on the Senate's site, which asks you to accept its terms first. Senators' reports filed on paper are scans we can't read, so those trades are missing.</div></div>
       <div class="card"><h2>Members</h2><div class="pf-bar"><input class="eq-sel" id="pol-q" placeholder="Filter by name or state…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="pol-list"></table></div>${note}</div>`;
     const drawHeat = () => heatInto($("pol-heat"), most.filter(x => PRICE[x.t] || LQ.data[x.t]).map(x => ({ t: x.t, w: x.net, who: x.who })), x => `${x.who} members, ~${bigUsd(x.w)} net`);
     drawHeat(); LQ.sub("pol", most.map(x => x.t), drawHeat);
@@ -2743,7 +2747,7 @@ async function polShow(sl) {
       {k: "mv", t: "Today", r: 1, f: q => sg(mvNow(q.t), 2)},
     ], p.pos.map(q => ({ ...q, mv: mvNow(q.t) })))
     : table($("pol-table"), [
-      {k: "d", t: "Traded", f: t => `${isoDay(t.d)}<div class="nm">reported after ${lagDays(t.d, t.f)} days ${filing(t.u && CLERK_URL(t.u))}</div>`},
+      {k: "d", t: "Traded", f: t => `${isoDay(t.d)}<div class="nm" style="max-width:none;white-space:normal">${lagLine(lagDays(t.d, t.f))} ${filing(t.u && CLERK_URL(t.u))}</div>`},
       {k: "t", t: "Stock", f: t => `${sym(t.t)}<div class="nm">${esc(t.a)}</div>`},
       {k: "ty", t: "Type", f: t => `<span class="badge ${t.ty === "BUY" ? "up" : t.ty === "SELL" ? "down" : ""}">${esc(t.ty)}</span>`},
       {k: "amt", t: "Amount", f: t => `<span class="sub">${esc(t.amt)}</span>`},

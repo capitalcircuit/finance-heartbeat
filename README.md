@@ -34,8 +34,8 @@ A free, always-on market bot. It runs on GitHub Actions and publishes a dashboar
 Edit `config.json` to change the watchlist, alert thresholds, news feeds or minimum buy size.
 
 ## Notes
-- Congress trades can legally be disclosed up to 45 days late. Senate data isn't included, because the Senate
-  site requires accepting its terms of use before searching.
+- Congress trades can legally be disclosed up to 45 days after the trade. House and Senate reports are both included;
+  senators' paper reports are scans and can't be read.
 - Prices come from Yahoo Finance and may be delayed. This is research tooling, **not financial advice**.
 
 Run locally: `pip install -r requirements.txt && python -m bot --no-llm`
