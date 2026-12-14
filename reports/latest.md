@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:40 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,680.10 (−1.70%); WTI crude 77.31 (+0.14%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,678.30 (−1.75%); WTI crude 77.26 (+0.08%).
 
 **Volatility**
 VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
@@ -22,7 +22,7 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,593 (−4.38% in 24h, −29.7% in 30 days); Ether $1,383 (−6.04% in 24h, −22.4% in 30 days).
+Bitcoin $45,644 (−4.35% in 24h, −29.7% in 30 days); Ether $1,383 (−6.08% in 24h, −22.4% in 30 days).
 Total market value $1.70T (−4.99%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -40,9 +40,9 @@ Total market value $1.70T (−4.99%); Bitcoin share 53.9%; Fear & Greed index 6,
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 105.93 | +0.40% | +1.23% | +2.67% |
-| Gold | 3,680.10 | -1.70% | -2.77% | -5.28% |
-| Oil (WTI) | 77.31 | +0.14% | -5.25% | -12.88% |
-| Bitcoin | 45,593.00 | -4.38% | -9.49% | -28.84% |
+| Gold | 3,678.30 | -1.75% | -2.81% | -5.33% |
+| Oil (WTI) | 77.26 | +0.08% | -5.31% | -12.94% |
+| Bitcoin | 45,644.00 | -4.35% | -9.45% | -28.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,12 +64,10 @@ Total market value $1.70T (−4.99%); Bitcoin share 53.9%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (3 new, 15 filings checked)
+## 🟢 Insider Buys (1 new, 8 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [CFND](https://www.sec.gov/Archives/edgar/data/2044327/000110465926137045/0001104659-26-137045-index.htm) | Reed Scott A. | Director | $29.40K | 4.5 | +25.9% | 2026-12-11 |
-| [AMS](https://www.sec.gov/Archives/edgar/data/1609580/000143774926039755/0001437749-26-039755-index.htm) | Stachowiak Raymond C | 10% Owner, Director, Executive Chairman | $51.67K | 4.0 | +7.5% | 2026-12-11 |
-| [EP](https://www.sec.gov/Archives/edgar/data/1865291/000107261326000965/0001072613-26-000965-index.htm) | Energy Evolution Master Fund, Ltd. | 10% Owner | $39.66K | 0.1 | +0.1% | 2026-12-11 |
+| [AIRI](https://www.sec.gov/Archives/edgar/data/1024533/000121390026129412/0001213900-26-129412-index.htm) | Taglich Michael N | 10% Owner, Director | $26.50K | 1.7 | +2.2% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -120,9 +118,6 @@ Total market value $1.70T (−4.99%); Bitcoin share 53.9%; Fear & Greed index 6,
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Trump Media shareholders approve merger with cash-strapped nuclear fusion company](https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
