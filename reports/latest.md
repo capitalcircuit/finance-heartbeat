@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.21%, Nasdaq 100 +0.07%, Dow +0.25% and Russell 2000 +0.36%. Largest S&P 500 pre-market move: BMY −7.54%.
+U.S. index futures: S&P 500 +0.12%, Nasdaq 100 −0.06%, Dow +0.18% and Russell 2000 +0.33%. Largest S&P 500 pre-market move: BMY −7.23%.
 
 **Movers**
-Up: PFG +3.75%; SKYD +2.98%; WSM +2.92%; PRU +2.62%; BKR +2.39%; COHR +2.34%.
-Down: BMY −7.54%; BA −3.60%; HPQ −2.89%; FCX −2.65%; GE −2.21%; AFL −2.00%.
+Up: PFG +3.75%; SKYD +3.52%; WSM +2.92%; HBAN +2.53%; COHR +2.46%; BKR +2.39%.
+Down: BMY −7.23%; BA −3.71%; HPQ −2.86%; FCX −2.76%; GE −2.22%; AFL −2.00%.
 
 **Macro**
-Oil (WTI) 77.83 (+0.82%); Gold 3,728.20 (−0.41%); 10-year Treasury yield 4.88%; Dollar index 105.80 (+0.28%).
+Oil (WTI) 77.77 (+0.74%); Gold 3,718.20 (−0.68%); 10-year Treasury yield 4.88%; Dollar index 105.80 (+0.28%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.12%; Germany DAX +0.21%; UK FTSE 100 −0.09%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.15%; Germany DAX +0.23%; UK FTSE 100 −0.02%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,746 (−2.04% in 24h, −30.4% in 30 days); Ether $1,447 (−1.70% in 24h, −24.0% in 30 days).
-Total market value $1.71T (−5.89%); Bitcoin share 54.8%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,819 (−1.97% in 24h, −30.4% in 30 days); Ether $1,450 (−1.67% in 24h, −24.0% in 30 days).
+Total market value $1.72T (−5.69%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,11 @@ Total market value $1.71T (−5.89%); Bitcoin share 54.8%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.65 | +1.72% | +1.68% | +22.54% |
-| 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
+| VIX | 23.67 | +1.81% | +1.76% | +22.64% |
 | Dollar Index | 105.80 | +0.28% | +1.11% | +2.55% |
-| Gold | 3,727.50 | -0.43% | -1.51% | -4.06% |
-| Oil (WTI) | 77.78 | +0.75% | -4.67% | -12.35% |
-| Bitcoin | 46,746.00 | -2.04% | -7.33% | -27.14% |
+| Gold | 3,719.40 | -0.65% | -1.73% | -4.27% |
+| Oil (WTI) | 77.83 | +0.82% | -4.61% | -12.29% |
+| Bitcoin | 46,819.00 | -1.97% | -7.11% | -26.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -103,12 +102,14 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Micron likely to beat estimates amid strong contract pricing, Wedbush says](https://seekingalpha.com/news/4682085-micron-likely-to-beat-estimates-amid-strong-contract-pricing-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Datavault AI takes Biconomy to court to recover $50M–$60M in BTC](https://seekingalpha.com/news/4682089-datavault-ai-takes-biconomy-to-court-to-recover-50m60m-in-btc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.](https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories)
-- [Most undervalued consumer discretionary stocks to watch before year-end](https://seekingalpha.com/news/4682055-most-undervalued-consumer-discretionary-stocks-to-watch-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cabaletta Bio plunges after death linked to lead asset](https://seekingalpha.com/news/4682092-cabaletta-bio-plunges-patient-death?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [One Stop Systems buys Novi Space for $32M](https://seekingalpha.com/news/4682077-one-stop-systems-buys-novi-space-for-32m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MultiSensor AI stock surges on $1M share buyback plan](https://seekingalpha.com/news/4682095-multisensor-ai-stock-surges-on-1m-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hexcel gains after BMO upgrade on earnings growth prospects](https://seekingalpha.com/news/4682107-hexcel-gains-after-bmo-upgrade-on-earnings-growth-prospects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Arrowhead sells FDA priority review voucher for $210M](https://seekingalpha.com/news/4682088-arrowhead-sells-fda-priority-review-voucher-for-210m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chipotle names first AI Chief, rolls out predictive food preparation technology](https://seekingalpha.com/news/4682087-chipotle-names-first-ai-chief-rolls-out-predictive-food-preparation-technology?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kratos secures $200M in additional hypersonic defense funding](https://seekingalpha.com/news/4682098-kratos-secures-200m-in-additional-hypersonic-defense-funding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Archer Aviation expands Korean Air partnership to include self-flying aircraft, defense](https://seekingalpha.com/news/4682105-archer-aviation-expands-korean-air-partnership-to-include-self-flying-aircraft-defense?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BTQ prices $30M registered direct offering](https://seekingalpha.com/news/4682100-btq-prices-us-30-million-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds](https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
