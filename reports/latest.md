@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.76% at 7,012.24, with 172 of 503 stocks higher. Utilities leads (+1.21%) and Materials lags (−1.08%).
+The S&P 500 is down 0.96% at 6,998.67, with 153 of 503 stocks higher. Utilities leads (+1.04%) and Materials lags (−1.20%).
 
 **Market**
-Nasdaq −0.69%, Dow −0.72% and Russell 2000 −0.56%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.91 (+0.38%); gold 3,688.60 (−1.47%); WTI crude 77.59 (+0.51%).
+Nasdaq −0.94%, Dow −0.86% and Russell 2000 −0.56%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.92 (+0.38%); gold 3,687.50 (−1.50%); WTI crude 77.51 (+0.40%).
 
 **Volatility**
-VIX 24.10 (+3.66%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.5% below its 200-day average; 2-day RSI 10, oversold.
+VIX 24.21 (+4.13%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.7% below its 200-day average; 2-day RSI 9, oversold.
 
 **Movers**
-Up: SKYD +9.56% (2.0x normal volume); DDOG +6.85% (with other information technology stocks); INCY +6.53%; PCG +6.40% (with other utilities stocks).
-Down: BMY −8.51% (earnings or outlook news); TTWO −8.31% (with other communication services stocks); CMG −5.39% (with other consumer discretionary stocks); EXPE −5.01% (with other consumer discretionary stocks).
-Heaviest volume against normal: PFG 3.2×, BMY 3.0×.
+Up: SKYD +8.99% (2.2x normal volume); DDOG +6.47% (with other information technology stocks); PCG +6.33% (with other utilities stocks); INCY +6.04%.
+Down: TTWO −9.35%; BMY −8.60% (earnings or outlook news); EXPE −5.89% (with other consumer discretionary stocks); CMG −5.61% (with other consumer discretionary stocks).
+Heaviest volume against normal: PFG 3.4×, BMY 3.3×.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,559 (−2.88% in 24h, −28.6% in 30 days); Ether $1,434 (−2.87% in 24h, −21.0% in 30 days).
-Total market value $1.73T (−3.47%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,570 (−2.91% in 24h, −28.6% in 30 days); Ether $1,435 (−2.89% in 24h, −21.0% in 30 days).
+Total market value $1.73T (−3.45%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -33,43 +33,39 @@ Total market value $1.73T (−3.47%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,012.24 | -0.76% | -2.91% | -7.64% |
-| Nasdaq | 23,425.59 | -0.69% | -1.68% | -7.65% |
-| Dow | 48,642.38 | -0.72% | -3.53% | -6.99% |
-| Russell 2000 | 2,631.24 | -0.56% | -3.45% | -6.00% |
-| VIX | 24.10 | +3.66% | +3.61% | +24.87% |
+| S&P 500 | 6,998.67 | -0.96% | -3.10% | -7.82% |
+| Nasdaq | 23,365.83 | -0.94% | -1.93% | -7.89% |
+| Dow | 48,572.83 | -0.86% | -3.66% | -7.12% |
+| Russell 2000 | 2,631.28 | -0.56% | -3.45% | -5.99% |
+| VIX | 24.21 | +4.13% | +4.08% | +25.44% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.91 | +0.38% | +1.21% | +2.66% |
-| Gold | 3,688.60 | -1.47% | -2.54% | -5.06% |
-| Oil (WTI) | 77.59 | +0.51% | -4.90% | -12.56% |
-| Bitcoin | 46,559.00 | -2.88% | -7.63% | -27.37% |
+| Dollar Index | 105.92 | +0.38% | +1.22% | +2.66% |
+| Gold | 3,687.50 | -1.50% | -2.57% | -5.09% |
+| Oil (WTI) | 77.51 | +0.40% | -5.00% | -12.65% |
+| Bitcoin | 46,570.00 | -2.91% | -7.73% | -27.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 364.40 | +4.36% | -1.01% | -8.32% |
-| META | 661.17 | -3.81% | +1.62% | +6.02% |
-| JPM | 295.06 | -2.59% | -6.26% | -13.93% |
-| MSFT | 429.05 | -2.47% | -6.44% | -17.96% |
-| NVDA | 125.00 | -1.99% | -4.49% | -24.79% |
-| AAPL | 332.05 | -1.95% | -4.98% | -6.43% |
-| PLTR | 177.53 | -1.28% | -0.02% | +3.47% |
-| XOM | 151.40 | -0.75% | -6.63% | -10.83% |
-| AMZN | 253.99 | +0.63% | -0.50% | -5.03% |
-| GOOGL | 267.86 | -0.37% | -6.91% | -10.32% |
-| BRK-B | 561.99 | +0.23% | -2.48% | -4.72% |
-| AVGO | 351.17 | +0.11% | +13.20% | -3.62% |
+| TSLA | 362.85 | +3.92% | -1.43% | -8.71% |
+| META | 660.57 | -3.90% | +1.53% | +5.93% |
+| JPM | 294.30 | -2.84% | -6.51% | -14.15% |
+| NVDA | 124.35 | -2.49% | -4.98% | -25.18% |
+| MSFT | 429.09 | -2.46% | -6.43% | -17.96% |
+| PLTR | 176.22 | -2.01% | -0.75% | +2.70% |
+| AAPL | 333.20 | -1.61% | -4.65% | -6.11% |
+| XOM | 151.49 | -0.69% | -6.57% | -10.77% |
+| GOOGL | 267.20 | -0.61% | -7.14% | -10.55% |
+| AMZN | 253.67 | +0.51% | -0.62% | -5.15% |
+| AVGO | 349.36 | -0.41% | +12.62% | -4.12% |
+| BRK-B | 561.36 | +0.11% | -2.59% | -4.83% |
 
-**Top gainers:** BRVE +22.05% · IQMX +19.68% · ORKA +19.20% · MAAS +13.02% · XE +12.68% · PRM +12.02% · SKYD +9.42% · COAG +9.33%
-**Top losers:** SLS -14.13% · USAR -13.64% · LKFT -9.39% · BMY -8.49% · TTWO -8.43% · NWL -8.04% · CRSP -7.57% · USLM -7.40%
-**Most active:** NVDA -1.99% · ANT +2.72% · SPCX +1.60% · SNDK +1.92% · NIO +5.51% · IREN -3.03% · STLA -7.34% · INTC -3.71%
+**Top gainers:** BRVE +22.27% · IQMX +20.73% · ORKA +17.17% · MAAS +10.28% · PRM +11.59% · XE +10.62% · COAG +9.38% · SKYD +8.99%
+**Top losers:** SLS -15.19% · USAR -15.13% · LKFT -9.44% · TTWO -9.36% · BMY -8.49% · USLM -7.47% · CRSP -8.30% · ECO -7.82%
+**Most active:** NVDA -2.49% · ANT +1.67% · SPCX +1.52% · SNDK +1.34% · NIO +5.32% · IREN -4.44% · INTC -4.57% · STLA -7.17%
 
-## 🟢 Insider Buys (1 new, 18 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [CSANY](https://www.sec.gov/Archives/edgar/data/1974588/000129281426005526/0001292814-26-005526-index.htm) | Cordes Burkhard Otto | Director | $502.40K | 4.2 | +10.6% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 12 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -116,12 +112,12 @@ Total market value $1.73T (−3.47%); Bitcoin share 54.0%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Judge dismisses criminal leak case against James Comey](https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html)
-- [Intellia Therapeutics retreats 8% as peers also decline](https://seekingalpha.com/news/4682289-intellia-therapeutics-retreats-8-as-peers-also-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Syndax Pharmaceuticals drops 13% to new low](https://seekingalpha.com/news/4682288-syndax-pharmaceuticals-drops-13-to-new-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Maserati's comeback bid includes hybrids, Chinese partners, and a V8 return](https://seekingalpha.com/news/4682314-maseratis-comeback-bid-includes-hybrids-chinese-partners-and-a-v8-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Daqo New Energy climbs 10% as solar peers advance](https://seekingalpha.com/news/4682297-daqo-new-energy-climbs-10-as-solar-peers-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tronox plunges as BMO cuts to Sell equivalent on leverage concerns](https://seekingalpha.com/news/4682312-tronox-plunges-as-bmo-cuts-to-sell-equivalent-on-leverage-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aecon Group Inc. declares CAD 0.1925 dividend](https://seekingalpha.com/news/4682320-aecon-group-inc-declares-cad-0_1925-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ares Dynamic Credit Allocation Fund declares $0.1125 dividend](https://seekingalpha.com/news/4682319-ares-dynamic-credit-allocation-fund-declares-0_1125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [World Kinect declares $0.23 dividend](https://seekingalpha.com/news/4682318-world-kinect-declares-0_23-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Apollo's Athene detects cyber incident on certain IT systems](https://seekingalpha.com/news/4682315-apollos-athene-detects-cyber-incident-on-certain-it-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Here’s how we will know if U.S. inflation is starting to slow](https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories)
+- [Google dives deeper into AI agents, while Disney welcomes TikTok videos](https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
