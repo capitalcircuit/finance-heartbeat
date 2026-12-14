@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.33%, Nasdaq 100 +0.16%, Dow +0.36% and Russell 2000 +0.46%. Largest S&P 500 pre-market move: BMY −7.86%.
+U.S. index futures: S&P 500 +0.20%, Nasdaq 100 +0.06%, Dow +0.23% and Russell 2000 +0.35%. Largest S&P 500 pre-market move: BMY −8.20%.
 
 **Movers**
-Up: COHR +3.24%; WSM +2.92%; GEV +2.64%; BKR +2.39%; SKYD +2.20%; PFG +2.03%.
-Down: BMY −7.86%; BA −3.98%; GE −3.85%; HPQ −3.10%; FCX −2.40%; LVS −2.23%.
+Up: COHR +3.51%; WSM +2.92%; GEV +2.43%; BKR +2.39%; GEN +2.33%; SKYD +2.10%.
+Down: BMY −8.20%; BA −4.15%; GE −3.29%; HPQ −2.78%; FCX −2.41%; NEM −1.72%.
 
 **Macro**
-Oil (WTI) 78.13 (+1.20%); Gold 3,712.50 (−0.83%); 10-year Treasury yield 4.88%; Dollar index 105.79 (+0.27%).
+Oil (WTI) 77.98 (+1.01%); Gold 3,712.70 (−0.83%); 10-year Treasury yield 4.88%; Dollar index 105.80 (+0.28%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.29%; Germany DAX +0.25%; UK FTSE 100 +0.08%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.25%; Germany DAX +0.28%; UK FTSE 100 +0.01%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,818 (−1.57% in 24h, −30.3% in 30 days); Ether $1,449 (−1.34% in 24h, −23.8% in 30 days).
-Total market value $1.71T (−5.64%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,736 (−1.89% in 24h, −30.3% in 30 days); Ether $1,448 (−1.54% in 24h, −23.8% in 30 days).
+Total market value $1.71T (−5.71%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.71T (−5.64%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.15 | -0.43% | -0.47% | +19.95% |
+| VIX | 23.48 | +0.99% | +0.95% | +21.66% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.81 | +0.29% | +1.12% | +2.56% |
-| Gold | 3,713.40 | -0.81% | -1.89% | -4.42% |
-| Oil (WTI) | 78.16 | +1.24% | -4.20% | -11.92% |
-| Bitcoin | 46,818.00 | -1.57% | -7.26% | -27.09% |
+| Gold | 3,712.00 | -0.85% | -1.92% | -4.46% |
+| Oil (WTI) | 77.95 | +0.97% | -4.46% | -12.16% |
+| Bitcoin | 46,736.00 | -1.89% | -7.14% | -26.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total market value $1.71T (−5.64%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,11 +103,13 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Fiat 500 production to fall far short of Stellantis' earlier plan](https://seekingalpha.com/news/4682044-fiat-500-production-to-fall-far-short-of-stellantis-earlier-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Legend Bio gains after early-stage trial data for lymphoma therapy](https://seekingalpha.com/news/4682048-legend-biotech-gains-data-lymphoma-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Somnigroup names Tyson Hagale CEO of Leggett & Platt](https://seekingalpha.com/news/4682045-somnigroup-names-tyson-hagale-ceo-of-leggett-platt?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rio Tinto bets $4 billion on copper growth despite AI jitters](https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html)
-- [Serbia investigating deadly blast at explosives factory; sabotage not ruled out](https://seekingalpha.com/news/4681989-serbia-investigating-deadly-blast-at-explosives-factory?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stocks are off to their worst December start since 2018. Now comes Oracle.](https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories)
+- [Xanadu appoints Steve Manko as CFO](https://seekingalpha.com/news/4682056-xanadu-appoints-steve-manko-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years](https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html)
+- [AMC prepares for Dunesday after record-setting early ticket sales volume](https://seekingalpha.com/news/4682047-amc-prepares-for-dunesday-after-record-setting-early-ticket-sales-volume?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.](https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories)
+- [Year-end stock picks: 8 materials companies with B+ or better valuation grades](https://seekingalpha.com/news/4682043-year-end-stock-picks-8-materials-companies-with-b-or-better-valuation-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Deutsche Bank says market selloff falls short of past crises](https://seekingalpha.com/news/4682050-deutsche-bank-says-market-selloff-falls-short-of-past-crises?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
