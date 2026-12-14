@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:06 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:16 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.92 (+0.38%); gold 3,686.50 (−1.53%); WTI crude 77.31 (+0.14%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,683.90 (−1.60%); WTI crude 77.40 (+0.26%).
 
 **Volatility**
 VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $45,251 (−5.50% in 24h, −29.7% in 30 days); Ether $1,373 (−7.08% in 24h, −22.4% in 30 days).
-Total market value $1.69T (−5.62%); Bitcoin share 53.7%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $45,316 (−5.06% in 24h, −29.7% in 30 days); Ether $1,376 (−6.64% in 24h, −22.4% in 30 days).
+Total market value $1.70T (−5.35%); Bitcoin share 53.8%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -39,10 +39,10 @@ Total market value $1.69T (−5.62%); Bitcoin share 53.7%; Fear & Greed index 6,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.92 | +0.38% | +1.22% | +2.66% |
-| Gold | 3,686.50 | -1.53% | -2.60% | -5.12% |
-| Oil (WTI) | 77.31 | +0.14% | -5.25% | -12.88% |
-| Bitcoin | 45,251.00 | -5.50% | -10.15% | -29.36% |
+| Dollar Index | 105.93 | +0.40% | +1.23% | +2.67% |
+| Gold | 3,683.90 | -1.60% | -2.67% | -5.18% |
+| Oil (WTI) | 77.40 | +0.26% | -5.14% | -12.78% |
+| Bitcoin | 45,316.00 | -5.06% | -10.00% | -29.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,12 +64,8 @@ Total market value $1.69T (−5.62%); Bitcoin share 53.7%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (1 new, 10 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [FULC](https://www.sec.gov/Archives/edgar/data/1940272/000194027226000036/0001940272-26-000036-index.htm) | Adar1 Capital Management, Llc & Schneeberger Daniel | 10% Owner | $583.45K | 1.3 | +2.0% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 3 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -120,8 +116,7 @@ Total market value $1.69T (−5.62%); Bitcoin share 53.7%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Here are the major earnings before the open Tuesday](https://seekingalpha.com/news/4682096-here-are-the-major-earnings-before-the-open-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Johnson & Johnson reports promising first data for novel investigational CALRmut×CD3 T-cell](https://seekingalpha.com/news/4682388-johnson-and-johnson-reports-promising-first-data-for-novel-investigational-calrmutxcd3-t-cell?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
