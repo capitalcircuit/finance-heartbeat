@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.26%, Nasdaq 100 +0.17%, Dow +0.28% and Russell 2000 +0.56%. Largest S&P 500 pre-market move: BMY −6.94%.
+U.S. index futures: S&P 500 +0.30%, Nasdaq 100 +0.20%, Dow +0.33% and Russell 2000 +0.59%. Largest S&P 500 pre-market move: BMY −7.54%.
 
 **Movers**
-Up: SKYD +4.40%; CSGP +4.39%; OTIS +3.30%; COHR +3.20%; PFG +3.15%; WSM +2.92%.
-Down: BMY −6.94%; BA −3.82%; FCX −2.67%; CRWD −2.14%; HPQ −1.97%; FTNT −1.80%.
+Up: CSGP +4.39%; PFG +3.74%; SKYD +3.40%; OTIS +3.31%; COHR +2.93%; WSM +2.92%.
+Down: BMY −7.54%; BA −3.82%; FCX −3.02%; CRWD −2.45%; PANW −2.22%; HPQ −1.96%.
 
 **Macro**
-Oil (WTI) 78.17 (+1.26%); Gold 3,724.60 (−0.51%); 10-year Treasury yield 4.87%; Dollar index 105.74 (+0.22%).
+Oil (WTI) 78.02 (+1.06%); Gold 3,722.40 (−0.57%); 10-year Treasury yield 4.87%; Dollar index 105.71 (+0.20%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.31%; Germany DAX +0.43%; UK FTSE 100 +0.07%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.38%; Germany DAX +0.48%; UK FTSE 100 +0.10%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,881 (−1.99% in 24h, −29.9% in 30 days); Ether $1,454 (−1.82% in 24h, −23.4% in 30 days).
-Total market value $1.75T (−4.11%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,850 (−2.20% in 24h, −29.9% in 30 days); Ether $1,457 (−1.58% in 24h, −23.4% in 30 days).
+Total market value $1.75T (−4.16%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.75T (−4.11%); Bitcoin share 54.0%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.43 | +0.77% | +0.73% | +21.40% |
-| 10Y Yield | 4.87 | -0.20% | -2.62% | -4.51% |
-| Dollar Index | 105.75 | +0.23% | +1.07% | +2.51% |
-| Gold | 3,724.70 | -0.51% | -1.59% | -4.13% |
-| Oil (WTI) | 78.10 | +1.17% | -4.28% | -11.99% |
-| Bitcoin | 46,881.00 | -1.99% | -7.08% | -26.94% |
+| VIX | 23.26 | +0.04% | -0.00% | +20.52% |
+| 10Y Yield | 4.87 | -0.29% | -2.70% | -4.59% |
+| Dollar Index | 105.71 | +0.19% | +1.02% | +2.46% |
+| Gold | 3,725.20 | -0.49% | -1.57% | -4.12% |
+| Oil (WTI) | 78.02 | +1.06% | -4.38% | -12.08% |
+| Bitcoin | 46,850.00 | -2.20% | -7.21% | -27.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,8 +57,12 @@ Total market value $1.75T (−4.11%); Bitcoin share 54.0%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 4 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [ECX](https://www.sec.gov/Archives/edgar/data/1965904/000110465926136794/0001104659-26-136794-index.htm) | Shen Ziyu | Chief Executive Officer, Director | $948.56K | 4.5 |  | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -103,11 +107,12 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [AbbVie posts late-stage trial win for Rinvoq in hidradenitis suppurativa](https://seekingalpha.com/news/4682148-abbvie-posts-late-stage-trial-win-rinvoq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Immersion raises dividend by 33.3% to $0.10](https://seekingalpha.com/news/4682149-immersion-raises-dividend-by-333-to-010?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [QNB added to Russell Index in December reconstitution](https://seekingalpha.com/news/4682146-qnb-added-to-russell-index-in-december-reconstitution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bitmine reports $9.5B in ETH, cash and crypto holdings](https://seekingalpha.com/news/4682115-bitmine-reports-95b-in-eth-cash-and-crypto-holdings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OptimumBank Holdings joins Russell 2000® Index](https://seekingalpha.com/news/4682144-optimumbank-holdings-joins-russell-2000r-index?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Charles Schwab's November results: Record $74.6B in net new assets](https://seekingalpha.com/news/4682143-charles-schwabs-november-results-record-746b-in-net-new-assets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Magyar Bancorp added to Russell 3000 Index in December reconstitution](https://seekingalpha.com/news/4682150-magyar-bancorp-added-to-russell-3000-index-in-december-reconstitution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jim Cramer's top 10 things to watch in the stock market Monday](https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html)
+- [Apple looks poised to outperform in 2027, Citi says](https://seekingalpha.com/news/4682151-apple-looks-poised-to-outperform-in-2027-citi-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says](https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html)
+- [Should you add gold to your portfolio in 2027?](https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
