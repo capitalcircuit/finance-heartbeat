@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:46 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.17%, Nasdaq 100 −0.14% and Dow +0.27%. In Asia, 6 of 8 indexes are higher, from Australia ASX 200 (−0.10%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.20%, Nasdaq 100 −0.06% and Dow +0.30%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.30%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex +0.00%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.30%.
 
 **Europe**
-Euro Stoxx 50 +0.06%; Germany DAX −0.08%; UK FTSE 100 −0.09%; France CAC 40 +0.05%.
+Euro Stoxx 50 +0.12%; Germany DAX −0.03%; UK FTSE 100 −0.05%; France CAC 40 +0.10%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.94 (+0.36%); Dollar-yuan (USD/CNY) 6.693 (+0.19%); Euro (EUR/USD) 1.076 (−0.25%); Oil (WTI) 78.27 (+1.39%); Gold 3,699.30 (−1.19%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.97 (+0.37%); Dollar-yuan (USD/CNY) 6.692 (+0.18%); Euro (EUR/USD) 1.077 (−0.23%); Oil (WTI) 78.41 (+1.57%); Gold 3,705.20 (−1.03%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
@@ -21,7 +21,7 @@ Global: India’s retail inflation jumps to 6.17% in November, undershooting for
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $46,915 (−1.54% in 24h, −30.1% in 30 days); Ether $1,458 (−1.02% in 24h, −22.9% in 30 days).
+Bitcoin $46,874 (−1.75% in 24h, −30.1% in 30 days); Ether $1,456 (−1.19% in 24h, −22.9% in 30 days).
 Total market value $1.72T (−6.19%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -36,12 +36,12 @@ Total market value $1.72T (−6.19%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.84 | +2.54% | +2.49% | +23.52% |
+| VIX | 23.86 | +2.62% | +2.58% | +23.63% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.75 | +0.23% | +1.06% | +2.50% |
-| Gold | 3,696.80 | -1.25% | -2.33% | -4.85% |
-| Oil (WTI) | 78.29 | +1.41% | -4.04% | -11.78% |
-| Bitcoin | 46,915.00 | -1.54% | -6.91% | -26.81% |
+| Dollar Index | 105.71 | +0.19% | +1.02% | +2.46% |
+| Gold | 3,708.10 | -0.95% | -2.03% | -4.56% |
+| Oil (WTI) | 78.36 | +1.50% | -3.96% | -11.70% |
+| Bitcoin | 46,874.00 | -1.75% | -7.15% | -27.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,6 +107,9 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets](https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
