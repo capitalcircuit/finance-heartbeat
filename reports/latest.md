@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:10 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.26%, Nasdaq 100 +0.20%, Dow +0.26% and Russell 2000 +0.37%. Largest S&P 500 pre-market move: BMY −8.09%.
+U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.06%, Dow +0.19% and Russell 2000 +0.30%. Largest S&P 500 pre-market move: BMY −7.69%.
 
 **Movers**
-Up: PFG +3.75%; SKYD +3.12%; WSM +2.92%; PRU +2.62%; COHR +2.42%; BKR +2.39%.
-Down: BMY −8.09%; BA −3.64%; FCX −2.88%; HPQ −2.68%; GE −2.35%; CRWD −1.86%.
+Up: PFG +3.75%; WSM +2.92%; SKYD +2.84%; PRU +2.62%; COHR +2.45%; BKR +2.39%.
+Down: BMY −7.69%; BA −3.54%; HPQ −3.03%; FCX −2.65%; GE −2.35%; CRWD −1.97%.
 
 **Macro**
-Oil (WTI) 77.59 (+0.51%); Gold 3,735.00 (−0.23%); 10-year Treasury yield 4.88%; Dollar index 105.78 (+0.26%).
+Oil (WTI) 77.78 (+0.75%); Gold 3,724.10 (−0.52%); 10-year Treasury yield 4.88%; Dollar index 105.78 (+0.26%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.24%; Germany DAX +0.31%; UK FTSE 100 +0.02%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.20%; Germany DAX +0.28%; UK FTSE 100 −0.01%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,747 (−2.00% in 24h, −30.4% in 30 days); Ether $1,449 (−1.62% in 24h, −24.0% in 30 days).
+Bitcoin $46,747 (−1.96% in 24h, −30.4% in 30 days); Ether $1,448 (−1.63% in 24h, −24.0% in 30 days).
 Total market value $1.71T (−5.77%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
@@ -30,12 +30,12 @@ Total market value $1.71T (−5.77%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.57 | +1.38% | +1.33% | +22.12% |
+| VIX | 23.61 | +1.55% | +1.50% | +22.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.76 | +0.23% | +1.07% | +2.51% |
-| Gold | 3,735.40 | -0.22% | -1.31% | -3.86% |
-| Oil (WTI) | 77.73 | +0.69% | -4.73% | -12.41% |
-| Bitcoin | 46,747.00 | -2.00% | -7.24% | -27.07% |
+| Dollar Index | 105.78 | +0.25% | +1.09% | +2.53% |
+| Gold | 3,729.10 | -0.39% | -1.47% | -4.02% |
+| Oil (WTI) | 77.71 | +0.66% | -4.76% | -12.43% |
+| Bitcoin | 46,747.00 | -1.96% | -7.33% | -27.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
