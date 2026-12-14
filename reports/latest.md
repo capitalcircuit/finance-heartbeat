@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.77% at 7,011.42, with 178 of 503 stocks higher. Utilities leads (+1.40%) and Materials lags (−1.12%).
+The S&P 500 is down 0.76% at 7,012.24, with 172 of 503 stocks higher. Utilities leads (+1.21%) and Materials lags (−1.08%).
 
 **Market**
-Nasdaq −0.70%, Dow −0.76% and Russell 2000 −0.58%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.91 (+0.38%); gold 3,688.70 (−1.47%); WTI crude 77.65 (+0.58%).
+Nasdaq −0.69%, Dow −0.72% and Russell 2000 −0.56%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.91 (+0.38%); gold 3,688.60 (−1.47%); WTI crude 77.59 (+0.51%).
 
 **Volatility**
-VIX 23.99 (+3.18%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.5% below its 200-day average; 2-day RSI 10, oversold.
+VIX 24.10 (+3.66%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.5% below its 200-day average; 2-day RSI 10, oversold.
 
 **Movers**
-Up: SKYD +9.42% (insider bought $4.16M on 2026-12-10); DDOG +6.92% (with other information technology stocks); INCY +6.20%; PCG +6.18% (with other utilities stocks).
-Down: BMY −8.87% (earnings or outlook news); TTWO −8.08% (with other communication services stocks); CMG −5.20% (with other consumer discretionary stocks); EXPE −4.93% (with other consumer discretionary stocks).
-Heaviest volume against normal: PFG 3.1×.
+Up: SKYD +9.56% (2.0x normal volume); DDOG +6.85% (with other information technology stocks); INCY +6.53%; PCG +6.40% (with other utilities stocks).
+Down: BMY −8.51% (earnings or outlook news); TTWO −8.31% (with other communication services stocks); CMG −5.39% (with other consumer discretionary stocks); EXPE −5.01% (with other consumer discretionary stocks).
+Heaviest volume against normal: PFG 3.2×, BMY 3.0×.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,526 (−2.94% in 24h, −28.6% in 30 days); Ether $1,434 (−2.84% in 24h, −21.0% in 30 days).
-Total market value $1.73T (−3.48%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,559 (−2.88% in 24h, −28.6% in 30 days); Ether $1,434 (−2.87% in 24h, −21.0% in 30 days).
+Total market value $1.73T (−3.47%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -33,38 +33,43 @@ Total market value $1.73T (−3.48%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,011.42 | -0.77% | -2.92% | -7.65% |
-| Nasdaq | 23,422.15 | -0.70% | -1.70% | -7.66% |
-| Dow | 48,621.90 | -0.76% | -3.57% | -7.03% |
-| Russell 2000 | 2,630.74 | -0.58% | -3.47% | -6.01% |
-| VIX | 23.99 | +3.18% | +3.14% | +24.30% |
+| S&P 500 | 7,012.24 | -0.76% | -2.91% | -7.64% |
+| Nasdaq | 23,425.59 | -0.69% | -1.68% | -7.65% |
+| Dow | 48,642.38 | -0.72% | -3.53% | -6.99% |
+| Russell 2000 | 2,631.24 | -0.56% | -3.45% | -6.00% |
+| VIX | 24.10 | +3.66% | +3.61% | +24.87% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.91 | +0.38% | +1.21% | +2.65% |
-| Gold | 3,688.70 | -1.47% | -2.54% | -5.06% |
-| Oil (WTI) | 77.65 | +0.58% | -4.83% | -12.50% |
-| Bitcoin | 46,526.00 | -2.94% | -7.64% | -27.38% |
+| Dollar Index | 105.91 | +0.38% | +1.21% | +2.66% |
+| Gold | 3,688.60 | -1.47% | -2.54% | -5.06% |
+| Oil (WTI) | 77.59 | +0.51% | -4.90% | -12.56% |
+| Bitcoin | 46,559.00 | -2.88% | -7.63% | -27.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 661.35 | -3.78% | +1.65% | +6.05% |
-| MSFT | 428.45 | -2.61% | -6.57% | -18.08% |
-| JPM | 295.31 | -2.51% | -6.19% | -13.86% |
-| AAPL | 331.41 | -2.14% | -5.17% | -6.61% |
-| NVDA | 125.21 | -1.82% | -4.32% | -24.66% |
-| PLTR | 177.59 | -1.25% | +0.02% | +3.50% |
-| XOM | 151.41 | -0.74% | -6.62% | -10.82% |
-| AMZN | 253.67 | +0.51% | -0.62% | -5.15% |
-| GOOGL | 267.52 | -0.49% | -7.03% | -10.44% |
-| BRK-B | 561.55 | +0.15% | -2.56% | -4.79% |
-| AVGO | 350.97 | +0.05% | +13.14% | -3.67% |
+| TSLA | 364.40 | +4.36% | -1.01% | -8.32% |
+| META | 661.17 | -3.81% | +1.62% | +6.02% |
+| JPM | 295.06 | -2.59% | -6.26% | -13.93% |
+| MSFT | 429.05 | -2.47% | -6.44% | -17.96% |
+| NVDA | 125.00 | -1.99% | -4.49% | -24.79% |
+| AAPL | 332.05 | -1.95% | -4.98% | -6.43% |
+| PLTR | 177.53 | -1.28% | -0.02% | +3.47% |
+| XOM | 151.40 | -0.75% | -6.63% | -10.83% |
+| AMZN | 253.99 | +0.63% | -0.50% | -5.03% |
+| GOOGL | 267.86 | -0.37% | -6.91% | -10.32% |
+| BRK-B | 561.99 | +0.23% | -2.48% | -4.72% |
+| AVGO | 351.17 | +0.11% | +13.20% | -3.62% |
 
-**Top gainers:** BRVE +23.77% · IQMX +19.14% · ORKA +18.49% · PRM +12.34% · MAAS +12.74% · XE +11.39% · SKYD +9.56% · COAG +9.14%
-**Top losers:** SLS -14.38% · USAR -13.71% · LKFT -9.33% · BMY -8.87% · TTWO -8.09% · NWL -7.77% · USLM -7.53% · HIMS -6.89%
-**Most active:** NVDA -1.82% · ANT +3.75% · SPCX +1.48% · SNDK +2.34% · NIO +5.32% · IREN -3.44% · STLA -7.17% · INTC -3.74%
+**Top gainers:** BRVE +22.05% · IQMX +19.68% · ORKA +19.20% · MAAS +13.02% · XE +12.68% · PRM +12.02% · SKYD +9.42% · COAG +9.33%
+**Top losers:** SLS -14.13% · USAR -13.64% · LKFT -9.39% · BMY -8.49% · TTWO -8.43% · NWL -8.04% · CRSP -7.57% · USLM -7.40%
+**Most active:** NVDA -1.99% · ANT +2.72% · SPCX +1.60% · SNDK +1.92% · NIO +5.51% · IREN -3.03% · STLA -7.34% · INTC -3.71%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 18 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [CSANY](https://www.sec.gov/Archives/edgar/data/1974588/000129281426005526/0001292814-26-005526-index.htm) | Cordes Burkhard Otto | Director | $502.40K | 4.2 | +10.6% | 2026-12-10 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -111,12 +116,12 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Universal Technical Institute extends upswing, up another 12%](https://seekingalpha.com/news/4682293-universal-technical-institute-extends-upswing-up-another-12?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bausch Health gains on report of potential sale of its $1.5B CEE portfolio](https://seekingalpha.com/news/4682313-bausch-health-gains-on-report-of-potential-sale-of-its-1_5b-cee-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jinko Holdings adds 9%, continuing recent rebound](https://seekingalpha.com/news/4682281-jinko-holdings-adds-9-continuing-recent-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vanda Pharmaceuticals loses 10% amid FDA rejection of QUIMILZA](https://seekingalpha.com/news/4682299-vanda-pharmaceuticals-loses-10-percent-amid-fda-rejection-of-quimilza?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Six Flags Entertainment retreats 7% as five-day slide continues](https://seekingalpha.com/news/4682284-six-flags-entertainment-retreats-7-percent-as-five-day-slide-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Here’s how we will know if know U.S. inflation is starting to slow](https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories)
+- [Judge dismisses criminal leak case against James Comey](https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html)
+- [Intellia Therapeutics retreats 8% as peers also decline](https://seekingalpha.com/news/4682289-intellia-therapeutics-retreats-8-as-peers-also-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Syndax Pharmaceuticals drops 13% to new low](https://seekingalpha.com/news/4682288-syndax-pharmaceuticals-drops-13-to-new-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Maserati's comeback bid includes hybrids, Chinese partners, and a V8 return](https://seekingalpha.com/news/4682314-maseratis-comeback-bid-includes-hybrids-chinese-partners-and-a-v8-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Daqo New Energy climbs 10% as solar peers advance](https://seekingalpha.com/news/4682297-daqo-new-energy-climbs-10-as-solar-peers-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tronox plunges as BMO cuts to Sell equivalent on leverage concerns](https://seekingalpha.com/news/4682312-tronox-plunges-as-bmo-cuts-to-sell-equivalent-on-leverage-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
