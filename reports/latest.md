@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 1:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.36% at 7,040.66, with 226 of 503 stocks higher. Utilities leads (+1.54%) and Consumer Discretionary lags (−0.89%).
+The S&P 500 is down 0.49% at 7,031.24, with 211 of 503 stocks higher. Utilities leads (+1.48%) and Consumer Discretionary lags (−0.94%).
 
 **Market**
-Nasdaq −0.21%, Dow −0.42% and Russell 2000 −0.41%. 10-year Treasury yield 4.86%, down 3 bp; dollar index 105.91 (+0.38%); gold 3,691.60 (−1.39%); WTI crude 78.28 (+1.40%).
+Nasdaq −0.34%, Dow −0.53% and Russell 2000 −0.44%. 10-year Treasury yield 4.86%, down 3 bp; dollar index 105.91 (+0.38%); gold 3,691.20 (−1.40%); WTI crude 77.97 (+1.00%).
 
 **Volatility**
-VIX 23.48 (+0.99%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.1% below its 200-day average; 2-day RSI 13.
+VIX 23.41 (+0.69%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.2% below its 200-day average; 2-day RSI 12.
 
 **Movers**
-Up: SKYD +10.69% (insider bought $4.16M on 2026-12-10); DDOG +8.01% (with other information technology stocks); CEG +5.85% (with other utilities stocks); PFG +5.42% (rebound after a −16% month).
-Down: BMY −9.51% (earnings or outlook news); TTWO −7.23% (with other communication services stocks); CMG −6.04% (earnings or outlook news); EXPE −4.39% (with other consumer discretionary stocks).
+Up: SKYD +10.06% (insider bought $4.16M on 2026-12-10); DDOG +7.48% (with other information technology stocks); CEG +5.88% (with other utilities stocks); WDC +5.61% (with other information technology stocks).
+Down: BMY −9.33% (earnings or outlook news); TTWO −6.78% (with other communication services stocks); CMG −6.22% (earnings or outlook news); NFLX −4.36% (deal news).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,726 (−2.67% in 24h, −28.7% in 30 days); Ether $1,446 (−2.23% in 24h, −21.1% in 30 days).
-Total market value $1.74T (−3.05%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,689 (−2.63% in 24h, −29.0% in 30 days); Ether $1,446 (−2.02% in 24h, −21.5% in 30 days).
+Total market value $1.74T (−3.10%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -32,42 +32,41 @@ Total market value $1.74T (−3.05%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,040.66 | -0.36% | -2.52% | -7.27% |
-| Nasdaq | 23,539.15 | -0.21% | -1.20% | -7.20% |
-| Dow | 48,787.99 | -0.42% | -3.24% | -6.71% |
-| Russell 2000 | 2,635.27 | -0.41% | -3.30% | -5.85% |
-| VIX | 23.48 | +0.99% | +0.95% | +21.66% |
+| S&P 500 | 7,031.24 | -0.49% | -2.65% | -7.39% |
+| Nasdaq | 23,506.64 | -0.34% | -1.34% | -7.33% |
+| Dow | 48,733.43 | -0.53% | -3.35% | -6.81% |
+| Russell 2000 | 2,634.57 | -0.44% | -3.33% | -5.88% |
+| VIX | 23.41 | +0.69% | +0.64% | +21.30% |
 | 10Y Yield | 4.86 | -0.57% | -2.98% | -4.86% |
-| Dollar Index | 105.91 | +0.38% | +1.22% | +2.66% |
-| Gold | 3,691.60 | -1.39% | -2.46% | -4.99% |
-| Oil (WTI) | 78.28 | +1.40% | -4.06% | -11.79% |
-| Bitcoin | 46,726.00 | -2.67% | -7.28% | -27.10% |
+| Dollar Index | 105.91 | +0.38% | +1.21% | +2.65% |
+| Gold | 3,691.20 | -1.40% | -2.47% | -5.00% |
+| Oil (WTI) | 77.97 | +1.00% | -4.44% | -12.14% |
+| Bitcoin | 46,689.00 | -2.63% | -7.54% | -27.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 366.08 | +4.84% | -0.55% | -7.89% |
-| META | 664.36 | -3.34% | +2.11% | +6.53% |
-| JPM | 296.08 | -2.25% | -5.94% | -13.63% |
-| MSFT | 432.65 | -1.65% | -5.65% | -17.28% |
-| AAPL | 333.83 | -1.42% | -4.47% | -5.93% |
-| PLTR | 177.66 | -1.21% | +0.05% | +3.54% |
-| NVDA | 126.03 | -1.18% | -3.70% | -24.17% |
-| AVGO | 353.76 | +0.84% | +14.04% | -2.91% |
-| AMZN | 254.40 | +0.80% | -0.34% | -4.88% |
-| XOM | 151.89 | -0.43% | -6.33% | -10.54% |
-| BRK-B | 563.05 | +0.42% | -2.30% | -4.54% |
-| GOOGL | 269.18 | +0.12% | -6.45% | -9.88% |
+| TSLA | 365.74 | +4.75% | -0.65% | -7.98% |
+| META | 662.57 | -3.60% | +1.84% | +6.25% |
+| JPM | 295.77 | -2.35% | -6.04% | -13.72% |
+| MSFT | 432.18 | -1.76% | -5.75% | -17.37% |
+| AAPL | 333.38 | -1.56% | -4.60% | -6.06% |
+| NVDA | 125.87 | -1.31% | -3.82% | -24.26% |
+| AMZN | 254.11 | +0.68% | -0.45% | -4.98% |
+| AVGO | 352.84 | +0.58% | +13.74% | -3.16% |
+| XOM | 151.72 | -0.54% | -6.43% | -10.64% |
+| BRK-B | 562.80 | +0.37% | -2.34% | -4.58% |
+| GOOGL | 268.56 | -0.11% | -6.67% | -10.09% |
 
-**Top gainers:** IQMX +18.16% · BRVE +18.09% · ORKA +17.10% · PRM +12.94% · SKYD +10.69% · XE +9.52% · LYCA +9.83% · LNC +8.17%
-**Top losers:** SLS -16.22% · USAR -14.73% · BMY -9.47% · LKFT -9.33% · USLM -8.73% · HIMS -8.21% · NWL -7.51% · TTWO -7.26%
-**Most active:** NVDA -1.17% · ANT +4.78% · SNDK +4.70% · SPCX +1.80% · NIO +6.46% · IREN -2.94% · STLA -7.62% · INTC -2.67%
+**Top gainers:** ORKA +19.67% · IQMX +19.02% · BRVE +17.76% · PRM +12.46% · SKYD +10.14% · XE +9.40% · LNC +7.92% · LQDA +8.17%
+**Top losers:** SLS -15.82% · USAR -15.13% · BMY -9.37% · LKFT -9.39% · USLM -8.70% · HIMS -8.13% · NWL -7.69% · TTWO -6.79%
+**Most active:** NVDA -1.29% · ANT +5.00% · SPCX +1.48% · SNDK +3.73% · NIO +6.65% · IREN -3.88% · STLA -7.63% · INTC -3.20%
 
-## 🟢 Insider Buys (2 new, 11 filings checked)
+## 🟢 Insider Buys (2 new, 14 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [CWBC](https://www.sec.gov/Archives/edgar/data/1127371/000162828026078846/0001628280-26-078846-index.htm) | Bartlein Robert | Director | $43.80K | 4.9 | +0.4% | 2026-12-14 |
-| [AZTA](https://www.sec.gov/Archives/edgar/data/2045844/000162828026078850/0001628280-26-078850-index.htm) | Lin Lawrence Y. | EVP, CFO and Treasurer | $27.00K | 2.9 | +0.8% | 2025-05-09 |
+| [MPB](https://www.sec.gov/Archives/edgar/data/1557321/000155732126000010/0001557321-26-000010-index.htm) | Noone John E | Director | $65.98K | 7.1 | +248.5% | 2026-12-11 |
+| [GAM](https://www.sec.gov/Archives/edgar/data/1215920/000004041726000061/0000040417-26-000061-index.htm) | Davidson Spencer | Chairman | $29.74K | 5.7 | +0.7% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -89,12 +88,13 @@ Total market value $1.74T (−3.05%); Bitcoin share 54.0%; Fear & Greed index 6,
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
 - **CWBC** (Community West Bancshares): 2 insiders, $364.62K
+- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 2 insiders, $280.36K
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
-- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 2 insiders, $250.62K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
 - **BZUN** (Baozun Inc.): 2 insiders, $148.77K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
+- **MPB** (MID PENN BANCORP INC): 2 insiders, $97.98K
 - **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
 
 ## 🔴 Large Insider Sells
@@ -113,11 +113,6 @@ Total market value $1.74T (−3.05%); Bitcoin share 54.0%; Fear & Greed index 6,
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Boeing to cut more than 800 workers in Washington state](https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html)
-- [Bristol-Myers in record selloff after stroke trial setback](https://seekingalpha.com/news/4682278-bristol-myers-selloff-stroke-trial-setback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Why value investor Bill Nygren says the S&P 500 should not be your only investment](https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
