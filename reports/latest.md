@@ -1,68 +1,70 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.30%, Nasdaq 100 +0.20%, Dow +0.33% and Russell 2000 +0.59%. Largest S&P 500 pre-market move: BMY −7.54%.
+The S&P 500 is up 0.59% at 7,107.74, with 348 of 503 stocks higher. Information Technology leads (+1.31%) and Materials lags (−0.18%).
+
+**Market**
+Nasdaq +0.86%, Dow +0.11% and Russell 2000 −0.26%. 10-year Treasury yield 4.87%, down 1 bp; dollar index 105.73 (+0.21%); gold 3,719.50 (−0.65%); WTI crude 77.74 (+0.70%).
+
+**Volatility**
+VIX 23.35 (+0.43%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 3.2% below its 200-day average; 2-day RSI 50.
 
 **Movers**
-Up: CSGP +4.39%; PFG +3.74%; SKYD +3.40%; OTIS +3.31%; COHR +2.93%; WSM +2.92%.
-Down: BMY −7.54%; BA −3.82%; FCX −3.02%; CRWD −2.45%; PANW −2.22%; HPQ −1.96%.
+Up: ANET +6.76% (with other information technology stocks); SNDK +6.47% (with other information technology stocks); COHR +6.20% (an analyst rating change); TSLA +6.03%.
+Down: BMY −10.65%; BA −5.51%; CMG −5.35% (with other consumer discretionary stocks); EG −3.51% (with other financials stocks).
 
-**Macro**
-Oil (WTI) 78.02 (+1.06%); Gold 3,722.40 (−0.57%); 10-year Treasury yield 4.87%; Dollar index 105.71 (+0.20%).
-
-**Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.38%; Germany DAX +0.48%; UK FTSE 100 +0.10%.
-
-**Today**
-U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
-Earnings after the close: ORCL, ABVX.
+**Filings**
+Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
+Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
+Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,850 (−2.20% in 24h, −29.9% in 30 days); Ether $1,457 (−1.58% in 24h, −23.4% in 30 days).
-Total market value $1.75T (−4.16%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,810 (−2.24% in 24h, −29.9% in 30 days); Ether $1,456 (−1.66% in 24h, −23.4% in 30 days).
+Total market value $1.75T (−4.14%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+
+**Watch next**
+- Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
+- Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
+- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,066.17 | +0.28% | -3.16% | -7.26% |
-| Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
-| Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
+| S&P 500 | 7,107.74 | +0.59% | -1.59% | -6.38% |
+| Nasdaq | 23,789.89 | +0.86% | -0.15% | -6.21% |
+| Dow | 49,050.02 | +0.11% | -2.72% | -6.21% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.26 | +0.04% | -0.00% | +20.52% |
-| 10Y Yield | 4.87 | -0.29% | -2.70% | -4.59% |
-| Dollar Index | 105.71 | +0.19% | +1.02% | +2.46% |
-| Gold | 3,725.20 | -0.49% | -1.57% | -4.12% |
-| Oil (WTI) | 78.02 | +1.06% | -4.38% | -12.08% |
-| Bitcoin | 46,850.00 | -2.20% | -7.21% | -27.05% |
+| VIX | 23.35 | +0.43% | +0.39% | +20.98% |
+| 10Y Yield | 4.87 | -0.20% | -2.62% | -4.51% |
+| Dollar Index | 105.73 | +0.21% | +1.04% | +2.48% |
+| Gold | 3,719.50 | -0.65% | -1.73% | -4.27% |
+| Oil (WTI) | 77.74 | +0.70% | -4.72% | -12.40% |
+| Bitcoin | 46,810.00 | -2.24% | -6.94% | -26.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
-| META | 687.34 | +5.85% | +9.85% | +9.32% |
-| XOM | 152.54 | -5.26% | -6.01% | -8.50% |
-| NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
-| GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
-| AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
-| AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
-| PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
-| BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
-| MSFT | 439.91 | -0.38% | -2.24% | -15.59% |
-| TSLA | 349.17 | +0.37% | -14.97% | -10.66% |
-| JPM | 302.90 | -0.09% | -4.70% | -11.79% |
+| TSLA | 368.55 | +5.55% | +0.12% | -7.27% |
+| AVGO | 363.34 | +3.57% | +17.12% | -0.28% |
+| GOOGL | 272.67 | +1.42% | -5.24% | -8.71% |
+| NVDA | 129.28 | +1.37% | -1.21% | -22.21% |
+| PLTR | 181.47 | +0.91% | +2.20% | +5.77% |
+| XOM | 153.42 | +0.58% | -5.38% | -9.64% |
+| BRK-B | 562.77 | +0.37% | -2.34% | -4.59% |
+| AAPL | 338.01 | -0.19% | -3.28% | -4.75% |
+| MSFT | 439.38 | -0.12% | -4.18% | -15.99% |
+| AMZN | 252.60 | +0.08% | -1.04% | -5.55% |
+| META | 686.87 | -0.07% | +5.57% | +10.14% |
+| JPM | 302.79 | -0.04% | -3.81% | -11.68% |
 
-**Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
-**Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
-**Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
+**Top gainers:** IQMX +17.99% · ORKA +18.52% · PRM +10.16% · LNC +7.14% · XE +8.37% · SNDK +6.56% · CTRI +5.78% · KEP +6.42%
+**Top losers:** USAR -13.56% · SLS -11.30% · BMY -10.32% · HIMS -4.07% · BA -5.64% · RDNT -4.73% · DINO +1.88% · CMG -5.17%
+**Most active:** NVDA +1.36% · ANT -1.07% · SNDK +6.56% · SPCX +2.01% · USAR -13.56% · STLA -2.11% · IREN +3.07% · NIO +6.13%
 
-## 🟢 Insider Buys (1 new, 4 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [ECX](https://www.sec.gov/Archives/edgar/data/1965904/000110465926136794/0001104659-26-136794-index.htm) | Shen Ziyu | Chief Executive Officer, Director | $948.56K | 4.5 |  | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 8 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -107,12 +109,9 @@ Total market value $1.75T (−4.16%); Bitcoin share 53.9%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Charles Schwab's November results: Record $74.6B in net new assets](https://seekingalpha.com/news/4682143-charles-schwabs-november-results-record-746b-in-net-new-assets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Magyar Bancorp added to Russell 3000 Index in December reconstitution](https://seekingalpha.com/news/4682150-magyar-bancorp-added-to-russell-3000-index-in-december-reconstitution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jim Cramer's top 10 things to watch in the stock market Monday](https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html)
-- [Apple looks poised to outperform in 2027, Citi says](https://seekingalpha.com/news/4682151-apple-looks-poised-to-outperform-in-2027-citi-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says](https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html)
-- [Should you add gold to your portfolio in 2027?](https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html)
+- [Atlanticus to acquire Axiom Bank, expects combined assets of $8.5B](https://seekingalpha.com/news/4682152-atlanticus-to-acquire-axiom-bank-expects-combined-assets-of-8_5b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stock market opens in green as Wall Street looks to rebound](https://seekingalpha.com/news/4682027-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [USA Rare Earth launches $300M stock offering, outlines fully funded $650M 2027 capital plan](https://seekingalpha.com/news/4682145-usa-rare-earth-launches-300m-stock-offering-outlines-fully-funded-650m-2027-capital-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
