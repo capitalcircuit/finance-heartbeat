@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:46 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.50%, Nasdaq 100 +0.24% and Dow +0.52%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.24%) to Japan Nikkei 225 (+1.79%).
+U.S. index futures: S&P 500 +0.50%, Nasdaq 100 +0.18% and Dow +0.54%. In Asia, 4 of 8 indexes are higher, from India Sensex (−0.24%) to Japan Nikkei 225 (+1.82%).
 
 **Asia**
-Japan Nikkei 225 +1.79%; Hong Kong Hang Seng +0.38%; China Shanghai Composite +0.11%; China Shenzhen Component +0.38%; South Korea KOSPI +1.23%; Taiwan TAIEX +0.38%; Australia ASX 200 −0.10%; India Sensex −0.24%.
+Japan Nikkei 225 +1.82%; Hong Kong Hang Seng +0.29%; China Shanghai Composite −0.16%; China Shenzhen Component +0.00%; South Korea KOSPI +1.08%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.24%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.51 (+0.08%); Dollar-yuan (USD/CNY) 6.681 (+0.01%); Euro (EUR/USD) 1.079 (−0.03%); Oil (WTI) 77.93 (+0.95%); Gold 3,729.30 (−0.38%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.57 (+0.13%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.078 (−0.09%); Oil (WTI) 77.88 (+0.88%); Gold 3,727.00 (−0.45%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: <i>Tankan</i> shows business confidence at highest levels since 1991
 China: In its South Korean venture, China’s Zeekr seeks a spot in the luxury car market
-Global: 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran
+Global: Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says
 Europe: Anthropic boss says 'we don't know how' AI models work
 
 **Crypto**
-Bitcoin $47,337 (−2.35% in 24h, −29.1% in 30 days); Ether $1,474 (−0.94% in 24h, −21.8% in 30 days).
-Total market value $1.73T (−5.37%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,304 (−2.41% in 24h, −29.1% in 30 days); Ether $1,473 (−1.05% in 24h, −21.8% in 30 days).
+Total market value $1.73T (−5.32%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -35,10 +35,10 @@ Total market value $1.73T (−5.37%); Bitcoin share 55.0%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.48 | -0.02% | +0.81% | +2.24% |
-| Gold | 3,729.30 | -0.38% | -1.47% | -4.02% |
-| Oil (WTI) | 77.93 | +0.95% | -4.49% | -12.18% |
-| Bitcoin | 47,337.00 | -2.35% | +0.06% | -30.66% |
+| Dollar Index | 105.51 | -0.00% | +0.83% | +2.27% |
+| Gold | 3,726.10 | -0.47% | -1.55% | -4.10% |
+| Oil (WTI) | 77.86 | +0.85% | -4.57% | -12.26% |
+| Bitcoin | 47,304.00 | -2.41% | +0.10% | -30.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -106,7 +106,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Mixed Signals for Japan: Factory production contracts while BoJ sentiment reaches 35-year peak](https://seekingalpha.com/news/4681961-mixed-signals-for-japan-factory-production-contracts-while-boj-sentiment-reaches-35-year-peak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html)
+- [OpenAI's implied valuation rebounds to $1.4T after GPT-6.3 Astra launch](https://seekingalpha.com/news/4681955-openais-implied-valuation-rebounds-to-14t-after-gpt-63-astra-launch?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
