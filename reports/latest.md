@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.27%, Nasdaq 100 +0.14%, Dow +0.29% and Russell 2000 +0.57%. Largest S&P 500 pre-market move: BMY −7.06%.
+U.S. index futures: S&P 500 +0.26%, Nasdaq 100 +0.17%, Dow +0.28% and Russell 2000 +0.56%. Largest S&P 500 pre-market move: BMY −6.94%.
 
 **Movers**
-Up: SKYD +4.54%; CSGP +4.39%; PFG +3.47%; OTIS +3.30%; WSM +2.92%; COHR +2.88%.
-Down: BMY −7.06%; BA −4.07%; FCX −2.90%; CRWD −2.33%; HPQ −2.05%; GE −1.83%.
+Up: SKYD +4.40%; CSGP +4.39%; OTIS +3.30%; COHR +3.20%; PFG +3.15%; WSM +2.92%.
+Down: BMY −6.94%; BA −3.82%; FCX −2.67%; CRWD −2.14%; HPQ −1.97%; FTNT −1.80%.
 
 **Macro**
-Oil (WTI) 77.96 (+0.98%); Gold 3,730.20 (−0.36%); 10-year Treasury yield 4.88%; Dollar index 105.78 (+0.26%).
+Oil (WTI) 78.17 (+1.26%); Gold 3,724.60 (−0.51%); 10-year Treasury yield 4.87%; Dollar index 105.74 (+0.22%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.35%; Germany DAX +0.49%; UK FTSE 100 +0.10%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.31%; Germany DAX +0.43%; UK FTSE 100 +0.07%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,835 (−2.01% in 24h, −29.9% in 30 days); Ether $1,451 (−1.93% in 24h, −23.4% in 30 days).
-Total market value $1.74T (−4.24%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,881 (−1.99% in 24h, −29.9% in 30 days); Ether $1,454 (−1.82% in 24h, −23.4% in 30 days).
+Total market value $1.75T (−4.11%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.74T (−4.24%); Bitcoin share 53.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.27 | +0.09% | +0.04% | +20.57% |
-| 10Y Yield | 4.88 | -0.08% | -2.50% | -4.39% |
-| Dollar Index | 105.75 | +0.23% | +1.06% | +2.50% |
-| Gold | 3,732.20 | -0.31% | -1.39% | -3.94% |
-| Oil (WTI) | 77.90 | +0.91% | -4.52% | -12.22% |
-| Bitcoin | 46,835.00 | -2.01% | -7.06% | -26.93% |
+| VIX | 23.43 | +0.77% | +0.73% | +21.40% |
+| 10Y Yield | 4.87 | -0.20% | -2.62% | -4.51% |
+| Dollar Index | 105.75 | +0.23% | +1.07% | +2.51% |
+| Gold | 3,724.70 | -0.51% | -1.59% | -4.13% |
+| Oil (WTI) | 78.10 | +1.17% | -4.28% | -11.99% |
+| Bitcoin | 46,881.00 | -1.99% | -7.08% | -26.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,12 +57,8 @@ Total market value $1.74T (−4.24%); Bitcoin share 53.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (1 new, 7 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [ONCY](https://www.sec.gov/Archives/edgar/data/2103581/000149315226056603/0001493152-26-056603-index.htm) | Kelly Jared | Chief Executive Officer, Director | $51.70K | 6.7 | +206.0% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 8 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -107,14 +103,11 @@ Total market value $1.74T (−4.24%); Bitcoin share 53.9%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Stem gets NYSE delisting notice; trading suspended](https://seekingalpha.com/news/4682137-stem-gets-nyse-delisting-notice-trading-suspended?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [HEICO's Electronic Technologies Group acquires Parker Medical](https://seekingalpha.com/news/4682135-heicos-electronic-technologies-group-acquires-parker-medical?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hewlett Packard files mixed securities shelf](https://seekingalpha.com/news/4682142-hewlett-packard-files-mixed-securities-shelf?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [HP downgraded by JP Morgan on concerns over weakening fundamentals](https://seekingalpha.com/news/4682136-hp-downgraded-by-jp-morgan-on-concerns-over-weakening-fundamentals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html)
-- [Idaho Copper authorizes $10M stock repurchase program](https://seekingalpha.com/news/4682141-idaho-copper-authorizes-10m-stock-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Syntec Optics surges as space backlog tops $200M on new satellite orders](https://seekingalpha.com/news/4682139-syntec-optics-surges-as-space-backlog-tops-200m-on-new-satellite-orders?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [HUHUTECH receives Nasdaq notification](https://seekingalpha.com/news/4682133-huhutech-receives-nasdaq-notification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AbbVie posts late-stage trial win for Rinvoq in hidradenitis suppurativa](https://seekingalpha.com/news/4682148-abbvie-posts-late-stage-trial-win-rinvoq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Immersion raises dividend by 33.3% to $0.10](https://seekingalpha.com/news/4682149-immersion-raises-dividend-by-333-to-010?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [QNB added to Russell Index in December reconstitution](https://seekingalpha.com/news/4682146-qnb-added-to-russell-index-in-december-reconstitution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bitmine reports $9.5B in ETH, cash and crypto holdings](https://seekingalpha.com/news/4682115-bitmine-reports-95b-in-eth-cash-and-crypto-holdings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OptimumBank Holdings joins Russell 2000® Index](https://seekingalpha.com/news/4682144-optimumbank-holdings-joins-russell-2000r-index?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
