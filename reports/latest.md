@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 11:36 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 11:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.59%, Nasdaq 100 +0.32% and Dow +0.57%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.15%) to Japan Nikkei 225 (+1.96%).
+U.S. index futures: S&P 500 +0.53%, Nasdaq 100 +0.29% and Dow +0.55%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.23%) to Japan Nikkei 225 (+1.85%).
 
 **Asia**
-Japan Nikkei 225 +1.96%; Hong Kong Hang Seng +0.17%; China Shanghai Composite +0.03%; China Shenzhen Component +0.72%; South Korea KOSPI +1.77%; Taiwan TAIEX +0.80%; Australia ASX 200 −0.11%; India Sensex −0.15%.
+Japan Nikkei 225 +1.85%; Hong Kong Hang Seng +0.17%; China Shanghai Composite +0.03%; China Shenzhen Component +0.72%; South Korea KOSPI +1.69%; Taiwan TAIEX +0.73%; Australia ASX 200 −0.02%; India Sensex −0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.38 (+0.00%); Dollar-yuan (USD/CNY) 6.682 (+0.03%); Euro (EUR/USD) 1.079 (+0.01%); Oil (WTI) 77.90 (+0.91%); Gold 3,725.10 (−0.50%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.40 (+0.02%); Dollar-yuan (USD/CNY) 6.682 (+0.03%); Euro (EUR/USD) 1.079 (−0.01%); Oil (WTI) 77.91 (+0.92%); Gold 3,725.60 (−0.48%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Global trade chases AI demand with Suez transits nearing normal
@@ -18,8 +18,8 @@ Global: 'Finish it all up': Trump says U.S. could go on the 'offensive' against 
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $47,190 (−1.65% in 24h, −29.9% in 30 days); Ether $1,469 (−0.23% in 24h, −22.9% in 30 days).
-Total market value $1.73T (−5.20%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,188 (−1.69% in 24h, −29.9% in 30 days); Ether $1,469 (−0.34% in 24h, −22.9% in 30 days).
+Total market value $1.72T (−5.20%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -35,10 +35,10 @@ Total market value $1.73T (−5.20%); Bitcoin share 55.0%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.46 | -0.04% | +0.79% | +2.22% |
-| Gold | 3,723.80 | -0.53% | -1.61% | -4.16% |
-| Oil (WTI) | 77.88 | +0.88% | -4.55% | -12.24% |
-| Bitcoin | 47,190.00 | -1.65% | -0.19% | -30.83% |
+| Dollar Index | 105.45 | -0.05% | +0.78% | +2.21% |
+| Gold | 3,726.50 | -0.46% | -1.54% | -4.09% |
+| Oil (WTI) | 77.91 | +0.92% | -4.51% | -12.20% |
+| Bitcoin | 47,188.00 | -1.69% | -0.24% | -30.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +52,6 @@ Total market value $1.73T (−5.20%); Bitcoin share 55.0%; Fear & Greed index 6,
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
 | PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
-| MSFT | 439.91 | -0.38% | -2.24% | -15.59% |
 | TSLA | 349.17 | +0.37% | -14.97% | -10.66% |
 | JPM | 302.90 | -0.09% | -4.70% | -11.79% |
 
