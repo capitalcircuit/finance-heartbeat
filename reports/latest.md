@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.52% at 7,029.32, with 204 of 503 stocks higher. Utilities leads (+1.69%) and Consumer Discretionary lags (−0.96%).
+The S&P 500 is down 0.57% at 7,025.86, with 199 of 503 stocks higher. Utilities leads (+1.56%) and Consumer Discretionary lags (−0.94%).
 
 **Market**
-Nasdaq −0.33% and Russell 2000 −0.52%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.96 (+0.42%); gold 3,683.00 (−1.62%); WTI crude 77.73 (+0.69%).
+Nasdaq −0.44%, Dow −0.56% and Russell 2000 −0.56%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.94 (+0.41%); gold 3,683.60 (−1.61%); WTI crude 77.75 (+0.71%).
 
 **Volatility**
-VIX 23.60 (+1.51%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.3% below its 200-day average; 2-day RSI 12.
+VIX 23.61 (+1.55%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.3% below its 200-day average; 2-day RSI 11.
 
 **Movers**
-Up: SKYD +10.34% (insider bought $4.16M on 2026-12-10); DDOG +6.98% (with other information technology stocks); INCY +6.46%; PFG +6.25% (2.7x normal volume).
-Down: BMY −9.82% (earnings or outlook news); TTWO −7.47% (with other communication services stocks); CMG −4.42% (earnings or outlook news); EXPE −4.23% (with other consumer discretionary stocks).
+Up: SKYD +10.13% (insider bought $4.16M on 2026-12-10); DDOG +6.86% (with other information technology stocks); INCY +6.57%; PFG +6.22% (2.8x normal volume).
+Down: BMY −9.49% (earnings or outlook news); TTWO −8.00% (with other communication services stocks); CMG −4.84% (earnings or outlook news); EXPE −4.22% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,716 (−2.57% in 24h, −29.0% in 30 days); Ether $1,445 (−2.16% in 24h, −21.5% in 30 days).
-Total market value $1.74T (−3.10%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,769 (−2.40% in 24h, −28.6% in 30 days); Ether $1,447 (−1.95% in 24h, −21.0% in 30 days).
+Total market value $1.74T (−2.98%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -32,37 +32,38 @@ Total market value $1.74T (−3.10%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,029.32 | -0.52% | -2.68% | -7.42% |
-| Nasdaq | 23,511.11 | -0.33% | -1.32% | -7.31% |
-| Russell 2000 | 2,632.33 | -0.52% | -3.41% | -5.96% |
-| VIX | 23.60 | +1.51% | +1.46% | +22.28% |
+| S&P 500 | 7,025.86 | -0.57% | -2.72% | -7.46% |
+| Nasdaq | 23,485.15 | -0.44% | -1.43% | -7.42% |
+| Dow | 48,718.12 | -0.56% | -3.38% | -6.84% |
+| Russell 2000 | 2,631.37 | -0.56% | -3.45% | -5.99% |
+| VIX | 23.61 | +1.55% | +1.50% | +22.33% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.96 | +0.42% | +1.26% | +2.70% |
-| Gold | 3,683.00 | -1.62% | -2.69% | -5.21% |
-| Oil (WTI) | 77.73 | +0.69% | -4.73% | -12.41% |
-| Bitcoin | 46,716.00 | -2.57% | -7.35% | -27.16% |
+| Dollar Index | 105.94 | +0.41% | +1.24% | +2.69% |
+| Gold | 3,683.60 | -1.61% | -2.67% | -5.19% |
+| Oil (WTI) | 77.75 | +0.71% | -4.71% | -12.38% |
+| Bitcoin | 46,769.00 | -2.40% | -7.37% | -27.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 366.51 | +4.97% | -0.44% | -7.78% |
-| META | 660.84 | -3.86% | +1.57% | +5.97% |
-| MSFT | 430.29 | -2.19% | -6.17% | -17.73% |
-| JPM | 296.42 | -2.14% | -5.83% | -13.54% |
-| AAPL | 332.43 | -1.84% | -4.87% | -6.33% |
-| PLTR | 177.00 | -1.57% | -0.32% | +3.16% |
-| NVDA | 126.36 | -0.92% | -3.45% | -23.97% |
-| AVGO | 353.74 | +0.84% | +14.03% | -2.91% |
-| XOM | 151.43 | -0.73% | -6.61% | -10.81% |
-| AMZN | 254.20 | +0.72% | -0.42% | -4.95% |
+| TSLA | 365.67 | +4.73% | -0.67% | -8.00% |
+| META | 660.19 | -3.95% | +1.47% | +5.87% |
+| MSFT | 429.80 | -2.30% | -6.27% | -17.82% |
+| JPM | 296.56 | -2.09% | -5.79% | -13.49% |
+| AAPL | 332.25 | -1.89% | -4.92% | -6.38% |
+| PLTR | 176.79 | -1.69% | -0.43% | +3.04% |
+| NVDA | 126.00 | -1.20% | -3.72% | -24.18% |
+| XOM | 151.19 | -0.89% | -6.76% | -10.95% |
+| AVGO | 353.21 | +0.69% | +13.86% | -3.06% |
+| AMZN | 253.77 | +0.55% | -0.58% | -5.11% |
+| GOOGL | 268.14 | -0.26% | -6.81% | -10.23% |
 | BRK-B | 562.07 | +0.24% | -2.47% | -4.71% |
-| GOOGL | 268.45 | -0.15% | -6.71% | -10.13% |
 
-**Top gainers:** BRVE +22.38% · IQMX +22.33% · ORKA +18.52% · PRM +12.85% · XE +11.07% · SKYD +10.41% · LQDA +8.54% · LNC +7.95%
-**Top losers:** SLS -15.73% · USAR -14.06% · LKFT -9.71% · BMY -9.69% · USLM -8.09% · NWL -7.60% · TTWO -7.41% · HIMS -7.40%
-**Most active:** NVDA -0.91% · ANT +7.46% · SPCX +1.58% · SNDK +2.96% · NIO +5.51% · IREN -3.36% · STLA -7.18% · INTC -2.72%
+**Top gainers:** BRVE +24.89% · IQMX +21.44% · ORKA +18.12% · PRM +13.56% · XE +10.75% · SKYD +10.20% · LQDA +9.23% · LNC +8.15%
+**Top losers:** SLS -15.98% · USAR -13.93% · BMY -9.60% · LKFT -8.61% · TTWO -7.88% · USLM -7.64% · HIMS -7.29% · NWL -7.24%
+**Most active:** NVDA -1.20% · ANT +5.87% · SPCX +1.51% · SNDK +2.49% · NIO +5.89% · IREN -3.65% · STLA -7.04% · INTC -3.14%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -110,11 +111,10 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Principal says customers can view accounts after outage, but full functionality not yet restored](https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html)
-- [If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw](https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html)
-- [Take-Two taking a hit despite record-breaking GTA VI debut](https://seekingalpha.com/news/4682303-take-two-taking-a-hit-despite-record-breaking-gta-vi-debut?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Apple delays AI listening features for Apple Watch to 'address feedback'](https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html)
-- [Principal stock gains after unfreezing retirement accounts](https://seekingalpha.com/news/4682275-prnc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GE Vernova jumps as Citi upgrades on strong earnings outlook](https://seekingalpha.com/news/4682311-ge-vernova-jumps-as-citi-upgrades-on-strong-earnings-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [EverCommerce climbs 14% alongside a rebound from recent losses](https://seekingalpha.com/news/4682296-evercommerce-climbs-14-percent-alongside-a-rebound-from-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Industrial Logistics Properties Trust advances 11% as industrial REIT peers rise](https://seekingalpha.com/news/4682287-industrial-logistics-properties-trust-advances-11-percent-as-industrial-reit-peers-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Alumis slumps 12%, continuing volatile trading](https://seekingalpha.com/news/4682301-alumis-slumps-12-continuing-volatile-trading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
