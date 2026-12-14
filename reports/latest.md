@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +0.55% and Dow +0.66%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.31%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +0.48% and Dow +0.68%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.33%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.31%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.33%.
 
 **Europe**
-Euro Stoxx 50 +0.42%; Germany DAX +0.40%; UK FTSE 100 +0.21%; France CAC 40 +0.49%.
+Euro Stoxx 50 +0.49%; Germany DAX +0.53%; UK FTSE 100 +0.18%; France CAC 40 +0.50%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.87 (+0.31%); Dollar-yuan (USD/CNY) 6.691 (+0.16%); Euro (EUR/USD) 1.077 (−0.24%); Oil (WTI) 77.94 (+0.96%); Gold 3,715.50 (−0.75%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.86 (+0.30%); Dollar-yuan (USD/CNY) 6.692 (+0.18%); Euro (EUR/USD) 1.077 (−0.24%); Oil (WTI) 77.96 (+0.98%); Gold 3,713.90 (−0.80%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
 China: New nuclear reactor in China connects to grid as world’s largest buildout advances
-Global: BP agrees $3.6 billion deal to end more than 60 years of North Sea production
+Global: US Treasurys edge higher as investors weigh further rates hikes
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $46,968 (−2.61% in 24h, −29.9% in 30 days); Ether $1,468 (−1.21% in 24h, −22.4% in 30 days).
-Total market value $1.72T (−6.05%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,811 (−2.94% in 24h, −29.9% in 30 days); Ether $1,462 (−1.73% in 24h, −22.4% in 30 days).
+Total market value $1.71T (−6.32%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,12 +36,12 @@ Total market value $1.72T (−6.05%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 22.87 | -1.63% | -1.68% | +18.50% |
+| VIX | 22.71 | -2.32% | -2.36% | +17.67% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.72 | +0.19% | +1.03% | +2.47% |
-| Gold | 3,714.30 | -0.79% | -1.86% | -4.40% |
-| Oil (WTI) | 77.84 | +0.83% | -4.60% | -12.28% |
-| Bitcoin | 46,968.00 | -2.61% | -6.96% | -26.85% |
+| Dollar Index | 105.72 | +0.20% | +1.04% | +2.48% |
+| Gold | 3,712.90 | -0.82% | -1.90% | -4.44% |
+| Oil (WTI) | 77.92 | +0.93% | -4.50% | -12.19% |
+| Bitcoin | 46,811.00 | -2.94% | -7.21% | -27.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,10 +109,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Elbit Systems wins $500M contract from Israel defense ministry](https://seekingalpha.com/news/4682017-elbit-systems-wins-500m-contract-from-israel-defense-ministry?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [StubHub makes it tougher for customers seeking refunds - report](https://seekingalpha.com/news/4681987-stubhub-updates-terms-of-user-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aegon taps Brighthouse's Edward Spehar as CFO](https://seekingalpha.com/news/4682019-aegon-taps-brighthouses-edward-spehar-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stock futures rise as Wall Street looks to rebound](https://seekingalpha.com/news/4682027-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [US Treasurys edge higher as investors weigh further rates hikes](https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html)
+- [European markets mixed ahead of ECB's policy decision](https://seekingalpha.com/news/4681985-european-markets-mixed-ahead-of-ecbs-policy-decision?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
