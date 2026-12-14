@@ -24,10 +24,12 @@ export async function liveSha() {
 // Returns a Response for a file on the live branch (path without leading slash), or null if it isn't there.
 export async function liveFile(path, maxAge = 0) {
   const sha = await liveSha();
-  const url = `https://raw.githubusercontent.com/${REPO}/${sha}/${path.split("/").map(encodeURIComponent).join("/")}`;
-  let r = await fetch(url, { cf: { cacheTtl: 86400, cacheEverything: true } });
-  // Right after a publish GitHub can answer 404 or an error for a file that is there, and that answer may be cached: ask again under another address.
-  for (let i = 1; !r.ok && i <= 2; i++) { await new Promise((ok) => setTimeout(ok, 200 * i)); r = await fetch(`${url}?again=${i}-${Math.floor(Date.now() / 1000)}`); }
+  const file = path.split("/").map(encodeURIComponent).join("/"), url = `https://raw.githubusercontent.com/${REPO}/${sha}/${file}`;
+  const get = (u, o) => fetch(u, o).catch(() => ({ ok: false }));
+  let r = await get(url, { cf: { cacheTtl: 86400, cacheEverything: true } });
+  // Right after a publish GitHub can answer 404 or an error for a file that is there, and that answer may be cached: ask jsDelivr's copy of the same commit, then GitHub again under another address.
+  if (!r.ok) r = await get(`https://cdn.jsdelivr.net/gh/${REPO}@${sha}/${file}`);
+  if (!r.ok) { await new Promise((ok) => setTimeout(ok, 300)); r = await get(`${url}?again=${Math.floor(Date.now() / 1000)}`); }
   if (!r.ok) return null;
   const ext = path.split(".").pop();
   return new Response(r.body, { headers: {
