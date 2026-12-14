@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.32%, Nasdaq 100 +0.13%, Dow +0.34% and Russell 2000 +0.39%. Largest S&P 500 pre-market move: AMCR +4.44%.
+U.S. index futures: S&P 500 +0.39%, Nasdaq 100 +0.19%, Dow +0.43% and Russell 2000 +0.46%. Largest S&P 500 pre-market move: AMCR +4.44%.
 
 **Movers**
-Up: AMCR +4.44%; COHR +3.45%; WSM +2.92%; PFG +2.63%; BKR +2.39%; ORCL +2.33%.
-Down: HPQ −2.86%; LVS −2.23%; BA −2.20%; FCX −1.92%; NEM −1.85%; GE −1.78%.
+Up: AMCR +4.44%; COHR +3.79%; WSM +2.92%; PFG +2.63%; BKR +2.39%; MRVL +2.31%.
+Down: HPQ −2.86%; LVS −2.23%; BA −2.12%; FCX −1.90%; NEM −1.85%; GE −1.78%.
 
 **Macro**
-Oil (WTI) 78.23 (+1.33%); Gold 3,708.00 (−0.95%); 10-year Treasury yield 4.88%; Dollar index 105.78 (+0.26%).
+Oil (WTI) 78.37 (+1.52%); Gold 3,711.90 (−0.85%); 10-year Treasury yield 4.88%; Dollar index 105.77 (+0.25%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.16%; Germany DAX +0.06%; UK FTSE 100 +0.04%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.21%; Germany DAX +0.13%; UK FTSE 100 +0.04%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,854 (−1.92% in 24h, −30.4% in 30 days); Ether $1,455 (−1.61% in 24h, −23.9% in 30 days).
-Total market value $1.72T (−5.52%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,781 (−1.90% in 24h, −30.4% in 30 days); Ether $1,450 (−1.67% in 24h, −23.9% in 30 days).
+Total market value $1.72T (−5.50%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.72T (−5.52%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.52 | +1.16% | +1.12% | +21.87% |
+| VIX | 23.40 | +0.65% | +0.60% | +21.24% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.78 | +0.25% | +1.09% | +2.53% |
-| Gold | 3,709.30 | -0.92% | -1.99% | -4.53% |
-| Oil (WTI) | 78.24 | +1.35% | -4.11% | -11.83% |
-| Bitcoin | 46,854.00 | -1.92% | -7.14% | -26.99% |
+| Dollar Index | 105.76 | +0.24% | +1.07% | +2.51% |
+| Gold | 3,712.80 | -0.83% | -1.90% | -4.44% |
+| Oil (WTI) | 78.33 | +1.46% | -4.00% | -11.73% |
+| Bitcoin | 46,781.00 | -1.90% | -7.17% | -27.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,8 +57,12 @@ Total market value $1.72T (−5.52%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 2 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [ECX](https://www.sec.gov/Archives/edgar/data/1965904/000110465926136732/0001104659-26-136732-index.htm) | Shen Ziyu ⓟ | Chief Executive Officer, Director | $948.56K | 2.5 |  | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -103,9 +107,11 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Wallbox names Javier Pujol as interim CFO](https://seekingalpha.com/news/4682037-wallbox-names-javier-pujol-as-interim-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aflac names Alan Tachikawa CFO; Max Brodén to step down](https://seekingalpha.com/news/4682033-aflac-names-alan-tachikawa-cfo-max-broden-to-step-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Townsquare Media receives NYSE listing compliance notice](https://seekingalpha.com/news/4682036-townsquare-media-receives-nyse-listing-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Skanska secures £96M UK highway project](https://seekingalpha.com/news/4682035-skanska-secures-96m-uk-highway-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Most undervalued energy stocks to watch before year-end](https://seekingalpha.com/news/4682040-most-undervalued-energy-stocks-to-watch-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aldi caps off 2026 with a flurry of U.S. store openings](https://seekingalpha.com/news/4682039-aldi-caps-off-2026-with-a-flurry-of-u-s-store-openings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SS Innovations plans $108M investment in India surgical robotics plant](https://seekingalpha.com/news/4682034-ss-innovations-plans-108m-investment-in-india-surgical-robotics-plant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Zedge reports Q1 results](https://seekingalpha.com/news/4682038-zedge-reports-q1-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
