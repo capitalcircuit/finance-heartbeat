@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:46 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.04%, Dow +0.21% and Russell 2000 +0.37%. Largest S&P 500 pre-market move: BMY −8.08%.
+U.S. index futures: S&P 500 +0.23%, Nasdaq 100 +0.14%, Dow +0.25% and Russell 2000 +0.43%. Largest S&P 500 pre-market move: BMY −8.04%.
 
 **Movers**
-Up: PFG +4.31%; COHR +3.01%; WSM +2.92%; SKYD +2.70%; BKR +2.39%; MKC +2.33%.
-Down: BMY −8.08%; BA −3.85%; HPQ −2.89%; GE −2.77%; FCX −2.41%; FIX −1.83%.
+Up: PFG +3.84%; COHR +3.10%; WSM +2.92%; GEV +2.43%; SKYD +2.41%; BKR +2.39%.
+Down: BMY −8.04%; BA −3.79%; GE −2.45%; HPQ −2.43%; FCX −2.19%; FIX −1.83%.
 
 **Macro**
-Oil (WTI) 77.99 (+1.02%); Gold 3,728.60 (−0.40%); 10-year Treasury yield 4.88%; Dollar index 105.77 (+0.25%).
+Oil (WTI) 77.65 (+0.58%); Gold 3,728.70 (−0.40%); 10-year Treasury yield 4.88%; Dollar index 105.79 (+0.27%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.16%; Germany DAX +0.22%; UK FTSE 100 +0.00%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.20%; Germany DAX +0.29%; UK FTSE 100 +0.04%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,782 (−1.93% in 24h, −30.3% in 30 days); Ether $1,450 (−1.51% in 24h, −23.8% in 30 days).
-Total market value $1.72T (−5.65%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,895 (−1.69% in 24h, −30.3% in 30 days); Ether $1,453 (−1.29% in 24h, −23.8% in 30 days).
+Total market value $1.72T (−5.48%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.72T (−5.65%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.64 | +1.68% | +1.63% | +22.49% |
+| VIX | 23.71 | +1.98% | +1.93% | +22.85% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.77 | +0.24% | +1.08% | +2.52% |
-| Gold | 3,728.10 | -0.42% | -1.50% | -4.05% |
-| Oil (WTI) | 77.99 | +1.02% | -4.41% | -12.11% |
-| Bitcoin | 46,782.00 | -1.93% | -7.18% | -27.02% |
+| Dollar Index | 105.79 | +0.27% | +1.10% | +2.54% |
+| Gold | 3,727.60 | -0.43% | -1.51% | -4.06% |
+| Oil (WTI) | 77.76 | +0.73% | -4.69% | -12.37% |
+| Bitcoin | 46,895.00 | -1.69% | -7.17% | -27.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,6 +43,7 @@ Total market value $1.72T (−5.65%); Bitcoin share 54.9%; Fear & Greed index 6,
 | AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
 | META | 687.34 | +5.85% | +9.85% | +9.32% |
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
+| NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
@@ -56,12 +57,8 @@ Total market value $1.72T (−5.65%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (1 new, 8 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [MTDR](https://www.sec.gov/Archives/edgar/data/1540655/000154065526000045/0001540655-26-000045-index.htm) | Foran Joseph Wm | Chairman and CEO, Director | $641.64K | 11.3 | +54.6% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -106,10 +103,12 @@ Total market value $1.72T (−5.65%); Bitcoin share 54.9%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Yarrow Bioscience joins Russell 2000, Russell 3000 and Russell Microcap Indexes](https://seekingalpha.com/news/4682081-yarrow-bioscience-joins-russell-2000-russell-3000-and-russell-microcap-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TAT Technologies to acquire TurbineAero's APU MRO business for $264M](https://seekingalpha.com/news/4682073-tat-technologies-to-acquire-turbineaeros-apu-mro-business-for-264m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [American Airlines and Allegiant top list of undervalued industrials stocks at year end](https://seekingalpha.com/news/4682049-american-airlines-and-allegiant-top-list-of-undervalued-industrials-stocks-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corvex joins the Russell 2000 and Russell 3000 Indexes](https://seekingalpha.com/news/4682079-corvex-joins-the-russell-2000-and-russell-3000-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Appia announces up to $1M flow-through share placement](https://seekingalpha.com/news/4682083-appia-announces-up-to-1m-flow-through-share-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SciSparc jumps 60% on Israeli AI drone company acquisition plans](https://seekingalpha.com/news/4682080-scisparc-jumps-60-on-israeli-ai-drone-company-acquisition-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia in spotlight as BofA slashes price target, still defends after turmoil](https://seekingalpha.com/news/4682071-nvidia-in-spotlight-as-bofa-slashes-price-target-still-defends-after-turmoil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Volkswagen loses a legal challenge in a massive tax case in India](https://seekingalpha.com/news/4682078-volkswagen-loses-a-legal-challenge-in-massive-tax-case-in-india?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cox Enterprises' Bending Spoons investment valued at $1.1B](https://seekingalpha.com/news/4682066-cox-enterprises-bending-spoons-investment-valued-at-11b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [T1 Energy files Section 232 plan application, looking to build more U.S. solar capacity](https://seekingalpha.com/news/4682074-t1-energy-files-section-232-plan-application-looks-to-build-more-u-s-solar-capacity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
