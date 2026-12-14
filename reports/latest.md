@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 10:36 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 10:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.49%, Nasdaq 100 +0.21% and Dow +0.51%. In Asia, 6 of 7 indexes are higher, from Australia ASX 200 (−0.17%) to Japan Nikkei 225 (+2.10%).
+U.S. index futures: S&P 500 +0.52%, Nasdaq 100 +0.26% and Dow +0.55%. In Asia, 6 of 7 indexes are higher, from Australia ASX 200 (−0.12%) to Japan Nikkei 225 (+1.86%).
 
 **Asia**
-Japan Nikkei 225 +2.10%; Hong Kong Hang Seng +0.35%; China Shanghai Composite +0.14%; China Shenzhen Component +0.85%; South Korea KOSPI +1.92%; Taiwan TAIEX +1.16%; Australia ASX 200 −0.17%.
+Japan Nikkei 225 +1.86%; Hong Kong Hang Seng +0.42%; China Shanghai Composite +0.03%; China Shenzhen Component +0.72%; South Korea KOSPI +1.62%; Taiwan TAIEX +0.61%; Australia ASX 200 −0.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.40 (+0.02%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.078 (−0.09%); Oil (WTI) 77.70 (+0.65%); Gold 3,727.50 (−0.43%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.39 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.079 (−0.05%); Oil (WTI) 77.71 (+0.66%); Gold 3,724.00 (−0.53%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Moving procedures to be streamlined through integration among related parties
 China: China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange
-Global: India's largest airline cancels hundreds of flights amid global Microsoft outage
-Europe: 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
+Global: Microsoft president warns lack of public trust could hold back AI innovation
+Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $47,333 (−1.56% in 24h, −30.1% in 30 days); Ether $1,470 (−0.23% in 24h, −23.1% in 30 days).
-Total market value $1.73T (−5.07%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,397 (−1.28% in 24h, −30.1% in 30 days); Ether $1,470 (−0.11% in 24h, −23.1% in 30 days).
+Total market value $1.73T (−5.00%); Bitcoin share 55.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,9 +36,9 @@ Total market value $1.73T (−5.07%); Bitcoin share 55.0%; Fear & Greed index 6,
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.54 | +0.03% | +0.86% | +2.30% |
-| Gold | 3,728.30 | -0.41% | -1.49% | -4.04% |
-| Oil (WTI) | 77.74 | +0.70% | -4.72% | -12.40% |
-| Bitcoin | 47,333.00 | -1.56% | +0.08% | -30.64% |
+| Gold | 3,724.40 | -0.52% | -1.60% | -4.14% |
+| Oil (WTI) | 77.73 | +0.69% | -4.73% | -12.41% |
+| Bitcoin | 47,397.00 | -1.28% | +0.27% | -30.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -104,6 +104,9 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Microsoft president warns lack of public trust could hold back AI innovation](https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
