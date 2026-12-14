@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:06 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.92 (+0.39%); gold 3,687.70 (−1.50%); WTI crude 77.32 (+0.16%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.92 (+0.38%); gold 3,686.50 (−1.53%); WTI crude 77.31 (+0.14%).
 
 **Volatility**
 VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,412 (−2.96% in 24h, −28.5% in 30 days); Ether $1,425 (−3.33% in 24h, −20.3% in 30 days).
-Total market value $1.73T (−3.63%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,294 (−2.89% in 24h, −28.5% in 30 days); Ether $1,422 (−3.17% in 24h, −20.3% in 30 days).
+Total market value $1.72T (−3.81%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -39,10 +39,10 @@ Total market value $1.73T (−3.63%); Bitcoin share 54.0%; Fear & Greed index 6,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.92 | +0.39% | +1.23% | +2.67% |
-| Gold | 3,687.70 | -1.50% | -2.57% | -5.09% |
-| Oil (WTI) | 77.32 | +0.16% | -5.23% | -12.87% |
-| Bitcoin | 46,412.00 | -2.96% | -8.02% | -27.69% |
+| Dollar Index | 105.92 | +0.38% | +1.22% | +2.66% |
+| Gold | 3,686.50 | -1.53% | -2.60% | -5.12% |
+| Oil (WTI) | 77.31 | +0.14% | -5.25% | -12.88% |
+| Bitcoin | 46,294.00 | -2.89% | -8.24% | -27.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,13 +64,12 @@ Total market value $1.73T (−3.63%); Bitcoin share 54.0%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (4 new, 37 filings checked)
+## 🟢 Insider Buys (3 new, 39 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BSM](https://www.sec.gov/Archives/edgar/data/1621434/000131996026000018/0001319960-26-000018-index.htm) | Carter Thomas L Jr | Director, Executive Chairman | $746.09K | 4.6 | +1.5% | 2026-12-11 |
-| [LFMD](https://www.sec.gov/Archives/edgar/data/1413987/000091228226001658/0000912282-26-001658-index.htm) | Febbo William J | Director | $100.47K | 4.0 | +15.4% | 2026-12-11 |
-| [SAMG](https://www.sec.gov/Archives/edgar/data/1549966/000101359426001271/0001013594-26-001271-index.htm) | Equinox Partners Investment Management Llc & Equinox Partners Lp | 10% Owner | $907.90K | 3.7 | +10.4% | 2026-12-14 |
-| [CECO](https://www.sec.gov/Archives/edgar/data/1198092/000119312526496182/0001193125-26-496182-index.htm) | Wallman Richard F | Director | $546.83K | 3.2 | +4.3% | 2026-12-10 |
+| [LRN](https://www.sec.gov/Archives/edgar/data/1567675/000156767526000009/0001567675-26-000009-index.htm) | Shepherd Brian A. | Director | $614.55K | 7.3 | +32.5% | 2026-12-10 |
+| [OPNW](https://www.sec.gov/Archives/edgar/data/1723447/000089183926000545/0000891839-26-000545-index.htm) | Stedham Adam H | President, Precision Logistics | $31.34K | 6.5 | +51.6% | 2026-12-14 |
+| [CECO](https://www.sec.gov/Archives/edgar/data/1378778/000119312526496191/0001193125-26-496191-index.htm) | Mannarino Claudio A | Director | $53.55K | 4.7 |  | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -82,6 +81,7 @@ Total market value $1.73T (−3.63%); Bitcoin share 54.0%; Fear & Greed index 6,
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **BHR** (Braemar Hotels & Resorts Inc.): 3 insiders, $241.46K
 - **OSTX** (OS Therapies Inc): 3 insiders, $113.90K
+- **LRN** (Stride, Inc.): 2 insiders, $10.32M
 - **JBS** (JBS N.V.): 2 insiders, $9.49M
 - **ABTC** (American Bitcoin Corp.): 2 insiders, $4.31M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $2.29M
@@ -89,6 +89,7 @@ Total market value $1.73T (−3.63%); Bitcoin share 54.0%; Fear & Greed index 6,
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
 - **TMS** (Teamshares Inc): 2 insiders, $639.13K
+- **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
 - **BKD** (Brookdale Senior Living Inc.): 2 insiders, $556.31K
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
@@ -121,11 +122,11 @@ Total market value $1.73T (−3.63%); Bitcoin share 54.0%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Oruka Therapeutics announces proposed $500M stock offering](https://seekingalpha.com/news/4682378-oruka-therapeutics-announces-proposed-500m-stock-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Carl Icahn sells $194M in stocks over the last 5 weeks](https://seekingalpha.com/news/4682370-carl-icahn-sells-194m-in-stocks-over-last-5-weeks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Why this stock-market correction still hasn’t hit bottom](https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories)
-- [Seacor Marine to be bought by Britoil in take-private deal for $9.50/share](https://seekingalpha.com/news/4682375-seacor-marine-to-be-bought-by-britoil-in-take-private-deal-for-950share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [President Trump drops Jamie Dimon from lawsuit against JPMorgan - report](https://seekingalpha.com/news/4682373-president-trump-drops-jamie-dimon-from-lawsuit-against-jpmorgan---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’](https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories)
+- [Beyond Oil revises private placement terms](https://seekingalpha.com/news/4682384-beyond-oil-revises-private-placement-terms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SAIHEAT GAAP EPS of -$2.12, revenue of $0.07M](https://seekingalpha.com/news/4682382-saiheat-gaap-eps-of-2_12-revenue-of-0_07m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Mortgage Capital's estimated book value per share falls 2.9% in November](https://seekingalpha.com/news/4682379-invesco-mortgage-capital-estimated-book-value-per-share-falls-2_9-percent-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Santander Holdings USA, Inc. Santhol 12/31/2099 Fix Usd Corporate reports Q3 results](https://seekingalpha.com/news/4682380-santander-holdings-usa-inc-santhol-12-31-2099-fix-usd-corporate-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
