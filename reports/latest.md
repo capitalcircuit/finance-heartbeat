@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:46 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.75%, Nasdaq 100 +0.70% and Dow +0.68%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.34%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.76%, Nasdaq 100 +0.74% and Dow +0.69%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.36%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.39%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.34%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.42%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.36%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.66 (+0.18%); Dollar-yuan (USD/CNY) 6.686 (+0.09%); Euro (EUR/USD) 1.078 (−0.14%); Oil (WTI) 77.78 (+0.75%); Gold 3,728.90 (−0.40%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.63 (+0.16%); Dollar-yuan (USD/CNY) 6.686 (+0.08%); Euro (EUR/USD) 1.077 (−0.16%); Oil (WTI) 77.74 (+0.70%); Gold 3,727.60 (−0.43%); 10-year Treasury yield 4.88%.
 
 **Headlines**
-Japan & Asia: Oasis sues former Nidec executives for $2.7 billion in damages
-China: HKMA explores extending interbank settlement hours, paving way for longer stock trading
+Japan & Asia: Berkshire-backed Itochu and Mitsubishi among trading houses interested in Tepco deal
+China: From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area
 Global: Microsoft president warns lack of public trust could hold back AI innovation
-Europe: Would you charge guests for a Christmas meal?
+Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $47,342 (−2.64% in 24h, −29.3% in 30 days); Ether $1,482 (−0.82% in 24h, −22.1% in 30 days).
-Total market value $1.73T (−5.66%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,338 (−2.66% in 24h, −29.3% in 30 days); Ether $1,485 (−0.58% in 24h, −22.1% in 30 days).
+Total market value $1.73T (−5.75%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,9 +36,9 @@ Total market value $1.73T (−5.66%); Bitcoin share 55.0%; Fear & Greed index 6,
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.59 | +0.08% | +0.91% | +2.35% |
-| Gold | 3,726.30 | -0.46% | -1.55% | -4.09% |
-| Oil (WTI) | 77.81 | +0.79% | -4.63% | -12.32% |
-| Bitcoin | 47,342.00 | -2.64% | -6.15% | -26.21% |
+| Gold | 3,728.70 | -0.40% | -1.48% | -4.03% |
+| Oil (WTI) | 77.72 | +0.67% | -4.74% | -12.42% |
+| Bitcoin | 47,338.00 | -2.66% | -6.18% | -26.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
