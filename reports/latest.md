@@ -1,21 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 1:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Mon 12:46 PM ET)_
-
 **Bottom line**
-The S&P 500 is down 0.63% at 7,021.49, with 194 of 503 stocks higher. Utilities leads (+1.27%) and Materials lags (−1.02%).
+The S&P 500 is down 0.68% at 7,018.25, with 204 of 503 stocks higher. Utilities leads (+1.19%) and Materials lags (−0.92%).
 
 **Market**
-Nasdaq −0.55%, Dow −0.70% and Russell 2000 −0.75%. 10-year Treasury yield 4.85%, down 3 bp; dollar index 105.91 (+0.38%); gold 3,684.10 (−1.59%); WTI crude 78.04 (+1.09%).
+Nasdaq −0.59%, Dow −0.68% and Russell 2000 −0.58%. 10-year Treasury yield 4.86%, down 3 bp; dollar index 105.91 (+0.38%); gold 3,686.10 (−1.54%); WTI crude 77.89 (+0.89%).
 
 **Volatility**
-VIX 24.74 (+6.41%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.4% below its 200-day average; 2-day RSI 11.
+VIX 23.95 (+3.01%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 4.4% below its 200-day average; 2-day RSI 10.
 
 **Movers**
-Up: SKYD +11.76% (insider bought $11.00M on 2026-12-09); DDOG +7.30% (with other information technology stocks); CEG +5.66% (with other utilities stocks); INCY +5.50% (with other health care stocks).
-Down: BMY −8.80% (earnings or outlook news); CMG −7.52% (with other consumer discretionary stocks); TTWO −6.29% (with other communication services stocks); AFL −4.93%.
+Up: SKYD +11.54% (insider bought $11.00M on 2026-12-09); DDOG +7.38% (with other information technology stocks); INCY +5.53% (with other health care stocks); CEG +5.44% (with other utilities stocks).
+Down: BMY −9.20% (earnings or outlook news); CMG −6.51% (with other consumer discretionary stocks); TTWO −6.12% (with other communication services stocks); AFL −4.87%.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -23,8 +21,8 @@ Largest insider purchases, 30 days: LOOP, $3.23B; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,784 (−2.31% in 24h, −28.7% in 30 days); Ether $1,445 (−2.06% in 24h, −21.4% in 30 days).
-Total market value $1.75T (−2.40%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,483 (−2.99% in 24h, −28.7% in 30 days); Ether $1,436 (−2.72% in 24h, −21.1% in 30 days).
+Total market value $1.73T (−3.43%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -34,38 +32,43 @@ Total market value $1.75T (−2.40%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| Nasdaq | 23,450.08 | -0.58% | -1.58% | -7.55% |
-| Dow | 48,658.90 | -0.68% | -3.49% | -6.96% |
-| Russell 2000 | 2,627.94 | -0.69% | -3.57% | -6.11% |
-| VIX | 24.16 | +3.91% | +3.87% | +25.18% |
+| S&P 500 | 7,018.25 | -0.68% | -2.83% | -7.56% |
+| Nasdaq | 23,449.30 | -0.59% | -1.58% | -7.56% |
+| Dow | 48,661.90 | -0.68% | -3.49% | -6.95% |
+| Russell 2000 | 2,630.88 | -0.58% | -3.46% | -6.01% |
+| VIX | 23.95 | +3.01% | +2.97% | +24.09% |
 | 10Y Yield | 4.86 | -0.57% | -2.98% | -4.86% |
-| Dollar Index | 105.89 | +0.36% | +1.19% | +2.64% |
-| Gold | 3,683.70 | -1.60% | -2.67% | -5.19% |
-| Oil (WTI) | 77.99 | +1.02% | -4.41% | -12.11% |
-| Bitcoin | 46,662.00 | -2.64% | -7.65% | -27.39% |
+| Dollar Index | 105.91 | +0.38% | +1.21% | +2.65% |
+| Gold | 3,686.10 | -1.54% | -2.61% | -5.13% |
+| Oil (WTI) | 77.89 | +0.89% | -4.53% | -12.23% |
+| Bitcoin | 46,483.00 | -2.99% | -7.80% | -27.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 660.25 | -3.94% | +1.48% | +5.88% |
-| TSLA | 362.17 | +3.72% | -1.62% | -8.88% |
-| JPM | 293.50 | -3.10% | -6.76% | -14.39% |
-| NVDA | 125.04 | -1.95% | -4.45% | -24.76% |
-| MSFT | 432.12 | -1.77% | -5.77% | -17.38% |
-| AAPL | 332.85 | -1.71% | -4.75% | -6.21% |
-| PLTR | 177.10 | -1.52% | -0.26% | +3.22% |
-| XOM | 151.66 | -0.58% | -6.47% | -10.68% |
-| AVGO | 352.38 | +0.45% | +13.59% | -3.29% |
-| GOOGL | 269.90 | +0.39% | -6.20% | -9.64% |
-| BRK-B | 561.99 | +0.23% | -2.48% | -4.72% |
-| AMZN | 252.36 | -0.01% | -1.14% | -5.64% |
+| TSLA | 362.35 | +3.77% | -1.57% | -8.83% |
+| META | 662.10 | -3.67% | +1.77% | +6.17% |
+| JPM | 293.33 | -3.16% | -6.81% | -14.43% |
+| NVDA | 125.01 | -1.98% | -4.48% | -24.78% |
+| MSFT | 431.60 | -1.89% | -5.88% | -17.48% |
+| AAPL | 332.83 | -1.72% | -4.76% | -6.21% |
+| PLTR | 177.12 | -1.51% | -0.25% | +3.23% |
+| XOM | 151.68 | -0.56% | -6.46% | -10.66% |
+| AVGO | 352.40 | +0.46% | +13.60% | -3.28% |
+| BRK-B | 562.11 | +0.25% | -2.46% | -4.70% |
+| GOOGL | 269.38 | +0.20% | -6.39% | -9.82% |
+| AMZN | 252.44 | +0.02% | -1.10% | -5.61% |
 
-**Top gainers:** BRVE +19.25% · ORKA +18.18% · IQMX +15.28% · PRM +13.22% · SKYD +11.90% · LYCA +9.61% · KRSA +9.01% · XE +9.07%
-**Top losers:** USAR -16.33% · SLS -13.86% · WULF -10.27% · HIMS -9.02% · BMY -8.80% · PS -8.64% · USLM -7.81% · CRSP -7.71%
-**Most active:** NVDA -1.95% · ANT +3.48% · SNDK +2.95% · SPCX +1.48% · NIO +3.79% · IREN -6.96% · STLA -8.03% · INTC -4.00%
+**Top gainers:** BRVE +19.51% · ORKA +18.19% · IQMX +14.58% · PRM +13.10% · SKYD +11.58% · LYCA +9.38% · KRSA +8.76% · COAG +8.32%
+**Top losers:** USAR -15.37% · SLS -14.58% · WULF -10.01% · BMY -9.20% · HIMS -9.10% · USLM -8.17% · PS -7.91% · CRSP -7.68%
+**Most active:** NVDA -1.97% · ANT +4.05% · SNDK +3.10% · SPCX +1.46% · NIO +4.37% · IREN -7.35% · STLA -8.38% · INTC -4.02%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 14 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [GRNT](https://www.sec.gov/Archives/edgar/data/1951282/000162828026078808/0001628280-26-078808-index.htm) | Miller Matthew Reade | Director | $48.99K | 5.7 | +0.4% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -79,6 +82,7 @@ _No new open-market insider buys above threshold._
 - **RELY** (Remitly Global, Inc.): 2 insiders, $1.19M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **MTDR** (Matador Resources Co): 2 insiders, $996.21K
+- **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
 - **TMS** (Teamshares Inc): 2 insiders, $639.13K
 - **BKD** (Brookdale Senior Living Inc.): 2 insiders, $556.31K
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
@@ -110,8 +114,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Stellantis stock falls as automaker cuts North American production to reduce inventories, costs](https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html)
-- [Warren Buffett's will directs millions to long-term Berkshire Hathaway employees - report](https://seekingalpha.com/news/4682265-warren-buffetts-will-directs-millions-to-long-term-berkshire-hathaway-employees---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Capricor announces leadership transition as CEO Linda Marbán resigns](https://seekingalpha.com/news/4682273-capricor-ceo-quits-science-chief-interim-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The freight recovery is picking up steam](https://seekingalpha.com/news/4682272-the-freight-recovery-is-picking-up-steam?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dime Commercial expects to recognize one-time charge of ~$4.5M in Q4](https://seekingalpha.com/news/4682270-dime-commercial-expects-to-recognize-one-time-charge-of-45m-in-q4?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
