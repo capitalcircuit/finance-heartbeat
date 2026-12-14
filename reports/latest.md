@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.84%, Nasdaq 100 +0.76% and Dow +0.76%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.33%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.64%, Nasdaq 100 +0.56% and Dow +0.60%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.28%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.33%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.28%.
 
 **Europe**
-Euro Stoxx 50 +0.20%; Germany DAX +0.16%; UK FTSE 100 −0.10%; France CAC 40 +0.25%.
+Euro Stoxx 50 +0.18%; Germany DAX +0.21%; UK FTSE 100 −0.05%; France CAC 40 +0.22%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.69 (+0.20%); Dollar-yuan (USD/CNY) 6.687 (+0.10%); Euro (EUR/USD) 1.077 (−0.18%); Oil (WTI) 77.85 (+0.84%); Gold 3,713.40 (−0.81%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.72 (+0.22%); Dollar-yuan (USD/CNY) 6.687 (+0.10%); Euro (EUR/USD) 1.077 (−0.16%); Oil (WTI) 77.82 (+0.80%); Gold 3,711.50 (−0.86%); 10-year Treasury yield 4.88%.
 
 **Headlines**
-Japan & Asia: Berkshire-backed Itochu and Mitsubishi among trading houses interested in Tepco deal
+Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
 China: From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area
 Global: UK says it's ‘almost certain’ Russia was behind energy cyberattack
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $47,223 (−2.54% in 24h, −29.7% in 30 days); Ether $1,482 (−0.44% in 24h, −22.0% in 30 days).
-Total market value $1.73T (−6.18%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,054 (−2.79% in 24h, −29.7% in 30 days); Ether $1,475 (−0.79% in 24h, −22.0% in 30 days).
+Total market value $1.72T (−6.44%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,12 +36,12 @@ Total market value $1.73T (−6.18%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.25 | -11.36% | +7.29% | +24.33% |
+| VIX | 22.64 | -2.62% | -2.67% | +17.31% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.64 | +0.12% | +0.96% | +2.40% |
-| Gold | 3,716.10 | -0.74% | -1.82% | -4.35% |
-| Oil (WTI) | 77.75 | +0.71% | -4.71% | -12.38% |
-| Bitcoin | 47,223.00 | -2.54% | -6.52% | -26.50% |
+| Dollar Index | 105.67 | +0.15% | +0.98% | +2.42% |
+| Gold | 3,712.20 | -0.84% | -1.92% | -4.46% |
+| Oil (WTI) | 77.77 | +0.74% | -4.68% | -12.36% |
+| Bitcoin | 47,054.00 | -2.79% | -6.81% | -26.73% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,12 +107,6 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [UK says it's ‘almost certain’ Russia was behind energy cyberattack](https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html)
-- [Wall Financial GAAP EPS of $0.42, revenue of $55.71M](https://seekingalpha.com/news/4681993-wall-financial-gaap-eps-of-042-revenue-of-5571m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vizsla Silver GAAP EPS of $0.02](https://seekingalpha.com/news/4681992-vizsla-silver-gaap-eps-of-002?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CVB Financial boosts dividend by 10% to $0.22 a share](https://seekingalpha.com/news/4681991-cvb-financial-boosts-dividend-by-10-to-022-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
