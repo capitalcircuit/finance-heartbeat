@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 10:06 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 10:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.52%, Nasdaq 100 +0.35% and Dow +0.49%. In Asia, 6 of 7 indexes are higher, from Australia ASX 200 (−0.19%) to Japan Nikkei 225 (+2.10%).
+U.S. index futures: S&P 500 +0.51%, Nasdaq 100 +0.30% and Dow +0.50%. In Asia, 6 of 7 indexes are higher, from Australia ASX 200 (−0.23%) to Japan Nikkei 225 (+2.10%).
 
 **Asia**
-Japan Nikkei 225 +2.10%; Hong Kong Hang Seng +0.34%; China Shanghai Composite +0.32%; China Shenzhen Component +1.17%; South Korea KOSPI +1.97%; Taiwan TAIEX +0.79%; Australia ASX 200 −0.19%.
+Japan Nikkei 225 +2.10%; Hong Kong Hang Seng +0.29%; China Shanghai Composite +0.25%; China Shenzhen Component +1.02%; South Korea KOSPI +1.91%; Taiwan TAIEX +0.78%; Australia ASX 200 −0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.39 (+0.01%); Dollar-yuan (USD/CNY) 6.683 (+0.04%); Euro (EUR/USD) 1.078 (−0.09%); Oil (WTI) 77.64 (+0.57%); Gold 3,735.80 (−0.21%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.39 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (+0.03%); Euro (EUR/USD) 1.078 (−0.09%); Oil (WTI) 77.58 (+0.49%); Gold 3,732.00 (−0.31%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: U.S. won’t bow to China threats over chip curbs, trade chief says
 China: China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange
-Global: South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks
+Global: Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact
 Europe: 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
 
 **Crypto**
-Bitcoin $47,532 (−0.90% in 24h, −30.1% in 30 days); Ether $1,476 (+0.31% in 24h, −23.1% in 30 days).
-Total market value $1.73T (−4.60%); Bitcoin share 55.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,557 (−0.95% in 24h, −30.1% in 30 days); Ether $1,477 (+0.32% in 24h, −23.1% in 30 days).
+Total market value $1.74T (−4.66%); Bitcoin share 55.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -35,10 +35,10 @@ Total market value $1.73T (−4.60%); Bitcoin share 55.1%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.52 | +0.01% | +0.84% | +2.28% |
-| Gold | 3,737.00 | -0.18% | -1.26% | -3.82% |
-| Oil (WTI) | 77.68 | +0.62% | -4.79% | -12.46% |
-| Bitcoin | 47,532.00 | -0.90% | +0.43% | -30.40% |
+| Dollar Index | 105.55 | +0.04% | +0.87% | +2.31% |
+| Gold | 3,731.70 | -0.32% | -1.40% | -3.95% |
+| Oil (WTI) | 77.60 | +0.52% | -4.89% | -12.55% |
+| Bitcoin | 47,557.00 | -0.95% | +0.52% | -30.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -46,7 +46,6 @@ Total market value $1.73T (−4.60%); Bitcoin share 55.1%; Fear & Greed index 6,
 | AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
 | META | 687.34 | +5.85% | +9.85% | +9.32% |
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
-| NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
@@ -104,6 +103,10 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact](https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html)
+- ['Finish it all up': Trump says U.S. could go on the 'offensive' against Iran](https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
