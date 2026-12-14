@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Mon 12:46 PM ET)_
+
 **Bottom line**
 The S&P 500 is down 0.63% at 7,021.49, with 194 of 503 stocks higher. Utilities leads (+1.27%) and Materials lags (−1.02%).
 
@@ -32,43 +34,38 @@ Total market value $1.75T (−2.40%); Bitcoin share 54.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,021.49 | -0.63% | -2.78% | -7.52% |
-| Nasdaq | 23,458.97 | -0.55% | -1.54% | -7.52% |
-| Dow | 48,650.55 | -0.70% | -3.51% | -6.97% |
-| Russell 2000 | 2,626.31 | -0.75% | -3.63% | -6.17% |
-| VIX | 24.74 | +6.41% | +6.36% | +28.19% |
-| 10Y Yield | 4.85 | -0.70% | -3.10% | -4.98% |
-| Dollar Index | 105.91 | +0.38% | +1.21% | +2.66% |
-| Gold | 3,684.10 | -1.59% | -2.66% | -5.18% |
-| Oil (WTI) | 78.04 | +1.09% | -4.35% | -12.06% |
-| Bitcoin | 46,784.00 | -2.31% | -7.31% | -27.12% |
+| Nasdaq | 23,450.08 | -0.58% | -1.58% | -7.55% |
+| Dow | 48,658.90 | -0.68% | -3.49% | -6.96% |
+| Russell 2000 | 2,627.94 | -0.69% | -3.57% | -6.11% |
+| VIX | 24.16 | +3.91% | +3.87% | +25.18% |
+| 10Y Yield | 4.86 | -0.57% | -2.98% | -4.86% |
+| Dollar Index | 105.89 | +0.36% | +1.19% | +2.64% |
+| Gold | 3,683.70 | -1.60% | -2.67% | -5.19% |
+| Oil (WTI) | 77.99 | +1.02% | -4.41% | -12.11% |
+| Bitcoin | 46,662.00 | -2.64% | -7.65% | -27.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 362.81 | +3.90% | -1.44% | -8.72% |
-| META | 660.89 | -3.85% | +1.58% | +5.98% |
-| JPM | 293.81 | -3.00% | -6.66% | -14.30% |
-| NVDA | 125.19 | -1.83% | -4.34% | -24.67% |
-| MSFT | 432.43 | -1.70% | -5.70% | -17.32% |
-| AAPL | 333.45 | -1.53% | -4.58% | -6.04% |
-| PLTR | 178.32 | -0.84% | +0.43% | +3.93% |
-| AVGO | 353.66 | +0.82% | +14.00% | -2.94% |
-| XOM | 151.63 | -0.60% | -6.49% | -10.69% |
-| AMZN | 251.38 | -0.40% | -1.52% | -6.00% |
-| BRK-B | 561.43 | +0.13% | -2.58% | -4.81% |
-| GOOGL | 269.17 | +0.12% | -6.46% | -9.89% |
+| META | 660.25 | -3.94% | +1.48% | +5.88% |
+| TSLA | 362.17 | +3.72% | -1.62% | -8.88% |
+| JPM | 293.50 | -3.10% | -6.76% | -14.39% |
+| NVDA | 125.04 | -1.95% | -4.45% | -24.76% |
+| MSFT | 432.12 | -1.77% | -5.77% | -17.38% |
+| AAPL | 332.85 | -1.71% | -4.75% | -6.21% |
+| PLTR | 177.10 | -1.52% | -0.26% | +3.22% |
+| XOM | 151.66 | -0.58% | -6.47% | -10.68% |
+| AVGO | 352.38 | +0.45% | +13.59% | -3.29% |
+| GOOGL | 269.90 | +0.39% | -6.20% | -9.64% |
+| BRK-B | 561.99 | +0.23% | -2.48% | -4.72% |
+| AMZN | 252.36 | -0.01% | -1.14% | -5.64% |
 
-**Top gainers:** BRVE +18.87% · ORKA +17.73% · IQMX +14.90% · PRM +12.85% · SKYD +12.11% · LYCA +10.21% · XE +9.72% · KRSA +9.22%
-**Top losers:** USAR -16.07% · SLS -13.53% · WULF -9.31% · BMY -8.83% · HIMS -8.37% · PS -8.78% · USLM -7.90% · CMG -7.52%
-**Most active:** NVDA -1.84% · ANT +2.99% · SNDK +3.21% · SPCX +1.51% · NIO +3.80% · IREN -6.25% · STLA -7.93% · INTC -3.72%
+**Top gainers:** BRVE +19.25% · ORKA +18.18% · IQMX +15.28% · PRM +13.22% · SKYD +11.90% · LYCA +9.61% · KRSA +9.01% · XE +9.07%
+**Top losers:** USAR -16.33% · SLS -13.86% · WULF -10.27% · HIMS -9.02% · BMY -8.80% · PS -8.64% · USLM -7.81% · CRSP -7.71%
+**Most active:** NVDA -1.95% · ANT +3.48% · SNDK +2.95% · SPCX +1.48% · NIO +3.79% · IREN -6.96% · STLA -8.03% · INTC -4.00%
 
-## 🟢 Insider Buys (1 new, 8 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [LKFN](https://www.sec.gov/Archives/edgar/data/1189422/000118942226000039/0001189422-26-000039-index.htm) | Welch M Scott | Director | $542.90K | 3.5 | +4.7% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 11 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -113,10 +110,8 @@ Total market value $1.75T (−2.40%); Bitcoin share 54.0%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Barclays said to be reviewing new flexible working policy after pushback by employees](https://seekingalpha.com/news/4682268-barclays-said-to-be-reviewing-new-flexible-working-policy-after-pushback-by-employees?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Itochu, Mitsubishi among trading houses interested in TEPCO deal - Reuters](https://seekingalpha.com/news/4682269-itochu-mitsubishi-among-trading-houses-interested-in-tepco-deal-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dell expects strong server demand in 2027 with little exposure to export rules: Susquehanna](https://seekingalpha.com/news/4682267-dell-expects-strong-server-demand-in-2027-with-little-exposure-to-export-rules-susquehanna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [PepsiCo rises as potential leadership change puts turnaround in focus](https://seekingalpha.com/news/4682243-pepsico-rises-as-potential-leadership-change-puts-turnaround-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stellantis stock falls as automaker cuts North American production to reduce inventories, costs](https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html)
+- [Warren Buffett's will directs millions to long-term Berkshire Hathaway employees - report](https://seekingalpha.com/news/4682265-warren-buffetts-will-directs-millions-to-long-term-berkshire-hathaway-employees---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
