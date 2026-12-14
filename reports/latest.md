@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 7:46 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 7:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.50%, Nasdaq 100 +0.27% and Dow +0.57%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.01%) to Japan Nikkei 225 (+2.02%).
+U.S. index futures: S&P 500 +0.58%, Nasdaq 100 +0.42% and Dow +0.56%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−0.13%) to Japan Nikkei 225 (+2.20%).
 
 **Asia**
-Japan Nikkei 225 +2.02%; South Korea KOSPI +1.67%; Australia ASX 200 +0.01%.
+Japan Nikkei 225 +2.20%; South Korea KOSPI +1.81%; Australia ASX 200 −0.13%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.42 (+0.03%); Dollar-yuan (USD/CNY) 6.672 (−0.12%); Euro (EUR/USD) 1.079 (−0.04%); Oil (WTI) 77.52 (+0.41%); Gold 3,760.00 (+0.44%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.38 (+0.01%); Dollar-yuan (USD/CNY) 6.672 (−0.12%); Euro (EUR/USD) 1.079 (−0.02%); Oil (WTI) 77.59 (+0.51%); Gold 3,761.00 (+0.46%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 China: China’s Li Auto doubles down on in-house chip R&D as US curbs exports
@@ -17,8 +17,8 @@ Global: South Korea’s president tells CNBC now may be the ‘cheapest time’ 
 Europe: 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
 
 **Crypto**
-Bitcoin $47,699 (−0.05% in 24h, −30.2% in 30 days); Ether $1,475 (+0.82% in 24h, −23.5% in 30 days).
-Total market value $1.73T (−4.08%); Bitcoin share 55.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,694 (+0.06% in 24h, −30.2% in 30 days); Ether $1,475 (+0.91% in 24h, −23.5% in 30 days).
+Total market value $1.74T (−3.95%); Bitcoin share 55.2%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -34,10 +34,10 @@ Total market value $1.73T (−4.08%); Bitcoin share 55.1%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.47 | -0.04% | +0.79% | +2.22% |
-| Gold | 3,764.60 | +0.56% | -0.53% | -3.11% |
-| Oil (WTI) | 77.56 | +0.47% | -4.94% | -12.60% |
-| Bitcoin | 47,699.00 | -0.05% | +0.89% | -30.08% |
+| Dollar Index | 105.51 | -0.00% | +0.83% | +2.27% |
+| Gold | 3,759.50 | +0.42% | -0.67% | -3.24% |
+| Oil (WTI) | 77.61 | +0.53% | -4.88% | -12.54% |
+| Bitcoin | 47,694.00 | +0.06% | +0.93% | -30.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,7 +49,6 @@ Total market value $1.73T (−4.08%); Bitcoin share 55.1%; Fear & Greed index 6,
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
-| PLTR | 179.83 | -0.57% | +1.07% | +4.31% |
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.59% |
 | TSLA | 349.17 | +0.37% | -14.97% | -10.66% |
