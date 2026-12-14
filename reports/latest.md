@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:48 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.92 (+0.39%); gold 3,682.70 (−1.63%); WTI crude 77.49 (+0.38%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,682.90 (−1.62%); WTI crude 77.51 (+0.40%).
 
 **Volatility**
 VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
@@ -22,7 +22,7 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,383 (−2.96% in 24h, −29.2% in 30 days); Ether $1,425 (−3.34% in 24h, −22.0% in 30 days).
+Bitcoin $46,423 (−2.93% in 24h, −29.2% in 30 days); Ether $1,426 (−3.28% in 24h, −22.0% in 30 days).
 Total market value $1.72T (−3.85%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -39,10 +39,10 @@ Total market value $1.72T (−3.85%); Bitcoin share 54.0%; Fear & Greed index 6,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.92 | +0.39% | +1.23% | +2.67% |
-| Gold | 3,682.70 | -1.63% | -2.70% | -5.21% |
-| Oil (WTI) | 77.49 | +0.38% | -5.03% | -12.68% |
-| Bitcoin | 46,383.00 | -2.96% | -7.96% | -27.63% |
+| Dollar Index | 105.93 | +0.40% | +1.24% | +2.68% |
+| Gold | 3,682.90 | -1.62% | -2.69% | -5.21% |
+| Oil (WTI) | 77.51 | +0.40% | -5.00% | -12.65% |
+| Bitcoin | 46,423.00 | -2.93% | -7.94% | -27.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,7 +64,7 @@ Total market value $1.72T (−3.85%); Bitcoin share 54.0%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (4 new, 73 filings checked)
+## 🟢 Insider Buys (4 new, 80 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [LOGC](https://www.sec.gov/Archives/edgar/data/2064307/000119312526496069/0001193125-26-496069-index.htm) | Levy Paul S | Director | $2.03M | 6.8 | +21.7% | 2026-12-11 |
