@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.91 (+0.38%); gold 3,686.50 (−1.53%); WTI crude 77.31 (+0.14%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.91 (+0.37%); gold 3,686.50 (−1.53%); WTI crude 77.31 (+0.14%).
 
 **Volatility**
 VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,327 (−2.84% in 24h, −28.5% in 30 days); Ether $1,422 (−3.11% in 24h, −20.3% in 30 days).
-Total market value $1.73T (−3.79%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $45,746 (−4.45% in 24h, −28.5% in 30 days); Ether $1,398 (−5.25% in 24h, −20.3% in 30 days).
+Total market value $1.69T (−4.84%); Bitcoin share 53.8%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -39,10 +39,10 @@ Total market value $1.73T (−3.79%); Bitcoin share 54.0%; Fear & Greed index 6,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.91 | +0.38% | +1.21% | +2.66% |
+| Dollar Index | 105.91 | +0.37% | +1.21% | +2.65% |
 | Gold | 3,686.50 | -1.53% | -2.60% | -5.12% |
 | Oil (WTI) | 77.31 | +0.14% | -5.25% | -12.88% |
-| Bitcoin | 46,327.00 | -2.84% | -8.27% | -27.88% |
+| Bitcoin | 45,746.00 | -4.45% | -9.33% | -28.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,12 +64,8 @@ Total market value $1.73T (−3.79%); Bitcoin share 54.0%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (1 new, 28 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [GEVO](https://www.sec.gov/Archives/edgar/data/2151391/000162828026078960/0001628280-26-078960-index.htm) | Werpy Todd Allen | Director | $112.47K | 5.1 | +119.8% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 16 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -120,8 +116,9 @@ Total market value $1.73T (−3.79%); Bitcoin share 54.0%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Western Gold increases non-brokered private placement offering to raise C$2.67](https://seekingalpha.com/news/4682383-western-gold-increases-non-brokered-private-placement-offering-to-raise-c267?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tianci International, Inc. reports FY results](https://seekingalpha.com/news/4682385-tianci-international-inc-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nordson Q4 2026 Earnings Preview](https://seekingalpha.com/news/4682205-nordson-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oracle beats on earnings and guidance as cloud revenue jumps 80%](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html)
+- [Trump Media & Technology Group shareholders approve merger with TAE Technologies](https://seekingalpha.com/news/4682386-trump-media-technology-group-shareholders-approve-merger-with-tae-technologies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
