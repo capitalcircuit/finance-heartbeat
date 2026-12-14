@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.22%, Nasdaq 100 +0.10%, Dow +0.27% and Russell 2000 +0.44%. Largest S&P 500 pre-market move: BMY −9.23%.
+U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.04%, Dow +0.21% and Russell 2000 +0.37%. Largest S&P 500 pre-market move: BMY −8.08%.
 
 **Movers**
-Up: COHR +3.12%; WSM +2.92%; GEV +2.72%; PFG +2.56%; PRU +2.44%; BKR +2.39%.
-Down: BMY −9.23%; BA −3.83%; HPQ −3.21%; GE −2.65%; FCX −2.02%; MSI −1.65%.
+Up: PFG +4.31%; COHR +3.01%; WSM +2.92%; SKYD +2.70%; BKR +2.39%; MKC +2.33%.
+Down: BMY −8.08%; BA −3.85%; HPQ −2.89%; GE −2.77%; FCX −2.41%; FIX −1.83%.
 
 **Macro**
-Oil (WTI) 77.90 (+0.91%); Gold 3,724.20 (−0.52%); 10-year Treasury yield 4.88%; Dollar index 105.75 (+0.23%).
+Oil (WTI) 77.99 (+1.02%); Gold 3,728.60 (−0.40%); 10-year Treasury yield 4.88%; Dollar index 105.77 (+0.25%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.12%; Germany DAX +0.17%; UK FTSE 100 −0.07%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.16%; Germany DAX +0.22%; UK FTSE 100 +0.00%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,752 (−1.93% in 24h, −30.3% in 30 days); Ether $1,449 (−1.44% in 24h, −23.8% in 30 days).
-Total market value $1.71T (−5.62%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,782 (−1.93% in 24h, −30.3% in 30 days); Ether $1,450 (−1.51% in 24h, −23.8% in 30 days).
+Total market value $1.72T (−5.65%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.71T (−5.62%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.60 | +1.51% | +1.46% | +22.28% |
+| VIX | 23.64 | +1.68% | +1.63% | +22.49% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.75 | +0.23% | +1.06% | +2.50% |
-| Gold | 3,721.00 | -0.61% | -1.69% | -4.23% |
-| Oil (WTI) | 77.94 | +0.96% | -4.47% | -12.17% |
-| Bitcoin | 46,752.00 | -1.93% | -7.24% | -27.06% |
+| Dollar Index | 105.77 | +0.24% | +1.08% | +2.52% |
+| Gold | 3,728.10 | -0.42% | -1.50% | -4.05% |
+| Oil (WTI) | 77.99 | +1.02% | -4.41% | -12.11% |
+| Bitcoin | 46,782.00 | -1.93% | -7.18% | -27.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,7 +43,6 @@ Total market value $1.71T (−5.62%); Bitcoin share 54.9%; Fear & Greed index 6,
 | AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
 | META | 687.34 | +5.85% | +9.85% | +9.32% |
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
-| NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
@@ -57,8 +56,12 @@ Total market value $1.71T (−5.62%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 8 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [MTDR](https://www.sec.gov/Archives/edgar/data/1540655/000154065526000045/0001540655-26-000045-index.htm) | Foran Joseph Wm | Chairman and CEO, Director | $641.64K | 11.3 | +54.6% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -71,11 +74,11 @@ _No new open-market insider buys above threshold._
 - **ABTC** (American Bitcoin Corp.): 2 insiders, $4.31M
 - **RELY** (Remitly Global, Inc.): 2 insiders, $1.19M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
+- **MTDR** (Matador Resources Co): 2 insiders, $996.21K
 - **TMS** (Teamshares Inc): 2 insiders, $639.13K
 - **BKD** (Brookdale Senior Living Inc.): 2 insiders, $556.31K
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
-- **MTDR** (Matador Resources Co): 2 insiders, $354.57K
 - **CWBC** (Community West Bancshares): 2 insiders, $320.82K
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 2 insiders, $250.62K
@@ -103,13 +106,10 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Sailfish Royalty declares $0.0375 dividend](https://seekingalpha.com/news/4682076-sailfish-royalty-declares-0_0375-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bristol Myers, J&J slip after failure in late-stage stroke trial](https://seekingalpha.com/news/4682067-bristol-myers-jj-slip-stroke-study-fails?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TeraWulf announces proposed offering of $5.25B of senior secured notes to finance data centers](https://seekingalpha.com/news/4682064-terawulf-announces-proposed-offering-of-525b-of-senior-secured-notes-to-finance-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CI Alternative Diversified Opportunities Fund declares CAD 0.064 dividend](https://seekingalpha.com/news/4682072-ci-alternative-diversified-opportunities-fund-declares-cad-0_064-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CI 1-5 Year Laddered InvGr CorpoRt Bd Idx ETF declares CAD 0.0519 dividend](https://seekingalpha.com/news/4682070-ci-1minus-5-year-laddered-invgr-corport-bd-idx-etf-declares-cad-0_0519-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax TSLA Performance & Distribution Target 25 ETF declares $0.1687 dividend](https://seekingalpha.com/news/4682069-yieldmax-tsla-performance-and-distribution-target-25-etf-declares-0_1687-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CI 1-5 Year Laddr Govt Strip Bd IdxETF ETF declares CAD 0.0733 dividend](https://seekingalpha.com/news/4682068-ci-1minus-5-year-laddr-govt-strip-bd-idxetf-etf-declares-cad-0_0733-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Yarrow Bioscience joins Russell 2000, Russell 3000 and Russell Microcap Indexes](https://seekingalpha.com/news/4682081-yarrow-bioscience-joins-russell-2000-russell-3000-and-russell-microcap-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TAT Technologies to acquire TurbineAero's APU MRO business for $264M](https://seekingalpha.com/news/4682073-tat-technologies-to-acquire-turbineaeros-apu-mro-business-for-264m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [American Airlines and Allegiant top list of undervalued industrials stocks at year end](https://seekingalpha.com/news/4682049-american-airlines-and-allegiant-top-list-of-undervalued-industrials-stocks-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corvex joins the Russell 2000 and Russell 3000 Indexes](https://seekingalpha.com/news/4682079-corvex-joins-the-russell-2000-and-russell-3000-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
