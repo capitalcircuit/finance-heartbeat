@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.03%, Dow +0.19% and Russell 2000 +0.33%. Largest S&P 500 pre-market move: BMY −6.89%.
+U.S. index futures: S&P 500 +0.22%, Nasdaq 100 +0.08%, Dow +0.23% and Russell 2000 +0.42%. Largest S&P 500 pre-market move: BMY −7.36%.
 
 **Movers**
-Up: SKYD +3.81%; PFG +3.75%; WSM +2.92%; COHR +2.46%; GEV +2.43%; VYLR +2.15%.
-Down: BMY −6.89%; BA −3.67%; FCX −3.20%; HPQ −2.50%; GE −2.48%; AFL −1.73%.
+Up: SKYD +4.68%; CSGP +4.39%; PFG +3.52%; WSM +2.92%; COHR +2.72%; GEV +2.21%.
+Down: BMY −7.36%; BA −4.17%; FCX −2.80%; HPQ −2.75%; CRWD −2.44%; GE −2.12%.
 
 **Macro**
-Oil (WTI) 77.81 (+0.79%); Gold 3,727.00 (−0.45%); 10-year Treasury yield 4.88%; Dollar index 105.78 (+0.26%).
+Oil (WTI) 77.98 (+1.01%); Gold 3,731.30 (−0.33%); 10-year Treasury yield 4.88%; Dollar index 105.82 (+0.30%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.11%; Germany DAX +0.18%; UK FTSE 100 −0.03%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.13%; Germany DAX +0.24%; UK FTSE 100 −0.06%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,930 (−1.81% in 24h, −30.4% in 30 days); Ether $1,454 (−1.46% in 24h, −24.0% in 30 days).
-Total market value $1.72T (−5.53%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,914 (−2.17% in 24h, −30.4% in 30 days); Ether $1,452 (−1.98% in 24h, −24.0% in 30 days).
+Total market value $1.74T (−4.00%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.72T (−5.53%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.79 | +2.32% | +2.28% | +23.26% |
-| 10Y Yield | 4.88 | +0.00% | -2.42% | -4.31% |
-| Dollar Index | 105.79 | +0.26% | +1.10% | +2.54% |
-| Gold | 3,722.00 | -0.58% | -1.66% | -4.20% |
-| Oil (WTI) | 77.82 | +0.80% | -4.62% | -12.31% |
-| Bitcoin | 46,930.00 | -1.81% | -6.95% | -26.84% |
+| VIX | 23.60 | +1.51% | +1.46% | +22.28% |
+| 10Y Yield | 4.89 | +0.08% | -2.34% | -4.23% |
+| Dollar Index | 105.83 | +0.30% | +1.14% | +2.58% |
+| Gold | 3,729.30 | -0.38% | -1.47% | -4.02% |
+| Oil (WTI) | 77.93 | +0.95% | -4.49% | -12.18% |
+| Bitcoin | 46,914.00 | -2.17% | -6.97% | -26.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,13 +51,12 @@ Total market value $1.72T (−5.53%); Bitcoin share 54.9%; Fear & Greed index 6,
 | BRK-B | 560.72 | -0.50% | -3.65% | -4.68% |
 | MSFT | 439.91 | -0.38% | -2.24% | -15.59% |
 | TSLA | 349.17 | +0.37% | -14.97% | -10.66% |
-| JPM | 302.90 | -0.09% | -4.70% | -11.79% |
 
 **Top gainers:** TRLN +16.93% · AGLT +14.07% · ULCC +13.91% · MMYT +13.18% · ALK +11.49% · UAL +10.81% · ALGT +10.58% · SHOP +10.31%
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,10 +102,15 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Boeing, GE Aerospace shares fall after 777X engine fix fails testing](https://seekingalpha.com/news/4682109-boeing-ge-aerospace-shares-fall-after-777x-engine-fix-fails-testing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI's next act belongs to hyperscalers, not neoclouds, says Cestrian's King](https://seekingalpha.com/news/4682059-ais-next-act-belongs-to-hyperscalers-not-neoclouds-says-cestrians-king?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF declares $0.012 dividend](https://seekingalpha.com/news/4682110-incomestkd-1x-bitcoin-and-1x-gold-premium-etf-declares-0_012-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF declares $0.019 dividend](https://seekingalpha.com/news/4682108-incomestkd-1x-us-stocks-and-1x-bitcoin-premium-etf-declares-0_019-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Roundhill Gold WeeklyPay ETF declares $0.2258 dividend](https://seekingalpha.com/news/4682131-roundhill-gold-weeklypay-etf-declares-0_2258-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gilead, Merck announce U.S. and EU review of HIV therapy](https://seekingalpha.com/news/4682120-gilead-merck-granted-us-eu-review-hiv-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Roundhill AAPL WeeklyPay ETF declares $0.1386 dividend](https://seekingalpha.com/news/4682130-roundhill-aapl-weeklypay-etf-declares-0_1386-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Roundhill AMD WeeklyPay ETF declares $1.0239 dividend](https://seekingalpha.com/news/4682129-roundhill-amd-weeklypay-etf-declares-1_0239-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks](https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories)
+- [Roundhill AMZN WeeklyPay ETF declares $0.2476 dividend](https://seekingalpha.com/news/4682128-roundhill-amzn-weeklypay-etf-declares-0_2476-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Roundhill ARM WeeklyPay ETF declares $0.2438 dividend](https://seekingalpha.com/news/4682127-roundhill-arm-weeklypay-etf-declares-0_2438-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Roundhill AVGO WeeklyPay ETF declares $0.2873 dividend](https://seekingalpha.com/news/4682125-roundhill-avgo-weeklypay-etf-declares-0_2873-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are easier to bet on](https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
