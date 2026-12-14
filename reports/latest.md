@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.76%, Nasdaq 100 +0.74% and Dow +0.69%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.36%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.80%, Nasdaq 100 +0.70% and Dow +0.72%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.34%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.42%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.36%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.41%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.34%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (+0.16%); Dollar-yuan (USD/CNY) 6.686 (+0.08%); Euro (EUR/USD) 1.077 (−0.16%); Oil (WTI) 77.74 (+0.70%); Gold 3,727.60 (−0.43%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.65 (+0.17%); Dollar-yuan (USD/CNY) 6.685 (+0.07%); Euro (EUR/USD) 1.077 (−0.18%); Oil (WTI) 77.71 (+0.66%); Gold 3,723.10 (−0.55%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Berkshire-backed Itochu and Mitsubishi among trading houses interested in Tepco deal
@@ -18,8 +18,8 @@ Global: Microsoft president warns lack of public trust could hold back AI innova
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $47,338 (−2.66% in 24h, −29.3% in 30 days); Ether $1,485 (−0.58% in 24h, −22.1% in 30 days).
-Total market value $1.73T (−5.75%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,322 (−2.62% in 24h, −29.7% in 30 days); Ether $1,486 (−0.39% in 24h, −22.0% in 30 days).
+Total market value $1.73T (−6.05%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -35,10 +35,9 @@ Total market value $1.73T (−5.75%); Bitcoin share 55.0%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.59 | +0.08% | +0.91% | +2.35% |
-| Gold | 3,728.70 | -0.40% | -1.48% | -4.03% |
-| Oil (WTI) | 77.72 | +0.67% | -4.74% | -12.42% |
-| Bitcoin | 47,338.00 | -2.66% | -6.18% | -26.23% |
+| Dollar Index | 105.62 | +0.10% | +0.94% | +2.37% |
+| Gold | 3,726.70 | -0.45% | -1.54% | -4.08% |
+| Oil (WTI) | 77.76 | +0.73% | -4.69% | -12.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -104,6 +103,9 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Lockheed Martin units win $40.1M in Army and Navy contract modifications](https://seekingalpha.com/news/4681979-lockheed-martin-units-win-401m-in-army-and-navy-contract-modifications?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
