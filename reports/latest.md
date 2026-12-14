@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 2:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.72%, Nasdaq 100 +0.64% and Dow +0.68%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.35%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.71%, Nasdaq 100 +0.64% and Dow +0.64%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.24%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.52%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.35%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.60%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.24%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.59 (+0.14%); Dollar-yuan (USD/CNY) 6.684 (+0.05%); Euro (EUR/USD) 1.079 (−0.04%); Oil (WTI) 77.86 (+0.85%); Gold 3,734.40 (−0.25%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.59 (+0.13%); Dollar-yuan (USD/CNY) 6.685 (+0.07%); Euro (EUR/USD) 1.078 (−0.10%); Oil (WTI) 77.60 (+0.52%); Gold 3,731.90 (−0.32%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Oasis sues former Nidec executives for $2.7 billion in damages
@@ -18,8 +18,8 @@ Global: Nvidia should do the chip sector a favor and cut its guidance, analyst s
 Europe: Would you charge guests for a Christmas meal?
 
 **Crypto**
-Bitcoin $47,523 (−1.97% in 24h, −29.3% in 30 days); Ether $1,486 (−0.18% in 24h, −22.1% in 30 days).
-Total market value $1.74T (−5.41%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,306 (−2.43% in 24h, −29.3% in 30 days); Ether $1,481 (−0.65% in 24h, −22.1% in 30 days).
+Total market value $1.73T (−5.58%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -30,15 +30,14 @@ Total market value $1.74T (−5.41%); Bitcoin share 55.0%; Fear & Greed index 6,
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,066.17 | +0.28% | -3.16% | -7.26% |
-| Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.51 | +0.00% | +0.83% | +2.27% |
-| Gold | 3,736.50 | -0.19% | -1.28% | -3.83% |
-| Oil (WTI) | 77.80 | +0.78% | -4.65% | -12.33% |
-| Bitcoin | 47,523.00 | -1.97% | -5.78% | -25.92% |
+| Dollar Index | 105.50 | -0.01% | +0.82% | +2.26% |
+| Gold | 3,734.40 | -0.25% | -1.33% | -3.88% |
+| Oil (WTI) | 77.60 | +0.52% | -4.89% | -12.55% |
+| Bitcoin | 47,306.00 | -2.43% | -6.25% | -26.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -106,8 +105,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [BAE Systems unit secures $421M U.S. Air Force F-16 hardware contract](https://seekingalpha.com/news/4681975-bae-systems-unit-secures-421m-us-air-force-f-16-hardware-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [General Dynamics unit secures $77.6M Navy strategic weapon system modification](https://seekingalpha.com/news/4681974-general-dynamics-unit-secures-776m-navy-strategic-weapon-system-modification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic's CEO Amodei says no AI models are too risky](https://seekingalpha.com/news/4681983-anthropics-ceo-amodei-says-no-ai-models-are-too-risky?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
