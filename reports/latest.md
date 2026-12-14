@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.53%, Nasdaq 100 +0.32% and Dow +0.53%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.23%) to Japan Nikkei 225 (+1.85%).
+U.S. index futures: S&P 500 +0.50%, Nasdaq 100 +0.24% and Dow +0.52%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.24%) to Japan Nikkei 225 (+1.79%).
 
 **Asia**
-Japan Nikkei 225 +1.85%; Hong Kong Hang Seng +0.28%; China Shanghai Composite +0.11%; China Shenzhen Component +0.52%; South Korea KOSPI +1.31%; Taiwan TAIEX +0.54%; Australia ASX 200 −0.10%; India Sensex −0.23%.
+Japan Nikkei 225 +1.79%; Hong Kong Hang Seng +0.38%; China Shanghai Composite +0.11%; China Shenzhen Component +0.38%; South Korea KOSPI +1.23%; Taiwan TAIEX +0.38%; Australia ASX 200 −0.10%; India Sensex −0.24%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.46 (+0.06%); Dollar-yuan (USD/CNY) 6.681 (+0.01%); Euro (EUR/USD) 1.079 (−0.01%); Oil (WTI) 78.05 (+1.10%); Gold 3,734.40 (−0.25%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.51 (+0.08%); Dollar-yuan (USD/CNY) 6.681 (+0.01%); Euro (EUR/USD) 1.079 (−0.03%); Oil (WTI) 77.93 (+0.95%); Gold 3,729.30 (−0.38%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: <i>Tankan</i> shows business confidence at highest levels since 1991
@@ -18,8 +18,8 @@ Global: 'Finish it all up': Trump says U.S. could go on the 'offensive' against 
 Europe: Anthropic boss says 'we don't know how' AI models work
 
 **Crypto**
-Bitcoin $47,257 (−2.39% in 24h, −29.1% in 30 days); Ether $1,473 (−0.90% in 24h, −21.8% in 30 days).
-Total market value $1.73T (−5.32%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,337 (−2.35% in 24h, −29.1% in 30 days); Ether $1,474 (−0.94% in 24h, −21.8% in 30 days).
+Total market value $1.73T (−5.37%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,9 +36,9 @@ Total market value $1.73T (−5.32%); Bitcoin share 55.0%; Fear & Greed index 6,
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
 | Dollar Index | 105.48 | -0.02% | +0.81% | +2.24% |
-| Gold | 3,732.10 | -0.31% | -1.39% | -3.94% |
-| Oil (WTI) | 78.00 | +1.04% | -4.40% | -12.10% |
-| Bitcoin | 47,257.00 | -2.39% | -0.05% | -30.73% |
+| Gold | 3,729.30 | -0.38% | -1.47% | -4.02% |
+| Oil (WTI) | 77.93 | +0.95% | -4.49% | -12.18% |
+| Bitcoin | 47,337.00 | -2.35% | +0.06% | -30.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -104,6 +104,9 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Mixed Signals for Japan: Factory production contracts while BoJ sentiment reaches 35-year peak](https://seekingalpha.com/news/4681961-mixed-signals-for-japan-factory-production-contracts-while-boj-sentiment-reaches-35-year-peak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
