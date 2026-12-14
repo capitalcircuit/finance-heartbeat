@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "id": "dip",
@@ -83,13 +83,28 @@
    "kind": "Stocks",
    "v": "none",
    "what": "Buy what U.S. House members bought, the day after it is disclosed.",
-   "got": "47%",
+   "got": "48%",
    "vs": "50%",
    "unit": "beat the S&P 500 over the next month vs a coin flip",
-   "n": "1,591 buys, Dec 2024–2026",
+   "n": "2,487 buys, Dec 2024–2026",
    "why": "No reliable edge after 1, 3 or 6 months, including when several members bought the same stock. Only two years of data so far.",
    "go": "#politicians",
    "how": "House disclosures filed since December 2024, S&P 500 stocks. Bought at the first close after the filing became public, not on the day the member traded. Held 21, 63 and 126 trading days, against the S&P 500 and the average stock on the same days."
+  },
+  {
+   "id": "together",
+   "q": "Do stocks do better when insiders and Congress both buy?",
+   "name": "Insiders and Congress buying together",
+   "kind": "Stocks",
+   "v": "none",
+   "what": "Buy a stock when an insider and a member of Congress both reported buying it within 90 days.",
+   "got": "43%",
+   "vs": "50%",
+   "unit": "beat the average S&P 500 stock over the next month vs a coin flip",
+   "n": "183 cases, Jan 2025–2026",
+   "why": "Agreement didn't help: these stocks did slightly worse than the average stock over the next month, and about the same over three months. A small sample from two years.",
+   "go": "#together",
+   "how": "S&P 500 stocks with an insider purchase and more members of Congress buying than selling, both made public within 90 days. Bought at the first close after the second report. One case per stock a month, compared with the average S&P 500 stock over the same days. Two or more members, a 30-day window and a three-month hold showed no reliable edge either. Past moves of large managers aren't in this test: we only have their latest quarter."
   },
   {
    "id": "contracts",

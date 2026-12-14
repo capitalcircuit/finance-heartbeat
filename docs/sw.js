@@ -20,3 +20,6 @@ self.addEventListener("fetch", (e) => {
       .catch(() => caches.match(key).then((r) => r || caches.match("/")))
   );
 });
+// watchlist alerts: a click opens the stock in a tab that is already open, or a new one
+self.addEventListener("notificationclick", (e) => { e.notification.close(); const to = new URL(e.notification.data?.go || "/", location.origin).href;
+  e.waitUntil(clients.matchAll({ type: "window" }).then((L) => { const c = L.find((x) => x.url.startsWith(location.origin)); return c ? c.focus().then(() => c.navigate(to)) : clients.openWindow(to); })); });

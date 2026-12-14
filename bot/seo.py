@@ -15,7 +15,7 @@ from .institutions import tidy
 SITE = "https://capitalcircuit.org"
 BRAND = " | Capital Circuit"
 MIN_TRADES = 3   # members with fewer disclosed trades don't get a page (too little to read)
-_ENTITY = re.compile(r"\b(llc|inc|corp|corporation|co|company|capital|funds?|trust|lp|partners|partnership|management|holdings|group|ltd|limited|"
+_ENTITY = re.compile(r"\bS\.?A\.?(?=\s|$|,)|\bC\.V\.|\b(llc|inc|corp|corporation|co|company|capital|funds?|trust|lp|partners|partnership|management|holdings|group|ltd|limited|"
                      r"foundation|bank|advis[oe]rs|investments?|associates|plc|sa|ag|nv|gmbh|ventures|equity|master|offshore|family)\b|,", re.I)
 
 
@@ -234,6 +234,19 @@ def sections(P, cong, inst, known, names):
             "How many days insiders and members of Congress take to report their stock trades, by month, with the latest reports. From official filings.",
             f"<p>Insiders must report trades within two business days and members of Congress within 45 days. In the last 30 days {g['now']['f4'][1]}% of {g['now']['f4'][0]:,} insider reports came later than that, and {g['now']['con'][2]} of {g['now']['con'][0]} Congress reports included a trade more than 45 days old. Corrected reports and extensions can look late.</p>"
             + table(["Month filed", "Form 4s", "Late", "Congress reports", "Typical delay, days", "Over 45 days"], [[m[0], f"{m[1]:,}", f"{m[2]:.1f}%", str(m[3]), str(m[4] if m[4] is not None else "–"), "–" if m[5] is None else f"{m[5]}%"] for m in reversed(g["mo"])]))
+    tg, ck = P.get("together") or {}, P.get("check") or {}
+    R = tg.get("rows") or []
+    side = lambda d: {1: "buying", -1: "selling"}.get((d or [0])[0], "–")
+    add("moving-together", "together", "Stocks Insiders, Congress & Big Funds Are Buying or Selling Together", "Moving together",
+        "Stocks on which company insiders, members of Congress and large fund managers are on the same side, from official filings. Free, with a test of whether it helps.",
+        f"<p>Three groups report their trades: company insiders (last 90 days), members of Congress (reports from the last 180 days) and large managers (quarter ended {day(tg.get('period'))}). "
+        "A stock is listed when at least two lean the same way and none leans the other way. In our test, stocks that insiders and Congress both bought did not beat the average S&amp;P 500 stock.</p>"
+        + "".join(f"<h3>{h}</h3>" + table(["Stock", "Company", "Insiders", "Congress", "Large managers"], [[stock(r["t"], known), esc(r.get("n") or ""), side(r.get("i")), side(r.get("c")), side(r.get("q"))] for r in R if r["k"] == k][:40]) for k, h in (("up", "Buying"), ("dn", "Selling")) if any(r["k"] == k for r in R)))
+    nm = {"ins": ("Insider trades shown", "SEC Form 4"), "miss": ("Insider trades that should be listed", "SEC daily index"), "house": ("House trades", "Clerk of the House"), "inst": ("Large managers' totals", "SEC Form 13F"), "px": ("Stock prices", "Nasdaq")}
+    add("data-check", "check", "Data Check: Our Insider & Congress Numbers vs. Official Filings", "Data check",
+        "A random sample of our insider, Congress, fund and price data compared with the official filings every day. Differences are published.",
+        "<p>Once a day a separate program opens a random sample of official filings again and compares them with what this site shows. Differences are listed on this page.</p>"
+        + (table(["What", "Official source", "Matches", "Checked"], [[a, b, f"{ck[k]['ok']:,}", f"{ck[k]['n']:,}"] for k, (a, b) in nm.items() if ck.get(k) and ck[k]["n"]]) if ck else ""))
     bad = [x for x in E if x["v"] == "none"]
     add("failed-signals", "evidence/none", "Trading Signals That Don't Work: Every One We Tested and Rejected", "Failed signals",
         f"{len(bad)} popular trading signals that showed no edge in our tests, with the sample, the result and how each was tested.",
@@ -397,7 +410,7 @@ def home(P):
         out.append("<h3>Latest Congress trades</h3>" + table(["Filed", "Member", "Stock", "Type", "Amount"], [[day(t["filed"]), esc(clean_name(t["politician"])), stock(t["ticker"], known), esc(t["type"].title()), esc(t["amount"])] for t in P["congress"][:8]]))
     out.append("<h3>More on Capital Circuit</h3><p>Capital Circuit is a free market research site built on public records. No account is needed.</p><ul>" + "".join(f'<li><a href="{u}">{t}</a>: {d}</li>' for u, t, d in (
         ("/signal-scorecard", "Signal scorecard", "popular trading signals tested on real prices, including the ones that fail"),
-        ("/signals-now", "Signals now", "which tested signals are firing today"), ("/failed-signals", "Failed signals", "the ones that showed no edge"), ("/earnings-reactions", "Earnings reactions", "how stocks move after they report"),
+        ("/signals-now", "Signals now", "which tested signals are firing today"), ("/moving-together", "Moving together", "stocks insiders, Congress and large managers are buying or selling at the same time"), ("/data-check", "Data check", "our numbers against the official filings, every day"), ("/failed-signals", "Failed signals", "the ones that showed no edge"), ("/earnings-reactions", "Earnings reactions", "how stocks move after they report"),
         ("/public-flow", "Public flow", "insider and Congress buying compared with similar companies"), ("/disclosure-delays", "Disclosure delays", "how late trades are reported"),
         ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what House members and senators disclosed"),
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
@@ -461,6 +474,9 @@ def build(docs, P):
     P = {**P, "scanned": scanned(docs), "scanned_all": scanned(docs, 0)}
     if (docs / "world.json").exists():
         P["world"] = json.loads((docs / "world.json").read_text())   # from the previous run
+    for k in ("together", "check"):
+        if (docs / f"{k}.json").exists():
+            P[k] = json.loads((docs / f"{k}.json").read_text())   # from the previous run
     if (docs / "flow.json").exists():
         P["flow"] = json.loads((docs / "flow.json").read_text())   # from the previous run, about 10 minutes old
     known |= set(P["scanned_all"])

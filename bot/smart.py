@@ -49,8 +49,8 @@ def run(docs, react=None):
     for L, v in by.items():
         (folder / f"{L}.json").write_text(json.dumps({"period": M.get("period"), "managers": M.get("managers"), "gov_to": G.get("to"), "s": v}, separators=(",", ":")))
     if I.get("rows") and S.get("rows"):
-        c = {k: S["cols"].index(k) for k in ("s", "n", "sec", "cap")}
+        c = {k: S["cols"].index(k) for k in ("s", "n", "sec", "cap", "ind")}
         have = {r[1] for r in I["rows"]}
-        I["tk"] = {r[c["s"]]: [r[c["n"]], r[c["sec"]], r[c["cap"]]] for r in S["rows"] if r[c["s"]] in have}
+        I["tk"] = {r[c["s"]]: [r[c["n"]], r[c["sec"]], r[c["cap"]], r[c["ind"]]] for r in S["rows"] if r[c["s"]] in have}
         (docs / "insiders.json").write_text(json.dumps(I, separators=(",", ":")))
     print(f"  public records: {len(out)} stocks, {len(by)} files")

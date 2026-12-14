@@ -37,13 +37,25 @@ HOUSE_PDF = "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/{y}/{doc}.
 TYPE = {"P": "BUY", "S": "SELL", "S (PARTIAL)": "SELL", "E": "EXCHANGE"}
 OWNER = {"SP": "Spouse", "JT": "Joint", "DC": "Child", "": "Self"}
 
+STATUS = re.compile(r"F\s*(?:iling)?\s*S\s*(?:tatus)?\s*:\s*(\w+)")   # "F S: New", "Amended" or "Deleted" under each trade
+
 # One transaction line in an electronically filed House PTR, e.g.
-# "SP Apple Inc. - Common Stock (AAPL) [ST] P 11/15/2026 11/18/2026 $1,001 - $15,000"
+# "SP Apple Inc. - Common Stock (AAPL) [ST] P 11/15/2026 11/18/2026 $1,001 - $15,000"; a long name can push "(AAPL) [ST]" to its own line (missed until 2026-12-14)
 ROW = re.compile(
-    r"(?:(SP|JT|DC)\s+)?(?P<asset>[^\n$]{2,160}?)\((?P<ticker>[A-Z][A-Z0-9.\-]{0,6})\)\s*"
+    r"(?:(SP|JT|DC)\s+)?(?P<asset>[^\n$]{2,160}?)\s*\((?P<ticker>[A-Z][A-Z0-9.\-]{0,6})\)\s*"
     r"\[(?P<atype>[A-Z]{2})\]\s*(?P<type>S \(partial\)|P|S|E)\s+"
     r"(?P<date>\d{2}/\d{2}/\d{4})\s*(?P<notif>\d{2}/\d{2}/\d{4})\s*"
     r"(?P<amt>Over \$[\d,]+|\$[\d,]+\s*-\s*\$[\d,]+|\$[\d,]+)", re.S)
+
+
+# a trade can be cut by the end of a page: the page's heading lands inside it, and the name's last line with the ticker comes after the dates and the amount
+HEAD = re.compile(r"\s*(?:Filing ID #\d+\s*)?ID\s+Owner\s+Asset\s+Transaction\s*Type\s*Date\s+Notification\s*Date\s*Amount\s+Cap\.\s*Gains\s*>\s*\$200\?")
+CUT = re.compile(r"(?P<row>(?:S \(partial\)|P|S|E)\s+\d{2}/\d{2}/\d{4}\s*\d{2}/\d{2}/\d{4}\s*(?:Over \$[\d,]+|\$[\d,]+\s*-\s*\$[\d,]+|\$[\d,]+(?:\s*-)?))\s*\n"
+                 r"(?P<rest>(?:(?!F\s*S\s*:)[^\n$]*\n?){1,3}?\([A-Z][A-Z0-9.\-]{0,6}\)\s*\[[A-Z]{2}\])(?P<top>\s*\$[\d,]+)?(?=\s*F\s*S\s*:)")
+
+
+def joined(text):
+    return CUT.sub(lambda m: f"{m['rest']} {m['row']} {(m['top'] or '').strip()}", HEAD.sub("", text.replace("\x00", "")))
 
 
 def _amount_low(a):
@@ -75,9 +87,15 @@ def trades(f):
     from pypdf import PdfReader  # installed by the GitHub Actions workflow
     url = HOUSE_PDF.format(y=f["year"], doc=f["doc"])
     pdf = PdfReader(io.BytesIO(http(url, timeout=60)))
-    text = "\n".join((p.extract_text() or "") for p in pdf.pages).replace("\x00", "")
-    out = []
-    for m in ROW.finditer(text):
+    return parse("\n".join((p.extract_text() or "") for p in pdf.pages), f, url)
+
+
+def parse(text, f, url):
+    text, out = joined(text), []
+    found = list(ROW.finditer(text))
+    for i, m in enumerate(found):
+        st = STATUS.search(text, m.end(), found[i + 1].start() if i + 1 < len(found) else len(text))
+        st = (st[1] if st else "New").lower()
         out.append({
             "chamber": "House", "politician": f["name"], "district": f["district"],
             "owner": OWNER.get(m.group(1) or "", m.group(1)), "ticker": m.group("ticker"),
@@ -85,7 +103,7 @@ def trades(f):
             "type": TYPE.get(m.group("type").upper(), m.group("type")),
             "date": datetime.strptime(m.group("date"), "%m/%d/%Y").date().isoformat(),
             "filed": f["filed"], "amount": re.sub(r"\s+", " ", m.group("amt")),
-            "amount_low": _amount_low(m.group("amt")), "url": url,
+            "amount_low": _amount_low(m.group("amt")), "url": url, **({"am": 1} if st == "amended" else {"del": 1} if st == "deleted" else {}),
         })
     return out
 
@@ -127,7 +145,18 @@ def fetch(state, days=30, max_new=40):
 
     state["seen_congress"] = sorted(seen)[-5000:]
     cutoff = (datetime.now() - timedelta(days=120)).date().isoformat()
-    state["congress_log"] = [t for t in state.get("congress_log", []) if t["filed"] >= cutoff] + new + old_senate
+    if state.get("congress_v") != 2:   # 2026-12-14: 28% of House trades had been missed (see ROW); the repaired history replaces the running list once
+        import json
+        from pathlib import Path
+        state["congress_log"] = json.loads((Path(__file__).resolve().parent.parent / "data" / "congress_history.json").read_text())
+        state["congress_v"] = 2
+    log = [t for t in state.get("congress_log", []) if t["filed"] >= cutoff]
+    for t in new + old_senate:
+        if t.get("am") or t.get("del"):
+            log = corrected(log, t)
+        if not t.get("del"):
+            log.append(t)
+    state["congress_log"] = log
     new.sort(key=lambda t: (-t["amount_low"], t["date"]))
     return new, state["congress_log"]
 
@@ -153,11 +182,26 @@ def history(new, path):
     have = {key(t) for t in h}
     same = lambda t: (t["politician"], t["ticker"], t["date"], t["type"], t["amount"], t["owner"])
     known = {same(t) for t in h}   # an amended Senate report ("am") repeats the first one
-    h += [t for t in new if key(t) not in have and not (t.get("am") and same(t) in known)]
+    for t in new:
+        if key(t) in have or (t.get("am") and same(t) in known):
+            continue
+        if t.get("am") or t.get("del"):   # a correction replaces the trade it corrects; a deletion only removes it
+            h = corrected(h, t)
+        if not t.get("del"):
+            h.append(t)
     cut = (datetime.now() - timedelta(days=HIST_DAYS)).date().isoformat()
     h = sorted((t for t in h if t["date"] >= cut), key=lambda t: (t["filed"], t["date"]), reverse=True)
     path.write_text(json.dumps(h, separators=(",", ":")))
     return h
+
+
+def corrected(h, t):
+    """The history without the older version of trade `t` (same member, stock, day, side and owner, in another report; the closest amount when there are several)."""
+    old = [x for x in h if x["url"] != t["url"] and all(x.get(k) == t.get(k) for k in ("politician", "ticker", "date", "type", "owner"))]
+    if not old:
+        return h
+    gone = min(old, key=lambda x: abs(x["amount_low"] - t["amount_low"]))
+    return [x for x in h if x is not gone]
 
 
 def backfill(path, days=HIST_DAYS, workers=6):
@@ -195,7 +239,7 @@ def portfolios(hist, out_path, max_age_h=20):
     if out_path.exists():
         old = json.loads(out_path.read_text())
         age = (datetime.now() - datetime.fromisoformat(old["updated"])).total_seconds() / 3600
-        if age < max_age_h and old.get("n") == len(hist) and old.get("v") == 3:
+        if age < max_age_h and old.get("n") == len(hist) and old.get("v") == 4:
             return old
     who = canonical(hist)
     hist = [{**t, "politician": who.get(t["politician"], t["politician"]), "ticker": (t.get("ticker") or "").replace(".", "-")} for t in hist]  # BRK.B -> BRK-B (Yahoo + our links)
@@ -249,8 +293,8 @@ def portfolios(hist, out_path, max_age_h=20):
         rows.append(p)
     rows.sort(key=lambda p: -p["vol"])
     trades = [{"p": t["politician"], "t": t["ticker"], "a": t.get("asset", "")[:90], "ty": t["type"], "d": t["date"], "f": t["filed"],
-               "amt": t["amount"], "o": t.get("owner", ""), "u": (re.search(r"ptr-pdfs/(\d+/\d+)\.pdf", t.get("url") or "") or re.search(r"senate\.gov/search/view/(ptr/[0-9a-f-]+)", t.get("url") or "") or [0, None])[1], "r": ret(t["ticker"], t["date"]) if t["type"] == "BUY" else None} for t in hist]
-    out = {"updated": datetime.now().isoformat(timespec="seconds"), "v": 3, "n": len(hist), "people": rows, "trades": trades}
+               "amt": t["amount"], "o": t.get("owner", ""), "u": (re.search(r"ptr-pdfs/(\d+/\d+)\.pdf", t.get("url") or "") or re.search(r"senate\.gov/search/view/(ptr/[0-9a-f-]+)", t.get("url") or "") or [0, None])[1], "r": ret(t["ticker"], t["date"]) if t["type"] == "BUY" else None, **({"am": 1} if t.get("am") else {})} for t in hist]
+    out = {"updated": datetime.now().isoformat(timespec="seconds"), "v": 4, "n": len(hist), "people": rows, "trades": trades}
     out_path.write_text(json.dumps(out, separators=(",", ":")))
     print(f"  congress portfolios: {len(rows)} members, {len(hist)} trades, {len(px)} priced tickers")
     return out

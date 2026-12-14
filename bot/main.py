@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import board, expect, brief as briefing, calendar_data, flow, options, reactions, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart, world
+from . import board, expect, brief as briefing, calendar_data, flow, options, reactions, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart, together, verify, world
 from .util import http
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -84,7 +84,7 @@ def main():
 
     # Only recent Congress trades: late filers sometimes disclose trades from many months ago
     cg_cut = datetime.fromordinal(now_et.date().toordinal() - cfg.get("congress_max_age_days", 90)).date().isoformat()
-    cg_new = [t for t in cg_new if t["date"] >= cg_cut]
+    cg_new = [t for t in cg_new if t["date"] >= cg_cut and not t.get("del")]
     cg_log = [t for t in cg_log if t["date"] >= cg_cut]
     who = congress.canonical(cg_log)
     cg_log = [{**t, "politician": who.get(t.get("politician"), t.get("politician"))} for t in cg_log]
@@ -170,7 +170,7 @@ def main():
         "board": board_d, "expect": {k: exp_d[k] for k in ("fed", "opt") if exp_d.get(k)}, "crypto": cx, "perps": perps, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
-        "evidence": {**json.loads((ROOT / "bot" / "evidence.json").read_text()), "recent": json.loads((ROOT / "bot" / "evidence_recent.json").read_text())},
+        "evidence": {**json.loads((ROOT / "bot" / "evidence.json").read_text()), "recent": json.loads((ROOT / "bot" / "evidence_recent.json").read_text()), "reg": json.loads((ROOT / "bot" / "evidence_regimes.json").read_text())},
         "sigstats": json.loads((ROOT / "bot" / "signal_stats.json").read_text()),
         "mgauge": mgauge, "mstats": json.loads((ROOT / "bot" / "market_stats.json").read_text()),
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],
@@ -206,6 +206,8 @@ def main():
         step("world markets", lambda: world.run(ROOT / "docs"), None)
         step("signals now + public flow", lambda: flow.run(ROOT / "docs", closes, mgauge, cx, react, http), None)
     step("public records per stock", lambda: smart.run(ROOT / "docs", react), None)
+    step("moving together, alerts, search names", lambda: together.run(ROOT / "docs"), None)
+    step("check against official sources", lambda: verify.run(ROOT / "docs"), None)
     send_alert(args, reasons, site, ai, buys, fresh)
 
 

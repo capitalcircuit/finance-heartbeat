@@ -5,6 +5,7 @@ import re
 import time
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 
 from .util import http
 
@@ -102,25 +103,53 @@ def parse_form4(text, acc, url):
             "shares": round(a["shares"]), "value": round(a["value"]),
             "avg_price": round(a["value"] / a["shares"], 2), "date": a["date"],
             "stake_change_pct": round(100 * a["shares"] / before, 1) if before > 0 else None,
-            "planned_10b5_1": plan,
+            "planned_10b5_1": plan, "amended": g(root, "documentType") == "4/A",
+            "filed": f"{f[1]}-{f[2]}-{f[3]}" if (f := re.search(r"FILED AS OF DATE:\s*(\d{4})(\d\d)(\d\d)", text)) else "",
+            "ts": f"{t[1]}:{t[2]}" if (t := re.search(r"<ACCEPTANCE-DATETIME>\d{8}(\d\d)(\d\d)", text)) else "",
         })
     return events
 
 
 # ---------------- the one-year log (docs/insiders.json, published on the `live` branch; it is also the bot's own memory) ----------------
-COLS = ["ty", "t", "n", "o", "r", "v", "px", "sh", "st", "pl", "d", "f", "a"]   # type, ticker, issuer, owner, roles, value, price, shares, stake %, 10b5-1 plan, traded, filed, accession
+COLS = ["ty", "t", "n", "o", "r", "v", "px", "sh", "st", "pl", "d", "f", "a", "am", "ts"]   # type, ticker, issuer, owner, roles, value, price, shares, stake %, 10b5-1 plan, traded, filed, accession,
+# am = 1 when the figures come from a corrected report (Form 4/A) or a correction left them unchanged, ts = time the SEC accepted it (ET; "" when only the day is known)
 KEEP_DAYS, MIN_BUY, MIN_SELL = 366, 25_000, 2_000_000
 INDEX = "https://www.sec.gov/Archives/edgar/daily-index/{y}/QTR{q}/"
 
 
 def row(e):
     return [e["type"][0], e["ticker"].replace(".", "-").replace("/", "-"), e["issuer"], e["owner"], e["roles"], e["value"], e["avg_price"], e["shares"], e["stake_change_pct"],
-            int(e["planned_10b5_1"]), e["date"], e.get("filed") or "", f"{int(m[1])}/{e['accession']}" if (m := re.search(r"edgar/data/(\d+)/", e["url"])) else e["accession"]]
+            int(e["planned_10b5_1"]), e["date"], e.get("filed") or "", f"{int(m[1])}/{e['accession']}" if (m := re.search(r"edgar/data/(\d+)/", e["url"])) else e["accession"],
+            int(bool(e.get("amended"))), e.get("ts") or ""]
 
 
 def load_log(path):
     J = json.loads(path.read_text()) if path.exists() else {}
+    if J.get("cols") == COLS[:13]:   # the file from before 2026-12-14 had no amended flag and no time: both come from the SEC's own lists (bot/form4_seed.json)
+        seed = json.loads(Path(__file__).with_name("form4_seed.json").read_text())
+        fixed, ts = set(seed["am"]), seed["ts"]
+        for r in J["rows"]:
+            r[11] = r[11] or seed["f"].get(r[12].split("/")[-1], "")
+        old = [r + [int(a in fixed), f"{ts[a][:2]}:{ts[a][2:]}" if a in ts else ""] for r in J["rows"] for a in [r[12].split("/")[-1]]]
+        J = {**J, "cols": COLS, "days": [], "rows": [r for r in old if not r[13]]}   # no days done: the last two weeks are read again for corrections, which the old version skipped
+        for r in sorted((r for r in old if r[13]), key=lambda r: r[11]):
+            correct(J["rows"], r)
+            J["rows"].append(r)
+        print(f"  insiders: {len(fixed)} corrected reports marked, {len(old) - len(J['rows'])} originals they replace removed")
     return J if J.get("cols") == COLS else {"cols": COLS, "days": [], "rows": []}
+
+
+def correct(rows, r):
+    """A corrected report (4/A) repeats a trade we already list: drop the old version, keep its first filing date. Same person, stock, day and side, and
+    shares or value of a similar size; otherwise the correction added a trade that was missing, and both stay."""
+    near = lambda a, b: a and b and .5 <= a / b <= 2
+    for x in rows:
+        if x is not r and x[0] == r[0] and x[1] == r[1] and x[3] == r[3] and x[10] == r[10] and x[12] != r[12] and (near(x[7], r[7]) or near(x[5], r[5])):
+            rows.remove(x)
+            if x[11] and x[11] <= (r[11] or x[11]):
+                r[11], r[14] = x[11], x[14]
+            return True
+    return False
 
 
 def add_rows(J, events, today=None):
@@ -135,6 +164,15 @@ def add_rows(J, events, today=None):
             continue
         if r[5] > 5e10 or (r[6] > 20_000 and r[1] != "BRK-A"):
             continue   # typing errors in the price (the total entered as the price per share)
+        if r[13]:
+            same = next((x for x in J["rows"] if x[0] == r[0] and x[1] == r[1] and x[3] == r[3] and x[10] == r[10] and x[7] == r[7] and x[5] == r[5]), None)
+            if same:   # the correction changed something else: the figures stand
+                same[13] = 1
+                continue
+            if correct(J["rows"], r):
+                J["rows"].append(r); accs.add((r[0], e["accession"]))
+                have.setdefault((r[0], r[1], r[10], r[7]), []).append(r)
+                continue
         twin = have.setdefault((r[0], r[1], r[10], r[7]), [])
         if any(x[3] == r[3] or ((not is_person(x[4]) or not is_person(r[4])) and abs(x[6] - r[6]) < .02) for x in twin):
             continue
@@ -186,7 +224,7 @@ def catch_up(J, seen, budget_s=45, back=12):
         left = {}
         for line in txt.splitlines():
             f = line.split()
-            if len(f) > 4 and f[0] == "4":
+            if len(f) > 4 and f[0] in ("4", "4/A"):
                 left.setdefault(f[-1].split("/")[-1][:-4], "https://www.sec.gov/Archives/" + f[-1])
         for acc, url in left.items():
             if acc in seen:
@@ -216,7 +254,7 @@ def fetch(cfg, state, path):
     events = []
     for acc, url, at in filings:
         try:
-            events += [{**e, "filed": at[:10]} for e in parse_form4(_get(url), acc, url)]
+            events += [{**e, "filed": e["filed"] or at[:10]} for e in parse_form4(_get(url), acc, url)]
         except Exception as e:  # one bad filing never stops the run
             print(f"  skip {acc}: {e}")
         seen[acc] = 1
@@ -228,7 +266,7 @@ def fetch(cfg, state, path):
     buys = sorted((e for e in events if e["type"] == "BUY" and e["value"] >= icfg["min_buy_usd"]), key=lambda e: -e["value"])
     ago = lambda n: (datetime.now(timezone.utc) - timedelta(days=n)).date().isoformat()
     as_event = lambda r: {"accession": r[12].split("/")[-1], "cik": r[12].split("/")[0], "ticker": r[1], "issuer": r[2], "owner": r[3], "roles": r[4], "type": "BUY" if r[0] == "B" else "SELL",
-                          "value": r[5], "avg_price": r[6], "shares": r[7], "stake_change_pct": r[8], "planned_10b5_1": bool(r[9]), "date": r[10], "filed": r[11],
+                          "value": r[5], "avg_price": r[6], "shares": r[7], "stake_change_pct": r[8], "planned_10b5_1": bool(r[9]), "date": r[10], "filed": r[11], "amended": bool(r[13]), "ts": r[14],
                           "url": "https://www.sec.gov/Archives/edgar/data/{}/{}/{}-index.htm".format(r[12].split("/")[0], r[12].split("/")[-1].replace("-", ""), r[12].split("/")[-1])}
     state["buy_log"] = [as_event(r) for r in J["rows"] if r[0] == "B" and r[10] >= ago(30)]
     sells = sorted((as_event(r) for r in J["rows"] if r[0] == "S" and r[10] >= ago(30) and r[5] >= icfg["big_sell_usd"]), key=lambda e: -e["value"])[:40]

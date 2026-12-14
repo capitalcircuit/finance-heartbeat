@@ -177,7 +177,7 @@ def concentration(T, M, today, stocks):
 def delays(I, T, today):
     """Form 4: due two business days after the trade. Congress: 45 days at most. One report counts once however many trades it lists."""
     bd = lambda a, b: int(np.busday_count(a, b, holidays=HOL))
-    F = {(r["a"], r["d"]): r for r in I if r["f"] and r["f"] >= r["d"] and r["t"].replace("-", "").isalnum() and not r["t"].endswith("-")}
+    F = {(r["a"], r["d"]): r for r in I if not r.get("am") and r["f"] and r["f"] >= r["d"] and r["t"].replace("-", "").isalnum() and not r["t"].endswith("-")}
     f4 = [(r["f"], bd(r["d"], r["f"]), r) for r in F.values()]
     C = {}
     for t in T:

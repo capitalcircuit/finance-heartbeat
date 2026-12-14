@@ -75,6 +75,10 @@
   .badge{font-size:10.5px;padding:1px 6px;border-radius:6px;background:var(--panel2);color:var(--soft);margin-left:4px;white-space:nowrap}
   .badge.ceo{background:rgba(245,185,66,.15);color:var(--gold)} .badge.cl{background:rgba(96,165,250,.15);color:var(--accent)}
   .badge.plan{background:#2a2a2a;color:#999}
+  .xbar{display:inline-flex;gap:6px;flex-wrap:wrap} .fchips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 10px;font-size:13px} .fchips[hidden]{display:none} .fchip{border:1px solid var(--line);border-radius:4px;padding:2px 4px 2px 8px} .fchip button{background:none;border:0;color:var(--muted);cursor:pointer;padding:2px 5px}
+  .alr{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;padding:10px 0;font-size:13px} .alr .sub{flex:1 1 260px}
+  .hm-off{display:none!important} .hcz{margin:4px 0 20px} .hcz .card{margin-top:10px} .hcz-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:10px 0 14px;font-size:13px} .hcz-r{display:flex;align-items:center;gap:4px;padding:4px 0;border-bottom:1px solid var(--line)} .hcz-r label{flex:1} .hcz-r button{background:none;border:1px solid var(--line);color:var(--text);border-radius:4px;width:28px;height:26px;cursor:pointer} .hcz-r button:disabled{opacity:.3;cursor:default}
+  .rgt{width:100%} .rgt h3{margin:0;font-size:13px} .rgt p{margin:2px 0 0;line-height:1.5;white-space:normal} .rgt td{vertical-align:top} .rgt .m{color:var(--muted);white-space:normal;min-width:90px} .rgt td.w{white-space:normal;min-width:230px} .rgt .nm{max-width:none} .rgt td.f,.rgt td:first-child{white-space:normal;min-width:130px} .rgt td .nm{white-space:normal} .rgt th.c{text-align:center} .rg-on span{font-weight:700} td a.sym:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
   .tabs{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
   .tabs button{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:6px 12px;border-radius:9px;
                cursor:pointer;font:inherit;font-size:12.5px}
@@ -848,6 +852,7 @@
         <a role="menuitem" href="/signals-now"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Signals Now</b><small>Which tested signals are firing today</small></div></a>
         <a role="menuitem" href="/strategy-tester"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Rule Tester</b><small>Backtest a rule on any ticker</small></div></a>
         <a role="menuitem" href="/earnings-reactions"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Earnings Reactions</b><small>How stocks move after they report</small></div></a>
+        <a role="menuitem" href="/moving-together"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Moving Together</b><small>Insiders, Congress and funds on the same side</small></div></a>
         <a role="menuitem" href="/public-flow"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Public Flow</b><small>Insider and Congress buying vs. similar companies</small></div></a>
         <a role="menuitem" href="/leaderboards"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span><div><b>Leaderboards</b><small>Best balance sheets, cash flow, margins</small></div></a>
         <a role="menuitem" href="/insider-buying"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M16 5l2 2 4-4"/></svg></span><div><b>Insider Trades</b><small>Cluster buys, largest buys and sales</small></div></a>
@@ -871,7 +876,7 @@
   </nav>
     <button class="tb-btn theme-btn" id="theme-btn" aria-label="Switch light or dark mode" title="Light / dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <div class="srch" id="srch">
-      <input id="q" type="search" placeholder="Search or jump to… (Ctrl K)" title="Search a stock, or type where you want to go: insiders, earnings, AAPL insiders" autocomplete="off" spellcheck="false"
+      <input id="q" type="search" placeholder="Search or jump to… (Ctrl K)" title="Search a stock, a person, or ask in plain words: senators buying AI stocks last 90 days" autocomplete="off" spellcheck="false"
         aria-label="Search stocks, ETFs and crypto" role="combobox" aria-expanded="false" aria-controls="qres">
       <div class="qres" id="qres" role="listbox" hidden></div>
     </div>
@@ -888,44 +893,45 @@
 <!--VIEWS--><section class="view on" id="view-stocks">
   
 
-  <div class="sb-b" id="board"></div>
-  <article class="recap">
+  <div class="sb-b" id="board" data-m="board"></div>
+  <article class="recap" data-m="recap">
     <div id="brief" class="brief-card"></div>
     <div class="recap-m"><span class="sub"><span id="brief-kind">Market brief</span> <span id="brief-time"></span></span><button type="button" class="cx-jump" id="brief-tg" aria-expanded="false" aria-controls="brief-rest">Full brief</button></div>
     <div class="stale-note" id="brief-stale" hidden></div>
     <div id="brief-rest" class="brief-card" hidden></div>
   </article>
-  <div class="hm2">
+  <div class="hm2" data-m="hm2">
     <section><h2><a href="/heatmap">S&amp;P 500</a> <span class="tag" id="hm-sp-t"></span></h2><div id="home-heat-sp"></div></section>
     <section><h2><a href="/crypto">Crypto</a> <span class="tag">24 hours</span></h2><div id="home-heat-cx"></div></section>
   </div>
   <div class="home">
     <div class="home-main">
-      <div class="scroll" style="max-height:none"><table class="mon" id="strip"></table></div>
-      <div class="card" id="home-sc"></div>
-      <div class="card">
+      <div class="scroll" style="max-height:none" data-m="strip"><table class="mon" id="strip"></table></div>
+      <div class="card" id="home-sc" data-m="sc"></div>
+      <div class="card" data-m="movers">
         <h2>Movers <span class="tag" id="scount"></span></h2>
         <div class="tabs" id="stabs"></div>
         <div class="scroll"><table id="stable"></table></div>
       </div>
-      <div class="card" id="stocks-insiders"><h2>Insider trades <span class="tag">SEC Form 4</span> <a class="ev-l" href="#insiders">All trades and filters</a></h2>
+      <div class="card" id="stocks-insiders" data-m="ins"><h2>Insider trades <span class="tag">SEC Form 4</span> <a class="ev-l" href="#insiders">All trades and filters</a></h2>
         <div class="tabs" id="itabs"></div><div class="scroll"><table id="buys"></table></div></div>
-      <div class="card"><h2>Congress trades <span class="tag">House and Senate, up to 45 days late</span> <a class="ev-l" href="#politicians">All trades and filters</a></h2>
+      <div class="card" data-m="con"><h2>Congress trades <span class="tag">House and Senate, up to 45 days late</span> <a class="ev-l" href="#politicians">All trades and filters</a></h2>
         <div class="tabs" id="ctabs"></div>
         <div class="scroll"><table id="congress"></table></div></div>
     </div>
     <aside class="home-rail">
-      <section class="card"><h2>Your watchlist <a class="ev-l" href="/watchlist">Open</a></h2><div id="home-wl"></div></section>
-      <section class="card sig-card"><h2>S&amp;P 500 conditions</h2><div id="signals"></div>
+      <section class="card" data-m="wl"><h2>Your watchlist <a class="ev-l" href="/watchlist">Open</a></h2><div id="home-wl"></div></section>
+      <section class="card sig-card" data-m="cond"><h2>S&amp;P 500 conditions</h2><div id="signals"></div>
         <details class="allsig"><summary>All signals</summary><ul class="facts" id="facts"></ul></details></section>
       <a class="sofi-band" href="https://www.sofi.com/invite/money?gcp=0c673754-90d9-45b0-98c3-767909530136&amp;isAliasGcp=false&amp;siid=51eb073d-d878-4320-910a-7dc3ef839af1" target="_blank" rel="sponsored noopener">
     <span class="sb-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span>
     <span class="sb-txt"><b>High-yield savings</b> A SoFi high-yield savings account pays many times what a typical bank savings account pays, with no account fees.</span>
     <span class="sb-go">Open SoFi →</span><span class="sb-ad">Sponsored · referral</span></a>
-      <div class="card" id="stocks-news"><h2>Headlines</h2><ul class="news" id="news"></ul></div>
+      <div class="card" id="stocks-news" data-m="news"><h2>Headlines</h2><ul class="news" id="news"></ul></div>
       <div hidden><div class="heat" id="heat"></div></div>
     </aside>
   </div>
+  <div class="hcz"><button type="button" class="cx-jump" id="hcz-b" aria-expanded="false" aria-controls="hcz-p">Customize this page</button><div class="card" id="hcz-p" hidden></div></div>
 
 </section>
 
@@ -1054,6 +1060,7 @@
     <div class="pf-bar" style="margin-bottom:10px"><input id="wl-add" list="pf-syms" placeholder="Add or paste tickers: MSFT, VOO, BTC-USD" autocomplete="off" spellcheck="false" class="pf-in">
       <button class="pf-btn" id="wl-add-btn">Add</button><label class="pf-btn" title="A CSV file with a Symbol or Ticker column, such as a portfolio or watchlist export">Import CSV<input type="file" id="wl-file" accept=".csv,.txt,text/csv,text/plain" hidden></label><span class="sub" id="wl-msg"></span></div>
     <div id="wl-news"></div>
+    <div id="wl-al"></div>
     <div class="scroll"><table id="wl-table"></table></div></div>
   <div class="card" style="margin-bottom:16px">
     <div class="pf-bar">
@@ -1103,6 +1110,8 @@
 <section class="view" id="view-evidence"><div id="ev-root"></div></section>
 <section class="view" id="view-now"><div id="fl-now-body"></div></section>
 <section class="view" id="view-react"><div id="fl-react-body"></div></section>
+<section class="view" id="view-together"><div id="tg-together-body"></div></section>
+<section class="view" id="view-check"><div id="tg-check-body"></div></section>
 <section class="view" id="view-flow"><div id="fl-flow-body"></div></section>
 
 <section class="view" id="view-calendar">
@@ -1142,7 +1151,16 @@
     <li><b>Test it, then publish the result either way.</b> A popular signal can have a page here even when our test says it doesn't work. The page has to say that.</li>
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid links are the SoFi and Hyperliquid referrals, and they are labeled. The Hyperliquid link is hidden in the United States and other restricted places.</li></ul></div>
+  <div class="card" id="about-fix"><h2>Corrections and checks</h2><ul>
+    <li><b>Corrected filings.</b> When an insider files a corrected Form 4/A, or a member of Congress corrects a report, the new figures replace the old ones and the trade is labeled "amended". Trades a House member deletes are removed. If we can't tell which trade a correction belongs to, both stay.</li>
+    <li><b>Filing times.</b> Insider trades show when the SEC accepted the report. The House and the Senate publish only the day.</li>
+    <li><b>Daily check.</b> A separate program compares a random sample with the official filings every day. <a href="/data-check">See the latest result</a>.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 14, 2026</b> Fixed: about 2,900 House trades from the last two years were missing, 28% of the total, because long company names pushed the ticker to a second line in the report. They are all in now, and the Congress tests on the scorecard were run again. The verdict is still no edge.</li>
+    <li><b>Dec 14, 2026</b> New pages: Moving Together (insiders, Congress and large managers on the same side, with a test of whether that helps: it doesn't) and Data Check (our numbers against the official filings, every day).</li>
+    <li><b>Dec 14, 2026</b> Insider and Congress trades: corrected filings are labeled, insider trades show the time the SEC accepted them, and there are new filters, CSV and JSON downloads, links that keep your filters, and saved filters.</li>
+    <li><b>Dec 14, 2026</b> Scorecard: the same signals in rising and falling markets, calm and nervous ones, and with low and high interest rates.</li>
+    <li><b>Dec 14, 2026</b> Search understands plain words ("senators buying AI stocks last 90 days") and finds members of Congress and managers. The home page can be rearranged, and the watchlist has optional browser alerts.</li>
     <li><b>Dec 13, 2026</b> New on the Calendar: What markets expect. Odds for each Fed meeting from futures prices, and likely price ranges for stocks, Bitcoin, Ether, gold, oil and bonds from option prices. Scorecard: eight well-known investing methods tested against simply holding the S&amp;P 500.</li>
     <li><b>Dec 13, 2026</b> Home page: a scoreboard (indexes, big stocks, crypto, sectors, commodities, farm futures, grocery prices), a one-sentence recap, and large S&amp;P 500 and crypto heatmaps at the top. The full brief opens with one click.</li>
     <li><b>Dec 13, 2026</b> World markets: 39 stock indexes, 12 exchange rates and 11 commodities with returns from one day to five years, in local currency or U.S. dollars, trend and risk figures, and a chart that compares any of them. Treasury yields have a table of changes.</li>
@@ -1166,11 +1184,12 @@
     <li><b>Dec 11, 2026</b> Added SEC financial statements, institutional holdings, House members' portfolios, the portfolio and watchlist, the calendar, and the first signal tests. Fixed: daily moves could show the day before.</li>
     <li><b>Dec 10, 2026</b> Site launched.</li></ul></div>
   <div class="card" id="about-next"><h2>What's next</h2><ul>
-    <li>Alerts for your watchlist.</li><li>More signals on the scorecard.</li></ul>
+    <li>More signals on the scorecard.</li></ul>
     <p>These are plans, not promises, and have no dates.</p></div>
   <div class="card" id="about-privacy"><h2>Privacy</h2><ul>
     <li>We don't ask for your name or email, and there are no accounts.</li>
-    <li>Your portfolio, watchlist, saved screens and chart settings are stored only in your browser. Clearing your browser data deletes them.</li>
+    <li>Your portfolio, watchlist, saved screens and filters, home page layout, alert settings and chart settings are stored only in your browser. Clearing your browser data deletes them.</li>
+    <li>Alerts are off until you turn them on. Your browser downloads a list of everyone's newest filings and compares it with your watchlist itself.</li>
     <li>The site is hosted by Cloudflare, which processes technical data such as your IP address to deliver pages and block abuse.</li>
     <li>Fonts load from Google. For live coin prices your browser connects directly to Hyperliquid, and on crypto pages also to Coinbase, Gate.io and CoinGecko. These companies can see your IP address.</li>
     <li>If you open the SoFi referral link, SoFi's own privacy policy applies.</li>
@@ -1183,9 +1202,9 @@
     <div class="fcols">
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
       <div><b>Markets</b><a href="/">Overview</a><a href="/world-markets">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a><a href="/market-expectations">What Markets Expect</a></div>
-      <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Signal Scorecard</a><a href="/signals-now">Signals Now</a><a href="/failed-signals">Failed Signals</a><a href="/earnings-reactions">Earnings Reactions</a><a href="/public-flow">Public Flow</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
+      <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Signal Scorecard</a><a href="/signals-now">Signals Now</a><a href="/moving-together">Moving Together</a><a href="/failed-signals">Failed Signals</a><a href="/earnings-reactions">Earnings Reactions</a><a href="/public-flow">Public Flow</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
       <div><b>My Money</b><a href="/portfolio">Portfolio</a><a href="/watchlist">Watchlist</a><a href="/savings">High-Yield Savings</a></div>
-      <div><b>About</b><a href="/about">About &amp; data sources</a><a href="#about/brief">How the brief works</a><a href="#about/changes">Changes</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
+      <div><b>About</b><a href="/about">About &amp; data sources</a><a href="/data-check">Data check</a><a href="#about/brief">How the brief works</a><a href="#about/changes">Changes</a><a href="#about/privacy">Privacy</a><a href="#about/disclaimer">Disclaimer</a></div>
     </div>
     <p class="fine">Data: SEC EDGAR · Clerk of the U.S. House · U.S. Senate · USAspending.gov · U.S. Treasury · Nasdaq · Yahoo Finance · Coinbase · Hyperliquid · Gate.io · CoinGecko · alternative.me · public RSS. Prices may be delayed.
       Not financial advice; for information and education only. Paid links are marked "Sponsored · referral".
@@ -1285,7 +1304,7 @@ const sgn = v => v == null ? "–" : (v >= 0 ? "+" : "−") + Math.abs(v).toFixe
 const niceName = n => !n || /[a-z]/.test(n) ? (n || "") : n.toLowerCase().replace(/(^|[\s\-\/&(.])([a-z])/g, (m, a, b) => a + b.toUpperCase())
   .replace(/\b(Inc|Corp|Co|Ltd|Plc|Llc|Lp|Sa|Nv|Ag)\b\.?/g, m => m).replace(/\b(Llc|Lp|Plc|Sa|Nv|Ag|Reit|Etf|Usa|Us)\b/g, m => m.toUpperCase());
 // SEC Form 4 lists people as "LAST FIRST MIDDLE" (the bot title-cases it: "Miller Charles C Iii"): show "Charles C. Miller III".
-const ENTITY_RE = /\b(llc|inc|corp|corporation|co|company|capital|funds?|trust|lp|l\.p\.|partners|partnership|management|holdings|group|ltd|limited|foundation|bank|advis[oe]rs|investments?|associates|plc|sa|ag|nv|gmbh|ventures|equity|master|offshore|opportunit\w*|family)\b/i;
+const ENTITY_RE = /\bS\.?A\.?(?=\s|$|,)|\bC\.V\.|\b(llc|inc|corp|corporation|co|company|capital|funds?|trust|lp|l\.p\.|partners|partnership|management|holdings|group|ltd|limited|foundation|bank|advis[oe]rs|investments?|associates|plc|sa|ag|nv|gmbh|ventures|equity|master|offshore|opportunit\w*|family)\b/i;
 const personName = raw => (raw || "").split(" & ").map(part => {
   let p = part.trim().replace(/\bLlc\b/g, "LLC").replace(/\bLp\b/g, "LP").replace(/\bL\.p\./g, "L.P.");
   if (ENTITY_RE.test(p) || p.includes(",")) return p;
@@ -2452,29 +2471,55 @@ function parties(L) { let G = []; for (const o of new Set(L)) { const N = new Se
 function ownTxt(o) { const P = String(o || "").split(" & "); return esc(personName(P[0])) + (P.length > 1 ? ` <span class="sub" title="${esc(personName(o))}">and ${P.length - 1} related</span>` : ""); }
 const csvSave = (name, head, rows) => { const q = v => `"${String(v ?? "").replace(/"/g, '""')}"`, a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([[head, ...rows].map(r => r.map(q).join(",")).join("\n")], { type: "text/csv" })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5e3); };
-async function insShow() {
-  const el = $("ins-body"); if (el.dataset.ok) return;
+const saveFile = (name, type, txt) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5e3); };
+const jsonSave = (name, head, rows) => saveFile(name, "application/json", JSON.stringify({ source: "https://capitalcircuit.org", exported: new Date().toISOString(), rows: rows.map(r => Object.fromEntries(head.map((h, i) => [h, r[i] ?? null]))) }, null, 1));
+// the address always describes the filters on screen, so a link, a bookmark and "Save" all open the same view
+const keepLink = (v, q) => { if (lastRoute.split("/")[0] !== v) return; lastRoute = v + (q ? "/" + q : ""); history.replaceState(null, "", location.pathname + "#" + lastRoute); };
+const fltQ = o => Object.entries(o).filter(([, v]) => v !== "" && v != null).map(([k, v]) => `${k}=${String(v).replace(/[&%#]/g, " ")}`).join("&"), fltP = q => Object.fromEntries(String(q || "").split("&").filter(x => x.includes("=")).map(x => [x.slice(0, x.indexOf("=")), x.slice(x.indexOf("=") + 1)]));
+const pickSel = (e, v, lab) => { if (v == null) return; if (![...e.options].some(o => o.value === String(v))) e.add(new Option(lab || v, v)); e.value = String(v); };
+const FL_KEY = "cc-filters-v1", flSaved = () => { try { const v = JSON.parse(localStorage.getItem(FL_KEY)); return Array.isArray(v) ? v.filter(x => x && typeof x.n === "string" && /^(insiders|politicians|together)(\/|$)/.test(x.h)) : []; } catch (e) { return []; } };
+function xbar(el, file, rows, save) {   // Download CSV / JSON, copy link, save these filters
+  el.innerHTML = `<button class="pf-btn" data-a="csv">CSV</button><button class="pf-btn" data-a="json">JSON</button><button class="pf-btn" data-a="link">Copy link</button>${save ? '<button class="pf-btn" data-a="save">Save filters</button>' : ""}`;
+  const say = (b, t) => { const o = b.dataset.t ||= b.textContent; b.textContent = t; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = o; }, 1800); };
+  el.onclick = async e => { const b = e.target.closest("button"); if (!b) return; const a = b.dataset.a, url = location.origin + routePath(lastRoute) + "#" + lastRoute;
+    if (a === "csv") csvSave(file + ".csv", ...rows()); else if (a === "json") jsonSave(file + ".json", ...rows());
+    else if (a === "link") { try { await navigator.clipboard.writeText(encodeURI(url)); say(b, "Copied"); } catch (x) { prompt("Copy this link:", encodeURI(url)); } }
+    else { const n = (prompt("Name for these filters:", "") || "").trim().slice(0, 40); if (n) { try { localStorage.setItem(FL_KEY, JSON.stringify([...flSaved().filter(x => x.n !== n), { n, h: lastRoute }].slice(-30))); } catch (x) {} save(); } } };
+  if (save) save();
+}
+function flChips(el, v) { const L = flSaved().filter(x => x.h.split("/")[0] === v); el.hidden = !L.length;   // the saved filters of this page
+  el.innerHTML = L.length ? `<span class="sub">Saved:</span> ${L.map(x => `<span class="fchip"><a href="#${esc(x.h)}">${esc(x.n)}</a><button title="Delete" aria-label="Delete ${esc(x.n)}" data-n="${esc(x.n)}">✕</button></span>`).join("")}` : "";
+  el.querySelectorAll("button").forEach(b => b.onclick = () => { try { localStorage.setItem(FL_KEY, JSON.stringify(flSaved().filter(x => x.n !== b.dataset.n))); } catch (e) {} flChips(el, v); }); }
+// groups of companies that aren't a sector: by industry, or for AI a list we keep by hand
+const THEMES = { ai: ["AI companies", "NVDA AMD AVGO MSFT GOOGL GOOG META AMZN TSM PLTR ORCL SMCI ARM MU MRVL ASML ANET VRT DELL CRWV SNOW AI SOUN IBM NOW CRM ADBE INTC QCOM BBAI PATH TEM NBIS APP".split(" ")], chips: ["Chip makers", /^Semiconductor/], software: ["Software", /^Software/], defense: ["Defense and aerospace", /^Aerospace/], banks: ["Banks", /^Banks/], insurance: ["Insurers", /^Insurance/], oil: ["Oil and gas", /^Oil & Gas/], drugs: ["Drugs and biotech", /^(Drug Man|Biotech)/], gold: ["Gold and silver miners", /^(Gold|Silver|Other Precious)/],
+  crypto: ["Crypto companies", "COIN MSTR MARA RIOT CLSK HUT CIFR IREN WULF BITF CORZ GLXY CRCL BMNR HOOD BLSH BTBT SBET".split(" ")], autos: ["Car makers and parts", /^Auto (Man|Parts)/], airlines: ["Airlines", /^Airlines/], solar: ["Solar", /^Solar/], homes: ["Homebuilders", /^Residential Con/], retail: ["Retailers", /Retail$|Stores$|^Home Improv/] };
+const inSec = (s, t, sec, ind) => !s || (s[0] === "@" ? (([, r]) => Array.isArray(r) ? r.includes(t) : r.test(ind || ""))(THEMES[s.slice(1)] || ["", []]) : sec === s);
+const secOpts = L => `<option value="">All sectors</option><optgroup label="Sectors">${[...new Set(L.filter(Boolean))].sort().map(x => `<option>${esc(x)}</option>`).join("")}</optgroup><optgroup label="Groups">${Object.entries(THEMES).map(([k, [n]]) => `<option value="@${k}">${n}</option>`).join("")}</optgroup>`;
+const hm = t => { if (!t) return ""; const [h, m] = t.split(":").map(Number); return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"} ET`; }, fixedTag = (on, who) => on ? ` <span class="badge fixed" title="${who} filed a correction. The corrected figures are shown.">amended</span>` : "";
+let insSet = null;
+async function insShow(arg) {
+  const el = $("ins-body"); if (el.dataset.ok) { if (insSet) insSet(arg); return; }
   el.innerHTML = `<div class="card"><div class="skel" style="height:300px"></div></div>`;
   const J = await getJSON("/insiders.json");
   if (!J || !J.rows) { el.innerHTML = `<div class="card empty">Insider data arrives with the next update.</div>`; return; }
   el.dataset.ok = 1;
-  const A = J.rows.map(r => { const o = {}; J.cols.forEach((c, i) => { o[c] = r[i]; }); const k = (J.tk || {})[o.t] || []; o.n = k[0] || niceName(o.n); o.sec = k[1] || ""; o.cap = k[2] || null; o.lag = o.f ? lagDays(o.d, o.f) : null; return o; });
+  const A = J.rows.map(r => { const o = {}; J.cols.forEach((c, i) => { o[c] = r[i]; }); const k = (J.tk || {})[o.t] || []; o.n = k[0] || niceName(o.n); o.sec = k[1] || ""; o.cap = k[2] || null; o.ind = k[3] || ""; o.lag = o.f ? lagDays(o.d, o.f) : null; return o; });
   const opt = (id, lab, L) => `<label>${lab}<select class="eq-sel" id="${id}">${L.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("")}</select></label>`;
   el.innerHTML = `<div class="card"><div class="seg seg-wrap" id="in-k">${[["cl", "Cluster buys"], ["big", "Largest buys"], ["new", "Latest buys"], ["s", "Sales"]].map(([k, t], i) => `<button class="${i ? "" : "on"}" data-k="${k}">${t}</button>`).join("")}</div>
       <div class="flt">${opt("in-p", "Period", [[14, "14 days"], [30, "30 days"], [90, "3 months"], [366, "1 year"]])}
         ${opt("in-w", "Who", [["o", "Officers and directors"], ["t", "CEO, CFO, president"], ["", "Everyone, incl. large owners"]])}
         ${opt("in-v", "At least", [[0, "Any size"], [1e5, "$100K"], [5e5, "$500K"], [1e6, "$1M"], [5e6, "$5M"]])}
-        ${opt("in-s", "Sector", [["", "All sectors"], ...[...new Set(A.map(x => x.sec).filter(Boolean))].sort().map(x => [x, x])])}
+        <label>Sector or group<select class="eq-sel" id="in-s">${secOpts(A.map(x => x.sec))}</select></label>
         ${opt("in-c", "Company size", [["", "Any size"], ["2e9:", "$2B or more"], ["1e10:", "$10B or more"], [":2e9", "Under $2B"], [":3e8", "Under $300M"]])}
         <label>Company or person<input class="eq-sel" id="in-q" placeholder="CLF, Goncalves…" autocomplete="off"></label></div>
-      <div class="flt-n"><span class="sub" id="in-n"></span><button class="pf-btn" id="in-csv">Download CSV</button></div>
+      <div class="flt-n"><span class="sub" id="in-n"></span><span class="xbar" id="in-x"></span></div><div class="fchips" id="in-sv" hidden></div>
       <div class="scroll" style="max-height:75vh"><table id="in-t"></table></div>
-      <div class="note">Insiders must report trades within two business days. This list has open-market purchases of $25,000 or more and sales of $2 million or more from the last year. Sales are often planned months ahead or done for taxes, so they say less than purchases.
+      <div class="note">Insiders must report trades within two business days. This list has open-market purchases of $25,000 or more and sales of $2 million or more from the last year. Sales are often planned months ahead or done for taxes, so they say less than purchases. "Amended" means the person filed a corrected report (Form 4/A) and these are the corrected figures.
         <a href="#evidence/cluster">Do cluster buys work? Not in our test of S&amp;P 500 stocks.</a></div></div>`;
   let k = "cl", shown = [];
   const draw = () => {
     const p = +$("in-p").value, cut = new Date(Date.now() - p * 864e5).toISOString().slice(0, 10), w = $("in-w").value, v = +$("in-v").value, se = $("in-s").value, [lo, hi] = ($("in-c").value || ":").split(":"), q = $("in-q").value.trim().toLowerCase();
-    let R = A.filter(x => x.ty === (k === "s" ? "S" : "B") && x.d >= cut && (!w || (w === "o" ? isOfficer(x.r) : isTop(x.r))) && (!se || x.sec === se) && (!lo || x.cap >= +lo) && (!hi || (x.cap && x.cap < +hi)) && (!q || x.t.toLowerCase() === q || (x.n + " " + x.o + " " + personName(x.o)).toLowerCase().includes(q)));
+    let R = A.filter(x => x.ty === (k === "s" ? "S" : "B") && x.d >= cut && (!w || (w === "o" ? isOfficer(x.r) : isTop(x.r))) && inSec(se, x.t, x.sec, x.ind) && (!lo || x.cap >= +lo) && (!hi || (x.cap && x.cap < +hi)) && (!q || x.t.toLowerCase() === q || (x.n + " " + x.o + " " + personName(x.o)).toLowerCase().includes(q)));
     const name = x => `${sym(x.t)}<div class="nm">${esc(x.n)}</div>`, size = {k: "cap", t: "Market cap", r: 1, f: x => x.cap ? bigUsd(x.cap) : "–"};
     if (k === "cl") {   // two or more people buying the same stock within 14 days of each other
       const by = {}; for (const x of R) (by[x.t] ||= []).push(x); const C = [];
@@ -2488,17 +2533,20 @@ async function insShow() {
         {k: "last", t: "Latest buy", r: 1, f: x => `<span class="sub nowrap">${isoDay(x.last)}</span>`}, size, {k: "sec", t: "Sector", f: x => `<span class="sub">${esc(x.sec || "–")}</span>`}], shown, "No cluster buys match these filters.");
     } else {
       shown = R.filter(x => x.v >= v).sort((a, b) => k === "big" || k === "s" ? b.v - a.v : (b.f || b.d) < (a.f || a.d) ? -1 : (b.f || b.d) > (a.f || a.d) ? 1 : b.v - a.v).slice(0, 400);
-      table($("in-t"), [{k: "t", t: "Company", f: name}, {k: "o", t: "Insider", f: x => `${ownTxt(x.o)}${x.pl ? ' <span class="badge plan" title="Planned in advance under rule 10b5-1">planned</span>' : ""}<div class="nm">${esc(roleText(x.r))}</div>`},
+      table($("in-t"), [{k: "t", t: "Company", f: name}, {k: "o", t: "Insider", f: x => `${ownTxt(x.o)}${x.pl ? ' <span class="badge plan" title="Planned in advance under rule 10b5-1">planned</span>' : ""}${fixedTag(x.am, "The insider")}<div class="nm">${esc(roleText(x.r))}</div>`},
         {k: "v", t: k === "s" ? "Sold" : "Bought", r: 1, f: x => `<b class="${k === "s" ? "down" : "up"}">${usd(x.v)}</b><div class="nm">at $${x.px.toLocaleString("en-US")}</div>`}, {k: "st", t: "Change in stake", r: 1, f: x => x.st == null ? "–" : x.st > 999 ? "10x+" : (k === "s" ? "−" : "+") + x.st + "%"},
-        {k: "d", t: "Traded", r: 1, f: x => `<span class="sub nowrap">${isoDay(x.d)}</span>`}, {k: "lag", t: "Reported after", r: 1, f: x => x.lag == null ? "–" : `<span class="sub nowrap">${x.lag} day${x.lag === 1 ? "" : "s"}</span>`}, size, {k: "sec", t: "Sector", f: x => `<span class="sub">${esc(x.sec || "–")}</span>`}, {t: "Source", f: x => filing(SEC_URL(x.a))}], shown, "No trades match these filters.");
+        {k: "d", t: "Traded", r: 1, f: x => `<span class="sub nowrap">${isoDay(x.d)}</span>`}, {k: "lag", t: "Reported after", r: 1, f: x => x.lag == null ? "–" : `<span class="sub nowrap">${x.lag} day${x.lag === 1 ? "" : "s"}</span><div class="nm nowrap" title="When the SEC accepted the report">${isoDay(x.f).replace(/, \d{4}$/, "")}${x.ts ? ", " + hm(x.ts) : ""}</div>`}, size, {k: "sec", t: "Sector", f: x => `<span class="sub">${esc(x.sec || "–")}</span>`}, {t: "Source", f: x => filing(SEC_URL(x.a))}], shown, "No trades match these filters.");
     }
+    keepLink("insiders", fltQ({ k: k === "cl" ? "" : k, p: p === (k === "cl" ? 14 : 30) ? "" : p, w: w === "o" ? "" : w || "all", v: v || "", s: se, c: $("in-c").value, q: $("in-q").value.trim() }));
     $("in-n").textContent = `${shown.length}${k !== "cl" && shown.length === 400 ? "+" : ""} ${k === "cl" ? "companies" : "trades"}`;
   };
   $("in-k").querySelectorAll("button").forEach(b => b.onclick = () => { $("in-k").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); k = b.dataset.k; $("in-p").value = k === "cl" ? 14 : 30; draw(); });
   ["in-p", "in-w", "in-v", "in-s", "in-c"].forEach(i => { $(i).onchange = draw; }); $("in-q").oninput = draw;
-  $("in-csv").onclick = () => k === "cl" ? csvSave("cluster-buys.csv", ["ticker", "company", "insiders", "total_usd", "latest", "who"], shown.map(x => [x.t, x.n, x.nw, x.v, x.last, x.who.map(([o]) => personName(o)).join("; ")]))
-    : csvSave("insider-trades.csv", ["type", "ticker", "company", "insider", "role", "value_usd", "price", "shares", "traded", "reported", "filing"], shown.map(x => [x.ty === "S" ? "sale" : "purchase", x.t, x.n, personName(x.o), x.r, x.v, x.px, x.sh, x.d, x.f, SEC_URL(x.a)]));
-  draw();
+  xbar($("in-x"), "insider-trades", () => k === "cl" ? [["ticker", "company", "insiders", "total_usd", "latest", "who"], shown.map(x => [x.t, x.n, x.nw, x.v, x.last, x.who.map(([o]) => personName(o)).join("; ")])]
+    : [["type", "ticker", "company", "insider", "role", "value_usd", "price", "shares", "traded", "reported", "accepted_et", "amended", "filing"], shown.map(x => [x.ty === "S" ? "sale" : "purchase", x.t, x.n, personName(x.o), x.r, x.v, x.px, x.sh, x.d, x.f, x.ts || "", x.am ? "yes" : "", SEC_URL(x.a)])], () => flChips($("in-sv"), "insiders"));
+  insSet = q => { const f = fltP(q); k = ["cl", "big", "new", "s"].includes(f.k) ? f.k : "cl"; $("in-k").querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset.k === k));
+    pickSel($("in-p"), +f.p || (k === "cl" ? 14 : 30), `${+f.p} days`); $("in-w").value = f.w === "all" ? "" : f.w === "t" ? "t" : "o"; pickSel($("in-v"), +f.v || 0, usd(+f.v)); $("in-s").value = f.s || ""; if ($("in-s").selectedIndex < 0) $("in-s").value = ""; $("in-c").value = f.c || ""; if ($("in-c").selectedIndex < 0) $("in-c").value = ""; $("in-q").value = f.q || ""; draw(); };
+  insSet(arg);
 }
 // One line on which way the public records lean. Each source counts once: insiders (90 days, planned sales left out), Congress (180 days), large managers (last quarter).
 function flowLine(x) {
@@ -2637,6 +2685,13 @@ async function flShow(k, arg) {   // signals now, earnings reactions, public flo
   if (!J || !window.FLW) { el.innerHTML = '<div class="card empty">This page arrives with the next update.</div>'; return; }
   FLW[k](el, J, arg);
 }
+let tgP = null; const tgLoad = () => tgP ||= new Promise((ok, no) => { const s = document.createElement("script"); s.src = "/together.js?v=1"; s.onload = ok; s.onerror = () => { tgP = null; no(); }; document.head.append(s); });
+async function tgShow(k, arg) {   // moving together, data check (docs/together.js + together.json, check.json)
+  const el = $(`tg-${k}-body`); if (!el.innerHTML) el.innerHTML = '<div class="card"><div class="skel" style="height:300px"></div></div>';
+  const [J] = await Promise.all([getJSON(`/${k}.json`), tgLoad().catch(() => {})]);
+  if (!J || !window.TGT) { el.innerHTML = '<div class="card empty">This page arrives with the next update.</div>'; return; }
+  TGT[k](el, J, arg);
+}
 async function rtShow(arg) {
   const el = $("rt-body"); if (el.dataset.arg === arg && el.childElementCount) return; el.dataset.arg = arg;
   try { await rtLoad(); } catch (e) { el.innerHTML = '<div class="card empty">The tester didn\'t load. Reload the page to try again.</div>'; return; }
@@ -2681,7 +2736,7 @@ async function govShow() {
 
 // ---------- Congress portfolios ----------
 async function polShow(sl) {
-  const el = $("pol-body"); LQ.unsub("pol");
+  const el = $("pol-body"), F = fltP(sl); LQ.unsub("pol"); if (/=/.test(sl || "")) sl = "";   // "h=Senate&y=BUY": the list with filters
   el.innerHTML = `<div class="card"><div class="skel" style="height:240px"></div></div>`;
   const C = await getJSON("/congress.json");
   if (!C) { el.innerHTML = `<div class="card empty">Congress portfolio data arrives with the next update.</div>`; return; }
@@ -2696,8 +2751,9 @@ async function polShow(sl) {
       + `<div class="card"><h2>Most held by members <span class="tag">size = estimated net buying · color = today's move</span></h2><div id="pol-heat"></div></div>
       <div class="card"><h2>Latest trades <span class="tag">two years of reports</span></h2><div class="flt"><label>Chamber<select class="eq-sel" id="ct-h"><option value="">House and Senate</option><option>House</option><option>Senate</option></select></label><label>Type<select class="eq-sel" id="ct-y"><option value="">Buys and sells</option><option value="BUY">Buys</option><option value="SELL">Sells</option></select></label>
         <label>At least<select class="eq-sel" id="ct-v"><option value="0">Any size</option><option value="15001">$15K</option><option value="50001">$50K</option><option value="100001">$100K</option><option value="250001">$250K</option><option value="1000001">$1M</option></select></label>
-        <label>Member or ticker<input class="eq-sel" id="ct-q" placeholder="Pelosi, NVDA…" autocomplete="off"></label></div><div class="flt-n"><span class="sub" id="ct-n"></span><button class="pf-btn" id="ct-csv">Download CSV</button></div>
-        <div class="scroll" style="max-height:60vh"><table id="ct-t"></table></div><div class="note">"Reported after" is the time between the trade and the public report. The usual limit is 45 days; longer gaps are marked red, though some filers get extensions. Senate reports open on the Senate's site, which asks you to accept its terms first. Senators' reports filed on paper are scans we can't read, so those trades are missing.</div></div>
+        <label>Reported in<select class="eq-sel" id="ct-p"><option value="">2 years</option><option value="7">7 days</option><option value="30">30 days</option><option value="90">3 months</option><option value="180">6 months</option><option value="365">1 year</option></select></label><label>Sector or group<select class="eq-sel" id="ct-s">${secOpts(Object.values(C.tk || {}).map(x => x[1]))}</select></label>
+        <label>Member or ticker<input class="eq-sel" id="ct-q" placeholder="Pelosi, NVDA…" autocomplete="off"></label></div><div class="flt-n"><span class="sub" id="ct-n"></span><span class="xbar" id="ct-x"></span></div><div class="fchips" id="ct-sv" hidden></div>
+        <div class="scroll" style="max-height:60vh"><table id="ct-t"></table></div><div class="note">"Reported after" is the time between the trade and the public report. The usual limit is 45 days; longer gaps are marked red, though some filers get extensions. "Amended" means the member filed a correction; the corrected trade is shown. Senate reports open on the Senate's site, which asks you to accept its terms first. Senators' reports filed on paper are scans we can't read, so those trades are missing.</div></div>
       <div class="card"><h2>Members</h2><div class="pf-bar"><input class="eq-sel" id="pol-q" placeholder="Filter by name or state…" style="min-width:220px"></div><div class="scroll" style="max-height:75vh"><table id="pol-list"></table></div>${note}</div>`;
     const drawHeat = () => heatInto($("pol-heat"), most.filter(x => PRICE[x.t] || LQ.data[x.t]).map(x => ({ t: x.t, w: x.net, who: x.who })), x => `${x.who} members, ~${bigUsd(x.w)} net`);
     drawHeat(); LQ.sub("pol", most.map(x => x.t), drawHeat);
@@ -2717,13 +2773,17 @@ async function polShow(sl) {
     const CT = C.trades.filter(t => { const k = [t.p, t.t, t.ty, t.d, t.amt, t.o].join("|"); return !seenT.has(k) && seenT.add(k); }).map(t => ({ ...t, lo: low(t.amt), lag: lagDays(t.d, t.f) })).sort((a, b) => (b.f + b.d).localeCompare(a.f + a.d));
     let cur = [];
     const ct = () => { const y = $("ct-y").value, v = +$("ct-v").value, q = $("ct-q").value.trim().toLowerCase();
-      const h = $("ct-h").value; cur = CT.filter(t => (!h || CH_OF[t.p] === h) && (!y || t.ty === y) && t.lo >= v && (!q || (t.t || "").toLowerCase() === q || t.p.toLowerCase().includes(q)));
+      const h = $("ct-h").value, pd = +$("ct-p").value, se = $("ct-s").value, from = pd ? new Date(Date.now() - pd * 864e5).toISOString().slice(0, 10) : ""; keepLink("politicians", fltQ({ h, y, v: v || "", p: pd || "", s: se, q: $("ct-q").value.trim() }));
+      cur = CT.filter(t => (!h || CH_OF[t.p] === h) && (!y || t.ty === y) && t.f >= from && (!se || inSec(se, t.t, ((C.tk || {})[t.t] || [])[1], ((C.tk || {})[t.t] || [])[2])) && t.lo >= v && (!q || (t.t || "").toLowerCase() === q || (t.p + " " + cleanMember(t.p)).toLowerCase().includes(q)));
       $("ct-n").textContent = `${cur.length.toLocaleString("en-US")} trades${cur.length > 300 ? ", newest 300 shown" : ""}`;
       table($("ct-t"), [{k: "p", t: "Member", f: t => `<a class="sym" href="#politicians/${encodeURIComponent(SL[t.p] || "")}">${esc(cleanMember(t.p))}</a><div class="nm">${esc(CH_OF[t.p] || "")}${t.o && t.o !== "Self" ? " · " + esc(t.o) : ""}</div>`}, {k: "t", t: "Stock", f: t => `${sym(t.t)}<div class="nm">${esc(NAME[t.t] || t.a || "")}</div>`},
-        {k: "ty", t: "Type", f: t => `<span class="${t.ty === "BUY" ? "up" : t.ty === "SELL" ? "down" : ""}">${t.ty === "BUY" ? "Buy" : t.ty === "SELL" ? "Sell" : esc(t.ty)}</span>`}, {k: "lo", t: "Amount", r: 1, f: t => `<span class="nowrap">${esc(String(t.amt).replace(/\$([\d,]+)/g, (m, n) => "$" + shortAmt(+n.replace(/,/g, ""))).replace(/\s*-\s*/, "–"))}</span>`},
+        {k: "ty", t: "Type", f: t => `<span class="${t.ty === "BUY" ? "up" : t.ty === "SELL" ? "down" : ""}">${t.ty === "BUY" ? "Buy" : t.ty === "SELL" ? "Sell" : esc(t.ty)}</span>${fixedTag(t.am, "The member")}`}, {k: "lo", t: "Amount", r: 1, f: t => `<span class="nowrap">${esc(String(t.amt).replace(/\$([\d,]+)/g, (m, n) => "$" + shortAmt(+n.replace(/,/g, ""))).replace(/\s*-\s*/, "–"))}</span>`},
         {k: "d", t: "Traded", r: 1, f: t => `<span class="sub nowrap">${isoDay(t.d)}</span>`}, {k: "f", t: "Reported", r: 1, f: t => `<span class="sub nowrap">${isoDay(t.f)}</span>`}, {k: "lag", t: "Reported after", r: 1, f: t => lagTxt(t.lag)}, {k: "r", t: "Since buy", r: 1, f: t => sg(t.r)}, {t: "Source", f: t => filing(t.u && CLERK_URL(t.u))}], cur.slice(0, 300), "No trades match."); };
-    $("ct-h").onchange = $("ct-y").onchange = $("ct-v").onchange = $("ct-q").oninput = ct; ct();
-    $("ct-csv").onclick = () => csvSave("congress-trades.csv", ["member", "chamber", "owner", "ticker", "asset", "type", "amount", "traded", "reported", "filing"], cur.map(t => [cleanMember(t.p), CH_OF[t.p], t.o, t.t, t.a, t.ty, t.amt, t.d, t.f, t.u ? CLERK_URL(t.u) : ""]));
+    for (const [id, v] of [["ct-h", F.h], ["ct-y", F.y], ["ct-s", F.s]]) { $(id).value = v || ""; if ($(id).selectedIndex < 0) $(id).value = ""; }
+    pickSel($("ct-v"), +F.v || 0, usd(+F.v)); pickSel($("ct-p"), +F.p || "", `${+F.p} days`); $("ct-q").value = F.q || "";
+    $("ct-h").onchange = $("ct-y").onchange = $("ct-v").onchange = $("ct-p").onchange = $("ct-s").onchange = $("ct-q").oninput = ct; ct();
+    if (Object.keys(F).length) setTimeout(() => $("ct-t").closest(".card").scrollIntoView({ block: "start" }), 60);
+    xbar($("ct-x"), "congress-trades", () => [["member", "chamber", "owner", "ticker", "asset", "type", "amount", "traded", "reported", "amended", "filing"], cur.map(t => [cleanMember(t.p), CH_OF[t.p], t.o, t.t, t.a, t.ty, t.amt, t.d, t.f, t.am ? "yes" : "", t.u ? CLERK_URL(t.u) : ""])], () => flChips($("ct-sv"), "politicians"));
     return;
   }
   const p = C.people.find(x => x.slug === sl);
@@ -3052,6 +3112,8 @@ const VHEAD = {
   evidence: ["Signal scorecard", "Published trading signals, backtested. Failures included."],
   now: ["Signals now", "Which of the signals we tested are firing today, how they did lately, and how they did over years."],
   react: ["Earnings reactions", "How S&P 500 stocks moved after their reports, on the day and in the months after."],
+  together: ["Moving together", "Stocks on which company insiders, members of Congress and large fund managers are on the same side, or on opposite sides."],
+  check: ["Data check", "Our numbers against the official filings, sampled every day. Differences are listed, not hidden."],
   flow: ["Public flow", "Insider, Congress and fund activity compared across companies, and how late the reports arrive."],
   portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
   sofi: ["High-yield savings", "How a high-yield savings account compares with a regular one."],
@@ -3442,7 +3504,7 @@ $("pf-imp").onchange = async () => {
 };
 let pfTimer = null;
 // one file with everything this site keeps in the browser
-const BK = /^cc-(portfolios|watchlist|screens|scan|scan-cols|screener|chart-ind|chart-iv|draw|lc|theme)(-v\d+)?$/;
+const BK = /^cc-(portfolios|watchlist|screens|filters|home|scan|scan-cols|screener|chart-ind|chart-iv|draw|lc|theme)(-v\d+)?$/;
 $("bk-exp").onclick = () => { const v = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (BK.test(k)) v[k] = localStorage.getItem(k); }
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify({ site: "capitalcircuit.org", saved: new Date().toISOString(), data: v })], { type: "application/json" })); a.download = "capital-circuit-backup.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5e3); };
 $("bk-imp").onchange = async () => { const f = $("bk-imp").files[0]; if (!f) return;
@@ -3707,8 +3769,31 @@ function wlNews() {
     <span class="wln-t">${e.txt}${wlFresh.has(e.id) ? ' <span class="badge">New</span>' : ""}</span>${e.ev ? `<a class="ev-l" href="#evidence/${e.ev}">Does it work?</a>` : "<span></span>"}<span class="sub">${fDay(e.d)}</span></div>`).join("")
     : `<div class="sub">Nothing to report. Insider buys, Congress trades, earnings, ex-dividend dates and big moves on S&amp;P 500 stocks you follow show up here.</div>`}</div>`;
 }
+// Optional browser notifications (off until you turn them on). docs/alerts.json has everyone's newest filings; the match with your list happens here, so the list never leaves the browser.
+const AL_KEY = "cc-alerts-v1", AL_T = { ins: "Insider trades", con: "Congress trades", "8k": "Company news (8-K)" }, AL_OK = "Notification" in window && "serviceWorker" in navigator;
+const alGet = () => { try { const v = JSON.parse(localStorage.getItem(AL_KEY)); if (v && typeof v === "object") return { on: !!v.on, k: Array.isArray(v.k) ? v.k : ["ins", "con"], seen: Array.isArray(v.seen) ? v.seen : [] }; } catch (e) {} return { on: false, k: ["ins", "con"], seen: [] }; }, alPut = a => { try { localStorage.setItem(AL_KEY, JSON.stringify(a)); } catch (e) {} };
+const alText = ([, , k, ty, who, v, , u]) => k === "8k" ? `Filed company news with the SEC: ${(Array.isArray(who) ? who : [who]).map(c => K8[c] || "item " + c).join(", ")}` : k === "ins" ? `${personName(who)} ${ty === "B" ? "bought" : "sold"} ${usd(v)}` : `${cleanMember(who)} reported ${ty === "B" ? "buying" : "selling"} (${v})`;
+async function alCheck(first) {
+  const a = alGet(); if (!a.on || !WL.length || !AL_OK || Notification.permission !== "granted") return;
+  const J = await getLive("alerts.json"); if (!J?.a) return; const W = new Set(WL), now = alGet(), seen = new Set(now.seen), N = J.a.filter(x => W.has(x[1]) && !seen.has(x[0])); if (!N.length) return;
+  alPut({ ...now, seen: [...N.map(x => x[0]), ...now.seen].slice(0, 800) }); if (first) return;   // what was already public when you turned it on isn't news
+  const show = N.filter(x => now.k.includes(x[2])), sw = await navigator.serviceWorker.ready, send = (t, b, go, tag) => sw.showNotification(t, { body: b, tag, icon: "/icon-192.png", data: { go } });
+  for (const x of show.slice(0, 4)) send(x[1], alText(x), "/stock/" + encodeURIComponent(x[1]), x[0]);
+  if (show.length > 4) send("Your watchlist", `${show.length - 4} more new filings on your stocks`, "/watchlist", "more");
+}
+function alRender(msg) {
+  const el = $("wl-al"), a = alGet(), on = a.on && AL_OK && Notification.permission === "granted";
+  if (!AL_OK) { el.innerHTML = '<div class="alr sub">This browser can\'t show alerts. On an iPhone, add Capital Circuit to your Home Screen first and open it from there.</div>'; return; }
+  el.innerHTML = `<div class="alr"><button class="pf-btn" id="al-b" aria-pressed="${on}">${on ? "Turn alerts off" : "Turn on alerts"}</button>${on ? Object.entries(AL_T).map(([k, t]) => `<label><input type="checkbox" data-k="${k}" ${a.k.includes(k) ? "checked" : ""}> ${t}</label>`).join("") : ""}
+    <span class="sub" role="status">${msg || (on ? "Checked every 10 minutes while Capital Circuit is open in a tab. Close the tab and alerts stop." : "Get a notification when a stock on this list has a new filing. No account; your list stays in this browser. Works while the site is open in a tab.")}</span></div>`;
+  $("al-b").onclick = async () => { if (on) { alPut({ ...alGet(), on: false }); return alRender(); }
+    const p = await Notification.requestPermission(); if (p !== "granted") return alRender("Your browser is blocking notifications from this site. Allow them in the site settings, then try again.");
+    alPut({ ...alGet(), on: true }); alRender(); alCheck(true); };
+  el.querySelectorAll("input").forEach(i => i.onchange = () => alPut({ ...alGet(), k: [...el.querySelectorAll("input:checked")].map(x => x.dataset.k) }));
+}
+setTimeout(() => { alCheck(); setInterval(() => alCheck(), 10 * 60e3); }, 15e3);
 async function wlRender() {
-  wlNews();
+  wlNews(); alRender();
   if (!WL.length) { $("wl-table").innerHTML = `<tr><td class="empty">Your watchlist is empty. Add a ticker above or tap ☆ Watch on any stock page.</td></tr>`; return; }
   const rows = await Promise.all(WL.map(async s => { const [q, i] = await Promise.all([pfQuote(s).catch(() => null), getInfo(s)]); const now = Date.now() / 1000;
     const nx = (i?.earnings?.next || []).find(t => t > now - 86400), dv = i?.dividend || {};
@@ -3758,6 +3843,21 @@ function homeWL() {
   const f = el.querySelector("form"), i = f.querySelector("input"); f.onsubmit = e => { e.preventDefault(); wlBulk(i.value, t => { const m = el.querySelector(".hw-m"); if (m) m.textContent = t; }); };
   if (typeof lqApply === "function") lqApply();
 }
+// home page: hide or reorder sections, remembered in this browser
+const HM_KEY = "cc-home-v1", HM_T = { board: "Scoreboard", recap: "Market brief", hm2: "Heatmaps", strip: "Prices table", sc: "Do popular signals work?", movers: "Movers", ins: "Insider trades", con: "Congress trades", wl: "Your watchlist", cond: "S&P 500 conditions", news: "Headlines" };
+const HM_Z = { Top: ["board", "recap", "hm2"], Main: ["strip", "sc", "movers", "ins", "con"], Side: ["wl", "cond", "news"] }, hmE = k => document.querySelector(`#view-stocks [data-m="${k}"]`);
+const hmGet = () => { let v = {}; try { v = JSON.parse(localStorage.getItem(HM_KEY)) || {}; } catch (e) {} const off = Array.isArray(v.off) ? v.off : [], ord = {};
+  for (const [z, L] of Object.entries(HM_Z)) { const o = (Array.isArray(v.ord?.[z]) ? v.ord[z] : []).filter(k => L.includes(k)); ord[z] = [...new Set([...o, ...L])]; } return { off, ord }; };
+function hmApply() { const h = hmGet();
+  for (const [z, L] of Object.entries(h.ord)) { const E = L.map(hmE).filter(Boolean); if (!E.length) continue; if (E.some((e, i) => i && !(E[i - 1].compareDocumentPosition(e) & 4))) { const at = document.createComment(""); (HM_Z[z].map(hmE).filter(Boolean).reduce((a, b) => a.compareDocumentPosition(b) & 4 ? a : b)).before(at); E.forEach(e => at.before(e)); at.remove(); } }
+  for (const k of Object.keys(HM_T)) hmE(k)?.classList.toggle("hm-off", h.off.includes(k)); }
+function hmPanel() { const h = hmGet(), save = () => { try { localStorage.setItem(HM_KEY, JSON.stringify(h)); } catch (e) {} hmApply(); hmPanel(); };
+  $("hcz-p").innerHTML = `<h2>Customize this page <span class="tag">saved in this browser</span></h2><div class="hcz-g">${Object.entries(h.ord).map(([z, L]) => `<div><b>${z}</b>${L.map((k, i) => `<div class="hcz-r"><label><input type="checkbox" data-k="${k}" ${h.off.includes(k) ? "" : "checked"}> ${esc(HM_T[k])}</label><button data-z="${z}" data-i="${i}" data-d="-1" aria-label="Move ${esc(HM_T[k])} up" ${i ? "" : "disabled"}>↑</button><button data-z="${z}" data-i="${i}" data-d="1" aria-label="Move ${esc(HM_T[k])} down" ${i < L.length - 1 ? "" : "disabled"}>↓</button></div>`).join("")}</div>`).join("")}</div><button class="pf-btn" id="hcz-x">Back to the original layout</button>`;
+  $("hcz-p").querySelectorAll("input").forEach(i => i.onchange = () => { h.off = i.checked ? h.off.filter(k => k !== i.dataset.k) : [...h.off, i.dataset.k]; save(); });
+  $("hcz-p").querySelectorAll("button[data-z]").forEach(b => b.onclick = () => { const L = h.ord[b.dataset.z], i = +b.dataset.i, j = i + +b.dataset.d; [L[i], L[j]] = [L[j], L[i]]; save(); });
+  $("hcz-x").onclick = () => { try { localStorage.removeItem(HM_KEY); } catch (e) {} hmApply(); hmPanel(); }; }
+$("hcz-b").onclick = () => { const o = $("hcz-p").hidden; $("hcz-p").hidden = !o; $("hcz-b").setAttribute("aria-expanded", String(o)); if (o) { hmPanel(); $("hcz-p").scrollIntoView({ block: "nearest" }); } };
+try { if (localStorage.getItem(HM_KEY)) hmApply(); } catch (e) {}
 homeWL(); window.addEventListener("hashchange", homeWL); window.addEventListener("storage", e => { if (e.key === WL_KEY) { try { WL = JSON.parse(e.newValue) || []; } catch (x) {} homeWL(); } });
 $("wl-add-btn").onclick = wlAdd; $("wl-add").addEventListener("keydown", e => { if (e.key === "Enter") wlAdd(); });
 $("wl-add").addEventListener("input", () => { const q = $("wl-add").value.trim();
@@ -3770,11 +3870,40 @@ const CMDS = {
   DVD: ["calendar/dvd", "Ex-dividend calendar"], TOP: ["stocks/news", "Top headlines"], NEWS: ["stocks/news", "Top headlines"],
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
   INS: ["insiders", "Insider trades"], CG: ["politicians", "Congress trades"], INST: ["inst", "Institutional investors (13F)"], OVER: ["screener/oversold", "Oversold S&P 500 stocks"], SECT: ["sector", "Sectors"], LEAD: ["leaders", "Leaderboards"], HOME: ["stocks", "Market overview"], ABOUT: ["about", "About, sources and changes"],
-  NOW: ["now", "Signals now: which are firing"], REACT: ["react", "Earnings reactions"], FLOW: ["flow", "Public flow: buying vs. similar companies"], LAG: ["flow/lag", "How late insider and Congress reports arrive"], FAIL: ["evidence/none", "Failed signals"], GOV: ["gov", "Government contractors"], OPT: ["options", "Options activity"], FIL: ["filings", "Activist and passive stakes over 5%"], "8K": ["filings/ev", "Company news (8-K filings)"], IPO: ["filings/ipo", "IPO calendar"], BT: ["tester", "Rule tester: backtest on any ticker"], TEST: ["evidence", "Signal scorecard: what works"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
+  NOW: ["now", "Signals now: which are firing"], REACT: ["react", "Earnings reactions"], TOG: ["together", "Moving together: insiders, Congress and funds on the same side"], CHECK: ["check", "Data check: our numbers against official filings"], FLOW: ["flow", "Public flow: buying vs. similar companies"], LAG: ["flow/lag", "How late insider and Congress reports arrive"], FAIL: ["evidence/none", "Failed signals"], GOV: ["gov", "Government contractors"], OPT: ["options", "Options activity"], FIL: ["filings", "Activist and passive stakes over 5%"], "8K": ["filings/ev", "Company news (8-K filings)"], IPO: ["filings/ipo", "IPO calendar"], BT: ["tester", "Rule tester: backtest on any ticker"], TEST: ["evidence", "Signal scorecard: what works"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
   INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "SoFi savings"],
 };
 const SFN = { GP: ["", "Chart"], OMON: ["opt", "Options"], OPTIONS: ["opt", "Options"], SEC: ["sec", "SEC filings"], SI: ["short", "Short interest"], INS: ["ins", "Insider trades"], CG: ["cg", "Congress trades"], "13F": ["inst", "Changes by large managers"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
   EE: ["ern", "Earnings estimates"], FA: ["fin", "Financial statements"], HDS: ["own", "Institutional holders"], ANR: ["val", "Analyst ratings"], RV: ["val", "Valuation"], COMP: ["comp", "Compare"] };
+// "senators buying AI stocks last 90 days", "ceo buys over $1M in energy", "what did pelosi sell": turned into the filters of the Insider or Congress page
+const SEC_WORDS = [[/\b(tech|technology|information technology)\b/, "Information Technology", "technology"], [/\b(health ?care|health|medical)\b/, "Health Care", "health care"], [/\b(financials?|finance)\b/, "Financials", "financial"], [/\benergy\b/, "Energy", "energy"], [/\b(utilities|utility)\b/, "Utilities", "utility"], [/\b(industrials?)\b/, "Industrials", "industrial"], [/\b(materials|mining)\b/, "Materials", "materials"], [/\b(real estate|reits?)\b/, "Real Estate", "real estate"], [/\b(staples)\b/, "Consumer Staples", "consumer staples"], [/\b(discretionary)\b/, "Consumer Discretionary", "consumer discretionary"], [/\b(communications?|media)\b/, "Communication Services", "communication"]];
+const THEME_WORDS = [[/\b(ai|artificial intelligence)\b/, "ai", "AI"], [/\b(chips?|semis?|semiconductors?)\b/, "chips", "chip"], [/\bsoftware\b/, "software", "software"], [/\b(defen[sc]e|aerospace|military)\b/, "defense", "defense"], [/\bbanks?\b/, "banks", "bank"], [/\b(insurance|insurers?)\b/, "insurance", "insurance"], [/\boil\b/, "oil", "oil and gas"], [/\b(biotech|pharma|drugs?|drugmakers?)\b/, "drugs", "drug and biotech"], [/\b(gold|silver)\b/, "gold", "gold and silver"], [/\b(crypto|bitcoin)\b/, "crypto", "crypto"], [/\b(autos?|cars?|carmakers?)\b/, "autos", "car"], [/\bairlines?\b/, "airlines", "airline"], [/\bsolar\b/, "solar", "solar"], [/\b(homebuilders?|housing)\b/, "homes", "homebuilder"], [/\b(retail|retailers?)\b/, "retail", "retail"]];
+let PEOPLE = null; const pplLoad = () => PEOPLE ? null : (PEOPLE = []) && getJSON("/people.json").then(j => { PEOPLE = (j || []).map(p => ({ slug: p[0], n: p[1], k: p[2], d: p[3], l: p[1].toLowerCase() })); });
+function qPlain(q) {
+  const raw = q.trim(), l = " " + raw.toLowerCase().replace(/[’']s?\b/g, "").replace(/[?!,]/g, " ").replace(/\s+/g, " ") + " ", out = []; if (raw.length < 4 || !/\s/.test(raw)) return out;
+  const P = (PEOPLE || []).filter(p => p.k === "c"), last = p => p.l.replace(/,? (jr|sr|ii|iii|iv)\.?$/, "").split(" ").pop(), who = P.filter(p => l.includes(" " + p.l + " ") || (last(p).length > 3 && l.includes(` ${last(p)} `)));
+  const sen = /\b(senators?|senate)\b/.test(l), hou = /\b(house|representatives?|congress(wo)?m[ae]n)\b/.test(l), con = sen || hou || /\b(congress|politicians?|members|lawmakers?)\b/.test(l), top = /\b(ceos?|cfos?|presidents?)\b/.test(l), ins = top || /\b(insiders?|officers?|directors?|executives?|cluster)\b/.test(l);
+  const sell = /\b(sell|sells|selling|sold|sales?|dump(ed|ing)?)\b/.test(l), buy = /\b(buy|buys|buying|bought|purchas\w*)\b/.test(l);
+  if (/\b(both|together|agree|same side)\b/.test(l) && (con || ins) || (con && ins)) out.push({ cmd: 1, s: "Search", t: "Page", n: `Stocks insiders, Congress and funds are ${sell && !buy ? "selling" : "buying"} at the same time`, go: sell && !buy ? "together/dn" : "together" });
+  let m = l.match(/\b(?:last|past|previous|in|within)\s+(\d+|a|one|two|three|six)?\s*(days?|weeks?|months?|quarters?|years?)\b/), p = "", pt = "";
+  if (m) { const n = { a: 1, one: 1, two: 2, three: 3, six: 6 }[m[1]] || +m[1] || 1; p = Math.min(730, Math.round(n * { d: 1, w: 7, m: 30.4, q: 91, y: 365 }[m[2][0]])); p = { 61: 60, 91: 90, 182: 180, 30: 30 }[p] || p; pt = `, last ${n === 1 ? "" : n + " "}${n === 1 ? m[2].replace(/s$/, "") : m[2].replace(/s?$/, "s")}`; }
+  else if (/\b(today|this week)\b/.test(l)) { p = 7; pt = ", last 7 days"; } else if (/\bthis month\b/.test(l)) { p = 30; pt = ", last 30 days"; } else if (/\bthis year\b/.test(l)) { p = 365; pt = ", last year"; }
+  const a = l.match(/\b(?:over|above|more than|at least|bigger than)\s+\$?([\d.,]+)\s*(k|thousand|m|mm|mil|million|b|billion)?\b/), v = a ? Math.round(+a[1].replace(/,/g, "") * ({ k: 1e3, t: 1e3, m: 1e6, b: 1e9 }[(a[2] || "")[0]] || 1)) : 0;
+  const th = THEME_WORDS.find(([re]) => re.test(l)), se = th ? null : SEC_WORDS.find(([re]) => re.test(l)), s = th ? "@" + th[1] : se ? se[1] : "", st = th ? th[2] + " stocks" : se ? se[2] + " stocks" : "stocks";
+  const stop = /^(AI|CEO|CFO|A|I|IN|THE|OF|US|USA|IPO|ETF|SEC|K|M|B)$/, tk = (raw.match(/\$?\b[A-Z][A-Z.\-]{0,5}\b/g) || []).map(x => x.replace("$", "").replace(".", "-")).find(x => !stop.test(x) && allStocks[x] && raw !== raw.toUpperCase()) || "", of = tk || st, mn = v ? ` over ${usd(v).replace(/\.0(?=[KMB])/, "")}` : "";
+  const verb = sell && !buy ? "sales of" : buy && !sell ? "purchases of" : "trades in";
+  if ((con || who.length) && (buy || sell || s || p || v || tk)) {
+    const y = sell && !buy ? "SELL" : buy && !sell ? "BUY" : "";
+    for (const x of who.length ? who.slice(0, 3) : [null]) out.push({ cmd: 1, s: "Search", t: "Congress", n: `${x ? x.n + ":" : sen && !hou ? "Senators:" : hou && !sen ? "House members:" : "Congress:"} ${verb} ${of}${mn}${pt}`, go: "politicians/" + (fltQ({ h: x ? "" : sen && !hou ? "Senate" : hou && !sen ? "House" : "", y, v: v || "", p, s, q: x ? x.n : tk }) || "y=") });
+  }
+  if (ins && (buy || sell || s || p || v || tk || top)) {
+    const cl = /\bcluster\b/.test(l), k = cl ? "cl" : sell && !buy ? "s" : "new", d = Math.min(p || (cl ? 14 : 30), 366);
+    out.push({ cmd: 1, s: "Search", t: "Insiders", n: `${top ? "CEOs, CFOs and presidents" : "Insiders"}: ${cl ? "cluster buys of" : k === "s" ? "sales of" : "purchases of"} ${of}${mn}${pt || `, last ${d} days`}`, go: "insiders/" + (fltQ({ k, p: d, w: top ? "t" : "", v: v || "", s, q: tk }) || "k=new") });
+  }
+  return out;
+}
+const qPeople = q => { const l = q.trim().toLowerCase(); return l.length < 3 ? [] : (PEOPLE || []).filter(p => p.l.startsWith(l) || p.l.includes(" " + l)).slice(0, 4).map(p => ({ cmd: 1, s: p.k === "c" ? "Congress" : "Manager", t: p.d, n: p.n, go: (p.k === "c" ? "politicians/" : "inst/") + p.slug })); };
+const qFilters = q => { const l = q.trim().toLowerCase(); return l.length < 2 ? [] : flSaved().filter(x => x.n.toLowerCase().includes(l)).slice(0, 3).map(x => ({ cmd: 1, s: "Saved", t: "Your filters", n: x.n, go: x.h })); };
 function qCmds(q) {
   const t = q.trim().toUpperCase().split(/\s+/).filter(Boolean);
   if (!t.length) return [];
@@ -3834,15 +3963,15 @@ let qTimer, qSel = -1, qItems = [];
 function qRender(local, remote, loading) {
   const seen = new Set(local.map(r => r.s)), Q = (qPair($("q").value) || $("q").value.trim()).toUpperCase(), ex = r => r.s === Q || r.s === Q + "-USD" ? 0 : 1;
   const extra = (remote || []).filter(r => !seen.has(r.s) && !(/-USD$/.test(r.s) && seen.has("c:" + r.s.slice(0, -4)))).sort((a, b) => ex(a) - ex(b));
-  const cmds = qCmds($("q").value);
-  local = [...cmds, ...local];
+  const v = $("q").value, plain = qPlain(v), C = qCmds(v), cmds = [...qFilters(v), ...(C[0] && /^s\//.test(C[0].go) ? [...C, ...plain] : [...plain, ...C])], ppl = plain.length ? [] : qPeople(v);
+  local = [...cmds, ...(/^[A-Z.\-]{1,5}$/.test(v.trim()) ? [...local, ...ppl] : [...local.slice(0, 2), ...ppl, ...local.slice(2)])];
   qItems = [...local, ...extra.map(r => ({ s: r.t === "Crypto" && isCoinSym(r.s.replace(/-USD$/, "")) ? "c:" + r.s.replace(/-USD$/, "") : r.s, n: r.n, t: r.t, x: r.x }))];
   const row = (r, i) => r.cmd ? `<div class="qr${i === qSel ? " on" : ""}" role="option" data-i="${i}"><span class="cmdk">${esc(r.s)}</span>
-    <span class="nm2">${esc(r.n)}</span><span class="ty">Command</span></div>` : `<div class="qr${i === qSel ? " on" : ""}" role="option" data-i="${i}"><b>${esc(r.s.replace(/^c:/, "").replace(/^\^/, ""))}</b>
+    <span class="nm2">${esc(r.n)}</span><span class="ty">${esc(r.t || "Command")}</span></div>` : `<div class="qr${i === qSel ? " on" : ""}" role="option" data-i="${i}"><b>${esc(r.s.replace(/^c:/, "").replace(/^\^/, ""))}</b>
     <span class="nm2">${esc(r.n)}</span>${r.d1 != null ? pct(r.d1) : ""}<span class="ty">${esc(r.t)}${r.x ? " · " + esc(r.x) : ""}</span></div>`;
   let h = qItems.slice(0, local.length).map(row).join("");
   if (extra.length) h += `<div class="qhead">More results</div>` + qItems.slice(local.length).map((r, j) => row(r, local.length + j)).join("");
-  if (!qItems.length) h = `<div class="qhead">${loading ? "Searching…" : "No matches. Try a ticker (AAPL), a company name or a coin pair (INIT-USDC)."}</div>`;
+  if (!qItems.length) h = `<div class="qhead">${loading ? "Searching…" : "No matches. Try a ticker (AAPL), a company, a member of Congress, a coin pair (INIT-USDC), or insiders selling energy stocks."}</div>`;
   $("qres").innerHTML = h; $("qres").hidden = false; $("q").setAttribute("aria-expanded", "true");
   $("qres").querySelectorAll(".qr").forEach(el => el.onmousedown = e => { e.preventDefault(); qGo(qItems[+el.dataset.i]); });
 }
@@ -3856,7 +3985,8 @@ function qGo(r) {
 $("q").addEventListener("input", () => {
   const q = $("q").value.trim(); qSel = -1; clearTimeout(qTimer);
   if (!q) return qMenu();
-  const local = qLocal(q); qRender(local, null, true);
+  pplLoad()?.then(() => { if ($("q").value.trim() === q && !$("qres").hidden) qRender(qLocal(q), null, false); });
+  const local = qLocal(q); qRender(local, null, true); if (qPlain(q).length) return;   // a question: no ticker to look up
   qTimer = setTimeout(async () => {
     let remote = []; await moreCoins(); if ($("q").value.trim() !== q) return; local.splice(0, 99, ...qLocal(q)); if (qPair(q)) return qRender(local, null, false);   // a coin pair: nothing to look up
     try { remote = (await (await fetch(`/api/search?q=${encodeURIComponent(q)}`)).json()).results || []; } catch (e) {}
@@ -3885,14 +4015,19 @@ function qMenu() {
   const rc = recents().filter(x => x !== t).slice(0, 5); if (rc.length) G.push(["Recent", rc.map(x => it(x, NAME[x] || "", "s/" + encodeURIComponent(x), ""))]);
   G.push(["Go to", ["INS", "CG", "INST", "FIL", "OPT", "IPO", "BT", "TEST", "EQS", "OVER", "ERN", "HEAT", "WL", "PORT", "CRYPTO"].map(k => it(k, CMDS[k][1], CMDS[k][0], ""))]);
   qItems = G.flatMap(g => g[1]); let i = -1;
-  $("qres").innerHTML = G.map(([h, L]) => `<div class="qhead">${esc(h)}</div>` + L.map(r => { i++; return `<div class="qr" role="option" data-i="${i}"><span class="cmdk">${esc(r.s)}</span><span class="nm2">${esc(r.n)}</span></div>`; }).join("")).join("") + `<div class="qhead">Arrow keys and Enter to open. Try "AAPL insiders" or "earnings". Type HELP for all codes.</div>`;
+  $("qres").innerHTML = G.map(([h, L]) => `<div class="qhead">${esc(h)}</div>` + L.map(r => { i++; return `<div class="qr" role="option" data-i="${i}"><span class="cmdk">${esc(r.s)}</span><span class="nm2">${esc(r.n)}</span></div>`; }).join("")).join("") + `<div class="qhead">Arrow keys and Enter to open. Try "AAPL insiders", "senators buying AI stocks last 90 days" or "CEO buys over $1M". Type HELP for all codes.</div>`;
   $("qres").hidden = false; $("q").setAttribute("aria-expanded", "true");
   $("qres").querySelectorAll(".qr").forEach(el => el.onmousedown = e => { e.preventDefault(); qGo(qItems[+el.dataset.i]); });
 }
 $("q").addEventListener("focus", () => { if ($("q").value.trim()) $("q").dispatchEvent(new Event("input")); else qMenu(); });
 document.addEventListener("keydown", e => {
   if ((e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) { e.preventDefault();
-    if (!$("q").offsetParent) $("tb-search")?.click(); $("q").focus(); $("q").select(); if (!$("q").value.trim()) qMenu(); }
+    if (!$("q").offsetParent) $("tb-search")?.click(); $("q").focus(); $("q").select(); if (!$("q").value.trim()) qMenu(); return; }
+  if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+  if (e.key === "?") { e.preventDefault(); if (!$("q").offsetParent) $("tb-search")?.click(); $("q").focus(); $("q").value = "HELP"; $("q").dispatchEvent(new Event("input")); }
+  else if (e.key === "j" || e.key === "k") {   // j and k walk through the rows of the main table, Enter opens the one in focus
+    const root = $("page").classList.contains("on") ? $("page") : document.querySelector(".view.on"), T = [...(root?.querySelectorAll("table") || [])].filter(t => t.offsetParent && t.querySelector("td a.sym")).sort((a, b) => b.rows.length - a.rows.length)[0]; if (!T) return;
+    const L = [...T.querySelectorAll("tr")].map(x => x.querySelector("td a.sym")).filter(Boolean), i = L.indexOf(document.activeElement), n = L[Math.max(0, Math.min(L.length - 1, i < 0 ? 0 : i + (e.key === "j" ? 1 : -1)))]; e.preventDefault(); n.focus(); n.scrollIntoView({ block: "center" }); }
 });
 
 // ---------- live updates: new brief appears by itself; new data offers a refresh ----------
@@ -3939,6 +4074,15 @@ const evRec = (id, y) => ((D.evidence.recent || {}).rows || {})[id]?.[y], evNum 
     <div class="note">Year columns: average return in the month after a signal, minus the S&amp;P 500, in percentage points. ${X.recent ? `Any of the same stocks on any day: ${["1", "5"].map(y => evNum(evRec("_any", y)) + (y === "1" ? " over the last year, " : " over 5 years")).join("")}, so a signal has to beat that.` : ""}</div>
     <p class="sc-w"><b>Popular idea this week: ${esc(wk.name)}.</b> ${esc(wk.what)} ${wk.got ? `Result: ${esc(wk.got)}${wk.vs ? " against " + esc(wk.vs) : ""} (${esc(wk.unit)}).` : ""} <a href="#evidence/${wk.id}">How we tested it</a></p>`;
 })();
+// the same signals in different markets (bot/evidence_regimes.json, made by research/regimes.py)
+function evReg() { const R = (D.evidence || {}).reg; if (!R) return "";
+  const C = [["all", "All"], ["up", "Above"], ["down", "Below"], ["calm", "Under 20"], ["vol", "20 or more"], ["low", "Under 2%"], ["high", "2% or more"]], nm = Object.fromEntries(D.evidence.items.map(x => [x.id, x.name])), cells = [];
+  const cell = r => { if (!r || r.ex == null) return '<td class="r sub">–</td>'; const on = Math.abs(r.t) >= 2; cells.push(on);
+    return `<td class="r${on ? " rg-on" : ""}" title="${r.n.toLocaleString("en-US")} cases in ${r.mo} months, ${r.beat}% beat the average stock, t ${r.t}"><span class="${on ? (r.ex >= 0 ? "up" : "down") : "sub"}">${Math.abs(r.ex) < .05 ? "" : r.ex > 0 ? "+" : "−"}${Math.abs(r.ex).toFixed(1)}</span></td>`; };
+  const rows = Object.entries(R.rows).map(([k, x]) => `<tr><td><a href="#evidence/${k}">${esc(nm[k] || k)}</a><div class="nm">since ${x.from.slice(0, 4)}</div></td>${C.map(([c]) => cell(x[c])).join("")}</tr>`).join("");
+  return `<div class="card" id="ev-regimes"><h2>Does the market matter? <span class="tag">the same signals in different markets</span></h2><p class="ev-lead">Extra return over the average S&amp;P 500 stock in the month after a signal, in percentage points, split by the market on the day before buying. Grey numbers are too small or too erratic to tell from luck.</p>
+    <div class="scroll" style="max-height:none"><table class="rgt" data-noclip="1"><thead><tr><th rowspan="2">Signal</th><th class="r" rowspan="2">All</th><th class="c" colspan="2">S&amp;P 500 vs its 200-day average</th><th class="c" colspan="2">VIX (expected swings)</th><th class="c" colspan="2">3-month Treasury rate</th></tr><tr>${C.slice(1).map(c => `<th class="r">${c[1]}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="note">${cells.filter(Boolean).length} of ${cells.length} numbers stand out; about 1 in 20 would by luck alone. Buying oversold stocks is the only signal that helped in more than one kind of market. Insider, cluster and Congress buys didn't reliably help in any of them, in falling or nervous markets included. High and low rates cover two separate periods, so that split also compares years. Today's S&amp;P 500 companies, cases to ${isoDay(R.to)}. Point at a number for its sample.</div></div>`; }
 function evShow(id) {
   const X = D.evidence, el = $("ev-root"); if (!X) { el.innerHTML = `<div class="card empty">The scorecard arrives with the next update.</div>`; return; }
   if (id) evF = EV_V[id] ? id : "";
@@ -3948,6 +4092,7 @@ function evShow(id) {
     <div class="scroll" style="max-height:none"><table class="evt" data-noclip="1"><thead><tr><th>Signal</th><th>Sample</th><th class="r">Result</th><th class="r">Benchmark</th><th>Measure</th><th class="r" title="Extra return over the S&amp;P 500 in the month after a signal, percentage points">1 yr</th><th class="r">3 yrs</th><th class="r">5 yrs</th><th>Verdict</th></tr></thead><tbody>${L.map(x => `<tr id="ev-${x.id}"><td><h3><a href="${esc(x.go)}">${esc(x.name)}</a></h3><p>${esc(x.what)}</p><p>${esc(x.why)}</p>${x.how && x.v !== "todo" ? `<details${x.id === id ? " open" : ""}><summary>How it was tested</summary><p>${esc(x.how)}</p></details>` : ""}</td>
       <td class="m">${esc(x.kind)}${x.n ? "<br>" + esc(x.n) : ""}</td><td class="r">${esc(x.got || "–")}</td><td class="r">${esc(x.vs || "–")}</td><td class="m">${esc(x.unit || "")}</td>${["1", "3", "5"].map(y => `<td class="r">${evNum(evRec(x.id, y))}</td>`).join("")}<td><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span></td></tr>`).join("")}</tbody></table></div>
       <div class="note">1, 3 and 5 yrs: average return in the month after a signal minus the S&amp;P 500, in percentage points, for signals from that period. The same stocks on any day: ${["1", "3", "5"].map(y => evNum(evRec("_any", y))).join(", ")}. A dash means the signal isn't about single stocks or there isn't enough history.</div></div>
+    ${evReg()}
     <div class="card"><h2>How we test</h2><ul class="ev-how"><li>A signal is only acted on after it is public: the next day's close for stocks, and the day after disclosure for Congress trades.</li>
       <li>Every result is compared with doing nothing clever: holding the same stocks, coin or index over the same days.</li>
       <li>"Held up" means it worked in separate time periods, not just on average. "No edge" means it did not reliably beat the comparison.</li>
@@ -3961,7 +4106,7 @@ function evShow(id) {
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", evidence: "invest", portfolio: "money", sofi: "money" }[v];
+  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", together: "invest", check: "invest", evidence: "invest", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
@@ -3977,10 +4122,10 @@ function show(v) {
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 let lastShown = null;
-const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "now", "react", "flow", "about"];
-const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, now: a => flShow("now", a), react: a => flShow("react", a), flow: a => flShow("flow", a), insiders: insShow, evidence: evShow, screener: scrShow };
+const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "now", "react", "flow", "together", "check", "about"];
+const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, now: a => flShow("now", a), react: a => flShow("react", a), flow: a => flShow("flow", a), together: a => tgShow("together", a), check: a => tgShow("check", a), insiders: insShow, evidence: evShow, screener: scrShow };
 // Real addresses for the main views (served by functions/_page.js, so they can be shared, bookmarked and found by search engines).
-const PATHS = { sofi: "/savings", portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", now: "/signals-now", react: "/earnings-reactions", "flow/lag": "/disclosure-delays", flow: "/public-flow", "evidence/none": "/failed-signals", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar", "calendar/expect": "/market-expectations",
+const PATHS = { sofi: "/savings", portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", now: "/signals-now", react: "/earnings-reactions", "flow/lag": "/disclosure-delays", flow: "/public-flow", together: "/moving-together", check: "/data-check", "evidence/none": "/failed-signals", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar", "calendar/expect": "/market-expectations",
   crypto: "/crypto", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
 const pathRoute = p => { p = p.replace(/\/+$/, "") || "/"; const s = p.match(/^\/stock\/([^/]+)$/); if (s) return "s/" + s[1];
   const d = p.match(/^\/(congress-trades|institutions)\/([a-z0-9-]+)$/); if (d) return (d[1] === "institutions" ? "inst/" : "politicians/") + d[2];

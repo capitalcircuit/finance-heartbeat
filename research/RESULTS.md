@@ -309,3 +309,18 @@ Fed decision day: +0.34% in 1994-2010, +0.06% since 2015 (any day +0.05%). VIX a
 VIX-implied one-month range (1 sd): S&P 500 stayed inside 84% of the time (68% expected).
 Checked with separate code: SPY trend 10.35% / -24.3%; thirds mix 8.43% / -23.0% (monthly rebalancing in dollars).
 Prediction markets were not backtested: the Kalshi and Polymarket terms don't allow collecting their data for this.
+
+## 2026-12-14: signals by kind of market, and insiders + Congress together, `regimes.py`
+Bought at the first close after the signal is public, held 21 trading days, minus the average S&P 500 stock on the same days. t by month. Since 2011 (Congress since Dec 2024).
+
+| Signal | All | S&P above 200-day | Below | VIX < 20 | VIX 20+ | T-bills < 2% | 2%+ |
+|---|---|---|---|---|---|---|---|
+| Oversold (down 15%+) | +0.81 (t 3.9) | +0.99 (3.5) | +0.58 (1.4) | +0.61 (1.7) | +0.93 (2.7) | +0.56 (3.3) | +1.09 (2.2) |
+| RSI under 30 | -0.04 (0.6) | -0.16 | +0.23 | -0.13 | +0.05 | 0.00 | -0.10 |
+| Chart setups | -0.12 (-1.8) | -0.05 | -1.13 (-2.5) | -0.03 | -0.61 | -0.17 (-2.2) | -0.02 |
+| Insider buys | -0.16 (-1.4) | -0.33 (-2.1) | +0.56 (0.8) | -0.28 | +0.09 | -0.20 | -0.10 |
+| Cluster buys | -0.02 (0.4) | -0.16 | +0.48 | -0.14 | +0.22 | -0.11 | +0.18 |
+| Congress buys | -0.15 (-0.5) | -0.26 | +0.35 | -0.31 | +0.21 | - | -0.15 |
+
+Insiders and Congress both buying within 90 days (1+ net members): 183 cases, -0.39 points after 21 days, 43% beat the average stock, t 0.7; 63 days +0.24, t 0.0. Two or more members: +0.23 (90 cases). Within 30 days: -0.82 (105 cases). No edge, small sample. Past fund moves aren't stored, so they couldn't be tested.
+`backtest_congress.py` on the repaired House data: 2,487 buys, 48% beat the S&P 500 after a month (was 47% of 1,591); t 0.6, 0.1 and -0.1 after 1, 3 and 6 months.
