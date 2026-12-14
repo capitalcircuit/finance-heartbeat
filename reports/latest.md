@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:16 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:26 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,683.90 (−1.60%); WTI crude 77.40 (+0.26%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,682.10 (−1.65%); WTI crude 77.29 (+0.12%).
 
 **Volatility**
 VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $45,316 (−5.06% in 24h, −29.7% in 30 days); Ether $1,376 (−6.64% in 24h, −22.4% in 30 days).
-Total market value $1.70T (−5.35%); Bitcoin share 53.8%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $45,576 (−4.46% in 24h, −29.7% in 30 days); Ether $1,383 (−6.16% in 24h, −22.4% in 30 days).
+Total market value $1.70T (−5.06%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -40,9 +40,9 @@ Total market value $1.70T (−5.35%); Bitcoin share 53.8%; Fear & Greed index 6,
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 105.93 | +0.40% | +1.23% | +2.67% |
-| Gold | 3,683.90 | -1.60% | -2.67% | -5.18% |
-| Oil (WTI) | 77.40 | +0.26% | -5.14% | -12.78% |
-| Bitcoin | 45,316.00 | -5.06% | -10.00% | -29.24% |
+| Gold | 3,682.10 | -1.65% | -2.71% | -5.23% |
+| Oil (WTI) | 77.29 | +0.12% | -5.27% | -12.90% |
+| Bitcoin | 45,576.00 | -4.46% | -9.71% | -29.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,6 @@ Total market value $1.70T (−5.35%); Bitcoin share 53.8%; Fear & Greed index 6,
 | JPM | 294.09 | -2.91% | -6.57% | -14.21% |
 | MSFT | 428.19 | -2.66% | -6.62% | -18.13% |
 | PLTR | 175.89 | -2.19% | -0.94% | +2.51% |
-| AAPL | 332.67 | -1.77% | -4.80% | -6.26% |
 | XOM | 151.23 | -0.86% | -6.73% | -10.93% |
 | GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
 | AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
@@ -64,7 +63,7 @@ Total market value $1.70T (−5.35%); Bitcoin share 53.8%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -114,9 +113,6 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
