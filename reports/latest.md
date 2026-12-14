@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:10 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.54%, Nasdaq 100 +0.36% and Dow +0.59%. In Asia, 6 of 8 indexes are higher, from Australia ASX 200 (−0.10%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +0.42% and Dow +0.60%. In Asia, 6 of 8 indexes are higher, from Australia ASX 200 (−0.10%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
 Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex +0.00%.
 
 **Europe**
-Euro Stoxx 50 +0.48%; Germany DAX +0.45%; UK FTSE 100 +0.16%; France CAC 40 +0.43%.
+Euro Stoxx 50 +0.40%; Germany DAX +0.37%; UK FTSE 100 +0.10%; France CAC 40 +0.36%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.92 (+0.34%); Dollar-yuan (USD/CNY) 6.693 (+0.19%); Euro (EUR/USD) 1.076 (−0.27%); Oil (WTI) 78.34 (+1.48%); Gold 3,711.20 (−0.87%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.93 (+0.35%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.076 (−0.27%); Oil (WTI) 78.26 (+1.37%); Gold 3,713.20 (−0.81%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
@@ -21,7 +21,7 @@ Global: UK says Russia ‘almost certainly’ behind energy cyberattack
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $46,884 (−2.43% in 24h, −30.1% in 30 days); Ether $1,462 (−1.51% in 24h, −22.9% in 30 days).
+Bitcoin $46,885 (−2.27% in 24h, −30.1% in 30 days); Ether $1,461 (−1.45% in 24h, −22.9% in 30 days).
 Total market value $1.72T (−6.17%); Bitcoin share 54.8%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
@@ -36,12 +36,12 @@ Total market value $1.72T (−6.17%); Bitcoin share 54.8%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 22.81 | -1.89% | -1.93% | +18.19% |
+| VIX | 22.91 | -1.46% | -1.50% | +18.70% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.70 | +0.18% | +1.01% | +2.45% |
-| Gold | 3,711.00 | -0.87% | -1.95% | -4.49% |
-| Oil (WTI) | 78.24 | +1.35% | -4.11% | -11.83% |
-| Bitcoin | 46,884.00 | -2.43% | -7.11% | -26.96% |
+| Dollar Index | 105.71 | +0.19% | +1.03% | +2.46% |
+| Gold | 3,711.30 | -0.87% | -1.94% | -4.48% |
+| Oil (WTI) | 78.32 | +1.45% | -4.01% | -11.74% |
+| Bitcoin | 46,885.00 | -2.27% | -6.93% | -26.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,7 +109,10 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
+- [U.S. Treasurys edge higher as investors weigh further rates hikes](https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html)
 - [A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown](https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories)
+- [TotalEnergies expands Brazil renewable stake, divests interest in Congo oil assets](https://seekingalpha.com/news/4682028-totalenergies-expands-brazil-renewable-stake-divests-interest-in-congo-oil-assets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Last minute revelation in Lisa Cook hearing: There’s no DOJ case against her](https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
