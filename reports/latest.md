@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:46 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 3:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.59%, Nasdaq 100 +0.50% and Dow +1.41%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.28%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.61%, Nasdaq 100 +0.48% and Dow +0.66%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.35%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.28%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.35%.
 
 **Europe**
-Euro Stoxx 50 +0.06%; Germany DAX +0.07%; UK FTSE 100 −0.09%; France CAC 40 +0.11%.
+Euro Stoxx 50 +0.14%; Germany DAX +0.09%; UK FTSE 100 +0.09%; France CAC 40 +0.20%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.79 (+0.26%); Dollar-yuan (USD/CNY) 6.689 (+0.13%); Euro (EUR/USD) 1.077 (−0.22%); Oil (WTI) 77.96 (+0.98%); Gold 3,710.50 (−0.89%); 10-year Treasury yield 4.88%.
+Euro (EUR/USD) 1.077 (−0.22%); Oil (WTI) 77.93 (+0.95%); Gold 3,710.30 (−0.89%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
 China: From APEC to action: Business leaders explore closer economic ties between Thailand and the Greater Bay Area
-Global: UK says it's ‘almost certain’ Russia was behind energy cyberattack
+Global: India's largest airline cancels hundreds of flights amid global Microsoft outage
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $46,946 (−3.04% in 24h, −29.7% in 30 days); Ether $1,473 (−0.98% in 24h, −22.0% in 30 days).
-Total market value $1.72T (−6.61%); Bitcoin share 54.8%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,011 (−2.83% in 24h, −29.7% in 30 days); Ether $1,473 (−0.91% in 24h, −22.0% in 30 days).
+Total market value $1.73T (−6.49%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,12 +36,12 @@ Total market value $1.72T (−6.61%); Bitcoin share 54.8%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 22.92 | -1.42% | -1.46% | +18.76% |
+| VIX | 22.91 | -1.46% | -1.50% | +18.70% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.63 | +0.12% | +0.95% | +2.39% |
-| Gold | 3,713.80 | -0.80% | -1.88% | -4.41% |
-| Oil (WTI) | 77.87 | +0.87% | -4.56% | -12.25% |
-| Bitcoin | 46,946.00 | -3.04% | -6.92% | -26.82% |
+| Dollar Index | 105.67 | +0.16% | +0.99% | +2.43% |
+| Gold | 3,710.20 | -0.89% | -1.97% | -4.51% |
+| Oil (WTI) | 77.96 | +0.98% | -4.45% | -12.15% |
+| Bitcoin | 47,011.00 | -2.83% | -6.85% | -26.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,11 +109,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Top Chinese officials step up warnings over AI investment risks - report](https://seekingalpha.com/news/4681957-top-chinese-officials-step-up-warnings-over-ai-investment-risks---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hongli Group GAAP EPS of $0.02, revenue of $13.04M](https://seekingalpha.com/news/4682011-hongli-group-gaap-eps-of-002-revenue-of-1304m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Everbright Digital Holding Limited GAAP EPS of -$0.47, revenue of $0.49M](https://seekingalpha.com/news/4682010-everbright-digital-holding-limited-gaap-eps-of--047-revenue-of-049m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Battery Mineral Resources Corp. reports Q3 results](https://seekingalpha.com/news/4682009-battery-mineral-resources-corp-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The Becker Milk Company Limited GAAP EPS of $0.17, revenue of $1.46M](https://seekingalpha.com/news/4681997-the-becker-milk-company-limited-gaap-eps-of-017-revenue-of-146m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BP agrees $3.6 billion deal to end more than 60 years of North Sea production](https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html)
+- [CACI International unit secures $150M Marine Corps logistics contract modification](https://seekingalpha.com/news/4681981-caci-international-unit-secures-150m-marine-corps-logistics-contract-modification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
