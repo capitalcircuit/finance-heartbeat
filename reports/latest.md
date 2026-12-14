@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.33%, Nasdaq 100 +0.17%, Dow +0.37% and Russell 2000 +0.37%. Largest S&P 500 pre-market move: AMCR +4.44%.
+U.S. index futures: S&P 500 +0.27%, Nasdaq 100 +0.07%, Dow +0.32% and Russell 2000 +0.34%. Largest S&P 500 pre-market move: AMCR +4.44%.
 
 **Movers**
-Up: AMCR +4.44%; COHR +3.83%; WSM +2.92%; PFG +2.63%; BKR +2.39%; MRVL +2.24%.
-Down: HPQ −3.10%; FCX −2.35%; NEM −2.27%; BA −1.95%; GE −1.78%.
+Up: AMCR +4.44%; COHR +3.67%; WSM +2.92%; PFG +2.63%; BKR +2.39%; ORCL +2.13%.
+Down: HPQ −2.96%; BA −2.41%; FCX −2.35%; LVS −2.23%; NEM −1.85%; GE −1.78%.
 
 **Macro**
-Oil (WTI) 78.29 (+1.41%); Gold 3,705.00 (−1.03%); 10-year Treasury yield 4.88%; Dollar index 105.72 (+0.21%).
+Oil (WTI) 78.27 (+1.39%); Gold 3,708.30 (−0.95%); 10-year Treasury yield 4.88%; Dollar index 105.77 (+0.25%).
 
 **Overseas**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.10%; Germany DAX −0.03%; UK FTSE 100 −0.04%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; Shanghai Composite +0.10%; Euro Stoxx 50 +0.14%; Germany DAX +0.01%; UK FTSE 100 −0.04%.
 
 **Today**
 U.S. releases, ET: 5:00 AM OPEC Monthly Report; 11:30 AM 3-Month Bill Auction (expected 4.211%, previous 4.255%); 11:30 AM 6-Month Bill Auction.
 Earnings after the close: ORCL, ABVX.
 
 **Crypto**
-Bitcoin $46,850 (−1.84% in 24h, −30.4% in 30 days); Ether $1,453 (−1.56% in 24h, −23.9% in 30 days).
-Total market value $1.71T (−5.53%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,883 (−1.86% in 24h, −30.4% in 30 days); Ether $1,455 (−1.56% in 24h, −23.9% in 30 days).
+Total market value $1.71T (−5.60%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.71T (−5.53%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 23.73 | +2.06% | +2.02% | +22.95% |
+| VIX | 23.51 | +1.12% | +1.07% | +21.81% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.73 | +0.21% | +1.04% | +2.48% |
-| Gold | 3,701.20 | -1.14% | -2.21% | -4.74% |
-| Oil (WTI) | 78.26 | +1.37% | -4.08% | -11.81% |
-| Bitcoin | 46,850.00 | -1.84% | -7.04% | -26.91% |
+| Dollar Index | 105.77 | +0.24% | +1.08% | +2.52% |
+| Gold | 3,708.90 | -0.93% | -2.01% | -4.54% |
+| Oil (WTI) | 78.30 | +1.42% | -4.03% | -11.76% |
+| Bitcoin | 46,883.00 | -1.86% | -6.95% | -26.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,12 +57,8 @@ Total market value $1.71T (−5.53%); Bitcoin share 54.9%; Fear & Greed index 6,
 **Top losers:** GME -17.56% · IREN -12.23% · FIZZ -11.16% · CIFR -10.30% · SSL -10.18% · PTEN -9.98% · MTDR -9.69% · MUR -9.53%
 **Most active:** NVDA +1.56% · SPCX +3.98% · ANT +4.68% · HBAN -6.65% · SNDK +0.18% · AAL +9.31% · IREN -12.23% · SHOP +10.31%
 
-## 🟢 Insider Buys (1 new, 1 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BZUN](https://www.sec.gov/Archives/edgar/data/1975717/000110465926136711/0001104659-26-136711-index.htm) | Qiu Wenbin | Chief Executive Officer, Director | $39.65K | 6.8 | +0.7% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -107,7 +103,11 @@ Total market value $1.71T (−5.53%); Bitcoin share 54.9%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Puma plunges 12% on wider loss warning](https://seekingalpha.com/news/4682029-puma-plunges-12-on-wider-loss-warning?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event](https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories)
+- [AM Markets Need to Know: Chip tracking, AI risks, and more](https://seekingalpha.com/news/4682032-am-markets-need-to-know-chip-tracking-ai-risks-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [A divided world checks into Doral for the G20 summit](https://seekingalpha.com/news/4681990-a-divided-world-checks-into-doral-for-the-g20-summit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
+- [Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on](https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
