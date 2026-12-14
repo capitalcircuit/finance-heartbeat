@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 5:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
 
 **Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,683.50 (−1.61%); WTI crude 77.41 (+0.27%).
+Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.92 (+0.39%); gold 3,687.70 (−1.50%); WTI crude 77.32 (+0.16%).
 
 **Volatility**
 VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,386 (−3.04% in 24h, −29.2% in 30 days); Ether $1,424 (−3.44% in 24h, −22.0% in 30 days).
-Total market value $1.73T (−3.77%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,412 (−2.96% in 24h, −28.5% in 30 days); Ether $1,425 (−3.33% in 24h, −20.3% in 30 days).
+Total market value $1.73T (−3.63%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -39,10 +39,10 @@ Total market value $1.73T (−3.77%); Bitcoin share 54.0%; Fear & Greed index 6,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.93 | +0.40% | +1.23% | +2.67% |
-| Gold | 3,683.50 | -1.61% | -2.68% | -5.19% |
-| Oil (WTI) | 77.41 | +0.27% | -5.12% | -12.77% |
-| Bitcoin | 46,386.00 | -3.04% | -7.93% | -27.61% |
+| Dollar Index | 105.92 | +0.39% | +1.23% | +2.67% |
+| Gold | 3,687.70 | -1.50% | -2.57% | -5.09% |
+| Oil (WTI) | 77.32 | +0.16% | -5.23% | -12.87% |
+| Bitcoin | 46,412.00 | -2.96% | -8.02% | -27.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,8 +64,15 @@ Total market value $1.73T (−3.77%); Bitcoin share 54.0%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 35 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (4 new, 37 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BSM](https://www.sec.gov/Archives/edgar/data/1621434/000131996026000018/0001319960-26-000018-index.htm) | Carter Thomas L Jr | Director, Executive Chairman | $746.09K | 4.6 | +1.5% | 2026-12-11 |
+| [LFMD](https://www.sec.gov/Archives/edgar/data/1413987/000091228226001658/0000912282-26-001658-index.htm) | Febbo William J | Director | $100.47K | 4.0 | +15.4% | 2026-12-11 |
+| [SAMG](https://www.sec.gov/Archives/edgar/data/1549966/000101359426001271/0001013594-26-001271-index.htm) | Equinox Partners Investment Management Llc & Equinox Partners Lp | 10% Owner | $907.90K | 3.7 | +10.4% | 2026-12-14 |
+| [CECO](https://www.sec.gov/Archives/edgar/data/1198092/000119312526496182/0001193125-26-496182-index.htm) | Wallman Richard F | Director | $546.83K | 3.2 | +4.3% | 2026-12-10 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -114,11 +121,11 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead](https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories)
-- [Mettler-Toledo CEO Patrick Kaltenbach steps down, Roland Rott to succeed](https://seekingalpha.com/news/4682372-mettler-toledo-ceo-patrick-kaltenbach-steps-down-roland-rott-to-succeed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Friedman Industries announces a new buyback of up to 1.08M shares](https://seekingalpha.com/news/4682376-friedman-industries-announces-a-new-buyback-of-up-to-108m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pentair raises quarterly dividend by 5.6% to  $0.285/share](https://seekingalpha.com/news/4682377-pentair-raises-quarterly-dividend-by-56-to-0285share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cloudflare climbs after landing $8.6B CPU computing deal; raises guidance](https://seekingalpha.com/news/4682362-cloudflare-climbs-after-landing-86b-cpu-computing-deal-raises-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oruka Therapeutics announces proposed $500M stock offering](https://seekingalpha.com/news/4682378-oruka-therapeutics-announces-proposed-500m-stock-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Carl Icahn sells $194M in stocks over the last 5 weeks](https://seekingalpha.com/news/4682370-carl-icahn-sells-194m-in-stocks-over-last-5-weeks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Why this stock-market correction still hasn’t hit bottom](https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories)
+- [Seacor Marine to be bought by Britoil in take-private deal for $9.50/share](https://seekingalpha.com/news/4682375-seacor-marine-to-be-bought-by-britoil-in-take-private-deal-for-950share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [President Trump drops Jamie Dimon from lawsuit against JPMorgan - report](https://seekingalpha.com/news/4682373-president-trump-drops-jamie-dimon-from-lawsuit-against-jpmorgan---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
