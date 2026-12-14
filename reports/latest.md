@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 7:16 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 7:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.48%, Nasdaq 100 +0.32% and Dow +0.44%. In Asia, 1 of 2 indexes are higher, from Australia ASX 200 (−0.04%) to Japan Nikkei 225 (+1.18%).
+U.S. index futures: S&P 500 +0.47%, Nasdaq 100 +0.25% and Dow +0.50%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−0.10%) to South Korea KOSPI (+2.07%).
 
 **Asia**
-Japan Nikkei 225 +1.18%; Australia ASX 200 −0.04%.
+Japan Nikkei 225 +1.98%; South Korea KOSPI +2.07%; Australia ASX 200 −0.10%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.42 (+0.03%); Dollar-yuan (USD/CNY) 6.68 (+0.00%); Euro (EUR/USD) 1.079 (−0.03%); Oil (WTI) 77.40 (+0.26%); Gold 3,765.20 (+0.57%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.37 (+0.00%); Dollar-yuan (USD/CNY) 6.68 (+0.00%); Euro (EUR/USD) 1.079 (−0.02%); Oil (WTI) 77.45 (+0.32%); Gold 3,767.50 (+0.64%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 China: China’s Li Auto doubles down on in-house chip R&D as US curbs exports
@@ -17,8 +17,8 @@ Global: South Korea’s president tells CNBC now may be the ‘cheapest time’ 
 Europe: 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
 
 **Crypto**
-Bitcoin $47,732 (+0.16% in 24h, −30.2% in 30 days); Ether $1,473 (+0.90% in 24h, −23.5% in 30 days).
-Total market value $1.74T (−4.10%); Bitcoin share 55.2%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,919 (+0.41% in 24h, −30.2% in 30 days); Ether $1,480 (+1.20% in 24h, −23.5% in 30 days).
+Total market value $1.75T (−3.76%); Bitcoin share 55.2%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -34,14 +34,15 @@ Total market value $1.74T (−4.10%); Bitcoin share 55.2%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.52 | +0.01% | +0.84% | +2.28% |
-| Gold | 3,767.40 | +0.63% | -0.46% | -3.03% |
-| Oil (WTI) | 77.39 | +0.25% | -5.15% | -12.79% |
-| Bitcoin | 47,732.00 | +0.16% | +1.03% | -29.99% |
+| Dollar Index | 105.50 | -0.01% | +0.82% | +2.26% |
+| Gold | 3,766.80 | +0.62% | -0.48% | -3.05% |
+| Oil (WTI) | 77.44 | +0.31% | -5.09% | -12.73% |
+| Bitcoin | 47,919.00 | +0.41% | +1.41% | -29.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
 | META | 687.34 | +5.85% | +9.85% | +9.32% |
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
 | NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
