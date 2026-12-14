@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 1:46 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 1:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.59%, Nasdaq 100 +0.42% and Dow +0.56%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.41%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.70%, Nasdaq 100 +0.58% and Dow +0.62%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.56%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.15%; China Shenzhen Component +0.65%; South Korea KOSPI +1.45%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.41%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.56%; China Shanghai Composite +0.14%; China Shenzhen Component +0.72%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.56%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.59 (+0.14%); Dollar-yuan (USD/CNY) 6.681 (+0.02%); Euro (EUR/USD) 1.079 (−0.05%); Oil (WTI) 77.99 (+1.02%); Gold 3,730.30 (−0.36%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.59 (+0.13%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.079 (−0.05%); Oil (WTI) 78.02 (+1.06%); Gold 3,730.90 (−0.34%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: <i>Tankan</i> shows business confidence at highest levels since 1991
 China: In rare move, China takes German firm off export control list following Xi-Merz meeting
-Global: India's largest airline cancels hundreds of flights amid global Microsoft outage
+Global: Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates
 Europe: Would you charge guests for a Christmas meal?
 
 **Crypto**
-Bitcoin $47,489 (−2.10% in 24h, −29.3% in 30 days); Ether $1,484 (−0.38% in 24h, −22.2% in 30 days).
-Total market value $1.74T (−5.49%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,549 (−1.72% in 24h, −29.3% in 30 days); Ether $1,486 (−0.08% in 24h, −22.2% in 30 days).
+Total market value $1.74T (−5.48%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -34,10 +34,11 @@ Total market value $1.74T (−5.49%); Bitcoin share 55.0%; Fear & Greed index 6,
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
-| Dollar Index | 105.54 | +0.03% | +0.86% | +2.29% |
-| Gold | 3,730.10 | -0.36% | -1.45% | -3.99% |
-| Oil (WTI) | 77.99 | +1.02% | -4.41% | -12.11% |
-| Bitcoin | 47,489.00 | -2.10% | +0.43% | -30.40% |
+| 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
+| Dollar Index | 105.53 | +0.02% | +0.85% | +2.29% |
+| Gold | 3,730.50 | -0.35% | -1.43% | -3.98% |
+| Oil (WTI) | 77.95 | +0.97% | -4.46% | -12.16% |
+| Bitcoin | 47,549.00 | -1.72% | +0.43% | -30.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -105,9 +106,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Apple plans product overhaul for iPhone’s 20th anniversary - report](https://seekingalpha.com/news/4681956-apple-plans-product-overhaul-for-iphones-20th-anniversary---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amentum Holdings unit secures $15.7M Navy case operations modification](https://seekingalpha.com/news/4681969-amentum-holdings-unit-secures-157m-navy-case-operations-modification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Boeing Defense unit secures $29.9M B-52 engine program modification](https://seekingalpha.com/news/4681978-boeing-defense-unit-secures-299m-b-52-engine-program-modification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html)
+- [L3Harris Technologies unit secures $22.4M Navy comms and navigation contract](https://seekingalpha.com/news/4681972-l3harris-technologies-unit-secures-224m-navy-comms-and-navigation-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
