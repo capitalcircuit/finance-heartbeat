@@ -11,7 +11,8 @@ const asset = async (env, url, path) => { try { const r = await liveFile(path); 
 const attr = (a, v) => ({ element(e) { e.setAttribute(a, v); } });
 const text = (v) => ({ element(e) { e.setInnerContent(v); } });
 
-export async function servePage(ctx, key) {
+// known: an address that always exists. When its text can't be read for a moment, the normal app page is sent instead of "not found".
+export async function servePage(ctx, key, known = false) {
   const url = new URL(ctx.request.url);
   if (!/^[a-z0-9-]{1,120}$/.test(key)) return ctx.next();
   if (url.pathname !== "/" && url.pathname.endsWith("/")) return Response.redirect(SITE + url.pathname.replace(/\/+$/, ""), 301);
@@ -19,6 +20,7 @@ export async function servePage(ctx, key) {
   const hit = await cache.match(ck);
   if (hit) return hit;
   const [page, meta] = await Promise.all([asset(ctx.env, url, "index.html"), asset(ctx.env, url, `seo/${key}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
+  if (!meta && known && page.ok) return new Response(page.body, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
   if (!meta) { const r = await ctx.env.ASSETS.fetch(new URL("/404", url)); return new Response(r.body, { status: 404, headers: { "content-type": "text/html; charset=utf-8" } }); }
   const canon = SITE + meta.path, parts = meta.path.split("/").filter(Boolean);
   const crumbs = [["Capital Circuit", SITE + "/"], ...(parts.length > 1 ? [[parts[0] === "institutions" ? "Institutional holdings" : "Congress stock trades", `${SITE}/${parts[0]}`]] : []), [meta.h1, canon]];

@@ -24,8 +24,10 @@ export async function liveSha() {
 // Returns a Response for a file on the live branch (path without leading slash), or null if it isn't there.
 export async function liveFile(path, maxAge = 0) {
   const sha = await liveSha();
-  const r = await fetch(`https://raw.githubusercontent.com/${REPO}/${sha}/${path.split("/").map(encodeURIComponent).join("/")}`,
-    { cf: { cacheTtl: 86400, cacheEverything: true } });
+  const url = `https://raw.githubusercontent.com/${REPO}/${sha}/${path.split("/").map(encodeURIComponent).join("/")}`;
+  let r = await fetch(url, { cf: { cacheTtl: 86400, cacheEverything: true } });
+  // Right after a publish GitHub can answer 404 or an error for a file that is there, and that answer may be cached: ask again under another address.
+  for (let i = 1; !r.ok && i <= 2; i++) { await new Promise((ok) => setTimeout(ok, 200 * i)); r = await fetch(`${url}?again=${i}-${Math.floor(Date.now() / 1000)}`); }
   if (!r.ok) return null;
   const ext = path.split(".").pop();
   return new Response(r.body, { headers: {
