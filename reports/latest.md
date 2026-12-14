@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.56% at 7,105.85, with 315 of 503 stocks higher. Information Technology leads (+1.93%) and Consumer Discretionary lags (−0.26%).
+The S&P 500 is up 0.51% at 7,101.98, with 297 of 503 stocks higher. Information Technology leads (+1.92%) and Consumer Discretionary lags (−0.42%).
 
 **Market**
-Nasdaq +0.90%, Dow +0.15% and Russell 2000 +0.53%. dollar index 105.91 (+0.38%); gold 3,695.80 (−1.28%); WTI crude 77.93 (+0.95%).
+Nasdaq +0.87%, Dow +0.11% and Russell 2000 +0.41%. 10-year Treasury yield 4.89%, up 1 bp; dollar index 105.88 (+0.35%); gold 3,700.00 (−1.17%); WTI crude 78.15 (+1.23%).
 
 **Volatility**
-VIX 22.42 (−3.57%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 3.2% below its 200-day average; 2-day RSI 49.
+VIX 22.11 (−4.90%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 3.3% below its 200-day average; 2-day RSI 47.
 
 **Movers**
-Up: SKYD +11.83% (insider bought $11.00M on 2026-12-09); DDOG +10.59% (with other information technology stocks); SNDK +7.04% (with other information technology stocks); CIEN +7.02% (earnings or outlook news).
-Down: BMY −8.03% (earnings or outlook news); CMG −6.84% (with other consumer discretionary stocks); EXPE −4.74% (with other consumer discretionary stocks); AFL −4.60%.
+Up: SKYD +11.34% (insider bought $11.00M on 2026-12-09); DDOG +11.12% (with other information technology stocks); CIEN +7.01% (earnings or outlook news); INCY +6.55% (regulatory news).
+Down: BMY −8.41% (earnings or outlook news); CMG −7.19% (with other consumer discretionary stocks); EXPE −5.21% (with other consumer discretionary stocks); AFL −4.57%.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
-Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
+Largest insider purchases, 30 days: LOOP, $3.23B; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $47,130 (−1.64% in 24h, −30.2% in 30 days); Ether $1,466 (−1.18% in 24h, −23.2% in 30 days).
-Total market value $1.76T (−2.26%); Bitcoin share 54.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,176 (−1.52% in 24h, −30.2% in 30 days); Ether $1,466 (−1.21% in 24h, −23.2% in 30 days).
+Total market value $1.75T (−2.35%); Bitcoin share 54.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -32,38 +32,42 @@ Total market value $1.76T (−2.26%); Bitcoin share 54.1%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,105.85 | +0.56% | -1.62% | -6.41% |
-| Nasdaq | 23,800.76 | +0.90% | -0.11% | -6.17% |
-| Dow | 49,065.75 | +0.15% | -2.69% | -6.18% |
-| Russell 2000 | 2,660.11 | +0.53% | -2.39% | -4.96% |
-| VIX | 22.42 | -3.57% | -3.61% | +16.17% |
-| Dollar Index | 105.91 | +0.38% | +1.21% | +2.65% |
-| Gold | 3,695.80 | -1.28% | -2.35% | -4.88% |
-| Oil (WTI) | 77.93 | +0.95% | -4.49% | -12.18% |
-| Bitcoin | 47,130.00 | -1.64% | -6.57% | -26.55% |
+| S&P 500 | 7,101.98 | +0.51% | -1.67% | -6.46% |
+| Nasdaq | 23,793.88 | +0.87% | -0.13% | -6.20% |
+| Dow | 49,045.62 | +0.11% | -2.73% | -6.22% |
+| Russell 2000 | 2,657.06 | +0.41% | -2.50% | -5.07% |
+| VIX | 22.11 | -4.90% | -4.94% | +14.56% |
+| 10Y Yield | 4.89 | +0.25% | -2.18% | -4.08% |
+| Dollar Index | 105.88 | +0.35% | +1.19% | +2.63% |
+| Gold | 3,700.00 | -1.17% | -2.24% | -4.77% |
+| Oil (WTI) | 78.15 | +1.23% | -4.22% | -11.93% |
+| Bitcoin | 47,176.00 | -1.52% | -6.58% | -26.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 364.45 | +4.38% | -1.00% | -8.30% |
-| AVGO | 361.35 | +3.01% | +16.48% | -0.83% |
-| JPM | 298.67 | -1.40% | -5.12% | -12.88% |
-| GOOGL | 272.28 | +1.28% | -5.38% | -8.84% |
-| AMZN | 255.12 | +1.08% | -0.05% | -4.61% |
-| META | 680.32 | -1.02% | +4.57% | +9.09% |
-| PLTR | 181.59 | +0.98% | +2.27% | +5.83% |
-| MSFT | 436.54 | -0.77% | -4.80% | -16.53% |
-| BRK-B | 563.45 | +0.49% | -2.23% | -4.47% |
-| NVDA | 127.96 | +0.34% | -2.22% | -23.00% |
-| XOM | 152.15 | -0.26% | -6.17% | -10.38% |
-| AAPL | 338.37 | -0.08% | -3.17% | -4.65% |
+| TSLA | 365.60 | +4.71% | -0.68% | -8.01% |
+| AVGO | 361.93 | +3.17% | +16.67% | -0.67% |
+| JPM | 298.76 | -1.37% | -5.09% | -12.85% |
+| GOOGL | 272.27 | +1.27% | -5.38% | -8.85% |
+| META | 679.75 | -1.10% | +4.48% | +9.00% |
+| AMZN | 254.91 | +1.00% | -0.14% | -4.69% |
+| MSFT | 437.40 | -0.57% | -4.62% | -16.37% |
+| NVDA | 128.14 | +0.48% | -2.09% | -22.90% |
+| BRK-B | 562.99 | +0.40% | -2.31% | -4.55% |
+| XOM | 151.95 | -0.39% | -6.29% | -10.50% |
+| AAPL | 337.81 | -0.25% | -3.33% | -4.81% |
 
-**Top gainers:** ORKA +22.25% · IQMX +17.41% · PRM +15.12% · LYCA +13.70% · XE +11.65% · SKYD +11.83% · DDOG +10.56% · LNC +9.12%
-**Top losers:** USAR -14.34% · SLS -10.27% · LKFT -8.62% · BMY -7.97% · USLM -7.71% · CMG -6.89% · VVX -5.76% · HIMS -5.89%
-**Most active:** NVDA +0.34% · ANT +3.86% · SNDK +6.93% · SPCX +1.58% · NIO +8.54% · IREN -0.29% · STLA -3.44% · USAR -14.34%
+**Top gainers:** ORKA +23.24% · IQMX +16.08% · PRM +15.66% · LYCA +14.88% · BRVE +15.93% · XE +13.00% · SKYD +11.52% · DDOG +11.09%
+**Top losers:** USAR -14.62% · SLS -10.63% · LKFT -8.59% · BMY -8.37% · USLM -7.57% · CMG -7.17% · HIMS -6.16% · VVX -5.50%
+**Most active:** NVDA +0.48% · ANT +4.19% · SNDK +6.42% · SPCX +1.75% · NIO +8.27% · IREN -0.85% · USAR -14.62% · STLA -3.24%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 14 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [PRTA](https://www.sec.gov/Archives/edgar/data/1559053/000104546326000029/0001045463-26-000029-index.htm) | Scully William P | 10% Owner | $403.25K | 1.1 | +4.5% | 2026-12-10 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -108,11 +112,15 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Invest in gold?: How the market, U.S. dollar and rates will influence 2027 pricing outlook](https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html)
-- [Skydance advances 10%, extending two-day gain](https://seekingalpha.com/news/4682173-skydance-advances-10-extending-two-day-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oruka jumps on latest mid-stage trial data for plaque psoriasis therapy](https://seekingalpha.com/news/4682178-oruka-posts-trial-data-plaque-psoriasis-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds](https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html)
-- [Chipotle slides as new cooking grills attract safety questions](https://seekingalpha.com/news/4682175-chipotle-slides-as-new-cooking-grills-attract-safety-questions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals](https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html)
+- [S&P 500, Nasdaq at ‘critical juncture’ for a year-end rally or deeper correction, says Fairlead Strategies’ Katie Stockton](https://seekingalpha.com/news/4682211-s-and-p-500-nasdaq-at-critical-juncture-for-a-year-end-rally-or-deeper-correction-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brighthouse Financial picks up 9% as sale process restarts](https://seekingalpha.com/news/4682201-brighthouse-financial-picks-up-9-percent-as-sale-process-restarts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [White House set to hold hearing about Fed's Lisa Cook](https://seekingalpha.com/news/4682075-white-house-set-to-hold-hearing-about-feds-lisa-cook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bristol-Myers Squibb loses 8% amid Phase 3 stroke trial update](https://seekingalpha.com/news/4682176-bristol-myers-squibb-loses-8-percent-amid-phase-3-stroke-trial-update?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says](https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories)
+- [Sandisk climbs 8% as semiconductor stocks look to stage a rebound](https://seekingalpha.com/news/4682177-sandisk-climbs-8-as-semiconductor-stocks-look-to-stage-a-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Datadog advances 10% as software peers gain, rebounding from declines](https://seekingalpha.com/news/4682174-datadog-advances-10-percent-as-software-peers-gain-rebounding-from-declines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oruka Therapeutics soars 23% on positive one-year psoriasis data](https://seekingalpha.com/news/4682192-oruka-therapeutics-jumps-23-amid-positive-week-52-trial-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
