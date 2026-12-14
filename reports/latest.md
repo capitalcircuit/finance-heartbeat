@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 11:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 12:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +0.30% and Dow +0.55%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.02%) to Japan Nikkei 225 (+1.79%).
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +0.34% and Dow +0.55%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.13%) to Japan Nikkei 225 (+1.90%).
 
 **Asia**
-Japan Nikkei 225 +1.79%; Hong Kong Hang Seng +0.17%; China Shanghai Composite +0.03%; China Shenzhen Component +0.72%; South Korea KOSPI +1.66%; Taiwan TAIEX +0.58%; Australia ASX 200 +0.00%; India Sensex −0.02%.
+Japan Nikkei 225 +1.90%; Hong Kong Hang Seng +0.17%; China Shanghai Composite +0.03%; China Shenzhen Component +0.72%; South Korea KOSPI +1.49%; Taiwan TAIEX +0.45%; Australia ASX 200 −0.05%; India Sensex −0.13%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.39 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.079 (−0.02%); Oil (WTI) 77.95 (+0.97%); Gold 3,723.70 (−0.53%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.41 (+0.03%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.079 (−0.01%); Oil (WTI) 77.97 (+1.00%); Gold 3,721.30 (−0.60%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Global trade chases AI demand with Suez transits nearing normal
-China: China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange
+China: In its South Korean venture, China’s Zeekr seeks a spot in the luxury car market
 Global: 'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $47,321 (−1.58% in 24h, −29.9% in 30 days); Ether $1,473 (−0.10% in 24h, −22.9% in 30 days).
-Total market value $1.73T (−5.17%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,295 (−2.30% in 24h, −29.1% in 30 days); Ether $1,473 (−0.89% in 24h, −21.8% in 30 days).
+Total market value $1.73T (−5.23%); Bitcoin share 55.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
-- Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
+- Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
@@ -35,10 +35,10 @@ Total market value $1.73T (−5.17%); Bitcoin share 55.0%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.48 | -0.03% | +0.80% | +2.24% |
-| Gold | 3,724.20 | -0.52% | -1.60% | -4.15% |
-| Oil (WTI) | 77.98 | +1.01% | -4.42% | -12.13% |
-| Bitcoin | 47,321.00 | -1.58% | -0.00% | -30.70% |
+| Dollar Index | 105.49 | -0.02% | +0.81% | +2.25% |
+| Gold | 3,723.70 | -0.53% | -1.61% | -4.16% |
+| Oil (WTI) | 77.99 | +1.02% | -4.41% | -12.11% |
+| Bitcoin | 47,295.00 | -2.30% | -0.03% | -30.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -106,7 +106,13 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [ArrowMark Financial declares $0.15 dividend](https://seekingalpha.com/news/4681958-arrowmark-financial-declares-015-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TransAlta Corporation 1ST PFD SER E declares CAD 0.4309 dividend](https://seekingalpha.com/news/4681966-transalta-corporation-1st-pfd-ser-e-declares-cad-04309-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TransAlta Corporation CUM RED PFD D declares CAD 0.355 dividend](https://seekingalpha.com/news/4681965-transalta-corporation-cum-red-pfd-d-declares-cad-0355-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TransAlta Corporation PFD-C declares CAD 0.3659 dividend](https://seekingalpha.com/news/4681964-transalta-corporation-pfd-c-declares-cad-03659-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Monday's Economic Calendar](https://seekingalpha.com/news/4681900-mondays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TransAlta Corporation CUM RED PFD B declares CAD 0.289 dividend](https://seekingalpha.com/news/4681963-transalta-corporation-cum-red-pfd-b-declares-cad-0289-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TransAlta Corporation CUML RED PFD-A declares CAD 0.2988 dividend](https://seekingalpha.com/news/4681960-transalta-corporation-cuml-red-pfd-a-declares-cad-02988-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TransAlta Corporation declares CAD 0.07 dividend](https://seekingalpha.com/news/4681959-transalta-corporation-declares-cad-007-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
