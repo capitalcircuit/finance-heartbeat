@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.68% at 7,114.17, with 327 of 503 stocks higher. Information Technology leads (+1.93%) and Consumer Discretionary lags (−0.16%).
+The S&P 500 is up 0.64% at 7,111.23, with 318 of 503 stocks higher. Information Technology leads (+1.85%) and Consumer Discretionary lags (−0.27%).
 
 **Market**
-Nasdaq +1.11%, Dow +0.18% and Russell 2000 +0.87%. 10-year Treasury yield 4.90%, up 2 bp; dollar index 105.89 (+0.36%); gold 3,706.80 (−0.99%); WTI crude 77.99 (+1.02%).
+Nasdaq +1.03%, Dow +0.21% and Russell 2000 +0.58%. 10-year Treasury yield 4.89%, up 1 bp; dollar index 105.83 (+0.30%); gold 3,702.30 (−1.11%); WTI crude 78.17 (+1.26%).
 
 **Volatility**
-VIX 22.34 (−3.91%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 3.1% below its 200-day average; 2-day RSI 53.
+VIX 22.78 (−2.02%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 3.2% below its 200-day average; 2-day RSI 52.
 
 **Movers**
-Up: SNDK +9.36% (with other information technology stocks); SKYD +8.64% (insider bought $11.00M on 2026-12-09); DDOG +8.57% (with other information technology stocks); WDC +7.62% (with other information technology stocks).
-Down: BMY −8.64% (regulatory news); CMG −6.27% (with other consumer discretionary stocks); BA −5.19%; AFL −4.18%.
+Up: SKYD +9.88% (insider bought $11.00M on 2026-12-09); DDOG +9.30% (with other information technology stocks); SNDK +8.35% (with other information technology stocks); WDC +7.60% (with other information technology stocks).
+Down: BMY −7.11%; CMG −6.75% (with other consumer discretionary stocks); BA −5.40%; BBY −3.68% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
 
 **Crypto**
-Bitcoin $46,901 (−2.15% in 24h, −30.2% in 30 days); Ether $1,463 (−1.27% in 24h, −23.2% in 30 days).
-Total market value $1.76T (−2.56%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,844 (−2.34% in 24h, −30.2% in 30 days); Ether $1,462 (−1.42% in 24h, −23.2% in 30 days).
+Total market value $1.74T (−2.71%); Bitcoin share 53.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -32,41 +32,40 @@ Total market value $1.76T (−2.56%); Bitcoin share 53.9%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,114.17 | +0.68% | -1.50% | -6.30% |
-| Nasdaq | 23,849.78 | +1.11% | +0.10% | -5.98% |
-| Dow | 49,081.63 | +0.18% | -2.66% | -6.15% |
-| Russell 2000 | 2,669.29 | +0.87% | -2.05% | -4.64% |
-| VIX | 22.34 | -3.91% | -3.96% | +15.75% |
-| 10Y Yield | 4.90 | +0.33% | -2.10% | -4.00% |
-| Dollar Index | 105.89 | +0.36% | +1.19% | +2.63% |
-| Gold | 3,706.80 | -0.99% | -2.06% | -4.59% |
-| Oil (WTI) | 77.99 | +1.02% | -4.41% | -12.11% |
-| Bitcoin | 46,901.00 | -2.15% | -6.99% | -26.87% |
+| S&P 500 | 7,111.23 | +0.64% | -1.54% | -6.34% |
+| Nasdaq | 23,831.03 | +1.03% | +0.02% | -6.05% |
+| Dow | 49,098.06 | +0.21% | -2.62% | -6.12% |
+| Russell 2000 | 2,661.42 | +0.58% | -2.34% | -4.92% |
+| VIX | 22.78 | -2.02% | -2.06% | +18.03% |
+| 10Y Yield | 4.89 | +0.12% | -2.30% | -4.19% |
+| Dollar Index | 105.83 | +0.30% | +1.14% | +2.58% |
+| Gold | 3,702.30 | -1.11% | -2.18% | -4.71% |
+| Oil (WTI) | 78.17 | +1.26% | -4.19% | -11.91% |
+| Bitcoin | 46,844.00 | -2.34% | -6.85% | -26.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 365.06 | +4.55% | -0.83% | -8.15% |
-| AVGO | 361.82 | +3.14% | +16.63% | -0.70% |
-| GOOGL | 273.35 | +1.67% | -5.00% | -8.49% |
-| AMZN | 256.08 | +1.46% | +0.32% | -4.25% |
-| BRK-B | 563.63 | +0.52% | -2.20% | -4.44% |
-| XOM | 153.26 | +0.47% | -5.48% | -9.73% |
-| PLTR | 180.63 | +0.45% | +1.73% | +5.28% |
-| JPM | 301.63 | -0.42% | -4.18% | -12.02% |
-| NVDA | 128.06 | +0.42% | -2.15% | -22.94% |
-| META | 686.25 | -0.16% | +5.48% | +10.04% |
-| AAPL | 339.16 | +0.15% | -2.95% | -4.43% |
-| MSFT | 439.98 | +0.02% | -4.05% | -15.87% |
+| TSLA | 364.20 | +4.30% | -1.06% | -8.37% |
+| AVGO | 361.26 | +2.98% | +16.45% | -0.85% |
+| GOOGL | 273.37 | +1.68% | -5.00% | -8.48% |
+| AMZN | 255.76 | +1.34% | +0.20% | -4.37% |
+| PLTR | 181.59 | +0.98% | +2.27% | +5.83% |
+| JPM | 300.89 | -0.66% | -4.41% | -12.23% |
+| BRK-B | 563.17 | +0.44% | -2.27% | -4.52% |
+| MSFT | 438.68 | -0.28% | -4.34% | -16.12% |
+| NVDA | 127.75 | +0.18% | -2.38% | -23.13% |
+| XOM | 152.75 | +0.14% | -5.80% | -10.03% |
+| AAPL | 338.56 | -0.03% | -3.12% | -4.60% |
 
-**Top gainers:** ORKA +20.87% · IQMX +17.41% · PRM +13.26% · LYCA +12.69% · XE +10.42% · PURR +9.64% · SNDK +9.71% · DDOG +8.30%
-**Top losers:** USAR -14.26% · USLM -9.20% · BMY -8.59% · SLS -8.57% · LKFT -7.60% · HIMS -6.74% · CMG -5.95% · BA -5.28%
-**Most active:** NVDA +0.42% · ANT +3.09% · SNDK +9.58% · SPCX +1.65% · NIO +7.41% · IREN +0.74% · USAR -14.42% · STLA -2.84%
+**Top gainers:** ORKA +23.55% · IQMX +15.81% · PRM +15.33% · LYCA +13.57% · XE +11.39% · CTRI +9.88% · LNC +9.21% · SKYD +9.42%
+**Top losers:** USAR -14.06% · SLS -9.54% · USLM -9.90% · LKFT -7.80% · BMY -7.30% · CMG -6.72% · HIMS -5.07% · BA -5.46%
+**Most active:** NVDA +0.17% · ANT +4.79% · SNDK +8.33% · SPCX +1.60% · NIO +7.24% · IREN +0.46% · USAR -14.06% · STLA -3.90%
 
-## 🟢 Insider Buys (1 new, 7 filings checked)
+## 🟢 Insider Buys (1 new, 10 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [LENZ](https://www.sec.gov/Archives/edgar/data/1815776/000137360426000089/0001373604-26-000089-index.htm) | Leonard Braden Michael | 10% Owner | $395.58K | 3.1 | +4.3% | 2026-11-25 |
+| [BBDC](https://www.sec.gov/Archives/edgar/data/1379785/000122520826009652/0001225208-26-009652-index.htm) | Mulhern Mark F | Director | $248.11K | 4.4 | +212.8% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -113,14 +112,9 @@ Total market value $1.76T (−2.56%); Bitcoin share 53.9%; Fear & Greed index 6,
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Nvidia in talks with Nscale on financing its West Virginia data center - NYT](https://seekingalpha.com/news/4682159-nvidia-in-talks-with-nscale-on-financing-its-west-virginia-data-center---nyt?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. stocks try for a recovery to start the week after massive selloff](https://seekingalpha.com/news/4682155-sp500-nasdaq-composite-dow-jones-wall-street-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Biggest stock movers Monday: ANT, BA, ORCL, and more](https://seekingalpha.com/news/4682030-biggest-stock-movers-monday-ant-rytm-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.](https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories)
-- [Microsoft discussing switching AI data center investment to Japan from Korea: report](https://seekingalpha.com/news/4682160-microsoft-discussing-switching-ai-data-center-investment-to-japan-from-korea-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CVS Health, Pfizer among most undervalued healthcare stocks](https://seekingalpha.com/news/4682140-cvs-health-pfizer-among-most-undervalued-healthcare-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Inside Marc Benioff’s race to save Salesforce from existential software doom](https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories)
-- [ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20](https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html)
+- [Stellantis plans to idle nine North American plants to cut inventories, costs](https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html)
+- [KeyBanc Capital initiates coverage of 10 bitcoin miners](https://seekingalpha.com/news/4682156-keybanc-capital-initiates-coverage-of-10-bitcoin-miners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jefferies cools on Costco with the upside considered already priced in](https://seekingalpha.com/news/4682161-jefferies-cools-on-costco-with-the-upside-seen-as-already-priced-in?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
