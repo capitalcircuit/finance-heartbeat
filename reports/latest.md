@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:46 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 9:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.65%, Nasdaq 100 +0.62% and Dow +0.54%. In Asia, 6 of 7 indexes are higher, from Australia ASX 200 (−0.15%) to Japan Nikkei 225 (+2.10%).
+U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.50% and Dow +0.52%. In Asia, 6 of 7 indexes are higher, from Australia ASX 200 (−0.19%) to Japan Nikkei 225 (+2.10%).
 
 **Asia**
-Japan Nikkei 225 +2.10%; Hong Kong Hang Seng +0.51%; China Shanghai Composite +0.33%; China Shenzhen Component +1.46%; South Korea KOSPI +1.73%; Taiwan TAIEX +0.87%; Australia ASX 200 −0.15%.
+Japan Nikkei 225 +2.10%; Hong Kong Hang Seng +0.36%; China Shanghai Composite +0.31%; China Shenzhen Component +1.42%; South Korea KOSPI +1.95%; Taiwan TAIEX +1.39%; Australia ASX 200 −0.19%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.38 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.079 (−0.05%); Oil (WTI) 77.77 (+0.74%); Gold 3,741.50 (−0.06%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.40 (+0.02%); Dollar-yuan (USD/CNY) 6.682 (+0.02%); Euro (EUR/USD) 1.078 (−0.06%); Oil (WTI) 77.71 (+0.66%); Gold 3,735.80 (−0.21%); 10-year Treasury yield 4.88%.
 
 **Headlines**
-Japan & Asia: ANA units halt member, other services over cyberattack attempts
+Japan & Asia: U.S. won’t bow to China threats over chip curbs, trade chief says
 China: China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange
 Global: South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks
 Europe: 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
 
 **Crypto**
-Bitcoin $47,815 (−0.23% in 24h, −30.8% in 30 days); Ether $1,484 (+1.03% in 24h, −24.3% in 30 days).
-Total market value $1.74T (−4.22%); Bitcoin share 55.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $47,767 (−0.30% in 24h, −30.8% in 30 days); Ether $1,485 (+1.09% in 24h, −24.3% in 30 days).
+Total market value $1.74T (−4.24%); Bitcoin share 55.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -35,10 +35,10 @@ Total market value $1.74T (−4.22%); Bitcoin share 55.1%; Fear & Greed index 6,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.49 | -0.02% | +0.82% | +2.25% |
-| Gold | 3,739.20 | -0.12% | -1.20% | -3.76% |
-| Oil (WTI) | 77.72 | +0.67% | -4.74% | -12.42% |
-| Bitcoin | 47,815.00 | -0.23% | +0.99% | -30.01% |
+| Dollar Index | 105.52 | +0.01% | +0.84% | +2.28% |
+| Gold | 3,736.40 | -0.19% | -1.28% | -3.83% |
+| Oil (WTI) | 77.71 | +0.66% | -4.76% | -12.43% |
+| Bitcoin | 47,767.00 | -0.30% | +0.85% | -30.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
