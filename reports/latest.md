@@ -1,29 +1,24 @@
-# 📈 Finance Heartbeat — Sun Dec 13, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Sun Dec 13, 2026 7:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 closed up 0.28% at 7,066.17, with 242 of 503 stocks higher. Consumer Discretionary led (+0.94%) and Energy lagged (−4.67%).
+U.S. index futures: S&P 500 +0.33%, Nasdaq 100 +0.11% and Dow +0.36%. In Asia, 1 of 1 indexes are higher, from Australia ASX 200 (+0.06%) to Australia ASX 200 (+0.06%).
 
-**Market**
-Nasdaq +1.09%, Dow −0.31% and Russell 2000 −0.26%. 10-year Treasury yield 4.88%, down 5 bp; dollar index 105.48 (−0.03%); gold 3,756.40 (+0.34%); WTI crude 77.27 (+0.09%).
+**Asia**
+Australia ASX 200 +0.06%.
 
-**Volatility**
-VIX 23.25 (−11.36%), below the S&P 500's 20-day realized volatility of 27.9%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 17.
+**Macro**
+Dollar-yen (USD/JPY) 161.46 (+0.06%); Dollar-yuan (USD/CNY) 6.68 (+0.00%); Euro (EUR/USD) 1.079 (−0.04%); Oil (WTI) 77.31 (+0.14%); Gold 3,760.00 (+0.44%); 10-year Treasury yield 4.88%.
 
-**Movers**
-Up: UAL +10.81% (with other airlines); AVGO +8.72% (with other chipmakers); COHR +6.96% (with other information technology stocks); LUV +6.84% (with other airlines).
-Down: DELL −8.85% (with other information technology stocks); PFG −8.63% (Financials sector −1.28%); APA −8.26% (earnings or outlook news); HAL −7.97% (with other energy stocks).
-Heaviest volume against normal: HBAN 6.0×, RCL 5.3×, HONA 5.1×.
-
-**Filings**
-Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
-Largest insider purchases, 30 days: PEPG, $43.12M; KNOP, $34.86M.
-Congress purchases by more than one member, 90 days: MSFT (3), AAPL (2), MRVL (2).
+**Headlines**
+China: China’s Li Auto doubles down on in-house chip R&D as US curbs exports
+Global: South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks
+Europe: 'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
 
 **Crypto**
-Bitcoin $47,626 (+0.02% in 24h, −30.0% in 30 days); Ether $1,470 (+0.82% in 24h, −23.5% in 30 days).
-Total market value $1.73T (−4.82%); Bitcoin share 55.1%; Fear & Greed index 7, extreme fear (7 a day earlier).
+Bitcoin $47,592 (−0.05% in 24h, −30.2% in 30 days); Ether $1,470 (+0.81% in 24h, −23.5% in 30 days).
+Total market value $1.73T (−4.21%); Bitcoin share 55.1%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Monday after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -39,10 +34,10 @@ Total market value $1.73T (−4.82%); Bitcoin share 55.1%; Fear & Greed index 7,
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
 | VIX | 23.25 | -11.36% | +7.29% | +24.33% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.48 | -0.03% | +0.80% | +2.24% |
-| Gold | 3,756.40 | +0.34% | -0.75% | -3.32% |
-| Oil (WTI) | 77.27 | +0.09% | -5.29% | -12.93% |
-| Bitcoin | 47,626.00 | +0.02% | +0.69% | -30.22% |
+| Dollar Index | 105.49 | -0.02% | +0.81% | +2.25% |
+| Gold | 3,762.10 | +0.49% | -0.60% | -3.17% |
+| Oil (WTI) | 77.25 | +0.06% | -5.32% | -12.95% |
+| Bitcoin | 47,592.00 | -0.05% | +0.67% | -30.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,7 +45,6 @@ Total market value $1.73T (−4.82%); Bitcoin share 55.1%; Fear & Greed index 7,
 | AVGO | 350.80 | +8.72% | +10.60% | +1.62% |
 | META | 687.34 | +5.85% | +9.85% | +9.32% |
 | XOM | 152.54 | -5.26% | -6.01% | -8.50% |
-| NVDA | 127.53 | +1.56% | -8.13% | -26.59% |
 | GOOGL | 268.85 | -1.15% | -5.80% | -8.38% |
 | AMZN | 252.39 | +1.00% | -0.84% | -5.18% |
 | AAPL | 338.65 | -0.81% | -2.09% | -4.77% |
