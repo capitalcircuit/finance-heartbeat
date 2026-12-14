@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 4:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.54%, Nasdaq 100 +0.37% and Dow +0.63%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.37%) to Japan Nikkei 225 (+1.94%).
+U.S. index futures: S&P 500 +0.57%, Nasdaq 100 +0.40% and Dow +0.57%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.39%) to Japan Nikkei 225 (+1.94%).
 
 **Asia**
-Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.37%.
+Japan Nikkei 225 +1.94%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.10%; China Shenzhen Component +0.60%; South Korea KOSPI +1.32%; Taiwan TAIEX +0.58%; Australia ASX 200 −0.10%; India Sensex −0.39%.
 
 **Europe**
-Euro Stoxx 50 +0.28%; Germany DAX +0.29%; UK FTSE 100 +0.25%; France CAC 40 +0.35%.
+Euro Stoxx 50 +0.13%; Germany DAX +0.17%; UK FTSE 100 +0.11%; France CAC 40 +0.25%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.28%); Dollar-yuan (USD/CNY) 6.69 (+0.14%); Euro (EUR/USD) 1.077 (−0.24%); Oil (WTI) 78.02 (+1.06%); Gold 3,714.80 (−0.77%); 10-year Treasury yield 4.88%.
+Dollar-yen (USD/JPY) 161.84 (+0.29%); Dollar-yuan (USD/CNY) 6.69 (+0.15%); Euro (EUR/USD) 1.077 (−0.24%); Oil (WTI) 78.09 (+1.15%); Gold 3,713.30 (−0.81%); 10-year Treasury yield 4.88%.
 
 **Headlines**
 Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
 China: New nuclear reactor in China connects to grid as world’s largest buildout advances
-Global: India's largest airline cancels hundreds of flights amid global Microsoft outage
+Global: BP agrees $3.6 billion deal to end more than 60 years of North Sea production
 Europe: BP agrees $3.6bn deal to exit North Sea after 60 years
 
 **Crypto**
-Bitcoin $46,882 (−2.73% in 24h, −29.9% in 30 days); Ether $1,468 (−1.10% in 24h, −22.4% in 30 days).
-Total market value $1.72T (−6.18%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $46,945 (−2.58% in 24h, −29.9% in 30 days); Ether $1,468 (−1.13% in 24h, −22.4% in 30 days).
+Total market value $1.72T (−6.17%); Bitcoin share 54.9%; Fear & Greed index 6, extreme fear (7 a day earlier).
 
 **Watch next**
 - Today after the close: Oracle Corporation (ORCL) reports earnings; analysts expect EPS of $1.56.
@@ -36,12 +36,12 @@ Total market value $1.72T (−6.18%); Bitcoin share 54.9%; Fear & Greed index 6,
 | Nasdaq | 23,587.96 | +1.09% | -2.48% | -7.38% |
 | Dow | 48,993.88 | -0.31% | -3.48% | -6.65% |
 | Russell 2000 | 2,646.16 | -0.26% | -4.57% | -7.03% |
-| VIX | 22.84 | -1.76% | -1.81% | +18.34% |
+| VIX | 23.10 | -0.65% | -0.69% | +19.69% |
 | 10Y Yield | 4.88 | -0.93% | -2.77% | -2.30% |
-| Dollar Index | 105.68 | +0.16% | +1.00% | +2.44% |
-| Gold | 3,714.80 | -0.77% | -1.85% | -4.39% |
-| Oil (WTI) | 77.88 | +0.88% | -4.55% | -12.24% |
-| Bitcoin | 46,882.00 | -2.73% | -7.19% | -27.03% |
+| Dollar Index | 105.70 | +0.18% | +1.01% | +2.45% |
+| Gold | 3,713.20 | -0.81% | -1.89% | -4.43% |
+| Oil (WTI) | 78.14 | +1.22% | -4.23% | -11.95% |
+| Bitcoin | 46,945.00 | -2.58% | -6.84% | -26.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -109,7 +109,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Wall Financial GAAP EPS of C$0.42, revenue of C$55.71M](https://seekingalpha.com/news/4681993-wall-financial-gaap-eps-of-042-revenue-of-5571m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [UK says Russia ‘almost certainly’ behind energy cyberattack](https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
