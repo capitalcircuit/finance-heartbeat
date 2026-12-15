@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.44% at 6,954.03, with 127 of 503 stocks higher. Information Technology leads (+0.71%) and Consumer Discretionary lags (−1.60%).
+The S&P 500 is down 0.61% at 6,941.69, with 114 of 503 stocks higher. Information Technology leads (+0.59%) and Energy lags (−1.65%).
 
 **Market**
-Nasdaq +0.21%, Dow −1.11% and Russell 2000 −0.39%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.82 (−0.09%); gold 3,722.70 (+0.90%); WTI crude 75.88 (−2.12%).
+Nasdaq +0.03%, Dow −1.25% and Russell 2000 −0.43%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.79 (−0.12%); gold 3,726.80 (+1.01%); WTI crude 75.84 (−2.17%).
 
 **Volatility**
-VIX 24.77 (+0.65%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.3% below its 200-day average; 2-day RSI 6, oversold.
+VIX 24.73 (+0.49%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.5% below its 200-day average; 2-day RSI 5, oversold.
 
 **Movers**
-Up: ORCL +10.54% (with other information technology stocks); DDOG +5.82% (with other information technology stocks); ILMN +5.14% (regulatory news); CEG +4.47% (with other utilities stocks).
-Down: COIN −5.55% (Bitcoin −3.85%); PFE −4.33% (earnings or outlook news); INCY −4.30% (with other health care stocks); EXPE −4.25% (with other consumer discretionary stocks).
+Up: ORCL +10.43% (with other information technology stocks); DDOG +7.39% (with other information technology stocks); ILMN +4.82% (regulatory news); OKTA +4.52% (with other information technology stocks).
+Down: COIN −5.41% (Bitcoin −3.56%); EXPE −4.35% (with other consumer discretionary stocks); PFE −4.33% (earnings or outlook news); INCY −4.32% (with other health care stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,953 (−3.85% in 24h, −30.5% in 30 days); Ether $1,384 (−4.32% in 24h, −23.5% in 30 days).
-Total market value $1.68T (−6.24%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,993 (−3.56% in 24h, −30.5% in 30 days); Ether $1,388 (−3.89% in 24h, −23.5% in 30 days).
+Total market value $1.68T (−6.06%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,38 @@ Total market value $1.68T (−6.24%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,954.03 | -0.44% | -4.18% | -8.04% |
-| Nasdaq | 23,357.40 | +0.21% | -2.78% | -7.08% |
-| Dow | 47,962.11 | -1.11% | -5.47% | -8.38% |
-| Russell 2000 | 2,610.39 | -0.39% | -3.91% | -6.45% |
-| VIX | 24.77 | +0.65% | +13.47% | +8.12% |
-| 10Y Yield | 4.86 | -0.04% | -2.94% | -5.76% |
-| Dollar Index | 105.82 | -0.09% | +1.03% | +2.33% |
-| Gold | 3,722.70 | +0.90% | -1.96% | -4.21% |
-| Oil (WTI) | 75.88 | -2.12% | -7.79% | -14.32% |
-| Bitcoin | 44,953.00 | -3.85% | -4.16% | -31.20% |
+| S&P 500 | 6,941.69 | -0.61% | -4.35% | -8.20% |
+| Nasdaq | 23,315.19 | +0.03% | -2.96% | -7.24% |
+| Dow | 47,894.55 | -1.25% | -5.61% | -8.51% |
+| Russell 2000 | 2,609.42 | -0.43% | -3.94% | -6.49% |
+| VIX | 24.73 | +0.49% | +13.28% | +7.94% |
+| 10Y Yield | 4.86 | -0.08% | -2.98% | -5.80% |
+| Dollar Index | 105.79 | -0.12% | +1.01% | +2.31% |
+| Gold | 3,726.80 | +1.01% | -1.85% | -4.10% |
+| Oil (WTI) | 75.84 | -2.17% | -7.84% | -14.36% |
+| Bitcoin | 44,993.00 | -3.56% | -4.24% | -31.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 180.55 | +2.65% | -2.10% | +7.48% |
-| AVGO | 356.08 | +2.29% | +14.12% | +2.62% |
-| XOM | 148.09 | -2.08% | -9.00% | -13.19% |
-| META | 672.78 | +2.07% | +1.84% | +4.85% |
-| TSLA | 369.42 | +1.89% | +1.29% | -5.33% |
-| NVDA | 121.94 | -1.36% | -6.10% | -25.12% |
-| JPM | 290.44 | -1.24% | -6.77% | -16.10% |
-| BRK-B | 554.68 | -1.19% | -3.93% | -6.45% |
-| AAPL | 329.86 | -0.84% | -6.83% | -7.41% |
-| MSFT | 425.46 | -0.64% | -10.78% | -18.79% |
-| AMZN | 254.49 | +0.48% | -1.90% | -4.56% |
-| GOOGL | 265.83 | -0.28% | -6.58% | -10.12% |
+| PLTR | 180.54 | +2.64% | -2.10% | +7.47% |
+| XOM | 147.94 | -2.18% | -9.09% | -13.28% |
+| NVDA | 121.23 | -1.93% | -6.65% | -25.56% |
+| AVGO | 354.39 | +1.80% | +13.57% | +2.13% |
+| TSLA | 368.84 | +1.73% | +1.13% | -5.48% |
+| META | 669.82 | +1.62% | +1.39% | +4.38% |
+| JPM | 289.76 | -1.47% | -6.99% | -16.30% |
+| BRK-B | 554.45 | -1.23% | -3.97% | -6.49% |
+| AAPL | 329.42 | -0.98% | -6.96% | -7.54% |
+| MSFT | 424.44 | -0.88% | -11.00% | -18.98% |
+| GOOGL | 265.33 | -0.47% | -6.75% | -10.29% |
+| AMZN | 253.78 | +0.20% | -2.18% | -4.83% |
 
-**Top gainers:** RLAY +15.02% · MANE +13.29% · QNT +12.52% · ABVX +11.53% · ORCL +10.59% · NET +9.62% · FSLY +10.08% · HSAI +9.30%
-**Top losers:** SLS -17.10% · ACI -10.03% · SHG -7.33% · WRBY -7.27% · GRAL -7.61% · CVI -7.08% · VIRT -7.22% · WF -7.08%
-**Most active:** NVDA -1.35% · ANT +4.89% · ORCL +10.59% · SNDK -2.48% · SPCX +0.95% · PFE -4.35% · STLA -0.82% · IREN +3.60%
+**Top gainers:** RLAY +15.61% · MANE +13.03% · QNT +12.70% · ABVX +12.00% · ORCL +10.34% · NET +10.28% · FSLY +9.53% · HSAI +9.10%
+**Top losers:** SLS -17.45% · ACI -9.52% · GRAL -9.14% · WRBY -8.51% · VIRT -7.43% · SHG -7.35% · WF -7.00% · CVI -7.00%
+**Most active:** NVDA -1.93% · ANT +4.94% · ORCL +10.34% · SPCX +0.91% · SNDK -2.44% · PFE -4.32% · STLA -0.33% · IREN +2.77%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,11 +129,13 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Vince Non-GAAP EPS of $0.48 beats by $0.13, revenue of $98.2M beats by $3.84M](https://seekingalpha.com/news/4682795-vince-non-gaap-eps-of-0_48-beats-by-0_13-revenue-of-98_2m-beats-by-3_84m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Financial system lacks capacity to bail out tech industry if a crisis is triggered – Allianz’s Mohamed El-Erian](https://seekingalpha.com/news/4682796-financial-system-lacks-capacity-to-bail-out-tech-industry-if-a-crisis-is-triggered-allianz-s?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Defense tech faces potential shakeout as venture capitalists reassess investments](https://seekingalpha.com/news/4682792-defense-tech-faces-potential-shakeout-as-venture-capitalists-reassess-investments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Santander cuts proposed layoffs number in Spain's tech unit - report](https://seekingalpha.com/news/4682783-santander-cuts-proposed-layoffs-number-in-spains-tech-unit---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low](https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html)
+- [U.S. Army awards $95M contract to Leidos](https://seekingalpha.com/news/4682778-us-army-awards-95m-contract-to-leidos?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [DRAM chip prices forecast to fall 12% in 2028 and 30% in 2029: Omdia](https://seekingalpha.com/news/4682780-dram-chip-prices-forecast-to-fall-12-percent-in-2028-and-30-percent-in-2029-omdia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Heart Test Laboratories reports Q2 results](https://seekingalpha.com/news/4682813-heart-test-laboratories-reports-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gencor reports Q4 results](https://seekingalpha.com/news/4682811-gencor-reports-q4-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Sweden ETF declares semi-annual distribution of $0.4638](https://seekingalpha.com/news/4682810-ishares-msci-sweden-etf-declares-semi-annual-distribution-of-04638?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [DFA Dimensional Short-Duration Fixed Income ETF declares $0.4777 dividend](https://seekingalpha.com/news/4682806-dfa-dimensional-short-duration-fixed-income-etf-declares-0_4777-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [DFA Dimensional National Municipal Bond ETF declares $0.2293 dividend](https://seekingalpha.com/news/4682805-dfa-dimensional-national-municipal-bond-etf-declares-0_2293-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
