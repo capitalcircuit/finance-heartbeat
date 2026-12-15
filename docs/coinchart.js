@@ -180,6 +180,17 @@ async function cbCandles(prod, gran, end, pages) {
 }
 const hlBar = (b, k) => ({ t: b.t / 1000, o: b.o / k, h: b.h / k, l: b.l / k, c: b.c / k, v: b.v * k });
 const hlCandles = async (h, iv, end, n) => (await getJSON(HL, { type: "candleSnapshot", req: { coin: h.coin, interval: iv, startTime: (end - n * IV[iv][0]) * 1000, endTime: end * 1000 } })).map(b => hlBar(b, h.k));
+// The last 40 candles of many perps (the "Green in a row" list). Hyperliquid allows each visitor about 50 of these a minute,
+// so: 4 at a time, kept 90 s, and a refusal (429) stops the round with what has arrived.
+const runC = {};
+async function runs(iv, syms) {
+  const H = await perps(), c = runC[iv], fresh = c && Date.now() - c.at < 90e3, d = fresh ? c.d : {}, todo = syms.filter(s => H[s] && !d[s]);
+  let i = 0, part = false; const end = Math.floor(Date.now() / 1000) + IV[iv][0];
+  const work = async () => { while (!part && i < todo.length) { const s = todo[i++]; try { d[s] = await hlCandles(H[s], iv, end, 40); } catch (e) { if (e.message === "429") part = true; } } };
+  await Promise.all([work(), work(), work(), work()]);
+  if (!fresh) runC[iv] = { at: Date.now(), d };
+  return { d, part, at: runC[iv].at };
+}
 
 // Gate.io spot (quoted in USDT, worth about a dollar). Weeks are built from days so they start on Monday.
 async function gtPair(sym, ref) {
@@ -540,5 +551,5 @@ class Chart {
 }
 function mount(host, sym, opts = {}) { if (cur && cur.host === host && cur.sym === sym) return cur; unmount(); return cur = new Chart(host, sym, opts); }
 function unmount() { if (cur) { const c = cur; cur = null; c.destroy(); } }
-window.CCX = { mount, unmount, feed, live, hist, perps, get chart() { return cur; } };
+window.CCX = { mount, unmount, feed, live, hist, perps, runs, get chart() { return cur; } };
 })();

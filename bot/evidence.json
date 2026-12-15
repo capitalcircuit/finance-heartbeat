@@ -243,6 +243,22 @@
    "how": "919 Binance perpetual futures, including delisted ones, hourly candles from December 2023 to November 2026, with $2 million or more traded in the last 24 hours. Enter at the next hour's open, 0.15% cost per side plus the real funding. Candles of 5–10%, 10–20% and over 20%, held 1, 4, 24 and 72 hours, short and long: none had a reliable profit. A shorter test on Hyperliquid (May to December 2026) had shown +3.9% per trade; on the same coins it lost money in 2024 and in 2025."
   },
   {
+   "id": "greenrun",
+   "q": "Do coins fall after green candles in a row?",
+   "name": "Shorting after green candles in a row or a quick 2% rise",
+   "kind": "Crypto",
+   "v": "none",
+   "what": "Short after 3 to 6 green 5-minute, 15-minute or 1-hour candles in a row, or after a 2%+ rise within 15 minutes to 4 hours; look 1, 4 and 24 hours later.",
+   "got": "−0.01%",
+   "vs": "−0.01%",
+   "unit": "average change an hour after 5 green 5-minute candles in a row vs any moment (a fall is a gain for a short), before fees",
+   "n": "169,753 runs of 5, 2024–2026",
+   "why": "Coins were lower an hour later 53% of the time, against 50% at any moment, but the rises were bigger than the falls, so the average move was the same as any moment. Fees of about 0.1% per trade turn it into a loss.",
+   "short": "After 3 or more green candles in a row, coins were lower an hour later 52–54% of the time (50% at any moment), but they rose further when they rose, so on average nothing changed. Shorting it lost money after fees.",
+   "go": "#crypto",
+   "how": "156 random Binance perpetual futures with 1-minute candles (Dec 2024 to Nov 2026) and 873 with hourly candles (Dec 2023 to Nov 2026), delisted coins included, $2 million or more traded in the 24 hours before. Signals: 3, 4, 5 or 6 green candles in a row on 5-minute, 15-minute and 1-hour candles; a rise of 2% or 5% within 15 minutes, 1 hour or 4 hours. Measured from the next candle's open, 1, 4 and 24 hours later, against every moment on the same coins. Every version was lower more often than a random moment (52–60%), and none had an average change that would pay a short's fees."
+  },
+  {
    "id": "daytrade",
    "q": "Is crypto day trading profitable?",
    "name": "Crypto day trading (5- and 15-minute charts)",

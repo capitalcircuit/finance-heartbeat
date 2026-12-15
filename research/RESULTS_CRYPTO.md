@@ -26,3 +26,10 @@ spot-leg fees for carry. Settings fixed before looking; in-sample 2020-22 (Binan
 
 Scripts: hl_fetch.py, hl_fetch_1h.py, bn_fetch.py, bn_fetch_1h.py, bn_fetch_5m.py, backtest_hl.py, hl_robust.py,
 backtest_short.py, crash_robust.py, high_winrate.py, hl_markets.py, hl_grid2.py, grid2_bn.py, grid_resolution.py, intraday.py.
+
+## Green candles in a row / quick rises (2026-12-14, research/backtest_green_run.py -> green_run.txt, bot/evidence_green.json)
+156 random Binance perps on 1-minute candles (Dec 2024-Nov 2026, as 5m/15m) and 873 on hourly candles (Dec 2023-Nov 2026), delisted kept, $2M+ 24h volume.
+Signals: 3-6 green candles in a row (5m, 15m, 1h); +2%/+5% within 15 min, 1 h, 4 h. Measured from the next open, 1/4/24 h later, vs every moment.
+- Lower more often than any moment: 52-55% after streaks, 55-60% after quick rises (any moment: 50% at 1 h, 53% at 24 h). t large because n is huge.
+- Average change the same as any moment (within about 0.1%): the rises that follow are bigger than the falls (e.g. 5m x3, 4 h: +1.93% / -1.79%).
+- So a short wins more often and makes nothing on average; fees (~0.1%) make it a loss. Same as the 10-minute test in ~/pump-fade (green_streak).
