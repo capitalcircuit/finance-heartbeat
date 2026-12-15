@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 1:46 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 1:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.78%, Nasdaq 100 +0.73% and Dow +0.70%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.68%) to China Shenzhen Component (+1.06%).
+U.S. index futures: S&P 500 +0.73%, Nasdaq 100 +0.64% and Dow +0.67%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.95%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.51%; China Shanghai Composite +0.15%; China Shenzhen Component +1.06%; South Korea KOSPI −2.68%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.24%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.57%; China Shanghai Composite +0.08%; China Shenzhen Component +0.95%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.26%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.90 (+0.12%); Dollar-yuan (USD/CNY) 6.7 (+0.22%); Euro (EUR/USD) 1.073 (−0.14%); Oil (WTI) 77.79 (+0.35%); Gold 3,717.20 (+0.75%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.90 (+0.12%); Dollar-yuan (USD/CNY) 6.701 (+0.23%); Euro (EUR/USD) 1.073 (−0.15%); Oil (WTI) 77.91 (+0.50%); Gold 3,716.50 (+0.73%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
@@ -21,13 +21,13 @@ Global: Nvidia shares erase all gains since Jensen Huang returned as CEO
 Europe: US signs trade deals with Vietnam and India at G20
 
 **Crypto**
-Bitcoin $43,869 (−7.63% in 24h, −31.6% in 30 days); Ether $1,360 (−8.38% in 24h, −24.2% in 30 days).
-Total market value $1.67T (−6.62%); Bitcoin share 53.2%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $43,712 (−8.02% in 24h, −31.6% in 30 days); Ether $1,358 (−8.60% in 24h, −24.2% in 30 days).
+Total market value $1.66T (−7.12%); Bitcoin share 53.1%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Today: BHP Group Limited (BHP) reports earnings.
-- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.67T (−6.62%); Bitcoin share 53.2%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.01 | +0.08% | +1.21% | +2.51% |
-| Gold | 3,718.00 | +0.77% | -2.08% | -4.33% |
-| Oil (WTI) | 77.81 | +0.37% | -5.44% | -12.14% |
-| Bitcoin | 43,869.00 | -7.63% | -13.21% | -31.76% |
+| Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
+| Gold | 3,715.70 | +0.71% | -2.14% | -4.39% |
+| Oil (WTI) | 77.89 | +0.48% | -5.35% | -12.05% |
+| Bitcoin | 43,712.00 | -8.02% | -13.41% | -31.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -124,6 +124,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [Navitas to co-invest up to $100M with X-FAB to boost U.S. SiC capacity](https://seekingalpha.com/news/4682413-navitas-to-co-invest-up-to-100m-with-x-fab-to-boost-us-sic-capacity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
