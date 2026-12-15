@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.48% and Dow +0.55%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−3.31%) to China Shanghai Composite (+0.02%).
+U.S. index futures: S&P 500 +0.58%, Nasdaq 100 +0.46% and Dow +0.54%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.67%) to China Shanghai Composite (−0.07%).
 
 **Asia**
-Japan Nikkei 225 −0.65%; Hong Kong Hang Seng −1.30%; China Shanghai Composite +0.02%; China Shenzhen Component −0.16%; South Korea KOSPI −3.31%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.14%.
+Japan Nikkei 225 −0.65%; Hong Kong Hang Seng −1.09%; China Shanghai Composite −0.07%; China Shenzhen Component −0.10%; South Korea KOSPI −3.67%; Taiwan TAIEX −2.16%; Australia ASX 200 −0.16%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (+0.02%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 77.35 (−0.22%); Gold 3,718.00 (+0.77%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.76 (+0.03%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.40 (−0.15%); Gold 3,716.20 (+0.72%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Mizuho CEO targets 16% ROE to join ranks of top global banks
-China: Hong Kong banks resume retail shop mortgages after 2-year freeze as valuations bottom out
-Global: Read the email threatening to end the Lakers' TV deal
+China: Hong Kong stocks near 3-week low on AI investment angst and slow China economy
+Global: China's economy shows continued weakness in November as key economic indicators disappoint
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,392 (−4.18% in 24h, −27.7% in 30 days); Ether $1,384 (−5.95% in 24h, −20.0% in 30 days).
-Total market value $1.70T (−5.18%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,210 (−4.51% in 24h, −27.7% in 30 days); Ether $1,380 (−6.12% in 24h, −20.0% in 30 days).
+Total market value $1.69T (−5.44%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,10 +38,10 @@ Total market value $1.70T (−5.18%); Bitcoin share 53.8%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.94 | +0.41% | +1.24% | +2.69% |
-| Gold | 3,720.50 | -0.62% | -1.70% | -4.24% |
-| Oil (WTI) | 77.42 | +0.28% | -5.11% | -12.76% |
-| Bitcoin | 45,392.00 | -4.18% | -10.04% | -29.27% |
+| Dollar Index | 105.93 | +0.40% | +1.24% | +2.68% |
+| Gold | 3,716.50 | -0.73% | -1.80% | -4.34% |
+| Oil (WTI) | 77.43 | +0.30% | -5.10% | -12.75% |
+| Bitcoin | 45,210.00 | -4.51% | -10.31% | -29.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -85,6 +85,7 @@ _No new open-market insider buys above threshold._
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
 - **CWBC** (Community West Bancshares): 2 insiders, $410.69K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
+- **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
 - **BZUN** (Baozun Inc.): 2 insiders, $188.28K
