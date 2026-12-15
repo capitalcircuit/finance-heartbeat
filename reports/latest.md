@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:16 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.65%, Nasdaq 100 +0.58% and Dow +0.58%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.55%) to China Shanghai Composite (−0.11%).
+U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.48% and Dow +0.55%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−3.31%) to China Shanghai Composite (+0.02%).
 
 **Asia**
-Japan Nikkei 225 −0.65%; Hong Kong Hang Seng −1.43%; China Shanghai Composite −0.11%; China Shenzhen Component −0.50%; South Korea KOSPI −3.55%; Taiwan TAIEX −2.06%; Australia ASX 200 −0.28%.
+Japan Nikkei 225 −0.65%; Hong Kong Hang Seng −1.30%; China Shanghai Composite +0.02%; China Shenzhen Component −0.16%; South Korea KOSPI −3.31%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.14%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.04%); Dollar-yuan (USD/CNY) 6.698 (+0.20%); Euro (EUR/USD) 1.074 (−0.05%); Oil (WTI) 77.45 (−0.09%); Gold 3,714.00 (+0.66%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.75 (+0.02%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 77.35 (−0.22%); Gold 3,718.00 (+0.77%); 10-year Treasury yield 4.86%.
 
 **Headlines**
-Japan & Asia: Nissan debuts revamped Skyline as automaker seeks turnaround
+Japan & Asia: Mizuho CEO targets 16% ROE to join ranks of top global banks
 China: Hong Kong banks resume retail shop mortgages after 2-year freeze as valuations bottom out
 Global: Read the email threatening to end the Lakers' TV deal
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,355 (−4.68% in 24h, −27.7% in 30 days); Ether $1,384 (−6.33% in 24h, −20.0% in 30 days).
-Total market value $1.69T (−5.27%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,392 (−4.18% in 24h, −27.7% in 30 days); Ether $1,384 (−5.95% in 24h, −20.0% in 30 days).
+Total market value $1.70T (−5.18%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,10 +38,10 @@ Total market value $1.69T (−5.27%); Bitcoin share 53.8%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.98 | +0.44% | +1.28% | +2.72% |
-| Gold | 3,712.70 | -0.83% | -1.90% | -4.44% |
+| Dollar Index | 105.94 | +0.41% | +1.24% | +2.69% |
+| Gold | 3,720.50 | -0.62% | -1.70% | -4.24% |
 | Oil (WTI) | 77.42 | +0.28% | -5.11% | -12.76% |
-| Bitcoin | 45,355.00 | -4.68% | -10.15% | -29.35% |
+| Bitcoin | 45,392.00 | -4.18% | -10.04% | -29.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -88,14 +88,17 @@ _No new open-market insider buys above threshold._
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
 - **BZUN** (Baozun Inc.): 2 insiders, $188.28K
+- **ETD** (ETHAN ALLEN INTERIORS INC): 2 insiders, $142.75K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
 - **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
+- **CTRN** (Citi Trends Inc): 2 insiders, $112.38K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
 - **REI** (RING ENERGY, INC.): 2 insiders, $99.37K
 - **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
+- **OPAL** (OPAL Fuels Inc.): 2 insiders, $52.81K
 
 ## 🔴 Large Insider Sells
 - [MDLN](https://www.sec.gov/Archives/edgar/data/2094484/000119312526478553/0001193125-26-478553-index.htm) Bcp 8 Holdings Mozart Manager L.L.C. & Bma Viii L.L.C. & Blackstone Holdings Ii  (10% Owner): $821.60M @ $35.06
@@ -113,9 +116,6 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
-
-## 📰 Headlines
-- [Read the email threatening to end the Lakers' TV deal](https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
