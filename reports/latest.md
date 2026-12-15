@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 5:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 5:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
 **Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.83 (−0.09%); gold 3,724.80 (+0.95%); WTI crude 76.12 (−1.81%).
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.81 (−0.11%); gold 3,724.90 (+0.96%); WTI crude 76.12 (−1.81%).
 
 **Volatility**
 VIX 25.40 (+3.21%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,130 (−2.74% in 24h, −30.6% in 30 days); Ether $1,398 (−1.89% in 24h, −23.4% in 30 days).
-Total market value $1.69T (−4.63%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,151 (−2.46% in 24h, −30.6% in 30 days); Ether $1,399 (−1.53% in 24h, −23.4% in 30 days).
+Total market value $1.69T (−4.71%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -39,10 +39,10 @@ Total market value $1.69T (−4.63%); Bitcoin share 53.6%; Fear & Greed index 5,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.83 | -0.09% | +1.04% | +2.34% |
-| Gold | 3,724.80 | +0.95% | -1.90% | -4.16% |
+| Dollar Index | 105.81 | -0.11% | +1.02% | +2.32% |
+| Gold | 3,724.90 | +0.96% | -1.90% | -4.15% |
 | Oil (WTI) | 76.12 | -1.81% | -7.50% | -14.05% |
-| Bitcoin | 45,130.00 | -2.74% | -3.71% | -30.88% |
+| Bitcoin | 45,151.00 | -2.46% | -3.74% | -30.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,16 +62,10 @@ Total market value $1.69T (−4.63%); Bitcoin share 53.6%; Fear & Greed index 5,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (3 new, 62 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BV](https://www.sec.gov/Archives/edgar/data/1734713/000119312526497674/0001193125-26-497674-index.htm) | Cornog William L | Director | $82.74K | 5.2 | +100.0% | 2026-12-15 |
-| [LADR](https://www.sec.gov/Archives/edgar/data/1598784/000110465926137398/0001104659-26-137398-index.htm) | Durst Douglas | Director | $883.90K | 4.9 | +137.1% | 2026-12-14 |
-| [MBBC](https://www.sec.gov/Archives/edgar/data/1855798/000143774926039931/0001437749-26-039931-index.htm) | Zillges Nicholas W | Director, President and CEO | $35.25K | 3.5 | +4.4% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 31 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.21M
@@ -138,14 +132,7 @@ Total market value $1.69T (−4.63%); Bitcoin share 53.6%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Optex Systems Holdings GAAP EPS of $0.82 beats by $0.16, revenue of $44.5M beats by $1.7M](https://seekingalpha.com/news/4683080-optex-systems-holdings-gaap-eps-of-0_82-beats-by-0_16-revenue-of-44_5m-beats-by-1_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF](https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html)
-- [Beta Bionics adds to recent upswing, climbs another 11%](https://seekingalpha.com/news/4682984-beta-bionics-adds-to-recent-upswing-climbs-another-11?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The Elmet Group advances 11% on funding update](https://seekingalpha.com/news/4682983-the-elmet-group-advances-11-on-funding-update?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Safeguard Scientifics appoints Steven Rosen as CEO and chairman](https://seekingalpha.com/news/4683076-safeguard-scientifics-appoints-steven-rosen-as-ceo-and-chairman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nocopi Technologies names new COO, CTO and chief growth officer](https://seekingalpha.com/news/4683077-nocopi-technologies-names-new-coo-cto-and-chief-growth-officer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Worthington Enterprises advances 12% after hours, Q2 results top estimates](https://seekingalpha.com/news/4683073-worthington-enterprises-advances-12-percent-after-hours-q2-results-top-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Annexon craters 31% after hours amid Phase 3 trial update](https://seekingalpha.com/news/4683072-annexon-craters-31-percent-after-hours-amid-phase-3-trial-update?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fulton Financial boosts dividend and announces $200M stock buyback program](https://seekingalpha.com/news/4683078-fulton-financial-boosts-dividend-and-announces-200m-stock-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
