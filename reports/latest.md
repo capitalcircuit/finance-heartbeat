@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.15%, Nasdaq 100 +0.11% and Dow +0.04%. In Asia, 0 of 4 indexes are higher, from South Korea KOSPI (−2.32%) to Australia ASX 200 (−0.37%).
+U.S. index futures: S&P 500 +0.17%, Nasdaq 100 +0.16% and Dow +0.11%. In Asia, 0 of 5 indexes are higher, from South Korea KOSPI (−2.95%) to Australia ASX 200 (−0.45%).
 
 **Asia**
-Japan Nikkei 225 −0.55%; South Korea KOSPI −2.32%; Taiwan TAIEX −1.12%; Australia ASX 200 −0.37%.
+Japan Nikkei 225 −0.90%; Hong Kong Hang Seng −1.26%; South Korea KOSPI −2.95%; Taiwan TAIEX −1.34%; Australia ASX 200 −0.45%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Euro (EUR/USD) 1.074 (−0.02%); Oil (WTI) 77.17 (−0.45%); Gold 3,693.70 (+0.11%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.87 (+0.09%); Dollar-yuan (USD/CNY) 6.69 (+0.07%); Euro (EUR/USD) 1.075 (+0.01%); Oil (WTI) 77.45 (−0.09%); Gold 3,693.00 (+0.09%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Trump signs trade deal with India, saying it is worth $500 billion
-China: Chinese progress on purchases of US agricultural products bodes well for truce extension
+China: For foreigners, the reality of China speaks louder than any headline
 Global: Cloudflare CEO: AI will make the internet safer, but expect some disruption first
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,572 (−4.25% in 24h, −28.7% in 30 days); Ether $1,390 (−5.64% in 24h, −21.4% in 30 days).
+Bitcoin $45,570 (−4.07% in 24h, −28.7% in 30 days); Ether $1,390 (−5.46% in 24h, −21.4% in 30 days).
 Total market value $1.70T (−4.90%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total market value $1.70T (−4.90%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.95 | +0.42% | +1.25% | +2.69% |
-| Gold | 3,696.10 | -1.27% | -2.34% | -4.87% |
-| Oil (WTI) | 77.18 | -0.03% | -5.41% | -13.03% |
-| Bitcoin | 45,572.00 | -4.25% | -9.61% | -28.93% |
+| Dollar Index | 105.94 | +0.41% | +1.24% | +2.68% |
+| Gold | 3,690.20 | -1.43% | -2.50% | -5.02% |
+| Oil (WTI) | 77.38 | +0.23% | -5.16% | -12.80% |
+| Bitcoin | 45,570.00 | -4.07% | -9.65% | -28.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,8 +63,12 @@ Total market value $1.70T (−4.90%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 4 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000054/0001666120-26-000054-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.69M | 5.2 | +2.4% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
