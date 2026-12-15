@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:04 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:09 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.74%, Nasdaq 100 +0.54% and Dow +0.69%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−4.27%) to China Shenzhen Component (+0.19%).
+U.S. index futures: S&P 500 +0.72%, Nasdaq 100 +0.55% and Dow +0.71%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−4.35%) to China Shenzhen Component (+0.19%).
 
 **Asia**
-Japan Nikkei 225 −1.12%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.07%; China Shenzhen Component +0.19%; South Korea KOSPI −4.27%; Taiwan TAIEX −2.02%; Australia ASX 200 −0.36%; India Sensex −0.33%.
+Japan Nikkei 225 −1.03%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.07%; China Shenzhen Component +0.19%; South Korea KOSPI −4.35%; Taiwan TAIEX −1.98%; Australia ASX 200 −0.40%; India Sensex −0.30%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.83 (+0.07%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.09%); Oil (WTI) 77.79 (+0.35%); Gold 3,723.20 (+0.91%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.84 (+0.08%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.09%); Oil (WTI) 77.84 (+0.41%); Gold 3,726.70 (+1.01%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
@@ -21,13 +21,13 @@ Global: Trump touts $500 billion India trade deal as 'one of the biggest ever.' 
 Europe: US signs trade deals with Vietnam and India at G20
 
 **Crypto**
-Bitcoin $44,785 (−5.31% in 24h, −31.0% in 30 days); Ether $1,381 (−6.24% in 24h, −24.2% in 30 days).
-Total market value $1.68T (−5.64%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,701 (−5.43% in 24h, −31.0% in 30 days); Ether $1,381 (−6.25% in 24h, −24.2% in 30 days).
+Total market value $1.68T (−5.45%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
 - Today after the close: Heico Corporation (HEI) reports earnings; analysts expect EPS of $1.62.
-- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
+- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.68T (−5.64%); Bitcoin share 53.5%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.98 | +0.44% | +1.28% | +2.72% |
-| Gold | 3,721.30 | -0.60% | -1.68% | -4.22% |
-| Oil (WTI) | 77.78 | +0.75% | -4.67% | -12.35% |
-| Bitcoin | 44,785.00 | -5.31% | -11.15% | -30.14% |
+| Dollar Index | 105.97 | +0.44% | +1.27% | +2.71% |
+| Gold | 3,724.90 | -0.50% | -1.58% | -4.13% |
+| Oil (WTI) | 77.81 | +0.79% | -4.63% | -12.32% |
+| Bitcoin | 44,701.00 | -5.43% | -11.42% | -30.35% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,6 +126,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
+- [Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways](https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html)
 - [Tuesday's Economic Calendar](https://seekingalpha.com/news/4682114-tuesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
