@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.75%, Nasdaq 100 +0.76% and Dow +0.67%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
+U.S. index futures: S&P 500 +0.72%, Nasdaq 100 +0.76% and Dow +0.67%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.46%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Australia ASX 200 −0.41%; India Sensex +0.12%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Australia ASX 200 −0.41%; India Sensex +0.03%.
 
 **Europe**
-Euro Stoxx 50 −0.16%; UK FTSE 100 −0.03%; France CAC 40 −0.08%.
+Euro Stoxx 50 −0.37%; Germany DAX −0.23%; UK FTSE 100 −0.08%; France CAC 40 −0.34%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.07%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.86 (+0.44%); Gold 3,726.90 (+1.01%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.77 (+0.04%); Dollar-yuan (USD/CNY) 6.697 (+0.17%); Euro (EUR/USD) 1.075 (+0.00%); Oil (WTI) 77.84 (+0.41%); Gold 3,723.60 (+0.92%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
@@ -21,11 +21,11 @@ Global: Treasury yields steady as traders brace for wholesale inflation data
 Europe: Car finance compensation scheme abandoned after watchdog errors
 
 **Crypto**
-Bitcoin $44,071 (−6.84% in 24h, −31.5% in 30 days); Ether $1,365 (−8.12% in 24h, −23.8% in 30 days).
-Total market value $1.67T (−6.61%); Bitcoin share 53.3%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $43,798 (−7.15% in 24h, −31.5% in 30 days); Ether $1,354 (−8.41% in 24h, −23.8% in 30 days).
+Total market value $1.66T (−6.68%); Bitcoin share 53.3%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
-- Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+- Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Today: BHP Group Limited (BHP) reports earnings.
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
@@ -39,9 +39,9 @@ Total market value $1.67T (−6.61%); Bitcoin share 53.3%; Fear & Greed index 5,
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 105.95 | +0.03% | +1.16% | +2.46% |
-| Gold | 3,726.70 | +1.01% | -1.85% | -4.11% |
-| Oil (WTI) | 77.86 | +0.44% | -5.38% | -12.08% |
-| Bitcoin | 44,071.00 | -6.84% | -6.01% | -32.53% |
+| Gold | 3,726.20 | +0.99% | -1.87% | -4.12% |
+| Oil (WTI) | 77.80 | +0.36% | -5.46% | -12.15% |
+| Bitcoin | 43,798.00 | -7.15% | -6.29% | -32.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -124,9 +124,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [State Street eyes potential deals involving UBS’s U.S. businesses- report](https://seekingalpha.com/news/4682418-state-street-eyes-potential-deals-involving-ubss-us-businesses--report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
