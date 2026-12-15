@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.48%, Nasdaq 100 +0.53%, Dow +0.37% and Russell 2000 +0.34%. Largest S&P 500 pre-market move: IP −3.40%.
+U.S. index futures: S&P 500 +0.43%, Nasdaq 100 +0.47%, Dow +0.33% and Russell 2000 +0.33%. Largest S&P 500 pre-market move: IP −3.40%.
 
 **Movers**
-Up: CMCSA +2.72%; CTSH +2.26%; TSLA +1.90%; COHR +1.77%; NEM +1.76%; ORCL +1.74%.
-Down: IP −3.40%; RDDT −2.36%; PEG −2.09%; COP −2.04%; MET −1.82%.
+Up: CMCSA +2.76%; ORCL +2.41%; WELL +2.39%; COHR +2.26%; CTSH +2.26%; LITE +2.24%.
+Down: IP −3.40%; PEG −2.09%; RDDT −2.05%; COP −2.04%.
 
 **Macro**
-Oil (WTI) 76.98 (−0.70%); Gold 3,719.00 (+0.80%); 10-year Treasury yield 4.86%; Dollar index 106.04 (+0.12%).
+Oil (WTI) 76.88 (−0.83%); Gold 3,719.70 (+0.82%); 10-year Treasury yield 4.86%; Dollar index 106.05 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.75%; Germany DAX −0.66%; UK FTSE 100 −0.72%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.84%; Germany DAX −0.75%; UK FTSE 100 −0.80%.
 
 **Today**
 U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,326 (−3.35% in 24h, −30.7% in 30 days); Ether $1,385 (−4.72% in 24h, −24.0% in 30 days).
-Total market value $1.67T (−5.53%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,441 (−2.91% in 24h, −30.9% in 30 days); Ether $1,389 (−4.14% in 24h, −24.3% in 30 days).
+Total market value $1.67T (−5.69%); Bitcoin share 54.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.67T (−5.53%); Bitcoin share 54.7%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.92 | -2.80% | +9.57% | +4.41% |
+| VIX | 24.01 | -2.44% | +9.99% | +4.80% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.05 | +0.12% | +1.25% | +2.55% |
-| Gold | 3,719.70 | +0.82% | -2.04% | -4.29% |
-| Oil (WTI) | 77.00 | -0.67% | -6.43% | -13.05% |
-| Bitcoin | 45,326.00 | -3.35% | -3.34% | -30.62% |
+| Dollar Index | 106.04 | +0.12% | +1.24% | +2.55% |
+| Gold | 3,719.30 | +0.80% | -2.05% | -4.30% |
+| Oil (WTI) | 76.91 | -0.79% | -6.54% | -13.15% |
+| Bitcoin | 45,441.00 | -2.91% | -3.13% | -30.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total market value $1.67T (−5.53%); Bitcoin share 54.7%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -120,8 +120,10 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.](https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories)
-- [RBC Capital turns bearish on PUMA due to 'challenging' outlook](https://seekingalpha.com/news/4682474-rbc-capital-turns-bearish-on-puma-due-to-challenging-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.](https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories)
+- [Surge Energy declares CAD 0.0458 dividend](https://seekingalpha.com/news/4682477-surge-energy-declares-cad-0_0458-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Apple starts shipping first U.S.-made Mac minis from Houston](https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html)
+- [Innovative Industrial Properties declares $1.90 dividend](https://seekingalpha.com/news/4682476-innovative-industrial-properties-declares-1_90-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
