@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,15 +6,15 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
 **Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.75 (−0.16%); gold 3,728.40 (+1.05%); WTI crude 75.92 (−2.06%).
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.74 (−0.17%); gold 3,730.60 (+1.11%); WTI crude 76.02 (−1.93%).
 
 **Volatility**
-VIX 25.33 (+2.93%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
+VIX 25.40 (+3.21%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
 
 **Movers**
 Up: ORCL +9.86% (with other information technology stocks); DDOG +6.27% (with other information technology stocks); OKTA +5.20% (with other information technology stocks); ILMN +4.90% (regulatory news).
 Down: AZO −5.70% (with other consumer discretionary stocks); JKHY −5.36% (an analyst rating change); ULTA −5.12% (with other consumer discretionary stocks); NVR −4.96% (with other consumer discretionary stocks).
-Heaviest volume against normal: PFE 3.1×.
+Heaviest volume against normal: PFE 3.2×.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,238 (−2.40% in 24h, −30.2% in 30 days); Ether $1,404 (−1.21% in 24h, −23.1% in 30 days).
-Total market value $1.69T (−4.68%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,239 (−2.57% in 24h, −30.2% in 30 days); Ether $1,405 (−1.45% in 24h, −23.1% in 30 days).
+Total market value $1.70T (−4.70%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -37,12 +37,12 @@ Total market value $1.69T (−4.68%); Bitcoin share 53.5%; Fear & Greed index 5,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 25.33 | +2.93% | +16.03% | +10.56% |
+| VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.75 | -0.16% | +0.96% | +2.26% |
-| Gold | 3,728.40 | +1.05% | -1.81% | -4.06% |
-| Oil (WTI) | 75.92 | -2.06% | -7.74% | -14.27% |
-| Bitcoin | 45,238.00 | -2.40% | -3.47% | -30.71% |
+| Dollar Index | 105.74 | -0.17% | +0.95% | +2.25% |
+| Gold | 3,730.60 | +1.11% | -1.75% | -4.01% |
+| Oil (WTI) | 76.02 | -1.93% | -7.62% | -14.16% |
+| Bitcoin | 45,239.00 | -2.57% | -3.37% | -30.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,6 +54,7 @@ Total market value $1.69T (−4.68%); Bitcoin share 53.5%; Fear & Greed index 5,
 | MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
 | BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
 | JPM | 290.41 | -1.25% | -6.78% | -16.11% |
+| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
 | TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
 | AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
 | AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
@@ -61,13 +62,14 @@ Total market value $1.69T (−4.68%); Bitcoin share 53.5%; Fear & Greed index 5,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (2 new, 78 filings checked)
+## 🟢 Insider Buys (3 new, 64 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [HOOD](https://www.sec.gov/Archives/edgar/data/1783879/000110465926137350/0001104659-26-137350-index.htm) | Malka Meyer | Director | $14.94M | 7.2 | +5.3% | 2026-12-11 |
-| [MBWM](https://www.sec.gov/Archives/edgar/data/1997157/000119312526497531/0001193125-26-497531-index.htm) | Sparks Amy L | Director | $49.95K | 3.2 |  | 2026-12-11 |
+| [HYNE](https://www.sec.gov/Archives/edgar/data/2097855/000110465926137369/0001104659-26-137369-index.htm) | Healy Walter F | Director, President, CEO and Director | $49.71K | 5.4 | +16.4% | 2026-12-14 |
+| [FLNT](https://www.sec.gov/Archives/edgar/data/2007274/000119312526497575/0001193125-26-497575-index.htm) | Global Value Investment Corp. & Geygan Jeffrey Richart & Geygan James & Wilke St | 10% Owner, Director, Director of GVIC, Officer of GVIC | $39.64K | 2.3 | +0.4% | 2026-12-14 |
+| [FLNT](https://www.sec.gov/Archives/edgar/data/1734726/000119312526497574/0001193125-26-497574-index.htm) | Geygan James | 10% Owner, Director | $39.64K | 2.3 | +0.4% | 2026-12-14 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -136,15 +138,10 @@ Total market value $1.69T (−4.68%); Bitcoin share 53.5%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Preformed Line Products raises quarterly dividend by 4.8% to  $0.22/share](https://seekingalpha.com/news/4683052-preformed-line-products-raises-quarterly-dividend-by-48-to-022share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Colruyt Group N.V. GAAP EPS of EUR 1.65, revenue of EUR 5.16B](https://seekingalpha.com/news/4683051-colruyt-group-nv-gaap-eps-of-eur-165-revenue-of-eur-516b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger](https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories)
-- [HEICO Q4 GAAP EPS of $1.77 beats by $0.13, revenue of $1.46B beats by $30M](https://seekingalpha.com/news/4683049-heico-q4-gaap-eps-of-177-beats-by-013-revenue-of-146b-beats-by-30m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trimble to sell transportation, logistics unit in $2.2B deal, authorizes $1.7B stock buyback](https://seekingalpha.com/news/4683027-trimble-to-sell-transportation-logistics-unit-in-2_2b-deal-authorizes-1_7b-stock-buyback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Camden National raises quarterly dividend by 9.5% to  $0.46/share](https://seekingalpha.com/news/4683050-camden-national-raises-quarterly-dividend-by-95-to-046share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [UnitedHealth issues mixed 2027 outlook as it cuts costs](https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html)
-- [Eastgroup Properties declares $1.75 dividend](https://seekingalpha.com/news/4683048-eastgroup-properties-declares-1_75-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [DNP Select Income Fund Inc declares $0.065 dividend](https://seekingalpha.com/news/4683047-dnp-select-income-fund-inc-declares-0_065-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Realty Income to switch to an UPREIT structure](https://seekingalpha.com/news/4683030-realty-income-to-switch-to-an-upreit-structure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gerresheimer gains on report One Rock Capital, CD&R evaluating takeover offer](https://seekingalpha.com/news/4683041-gerresheimer-gains-on-report-one-rock-capital-cd-and-r-evaluating-takeover-offer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Empire State Realty Trust declares $0.035 dividend & special dividend of $0.11/share](https://seekingalpha.com/news/4683053-empire-state-realty-trust-declares-0035-dividend-special-dividend-of-011share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Digital Currency X Technology announces 5-for-1 share consolidation](https://seekingalpha.com/news/4683029-digital-currency-x-technology-announces-5-for-1-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
