@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.54%, Nasdaq 100 +0.59%, Dow +0.47% and Russell 2000 +0.40%. Largest S&P 500 pre-market move: CMCSA +2.57%.
+U.S. index futures: S&P 500 +0.45%, Nasdaq 100 +0.46%, Dow +0.38% and Russell 2000 +0.31%. Largest S&P 500 pre-market move: IP −3.14%.
 
 **Movers**
-Up: CMCSA +2.57%; TSLA +2.09%; DDOG +1.84%; COHR +1.82%; NEM +1.76%; NCLH +1.68%.
-Down: PEG −2.09%.
+Up: CMCSA +2.60%; CTSH +2.26%; TSLA +1.85%; DDOG +1.84%; COHR +1.84%; NEM +1.76%.
+Down: IP −3.14%; PEG −2.09%.
 
 **Macro**
-Oil (WTI) 76.82 (−0.90%); Gold 3,725.60 (+0.98%); 10-year Treasury yield 4.86%; Dollar index 105.96 (+0.04%).
+Oil (WTI) 76.94 (−0.75%); Gold 3,721.90 (+0.88%); 10-year Treasury yield 4.86%; Dollar index 105.98 (+0.06%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.65%; Germany DAX −0.57%; UK FTSE 100 −0.56%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.74%; Germany DAX −0.64%; UK FTSE 100 −0.63%.
 
 **Today**
-U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
+U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,378 (−3.21% in 24h, −30.7% in 30 days); Ether $1,385 (−4.74% in 24h, −24.0% in 30 days).
+Bitcoin $45,253 (−3.50% in 24h, −30.7% in 30 days); Ether $1,383 (−5.00% in 24h, −24.0% in 30 days).
 Total market value $1.67T (−5.56%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
@@ -30,12 +30,12 @@ Total market value $1.67T (−5.56%); Bitcoin share 54.7%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.93 | -2.76% | +9.62% | +4.45% |
+| VIX | 23.95 | -2.68% | +9.71% | +4.54% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.97 | +0.05% | +1.17% | +2.47% |
-| Gold | 3,726.70 | +1.01% | -1.85% | -4.11% |
-| Oil (WTI) | 76.79 | -0.94% | -6.68% | -13.29% |
-| Bitcoin | 45,378.00 | -3.21% | -3.10% | -30.44% |
+| Dollar Index | 105.97 | +0.05% | +1.18% | +2.48% |
+| Gold | 3,720.90 | +0.85% | -2.01% | -4.26% |
+| Oil (WTI) | 76.91 | -0.79% | -6.54% | -13.15% |
+| Bitcoin | 45,253.00 | -3.50% | -3.30% | -30.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,12 +57,8 @@ Total market value $1.67T (−5.56%); Bitcoin share 54.7%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (1 new, 9 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [YSG](https://www.sec.gov/Archives/edgar/data/1819580/000119312526496653/0001193125-26-496653-index.htm) | Yang Donghao | Chief Financial Officer, Director | $167.76K | 3.2 | +1.5% | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 1 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -124,10 +120,9 @@ Total market value $1.67T (−5.56%); Bitcoin share 54.7%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [EU countries vote to approve Tesla assisted driving across the continent](https://seekingalpha.com/news/4682467-eu-countries-vote-to-approve-tesla-assisted-driving-across-the-continent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [PHX Energy Services declares CAD 0.20 dividend](https://seekingalpha.com/news/4682469-phx-energy-services-declares-cad-0_20-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Most undervalued technology stocks to watch before year-end](https://seekingalpha.com/news/4682465-most-undervalued-technology-stocks-to-watch-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Elemental Altus Royalties declares $0.03 dividend](https://seekingalpha.com/news/4682468-elemental-altus-royalties-declares-0_03-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system](https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html)
+- [Europe just cleared Tesla’s assisted-driving software — with a few notable catches](https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories)
+- [Chipotle adds $1.3B to share repurchase authorization](https://seekingalpha.com/news/4682470-chipotle-adds-13b-to-share-repurchase-authorization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
