@@ -1,26 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:46 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.51%, Nasdaq 100 +0.65%, Dow +0.28% and Russell 2000 +0.35%. Largest S&P 500 pre-market move: ORCL +5.25%.
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +0.76%, Dow +0.28% and Russell 2000 +0.39%. Largest S&P 500 pre-market move: ORCL +5.33%.
 
 **Movers**
-Up: ORCL +5.25%; CNP +2.99%; TSLA +2.52%; CMCSA +2.49%; WELL +2.39%; MU +2.35%.
-Down: RDDT −3.26%; IP −2.58%; VRSK −1.76%; GNRC −1.69%.
+Up: ORCL +5.33%; CNP +2.99%; TSLA +2.77%; CMCSA +2.49%; WELL +2.39%; COHR +2.36%.
+Down: RDDT −2.95%; IP −1.86%; VRSK −1.76%; GNRC −1.69%.
 
 **Macro**
-Oil (WTI) 77.02 (−0.64%); Gold 3,717.70 (+0.76%); 10-year Treasury yield 4.87%; Dollar index 106.01 (+0.09%).
+Oil (WTI) 76.89 (−0.81%); Gold 3,708.00 (+0.50%); 10-year Treasury yield 4.87%; Dollar index 106.03 (+0.11%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.78%; Germany DAX −0.73%; UK FTSE 100 −0.87%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.94%; Germany DAX −0.89%; UK FTSE 100 −0.92%.
 
 **Today**
+U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,861 (−2.29% in 24h, −29.9% in 30 days); Ether $1,398 (−3.76% in 24h, −23.1% in 30 days).
-Total market value $1.71T (−4.83%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,826 (−2.35% in 24h, −29.9% in 30 days); Ether $1,397 (−3.92% in 24h, −23.1% in 30 days).
+Total market value $1.71T (−4.71%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +30,12 @@ Total market value $1.71T (−4.83%); Bitcoin share 53.8%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.35 | -5.12% | +6.96% | +1.92% |
-| 10Y Yield | 4.87 | +0.21% | -2.70% | -5.53% |
-| Dollar Index | 106.01 | +0.09% | +1.22% | +2.52% |
-| Gold | 3,719.50 | +0.81% | -2.04% | -4.29% |
-| Oil (WTI) | 77.06 | -0.59% | -6.36% | -12.99% |
-| Bitcoin | 45,861.00 | -2.29% | -2.28% | -29.85% |
+| VIX | 23.64 | -3.94% | +8.29% | +3.19% |
+| 10Y Yield | 4.87 | +0.16% | -2.74% | -5.57% |
+| Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
+| Gold | 3,708.30 | +0.51% | -2.34% | -4.58% |
+| Oil (WTI) | 76.93 | -0.76% | -6.51% | -13.13% |
+| Bitcoin | 45,826.00 | -2.35% | -2.20% | -29.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,12 +57,8 @@ Total market value $1.71T (−4.83%); Bitcoin share 53.8%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [COFS](https://www.sec.gov/Archives/edgar/data/1788991/000114036126048100/0001140361-26-048100-index.htm) | Mcconnell Gregory A | Director | $32.20K | 2.3 | +2.7% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 4 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -124,15 +121,15 @@ Total market value $1.71T (−4.83%); Bitcoin share 53.8%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)
-- [Tecsys to be acquired by Haveli Investments for C$60.00 per share in cash](https://seekingalpha.com/news/4682548-tecsys-to-be-acquired-by-haveli-investments-for-c6000-per-share-in-cash?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI's consumer device looks to separate it from Anthropic's IPO: analyst](https://seekingalpha.com/news/4682543-openais-consumer-device-looks-to-separate-it-from-anthropics-ipo-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Veritone surges 5% after debt refinancing and cost-cutting plan](https://seekingalpha.com/news/4682556-veritone-surges-5-after-debt-refinancing-and-cost-cutting-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sienna Senior Living declares CAD 0.078 dividend](https://seekingalpha.com/news/4682554-sienna-senior-living-declares-cad-0_078-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better](https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories)
-- [Ladder Capital declares $0.23 dividend](https://seekingalpha.com/news/4682553-ladder-capital-declares-0_23-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SoFi Enhanced Yield ETF declares $0.131 dividend](https://seekingalpha.com/news/4682552-sofi-enhanced-yield-etf-declares-0_131-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [GM promotes product chief Anderson, president Reuss amid Barra succession speculation](https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html)
+- [Principal says core systems restored after outage](https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html)
+- [Big Digital Energy names Joe Poore as CFO](https://seekingalpha.com/news/4682560-big-digital-energy-names-joe-poore-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pinnacle Food Group signs non-binding letter of intent with Bioboost Synbio Consulting for intellectual property sharing](https://seekingalpha.com/news/4682559-pinnacle-food-group-signs-non-binding-letter-of-intent-with-bioboost-synbio-consulting-for-intellectual-property-sharing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Broadridge and Superstate team up to expand tokenized share voting](https://seekingalpha.com/news/4682558-broadridge-and-superstate-team-up-to-expand-tokenized-share-voting?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BP sets path to resume stock buybacks in updated strategy](https://seekingalpha.com/news/4682522-bp-sets-path-to-resume-stock-buybacks-in-updated-strategy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Coherent in focus as Piper Sandler initiates with Overweight rating](https://seekingalpha.com/news/4682547-coherent-in-focus-as-piper-sandler-initiates-with-overweight-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brazil, Canada and Mexico to form group to oppose Trump influence - BBG](https://seekingalpha.com/news/4682555-brazil-canada-and-mexico-to-form-group-to-oppose-trump-influence-bbg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NeoVolta prices $15M registered direct offering](https://seekingalpha.com/news/4682557-neovolta-prices-15m-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
