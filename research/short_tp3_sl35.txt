@@ -1,0 +1,46 @@
+841 coins, 1,355,344 trades. Short, take +3%, stop -35%, max 30 days, 0.15% + funding. Break-even win rate 92.5%. Train to Jun 2025, test from Jul 2025.
+
+SAME ENTRY FOR ALL COINS:
+  3 green hours in a row     train: trades  60,254 | won  92.2% | stopped  7.1% | avg +0.11% | median hours 12
+                             test:  trades  79,878 | won  92.5% | stopped  6.0% | avg +0.39% | median hours 11
+  4 green hours in a row     train: trades  44,817 | won  92.1% | stopped  7.1% | avg +0.10% | median hours 14
+                             test:  trades  55,497 | won  92.5% | stopped  6.0% | avg +0.38% | median hours 12
+  5 green hours in a row     train: trades  29,776 | won  92.2% | stopped  6.9% | avg +0.17% | median hours 16
+                             test:  trades  34,958 | won  92.5% | stopped  5.8% | avg +0.44% | median hours 13
+  6 green hours in a row     train: trades  17,273 | won  92.1% | stopped  7.0% | avg +0.13% | median hours 17
+                             test:  trades  20,092 | won  92.5% | stopped  5.8% | avg +0.45% | median hours 13
+  any hour                   train: trades  90,801 | won  91.7% | stopped  7.5% | avg -0.08% | median hours 6
+                             test:  trades 144,286 | won  92.2% | stopped  6.6% | avg +0.20% | median hours 5
+  down 10% in 24 h           train: trades  42,982 | won  91.7% | stopped  7.7% | avg -0.11% | median hours 5
+                             test:  trades  55,291 | won  92.0% | stopped  6.9% | avg +0.11% | median hours 4
+  funding high               train: trades  18,803 | won  92.0% | stopped  7.8% | avg +0.03% | median hours 7
+                             test:  trades  30,327 | won  91.6% | stopped  7.8% | avg -0.07% | median hours 3
+  new 7-day high             train: trades  20,253 | won  92.0% | stopped  7.4% | avg +0.02% | median hours 10
+                             test:  trades  29,095 | won  91.2% | stopped  7.4% | avg -0.15% | median hours 4
+  up 10% in 1 h              train: trades   2,499 | won  91.4% | stopped  7.2% | avg -0.10% | median hours 0
+                             test:  trades   8,035 | won  90.4% | stopped  8.6% | avg -0.59% | median hours 0
+  up 10% in 24 h             train: trades  29,199 | won  92.1% | stopped  7.3% | avg +0.02% | median hours 5
+                             test:  trades  51,989 | won  92.2% | stopped  7.0% | avg +0.05% | median hours 2
+  up 10% in 4 h              train: trades  10,870 | won  91.4% | stopped  7.7% | avg -0.21% | median hours 2
+                             test:  trades  24,947 | won  91.6% | stopped  7.7% | avg -0.20% | median hours 0
+  up 2% in 1 h               train: trades  57,439 | won  90.6% | stopped  8.7% | avg -0.48% | median hours 7
+                             test:  trades  90,891 | won  92.3% | stopped  6.6% | avg +0.19% | median hours 5
+  up 20% in 24 h             train: trades   9,704 | won  91.8% | stopped  7.3% | avg -0.06% | median hours 1
+                             test:  trades  25,276 | won  91.8% | stopped  7.6% | avg -0.16% | median hours 0
+  up 20% in 4 h              train: trades   2,087 | won  91.2% | stopped  7.3% | avg -0.18% | median hours 0
+                             test:  trades   7,835 | won  91.0% | stopped  8.3% | avg -0.46% | median hours 0
+  up 3% in 1 h               train: trades  36,838 | won  90.0% | stopped  9.2% | avg -0.69% | median hours 6
+                             test:  trades  63,128 | won  92.2% | stopped  6.9% | avg +0.11% | median hours 2
+  up 30% in 24 h             train: trades   4,204 | won  90.6% | stopped  7.8% | avg -0.36% | median hours 1
+                             test:  trades  15,015 | won  91.5% | stopped  7.7% | avg -0.24% | median hours 0
+  up 5% in 1 h               train: trades  14,717 | won  90.0% | stopped  8.9% | avg -0.66% | median hours 2
+                             test:  trades  30,026 | won  91.9% | stopped  7.4% | avg -0.06% | median hours 0
+  up 5% in 4 h               train: trades  35,797 | won  90.9% | stopped  8.4% | avg -0.38% | median hours 6
+                             test:  trades  60,465 | won  92.4% | stopped  6.9% | avg +0.14% | median hours 2
+
+BEST ENTRY PER COIN (picked on train, 483 coins with 10+ train trades):
+  in train (where it was picked): avg +2.00% per trade, 97% of coins profitable
+  in test (new data):            trades  18,820 | won  91.5% | stopped  7.3% | avg -0.11% | median hours 4
+  coins whose pick made money in test: 62% of 406
+  same coins, 'any hour' entry in test: trades  82,829 | won  92.3% | stopped  6.2% | avg +0.29% | median hours 7
+  most picked entries: up 20% in 24 h (67), up 10% in 4 h (53), funding high (44), 6 green hours in a row (43), up 5% in 1 h (41), new 7-day high (40)

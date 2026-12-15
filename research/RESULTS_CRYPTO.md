@@ -63,3 +63,11 @@ Re-check (research/momentum_verify.py, separate pandas code, held week by week a
 so the arithmetic is right. But the result is FRAGILE: entering one day late: +10.6%/yr ($20M+: +11.6%, 2025 -30%); each coin-week capped at +-50%: +4.9%/yr ($20M+: +10%);
 best and worst 1% of coin-weeks removed: +6.5%/yr ($20M+: +14.6%, t 1.3); without funding: +12.5%/yr. Most of the profit comes from a few extreme weeks and from trading at
 the exact close the ranking uses. Downgraded: a weak lead, not a strategy.
+
+## Short only (2026-12-15, research/short_only.py, short_trend_long.py, short_tp3_sl35.py)
+- Short baskets 1x (everything, 28-day losers, winners, high funding), Dec 2023-Nov 2026, costs + funding: all -13% to -44% a year. Shorting BTC/ETH only while BTC < 50-day avg looked
+  positive for 3 years (+7 to +17%/yr) but back to 2020 (40 coins, Binance daily + funding) every short-trend version lost (BTC 50-day: -1%/yr, -70% worst drop; only 2022 and 2026 paid).
+- Owner's plan: short, take +3%, stop -35% (break-even win rate 92.5%), 841 coins hourly, max 30 days, funding included, one trade per coin at a time:
+  best entry PER COIN picked on train: +2.00%/trade in train -> -0.11% in test (worse than entering at any hour, +0.29%): per-coin picking is pure overfitting.
+  Same entry for all coins: 3-6 green hours in a row +0.10 to +0.17% (train), +0.38 to +0.45% (test); any hour -0.08% / +0.20%. Edge over any hour: +0.18-0.25% (train, t 4) -> +0.03-0.11% (test, t 0.5-1.8): shrinking.
+  The test-period profit is mostly falling altcoins (any hour +0.58% per coin). Pump entries (up 10-30% in 1-24 h) were the worst (-0.2 to -0.6%). 6-8% of trades hit the -35% stop.

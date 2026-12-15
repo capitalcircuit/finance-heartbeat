@@ -1,0 +1,16 @@
+904 coins 2023-12-01 to 2026-11-30. Short only, 1x, costs + real funding. First half to Jun 2025.
+short everything | always                                                per year  -18.5% | worst drop  -67.5% | t +0.16 | first half -37%, second half -11% | 2024: -51%  2025: +34%  2026: -15%
+short everything | only while BTC < 50-day avg                           per year  -16.5% | worst drop  -60.8% | t -0.23 | first half -42%, second half +3% | 2024: -39%  2025: -13%  2026: +13%
+short 28-day losers (bottom fifth) | always                              per year  -13.1% | worst drop  -68.1% | t +0.43 | first half -22%, second half -14% | 2024: -49%  2025: +43%  2026: -8%
+short 28-day losers (bottom fifth) | only while BTC < 50-day avg         per year  -29.2% | worst drop  -73.2% | t -0.49 | first half -51%, second half -23% | 2024: -51%  2025: -20%  2026: -5%
+short 28-day winners (top fifth) | always                                per year  -40.0% | worst drop  -78.9% | t -0.60 | first half -41%, second half -60% | 2024: -48%  2025: +14%  2026: -60%
+short 28-day winners (top fifth) | only while BTC < 50-day avg           per year  -26.9% | worst drop  -59.1% | t -0.91 | first half -30%, second half -41% | 2024: -29%  2025: -8%  2026: -37%
+short highest funding (top fifth) | always                               per year  -39.3% | worst drop  -85.8% | t -0.45 | first half -2%, second half -75% | 2024: -29%  2025: +8%  2026: -68%
+short highest funding (top fifth) | only while BTC < 50-day avg          per year  -43.8% | worst drop  -82.2% | t -1.62 | first half -47%, second half -63% | 2024: -42%  2025: -37%  2026: -47%
+short Bitcoin | always                                                   per year  -23.4% | worst drop  -73.2% | t -0.57 | first half -68%, second half +49% | 2024: -61%  2025: -6%  2026: +26%
+short Bitcoin | only while BTC < 50-day avg                              per year   +7.5% | worst drop  -40.8% | t +0.65 | first half -28%, second half +71% | 2024: -21%  2025: +2%  2026: +53%
+short Ether | always                                                     per year  -23.7% | worst drop  -75.7% | t -0.10 | first half -47%, second half -12% | 2024: -47%  2025: -33%  2026: +30%
+short Ether | only while BTC < 50-day avg                                per year  +17.2% | worst drop  -39.8% | t +0.97 | first half +15%, second half +36% | 2024: -11%  2025: +20%  2026: +47%
+short Bitcoin + Ether | always                                           per year  -22.0% | worst drop  -73.2% | t -0.30 | first half -58%, second half +17% | 2024: -53%  2025: -18%  2026: +29%
+short Bitcoin + Ether | only while BTC < 50-day avg                      per year  +13.1% | worst drop  -33.0% | t +0.86 | first half -8%, second half +54% | 2024: -16%  2025: +12%  2026: +50%
+(for reference) Bitcoin price itself                                     per year  +12.3% | worst drop  -53.0% | t +0.81 | first half +150%, second half -44% | 2024: +118%  2025: -6%  2026: -32%
