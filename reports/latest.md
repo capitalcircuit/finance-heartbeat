@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
 **Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.79 (−0.13%); gold 3,729.40 (+1.08%); WTI crude 75.99 (−1.97%).
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.81 (−0.11%); gold 3,727.50 (+1.03%); WTI crude 76.04 (−1.91%).
 
 **Volatility**
 VIX 25.40 (+3.21%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,259 (−2.51% in 24h, −30.2% in 30 days); Ether $1,405 (−1.45% in 24h, −23.1% in 30 days).
-Total market value $1.69T (−4.79%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,252 (−2.49% in 24h, −30.2% in 30 days); Ether $1,402 (−1.54% in 24h, −23.1% in 30 days).
+Total market value $1.70T (−4.66%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -39,10 +39,10 @@ Total market value $1.69T (−4.79%); Bitcoin share 53.5%; Fear & Greed index 5,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.79 | -0.13% | +1.00% | +2.30% |
-| Gold | 3,729.40 | +1.08% | -1.78% | -4.04% |
-| Oil (WTI) | 75.99 | -1.97% | -7.66% | -14.19% |
-| Bitcoin | 45,259.00 | -2.51% | -3.47% | -30.71% |
+| Dollar Index | 105.81 | -0.11% | +1.02% | +2.32% |
+| Gold | 3,727.50 | +1.03% | -1.83% | -4.09% |
+| Oil (WTI) | 76.04 | -1.91% | -7.60% | -14.14% |
+| Bitcoin | 45,252.00 | -2.49% | -3.57% | -30.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,12 +62,12 @@ Total market value $1.69T (−4.79%); Bitcoin share 53.5%; Fear & Greed index 5,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (1 new, 83 filings checked)
+## 🟢 Insider Buys (1 new, 60 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [MTDR](https://www.sec.gov/Archives/edgar/data/1981193/000198119326000009/0001981193-26-000009-index.htm) | Appel Shelley F | Director | $43.90K | 6.1 | +1.5% | 2026-12-15 |
+| [GEV](https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/0001628280-26-079346-index.htm) | Angel Stephen F | Director | $1.04M | 6.3 | +37.9% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -136,15 +136,9 @@ Total market value $1.69T (−4.79%); Bitcoin share 53.5%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [H&R Block to pay $5 million in refunds in free tax filing settlement](https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html)
-- [LightPath lands largest-ever $19.9M follow-on defense order](https://seekingalpha.com/news/4683066-lightpath-lands-largest-ever-199m-follow-on-defense-order?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [DTF Tax-Free Income 2028 Term Fund declares $0.0325 dividend](https://seekingalpha.com/news/4683071-dtf-tax-free-income-2028-term-fund-declares-0_0325-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rand Paul’s new proposal: No Social Security for the children of rich people](https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories)
-- [First Farmers Financial raises quarterly dividend by 3.7% to  $0.28/share](https://seekingalpha.com/news/4683070-first-farmers-financial-raises-quarterly-dividend-by-37-to-028share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fulton Financial Corporation DEP PER PFD SR A declares $0.3203 dividend](https://seekingalpha.com/news/4683069-fulton-financial-corporation-dep-per-pfd-sr-a-declares-0_3203-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Excelerate Energy sets new $75M share buyback plan](https://seekingalpha.com/news/4683054-excelerate-energy-sets-new-75m-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fulton Financial raises quarterly dividend by 5.3% to  $0.20/share](https://seekingalpha.com/news/4683068-fulton-financial-raises-quarterly-dividend-by-53-to-020share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dime Community Bancshares declares $0.25 dividend](https://seekingalpha.com/news/4683067-dime-community-bancshares-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Shell preparing first application to Argentina's RIGI program for oil drilling - Bloomberg](https://seekingalpha.com/news/4683065-shell-preparing-first-application-to-argentinas-rigi-program-for-oil-drilling-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Claritev drops 9%, continuing recent slide](https://seekingalpha.com/news/4682985-claritev-drops-9-continuing-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [RFA Financial Inc. Pfd Ser E declares CAD 0.4499 dividend](https://seekingalpha.com/news/4683074-rfa-financial-inc-pfd-ser-e-declares-cad-0_4499-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
