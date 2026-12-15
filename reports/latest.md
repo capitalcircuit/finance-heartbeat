@@ -1,41 +1,40 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:36 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +0.73%, Dow +0.53% and Russell 2000 +0.49%. Largest S&P 500 pre-market move: ORCL +3.95%.
+U.S. index futures: S&P 500 +0.74%, Nasdaq 100 +0.94%, Dow +0.58% and Russell 2000 +0.59%. Largest S&P 500 pre-market move: ORCL +4.11%.
 
 **Movers**
-Up: ORCL +3.95%; COHR +2.71%; CMCSA +2.53%; TSLA +2.41%; WELL +2.39%; SNDK +2.32%.
-Down: IP −2.19%; PEG −2.09%; COP −2.04%; VRSK −1.76%; GNRC −1.66%.
+Up: ORCL +4.11%; MU +3.03%; COHR +2.98%; LITE +2.60%; CMCSA +2.53%; SNDK +2.51%.
+Down: RDDT −2.74%; IP −2.19%; PEG −2.09%; VRSK −1.76%; GNRC −1.66%.
 
 **Macro**
-Oil (WTI) 77.04 (−0.62%); Gold 3,723.70 (+0.92%); 10-year Treasury yield 4.86%; Dollar index 106.07 (+0.14%).
+Oil (WTI) 77.21 (−0.40%); Gold 3,728.10 (+1.04%); 10-year Treasury yield 4.86%; Dollar index 106.05 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.73%; Germany DAX −0.63%; UK FTSE 100 −0.76%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.66%; Germany DAX −0.56%; UK FTSE 100 −0.74%.
 
 **Today**
 U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,877 (−1.91% in 24h, −30.9% in 30 days); Ether $1,403 (−3.25% in 24h, −24.3% in 30 days).
-Total market value $1.67T (−5.40%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,817 (−2.11% in 24h, −30.9% in 30 days); Ether $1,401 (−3.41% in 24h, −24.3% in 30 days).
+Total market value $1.69T (−4.93%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
-| Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.82 | -3.21% | +9.12% | +3.97% |
+| VIX | 23.60 | -4.10% | +8.11% | +3.01% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.08 | +0.15% | +1.28% | +2.58% |
-| Gold | 3,723.30 | +0.91% | -1.94% | -4.19% |
-| Oil (WTI) | 77.03 | -0.63% | -6.39% | -13.02% |
-| Bitcoin | 45,877.00 | -1.91% | -2.40% | -29.94% |
+| Dollar Index | 106.05 | +0.12% | +1.25% | +2.55% |
+| Gold | 3,727.30 | +1.02% | -1.84% | -4.09% |
+| Oil (WTI) | 77.22 | -0.39% | -6.16% | -12.80% |
+| Bitcoin | 45,817.00 | -2.11% | -2.36% | -29.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,17 +56,22 @@ Total market value $1.67T (−5.40%); Bitcoin share 54.7%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 4 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [MTDR](https://www.sec.gov/Archives/edgar/data/2020289/000202028926000011/0002020289-26-000011-index.htm) | Stetson Glenn W | EVP and COO | $32.41K | 7.0 | +0.8% | 2026-12-11 |
+| [LFMD](https://www.sec.gov/Archives/edgar/data/1721836/000091228226001667/0000912282-26-001667-index.htm) | Ditrolio Joseph | Director | $35.00K | 6.0 | +8.1% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
 - **CTRN** (Citi Trends Inc): 5 insiders, $371.52K
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
+- **MTDR** (Matador Resources Co): 4 insiders, $1.16M
 - **REI** (RING ENERGY, INC.): 4 insiders, $351.85K
 - **OPAL** (OPAL Fuels Inc.): 4 insiders, $172.91K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
-- **MTDR** (Matador Resources Co): 3 insiders, $1.13M
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $496.86K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
@@ -92,6 +96,7 @@ _No new open-market insider buys above threshold._
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
+- **LFMD** (LifeMD, Inc.): 2 insiders, $135.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
@@ -120,11 +125,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Bristol Myers stock nears oversold levels, but Seeking Alpha Quant maintains Hold](https://seekingalpha.com/news/4682501-bristol-myers-stock-nears-oversold-levels-but-seeking-alpha-quant-maintains-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stocks are in correction. A recession signal is close.](https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories)
-- [Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.](https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories)
-- [Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds](https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html)
-- [Santoli: How the stock market lost its mojo instead of getting a normal year-end bid](https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html)
+- [Apple begins Mac mini final assembly in Houston](https://seekingalpha.com/news/4682502-apple-begins-mac-mini-final-assembly-in-houston?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Safehold declares $0.177 dividend](https://seekingalpha.com/news/4682511-safehold-declares-0_177-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
