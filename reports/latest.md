@@ -1,30 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Mon 9:36 PM ET)_
-
 **Bottom line**
-U.S. index futures: S&P 500 +0.35%, Nasdaq 100 +0.28% and Dow +0.29%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.33%) to China Shanghai Composite (−0.15%).
+U.S. index futures: S&P 500 +0.47%, Nasdaq 100 +0.38% and Dow +0.43%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−2.97%) to China Shanghai Composite (−0.23%).
 
 **Asia**
-Japan Nikkei 225 −0.81%; Hong Kong Hang Seng −1.14%; China Shanghai Composite −0.15%; China Shenzhen Component −0.66%; South Korea KOSPI −3.33%; Taiwan TAIEX −2.31%; Australia ASX 200 −0.42%.
+Japan Nikkei 225 −0.65%; Hong Kong Hang Seng −1.33%; China Shanghai Composite −0.23%; China Shenzhen Component −0.70%; South Korea KOSPI −2.97%; Taiwan TAIEX −1.95%; Australia ASX 200 −0.35%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.81 (+0.06%); Dollar-yuan (USD/CNY) 6.7 (+0.22%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.58 (+0.08%); Gold 3,705.60 (+0.43%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.77 (+0.03%); Dollar-yuan (USD/CNY) 6.703 (+0.26%); Euro (EUR/USD) 1.074 (−0.09%); Oil (WTI) 77.60 (+0.10%); Gold 3,713.40 (+0.65%); 10-year Treasury yield 4.86%.
 
 **Headlines**
-Japan & Asia: Japan’s average Christmas budget rises for first time in 3 years
+Japan & Asia: Texas gave Musk’s companies $1.9 billion. Democrats have questions.
 China: China’s clothing line Tanboer opened flat at trading debut, raised US$78.3 million in IPO
 Global: China's economy shows continued weakness in November as key economic indicators disappoint
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,574 (−4.58% in 24h, −28.2% in 30 days); Ether $1,391 (−5.96% in 24h, −20.2% in 30 days).
-Total market value $1.70T (−4.08%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,286 (−5.09% in 24h, −28.2% in 30 days); Ether $1,384 (−6.63% in 24h, −20.2% in 30 days).
+Total market value $1.69T (−4.49%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -41,9 +39,9 @@ Total market value $1.70T (−4.08%); Bitcoin share 53.9%; Fear & Greed index 5,
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 105.95 | +0.42% | +1.25% | +2.69% |
-| Gold | 3,713.50 | -0.81% | -1.88% | -4.42% |
-| Oil (WTI) | 77.59 | +0.51% | -4.90% | -12.56% |
-| Bitcoin | 45,426.00 | -4.96% | -9.94% | -29.19% |
+| Gold | 3,711.90 | -0.85% | -1.93% | -4.46% |
+| Oil (WTI) | 77.53 | +0.43% | -4.98% | -12.63% |
+| Bitcoin | 45,286.00 | -5.09% | -10.26% | -29.44% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,19 +63,19 @@ Total market value $1.70T (−4.08%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
+- **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
-- **XRN** (Chiron Real Estate Inc.): 3 insiders, $1.43M
 - **MTDR** (Matador Resources Co): 3 insiders, $1.04M
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **OSTX** (OS Therapies Inc): 3 insiders, $113.90K
 - **LRN** (Stride, Inc.): 2 insiders, $10.32M
 - **JBS** (JBS N.V.): 2 insiders, $9.49M
-- **ABTC** (American Bitcoin Corp.): 2 insiders, $4.31M
+- **ABTC** (American Bitcoin Corp.): 2 insiders, $6.43M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $2.29M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
@@ -108,10 +106,10 @@ _No new open-market insider buys above threshold._
 - [MDLN](https://www.sec.gov/Archives/edgar/data/1790577/000149315226054235/0001493152-26-054235-index.htm) Carlyle Group Inc. & Carlyle Holdings I Gp Inc. & Carlyle Holdings I Gp Sub L.L. (10% Owner): $384.58M @ $35.06
 - [ANT](https://www.sec.gov/Archives/edgar/data/2157947/000215794726000004/0002157947-26-000004-index.htm) Amodei Dario (Chief Executive Officer, Director): $280.41M @ $83.0
 - [ANT](https://www.sec.gov/Archives/edgar/data/2158120/000215812026000003/0002158120-26-000003-index.htm) Amodei Daniela (Director, President): $280.41M @ $83.0
+- [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
-- [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
