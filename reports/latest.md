@@ -1,29 +1,32 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.89%, Nasdaq 100 +0.84% and Dow +0.79%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
+U.S. index futures: S&P 500 +0.75%, Nasdaq 100 +0.76% and Dow +0.67%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.40%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex +0.14%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.46%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Australia ASX 200 −0.41%; India Sensex +0.12%.
+
+**Europe**
+Euro Stoxx 50 −0.16%; UK FTSE 100 −0.03%; France CAC 40 −0.08%.
 
 **Macro**
-Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.91 (+0.50%); Gold 3,730.50 (+1.11%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.82 (+0.07%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.86 (+0.44%); Gold 3,726.90 (+1.01%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
 China: Ningbo joins trillion-yuan export club as China’s trade machine defies Western pushback
 Global: Treasury yields steady as traders brace for wholesale inflation data
-Europe: Pay growth fails to outstrip price rises for first time in more than three years
+Europe: Car finance compensation scheme abandoned after watchdog errors
 
 **Crypto**
-Bitcoin $44,084 (−6.81% in 24h, −31.5% in 30 days); Ether $1,364 (−8.24% in 24h, −23.8% in 30 days).
-Total market value $1.66T (−6.66%); Bitcoin share 53.3%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,071 (−6.84% in 24h, −31.5% in 30 days); Ether $1,365 (−8.12% in 24h, −23.8% in 30 days).
+Total market value $1.67T (−6.61%); Bitcoin share 53.3%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
+- Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 - Today: BHP Group Limited (BHP) reports earnings.
-- Today after the close: Heico Corporation (HEI) reports earnings; analysts expect EPS of $1.62.
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
 ## Market
@@ -31,13 +34,14 @@ Total market value $1.66T (−6.66%); Bitcoin share 53.3%; Fear & Greed index 5,
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
-| Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
+| Dow | 48,499.60 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
+| VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.97 | +0.05% | +1.18% | +2.48% |
-| Gold | 3,730.50 | +1.11% | -1.75% | -4.01% |
-| Oil (WTI) | 77.88 | +0.46% | -5.36% | -12.06% |
-| Bitcoin | 44,084.00 | -6.81% | -5.89% | -32.45% |
+| Dollar Index | 105.95 | +0.03% | +1.16% | +2.46% |
+| Gold | 3,726.70 | +1.01% | -1.85% | -4.11% |
+| Oil (WTI) | 77.86 | +0.44% | -5.38% | -12.08% |
+| Bitcoin | 44,071.00 | -6.84% | -6.01% | -32.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -120,6 +124,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [State Street eyes potential deals involving UBS’s U.S. businesses- report](https://seekingalpha.com/news/4682418-state-street-eyes-potential-deals-involving-ubss-us-businesses--report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
