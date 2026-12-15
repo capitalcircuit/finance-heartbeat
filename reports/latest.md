@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 5:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 5:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.62% and Dow +0.57%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
+U.S. index futures: S&P 500 +0.46%, Nasdaq 100 +0.44% and Dow +0.47%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.12%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.17%.
 
 **Europe**
-Euro Stoxx 50 −0.36%; Germany DAX −0.25%; UK FTSE 100 −0.28%; France CAC 40 −0.22%.
+Euro Stoxx 50 −0.56%; Germany DAX −0.47%; UK FTSE 100 −0.44%; France CAC 40 −0.37%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.91 (+0.12%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 76.90 (−0.80%); Gold 3,730.30 (+1.10%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.88 (+0.10%); Dollar-yuan (USD/CNY) 6.697 (+0.18%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 76.88 (−0.83%); Gold 3,728.10 (+1.04%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
@@ -21,8 +21,8 @@ Global: Western leaders confront Putin over Ukraine war at Trump’s G20 summit
 Europe: Millions of drivers face possible payment delays after car finance compensation scheme axed
 
 **Crypto**
-Bitcoin $45,021 (−3.93% in 24h, −31.0% in 30 days); Ether $1,378 (−5.52% in 24h, −24.1% in 30 days).
-Total market value $1.66T (−6.17%); Bitcoin share 54.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,192 (−3.65% in 24h, −31.0% in 30 days); Ether $1,381 (−5.24% in 24h, −24.1% in 30 days).
+Total market value $1.66T (−6.08%); Bitcoin share 54.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -36,12 +36,12 @@ Total market value $1.66T (−6.17%); Bitcoin share 54.5%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.61 | -4.06% | +8.15% | +3.06% |
+| VIX | 23.90 | -2.89% | +9.48% | +4.32% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 105.96 | +0.03% | +1.16% | +2.46% |
-| Gold | 3,729.60 | +1.08% | -1.78% | -4.03% |
+| Gold | 3,726.80 | +1.01% | -1.85% | -4.10% |
 | Oil (WTI) | 76.91 | -0.79% | -6.54% | -13.15% |
-| Bitcoin | 45,021.00 | -3.93% | -3.94% | -31.05% |
+| Bitcoin | 45,192.00 | -3.65% | -3.49% | -30.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,8 +126,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Michael Burry steps up buying in Hong Kong stocks](https://seekingalpha.com/news/4682427-michael-burry-steps-up-buying-in-hong-kong-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Exxon told senators a proposed oil windfall tax would raise fuel costs](https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html)
+- [JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook](https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories)
+- [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
