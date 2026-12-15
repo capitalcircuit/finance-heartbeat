@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 2:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.97%, Nasdaq 100 +0.90% and Dow +0.90%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
+U.S. index futures: S&P 500 +0.89%, Nasdaq 100 +0.84% and Dow +0.79%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.38%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex +0.01%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.40%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex +0.14%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.07%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.08%); Oil (WTI) 77.73 (+0.27%); Gold 3,733.00 (+1.18%); 10-year Treasury yield 4.86%.
+Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.91 (+0.50%); Gold 3,730.50 (+1.11%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
@@ -18,12 +18,12 @@ Global: Treasury yields steady as traders brace for wholesale inflation data
 Europe: Pay growth fails to outstrip price rises for first time in more than three years
 
 **Crypto**
-Bitcoin $44,213 (−6.67% in 24h, −32.3% in 30 days); Ether $1,368 (−7.95% in 24h, −24.7% in 30 days).
-Total market value $1.67T (−6.45%); Bitcoin share 53.4%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,084 (−6.81% in 24h, −31.5% in 30 days); Ether $1,364 (−8.24% in 24h, −23.8% in 30 days).
+Total market value $1.66T (−6.66%); Bitcoin share 53.3%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Today: BHP Group Limited (BHP) reports earnings.
+- Today after the close: Heico Corporation (HEI) reports earnings; analysts expect EPS of $1.62.
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
 ## Market
@@ -33,12 +33,11 @@ Total market value $1.67T (−6.45%); Bitcoin share 53.4%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.98 | +0.06% | +1.18% | +2.49% |
-| Gold | 3,731.90 | +1.15% | -1.72% | -3.97% |
-| Oil (WTI) | 77.77 | +0.32% | -5.49% | -12.18% |
-| Bitcoin | 44,213.00 | -6.67% | -5.80% | -32.38% |
+| Dollar Index | 105.97 | +0.05% | +1.18% | +2.48% |
+| Gold | 3,730.50 | +1.11% | -1.75% | -4.01% |
+| Oil (WTI) | 77.88 | +0.46% | -5.36% | -12.06% |
+| Bitcoin | 44,084.00 | -6.81% | -5.89% | -32.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
