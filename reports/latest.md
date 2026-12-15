@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 1:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.79% at 6,929.40, with 110 of 503 stocks higher. Information Technology leads (+0.55%) and Consumer Discretionary lags (−1.74%).
+The S&P 500 is down 0.40% at 6,956.79, with 140 of 503 stocks higher. Information Technology leads (+1.13%) and Energy lags (−1.48%).
 
 **Market**
-Nasdaq −0.14%, Dow −1.39% and Russell 2000 −0.58%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.76 (−0.15%); gold 3,728.80 (+1.06%); WTI crude 76.10 (−1.83%).
+Nasdaq +0.26% and Russell 2000 −0.47%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.69 (−0.22%); gold 3,736.00 (+1.26%); WTI crude 75.91 (−2.08%).
 
 **Volatility**
-VIX 25.38 (+3.13%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.6% below its 200-day average; 2-day RSI 5, oversold.
+VIX 25.22 (+2.48%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.2% below its 200-day average; 2-day RSI 6, oversold.
 
 **Movers**
-Up: ORCL +10.08% (with other information technology stocks); DDOG +7.14% (with other information technology stocks); OKTA +5.48% (with other information technology stocks); ILMN +4.75% (regulatory news).
-Down: COIN −5.63% (Bitcoin −3.53%); JKHY −4.76% (with other financials stocks); EXPE −4.67% (with other consumer discretionary stocks); AZO −4.56% (with other consumer discretionary stocks).
+Up: ORCL +11.22% (with other information technology stocks); DDOG +7.68% (with other information technology stocks); OKTA +5.99% (with other information technology stocks); FLEX +5.43% (with other information technology stocks).
+Down: AZO −4.48% (with other consumer discretionary stocks); COIN −4.48% (with other financials stocks); JKHY −4.44% (with other financials stocks); INCY −4.26% (with other health care stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,990 (−3.53% in 24h, −30.5% in 30 days); Ether $1,391 (−3.46% in 24h, −23.5% in 30 days).
-Total market value $1.70T (−5.72%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,230 (−2.57% in 24h, −30.4% in 30 days); Ether $1,399 (−2.51% in 24h, −23.3% in 30 days).
+Total market value $1.69T (−5.82%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,37 @@ Total market value $1.70T (−5.72%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,929.40 | -0.79% | -4.52% | -8.36% |
-| Nasdaq | 23,276.89 | -0.14% | -3.12% | -7.40% |
-| Dow | 47,824.06 | -1.39% | -5.74% | -8.64% |
-| Russell 2000 | 2,605.36 | -0.58% | -4.09% | -6.63% |
-| VIX | 25.38 | +3.13% | +16.26% | +10.78% |
-| 10Y Yield | 4.84 | -0.45% | -3.34% | -6.15% |
-| Dollar Index | 105.76 | -0.15% | +0.97% | +2.27% |
-| Gold | 3,728.80 | +1.06% | -1.80% | -4.05% |
-| Oil (WTI) | 76.10 | -1.83% | -7.52% | -14.07% |
-| Bitcoin | 44,990.00 | -3.53% | -3.97% | -31.07% |
+| S&P 500 | 6,956.79 | -0.40% | -4.14% | -8.00% |
+| Nasdaq | 23,368.86 | +0.26% | -2.74% | -7.03% |
+| Russell 2000 | 2,608.31 | -0.47% | -3.98% | -6.53% |
+| VIX | 25.22 | +2.48% | +15.53% | +10.08% |
+| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
+| Dollar Index | 105.69 | -0.22% | +0.91% | +2.20% |
+| Gold | 3,736.00 | +1.26% | -1.61% | -3.87% |
+| Oil (WTI) | 75.91 | -2.08% | -7.75% | -14.28% |
+| Bitcoin | 45,230.00 | -2.57% | -2.94% | -30.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 181.17 | +3.00% | -1.76% | +7.85% |
-| NVDA | 120.78 | -2.30% | -6.99% | -25.83% |
-| XOM | 148.04 | -2.11% | -9.03% | -13.22% |
-| TSLA | 368.60 | +1.66% | +1.07% | -5.54% |
-| AVGO | 353.79 | +1.63% | +13.38% | +1.95% |
-| JPM | 289.91 | -1.42% | -6.94% | -16.26% |
-| BRK-B | 553.50 | -1.40% | -4.13% | -6.65% |
-| MSFT | 422.24 | -1.39% | -11.46% | -19.40% |
-| META | 667.99 | +1.34% | +1.12% | +4.10% |
-| AAPL | 328.76 | -1.17% | -7.14% | -7.72% |
-| GOOGL | 264.29 | -0.86% | -7.12% | -10.64% |
-| AMZN | 253.66 | +0.15% | -2.22% | -4.88% |
+| PLTR | 181.90 | +3.42% | -1.37% | +8.28% |
+| AVGO | 355.88 | +2.23% | +14.05% | +2.56% |
+| XOM | 148.01 | -2.13% | -9.05% | -13.24% |
+| TSLA | 369.73 | +1.97% | +1.38% | -5.25% |
+| META | 670.02 | +1.65% | +1.42% | +4.41% |
+| NVDA | 121.59 | -1.64% | -6.37% | -25.34% |
+| BRK-B | 554.98 | -1.14% | -3.88% | -6.40% |
+| MSFT | 423.78 | -1.03% | -11.13% | -19.11% |
+| JPM | 291.85 | -0.76% | -6.32% | -15.70% |
+| AAPL | 330.17 | -0.75% | -6.74% | -7.33% |
+| GOOGL | 265.17 | -0.53% | -6.81% | -10.35% |
+| AMZN | 254.43 | +0.45% | -1.93% | -4.59% |
 
-**Top gainers:** RLAY +15.07% · ABVX +13.61% · MANE +13.34% · QNT +11.49% · NET +10.72% · ORCL +10.04% · FSLY +9.74% · CBRS +9.50%
-**Top losers:** SLS -17.71% · WRBY -9.71% · ACI -8.77% · VIRT -8.53% · SHG -7.40% · CVI -7.16% · HUBS -7.47% · WF -6.88%
-**Most active:** NVDA -2.30% · ANT +5.15% · ORCL +10.04% · SPCX +0.71% · SNDK -3.12% · PFE -4.29% · STLA -0.85% · IREN +3.42%
+**Top gainers:** RLAY +14.53% · MANE +14.42% · ABVX +13.76% · QNT +11.37% · NET +11.25% · ORCL +11.21% · FSLY +10.75% · CBRS +10.94%
+**Top losers:** SLS -16.99% · WRBY -8.55% · VIRT -8.48% · ACI -8.22% · SHG -6.93% · CVI -7.04% · WF -6.74% · KB -6.29%
+**Most active:** NVDA -1.64% · ANT +5.22% · ORCL +11.23% · SPCX +0.73% · SNDK -2.01% · PFE -4.10% · STLA -0.49% · IREN +5.03%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,14 +129,13 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [iShares Nasdaq Top 30 Stocks ETF declares quarterly distribution of $0.0533](https://seekingalpha.com/news/4682871-ishares-nasdaq-top-30-stocks-etf-declares-quarterly-distribution-of-00533?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Core MSCI International Developed Markets ETF declares semi-annual distribution of $0.7137](https://seekingalpha.com/news/4682869-ishares-core-msci-international-developed-markets-etf-declares-semi-annual-distribution-of-07137?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Nasdaq-100 ex Top 30 ETF declares quarterly distribution of $0.0834](https://seekingalpha.com/news/4682868-ishares-nasdaq-100-ex-top-30-etf-declares-quarterly-distribution-of-00834?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger](https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories)
-- [iShares Defense Industrials Active ETF declares semi-annual distribution of $0.0188](https://seekingalpha.com/news/4682866-ishares-defense-industrials-active-etf-declares-semi-annual-distribution-of-00188?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares MSCI USA Quality Factor ETF declares quarterly distribution of $0.1662](https://seekingalpha.com/news/4682865-ishares-msci-usa-quality-factor-etf-declares-quarterly-distribution-of-01662?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ishares Lithium Miners And Producers ETF declares semi-annual distribution of $0.0734](https://seekingalpha.com/news/4682864-ishares-lithium-miners-and-producers-etf-declares-semi-annual-distribution-of-00734?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares U.S. Power Infrastructure ETF declares quarterly distribution of $0.1080](https://seekingalpha.com/news/4682863-ishares-us-power-infrastructure-etf-declares-quarterly-distribution-of-01080?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares S&P Small-Cap 600 Value ETF declares quarterly distribution of $0.7774](https://seekingalpha.com/news/4682883-ishares-sp-small-cap-600-value-etf-declares-quarterly-distribution-of-07774?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Core S&P Small-Cap ETF declares quarterly distribution of $0.7743](https://seekingalpha.com/news/4682882-ishares-core-sp-small-cap-etf-declares-quarterly-distribution-of-07743?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fastly advances 11%, rebounds after four-day losing streak](https://seekingalpha.com/news/4682867-fastly-advances-11-rebounds-after-four-day-losing-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Russell 2500 ETF declares quarterly distribution of $0.4067](https://seekingalpha.com/news/4682881-ishares-russell-2500-etf-declares-quarterly-distribution-of-04067?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI USA Small-Cap Multifactor ETF declares quarterly distribution of $0.3867](https://seekingalpha.com/news/4682880-ishares-msci-usa-small-cap-multifactor-etf-declares-quarterly-distribution-of-03867?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI USA Size Factor ETF declares quarterly distribution of $1.0602](https://seekingalpha.com/news/4682879-ishares-msci-usa-size-factor-etf-declares-quarterly-distribution-of-10602?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares International Equity Factor Rotation Active ETF declares semi-annual distribution of $0.2310](https://seekingalpha.com/news/4682878-ishares-international-equity-factor-rotation-active-etf-declares-semi-annual-distribution-of-02310?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
