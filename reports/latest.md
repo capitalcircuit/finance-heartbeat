@@ -1,29 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 closed down 1.15% at 6,984.58, with 142 of 503 stocks higher. Utilities led (+0.88%) and Materials lagged (−1.35%).
+U.S. index futures: S&P 500 +0.35%, Nasdaq 100 +0.49% and Dow +0.22%. In Asia, 1 of 3 indexes are higher, from Australia ASX 200 (−0.43%) to South Korea KOSPI (+1.32%).
 
-**Market**
-Nasdaq −1.18%, Dow −1.01% and Russell 2000 −0.97%. 10-year Treasury yield 4.86%, down 2 bp; dollar index 105.93 (+0.40%); gold 3,679.80 (−1.71%); WTI crude 77.30 (+0.13%).
+**Asia**
+South Korea KOSPI +1.32%; Australia ASX 200 −0.43%; India Sensex −0.30%.
 
-**Volatility**
-VIX 24.61 (+5.85%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 8, oversold.
+**Europe**
+Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
-**Movers**
-Up: SKYD +9.63% (2.6x normal volume); DDOG +6.44% (with other information technology stocks); PCG +6.18% (with other utilities stocks); INCY +5.90%.
-Down: TTWO −9.40%; BMY −8.40% (earnings or outlook news); EXPE −6.02% (with other consumer discretionary stocks); CMG −5.80% (with other consumer discretionary stocks).
-Heaviest volume against normal: PFG 4.1×, BMY 4.0×.
+**Macro**
+Dollar-yen (USD/JPY) 161.79 (+0.26%); Dollar-yuan (USD/CNY) 6.685 (+0.07%); Euro (EUR/USD) 1.074 (−0.43%); Oil (WTI) 77.26 (−0.34%); Gold 3,685.20 (−0.12%); 10-year Treasury yield 4.86%.
 
-**Filings**
-Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CLF, 3 insiders, $2.32M; XRN, 3 insiders, $1.43M.
-Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
-Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
+**Headlines**
+Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
+China: Hard sell: Waldorf Astoria Beijing remains unsold after almost 2 years on market
+Global: Coalition of 24 states seek to halt federal regulator’s prediction market rule
+Europe: Will the Nvidia scandal help rival chip makers?
 
 **Crypto**
-Bitcoin $45,790 (−3.79% in 24h, −29.7% in 30 days); Ether $1,387 (−5.63% in 24h, −22.4% in 30 days).
-Total market value $1.71T (−4.71%); Bitcoin share 54.0%; Fear & Greed index 6, extreme fear (7 a day earlier).
+Bitcoin $45,769 (−3.76% in 24h, −28.0% in 30 days); Ether $1,385 (−5.78% in 24h, −20.7% in 30 days).
+Total market value $1.71T (−4.49%); Bitcoin share 54.0%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -40,20 +39,20 @@ Total market value $1.71T (−4.71%); Bitcoin share 54.0%; Fear & Greed index 6,
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 105.93 | +0.40% | +1.23% | +2.67% |
-| Gold | 3,679.80 | -1.71% | -2.77% | -5.29% |
-| Oil (WTI) | 77.30 | +0.13% | -5.26% | -12.89% |
-| Bitcoin | 45,790.00 | -3.79% | -9.41% | -28.77% |
+| Gold | 3,684.50 | -1.58% | -2.65% | -5.17% |
+| Oil (WTI) | 77.24 | +0.05% | -5.33% | -12.96% |
+| Bitcoin | 45,769.00 | -3.76% | -9.30% | -28.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | META | 659.14 | -4.10% | +1.31% | +5.70% |
+| TSLA | 362.57 | +3.84% | -1.51% | -8.78% |
 | NVDA | 123.62 | -3.07% | -5.54% | -25.62% |
 | JPM | 294.09 | -2.91% | -6.57% | -14.21% |
 | MSFT | 428.19 | -2.66% | -6.62% | -18.13% |
 | PLTR | 175.89 | -2.19% | -0.94% | +2.51% |
 | AAPL | 332.67 | -1.77% | -4.80% | -6.26% |
-| XOM | 151.23 | -0.86% | -6.73% | -10.93% |
 | GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
 | AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
 | AMZN | 253.28 | +0.35% | -0.78% | -5.29% |
@@ -63,7 +62,7 @@ Total market value $1.71T (−4.71%); Bitcoin share 54.0%; Fear & Greed index 6,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -72,16 +71,13 @@ _No new open-market insider buys above threshold._
 - **XRN** (Chiron Real Estate Inc.): 3 insiders, $1.43M
 - **MTDR** (Matador Resources Co): 3 insiders, $1.04M
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
-- **BHR** (Braemar Hotels & Resorts Inc.): 3 insiders, $241.46K
 - **OSTX** (OS Therapies Inc): 3 insiders, $113.90K
 - **LRN** (Stride, Inc.): 2 insiders, $10.32M
 - **JBS** (JBS N.V.): 2 insiders, $9.49M
 - **ABTC** (American Bitcoin Corp.): 2 insiders, $4.31M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $2.29M
-- **RELY** (Remitly Global, Inc.): 2 insiders, $1.19M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
-- **TMS** (Teamshares Inc): 2 insiders, $639.13K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
 - **BKD** (Brookdale Senior Living Inc.): 2 insiders, $556.31K
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
@@ -91,7 +87,7 @@ _No new open-market insider buys above threshold._
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
 - **BZUN** (Baozun Inc.): 2 insiders, $148.77K
-- **PRFX** (PRF Technologies Ltd.): 2 insiders, $138.63K
+- **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $97.98K
@@ -113,10 +109,6 @@ _No new open-market insider buys above threshold._
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [LSB Industries wins $185M jury verdict against Leidos in Arkansas ammonia plant case](https://seekingalpha.com/news/4682392-lsb-industries-wins-185m-jury-verdict-against-leidos-in-arkansas-ammonia-plant-case?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem](https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
