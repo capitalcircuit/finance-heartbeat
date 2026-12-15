@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 5:46 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 5:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.39%, Nasdaq 100 +0.36% and Dow +0.35%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
+U.S. index futures: S&P 500 +0.34%, Nasdaq 100 +0.34% and Dow +0.31%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.14%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.17%.
 
 **Europe**
-Euro Stoxx 50 −0.62%; Germany DAX −0.51%; UK FTSE 100 −0.53%; France CAC 40 −0.40%.
+Euro Stoxx 50 −0.81%; Germany DAX −0.72%; UK FTSE 100 −0.65%; France CAC 40 −0.53%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.84 (+0.08%); Dollar-yuan (USD/CNY) 6.697 (+0.18%); Euro (EUR/USD) 1.075 (−0.01%); Oil (WTI) 76.55 (−1.25%); Gold 3,721.80 (+0.87%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.86 (+0.09%); Dollar-yuan (USD/CNY) 6.686 (+0.01%); Euro (EUR/USD) 1.074 (−0.02%); Oil (WTI) 76.63 (−1.15%); Gold 3,723.90 (+0.93%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
@@ -21,8 +21,8 @@ Global: Read the email threatening to end the Lakers' TV deal
 Europe: Millions of drivers face possible payment delays after car finance compensation scheme axed
 
 **Crypto**
-Bitcoin $45,339 (−3.42% in 24h, −31.0% in 30 days); Ether $1,387 (−4.95% in 24h, −24.1% in 30 days).
-Total market value $1.66T (−5.78%); Bitcoin share 54.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,333 (−3.23% in 24h, −31.0% in 30 days); Ether $1,385 (−4.79% in 24h, −24.1% in 30 days).
+Total market value $1.66T (−5.70%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -32,15 +32,15 @@ Total market value $1.66T (−5.78%); Bitcoin share 54.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.89 | -2.93% | +9.44% | +4.28% |
+| VIX | 24.10 | -2.07% | +10.40% | +5.19% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.97 | +0.04% | +1.17% | +2.47% |
-| Gold | 3,723.20 | +0.91% | -1.95% | -4.20% |
-| Bitcoin | 45,339.00 | -3.42% | -3.35% | -30.62% |
+| Dollar Index | 105.94 | +0.02% | +1.15% | +2.45% |
+| Gold | 3,724.90 | +0.96% | -1.90% | -4.15% |
+| Oil (WTI) | 76.65 | -1.12% | -6.85% | -13.45% |
+| Bitcoin | 45,333.00 | -3.23% | -3.38% | -30.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -125,7 +125,9 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Coalition of 24 states seek to halt federal regulator’s prediction market rule](https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html)
+- [Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report](https://seekingalpha.com/news/4682420-alibaba-executives-firm-was-a-customer-of-alleged-nvidia-smuggler-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Supersonic travel revival? Congress moves to end the U.S. flight ban](https://seekingalpha.com/news/4682428-supersonic-travel-revival-congress-moves-to-end-the-us-flight-ban?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dave & Buster’s rallies despite wider Q3 loss](https://seekingalpha.com/news/4682463-dave-busters-rallies-despite-wider-q3-loss?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
