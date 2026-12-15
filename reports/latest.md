@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.84%, Dow +0.31% and Russell 2000 +0.40%. Largest S&P 500 pre-market move: ORCL +4.90%.
+U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +0.79%, Dow +0.27% and Russell 2000 +0.33%. Largest S&P 500 pre-market move: ORCL +4.60%.
 
 **Movers**
-Up: ORCL +4.90%; CNP +2.99%; TSLA +2.68%; CMCSA +2.49%; WELL +2.39%; COHR +2.32%.
-Down: RDDT −2.62%; IP −2.06%; PFE −2.04%; VRSK −1.76%; GNRC −1.69%.
+Up: ORCL +4.60%; CNP +2.99%; TSLA +2.88%; MU +2.65%; CMCSA +2.49%; WELL +2.39%.
+Down: RDDT −2.93%; PFE −2.04%; IP −1.86%; VRSK −1.76%.
 
 **Macro**
-Oil (WTI) 76.67 (−1.10%); Gold 3,696.60 (+0.19%); 10-year Treasury yield 4.87%; Dollar index 106.05 (+0.12%).
+Oil (WTI) 76.79 (−0.94%); Gold 3,700.20 (+0.29%); 10-year Treasury yield 4.87%; Dollar index 106.01 (+0.08%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.97%; Germany DAX −0.88%; UK FTSE 100 −0.93%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −1.03%; Germany DAX −0.91%; UK FTSE 100 −1.00%.
 
 **Today**
-U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
+U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.0%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.3%); 8:30 AM PPI ex. Food/Energy/Transport (expected 5.0%, previous 4.8%).
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,644 (−2.56% in 24h, −30.0% in 30 days); Ether $1,394 (−3.95% in 24h, −23.8% in 30 days).
-Total market value $1.71T (−4.65%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,239 (−3.46% in 24h, −30.0% in 30 days); Ether $1,387 (−4.65% in 24h, −23.8% in 30 days).
+Total market value $1.71T (−5.05%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.71T (−4.65%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.57 | -4.23% | +7.97% | +2.88% |
-| 10Y Yield | 4.87 | +0.25% | -2.66% | -5.49% |
-| Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
-| Gold | 3,702.10 | +0.34% | -2.50% | -4.74% |
-| Oil (WTI) | 76.77 | -0.97% | -6.71% | -13.31% |
-| Bitcoin | 45,644.00 | -2.56% | -2.52% | -30.03% |
+| VIX | 23.62 | -4.02% | +8.20% | +3.10% |
+| 10Y Yield | 4.87 | +0.12% | -2.78% | -5.61% |
+| Dollar Index | 106.01 | +0.08% | +1.21% | +2.51% |
+| Gold | 3,697.30 | +0.21% | -2.63% | -4.86% |
+| Oil (WTI) | 76.70 | -1.06% | -6.79% | -13.39% |
+| Bitcoin | 45,239.00 | -3.46% | -3.14% | -30.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,12 +57,8 @@ Total market value $1.71T (−4.65%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (1 new, 9 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [FRME](https://www.sec.gov/Archives/edgar/data/1593260/000159326026000014/0001593260-26-000014-index.htm) | Halderman Howard | Director | $25.03K | 5.4 | +2.4% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 20 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -126,14 +122,15 @@ Total market value $1.71T (−4.65%); Bitcoin share 53.9%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Scienture Holdings authorizes $5M share repurchase program](https://seekingalpha.com/news/4682569-scienture-holdings-authorizes-5m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FF EAI Robotics executives commit $375K to private placement at $0.50/share](https://seekingalpha.com/news/4682566-ff-eai-robotics-executives-commit-375k-to-private-placement-at-0_50-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Big game hunting: Sportsman's Warehouse joins forces with Bass Pro Shops and Cabela's](https://seekingalpha.com/news/4682514-big-game-hunting-sportsmans-warehouse-joins-forces-with-bass-pro-shops-and-cabelas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Novavax gains as Pfizer expands licensing deal](https://seekingalpha.com/news/4682567-novavax-gains-pfizer-expands-licensing-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TROOPS signs $1B environmental commodities supply deal with Aither Group](https://seekingalpha.com/news/4682564-troops-signs-1b-environmental-commodities-supply-deal-with-aither-group?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [PowerBank regains Nasdaq minimum bid price compliance](https://seekingalpha.com/news/4682565-powerbank-regains-nasdaq-minimum-bid-price-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jim Cramer's top 10 things to watch in the stock market Tuesday](https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html)
-- [Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now](https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html)
+- [First Bancorp declares $0.24 dividend](https://seekingalpha.com/news/4682579-first-bancorp-declares-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Caterpillar declares $1.63 dividend](https://seekingalpha.com/news/4682577-caterpillar-declares-1_63-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [International Sustainability Core 1 ETF declares quarterly distribution of $0.2209](https://seekingalpha.com/news/4682576-international-sustainability-core-1-etf-declares-quarterly-distribution-of-02209?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Zeta Global, Palantir expand partnership to include Tealium](https://seekingalpha.com/news/4682549-zeta-global-palantir-expand-partnership-to-include-tealium?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Principal 401(k) customers can transact again after nearly two weeks of disruptions](https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html)
+- [The economy isn't doing Main Street many favors](https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html)
+- [JPMorgan US Growth Active ETF(1) declares a $0.2064 annual dividend](https://seekingalpha.com/news/4682575-jpmorgan-us-growth-active-etf1-declares-a-02064-annual-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Active Developing Markets Equity ETF declares $1.7514 dividend](https://seekingalpha.com/news/4682573-jpmorgan-active-developing-markets-equity-etf-declares-1_7514-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses](https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
