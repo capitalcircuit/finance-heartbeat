@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.43%, Nasdaq 100 +0.47%, Dow +0.33% and Russell 2000 +0.33%. Largest S&P 500 pre-market move: IP −3.40%.
+U.S. index futures: S&P 500 +0.58%, Nasdaq 100 +0.70%, Dow +0.46% and Russell 2000 +0.49%. Largest S&P 500 pre-market move: CMCSA +2.76%.
 
 **Movers**
-Up: CMCSA +2.76%; ORCL +2.41%; WELL +2.39%; COHR +2.26%; CTSH +2.26%; LITE +2.24%.
-Down: IP −3.40%; PEG −2.09%; RDDT −2.05%; COP −2.04%.
+Up: CMCSA +2.76%; ORCL +2.45%; WELL +2.39%; COHR +2.35%; CTSH +2.26%; TSLA +2.16%.
+Down: PEG −2.09%; RDDT −2.05%; COP −2.04%; IP −1.86%.
 
 **Macro**
-Oil (WTI) 76.88 (−0.83%); Gold 3,719.70 (+0.82%); 10-year Treasury yield 4.86%; Dollar index 106.05 (+0.12%).
+Oil (WTI) 76.88 (−0.83%); Gold 3,720.00 (+0.82%); 10-year Treasury yield 4.86%; Dollar index 106.09 (+0.16%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.84%; Germany DAX −0.75%; UK FTSE 100 −0.80%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.77%; Germany DAX −0.68%; UK FTSE 100 −0.74%.
 
 **Today**
-U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
+U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,441 (−2.91% in 24h, −30.9% in 30 days); Ether $1,389 (−4.14% in 24h, −24.3% in 30 days).
-Total market value $1.67T (−5.69%); Bitcoin share 54.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,484 (−2.83% in 24h, −30.9% in 30 days); Ether $1,390 (−4.12% in 24h, −24.3% in 30 days).
+Total market value $1.67T (−5.47%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.67T (−5.69%); Bitcoin share 54.6%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 24.01 | -2.44% | +9.99% | +4.80% |
+| VIX | 23.92 | -2.80% | +9.57% | +4.41% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.04 | +0.12% | +1.24% | +2.55% |
-| Gold | 3,719.30 | +0.80% | -2.05% | -4.30% |
-| Oil (WTI) | 76.91 | -0.79% | -6.54% | -13.15% |
-| Bitcoin | 45,441.00 | -2.91% | -3.13% | -30.47% |
+| Dollar Index | 106.07 | +0.14% | +1.27% | +2.57% |
+| Gold | 3,719.70 | +0.82% | -2.04% | -4.29% |
+| Oil (WTI) | 76.89 | -0.81% | -6.56% | -13.18% |
+| Bitcoin | 45,484.00 | -2.83% | -3.02% | -30.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -120,10 +120,14 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.](https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories)
-- [Surge Energy declares CAD 0.0458 dividend](https://seekingalpha.com/news/4682477-surge-energy-declares-cad-0_0458-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Apple starts shipping first U.S.-made Mac minis from Houston](https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html)
-- [Innovative Industrial Properties declares $1.90 dividend](https://seekingalpha.com/news/4682476-innovative-industrial-properties-declares-1_90-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations](https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html)
+- [Pebblebrook Hotel Trust 6.375 PFD SER E declares $0.3984 dividend](https://seekingalpha.com/news/4682496-pebblebrook-hotel-trust-6_375-pfd-ser-e-declares-0_3984-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pebblebrook Hotel Trust 6.3 CUM PFD SR F declares $0.3937 dividend](https://seekingalpha.com/news/4682495-pebblebrook-hotel-trust-6_3-cum-pfd-sr-f-declares-0_3937-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pebblebrook Hotel declares $0.01 dividend](https://seekingalpha.com/news/4682494-pebblebrook-hotel-declares-0_01-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Innovative Industrial Properties, Inc. 9.25% SERIES B CUMULATIVE RED PRED declares $0.5524 dividend](https://seekingalpha.com/news/4682492-innovative-industrial-properties-inc-9_25-percent-series-b-cumulative-red-pred-declares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These three communication services stocks have attractive valuations heading into year-end](https://seekingalpha.com/news/4682466-these-three-communication-services-stocks-have-attractive-valuations-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Innovative Industrial Properties Prfd A declares $0.5625 dividend](https://seekingalpha.com/news/4682491-innovative-industrial-properties-prfd-a-declares-0_5625-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax Memory & Storage Portfolio Option Inc ETF declares $0.2692 dividend](https://seekingalpha.com/news/4682490-yieldmax-memory-and-storage-portfolio-option-inc-etf-declares-0_2692-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
