@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.58%, Nasdaq 100 +0.46% and Dow +0.54%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.67%) to China Shanghai Composite (−0.07%).
+U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +0.45% and Dow +0.60%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.55%) to China Shanghai Composite (−0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.65%; Hong Kong Hang Seng −1.09%; China Shanghai Composite −0.07%; China Shenzhen Component −0.10%; South Korea KOSPI −3.67%; Taiwan TAIEX −2.16%; Australia ASX 200 −0.16%.
+Japan Nikkei 225 −0.90%; Hong Kong Hang Seng −1.14%; China Shanghai Composite −0.17%; China Shenzhen Component −0.41%; South Korea KOSPI −3.55%; Taiwan TAIEX −2.31%; Australia ASX 200 −0.18%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (+0.03%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.40 (−0.15%); Gold 3,716.20 (+0.72%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.79 (+0.05%); Dollar-yuan (USD/CNY) 6.699 (+0.20%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.33 (−0.25%); Gold 3,715.30 (+0.70%); 10-year Treasury yield 4.86%.
 
 **Headlines**
-Japan & Asia: Mizuho CEO targets 16% ROE to join ranks of top global banks
+Japan & Asia: Takaichi raise fears over pending EU moves’ effect on ally trade flows
 China: Hong Kong stocks near 3-week low on AI investment angst and slow China economy
 Global: China's economy shows continued weakness in November as key economic indicators disappoint
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,210 (−4.51% in 24h, −27.7% in 30 days); Ether $1,380 (−6.12% in 24h, −20.0% in 30 days).
-Total market value $1.69T (−5.44%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,176 (−4.86% in 24h, −27.7% in 30 days); Ether $1,380 (−6.29% in 24h, −20.0% in 30 days).
+Total market value $1.69T (−5.53%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,10 +38,10 @@ Total market value $1.69T (−5.44%); Bitcoin share 53.7%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.93 | +0.40% | +1.24% | +2.68% |
-| Gold | 3,716.50 | -0.73% | -1.80% | -4.34% |
-| Oil (WTI) | 77.43 | +0.30% | -5.10% | -12.75% |
-| Bitcoin | 45,210.00 | -4.51% | -10.31% | -29.48% |
+| Dollar Index | 105.94 | +0.41% | +1.24% | +2.68% |
+| Gold | 3,717.00 | -0.71% | -1.79% | -4.33% |
+| Oil (WTI) | 77.35 | +0.19% | -5.20% | -12.84% |
+| Bitcoin | 45,176.00 | -4.86% | -10.49% | -29.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -77,6 +77,7 @@ _No new open-market insider buys above threshold._
 - **LRN** (Stride, Inc.): 2 insiders, $10.32M
 - **JBS** (JBS N.V.): 2 insiders, $9.49M
 - **ABTC** (American Bitcoin Corp.): 2 insiders, $6.43M
+- **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $2.29M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
@@ -87,8 +88,8 @@ _No new open-market insider buys above threshold._
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
+- **BZUN** (Baozun Inc.): 2 insiders, $250.68K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
-- **BZUN** (Baozun Inc.): 2 insiders, $188.28K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 2 insiders, $142.75K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
@@ -96,6 +97,7 @@ _No new open-market insider buys above threshold._
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
 - **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
 - **CTRN** (Citi Trends Inc): 2 insiders, $112.38K
+- **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
 - **REI** (RING ENERGY, INC.): 2 insiders, $99.37K
 - **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
@@ -115,8 +117,8 @@ _No new open-market insider buys above threshold._
 - [ANT](https://www.sec.gov/Archives/edgar/data/2158120/000215812026000003/0002158120-26-000003-index.htm) Amodei Daniela (Director, President): $280.41M @ $83.0
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+- [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
-- [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
