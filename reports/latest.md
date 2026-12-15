@@ -1,46 +1,41 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 5:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.34%, Nasdaq 100 +0.34% and Dow +0.31%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
+U.S. index futures: S&P 500 +0.46%, Nasdaq 100 +0.47%, Dow +0.42% and Russell 2000 +0.34%. Largest S&P 500 pre-market move: CMCSA +2.83%.
 
-**Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.17%.
-
-**Europe**
-Euro Stoxx 50 −0.81%; Germany DAX −0.72%; UK FTSE 100 −0.65%; France CAC 40 −0.53%.
+**Movers**
+Up: CMCSA +2.83%; TSLA +2.30%; COHR +2.08%; NEM +1.84%; DDOG +1.84%; MU +1.71%.
+Down: PEG −2.09%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.86 (+0.09%); Dollar-yuan (USD/CNY) 6.686 (+0.01%); Euro (EUR/USD) 1.074 (−0.02%); Oil (WTI) 76.63 (−1.15%); Gold 3,723.90 (+0.93%); 10-year Treasury yield 4.86%.
+Oil (WTI) 76.86 (−0.85%); Gold 3,722.70 (+0.90%); 10-year Treasury yield 4.86%; Dollar index 105.96 (+0.04%).
 
-**Headlines**
-Japan & Asia: Japanese business leaders consider China visit in March
-China: ICC partners with HKMA to set up trade finance hub in Hong Kong
-Global: Read the email threatening to end the Lakers' TV deal
-Europe: Millions of drivers face possible payment delays after car finance compensation scheme axed
+**Overseas**
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.88%; Germany DAX −0.78%; UK FTSE 100 −0.67%.
+
+**Today**
+U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
+Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,333 (−3.23% in 24h, −31.0% in 30 days); Ether $1,385 (−4.79% in 24h, −24.1% in 30 days).
-Total market value $1.66T (−5.70%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
-
-**Watch next**
-- Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
-- Today: BHP Group Limited (BHP) reports earnings.
-- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+Bitcoin $45,410 (−3.07% in 24h, −30.7% in 30 days); Ether $1,387 (−4.62% in 24h, −24.0% in 30 days).
+Total market value $1.67T (−5.71%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 24.10 | -2.07% | +10.40% | +5.19% |
+| VIX | 24.17 | -1.79% | +10.72% | +5.50% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.94 | +0.02% | +1.15% | +2.45% |
-| Gold | 3,724.90 | +0.96% | -1.90% | -4.15% |
-| Oil (WTI) | 76.65 | -1.12% | -6.85% | -13.45% |
-| Bitcoin | 45,333.00 | -3.23% | -3.38% | -30.65% |
+| Dollar Index | 105.95 | +0.03% | +1.15% | +2.45% |
+| Gold | 3,723.10 | +0.91% | -1.95% | -4.20% |
+| Oil (WTI) | 76.77 | -0.97% | -6.71% | -13.31% |
+| Bitcoin | 45,410.00 | -3.07% | -3.21% | -30.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,7 +57,7 @@ Total market value $1.66T (−5.70%); Bitcoin share 54.7%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -125,9 +120,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report](https://seekingalpha.com/news/4682420-alibaba-executives-firm-was-a-customer-of-alleged-nvidia-smuggler-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Supersonic travel revival? Congress moves to end the U.S. flight ban](https://seekingalpha.com/news/4682428-supersonic-travel-revival-congress-moves-to-end-the-us-flight-ban?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dave & Buster’s rallies despite wider Q3 loss](https://seekingalpha.com/news/4682463-dave-busters-rallies-despite-wider-q3-loss?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
