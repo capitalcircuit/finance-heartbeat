@@ -1,19 +1,20 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:11 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 closed down 1.30% at 6,893.46, with 78 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.47%).
+The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
 **Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.30%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.78 (−0.13%); gold 3,726.60 (+1.00%); WTI crude 75.84 (−2.17%).
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.75 (−0.16%); gold 3,726.70 (+1.01%); WTI crude 75.88 (−2.12%).
 
 **Volatility**
-VIX 25.10 (+1.99%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
+VIX 25.34 (+2.97%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
 
 **Movers**
 Up: ORCL +9.89% (with other information technology stocks); DDOG +6.27% (with other information technology stocks); OKTA +5.20% (with other information technology stocks); ILMN +4.90% (regulatory news).
-Down: AZO −5.77% (with other consumer discretionary stocks); JKHY −5.36% (an analyst rating change); ULTA −5.12% (with other consumer discretionary stocks); EXPE −4.93% (an analyst rating change).
+Down: AZO −5.70% (with other consumer discretionary stocks); JKHY −5.36% (an analyst rating change); ULTA −5.12% (with other consumer discretionary stocks); NVR −5.00% (with other consumer discretionary stocks).
+Heaviest volume against normal: PFE 3.2×.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,7 +22,7 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,354 (−2.21% in 24h, −30.2% in 30 days); Ether $1,403 (−1.32% in 24h, −23.1% in 30 days).
+Bitcoin $45,284 (−2.43% in 24h, −30.2% in 30 days); Ether $1,402 (−1.54% in 24h, −23.1% in 30 days).
 Total market value $1.70T (−4.50%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -35,42 +36,45 @@ Total market value $1.70T (−4.50%); Bitcoin share 53.6%; Fear & Greed index 5,
 | S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
-| Russell 2000 | 2,586.48 | -1.30% | -4.79% | -7.31% |
-| VIX | 25.10 | +1.99% | +14.98% | +9.56% |
+| Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
+| VIX | 25.34 | +2.97% | +16.08% | +10.61% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.78 | -0.13% | +0.99% | +2.29% |
-| Gold | 3,726.60 | +1.00% | -1.86% | -4.11% |
-| Oil (WTI) | 75.84 | -2.17% | -7.84% | -14.36% |
-| Bitcoin | 45,354.00 | -2.21% | -3.36% | -30.63% |
+| Dollar Index | 105.75 | -0.16% | +0.97% | +2.27% |
+| Gold | 3,726.70 | +1.01% | -1.85% | -4.11% |
+| Oil (WTI) | 75.88 | -2.12% | -7.79% | -14.32% |
+| Bitcoin | 45,284.00 | -2.43% | -3.50% | -30.73% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 119.18 | -3.59% | -8.23% | -26.82% |
+| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
 | XOM | 146.66 | -3.02% | -9.88% | -14.03% |
 | GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
 | AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
 | MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
-| BRK-B | 554.33 | -1.26% | -3.99% | -6.51% |
-| JPM | 290.44 | -1.24% | -6.77% | -16.10% |
+| JPM | 290.41 | -1.25% | -6.78% | -16.11% |
+| BRK-B | 554.48 | -1.23% | -3.96% | -6.49% |
 | PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
 | TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
 | AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
 | AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
 | META | 657.72 | -0.22% | -0.44% | +2.50% |
 
-**Top gainers:** RLAY +16.50% · MANE +14.24% · NET +10.31% · ORCL +9.89% · IQMX +9.33% · FSLY +8.67% · LMND +8.47% · ABVX +8.47%
-**Top losers:** SLS -19.60% · GRAL -11.19% · ACI -11.24% · WRBY -10.90% · VIRT -10.56% · ZGN -8.07% · SHG -8.00% · HGV -7.72%
-**Most active:** NVDA -3.59% · ANT +4.88% · SPCX +1.57% · ORCL +9.89% · PFE -4.86% · SNDK -4.58% · INTC -1.04% · NIO -6.88%
+**Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.34% · ORCL +9.89% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
+**Top losers:** SLS -19.60% · GRAL -11.19% · ACI -11.24% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.86% · ORCL +9.89% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (5 new, 83 filings checked)
+## 🟢 Insider Buys (8 new, 84 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
+| [CAPL](https://www.sec.gov/Archives/edgar/data/1711202/000171120226000002/0001711202-26-000002-index.htm) | Kim Mickey | Director | $95.25K | 7.5 | +17.6% | 2026-12-15 |
 | [TFIN](https://www.sec.gov/Archives/edgar/data/1539638/000162828026079293/0001628280-26-079293-index.htm) | Sepulveda Carlos M | Director | $1.50M | 6.2 | +8.5% | 2026-12-11 |
-| [AOMC](https://www.sec.gov/Archives/edgar/data/1582409/000119312526497439/0001193125-26-497439-index.htm) | Justh Mark B | CEO, Director | $124.77K | 6.1 | +1.3% | 2026-12-15 |
-| [PROK](https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm) | Legorreta Pablo G. | 10% Owner, Director | $28.75M | 5.5 | +107.7% | 2026-12-11 |
+| [WAL](https://www.sec.gov/Archives/edgar/data/1331626/000162828026079299/0001628280-26-079299-index.htm) | Gibbons Dale | Vice Chair and CBO, Deposits | $247.12K | 5.4 | +1.5% | 2026-12-14 |
 | [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000055/0001666120-26-000055-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.69M | 5.2 | +2.3% | 2026-12-14 |
-| [VOGX](https://www.sec.gov/Archives/edgar/data/2155582/000118518526006051/0001185185-26-006051-index.htm) | Toombs Kenneth John | Director | $140.00K | 4.1 |  | 2026-12-15 |
+| [BHR](https://www.sec.gov/Archives/edgar/data/1574085/000110465926137336/0001104659-26-137336-index.htm) | Haggerty Stephen G | Director | $103.68K | 5.0 |  | 2026-12-15 |
+| [CE](https://www.sec.gov/Archives/edgar/data/1800013/000180001326000005/0001800013-26-000005-index.htm) | Murray Mark Christopher | SVP - Acetyls | $49.85K | 2.7 | +3.9% | 2026-12-14 |
+| [MIND](https://www.sec.gov/Archives/edgar/data/1062154/000143774926039885/0001437749-26-039885-index.htm) | Blum Peter H | Director | $38.29K | 2.1 |  | 2026-12-14 |
+| [GLBS](https://www.sec.gov/Archives/edgar/data/2112540/000110465926137337/0001104659-26-137337-index.htm) | Feidakis Georgios | Director | $84.59K | 1.9 | +0.5% | 2026-12-14 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -84,6 +88,7 @@ Total market value $1.70T (−4.50%); Bitcoin share 53.6%; Fear & Greed index 5,
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $496.86K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
+- **BHR** (Braemar Hotels & Resorts Inc.): 3 insiders, $246.16K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
 - **OSTX** (OS Therapies Inc): 3 insiders, $113.90K
 - **LRN** (Stride, Inc.): 2 insiders, $10.32M
@@ -104,11 +109,11 @@ Total market value $1.70T (−4.50%); Bitcoin share 53.6%; Fear & Greed index 5,
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **LUMN** (Lumen Technologies, Inc.): 2 insiders, $301.18K
 - **BZUN** (Baozun Inc.): 2 insiders, $290.38K
+- **CAPL** (CrossAmerica Partners LP): 2 insiders, $285.32K
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **EQBK** (EQUITY BANCSHARES INC): 2 insiders, $229.88K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
 - **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
-- **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
 - **LFMD** (LifeMD, Inc.): 2 insiders, $135.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
@@ -138,14 +143,13 @@ Total market value $1.70T (−4.50%); Bitcoin share 53.6%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
+- [InvenTrust Properties declares $0.25 dividend](https://seekingalpha.com/news/4683024-inventrust-properties-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [3 things to watch out for on Wednesday](https://seekingalpha.com/news/4683021-3-things-to-watch-out-for-on-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Freehold Royalties declares CAD 0.09 dividend](https://seekingalpha.com/news/4683023-freehold-royalties-declares-cad-0_09-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [RFA Financial Inc. declares CAD 0.33 dividend](https://seekingalpha.com/news/4683022-rfa-financial-inc-declares-cad-0_33-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Automotive Properties Real Estate Investment Trust declares CAD 0.0699 dividend](https://seekingalpha.com/news/4683020-automotive-properties-real-estate-investment-trust-declares-cad-0_0699-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Bluerock Homes Trust declares $0.125 dividend](https://seekingalpha.com/news/4683019-bluerock-homes-trust-declares-0_125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Porch, Sezzle and Hyperliquid Strategies lead mid-cap financial stocks with top momentum grades](https://seekingalpha.com/news/4682948-porch-sezzle-and-hyperliquid-strategies-lead-mid-cap-financial-stocks-with-top-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Plaza Retail REIT declares CAD 0.0233 dividend](https://seekingalpha.com/news/4683018-plaza-retail-reit-declares-cad-0_0233-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market](https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
