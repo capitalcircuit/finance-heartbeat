@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:45 AM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:48 AM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.50% at 6,949.90, with 126 of 503 stocks higher. Information Technology leads (+0.53%) and Consumer Discretionary lags (−1.54%).
+The S&P 500 is down 0.46% at 6,952.25, with 133 of 503 stocks higher. Information Technology leads (+0.67%) and Consumer Discretionary lags (−1.50%).
 
 **Market**
-Nasdaq +0.13%, Dow −1.08% and Russell 2000 −0.23%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.86 (−0.06%); gold 3,718.80 (+0.79%); WTI crude 75.89 (−2.10%).
+Nasdaq +0.18%, Dow −1.05% and Russell 2000 −0.27%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.86 (−0.06%); gold 3,717.80 (+0.76%); WTI crude 75.90 (−2.09%).
 
 **Volatility**
-VIX 24.44 (−0.69%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.4% below its 200-day average; 2-day RSI 5, oversold.
+VIX 24.40 (−0.85%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.3% below its 200-day average; 2-day RSI 6, oversold.
 
 **Movers**
-Up: ORCL +9.41% (with other information technology stocks); ILMN +5.99% (regulatory news); DDOG +4.81% (with other information technology stocks); OKTA +4.44% (with other information technology stocks).
-Down: COIN −6.11% (Bitcoin −3.97%); PFE −4.67% (earnings or outlook news); JKHY −4.16% (with other financials stocks); INCY −3.96% (with other health care stocks).
+Up: ORCL +9.92% (with other information technology stocks); ILMN +5.94% (regulatory news); DDOG +4.74% (with other information technology stocks); OKTA +4.32% (with other information technology stocks).
+Down: COIN −5.83% (Bitcoin −3.89%); PFE −4.27% (earnings or outlook news); JKHY −4.14% (with other financials stocks); EXPE −3.87% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,7 +21,7 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,897 (−3.97% in 24h, −30.4% in 30 days); Ether $1,382 (−4.52% in 24h, −23.4% in 30 days).
+Bitcoin $44,875 (−3.89% in 24h, −30.4% in 30 days); Ether $1,381 (−4.29% in 24h, −23.4% in 30 days).
 Total market value $1.69T (−6.41%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -32,37 +32,38 @@ Total market value $1.69T (−6.41%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,949.90 | -0.50% | -4.23% | -8.09% |
-| Nasdaq | 23,338.40 | +0.13% | -2.86% | -7.15% |
-| Dow | 47,977.03 | -1.08% | -5.44% | -8.35% |
-| Russell 2000 | 2,614.47 | -0.23% | -3.76% | -6.31% |
-| VIX | 24.44 | -0.69% | +11.96% | +6.68% |
+| S&P 500 | 6,952.25 | -0.46% | -4.20% | -8.06% |
+| Nasdaq | 23,350.56 | +0.18% | -2.81% | -7.10% |
+| Dow | 47,988.53 | -1.05% | -5.42% | -8.33% |
+| Russell 2000 | 2,613.55 | -0.27% | -3.79% | -6.34% |
+| VIX | 24.40 | -0.85% | +11.77% | +6.50% |
 | 10Y Yield | 4.86 | -0.00% | -2.90% | -5.72% |
-| Dollar Index | 105.86 | -0.06% | +1.07% | +2.37% |
-| Gold | 3,718.80 | +0.79% | -2.06% | -4.31% |
-| Oil (WTI) | 75.89 | -2.10% | -7.78% | -14.31% |
-| Bitcoin | 44,897.00 | -3.97% | -4.17% | -31.22% |
+| Dollar Index | 105.86 | -0.06% | +1.06% | +2.36% |
+| Gold | 3,717.80 | +0.76% | -2.09% | -4.34% |
+| Oil (WTI) | 75.90 | -2.09% | -7.77% | -14.30% |
+| Bitcoin | 44,875.00 | -3.89% | -4.09% | -31.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 179.94 | +2.31% | -2.43% | +7.12% |
-| XOM | 148.17 | -2.02% | -8.95% | -13.14% |
-| NVDA | 121.29 | -1.88% | -6.60% | -25.52% |
-| META | 670.78 | +1.77% | +1.54% | +4.53% |
-| AVGO | 353.77 | +1.62% | +13.37% | +1.95% |
-| BRK-B | 553.11 | -1.47% | -4.20% | -6.72% |
-| JPM | 290.10 | -1.36% | -6.88% | -16.20% |
-| AAPL | 329.79 | -0.87% | -6.85% | -7.43% |
-| MSFT | 426.15 | -0.48% | -10.64% | -18.65% |
-| AMZN | 254.18 | +0.36% | -2.02% | -4.68% |
-| GOOGL | 265.67 | -0.35% | -6.64% | -10.18% |
+| PLTR | 179.99 | +2.33% | -2.40% | +7.14% |
+| XOM | 148.24 | -1.98% | -8.91% | -13.10% |
+| AVGO | 354.83 | +1.93% | +13.71% | +2.25% |
+| META | 671.36 | +1.85% | +1.62% | +4.62% |
+| NVDA | 121.36 | -1.83% | -6.55% | -25.48% |
+| TSLA | 368.33 | +1.59% | +1.00% | -5.61% |
+| BRK-B | 553.38 | -1.43% | -4.16% | -6.67% |
+| JPM | 290.30 | -1.29% | -6.81% | -16.14% |
+| AAPL | 329.77 | -0.87% | -6.86% | -7.44% |
+| MSFT | 426.21 | -0.46% | -10.63% | -18.64% |
+| AMZN | 254.31 | +0.41% | -1.97% | -4.63% |
+| GOOGL | 265.72 | -0.33% | -6.62% | -10.16% |
 
-**Top gainers:** RLAY +15.55% · MANE +14.66% · ABVX +11.85% · QNT +12.31% · IQMX +10.16% · NET +9.52% · ORCL +9.35% · FSLY +8.89%
-**Top losers:** SLS -16.53% · ACI -8.74% · SHG -7.37% · CVI -7.50% · VIRT -7.21% · CRCL -7.45% · WF -6.85% · KB -6.84%
-**Most active:** NVDA -1.88% · ANT +4.99% · ORCL +9.35% · SPCX +0.93% · SNDK -2.85% · PFE -4.61% · IREN +3.77% · STLA -1.04%
+**Top gainers:** RLAY +15.19% · MANE +14.23% · QNT +12.35% · ABVX +11.59% · IQMX +10.67% · NET +9.28% · ORCL +9.71% · FSLY +8.90%
+**Top losers:** SLS -16.43% · ACI -9.02% · CVI -7.42% · SHG -7.37% · VIRT -7.06% · CRCL -7.07% · WF -6.94% · KB -6.74%
+**Most active:** NVDA -1.83% · ANT +4.96% · ORCL +9.71% · SPCX +0.98% · SNDK -2.51% · PFE -4.33% · IREN +4.55% · STLA -0.98%
 
-## 🟢 Insider Buys (1 new, 5 filings checked)
+## 🟢 Insider Buys (1 new, 6 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [CHMG](https://www.sec.gov/Archives/edgar/data/1732485/000173248526000004/0001732485-26-000004-index.htm) | Streeter Jeffrey B | Director | $423.13K | 5.1 | +17.8% | 2026-12-14 |
@@ -132,13 +133,14 @@ Total market value $1.69T (−6.41%); Bitcoin share 53.6%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
+- [Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter](https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html)
+- [HubSpot refounding is a 'necessary reset' under new management, Jefferies says](https://seekingalpha.com/news/4682779-hubspot-refounding-is-a-necessary-reset-under-new-management-jefferies-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares ESG Aware MSCI EM ETF declares semi-annual distribution of $1.0072](https://seekingalpha.com/news/4682785-ishares-esg-aware-msci-em-etf-declares-semi-annual-distribution-of-10072?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares ESG Aware MSCI EAFE ETF declares semi-annual distribution of $0.5433](https://seekingalpha.com/news/4682784-ishares-esg-aware-msci-eafe-etf-declares-semi-annual-distribution-of-05433?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Powell Max approves 1-for-4 reverse share split](https://seekingalpha.com/news/4682781-powell-max-approves-1-forminus-4-reverse-share-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares Environmentally Aware Real Estate ETF declares semi-annual distribution of $0.4618](https://seekingalpha.com/news/4682782-ishares-environmentally-aware-real-estate-etf-declares-semi-annual-distribution-of-04618?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Accenture acquires Canada-based Indigo Consulting](https://seekingalpha.com/news/4682772-accenture-acquires-canada-based-indigo-consulting?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Petrobras revives Albacora production in Brazil’s Campos Basin](https://seekingalpha.com/news/4682762-petrobras-revives-albacora-production-in-brazil-s-campos-basin?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Comfort Systems initiated at Overweight by Cantor as data center selloff creates opportunity](https://seekingalpha.com/news/4682776-comfort-systems-initiated-at-overweight-by-cantor-as-data-center-selloff-creates-opportunity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Midday Need to Know: U.S. core PPI rises, Copper hits one-year low & more](https://seekingalpha.com/news/4682755-midday-need-to-know-us-core-ppi-rises-copper-hits-one-year-low-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
