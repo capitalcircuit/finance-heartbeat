@@ -183,13 +183,13 @@ const hlCandles = async (h, iv, end, n) => (await getJSON(HL, { type: "candleSna
 // The last 40 candles of many perps (the "Green in a row" list). Hyperliquid allows each visitor about 50 of these a minute,
 // so: 4 at a time, kept 90 s, and a refusal (429) stops the round with what has arrived.
 const runC = {};
-async function runs(iv, syms) {
-  const H = await perps(), c = runC[iv], fresh = c && Date.now() - c.at < 90e3, d = fresh ? c.d : {}, todo = syms.filter(s => H[s] && !d[s]);
+async function runs(iv, syms, n = 40) {
+  const key = iv + ":" + n, H = await perps(), c = runC[key], fresh = c && Date.now() - c.at < 90e3, d = fresh ? c.d : {}, todo = syms.filter(s => H[s] && !d[s]);
   let i = 0, part = false; const end = Math.floor(Date.now() / 1000) + IV[iv][0];
-  const work = async () => { while (!part && i < todo.length) { const s = todo[i++]; try { d[s] = await hlCandles(H[s], iv, end, 40); } catch (e) { if (e.message === "429") part = true; } } };
+  const work = async () => { while (!part && i < todo.length) { const s = todo[i++]; try { d[s] = await hlCandles(H[s], iv, end, n); } catch (e) { if (e.message === "429") part = true; } } };
   await Promise.all([work(), work(), work(), work()]);
-  if (!fresh) runC[iv] = { at: Date.now(), d };
-  return { d, part, at: runC[iv].at };
+  if (!fresh) runC[key] = { at: Date.now(), d };
+  return { d, part, at: runC[key].at };
 }
 
 // Gate.io spot (quoted in USDT, worth about a dollar). Weeks are built from days so they start on Monday.

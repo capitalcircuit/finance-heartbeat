@@ -1157,6 +1157,7 @@
     <li><b>Filing times.</b> Insider trades show when the SEC accepted the report. The House and the Senate publish only the day.</li>
     <li><b>Daily check.</b> A separate program compares a random sample with the official filings every day. <a href="/data-check">See the latest result</a>.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 15, 2026</b> Crypto: "Short setup (tested)" in the Green in a row list (coins below their 7-day average with 3 or more green hours in a row), with its record on the Scorecard.</li>
     <li><b>Dec 15, 2026</b> Crypto: a Momentum list (Hyperliquid perps ranked by their last 28 days) with the record of the tested weekly rule, and three new crypto tests on the Scorecard (momentum, take-profit and stop levels, candle and % screens).</li>
     <li><b>Dec 14, 2026</b> Crypto: a "Green in a row" list (green 5-minute, 15-minute or 1-hour candles in a row, and quick 2% or 5% rises, for the 40 busiest Hyperliquid perps) with a test of what happened next: lower slightly more often, but no lower on average.</li>
     <li><b>Dec 14, 2026</b> Fixed: about 2,900 House trades from the last two years were missing, 28% of the total, because long company names pushed the ticker to a second line in the report. They are all in now, and the Congress tests on the scorecard were run again. The verdict is still no edge.</li>
@@ -1644,12 +1645,12 @@ const GR_SEC = { "5m": 300, "15m": 900, "1h": 3600 }, GR_K = { "5m": 3, "15m": 4
 const grSet = (iv, key) => { const G = D.evidence.green || {}, set = iv === "1h" ? G.hour : G.min, w = { "5m": "r15", "15m": "r60", "1h": "r240" }[iv];
   return set && (key[0] === "s" ? set[`${iv}_${key}`] : key[0] === "r" ? set[`${w}_${key.slice(1)}`] : set[key]); };
 async function cxGreenLoad(force) {
-  if (CX.gLoad || !location.protocol.startsWith("http")) return; const iv = CX.gi;
-  if (!force && CX.gData?.iv === iv && Date.now() - CX.gData.at < 120e3) return;
+  if (CX.gLoad || !location.protocol.startsWith("http")) return; const iv = CX.gi, nb = CX.gk === "setup" ? 172 : 40;
+  if (!force && CX.gData?.iv === iv && CX.gData.nb >= nb && Date.now() - CX.gData.at < 120e3) return;
   CX.gLoad = 1; if (CX.tab === "green") cxTable();
   try { await ccLoad(); if (!CX.perp.length) await cxPerps();
-    const top = CX.perp.slice().sort((a, b) => (b.v || 0) - (a.v || 0)).slice(0, 40).map(c => c.s), r = await CCX.runs(iv, top);
-    CX.gData = { iv, at: Date.now(), d: r.d, part: r.part, n: top.length };
+    const top = CX.perp.slice().sort((a, b) => (b.v || 0) - (a.v || 0)).slice(0, 40).map(c => c.s), r = await CCX.runs(iv, top, nb);
+    CX.gData = { iv, nb, at: Date.now(), d: r.d, part: r.part, n: top.length };
   } catch (e) {} finally { CX.gLoad = 0; }
   if (CX.tab === "green") { cxTable(); cxFeed(); }
 }
@@ -1658,28 +1659,29 @@ function grRow(c, B, iv) {
   let g = 0; for (let i = b.length - 1; i >= 0 && b[i].c > b[i].o; i--) g++;
   const k = GR_K[iv], last = b[b.length - 1], px = c.p ?? cur?.c ?? last?.c;
   return { ...c, g, run: g ? (last.c / b[b.length - g].o - 1) * 100 : null, rise: b.length >= k ? (last.c / b[b.length - k].o - 1) * 100 : null,
-    now: cur && px ? (px / cur.o - 1) * 100 : null, done: last ? last.t + sec : null };
+    now: cur && px ? (px / cur.o - 1) * 100 : null, done: last ? last.t + sec : null,
+    ma: b.length >= 168 ? (last.c / (b.slice(-168).reduce((a, x) => a + x.c, 0) / 168) - 1) * 100 : null };   // last close vs the average of the last 168 closes (meant for 1-hour candles)
 }
 function cxGreenCtl() {
   const el = $("cx-big"); el.hidden = false; const iv = CX.gi, G = D.evidence.green, w = GR_W[iv];
   const seg = (id, cur, opts) => `<div class="seg" id="${id}">${opts.map(([k, n]) => `<button type="button" class="${cur === k ? "on" : ""}" aria-pressed="${cur === k}" data-k="${k}">${n}</button>`).join("")}</div>`;
   const cell = (x, H) => x ? `${x.h[H][0].toFixed(0)}%` : "–", rows = [["s3", "3 green in a row"], ["s4", "4 in a row"], ["s5", "5 in a row"], ["s6", "6 in a row"], ["r2", `Up 2%+ in ${w}`], ["r5", `Up 5%+ in ${w}`], ["any", "Any moment (for comparison)"]];
-  el.innerHTML = `${seg("gr-iv", iv, [["5m", "5-min candles"], ["15m", "15-min"], ["1h", "1-hour"]])}${seg("gr-k", CX.gk, [["s3", "3+ in a row"], ["s5", "5+ in a row"], ["r2", `+2% in ${w}`], ["r5", `+5% in ${w}`], ["all", "All 40"]])}
+  el.innerHTML = `${seg("gr-iv", iv, [["5m", "5-min candles"], ["15m", "15-min"], ["1h", "1-hour"]])}${seg("gr-k", CX.gk, [["s3", "3+ in a row"], ["s5", "5+ in a row"], ["r2", `+2% in ${w}`], ["r5", `+5% in ${w}`], ["setup", "Short setup (tested)"], ["all", "All 40"]])}
     <span class="sub">${CX.gLoad ? "Loading candles…" : CX.gData ? `${CX.gData.n} busiest Hyperliquid perps · candles read ${new Date(CX.gData.at).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}${CX.gData.part ? " · Hyperliquid limited the requests, some coins are missing" : ""} · <a href="#" id="gr-re">Refresh</a>` : ""}</span>
     ${G ? `<details class="gr-bt"><summary><b>What happened next, in past data:</b> coins were lower later a bit more often than usual, but on average no lower. <span class="sub">Show the test</span></summary>
       <div class="scroll"><table class="mini rgt"><thead><tr><th>${esc(iv)} candles</th><th class="r">Cases</th><th class="r">Lower 1 h later</th><th class="r">4 h</th><th class="r">24 h</th><th class="r">Average change, 24 h</th><th class="r">Average rise / fall, 24 h</th></tr></thead><tbody>
       ${rows.map(([k, n]) => { const x = grSet(iv, k); return x ? `<tr${k === "any" ? ' class="sub"' : ""}><td>${n}</td><td class="r">${x.n.toLocaleString("en-US")}</td><td class="r">${cell(x, 0)}</td><td class="r">${cell(x, 1)}</td><td class="r">${cell(x, 2)}</td><td class="r">${chg(x.h[2][1])}</td><td class="r"><span class="up">+${x.h[2][2].toFixed(1)}%</span> / <span class="down">−${Math.abs(x.h[2][3]).toFixed(1)}%</span></td></tr>` : ""; }).join("")}
       </tbody></table></div>
       <p class="note">${esc(iv === "1h" ? G.hour.what : G.min.what)}, delisted coins included, $2 million or more traded in the 24 hours before. Measured from the open of the next candle, before fees. After a green run, coins were lower later slightly more often than at a random moment, but when they rose they rose further, so the average change was about the same as any moment: a short taken on these signals made nothing before fees and lost after them. <a href="#evidence/greenrun">On the Scorecard</a></p></details>` : ""}`;
-  el.querySelectorAll("#gr-iv button").forEach(b => b.onclick = () => { CX.gi = b.dataset.k; cxTable(); cxGreenLoad(); });
-  el.querySelectorAll("#gr-k button").forEach(b => b.onclick = () => { CX.gk = b.dataset.k; cxTable(); });
+  el.querySelectorAll("#gr-iv button").forEach(b => b.onclick = () => { CX.gi = b.dataset.k; if (CX.gk === "setup" && CX.gi !== "1h") CX.gk = "s3"; cxTable(); cxGreenLoad(); });
+  el.querySelectorAll("#gr-k button").forEach(b => b.onclick = () => { CX.gk = b.dataset.k; if (CX.gk === "setup") CX.gi = "1h"; cxTable(); cxGreenLoad(); });
   const re = $("gr-re"); if (re) re.onclick = e => { e.preventDefault(); cxGreenLoad(true); };
 }
 function cxGreen() {
   cxGreenCtl(); $("cx-moreb").hidden = true; const iv = CX.gi, D0 = CX.gData?.iv === iv ? CX.gData.d : {}, k = CX.gk, w = GR_W[iv];
   let rows = CX.perp.filter(c => D0[c.s]?.length).map(c => grRow(c, D0[c.s], iv));
-  rows = k === "all" ? rows : k[0] === "s" ? rows.filter(c => c.g >= +k[1]) : rows.filter(c => (c.rise ?? 0) >= +k[1]);
-  rows.sort((a, b) => k[0] === "r" ? b.rise - a.rise : b.g - a.g || (b.run ?? 0) - (a.run ?? 0));
+  rows = k === "all" ? rows : k === "setup" ? rows.filter(c => c.g >= 3 && c.ma != null && c.ma < 0) : k[0] === "s" ? rows.filter(c => c.g >= +k[1]) : rows.filter(c => (c.rise ?? 0) >= +k[1]);
+  rows.sort((a, b) => k === "setup" ? a.g - b.g || a.ma - b.ma : k[0] === "r" ? b.rise - a.rise : b.g - a.g || (b.run ?? 0) - (a.run ?? 0));
   const past = c => { const x = c.g >= 3 ? grSet(iv, "s" + Math.min(c.g, 6)) : (c.rise ?? 0) >= 2 ? grSet(iv, (c.rise >= 5 ? "r5" : "r2")) : null, a = grSet(iv, "any");
     return x && a ? `${x.h[0][0].toFixed(0)}% <span class="sub">vs ${a.h[0][0].toFixed(0)}%</span>` : '<span class="sub">–</span>'; };
   table($("cx-table"), [
@@ -1688,11 +1690,13 @@ function cxGreen() {
     {k: "run", t: "Gain of the run", r: 1, f: c => chg(c.run)},
     {k: "rise", t: `Last ${w}`, r: 1, f: c => chg(c.rise)},
     {k: "now", t: "Candle now", r: 1, f: c => chg(c.now)},
+    ...(k === "setup" ? [{k: "ma", t: "vs 7-day average", r: 1, f: c => chg(c.ma, 1)}, {k: "g", t: "Status", f: c => c.g === 3 ? "<b>New: 3rd green hour just closed</b>" : `<span class="sub">${c.g} green hours, already running</span>`}] : []),
     {k: "p", t: "Price", r: 1, f: c => `<span class="cx-px" data-cxp="${esc(c.s)}">${cpt(c)}</span>`},
     {k: "d1", t: "24h", r: 1, f: c => `<span data-cxc="${esc(c.s)}">${chg(c.d1)}</span>`},
     {k: "v", t: "Volume (24h)", r: 1, f: c => usd(c.v)},
     {t: "Lower 1 h later, past", r: 1, f: past},
-  ], rows, CX.gLoad || !CX.gData ? "Loading candles from Hyperliquid…" : k === "all" ? "Hyperliquid didn't send candles. Try Refresh in a minute." : `None of the ${CX.gData.n} busiest perps has ${k[0] === "s" ? k[1] + " or more closed green " + iv + " candles in a row" : "risen " + k[1] + "% or more in the last " + w} right now.`);
+  ], rows, CX.gLoad || !CX.gData ? "Loading candles from Hyperliquid…" : k === "setup" ? `None of the ${CX.gData.n} busiest perps is below its 7-day average with 3 or more green hours in a row right now.` : k === "all" ? "Hyperliquid didn't send candles. Try Refresh in a minute." : `None of the ${CX.gData.n} busiest perps has ${k[0] === "s" ? k[1] + " or more closed green " + iv + " candles in a row" : "risen " + k[1] + "% or more in the last " + w} right now.`);
+  if (k === "setup") { const T = (D.evidence.items || []).find(x => x.id === "shortsetup"); $("cx-note").innerHTML = `Coins below their 7-day average (the last 168 hourly closes) that closed 3 or more green hours in a row. The tested setup: short after the 3rd green hour, take 5%, stop 8%, out within 7 days. ${T ? esc(T.short) + ' <a href="#evidence/shortsetup">How we tested it</a>' : ""} Information, not a trade signal.`; return; }
   $("cx-note").textContent = `Closed ${iv} candles only: a candle is green when it closed above its open. "Candle now" is the one still running. "Lower 1 h later, past" is how often coins were lower an hour after the same signal in the backtest, next to any moment. Information, not a trade signal.`;
 }
 // ---- momentum ranking: the bot's daily 28-day returns (completed UTC days) of Hyperliquid perps with $5M+ average daily volume ----
@@ -1788,7 +1792,7 @@ function cxLive(q, quiet) {
 }
 // The live chart's code is loaded only when a crypto page opens (docs/coinchart.js, a static file).
 let ccLoading = null;
-const ccLoad = () => window.CCX ? Promise.resolve() : ccLoading ||= new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "/coinchart.js?v=6"; sc.onload = ok;
+const ccLoad = () => window.CCX ? Promise.resolve() : ccLoading ||= new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "/coinchart.js?v=7"; sc.onload = ok;
   sc.onerror = () => { ccLoading = null; no(new Error("load")); }; document.head.appendChild(sc); });
 function cxChart() {
   const c = cxAll().find(x => x.s === CX.pick) || CX.perp.find(x => x.s === CX.pick); if (!c || !window.CCX) return;

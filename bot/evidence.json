@@ -307,6 +307,22 @@
    "how": "873 Binance perpetual futures including delisted ones, hourly candles and real funding, Dec 2023 to Nov 2026, $2 million or more traded in the 24 hours before. Enter at the next hour's open, 0.15% per trade, one trade per coin at a time. Picked on Dec 2023–Jun 2025, judged on Jul 2025–Nov 2026."
   },
   {
+   "id": "shortsetup",
+   "q": "Is there a crypto short setup that held up?",
+   "name": "Shorting a bounce in a downtrend (3 green hours below the 7-day average)",
+   "kind": "Crypto",
+   "v": "mixed",
+   "what": "Short after the 3rd green hourly candle in a row while the coin is below its 7-day average; take profit at 5%, stop at 8%, out after 7 days at the latest.",
+   "got": "+0.30%",
+   "vs": "+0.14%",
+   "unit": "average per trade vs shorting the same coins at random times with the same take-profit and stop, 40 large coins 2020–2026, after costs and funding",
+   "n": "28,977 trades (40 coins) and 131,255 (840 coins)",
+   "why": "It made money in 6 of 7 years on large coins (2020 lost) and in all 3 years on 840 coins, but it was picked from 1,584 combinations, the evidence is weak (t about 1.5–1.7), about 4 months in 10 lost, and +0.3% per trade is gone if real trading costs are twice ours.",
+   "short": "On 40 large coins it made +0.30% per trade after costs and funding, up in 6 of 7 years; on 840 coins +0.26%, up in all 3 years. It was chosen from 1,584 tested combinations and the evidence is weak.",
+   "go": "#crypto",
+   "how": "Hourly candles and real funding: 40 large Binance perpetual futures 2020–2026 (coins still listed, so the shorts' worst cases may be missing) and 840 including delisted ones 2024–2026, $2 million or more traded in the 24 hours before. Signal: the 3rd green hourly candle in a row closes below the average of the last 168 hourly closes; short at the next hour's open, at most one trade per coin per day. If the target and the stop fall in the same hour it counts as the stop. 0.15% per trade. Filters tried on top (Bitcoin below its 50- or 200-day average, breadth, the altcoin index, funding) didn't make it reliably better. Shorting at random times with the same take-profit and stop lost money in 2020, 2021 and 2023."
+  },
+  {
    "id": "daytrade",
    "q": "Is crypto day trading profitable?",
    "name": "Crypto day trading (5- and 15-minute charts)",
