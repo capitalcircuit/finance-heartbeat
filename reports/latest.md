@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:16 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:26 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
 The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
 **Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.81 (−0.11%); gold 3,722.40 (+0.89%); WTI crude 76.12 (−1.81%).
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.81 (−0.11%); gold 3,719.70 (+0.82%); WTI crude 76.07 (−1.87%).
 
 **Volatility**
 VIX 25.40 (+3.21%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,770 (−1.17% in 24h, −30.7% in 30 days); Ether $1,395 (+1.38% in 24h, −22.9% in 30 days).
-Total market value $1.69T (−3.08%); Bitcoin share 53.4%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,400 (−2.53% in 24h, −30.7% in 30 days); Ether $1,385 (+0.23% in 24h, −22.9% in 30 days).
+Total market value $1.67T (−3.74%); Bitcoin share 53.3%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -40,9 +40,9 @@ Total market value $1.69T (−3.08%); Bitcoin share 53.4%; Fear & Greed index 5,
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
 | Dollar Index | 105.81 | -0.11% | +1.02% | +2.32% |
-| Gold | 3,722.40 | +0.89% | -1.97% | -4.22% |
-| Oil (WTI) | 76.12 | -1.81% | -7.50% | -14.05% |
-| Bitcoin | 44,770.00 | -1.17% | -4.54% | -31.48% |
+| Gold | 3,719.70 | +0.82% | -2.04% | -4.29% |
+| Oil (WTI) | 76.07 | -1.87% | -7.56% | -14.10% |
+| Bitcoin | 44,400.00 | -2.53% | -5.20% | -31.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,12 +62,12 @@ Total market value $1.69T (−3.08%); Bitcoin share 53.4%; Fear & Greed index 5,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
+## 🟢 Insider Buys (1 new, 22 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [DAIO](https://www.sec.gov/Archives/edgar/data/1977418/000035199826000022/0000351998-26-000022-index.htm) | Wentworth William O. | Director, President | $49.27K | 5.2 | +26.0% | 2026-12-11 |
+| [CVGI](https://www.sec.gov/Archives/edgar/data/2077011/000092189526003341/0000921895-26-003341-index.htm) | Levy Ari B. & Lakeview Opportunity Fund Llc & Lakeview Opportunity Fund Gp, Llc  | Director | $74.10K | 3.9 | +0.9% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -136,7 +136,7 @@ Total market value $1.69T (−3.08%); Bitcoin share 53.4%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [U.S. crude stockpiles fell 1.4M barrels last week, API says](https://seekingalpha.com/news/4683090-u-s-crude-stockpiles-fell-1_4m-barrels-last-week-api-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [What the Uncle Nearest case teaches founders about telling investors the truth](https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
