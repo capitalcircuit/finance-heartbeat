@@ -1,33 +1,33 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 11:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +0.49% and Dow +0.59%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−3.65%) to India Sensex (+0.36%).
+U.S. index futures: S&P 500 +0.65%, Nasdaq 100 +0.49% and Dow +0.60%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−3.71%) to India Sensex (+0.21%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −1.15%; China Shanghai Composite −0.17%; China Shenzhen Component −0.41%; South Korea KOSPI −3.65%; Taiwan TAIEX −2.37%; Australia ASX 200 −0.16%; India Sensex +0.36%.
+Japan Nikkei 225 −0.96%; Hong Kong Hang Seng −0.77%; China Shenzhen Component −0.41%; South Korea KOSPI −3.71%; Taiwan TAIEX −1.80%; Australia ASX 200 −0.35%; India Sensex +0.21%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.78 (+0.04%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.52 (+0.00%); Gold 3,717.70 (+0.76%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.76 (+0.03%); Dollar-yuan (USD/CNY) 6.698 (+0.20%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.51 (−0.01%); Gold 3,714.70 (+0.68%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Takaichi raise fears over pending EU moves’ effect on ally trade flows
 China: Hong Kong stocks near 3-week low on AI investment angst and slow China economy
 Global: China's economy shows continued weakness in November as key economic indicators disappoint
-Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
+Europe: US signs trade deals with Vietnam and India at G20
 
 **Crypto**
-Bitcoin $45,190 (−4.71% in 24h, −27.7% in 30 days); Ether $1,380 (−6.34% in 24h, −20.0% in 30 days).
-Total market value $1.69T (−5.47%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,975 (−5.07% in 24h, −30.5% in 30 days); Ether $1,378 (−6.49% in 24h, −24.1% in 30 days).
+Total market value $1.68T (−5.28%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Tuesday: BHP Group Limited (BHP) reports earnings.
-- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.69T (−5.47%); Bitcoin share 53.7%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.97 | +0.43% | +1.27% | +2.71% |
-| Gold | 3,715.30 | -0.76% | -1.84% | -4.38% |
-| Oil (WTI) | 77.45 | +0.32% | -5.07% | -12.72% |
-| Bitcoin | 45,190.00 | -4.71% | -10.40% | -29.55% |
+| Dollar Index | 105.96 | +0.43% | +1.26% | +2.71% |
+| Gold | 3,713.90 | -0.80% | -1.87% | -4.41% |
+| Oil (WTI) | 77.49 | +0.38% | -5.03% | -12.68% |
+| Bitcoin | 44,975.00 | -5.07% | -10.85% | -29.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -70,6 +70,7 @@ _No new open-market insider buys above threshold._
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
 - **CTRN** (Citi Trends Inc): 5 insiders, $371.52K
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
+- **REI** (RING ENERGY, INC.): 4 insiders, $351.85K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
 - **MTDR** (Matador Resources Co): 3 insiders, $1.04M
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $496.86K
@@ -89,10 +90,12 @@ _No new open-market insider buys above threshold._
 - **BKD** (Brookdale Senior Living Inc.): 2 insiders, $556.31K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
+- **HTLM** (HomesToLife Ltd): 2 insiders, $428.09K
 - **CWBC** (Community West Bancshares): 2 insiders, $410.69K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
+- **LUMN** (Lumen Technologies, Inc.): 2 insiders, $301.18K
+- **BZUN** (Baozun Inc.): 2 insiders, $290.38K
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
-- **BZUN** (Baozun Inc.): 2 insiders, $250.68K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
@@ -101,7 +104,6 @@ _No new open-market insider buys above threshold._
 - **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
 - **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
-- **REI** (RING ENERGY, INC.): 2 insiders, $99.37K
 - **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 2 insiders, $74.77K
 
