@@ -1,26 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.83%, Nasdaq 100 +1.01%, Dow +0.65% and Russell 2000 +0.64%. Largest S&P 500 pre-market move: ORCL +5.86%.
+U.S. index futures: S&P 500 +0.81%, Nasdaq 100 +1.08%, Dow +0.57% and Russell 2000 +0.60%. Largest S&P 500 pre-market move: ORCL +6.34%.
 
 **Movers**
-Up: ORCL +5.86%; CNP +2.99%; COHR +2.92%; MU +2.89%; CMCSA +2.72%; LITE +2.64%.
-Down: IP −2.52%; RDDT −2.23%; VRSK −1.76%; GNRC −1.69%.
+Up: ORCL +6.34%; MU +3.13%; COHR +3.04%; CNP +2.99%; SNDK +2.80%; CMCSA +2.72%.
+Down: RDDT −2.27%; IP −1.93%; VRSK −1.76%; GNRC −1.69%.
 
 **Macro**
-Oil (WTI) 77.13 (−0.50%); Gold 3,729.50 (+1.08%); 10-year Treasury yield 4.86%; Dollar index 106.04 (+0.11%).
+Oil (WTI) 77.01 (−0.66%); Gold 3,732.90 (+1.17%); 10-year Treasury yield 4.86%; Dollar index 106.04 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.65%; Germany DAX −0.56%; UK FTSE 100 −0.72%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.56%; Germany DAX −0.48%; UK FTSE 100 −0.75%.
 
 **Today**
+U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,807 (−1.95% in 24h, −29.9% in 30 days); Ether $1,402 (−3.04% in 24h, −23.1% in 30 days).
-Total market value $1.71T (−4.63%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,763 (−2.35% in 24h, −29.9% in 30 days); Ether $1,402 (−3.30% in 24h, −23.1% in 30 days).
+Total market value $1.71T (−4.74%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,11 +30,12 @@ Total market value $1.71T (−4.63%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.40 | -4.92% | +7.19% | +2.14% |
+| VIX | 23.29 | -5.36% | +6.69% | +1.66% |
+| 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 106.05 | +0.12% | +1.25% | +2.55% |
-| Gold | 3,729.40 | +1.08% | -1.78% | -4.04% |
-| Oil (WTI) | 77.21 | -0.40% | -6.17% | -12.82% |
-| Bitcoin | 45,807.00 | -1.95% | -2.45% | -29.98% |
+| Gold | 3,730.40 | +1.11% | -1.76% | -4.01% |
+| Oil (WTI) | 77.11 | -0.53% | -6.29% | -12.93% |
+| Bitcoin | 45,763.00 | -2.35% | -2.35% | -29.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,7 +57,7 @@ Total market value $1.71T (−4.63%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -119,12 +121,14 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [CNH Industrial upgraded at BofA as farm equipment recovery takes shape](https://seekingalpha.com/news/4682517-cnh-industrial-upgraded-at-bofa-as-farm-equipment-recovery-takes-shape?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Emerging Markets Core Equity 2 ETF declares quarterly distribution of $0.2496](https://seekingalpha.com/news/4682519-emerging-markets-core-equity-2-etf-declares-quarterly-distribution-of-02496?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Goldman Sachs set to lead rivals in US equity capital markets in 2026 - report](https://seekingalpha.com/news/4682507-goldman-sachs-set-to-lead-rivals-in-us-equity-capital-markets-in-2026-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Emerging Core Equity Market ETF declares quarterly distribution of $0.2352](https://seekingalpha.com/news/4682518-emerging-core-equity-market-etf-declares-quarterly-distribution-of-02352?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [eBay integrates Depop as it looks to reach younger consumers](https://seekingalpha.com/news/4682516-ebay-integrates-depop-as-it-looks-to-reach-younger-consumers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oracle's cloud capacity arrives ahead of schedule, but long-term overhangs persist: analysts](https://seekingalpha.com/news/4682509-oracles-cloud-capacity-arrives-ahead-of-schedule-but-long-term-overhangs-persist-analysts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Quantinuum invests $40M in Monarch Quantum; eyes quantum computing growth](https://seekingalpha.com/news/4682523-quantinuum-invests-40m-in-monarch-quantum-eyes-quantum-computing-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OpenAI's GPT-6.3 Astra is off to a strong start, could provide revenue boost: Wedbush](https://seekingalpha.com/news/4682521-openais-gpt-63-astra-is-off-to-a-strong-start-could-provide-revenue-boost-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [International Core Equity 2 ETF declares quarterly distribution of $0.2265](https://seekingalpha.com/news/4682532-international-core-equity-2-etf-declares-quarterly-distribution-of-02265?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global Real Estate ETF declares quarterly distribution of $0.3311](https://seekingalpha.com/news/4682530-global-real-estate-etf-declares-quarterly-distribution-of-03311?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Emerging Markets Value ETF declares quarterly distribution of $0.2219](https://seekingalpha.com/news/4682529-emerging-markets-value-etf-declares-quarterly-distribution-of-02219?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Novartis granted FDA nod for Sjögren's disease therapy](https://seekingalpha.com/news/4682524-novartis-wins-fda-nod-sjogrens-disease-therapy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Emerging Markets Sustainability Core 1 ETF declares quarterly distribution of $0.2903](https://seekingalpha.com/news/4682528-emerging-markets-sustainability-core-1-etf-declares-quarterly-distribution-of-02903?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Despite the stock-market selloff, fund managers are bullish. And that’s why Bank of America is still bearish.](https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
