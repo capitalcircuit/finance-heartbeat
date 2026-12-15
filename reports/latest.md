@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +0.76%, Dow +0.28% and Russell 2000 +0.39%. Largest S&P 500 pre-market move: ORCL +5.33%.
+U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.84%, Dow +0.31% and Russell 2000 +0.40%. Largest S&P 500 pre-market move: ORCL +4.90%.
 
 **Movers**
-Up: ORCL +5.33%; CNP +2.99%; TSLA +2.77%; CMCSA +2.49%; WELL +2.39%; COHR +2.36%.
-Down: RDDT −2.95%; IP −1.86%; VRSK −1.76%; GNRC −1.69%.
+Up: ORCL +4.90%; CNP +2.99%; TSLA +2.68%; CMCSA +2.49%; WELL +2.39%; COHR +2.32%.
+Down: RDDT −2.62%; IP −2.06%; PFE −2.04%; VRSK −1.76%; GNRC −1.69%.
 
 **Macro**
-Oil (WTI) 76.89 (−0.81%); Gold 3,708.00 (+0.50%); 10-year Treasury yield 4.87%; Dollar index 106.03 (+0.11%).
+Oil (WTI) 76.67 (−1.10%); Gold 3,696.60 (+0.19%); 10-year Treasury yield 4.87%; Dollar index 106.05 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.94%; Germany DAX −0.89%; UK FTSE 100 −0.92%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.97%; Germany DAX −0.88%; UK FTSE 100 −0.93%.
 
 **Today**
 U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,826 (−2.35% in 24h, −29.9% in 30 days); Ether $1,397 (−3.92% in 24h, −23.1% in 30 days).
-Total market value $1.71T (−4.71%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,644 (−2.56% in 24h, −30.0% in 30 days); Ether $1,394 (−3.95% in 24h, −23.8% in 30 days).
+Total market value $1.71T (−4.65%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.71T (−4.71%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.64 | -3.94% | +8.29% | +3.19% |
-| 10Y Yield | 4.87 | +0.16% | -2.74% | -5.57% |
+| VIX | 23.57 | -4.23% | +7.97% | +2.88% |
+| 10Y Yield | 4.87 | +0.25% | -2.66% | -5.49% |
 | Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
-| Gold | 3,708.30 | +0.51% | -2.34% | -4.58% |
-| Oil (WTI) | 76.93 | -0.76% | -6.51% | -13.13% |
-| Bitcoin | 45,826.00 | -2.35% | -2.20% | -29.80% |
+| Gold | 3,702.10 | +0.34% | -2.50% | -4.74% |
+| Oil (WTI) | 76.77 | -0.97% | -6.71% | -13.31% |
+| Bitcoin | 45,644.00 | -2.56% | -2.52% | -30.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,8 +57,12 @@ Total market value $1.71T (−4.71%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 9 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [FRME](https://www.sec.gov/Archives/edgar/data/1593260/000159326026000014/0001593260-26-000014-index.htm) | Halderman Howard | Director | $25.03K | 5.4 | +2.4% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -85,6 +89,7 @@ _No new open-market insider buys above threshold._
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
 - **HTLM** (HomesToLife Ltd): 2 insiders, $428.09K
+- **FRME** (FIRST MERCHANTS CORP): 2 insiders, $425.58K
 - **CWBC** (Community West Bancshares): 2 insiders, $410.69K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **LUMN** (Lumen Technologies, Inc.): 2 insiders, $301.18K
@@ -121,15 +126,14 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Principal says core systems restored after outage](https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html)
-- [Big Digital Energy names Joe Poore as CFO](https://seekingalpha.com/news/4682560-big-digital-energy-names-joe-poore-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pinnacle Food Group signs non-binding letter of intent with Bioboost Synbio Consulting for intellectual property sharing](https://seekingalpha.com/news/4682559-pinnacle-food-group-signs-non-binding-letter-of-intent-with-bioboost-synbio-consulting-for-intellectual-property-sharing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Broadridge and Superstate team up to expand tokenized share voting](https://seekingalpha.com/news/4682558-broadridge-and-superstate-team-up-to-expand-tokenized-share-voting?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BP sets path to resume stock buybacks in updated strategy](https://seekingalpha.com/news/4682522-bp-sets-path-to-resume-stock-buybacks-in-updated-strategy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Coherent in focus as Piper Sandler initiates with Overweight rating](https://seekingalpha.com/news/4682547-coherent-in-focus-as-piper-sandler-initiates-with-overweight-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Brazil, Canada and Mexico to form group to oppose Trump influence - BBG](https://seekingalpha.com/news/4682555-brazil-canada-and-mexico-to-form-group-to-oppose-trump-influence-bbg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [NeoVolta prices $15M registered direct offering](https://seekingalpha.com/news/4682557-neovolta-prices-15m-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html)
+- [Scienture Holdings authorizes $5M share repurchase program](https://seekingalpha.com/news/4682569-scienture-holdings-authorizes-5m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FF EAI Robotics executives commit $375K to private placement at $0.50/share](https://seekingalpha.com/news/4682566-ff-eai-robotics-executives-commit-375k-to-private-placement-at-0_50-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Big game hunting: Sportsman's Warehouse joins forces with Bass Pro Shops and Cabela's](https://seekingalpha.com/news/4682514-big-game-hunting-sportsmans-warehouse-joins-forces-with-bass-pro-shops-and-cabelas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Novavax gains as Pfizer expands licensing deal](https://seekingalpha.com/news/4682567-novavax-gains-pfizer-expands-licensing-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TROOPS signs $1B environmental commodities supply deal with Aither Group](https://seekingalpha.com/news/4682564-troops-signs-1b-environmental-commodities-supply-deal-with-aither-group?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PowerBank regains Nasdaq minimum bid price compliance](https://seekingalpha.com/news/4682565-powerbank-regains-nasdaq-minimum-bid-price-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jim Cramer's top 10 things to watch in the stock market Tuesday](https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html)
+- [Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now](https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
