@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 11:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 11:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.39% and Dow +0.59%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−4.27%) to China Shenzhen Component (+0.19%).
+U.S. index futures: S&P 500 +0.68%, Nasdaq 100 +0.48% and Dow +0.65%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−4.37%) to China Shenzhen Component (+0.19%).
 
 **Asia**
-Japan Nikkei 225 −1.11%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.07%; China Shenzhen Component +0.19%; South Korea KOSPI −4.27%; Taiwan TAIEX −2.16%; Australia ASX 200 −0.33%; India Sensex −0.20%.
+Japan Nikkei 225 −1.04%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.07%; China Shenzhen Component +0.19%; South Korea KOSPI −4.37%; Taiwan TAIEX −2.17%; Australia ASX 200 −0.39%; India Sensex −0.26%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.04%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.61 (+0.12%); Gold 3,718.30 (+0.78%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.79 (+0.05%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.86 (+0.44%); Gold 3,717.80 (+0.76%); 10-year Treasury yield 4.86%.
 
 **Headlines**
-Japan & Asia: Takaichi raises fears over pending EU moves’ effect on ally trade flows
+Japan & Asia: Japanese business leaders consider China visit in March
 China: Hey big spenders: China overhauls consumption tax rules to boost local finances
-Global: Nvidia shares erase all gains since Jensen Huang returned as CEO
+Global: CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem
 Europe: US signs trade deals with Vietnam and India at G20
 
 **Crypto**
-Bitcoin $44,807 (−5.10% in 24h, −30.5% in 30 days); Ether $1,376 (−6.33% in 24h, −24.1% in 30 days).
-Total market value $1.68T (−5.53%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,777 (−5.11% in 24h, −30.5% in 30 days); Ether $1,378 (−6.23% in 24h, −24.1% in 30 days).
+Total market value $1.68T (−5.67%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday: BHP Group Limited (BHP) reports earnings.
@@ -38,10 +38,10 @@ Total market value $1.68T (−5.53%); Bitcoin share 53.6%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.95 | +0.42% | +1.26% | +2.70% |
-| Gold | 3,718.60 | -0.67% | -1.75% | -4.29% |
-| Oil (WTI) | 77.63 | +0.56% | -4.85% | -12.52% |
-| Bitcoin | 44,807.00 | -5.10% | -11.10% | -30.10% |
+| Dollar Index | 105.96 | +0.43% | +1.26% | +2.70% |
+| Gold | 3,718.40 | -0.68% | -1.75% | -4.30% |
+| Oil (WTI) | 77.78 | +0.75% | -4.67% | -12.35% |
+| Bitcoin | 44,777.00 | -5.11% | -11.40% | -30.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -124,9 +124,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [Nvidia shares erase all gains since Jensen Huang returned as CEO](https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
