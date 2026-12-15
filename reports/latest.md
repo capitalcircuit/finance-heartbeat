@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 10:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 10:28 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.32% at 6,962.30, with 162 of 503 stocks higher. Utilities leads (+0.55%) and Financials lags (−0.80%).
+The S&P 500 is down 0.24% at 6,967.72, with 142 of 503 stocks higher. Utilities leads (+0.28%) and Consumer Discretionary lags (−0.95%).
 
 **Market**
-Nasdaq +0.06%, Dow −0.63% and Russell 2000 +0.17%. 10-year Treasury yield 4.87%, up 1 bp; dollar index 105.92 (−0.00%); gold 3,709.30 (+0.53%); WTI crude 76.54 (−1.26%).
+Nasdaq +0.23%, Dow −0.65% and Russell 2000 −0.20%. 10-year Treasury yield 4.85%, down 1 bp; dollar index 105.95 (+0.02%); gold 3,715.10 (+0.69%); WTI crude 76.40 (−1.44%).
 
 **Volatility**
-VIX 24.26 (−1.42%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.2% below its 200-day average; 2-day RSI 6, oversold.
+VIX 25.24 (+2.56%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 7, oversold.
 
 **Movers**
-Up: ORCL +8.85%; ILMN +4.19% (regulatory news); NRG +3.06%; FLEX +2.92% (with other information technology stocks).
-Down: PFE −4.28% (earnings or outlook news); COIN −3.85% (Bitcoin −4.73%); AZO −3.60%; JKHY −3.50% (with other financials stocks).
+Up: ORCL +8.75% (with other information technology stocks); ILMN +4.94% (regulatory news); FLEX +4.15% (with other information technology stocks); WDC +3.85% (with other information technology stocks).
+Down: PFE −4.27% (earnings or outlook news); COIN −4.10% (Bitcoin −4.32%); JKHY −3.55% (with other financials stocks); AZO −3.32%.
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,689 (−4.73% in 24h, −31.2% in 30 days); Ether $1,374 (−6.13% in 24h, −24.1% in 30 days).
-Total market value $1.68T (−5.97%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,006 (−4.32% in 24h, −31.2% in 30 days); Ether $1,385 (−5.46% in 24h, −24.1% in 30 days).
+Total market value $1.68T (−6.33%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,41 +32,41 @@ Total market value $1.68T (−5.97%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,962.30 | -0.32% | -4.06% | -7.93% |
-| Nasdaq | 23,322.44 | +0.06% | -2.93% | -7.22% |
-| Dow | 48,193.01 | -0.63% | -5.02% | -7.94% |
-| Russell 2000 | 2,624.95 | +0.17% | -3.37% | -5.93% |
-| VIX | 24.26 | -1.42% | +11.13% | +5.89% |
-| 10Y Yield | 4.87 | +0.12% | -2.78% | -5.61% |
-| Dollar Index | 105.92 | -0.00% | +1.12% | +2.42% |
-| Gold | 3,709.30 | +0.53% | -2.31% | -4.55% |
-| Oil (WTI) | 76.54 | -1.26% | -6.99% | -13.57% |
-| Bitcoin | 44,689.00 | -4.73% | -4.63% | -31.54% |
+| S&P 500 | 6,967.72 | -0.24% | -3.99% | -7.85% |
+| Nasdaq | 23,362.18 | +0.23% | -2.76% | -7.06% |
+| Dow | 48,185.03 | -0.65% | -5.03% | -7.95% |
+| Russell 2000 | 2,615.41 | -0.20% | -3.72% | -6.27% |
+| VIX | 25.24 | +2.56% | +15.62% | +10.17% |
+| 10Y Yield | 4.85 | -0.16% | -3.06% | -5.88% |
+| Dollar Index | 105.95 | +0.02% | +1.15% | +2.45% |
+| Gold | 3,715.10 | +0.69% | -2.16% | -4.41% |
+| Oil (WTI) | 76.40 | -1.44% | -7.16% | -13.73% |
+| Bitcoin | 45,006.00 | -4.32% | -4.33% | -31.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 372.47 | +2.73% | +2.13% | -4.55% |
-| NVDA | 120.44 | -2.57% | -7.25% | -26.04% |
-| PLTR | 178.12 | +1.26% | -3.42% | +6.03% |
-| XOM | 149.46 | -1.17% | -8.16% | -12.39% |
-| META | 666.65 | +1.14% | +0.91% | +3.89% |
-| JPM | 291.19 | -0.99% | -6.53% | -15.89% |
-| AVGO | 351.47 | +0.96% | +12.64% | +1.29% |
-| BRK-B | 556.63 | -0.85% | -3.59% | -6.12% |
-| AAPL | 330.00 | -0.80% | -6.79% | -7.37% |
-| MSFT | 430.75 | +0.60% | -9.67% | -17.78% |
-| AMZN | 254.35 | +0.42% | -1.96% | -4.61% |
-| GOOGL | 266.47 | -0.05% | -6.35% | -9.91% |
+| TSLA | 370.50 | +2.19% | +1.59% | -5.05% |
+| NVDA | 121.10 | -2.04% | -6.75% | -25.64% |
+| PLTR | 179.07 | +1.81% | -2.90% | +6.60% |
+| META | 669.28 | +1.54% | +1.31% | +4.30% |
+| XOM | 149.51 | -1.14% | -8.13% | -12.36% |
+| AVGO | 351.96 | +1.10% | +12.79% | +1.43% |
+| JPM | 290.89 | -1.09% | -6.62% | -15.97% |
+| BRK-B | 555.72 | -1.01% | -3.75% | -6.28% |
+| AAPL | 329.47 | -0.96% | -6.94% | -7.52% |
+| AMZN | 255.50 | +0.88% | -1.51% | -4.19% |
+| MSFT | 430.77 | +0.60% | -9.67% | -17.77% |
+| GOOGL | 266.77 | +0.07% | -6.25% | -9.80% |
 
-**Top gainers:** RLAY +16.65% · MANE +12.62% · KOD +9.85% · ORCL +8.91% · ABVX +8.21% · HSAI +7.99% · NET +6.45% · SYM +5.11%
-**Top losers:** SLS -12.75% · AAOI -7.79% · WF -6.98% · SHG -6.98% · KB -7.01% · ACI -6.42% · VIRT -5.87% · CRCL -5.63%
-**Most active:** NVDA -2.50% · ANT +5.49% · ORCL +8.81% · SPCX +1.25% · SNDK -2.88% · PFE -4.17% · IREN +0.48% · INTC -0.13%
+**Top gainers:** RLAY +17.01% · MANE +12.87% · ABVX +8.74% · ORCL +8.94% · KOD +8.42% · HSAI +8.17% · NET +7.37% · VSAT +6.39%
+**Top losers:** SLS -14.13% · AAOI -7.32% · WF -6.88% · SHG -6.85% · KB -6.35% · ACI -6.17% · CVI -5.24% · WRBY -4.79%
+**Most active:** NVDA -2.04% · ANT +5.71% · ORCL +8.94% · SNDK -2.13% · SPCX +1.00% · PFE -4.27% · IREN +2.69% · INTC +0.15%
 
-## 🟢 Insider Buys (1 new, 12 filings checked)
+## 🟢 Insider Buys (1 new, 18 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [CLFD](https://www.sec.gov/Archives/edgar/data/1733435/000079650526000032/0000796505-26-000032-index.htm) | Jones Walter Louis Jr | Director | $49.74K | 3.9 | +21.9% | 2026-12-14 |
+| [DAKT](https://www.sec.gov/Archives/edgar/data/2100961/000162828026079098/0001628280-26-079098-index.htm) | Jayaraman Ramesh | President and CEO | $51.20K | 7.7 | +65.2% | 2026-12-14 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -132,14 +132,14 @@ Total market value $1.68T (−5.97%); Bitcoin share 53.6%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [iShares U.S. Broker-Dealers & Securities Exchanges ETF declares $0.4426 dividend](https://seekingalpha.com/news/4682704-ishares-u-s-broker-dealers-and-securities-exchanges-etf-declares-0_4426-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan U.S. Research Enhanced Large Cap ETF declares quarterly distribution of $0.2001](https://seekingalpha.com/news/4682702-jpmorgan-us-research-enhanced-large-cap-etf-declares-quarterly-distribution-of-02001?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Realty Income ETF declares quarterly distribution of $0.4491](https://seekingalpha.com/news/4682701-jpmorgan-realty-income-etf-declares-quarterly-distribution-of-04491?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Core High Dividend ETF declares $0.1393 dividend](https://seekingalpha.com/news/4682700-ishares-core-high-dividend-etf-declares-0_1393-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [QuidelOrtho retreats 9% to a new 52-week low](https://seekingalpha.com/news/4682682-quidelortho-retreats-9-to-a-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Nasdaq Hedged Equity Laddered Overlay ETF declares quarterly distribution of $0.0541](https://seekingalpha.com/news/4682697-jpmorgan-nasdaq-hedged-equity-laddered-overlay-etf-declares-quarterly-distribution-of-00541?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Most undervalued utilities stocks to watch before year-end](https://seekingalpha.com/news/4682508-most-undervalued-utilities-stocks-to-watch-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise](https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories)
+- [Icahn Enterprises drops 18%, reversing part of recent gains](https://seekingalpha.com/news/4682696-icahn-enterprises-drops-18-reversing-part-of-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares US Utilities ETF declares $0.7805 dividend](https://seekingalpha.com/news/4682714-ishares-us-utilities-etf-declares-0_7805-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom](https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories)
+- [iShares MSCI USA Quality GARP ETF declares $0.068 dividend](https://seekingalpha.com/news/4682713-ishares-msci-usa-quality-garp-etf-declares-0_068-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [agilon health, Eton Pharmaceuticals, Absci lead small-cap healthcare stocks with top momentum grades](https://seekingalpha.com/news/4682435-agilon-health-eton-pharmaceuticals-absci-lead-small-cap-healthcare-stocks-with-top-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ishares ESG Aware MSCI USA Value ETF declares $0.2222 dividend](https://seekingalpha.com/news/4682711-ishares-esg-aware-msci-usa-value-etf-declares-0_2222-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains](https://seekingalpha.com/news/4682665-wall-street-is-mixed-after-hotter-than-expected-core-ppi-oracles-earnings-led-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares US Regional Banks ETF declares $0.4376 dividend](https://seekingalpha.com/news/4682710-ishares-us-regional-banks-etf-declares-0_4376-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
