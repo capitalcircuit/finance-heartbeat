@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +0.45% and Dow +0.60%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.55%) to China Shanghai Composite (−0.17%).
+U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +0.49% and Dow +0.59%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−3.65%) to India Sensex (+0.36%).
 
 **Asia**
-Japan Nikkei 225 −0.90%; Hong Kong Hang Seng −1.14%; China Shanghai Composite −0.17%; China Shenzhen Component −0.41%; South Korea KOSPI −3.55%; Taiwan TAIEX −2.31%; Australia ASX 200 −0.18%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −1.15%; China Shanghai Composite −0.17%; China Shenzhen Component −0.41%; South Korea KOSPI −3.65%; Taiwan TAIEX −2.37%; Australia ASX 200 −0.16%; India Sensex +0.36%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.79 (+0.05%); Dollar-yuan (USD/CNY) 6.699 (+0.20%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.33 (−0.25%); Gold 3,715.30 (+0.70%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.78 (+0.04%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.52 (+0.00%); Gold 3,717.70 (+0.76%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Takaichi raise fears over pending EU moves’ effect on ally trade flows
@@ -21,8 +21,8 @@ Global: China's economy shows continued weakness in November as key economic ind
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,176 (−4.86% in 24h, −27.7% in 30 days); Ether $1,380 (−6.29% in 24h, −20.0% in 30 days).
-Total market value $1.69T (−5.53%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,190 (−4.71% in 24h, −27.7% in 30 days); Ether $1,380 (−6.34% in 24h, −20.0% in 30 days).
+Total market value $1.69T (−5.47%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,10 +38,10 @@ Total market value $1.69T (−5.53%); Bitcoin share 53.7%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.94 | +0.41% | +1.24% | +2.68% |
-| Gold | 3,717.00 | -0.71% | -1.79% | -4.33% |
-| Oil (WTI) | 77.35 | +0.19% | -5.20% | -12.84% |
-| Bitcoin | 45,176.00 | -4.86% | -10.49% | -29.62% |
+| Dollar Index | 105.97 | +0.43% | +1.27% | +2.71% |
+| Gold | 3,715.30 | -0.76% | -1.84% | -4.38% |
+| Oil (WTI) | 77.45 | +0.32% | -5.07% | -12.72% |
+| Bitcoin | 45,190.00 | -4.71% | -10.40% | -29.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -68,40 +68,42 @@ _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
+- **CTRN** (Citi Trends Inc): 5 insiders, $371.52K
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
 - **MTDR** (Matador Resources Co): 3 insiders, $1.04M
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $496.86K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
+- **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
 - **OSTX** (OS Therapies Inc): 3 insiders, $113.90K
+- **OPAL** (OPAL Fuels Inc.): 3 insiders, $78.91K
 - **LRN** (Stride, Inc.): 2 insiders, $10.32M
 - **JBS** (JBS N.V.): 2 insiders, $9.49M
 - **ABTC** (American Bitcoin Corp.): 2 insiders, $6.43M
 - **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $2.29M
+- **DEI** (Douglas Emmett Inc): 2 insiders, $2.00M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
 - **BKD** (Brookdale Senior Living Inc.): 2 insiders, $556.31K
+- **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
 - **CWBC** (Community West Bancshares): 2 insiders, $410.69K
-- **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **BZUN** (Baozun Inc.): 2 insiders, $250.68K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
-- **ETD** (ETHAN ALLEN INTERIORS INC): 2 insiders, $142.75K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
 - **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
-- **CTRN** (Citi Trends Inc): 2 insiders, $112.38K
 - **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
 - **REI** (RING ENERGY, INC.): 2 insiders, $99.37K
 - **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
-- **OPAL** (OPAL Fuels Inc.): 2 insiders, $52.81K
+- **FISI** (FINANCIAL INSTITUTIONS INC): 2 insiders, $74.77K
 
 ## 🔴 Large Insider Sells
 - [MDLN](https://www.sec.gov/Archives/edgar/data/2094484/000119312526478553/0001193125-26-478553-index.htm) Bcp 8 Holdings Mozart Manager L.L.C. & Bma Viii L.L.C. & Blackstone Holdings Ii  (10% Owner): $821.60M @ $35.06
@@ -113,12 +115,12 @@ _No new open-market insider buys above threshold._
 - [BLKB](https://www.sec.gov/Archives/edgar/data/1280058/000090514826005194/0000905148-26-005194-index.htm) Clearlake Capital Group, L.P. & Feliciano Jose Enrique & Eghbali Behdad (10% Owner): $414.16M @ $51.77
 - [CHWY](https://www.sec.gov/Archives/edgar/data/1778195/000119312526496425/0001193125-26-496425-index.htm) Argos Holdings Gp Llc & Argos Holdings L.P. & Cie Management Ix Ltd & Bc Partner (10% Owner): $400.00M @ $24.0
 - [MDLN](https://www.sec.gov/Archives/edgar/data/1790577/000149315226054235/0001493152-26-054235-index.htm) Carlyle Group Inc. & Carlyle Holdings I Gp Inc. & Carlyle Holdings I Gp Sub L.L. (10% Owner): $384.58M @ $35.06
+- [INGM](https://www.sec.gov/Archives/edgar/data/1471783/000110465926135963/0001104659-26-135963-index.htm) Platinum Equity, Llc & Platinum Equity Investment Holdings, Llc & Platinum Equit (10% Owner): $344.56M @ $26.71
 - [ANT](https://www.sec.gov/Archives/edgar/data/2157947/000215794726000004/0002157947-26-000004-index.htm) Amodei Dario (Chief Executive Officer, Director): $280.41M @ $83.0
 - [ANT](https://www.sec.gov/Archives/edgar/data/2158120/000215812026000003/0002158120-26-000003-index.htm) Amodei Daniela (Director, President): $280.41M @ $83.0
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-- [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
