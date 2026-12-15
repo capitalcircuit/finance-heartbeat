@@ -41,3 +41,11 @@ at 7-day high/low, funding high/negative) x long/short x hold 1/4/24 h. 873 Bina
 - Only family positive in both halves: short 24 h after a +3/5/10% hour at a 7-day high (median +2-5%, wins 61-66%). But the averages are about zero uncapped
   (a few shorts lost 100-470%), they turn negative without the best 1% of trades (coins that collapsed), with $50M+ volume, and in 2026 (t 0.6).
   With a 10-20% stop: +0.0 to +0.4% per trade. Same conclusion as backtest_big_candle.py: not a tradable edge.
+
+## Entry x take-profit x stop search (2026-12-14, research/tp_sl_search.py -> tp_sl_search.txt)
+1-minute candles (exact order of target and stop), 156 Binance perps, Dec 2024-Nov 2026. 45 entries (random; 3-6 green/red 5m/15m/1h candles in a row; up/down 2-20% in 1h/4h/24h)
+x long/short x TP 1-20% x SL 1-50%, out after 24 h, 0.15% per trade, no funding. 5,920 combinations with 300+ trades per half.
+- Train (Dec 2024-Nov 2025) t >= 2.5: 2; test (Dec 2025-Nov 2026) t >= 2.5: 22; luck alone ~36 per half. Profitable in BOTH halves (t >= 2): 0.
+- Random entry: every TP/SL pair about 0 before costs (shorts +0.1% in train = falling altcoins, -0.05% in test); longs -0.2 to -0.4%. TP/SL alone adds nothing.
+- Best train combo: short after 6 green 15m candles, TP 8% / SL 8%: +0.25% train -> -0.10% test.
+- Only lead: long after down 20%+ in 24 h, TP 15-20%, SL 30-50%: +1.6% / +2.6% per trade, but 738 / 591 trades and t 1.2 / 1.7-2.0 (weak; crash bounce failed on Hyperliquid before).
