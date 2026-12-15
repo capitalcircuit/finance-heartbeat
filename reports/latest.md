@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.77% at 6,931.09, with 109 of 503 stocks higher. Information Technology leads (+0.41%) and Energy lags (−2.15%).
+The S&P 500 is down 1.11% at 6,907.36, with 82 of 503 stocks higher. Information Technology leads (−0.18%) and Consumer Discretionary lags (−2.44%).
 
 **Market**
-Nasdaq −0.20%, Dow −1.21% and Russell 2000 −0.90%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.73 (−0.18%); gold 3,730.30 (+1.10%); WTI crude 76.00 (−1.96%).
+Nasdaq −0.60%, Dow −1.48% and Russell 2000 −1.00%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.73 (−0.17%); gold 3,731.80 (+1.14%); WTI crude 75.84 (−2.17%).
 
 **Volatility**
-VIX 24.46 (−0.61%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.6% below its 200-day average; 2-day RSI 5, oversold.
+VIX 24.59 (−0.08%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 5.9% below its 200-day average; 2-day RSI 4, oversold.
 
 **Movers**
-Up: ORCL +10.13% (with other information technology stocks); DDOG +6.61% (with other information technology stocks); OKTA +5.89% (with other information technology stocks); FLEX +5.21% (with other information technology stocks).
-Down: EXPE −5.04% (an analyst rating change); JKHY −5.03% (an analyst rating change); AZO −4.96% (with other consumer discretionary stocks); PFE −4.95% (earnings or outlook news).
+Up: ORCL +10.11% (with other information technology stocks); DDOG +6.21% (with other information technology stocks); OKTA +5.18% (with other information technology stocks); ILMN +4.98% (regulatory news).
+Down: AZO −5.63% (with other consumer discretionary stocks); JKHY −5.47% (an analyst rating change); NVR −5.32% (with other consumer discretionary stocks); ULTA −5.22% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,462 (−2.40% in 24h, −29.8% in 30 days); Ether $1,407 (−1.92% in 24h, −22.5% in 30 days).
-Total market value $1.70T (−5.01%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,423 (−2.38% in 24h, −29.8% in 30 days); Ether $1,406 (−1.89% in 24h, −22.5% in 30 days).
+Total market value $1.70T (−5.03%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,37 @@ Total market value $1.70T (−5.01%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,931.09 | -0.77% | -4.49% | -8.34% |
-| Nasdaq | 23,262.71 | -0.20% | -3.18% | -7.45% |
-| Dow | 47,911.68 | -1.21% | -5.57% | -8.47% |
-| Russell 2000 | 2,597.02 | -0.90% | -4.40% | -6.93% |
-| VIX | 24.46 | -0.61% | +12.05% | +6.77% |
+| S&P 500 | 6,907.36 | -1.11% | -4.82% | -8.65% |
+| Nasdaq | 23,168.60 | -0.60% | -3.57% | -7.83% |
+| Dow | 47,779.89 | -1.48% | -5.83% | -8.73% |
+| Russell 2000 | 2,594.27 | -1.00% | -4.50% | -7.03% |
+| VIX | 24.59 | -0.08% | +12.64% | +7.33% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.73 | -0.18% | +0.95% | +2.25% |
-| Gold | 3,730.30 | +1.10% | -1.76% | -4.01% |
-| Oil (WTI) | 76.00 | -1.96% | -7.64% | -14.18% |
-| Bitcoin | 45,462.00 | -2.40% | -3.10% | -30.44% |
+| Dollar Index | 105.73 | -0.17% | +0.95% | +2.25% |
+| Gold | 3,731.80 | +1.14% | -1.72% | -3.98% |
+| Oil (WTI) | 75.84 | -2.17% | -7.84% | -14.36% |
+| Bitcoin | 45,423.00 | -2.38% | -3.20% | -30.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 146.79 | -2.93% | -9.80% | -13.95% |
-| NVDA | 120.47 | -2.55% | -7.23% | -26.02% |
-| AVGO | 355.95 | +2.25% | +14.07% | +2.58% |
-| PLTR | 178.50 | +1.48% | -3.21% | +6.26% |
-| TSLA | 367.41 | +1.33% | +0.74% | -5.85% |
-| GOOGL | 263.42 | -1.19% | -7.43% | -10.94% |
-| BRK-B | 554.79 | -1.17% | -3.91% | -6.43% |
-| MSFT | 423.17 | -1.17% | -11.26% | -19.22% |
-| AAPL | 329.15 | -1.06% | -7.03% | -7.61% |
-| META | 663.26 | +0.63% | +0.40% | +3.36% |
-| JPM | 292.77 | -0.45% | -6.02% | -15.43% |
-| AMZN | 252.15 | -0.45% | -2.81% | -5.44% |
+| NVDA | 119.86 | -3.04% | -7.70% | -26.40% |
+| XOM | 146.78 | -2.94% | -9.81% | -13.96% |
+| BRK-B | 553.09 | -1.48% | -4.21% | -6.72% |
+| PLTR | 178.46 | +1.46% | -3.23% | +6.23% |
+| AAPL | 328.09 | -1.38% | -7.33% | -7.91% |
+| GOOGL | 263.01 | -1.34% | -7.57% | -11.08% |
+| MSFT | 422.82 | -1.25% | -11.34% | -19.29% |
+| TSLA | 367.05 | +1.24% | +0.64% | -5.94% |
+| AVGO | 352.35 | +1.21% | +12.92% | +1.54% |
+| JPM | 291.27 | -0.96% | -6.50% | -15.86% |
+| META | 659.59 | +0.07% | -0.16% | +2.79% |
 
-**Top gainers:** RLAY +16.33% · MANE +14.15% · NET +10.53% · ORCL +10.32% · ABVX +10.33% · IQMX +10.49% · FSLY +8.90% · PVLA +9.06%
-**Top losers:** SLS -20.39% · GRAL -10.19% · WRBY -11.19% · VIRT -10.44% · ACI -10.40% · SHG -7.37% · HGV -7.34% · ZGN -7.16%
-**Most active:** NVDA -2.55% · ANT +6.53% · SPCX +2.31% · ORCL +10.32% · SNDK -3.76% · PFE -4.92% · STLA -1.00% · INTC +0.57%
+**Top gainers:** RLAY +16.34% · MANE +13.62% · ORCL +10.26% · NET +10.04% · ABVX +9.18% · IQMX +9.29% · HSAI +8.32% · QNT +7.72%
+**Top losers:** SLS -19.39% · WRBY -11.63% · GRAL -10.70% · ACI -10.95% · VIRT -10.21% · ZGN -8.24% · HGV -7.87% · SHG -7.85%
+**Most active:** NVDA -3.04% · ANT +5.71% · SPCX +1.61% · ORCL +10.26% · SNDK -4.01% · PFE -4.77% · INTC +0.08% · SOFI -2.89%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
+## 🟢 Insider Buys (0 new, 14 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,16 +129,13 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [GE Aerospace plans $350M Ohio factory for next-generation military engines](https://seekingalpha.com/news/4682973-ge-aerospace-plans-350m-ohio-factory-for-next-generation-military-engines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Virtu Financial drops 10%, on course for fourth consecutive decline](https://seekingalpha.com/news/4682982-virtu-financial-drops-10-on-course-for-fourth-consecutive-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Refiner HF Sinclair earns Buy-equivalent ratings at J.P. Morgan, RBC](https://seekingalpha.com/news/4682972-refiner-hf-sinclair-earns-buy-equivalent-ratings-at-jp-morgan-rbc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Mitek Systems climbs 11%, rebounding from recent weakness](https://seekingalpha.com/news/4682988-mitek-systems-climbs-11-rebounding-from-recent-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [10 large-cap energy stocks with the strongest momentum heading into year-end](https://seekingalpha.com/news/4682977-10-large-cap-energy-stocks-with-the-strongest-momentum-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me.](https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories)
-- [Papa John's retreats 8% to set new 52-week low](https://seekingalpha.com/news/4682989-papa-johns-retreats-8-to-set-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bullish lists physically backed WTI crude oil token](https://seekingalpha.com/news/4682975-bullish-lists-physically-backed-wti-crude-oil-token?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in](https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories)
-- [IRS staffing shortages limit in-person help for taxpayers, federal watchdog says](https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html)
+- [2x Solana ETF declares monthly distribution of $0.0371](https://seekingalpha.com/news/4682998-2x-solana-etf-declares-monthly-distribution-of-00371?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [2x Ether ETF declares monthly distribution of $0.0157](https://seekingalpha.com/news/4682997-2x-ether-etf-declares-monthly-distribution-of-00157?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [2x Bitcoin Strategy ETF declares monthly distribution of $0.0139](https://seekingalpha.com/news/4682996-2x-bitcoin-strategy-etf-declares-monthly-distribution-of-00139?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Klarna sued over allegedly deceiving consumers on refund practices - report](https://seekingalpha.com/news/4682974-klarna-sued-over-allegedly-deceiving-consumers-on-refund-practices---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [National Vision Holdings follows peers lower, dropping 8%](https://seekingalpha.com/news/4682986-national-vision-holdings-follows-peers-lower-dropping-8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [O-I Glass loses 8% to set fresh 52-week low](https://seekingalpha.com/news/4682979-o-i-glass-loses-8-to-set-fresh-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SpaceX targets Dec. 20 Starship launch in bid for full rocket recovery](https://seekingalpha.com/news/4682993-spacex-targets-dec-20-starship-launch-in-bid-for-full-rocket-recovery?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
