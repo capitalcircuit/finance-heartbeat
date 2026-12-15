@@ -1,26 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:46 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.52%, Nasdaq 100 +0.54%, Dow +0.44% and Russell 2000 +0.39%. Largest S&P 500 pre-market move: IP −3.40%.
+U.S. index futures: S&P 500 +0.48%, Nasdaq 100 +0.53%, Dow +0.37% and Russell 2000 +0.34%. Largest S&P 500 pre-market move: IP −3.40%.
 
 **Movers**
-Up: CMCSA +2.72%; CTSH +2.26%; COHR +2.16%; TSLA +1.91%; NEM +1.76%; NCLH +1.68%.
-Down: IP −3.40%; RDDT −2.31%; PEG −2.09%; COP −2.04%; MET −1.70%.
+Up: CMCSA +2.72%; CTSH +2.26%; TSLA +1.90%; COHR +1.77%; NEM +1.76%; ORCL +1.74%.
+Down: IP −3.40%; RDDT −2.36%; PEG −2.09%; COP −2.04%; MET −1.82%.
 
 **Macro**
-Oil (WTI) 76.95 (−0.74%); Gold 3,715.90 (+0.71%); 10-year Treasury yield 4.86%; Dollar index 106.02 (+0.10%).
+Oil (WTI) 76.98 (−0.70%); Gold 3,719.00 (+0.80%); 10-year Treasury yield 4.86%; Dollar index 106.04 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.79%; Germany DAX −0.67%; UK FTSE 100 −0.71%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.75%; Germany DAX −0.66%; UK FTSE 100 −0.72%.
 
 **Today**
+U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,358 (−3.17% in 24h, −30.7% in 30 days); Ether $1,386 (−4.55% in 24h, −24.0% in 30 days).
-Total market value $1.67T (−5.55%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,326 (−3.35% in 24h, −30.7% in 30 days); Ether $1,385 (−4.72% in 24h, −24.0% in 30 days).
+Total market value $1.67T (−5.53%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +30,12 @@ Total market value $1.67T (−5.55%); Bitcoin share 54.7%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 24.07 | -2.19% | +10.26% | +5.06% |
+| VIX | 23.92 | -2.80% | +9.57% | +4.41% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.01 | +0.09% | +1.21% | +2.52% |
-| Gold | 3,716.10 | +0.72% | -2.13% | -4.38% |
-| Oil (WTI) | 76.99 | -0.68% | -6.44% | -13.06% |
-| Bitcoin | 45,358.00 | -3.17% | -3.05% | -30.41% |
+| Dollar Index | 106.05 | +0.12% | +1.25% | +2.55% |
+| Gold | 3,719.70 | +0.82% | -2.04% | -4.29% |
+| Oil (WTI) | 77.00 | -0.67% | -6.43% | -13.05% |
+| Bitcoin | 45,326.00 | -3.35% | -3.34% | -30.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -119,7 +120,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [The prediction market industry faces a volatile legal and regulatory path](https://seekingalpha.com/news/4682472-the-prediction-market-industry-faces-a-volatile-legal-and-regulatory-path?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.](https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories)
+- [RBC Capital turns bearish on PUMA due to 'challenging' outlook](https://seekingalpha.com/news/4682474-rbc-capital-turns-bearish-on-puma-due-to-challenging-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
