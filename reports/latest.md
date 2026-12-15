@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.81%, Nasdaq 100 +1.06%, Dow +0.55% and Russell 2000 +0.56%. Largest S&P 500 pre-market move: ORCL +4.40%.
+U.S. index futures: S&P 500 +0.78%, Nasdaq 100 +0.97%, Dow +0.58% and Russell 2000 +0.60%. Largest S&P 500 pre-market move: ORCL +6.31%.
 
 **Movers**
-Up: ORCL +4.40%; MU +2.85%; COHR +2.80%; LITE +2.77%; MRVL +2.50%; TSLA +2.44%.
-Down: RDDT −2.74%; CNP −2.63%; IP −2.19%; PEG −2.09%; VRSK −1.76%; GNRC −1.69%.
+Up: ORCL +6.31%; MU +2.81%; COHR +2.76%; CMCSA +2.72%; TSLA +2.46%; NEM +2.44%.
+Down: CNP −2.63%; IP −2.52%; RDDT −2.21%; VRSK −1.76%; GNRC −1.69%.
 
 **Macro**
-Oil (WTI) 77.38 (−0.18%); Gold 3,731.10 (+1.12%); 10-year Treasury yield 4.86%; Dollar index 106.01 (+0.08%).
+Oil (WTI) 77.27 (−0.32%); Gold 3,727.30 (+1.02%); 10-year Treasury yield 4.86%; Dollar index 106.03 (+0.11%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.68%; Germany DAX −0.60%; UK FTSE 100 −0.79%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.62%; Germany DAX −0.53%; UK FTSE 100 −0.75%.
 
 **Today**
 U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,791 (−2.27% in 24h, −30.9% in 30 days); Ether $1,403 (−3.39% in 24h, −24.3% in 30 days).
-Total market value $1.68T (−4.81%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,920 (−1.81% in 24h, −29.9% in 30 days); Ether $1,403 (−3.23% in 24h, −23.1% in 30 days).
+Total market value $1.69T (−4.72%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.68T (−4.81%); Bitcoin share 54.7%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.49 | -4.55% | +7.60% | +2.53% |
+| VIX | 23.33 | -5.20% | +6.87% | +1.83% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.01 | +0.08% | +1.21% | +2.51% |
-| Gold | 3,730.90 | +1.12% | -1.74% | -4.00% |
-| Oil (WTI) | 77.30 | -0.28% | -6.06% | -12.71% |
-| Bitcoin | 45,791.00 | -2.27% | -2.21% | -29.80% |
+| Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
+| Gold | 3,729.80 | +1.09% | -1.77% | -4.03% |
+| Oil (WTI) | 77.26 | -0.34% | -6.11% | -12.76% |
+| Bitcoin | 45,920.00 | -1.81% | -2.09% | -29.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,14 +50,13 @@ Total market value $1.68T (−4.81%); Bitcoin share 54.7%; Fear & Greed index 5,
 | XOM | 151.23 | -0.86% | -6.73% | -10.93% |
 | GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
 | AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
-| AMZN | 253.28 | +0.35% | -0.78% | -5.29% |
 | BRK-B | 561.38 | +0.12% | -2.59% | -4.82% |
 
 **Top gainers:** BRVE +24.45% · IQMX +20.19% · ORKA +16.26% · MAAS +12.92% · PRM +11.50% · XE +10.30% · COAG +9.66% · SKYD +9.63%
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -121,8 +120,10 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs](https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html)
-- [Comcast upgraded at JPMorgan ahead of NBCU separation](https://seekingalpha.com/news/4682503-comcast-upgraded-at-jpmorgan-ahead-of-nbcu-separation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Atlanta Fed's Bostic ruled out of December dot plot's lower 2027 rate projection: WSJ](https://seekingalpha.com/news/4682504-atlanta-feds-bostic-ruled-out-of-december-dot-plots-lower-2027-rate-projection-wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Microsoft rises as JPMorgan adds to Analyst Focus List](https://seekingalpha.com/news/4682513-microsoft-rises-as-jpmorgan-adds-to-analyst-focus-list?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Absci tumbles despite positive mid-stage trial data for hair loss therapy](https://seekingalpha.com/news/4682515-absci-stock-down-phase-2-hair-loss-trial-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Papua LNG set for positive FID this week, prime minister says](https://seekingalpha.com/news/4682512-papua-lng-set-for-positive-fid-this-week-prime-minister-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
