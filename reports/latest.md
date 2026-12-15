@@ -1,33 +1,33 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 11:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 11:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +0.39% and Dow +0.60%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−3.94%) to China Shenzhen Component (+0.19%).
+U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.39% and Dow +0.59%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−4.27%) to China Shenzhen Component (+0.19%).
 
 **Asia**
-Japan Nikkei 225 −1.11%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.07%; China Shenzhen Component +0.19%; South Korea KOSPI −3.94%; Taiwan TAIEX −2.05%; Australia ASX 200 −0.33%; India Sensex −0.08%.
+Japan Nikkei 225 −1.11%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.07%; China Shenzhen Component +0.19%; South Korea KOSPI −4.27%; Taiwan TAIEX −2.16%; Australia ASX 200 −0.33%; India Sensex −0.20%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (+0.03%); Dollar-yuan (USD/CNY) 6.699 (+0.20%); Euro (EUR/USD) 1.074 (−0.05%); Oil (WTI) 77.52 (+0.00%); Gold 3,718.30 (+0.78%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.77 (+0.04%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.61 (+0.12%); Gold 3,718.30 (+0.78%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Takaichi raises fears over pending EU moves’ effect on ally trade flows
 China: Hey big spenders: China overhauls consumption tax rules to boost local finances
-Global: China's economy shows continued weakness in November as key economic indicators disappoint
+Global: Nvidia shares erase all gains since Jensen Huang returned as CEO
 Europe: US signs trade deals with Vietnam and India at G20
 
 **Crypto**
-Bitcoin $44,875 (−4.95% in 24h, −30.5% in 30 days); Ether $1,378 (−6.17% in 24h, −24.1% in 30 days).
-Total market value $1.68T (−5.62%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,807 (−5.10% in 24h, −30.5% in 30 days); Ether $1,376 (−6.33% in 24h, −24.1% in 30 days).
+Total market value $1.68T (−5.53%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday: BHP Group Limited (BHP) reports earnings.
+- Tuesday after the close: Heico Corporation (HEI) reports earnings; analysts expect EPS of $1.62.
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
-- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.68T (−5.62%); Bitcoin share 53.5%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.95 | +0.42% | +1.25% | +2.70% |
-| Gold | 3,716.20 | -0.73% | -1.81% | -4.35% |
-| Oil (WTI) | 77.51 | +0.40% | -5.00% | -12.65% |
-| Bitcoin | 44,875.00 | -4.95% | -11.15% | -30.15% |
+| Dollar Index | 105.95 | +0.42% | +1.26% | +2.70% |
+| Gold | 3,718.60 | -0.67% | -1.75% | -4.29% |
+| Oil (WTI) | 77.63 | +0.56% | -4.85% | -12.52% |
+| Bitcoin | 44,807.00 | -5.10% | -11.10% | -30.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,7 +126,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [RCI Hospitality targets $75M in free cash flow and 7.5M shares by fiscal 2029 as it keeps 40%/60% capital allocation plan](https://seekingalpha.com/news/4682398-rci-hospitality-targets-75m-in-free-cash-flow-and-7_5m-shares-by-fiscal-2029-as-it-keeps-40?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia shares erase all gains since Jensen Huang returned as CEO](https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
