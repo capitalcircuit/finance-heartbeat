@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:26 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.45%, Nasdaq 100 +0.46%, Dow +0.38% and Russell 2000 +0.31%. Largest S&P 500 pre-market move: IP −3.14%.
+U.S. index futures: S&P 500 +0.42%, Nasdaq 100 +0.45%, Dow +0.37% and Russell 2000 +0.27%. Largest S&P 500 pre-market move: IP −3.14%.
 
 **Movers**
-Up: CMCSA +2.60%; CTSH +2.26%; TSLA +1.85%; DDOG +1.84%; COHR +1.84%; NEM +1.76%.
-Down: IP −3.14%; PEG −2.09%.
+Up: CMCSA +2.72%; CTSH +2.26%; COHR +2.10%; TSLA +1.83%; NEM +1.76%; NCLH +1.68%.
+Down: IP −3.14%; RDDT −2.31%; PEG −2.09%; COP −2.04%.
 
 **Macro**
-Oil (WTI) 76.94 (−0.75%); Gold 3,721.90 (+0.88%); 10-year Treasury yield 4.86%; Dollar index 105.98 (+0.06%).
+Oil (WTI) 77.15 (−0.48%); Gold 3,716.20 (+0.72%); 10-year Treasury yield 4.86%; Dollar index 106.00 (+0.07%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.74%; Germany DAX −0.64%; UK FTSE 100 −0.63%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.94%; Germany DAX −0.83%; UK FTSE 100 −0.77%.
 
 **Today**
-U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
+U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,253 (−3.50% in 24h, −30.7% in 30 days); Ether $1,383 (−5.00% in 24h, −24.0% in 30 days).
-Total market value $1.67T (−5.56%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,395 (−3.09% in 24h, −30.7% in 30 days); Ether $1,385 (−4.77% in 24h, −24.0% in 30 days).
+Total market value $1.67T (−5.69%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.67T (−5.56%); Bitcoin share 54.7%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.95 | -2.68% | +9.71% | +4.54% |
+| VIX | 24.12 | -1.99% | +10.49% | +5.28% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.97 | +0.05% | +1.18% | +2.48% |
-| Gold | 3,720.90 | +0.85% | -2.01% | -4.26% |
-| Oil (WTI) | 76.91 | -0.79% | -6.54% | -13.15% |
-| Bitcoin | 45,253.00 | -3.50% | -3.30% | -30.59% |
+| Dollar Index | 105.99 | +0.07% | +1.20% | +2.50% |
+| Gold | 3,717.80 | +0.76% | -2.09% | -4.34% |
+| Oil (WTI) | 77.05 | -0.61% | -6.37% | -13.00% |
+| Bitcoin | 45,395.00 | -3.09% | -3.14% | -30.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -120,9 +120,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system](https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html)
-- [Europe just cleared Tesla’s assisted-driving software — with a few notable catches](https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories)
-- [Chipotle adds $1.3B to share repurchase authorization](https://seekingalpha.com/news/4682470-chipotle-adds-13b-to-share-repurchase-authorization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Australia's central bank sells nearly half of its gold reserves](https://seekingalpha.com/news/4682431-australia-central-bank-sells-nearly-half-of-its-gold-reserves?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
