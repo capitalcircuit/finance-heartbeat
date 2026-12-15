@@ -1,62 +1,69 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.64%, Nasdaq 100 +0.92%, Dow +0.34% and Russell 2000 +0.38%. Largest S&P 500 pre-market move: ORCL +5.22%.
+The S&P 500 is up 0.38% at 7,011.32, with 295 of 503 stocks higher. Real Estate leads (+0.84%) and Health Care lags (−0.24%).
+
+**Market**
+Nasdaq +0.70%, Dow +0.13% and Russell 2000 −0.97%. 10-year Treasury yield 4.87%, up 1 bp; dollar index 105.98 (+0.06%); gold 3,702.80 (+0.36%); WTI crude 76.64 (−1.14%).
+
+**Volatility**
+VIX 23.45 (−4.71%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 4.5% below its 200-day average; 2-day RSI 34.
 
 **Movers**
-Up: ORCL +5.22%; TSLA +3.48%; MU +2.99%; CNP +2.99%; CMCSA +2.58%; WELL +2.39%.
-Down: RDDT −2.85%; PFE −2.08%; VRSK −1.76%.
+Up: ORCL +10.17% (with other information technology stocks); TSLA +4.31%; EQIX +3.79% (with other real estate stocks); MU +3.64% (earnings or outlook news).
+Down: RDDT −5.53%; PFE −4.02% (earnings or outlook news); ADBE −2.16%; AKAM −2.12% (giving back part of a +25% month).
 
-**Macro**
-Oil (WTI) 76.59 (−1.20%); Gold 3,702.10 (+0.34%); 10-year Treasury yield 4.87%; Dollar index 106.00 (+0.08%).
-
-**Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.98%; Germany DAX −0.83%; UK FTSE 100 −1.00%.
-
-**Today**
-U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.0%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected -0.1%, previous 0.1%); 8:30 AM PPI ex. Food/Energy/Transport (expected 5.0%, previous 4.8%).
-Earnings after the close: HEI, HEI.A, NDSN, WOR.
+**Filings**
+Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
+Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
+Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,213 (−3.39% in 24h, −30.0% in 30 days); Ether $1,389 (−4.59% in 24h, −23.8% in 30 days).
-Total market value $1.70T (−5.49%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,990 (−4.05% in 24h, −30.0% in 30 days); Ether $1,386 (−5.03% in 24h, −23.8% in 30 days).
+Total market value $1.69T (−5.73%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+
+**Watch next**
+- Today: BHP Group Limited (BHP) reports earnings.
+- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
-| Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
-| Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
-| VIX | 23.58 | -4.19% | +8.02% | +2.92% |
+| S&P 500 | 7,011.32 | +0.38% | -3.39% | -7.28% |
+| Nasdaq | 23,471.51 | +0.70% | -2.31% | -6.62% |
+| Dow | 48,562.92 | +0.13% | -4.29% | -7.23% |
+| Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
+| VIX | 23.45 | -4.71% | +7.42% | +2.36% |
 | 10Y Yield | 4.87 | +0.16% | -2.74% | -5.57% |
-| Dollar Index | 106.02 | +0.09% | +1.22% | +2.52% |
-| Gold | 3,699.70 | +0.27% | -2.57% | -4.80% |
-| Oil (WTI) | 76.56 | -1.24% | -6.96% | -13.55% |
-| Bitcoin | 45,213.00 | -3.39% | -3.63% | -30.83% |
+| Dollar Index | 105.98 | +0.06% | +1.18% | +2.49% |
+| Gold | 3,702.80 | +0.36% | -2.48% | -4.72% |
+| Oil (WTI) | 76.64 | -1.14% | -6.87% | -13.46% |
+| Bitcoin | 44,990.00 | -4.05% | -4.21% | -31.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 659.14 | -4.10% | +1.31% | +5.70% |
-| TSLA | 362.57 | +3.84% | -1.51% | -8.78% |
-| NVDA | 123.62 | -3.07% | -5.54% | -25.62% |
-| JPM | 294.09 | -2.91% | -6.57% | -14.21% |
-| MSFT | 428.19 | -2.66% | -6.62% | -18.13% |
-| PLTR | 175.89 | -2.19% | -0.94% | +2.51% |
-| AAPL | 332.67 | -1.77% | -4.80% | -6.26% |
-| XOM | 151.23 | -0.86% | -6.73% | -10.93% |
-| GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
-| AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
-| AMZN | 253.28 | +0.35% | -0.78% | -5.29% |
-| BRK-B | 561.38 | +0.12% | -2.59% | -4.82% |
+| TSLA | 376.90 | +3.95% | +3.35% | -3.41% |
+| AVGO | 355.79 | +2.20% | +14.02% | +2.53% |
+| META | 668.05 | +1.35% | +1.12% | +4.11% |
+| AMZN | 256.57 | +1.30% | -1.10% | -3.78% |
+| MSFT | 433.02 | +1.13% | -9.20% | -17.34% |
+| XOM | 149.75 | -0.98% | -7.98% | -12.22% |
+| NVDA | 122.55 | -0.87% | -5.63% | -24.75% |
+| GOOGL | 268.82 | +0.84% | -5.53% | -9.11% |
+| JPM | 292.86 | -0.42% | -5.99% | -15.41% |
+| BRK-B | 559.87 | -0.27% | -3.03% | -5.58% |
+| PLTR | 176.32 | +0.25% | -4.39% | +4.96% |
+| AAPL | 332.11 | -0.17% | -6.20% | -6.78% |
 
-**Top gainers:** BRVE +24.45% · IQMX +20.19% · ORKA +16.26% · MAAS +12.92% · PRM +11.50% · XE +10.30% · COAG +9.66% · SKYD +9.63%
-**Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
-**Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
+**Top gainers:** RLAY +15.10% · MANE +10.25% · KOD +9.03% · ORCL +10.03% · ABVX +8.74% · NBIS +6.74% · CBRS +7.62% · SYM +6.77%
+**Top losers:** SHG -7.28% · RDDT -5.53% · U -4.37% · ACI -4.57% · OKLO -4.51% · PARR -4.38% · KVYO -4.05% · TTAN -3.35%
+**Most active:** ANT +1.33% · NVDA -0.87% · ORCL +10.03% · SNDK +0.58% · SPCX +0.99% · IREN +3.86% · CRWV +5.03% · PFE -3.79%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
+## 🟢 Insider Buys (0 new, 17 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -121,14 +128,16 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [iShares India 50 ETF declares semi-annual distribution of $2.7410](https://seekingalpha.com/news/4682604-ishares-india-50-etf-declares-semi-annual-distribution-of-27410?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan International Hdgd Eqty Ldrd Overlay ETF declares $1.0262 dividend](https://seekingalpha.com/news/4682599-jpmorgan-international-hdgd-eqty-ldrd-overlay-etf-declares-1_0262-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares MSCI Intl Momentum Factor ETF declares semi-annual distribution of $5.5200](https://seekingalpha.com/news/4682602-ishares-msci-intl-momentum-factor-etf-declares-semi-annual-distribution-of-55200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Latin America 40 ETF declares semi-annual distribution of $0.6674](https://seekingalpha.com/news/4682601-ishares-latin-america-40-etf-declares-semi-annual-distribution-of-06674?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [US Large Cap Value ETF declares quarterly distribution of $0.1422](https://seekingalpha.com/news/4682600-us-large-cap-value-etf-declares-quarterly-distribution-of-01422?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Cybersecurity and Tech ETF declares semi-annual distribution of $4.4820](https://seekingalpha.com/news/4682598-ishares-cybersecurity-and-tech-etf-declares-semi-annual-distribution-of-44820?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan International Growth ETF declares $1.8335 annual dividend](https://seekingalpha.com/news/4682596-jpmorgan-international-growth-etf-declares-18335-annual-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI boom adds to stubborn U.S. inflation, wholesale price report shows](https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories)
+- [Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses](https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html)
+- [iShares JPX-Nikkei 400 ETF declares semi-annual distribution of $0.3251](https://seekingalpha.com/news/4682633-ishares-jpx-nikkei-400-etf-declares-semi-annual-distribution-of-03251?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Global Tech ETF declares semi-annual distribution of $2.2620](https://seekingalpha.com/news/4682632-ishares-global-tech-etf-declares-semi-annual-distribution-of-22620?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Core MSCI Total International Stock ETF declares semi-annual distribution of $0.9430](https://seekingalpha.com/news/4682631-ishares-core-msci-total-international-stock-etf-declares-semi-annual-distribution-of-09430?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [US Small Cap Growth ETF declares quarterly distribution of $0.0887](https://seekingalpha.com/news/4682630-us-small-cap-growth-etf-declares-quarterly-distribution-of-00887?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [US Micro Cap ETF declares quarterly distribution of $0.1806](https://seekingalpha.com/news/4682628-us-micro-cap-etf-declares-quarterly-distribution-of-01806?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [World ex US Core Equity 2 ETF declares quarterly distribution of $0.2208](https://seekingalpha.com/news/4682627-world-ex-us-core-equity-2-etf-declares-quarterly-distribution-of-02208?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [We're buying more of a newer position as the market enters oversold territory](https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html)
+- [Stocks to watch on Tuesday: ORCL, NVAX, PFE & more](https://seekingalpha.com/news/4682613-stocks-to-watch-on-tuesday-orcl-nvax-pfe-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OpenAI's Altman, Brockman try to shape DC's AI regulation push](https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
