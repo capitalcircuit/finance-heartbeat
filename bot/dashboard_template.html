@@ -788,7 +788,9 @@
 .drv { font-size:11.5px; line-height:1.5; margin-top:2px; max-width:430px; white-space:normal } .drv-h { color:var(--muted); overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical }
 .drv .sub,.why .sub { font-size:inherit } .rk { font-weight:600; margin-right:3px } .rk-common,.rk-company { color:var(--strong) } .rk-group,.rk-clue { color:var(--muted) }
 .sc-h a,.sc-w a,.note a,.evt summary { color:var(--strong)!important; text-decoration:underline; text-decoration-color:var(--line2); text-underline-offset:3px } .sc-h td { padding-top:5px!important; padding-bottom:5px!important } .sc-h .ev-v { font-size:12.5px; margin:0 } .sc-w { margin:10px 0 0; line-height:1.5; font-size:13px }
-.evt details { margin-top:4px; font-size:12.5px } .evt summary { cursor:pointer; color:var(--muted); text-decoration:underline }
+.evt details { margin-top:4px; font-size:12.5px } .evt tr.ev-x { cursor:pointer } .ev-dl { margin:6px 0 8px; display:grid; grid-template-columns:max-content 1fr; gap:4px 12px; max-width:80ch } .ev-dl dt { color:var(--muted) } .ev-dl dd { margin:0; line-height:1.5 } .ev-rt { color:var(--strong)!important; text-decoration:underline; text-underline-offset:3px; font-weight:600 }
+.vlag { margin:-4px 0 14px; display:flex; flex-wrap:wrap; gap:4px 18px; font-size:12px; color:var(--muted) } .vlag b { font-weight:600; color:var(--text) } .vlag[hidden] { display:none }
+@media (max-width:760px){ .ev-dl { grid-template-columns:1fr } .ev-dl dt { margin-top:4px } } .evt summary { cursor:pointer; color:var(--muted); text-decoration:underline }
 .rd { margin:0 0 10px } .rd>div { display:grid; grid-template-columns:150px 1fr; gap:2px 14px; padding:5px 0; border-bottom:1px solid var(--line2) } .rd dt { font-size:12px } .rd dd { margin:0; font-weight:600; font-size:13px } .rd dd .sub { font-weight:400 } .term { color:var(--muted); text-decoration:underline dotted; text-underline-offset:3px } .rd-h { display:inline-block; width:52px; text-align:left; margin-left:4px } #pg-read { margin:0; font-size:14px; line-height:1.55; max-width:78ch } #rd-def { margin-top:10px; font-size:12.5px } #rd-def summary { cursor:pointer; color:var(--muted) } #rd-def ul { margin:8px 0 0; padding-left:18px } #rd-def li { margin:0 0 6px } @media (max-width:600px) { .rd>div { grid-template-columns:1fr } }
 .cx-dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--up); margin-right:6px } html[data-view="crypto"] .subbar .upd-stocks { display:none!important } .cx-pick { border-bottom:1px solid var(--line) } @media (max-width:640px) { #cx-table.clip tbody tr:nth-child(n+11):nth-child(-n+30) { display:table-row } }
 .cx-jump { background:none; border:0; color:var(--strong); font:inherit; padding:8px 4px; margin-left:10px; cursor:pointer; text-decoration:underline; text-underline-offset:3px } .cx-mkts { scroll-margin-top:60px } @media (max-width:640px) { .cx-any { display:flex; align-items:center; justify-content:space-between } .cx-any label { font-size:0 } .cx-any select { margin-left:0!important; font-size:16px } }
@@ -873,6 +875,7 @@
         <a role="menuitem" href="/savings"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span><div><b>High-Yield Savings</b><small>Earn more on your cash with SoFi</small></div></a>
       </div></div>
     <a class="nv" href="/crypto" data-g="crypto">Crypto</a>
+    <a class="nv" href="/signal-scorecard" data-g="evidence">Scorecard</a>
     <a class="nv nv-sofi" href="/savings" data-g="sofi">Savings</a>
   </nav>
     <button class="tb-btn theme-btn" id="theme-btn" aria-label="Switch light or dark mode" title="Light / dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
@@ -888,6 +891,7 @@
     <a id="wl-chip" class="wl-chip" href="/watchlist" hidden></a>
     <button id="fresh" class="fresh" hidden>New data · refresh</button></div>
     <div class="bw"><div class="sub" id="breadthTxt"></div><div class="breadth"><div id="breadthBar"></div></div></div></div>
+  <p class="vlag" id="vlag" hidden></p>
 
   <div class="tape" id="tape"></div>
 
@@ -1157,6 +1161,7 @@
     <li><b>Filing times.</b> Insider trades show when the SEC accepted the report. The House and the Senate publish only the day.</li>
     <li><b>Daily check.</b> A separate program compares a random sample with the official filings every day. <a href="/data-check">See the latest result</a>.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 15, 2026</b> Scorecard: its own menu item; each test opens to its rule, sample and method, and eight of them open in the Rule Tester. Data pages say where their numbers come from and how late they arrive.</li>
     <li><b>Dec 15, 2026</b> Crypto: "Short setup (tested)" in the Green in a row list (coins below their 7-day average with 3 or more green hours in a row), with its record on the Scorecard.</li>
     <li><b>Dec 15, 2026</b> Crypto: a Momentum list (Hyperliquid perps ranked by their last 28 days) with the record of the tested weekly rule, and three new crypto tests on the Scorecard (momentum, take-profit and stop levels, candle and % screens).</li>
     <li><b>Dec 14, 2026</b> Crypto: a "Green in a row" list (green 5-minute, 15-minute or 1-hour candles in a row, and quick 2% or 5% rises, for the 40 busiest Hyperliquid perps) with a test of what happened next: lower slightly more often, but no lower on average.</li>
@@ -3201,7 +3206,24 @@ const VHEAD = {
   portfolio: ["Portfolio", "Track holdings and a watchlist. Saved in this browser only."],
   sofi: ["High-yield savings", "How a high-yield savings account compares with a regular one."],
 };
-function viewHead(v) { document.documentElement.dataset.view = v;  // views with their own page heading (institutions, Congress, sectors, leaderboards) hide this one
+// where each page's data comes from and how late it arrives (shown under the page heading)
+const LAG = {
+  politicians: [["House Clerk, Senate eFD", "reported up to 45 days after the trade, later with extensions"], ["", "amounts are ranges"]],
+  insiders: [["SEC Form 4", "due within 2 business days of the trade"]],
+  inst: [["SEC 13F", "filed up to 45 days after each quarter ends; holdings as of the quarter's last day"]],
+  gov: [["USAspending.gov", "defense contracts published about 90 days late"]],
+  together: [["SEC Form 4", "2 business days"], ["House and Senate reports", "up to 45 days"], ["13F", "up to 45 days after the quarter"]],
+  flow: [["SEC Form 4", "2 business days"], ["House and Senate reports", "up to 45 days"], ["13F", "up to 45 days after the quarter"]],
+  now: [["SEC Form 4", "2 business days"], ["House and Senate reports", "up to 45 days"], ["prices", "Yahoo Finance, may be delayed"]],
+  filings: [["SEC EDGAR", "read every 10 minutes"], ["IPO dates", "Nasdaq and NYSE calendars"]],
+  options: [["Yahoo Finance", "read once a day after the close"]],
+  screener: [["prices", "Yahoo Finance, may be delayed"], ["statements", "SEC filings"]],
+  react: [["earnings dates", "Nasdaq"], ["prices", "Yahoo Finance"]],
+  crypto: [["prices", "Hyperliquid, live"], ["market values", "CoinGecko, up to 2 minutes old"]],
+  evidence: [["past data", "each test names its source and period"]],
+};
+function viewHead(v) { document.documentElement.dataset.view = v; const lg = LAG[v]; $("vlag").hidden = !lg;
+  if (lg) $("vlag").innerHTML = lg.map(([a, b]) => `<span>${a ? `<b>${esc(a)}</b>${b ? ": " : ""}` : ""}${esc(b)}</span>`).join("");  // views with their own page heading (institutions, Congress, sectors, leaderboards) hide this one
   const h = VHEAD[v]; $("vh").hidden = !h; if (!h) return;
   $("vh-t").textContent = h[0]; $("vh-d").textContent = typeof h[1] === "function" ? h[1]() : h[1];
 }
@@ -4143,6 +4165,17 @@ document.addEventListener("visibilitychange", () => {
 setTimeout(() => poll(), 2 * 60e3); setInterval(() => poll(), 30e3);
 
 // ---------- Signal scorecard: bot/evidence.json (numbers from research/RESULTS*.md) ----------
+// Scorecard tests the Rule Tester can run on one ticker: [tester address, how close it is]
+const EV_RT = {
+  dip: ["r=rsi&n=2&a=10&b=70&t=1&s=SPY", "Closest version: sells when RSI(2) rises above 70, which differs from the tested exit."],
+  trend200: ["r=ma&n=200&s=SPY", "Same rule, used as a buy/sell switch."],
+  trend10: ["r=ma&n=210&s=SPY", "About 10 months of trading days, checked every day instead of at month end."],
+  btctrend: ["r=ma&n=50&s=BTC-USD", "Same rule on Bitcoin."],
+  oversold: ["r=drop&a=15&n=21&b=21&s=AAPL", "Same rule on one stock at a time; the test used all S&P 500 stocks."],
+  rsi: ["r=rsi&n=14&a=30&b=55&s=AAPL", "Closest version: buy under 30, sell above 55."],
+  rsi2: ["r=rsi&n=2&a=10&b=70&t=1&s=AAPL", "Closest version: sells on RSI(2) above 70 instead of after 5 days."],
+  setups: ["r=break&a=252&b=20&s=AAPL", "One of the tested patterns: the 52-week-high breakout."],
+};
 const EV_V = { held: ["Held up", "up"], mixed: ["Mixed", "mix"], none: ["No edge", "down"], todo: ["Not tested yet", "todo"] };
 let evF = "";
 // extra return over the S&P 500 in the month after a signal, for signals of the last 1, 3 and 5 years (research/scorecard_recent.py)
@@ -4172,7 +4205,7 @@ function evShow(id) {
   const cnt = k => X.items.filter(x => x.v === k).length, tested = X.items.length - cnt("todo"), L = X.items.filter(x => !evF || x.v === evF);
   el.innerHTML = `<div class="card"><p class="ev-lead">We tested ${tested} popular signals. <b>${cnt("held")} held up, ${cnt("mixed")} were mixed and ${cnt("none")} showed no edge.</b> None of the stock-picking signals reliably beat simply holding the market.</p>
     <div class="seg seg-wrap" id="ev-f">${[["", "All"], ...Object.entries(EV_V).map(([k, v]) => [k, v[0]])].map(([k, t]) => `<button class="${evF === k ? "on" : ""}" data-k="${k}">${t} (${k ? cnt(k) : X.items.length})</button>`).join("")}</div>
-    <div class="scroll" style="max-height:none"><table class="evt" data-noclip="1"><thead><tr><th>Signal</th><th>Sample</th><th class="r">Result</th><th class="r">Benchmark</th><th>Measure</th><th class="r" title="Extra return over the S&amp;P 500 in the month after a signal, percentage points">1 yr</th><th class="r">3 yrs</th><th class="r">5 yrs</th><th>Verdict</th></tr></thead><tbody>${L.map(x => `<tr id="ev-${x.id}"><td><h3><a href="${esc(x.go)}">${esc(x.name)}</a></h3><p>${esc(x.what)}</p><p>${esc(x.why)}</p>${x.how && x.v !== "todo" ? `<details${x.id === id ? " open" : ""}><summary>How it was tested</summary><p>${esc(x.how)}</p></details>` : ""}</td>
+    <div class="scroll" style="max-height:none"><table class="evt" data-noclip="1"><thead><tr><th>Signal</th><th>Sample</th><th class="r">Result</th><th class="r">Benchmark</th><th>Measure</th><th class="r" title="Extra return over the S&amp;P 500 in the month after a signal, percentage points">1 yr</th><th class="r">3 yrs</th><th class="r">5 yrs</th><th>Verdict</th></tr></thead><tbody>${L.map(x => `<tr id="ev-${x.id}"><td><h3><a href="${esc(x.go)}">${esc(x.name)}</a></h3><p>${esc(x.what)}</p><p>${esc(x.why)}</p>${x.how && x.v !== "todo" ? `<details${x.id === id ? " open" : ""}><summary>Rule, sample and method</summary><dl class="ev-dl"><dt>Rule</dt><dd>${esc(x.what)}</dd>${x.n ? `<dt>Sample</dt><dd>${esc(x.n)}</dd>` : ""}<dt>Measured as</dt><dd>${esc(x.unit || "–")}</dd><dt>How it was tested</dt><dd>${esc(x.how)}</dd></dl>${EV_RT[x.id] ? `<a class="ev-rt" href="#tester/${EV_RT[x.id][0]}">Try it on any ticker in the Rule Tester</a> <span class="sub">${esc(EV_RT[x.id][1])}</span>` : ""}</details>` : ""}</td>
       <td class="m">${esc(x.kind)}${x.n ? "<br>" + esc(x.n) : ""}</td><td class="r">${esc(x.got || "–")}</td><td class="r">${esc(x.vs || "–")}</td><td class="m">${esc(x.unit || "")}</td>${["1", "3", "5"].map(y => `<td class="r">${evNum(evRec(x.id, y))}</td>`).join("")}<td><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span></td></tr>`).join("")}</tbody></table></div>
       <div class="note">1, 3 and 5 yrs: average return in the month after a signal minus the S&amp;P 500, in percentage points, for signals from that period. The same stocks on any day: ${["1", "3", "5"].map(y => evNum(evRec("_any", y))).join(", ")}. A dash means the signal isn't about single stocks or there isn't enough history.</div></div>
     ${evReg()}
@@ -4182,6 +4215,8 @@ function evShow(id) {
       <li>Stock tests use today's S&amp;P 500 companies, so companies that failed and left the index are missing. That makes the results look a little better than they really were. The index tests don't have this problem.</li>
       <li>Past results don't predict future returns. This is research, not financial advice. Last updated ${fDay(X.updated)}, ${X.updated.slice(0, 4)}.</li></ul></div>`;
   $("ev-f").querySelectorAll("button").forEach(b => b.onclick = () => { evF = b.dataset.k; evShow(""); });
+  el.querySelectorAll(".evt tbody tr").forEach(tr => { const d = tr.querySelector("details"); if (!d) return; tr.classList.add("ev-x");   // a click anywhere on the row opens its details
+    tr.onclick = e => { if (e.target.closest("a,summary,details") || getSelection().toString()) return; d.open = !d.open; }; });
   setTitle("Signal scorecard: which trading signals work · Capital Circuit");
   const t = id && document.getElementById("ev-" + id); if (t) { t.classList.add("hit"); setTimeout(() => t.scrollIntoView({ block: "center" }), 60); }
 }
@@ -4189,7 +4224,7 @@ function evShow(id) {
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", together: "invest", check: "invest", evidence: "invest", portfolio: "money", sofi: "money" }[v];
+  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", together: "invest", check: "invest", evidence: "evidence", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
