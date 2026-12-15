@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.33%, Nasdaq 100 +0.40% and Dow +0.16%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.42%) to Australia ASX 200 (−0.32%).
+U.S. index futures: S&P 500 +0.32%, Nasdaq 100 +0.36% and Dow +0.17%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.53%) to Australia ASX 200 (−0.28%).
 
 **Asia**
-Japan Nikkei 225 −0.60%; South Korea KOSPI −1.42%; Australia ASX 200 −0.32%.
+Japan Nikkei 225 −0.66%; South Korea KOSPI −1.53%; Australia ASX 200 −0.28%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.89 (+0.11%); Dollar-yuan (USD/CNY) 6.685 (+0.00%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 77.33 (−0.25%); Gold 3,697.00 (+0.20%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.77 (+0.04%); Dollar-yuan (USD/CNY) 6.685 (+0.00%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.27 (−0.32%); Gold 3,703.80 (+0.38%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Trump signs trade deal with India, saying it is worth $500 billion
-China: How the Zhuhai air show revealed China’s tech prowess – and economic divides
+China: China’s CIC posts 23% profit rise amid strong returns on overseas investment
 Global: Cloudflare CEO: AI will make the internet safer, but expect some disruption first
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,639 (−4.42% in 24h, −28.0% in 30 days); Ether $1,387 (−6.07% in 24h, −20.7% in 30 days).
+Bitcoin $45,689 (−4.12% in 24h, −28.7% in 30 days); Ether $1,389 (−5.75% in 24h, −21.4% in 30 days).
 Total market value $1.70T (−4.67%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total market value $1.70T (−4.67%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.97 | +0.44% | +1.27% | +2.71% |
-| Gold | 3,697.50 | -1.23% | -2.31% | -4.83% |
-| Oil (WTI) | 77.36 | +0.21% | -5.18% | -12.82% |
-| Bitcoin | 45,639.00 | -4.42% | -9.49% | -28.84% |
+| Dollar Index | 105.95 | +0.42% | +1.26% | +2.70% |
+| Gold | 3,701.70 | -1.12% | -2.20% | -4.73% |
+| Oil (WTI) | 77.31 | +0.14% | -5.25% | -12.88% |
+| Bitcoin | 45,689.00 | -4.12% | -9.49% | -28.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.70T (−4.67%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -110,10 +110,6 @@ _No new open-market insider buys above threshold._
 - [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
-
-## 📰 Headlines
-- [Analysts skeptical as Trump seeks deal to ship U.S. crude oil to China for refining](https://seekingalpha.com/news/4682393-analysts-skeptical-as-trump-seeks-deal-to-ship-us-crude-oil-to-china-for-refining?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nscale explored Ionic Digital merger in recent days - Reuters](https://seekingalpha.com/news/4682394-nscale-explored-ionic-digital-merger-in-recent-days-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
