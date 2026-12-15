@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.61% at 6,941.69, with 114 of 503 stocks higher. Information Technology leads (+0.59%) and Energy lags (−1.65%).
+The S&P 500 is down 0.64% at 6,940.22, with 110 of 503 stocks higher. Information Technology leads (+0.70%) and Energy lags (−1.76%).
 
 **Market**
-Nasdaq +0.03%, Dow −1.25% and Russell 2000 −0.43%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.79 (−0.12%); gold 3,726.80 (+1.01%); WTI crude 75.84 (−2.17%).
+Nasdaq +0.02%, Dow −1.28% and Russell 2000 −0.56%. 10-year Treasury yield 4.85%, down 1 bp; dollar index 105.76 (−0.15%); gold 3,724.70 (+0.95%); WTI crude 75.74 (−2.30%).
 
 **Volatility**
-VIX 24.73 (+0.49%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.5% below its 200-day average; 2-day RSI 5, oversold.
+VIX 25.01 (+1.63%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.5% below its 200-day average; 2-day RSI 5, oversold.
 
 **Movers**
-Up: ORCL +10.43% (with other information technology stocks); DDOG +7.39% (with other information technology stocks); ILMN +4.82% (regulatory news); OKTA +4.52% (with other information technology stocks).
-Down: COIN −5.41% (Bitcoin −3.56%); EXPE −4.35% (with other consumer discretionary stocks); PFE −4.33% (earnings or outlook news); INCY −4.32% (with other health care stocks).
+Up: ORCL +11.25% (with other information technology stocks); DDOG +7.52% (with other information technology stocks); ILMN +5.18% (regulatory news); FLEX +4.74% (with other information technology stocks).
+Down: COIN −5.44% (Bitcoin −3.73%); INCY −4.98% (with other health care stocks); EXPE −4.47% (with other consumer discretionary stocks); PFE −4.47% (earnings or outlook news).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,7 +21,7 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,993 (−3.56% in 24h, −30.5% in 30 days); Ether $1,388 (−3.89% in 24h, −23.5% in 30 days).
+Bitcoin $44,931 (−3.73% in 24h, −30.5% in 30 days); Ether $1,387 (−3.90% in 24h, −23.5% in 30 days).
 Total market value $1.68T (−6.06%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -32,39 +32,43 @@ Total market value $1.68T (−6.06%); Bitcoin share 53.5%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,941.69 | -0.61% | -4.35% | -8.20% |
-| Nasdaq | 23,315.19 | +0.03% | -2.96% | -7.24% |
-| Dow | 47,894.55 | -1.25% | -5.61% | -8.51% |
-| Russell 2000 | 2,609.42 | -0.43% | -3.94% | -6.49% |
-| VIX | 24.73 | +0.49% | +13.28% | +7.94% |
-| 10Y Yield | 4.86 | -0.08% | -2.98% | -5.80% |
-| Dollar Index | 105.79 | -0.12% | +1.01% | +2.31% |
-| Gold | 3,726.80 | +1.01% | -1.85% | -4.10% |
-| Oil (WTI) | 75.84 | -2.17% | -7.84% | -14.36% |
-| Bitcoin | 44,993.00 | -3.56% | -4.24% | -31.26% |
+| S&P 500 | 6,940.22 | -0.64% | -4.37% | -8.22% |
+| Nasdaq | 23,314.07 | +0.02% | -2.96% | -7.25% |
+| Dow | 47,876.66 | -1.28% | -5.64% | -8.54% |
+| Russell 2000 | 2,605.83 | -0.56% | -4.07% | -6.62% |
+| VIX | 25.01 | +1.63% | +14.57% | +9.17% |
+| 10Y Yield | 4.85 | -0.29% | -3.18% | -6.00% |
+| Dollar Index | 105.76 | -0.15% | +0.97% | +2.27% |
+| Gold | 3,724.70 | +0.95% | -1.91% | -4.16% |
+| Oil (WTI) | 75.74 | -2.30% | -7.96% | -14.48% |
+| Bitcoin | 44,931.00 | -3.73% | -4.25% | -31.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 180.54 | +2.64% | -2.10% | +7.47% |
-| XOM | 147.94 | -2.18% | -9.09% | -13.28% |
-| NVDA | 121.23 | -1.93% | -6.65% | -25.56% |
-| AVGO | 354.39 | +1.80% | +13.57% | +2.13% |
-| TSLA | 368.84 | +1.73% | +1.13% | -5.48% |
-| META | 669.82 | +1.62% | +1.39% | +4.38% |
-| JPM | 289.76 | -1.47% | -6.99% | -16.30% |
-| BRK-B | 554.45 | -1.23% | -3.97% | -6.49% |
-| AAPL | 329.42 | -0.98% | -6.96% | -7.54% |
-| MSFT | 424.44 | -0.88% | -11.00% | -18.98% |
-| GOOGL | 265.33 | -0.47% | -6.75% | -10.29% |
-| AMZN | 253.78 | +0.20% | -2.18% | -4.83% |
+| PLTR | 180.76 | +2.77% | -1.98% | +7.60% |
+| XOM | 147.86 | -2.23% | -9.14% | -13.32% |
+| NVDA | 121.28 | -1.89% | -6.61% | -25.53% |
+| TSLA | 369.10 | +1.80% | +1.21% | -5.41% |
+| AVGO | 354.23 | +1.76% | +13.52% | +2.08% |
+| JPM | 289.80 | -1.46% | -6.98% | -16.29% |
+| META | 668.72 | +1.45% | +1.23% | +4.21% |
+| BRK-B | 554.01 | -1.31% | -4.05% | -6.57% |
+| AAPL | 329.21 | -1.04% | -7.02% | -7.60% |
+| MSFT | 423.93 | -0.99% | -11.10% | -19.08% |
+| GOOGL | 265.16 | -0.54% | -6.81% | -10.35% |
+| AMZN | 253.61 | +0.13% | -2.24% | -4.89% |
 
-**Top gainers:** RLAY +15.61% · MANE +13.03% · QNT +12.70% · ABVX +12.00% · ORCL +10.34% · NET +10.28% · FSLY +9.53% · HSAI +9.10%
-**Top losers:** SLS -17.45% · ACI -9.52% · GRAL -9.14% · WRBY -8.51% · VIRT -7.43% · SHG -7.35% · WF -7.00% · CVI -7.00%
-**Most active:** NVDA -1.93% · ANT +4.94% · ORCL +10.34% · SPCX +0.91% · SNDK -2.44% · PFE -4.32% · STLA -0.33% · IREN +2.77%
+**Top gainers:** RLAY +15.83% · MANE +13.30% · QNT +12.74% · ABVX +11.86% · ORCL +11.28% · FSLY +10.08% · NET +9.91% · IQMX +9.50%
+**Top losers:** SLS -17.66% · ACI -9.61% · WRBY -8.77% · VIRT -7.93% · GRAL -7.42% · SHG -7.32% · CVI -7.31% · WF -6.99%
+**Most active:** NVDA -1.88% · ANT +5.32% · ORCL +11.28% · SPCX +0.95% · SNDK -2.47% · PFE -4.56% · STLA -0.49% · IREN +3.68%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 18 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [COFS](https://www.sec.gov/Archives/edgar/data/1788993/000114036126048128/0001140361-26-048128-index.htm) | Burrough Eric E | Director | $160.65K | 5.5 | +2.7% | 2026-12-14 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -99,6 +103,7 @@ _No new open-market insider buys above threshold._
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **EQBK** (EQUITY BANCSHARES INC): 2 insiders, $229.88K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
+- **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
 - **LFMD** (LifeMD, Inc.): 2 insiders, $135.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
@@ -129,13 +134,13 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [U.S. Army awards $95M contract to Leidos](https://seekingalpha.com/news/4682778-us-army-awards-95m-contract-to-leidos?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [DRAM chip prices forecast to fall 12% in 2028 and 30% in 2029: Omdia](https://seekingalpha.com/news/4682780-dram-chip-prices-forecast-to-fall-12-percent-in-2028-and-30-percent-in-2029-omdia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Heart Test Laboratories reports Q2 results](https://seekingalpha.com/news/4682813-heart-test-laboratories-reports-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gencor reports Q4 results](https://seekingalpha.com/news/4682811-gencor-reports-q4-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares MSCI Sweden ETF declares semi-annual distribution of $0.4638](https://seekingalpha.com/news/4682810-ishares-msci-sweden-etf-declares-semi-annual-distribution-of-04638?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [DFA Dimensional Short-Duration Fixed Income ETF declares $0.4777 dividend](https://seekingalpha.com/news/4682806-dfa-dimensional-short-duration-fixed-income-etf-declares-0_4777-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [DFA Dimensional National Municipal Bond ETF declares $0.2293 dividend](https://seekingalpha.com/news/4682805-dfa-dimensional-national-municipal-bond-etf-declares-0_2293-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Malaysia ETF declares semi-annual distribution of $0.5428](https://seekingalpha.com/news/4682826-ishares-msci-malaysia-etf-declares-semi-annual-distribution-of-05428?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Belgium ETF declares semi-annual distribution of $0.2175](https://seekingalpha.com/news/4682825-ishares-msci-belgium-etf-declares-semi-annual-distribution-of-02175?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Algoma Steel gets C$31.5M Canadian federal funding for plate and beam mill projects](https://seekingalpha.com/news/4682790-algoma-steel-gets-c-31_5m-canadian-federal-funding-for-plate-and-beam-mill-projects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Japan Value ETF declares semi-annual distribution of $1.4330](https://seekingalpha.com/news/4682824-ishares-msci-japan-value-etf-declares-semi-annual-distribution-of-14330?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Japan ETF declares semi-annual distribution of $0.3488](https://seekingalpha.com/news/4682823-ishares-msci-japan-etf-declares-semi-annual-distribution-of-03488?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cizzle Brands Corporation reports Q1 results](https://seekingalpha.com/news/4682820-cizzle-brands-corporation-reports-q1-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Italy ETF declares semi-annual distribution of $0.8092](https://seekingalpha.com/news/4682822-ishares-msci-italy-etf-declares-semi-annual-distribution-of-08092?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
