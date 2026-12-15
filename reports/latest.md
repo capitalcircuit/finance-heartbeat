@@ -1,33 +1,30 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 1:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 2:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.73%, Nasdaq 100 +0.64% and Dow +0.67%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.95%).
+U.S. index futures: S&P 500 +0.72%, Nasdaq 100 +0.64% and Dow +0.67%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.57%; China Shanghai Composite +0.08%; China Shenzhen Component +0.95%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.26%.
-
-**Europe**
-Euro Stoxx 50 +0.00%; Germany DAX +0.17%; France CAC 40 −0.17%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.57%; China Shanghai Composite −0.05%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.20%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.90 (+0.12%); Dollar-yuan (USD/CNY) 6.701 (+0.23%); Euro (EUR/USD) 1.073 (−0.15%); Oil (WTI) 77.91 (+0.50%); Gold 3,716.50 (+0.73%); 10-year Treasury yield 4.86%.
+Dollar-yuan (USD/CNY) 6.7 (+0.22%); Euro (EUR/USD) 1.073 (−0.12%); Oil (WTI) 77.90 (+0.49%); Gold 3,718.50 (+0.78%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
-China: State Street taps HSBC veteran Daisy Ho to lead Asia-Pacific business from Hong Kong
+China: Ningbo joins trillion-yuan export club as China’s trade machine defies Western pushback
 Global: Nvidia shares erase all gains since Jensen Huang returned as CEO
 Europe: US signs trade deals with Vietnam and India at G20
 
 **Crypto**
-Bitcoin $43,712 (−8.02% in 24h, −31.6% in 30 days); Ether $1,358 (−8.60% in 24h, −24.2% in 30 days).
-Total market value $1.66T (−7.12%); Bitcoin share 53.1%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,001 (−7.52% in 24h, −32.3% in 30 days); Ether $1,363 (−8.38% in 24h, −24.7% in 30 days).
+Total market value $1.65T (−7.27%); Bitcoin share 53.1%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Today: BHP Group Limited (BHP) reports earnings.
-- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
+- Today after the close: Heico Corporation (HEI) reports earnings; analysts expect EPS of $1.62.
+- Today after the close: Heico Corporation (HEI.A) reports earnings.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +35,10 @@ Total market value $1.66T (−7.12%); Bitcoin share 53.1%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
-| Gold | 3,715.70 | +0.71% | -2.14% | -4.39% |
-| Oil (WTI) | 77.89 | +0.48% | -5.35% | -12.05% |
-| Bitcoin | 43,712.00 | -8.02% | -13.41% | -31.92% |
+| Dollar Index | 106.04 | +0.11% | +1.24% | +2.54% |
+| Gold | 3,717.70 | +0.76% | -2.09% | -4.34% |
+| Oil (WTI) | 77.91 | +0.50% | -5.32% | -12.03% |
+| Bitcoin | 44,001.00 | -7.52% | -12.81% | -31.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,7 +123,9 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Navitas to co-invest up to $100M with X-FAB to boost U.S. SiC capacity](https://seekingalpha.com/news/4682413-navitas-to-co-invest-up-to-100m-with-x-fab-to-boost-us-sic-capacity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Leidos unit lands $88.09M Foreign Military Sales contract for U.K. undersea test systems](https://seekingalpha.com/news/4682407-leidos-unit-lands-8809m-foreign-military-sales-contract-for-uk-undersea-test-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lockheed Martin unit lands $96.65M Navy modification for AEGIS foreign military sales](https://seekingalpha.com/news/4682408-lockheed-martin-unit-lands-9665m-navy-modification-for-aegis-foreign-military-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic signs 15-year lease for Australian data centre](https://seekingalpha.com/news/4682412-anthropic-signs-15-year-lease-for-australian-data-centre?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
