@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.65% at 6,939.10, with 116 of 503 stocks higher. Information Technology leads (+0.34%) and Energy lags (−1.92%).
+The S&P 500 is down 0.71% at 6,935.31, with 109 of 503 stocks higher. Information Technology leads (+0.27%) and Energy lags (−2.04%).
 
 **Market**
-Nasdaq −0.09%, Dow −1.15% and Russell 2000 −0.52%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.74 (−0.17%); gold 3,742.20 (+1.43%); WTI crude 76.15 (−1.77%).
+Nasdaq −0.18%, Dow −1.18% and Russell 2000 −0.70%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.73 (−0.17%); gold 3,736.90 (+1.28%); WTI crude 76.13 (−1.79%).
 
 **Volatility**
-VIX 24.30 (−1.26%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.5% below its 200-day average; 2-day RSI 5, oversold.
+VIX 24.31 (−1.22%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.5% below its 200-day average; 2-day RSI 5, oversold.
 
 **Movers**
-Up: ORCL +10.02% (with other information technology stocks); DDOG +6.41% (with other information technology stocks); OKTA +6.12% (with other information technology stocks); FLEX +5.14% (with other information technology stocks).
-Down: JKHY −5.10% (an analyst rating change); PFE −4.95% (earnings or outlook news); EQT −4.84% (Energy sector −1.92%); EXPE −4.79% (an analyst rating change).
+Up: ORCL +10.10% (with other information technology stocks); DDOG +6.37% (with other information technology stocks); OKTA +5.88% (with other information technology stocks); FLEX +5.09% (with other information technology stocks).
+Down: PFE −5.06% (earnings or outlook news); JKHY −5.00% (an analyst rating change); EQT −4.90% (Energy sector −2.04%); EXPE −4.82% (an analyst rating change).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,331 (−2.69% in 24h, −29.8% in 30 days); Ether $1,405 (−2.34% in 24h, −22.5% in 30 days).
-Total market value $1.70T (−5.00%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,414 (−2.45% in 24h, −29.8% in 30 days); Ether $1,409 (−2.00% in 24h, −22.5% in 30 days).
+Total market value $1.70T (−5.07%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,43 +32,39 @@ Total market value $1.70T (−5.00%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,939.10 | -0.65% | -4.38% | -8.23% |
-| Nasdaq | 23,286.84 | -0.09% | -3.08% | -7.36% |
-| Dow | 47,944.00 | -1.15% | -5.51% | -8.41% |
-| Russell 2000 | 2,606.93 | -0.52% | -4.03% | -6.58% |
-| VIX | 24.30 | -1.26% | +11.31% | +6.07% |
+| S&P 500 | 6,935.31 | -0.71% | -4.43% | -8.28% |
+| Nasdaq | 23,267.39 | -0.18% | -3.16% | -7.43% |
+| Dow | 47,927.11 | -1.18% | -5.54% | -8.44% |
+| Russell 2000 | 2,602.15 | -0.70% | -4.21% | -6.75% |
+| VIX | 24.31 | -1.22% | +11.36% | +6.11% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.74 | -0.17% | +0.95% | +2.25% |
-| Gold | 3,742.20 | +1.43% | -1.45% | -3.71% |
-| Oil (WTI) | 76.15 | -1.77% | -7.46% | -14.01% |
-| Bitcoin | 45,331.00 | -2.69% | -3.26% | -30.56% |
+| Dollar Index | 105.73 | -0.17% | +0.95% | +2.25% |
+| Gold | 3,736.90 | +1.28% | -1.59% | -3.84% |
+| Oil (WTI) | 76.13 | -1.79% | -7.49% | -14.04% |
+| Bitcoin | 45,414.00 | -2.45% | -3.19% | -30.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 147.30 | -2.60% | -9.49% | -13.65% |
-| NVDA | 120.53 | -2.50% | -7.19% | -25.99% |
-| AVGO | 356.64 | +2.45% | +14.29% | +2.78% |
-| PLTR | 178.99 | +1.76% | -2.94% | +6.55% |
-| TSLA | 366.59 | +1.11% | +0.52% | -6.06% |
-| BRK-B | 555.22 | -1.10% | -3.84% | -6.36% |
-| META | 666.13 | +1.06% | +0.83% | +3.81% |
-| GOOGL | 264.19 | -0.90% | -7.16% | -10.68% |
-| AAPL | 329.84 | -0.85% | -6.84% | -7.42% |
-| MSFT | 425.49 | -0.63% | -10.78% | -18.78% |
-| JPM | 292.46 | -0.55% | -6.12% | -15.52% |
-| AMZN | 253.71 | +0.17% | -2.20% | -4.86% |
+| XOM | 146.96 | -2.82% | -9.70% | -13.85% |
+| NVDA | 120.54 | -2.49% | -7.18% | -25.98% |
+| AVGO | 356.20 | +2.32% | +14.15% | +2.65% |
+| PLTR | 178.74 | +1.62% | -3.08% | +6.40% |
+| TSLA | 367.36 | +1.32% | +0.73% | -5.86% |
+| BRK-B | 554.77 | -1.18% | -3.91% | -6.44% |
+| GOOGL | 263.87 | -1.02% | -7.27% | -10.79% |
+| AAPL | 329.95 | -0.82% | -6.81% | -7.39% |
+| META | 664.30 | +0.78% | +0.56% | +3.52% |
+| MSFT | 425.17 | -0.71% | -10.84% | -18.84% |
+| JPM | 292.68 | -0.48% | -6.05% | -15.46% |
+| AMZN | 253.31 | +0.01% | -2.36% | -5.00% |
 
-**Top gainers:** RLAY +15.63% · MANE +13.92% · ABVX +11.57% · NET +11.16% · ORCL +9.97% · RBRK +9.15% · FSLY +9.07% · HSAI +8.28%
-**Top losers:** SLS -18.79% · VIRT -10.72% · ACI -11.03% · GRAL -10.19% · WRBY -9.58% · KVYO -8.19% · HUBS -6.35% · SHG -6.85%
-**Most active:** NVDA -2.50% · ANT +5.46% · ORCL +9.97% · SPCX +1.01% · SNDK -4.15% · PFE -4.95% · STLA -1.30% · NIO -5.98%
+**Top gainers:** RLAY +14.91% · MANE +13.80% · ABVX +11.50% · NET +11.00% · ORCL +10.27% · RBRK +8.95% · FSLY +8.38% · IQMX +8.18%
+**Top losers:** SLS -19.43% · GRAL -11.28% · ACI -10.78% · VIRT -9.75% · WRBY -10.30% · KVYO -7.75% · WF -7.22% · SHG -7.17%
+**Most active:** NVDA -2.50% · ANT +5.19% · ORCL +10.27% · SPCX +1.18% · SNDK -4.47% · PFE -4.99% · STLA -1.47% · INTC +0.33%
 
-## 🟢 Insider Buys (1 new, 8 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [GROV](https://www.sec.gov/Archives/edgar/data/1841761/000184176126000137/0001841761-26-000137-index.htm) | Karp Jason H. | Director | $49.77K | 3.7 | +15.7% | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 7 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -134,11 +130,7 @@ Total market value $1.70T (−5.00%); Bitcoin share 53.6%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Oracle delivering 'strong execution,' offering investors better cash flow visibility: BNP](https://seekingalpha.com/news/4682971-oracle-delivering-strong-execution-offering-investors-better-cash-flow-visibility-bnp?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lakers challenge Charter over $200M broadcast rights dispute](https://seekingalpha.com/news/4682953-lakers-challenge-charter-over-200m-broadcast-rights-dispute?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [1-800-Flowers.com and social media influencers are a natural fit](https://seekingalpha.com/news/4682970-1-800-flowerscom-and-social-media-influencers-are-a-natural-fit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it](https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html)
-- [Principal’s 401(k) accounts are back online after outage. What to check when you log in](https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html)
+- [Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks](https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
