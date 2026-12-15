@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:06 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.30%, Nasdaq 100 +0.31% and Dow +0.16%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.95%) to Australia ASX 200 (−0.33%).
+U.S. index futures: S&P 500 +0.22%, Nasdaq 100 +0.22% and Dow +0.09%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−2.30%) to Australia ASX 200 (−0.22%).
 
 **Asia**
-Japan Nikkei 225 −0.61%; South Korea KOSPI −1.95%; Australia ASX 200 −0.33%.
+Japan Nikkei 225 −0.79%; South Korea KOSPI −2.30%; Australia ASX 200 −0.22%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.85 (+0.08%); Dollar-yuan (USD/CNY) 6.685 (+0.00%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 77.26 (−0.34%); Gold 3,700.70 (+0.30%); 10-year Treasury yield 4.86%.
+Dollar-yuan (USD/CNY) 6.685 (+0.00%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.00 (−0.67%); Gold 3,695.80 (+0.17%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Trump signs trade deal with India, saying it is worth $500 billion
@@ -21,8 +21,8 @@ Global: Cloudflare CEO: AI will make the internet safer, but expect some disrupt
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,540 (−4.56% in 24h, −28.7% in 30 days); Ether $1,388 (−6.00% in 24h, −21.4% in 30 days).
-Total market value $1.69T (−4.96%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,617 (−3.90% in 24h, −28.7% in 30 days); Ether $1,390 (−5.30% in 24h, −21.4% in 30 days).
+Total market value $1.71T (−4.81%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,10 +38,9 @@ Total market value $1.69T (−4.96%); Bitcoin share 53.8%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.95 | +0.41% | +1.25% | +2.69% |
-| Gold | 3,703.50 | -1.07% | -2.15% | -4.68% |
-| Oil (WTI) | 77.26 | +0.08% | -5.31% | -12.94% |
-| Bitcoin | 45,540.00 | -4.56% | -9.64% | -28.96% |
+| Dollar Index | 105.96 | +0.43% | +1.26% | +2.70% |
+| Oil (WTI) | 77.01 | -0.25% | -5.61% | -13.22% |
+| Bitcoin | 45,617.00 | -3.90% | -9.58% | -28.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +62,7 @@ Total market value $1.69T (−4.96%); Bitcoin share 53.8%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -110,6 +109,9 @@ _No new open-market insider buys above threshold._
 - [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
+
+## 📰 Headlines
+- [Oracle projects FY2027 revenue of $90B+ and raises non-GAAP EPS outlook to $8.10+ as it expects ~(-$5B) free cash flow in 2H FY2027](https://seekingalpha.com/news/4682395-oracle-projects-fy2027-revenue-of-90b-and-raises-non-gaap-eps-outlook-to-8_10-plus-as-it?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
