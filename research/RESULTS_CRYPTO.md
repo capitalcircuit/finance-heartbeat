@@ -71,3 +71,12 @@ the exact close the ranking uses. Downgraded: a weak lead, not a strategy.
   best entry PER COIN picked on train: +2.00%/trade in train -> -0.11% in test (worse than entering at any hour, +0.29%): per-coin picking is pure overfitting.
   Same entry for all coins: 3-6 green hours in a row +0.10 to +0.17% (train), +0.38 to +0.45% (test); any hour -0.08% / +0.20%. Edge over any hour: +0.18-0.25% (train, t 4) -> +0.03-0.11% (test, t 0.5-1.8): shrinking.
   The test-period profit is mostly falling altcoins (any hour +0.58% per coin). Pump entries (up 10-30% in 1-24 h) were the worst (-0.2 to -0.6%). 6-8% of trades hit the -35% stop.
+
+## Short-only grid: 22 entries x 8 take-profits x 9 stops (2026-12-15, research/short_grid.py, short_grid_years.py)
+841 Binance perps, hourly, Dec 2023-Nov 2026, out after 7 days, 0.15% + funding, same-hour target+stop = stop. Compared with random shorts (same TP/SL).
+- Random shorts made money in BOTH halves (TP 5-15%: +0.2 to +0.6% per trade): 2024-26 altcoins fell. Most entries did no better than random; pump entries (up 3-30%) were worse (-0.1 to -0.9% vs random).
+- "Funding high" was best in train (+1.8%) and ~0 in test. "New 7-day high" had t 2.5-3.9 in both halves but less per trade than random shorts.
+- 40 large coins, hourly 2021-2026 (survivors): every short entry follows the market: loses in 2021, 2023, 2024, wins in 2022, 2025, 2026 (e.g. random TP10/SL25: -1.0, +1.2, -0.9, -0.4, +1.2, +0.9% per trade).
+  Only 5 of 1,584 combinations were up in all 6 years (3 green hours while below the 7-day average, TP 5% / SL 5-10%, +0.1 to +0.7%), fewer than chance would give,
+  and on the 841-coin set the same combination had a NEGATIVE weekly t (-1.1 / -0.9) and no edge over random shorts (+0.01 / +0.10%): most weeks lose, crash weeks pay.
+- TP 1-2% lost in every entry (fees). Bigger TP/SL = bigger swings both ways. Conclusion: short-only results are a bet on falling altcoins; no entry or TP/SL changes that.

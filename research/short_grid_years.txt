@@ -1,0 +1,43 @@
+Short only, 40 large Binance perps (survivors), hourly 2021-2026, 0.15% + funding, out after 7 days. Average % per trade by year.
+Combinations with the best WORST year:
+                         entry   tp   sl  2021  2022  2023  2024  2025  2026  years_up
+  funding high, up 10% in 24 h  5.0 10.0  0.32   NaN  1.03  1.25  4.85   NaN         4
+  funding high, up 10% in 24 h  8.0 10.0  0.29   NaN  1.99  0.81  7.88   NaN         4
+  funding high, up 10% in 24 h  5.0  8.0  0.27   NaN  1.17  1.03  4.85   NaN         4
+  funding high, up 10% in 24 h  8.0  8.0  0.27   NaN  2.08  0.74  7.88   NaN         4
+  funding high, up 10% in 24 h  3.0  8.0  0.21   NaN  0.85  0.51  2.85   NaN         4
+  funding high, up 10% in 24 h  5.0 15.0  0.20   NaN  1.31  1.32  4.85   NaN         4
+  funding high, up 10% in 24 h  3.0 10.0  0.17   NaN  0.94  0.71  2.85   NaN         4
+  funding high, up 10% in 24 h  3.0 15.0  0.15   NaN  1.48  0.76  2.85   NaN         4
+  funding high, up 10% in 24 h  8.0 15.0  0.13   NaN  2.59  0.93  7.88   NaN         4
+3 green hours, below 7-day avg  5.0  8.0  0.10  0.54  0.18  0.31  0.23  0.73         6
+  funding high, up 10% in 24 h  2.0 10.0  0.09   NaN  0.93  0.40  1.85   NaN         4
+  funding high, up 10% in 24 h  2.0  8.0  0.08   NaN  0.73  0.23  1.85   NaN         4
+3 green hours, below 7-day avg  5.0  5.0  0.13  0.44  0.13  0.34  0.08  0.60         6
+  funding high, up 10% in 24 h  1.0 50.0  0.07   NaN  0.87  0.07  0.85   NaN         4
+  funding high, up 10% in 24 h  2.0 15.0  0.05   NaN  1.43  0.49  1.85   NaN         4
+  funding high, up 10% in 24 h 10.0  8.0  0.04   NaN  2.02  0.35  1.00   NaN         4
+  funding high, up 10% in 24 h  1.0 25.0  0.04   NaN  0.63  0.12  0.85   NaN         4
+  funding high, up 10% in 24 h 10.0 10.0  0.03   NaN  1.96  0.57 10.04   NaN         4
+3 green hours, below 7-day avg  5.0 10.0  0.03  0.58  0.12  0.18  0.31  0.79         6
+  funding high, up 10% in 24 h  8.0  5.0  0.02   NaN  0.73  1.19  7.88   NaN         4
+3 green hours, below 7-day avg  3.0  8.0  0.04  0.27  0.02  0.23  0.04  0.44         6
+  funding high, up 10% in 24 h  1.0 35.0  0.02   NaN  0.87  0.16  0.85   NaN         4
+3 green hours, below 7-day avg 15.0  3.0  0.18  0.76  0.02  0.52  0.02  0.79         6
+  funding high, up 10% in 24 h  8.0  3.0  0.01   NaN  0.65  0.93  7.88   NaN         4
+  funding high, up 10% in 24 h  1.0 10.0 -0.00   NaN  0.28  0.15  0.85   NaN         3
+3 green hours, below 7-day avg  3.0  5.0  0.07  0.21  0.00  0.23 -0.00  0.37         5
+3 green hours, below 7-day avg  8.0  5.0  0.20  0.73 -0.00  0.34  0.26  0.74         5
+3 green hours, below 7-day avg  8.0  8.0  0.22  0.91 -0.01  0.26  0.41  0.86         5
+  funding high, up 10% in 24 h  3.0  5.0 -0.01   NaN  0.13  0.51  2.85   NaN         3
+  funding high, up 10% in 24 h  5.0  5.0 -0.02   NaN  0.33  0.99  4.85   NaN         3
+
+Years up out of 6, count of combinations:
+years_up
+0     65
+1    149
+2    303
+3    788
+4    173
+5    101
+6      5
