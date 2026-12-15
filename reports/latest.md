@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 2:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 2:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.51% at 6,948.99, with 127 of 503 stocks higher. Information Technology leads (+0.67%) and Consumer Discretionary lags (−1.75%).
+The S&P 500 is down 0.56% at 6,945.76, with 119 of 503 stocks higher. Information Technology leads (+0.60%) and Consumer Discretionary lags (−1.78%).
 
 **Market**
-Nasdaq +0.11%, Dow −1.13% and Russell 2000 −0.58%. 10-year Treasury yield 4.83%, down 3 bp; dollar index 105.77 (−0.14%); gold 3,735.00 (+1.23%); WTI crude 76.13 (−1.79%).
+Nasdaq +0.04%, Dow −1.16% and Russell 2000 −0.49%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.73 (−0.18%); gold 3,736.40 (+1.27%); WTI crude 76.22 (−1.68%).
 
 **Volatility**
-VIX 24.83 (+0.89%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.4% below its 200-day average; 2-day RSI 6, oversold.
+VIX 24.42 (−0.77%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.4% below its 200-day average; 2-day RSI 5, oversold.
 
 **Movers**
-Up: ORCL +10.76% (with other information technology stocks); DDOG +6.63% (with other information technology stocks); OKTA +6.15% (with other information technology stocks); FLEX +6.12% (with other information technology stocks).
-Down: EXPE −4.57% (with other consumer discretionary stocks); PFE −4.48% (earnings or outlook news); JKHY −4.47% (an analyst rating change); AZO −4.30% (with other consumer discretionary stocks).
+Up: ORCL +10.67% (with other information technology stocks); DDOG +6.42% (with other information technology stocks); OKTA +6.18% (with other information technology stocks); FLEX +5.77% (with other information technology stocks).
+Down: JKHY −4.65% (an analyst rating change); AZO −4.60% (with other consumer discretionary stocks); PFE −4.60% (earnings or outlook news); EXPE −4.57% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,671 (−2.21% in 24h, −29.9% in 30 days); Ether $1,414 (−2.21% in 24h, −22.7% in 30 days).
-Total market value $1.70T (−4.84%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,569 (−2.44% in 24h, −29.9% in 30 days); Ether $1,411 (−2.42% in 24h, −22.7% in 30 days).
+Total market value $1.71T (−4.52%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,38 @@ Total market value $1.70T (−4.84%); Bitcoin share 53.7%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,948.99 | -0.51% | -4.25% | -8.10% |
-| Nasdaq | 23,334.70 | +0.11% | -2.88% | -7.17% |
-| Dow | 47,951.72 | -1.13% | -5.49% | -8.40% |
-| Russell 2000 | 2,605.48 | -0.58% | -4.09% | -6.63% |
-| VIX | 24.83 | +0.89% | +13.74% | +8.38% |
-| 10Y Yield | 4.83 | -0.54% | -3.42% | -6.23% |
-| Dollar Index | 105.77 | -0.14% | +0.98% | +2.28% |
-| Gold | 3,735.00 | +1.23% | -1.64% | -3.89% |
-| Oil (WTI) | 76.13 | -1.79% | -7.49% | -14.04% |
-| Bitcoin | 45,671.00 | -2.21% | -2.70% | -30.16% |
+| S&P 500 | 6,945.76 | -0.56% | -4.29% | -8.15% |
+| Nasdaq | 23,318.93 | +0.04% | -2.94% | -7.23% |
+| Dow | 47,935.74 | -1.16% | -5.52% | -8.43% |
+| Russell 2000 | 2,607.74 | -0.49% | -4.00% | -6.55% |
+| VIX | 24.42 | -0.77% | +11.86% | +6.59% |
+| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
+| Dollar Index | 105.73 | -0.18% | +0.95% | +2.25% |
+| Gold | 3,736.40 | +1.27% | -1.60% | -3.86% |
+| Oil (WTI) | 76.22 | -1.68% | -7.38% | -13.93% |
+| Bitcoin | 45,569.00 | -2.44% | -2.87% | -30.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 355.64 | +2.16% | +13.97% | +2.49% |
-| XOM | 147.97 | -2.16% | -9.08% | -13.26% |
-| PLTR | 179.64 | +2.13% | -2.59% | +6.93% |
-| NVDA | 121.16 | -1.99% | -6.70% | -25.60% |
-| META | 668.64 | +1.44% | +1.21% | +4.20% |
-| TSLA | 367.47 | +1.35% | +0.76% | -5.83% |
-| BRK-B | 554.20 | -1.28% | -4.01% | -6.53% |
-| GOOGL | 264.27 | -0.87% | -7.13% | -10.65% |
-| AAPL | 330.40 | -0.68% | -6.68% | -7.26% |
-| MSFT | 425.73 | -0.57% | -10.73% | -18.74% |
-| JPM | 292.44 | -0.56% | -6.13% | -15.52% |
-| AMZN | 253.91 | +0.25% | -2.13% | -4.78% |
+| NVDA | 120.64 | -2.41% | -7.10% | -25.92% |
+| XOM | 147.84 | -2.24% | -9.16% | -13.34% |
+| AVGO | 355.40 | +2.09% | +13.90% | +2.42% |
+| PLTR | 179.25 | +1.91% | -2.81% | +6.70% |
+| META | 668.84 | +1.47% | +1.24% | +4.23% |
+| TSLA | 367.20 | +1.28% | +0.69% | -5.90% |
+| BRK-B | 554.37 | -1.25% | -3.98% | -6.51% |
+| AAPL | 330.04 | -0.79% | -6.78% | -7.36% |
+| GOOGL | 264.50 | -0.78% | -7.05% | -10.57% |
+| JPM | 291.98 | -0.72% | -6.28% | -15.66% |
+| MSFT | 425.71 | -0.58% | -10.73% | -18.74% |
+| AMZN | 254.15 | +0.34% | -2.04% | -4.69% |
 
-**Top gainers:** RLAY +15.50% · MANE +14.04% · NET +11.93% · ABVX +11.72% · FSLY +10.63% · ORCL +10.94% · CBRS +9.14% · RBRK +9.24%
-**Top losers:** SLS -16.14% · VIRT -9.17% · WRBY -9.06% · ACI -8.90% · HUBS -7.72% · KVYO -7.73% · WF -6.76% · SHG -6.68%
-**Most active:** NVDA -2.00% · ANT +5.17% · ORCL +10.94% · SPCX +1.03% · SNDK -2.94% · PFE -4.54% · STLA -1.30% · NIO -6.16%
+**Top gainers:** RLAY +16.24% · MANE +13.11% · NET +11.78% · ABVX +11.26% · ORCL +10.78% · FSLY +10.17% · RBRK +8.69% · PRAX +7.97%
+**Top losers:** SLS -16.11% · VIRT -9.42% · WRBY -8.93% · ACI -8.72% · KVYO -7.42% · HUBS -7.40% · SHG -6.89% · WF -6.76%
+**Most active:** NVDA -2.39% · ANT +5.08% · ORCL +10.78% · SPCX +1.05% · SNDK -3.35% · PFE -4.61% · STLA -1.30% · NIO -6.24%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
+## 🟢 Insider Buys (0 new, 15 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,11 +130,9 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Tesla’s stock gains as investors cheer a big milestone in Europe](https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories)
-- [A blood test that screens for several cancers could soon be covered by Medicare](https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories)
-- [People from all walks of life are using AI more than ever before, CNBC survey finds](https://www.cnbc.com/2026/12/15/ai-usage-survey.html)
-- [Pebblebrook leads mid-cap REIT momentum winners with 81% YTD gains](https://seekingalpha.com/news/4682769-pebblebrook-leads-mid-cap-reit-momentum-winners-with-81-ytd-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sweetgreen gains after adding Meta's Muse as an option for ordering](https://seekingalpha.com/news/4682732-sweetgreen-gains-after-adding-metas-muse-as-an-option-for-ordering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10 large-cap REITs with the strongest momentum heading into year-end](https://seekingalpha.com/news/4682770-10-large-cap-reits-with-the-strongest-momentum-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ovintiv cut at Goldman following outperformance; California Resources initiated at Buy](https://seekingalpha.com/news/4682935-ovintiv-cut-at-goldman-following-outperformance-california-resources-initiated-at-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory](https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
