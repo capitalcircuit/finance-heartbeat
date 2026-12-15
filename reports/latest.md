@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:26 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.15% at 6,974.33, with 150 of 503 stocks higher. Information Technology leads (+0.92%) and Consumer Discretionary lags (−1.24%).
+The S&P 500 is down 0.37% at 6,958.80, with 132 of 503 stocks higher. Information Technology leads (+0.59%) and Energy lags (−1.33%).
 
 **Market**
-Nasdaq +0.54%, Dow −0.78% and Russell 2000 −0.22%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.88 (−0.04%); gold 3,720.70 (+0.84%); WTI crude 76.05 (−1.90%).
+Nasdaq +0.24%, Dow −0.92% and Russell 2000 −0.28%. 10-year Treasury yield 4.85%, down 1 bp; dollar index 105.87 (−0.05%); gold 3,721.20 (+0.86%); WTI crude 75.75 (−2.28%).
 
 **Volatility**
-VIX 24.67 (+0.24%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.0% below its 200-day average; 2-day RSI 7, oversold.
+VIX 24.65 (+0.16%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.2% below its 200-day average; 2-day RSI 6, oversold.
 
 **Movers**
-Up: ORCL +10.05% (with other information technology stocks); ILMN +7.86% (regulatory news); FLEX +4.72% (with other information technology stocks); MU +4.42%.
-Down: PFE −4.63% (earnings or outlook news); COIN −3.91% (Bitcoin −3.96%); AZO −3.80% (with other consumer discretionary stocks); JKHY −3.71% (with other financials stocks).
+Up: ORCL +9.54% (with other information technology stocks); ILMN +6.04% (regulatory news); OKTA +4.03% (with other information technology stocks); DDOG +4.02% (with other information technology stocks).
+Down: COIN −5.07% (Bitcoin −4.35%); PFE −4.65% (earnings or outlook news); AZO −3.91% (with other consumer discretionary stocks); JKHY −3.72% (with other financials stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,142 (−3.96% in 24h, −30.4% in 30 days); Ether $1,392 (−4.43% in 24h, −23.4% in 30 days).
-Total market value $1.69T (−6.28%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,829 (−4.35% in 24h, −30.4% in 30 days); Ether $1,382 (−4.71% in 24h, −23.4% in 30 days).
+Total market value $1.68T (−6.27%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,41 +32,41 @@ Total market value $1.69T (−6.28%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,974.33 | -0.15% | -3.90% | -7.77% |
-| Nasdaq | 23,433.78 | +0.54% | -2.47% | -6.77% |
-| Dow | 48,119.61 | -0.78% | -5.16% | -8.08% |
-| Russell 2000 | 2,614.68 | -0.22% | -3.75% | -6.30% |
-| VIX | 24.67 | +0.24% | +13.01% | +7.68% |
-| 10Y Yield | 4.86 | -0.00% | -2.90% | -5.72% |
-| Dollar Index | 105.88 | -0.04% | +1.08% | +2.38% |
-| Gold | 3,720.70 | +0.84% | -2.01% | -4.26% |
-| Oil (WTI) | 76.05 | -1.90% | -7.58% | -14.13% |
-| Bitcoin | 45,142.00 | -3.96% | -4.02% | -31.10% |
+| S&P 500 | 6,958.80 | -0.37% | -4.11% | -7.97% |
+| Nasdaq | 23,363.75 | +0.24% | -2.76% | -7.05% |
+| Dow | 48,053.51 | -0.92% | -5.29% | -8.20% |
+| Russell 2000 | 2,613.13 | -0.28% | -3.81% | -6.36% |
+| VIX | 24.65 | +0.16% | +12.92% | +7.59% |
+| 10Y Yield | 4.85 | -0.16% | -3.06% | -5.88% |
+| Dollar Index | 105.87 | -0.05% | +1.08% | +2.38% |
+| Gold | 3,721.20 | +0.86% | -2.00% | -4.25% |
+| Oil (WTI) | 75.75 | -2.28% | -7.95% | -14.46% |
+| Bitcoin | 44,829.00 | -4.35% | -4.41% | -31.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 181.29 | +3.07% | -1.70% | +7.92% |
-| META | 673.44 | +2.17% | +1.94% | +4.95% |
-| AVGO | 355.48 | +2.11% | +13.92% | +2.44% |
-| TSLA | 369.31 | +1.86% | +1.26% | -5.36% |
-| XOM | 148.57 | -1.76% | -8.71% | -12.91% |
-| NVDA | 121.91 | -1.39% | -6.13% | -25.14% |
-| BRK-B | 554.70 | -1.19% | -3.93% | -6.45% |
-| JPM | 290.80 | -1.12% | -6.65% | -16.00% |
-| AMZN | 255.40 | +0.84% | -1.55% | -4.22% |
-| AAPL | 330.90 | -0.53% | -6.54% | -7.12% |
-| MSFT | 428.67 | +0.11% | -10.11% | -18.17% |
-| GOOGL | 266.88 | +0.11% | -6.21% | -9.77% |
+| PLTR | 180.21 | +2.46% | -2.28% | +7.27% |
+| NVDA | 121.22 | -1.94% | -6.65% | -25.56% |
+| META | 671.66 | +1.90% | +1.67% | +4.67% |
+| XOM | 148.39 | -1.88% | -8.82% | -13.01% |
+| TSLA | 368.91 | +1.75% | +1.15% | -5.46% |
+| AVGO | 353.77 | +1.62% | +13.37% | +1.95% |
+| BRK-B | 553.97 | -1.32% | -4.05% | -6.57% |
+| JPM | 290.50 | -1.22% | -6.75% | -16.09% |
+| AMZN | 255.11 | +0.72% | -1.67% | -4.33% |
+| AAPL | 330.63 | -0.61% | -6.61% | -7.20% |
+| MSFT | 426.91 | -0.30% | -10.48% | -18.51% |
+| GOOGL | 266.26 | -0.12% | -6.43% | -9.98% |
 
-**Top gainers:** RLAY +16.49% · MANE +14.01% · QNT +12.48% · ABVX +10.79% · ORCL +10.14% · IQMX +10.13% · HSAI +9.46% · CBRS +9.01%
-**Top losers:** SLS -16.88% · ACI -7.70% · CVI -7.37% · HGV -7.34% · SHG -7.07% · WF -6.89% · KB -6.37% · VIRT -6.23%
-**Most active:** NVDA -1.39% · ANT +6.47% · ORCL +10.16% · SNDK -1.29% · SPCX +1.23% · IREN +5.20% · PFE -4.60% · STLA -0.40%
+**Top gainers:** RLAY +16.19% · MANE +13.76% · QNT +12.61% · ABVX +12.10% · IQMX +10.63% · ORCL +9.58% · NET +9.25% · HSAI +9.08%
+**Top losers:** SLS -17.10% · ACI -8.85% · CVI -7.31% · VIRT -7.30% · SHG -7.30% · WF -6.89% · HGV -6.83% · KB -6.72%
+**Most active:** NVDA -1.92% · ANT +5.32% · ORCL +9.58% · SNDK -2.17% · SPCX +1.14% · IREN +4.27% · PFE -4.60% · STLA -0.98%
 
-## 🟢 Insider Buys (1 new, 7 filings checked)
+## 🟢 Insider Buys (1 new, 12 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [LMND](https://www.sec.gov/Archives/edgar/data/1803365/000180336526000011/0001803365-26-000011-index.htm) | Wininger Shai | Director, President | $1.01M | 6.0 | +0.6% | 2026-12-14 |
+| [TISI](https://www.sec.gov/Archives/edgar/data/2141866/000214186626000012/0002141866-26-000012-index.htm) | Roeder Clinton William | Chief Financial Officer | $95.71K | 4.5 | +5.8% | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -133,16 +133,8 @@ Total market value $1.69T (−6.28%); Bitcoin share 53.6%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.](https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories)
-- [iShares Morningstar U.S. Equity ETF declares $0.3975 dividend](https://seekingalpha.com/news/4682765-ishares-morningstar-u-s-equity-etf-declares-0_3975-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MoonLake gains September 2027 PDUFA date for sonelokimab BLA](https://seekingalpha.com/news/4682746-moonlake-gains-september-2027-pdufa-date-sonelokimab-bla?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares S&P Small-Cap 600 Growth ETF declares $0.6174 dividend](https://seekingalpha.com/news/4682764-ishares-s-and-p-small-cap-600-growth-etf-declares-0_6174-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Banco Santander expects 2026 underlying profit over €15B, exceeding targets](https://seekingalpha.com/news/4682734-banco-santander-expects-2026-underlying-profit-over-15b-exceeding-targets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares S&P Small-Cap 600 Value ETF declares $0.7775 dividend](https://seekingalpha.com/news/4682763-ishares-s-and-p-small-cap-600-value-etf-declares-0_7775-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Want to bet against fund managers? BofA's contrarian trades](https://seekingalpha.com/news/4682757-want-to-bet-against-fund-managers-bofas-contrarian-trades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Core S&P Small-Cap ETF declares $0.7744 dividend](https://seekingalpha.com/news/4682761-ishares-core-s-and-p-small-cap-etf-declares-0_7744-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories)
-- [Airbus to increase fuselage production in the U.S. with big North Carolina expansion](https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html)
+- [Cisco Systems likely to keep benefiting from campus refresh, Morgan Stanley says](https://seekingalpha.com/news/4682766-cisco-systems-likely-to-keep-benefiting-from-campus-refresh-morgan-stanley-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Morningstar Growth ETF declares $0.1876 dividend](https://seekingalpha.com/news/4682767-ishares-morningstar-growth-etf-declares-0_1876-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
