@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.71% at 6,935.31, with 109 of 503 stocks higher. Information Technology leads (+0.27%) and Energy lags (−2.04%).
+The S&P 500 is down 0.76% at 6,931.30, with 112 of 503 stocks higher. Information Technology leads (+0.37%) and Energy lags (−2.08%).
 
 **Market**
-Nasdaq −0.18%, Dow −1.18% and Russell 2000 −0.70%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.73 (−0.17%); gold 3,736.90 (+1.28%); WTI crude 76.13 (−1.79%).
+Nasdaq −0.24%, Dow −1.20% and Russell 2000 −0.84%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.74 (−0.17%); gold 3,732.00 (+1.15%); WTI crude 76.14 (−1.78%).
 
 **Volatility**
-VIX 24.31 (−1.22%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.5% below its 200-day average; 2-day RSI 5, oversold.
+VIX 24.28 (−1.34%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.6% below its 200-day average; 2-day RSI 5, oversold.
 
 **Movers**
-Up: ORCL +10.10% (with other information technology stocks); DDOG +6.37% (with other information technology stocks); OKTA +5.88% (with other information technology stocks); FLEX +5.09% (with other information technology stocks).
-Down: PFE −5.06% (earnings or outlook news); JKHY −5.00% (an analyst rating change); EQT −4.90% (Energy sector −2.04%); EXPE −4.82% (an analyst rating change).
+Up: ORCL +10.72% (with other information technology stocks); DDOG +6.28% (with other information technology stocks); OKTA +6.05% (with other information technology stocks); ILMN +4.96% (regulatory news).
+Down: PFE −5.17% (earnings or outlook news); EQT −5.00% (with other energy stocks); JKHY −4.87% (an analyst rating change); EXPE −4.84% (an analyst rating change).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,414 (−2.45% in 24h, −29.8% in 30 days); Ether $1,409 (−2.00% in 24h, −22.5% in 30 days).
-Total market value $1.70T (−5.07%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,370 (−2.51% in 24h, −29.8% in 30 days); Ether $1,406 (−2.04% in 24h, −22.5% in 30 days).
+Total market value $1.70T (−5.11%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,38 @@ Total market value $1.70T (−5.07%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,935.31 | -0.71% | -4.43% | -8.28% |
-| Nasdaq | 23,267.39 | -0.18% | -3.16% | -7.43% |
-| Dow | 47,927.11 | -1.18% | -5.54% | -8.44% |
-| Russell 2000 | 2,602.15 | -0.70% | -4.21% | -6.75% |
-| VIX | 24.31 | -1.22% | +11.36% | +6.11% |
+| S&P 500 | 6,931.30 | -0.76% | -4.49% | -8.34% |
+| Nasdaq | 23,253.62 | -0.24% | -3.22% | -7.49% |
+| Dow | 47,915.74 | -1.20% | -5.56% | -8.47% |
+| Russell 2000 | 2,598.52 | -0.84% | -4.34% | -6.88% |
+| VIX | 24.28 | -1.34% | +11.22% | +5.98% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.73 | -0.17% | +0.95% | +2.25% |
-| Gold | 3,736.90 | +1.28% | -1.59% | -3.84% |
-| Oil (WTI) | 76.13 | -1.79% | -7.49% | -14.04% |
-| Bitcoin | 45,414.00 | -2.45% | -3.19% | -30.51% |
+| Dollar Index | 105.74 | -0.17% | +0.95% | +2.25% |
+| Gold | 3,732.00 | +1.15% | -1.71% | -3.97% |
+| Oil (WTI) | 76.14 | -1.78% | -7.47% | -14.02% |
+| Bitcoin | 45,370.00 | -2.51% | -3.15% | -30.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 146.96 | -2.82% | -9.70% | -13.85% |
-| NVDA | 120.54 | -2.49% | -7.18% | -25.98% |
-| AVGO | 356.20 | +2.32% | +14.15% | +2.65% |
-| PLTR | 178.74 | +1.62% | -3.08% | +6.40% |
-| TSLA | 367.36 | +1.32% | +0.73% | -5.86% |
-| BRK-B | 554.77 | -1.18% | -3.91% | -6.44% |
-| GOOGL | 263.87 | -1.02% | -7.27% | -10.79% |
-| AAPL | 329.95 | -0.82% | -6.81% | -7.39% |
-| META | 664.30 | +0.78% | +0.56% | +3.52% |
-| MSFT | 425.17 | -0.71% | -10.84% | -18.84% |
-| JPM | 292.68 | -0.48% | -6.05% | -15.46% |
-| AMZN | 253.31 | +0.01% | -2.36% | -5.00% |
+| NVDA | 120.01 | -2.92% | -7.59% | -26.31% |
+| XOM | 146.94 | -2.84% | -9.71% | -13.86% |
+| AVGO | 356.12 | +2.30% | +14.13% | +2.63% |
+| PLTR | 178.54 | +1.51% | -3.19% | +6.28% |
+| TSLA | 366.84 | +1.18% | +0.59% | -5.99% |
+| GOOGL | 263.52 | -1.15% | -7.39% | -10.90% |
+| BRK-B | 554.96 | -1.14% | -3.88% | -6.41% |
+| AAPL | 329.38 | -0.99% | -6.97% | -7.55% |
+| MSFT | 424.06 | -0.96% | -11.08% | -19.05% |
+| META | 663.53 | +0.67% | +0.44% | +3.40% |
+| JPM | 292.86 | -0.42% | -5.99% | -15.40% |
+| AMZN | 252.76 | -0.21% | -2.57% | -5.21% |
 
-**Top gainers:** RLAY +14.91% · MANE +13.80% · ABVX +11.50% · NET +11.00% · ORCL +10.27% · RBRK +8.95% · FSLY +8.38% · IQMX +8.18%
-**Top losers:** SLS -19.43% · GRAL -11.28% · ACI -10.78% · VIRT -9.75% · WRBY -10.30% · KVYO -7.75% · WF -7.22% · SHG -7.17%
-**Most active:** NVDA -2.50% · ANT +5.19% · ORCL +10.27% · SPCX +1.18% · SNDK -4.47% · PFE -4.99% · STLA -1.47% · INTC +0.33%
+**Top gainers:** RLAY +14.56% · MANE +13.55% · ABVX +11.18% · ORCL +10.70% · NET +10.08% · IQMX +9.33% · RBRK +8.70% · QNT +8.98%
+**Top losers:** SLS -19.99% · WRBY -11.37% · ACI -11.03% · GRAL -10.18% · VIRT -10.12% · HGV -7.60% · WF -7.35% · ZGN -7.12%
+**Most active:** NVDA -2.91% · ANT +5.46% · SPCX +1.53% · ORCL +10.70% · SNDK -4.32% · PFE -5.17% · STLA -1.30% · INTC +0.33%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 20 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,7 +130,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks](https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories)
+- [Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading](https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
