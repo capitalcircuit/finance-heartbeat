@@ -33,3 +33,11 @@ Signals: 3-6 green candles in a row (5m, 15m, 1h); +2%/+5% within 15 min, 1 h, 4
 - Lower more often than any moment: 52-55% after streaks, 55-60% after quick rises (any moment: 50% at 1 h, 53% at 24 h). t large because n is huge.
 - Average change the same as any moment (within about 0.1%): the rises that follow are bigger than the falls (e.g. 5m x3, 4 h: +1.93% / -1.79%).
 - So a short wins more often and makes nothing on average; fees (~0.1%) make it a loss. Same as the 10-minute test in ~/pump-fade (green_streak).
+
+## Screen search: candles and % moves (2026-12-14, research/screen_search.py -> screen_search.txt)
+1,932 rules = move (green/red runs of 3-8 hours; 1h, 4h, 24h moves of 2-30% up or down) x filter (none, volume 3x, above/below 7-day average, BTC 24h up/down,
+at 7-day high/low, funding high/negative) x long/short x hold 1/4/24 h. 873 Binance perps, hourly, Dec 2023-Nov 2026, 0.15% per trade + real funding, one trade per coin at a time.
+- Train (to Jun 2025): 15 rules with t >= 2.5; chance alone gives about 11. Test (from Jul 2025): 10 with t >= 2.5; chance gives about 11. So: nothing beyond luck.
+- Only family positive in both halves: short 24 h after a +3/5/10% hour at a 7-day high (median +2-5%, wins 61-66%). But the averages are about zero uncapped
+  (a few shorts lost 100-470%), they turn negative without the best 1% of trades (coins that collapsed), with $50M+ volume, and in 2026 (t 0.6).
+  With a 10-20% stop: +0.0 to +0.4% per trade. Same conclusion as backtest_big_candle.py: not a tradable edge.

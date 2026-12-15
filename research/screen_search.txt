@@ -1,0 +1,32 @@
+1932 rules (move x filter x side x hold). Cost 0.15% per trade + real funding. Train Dec 2023-Jun 2025, test Jul 2025-Nov 2026.
+rules with 200+ train trades and 100+ test trades: 1830
+profitable in TRAIN (avg > 0, t >= 2.5): 15; of those still profitable in TEST: 9; with test t >= 2: 2
+profitable in TEST alone (t >= 2.5): 10  (pure luck would give about 11)
+
+Top 30 in TRAIN by t, and what they did in TEST:
+    cond             filt  side  H  tr_n  tr_avg  tr_t  tr_win  ts_n  ts_avg  ts_t  ts_win
+  4h -3% funding negative  long 24 14195    0.20  3.50   51.06 21753    0.11  1.58   47.13
+  1h +3%     below 7d avg  long 24 14541    0.93  3.41   50.63 16616    0.09  1.20   45.22
+  red x3 funding negative  long 24 19553    0.21  3.34   49.74 29956   -0.05  0.79   45.90
+  1h +5% funding negative  long 24  2540    2.10  3.33   49.76  4960   -0.42 -1.43   36.41
+  1h -2% funding negative  long 24 12678    0.28  3.24   51.05 18681    0.07  0.85   47.21
+  1h -3% funding negative  long 24  7366    0.93  3.18   55.06 11002    0.12  0.41   46.27
+  1h +3%       at 7d high short 24  8235    0.04  3.16   58.23 11600    0.31  2.10   62.98
+  4h -5% funding negative  long 24  7380    0.68  3.13   53.33 11759    0.22  0.94   46.80
+  1h +5%       at 7d high short 24  4097    0.14  2.93   61.58  6677    0.65  2.55   64.70
+  1h +2% funding negative  long 24 13013    0.34  2.67   47.70 19101   -0.20 -0.84   42.02
+  4h +5%     BTC 24h down  long 24 15325    1.06  2.62   52.33 21118   -0.07  0.28   40.19
+24h -20%     BTC 24h down  long 24  2451    5.93  2.59   64.79  3314    1.05  1.89   49.79
+ 4h -10%     BTC 24h down  long 24  4694    3.42  2.57   56.88  6295   -0.15  0.94   46.47
+  1h +3%     BTC 24h down  long 24 18000    1.08  2.56   51.23 23420   -0.03  0.29   42.38
+ 1h -10%        volume 3x short  1  1446    0.41  2.55   45.99  3344    0.03 -0.67   48.83
+
+Profitable in BOTH halves with t >= 2 in each: 7
+    cond         filt  side  H  tr_n  tr_avg  tr_t  tr_win  ts_n  ts_avg  ts_t  ts_win
+24h -10%    volume 3x  long 24  6917    0.02  2.41   52.97  7492    0.63  3.03   54.58
+  1h +5%   at 7d high short 24  4097    0.14  2.93   61.58  6677    0.65  2.55   64.70
+  4h -5% below 7d avg  long 24 21035    0.09  2.23   51.46 25591    0.08  2.51   49.67
+  1h +5%   BTC 24h up short 24  7667    0.86  2.02   63.47 10716    0.34  2.21   61.65
+ 1h +10%   at 7d high short 24  1175    0.60  2.33   63.74  2647    1.15  2.17   66.49
+  1h +3%   at 7d high short 24  8235    0.04  3.16   58.23 11600    0.31  2.10   62.98
+  1h -3% below 7d avg  long 24 21760    0.04  2.06   52.19 24540    0.02  2.01   49.90
