@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:36 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.38% at 7,011.32, with 295 of 503 stocks higher. Real Estate leads (+0.84%) and Health Care lags (−0.24%).
+The S&P 500 is up 0.28% at 7,004.15, with 261 of 503 stocks higher. Utilities leads (+1.00%) and Health Care lags (−0.38%).
 
 **Market**
-Nasdaq +0.70%, Dow +0.13% and Russell 2000 −0.97%. 10-year Treasury yield 4.87%, up 1 bp; dollar index 105.98 (+0.06%); gold 3,702.80 (+0.36%); WTI crude 76.64 (−1.14%).
+Nasdaq +0.78%, Dow −0.14% and Russell 2000 +0.40%. 10-year Treasury yield 4.88%, up 2 bp; dollar index 105.88 (−0.04%); gold 3,708.60 (+0.51%); WTI crude 76.57 (−1.23%).
 
 **Volatility**
-VIX 23.45 (−4.71%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 4.5% below its 200-day average; 2-day RSI 34.
+VIX 23.73 (−3.58%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 4.6% below its 200-day average; 2-day RSI 28.
 
 **Movers**
-Up: ORCL +10.17% (with other information technology stocks); TSLA +4.31%; EQIX +3.79% (with other real estate stocks); MU +3.64% (earnings or outlook news).
-Down: RDDT −5.53%; PFE −4.02% (earnings or outlook news); ADBE −2.16%; AKAM −2.12% (giving back part of a +25% month).
+Up: ORCL +8.86% (earnings or outlook news); TSLA +3.81%; CEG +3.79% (with other utilities stocks); NRG +3.66% (with other utilities stocks).
+Down: RDDT −4.80%; PFE −3.52% (earnings or outlook news); ACN −3.21%; INCY −2.94% (with other health care stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,990 (−4.05% in 24h, −30.0% in 30 days); Ether $1,386 (−5.03% in 24h, −23.8% in 30 days).
-Total market value $1.69T (−5.73%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,031 (−3.70% in 24h, −30.0% in 30 days); Ether $1,387 (−4.68% in 24h, −23.8% in 30 days).
+Total market value $1.68T (−6.04%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,38 @@ Total market value $1.69T (−5.73%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,011.32 | +0.38% | -3.39% | -7.28% |
-| Nasdaq | 23,471.51 | +0.70% | -2.31% | -6.62% |
-| Dow | 48,562.92 | +0.13% | -4.29% | -7.23% |
-| Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.45 | -4.71% | +7.42% | +2.36% |
-| 10Y Yield | 4.87 | +0.16% | -2.74% | -5.57% |
-| Dollar Index | 105.98 | +0.06% | +1.18% | +2.49% |
-| Gold | 3,702.80 | +0.36% | -2.48% | -4.72% |
-| Oil (WTI) | 76.64 | -1.14% | -6.87% | -13.46% |
-| Bitcoin | 44,990.00 | -4.05% | -4.21% | -31.24% |
+| S&P 500 | 7,004.15 | +0.28% | -3.49% | -7.37% |
+| Nasdaq | 23,491.65 | +0.78% | -2.22% | -6.54% |
+| Dow | 48,430.85 | -0.14% | -4.55% | -7.48% |
+| Russell 2000 | 2,630.99 | +0.40% | -3.15% | -5.72% |
+| VIX | 23.73 | -3.58% | +8.70% | +3.58% |
+| 10Y Yield | 4.88 | +0.33% | -2.58% | -5.41% |
+| Dollar Index | 105.88 | -0.04% | +1.09% | +2.39% |
+| Gold | 3,708.60 | +0.51% | -2.33% | -4.57% |
+| Oil (WTI) | 76.57 | -1.23% | -6.95% | -13.54% |
+| Bitcoin | 45,031.00 | -3.70% | -3.93% | -31.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 376.90 | +3.95% | +3.35% | -3.41% |
-| AVGO | 355.79 | +2.20% | +14.02% | +2.53% |
-| META | 668.05 | +1.35% | +1.12% | +4.11% |
-| AMZN | 256.57 | +1.30% | -1.10% | -3.78% |
-| MSFT | 433.02 | +1.13% | -9.20% | -17.34% |
-| XOM | 149.75 | -0.98% | -7.98% | -12.22% |
-| NVDA | 122.55 | -0.87% | -5.63% | -24.75% |
-| GOOGL | 268.82 | +0.84% | -5.53% | -9.11% |
-| JPM | 292.86 | -0.42% | -5.99% | -15.41% |
-| BRK-B | 559.87 | -0.27% | -3.03% | -5.58% |
-| PLTR | 176.32 | +0.25% | -4.39% | +4.96% |
-| AAPL | 332.11 | -0.17% | -6.20% | -6.78% |
+| TSLA | 377.04 | +3.99% | +3.38% | -3.38% |
+| AVGO | 353.88 | +1.65% | +13.41% | +1.98% |
+| META | 668.50 | +1.42% | +1.19% | +4.18% |
+| MSFT | 433.61 | +1.26% | -9.07% | -17.23% |
+| PLTR | 178.01 | +1.21% | -3.48% | +5.96% |
+| AMZN | 256.10 | +1.11% | -1.28% | -3.96% |
+| XOM | 149.88 | -0.89% | -7.90% | -12.14% |
+| GOOGL | 268.35 | +0.66% | -5.69% | -9.27% |
+| JPM | 292.16 | -0.66% | -6.22% | -15.61% |
+| NVDA | 122.94 | -0.55% | -5.33% | -24.51% |
+| BRK-B | 558.40 | -0.53% | -3.29% | -5.83% |
+| AAPL | 332.53 | -0.04% | -6.08% | -6.66% |
 
-**Top gainers:** RLAY +15.10% · MANE +10.25% · KOD +9.03% · ORCL +10.03% · ABVX +8.74% · NBIS +6.74% · CBRS +7.62% · SYM +6.77%
-**Top losers:** SHG -7.28% · RDDT -5.53% · U -4.37% · ACI -4.57% · OKLO -4.51% · PARR -4.38% · KVYO -4.05% · TTAN -3.35%
-**Most active:** ANT +1.33% · NVDA -0.87% · ORCL +10.03% · SNDK +0.58% · SPCX +0.99% · IREN +3.86% · CRWV +5.03% · PFE -3.79%
+**Top gainers:** RLAY +13.64% · MANE +8.82% · ORCL +9.11% · SYM +6.09% · ABVX +6.33% · CBRS +5.83% · KOD +6.61% · ARM +5.74%
+**Top losers:** SHG -7.80% · KB -6.46% · VIRT -0.68% · ACI -5.54% · SLS -5.05% · PARR -5.55% · RDDT -4.91% · TTAN -4.49%
+**Most active:** ANT +3.99% · NVDA -0.57% · ORCL +9.13% · SNDK +0.50% · SPCX +1.68% · PFE -3.52% · IREN +4.16% · CRWV +4.72%
 
-## 🟢 Insider Buys (0 new, 17 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,16 +128,14 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses](https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html)
-- [iShares JPX-Nikkei 400 ETF declares semi-annual distribution of $0.3251](https://seekingalpha.com/news/4682633-ishares-jpx-nikkei-400-etf-declares-semi-annual-distribution-of-03251?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Global Tech ETF declares semi-annual distribution of $2.2620](https://seekingalpha.com/news/4682632-ishares-global-tech-etf-declares-semi-annual-distribution-of-22620?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Core MSCI Total International Stock ETF declares semi-annual distribution of $0.9430](https://seekingalpha.com/news/4682631-ishares-core-msci-total-international-stock-etf-declares-semi-annual-distribution-of-09430?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [US Small Cap Growth ETF declares quarterly distribution of $0.0887](https://seekingalpha.com/news/4682630-us-small-cap-growth-etf-declares-quarterly-distribution-of-00887?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [US Micro Cap ETF declares quarterly distribution of $0.1806](https://seekingalpha.com/news/4682628-us-micro-cap-etf-declares-quarterly-distribution-of-01806?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [World ex US Core Equity 2 ETF declares quarterly distribution of $0.2208](https://seekingalpha.com/news/4682627-world-ex-us-core-equity-2-etf-declares-quarterly-distribution-of-02208?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [We're buying more of a newer position as the market enters oversold territory](https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html)
-- [Stocks to watch on Tuesday: ORCL, NVAX, PFE & more](https://seekingalpha.com/news/4682613-stocks-to-watch-on-tuesday-orcl-nvax-pfe-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI's Altman, Brockman try to shape DC's AI regulation push](https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html)
+- [U.S. stocks rise as Oracle gains, investors assess mixed PPI report](https://seekingalpha.com/news/4682461-wall-street-futures-advance-ahead-of-key-ppi-inflation-reading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jabil Q1 2027 Earnings Preview](https://seekingalpha.com/news/4682650-jabil-q1-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI dominates fund managers' top tail risks - BofA](https://seekingalpha.com/news/4682615-ai-dominates-fund-managers-top-tail-risks-bofa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PayPal names Meron Colbeci as chief product officer](https://seekingalpha.com/news/4682643-paypal-names-meron-colbeci-as-chief-product-officer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Global Gold Miners ETF declares semi-annual distribution of $0.5432](https://seekingalpha.com/news/4682645-ishares-msci-global-gold-miners-etf-declares-semi-annual-distribution-of-05432?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Global Metals & Mining Producers ETF declares semi-annual distribution of $0.6934](https://seekingalpha.com/news/4682644-ishares-msci-global-metals-mining-producers-etf-declares-semi-annual-distribution-of-06934?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.](https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories)
+- [KeyBanc upgrades Apple Hospitality; downgrades InvenTrust, RLJ Lodging, Ventas](https://seekingalpha.com/news/4682574-keybanc-upgrades-apple-hospitality-downgrades-inventrust-rlj-lodging-ventas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
