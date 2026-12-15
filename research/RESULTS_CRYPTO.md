@@ -49,3 +49,13 @@ x long/short x TP 1-20% x SL 1-50%, out after 24 h, 0.15% per trade, no funding.
 - Random entry: every TP/SL pair about 0 before costs (shorts +0.1% in train = falling altcoins, -0.05% in test); longs -0.2 to -0.4%. TP/SL alone adds nothing.
 - Best train combo: short after 6 green 15m candles, TP 8% / SL 8%: +0.25% train -> -0.10% test.
 - Only lead: long after down 20%+ in 24 h, TP 15-20%, SL 30-50%: +1.6% / +2.6% per trade, but 738 / 591 trades and t 1.2 / 1.7-2.0 (weak; crash bounce failed on Hyperliquid before).
+
+## Cross-sectional rules: momentum, reversal, carry, volatility, size (2026-12-14, research/factor_search.py, momentum_check.py)
+904 Binance perps incl. delisted, daily from hourly, Dec 2023-Nov 2026, real funding, 0.075% per side on every weight change, universe $5M+ 30-day avg volume, 60+ days old.
+Top/bottom fifth long-short (0.5 + 0.5) or long-only top fifth. Train to Jun 2025, test from Jul 2025. 44 versions.
+- Carry (low funding long, high funding short): Sharpe 2.5 in train -> -2.8 in test. Reversal, low volatility, big volume: negative or flipped.
+- Momentum (past 14-28 days, weekly rebalance, long winners / short losers) was positive in BOTH halves (train +10-13%/yr, test +22-33%/yr, worst drop about -20%).
+  Stress test (momentum_check.txt): positive in all 19 variants (lookback 14-56 d, rebalance day, 10-30% legs, $20M/$100M floors, doubled costs): +9% to +70%/yr,
+  but t 0.6-2.5 (base 28d weekly: +20.6%/yr, Sharpe 0.9, t 1.5, -20% worst drop; 2024 about 0, 2025 +17%, 2026 +46%). Bigger coins stronger ($20M+: +43%/yr, t 2.5).
+  Each leg alone is weak (+10%/yr with -42 to -50% drops): the profit is in the spread. The best lead found in all the crypto research so far; consistent with published crypto momentum.
+  Not proven (3 years, most of the gain in 2026): paper-trade before money.

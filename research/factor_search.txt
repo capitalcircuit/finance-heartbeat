@@ -1,0 +1,48 @@
+904 coins, 2023-12-01 to 2026-11-30. Yearly %, Sharpe, worst drop %, t (daily). Train to Jun 2025, test from Jul 2025.
+Benchmark, all universe coins equal weight (long only): train {'ann': np.float64(-5.802433073315511), 'vol': np.float64(85.3377400029689), 'sharpe': np.float64(-0.06799375133573543), 'mdd': np.float64(-77.36064127231131), 't': np.float64(-0.0809222299428134)}, test {'ann': np.float64(-14.319140094297792), 'vol': np.float64(63.30023562345001), 'sharpe': np.float64(-0.2262099019579821), 'mdd': np.float64(-61.40546198319961), 't': np.float64(-0.2694821844687552)}
+
+                rule       kind rebalance  ann_train  sharpe_train  mdd_train  t_train  ann_test  sharpe_test  mdd_test  t_test  excess_train  excess_test
+ low funding (carry)  long-only        1d      35.20          0.43     -66.79     0.51    -41.54        -0.68    -64.75   -0.81         41.00       -27.22
+ low funding (carry)  long-only        7d      25.80          0.32     -68.52     0.38     -6.25        -0.10    -52.30   -0.12         31.60         8.07
+         reversal 3d  long-only        7d      23.56          0.26     -76.33     0.31    -12.32        -0.18    -60.18   -0.21         29.37         2.00
+        momentum 14d  long-only        7d       9.65          0.12     -76.10     0.14     27.68         0.45    -52.83    0.54         15.45        42.00
+ small volume (size)  long-only        7d       6.59          0.08     -72.75     0.10     22.95         0.34    -58.59    0.40         12.39        37.27
+        momentum 14d  long-only        1d       3.85          0.05     -82.14     0.06     23.21         0.36    -50.89    0.43          9.65        37.53
+        momentum 28d  long-only        1d       3.71          0.04     -80.05     0.05     28.79         0.48    -51.72    0.57          9.51        43.11
+  low volatility 30d  long-only        7d       1.19          0.02     -66.44     0.02    -41.62        -0.77    -67.37   -0.92          6.99       -27.31
+ small volume (size)  long-only        1d       0.07          0.00     -73.99     0.00     23.05         0.34    -56.63    0.41          5.87        37.37
+momentum 28d skip 7d  long-only        7d      -1.27         -0.02     -77.16    -0.02     45.49         0.77    -50.26    0.92          4.53        59.81
+        momentum 28d  long-only        7d      -3.11         -0.04     -77.50    -0.04     42.02         0.72    -49.72    0.85          2.69        56.34
+         reversal 1d  long-only        7d      -4.38         -0.05     -82.07    -0.06     16.90         0.24    -60.56    0.29          1.42        31.22
+          big volume  long-only        1d      -4.20         -0.05     -74.92    -0.06    -34.93        -0.53    -70.20   -0.63          1.60       -20.61
+  low volatility 30d  long-only        1d      -5.82         -0.08     -66.11    -0.10    -47.45        -0.88    -69.91   -1.05         -0.01       -33.13
+         reversal 3d  long-only        1d      -8.91         -0.10     -79.15    -0.11    -11.70        -0.17    -60.94   -0.20         -3.11         2.61
+        momentum 56d  long-only        1d      -8.25         -0.10     -75.71    -0.12     56.70         0.94    -44.48    1.12         -2.45        71.02
+          big volume  long-only        7d      -9.27         -0.11     -74.63    -0.13    -36.83        -0.55    -71.67   -0.66         -3.47       -22.51
+        momentum 56d  long-only        7d     -11.78         -0.14     -75.20    -0.17     60.26         1.03    -36.14    1.22         -5.98        74.58
+         momentum 7d  long-only        1d     -14.36         -0.17     -83.08    -0.21     -6.02        -0.09    -53.29   -0.11         -8.56         8.30
+momentum 28d skip 7d  long-only        1d     -14.84         -0.18     -78.54    -0.21     49.06         0.83    -50.34    0.98         -9.04        63.37
+         momentum 7d  long-only        7d     -20.14         -0.24     -82.63    -0.29     -8.15        -0.13    -48.71   -0.16        -14.34         6.17
+         reversal 1d  long-only        1d     -40.61         -0.44     -86.67    -0.52    -11.94        -0.17    -59.63   -0.20        -34.81         2.38
+ low funding (carry) long-short        1d      36.23          2.51      -8.02     2.99    -60.12        -2.83    -59.14   -3.37           NaN          NaN
+ low funding (carry) long-short        7d      31.88          2.31     -11.69     2.75    -42.61        -2.10    -52.73   -2.50           NaN          NaN
+         reversal 3d long-short        7d      19.79          1.06     -13.48     1.26    -23.12        -1.08    -36.34   -1.29           NaN          NaN
+        momentum 14d long-short        1d      13.10          0.63     -30.52     0.75      9.69         0.40    -22.56    0.48           NaN          NaN
+        momentum 28d long-short        1d      12.89          0.61     -25.33     0.73     21.91         0.85    -16.24    1.01           NaN          NaN
+        momentum 28d long-short        7d      11.60          0.56     -20.28     0.66     29.50         1.20    -18.20    1.43           NaN          NaN
+momentum 28d skip 7d long-short        7d       9.58          0.48     -23.53     0.57     32.58         1.42    -17.40    1.69           NaN          NaN
+ small volume (size) long-short        7d       7.20          0.48     -15.80     0.57     29.06         1.67     -9.44    1.99           NaN          NaN
+        momentum 14d long-short        7d       9.65          0.47     -19.32     0.56     25.27         1.12    -18.58    1.33           NaN          NaN
+         reversal 1d long-short        7d       5.69          0.32     -14.72     0.38      8.19         0.36    -26.15    0.43           NaN          NaN
+  low volatility 30d long-short        7d       2.90          0.12     -26.45     0.15    -58.01        -2.59    -58.87   -3.09           NaN          NaN
+ small volume (size) long-short        1d       1.05          0.07     -15.63     0.08     27.75         1.58     -9.05    1.88           NaN          NaN
+        momentum 56d long-short        1d      -3.02         -0.15     -21.07    -0.18     47.44         1.90    -15.86    2.27           NaN          NaN
+  low volatility 30d long-short        1d      -3.96         -0.17     -27.91    -0.20    -53.76        -2.24    -57.40   -2.66           NaN          NaN
+        momentum 56d long-short        7d      -6.05         -0.30     -18.15    -0.35     37.16         1.55    -15.08    1.85           NaN          NaN
+          big volume long-short        1d      -4.81         -0.32     -16.21    -0.38    -34.39        -1.96    -45.04   -2.33           NaN          NaN
+         momentum 7d long-short        1d      -6.67         -0.33     -33.43    -0.40    -15.40        -0.58    -30.87   -0.70           NaN          NaN
+momentum 28d skip 7d long-short        1d      -8.46         -0.41     -26.05    -0.48     27.46         1.13    -16.92    1.35           NaN          NaN
+          big volume long-short        7d      -9.68         -0.64     -19.44    -0.76    -33.12        -1.90    -43.23   -2.26           NaN          NaN
+         momentum 7d long-short        7d     -14.28         -0.66     -34.72    -0.79     -8.49        -0.38    -22.63   -0.45           NaN          NaN
+         reversal 3d long-short        1d     -16.46         -0.83     -29.90    -0.98    -27.71        -1.08    -40.40   -1.29           NaN          NaN
+         reversal 1d long-short        1d     -37.13         -1.84     -47.14    -2.19    -28.43        -1.15    -38.77   -1.37           NaN          NaN

@@ -1,0 +1,19 @@
+28d, weekly, top/bottom 20%, $5M+ (base)     yearly  +20.6%  sharpe +0.90  worst drop  -20.3%  t +1.52 | coins per leg   57 | by year (yearly rate) 2024:-1% 2025:+17% 2026:+46%
+lookback 14d                                 yearly  +17.5%  sharpe +0.81  worst drop  -19.3%  t +1.36 | coins per leg   57 | by year (yearly rate) 2024:+8% 2025:+18% 2026:+27%
+lookback 21d                                 yearly  +14.4%  sharpe +0.63  worst drop  -26.8%  t +1.07 | coins per leg   57 | by year (yearly rate) 2024:-8% 2025:+8% 2026:+44%
+lookback 42d                                 yearly   +8.6%  sharpe +0.38  worst drop  -35.1%  t +0.64 | coins per leg   57 | by year (yearly rate) 2024:-11% 2025:-8% 2026:+47%
+lookback 56d                                 yearly  +15.6%  sharpe +0.70  worst drop  -27.2%  t +1.18 | coins per leg   57 | by year (yearly rate) 2024:-13% 2025:+10% 2026:+51%
+28d skip last 7d                             yearly  +21.1%  sharpe +0.98  worst drop  -23.5%  t +1.65 | coins per leg   57 | by year (yearly rate) 2024:+9% 2025:+7% 2026:+49%
+rebalance day shifted +1                     yearly  +16.6%  sharpe +0.71  worst drop  -31.1%  t +1.20 | coins per leg   57 | by year (yearly rate) 2024:+0% 2025:+1% 2026:+50%
+rebalance day shifted +2                     yearly  +26.1%  sharpe +1.16  worst drop  -15.8%  t +1.96 | coins per leg   57 | by year (yearly rate) 2024:+12% 2025:+18% 2026:+49%
+rebalance day shifted +3                     yearly  +17.9%  sharpe +0.78  worst drop  -24.1%  t +1.31 | coins per leg   57 | by year (yearly rate) 2024:+7% 2025:-5% 2026:+54%
+rebalance day shifted +4                     yearly  +16.1%  sharpe +0.72  worst drop  -26.3%  t +1.22 | coins per leg   57 | by year (yearly rate) 2024:+6% 2025:-3% 2026:+47%
+rebalance day shifted +5                     yearly   +8.9%  sharpe +0.40  worst drop  -23.5%  t +0.67 | coins per leg   57 | by year (yearly rate) 2024:-9% 2025:+6% 2026:+30%
+rebalance day shifted +6                     yearly  +21.3%  sharpe +0.94  worst drop  -16.3%  t +1.58 | coins per leg   57 | by year (yearly rate) 2024:-2% 2025:+20% 2026:+47%
+top/bottom 10%                               yearly  +42.0%  sharpe +1.28  worst drop  -24.3%  t +2.16 | coins per leg   29 | by year (yearly rate) 2024:+16% 2025:+33% 2026:+78%
+top/bottom 30%                               yearly  +15.7%  sharpe +0.88  worst drop  -15.4%  t +1.48 | coins per leg   86 | by year (yearly rate) 2024:+1% 2025:+13% 2026:+34%
+volume $20M+                                 yearly  +43.1%  sharpe +1.48  worst drop  -23.0%  t +2.50 | coins per leg   30 | by year (yearly rate) 2024:+1% 2025:+42% 2026:+87%
+volume $100M+                                yearly  +69.8%  sharpe +1.39  worst drop  -33.9%  t +2.33 | coins per leg   10 | by year (yearly rate) 2024:+23% 2025:+48% 2026:+141%
+costs doubled (0.15% per side)               yearly  +17.4%  sharpe +0.76  worst drop  -21.5%  t +1.29 | coins per leg   57 | by year (yearly rate) 2024:-5% 2025:+14% 2026:+43%
+long leg only (winners, 50% of capital)      yearly   +9.7%  sharpe +0.27  worst drop  -49.6%  t +0.46 | coins per leg   57 | by year (yearly rate) 2024:+16% 2025:-25% 2026:+41%
+short leg only (losers, 50% of capital)      yearly  +10.8%  sharpe +0.25  worst drop  -41.6%  t +0.43 | coins per leg   57 | by year (yearly rate) 2024:-18% 2025:+42% 2026:+6%
