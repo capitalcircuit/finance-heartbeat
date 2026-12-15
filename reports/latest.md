@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
 **Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.81 (−0.11%); WTI crude 75.90 (−2.09%).
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; gold 3,718.60 (+0.79%); WTI crude 75.88 (−2.12%).
 
 **Volatility**
 VIX 25.40 (+3.21%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,381 (−3.03% in 24h, −30.7% in 30 days); Ether $1,383 (−0.13% in 24h, −22.9% in 30 days).
-Total market value $1.67T (−4.09%); Bitcoin share 53.2%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,273 (−3.19% in 24h, −30.7% in 30 days); Ether $1,380 (−0.30% in 24h, −22.9% in 30 days).
+Total market value $1.67T (−3.99%); Bitcoin share 53.2%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -39,9 +39,9 @@ Total market value $1.67T (−4.09%); Bitcoin share 53.2%; Fear & Greed index 5,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.81 | -0.11% | +1.02% | +2.32% |
-| Oil (WTI) | 75.90 | -2.09% | -7.77% | -14.30% |
-| Bitcoin | 44,381.00 | -3.03% | -5.43% | -32.12% |
+| Gold | 3,718.60 | +0.79% | -2.07% | -4.32% |
+| Oil (WTI) | 75.88 | -2.12% | -7.79% | -14.32% |
+| Bitcoin | 44,273.00 | -3.19% | -5.48% | -32.16% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,14 +61,12 @@ Total market value $1.67T (−4.09%); Bitcoin share 53.2%; Fear & Greed index 5,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (3 new, 7 filings checked)
+## 🟢 Insider Buys (1 new, 6 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [PROK](https://www.sec.gov/Archives/edgar/data/1850270/000114036126048197/0001140361-26-048197-index.htm) | Control Empresarial De Capitales S.A. De C.V. | 10% Owner, Add'l Rep. Persons-see Ex.99-1 | $10.00M | 5.5 | +11.5% | 2026-12-11 |
-| [PRPO](https://www.sec.gov/Archives/edgar/data/1711622/000110465926137453/0001104659-26-137453-index.htm) | Cohen David Seth | Director | $179.61K | 3.3 | +14.5% | 2026-12-15 |
-| [HBCP](https://www.sec.gov/Archives/edgar/data/1676827/000143642526000082/0001436425-26-000082-index.htm) | Rader Chris P | Director | $27.03K | 2.2 | +2.7% | 2026-12-15 |
+| [HBCP](https://www.sec.gov/Archives/edgar/data/1446381/000143642526000084/0001436425-26-000084-index.htm) | Guidry Darren E. | President | $27.01K | 5.7 | +2.5% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -119,6 +117,7 @@ Total market value $1.67T (−4.09%); Bitcoin share 53.2%; Fear & Greed index 5,
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
 - **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 2 insiders, $74.77K
+- **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
 
 ## 🔴 Large Insider Sells
 - [MDLN](https://www.sec.gov/Archives/edgar/data/2094484/000119312526478553/0001193125-26-478553-index.htm) Bcp 8 Holdings Mozart Manager L.L.C. & Bma Viii L.L.C. & Blackstone Holdings Ii  (10% Owner): $821.60M @ $35.06
