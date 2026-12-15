@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 1.11% at 6,907.36, with 82 of 503 stocks higher. Information Technology leads (−0.18%) and Consumer Discretionary lags (−2.44%).
+The S&P 500 closed down 1.30% at 6,893.46, with 78 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.47%).
 
 **Market**
-Nasdaq −0.60%, Dow −1.48% and Russell 2000 −1.00%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.73 (−0.17%); gold 3,731.80 (+1.14%); WTI crude 75.84 (−2.17%).
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.26%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.76 (−0.15%); gold 3,728.20 (+1.05%); WTI crude 75.89 (−2.10%).
 
 **Volatility**
-VIX 24.59 (−0.08%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 5.9% below its 200-day average; 2-day RSI 4, oversold.
+VIX 25.02 (+1.67%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
 
 **Movers**
-Up: ORCL +10.11% (with other information technology stocks); DDOG +6.21% (with other information technology stocks); OKTA +5.18% (with other information technology stocks); ILMN +4.98% (regulatory news).
-Down: AZO −5.63% (with other consumer discretionary stocks); JKHY −5.47% (an analyst rating change); NVR −5.32% (with other consumer discretionary stocks); ULTA −5.22% (with other consumer discretionary stocks).
+Up: ORCL +9.89% (with other information technology stocks); DDOG +6.27% (with other information technology stocks); OKTA +5.20% (with other information technology stocks); ILMN +4.90% (regulatory news).
+Down: AZO −5.77% (with other consumer discretionary stocks); JKHY −5.36% (an analyst rating change); ULTA −5.12% (with other consumer discretionary stocks); EXPE −4.93% (an analyst rating change).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,49 +21,55 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,423 (−2.38% in 24h, −29.8% in 30 days); Ether $1,406 (−1.89% in 24h, −22.5% in 30 days).
-Total market value $1.70T (−5.03%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,371 (−1.97% in 24h, −30.2% in 30 days); Ether $1,404 (−1.08% in 24h, −23.1% in 30 days).
+Total market value $1.70T (−4.60%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
-- Today: BHP Group Limited (BHP) reports earnings.
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+- Wednesday before the open: Jabil Inc. (JBL) reports earnings; analysts expect EPS of $3.54.
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,907.36 | -1.11% | -4.82% | -8.65% |
-| Nasdaq | 23,168.60 | -0.60% | -3.57% | -7.83% |
-| Dow | 47,779.89 | -1.48% | -5.83% | -8.73% |
-| Russell 2000 | 2,594.27 | -1.00% | -4.50% | -7.03% |
-| VIX | 24.59 | -0.08% | +12.64% | +7.33% |
+| S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
+| Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
+| Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
+| Russell 2000 | 2,587.61 | -1.26% | -4.74% | -7.27% |
+| VIX | 25.02 | +1.67% | +14.61% | +9.21% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.73 | -0.17% | +0.95% | +2.25% |
-| Gold | 3,731.80 | +1.14% | -1.72% | -3.98% |
-| Oil (WTI) | 75.84 | -2.17% | -7.84% | -14.36% |
-| Bitcoin | 45,423.00 | -2.38% | -3.20% | -30.51% |
+| Dollar Index | 105.76 | -0.15% | +0.97% | +2.27% |
+| Gold | 3,728.20 | +1.05% | -1.81% | -4.07% |
+| Oil (WTI) | 75.89 | -2.10% | -7.78% | -14.31% |
+| Bitcoin | 45,371.00 | -1.97% | -3.34% | -30.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 119.86 | -3.04% | -7.70% | -26.40% |
-| XOM | 146.78 | -2.94% | -9.81% | -13.96% |
-| BRK-B | 553.09 | -1.48% | -4.21% | -6.72% |
-| PLTR | 178.46 | +1.46% | -3.23% | +6.23% |
-| AAPL | 328.09 | -1.38% | -7.33% | -7.91% |
-| GOOGL | 263.01 | -1.34% | -7.57% | -11.08% |
-| MSFT | 422.82 | -1.25% | -11.34% | -19.29% |
-| TSLA | 367.05 | +1.24% | +0.64% | -5.94% |
-| AVGO | 352.35 | +1.21% | +12.92% | +1.54% |
-| JPM | 291.27 | -0.96% | -6.50% | -15.86% |
-| META | 659.59 | +0.07% | -0.16% | +2.79% |
+| XOM | 146.66 | -3.02% | -9.88% | -14.03% |
+| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
+| AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
+| MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
+| BRK-B | 554.33 | -1.26% | -3.99% | -6.51% |
+| JPM | 290.44 | -1.24% | -6.77% | -16.10% |
+| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
+| TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
+| AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
+| AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
+| META | 657.72 | -0.22% | -0.44% | +2.50% |
 
-**Top gainers:** RLAY +16.34% · MANE +13.62% · ORCL +10.26% · NET +10.04% · ABVX +9.18% · IQMX +9.29% · HSAI +8.32% · QNT +7.72%
-**Top losers:** SLS -19.39% · WRBY -11.63% · GRAL -10.70% · ACI -10.95% · VIRT -10.21% · ZGN -8.24% · HGV -7.87% · SHG -7.85%
-**Most active:** NVDA -3.04% · ANT +5.71% · SPCX +1.61% · ORCL +10.26% · SNDK -4.01% · PFE -4.77% · INTC +0.08% · SOFI -2.89%
+**Top gainers:** RLAY +16.50% · MANE +14.24% · NET +10.31% · ORCL +9.89% · IQMX +9.33% · FSLY +8.67% · ABVX +8.47% · LMND +8.47%
+**Top losers:** SLS -19.60% · GRAL -11.19% · ACI -11.24% · WRBY -10.90% · VIRT -10.56% · ZGN -8.07% · SHG -8.00% · KSS -7.58%
+**Most active:** NVDA -3.59% · ANT +4.88% · SPCX +1.57% · ORCL +9.89% · SNDK -4.58% · PFE -4.86% · INTC -1.04% · NIO -6.88%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (3 new, 51 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [AOMC](https://www.sec.gov/Archives/edgar/data/1582409/000119312526497439/0001193125-26-497439-index.htm) | Justh Mark B | CEO, Director | $124.77K | 6.1 | +1.3% | 2026-12-15 |
+| [PROK](https://www.sec.gov/Archives/edgar/data/1850270/000119312526497465/0001193125-26-497465-index.htm) | Legorreta Pablo G. | 10% Owner, Director | $28.75M | 5.5 | +107.7% | 2026-12-11 |
+| [VOGX](https://www.sec.gov/Archives/edgar/data/2155582/000118518526006051/0001185185-26-006051-index.htm) | Toombs Kenneth John | Director | $140.00K | 4.1 |  | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -129,13 +135,14 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [2x Solana ETF declares monthly distribution of $0.0371](https://seekingalpha.com/news/4682998-2x-solana-etf-declares-monthly-distribution-of-00371?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [2x Ether ETF declares monthly distribution of $0.0157](https://seekingalpha.com/news/4682997-2x-ether-etf-declares-monthly-distribution-of-00157?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [2x Bitcoin Strategy ETF declares monthly distribution of $0.0139](https://seekingalpha.com/news/4682996-2x-bitcoin-strategy-etf-declares-monthly-distribution-of-00139?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Klarna sued over allegedly deceiving consumers on refund practices - report](https://seekingalpha.com/news/4682974-klarna-sued-over-allegedly-deceiving-consumers-on-refund-practices---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [National Vision Holdings follows peers lower, dropping 8%](https://seekingalpha.com/news/4682986-national-vision-holdings-follows-peers-lower-dropping-8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [O-I Glass loses 8% to set fresh 52-week low](https://seekingalpha.com/news/4682979-o-i-glass-loses-8-to-set-fresh-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SpaceX targets Dec. 20 Starship launch in bid for full rocket recovery](https://seekingalpha.com/news/4682993-spacex-targets-dec-20-starship-launch-in-bid-for-full-rocket-recovery?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street extends losses as investors brace for elevated volatility](https://seekingalpha.com/news/4682994-wall-street-extends-losses-as-investors-brace-for-elevated-volatility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sun Life Fixed Income ETF+ Portfolio ETF Series declares CAD 0.0542 dividend](https://seekingalpha.com/news/4683017-sun-life-fixed-income-etf-portfolio-etf-series-declares-cad-0_0542-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iOThree Limited GAAP EPS of -$0.14, revenue of $7.78M](https://seekingalpha.com/news/4683016-iothree-limited-gaap-eps-of-0_14-revenue-of-7_78m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market](https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories)
+- [Sun Life MFS Global Core Plus Bond Fund ETF Sr declares CAD 0.075 dividend](https://seekingalpha.com/news/4683015-sun-life-mfs-global-core-plus-bond-fund-etf-sr-declares-cad-0_075-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sun Life Crescent Specialty Crdt Priv Pool ETF Sr declares CAD 0.108 dividend](https://seekingalpha.com/news/4683014-sun-life-crescent-specialty-crdt-priv-pool-etf-sr-declares-cad-0_108-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sun Life Core Advantage Crdt Priv Pool ETF Sr declares CAD 0.083 dividend](https://seekingalpha.com/news/4683013-sun-life-core-advantage-crdt-priv-pool-etf-sr-declares-cad-0_083-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BlackRock follows AQR in offering hedge fund that offers tax break - report](https://seekingalpha.com/news/4682990-blackrock-follows-aqr-in-offering-hedge-fund-that-offers-tax-break-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
