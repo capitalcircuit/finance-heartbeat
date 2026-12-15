@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 8:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.09%, Nasdaq 100 +0.01% and Dow +0.08%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−2.69%) to China Shanghai Composite (−0.14%).
+U.S. index futures: S&P 500 +0.13%, Nasdaq 100 +0.13% and Dow +0.08%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.12%) to China Shanghai Composite (−0.23%).
 
 **Asia**
-Japan Nikkei 225 −0.82%; Hong Kong Hang Seng −0.81%; China Shanghai Composite −0.14%; China Shenzhen Component −0.46%; South Korea KOSPI −2.69%; Taiwan TAIEX −1.45%; Australia ASX 200 −0.43%.
+Japan Nikkei 225 −0.88%; Hong Kong Hang Seng −1.36%; China Shanghai Composite −0.23%; China Shenzhen Component −0.79%; South Korea KOSPI −3.12%; Taiwan TAIEX −2.12%; Australia ASX 200 −0.36%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.85 (+0.08%); Dollar-yuan (USD/CNY) 6.69 (+0.07%); Euro (EUR/USD) 1.074 (−0.02%); Oil (WTI) 77.49 (−0.04%); Gold 3,693.90 (+0.12%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.79 (+0.05%); Dollar-yuan (USD/CNY) 6.692 (+0.10%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 77.66 (+0.18%); Gold 3,694.90 (+0.14%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Trump signs trade deal with India, saying it is worth $500 billion
@@ -21,8 +21,8 @@ Global: Cloudflare CEO: AI will make the internet safer, but expect some disrupt
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,589 (−4.05% in 24h, −28.7% in 30 days); Ether $1,390 (−5.37% in 24h, −21.4% in 30 days).
-Total market value $1.70T (−4.88%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,595 (−3.72% in 24h, −28.7% in 30 days); Ether $1,390 (−5.11% in 24h, −21.4% in 30 days).
+Total market value $1.70T (−4.90%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,10 +38,10 @@ Total market value $1.70T (−4.88%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.91 | +0.38% | +1.22% | +2.66% |
-| Gold | 3,691.40 | -1.40% | -2.47% | -4.99% |
-| Oil (WTI) | 77.45 | +0.32% | -5.07% | -12.72% |
-| Bitcoin | 45,589.00 | -4.05% | -9.59% | -28.92% |
+| Dollar Index | 105.92 | +0.39% | +1.23% | +2.67% |
+| Gold | 3,691.60 | -1.39% | -2.46% | -4.99% |
+| Oil (WTI) | 77.68 | +0.62% | -4.79% | -12.46% |
+| Bitcoin | 45,595.00 | -3.72% | -9.70% | -29.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.70T (−4.88%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 15 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
