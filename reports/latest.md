@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:48 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.46% at 6,952.25, with 133 of 503 stocks higher. Information Technology leads (+0.67%) and Consumer Discretionary lags (−1.50%).
+The S&P 500 is down 0.33% at 6,961.66, with 136 of 503 stocks higher. Information Technology leads (+0.80%) and Energy lags (−1.52%).
 
 **Market**
-Nasdaq +0.18%, Dow −1.05% and Russell 2000 −0.27%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.86 (−0.06%); gold 3,717.80 (+0.76%); WTI crude 75.90 (−2.09%).
+Nasdaq +0.36%, Dow −0.99% and Russell 2000 −0.39%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.85 (−0.06%); gold 3,715.30 (+0.70%); WTI crude 75.78 (−2.24%).
 
 **Volatility**
-VIX 24.40 (−0.85%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.3% below its 200-day average; 2-day RSI 6, oversold.
+VIX 24.83 (+0.89%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.2% below its 200-day average; 2-day RSI 6, oversold.
 
 **Movers**
-Up: ORCL +9.92% (with other information technology stocks); ILMN +5.94% (regulatory news); DDOG +4.74% (with other information technology stocks); OKTA +4.32% (with other information technology stocks).
-Down: COIN −5.83% (Bitcoin −3.89%); PFE −4.27% (earnings or outlook news); JKHY −4.14% (with other financials stocks); EXPE −3.87% (with other consumer discretionary stocks).
+Up: ORCL +10.66% (with other information technology stocks); DDOG +5.26% (with other information technology stocks); ILMN +4.78% (regulatory news); OKTA +4.70% (with other information technology stocks).
+Down: COIN −5.68% (Bitcoin −3.41%); PFE −4.27% (earnings or outlook news); JKHY −4.14% (with other financials stocks); INCY −3.99% (with other health care stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,875 (−3.89% in 24h, −30.4% in 30 days); Ether $1,381 (−4.29% in 24h, −23.4% in 30 days).
-Total market value $1.69T (−6.41%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,059 (−3.41% in 24h, −30.4% in 30 days); Ether $1,388 (−3.68% in 24h, −23.4% in 30 days).
+Total market value $1.69T (−6.22%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,43 +32,39 @@ Total market value $1.69T (−6.41%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,952.25 | -0.46% | -4.20% | -8.06% |
-| Nasdaq | 23,350.56 | +0.18% | -2.81% | -7.10% |
-| Dow | 47,988.53 | -1.05% | -5.42% | -8.33% |
-| Russell 2000 | 2,613.55 | -0.27% | -3.79% | -6.34% |
-| VIX | 24.40 | -0.85% | +11.77% | +6.50% |
-| 10Y Yield | 4.86 | -0.00% | -2.90% | -5.72% |
-| Dollar Index | 105.86 | -0.06% | +1.06% | +2.36% |
-| Gold | 3,717.80 | +0.76% | -2.09% | -4.34% |
-| Oil (WTI) | 75.90 | -2.09% | -7.77% | -14.30% |
-| Bitcoin | 44,875.00 | -3.89% | -4.09% | -31.15% |
+| S&P 500 | 6,961.66 | -0.33% | -4.07% | -7.93% |
+| Nasdaq | 23,391.56 | +0.36% | -2.64% | -6.94% |
+| Dow | 48,017.48 | -0.99% | -5.36% | -8.27% |
+| Russell 2000 | 2,610.48 | -0.39% | -3.90% | -6.45% |
+| VIX | 24.83 | +0.89% | +13.74% | +8.38% |
+| 10Y Yield | 4.86 | -0.04% | -2.94% | -5.76% |
+| Dollar Index | 105.85 | -0.06% | +1.06% | +2.36% |
+| Gold | 3,715.30 | +0.70% | -2.15% | -4.40% |
+| Oil (WTI) | 75.78 | -2.24% | -7.91% | -14.43% |
+| Bitcoin | 45,059.00 | -3.41% | -3.96% | -31.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 179.99 | +2.33% | -2.40% | +7.14% |
-| XOM | 148.24 | -1.98% | -8.91% | -13.10% |
-| AVGO | 354.83 | +1.93% | +13.71% | +2.25% |
-| META | 671.36 | +1.85% | +1.62% | +4.62% |
-| NVDA | 121.36 | -1.83% | -6.55% | -25.48% |
-| TSLA | 368.33 | +1.59% | +1.00% | -5.61% |
-| BRK-B | 553.38 | -1.43% | -4.16% | -6.67% |
-| JPM | 290.30 | -1.29% | -6.81% | -16.14% |
-| AAPL | 329.77 | -0.87% | -6.86% | -7.44% |
-| MSFT | 426.21 | -0.46% | -10.63% | -18.64% |
-| AMZN | 254.31 | +0.41% | -1.97% | -4.63% |
-| GOOGL | 265.72 | -0.33% | -6.62% | -10.16% |
+| PLTR | 180.32 | +2.52% | -2.22% | +7.34% |
+| AVGO | 356.44 | +2.39% | +14.23% | +2.72% |
+| XOM | 148.02 | -2.12% | -9.05% | -13.23% |
+| TSLA | 369.81 | +2.00% | +1.40% | -5.23% |
+| META | 672.12 | +1.97% | +1.74% | +4.74% |
+| BRK-B | 553.89 | -1.33% | -4.07% | -6.59% |
+| JPM | 290.31 | -1.29% | -6.81% | -16.14% |
+| NVDA | 122.07 | -1.25% | -6.00% | -25.04% |
+| AAPL | 330.32 | -0.71% | -6.70% | -7.28% |
+| AMZN | 254.69 | +0.55% | -1.83% | -4.49% |
+| MSFT | 425.87 | -0.54% | -10.70% | -18.71% |
+| GOOGL | 266.30 | -0.11% | -6.41% | -9.96% |
 
-**Top gainers:** RLAY +15.19% · MANE +14.23% · QNT +12.35% · ABVX +11.59% · IQMX +10.67% · NET +9.28% · ORCL +9.71% · FSLY +8.90%
-**Top losers:** SLS -16.43% · ACI -9.02% · CVI -7.42% · SHG -7.37% · VIRT -7.06% · CRCL -7.07% · WF -6.94% · KB -6.74%
-**Most active:** NVDA -1.83% · ANT +4.96% · ORCL +9.71% · SPCX +0.98% · SNDK -2.51% · PFE -4.33% · IREN +4.55% · STLA -0.98%
+**Top gainers:** RLAY +15.40% · MANE +14.20% · QNT +14.09% · ABVX +11.39% · ORCL +11.17% · CBRS +9.96% · IQMX +9.96% · NET +10.04%
+**Top losers:** SLS -16.57% · ACI -9.52% · CVI -7.65% · SHG -7.08% · VIRT -7.02% · WF -6.69% · KB -6.64% · CRCL -6.64%
+**Most active:** NVDA -1.24% · ANT +5.51% · ORCL +11.19% · SPCX +0.89% · SNDK -2.16% · PFE -4.35% · IREN +4.57% · STLA -0.33%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [CHMG](https://www.sec.gov/Archives/edgar/data/1732485/000173248526000004/0001732485-26-000004-index.htm) | Streeter Jeffrey B | Director | $423.13K | 5.1 | +17.8% | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 6 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -133,14 +129,12 @@ Total market value $1.69T (−6.41%); Bitcoin share 53.6%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter](https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html)
-- [HubSpot refounding is a 'necessary reset' under new management, Jefferies says](https://seekingalpha.com/news/4682779-hubspot-refounding-is-a-necessary-reset-under-new-management-jefferies-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares ESG Aware MSCI EM ETF declares semi-annual distribution of $1.0072](https://seekingalpha.com/news/4682785-ishares-esg-aware-msci-em-etf-declares-semi-annual-distribution-of-10072?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares ESG Aware MSCI EAFE ETF declares semi-annual distribution of $0.5433](https://seekingalpha.com/news/4682784-ishares-esg-aware-msci-eafe-etf-declares-semi-annual-distribution-of-05433?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Powell Max approves 1-for-4 reverse share split](https://seekingalpha.com/news/4682781-powell-max-approves-1-forminus-4-reverse-share-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Environmentally Aware Real Estate ETF declares semi-annual distribution of $0.4618](https://seekingalpha.com/news/4682782-ishares-environmentally-aware-real-estate-etf-declares-semi-annual-distribution-of-04618?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Accenture acquires Canada-based Indigo Consulting](https://seekingalpha.com/news/4682772-accenture-acquires-canada-based-indigo-consulting?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Petrobras revives Albacora production in Brazil’s Campos Basin](https://seekingalpha.com/news/4682762-petrobras-revives-albacora-production-in-brazil-s-campos-basin?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Transportation Average ETF declares quarterly distribution of $0.1872](https://seekingalpha.com/news/4682791-ishares-transportation-average-etf-declares-quarterly-distribution-of-01872?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Emerging Markets Value Factor ETF declares semi-annual distribution of $7.7313](https://seekingalpha.com/news/4682788-ishares-msci-emerging-markets-value-factor-etf-declares-semi-annual-distribution-of-77313?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Europe Financials ETF declares semi-annual distribution of $0.6167](https://seekingalpha.com/news/4682787-ishares-msci-europe-financials-etf-declares-semi-annual-distribution-of-06167?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Coinbase launches stock perpetual futures in the US](https://seekingalpha.com/news/4682777-coinbase-launches-stock-perpetual-futures-in-the-us?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Breakthrough Environmental Solutions ETF declares semi-annual distribution of $0.0713](https://seekingalpha.com/news/4682786-ishares-breakthrough-environmental-solutions-etf-declares-semi-annual-distribution-of-00713?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gas prices fall to the lowest since early March but are stubbornly high for mid-December](https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
