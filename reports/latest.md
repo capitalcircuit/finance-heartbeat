@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 10:28 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 10:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.24% at 6,967.72, with 142 of 503 stocks higher. Utilities leads (+0.28%) and Consumer Discretionary lags (−0.95%).
+The S&P 500 is down 0.31% at 6,962.67, with 135 of 503 stocks higher. Utilities leads (+0.33%) and Consumer Discretionary lags (−1.17%).
 
 **Market**
-Nasdaq +0.23%, Dow −0.65% and Russell 2000 −0.20%. 10-year Treasury yield 4.85%, down 1 bp; dollar index 105.95 (+0.02%); gold 3,715.10 (+0.69%); WTI crude 76.40 (−1.44%).
+Nasdaq +0.11%, Dow −0.75% and Russell 2000 −0.20%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.93 (+0.01%); gold 3,715.40 (+0.70%); WTI crude 76.50 (−1.32%).
 
 **Volatility**
-VIX 25.24 (+2.56%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 7, oversold.
+VIX 24.84 (+0.93%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.2% below its 200-day average; 2-day RSI 6, oversold.
 
 **Movers**
-Up: ORCL +8.75% (with other information technology stocks); ILMN +4.94% (regulatory news); FLEX +4.15% (with other information technology stocks); WDC +3.85% (with other information technology stocks).
-Down: PFE −4.27% (earnings or outlook news); COIN −4.10% (Bitcoin −4.32%); JKHY −3.55% (with other financials stocks); AZO −3.32%.
+Up: ORCL +9.04% (with other information technology stocks); ILMN +4.40% (regulatory news); FLEX +4.00% (with other information technology stocks); NRG +3.86%.
+Down: PFE −4.36% (earnings or outlook news); JKHY −4.07% (with other financials stocks); COIN −3.77% (Bitcoin −4.82%); AZO −3.67% (Consumer Discretionary sector −1.17%).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,006 (−4.32% in 24h, −31.2% in 30 days); Ether $1,385 (−5.46% in 24h, −24.1% in 30 days).
-Total market value $1.68T (−6.33%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,827 (−4.82% in 24h, −31.2% in 30 days); Ether $1,377 (−5.96% in 24h, −24.1% in 30 days).
+Total market value $1.68T (−5.98%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,43 +32,38 @@ Total market value $1.68T (−6.33%); Bitcoin share 53.5%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,967.72 | -0.24% | -3.99% | -7.85% |
-| Nasdaq | 23,362.18 | +0.23% | -2.76% | -7.06% |
-| Dow | 48,185.03 | -0.65% | -5.03% | -7.95% |
-| Russell 2000 | 2,615.41 | -0.20% | -3.72% | -6.27% |
-| VIX | 25.24 | +2.56% | +15.62% | +10.17% |
-| 10Y Yield | 4.85 | -0.16% | -3.06% | -5.88% |
-| Dollar Index | 105.95 | +0.02% | +1.15% | +2.45% |
-| Gold | 3,715.10 | +0.69% | -2.16% | -4.41% |
-| Oil (WTI) | 76.40 | -1.44% | -7.16% | -13.73% |
-| Bitcoin | 45,006.00 | -4.32% | -4.33% | -31.33% |
+| S&P 500 | 6,962.67 | -0.31% | -4.06% | -7.92% |
+| Nasdaq | 23,334.12 | +0.11% | -2.88% | -7.17% |
+| Dow | 48,136.38 | -0.75% | -5.13% | -8.04% |
+| Russell 2000 | 2,615.43 | -0.20% | -3.72% | -6.27% |
+| VIX | 24.84 | +0.93% | +13.79% | +8.42% |
+| 10Y Yield | 4.86 | +0.04% | -2.86% | -5.68% |
+| Dollar Index | 105.93 | +0.01% | +1.14% | +2.44% |
+| Gold | 3,715.40 | +0.70% | -2.15% | -4.40% |
+| Oil (WTI) | 76.50 | -1.32% | -7.04% | -13.62% |
+| Bitcoin | 44,827.00 | -4.82% | -4.10% | -31.16% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 370.50 | +2.19% | +1.59% | -5.05% |
-| NVDA | 121.10 | -2.04% | -6.75% | -25.64% |
-| PLTR | 179.07 | +1.81% | -2.90% | +6.60% |
-| META | 669.28 | +1.54% | +1.31% | +4.30% |
-| XOM | 149.51 | -1.14% | -8.13% | -12.36% |
-| AVGO | 351.96 | +1.10% | +12.79% | +1.43% |
-| JPM | 290.89 | -1.09% | -6.62% | -15.97% |
-| BRK-B | 555.72 | -1.01% | -3.75% | -6.28% |
-| AAPL | 329.47 | -0.96% | -6.94% | -7.52% |
-| AMZN | 255.50 | +0.88% | -1.51% | -4.19% |
-| MSFT | 430.77 | +0.60% | -9.67% | -17.77% |
-| GOOGL | 266.77 | +0.07% | -6.25% | -9.80% |
+| NVDA | 120.87 | -2.22% | -6.92% | -25.78% |
+| TSLA | 369.99 | +2.05% | +1.45% | -5.18% |
+| PLTR | 179.17 | +1.86% | -2.85% | +6.66% |
+| AVGO | 353.00 | +1.40% | +13.13% | +1.73% |
+| XOM | 149.39 | -1.22% | -8.20% | -12.43% |
+| AAPL | 329.30 | -1.01% | -6.99% | -7.57% |
+| BRK-B | 556.22 | -0.92% | -3.66% | -6.19% |
+| JPM | 291.49 | -0.88% | -6.43% | -15.80% |
+| AMZN | 255.25 | +0.78% | -1.61% | -4.28% |
+| MSFT | 429.68 | +0.35% | -9.90% | -17.98% |
+| GOOGL | 266.49 | -0.04% | -6.35% | -9.90% |
 
-**Top gainers:** RLAY +17.01% · MANE +12.87% · ABVX +8.74% · ORCL +8.94% · KOD +8.42% · HSAI +8.17% · NET +7.37% · VSAT +6.39%
-**Top losers:** SLS -14.13% · AAOI -7.32% · WF -6.88% · SHG -6.85% · KB -6.35% · ACI -6.17% · CVI -5.24% · WRBY -4.79%
-**Most active:** NVDA -2.04% · ANT +5.71% · ORCL +8.94% · SNDK -2.13% · SPCX +1.00% · PFE -4.27% · IREN +2.69% · INTC +0.15%
+**Top gainers:** RLAY +17.11% · MANE +10.41% · ORCL +9.22% · HSAI +8.80% · ABVX +8.14% · NET +7.28% · VSAT +6.76% · QNT +7.05%
+**Top losers:** SLS -16.10% · SHG -7.00% · ACI -7.26% · WF -7.14% · AAOI -7.00% · KB -6.25% · VIRT -5.22% · CRCL -5.28%
+**Most active:** NVDA -2.22% · ANT +5.02% · ORCL +9.22% · SNDK -2.45% · SPCX +1.12% · PFE -4.38% · IREN +2.82% · INTC +0.11%
 
-## 🟢 Insider Buys (1 new, 18 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [DAKT](https://www.sec.gov/Archives/edgar/data/2100961/000162828026079098/0001628280-26-079098-index.htm) | Jayaraman Ramesh | President and CEO | $51.20K | 7.7 | +65.2% | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 9 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -132,14 +127,14 @@ Total market value $1.68T (−6.33%); Bitcoin share 53.5%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Icahn Enterprises drops 18%, reversing part of recent gains](https://seekingalpha.com/news/4682696-icahn-enterprises-drops-18-reversing-part-of-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares US Utilities ETF declares $0.7805 dividend](https://seekingalpha.com/news/4682714-ishares-us-utilities-etf-declares-0_7805-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom](https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories)
-- [iShares MSCI USA Quality GARP ETF declares $0.068 dividend](https://seekingalpha.com/news/4682713-ishares-msci-usa-quality-garp-etf-declares-0_068-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [agilon health, Eton Pharmaceuticals, Absci lead small-cap healthcare stocks with top momentum grades](https://seekingalpha.com/news/4682435-agilon-health-eton-pharmaceuticals-absci-lead-small-cap-healthcare-stocks-with-top-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ishares ESG Aware MSCI USA Value ETF declares $0.2222 dividend](https://seekingalpha.com/news/4682711-ishares-esg-aware-msci-usa-value-etf-declares-0_2222-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains](https://seekingalpha.com/news/4682665-wall-street-is-mixed-after-hotter-than-expected-core-ppi-oracles-earnings-led-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares US Regional Banks ETF declares $0.4376 dividend](https://seekingalpha.com/news/4682710-ishares-us-regional-banks-etf-declares-0_4376-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares U.S. Infrastructure ETF declares $0.2928 dividend](https://seekingalpha.com/news/4682726-ishares-u-s-infrastructure-etf-declares-0_2928-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rezolve AI climbs 15% amid Monroe Capital facility extension](https://seekingalpha.com/news/4682720-rezolve-ai-climbs-15-amid-monroe-capital-facility-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares US Oil Equipment & Services ETF declares $0.074 dividend](https://seekingalpha.com/news/4682724-ishares-us-oil-equipment-and-services-etf-declares-0_074-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares U.S. Digital Infrastructure and Real Estate ETF declares $0.7022 dividend](https://seekingalpha.com/news/4682723-ishares-u-s-digital-infrastructure-and-real-estate-etf-declares-0_7022-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Evolved U.S. Technology ETF declares $0.1202 dividend](https://seekingalpha.com/news/4682721-ishares-evolved-u-s-technology-etf-declares-0_1202-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts](https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories)
+- [iShares Biotechnology ETF declares $0.1432 dividend](https://seekingalpha.com/news/4682716-ishares-biotechnology-etf-declares-0_1432-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares International Select Dividend ETF declares $0.5139 dividend](https://seekingalpha.com/news/4682715-ishares-international-select-dividend-etf-declares-0_5139-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
