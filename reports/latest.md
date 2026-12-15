@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 11:06 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 11:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.65%, Nasdaq 100 +0.49% and Dow +0.60%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−3.71%) to India Sensex (+0.21%).
+U.S. index futures: S&P 500 +0.65%, Nasdaq 100 +0.47% and Dow +0.62%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−3.72%) to China Shenzhen Component (+0.19%).
 
 **Asia**
-Japan Nikkei 225 −0.96%; Hong Kong Hang Seng −0.77%; China Shenzhen Component −0.41%; South Korea KOSPI −3.71%; Taiwan TAIEX −1.80%; Australia ASX 200 −0.35%; India Sensex +0.21%.
+Japan Nikkei 225 −1.08%; Hong Kong Hang Seng −0.77%; China Shenzhen Component +0.19%; South Korea KOSPI −3.72%; Taiwan TAIEX −1.91%; Australia ASX 200 −0.35%; India Sensex +0.01%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (+0.03%); Dollar-yuan (USD/CNY) 6.698 (+0.20%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.51 (−0.01%); Gold 3,714.70 (+0.68%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.75 (+0.02%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.05%); Oil (WTI) 77.49 (−0.04%); Gold 3,714.40 (+0.67%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Takaichi raise fears over pending EU moves’ effect on ally trade flows
@@ -21,27 +21,27 @@ Global: China's economy shows continued weakness in November as key economic ind
 Europe: US signs trade deals with Vietnam and India at G20
 
 **Crypto**
-Bitcoin $44,975 (−5.07% in 24h, −30.5% in 30 days); Ether $1,378 (−6.49% in 24h, −24.1% in 30 days).
-Total market value $1.68T (−5.28%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,720 (−5.31% in 24h, −30.5% in 30 days); Ether $1,374 (−6.50% in 24h, −24.1% in 30 days).
+Total market value $1.68T (−5.62%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Tuesday: BHP Group Limited (BHP) reports earnings.
-- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
+- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
-| Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
+| Dow | 48,499.60 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 105.96 | +0.43% | +1.26% | +2.71% |
-| Gold | 3,713.90 | -0.80% | -1.87% | -4.41% |
-| Oil (WTI) | 77.49 | +0.38% | -5.03% | -12.68% |
-| Bitcoin | 44,975.00 | -5.07% | -10.85% | -29.91% |
+| Gold | 3,715.40 | -0.76% | -1.83% | -4.37% |
+| Oil (WTI) | 77.54 | +0.44% | -4.96% | -12.62% |
+| Bitcoin | 44,720.00 | -5.31% | -11.02% | -30.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -72,7 +72,7 @@ _No new open-market insider buys above threshold._
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
 - **REI** (RING ENERGY, INC.): 4 insiders, $351.85K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
-- **MTDR** (Matador Resources Co): 3 insiders, $1.04M
+- **MTDR** (Matador Resources Co): 3 insiders, $1.13M
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $496.86K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
@@ -102,6 +102,7 @@ _No new open-market insider buys above threshold._
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
 - **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
+- **TRBG** (Turbogen Ltd.): 2 insiders, $118.79K
 - **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
 - **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
