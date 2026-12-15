@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 5:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
 **Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.80 (−0.11%); gold 3,724.90 (+0.96%); WTI crude 76.12 (−1.81%).
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.79 (−0.12%); gold 3,724.90 (+0.96%); WTI crude 76.12 (−1.81%).
 
 **Volatility**
 VIX 25.40 (+3.21%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,011 (−0.50% in 24h, −30.6% in 30 days); Ether $1,401 (+1.99% in 24h, −23.4% in 30 days).
-Total market value $1.69T (−4.90%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,913 (−0.69% in 24h, −30.7% in 30 days); Ether $1,399 (+2.04% in 24h, −22.9% in 30 days).
+Total market value $1.69T (−2.93%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -39,10 +39,10 @@ Total market value $1.69T (−4.90%); Bitcoin share 53.5%; Fear & Greed index 5,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.80 | -0.11% | +1.01% | +2.31% |
+| Dollar Index | 105.79 | -0.12% | +1.01% | +2.31% |
 | Gold | 3,724.90 | +0.96% | -1.90% | -4.15% |
 | Oil (WTI) | 76.12 | -1.81% | -7.50% | -14.05% |
-| Bitcoin | 45,011.00 | -0.50% | -3.98% | -31.07% |
+| Bitcoin | 44,913.00 | -0.69% | -4.26% | -31.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,12 +64,11 @@ Total market value $1.69T (−4.90%); Bitcoin share 53.5%; Fear & Greed index 5,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (3 new, 20 filings checked)
+## 🟢 Insider Buys (2 new, 17 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [LFMD](https://www.sec.gov/Archives/edgar/data/1620028/000091228226001674/0000912282-26-001674-index.htm) | Simon Roberto | Director | $37.00K | 6.1 | +8.7% | 2026-12-11 |
-| [TYGO](https://www.sec.gov/Archives/edgar/data/1855447/000121390026129807/0001213900-26-129807-index.htm) | Roeschlein Bill | Chief Financial Officer | $34.19K | 5.0 | +17.9% | 2026-12-14 |
-| [MXF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000542/0001510281-26-000542-index.htm) | Saba Capital Management, L.P. | 10% Owner | $161.16K | 1.5 | +0.3% | 2026-12-14 |
+| [RNGR](https://www.sec.gov/Archives/edgar/data/1744764/000162828026079386/0001628280-26-079386-index.htm) | Cougle Melissa | EVP & Chief Financial Officer | $99.11K | 6.5 | +11.4% | 2026-12-14 |
+| [JOF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000543/0001510281-26-000543-index.htm) | Saba Capital Management, L.P. | 10% Owner | $736.17K | 2.1 | +2.5% | 2026-12-14 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -138,7 +137,8 @@ Total market value $1.69T (−4.90%); Bitcoin share 53.5%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Warren Buffett’s will: Radical transparency or TMI?](https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories)
+- [Here are the major earnings before the open Wednesday](https://seekingalpha.com/news/4682505-here-are-the-major-earnings-after-the-close-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kodiak Sciences to sell 3M shares in underwritten public offering](https://seekingalpha.com/news/4683091-kodiak-sciences-to-sell-3m-shares-in-underwritten-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
