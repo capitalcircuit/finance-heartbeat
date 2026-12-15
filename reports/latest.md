@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:06 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.10%, Nasdaq 100 +0.03% and Dow +0.09%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.24%) to Australia ASX 200 (−0.29%).
+U.S. index futures: S&P 500 +0.17%, Nasdaq 100 +0.12% and Dow +0.16%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.28%) to Australia ASX 200 (−0.30%).
 
 **Asia**
-Japan Nikkei 225 −0.88%; Hong Kong Hang Seng −1.33%; China Shanghai Composite −0.35%; China Shenzhen Component −1.01%; South Korea KOSPI −3.24%; Taiwan TAIEX −1.95%; Australia ASX 200 −0.29%.
+Japan Nikkei 225 −1.01%; Hong Kong Hang Seng −1.31%; China Shanghai Composite −0.31%; China Shenzhen Component −0.95%; South Korea KOSPI −3.28%; Taiwan TAIEX −2.11%; Australia ASX 200 −0.30%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.06%); Dollar-yuan (USD/CNY) 6.693 (+0.12%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.50 (−0.03%); Gold 3,691.90 (+0.06%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.82 (+0.06%); Dollar-yuan (USD/CNY) 6.683 (−0.04%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.37 (−0.19%); Gold 3,697.40 (+0.21%); 10-year Treasury yield 4.86%.
 
 **Headlines**
-Japan & Asia: Trump signs trade deal with India, saying it is worth $500 billion
+Japan & Asia: Japan’s unused oil tanks could boost Southeast Asia’s energy security
 China: China’s retail sales edge up 0.5% in November as economy shows continued signs of strain
 Global: China's economy shows continued weakness in November as key economic indicators disappoint
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,626 (−3.32% in 24h, −28.2% in 30 days); Ether $1,390 (−4.73% in 24h, −20.2% in 30 days).
-Total market value $1.70T (−4.04%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,506 (−3.93% in 24h, −28.2% in 30 days); Ether $1,390 (−5.27% in 24h, −20.2% in 30 days).
+Total market value $1.70T (−4.23%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,10 +38,10 @@ Total market value $1.70T (−4.04%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.93 | +0.40% | +1.24% | +2.68% |
-| Gold | 3,692.00 | -1.38% | -2.45% | -4.98% |
-| Oil (WTI) | 77.64 | +0.57% | -4.84% | -12.51% |
-| Bitcoin | 45,626.00 | -3.32% | -9.41% | -28.77% |
+| Dollar Index | 105.94 | +0.41% | +1.24% | +2.69% |
+| Gold | 3,698.10 | -1.22% | -2.29% | -4.82% |
+| Oil (WTI) | 77.37 | +0.22% | -5.17% | -12.81% |
+| Bitcoin | 45,506.00 | -3.93% | -9.80% | -29.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,8 +63,12 @@ Total market value $1.70T (−4.04%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 3 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [NMM](https://www.sec.gov/Archives/edgar/data/1415921/000119312526496528/0001193125-26-496528-index.htm) | Frangou Angeliki ⓟ | 10% Owner, Director, See Remarks | $1.48M | 0.7 | +0.4% | 2026-12-10 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -112,7 +116,7 @@ _No new open-market insider buys above threshold._
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 
 ## 📰 Headlines
-- [Kestra targets $143M fiscal 2027 revenue as it plans FDA filing for ASSURE pacing capability](https://seekingalpha.com/news/4682396-kestra-targets-143m-fiscal-2027-revenue-as-it-plans-fda-filing-for-assure-pacing-capability?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [China's economy shows continued weakness in November as key economic indicators disappoint](https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
