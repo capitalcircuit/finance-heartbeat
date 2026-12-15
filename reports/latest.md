@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:36 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +0.67% and Dow +0.66%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
+U.S. index futures: S&P 500 +0.72%, Nasdaq 100 +0.77% and Dow +0.70%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex +0.01%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex +0.05%.
 
 **Europe**
-Euro Stoxx 50 −0.36%; Germany DAX −0.23%; UK FTSE 100 −0.17%; France CAC 40 −0.39%.
+Euro Stoxx 50 −0.26%; Germany DAX −0.15%; UK FTSE 100 −0.01%; France CAC 40 −0.25%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.79 (+0.05%); Dollar-yuan (USD/CNY) 6.697 (+0.18%); Euro (EUR/USD) 1.074 (−0.02%); Oil (WTI) 77.53 (+0.01%); Gold 3,730.00 (+1.09%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.80 (+0.05%); Dollar-yuan (USD/CNY) 6.697 (+0.17%); Euro (EUR/USD) 1.074 (−0.02%); Oil (WTI) 77.30 (−0.28%); Gold 3,726.20 (+0.99%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
 China: Ningbo joins trillion-yuan export club as China’s trade machine defies Western pushback
 Global: Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways
-Europe: Car finance compensation scheme abandoned after watchdog errors
+Europe: Pay growth fails to outstrip price rises for first time in more than three years
 
 **Crypto**
-Bitcoin $44,307 (−5.71% in 24h, −31.5% in 30 days); Ether $1,366 (−7.35% in 24h, −23.8% in 30 days).
-Total market value $1.66T (−6.97%); Bitcoin share 53.2%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,311 (−5.61% in 24h, −31.5% in 30 days); Ether $1,363 (−7.45% in 24h, −23.8% in 30 days).
+Total market value $1.67T (−6.38%); Bitcoin share 53.4%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -36,18 +36,18 @@ Total market value $1.66T (−6.97%); Bitcoin share 53.2%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.60 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.79 | -3.33% | +8.98% | +3.84% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.90 | -0.02% | +1.11% | +2.41% |
-| Gold | 3,727.50 | +1.03% | -1.83% | -4.09% |
-| Oil (WTI) | 77.49 | -0.04% | -5.83% | -12.50% |
-| Bitcoin | 44,307.00 | -5.71% | -5.40% | -32.09% |
+| Dollar Index | 105.94 | +0.02% | +1.14% | +2.45% |
+| Gold | 3,727.10 | +1.02% | -1.84% | -4.10% |
+| Oil (WTI) | 77.38 | -0.18% | -5.97% | -12.62% |
+| Bitcoin | 44,311.00 | -5.61% | -5.40% | -32.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | META | 659.14 | -4.10% | +1.31% | +5.70% |
 | TSLA | 362.57 | +3.84% | -1.51% | -8.78% |
+| NVDA | 123.62 | -3.07% | -5.54% | -25.62% |
 | JPM | 294.09 | -2.91% | -6.57% | -14.21% |
 | MSFT | 428.19 | -2.66% | -6.62% | -18.13% |
 | PLTR | 175.89 | -2.19% | -0.94% | +2.51% |
@@ -125,7 +125,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [EHang Non-GAAP EPADS of -$0.14, revenue of $2.2M misses by $18.54M](https://seekingalpha.com/news/4682437-ehang-non-gaap-epads-of-014-revenue-of-22m-misses-by-1854m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bitcoin hovers near recent lows as crypto selloff deepens](https://seekingalpha.com/news/4682426-bitcoin-hovers-near-recent-lows-as-crypto-selloff-deepens?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
