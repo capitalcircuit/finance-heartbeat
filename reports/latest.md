@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 10:36 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 10:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.31% at 6,962.67, with 135 of 503 stocks higher. Utilities leads (+0.33%) and Consumer Discretionary lags (−1.17%).
+The S&P 500 is down 0.40% at 6,956.90, with 141 of 502 stocks higher. Utilities leads (+0.46%) and Consumer Discretionary lags (−1.24%).
 
 **Market**
-Nasdaq +0.11%, Dow −0.75% and Russell 2000 −0.20%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.93 (+0.01%); gold 3,715.40 (+0.70%); WTI crude 76.50 (−1.32%).
+Nasdaq +0.00%, Dow −0.83% and Russell 2000 −0.38%. 10-year Treasury yield 4.86%, unchanged; dollar index 105.93 (+0.01%); gold 3,706.30 (+0.45%); WTI crude 76.33 (−1.54%).
 
 **Volatility**
-VIX 24.84 (+0.93%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.2% below its 200-day average; 2-day RSI 6, oversold.
+VIX 25.13 (+2.11%), below the S&P 500's 20-day realized volatility of 27.4%. The S&P 500 ETF (SPY) is 5.2% below its 200-day average; 2-day RSI 6, oversold.
 
 **Movers**
-Up: ORCL +9.04% (with other information technology stocks); ILMN +4.40% (regulatory news); FLEX +4.00% (with other information technology stocks); NRG +3.86%.
-Down: PFE −4.36% (earnings or outlook news); JKHY −4.07% (with other financials stocks); COIN −3.77% (Bitcoin −4.82%); AZO −3.67% (Consumer Discretionary sector −1.17%).
+Up: ORCL +9.48% (with other information technology stocks); ILMN +4.56% (regulatory news); NRG +3.97% (with other utilities stocks); EQIX +3.58%.
+Down: COIN −4.29% (Bitcoin −4.52%); JKHY −4.18% (with other financials stocks); PFE −3.99% (earnings or outlook news); AZO −3.89% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,827 (−4.82% in 24h, −31.2% in 30 days); Ether $1,377 (−5.96% in 24h, −24.1% in 30 days).
-Total market value $1.68T (−5.98%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,977 (−4.52% in 24h, −31.2% in 30 days); Ether $1,382 (−5.59% in 24h, −24.1% in 30 days).
+Total market value $1.69T (−5.95%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,43 @@ Total market value $1.68T (−5.98%); Bitcoin share 53.5%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,962.67 | -0.31% | -4.06% | -7.92% |
-| Nasdaq | 23,334.12 | +0.11% | -2.88% | -7.17% |
-| Dow | 48,136.38 | -0.75% | -5.13% | -8.04% |
-| Russell 2000 | 2,615.43 | -0.20% | -3.72% | -6.27% |
-| VIX | 24.84 | +0.93% | +13.79% | +8.42% |
-| 10Y Yield | 4.86 | +0.04% | -2.86% | -5.68% |
-| Dollar Index | 105.93 | +0.01% | +1.14% | +2.44% |
-| Gold | 3,715.40 | +0.70% | -2.15% | -4.40% |
-| Oil (WTI) | 76.50 | -1.32% | -7.04% | -13.62% |
-| Bitcoin | 44,827.00 | -4.82% | -4.10% | -31.16% |
+| S&P 500 | 6,956.90 | -0.40% | -4.14% | -8.00% |
+| Nasdaq | 23,308.94 | +0.00% | -2.98% | -7.27% |
+| Dow | 48,098.38 | -0.83% | -5.20% | -8.12% |
+| Russell 2000 | 2,610.70 | -0.38% | -3.89% | -6.44% |
+| VIX | 25.13 | +2.11% | +15.12% | +9.69% |
+| 10Y Yield | 4.86 | -0.00% | -2.90% | -5.72% |
+| Dollar Index | 105.93 | +0.01% | +1.13% | +2.43% |
+| Gold | 3,706.30 | +0.45% | -2.39% | -4.63% |
+| Oil (WTI) | 76.33 | -1.54% | -7.24% | -13.81% |
+| Bitcoin | 44,977.00 | -4.52% | -4.09% | -31.16% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 120.87 | -2.22% | -6.92% | -25.78% |
-| TSLA | 369.99 | +2.05% | +1.45% | -5.18% |
-| PLTR | 179.17 | +1.86% | -2.85% | +6.66% |
-| AVGO | 353.00 | +1.40% | +13.13% | +1.73% |
-| XOM | 149.39 | -1.22% | -8.20% | -12.43% |
-| AAPL | 329.30 | -1.01% | -6.99% | -7.57% |
-| BRK-B | 556.22 | -0.92% | -3.66% | -6.19% |
-| JPM | 291.49 | -0.88% | -6.43% | -15.80% |
-| AMZN | 255.25 | +0.78% | -1.61% | -4.28% |
-| MSFT | 429.68 | +0.35% | -9.90% | -17.98% |
-| GOOGL | 266.49 | -0.04% | -6.35% | -9.90% |
+| NVDA | 120.92 | -2.19% | -6.89% | -25.75% |
+| TSLA | 370.00 | +2.05% | +1.45% | -5.18% |
+| META | 670.42 | +1.71% | +1.48% | +4.48% |
+| PLTR | 178.87 | +1.69% | -3.01% | +6.48% |
+| XOM | 148.76 | -1.63% | -8.59% | -12.80% |
+| JPM | 290.63 | -1.18% | -6.71% | -16.05% |
+| AAPL | 328.82 | -1.16% | -7.13% | -7.70% |
+| AVGO | 352.00 | +1.11% | +12.80% | +1.44% |
+| BRK-B | 555.58 | -1.03% | -3.77% | -6.30% |
+| AMZN | 254.63 | +0.53% | -1.85% | -4.51% |
+| GOOGL | 266.24 | -0.13% | -6.44% | -9.99% |
+| MSFT | 428.47 | +0.07% | -10.15% | -18.21% |
 
-**Top gainers:** RLAY +17.11% · MANE +10.41% · ORCL +9.22% · HSAI +8.80% · ABVX +8.14% · NET +7.28% · VSAT +6.76% · QNT +7.05%
-**Top losers:** SLS -16.10% · SHG -7.00% · ACI -7.26% · WF -7.14% · AAOI -7.00% · KB -6.25% · VIRT -5.22% · CRCL -5.28%
-**Most active:** NVDA -2.22% · ANT +5.02% · ORCL +9.22% · SNDK -2.45% · SPCX +1.12% · PFE -4.38% · IREN +2.82% · INTC +0.11%
+**Top gainers:** RLAY +16.55% · MANE +11.01% · ORCL +9.56% · HSAI +9.02% · QNT +8.74% · ABVX +8.31% · VSAT +8.27% · IQMX +6.22%
+**Top losers:** SLS -16.94% · SHG -6.90% · WF -6.89% · ACI -6.71% · CVI -6.35% · VIRT -6.18% · KB -6.26% · AAOI -6.07%
+**Most active:** NVDA -2.20% · ANT +3.82% · ORCL +9.56% · SNDK -2.60% · SPCX +0.94% · PFE -3.99% · IREN +3.37% · INTC -0.04%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 12 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [ASB](https://www.sec.gov/Archives/edgar/data/1906437/000000778926000273/0000007789-26-000273-index.htm) | Jones-Tyson Rodney | Director | $92.00K | 5.5 | +25.1% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -127,14 +132,14 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [iShares U.S. Infrastructure ETF declares $0.2928 dividend](https://seekingalpha.com/news/4682726-ishares-u-s-infrastructure-etf-declares-0_2928-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rezolve AI climbs 15% amid Monroe Capital facility extension](https://seekingalpha.com/news/4682720-rezolve-ai-climbs-15-amid-monroe-capital-facility-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares US Oil Equipment & Services ETF declares $0.074 dividend](https://seekingalpha.com/news/4682724-ishares-us-oil-equipment-and-services-etf-declares-0_074-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares U.S. Digital Infrastructure and Real Estate ETF declares $0.7022 dividend](https://seekingalpha.com/news/4682723-ishares-u-s-digital-infrastructure-and-real-estate-etf-declares-0_7022-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Evolved U.S. Technology ETF declares $0.1202 dividend](https://seekingalpha.com/news/4682721-ishares-evolved-u-s-technology-etf-declares-0_1202-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts](https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories)
-- [iShares Biotechnology ETF declares $0.1432 dividend](https://seekingalpha.com/news/4682716-ishares-biotechnology-etf-declares-0_1432-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares International Select Dividend ETF declares $0.5139 dividend](https://seekingalpha.com/news/4682715-ishares-international-select-dividend-etf-declares-0_5139-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bgin Blockchain tumbles 20%, giving back part of its monthly gain](https://seekingalpha.com/news/4682731-bgin-blockchain-tumbles-20-percent-giving-back-part-of-its-monthly-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Twenty One Capital gains 10%, extending two-day advance](https://seekingalpha.com/news/4682687-twenty-one-capital-gains-10-extending-two-day-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Avenzo Therapeutics advances 10%, holding on to Monday's gain](https://seekingalpha.com/news/4682683-avenzo-therapeutics-advances-10-holding-on-to-mondays-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tankers returning to Hormuz oil transfer hubs despite attack risks - Bloomberg](https://seekingalpha.com/news/4682698-tankers-returning-to-hormuz-oil-transfer-hubs-despite-attack-risks---bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Medical Properties Trust climbs 7%, sustaining recent gains](https://seekingalpha.com/news/4682705-medical-properties-trust-climbs-7-sustaining-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pyxis Oncology drops 11% amid preliminary MICVO combination data](https://seekingalpha.com/news/4682728-pyxis-oncology-drops-11-percent-amid-preliminary-micvo-combination-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Powerus Corporation advances 12% alongside Russell 3000 addition](https://seekingalpha.com/news/4682703-powerus-corporation-advances-12-percent-alongside-russell-3000-addition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Layoff and buyout packages are shrinking: How workers can negotiate better terms](https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
