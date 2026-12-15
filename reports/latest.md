@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +0.79%, Dow +0.27% and Russell 2000 +0.33%. Largest S&P 500 pre-market move: ORCL +4.60%.
+U.S. index futures: S&P 500 +0.64%, Nasdaq 100 +0.92%, Dow +0.34% and Russell 2000 +0.38%. Largest S&P 500 pre-market move: ORCL +5.22%.
 
 **Movers**
-Up: ORCL +4.60%; CNP +2.99%; TSLA +2.88%; MU +2.65%; CMCSA +2.49%; WELL +2.39%.
-Down: RDDT −2.93%; PFE −2.04%; IP −1.86%; VRSK −1.76%.
+Up: ORCL +5.22%; TSLA +3.48%; MU +2.99%; CNP +2.99%; CMCSA +2.58%; WELL +2.39%.
+Down: RDDT −2.85%; PFE −2.08%; VRSK −1.76%.
 
 **Macro**
-Oil (WTI) 76.79 (−0.94%); Gold 3,700.20 (+0.29%); 10-year Treasury yield 4.87%; Dollar index 106.01 (+0.08%).
+Oil (WTI) 76.59 (−1.20%); Gold 3,702.10 (+0.34%); 10-year Treasury yield 4.87%; Dollar index 106.00 (+0.08%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −1.03%; Germany DAX −0.91%; UK FTSE 100 −1.00%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.98%; Germany DAX −0.83%; UK FTSE 100 −1.00%.
 
 **Today**
-U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.0%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.3%); 8:30 AM PPI ex. Food/Energy/Transport (expected 5.0%, previous 4.8%).
+U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.0%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected -0.1%, previous 0.1%); 8:30 AM PPI ex. Food/Energy/Transport (expected 5.0%, previous 4.8%).
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,239 (−3.46% in 24h, −30.0% in 30 days); Ether $1,387 (−4.65% in 24h, −23.8% in 30 days).
-Total market value $1.71T (−5.05%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,213 (−3.39% in 24h, −30.0% in 30 days); Ether $1,389 (−4.59% in 24h, −23.8% in 30 days).
+Total market value $1.70T (−5.49%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,13 +29,12 @@ Total market value $1.71T (−5.05%); Bitcoin share 53.8%; Fear & Greed index 5,
 | S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
-| Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.62 | -4.02% | +8.20% | +3.10% |
-| 10Y Yield | 4.87 | +0.12% | -2.78% | -5.61% |
-| Dollar Index | 106.01 | +0.08% | +1.21% | +2.51% |
-| Gold | 3,697.30 | +0.21% | -2.63% | -4.86% |
-| Oil (WTI) | 76.70 | -1.06% | -6.79% | -13.39% |
-| Bitcoin | 45,239.00 | -3.46% | -3.14% | -30.48% |
+| VIX | 23.58 | -4.19% | +8.02% | +2.92% |
+| 10Y Yield | 4.87 | +0.16% | -2.74% | -5.57% |
+| Dollar Index | 106.02 | +0.09% | +1.22% | +2.52% |
+| Gold | 3,699.70 | +0.27% | -2.57% | -4.80% |
+| Oil (WTI) | 76.56 | -1.24% | -6.96% | -13.55% |
+| Bitcoin | 45,213.00 | -3.39% | -3.63% | -30.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +56,7 @@ Total market value $1.71T (−5.05%); Bitcoin share 53.8%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 20 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,15 +121,14 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [First Bancorp declares $0.24 dividend](https://seekingalpha.com/news/4682579-first-bancorp-declares-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Caterpillar declares $1.63 dividend](https://seekingalpha.com/news/4682577-caterpillar-declares-1_63-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [International Sustainability Core 1 ETF declares quarterly distribution of $0.2209](https://seekingalpha.com/news/4682576-international-sustainability-core-1-etf-declares-quarterly-distribution-of-02209?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Zeta Global, Palantir expand partnership to include Tealium](https://seekingalpha.com/news/4682549-zeta-global-palantir-expand-partnership-to-include-tealium?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Principal 401(k) customers can transact again after nearly two weeks of disruptions](https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html)
-- [The economy isn't doing Main Street many favors](https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html)
-- [JPMorgan US Growth Active ETF(1) declares a $0.2064 annual dividend](https://seekingalpha.com/news/4682575-jpmorgan-us-growth-active-etf1-declares-a-02064-annual-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Active Developing Markets Equity ETF declares $1.7514 dividend](https://seekingalpha.com/news/4682573-jpmorgan-active-developing-markets-equity-etf-declares-1_7514-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses](https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html)
+- [iShares India 50 ETF declares semi-annual distribution of $2.7410](https://seekingalpha.com/news/4682604-ishares-india-50-etf-declares-semi-annual-distribution-of-27410?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan International Hdgd Eqty Ldrd Overlay ETF declares $1.0262 dividend](https://seekingalpha.com/news/4682599-jpmorgan-international-hdgd-eqty-ldrd-overlay-etf-declares-1_0262-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares MSCI Intl Momentum Factor ETF declares semi-annual distribution of $5.5200](https://seekingalpha.com/news/4682602-ishares-msci-intl-momentum-factor-etf-declares-semi-annual-distribution-of-55200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Latin America 40 ETF declares semi-annual distribution of $0.6674](https://seekingalpha.com/news/4682601-ishares-latin-america-40-etf-declares-semi-annual-distribution-of-06674?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [US Large Cap Value ETF declares quarterly distribution of $0.1422](https://seekingalpha.com/news/4682600-us-large-cap-value-etf-declares-quarterly-distribution-of-01422?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Cybersecurity and Tech ETF declares semi-annual distribution of $4.4820](https://seekingalpha.com/news/4682598-ishares-cybersecurity-and-tech-etf-declares-semi-annual-distribution-of-44820?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan International Growth ETF declares $1.8335 annual dividend](https://seekingalpha.com/news/4682596-jpmorgan-international-growth-etf-declares-18335-annual-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI boom adds to stubborn U.S. inflation, wholesale price report shows](https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
