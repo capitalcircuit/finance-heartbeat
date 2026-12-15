@@ -1,33 +1,33 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 4:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +0.69% and Dow +0.63%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
+U.S. index futures: S&P 500 +0.64%, Nasdaq 100 +0.66% and Dow +0.60%. In Asia, 1 of 8 indexes are higher, from South Korea KOSPI (−2.36%) to China Shenzhen Component (+0.82%).
 
 **Asia**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.03%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.82%; South Korea KOSPI −2.36%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.06%.
 
 **Europe**
-Euro Stoxx 50 −0.31%; Germany DAX −0.24%; UK FTSE 100 −0.12%; France CAC 40 −0.31%.
+Euro Stoxx 50 −0.31%; Germany DAX −0.22%; UK FTSE 100 −0.12%; France CAC 40 −0.30%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.06%); Dollar-yuan (USD/CNY) 6.696 (+0.16%); Euro (EUR/USD) 1.074 (−0.09%); Oil (WTI) 77.32 (−0.26%); Gold 3,723.40 (+0.92%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.84 (+0.08%); Dollar-yuan (USD/CNY) 6.698 (+0.19%); Euro (EUR/USD) 1.074 (−0.10%); Oil (WTI) 77.30 (−0.28%); Gold 3,723.20 (+0.91%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
-China: Hong Kong Gold Exchange enlists Ant Bank Macau chairman ahead of digital platform roll-out
+China: China’s slowing economy spurs step towards long-awaited reform
 Global: Nvidia shares erase all gains since Jensen Huang returned as CEO
 Europe: Pay growth fails to outstrip price rises for first time in more than three years
 
 **Crypto**
-Bitcoin $44,668 (−4.92% in 24h, −30.4% in 30 days); Ether $1,374 (−6.44% in 24h, −23.2% in 30 days).
-Total market value $1.68T (−5.37%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,607 (−4.98% in 24h, −30.4% in 30 days); Ether $1,372 (−6.50% in 24h, −23.2% in 30 days).
+Total market value $1.68T (−5.22%); Bitcoin share 53.5%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Today: BHP Group Limited (BHP) reports earnings.
-- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+- Today after the close: Heico Corporation (HEI) reports earnings; analysts expect EPS of $1.62.
+- Today after the close: Heico Corporation (HEI.A) reports earnings.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,12 +36,12 @@ Total market value $1.68T (−5.37%); Bitcoin share 53.5%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.62 | -4.02% | +8.20% | +3.10% |
+| VIX | 23.58 | -4.19% | +8.02% | +2.92% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.97 | +0.05% | +1.18% | +2.48% |
-| Gold | 3,723.90 | +0.93% | -1.93% | -4.18% |
-| Oil (WTI) | 77.36 | -0.21% | -5.99% | -12.65% |
-| Bitcoin | 44,668.00 | -4.92% | -4.67% | -31.57% |
+| Dollar Index | 105.98 | +0.06% | +1.18% | +2.49% |
+| Gold | 3,723.10 | +0.91% | -1.95% | -4.20% |
+| Oil (WTI) | 77.26 | -0.34% | -6.11% | -12.76% |
+| Bitcoin | 44,607.00 | -4.98% | -4.84% | -31.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,7 +126,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [UnitedHealth wins dismissal of DOJ’s $2.1B Medicare fraud case](https://seekingalpha.com/news/4682419-unitedhealth-wins-dismissal-of-dojs-21b-medicare-fraud-case?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street eyes potential deals involving UBS’s U.S. businesses - report](https://seekingalpha.com/news/4682418-state-street-eyes-potential-deals-involving-ubss-us-businesses--report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
