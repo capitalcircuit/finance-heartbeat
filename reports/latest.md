@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 2:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 2:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.56% at 6,945.76, with 119 of 503 stocks higher. Information Technology leads (+0.60%) and Consumer Discretionary lags (−1.78%).
+The S&P 500 is down 0.56% at 6,945.45, with 124 of 503 stocks higher. Information Technology leads (+0.61%) and Consumer Discretionary lags (−1.79%).
 
 **Market**
-Nasdaq +0.04%, Dow −1.16% and Russell 2000 −0.49%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.73 (−0.18%); gold 3,736.40 (+1.27%); WTI crude 76.22 (−1.68%).
+Nasdaq +0.04%, Dow −1.13% and Russell 2000 −0.49%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.75 (−0.16%); gold 3,734.20 (+1.21%); WTI crude 76.16 (−1.75%).
 
 **Volatility**
-VIX 24.42 (−0.77%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.4% below its 200-day average; 2-day RSI 5, oversold.
+VIX 24.53 (−0.33%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.4% below its 200-day average; 2-day RSI 5, oversold.
 
 **Movers**
-Up: ORCL +10.67% (with other information technology stocks); DDOG +6.42% (with other information technology stocks); OKTA +6.18% (with other information technology stocks); FLEX +5.77% (with other information technology stocks).
-Down: JKHY −4.65% (an analyst rating change); AZO −4.60% (with other consumer discretionary stocks); PFE −4.60% (earnings or outlook news); EXPE −4.57% (with other consumer discretionary stocks).
+Up: ORCL +10.61% (with other information technology stocks); DDOG +6.55% (with other information technology stocks); OKTA +6.43% (with other information technology stocks); FLEX +6.25% (with other information technology stocks).
+Down: PFE −4.72% (earnings or outlook news); JKHY −4.71% (an analyst rating change); AZO −4.63% (with other consumer discretionary stocks); EXPE −4.55% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,569 (−2.44% in 24h, −29.9% in 30 days); Ether $1,411 (−2.42% in 24h, −22.7% in 30 days).
-Total market value $1.71T (−4.52%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,528 (−2.65% in 24h, −29.9% in 30 days); Ether $1,409 (−2.61% in 24h, −22.7% in 30 days).
+Total market value $1.70T (−4.72%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,37 @@ Total market value $1.71T (−4.52%); Bitcoin share 53.7%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,945.76 | -0.56% | -4.29% | -8.15% |
-| Nasdaq | 23,318.93 | +0.04% | -2.94% | -7.23% |
-| Dow | 47,935.74 | -1.16% | -5.52% | -8.43% |
-| Russell 2000 | 2,607.74 | -0.49% | -4.00% | -6.55% |
-| VIX | 24.42 | -0.77% | +11.86% | +6.59% |
+| S&P 500 | 6,945.45 | -0.56% | -4.29% | -8.15% |
+| Nasdaq | 23,318.46 | +0.04% | -2.95% | -7.23% |
+| Dow | 47,952.29 | -1.13% | -5.49% | -8.40% |
+| Russell 2000 | 2,607.85 | -0.49% | -4.00% | -6.55% |
+| VIX | 24.53 | -0.33% | +12.37% | +7.07% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.73 | -0.18% | +0.95% | +2.25% |
-| Gold | 3,736.40 | +1.27% | -1.60% | -3.86% |
-| Oil (WTI) | 76.22 | -1.68% | -7.38% | -13.93% |
-| Bitcoin | 45,569.00 | -2.44% | -2.87% | -30.28% |
+| Dollar Index | 105.75 | -0.16% | +0.96% | +2.26% |
+| Gold | 3,734.20 | +1.21% | -1.66% | -3.91% |
+| Oil (WTI) | 76.16 | -1.75% | -7.45% | -14.00% |
+| Bitcoin | 45,528.00 | -2.65% | -2.87% | -30.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 120.64 | -2.41% | -7.10% | -25.92% |
+| NVDA | 120.37 | -2.63% | -7.31% | -26.09% |
 | XOM | 147.84 | -2.24% | -9.16% | -13.34% |
-| AVGO | 355.40 | +2.09% | +13.90% | +2.42% |
-| PLTR | 179.25 | +1.91% | -2.81% | +6.70% |
-| META | 668.84 | +1.47% | +1.24% | +4.23% |
-| TSLA | 367.20 | +1.28% | +0.69% | -5.90% |
-| BRK-B | 554.37 | -1.25% | -3.98% | -6.51% |
-| AAPL | 330.04 | -0.79% | -6.78% | -7.36% |
-| GOOGL | 264.50 | -0.78% | -7.05% | -10.57% |
-| JPM | 291.98 | -0.72% | -6.28% | -15.66% |
-| MSFT | 425.71 | -0.58% | -10.73% | -18.74% |
-| AMZN | 254.15 | +0.34% | -2.04% | -4.69% |
+| PLTR | 179.57 | +2.09% | -2.63% | +6.89% |
+| META | 668.63 | +1.44% | +1.21% | +4.20% |
+| TSLA | 367.26 | +1.29% | +0.70% | -5.88% |
+| BRK-B | 554.46 | -1.23% | -3.97% | -6.49% |
+| GOOGL | 264.39 | -0.83% | -7.08% | -10.61% |
+| AAPL | 330.07 | -0.78% | -6.77% | -7.35% |
+| JPM | 292.18 | -0.65% | -6.21% | -15.60% |
+| MSFT | 425.57 | -0.61% | -10.76% | -18.77% |
+| AMZN | 254.16 | +0.35% | -2.03% | -4.69% |
 
-**Top gainers:** RLAY +16.24% · MANE +13.11% · NET +11.78% · ABVX +11.26% · ORCL +10.78% · FSLY +10.17% · RBRK +8.69% · PRAX +7.97%
-**Top losers:** SLS -16.11% · VIRT -9.42% · WRBY -8.93% · ACI -8.72% · KVYO -7.42% · HUBS -7.40% · SHG -6.89% · WF -6.76%
-**Most active:** NVDA -2.39% · ANT +5.08% · ORCL +10.78% · SPCX +1.05% · SNDK -3.35% · PFE -4.61% · STLA -1.30% · NIO -6.24%
+**Top gainers:** RLAY +16.32% · MANE +13.31% · NET +11.46% · ABVX +11.12% · ORCL +10.44% · FSLY +10.05% · RBRK +9.12% · CELC +8.82%
+**Top losers:** SLS -15.79% · VIRT -9.44% · ACI -9.10% · WRBY -9.15% · HUBS -6.93% · KVYO -6.88% · ZGN -6.66% · SHG -6.71%
+**Most active:** NVDA -2.65% · ANT +5.81% · ORCL +10.44% · SPCX +1.07% · SNDK -3.36% · PFE -4.65% · STLA -1.14% · NIO -6.51%
 
-## 🟢 Insider Buys (0 new, 15 filings checked)
+## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,9 +129,9 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [10 large-cap REITs with the strongest momentum heading into year-end](https://seekingalpha.com/news/4682770-10-large-cap-reits-with-the-strongest-momentum-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ovintiv cut at Goldman following outperformance; California Resources initiated at Buy](https://seekingalpha.com/news/4682935-ovintiv-cut-at-goldman-following-outperformance-california-resources-initiated-at-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory](https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html)
+- [iShares Russell Mid-Cap ETF declares quarterly distribution of $0.5386](https://seekingalpha.com/news/4682954-ishares-russell-mid-cap-etf-declares-quarterly-distribution-of-05386?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Volvo explores new manufacturing arrangements with Geely in Belgium, China](https://seekingalpha.com/news/4682951-volvo-explores-new-manufacturing-arrangements-with-geely-in-belgium-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Merck slips despite late-stage trial win for bowel disease drug](https://seekingalpha.com/news/4682949-merck-posts-trial-win-bowel-disease-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
