@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 10:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.47%, Nasdaq 100 +0.38% and Dow +0.43%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−2.97%) to China Shanghai Composite (−0.23%).
+U.S. index futures: S&P 500 +0.47%, Nasdaq 100 +0.36% and Dow +0.42%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.17%) to China Shanghai Composite (−0.01%).
 
 **Asia**
-Japan Nikkei 225 −0.65%; Hong Kong Hang Seng −1.33%; China Shanghai Composite −0.23%; China Shenzhen Component −0.70%; South Korea KOSPI −2.97%; Taiwan TAIEX −1.95%; Australia ASX 200 −0.35%.
+Japan Nikkei 225 −0.65%; Hong Kong Hang Seng −1.33%; China Shanghai Composite −0.01%; China Shenzhen Component −0.20%; South Korea KOSPI −3.17%; Taiwan TAIEX −2.22%; Australia ASX 200 −0.27%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.03%); Dollar-yuan (USD/CNY) 6.703 (+0.26%); Euro (EUR/USD) 1.074 (−0.09%); Oil (WTI) 77.60 (+0.10%); Gold 3,713.40 (+0.65%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.76 (+0.03%); Dollar-yuan (USD/CNY) 6.699 (+0.20%); Euro (EUR/USD) 1.074 (−0.05%); Oil (WTI) 77.52 (+0.00%); Gold 3,708.10 (+0.50%); 10-year Treasury yield 4.86%.
 
 **Headlines**
-Japan & Asia: Texas gave Musk’s companies $1.9 billion. Democrats have questions.
-China: China’s clothing line Tanboer opened flat at trading debut, raised US$78.3 million in IPO
+Japan & Asia: Nissan debuts revamped Skyline as automaker seeks turnaround
+China: Hong Kong banks resume retail shop mortgages after 2-year freeze as valuations bottom out
 Global: China's economy shows continued weakness in November as key economic indicators disappoint
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,286 (−5.09% in 24h, −28.2% in 30 days); Ether $1,384 (−6.63% in 24h, −20.2% in 30 days).
-Total market value $1.69T (−4.49%); Bitcoin share 53.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,221 (−4.82% in 24h, −27.7% in 30 days); Ether $1,379 (−6.54% in 24h, −20.0% in 30 days).
+Total market value $1.69T (−5.42%); Bitcoin share 53.8%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -36,12 +36,11 @@ Total market value $1.69T (−4.49%); Bitcoin share 53.7%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.95 | +0.42% | +1.25% | +2.69% |
-| Gold | 3,711.90 | -0.85% | -1.93% | -4.46% |
-| Oil (WTI) | 77.53 | +0.43% | -4.98% | -12.63% |
-| Bitcoin | 45,286.00 | -5.09% | -10.26% | -29.44% |
+| Dollar Index | 105.99 | +0.45% | +1.29% | +2.73% |
+| Gold | 3,712.00 | -0.85% | -1.92% | -4.46% |
+| Oil (WTI) | 77.57 | +0.48% | -4.93% | -12.59% |
+| Bitcoin | 45,221.00 | -4.82% | -10.22% | -29.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +62,7 @@ Total market value $1.69T (−4.49%); Bitcoin share 53.7%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -71,6 +70,7 @@ _No new open-market insider buys above threshold._
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
 - **MTDR** (Matador Resources Co): 3 insiders, $1.04M
+- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $496.86K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **OSTX** (OS Therapies Inc): 3 insiders, $113.90K
 - **LRN** (Stride, Inc.): 2 insiders, $10.32M
@@ -84,12 +84,12 @@ _No new open-market insider buys above threshold._
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
 - **CWBC** (Community West Bancshares): 2 insiders, $364.62K
-- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 2 insiders, $280.36K
 - **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
 - **BZUN** (Baozun Inc.): 2 insiders, $148.77K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $142.47K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
+- **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $97.98K
 - **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
