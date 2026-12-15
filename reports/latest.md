@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:26 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.57%, Nasdaq 100 +0.63%, Dow +0.47% and Russell 2000 +0.50%. Largest S&P 500 pre-market move: ORCL +3.22%.
+U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +0.73%, Dow +0.53% and Russell 2000 +0.49%. Largest S&P 500 pre-market move: ORCL +3.95%.
 
 **Movers**
-Up: ORCL +3.22%; CMCSA +2.76%; WELL +2.39%; CTSH +2.26%; TSLA +2.20%; COHR +2.16%.
-Down: PEG −2.09%; COP −2.04%; IP −1.86%; GNRC −1.66%.
+Up: ORCL +3.95%; COHR +2.71%; CMCSA +2.53%; TSLA +2.41%; WELL +2.39%; SNDK +2.32%.
+Down: IP −2.19%; PEG −2.09%; COP −2.04%; VRSK −1.76%; GNRC −1.66%.
 
 **Macro**
-Oil (WTI) 77.04 (−0.62%); Gold 3,721.90 (+0.88%); 10-year Treasury yield 4.86%; Dollar index 106.09 (+0.16%).
+Oil (WTI) 77.04 (−0.62%); Gold 3,723.70 (+0.92%); 10-year Treasury yield 4.86%; Dollar index 106.07 (+0.14%).
 
 **Overseas**
-Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.65%; Germany DAX −0.56%; UK FTSE 100 −0.69%.
+Japan Nikkei 225 −0.83%; Hong Kong Hang Seng −0.45%; Shanghai Composite −0.04%; Euro Stoxx 50 −0.73%; Germany DAX −0.63%; UK FTSE 100 −0.76%.
 
 **Today**
 U.S. releases, ET: 7:00 AM FOMC Member Bowman Speaks; 8:15 AM ADP Employment Change Weekly; 8:30 AM Core PPI (expected 0.2%, previous 0.3%); 8:30 AM NY Empire State Manufacturing Index (expected 10.40, previous 7.80); 8:30 AM PPI (expected 5.9%, previous 6.5%); 8:30 AM PPI ex. Food/Energy/Transport.
 Earnings after the close: HEI, HEI.A, NDSN, WOR.
 
 **Crypto**
-Bitcoin $45,446 (−2.87% in 24h, −30.9% in 30 days); Ether $1,390 (−4.20% in 24h, −24.3% in 30 days).
-Total market value $1.67T (−5.45%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,877 (−1.91% in 24h, −30.9% in 30 days); Ether $1,403 (−3.25% in 24h, −24.3% in 30 days).
+Total market value $1.67T (−5.40%); Bitcoin share 54.7%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.67T (−5.45%); Bitcoin share 54.7%; Fear & Greed index 5,
 | Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
 | Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 23.81 | -3.25% | +9.07% | +3.93% |
+| VIX | 23.82 | -3.21% | +9.12% | +3.97% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.09 | +0.16% | +1.29% | +2.59% |
-| Gold | 3,721.10 | +0.85% | -2.00% | -4.25% |
-| Oil (WTI) | 77.09 | -0.55% | -6.32% | -12.95% |
-| Bitcoin | 45,446.00 | -2.87% | -3.08% | -30.43% |
+| Dollar Index | 106.08 | +0.15% | +1.28% | +2.58% |
+| Gold | 3,723.30 | +0.91% | -1.94% | -4.19% |
+| Oil (WTI) | 77.03 | -0.63% | -6.39% | -13.02% |
+| Bitcoin | 45,877.00 | -1.91% | -2.40% | -29.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,12 +57,8 @@ Total market value $1.67T (−5.45%); Bitcoin share 54.7%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (1 new, 4 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [OPAL](https://www.sec.gov/Archives/edgar/data/1932698/000162828026079070/0001628280-26-079070-index.htm) | Unger David C | Executive Vice President | $94.00K | 8.5 | +43.3% | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 2 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -124,14 +120,11 @@ Total market value $1.67T (−5.45%); Bitcoin share 54.7%; Fear & Greed index 5,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [ABB plans $200M spending to support data centers, industrial electrification](https://seekingalpha.com/news/4682493-abb-plans-200m-spending-to-support-data-centers-industrial-electrification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The modernization push at McDonald's is squeezing profits for franchisees](https://seekingalpha.com/news/4682475-the-modernization-push-at-mcdonalds-is-squeezing-profits-for-franchisees?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom](https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories)
-- [StorageVault declares CAD 0.003 dividend](https://seekingalpha.com/news/4682500-storagevault-declares-cad-0_003-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Parsons awarded $95M classified PACOM contract](https://seekingalpha.com/news/4682473-parsons-awarded-95m-classified-pacom-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Opera Limited declares $0.40 dividend](https://seekingalpha.com/news/4682499-opera-limited-declares-0_40-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pebblebrook Hotel Trust 5.70% CUM PFD H declares $0.3562 dividend](https://seekingalpha.com/news/4682498-pebblebrook-hotel-trust-5_70-percent-cum-pfd-h-declares-0_3562-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pebblebrook Hotel Trust 6.375 CUM PFD SR G declares $0.3984 dividend](https://seekingalpha.com/news/4682497-pebblebrook-hotel-trust-6_375-cum-pfd-sr-g-declares-0_3984-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bristol Myers stock nears oversold levels, but Seeking Alpha Quant maintains Hold](https://seekingalpha.com/news/4682501-bristol-myers-stock-nears-oversold-levels-but-seeking-alpha-quant-maintains-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stocks are in correction. A recession signal is close.](https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories)
+- [Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.](https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories)
+- [Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds](https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html)
+- [Santoli: How the stock market lost its mojo instead of getting a normal year-end bid](https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
