@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Mon 9:36 PM ET)_
+
 **Bottom line**
 U.S. index futures: S&P 500 +0.35%, Nasdaq 100 +0.28% and Dow +0.29%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.33%) to China Shanghai Composite (−0.15%).
 
@@ -38,15 +40,16 @@ Total market value $1.70T (−4.08%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.93 | +0.40% | +1.24% | +2.68% |
-| Gold | 3,700.20 | -1.16% | -2.24% | -4.76% |
-| Oil (WTI) | 77.55 | +0.45% | -4.95% | -12.61% |
-| Bitcoin | 45,574.00 | -4.58% | -9.62% | -28.94% |
+| Dollar Index | 105.95 | +0.42% | +1.25% | +2.69% |
+| Gold | 3,713.50 | -0.81% | -1.88% | -4.42% |
+| Oil (WTI) | 77.59 | +0.51% | -4.90% | -12.56% |
+| Bitcoin | 45,426.00 | -4.96% | -9.94% | -29.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | META | 659.14 | -4.10% | +1.31% | +5.70% |
+| TSLA | 362.57 | +3.84% | -1.51% | -8.78% |
 | NVDA | 123.62 | -3.07% | -5.54% | -25.62% |
 | JPM | 294.09 | -2.91% | -6.57% | -14.21% |
 | MSFT | 428.19 | -2.66% | -6.62% | -18.13% |
@@ -62,7 +65,7 @@ Total market value $1.70T (−4.08%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
