@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 9:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.04% and Dow +0.19%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.37%) to China Shanghai Composite (−0.25%).
+U.S. index futures: S&P 500 +0.35%, Nasdaq 100 +0.28% and Dow +0.29%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−3.33%) to China Shanghai Composite (−0.15%).
 
 **Asia**
-Japan Nikkei 225 −1.00%; Hong Kong Hang Seng −1.12%; China Shanghai Composite −0.25%; China Shenzhen Component −0.72%; South Korea KOSPI −3.37%; Taiwan TAIEX −2.49%; Australia ASX 200 −0.33%.
+Japan Nikkei 225 −0.81%; Hong Kong Hang Seng −1.14%; China Shanghai Composite −0.15%; China Shenzhen Component −0.66%; South Korea KOSPI −3.33%; Taiwan TAIEX −2.31%; Australia ASX 200 −0.42%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.06%); Dollar-yuan (USD/CNY) 6.693 (+0.11%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 77.44 (−0.10%); Gold 3,693.30 (+0.10%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.81 (+0.06%); Dollar-yuan (USD/CNY) 6.7 (+0.22%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.58 (+0.08%); Gold 3,705.60 (+0.43%); 10-year Treasury yield 4.86%.
 
 **Headlines**
-Japan & Asia: Japan’s unused oil tanks could boost Southeast Asia’s energy security
-China: China’s retail sales edge up 0.5% in November as economy shows continued signs of strain
+Japan & Asia: Japan’s average Christmas budget rises for first time in 3 years
+China: China’s clothing line Tanboer opened flat at trading debut, raised US$78.3 million in IPO
 Global: China's economy shows continued weakness in November as key economic indicators disappoint
 Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,496 (−4.45% in 24h, −28.2% in 30 days); Ether $1,389 (−5.83% in 24h, −20.2% in 30 days).
-Total market value $1.70T (−4.18%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,574 (−4.58% in 24h, −28.2% in 30 days); Ether $1,391 (−5.96% in 24h, −20.2% in 30 days).
+Total market value $1.70T (−4.08%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,16 +38,15 @@ Total market value $1.70T (−4.18%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.95 | +0.41% | +1.25% | +2.69% |
-| Gold | 3,695.40 | -1.29% | -2.36% | -4.89% |
-| Oil (WTI) | 77.45 | +0.32% | -5.07% | -12.72% |
-| Bitcoin | 45,496.00 | -4.45% | -9.64% | -28.96% |
+| Dollar Index | 105.93 | +0.40% | +1.24% | +2.68% |
+| Gold | 3,700.20 | -1.16% | -2.24% | -4.76% |
+| Oil (WTI) | 77.55 | +0.45% | -4.95% | -12.61% |
+| Bitcoin | 45,574.00 | -4.58% | -9.62% | -28.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | META | 659.14 | -4.10% | +1.31% | +5.70% |
-| TSLA | 362.57 | +3.84% | -1.51% | -8.78% |
 | NVDA | 123.62 | -3.07% | -5.54% | -25.62% |
 | JPM | 294.09 | -2.91% | -6.57% | -14.21% |
 | MSFT | 428.19 | -2.66% | -6.62% | -18.13% |
@@ -63,12 +62,8 @@ Total market value $1.70T (−4.18%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (1 new, 1 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [SYM](https://www.sec.gov/Archives/edgar/data/1837240/000162828026079062/0001628280-26-079062-index.htm) | Pagliuca Stephen G | Director | $3.20M | 5.5 |  | 2026-12-11 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 1 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -114,10 +109,6 @@ Total market value $1.70T (−4.18%); Bitcoin share 53.9%; Fear & Greed index 5,
 - [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
-
-## 📰 Headlines
-- [Dave & Buster’s expects over $30M in Q4 free cash flow as cost savings rise to $45M](https://seekingalpha.com/news/4682397-dave-and-buster-s-expects-over-30m-in-q4-free-cash-flow-as-cost-savings-rise-to-45m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
