@@ -584,3 +584,7 @@ claude                            # then say: "continue from CLAUDE.md"
   (5m/15m/1h; ~50 such requests a minute are allowed per visitor, so 4 at a time, cached 90 s, stops on 429). Only closed candles count. Test: research/backtest_green_run.py -> bot/evidence_green.json (payload evidence.green) + Scorecard "greenrun":
   lower later 52-60% of the time vs 50-53% at any moment, but the average change is the same, so no edge for a short. Show the list as information, never as a signal.
 
+- 2026-12-15: **Momentum list + three crypto tests on the Scorecard** (owner: "add to my site" after the research below). `crypto._momentum()` once a UTC day: 70 daily Hyperliquid candles for each perp with $1M+ volume today (~60 requests,
+  1 per second) -> 11th field of each perps row [28-day %, 14-day %, 30-day avg daily volume $, days, last close]. Crypto tab "Momentum" (`cxMom`): perps with $5M+ 30-day volume and 60+ days, top/bottom fifth marked.
+  Research (RESULTS_CRYPTO.md): weekly 28-day momentum long-short +21%/yr 2023-2026, checked by two separate programs, but fragile (one day late +11%, coin-weeks capped at +-50% +5%) -> Scorecard "cxmomentum" = mixed.
+  "tpsl" (5,920 entry x take-profit x stop combos on 1-minute candles: none in both years) and "candlescreen" (1,932 screens: winners at chance level) = no edge. Show the list as information, never as a signal.

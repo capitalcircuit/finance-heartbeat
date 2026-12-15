@@ -108,9 +108,11 @@ def perps(data_dir):
         for s in R:
             names.setdefault(s, s)
     rows = sorted(([s, names.get(s, s), *v] for s, v in R.items()), key=lambda r: -r[4])
-    big = _big_candles(old.get("big") or {}, rows, {s: ("k" + s, 1000) for s in R if any(u["name"] == "k" + s for u in m["universe"])})
-    rows = [[*r, big["c"].get(r[0])] for r in rows]
-    p.write_text(json.dumps({"day": day, "names": names, "big": big, "rows": rows}, separators=(",", ":"), ensure_ascii=False))
+    kilo = {s: ("k" + s, 1000) for s in R if any(u["name"] == "k" + s for u in m["universe"])}
+    big = _big_candles(old.get("big") or {}, rows, kilo)
+    mom = _momentum(old.get("mom") or {}, rows, kilo)
+    rows = [[*r, big["c"].get(r[0]), mom["c"].get(r[0])] for r in rows]
+    p.write_text(json.dumps({"day": day, "names": names, "big": big, "mom": mom, "rows": rows}, separators=(",", ":"), ensure_ascii=False))
     return rows
 
 
@@ -139,6 +141,34 @@ def _big_candles(old, rows, kilo, floor=250e3):
             C[r[0]] = [b[-1]["t"] // 1000 + 3600, sig(b[-1]["c"]), [[x["t"] // 1000, round((float(x["c"]) / float(x["o"]) - 1) * 100, 2), sig(x["c"])] for x in b if float(x["c"]) >= 1.05 * float(x["o"])]]
     print(f"  big candles: {len(C)} perps checked, {sum(bool(v[2]) for v in C.values())} with a +5% hour")
     return {"h": hour - 3600, "c": C}
+
+
+def _momentum(old, rows, kilo, floor=1e6):
+    """Once a UTC day: 70 daily candles of each perp with $1M+ volume today -> {"d": day, "c": {symbol: [28-day %, 14-day %, 30-day average daily volume $, days of history, last close]}}.
+    Completed days only (the candle of the day now running is left out). Used by the Crypto page's Momentum list (rule tested in research/factor_search.py)."""
+    day = int(time.time()) // 86400 * 86400
+    if old.get("d") == day:
+        return old
+    C, bad = {}, 0
+    for r in rows:
+        if r[4] < floor:
+            continue
+        coin, k = kilo.get(r[0], (r[0], 1))
+        try:
+            b = json.loads(http("https://api.hyperliquid.xyz/info", data={"type": "candleSnapshot", "req": {"coin": coin, "interval": "1d", "startTime": (day - 70 * 86400) * 1000, "endTime": (day - 1) * 1000}}, timeout=15, retries=2))
+        except Exception as e:
+            bad += 1
+            if bad > 5:
+                print(f"  momentum: stopped, {str(e)[:60]}"); return old or {"d": 0, "c": {}}
+            continue
+        time.sleep(1.05)
+        b = [x for x in b if x["T"] < day * 1000 + 5]
+        if len(b) < 29:
+            continue
+        cl = [float(x["c"]) for x in b]; v30 = sum(float(x["v"]) * float(x["c"]) for x in b[-30:]) / min(30, len(b))
+        C[r[0]] = [round((cl[-1] / cl[-29] - 1) * 100, 2), round((cl[-1] / cl[-15] - 1) * 100, 2), round(v30), len(b), float(f"{cl[-1] / k:.6g}")]
+    print(f"  momentum: {len(C)} perps ranked")
+    return {"d": day, "c": C}
 
 
 def more(docs):
