@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:55 AM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 12:57 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.80%, Nasdaq 100 +0.67% and Dow +0.73%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−3.42%) to China Shenzhen Component (+0.51%).
+U.S. index futures: S&P 500 +0.79%, Nasdaq 100 +0.67% and Dow +0.71%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−3.29%) to China Shenzhen Component (+0.55%).
 
 **Asia**
-Japan Nikkei 225 −0.61%; Hong Kong Hang Seng −0.65%; China Shanghai Composite +0.04%; China Shenzhen Component +0.51%; South Korea KOSPI −3.42%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.40%.
+Japan Nikkei 225 −0.58%; Hong Kong Hang Seng −0.64%; China Shanghai Composite +0.05%; China Shenzhen Component +0.55%; South Korea KOSPI −3.29%; Taiwan TAIEX −1.93%; Australia ASX 200 −0.41%; India Sensex −0.33%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.81 (+0.06%); Dollar-yuan (USD/CNY) 6.697 (+0.17%); Euro (EUR/USD) 1.074 (−0.08%); Oil (WTI) 77.89 (+0.48%); Gold 3,718.60 (+0.79%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.80 (+0.05%); Dollar-yuan (USD/CNY) 6.697 (+0.17%); Euro (EUR/USD) 1.074 (−0.06%); Oil (WTI) 77.85 (+0.43%); Gold 3,716.70 (+0.73%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Japanese business leaders consider China visit in March
@@ -21,13 +21,13 @@ Global: Nvidia shares erase all gains since Jensen Huang returned as CEO
 Europe: US signs trade deals with Vietnam and India at G20
 
 **Crypto**
-Bitcoin $44,417 (−6.13% in 24h, −31.0% in 30 days); Ether $1,374 (−6.69% in 24h, −24.2% in 30 days).
-Total market value $1.67T (−6.04%); Bitcoin share 53.4%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,414 (−6.27% in 24h, −31.0% in 30 days); Ether $1,375 (−6.85% in 24h, −24.2% in 30 days).
+Total market value $1.67T (−5.99%); Bitcoin share 53.4%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
 - Today: BHP Group Limited (BHP) reports earnings.
-- Today after the close: Heico Corporation (HEI) reports earnings; analysts expect EPS of $1.62.
+- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.67T (−6.04%); Bitcoin share 53.4%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.98 | +0.05% | +1.18% | +2.48% |
-| Gold | 3,715.60 | +0.70% | -2.15% | -4.39% |
-| Oil (WTI) | 77.86 | +0.44% | -5.38% | -12.08% |
-| Bitcoin | 44,417.00 | -6.13% | -11.89% | -30.72% |
+| Dollar Index | 105.97 | +0.04% | +1.17% | +2.47% |
+| Gold | 3,717.40 | +0.75% | -2.10% | -4.35% |
+| Oil (WTI) | 77.87 | +0.45% | -5.37% | -12.07% |
+| Bitcoin | 44,414.00 | -6.27% | -12.00% | -30.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -124,6 +124,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [Asia stocks slip as China macro data disappoints; markets eye G20 summit and major rate decisions](https://seekingalpha.com/news/4682405-asia-stocks-slip-as-china-macro-data-disappoints-markets-eye-g20-summit-and-major-rate-decisions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
