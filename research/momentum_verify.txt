@@ -1,0 +1,44 @@
+904 coins, 2023-12-01 to 2026-11-30
+
+BASE (28 days, top/bottom fifth, weekly, $5M+): 147 weeks | total +72% | per year +21.0% (compounded) | average week +0.42% | weeks up 57% | worst drop -18.0% | t +1.59
+  long side alone (winners): 147 weeks | total -1% | per year -0.3% (compounded) | average week +0.13% | weeks up 46% | worst drop -46.0% | t +0.30
+  short side alone (losers): 147 weeks | total +29% | per year +9.6% (compounded) | average week +0.35% | weeks up 54% | worst drop -36.4% | t +0.72
+  by year: 2024: -1%  2025: +18%  2026: +48%
+  average turnover per week: 0.80 of capital (cost 3.1% a year)
+
+Month by month (%):
+t    2024-01  2024-02  2024-03  2024-04  2024-05  2024-06  2024-07  2024-08  2024-09  2024-10  2024-11  2024-12  2025-01  2025-02  2025-03  2025-04  2025-05  2025-06  2025-07  2025-08  2025-09  2025-10  2025-11  2025-12  2026-01  2026-02  2026-03  2026-04  2026-05  2026-06  2026-07  2026-08  2026-09  2026-10  2026-11
+ret      1.5      5.1      2.9     -0.6     -2.1     -2.1      1.4     -8.6     -4.4      2.6      5.2     -1.4     13.3     -0.2     -0.4     -4.5      6.7      7.9    -10.7      1.7     11.8     11.6     -2.2    -14.1      0.9      1.9      4.2      3.5     -0.4      5.1     -3.3      2.8      6.5      5.6     13.8
+months up: 21 of 35
+
+entry 1 day late: 147 weeks | total +33% | per year +10.6% (compounded) | average week +0.28% | weeks up 56% | worst drop -36.6% | t +0.85
+  by year: 2024: +2%  2025: -16%  2026: +54%
+
+entry 2 days late: 147 weeks | total +24% | per year +7.8% (compounded) | average week +0.21% | weeks up 55% | worst drop -33.9% | t +0.72
+  by year: 2024: +5%  2025: -15%  2026: +38%
+
+each coin's week capped at +-50%: 147 weeks | total +15% | per year +4.9% (compounded) | average week +0.13% | weeks up 54% | worst drop -18.1% | t +0.59
+  by year: 2024: -12%  2025: +1%  2026: +29%
+
+best and worst 1% of coin-weeks removed: 147 weeks | total +19% | per year +6.5% (compounded) | average week +0.15% | weeks up 54% | worst drop -17.8% | t +0.77
+  by year: 2024: -17%  2025: +6%  2026: +36%
+
+funding sign flipped (should be worse if funding helped): 147 weeks | total +13% | per year +4.5% (compounded) | average week +0.14% | weeks up 52% | worst drop -27.5% | t +0.52
+  by year: 2024: -5%  2025: +6%  2026: +13%
+
+no funding at all: 147 weeks | total +40% | per year +12.5% (compounded) | average week +0.28% | weeks up 53% | worst drop -20.6% | t +1.06
+  by year: 2024: -3%  2025: +12%  2026: +29%
+
+$20M+ volume: 147 weeks | total +166% | per year +41.3% (compounded) | average week +0.75% | weeks up 58% | worst drop -21.3% | t +2.21
+  by year: 2024: +2%  2025: +42%  2026: +83%
+
+lookback 14 days: 147 weeks | total +69% | per year +20.5% (compounded) | average week +0.40% | weeks up 60% | worst drop -18.3% | t +1.75
+  by year: 2024: +4%  2025: +21%  2026: +34%
+
+Sample picks (first 5 of each side):
+  2024-01-30  long ANTUSDT, API3USDT, ARBUSDT, ARPAUSDT, ASTRUSDT  |  short 1000LUNCUSDT, 1000PEPEUSDT, ALGOUSDT, ALPHAUSDT, AUDIOUSDT
+  2024-07-30  long 1000SATSUSDT, 1000XECUSDT, AAVEUSDT, AMBUSDT, BANDUSDT  |  short AIUSDT, ALTUSDT, APEUSDT, API3USDT, ARKMUSDT
+  2025-01-28  long 1000XECUSDT, AAVEUSDT, ACHUSDT, ADAUSDT, ALGOUSDT  |  short 1000000MOGUSDT, 1000CATUSDT, 1000PEPEUSDT, 1000RATSUSDT, 1000SATSUSDT
+  2025-07-29  long 1000000MOGUSDT, 1000BONKUSDT, 1000CATUSDT, 1000FLOKIUSDT, 1INCHUSDT  |  short 1000CHEEMSUSDT, 1000RATSUSDT, AAVEUSDT, AERGOUSDT, AGTUSDT
+  2026-01-27  long 1000PEPEUSDT, 1000RATSUSDT, ACHUSDT, AKTUSDT, ARCUSDT  |  short 0GUSDT, 1INCHUSDT, ACTUSDT, ALCHUSDT, ALLOUSDT
+  2026-07-28  long 1000PEPEUSDT, 1000XECUSDT, AAPLUSDT, AAVEUSDT, AKEUSDT  |  short 1000BONKUSDT, AIGENSYNUSDT, ARMUSDT, BASUSDT, BEUSDT

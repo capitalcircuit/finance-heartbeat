@@ -59,3 +59,7 @@ Top/bottom fifth long-short (0.5 + 0.5) or long-only top fifth. Train to Jun 202
   but t 0.6-2.5 (base 28d weekly: +20.6%/yr, Sharpe 0.9, t 1.5, -20% worst drop; 2024 about 0, 2025 +17%, 2026 +46%). Bigger coins stronger ($20M+: +43%/yr, t 2.5).
   Each leg alone is weak (+10%/yr with -42 to -50% drops): the profit is in the spread. The best lead found in all the crypto research so far; consistent with published crypto momentum.
   Not proven (3 years, most of the gain in 2026): paper-trade before money.
+Re-check (research/momentum_verify.py, separate pandas code, held week by week as bought): the same numbers (+21%/yr, 2024 -1%, 2025 +18%, 2026 +48%, 21 of 35 months up),
+so the arithmetic is right. But the result is FRAGILE: entering one day late: +10.6%/yr ($20M+: +11.6%, 2025 -30%); each coin-week capped at +-50%: +4.9%/yr ($20M+: +10%);
+best and worst 1% of coin-weeks removed: +6.5%/yr ($20M+: +14.6%, t 1.3); without funding: +12.5%/yr. Most of the profit comes from a few extreme weeks and from trading at
+the exact close the ranking uses. Downgraded: a weak lead, not a strategy.
