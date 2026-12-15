@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.32%, Nasdaq 100 +0.35% and Dow +0.20%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.05%) to Australia ASX 200 (−0.35%).
+U.S. index futures: S&P 500 +0.38%, Nasdaq 100 +0.44% and Dow +0.22%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.22%) to Australia ASX 200 (−0.37%).
 
 **Asia**
-Japan Nikkei 225 −0.74%; South Korea KOSPI −1.05%; Australia ASX 200 −0.35%.
+Japan Nikkei 225 −0.67%; South Korea KOSPI −1.22%; Australia ASX 200 −0.37%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.86 (+0.09%); Dollar-yuan (USD/CNY) 6.685 (+0.00%); Euro (EUR/USD) 1.074 (−0.04%); Oil (WTI) 77.32 (−0.26%); Gold 3,694.70 (+0.14%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.88 (+0.10%); Dollar-yuan (USD/CNY) 6.685 (+0.00%); Euro (EUR/USD) 1.074 (−0.05%); Oil (WTI) 77.36 (−0.21%); Gold 3,698.10 (+0.23%); 10-year Treasury yield 4.86%.
 
 **Headlines**
 Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
-China: Hard sell: Waldorf Astoria Beijing remains unsold after almost 2 years on market
-Global: Coalition of 24 states seek to halt federal regulator’s prediction market rule
+China: How the Zhuhai air show revealed China’s tech prowess – and economic divides
+Global: Cloudflare CEO: AI will make the internet safer, but expect some disruption first
 Europe: Will the Nvidia scandal help rival chip makers?
 
 **Crypto**
-Bitcoin $45,631 (−4.70% in 24h, −28.0% in 30 days); Ether $1,384 (−6.48% in 24h, −20.7% in 30 days).
-Total market value $1.70T (−4.69%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,767 (−4.18% in 24h, −28.0% in 30 days); Ether $1,389 (−5.99% in 24h, −20.7% in 30 days).
+Total market value $1.70T (−4.55%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -39,9 +39,9 @@ Total market value $1.70T (−4.69%); Bitcoin share 53.9%; Fear & Greed index 5,
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
 | Dollar Index | 105.93 | +0.40% | +1.23% | +2.67% |
-| Gold | 3,693.70 | -1.34% | -2.41% | -4.93% |
-| Oil (WTI) | 77.34 | +0.18% | -5.21% | -12.85% |
-| Bitcoin | 45,631.00 | -4.70% | -9.40% | -28.77% |
+| Gold | 3,697.90 | -1.22% | -2.30% | -4.82% |
+| Oil (WTI) | 77.36 | +0.21% | -5.18% | -12.82% |
+| Bitcoin | 45,767.00 | -4.18% | -9.42% | -28.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,6 +54,7 @@ Total market value $1.70T (−4.69%); Bitcoin share 53.9%; Fear & Greed index 5,
 | PLTR | 175.89 | -2.19% | -0.94% | +2.51% |
 | AAPL | 332.67 | -1.77% | -4.80% | -6.26% |
 | XOM | 151.23 | -0.86% | -6.73% | -10.93% |
+| GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
 | AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
 | AMZN | 253.28 | +0.35% | -0.78% | -5.29% |
 | BRK-B | 561.38 | +0.12% | -2.59% | -4.82% |
@@ -62,7 +63,7 @@ Total market value $1.70T (−4.69%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -101,6 +102,7 @@ _No new open-market insider buys above threshold._
 - [RKT](https://www.sec.gov/Archives/edgar/data/1817411/000095015726001315/0000950157-26-001315-index.htm) Gilbert Jennifer L. (10% Owner): $600.00M @ $15.0
 - [LFST](https://www.sec.gov/Archives/edgar/data/1099776/000199937126027056/0001999371-26-027056-index.htm) Tpg Gp A, Llc & Coulter James G & Winkelried Jon (Former 10% Owner): $589.33M @ $13.88
 - [BLKB](https://www.sec.gov/Archives/edgar/data/1280058/000090514826005194/0000905148-26-005194-index.htm) Clearlake Capital Group, L.P. & Feliciano Jose Enrique & Eghbali Behdad (10% Owner): $414.16M @ $51.77
+- [CHWY](https://www.sec.gov/Archives/edgar/data/1778195/000119312526496425/0001193125-26-496425-index.htm) Argos Holdings Gp Llc & Argos Holdings L.P. & Cie Management Ix Ltd & Bc Partner (10% Owner): $400.00M @ $24.0
 - [MDLN](https://www.sec.gov/Archives/edgar/data/1790577/000149315226054235/0001493152-26-054235-index.htm) Carlyle Group Inc. & Carlyle Holdings I Gp Inc. & Carlyle Holdings I Gp Sub L.L. (10% Owner): $384.58M @ $35.06
 - [ANT](https://www.sec.gov/Archives/edgar/data/2157947/000215794726000004/0002157947-26-000004-index.htm) Amodei Dario (Chief Executive Officer, Director): $280.41M @ $83.0
 - [ANT](https://www.sec.gov/Archives/edgar/data/2158120/000215812026000003/0002158120-26-000003-index.htm) Amodei Daniela (Director, President): $280.41M @ $83.0
@@ -108,7 +110,9 @@ _No new open-market insider buys above threshold._
 - [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
-- [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Cloudflare CEO: AI will make the internet safer, but expect some disruption first](https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
