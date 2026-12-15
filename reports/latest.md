@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 3:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is down 0.76% at 6,931.30, with 112 of 503 stocks higher. Information Technology leads (+0.37%) and Energy lags (−2.08%).
+The S&P 500 is down 0.77% at 6,931.09, with 109 of 503 stocks higher. Information Technology leads (+0.41%) and Energy lags (−2.15%).
 
 **Market**
-Nasdaq −0.24%, Dow −1.20% and Russell 2000 −0.84%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.74 (−0.17%); gold 3,732.00 (+1.15%); WTI crude 76.14 (−1.78%).
+Nasdaq −0.20%, Dow −1.21% and Russell 2000 −0.90%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 105.73 (−0.18%); gold 3,730.30 (+1.10%); WTI crude 76.00 (−1.96%).
 
 **Volatility**
-VIX 24.28 (−1.34%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.6% below its 200-day average; 2-day RSI 5, oversold.
+VIX 24.46 (−0.61%), below the S&P 500's 20-day realized volatility of 27.5%. The S&P 500 ETF (SPY) is 5.6% below its 200-day average; 2-day RSI 5, oversold.
 
 **Movers**
-Up: ORCL +10.72% (with other information technology stocks); DDOG +6.28% (with other information technology stocks); OKTA +6.05% (with other information technology stocks); ILMN +4.96% (regulatory news).
-Down: PFE −5.17% (earnings or outlook news); EQT −5.00% (with other energy stocks); JKHY −4.87% (an analyst rating change); EXPE −4.84% (an analyst rating change).
+Up: ORCL +10.13% (with other information technology stocks); DDOG +6.61% (with other information technology stocks); OKTA +5.89% (with other information technology stocks); FLEX +5.21% (with other information technology stocks).
+Down: EXPE −5.04% (an analyst rating change); JKHY −5.03% (an analyst rating change); AZO −4.96% (with other consumer discretionary stocks); PFE −4.95% (earnings or outlook news).
 
 **Filings**
 Cluster buying, 14 days: GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K; XRN, 4 insiders, $1.53M.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,370 (−2.51% in 24h, −29.8% in 30 days); Ether $1,406 (−2.04% in 24h, −22.5% in 30 days).
-Total market value $1.70T (−5.11%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,462 (−2.40% in 24h, −29.8% in 30 days); Ether $1,407 (−1.92% in 24h, −22.5% in 30 days).
+Total market value $1.70T (−5.01%); Bitcoin share 53.6%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today: BHP Group Limited (BHP) reports earnings.
@@ -32,38 +32,38 @@ Total market value $1.70T (−5.11%); Bitcoin share 53.6%; Fear & Greed index 5,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,931.30 | -0.76% | -4.49% | -8.34% |
-| Nasdaq | 23,253.62 | -0.24% | -3.22% | -7.49% |
-| Dow | 47,915.74 | -1.20% | -5.56% | -8.47% |
-| Russell 2000 | 2,598.52 | -0.84% | -4.34% | -6.88% |
-| VIX | 24.28 | -1.34% | +11.22% | +5.98% |
+| S&P 500 | 6,931.09 | -0.77% | -4.49% | -8.34% |
+| Nasdaq | 23,262.71 | -0.20% | -3.18% | -7.45% |
+| Dow | 47,911.68 | -1.21% | -5.57% | -8.47% |
+| Russell 2000 | 2,597.02 | -0.90% | -4.40% | -6.93% |
+| VIX | 24.46 | -0.61% | +12.05% | +6.77% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.74 | -0.17% | +0.95% | +2.25% |
-| Gold | 3,732.00 | +1.15% | -1.71% | -3.97% |
-| Oil (WTI) | 76.14 | -1.78% | -7.47% | -14.02% |
-| Bitcoin | 45,370.00 | -2.51% | -3.15% | -30.48% |
+| Dollar Index | 105.73 | -0.18% | +0.95% | +2.25% |
+| Gold | 3,730.30 | +1.10% | -1.76% | -4.01% |
+| Oil (WTI) | 76.00 | -1.96% | -7.64% | -14.18% |
+| Bitcoin | 45,462.00 | -2.40% | -3.10% | -30.44% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 120.01 | -2.92% | -7.59% | -26.31% |
-| XOM | 146.94 | -2.84% | -9.71% | -13.86% |
-| AVGO | 356.12 | +2.30% | +14.13% | +2.63% |
-| PLTR | 178.54 | +1.51% | -3.19% | +6.28% |
-| TSLA | 366.84 | +1.18% | +0.59% | -5.99% |
-| GOOGL | 263.52 | -1.15% | -7.39% | -10.90% |
-| BRK-B | 554.96 | -1.14% | -3.88% | -6.41% |
-| AAPL | 329.38 | -0.99% | -6.97% | -7.55% |
-| MSFT | 424.06 | -0.96% | -11.08% | -19.05% |
-| META | 663.53 | +0.67% | +0.44% | +3.40% |
-| JPM | 292.86 | -0.42% | -5.99% | -15.40% |
-| AMZN | 252.76 | -0.21% | -2.57% | -5.21% |
+| XOM | 146.79 | -2.93% | -9.80% | -13.95% |
+| NVDA | 120.47 | -2.55% | -7.23% | -26.02% |
+| AVGO | 355.95 | +2.25% | +14.07% | +2.58% |
+| PLTR | 178.50 | +1.48% | -3.21% | +6.26% |
+| TSLA | 367.41 | +1.33% | +0.74% | -5.85% |
+| GOOGL | 263.42 | -1.19% | -7.43% | -10.94% |
+| BRK-B | 554.79 | -1.17% | -3.91% | -6.43% |
+| MSFT | 423.17 | -1.17% | -11.26% | -19.22% |
+| AAPL | 329.15 | -1.06% | -7.03% | -7.61% |
+| META | 663.26 | +0.63% | +0.40% | +3.36% |
+| JPM | 292.77 | -0.45% | -6.02% | -15.43% |
+| AMZN | 252.15 | -0.45% | -2.81% | -5.44% |
 
-**Top gainers:** RLAY +14.56% · MANE +13.55% · ABVX +11.18% · ORCL +10.70% · NET +10.08% · IQMX +9.33% · RBRK +8.70% · QNT +8.98%
-**Top losers:** SLS -19.99% · WRBY -11.37% · ACI -11.03% · GRAL -10.18% · VIRT -10.12% · HGV -7.60% · WF -7.35% · ZGN -7.12%
-**Most active:** NVDA -2.91% · ANT +5.46% · SPCX +1.53% · ORCL +10.70% · SNDK -4.32% · PFE -5.17% · STLA -1.30% · INTC +0.33%
+**Top gainers:** RLAY +16.33% · MANE +14.15% · NET +10.53% · ORCL +10.32% · ABVX +10.33% · IQMX +10.49% · FSLY +8.90% · PVLA +9.06%
+**Top losers:** SLS -20.39% · GRAL -10.19% · WRBY -11.19% · VIRT -10.44% · ACI -10.40% · SHG -7.37% · HGV -7.34% · ZGN -7.16%
+**Most active:** NVDA -2.55% · ANT +6.53% · SPCX +2.31% · ORCL +10.32% · SNDK -3.76% · PFE -4.92% · STLA -1.00% · INTC +0.57%
 
-## 🟢 Insider Buys (0 new, 20 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,7 +130,16 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading](https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html)
+- [GE Aerospace plans $350M Ohio factory for next-generation military engines](https://seekingalpha.com/news/4682973-ge-aerospace-plans-350m-ohio-factory-for-next-generation-military-engines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Virtu Financial drops 10%, on course for fourth consecutive decline](https://seekingalpha.com/news/4682982-virtu-financial-drops-10-on-course-for-fourth-consecutive-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Refiner HF Sinclair earns Buy-equivalent ratings at J.P. Morgan, RBC](https://seekingalpha.com/news/4682972-refiner-hf-sinclair-earns-buy-equivalent-ratings-at-jp-morgan-rbc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Mitek Systems climbs 11%, rebounding from recent weakness](https://seekingalpha.com/news/4682988-mitek-systems-climbs-11-rebounding-from-recent-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10 large-cap energy stocks with the strongest momentum heading into year-end](https://seekingalpha.com/news/4682977-10-large-cap-energy-stocks-with-the-strongest-momentum-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [What’s a smart way to ask for more severance pay? I’m scared they’ll retract the offer and just fire me.](https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories)
+- [Papa John's retreats 8% to set new 52-week low](https://seekingalpha.com/news/4682989-papa-johns-retreats-8-to-set-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bullish lists physically backed WTI crude oil token](https://seekingalpha.com/news/4682975-bullish-lists-physically-backed-wti-crude-oil-token?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in](https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories)
+- [IRS staffing shortages limit in-person help for taxpayers, federal watchdog says](https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
