@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 14, 2026 7:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.41%, Nasdaq 100 +0.53% and Dow +0.24%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.38%) to Australia ASX 200 (−0.34%).
+U.S. index futures: S&P 500 +0.33%, Nasdaq 100 +0.40% and Dow +0.16%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.42%) to Australia ASX 200 (−0.32%).
 
 **Asia**
-Japan Nikkei 225 −0.40%; South Korea KOSPI −1.38%; Australia ASX 200 −0.34%.
+Japan Nikkei 225 −0.60%; South Korea KOSPI −1.42%; Australia ASX 200 −0.32%.
 
 **Europe**
 Euro Stoxx 50 +0.00%; Germany DAX +0.17%; UK FTSE 100 −0.31%; France CAC 40 −0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.93 (+0.13%); Dollar-yuan (USD/CNY) 6.694 (+0.14%); Euro (EUR/USD) 1.074 (−0.05%); Oil (WTI) 77.42 (−0.13%); Gold 3,696.60 (+0.19%); 10-year Treasury yield 4.86%.
+Dollar-yen (USD/JPY) 161.89 (+0.11%); Dollar-yuan (USD/CNY) 6.685 (+0.00%); Euro (EUR/USD) 1.074 (−0.03%); Oil (WTI) 77.33 (−0.25%); Gold 3,697.00 (+0.20%); 10-year Treasury yield 4.86%.
 
 **Headlines**
-Japan & Asia: Deadly hostage-taking dims Pakistan’s hopes of mining Balochistan’s riches
+Japan & Asia: Trump signs trade deal with India, saying it is worth $500 billion
 China: How the Zhuhai air show revealed China’s tech prowess – and economic divides
 Global: Cloudflare CEO: AI will make the internet safer, but expect some disruption first
-Europe: Will the Nvidia scandal help rival chip makers?
+Europe: 'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items
 
 **Crypto**
-Bitcoin $45,733 (−4.18% in 24h, −28.0% in 30 days); Ether $1,389 (−5.89% in 24h, −20.7% in 30 days).
-Total market value $1.70T (−4.54%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $45,639 (−4.42% in 24h, −28.0% in 30 days); Ether $1,387 (−6.07% in 24h, −20.7% in 30 days).
+Total market value $1.70T (−4.67%); Bitcoin share 53.9%; Fear & Greed index 5, extreme fear (6 a day earlier).
 
 **Watch next**
 - Tuesday, 8:30 AM ET: Core PPI and PPI; economists expect Core PPI of 0.2% (previous 0.3%).
@@ -38,10 +38,10 @@ Total market value $1.70T (−4.54%); Bitcoin share 53.9%; Fear & Greed index 5,
 | Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
 | VIX | 24.61 | +5.85% | +5.80% | +27.51% |
 | 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 105.93 | +0.40% | +1.23% | +2.67% |
-| Gold | 3,696.70 | -1.26% | -2.33% | -4.85% |
-| Oil (WTI) | 77.45 | +0.32% | -5.07% | -12.72% |
-| Bitcoin | 45,733.00 | -4.18% | -9.39% | -28.76% |
+| Dollar Index | 105.97 | +0.44% | +1.27% | +2.71% |
+| Gold | 3,697.50 | -1.23% | -2.31% | -4.83% |
+| Oil (WTI) | 77.36 | +0.21% | -5.18% | -12.82% |
+| Bitcoin | 45,639.00 | -4.42% | -9.49% | -28.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,14 +63,8 @@ Total market value $1.70T (−4.54%); Bitcoin share 53.9%; Fear & Greed index 5,
 **Top losers:** USAR -15.20% · SLS -14.52% · TTWO -9.40% · LKFT -9.30% · BMY -8.40% · CRSP -8.26% · USLM -7.82% · NWL -7.60%
 **Most active:** NVDA -3.07% · ANT +1.29% · SPCX +1.51% · SNDK +0.71% · NIO +4.94% · INTC -5.11% · IREN -4.31% · STLA -8.08%
 
-## 🟢 Insider Buys (3 new, 7 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [MCB](https://www.sec.gov/Archives/edgar/data/1720770/000172077026000004/0001720770-26-000004-index.htm) | Wolf George J Jr | Director | $164.38K | 4.7 | +7.0% | 2026-12-11 |
-| [STXS](https://www.sec.gov/Archives/edgar/data/1289340/000106299326006524/0001062993-26-006524-index.htm) | Isaac Paul J | Director | $56.45K | 1.3 | +2.6% | 2026-12-14 |
-| [CVSI](https://www.sec.gov/Archives/edgar/data/1510964/000120255726000014/0001202557-26-000014-index.htm) | Cheever Charlie E Iii | 10% Owner | $58.21K | 0.8 | +8.4% | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 16 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
@@ -116,6 +110,10 @@ Total market value $1.70T (−4.54%); Bitcoin share 53.9%; Fear & Greed index 5,
 - [LOAR](https://www.sec.gov/Archives/edgar/data/1358706/000119312526467217/0001193125-26-467217-index.htm) Abrams Capital Management, L.P. & Abrams Capital Management, Llc & Abrams Capita (10% Owner): $182.85M @ $68.7
 - [SLDE](https://www.sec.gov/Archives/edgar/data/1552968/000119312526473141/0001193125-26-473141-index.htm) Lucas Bruce (10% Owner, Chief Executive Officer, Director): $160.22M @ $24.35
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
+
+## 📰 Headlines
+- [Analysts skeptical as Trump seeks deal to ship U.S. crude oil to China for refining](https://seekingalpha.com/news/4682393-analysts-skeptical-as-trump-seeks-deal-to-ship-us-crude-oil-to-china-for-refining?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nscale explored Ionic Digital merger in recent days - Reuters](https://seekingalpha.com/news/4682394-nscale-explored-ionic-digital-merger-in-recent-days-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
