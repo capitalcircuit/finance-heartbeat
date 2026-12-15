@@ -80,3 +80,12 @@ the exact close the ranking uses. Downgraded: a weak lead, not a strategy.
   Only 5 of 1,584 combinations were up in all 6 years (3 green hours while below the 7-day average, TP 5% / SL 5-10%, +0.1 to +0.7%), fewer than chance would give,
   and on the 841-coin set the same combination had a NEGATIVE weekly t (-1.1 / -0.9) and no edge over random shorts (+0.01 / +0.10%): most weeks lose, crash weeks pay.
 - TP 1-2% lost in every entry (fees). Bigger TP/SL = bigger swings both ways. Conclusion: short-only results are a bet on falling altcoins; no entry or TP/SL changes that.
+
+## Market filters for shorts + account check (2026-12-15, research/short_regime.py, short_candidate.py)
+Filters fixed in advance (BTC < 50/200-day avg, 60%+ of coins below their 50-day avg, alt index down 30 d, alts weaker than BTC, high funding, breadth + BTC).
+- BTC < 50-day avg roughly doubles random shorts' average (TP10/SL25: +0.03 -> +0.88% on 40 coins) but still loses in some years (2024 -1.6%). BTC < 200-day avg and "alts weaker than BTC" hurt.
+- Best setup: short after 3 green hours while the coin is below its 7-day average, take 5%, stop 8%, out after 7 days (0.15% + funding):
+  40 large coins 2020-2026: +0.30%/trade, up in 6 of 7 years (2020 down), t(months) 1.7; 841 coins 2024-2026: +0.26%/trade, 3 of 3 years, 22 of 36 months, t 1.5.
+  Random shorts on the same coins: +0.14% (40 coins, 2021 -3,720 units) and +0.21%. The alt-index filter adds little (+0.34% / +0.26%).
+  Caveats: chosen after looking at 1,584 combinations; t below 2; +0.3% per trade is thin if real slippage is above 0.15%; 11-14 trades a day on 40 coins, 100+ on 840.
+  Weak lead, paper-trade only.

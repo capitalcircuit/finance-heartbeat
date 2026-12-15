@@ -1,0 +1,22 @@
+all841: 840 coins, 2023-12-02 to 2026-11-23
+
+with filter (alt index down 30 days): 78,632 trades, won 64%, average +0.263% per trade, worst trade -18.1%
+  monthly result in 'trade units' (sum of % per trade): months up 16 of 33, best +7484, worst -6696, deepest fall -6696
+  t (months) +1.26 | trades opened per day: median 132, 95th pct 306, max 432
+  by year (sum of % per trade): 2024: +4904 (16792 trades)  2025: +5168 (39721 trades)  2026: +10633 (22119 trades)
+  example: risking 2% of the account per trade (position = 2% / 8% stop = 25% of the account, at most 4 open) is NOT modeled; see the note in RESULTS_CRYPTO.md.
+  months: 24-01:-2803 24-02:-2517 24-04:+7191 24-05:-1710 24-06:+5376 24-07:-701 24-08:+679 24-09:+1041 24-10:+621 24-11:-1852 24-12:-421 25-01:+1024 25-02:+1890 25-03:+1105 25-04:-809 25-05:-503 25-06:+1445 25-07:-6696 25-08:+1927 25-09:-1714 25-10:+2478 25-11:+5065 25-12:-43 26-01:-12 26-02:-85 26-03:-282 26-04:-799 26-05:+140 26-06:+3401 26-07:-1193 26-08:-971 26-10:+2950 26-11:+7484
+
+no filter: 131,255 trades, won 64%, average +0.258% per trade, worst trade -18.1%
+  monthly result in 'trade units' (sum of % per trade): months up 22 of 36, best +8970, worst -6023, deepest fall -7732
+  t (months) +1.51 | trades opened per day: median 108, 95th pct 286, max 432
+  by year (sum of % per trade): 2023: +64 (1706 trades)  2024: +9481 (32162 trades)  2025: +9737 (53756 trades)  2026: +14637 (43631 trades)
+  example: risking 2% of the account per trade (position = 2% / 8% stop = 25% of the account, at most 4 open) is NOT modeled; see the note in RESULTS_CRYPTO.md.
+  months: 23-12:+64 24-01:+1610 24-02:-5409 24-03:+1434 24-04:+5926 24-05:-1733 24-06:+8771 24-07:+1466 24-08:+679 24-09:-1944 24-10:-741 24-11:-3280 24-12:+2703 25-01:+1024 25-02:+1890 25-03:+1105 25-04:-312 25-05:+1072 25-06:+2640 25-07:-4379 25-08:+1195 25-09:-4548 25-10:+4991 25-11:+5102 25-12:-43 26-01:+4004 26-02:-85 26-03:-42 26-04:-6023 26-05:+3790 26-06:+3612 26-07:+424 26-08:-4241 26-09:-3255 26-10:+8970 26-11:+7484
+
+random shorts, no filter (reference): 375,061 trades, won 63%, average +0.208% per trade, worst trade -18.6%
+  monthly result in 'trade units' (sum of % per trade): months up 25 of 36, best +18924, worst -20898, deepest fall -20898
+  t (months) +1.28 | trades opened per day: median 352, 95th pct 457, max 549
+  by year (sum of % per trade): 2023: +1968 (7080 trades)  2024: +19919 (99227 trades)  2025: +28112 (143265 trades)  2026: +27882 (125489 trades)
+  example: risking 2% of the account per trade (position = 2% / 8% stop = 25% of the account, at most 4 open) is NOT modeled; see the note in RESULTS_CRYPTO.md.
+  months: 23-12:+1968 24-01:+12138 24-02:-20898 24-03:+2833 24-04:+11706 24-05:+466 24-06:+18909 24-07:+2307 24-08:+2327 24-09:-7148 24-10:+3229 24-11:-16511 24-12:+10562 25-01:+6839 25-02:+14622 25-03:-1659 25-04:-5023 25-05:+3791 25-06:+7939 25-07:-19838 25-08:+6464 25-09:-5658 25-10:+6860 25-11:+13562 25-12:+212 26-01:+4895 26-02:+7685 26-03:-1542 26-04:-13962 26-05:+2568 26-06:+8979 26-07:+6232 26-08:-9228 26-09:-10265 26-10:+18924 26-11:+13595
