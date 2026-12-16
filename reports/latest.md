@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.19%, Nasdaq 100 −0.28% and Dow −0.25%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−2.36%) to India Sensex (−0.14%).
+U.S. index futures: S&P 500 −0.32%, Nasdaq 100 −0.46% and Dow −0.32%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−2.36%) to Australia ASX 200 (−1.37%).
 
 **Asia**
-South Korea KOSPI −2.36%; Australia ASX 200 −1.26%; India Sensex −0.14%.
+Japan Nikkei 225 −1.45%; South Korea KOSPI −2.36%; Australia ASX 200 −1.37%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (+0.03%); Dollar-yuan (USD/CNY) 6.691 (+0.08%); Euro (EUR/USD) 1.076 (+0.15%); Oil (WTI) 75.92 (−0.21%); Gold 3,713.80 (−0.65%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.77 (+0.00%); Dollar-yuan (USD/CNY) 6.691 (+0.08%); Euro (EUR/USD) 1.076 (−0.04%); Oil (WTI) 75.90 (−0.24%); Gold 3,711.30 (−0.72%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
 China: China’s securities regulator launches probe into solar power tycoon Zhu Gongshan
 Global: Japan exports growth in November sharply misses estimates, imports overshoot expectations
-Europe: Credit union closes as members' savings returned
+Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,357 (−3.05% in 24h, −32.1% in 30 days); Ether $1,381 (−0.24% in 24h, −24.5% in 30 days).
-Total market value $1.67T (−4.69%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,127 (−3.30% in 24h, −32.1% in 30 days); Ether $1,376 (−0.49% in 24h, −24.5% in 30 days).
+Total market value $1.67T (−4.84%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -39,9 +39,9 @@ Total market value $1.67T (−4.69%); Bitcoin share 53.2%; Fear & Greed index 6,
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
 | Dollar Index | 105.81 | -0.11% | +1.02% | +2.32% |
-| Gold | 3,717.30 | +0.75% | -2.10% | -4.35% |
-| Oil (WTI) | 75.87 | -2.13% | -7.80% | -14.33% |
-| Bitcoin | 44,357.00 | -3.05% | -5.52% | -32.18% |
+| Gold | 3,714.00 | +0.66% | -2.19% | -4.43% |
+| Oil (WTI) | 75.98 | -1.99% | -7.67% | -14.21% |
+| Bitcoin | 44,127.00 | -3.30% | -5.62% | -32.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,12 +63,10 @@ Total market value $1.67T (−4.69%); Bitcoin share 53.2%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (3 new, 19 filings checked)
+## 🟢 Insider Buys (1 new, 12 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BH](https://www.sec.gov/Archives/edgar/data/1726173/000092189526003344/0000921895-26-003344-index.htm) | Biglari, Sardar & Biglari Capital Corp. & Lion Fund, L.P. | 10% Owner, Chairman and CEO, Director | $3.98M | 5.6 | +1.5% | 2026-12-15 |
-| [SCM](https://www.sec.gov/Archives/edgar/data/1561515/000110465926137456/0001104659-26-137456-index.htm) | Ladd Robert T. | Director, President and CEO | $88.59K | 5.2 | +2.1% | 2026-12-15 |
-| [FLNC](https://www.sec.gov/Archives/edgar/data/1942815/000110465926137460/0001104659-26-137460-index.htm) | Falu Ricardo Manuel | Director | $49.99K | 2.2 |  | 2026-12-11 |
+| [SEVN](https://www.sec.gov/Archives/edgar/data/1452477/000110465926137462/0001104659-26-137462-index.htm) | Portnoy Adam D. | 10% Owner, Director | $504.79K | 2.2 | +1.6% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
