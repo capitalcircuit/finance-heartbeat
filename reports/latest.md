@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,683.90 (−1.45%); WTI crude 78.81 (+3.59%).
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,690.50 (−1.27%); WTI crude 78.74 (+3.50%).
 The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
 
 **Volatility**
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,090 (−0.76% in 24h, −32.7% in 30 days); Ether $1,358 (−2.02% in 24h, −25.9% in 30 days).
-Total market value $1.67T (−4.51%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,883 (−0.77% in 24h, −32.7% in 30 days); Ether $1,353 (−1.98% in 24h, −25.9% in 30 days).
+Total market value $1.65T (−4.78%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -41,9 +41,9 @@ Total market value $1.67T (−4.51%); Bitcoin share 53.2%; Fear & Greed index 6,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,683.90 | -1.45% | -3.10% | -4.39% |
-| Oil (WTI) | 78.81 | +3.59% | -3.90% | -8.06% |
-| Bitcoin | 44,090.00 | -0.76% | -5.99% | -31.98% |
+| Gold | 3,690.50 | -1.27% | -2.93% | -4.22% |
+| Oil (WTI) | 78.74 | +3.50% | -3.99% | -8.14% |
+| Bitcoin | 43,883.00 | -0.77% | -6.53% | -32.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,10 +63,15 @@ Total market value $1.67T (−4.51%); Bitcoin share 53.2%; Fear & Greed index 6,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 11 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [SSB](https://www.sec.gov/Archives/edgar/data/1056313/000105631326000003/0001056313-26-000003-index.htm) | Smith G Stacy | Director | $300.32K | 5.0 | +8.4% | 2026-12-16 |
+| [INFU](https://www.sec.gov/Archives/edgar/data/1337013/000162828026079857/0001628280-26-079857-index.htm) | Huss Beverly A | Director | $210.48K | 4.3 | +341.9% | 2026-12-14 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -137,7 +142,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan](https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html)
+- [‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage](https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
