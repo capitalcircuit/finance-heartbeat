@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.00%, Nasdaq 100 +0.17% and Dow −0.23%. In Asia, 0 of 7 indexes are higher, from Australia ASX 200 (−1.66%) to China Shanghai Composite (−0.34%).
+U.S. index futures: S&P 500 +0.15%, Nasdaq 100 +0.32% and Dow −0.07%. In Asia, 0 of 7 indexes are higher, from Australia ASX 200 (−1.52%) to China Shanghai Composite (−0.13%).
 
 **Asia**
-Japan Nikkei 225 −1.23%; Hong Kong Hang Seng −1.46%; China Shanghai Composite −0.34%; China Shenzhen Component −0.54%; South Korea KOSPI −0.43%; Taiwan TAIEX −1.42%; Australia ASX 200 −1.66%.
+Japan Nikkei 225 −1.23%; Hong Kong Hang Seng −1.23%; China Shanghai Composite −0.13%; China Shenzhen Component −0.13%; South Korea KOSPI −0.22%; Taiwan TAIEX −1.25%; Australia ASX 200 −1.52%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.88 (+0.07%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.075 (−0.19%); Oil (WTI) 76.48 (+0.53%); Gold 3,704.10 (−0.91%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.87 (+0.06%); Dollar-yuan (USD/CNY) 6.708 (+0.26%); Euro (EUR/USD) 1.075 (−0.17%); Oil (WTI) 76.53 (+0.59%); Gold 3,702.50 (−0.95%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
 China: China’s holdings of US Treasuries hit 18-year low amid American debt concerns
-Global: Japan exports growth in November sharply misses estimates, imports overshoot expectations
+Global: Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,783 (−1.43% in 24h, −31.4% in 30 days); Ether $1,396 (+0.68% in 24h, −23.5% in 30 days).
-Total market value $1.69T (−3.65%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,854 (−0.94% in 24h, −31.4% in 30 days); Ether $1,397 (+0.99% in 24h, −23.5% in 30 days).
+Total market value $1.69T (−3.53%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -37,10 +37,10 @@ Total market value $1.69T (−3.65%); Bitcoin share 53.4%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.94 | +0.02% | +1.15% | +2.45% |
-| Gold | 3,703.90 | +0.39% | -2.45% | -4.69% |
-| Oil (WTI) | 76.42 | -1.42% | -7.13% | -13.71% |
-| Bitcoin | 44,783.00 | -1.43% | -4.35% | -31.34% |
+| Dollar Index | 105.97 | +0.05% | +1.18% | +2.48% |
+| Gold | 3,706.00 | +0.44% | -2.40% | -4.64% |
+| Oil (WTI) | 76.45 | -1.38% | -7.10% | -13.67% |
+| Bitcoin | 44,854.00 | -0.94% | -4.43% | -31.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,7 +62,7 @@ Total market value $1.69T (−3.65%); Bitcoin share 53.4%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -125,9 +125,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [Bombardier's Montreal workers approve labor deal after two rejections](https://seekingalpha.com/news/4683096-bombardiers-montreal-workers-approve-labor-deal-after-two-rejections?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
