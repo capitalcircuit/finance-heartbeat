@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.65%, Nasdaq 100 +1.45%, Dow +0.02% and Russell 2000 +0.38%. Largest S&P 500 pre-market move: JBL +19.84%.
+U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +1.36%, Dow −0.08% and Russell 2000 +0.35%. Largest S&P 500 pre-market move: JBL +20.40%.
 
 **Movers**
-Up: JBL +19.84%; FLEX +8.03%; STLD +7.18%; AMD +6.92%; STX +6.50%; KLAC +6.25%.
-Down: INCY −7.92%; UNH −3.42%; NEM −2.42%; DIS −1.82%; TXT −1.72%; CRM −1.70%.
+Up: JBL +20.40%; FLEX +9.51%; AMD +7.59%; STLD +7.18%; STX +7.14%; WDC +6.48%.
+Down: INCY −7.92%; UNH −3.70%; NEM −2.52%; OMC −1.88%; PFE −1.84%; CRM −1.82%.
 
 **Macro**
-Oil (WTI) 77.94 (+2.44%); Gold 3,662.00 (−2.04%); 10-year Treasury yield 4.87%; Dollar index 106.29 (+0.54%).
+Oil (WTI) 77.96 (+2.47%); Gold 3,661.90 (−2.04%); 10-year Treasury yield 4.88%; Dollar index 106.31 (+0.55%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.66%; Germany DAX −0.77%; UK FTSE 100 −0.72%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.54%; Germany DAX −0.68%; UK FTSE 100 −0.68%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,746 (−4.21% in 24h, −31.7% in 30 days); Ether $1,368 (−1.92% in 24h, −23.9% in 30 days).
-Total market value $1.66T (−5.72%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,656 (−3.68% in 24h, −31.7% in 30 days); Ether $1,365 (−1.71% in 24h, −23.9% in 30 days).
+Total market value $1.65T (−5.89%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.66T (−5.72%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.37 | -4.06% | +17.56% | -4.28% |
-| 10Y Yield | 4.87 | +0.70% | -1.30% | -4.84% |
-| Dollar Index | 106.26 | +0.51% | +1.53% | +2.61% |
-| Gold | 3,662.50 | -2.02% | -3.66% | -4.94% |
-| Oil (WTI) | 78.03 | +2.56% | -4.85% | -8.97% |
-| Bitcoin | 43,746.00 | -4.21% | -6.89% | -32.63% |
+| VIX | 24.27 | -4.45% | +17.08% | -4.67% |
+| 10Y Yield | 4.88 | +0.83% | -1.17% | -4.73% |
+| Dollar Index | 106.32 | +0.57% | +1.60% | +2.68% |
+| Gold | 3,663.40 | -2.00% | -3.64% | -4.92% |
+| Oil (WTI) | 78.00 | +2.52% | -4.89% | -9.01% |
+| Bitcoin | 43,656.00 | -3.68% | -6.98% | -32.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,9 +56,9 @@ Total market value $1.66T (−5.72%); Bitcoin share 53.0%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (0 new, 32 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -123,16 +123,12 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [IonQ inks MOU with Indian Institute of Science to advance quantum computing](https://seekingalpha.com/news/4683316-ionq-inks-mou-with-indian-institute-of-science-to-advance-quantum-computing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TeraWulf shares rise as 168-MW AI data center facility begins generating revenue for Anthropic workloads](https://seekingalpha.com/news/4683297-terawulf-shares-rise-as-168-mw-ai-data-center-facility-begins-generating-revenue-for-anthropic-workloads?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Williams-Sonoma declares $0.76 dividend](https://seekingalpha.com/news/4683326-williams-sonoma-declares-0_76-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Plug Power rises after selling hydrogen liquefier to industrial gas company](https://seekingalpha.com/news/4683313-plug-power-rises-after-selling-hydrogen-liquefier-to-industrial-gas-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Procter & Gamble named a top pick among HPC at Citi with topline, EPS growth to accelerate](https://seekingalpha.com/news/4683286-procter-gamble-named-a-top-pick-among-hpc-at-citi-with-topline-eps-growth-to-accelerate?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jet.AI shares plunge as it announces $520M critical mineral deal with Green Bridge Metals](https://seekingalpha.com/news/4683310-jetai-shares-plunge-as-it-announces-520m-critical-mineral-deal-with-green-bridge-metals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Parke Bancorp declares $0.20 dividend](https://seekingalpha.com/news/4683325-parke-bancorp-declares-0_20-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing](https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html)
-- [‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?](https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories)
-- [Jim Cramer's top 10 things to watch in the stock market Wednesday](https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html)
+- [XTEND bags $10M contract with US defense customer](https://seekingalpha.com/news/4683319-xtend-bags-10m-contract-with-us-defense-customer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These 10 materials stocks are the sector's best performers heading into year-end](https://seekingalpha.com/news/4683328-these-10-materials-stocks-are-the-sectors-best-performers-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [APi Group eyes $10B revenue in 2027, buys Abu Dhabi's Progress Security Systems](https://seekingalpha.com/news/4683262-apg-eyes-10b-revenue-in-2027-buys-abu-dhabis-progress-security-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic in focus as Piper Sandler starts with Overweight rating](https://seekingalpha.com/news/4683327-anthropic-in-focus-as-piper-sandler-starts-with-overweight-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SpaceX veteran launches deep-space startup with $10M in funding](https://seekingalpha.com/news/4683320-spacex-veteran-launches-deep-space-startup-with-10m-in-funding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.](https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
