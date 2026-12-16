@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:38 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,8 +6,8 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.58 (+0.82%); gold 3,678.50 (−1.59%); WTI crude 78.83 (+3.61%).
-The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.57 (+0.81%); gold 3,679.70 (−1.56%); WTI crude 78.79 (+3.56%).
+The outlier across assets is Dollar Index: +0.81%, a 2.5 standard deviation move.
 
 **Volatility**
 VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,980 (−2.80% in 24h, −32.6% in 30 days); Ether $1,351 (−3.84% in 24h, −25.7% in 30 days).
-Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,977 (−2.85% in 24h, −32.6% in 30 days); Ether $1,350 (−3.89% in 24h, −25.7% in 30 days).
+Total market value $1.66T (−5.29%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -40,10 +40,10 @@ Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.58 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,678.50 | -1.59% | -3.24% | -4.53% |
-| Oil (WTI) | 78.83 | +3.61% | -3.88% | -8.04% |
-| Bitcoin | 43,980.00 | -2.80% | -6.30% | -32.20% |
+| Dollar Index | 106.57 | +0.81% | +1.84% | +2.92% |
+| Gold | 3,679.70 | -1.56% | -3.21% | -4.50% |
+| Oil (WTI) | 78.79 | +3.56% | -3.93% | -8.08% |
+| Bitcoin | 43,977.00 | -2.85% | -6.23% | -32.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,15 +65,8 @@ Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (4 new, 94 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [OXM](https://www.sec.gov/Archives/edgar/data/1296939/000007528826000110/0000075288-26-000110-index.htm) | Chubb Thomas Caldecot Iii | CEO and President, Director | $60.42K | 6.8 | +7.4% | 2026-12-15 |
-| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526499433/0001193125-26-499433-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $196.40K | 3.8 | +3.3% | 2026-12-15 |
-| [DCM](https://www.sec.gov/Archives/edgar/data/1212502/000121465926015519/0001214659-26-015519-index.htm) | Ault Milton C Iii | 10% Owner, Director | $40.91K | 2.6 | +16.5% | 2026-12-15 |
-| [MLP](https://www.sec.gov/Archives/edgar/data/1094581/000109458126000021/0001094581-26-000021-index.htm) | Case Stephen M | 10% Owner, Director | $58.96K | 1.8 |  | 2026-12-15 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 35 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -139,14 +132,11 @@ Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Toll Brothers declares $0.26 dividend](https://seekingalpha.com/news/4683598-toll-brothers-declares-0_26-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Americold Realty Trust declares $0.23 dividend](https://seekingalpha.com/news/4683596-americold-realty-trust-declares-0_23-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Winnebago declares $0.36 dividend](https://seekingalpha.com/news/4683594-winnebago-declares-0_36-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lennar Non-GAAP EPS of $0.79 misses by $0.64, revenue of $7.6B misses by $1.17B](https://seekingalpha.com/news/4683593-lennar-non-gaap-eps-of-0_79-misses-by-0_64-revenue-of-7_6b-misses-by-1_17b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AgomAb Therapeutics gains 11%, rebounding from longer-term slide](https://seekingalpha.com/news/4683504-agomab-therapeutics-gains-11-rebounding-from-longer-term-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Equinor delays expected restart of Visund platform by another four weeks](https://seekingalpha.com/news/4683578-equinor-delays-expected-restart-of-visund-platform-by-another-four-weeks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [McRae GAAP EPS of $1.22, revenue of $34.38M](https://seekingalpha.com/news/4683591-mcrae-gaap-eps-of-1_22-revenue-of-34_38m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement](https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html)
+- [For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year](https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories)
+- [Worthington outlines long-term targets including 6%-8% annual sales growth and 25% adjusted EBITDA margins](https://seekingalpha.com/news/4683606-worthington-outlines-long-term-targets-including-6-percentminus-8-percent-annual-sales-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Host Hotels & Resorts declares $0.20 dividend & special dividend of $0.20/share](https://seekingalpha.com/news/4683603-host-hotels-resorts-declares-020-dividend-special-dividend-of-020share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cenovus COO to retire, successor named](https://seekingalpha.com/news/4683599-cenovus-coo-to-retire-successor-named?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ICF gets Select Partner status in Anthropic's Claude Partner Network](https://seekingalpha.com/news/4683592-icf-gets-select-partner-status-in-anthropics-claude-partner-network?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
