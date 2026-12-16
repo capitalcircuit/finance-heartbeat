@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.51%, Nasdaq 100 +1.03%, Dow +0.02% and Russell 2000 +0.22%. Largest S&P 500 pre-market move: JBL +4.64%.
+U.S. index futures: S&P 500 +0.51%, Nasdaq 100 +1.05%, Dow +0.01% and Russell 2000 +0.24%. Largest S&P 500 pre-market move: JBL +4.29%.
 
 **Movers**
-Up: JBL +4.64%; P +3.99%; MRVL +3.51%; MPWR +3.49%; MU +3.44%; CIEN +3.43%.
-Down: SLB −1.88%; SPG −1.64%.
+Up: JBL +4.29%; P +3.99%; MU +3.73%; MRVL +3.71%; BE +3.62%; TER +3.55%.
+Down: SLB −1.88%; SPG −1.60%.
 
 **Macro**
-Oil (WTI) 77.01 (+1.22%); Gold 3,676.10 (−1.66%); 10-year Treasury yield 4.84%; Dollar index 106.33 (+0.58%).
+Oil (WTI) 77.19 (+1.46%); Gold 3,675.10 (−1.69%); 10-year Treasury yield 4.84%; Dollar index 106.32 (+0.56%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.64%; Germany DAX −0.57%; UK FTSE 100 −0.65%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.75%; Germany DAX −0.68%; UK FTSE 100 −0.76%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,973 (−3.19% in 24h, −31.9% in 30 days); Ether $1,374 (−1.13% in 24h, −24.0% in 30 days).
-Total market value $1.66T (−4.69%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,026 (−3.19% in 24h, −31.9% in 30 days); Ether $1,373 (−1.28% in 24h, −24.0% in 30 days).
+Total market value $1.67T (−4.53%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.66T (−4.69%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.60 | -0.04% | +12.69% | +7.38% |
+| VIX | 24.62 | +0.04% | +12.78% | +7.46% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.32 | +0.38% | +1.51% | +2.82% |
-| Gold | 3,677.10 | -1.63% | -3.28% | -4.57% |
-| Oil (WTI) | 76.99 | +1.20% | -6.12% | -10.18% |
-| Bitcoin | 43,973.00 | -3.19% | -6.38% | -32.26% |
+| Dollar Index | 106.33 | +0.39% | +1.52% | +2.82% |
+| Gold | 3,673.20 | -1.74% | -3.38% | -4.67% |
+| Oil (WTI) | 77.17 | +1.43% | -5.90% | -9.97% |
+| Bitcoin | 44,026.00 | -3.19% | -6.33% | -32.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total market value $1.66T (−4.69%); Bitcoin share 53.0%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -123,15 +123,12 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [First Majestic Silver to buy Endeavour Silver in $2.6B all-stock deal](https://seekingalpha.com/news/4683191-first-majestic-silver-to-buy-endeavour-silver-in-2_6b-all-stock-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Volkswagen approves plans for Audi's first plant in the U.S.](https://seekingalpha.com/news/4683199-volkswagen-approves-plans-for-audis-first-plant-in-the-u-s?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Mortgage demand decreases modestly as government purchase applications decline](https://seekingalpha.com/news/4683194-mortgage-demand-decreases-modestly-as-government-purchase-applications-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Can the government, and billions of dollars, make flying safer and more efficient?](https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html)
-- [The mortgage market is 'frozen,' says MBA economist](https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html)
-- [Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete](https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html)
-- [ABM Industries Non-GAAP EPS of $1.34 beats by $0.09, revenue of $2.4B beats by $30M](https://seekingalpha.com/news/4683196-abm-industries-non-gaap-eps-of-134-beats-by-009-revenue-of-24b-beats-by-30m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Can I ask for more severance pay? I’m scared they’ll just fire me.](https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories)
-- [Six in 10 voters disapprove of Trump's handling of AI, CNBC poll finds](https://seekingalpha.com/news/4683193-six-in-10-voters-disapprove-of-trumps-handling-of-ai-cnbc-poll-finds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NGL Energy Partners LP PFD UNIT CL B raises dividend by 3.2% to $0.7232](https://seekingalpha.com/news/4683203-ngl-energy-partners-lp-pfd-unit-cl-b-raises-dividend-by-32-to-07232?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.](https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c?mod=mw_rss_topstories)
+- [Trump's economic approval remains underwater; CNBC poll shows](https://seekingalpha.com/news/4683195-trumps-economic-approval-remains-underwater-cnbc-poll-shows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ABM Industries raises dividend by 11% to $0.3225](https://seekingalpha.com/news/4683197-abm-industries-raises-dividend-by-11-to-03225?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bayer and China's Ribo to develop heart disease therapies in a deal worth up to $1.1B](https://seekingalpha.com/news/4683198-bayer-ribo-ink-licensing-deal-develop-heart-drugs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show](https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
