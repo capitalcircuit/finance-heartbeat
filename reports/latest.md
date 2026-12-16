@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,8 +6,8 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.56 (+0.79%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
-The outlier across assets is Dollar Index: +0.79%, a 2.4 standard deviation move.
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.56 (+0.80%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
+The outlier across assets is Dollar Index: +0.80%, a 2.5 standard deviation move.
 
 **Volatility**
 VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,179 (−1.96% in 24h, −32.4% in 30 days); Ether $1,356 (−3.03% in 24h, −25.8% in 30 days).
-Total market value $1.67T (−4.57%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,042 (−1.90% in 24h, −32.4% in 30 days); Ether $1,357 (−2.98% in 24h, −25.8% in 30 days).
+Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -40,10 +40,10 @@ Total market value $1.67T (−4.57%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.56 | +0.79% | +1.82% | +2.90% |
+| Dollar Index | 106.56 | +0.80% | +1.83% | +2.91% |
 | Gold | 3,676.50 | -1.65% | -3.30% | -4.58% |
 | Oil (WTI) | 78.72 | +3.47% | -4.01% | -8.17% |
-| Bitcoin | 44,179.00 | -1.96% | -5.94% | -31.94% |
+| Bitcoin | 44,042.00 | -1.90% | -6.16% | -32.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,16 +63,15 @@ Total market value $1.67T (−4.57%); Bitcoin share 53.3%; Fear & Greed index 6,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (5 new, 50 filings checked)
+## 🟢 Insider Buys (4 new, 22 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [TMC](https://www.sec.gov/Archives/edgar/data/2077938/000162828026079828/0001628280-26-079828-index.htm) | Hess Michael Bernard | Director | $1.89M | 7.0 | +12.9% | 2026-12-16 |
-| [INTR](https://www.sec.gov/Archives/edgar/data/1999388/000207097926000314/0002070979-26-000314-index.htm) | Horacio Stel Santiago | Chief Financial Officer | $150.82K | 4.2 |  | 2026-12-14 |
-| [ATEC](https://www.sec.gov/Archives/edgar/data/1719217/000171921726000004/0001719217-26-000004-index.htm) | Pelizzon David R | Director | $255.85K | 3.9 | +9.2% | 2026-12-15 |
-| [KDP](https://www.sec.gov/Archives/edgar/data/1531376/000153137626000015/0001531376-26-000015-index.htm) | Newlands William A | Director | $323.30K | 3.3 |  | 2026-12-15 |
-| [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000546/0001510281-26-000546-index.htm) | Saba Capital Management, L.P. | 10% Owner | $3.32M | 3.0 | +7.9% | 2026-12-15 |
+| [AOMC](https://www.sec.gov/Archives/edgar/data/2168137/000119312526499643/0001193125-26-499643-index.htm) | Albanese Tom | Director | $50.04K | 8.2 | +60.1% | 2026-12-16 |
+| [BUSE](https://www.sec.gov/Archives/edgar/data/1789719/000031448926000090/0000314489-26-000090-index.htm) | Jensen Karen M | Director | $121.00K | 7.1 | +5.5% | 2026-12-15 |
+| [OXM](https://www.sec.gov/Archives/edgar/data/1609088/000007528826000119/0000075288-26-000119-index.htm) | Ruperto Frank A | EVP | $267.47K | 5.9 |  | 2026-12-11 |
+| [NTRS](https://www.sec.gov/Archives/edgar/data/1478669/000147866926000024/0001478669-26-000024-index.htm) | Smith David Byron Jr | Director | $503.40K | 3.5 | +3.8% | 2026-12-14 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -105,6 +104,7 @@ Total market value $1.67T (−4.57%); Bitcoin share 53.3%; Fear & Greed index 6,
 - **HTLM** (HomesToLife Ltd): 2 insiders, $428.09K
 - **FRME** (FIRST MERCHANTS CORP): 2 insiders, $425.58K
 - **CWBC** (Community West Bancshares): 2 insiders, $339.00K
+- **OXM** (OXFORD INDUSTRIES INC): 2 insiders, $327.90K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **LUMN** (Lumen Technologies, Inc.): 2 insiders, $301.18K
 - **BZUN** (Baozun Inc.): 2 insiders, $260.72K
@@ -112,6 +112,8 @@ Total market value $1.67T (−4.57%); Bitcoin share 53.3%; Fear & Greed index 6,
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $220.74K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $196.13K
 - **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
+- **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
+- **BUSE** (FIRST BUSEY CORP /NV/): 2 insiders, $146.30K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
@@ -141,10 +143,11 @@ Total market value $1.67T (−4.57%); Bitcoin share 53.3%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Metals Creek Resources files for approval of $1.05M private placement](https://seekingalpha.com/news/4683623-metals-creek-resources-files-for-approval-of-105m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Paragon Advanced Labs announces C$5M private placement offering](https://seekingalpha.com/news/4683622-paragon-advanced-labs-announces-c5m-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [GSK agrees to buy lung disease biotech Clement in $1.4B deal](https://seekingalpha.com/news/4683619-gsk-agrees-to-buy-lung-disease-biotech-clement-in-14b-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jim Cramer calls Starbucks a buy as shares slide but business momentum builds](https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html)
+- [AutoZone to buyback $1.5B shares](https://seekingalpha.com/news/4683624-autozone-to-buyback-15b-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dr. Phone Fix raises $1M through non-brokered debenture placement](https://seekingalpha.com/news/4683625-dr-phone-fix-raises-1m-through-non-brokered-debenture-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Mission Produce Q4 2026 Earnings Preview](https://seekingalpha.com/news/4683419-mission-produce-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Forward Industries Q4 2026 Earnings Preview](https://seekingalpha.com/news/4683421-forward-industries-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Scholastic Q2 2027 Earnings Preview](https://seekingalpha.com/news/4683415-scholastic-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
