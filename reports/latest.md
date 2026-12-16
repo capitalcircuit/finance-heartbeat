@@ -1,20 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.21% at 6,907.69, with 221 of 503 stocks higher. Information Technology leads (+2.15%) and Communication Services lags (−1.13%).
+The S&P 500 is up 0.30% at 6,913.83, with 229 of 503 stocks higher. Information Technology leads (+2.31%) and Communication Services lags (−1.08%).
 
 **Market**
-Nasdaq +0.33%, Dow −0.14% and Russell 2000 −0.10%. 10-year Treasury yield 4.87%, up 3 bp; dollar index 106.43 (+0.67%); gold 3,648.00 (−2.41%); WTI crude 77.80 (+2.26%).
-The outlier across assets is Dollar Index: +0.67%, a 2.1 standard deviation move.
+Nasdaq +0.43%, Dow −0.06% and Russell 2000 −0.22%. 10-year Treasury yield 4.87%, up 3 bp; dollar index 106.40 (+0.64%); gold 3,647.80 (−2.42%); WTI crude 77.99 (+2.51%).
 
 **Volatility**
-VIX 24.85 (−2.17%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 5.9% below its 200-day average; 2-day RSI 18.
+VIX 24.99 (−1.61%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 5.8% below its 200-day average; 2-day RSI 22.
 
 **Movers**
-Up: JBL +13.89% (reported earnings before the open); TRMB +8.57% (earnings or outlook news); SNDK +8.44% (with other information technology stocks); FFIV +6.76% (with other information technology stocks).
-Down: ACN −5.31% (with other information technology stocks); COIN −4.84% (Bitcoin −4.66%); OMC −4.79% (with other communication services stocks); CRM −4.40% (with other information technology stocks).
+Up: JBL +14.74% (reported earnings before the open); TRMB +8.10% (earnings or outlook news); SNDK +7.84% (with other information technology stocks); P +7.75% (with other information technology stocks).
+Down: ACN −5.37% (with other information technology stocks); COIN −5.06% (Bitcoin −5.13%); OMC −4.79% (with other communication services stocks); CRM −4.04% (with other information technology stocks).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -22,8 +21,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $42,791 (−4.66% in 24h, −32.4% in 30 days); Ether $1,316 (−4.60% in 24h, −25.8% in 30 days).
-Total market value $1.62T (−6.60%); Bitcoin share 52.8%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $42,877 (−5.13% in 24h, −32.4% in 30 days); Ether $1,316 (−5.30% in 24h, −25.8% in 30 days).
+Total market value $1.63T (−6.25%); Bitcoin share 52.9%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -33,43 +32,39 @@ Total market value $1.62T (−6.60%); Bitcoin share 52.8%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,907.69 | +0.21% | -4.83% | -6.86% |
-| Nasdaq | 23,183.65 | +0.33% | -3.66% | -5.41% |
-| Dow | 47,647.48 | -0.14% | -6.09% | -7.67% |
-| Russell 2000 | 2,583.08 | -0.10% | -5.55% | -5.83% |
-| VIX | 24.85 | -2.17% | +19.87% | -2.40% |
-| 10Y Yield | 4.87 | +0.58% | -1.42% | -4.96% |
-| Dollar Index | 106.43 | +0.67% | +1.70% | +2.78% |
-| Gold | 3,648.00 | -2.41% | -4.05% | -5.32% |
-| Oil (WTI) | 77.80 | +2.26% | -5.13% | -9.24% |
-| Bitcoin | 42,791.00 | -4.66% | -8.83% | -34.03% |
+| S&P 500 | 6,913.83 | +0.30% | -4.74% | -6.78% |
+| Nasdaq | 23,205.05 | +0.43% | -3.57% | -5.32% |
+| Dow | 47,685.08 | -0.06% | -6.01% | -7.60% |
+| Russell 2000 | 2,579.77 | -0.22% | -5.67% | -5.95% |
+| VIX | 24.99 | -1.61% | +20.55% | -1.85% |
+| 10Y Yield | 4.87 | +0.62% | -1.38% | -4.92% |
+| Dollar Index | 106.40 | +0.64% | +1.67% | +2.75% |
+| Gold | 3,647.80 | -2.42% | -4.05% | -5.33% |
+| Oil (WTI) | 77.99 | +2.51% | -4.90% | -9.02% |
+| Bitcoin | 42,877.00 | -5.13% | -8.86% | -34.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 358.30 | +2.39% | +13.25% | +7.47% |
-| AMZN | 246.43 | -1.77% | -4.32% | -4.39% |
-| META | 665.88 | +1.24% | +2.26% | +6.30% |
-| PLTR | 180.16 | +1.24% | -4.38% | +12.33% |
-| AAPL | 324.70 | -0.91% | -7.83% | -7.96% |
-| TSLA | 362.85 | -0.91% | +3.96% | -4.45% |
-| GOOGL | 260.37 | -0.84% | -7.85% | -8.23% |
-| MSFT | 419.89 | -0.56% | -8.30% | -18.94% |
-| NVDA | 119.83 | +0.52% | -9.78% | -23.25% |
-| XOM | 145.99 | -0.44% | -10.61% | -12.51% |
-| JPM | 289.55 | -0.30% | -7.40% | -14.39% |
-| BRK-B | 555.01 | +0.14% | -2.88% | -6.38% |
+| AVGO | 358.35 | +2.40% | +13.27% | +7.48% |
+| META | 668.58 | +1.65% | +2.67% | +6.73% |
+| AMZN | 247.73 | -1.25% | -3.81% | -3.89% |
+| PLTR | 180.15 | +1.23% | -4.38% | +12.32% |
+| AAPL | 324.48 | -0.98% | -7.89% | -8.02% |
+| XOM | 145.71 | -0.63% | -10.78% | -12.68% |
+| NVDA | 119.94 | +0.60% | -9.70% | -23.18% |
+| GOOGL | 261.04 | -0.58% | -7.61% | -8.00% |
+| TSLA | 364.31 | -0.51% | +4.38% | -4.06% |
+| MSFT | 420.36 | -0.45% | -8.20% | -18.85% |
+| BRK-B | 555.52 | +0.23% | -2.79% | -6.30% |
+| JPM | 290.14 | -0.09% | -7.21% | -14.21% |
 
-**Top gainers:** XENE +27.00% · WOR +20.28% · ALKS +19.65% · ORKA +15.10% · JBL +14.19% · FRVO +14.15% · EXK +13.73% · CBRS +11.00%
-**Top losers:** AG -13.68% · RKLB -8.75% · MSTR -8.20% · TTAN -7.74% · PRAX -7.11% · AXSM -7.03% · HEI -7.11% · LIF -6.17%
-**Most active:** NVDA +0.52% · ANT +0.46% · SNDK +8.16% · STLA -8.77% · SPCX -0.31% · INTC +1.51% · IREN -2.79% · CRWV +5.42%
+**Top gainers:** XENE +25.40% · ALKS +19.34% · WOR +18.42% · FRVO +16.59% · JBL +14.80% · EXK +13.81% · ORKA +13.57% · CBRS +11.23%
+**Top losers:** AG -13.72% · RKLB -8.96% · TTAN -8.35% · AXSM -8.30% · MSTR -8.12% · PRAX -7.59% · HEI -7.04% · LIF -6.48%
+**Most active:** NVDA +0.59% · ANT -0.63% · SNDK +8.07% · STLA -8.44% · SPCX -0.88% · IREN -2.32% · INTC +1.51% · CRWV +5.76%
 
-## 🟢 Insider Buys (1 new, 15 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [KLXE](https://www.sec.gov/Archives/edgar/data/1845216/000184521626000012/0001845216-26-000012-index.htm) | Edmonds Franklin S. Jr. | Director | $166.00K | 3.2 |  | 2026-12-15 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 17 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -132,59 +127,14 @@ Total market value $1.62T (−6.60%); Bitcoin share 52.8%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
-## 🏛️ New Congress Trades
-| Member | Ticker | Type | Amount | Traded | Owner |
-|---|---|---|---|---|---|
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | SELL | $500,001 - $1,000,000 | 2026-11-11 | Self |
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | BUY | $500,001 - $1,000,000 | 2026-11-11 | Self |
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | SELL | $250,001 - $500,000 | 2026-11-11 | Self |
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | BUY | $250,001 - $500,000 | 2026-11-11 | Self |
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | SELL | $100,001 - $250,000 | 2026-11-11 | Self |
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | BUY | $100,001 - $250,000 | 2026-11-11 | Self |
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | BUY | $50,001 - $100,000 | 2026-11-11 | Self |
-| William R. Timmons (SC04) | [SPCX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf) | SELL | $50,001 - $100,000 | 2026-11-17 | Self |
-| Gilbert Cisneros (CA31) | [SUPN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | EXCHANGE | $15,001 - $50,000 | 2026-11-02 | Self |
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | SELL | $15,001 - $50,000 | 2026-11-11 | Self |
-| Josh Gottheimer (NJ05) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | SELL | $15,001 - $50,000 | 2026-11-11 | Self |
-| Gilbert Cisneros (CA31) | [ADBE](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $15,001 - $50,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [CECO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $15,001 - $50,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [HZN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | EXCHANGE | $15,001 - $50,000 | 2026-11-16 | Self |
-| Gilbert Cisneros (CA31) | [COO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $15,001 - $50,000 | 2026-11-17 | Self |
-| Gilbert Cisneros (CA31) | [VLTO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $15,001 - $50,000 | 2026-11-17 | Self |
-| Gilbert Cisneros (CA31) | [NVDA](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $15,001 - $50,000 | 2026-11-20 | Self |
-| Gilbert Cisneros (CA31) | [TDY](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $15,001 - $50,000 | 2026-11-23 | Self |
-| Gilbert Cisneros (CA31) | [UTZ](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $15,001 - $50,000 | 2026-11-23 | Self |
-| Josh Gottheimer (NJ05) | [CBZ](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf) | SELL | $1,001 - $15,000 | 2026-11-03 | Joint |
-| Gilbert Cisneros (CA31) | [ALKT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-05 | Self |
-| Gilbert Cisneros (CA31) | [BE](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-09 | Self |
-| Gilbert Cisneros (CA31) | [COST](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-09 | Self |
-| Gilbert Cisneros (CA31) | [VRT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-09 | Self |
-| Gilbert Cisneros (CA31) | [AEIS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [ANET](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [ENPH](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [MOG.A](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [NHI](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [NEO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [DSGX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [YETI](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-12 | Self |
-| Gilbert Cisneros (CA31) | [CHGCF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-13 | Self |
-| Gilbert Cisneros (CA31) | [MRAAF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-13 | Self |
-| Gilbert Cisneros (CA31) | [NVDA](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-13 | Self |
-| Gilbert Cisneros (CA31) | [WUXIF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-13 | Self |
-| Gilbert Cisneros (CA31) | [KMX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-17 | Self |
-| Gilbert Cisneros (CA31) | [DB](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-17 | Self |
-| Gilbert Cisneros (CA31) | [RVTY](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | SELL | $1,001 - $15,000 | 2026-11-17 | Self |
-| Gilbert Cisneros (CA31) | [ACN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf) | BUY | $1,001 - $15,000 | 2026-11-20 | Self |
-
 ## 📰 Headlines
-- [Electra Therapeutics gains nearly 12% as shares rebound from recent losses](https://seekingalpha.com/news/4683404-electra-therapeutics-gains-nearly-12-as-shares-rebound-from-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Entegris climbs 8% alongside semiconductor peers, rebounding from monthly slide](https://seekingalpha.com/news/4683374-entegris-climbs-8-percent-alongside-semiconductor-peers-rebounding-from-monthly-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.](https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories)
-- [SiTime climbs 8% amid a broad semiconductor rally](https://seekingalpha.com/news/4683381-sitime-climbs-8-percent-amid-a-broad-semiconductor-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Allegro MicroSystems climbs 7% amid a broad chip-stock rally](https://seekingalpha.com/news/4683377-allegro-microsystems-climbs-7-percent-amid-a-broad-chip-stock-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hain Celestial faces a December cliff, putting bankruptcy risk in focus](https://seekingalpha.com/news/4683357-hain-celestial-faces-a-december-cliff-putting-bankruptcy-risk-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lumen Technologies climbs 7% as gains extend over the past month](https://seekingalpha.com/news/4683382-lumen-technologies-climbs-7-percent-as-gains-extend-over-the-past-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trimble climbs 8% amid $2.2B business sale and $1.7B buyback approval](https://seekingalpha.com/news/4683370-trimble-climbs-8-percent-amid-2_2b-business-sale-and-1_7b-buyback-approval?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SK Hynix climbs 7% as shares rebound from recent pullback](https://seekingalpha.com/news/4683405-sk-hynix-climbs-7-percent-as-shares-rebound-from-recent-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Blackberry Q3 2027 earnings preview: Revenue expected to grow Y/Y](https://seekingalpha.com/news/4683424-blackberry-q3-2027-earnings-preview-revenue-expected-to-grow-yy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump sought 15% stake in Samsung in 2025: report](https://seekingalpha.com/news/4683368-trump-sought-15-stake-in-samsung-in-2025-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amazon Web Services seeing weak web metrics, Bernstein says](https://seekingalpha.com/news/4683416-amazon-web-services-seeing-weak-web-metrics-bernstein-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SEALSQ tumbles 26%, reversing a sharp rally](https://seekingalpha.com/news/4683402-sealsq-tumbles-26-reversing-a-sharp-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtend AI Robotics falls 13% alongside $10.2 million defense agreement](https://seekingalpha.com/news/4683395-xtend-ai-robotics-falls-13-percent-alongside-10_2-million-defense-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bandwidth, Bumble lead small-cap communication services stocks with top momentum scores](https://seekingalpha.com/news/4683323-bandwidth-bumble-lead-small-cap-communication-services-stocks-with-top-momentum-scores?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
