@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.61%, Nasdaq 100 +1.42%, Dow −0.04% and Russell 2000 +0.39%. Largest S&P 500 pre-market move: JBL +19.85%.
+U.S. index futures: S&P 500 +0.52%, Nasdaq 100 +1.32%, Dow −0.14% and Russell 2000 +0.23%. Largest S&P 500 pre-market move: JBL +18.97%.
 
 **Movers**
-Up: JBL +19.85%; STLD +7.18%; FLEX +6.72%; AMD +6.63%; TER +5.79%; KLAC +5.70%.
-Down: INCY −7.92%; UNH −3.58%; NEM −2.10%; CB −1.80%; TXT −1.72%; DIS −1.71%.
+Up: JBL +18.97%; STLD +7.18%; AMD +6.57%; FLEX +6.45%; KLAC +6.19%; TER +6.08%.
+Down: INCY −7.92%; UNH −3.52%; NEM −2.15%; CRM −1.84%; CB −1.80%; DIS −1.73%.
 
 **Macro**
-Oil (WTI) 78.04 (+2.58%); Gold 3,663.10 (−2.01%); 10-year Treasury yield 4.87%; Dollar index 106.31 (+0.55%).
+Oil (WTI) 78.00 (+2.52%); Gold 3,648.70 (−2.39%); 10-year Treasury yield 4.88%; Dollar index 106.32 (+0.57%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.60%; Germany DAX −0.73%; UK FTSE 100 −0.67%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.60%; Germany DAX −0.73%; UK FTSE 100 −0.71%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,837 (−4.30% in 24h, −31.5% in 30 days); Ether $1,370 (−2.02% in 24h, −23.8% in 30 days).
-Total market value $1.66T (−5.67%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,775 (−4.42% in 24h, −31.5% in 30 days); Ether $1,366 (−2.24% in 24h, −23.8% in 30 days).
+Total market value $1.66T (−5.84%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,17 +31,16 @@ Total market value $1.66T (−5.67%); Bitcoin share 53.1%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.49 | -3.58% | +18.14% | -3.81% |
-| 10Y Yield | 4.87 | +0.58% | -1.42% | -4.96% |
-| Dollar Index | 106.32 | +0.57% | +1.59% | +2.67% |
-| Gold | 3,660.30 | -2.08% | -3.72% | -5.00% |
-| Oil (WTI) | 77.92 | +2.42% | -4.99% | -9.10% |
-| Bitcoin | 43,837.00 | -4.30% | -6.56% | -32.39% |
+| VIX | 24.38 | -4.02% | +17.61% | -4.24% |
+| 10Y Yield | 4.88 | +0.74% | -1.26% | -4.80% |
+| Dollar Index | 106.30 | +0.55% | +1.58% | +2.66% |
+| Gold | 3,646.50 | -2.45% | -4.08% | -5.36% |
+| Oil (WTI) | 77.85 | +2.33% | -5.07% | -9.18% |
+| Bitcoin | 43,775.00 | -4.42% | -6.77% | -32.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
 | XOM | 146.63 | -3.04% | -9.90% | -14.05% |
 | GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
 | AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
@@ -56,7 +55,7 @@ Total market value $1.66T (−5.67%); Bitcoin share 53.1%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
 ## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
@@ -123,8 +122,11 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Retail sales flat line in November, as expected; core sales growth disappoints](https://seekingalpha.com/news/4683290-retail-sales-flat-line-in-november-as-expected-core-sales-growth-disappoints?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Is Warren Buffett’s will transparent in a good way — or ‘a little crazy’?](https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories)
+- [4 stocks to watch on Wednesday: ORCL, O, TSM, and UNH](https://seekingalpha.com/news/4683305-4-stocks-to-watch-on-wednesday-orcl-o-tsm-and-unh?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Snowflake competitor Databricks reaches $236B valuation with new $4B fundraising](https://seekingalpha.com/news/4683292-snowflake-competitor-databricks-reaches-236b-valuation-with-new-4b-fundraising-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Alkermes gains on mid-stage trial win for sleep therapy](https://seekingalpha.com/news/4683306-alkermes-posts-mid-stage-trial-win-sleep-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Salesforce downgraded at KeyBanc on software spending pressures](https://seekingalpha.com/news/4683304-salesforce-downgraded-at-keybanc-on-software-spending-pressures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chevron signs term sheets for Iraq's West Qurna 2, Nasiriyah oilfields](https://seekingalpha.com/news/4683300-chevron-signs-term-sheets-for-iraqs-west-qurna-2-nasiriyah-oilfields?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
