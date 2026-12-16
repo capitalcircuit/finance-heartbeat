@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:37 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 1.22% at 6,977.22, with 342 of 503 stocks higher. Information Technology leads (+3.88%) and Consumer Staples lags (−0.16%).
+The S&P 500 is up 1.11% at 6,969.80, with 321 of 503 stocks higher. Information Technology leads (+3.80%) and Consumer Staples lags (−0.30%).
 
 **Market**
-Nasdaq +1.54%, Dow +0.56% and Russell 2000 +0.86%. 10-year Treasury yield 4.89%, up 5 bp; dollar index 106.63 (+0.86%); gold 3,659.60 (−2.10%); WTI crude 78.41 (+3.06%).
-The outlier across assets is Dollar Index: +0.86%, a 2.6 standard deviation move.
+Nasdaq +1.46%, Dow +0.48% and Russell 2000 +0.88%. 10-year Treasury yield 4.89%, up 5 bp; dollar index 106.61 (+0.84%); gold 3,659.00 (−2.12%); WTI crude 78.41 (+3.06%).
+The outlier across assets is Dollar Index: +0.84%, a 2.6 standard deviation move.
 
 **Volatility**
-VIX 23.50 (−7.48%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.0% below its 200-day average; 2-day RSI 52.
+VIX 23.49 (−7.52%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
 
 **Movers**
-Up: JBL +18.79% (reported earnings before the open); CIEN +12.17% (an analyst rating change); SNDK +10.63% (with other information technology stocks); TRMB +10.07% (earnings or outlook news).
-Down: LVS −5.47% (with other consumer discretionary stocks); ACN −4.42% (earnings or outlook news); COIN −4.26% (Bitcoin −4.43%); PFE −3.70%.
+Up: JBL +18.82% (reported earnings before the open); CIEN +12.43% (with other information technology stocks); SNDK +10.55% (with other information technology stocks); P +9.91% (with other information technology stocks).
+Down: LVS −5.69% (with other consumer discretionary stocks); COIN −4.40% (Bitcoin −4.28%); ACN −4.13% (earnings or outlook news); LYB −3.92%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,503 (−4.43% in 24h, −33.2% in 30 days); Ether $1,344 (−4.63% in 24h, −26.3% in 30 days).
-Total market value $1.65T (−5.64%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,592 (−4.28% in 24h, −33.2% in 30 days); Ether $1,345 (−4.57% in 24h, −26.3% in 30 days).
+Total market value $1.65T (−5.60%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -33,37 +33,37 @@ Total market value $1.65T (−5.64%); Bitcoin share 53.1%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,977.22 | +1.22% | -3.87% | -5.92% |
-| Nasdaq | 23,461.32 | +1.54% | -2.50% | -4.28% |
-| Dow | 47,980.85 | +0.56% | -5.43% | -7.03% |
-| Russell 2000 | 2,607.71 | +0.86% | -4.65% | -4.93% |
-| VIX | 23.50 | -7.48% | +13.36% | -7.70% |
+| S&P 500 | 6,969.80 | +1.11% | -3.97% | -6.02% |
+| Nasdaq | 23,442.69 | +1.46% | -2.58% | -4.35% |
+| Dow | 47,943.44 | +0.48% | -5.50% | -7.10% |
+| Russell 2000 | 2,608.40 | +0.88% | -4.62% | -4.90% |
+| VIX | 23.49 | -7.52% | +13.31% | -7.74% |
 | 10Y Yield | 4.89 | +1.07% | -0.93% | -4.49% |
-| Dollar Index | 106.63 | +0.86% | +1.89% | +2.97% |
-| Gold | 3,659.60 | -2.10% | -3.74% | -5.02% |
+| Dollar Index | 106.61 | +0.84% | +1.87% | +2.95% |
+| Gold | 3,659.00 | -2.12% | -3.76% | -5.04% |
 | Oil (WTI) | 78.41 | +3.06% | -4.39% | -8.53% |
-| Bitcoin | 43,503.00 | -4.43% | -7.42% | -33.01% |
+| Bitcoin | 43,592.00 | -4.28% | -7.07% | -32.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 361.38 | +3.26% | +14.23% | +8.39% |
-| META | 676.77 | +2.90% | +3.93% | +8.04% |
-| NVDA | 122.39 | +2.66% | -7.85% | -21.62% |
-| PLTR | 182.36 | +2.47% | -3.21% | +13.70% |
-| GOOGL | 265.98 | +1.30% | -5.86% | -6.25% |
-| MSFT | 424.78 | +0.59% | -7.23% | -17.99% |
-| JPM | 291.38 | +0.33% | -6.82% | -13.85% |
-| AAPL | 326.86 | -0.25% | -7.21% | -7.35% |
-| BRK-B | 555.54 | +0.23% | -2.79% | -6.29% |
-| TSLA | 366.64 | +0.13% | +5.05% | -3.45% |
-| XOM | 146.65 | +0.01% | -10.20% | -12.12% |
+| AVGO | 361.25 | +3.23% | +14.19% | +8.35% |
+| META | 676.04 | +2.79% | +3.82% | +7.92% |
+| NVDA | 122.36 | +2.63% | -7.88% | -21.63% |
+| PLTR | 182.23 | +2.40% | -3.28% | +13.62% |
+| GOOGL | 265.49 | +1.11% | -6.04% | -6.43% |
+| AMZN | 249.30 | -0.63% | -3.20% | -3.28% |
+| MSFT | 424.24 | +0.46% | -7.35% | -18.10% |
+| JPM | 291.06 | +0.22% | -6.92% | -13.94% |
+| AAPL | 327.21 | -0.14% | -7.11% | -7.25% |
+| XOM | 146.51 | -0.08% | -10.29% | -12.20% |
+| TSLA | 366.43 | +0.07% | +4.99% | -3.51% |
 
-**Top gainers:** ALKS +26.88% · XENE +23.79% · FRVO +23.70% · JBL +18.46% · WOR +17.11% · MAAS +16.83% · EXK +16.27% · ORKA +15.94%
-**Top losers:** AG -10.84% · PRAX -9.59% · AXSM -8.99% · MNSO -7.28% · TTAN -6.53% · MSTR -6.36% · RKLB -5.95% · HEI -5.94%
-**Most active:** NVDA +2.65% · ANT +3.36% · SPCX -0.88% · SNDK +10.69% · INTC +4.73% · STLA -9.76% · IREN +2.24% · NOK +2.55%
+**Top gainers:** ALKS +26.39% · FRVO +25.00% · XENE +24.59% · JBL +18.87% · WOR +17.42% · TXG +16.83% · EXK +16.57% · ORKA +16.39%
+**Top losers:** AG -10.71% · AXSM -9.28% · PRAX -8.01% · MNSO -7.44% · TTAN -6.94% · MSTR -6.31% · KRYS -5.77% · HEI -5.78%
+**Most active:** NVDA +2.60% · ANT +3.10% · SPCX -0.79% · SNDK +10.42% · INTC +4.54% · IREN +2.36% · STLA -9.77% · NOK +2.82%
 
-## 🟢 Insider Buys (0 new, 31 filings checked)
+## 🟢 Insider Buys (0 new, 67 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,12 +128,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [A massive trade just happened in Anthropic. Watch Options Action live](https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html)
-- [Large-cap REITs with weak momentum grades: GLPI, VICI lead double-digit decliners](https://seekingalpha.com/news/4683344-large-cap-reits-with-weak-momentum-grades-glpi-vici-lead-double-digit-decliners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sign of the times? Fast-fashion Inditex passes luxury player LVMH in market cap](https://seekingalpha.com/news/4683317-sign-of-the-times-fast-fashion-inditex-passes-luxury-player-lvmh-in-market-cap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The ice is getting ‘thinner and thinner’ for the S&P 500 – BTIG’s Jonathan Krinsky](https://seekingalpha.com/news/4683502-the-ice-is-getting-thinner-and-thinner-for-the-s-and-p-500-btig-s-jonathan-krinsky?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pembina Pipeline upgraded at CIBC as 2027 guidance shows expanding growth runway](https://seekingalpha.com/news/4683499-pembina-pipeline-upgraded-at-cibc-as-2027-guidance-shows-expanding-growth-runway?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nebius Group climbs 8% despite Baird downgrade](https://seekingalpha.com/news/4683501-nebius-group-climbs-8-despite-baird-downgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test](https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html)
+- [Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom](https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
