@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.43%, Nasdaq 100 +0.78% and Dow +0.05%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.43%, Nasdaq 100 +0.79% and Dow +0.07%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
 Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.09%.
 
 **Europe**
-Euro Stoxx 50 −0.79%; Germany DAX −0.82%; UK FTSE 100 −0.72%; France CAC 40 −1.11%.
+Euro Stoxx 50 −0.78%; Germany DAX −0.76%; UK FTSE 100 −0.66%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.12 (+0.22%); Dollar-yuan (USD/CNY) 6.712 (+0.31%); Euro (EUR/USD) 1.071 (−0.49%); Oil (WTI) 76.72 (+0.84%); Gold 3,672.00 (−1.77%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.10 (+0.21%); Dollar-yuan (USD/CNY) 6.7 (+0.14%); Euro (EUR/USD) 1.071 (−0.49%); Oil (WTI) 76.71 (+0.83%); Gold 3,673.20 (−1.74%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
@@ -21,8 +21,8 @@ Global: Trump’s AI terminology makes it into the G20 declaration, which omits 
 Europe: The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
 
 **Crypto**
-Bitcoin $43,631 (−3.71% in 24h, −32.0% in 30 days); Ether $1,364 (−1.58% in 24h, −24.2% in 30 days).
-Total market value $1.66T (−2.72%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,732 (−3.48% in 24h, −32.0% in 30 days); Ether $1,367 (−1.31% in 24h, −24.2% in 30 days).
+Total market value $1.66T (−2.81%); Bitcoin share 52.9%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -36,12 +36,12 @@ Total market value $1.66T (−2.72%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.60 | -0.04% | +12.69% | +7.38% |
+| VIX | 24.62 | +0.04% | +12.78% | +7.46% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.28 | +0.34% | +1.47% | +2.77% |
-| Gold | 3,670.50 | -1.81% | -3.45% | -4.74% |
-| Oil (WTI) | 76.75 | +0.88% | -6.41% | -10.46% |
-| Bitcoin | 43,631.00 | -3.71% | -7.09% | -32.77% |
+| Dollar Index | 106.30 | +0.35% | +1.49% | +2.79% |
+| Gold | 3,673.30 | -1.73% | -3.38% | -4.66% |
+| Oil (WTI) | 76.73 | +0.85% | -6.44% | -10.49% |
+| Bitcoin | 43,732.00 | -3.48% | -6.93% | -32.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,8 +128,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [AM Markets Need to Know: Trump backs Nvidia CEO, China chip scrutiny grows, and more](https://seekingalpha.com/news/4683177-am-markets-need-to-know-trump-backs-nvidia-ceo-china-chip-scrutiny-grows-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump's handling of AI gets low marks from most voters, CNBC survey shows](https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html)
+- [The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs](https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories)
+- [Nvidia stock halves from October peak: More pain ahead?](https://seekingalpha.com/news/4683124-nvidia-stock-halves-from-october-peak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
