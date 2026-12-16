@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +1.01%, Dow +0.15% and Russell 2000 +0.24%. Largest S&P 500 pre-market move: SWKS +4.09%.
+U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +1.08%, Dow +0.17% and Russell 2000 +0.30%. Largest S&P 500 pre-market move: JBL +4.88%.
 
 **Movers**
-Up: SWKS +4.09%; JBL +3.99%; P +3.99%; STX +3.78%; MPWR +3.54%; SNDK +3.50%.
+Up: JBL +4.88%; SWKS +4.09%; P +3.99%; SNDK +3.74%; STX +3.64%; WDC +3.62%.
 Down: SLB −1.88%; NEM −1.53%.
 
 **Macro**
-Oil (WTI) 77.04 (+1.26%); Gold 3,675.60 (−1.67%); 10-year Treasury yield 4.84%; Dollar index 106.33 (+0.58%).
+Oil (WTI) 76.94 (+1.13%); Gold 3,680.00 (−1.55%); 10-year Treasury yield 4.84%; Dollar index 106.33 (+0.58%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.67%; Germany DAX −0.60%; UK FTSE 100 −0.66%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.58%; Germany DAX −0.53%; UK FTSE 100 −0.63%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,890 (−3.42% in 24h, −32.0% in 30 days); Ether $1,375 (−0.91% in 24h, −23.9% in 30 days).
-Total market value $1.66T (−2.89%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,883 (−3.40% in 24h, −32.0% in 30 days); Ether $1,374 (−0.99% in 24h, −23.9% in 30 days).
+Total market value $1.67T (−2.91%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.66T (−2.89%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.63 | +0.08% | +12.83% | +7.51% |
+| VIX | 24.59 | -0.08% | +12.64% | +7.33% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.33 | +0.39% | +1.52% | +2.82% |
-| Gold | 3,674.70 | -1.70% | -3.34% | -4.63% |
-| Oil (WTI) | 77.02 | +1.24% | -6.08% | -10.15% |
-| Bitcoin | 43,890.00 | -3.42% | -6.45% | -32.31% |
+| Dollar Index | 106.33 | +0.39% | +1.52% | +2.83% |
+| Gold | 3,678.80 | -1.59% | -3.24% | -4.52% |
+| Oil (WTI) | 76.95 | +1.14% | -6.17% | -10.23% |
+| Bitcoin | 43,883.00 | -3.40% | -6.48% | -32.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -123,7 +123,11 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [RioCan Real Estate Investment Trust declares CAD 0.0965 dividend](https://seekingalpha.com/news/4683186-riocan-real-estate-investment-trust-declares-cad-0_0965-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [XTI Aerospace exercises 9.8M pre-funded warrants held by Unusual Machines](https://seekingalpha.com/news/4683187-xti-aerospace-exercises-98m-pre-funded-warrants-held-by-unusual-machines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ingevity to sell Advanced Polymer Technologies business for up to $200M](https://seekingalpha.com/news/4683188-ingevity-to-sell-advanced-polymer-technologies-business-for-up-to-200m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Target practice: Wall Street's bulls missed big in 2000](https://seekingalpha.com/news/4683189-target-practice-wall-streets-bulls-missed-big-in-2000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kodiak AI has big plans after launching autonomous trucks in Texas](https://seekingalpha.com/news/4683190-kodiak-ai-has-big-plans-after-launching-autonomous-trucks-in-texas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report](https://seekingalpha.com/news/4683184-byd-warns-of-potential-impact-from-higher-uk-tariffs-on-chinese-electric-vehicles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
