@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.46%, Nasdaq 100 −0.64% and Dow −0.47%. In Asia, 0 of 7 indexes are higher, from Taiwan TAIEX (−3.03%) to China Shanghai Composite (−0.30%).
+U.S. index futures: S&P 500 −0.48%, Nasdaq 100 −0.67% and Dow −0.49%. In Asia, 0 of 7 indexes are higher, from Taiwan TAIEX (−3.18%) to China Shanghai Composite (−0.35%).
 
 **Asia**
-Japan Nikkei 225 −1.83%; Hong Kong Hang Seng −1.47%; China Shanghai Composite −0.30%; China Shenzhen Component −0.44%; South Korea KOSPI −2.13%; Taiwan TAIEX −3.03%; Australia ASX 200 −1.47%.
+Japan Nikkei 225 −2.19%; Hong Kong Hang Seng −1.78%; China Shanghai Composite −0.35%; China Shenzhen Component −0.43%; South Korea KOSPI −1.72%; Taiwan TAIEX −3.18%; Australia ASX 200 −1.58%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.72 (−0.03%); Dollar-yuan (USD/CNY) 6.705 (+0.21%); Euro (EUR/USD) 1.076 (−0.03%); Oil (WTI) 76.36 (+0.37%); Gold 3,706.30 (−0.85%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.73 (−0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.22%); Euro (EUR/USD) 1.076 (−0.04%); Oil (WTI) 76.33 (+0.33%); Gold 3,700.10 (−1.02%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
@@ -21,8 +21,8 @@ Global: Japan exports growth in November sharply misses estimates, imports overs
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,447 (−2.46% in 24h, −32.1% in 30 days); Ether $1,384 (−0.41% in 24h, −24.5% in 30 days).
-Total market value $1.68T (−4.29%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,551 (−2.21% in 24h, −32.1% in 30 days); Ether $1,388 (−0.12% in 24h, −24.5% in 30 days).
+Total market value $1.68T (−4.36%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +38,10 @@ Total market value $1.68T (−4.29%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.83 | -0.08% | +1.04% | +2.34% |
-| Gold | 3,706.50 | +0.46% | -2.39% | -4.63% |
-| Oil (WTI) | 76.38 | -1.47% | -7.18% | -13.75% |
-| Bitcoin | 44,447.00 | -2.46% | -5.21% | -31.96% |
+| Dollar Index | 105.83 | -0.09% | +1.04% | +2.34% |
+| Gold | 3,703.30 | +0.37% | -2.47% | -4.71% |
+| Oil (WTI) | 76.36 | -1.50% | -7.21% | -13.78% |
+| Bitcoin | 44,551.00 | -2.21% | -4.93% | -31.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,14 +61,10 @@ Total market value $1.68T (−4.29%); Bitcoin share 53.3%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (1 new, 10 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [CVGI](https://www.sec.gov/Archives/edgar/data/1535760/000162828026079425/0001628280-26-079425-index.htm) | Niew Jeffrey | Director | $49.00K | 7.2 | +13.4% | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 7 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.09M
