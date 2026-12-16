@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 1.11% at 6,969.80, with 321 of 503 stocks higher. Information Technology leads (+3.80%) and Consumer Staples lags (−0.30%).
+The S&P 500 is up 1.18% at 6,975.14, with 319 of 503 stocks higher. Information Technology leads (+3.90%) and Consumer Staples lags (−0.29%).
 
 **Market**
-Nasdaq +1.46%, Dow +0.48% and Russell 2000 +0.88%. 10-year Treasury yield 4.89%, up 5 bp; dollar index 106.61 (+0.84%); gold 3,659.00 (−2.12%); WTI crude 78.41 (+3.06%).
-The outlier across assets is Dollar Index: +0.84%, a 2.6 standard deviation move.
+Nasdaq +1.53%, Dow +0.56% and Russell 2000 +0.85%. 10-year Treasury yield 4.89%, up 5 bp; dollar index 106.62 (+0.85%); gold 3,659.00 (−2.12%); WTI crude 78.51 (+3.19%).
+The outlier across assets is Dollar Index: +0.85%, a 2.6 standard deviation move.
 
 **Volatility**
-VIX 23.49 (−7.52%), below the S&P 500's 20-day realized volatility of 28.0%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
+The S&P 500 ETF (SPY) is 5.0% below its 200-day average; 2-day RSI 52.
 
 **Movers**
-Up: JBL +18.82% (reported earnings before the open); CIEN +12.43% (with other information technology stocks); SNDK +10.55% (with other information technology stocks); P +9.91% (with other information technology stocks).
-Down: LVS −5.69% (with other consumer discretionary stocks); COIN −4.40% (Bitcoin −4.28%); ACN −4.13% (earnings or outlook news); LYB −3.92%.
+Up: JBL +19.01% (reported earnings before the open); CIEN +12.62% (with other information technology stocks); SNDK +11.00% (with other information technology stocks); P +10.35% (with other information technology stocks).
+Down: LVS −6.03% (with other consumer discretionary stocks); ACN −4.37% (earnings or outlook news); COIN −4.26% (Bitcoin −3.68%); LYB −3.92%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,592 (−4.28% in 24h, −33.2% in 30 days); Ether $1,345 (−4.57% in 24h, −26.3% in 30 days).
-Total market value $1.65T (−5.60%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,712 (−3.68% in 24h, −33.2% in 30 days); Ether $1,348 (−4.10% in 24h, −26.3% in 30 days).
+Total market value $1.66T (−5.39%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -33,37 +33,37 @@ Total market value $1.65T (−5.60%); Bitcoin share 53.1%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,969.80 | +1.11% | -3.97% | -6.02% |
-| Nasdaq | 23,442.69 | +1.46% | -2.58% | -4.35% |
-| Dow | 47,943.44 | +0.48% | -5.50% | -7.10% |
-| Russell 2000 | 2,608.40 | +0.88% | -4.62% | -4.90% |
-| VIX | 23.49 | -7.52% | +13.31% | -7.74% |
+| S&P 500 | 6,975.14 | +1.18% | -3.90% | -5.95% |
+| Nasdaq | 23,459.89 | +1.53% | -2.51% | -4.28% |
+| Dow | 47,979.89 | +0.56% | -5.43% | -7.03% |
+| Russell 2000 | 2,607.41 | +0.85% | -4.66% | -4.94% |
 | 10Y Yield | 4.89 | +1.07% | -0.93% | -4.49% |
-| Dollar Index | 106.61 | +0.84% | +1.87% | +2.95% |
+| Dollar Index | 106.62 | +0.85% | +1.88% | +2.96% |
 | Gold | 3,659.00 | -2.12% | -3.76% | -5.04% |
-| Oil (WTI) | 78.41 | +3.06% | -4.39% | -8.53% |
-| Bitcoin | 43,592.00 | -4.28% | -7.07% | -32.75% |
+| Oil (WTI) | 78.51 | +3.19% | -4.27% | -8.41% |
+| Bitcoin | 43,712.00 | -3.68% | -6.87% | -32.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 361.25 | +3.23% | +14.19% | +8.35% |
-| META | 676.04 | +2.79% | +3.82% | +7.92% |
-| NVDA | 122.36 | +2.63% | -7.88% | -21.63% |
-| PLTR | 182.23 | +2.40% | -3.28% | +13.62% |
-| GOOGL | 265.49 | +1.11% | -6.04% | -6.43% |
-| AMZN | 249.30 | -0.63% | -3.20% | -3.28% |
-| MSFT | 424.24 | +0.46% | -7.35% | -18.10% |
-| JPM | 291.06 | +0.22% | -6.92% | -13.94% |
+| AVGO | 362.34 | +3.54% | +14.53% | +8.68% |
+| NVDA | 122.73 | +2.94% | -7.60% | -21.40% |
+| META | 676.32 | +2.83% | +3.86% | +7.97% |
+| PLTR | 182.62 | +2.62% | -3.07% | +13.86% |
+| GOOGL | 265.88 | +1.26% | -5.90% | -6.29% |
+| MSFT | 424.75 | +0.58% | -7.24% | -18.00% |
+| AMZN | 249.62 | -0.50% | -3.08% | -3.15% |
+| JPM | 291.36 | +0.33% | -6.82% | -13.85% |
+| BRK-B | 556.01 | +0.32% | -2.71% | -6.21% |
 | AAPL | 327.21 | -0.14% | -7.11% | -7.25% |
-| XOM | 146.51 | -0.08% | -10.29% | -12.20% |
-| TSLA | 366.43 | +0.07% | +4.99% | -3.51% |
+| TSLA | 366.61 | +0.12% | +5.04% | -3.46% |
+| XOM | 146.54 | -0.06% | -10.27% | -12.18% |
 
-**Top gainers:** ALKS +26.39% · FRVO +25.00% · XENE +24.59% · JBL +18.87% · WOR +17.42% · TXG +16.83% · EXK +16.57% · ORKA +16.39%
-**Top losers:** AG -10.71% · AXSM -9.28% · PRAX -8.01% · MNSO -7.44% · TTAN -6.94% · MSTR -6.31% · KRYS -5.77% · HEI -5.78%
-**Most active:** NVDA +2.60% · ANT +3.10% · SPCX -0.79% · SNDK +10.42% · INTC +4.54% · IREN +2.36% · STLA -9.77% · NOK +2.82%
+**Top gainers:** ALKS +27.05% · XENE +26.14% · FRVO +23.44% · JBL +19.02% · TXG +16.83% · WOR +17.07% · ORKA +16.99% · EXK +16.88%
+**Top losers:** AG -10.66% · AXSM -9.30% · PRAX -8.24% · MNSO -7.67% · TTAN -6.96% · HEI -6.12% · LVS -6.02% · MSTR -5.90%
+**Most active:** NVDA +2.94% · ANT +2.99% · SPCX -1.27% · SNDK +10.91% · INTC +4.57% · IREN +2.52% · STLA -9.77% · NOK +3.09%
 
-## 🟢 Insider Buys (0 new, 67 filings checked)
+## 🟢 Insider Buys (0 new, 17 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,8 +128,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test](https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html)
-- [Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom](https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html)
+- [Cleveland-Cliffs upgraded at Goldman Sachs on outlook for higher-for-longer steel prices](https://seekingalpha.com/news/4683503-cleveland-cliffs-upgraded-at-goldman-sachs-on-outlook-for-higher-for-longer-steel-prices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
