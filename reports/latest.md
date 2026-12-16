@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.78%, Nasdaq 100 +1.17% and Dow +0.43%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.83%, Nasdaq 100 +1.26% and Dow +0.44%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.04%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.96%.
 
 **Europe**
-Euro Stoxx 50 −0.43%; Germany DAX −0.54%; UK FTSE 100 −0.57%; France CAC 40 −0.79%.
+Euro Stoxx 50 −0.54%; Germany DAX −0.61%; UK FTSE 100 −0.61%; France CAC 40 −0.86%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.10 (+0.21%); Dollar-yuan (USD/CNY) 6.7 (+0.14%); Euro (EUR/USD) 1.072 (−0.40%); Oil (WTI) 76.16 (+0.11%); Gold 3,676.00 (−1.66%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.08 (+0.19%); Dollar-yuan (USD/CNY) 6.71 (+0.29%); Euro (EUR/USD) 1.072 (−0.41%); Oil (WTI) 76.18 (+0.13%); Gold 3,682.30 (−1.49%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
@@ -21,8 +21,8 @@ Global: Trump tells Xi U.S. is willing to export more chips to China, Xinhua say
 Europe: UK inflation rate remains at 3.6%
 
 **Crypto**
-Bitcoin $43,842 (−1.93% in 24h, −31.9% in 30 days); Ether $1,366 (−0.44% in 24h, −24.3% in 30 days).
-Total market value $1.66T (−2.20%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,809 (−1.98% in 24h, −31.9% in 30 days); Ether $1,365 (−0.29% in 24h, −24.3% in 30 days).
+Total market value $1.66T (−2.11%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -36,12 +36,12 @@ Total market value $1.66T (−2.20%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.23 | -1.54% | +10.99% | +5.76% |
+| VIX | 24.19 | -1.71% | +10.81% | +5.59% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.25 | +0.32% | +1.45% | +2.75% |
-| Gold | 3,674.60 | -1.70% | -3.35% | -4.63% |
-| Oil (WTI) | 76.09 | +0.01% | -7.22% | -11.23% |
-| Bitcoin | 43,842.00 | -1.93% | -6.56% | -32.39% |
+| Dollar Index | 106.22 | +0.29% | +1.41% | +2.72% |
+| Gold | 3,685.90 | -1.40% | -3.05% | -4.34% |
+| Oil (WTI) | 76.17 | +0.12% | -7.12% | -11.14% |
+| Bitcoin | 43,809.00 | -1.98% | -6.67% | -32.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.66T (−2.20%); Bitcoin share 53.0%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -128,7 +128,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Eurozone Composite PMI falls to 51.3 in December, signaling slowest private sector growth since June](https://seekingalpha.com/news/4683133-eurozone-composite-pmi-falls-to-513-in-december-signaling-slowest-private-sector-growth-since-june?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [UK flash composite PMI signals sharp slowdown in private sector growth in December](https://seekingalpha.com/news/4683135-uk-flash-composite-pmi-signals-sharp-slowdown-in-private-sector-growth-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
