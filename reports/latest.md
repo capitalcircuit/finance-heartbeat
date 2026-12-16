@@ -1,65 +1,69 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Wed 9:26 AM ET)_
-
 **Bottom line**
-U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +1.50%, Dow −0.07% and Russell 2000 +0.38%. Largest S&P 500 pre-market move: JBL +20.90%.
+The S&P 500 is up 0.35% at 6,917.52, with 165 of 503 stocks higher. Information Technology leads (+2.43%) and Materials lags (−0.90%).
+
+**Market**
+Nasdaq +0.76%, Dow −0.11% and Russell 2000 +0.12%. 10-year Treasury yield 4.87%, up 3 bp; dollar index 106.28 (+0.53%); gold 3,658.80 (−2.12%); WTI crude 78.14 (+2.71%).
+
+**Volatility**
+VIX 24.59 (−3.19%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 5.8% below its 200-day average; 2-day RSI 26.
 
 **Movers**
-Up: JBL +20.90%; FLEX +9.27%; STX +7.31%; AMD +6.84%; KLAC +6.74%; TER +6.37%.
-Down: INCY −7.92%; UNH −3.20%; NEM −2.52%; COIN −2.38%; GD −2.10%; VRTX −1.89%.
+Up: JBL +13.30% (reported earnings before the open); STX +8.55% (with other information technology stocks); SNDK +8.29% (earnings or outlook news); WDC +7.93% (with other information technology stocks).
+Down: ACN −4.04%; DIS −3.95% (with other communication services stocks); OMC −3.82% (with other communication services stocks); MRNA −3.26%.
 
-**Macro**
-Oil (WTI) 78.04 (+2.58%); Gold 3,656.10 (−2.19%); 10-year Treasury yield 4.88%; Dollar index 106.36 (+0.60%).
-
-**Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.58%; Germany DAX −0.69%; UK FTSE 100 −0.67%.
-
-**Today**
-U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
-Earnings before the open: JBL, TTC, ABM.
-Earnings after the close: LEN, LEN.B.
+**Filings**
+Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
+Largest insider purchases, 30 days: FLG, $50.08M; KNOP, $34.86M.
+Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,340 (−4.06% in 24h, −31.7% in 30 days); Ether $1,347 (−2.97% in 24h, −23.9% in 30 days).
-Total market value $1.64T (−6.37%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,431 (−3.60% in 24h, −31.7% in 30 days); Ether $1,341 (−3.40% in 24h, −23.9% in 30 days).
+Total market value $1.65T (−6.30%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+
+**Watch next**
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
+- Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
+- Thursday before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| Nasdaq | 23,303.13 | +0.85% | -3.16% | -4.92% |
-| Dow | 47,643.41 | -0.15% | -6.09% | -7.68% |
-| Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.51 | -3.50% | +18.23% | -3.73% |
-| 10Y Yield | 4.87 | +0.62% | -1.38% | -4.92% |
-| Dollar Index | 106.30 | +0.55% | +1.58% | +2.66% |
-| Gold | 3,660.60 | -2.07% | -3.71% | -4.99% |
-| Oil (WTI) | 77.98 | +2.50% | -4.91% | -9.03% |
-| Bitcoin | 43,497.00 | -3.19% | -7.48% | -33.05% |
+| S&P 500 | 6,917.52 | +0.35% | -4.69% | -6.73% |
+| Nasdaq | 23,281.89 | +0.76% | -3.25% | -5.01% |
+| Dow | 47,661.95 | -0.11% | -6.06% | -7.65% |
+| Russell 2000 | 2,588.57 | +0.12% | -5.35% | -5.63% |
+| VIX | 24.59 | -3.19% | +18.62% | -3.42% |
+| 10Y Yield | 4.87 | +0.58% | -1.42% | -4.96% |
+| Dollar Index | 106.28 | +0.53% | +1.56% | +2.64% |
+| Gold | 3,658.80 | -2.12% | -3.76% | -5.04% |
+| Oil (WTI) | 78.14 | +2.71% | -4.72% | -8.84% |
+| Bitcoin | 43,431.00 | -3.60% | -7.31% | -32.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 362.77 | +3.66% | +14.67% | +8.81% |
-| NVDA | 123.07 | +3.23% | -7.34% | -21.18% |
-| AAPL | 323.49 | -1.28% | -8.17% | -8.30% |
-| META | 665.58 | +1.20% | +2.21% | +6.25% |
-| PLTR | 180.03 | +1.16% | -4.45% | +12.25% |
-| AMZN | 247.96 | -1.16% | -3.72% | -3.80% |
-| BRK-B | 551.61 | -0.48% | -3.48% | -6.96% |
-| TSLA | 364.45 | -0.47% | +4.42% | -4.03% |
-| GOOGL | 261.34 | -0.47% | -7.50% | -7.89% |
-| JPM | 289.46 | -0.33% | -7.43% | -14.41% |
-| XOM | 147.04 | +0.28% | -9.96% | -11.88% |
-| MSFT | 421.82 | -0.11% | -7.88% | -18.57% |
+| AVGO | 360.65 | +3.06% | +14.00% | +8.17% |
+| NVDA | 122.68 | +2.90% | -7.63% | -21.43% |
+| META | 668.73 | +1.67% | +2.70% | +6.76% |
+| AMZN | 247.39 | -1.39% | -3.94% | -4.02% |
+| AAPL | 325.33 | -0.72% | -7.65% | -7.78% |
+| JPM | 289.02 | -0.48% | -7.57% | -14.54% |
+| BRK-B | 551.77 | -0.45% | -3.45% | -6.93% |
+| GOOGL | 261.66 | -0.35% | -7.39% | -7.78% |
+| TSLA | 365.45 | -0.20% | +4.71% | -3.76% |
+| PLTR | 178.16 | +0.11% | -5.44% | +11.08% |
+| MSFT | 422.57 | +0.07% | -7.71% | -18.42% |
+| XOM | 146.68 | +0.03% | -10.18% | -12.10% |
 
-**Top gainers:** XENE +30.40% · FRVO +19.68% · ALKS +18.22% · JBL +14.58% · EXK +13.44% · CBRS +11.21% · WOR +12.88% · FLEX +9.92%
-**Top losers:** PRAX -9.18% · AG -12.45% · SLS -10.02% · ZGN -7.07% · WRBY -5.31% · HEI -5.30% · AXSM -5.01% · MNSO -5.47%
-**Most active:** NVDA +3.21% · ANT +2.80% · SNDK +7.41% · SPCX +0.58% · IREN +3.21% · STLA -7.46% · INTC +5.51% · ORCL +5.73%
+**Top gainers:** XENE +25.80% · ALKS +20.02% · FRVO +18.22% · WOR +13.59% · EXK +14.70% · JBL +12.81% · CBRS +9.55% · STX +8.19%
+**Top losers:** AG -12.02% · PRAX -6.69% · ZGN -6.22% · AXSM -6.45% · RKLB -5.92% · COCO -5.29% · MNSO -5.03% · SLS -3.95%
+**Most active:** NVDA +2.91% · ANT +2.69% · SNDK +7.72% · STLA -7.45% · SPCX +0.22% · IREN +2.15% · INTC +3.80% · ORCL +5.42%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -124,11 +128,12 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Apple announces $8.5 billion deal with Micron for memory](https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html)
-- [Stock market mixed as investors eye rebound after selloff](https://seekingalpha.com/news/4683169-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dropbox confirms Alkarmi as CEO, Houston as Executive Chairman](https://seekingalpha.com/news/4683342-dropbox-confirms-alkarmi-as-ceo-houston-as-executive-chairman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fed's Bowman will focus on energy prices, AI buildout in informing monetary policy](https://seekingalpha.com/news/4683318-feds-bowman-will-focus-on-energy-prices-ai-buildout-in-informing-monetary-policy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [UnitedHealth leads peers lower after downbeat 2027 outlook](https://seekingalpha.com/news/4683345-unitedhealth-stock-falls-downbeat-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete](https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html)
+- [Micron’s stock zooms higher as the company reveals an $8.5 billion chip deal with Apple](https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories)
+- [Fervo Energy jumps after winning $4.8B DoE conditional loan commitment for geothermal project](https://seekingalpha.com/news/4683334-fervo-energy-jumps-after-winning-48b-doe-conditional-loan-commitment-for-geothermal-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron climbs after revealing plan to provide US-made memory for Apple](https://seekingalpha.com/news/4683340-micron-climbs-after-revealing-plan-to-provide-us-made-memory-for-apple?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nucor, Ecolab among large-cap materials stocks with strongest momentum grades](https://seekingalpha.com/news/4683129-nucor-ecolab-among-large-cap-materials-stocks-with-strongest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Verizon to replace legacy antenna systems at Navy Federal campuses](https://seekingalpha.com/news/4683330-verizon-to-replace-legacy-antenna-systems-at-navy-federal-campuses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
