@@ -1,12 +1,13 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:16 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:26 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; gold 3,679.00 (−1.58%); WTI crude 78.75 (+3.51%).
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,683.90 (−1.45%); WTI crude 78.81 (+3.59%).
+The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
 
 **Volatility**
 VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
@@ -22,8 +23,8 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,925 (−1.96% in 24h, −32.7% in 30 days); Ether $1,354 (−3.01% in 24h, −25.9% in 30 days).
-Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,090 (−0.76% in 24h, −32.7% in 30 days); Ether $1,358 (−2.02% in 24h, −25.9% in 30 days).
+Total market value $1.67T (−4.51%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -39,9 +40,10 @@ Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Gold | 3,679.00 | -1.58% | -3.23% | -4.52% |
-| Oil (WTI) | 78.75 | +3.51% | -3.98% | -8.13% |
-| Bitcoin | 43,925.00 | -1.96% | -6.50% | -32.34% |
+| Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
+| Gold | 3,683.90 | -1.45% | -3.10% | -4.39% |
+| Oil (WTI) | 78.81 | +3.59% | -3.90% | -8.06% |
+| Bitcoin | 44,090.00 | -0.76% | -5.99% | -31.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,14 +63,10 @@ Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (1 new, 22 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [NKLR](https://www.sec.gov/Archives/edgar/data/2093188/000121390026130211/0001213900-26-130211-index.htm) | Nineng S.R.L. | 10% Owner, Director | $740.58K | 5.9 | +1.3% | 2026-12-10 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 8 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -139,7 +137,7 @@ Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Jim Cramer explains why Wall Street needs some bad news — but not too much of it](https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html)
+- [Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan](https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
