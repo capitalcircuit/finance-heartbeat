@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.28%, Nasdaq 100 −0.31% and Dow −0.38%. In Asia, 0 of 7 indexes are higher, from Taiwan TAIEX (−3.30%) to China Shanghai Composite (−0.35%).
+U.S. index futures: S&P 500 −0.32%, Nasdaq 100 −0.35% and Dow −0.42%. In Asia, 0 of 7 indexes are higher, from Taiwan TAIEX (−2.78%) to China Shanghai Composite (−0.38%).
 
 **Asia**
-Japan Nikkei 225 −1.86%; Hong Kong Hang Seng −1.58%; China Shanghai Composite −0.35%; China Shenzhen Component −0.47%; South Korea KOSPI −1.89%; Taiwan TAIEX −3.30%; Australia ASX 200 −1.56%.
+Japan Nikkei 225 −1.72%; Hong Kong Hang Seng −1.74%; China Shanghai Composite −0.38%; China Shenzhen Component −0.52%; South Korea KOSPI −0.81%; Taiwan TAIEX −2.78%; Australia ASX 200 −1.54%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.72 (−0.03%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.076 (−0.11%); Oil (WTI) 76.42 (+0.45%); Gold 3,709.60 (−0.76%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.075 (−0.14%); Oil (WTI) 76.44 (+0.47%); Gold 3,701.80 (−0.97%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
@@ -21,8 +21,8 @@ Global: Japan exports growth in November sharply misses estimates, imports overs
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,683 (−2.15% in 24h, −31.4% in 30 days); Ether $1,391 (−0.08% in 24h, −23.5% in 30 days).
-Total market value $1.68T (−4.00%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,562 (−2.08% in 24h, −31.4% in 30 days); Ether $1,385 (−0.30% in 24h, −23.5% in 30 days).
+Total market value $1.68T (−3.93%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -33,14 +33,15 @@ Total market value $1.68T (−4.00%); Bitcoin share 53.3%; Fear & Greed index 6,
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
+| Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.84 | -0.08% | +1.05% | +2.35% |
-| Gold | 3,703.80 | +0.38% | -2.46% | -4.70% |
-| Oil (WTI) | 76.31 | -1.56% | -7.27% | -13.83% |
-| Bitcoin | 44,683.00 | -2.15% | -4.73% | -31.61% |
+| Dollar Index | 105.89 | -0.02% | +1.10% | +2.40% |
+| Gold | 3,700.50 | +0.30% | -2.54% | -4.78% |
+| Oil (WTI) | 76.45 | -1.38% | -7.10% | -13.67% |
+| Bitcoin | 44,562.00 | -2.08% | -4.96% | -31.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,8 +63,13 @@ Total market value $1.68T (−4.00%); Bitcoin share 53.3%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 10 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [CNTN](https://www.sec.gov/Archives/edgar/data/2096174/000149315226056933/0001493152-26-056933-index.htm) | Wendland Mark Paul | Chairman and CEO, Director | $88.40K | 5.9 | +24.3% | 2026-12-15 |
+| [NMM](https://www.sec.gov/Archives/edgar/data/1415921/000119312526498098/0001193125-26-498098-index.htm) | Frangou Angeliki ⓟ | 10% Owner, Director, See Remarks | $1.45M | 1.4 | +0.4% | 2026-12-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.09M
