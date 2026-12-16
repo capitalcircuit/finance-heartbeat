@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.47% at 6,925.68, with 294 of 503 stocks higher. Information Technology leads (+2.77%) and Communication Services lags (−0.64%).
+The S&P 500 is up 0.48% at 6,926.87, with 286 of 503 stocks higher. Information Technology leads (+2.65%) and Communication Services lags (−0.61%).
 
 **Market**
-Nasdaq +0.43%, Dow +0.17% and Russell 2000 −0.26%. 10-year Treasury yield 4.87%, up 3 bp; dollar index 106.58 (+0.81%); gold 3,632.70 (−2.82%); WTI crude 78.01 (+2.54%).
+Nasdaq +0.49%, Dow +0.17% and Russell 2000 −0.13%. 10-year Treasury yield 4.88%, up 4 bp; dollar index 106.58 (+0.81%); gold 3,636.40 (−2.72%); WTI crude 77.95 (+2.46%).
 The outlier across assets is Dollar Index: +0.81%, a 2.5 standard deviation move.
 
 **Volatility**
-VIX 25.17 (−0.91%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 5.7% below its 200-day average; 2-day RSI 31.
+VIX 24.96 (−1.73%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 5.7% below its 200-day average; 2-day RSI 32.
 
 **Movers**
-Up: JBL +14.47% (reported earnings before the open); SNDK +8.91% (with other information technology stocks); TRMB +8.62% (earnings or outlook news); CIEN +8.49% (with other information technology stocks).
-Down: COIN −5.61% (Bitcoin −4.95%); ACN −4.58% (with other information technology stocks); LVS −3.89% (with other consumer discretionary stocks); TTWO −3.32% (with other communication services stocks).
+Up: JBL +13.97% (reported earnings before the open); TRMB +8.87% (earnings or outlook news); CIEN +8.59% (with other information technology stocks); P +8.32% (with other information technology stocks).
+Down: COIN −5.54% (Bitcoin −4.94%); ACN −4.63% (earnings or outlook news); LVS −4.18% (with other consumer discretionary stocks); CRM −3.59% (earnings or outlook news).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $42,698 (−4.95% in 24h, −34.3% in 30 days); Ether $1,311 (−5.18% in 24h, −28.9% in 30 days).
-Total market value $1.62T (−6.78%); Bitcoin share 52.8%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $42,754 (−4.94% in 24h, −34.3% in 30 days); Ether $1,309 (−5.48% in 24h, −28.9% in 30 days).
+Total market value $1.63T (−6.40%); Bitcoin share 52.9%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -33,38 +33,38 @@ Total market value $1.62T (−6.78%); Bitcoin share 52.8%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,925.68 | +0.47% | -4.58% | -6.62% |
-| Nasdaq | 23,205.79 | +0.43% | -3.56% | -5.32% |
-| Dow | 47,796.39 | +0.17% | -5.79% | -7.39% |
-| Russell 2000 | 2,578.77 | -0.26% | -5.71% | -5.99% |
-| VIX | 25.17 | -0.91% | +21.42% | -1.14% |
-| 10Y Yield | 4.87 | +0.58% | -1.42% | -4.96% |
-| Dollar Index | 106.58 | +0.81% | +1.84% | +2.92% |
-| Gold | 3,632.70 | -2.82% | -4.45% | -5.72% |
-| Oil (WTI) | 78.01 | +2.54% | -4.88% | -8.99% |
-| Bitcoin | 42,698.00 | -4.95% | -9.15% | -34.26% |
+| S&P 500 | 6,926.87 | +0.48% | -4.56% | -6.60% |
+| Nasdaq | 23,219.65 | +0.49% | -3.51% | -5.26% |
+| Dow | 47,793.89 | +0.17% | -5.80% | -7.39% |
+| Russell 2000 | 2,582.26 | -0.13% | -5.58% | -5.86% |
+| VIX | 24.96 | -1.73% | +20.41% | -1.96% |
+| 10Y Yield | 4.88 | +0.74% | -1.26% | -4.80% |
+| Dollar Index | 106.58 | +0.81% | +1.85% | +2.93% |
+| Gold | 3,636.40 | -2.72% | -4.35% | -5.62% |
+| Oil (WTI) | 77.95 | +2.46% | -4.95% | -9.06% |
+| Bitcoin | 42,754.00 | -4.94% | -8.95% | -34.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 357.51 | +2.16% | +13.00% | +7.23% |
-| PLTR | 180.36 | +1.35% | -4.27% | +12.45% |
-| META | 666.11 | +1.28% | +2.29% | +6.34% |
-| AMZN | 247.77 | -1.24% | -3.80% | -3.87% |
-| TSLA | 362.38 | -1.04% | +3.83% | -4.57% |
-| AAPL | 324.62 | -0.93% | -7.85% | -7.98% |
-| BRK-B | 557.15 | +0.52% | -2.51% | -6.02% |
-| XOM | 146.24 | -0.27% | -10.45% | -12.36% |
-| MSFT | 423.33 | +0.25% | -7.55% | -18.27% |
-| JPM | 289.80 | -0.21% | -7.32% | -14.31% |
-| NVDA | 119.37 | +0.13% | -10.13% | -23.55% |
-| GOOGL | 262.56 | -0.00% | -7.07% | -7.46% |
+| PLTR | 181.53 | +2.01% | -3.65% | +13.18% |
+| AVGO | 356.27 | +1.81% | +12.61% | +6.86% |
+| META | 668.30 | +1.61% | +2.63% | +6.69% |
+| AMZN | 247.97 | -1.15% | -3.72% | -3.79% |
+| AAPL | 324.47 | -0.98% | -7.89% | -8.02% |
+| TSLA | 363.12 | -0.84% | +4.04% | -4.38% |
+| MSFT | 424.85 | +0.61% | -7.22% | -17.98% |
+| BRK-B | 557.09 | +0.51% | -2.52% | -6.03% |
+| GOOGL | 263.51 | +0.36% | -6.74% | -7.12% |
+| XOM | 146.11 | -0.35% | -10.53% | -12.44% |
+| JPM | 289.42 | -0.34% | -7.44% | -14.43% |
+| NVDA | 119.19 | -0.02% | -10.26% | -23.66% |
 
-**Top gainers:** XENE +23.62% · ALKS +22.56% · FRVO +19.85% · WOR +15.98% · JBL +14.62% · ORKA +14.06% · EXK +12.47% · CBRS +11.32%
-**Top losers:** AG -14.01% · AXSM -9.11% · RKLB -9.22% · MSTR -7.84% · TTAN -7.64% · HEI -7.13% · MNSO -6.99% · PRAX -6.73%
-**Most active:** NVDA +0.13% · ANT -0.53% · SNDK +8.71% · SPCX -2.37% · STLA -9.11% · IREN -1.01% · INTC +1.77% · CRWV +7.18%
+**Top gainers:** ALKS +23.28% · XENE +23.22% · FRVO +21.78% · WOR +16.35% · ORKA +14.20% · JBL +13.79% · EXK +13.36% · GRAL +12.15%
+**Top losers:** AG -13.30% · AXSM -10.20% · RKLB -9.51% · MSTR -7.95% · PRAX -7.00% · TTAN -7.28% · HEI -7.02% · MNSO -6.84%
+**Most active:** NVDA -0.02% · ANT -0.49% · SNDK +8.00% · SPCX -3.01% · STLA -9.11% · IREN -1.39% · INTC +1.57% · CRWV +7.03%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,12 +129,11 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Pfizer wins broader EU label for Talzenna plus Xtandi in prostate cancer](https://seekingalpha.com/news/4683449-pfizer-wins-broader-eu-label-talzenna-plus-xtandi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fed rate hikes may not quickly bring down inflation — and could damage the economy instead](https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories)
-- [Canfor to sell two Georgia sawmills, part of Canadian forest tenure](https://seekingalpha.com/news/4683445-canfor-to-sell-two-georgia-sawmills-part-of-canadian-forest-tenure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns](https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories)
-- [Goldman Sachs, Apollo mull $17B chip debt deal for Anthropic - report](https://seekingalpha.com/news/4683447-goldman-sachs-apollo-mull-17b-chip-debt-deal-for-anthropic-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Midday Need to Know: U.S. retail sales stall, UnitedHealth slumps on 2027 outlook & more](https://seekingalpha.com/news/4683443-midday-need-to-know-us-retail-sales-stall-unitedhealth-slumps-on-2027-outlook-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls](https://seekingalpha.com/news/4683452-lutnicks-senate-testimony-to-reportedly-focus-on-his-ai-oversight-nvidia-chip-controls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jabil outlines FY 2027 revenue of $50.4B and core EPS of $22.25, driven by AI demand](https://seekingalpha.com/news/4683453-jabil-outlines-fy-2027-revenue-of-50_4b-and-core-eps-of-22_25-driven-by-ai-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Reddit, Netflix among large-cap communications services stocks with weakest momentum grades](https://seekingalpha.com/news/4683338-reddit-netflix-among-large-cap-communications-services-stocks-with-weakest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Goldman sued over program allowing retail shareholders to vote with board by default - report](https://seekingalpha.com/news/4683444-goldman-sued-over-program-allowing-retail-shareholders-to-vote-with-board-by-default---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights](https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
