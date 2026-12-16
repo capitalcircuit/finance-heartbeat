@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 10:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 10:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.38%, Nasdaq 100 +0.68% and Dow +0.10%. In Asia, 4 of 7 indexes are higher, from Australia ASX 200 (−1.37%) to Taiwan TAIEX (+1.29%).
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +0.97% and Dow +0.21%. In Asia, 4 of 7 indexes are higher, from Australia ASX 200 (−1.42%) to Taiwan TAIEX (+1.07%).
 
 **Asia**
-Japan Nikkei 225 −1.23%; Hong Kong Hang Seng −0.90%; China Shanghai Composite +0.27%; China Shenzhen Component +1.22%; South Korea KOSPI +0.76%; Taiwan TAIEX +1.29%; Australia ASX 200 −1.37%.
+Japan Nikkei 225 −0.18%; Hong Kong Hang Seng −0.92%; China Shanghai Composite +0.13%; China Shenzhen Component +0.79%; South Korea KOSPI +0.42%; Taiwan TAIEX +1.07%; Australia ASX 200 −1.42%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.95 (+0.11%); Dollar-yuan (USD/CNY) 6.71 (+0.28%); Euro (EUR/USD) 1.074 (−0.21%); Oil (WTI) 76.64 (+0.74%); Gold 3,702.90 (−0.94%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.92 (+0.10%); Dollar-yuan (USD/CNY) 6.71 (+0.28%); Euro (EUR/USD) 1.074 (−0.21%); Oil (WTI) 76.71 (+0.83%); Gold 3,702.40 (−0.96%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: With AI set to transform taxi services, drivers keep faith in human connection
 China: Companies rethink cross-border growth strategies amid heightened volatility and uncertainty
-Global: Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang
+Global: SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF
 Europe: Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
 
 **Crypto**
-Bitcoin $44,735 (−1.07% in 24h, −30.7% in 30 days); Ether $1,400 (+1.35% in 24h, −22.6% in 30 days).
-Total market value $1.69T (−3.31%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,746 (−0.88% in 24h, −30.7% in 30 days); Ether $1,399 (+1.47% in 24h, −22.6% in 30 days).
+Total market value $1.69T (−3.15%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +38,10 @@ Total market value $1.69T (−3.31%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.97 | +0.05% | +1.18% | +2.48% |
-| Gold | 3,703.60 | +0.38% | -2.46% | -4.70% |
-| Oil (WTI) | 76.64 | -1.14% | -6.87% | -13.46% |
-| Bitcoin | 44,735.00 | -1.07% | -4.37% | -31.35% |
+| Dollar Index | 106.01 | +0.08% | +1.21% | +2.51% |
+| Gold | 3,704.70 | +0.41% | -2.43% | -4.67% |
+| Oil (WTI) | 76.70 | -1.06% | -6.79% | -13.39% |
+| Bitcoin | 44,746.00 | -0.88% | -4.58% | -31.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,9 +50,9 @@ Total market value $1.69T (−3.31%); Bitcoin share 53.3%; Fear & Greed index 6,
 | XOM | 146.63 | -3.04% | -9.90% | -14.05% |
 | GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
 | AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
+| MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
 | BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
 | JPM | 290.41 | -1.25% | -6.78% | -16.11% |
-| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
 | TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
 | AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
 | AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
