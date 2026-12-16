@@ -1,21 +1,21 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:16 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 closed up 1.17% at 6,974.08, with 300 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
+The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.58 (+0.82%); gold 3,674.90 (−1.69%); WTI crude 78.82 (+3.60%).
-The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.83%); gold 3,675.30 (−1.68%); WTI crude 78.83 (+3.61%).
+The outlier across assets is Dollar Index: +0.83%, a 2.6 standard deviation move.
 
 **Volatility**
-VIX 23.87 (−6.02%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
+VIX 23.68 (−6.77%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
 
 **Movers**
-Up: JBL +20.85% (reported earnings before the open); CIEN +13.68% (with other information technology stocks); P +11.88% (with other information technology stocks); SNDK +11.87% (with other information technology stocks).
-Down: LVS −6.09% (with other consumer discretionary stocks); CMG −4.43% (with other consumer discretionary stocks); COIN −4.13% (Bitcoin −3.28%); PFE −4.10%.
-Heaviest volume against normal: JBL 4.0×.
+Up: JBL +20.99% (reported earnings before the open); CIEN +13.68% (with other information technology stocks); P +11.88% (with other information technology stocks); SNDK +11.87% (with other information technology stocks).
+Down: LVS −6.09% (with other consumer discretionary stocks); CMG −4.42% (with other consumer discretionary stocks); COIN −4.13% (Bitcoin −3.10%); PFE −4.10%.
+Heaviest volume against normal: JBL 3.9×.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,834 (−3.28% in 24h, −32.6% in 30 days); Ether $1,350 (−3.84% in 24h, −25.7% in 30 days).
-Total market value $1.66T (−5.42%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,863 (−3.10% in 24h, −32.6% in 30 days); Ether $1,350 (−3.94% in 24h, −25.7% in 30 days).
+Total market value $1.66T (−5.44%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,12 +38,12 @@ Total market value $1.66T (−5.42%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 23.87 | -6.02% | +15.15% | -6.25% |
+| VIX | 23.68 | -6.77% | +14.23% | -6.99% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.58 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,674.90 | -1.69% | -3.34% | -4.62% |
-| Oil (WTI) | 78.82 | +3.60% | -3.89% | -8.05% |
-| Bitcoin | 43,834.00 | -3.28% | -6.72% | -32.50% |
+| Dollar Index | 106.59 | +0.83% | +1.86% | +2.94% |
+| Gold | 3,675.30 | -1.68% | -3.33% | -4.61% |
+| Oil (WTI) | 78.83 | +3.61% | -3.88% | -8.04% |
+| Bitcoin | 43,863.00 | -3.10% | -6.46% | -32.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,23 +58,18 @@ Total market value $1.66T (−5.42%); Bitcoin share 53.2%; Fear & Greed index 6,
 | JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
-| XOM | 146.74 | +0.08% | -10.15% | -12.06% |
+| XOM | 146.90 | +0.18% | -10.05% | -11.97% |
 | MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
 
-**Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.85% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
+**Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · STLA -9.60%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (7 new, 91 filings checked)
+## 🟢 Insider Buys (2 new, 71 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [NXGL](https://www.sec.gov/Archives/edgar/data/2133654/000149315226057031/0001493152-26-057031-index.htm) | Kieser Brian Joseph | Director, Interim CEO | $1.11M | 9.0 | +152.2% | 2026-12-14 |
-| [TFIN](https://www.sec.gov/Archives/edgar/data/1609406/000162828026079735/0001628280-26-079735-index.htm) | Anderson Charles Albert | Director | $702.29K | 8.3 | +11.1% | 2026-12-14 |
-| [TFIN](https://www.sec.gov/Archives/edgar/data/1539638/000162828026079736/0001628280-26-079736-index.htm) | Sepulveda Carlos M | Director | $94.75K | 6.5 | +0.6% | 2026-12-15 |
-| [OSTX](https://www.sec.gov/Archives/edgar/data/2042392/000121390026130141/0001213900-26-130141-index.htm) | Mckean-Dieser Avril Suzette | Director | $50.57K | 5.7 | +1128.0% | 2026-12-14 |
-| [TEN](https://www.sec.gov/Archives/edgar/data/1229508/000119312526499381/0001193125-26-499381-index.htm) | Tsakos Nikolaos | Chief Executive Officer, Director | $425.81K | 5.4 | +0.6% | 2026-12-14 |
-| [APA](https://www.sec.gov/Archives/edgar/data/1841666/000135579926000010/0001355799-26-000010-index.htm) | Joung Chansoo | Director | $1.14M | 4.6 |  | 2026-12-16 |
-| [AEYE](https://www.sec.gov/Archives/edgar/data/1362190/000089824326000042/0000898243-26-000042-index.htm) | Hawkins James B | Director | $25.40K | 1.4 | +0.8% | 2026-12-16 |
+| [DCGO](https://www.sec.gov/Archives/edgar/data/1822359/000162828026079749/0001628280-26-079749-index.htm) | Travers James M | Director | $28.50K | 3.0 | +38.4% | 2026-12-14 |
+| [MIND](https://www.sec.gov/Archives/edgar/data/1062154/000143774926040034/0001437749-26-040034-index.htm) | Blum Peter H | Director | $86.90K | 2.4 |  | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -138,18 +133,19 @@ Total market value $1.66T (−5.42%); Bitcoin share 53.2%; Fear & Greed index 6,
 - [ANT](https://www.sec.gov/Archives/edgar/data/2157947/000215794726000004/0002157947-26-000004-index.htm) Amodei Dario (Chief Executive Officer, Director): $280.41M @ $83.0
 - [ANT](https://www.sec.gov/Archives/edgar/data/2158120/000215812026000003/0002158120-26-000003-index.htm) Amodei Daniela (Director, President): $280.41M @ $83.0
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
+- [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-- [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [BAC, GS among mega-cap financial stocks with low momentum grades](https://seekingalpha.com/news/4683467-bac-gs-among-mega-cap-financial-stocks-with-low-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BTC Digital GAAP EPS of -$0.77, revenue of $5.75M](https://seekingalpha.com/news/4683573-btc-digital-gaap-eps-of-0_77-revenue-of-5_75m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Protara stock slides on public offering](https://seekingalpha.com/news/4683564-protara-stock-slides-on-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MillerKnoll Non-GAAP EPS of $0.43 misses by $0.03, revenue of $940.1M misses by $46.48M](https://seekingalpha.com/news/4683572-millerknoll-non-gaap-eps-of-0_43-misses-by-0_03-revenue-of-940_1m-misses-by-46_48m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [GRAIL announces $300M stock offering; shares fall after hours](https://seekingalpha.com/news/4683565-grail-announces-300m-stock-offering-shares-fall-after-hours?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [3 things to look out for on Thursday](https://seekingalpha.com/news/4683568-3-things-to-look-out-for-on-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Damora Therapeutics launches underwritten public offering](https://seekingalpha.com/news/4683570-damora-therapeutics-launches-underwritten-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Charles Schwab's thinkorswim trading platform experiencing outage](https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html)
+- [Methode Electronics declares $0.05 dividend](https://seekingalpha.com/news/4683585-methode-electronics-declares-0_05-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Disney extends Jimmy Kimmel Live another year](https://seekingalpha.com/news/4683552-disney-extends-jimmy-kimmel-live-another-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lineage declares $0.5325 dividend](https://seekingalpha.com/news/4683583-lineage-declares-0_5325-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Zeta Global authorizes $400M stock buyback program](https://seekingalpha.com/news/4683575-zeta-global-authorizes-400m-stock-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Shoe Station Group declares $0.17 dividend](https://seekingalpha.com/news/4683581-shoe-station-group-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Shoe Station declares $0.17 dividend, authorizes new $50M buyback](https://seekingalpha.com/news/4683580-shoe-station-declares-0_17-dividend-authorizes-new-50m-buyback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html)
+- [Leonardo DRS restructures operations, names three group presidents](https://seekingalpha.com/news/4683571-leonardo-drs-restructures-operations-names-three-group-presidents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?](https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
