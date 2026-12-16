@@ -1,28 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 1:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +1.06% and Dow +0.34%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.57%, Nasdaq 100 +0.98% and Dow +0.30%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.73%; China Shanghai Composite −0.05%; China Shenzhen Component +0.51%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.78%.
-
-**Europe**
-Euro Stoxx 50 −1.10%; Germany DAX −0.85%; France CAC 40 −1.12%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.83%; China Shanghai Composite −0.19%; China Shenzhen Component +0.36%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.91%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.03 (+0.16%); Dollar-yuan (USD/CNY) 6.707 (+0.25%); Euro (EUR/USD) 1.074 (−0.23%); Oil (WTI) 76.50 (+0.55%); Gold 3,702.10 (−0.96%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.04 (+0.17%); Dollar-yuan (USD/CNY) 6.707 (+0.24%); Euro (EUR/USD) 1.074 (−0.20%); Oil (WTI) 76.38 (+0.39%); Gold 3,703.70 (−0.92%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Japan’s trade deficit widens as energy imports offset exports
-China: Citadel Securities CEO joins Wall Street, crypto calls for justice over slain Chinese chef
+China: Why China’s 10-year bond yield has fallen to a record low
 Global: Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war
 Europe: 'December is our harvest' - the traders making hay at the busiest time of year
 
 **Crypto**
-Bitcoin $44,297 (+1.44% in 24h, −30.9% in 30 days); Ether $1,389 (+2.40% in 24h, −22.7% in 30 days).
-Total market value $1.67T (−2.75%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,191 (+0.51% in 24h, −31.1% in 30 days); Ether $1,388 (+1.90% in 24h, −23.1% in 30 days).
+Total market value $1.67T (−1.68%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +35,10 @@ Total market value $1.67T (−2.75%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.04 | +0.12% | +1.24% | +2.55% |
-| Gold | 3,701.70 | -0.97% | -2.63% | -3.93% |
-| Oil (WTI) | 76.51 | +0.57% | -6.71% | -10.74% |
-| Bitcoin | 44,297.00 | +1.44% | -5.57% | -32.22% |
+| Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
+| Gold | 3,701.40 | -0.98% | -2.64% | -3.93% |
+| Oil (WTI) | 76.36 | +0.37% | -6.89% | -10.92% |
+| Bitcoin | 44,191.00 | +0.51% | -6.05% | -32.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,11 +53,12 @@ Total market value $1.67T (−2.75%); Bitcoin share 53.2%; Fear & Greed index 6,
 | PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
 | TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
 | AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
+| AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
 | META | 657.72 | -0.22% | -0.44% | +2.50% |
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -125,6 +123,10 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [Empire State Realty OP, L.P. Series ES OP Units declares $0.035 quarterly and $0.11 special dividend](https://seekingalpha.com/news/4683121-empire-state-realty-op-lp-series-es-op-units-declares-0035-quarterly-and-011-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Blacklisted Inspur-linked suppliers continued shipping servers to ByteDance - report](https://seekingalpha.com/news/4683111-blacklisted-inspur-linked-suppliers-continued-shipping-servers-to-bytedance---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
