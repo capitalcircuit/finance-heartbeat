@@ -1,65 +1,70 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.43% at 6,923.22, with 191 of 503 stocks higher. Information Technology leads (+2.61%) and Consumer Staples lags (−0.79%).
+The S&P 500 is up 0.44% at 6,923.95, with 219 of 503 stocks higher. Information Technology leads (+2.54%) and Communication Services lags (−0.67%).
 
 **Market**
-Nasdaq +0.85%, Dow −0.05% and Russell 2000 −0.20%. 10-year Treasury yield 4.85%, up 1 bp; dollar index 106.36 (+0.61%); gold 3,656.90 (−2.17%); WTI crude 77.76 (+2.21%).
+Nasdaq +0.74%, Dow +0.02% and Russell 2000 −0.10%. 10-year Treasury yield 4.87%, up 3 bp; dollar index 106.42 (+0.67%); gold 3,646.70 (−2.45%); WTI crude 77.88 (+2.37%).
+The outlier across assets is Dollar Index: +0.67%, a 2.1 standard deviation move.
 
 **Volatility**
-VIX 25.11 (−1.14%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 5.7% below its 200-day average; 2-day RSI 29.
+VIX 24.63 (−3.03%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 5.7% below its 200-day average; 2-day RSI 30.
 
 **Movers**
-Up: JBL +14.62% (reported earnings before the open); SNDK +9.87% (with other information technology stocks); WDC +8.58% (with other information technology stocks); STX +8.38% (earnings or outlook news).
-Down: ACN −6.10% (with other information technology stocks); OMC −4.13% (with other communication services stocks); CTSH −3.33% (deal news); CRM −3.33% (with other information technology stocks).
+Up: JBL +15.28% (reported earnings before the open); SNDK +9.28% (with other information technology stocks); TRMB +8.06% (earnings or outlook news); P +8.03% (with other information technology stocks).
+Down: ACN −5.90% (with other information technology stocks); OMC −4.30% (with other communication services stocks); CRM −3.79% (an analyst rating change); COIN −3.53% (Bitcoin −4.43%).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
 Largest insider purchases, 30 days: FLG, $50.08M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
+**Crypto**
+Bitcoin $43,037 (−4.43% in 24h, −32.4% in 30 days); Ether $1,322 (−4.61% in 24h, −25.8% in 30 days).
+Total market value $1.63T (−5.91%); Bitcoin share 52.9%; Fear & Greed index 6, extreme fear (5 a day earlier).
+
 **Watch next**
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
 - Thursday before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
-- Thursday before the open: Cintas Corporation (CTAS) reports earnings; analysts expect EPS of $1.36.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,923.22 | +0.43% | -4.61% | -6.65% |
-| Nasdaq | 23,301.94 | +0.85% | -3.16% | -4.93% |
-| Dow | 47,688.19 | -0.05% | -6.01% | -7.60% |
-| Russell 2000 | 2,580.37 | -0.20% | -5.65% | -5.93% |
-| VIX | 25.11 | -1.14% | +21.13% | -1.37% |
-| 10Y Yield | 4.85 | +0.29% | -1.70% | -5.23% |
-| Dollar Index | 106.36 | +0.61% | +1.64% | +2.72% |
-| Gold | 3,656.90 | -2.17% | -3.81% | -5.09% |
-| Oil (WTI) | 77.76 | +2.21% | -5.18% | -9.29% |
-| Bitcoin | 43,168.91 | -2.41% | -8.02% | -33.44% |
+| S&P 500 | 6,923.95 | +0.44% | -4.60% | -6.64% |
+| Nasdaq | 23,276.38 | +0.74% | -3.27% | -5.03% |
+| Dow | 47,722.96 | +0.02% | -5.94% | -7.53% |
+| Russell 2000 | 2,583.03 | -0.10% | -5.55% | -5.83% |
+| VIX | 24.63 | -3.03% | +18.81% | -3.26% |
+| 10Y Yield | 4.87 | +0.58% | -1.42% | -4.96% |
+| Dollar Index | 106.42 | +0.67% | +1.70% | +2.78% |
+| Gold | 3,646.70 | -2.45% | -4.08% | -5.35% |
+| Oil (WTI) | 77.88 | +2.37% | -5.04% | -9.15% |
+| Bitcoin | 43,037.00 | -4.43% | -8.46% | -33.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 677.22 | +2.96% | +4.00% | +8.11% |
-| AVGO | 359.90 | +2.84% | +13.76% | +7.95% |
-| PLTR | 182.32 | +2.45% | -3.23% | +13.67% |
-| NVDA | 121.24 | +1.69% | -8.72% | -22.35% |
-| AMZN | 248.16 | -1.08% | -3.64% | -3.72% |
-| AAPL | 325.82 | -0.57% | -7.51% | -7.64% |
-| TSLA | 365.25 | -0.26% | +4.65% | -3.82% |
-| GOOGL | 262.01 | -0.21% | -7.27% | -7.65% |
-| BRK-B | 553.29 | -0.17% | -3.18% | -6.67% |
-| XOM | 146.43 | -0.14% | -10.34% | -12.25% |
-| MSFT | 421.82 | -0.11% | -7.88% | -18.57% |
-| JPM | 290.40 | -0.00% | -7.13% | -14.14% |
+| AVGO | 360.24 | +2.94% | +13.87% | +8.05% |
+| META | 674.10 | +2.49% | +3.52% | +7.61% |
+| PLTR | 180.70 | +1.54% | -4.09% | +12.66% |
+| AMZN | 247.75 | -1.24% | -3.81% | -3.88% |
+| NVDA | 120.69 | +1.23% | -9.14% | -22.71% |
+| MSFT | 420.37 | -0.45% | -8.20% | -18.85% |
+| AAPL | 326.27 | -0.43% | -7.38% | -7.51% |
+| TSLA | 364.71 | -0.40% | +4.49% | -3.96% |
+| GOOGL | 261.78 | -0.30% | -7.35% | -7.73% |
+| XOM | 146.42 | -0.14% | -10.34% | -12.26% |
+| JPM | 290.12 | -0.10% | -7.22% | -14.22% |
+| BRK-B | 554.05 | -0.04% | -3.05% | -6.54% |
 
-**Top gainers:** XENE +26.93% · WOR +18.92% · FRVO +18.07% · ALKS +17.04% · ORKA +13.81% · JBL +14.83% · EXK +13.81% · CBRS +11.79%
-**Top losers:** AG -13.98% · PRAX -10.49% · AXSM -8.32% · HEI -7.38% · HEI-A -6.68% · ACN -6.21% · TTC -5.95% · COCO -5.63%
-**Most active:** NVDA +1.69% · SNDK +9.79% · ANT +1.73% · STLA -7.73% · SPCX +0.36% · IREN +0.63% · INTC +3.35% · CRWV +8.80%
+**Top gainers:** XENE +25.51% · WOR +19.25% · ALKS +19.35% · FRVO +15.11% · JBL +15.19% · ORKA +14.00% · EXK +13.88% · CBRS +11.74%
+**Top losers:** AG -13.72% · PRAX -9.86% · RKLB -8.17% · AXSM -7.89% · HEI -7.21% · HEI-A -6.75% · MSTR -6.98% · TMDX -5.81%
+**Most active:** NVDA +1.23% · ANT +1.72% · SNDK +9.47% · STLA -7.67% · SPCX -0.13% · IREN -0.13% · INTC +3.06% · CRWV +7.95%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -124,14 +129,15 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Property Play: Major technology partnership announced to make buildings healthier](https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html)
-- [10 mid-cap U.S. materials stocks with the weakest momentum grades include ALB, AA, HL, MP](https://seekingalpha.com/news/4683354-10-mid-cap-us-materials-stocks-with-the-weakest-momentum-grades-include-alb-aa-hl-mp?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ionis, Hims & Hers lead mid-cap healthcare laggards with low momentum grades](https://seekingalpha.com/news/4682449-ionis-hims-hers-lead-mid-cap-healthcare-laggards-with-low-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AMC, Anterix lead mid-cap communication services stocks with top momentum scores](https://seekingalpha.com/news/4683270-amc-anterix-lead-mid-cap-communication-services-stocks-with-top-momentum-scores?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dow on track to decline for six straight sessions while U.S. indexes are mixed](https://seekingalpha.com/news/4683347-nasdaq-composite-sp500-dow-jones-wall-street?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Eli Lilly granted EU approval for Foundayo in obesity and diabetes](https://seekingalpha.com/news/4683362-eli-lilly-wins-eu-nod-foundayo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vestis, RXO and Bloom Energy lead industrial stock winners in 2026](https://seekingalpha.com/news/4683336-vestis-rxo-and-bloom-energy-lead-industrial-stock-winners-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Business inventories rise slightly less than expected in October; retail inventories climb](https://seekingalpha.com/news/4683353-business-inventories-rise-slightly-less-than-expected-in-october-retail-inventories-climb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CarMax Q3 2027 Earnings Preview](https://seekingalpha.com/news/4683385-carmax-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10 mid-cap U.S. materials stocks with the highest momentum grades include SXT, CLF, AXTA and ATR](https://seekingalpha.com/news/4683363-10-mid-cap-us-materials-stocks-with-the-highest-momentum-grades-include-sxt-clf-axta-and-atr?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [RENN Fund declares $0.023 dividend](https://seekingalpha.com/news/4683379-renn-fund-declares-0_023-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Samsung ups Texas investment to $133 billion, will build three more chip fabs](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html)
+- [‘Hawkishness on China is here to stay,’ says Rockefeller Capital’s Ruchir Sharma](https://seekingalpha.com/news/4683366-hawkishness-on-china-is-here-to-stay-says-rockefeller-capital-s-ruchir-sharma?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Alumis, Avenzo Therapeutics, lead small-cap healthcare laggards with low momentum grades](https://seekingalpha.com/news/4682456-alumis-avenzo-therapeutics-lead-small-cap-healthcare-laggards-with-low-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jefferies sees +50% upside for Vita Coco with short-term disruptions expected to clear](https://seekingalpha.com/news/4683364-jefferies-sees-plus-50-percent-upside-for-vita-coco-with-short-term-disruptions-expected-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AMD climbs after Trump considers expanding chip exports to China](https://seekingalpha.com/news/4683333-amd-climbs-after-trump-considers-expanding-chip-exports-to-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low](https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
