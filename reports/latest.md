@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,677.80 (−1.61%); WTI crude 78.74 (+3.50%).
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.58 (+0.82%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
 The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
 
 **Volatility**
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,073 (−2.38% in 24h, −32.4% in 30 days); Ether $1,353 (−3.26% in 24h, −25.8% in 30 days).
-Total market value $1.66T (−4.84%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,039 (−2.46% in 24h, −32.4% in 30 days); Ether $1,352 (−3.38% in 24h, −25.8% in 30 days).
+Total market value $1.66T (−4.82%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -40,10 +40,10 @@ Total market value $1.66T (−4.84%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.59 | +0.82% | +1.86% | +2.94% |
-| Gold | 3,677.80 | -1.61% | -3.26% | -4.55% |
-| Oil (WTI) | 78.74 | +3.50% | -3.99% | -8.14% |
-| Bitcoin | 44,073.00 | -2.38% | -6.31% | -32.21% |
+| Dollar Index | 106.58 | +0.82% | +1.85% | +2.93% |
+| Gold | 3,676.50 | -1.65% | -3.30% | -4.58% |
+| Oil (WTI) | 78.72 | +3.47% | -4.01% | -8.17% |
+| Bitcoin | 44,039.00 | -2.46% | -6.15% | -32.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,23 +63,30 @@ Total market value $1.66T (−4.84%); Bitcoin share 53.3%; Fear & Greed index 6,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 42 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (4 new, 35 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [GAM](https://www.sec.gov/Archives/edgar/data/1317435/000004041726000062/0000040417-26-000062-index.htm) | Priest Jeffrey W | President & CEO | $107.99K | 8.3 | +11.2% | 2026-12-16 |
+| [LFMD](https://www.sec.gov/Archives/edgar/data/1703619/000091228226001682/0000912282-26-001682-index.htm) | Kavthekar Atul | Chief Financial Officer | $25.03K | 6.6 | +5.0% | 2026-12-14 |
+| [SIF](https://www.sec.gov/Archives/edgar/data/1792549/000179254926000041/0001792549-26-000041-index.htm) | Topline Capital Management, Llc & Mcbirney Collin | See Explanation in Footnotes | $2.11M | 3.8 | +16.2% | 2026-12-16 |
+| [JOF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000544/0001510281-26-000544-index.htm) | Saba Capital Management, L.P. | 10% Owner | $231.46K | 0.9 | +0.8% | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
 - **CTRN** (Citi Trends Inc): 5 insiders, $371.52K
+- **LFMD** (LifeMD, Inc.): 5 insiders, $311.02K
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
+- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 4 insiders, $384.86K
 - **REI** (RING ENERGY, INC.): 4 insiders, $351.85K
-- **LFMD** (LifeMD, Inc.): 4 insiders, $285.99K
 - **OPAL** (OPAL Fuels Inc.): 4 insiders, $172.91K
 - **OSTX** (OS Therapies Inc): 4 insiders, $164.47K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 4 insiders, $160.42K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
-- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $276.86K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
@@ -132,10 +139,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Orchid Island Capital authorizes a new stock buyback after completing prior program](https://seekingalpha.com/news/4683614-orchid-island-capital-authorizes-new-stock-buyback-after-completing-prior-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Northern Oil to sell Texas Delaware Basin assets for $406M, buy New Mexico assets for $194M](https://seekingalpha.com/news/4683601-northern-oil-to-sell-texas-delaware-basin-assets-for-406m-buy-new-mexico-assets-for-194m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron’s earnings report is expected to show major growth — but Wall Street is jittery](https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories)
-- [Uber snaps record losing streak as robotaxi pressure drags on the stock](https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html)
+- [Hudson Pacific signs renewal lease with Google at Rincon Center](https://seekingalpha.com/news/4683616-hudson-pacific-signs-renewal-lease-with-google-at-rincon-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Veradigm GAAP EPS of -$3.14, revenue of $577.8M](https://seekingalpha.com/news/4683615-veradigm-gaap-eps-of-3_14-revenue-of-577_8m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
