@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.51%, Nasdaq 100 +1.05%, Dow +0.01% and Russell 2000 +0.24%. Largest S&P 500 pre-market move: JBL +4.29%.
+U.S. index futures: S&P 500 +0.50%, Nasdaq 100 +1.08%, Dow +0.01% and Russell 2000 +0.26%. Largest S&P 500 pre-market move: JBL +4.71%.
 
 **Movers**
-Up: JBL +4.29%; P +3.99%; MU +3.73%; MRVL +3.71%; BE +3.62%; TER +3.55%.
-Down: SLB −1.88%; SPG −1.60%.
+Up: JBL +4.71%; P +3.99%; MU +3.87%; WDC +3.86%; BE +3.85%; STX +3.78%.
+Down: SLB −1.88%; NEM −1.72%; SPG −1.60%.
 
 **Macro**
-Oil (WTI) 77.19 (+1.46%); Gold 3,675.10 (−1.69%); 10-year Treasury yield 4.84%; Dollar index 106.32 (+0.56%).
+Oil (WTI) 77.16 (+1.42%); Gold 3,677.10 (−1.63%); 10-year Treasury yield 4.84%; Dollar index 106.39 (+0.63%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.75%; Germany DAX −0.68%; UK FTSE 100 −0.76%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.65%; Germany DAX −0.65%; UK FTSE 100 −0.70%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $44,026 (−3.19% in 24h, −31.9% in 30 days); Ether $1,373 (−1.28% in 24h, −24.0% in 30 days).
-Total market value $1.67T (−4.53%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,009 (−3.24% in 24h, −31.9% in 30 days); Ether $1,371 (−1.38% in 24h, −24.0% in 30 days).
+Total market value $1.67T (−4.64%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.67T (−4.53%); Bitcoin share 53.1%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.62 | +0.04% | +12.78% | +7.46% |
+| VIX | 24.56 | -0.20% | +12.51% | +7.20% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.33 | +0.39% | +1.52% | +2.82% |
-| Gold | 3,673.20 | -1.74% | -3.38% | -4.67% |
-| Oil (WTI) | 77.17 | +1.43% | -5.90% | -9.97% |
-| Bitcoin | 44,026.00 | -3.19% | -6.33% | -32.22% |
+| Dollar Index | 106.35 | +0.41% | +1.54% | +2.84% |
+| Gold | 3,678.00 | -1.61% | -3.26% | -4.54% |
+| Oil (WTI) | 77.11 | +1.35% | -5.97% | -10.04% |
+| Bitcoin | 44,009.00 | -3.24% | -6.30% | -32.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,8 +58,12 @@ Total market value $1.67T (−4.53%); Bitcoin share 53.1%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 5 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BRSL](https://www.sec.gov/Archives/edgar/data/1967798/000161976226000087/0001619762-26-000087-index.htm) | Drago Enrico | Director | $3.94M | 4.8 |  | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.09M
@@ -123,12 +127,14 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [NGL Energy Partners LP PFD UNIT CL B raises dividend by 3.2% to $0.7232](https://seekingalpha.com/news/4683203-ngl-energy-partners-lp-pfd-unit-cl-b-raises-dividend-by-32-to-07232?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.](https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c?mod=mw_rss_topstories)
-- [Trump's economic approval remains underwater; CNBC poll shows](https://seekingalpha.com/news/4683195-trumps-economic-approval-remains-underwater-cnbc-poll-shows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ABM Industries raises dividend by 11% to $0.3225](https://seekingalpha.com/news/4683197-abm-industries-raises-dividend-by-11-to-03225?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bayer and China's Ribo to develop heart disease therapies in a deal worth up to $1.1B](https://seekingalpha.com/news/4683198-bayer-ribo-ink-licensing-deal-develop-heart-drugs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show](https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories)
+- [YieldMax JP Option Income Strategy ETF declares $0.041 dividend](https://seekingalpha.com/news/4683229-yieldmax-jp-option-income-strategy-etf-declares-0_041-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax INTC Option Income Strategy ETF declares $0.2191 dividend](https://seekingalpha.com/news/4683228-yieldmax-intc-option-income-strategy-etf-declares-0_2191-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rory McIlroy to design 2031 Ryder Cup golf course in Spain](https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html)
+- [YieldMax HOOD Option Income Strategy ETF declares $0.1983 dividend](https://seekingalpha.com/news/4683227-yieldmax-hood-option-income-strategy-etf-declares-0_1983-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax HIMS Option Income Strategy ETF declares $0.0489 dividend](https://seekingalpha.com/news/4683226-yieldmax-hims-option-income-strategy-etf-declares-0_0489-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax™ GOOGL Option Income Strategy ETF declares $0.0506 dividend](https://seekingalpha.com/news/4683225-yieldmax-googl-option-income-strategy-etf-declares-0_0506-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax GME Option Income Strategy ETF declares $0.1224 dividend](https://seekingalpha.com/news/4683224-yieldmax-gme-option-income-strategy-etf-declares-0_1224-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax Gold Miners Option Income Strategy ETF declares $0.0621 dividend](https://seekingalpha.com/news/4683223-yieldmax-gold-miners-option-income-strategy-etf-declares-0_0621-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
