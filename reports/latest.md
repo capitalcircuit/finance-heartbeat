@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 12:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 12:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 12:36 PM ET)_
+
 **Bottom line**
 The S&P 500 is up 0.57% at 6,932.46, with 306 of 503 stocks higher. Information Technology leads (+2.54%) and Communication Services lags (−0.66%).
 
@@ -33,39 +35,42 @@ Total market value $1.63T (−6.13%); Bitcoin share 52.9%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,932.46 | +0.57% | -4.49% | -6.53% |
-| Nasdaq | 23,235.76 | +0.56% | -3.44% | -5.20% |
-| Dow | 47,827.09 | +0.24% | -5.73% | -7.33% |
-| Russell 2000 | 2,593.08 | +0.29% | -5.18% | -5.46% |
-| VIX | 24.39 | -3.98% | +17.66% | -4.20% |
-| 10Y Yield | 4.89 | +1.07% | -0.93% | -4.49% |
-| Dollar Index | 106.58 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,644.30 | -2.51% | -4.14% | -5.42% |
-| Oil (WTI) | 78.17 | +2.75% | -4.68% | -8.81% |
-| Bitcoin | 42,834.00 | -4.42% | -8.79% | -34.00% |
+| Nasdaq | 23,307.44 | +0.87% | -3.14% | -4.91% |
+| Dow | 47,928.90 | +0.45% | -5.53% | -7.13% |
+| Russell 2000 | 2,593.94 | +0.32% | -5.15% | -5.43% |
+| VIX | 24.31 | -4.29% | +17.27% | -4.52% |
+| 10Y Yield | 4.89 | +1.12% | -0.89% | -4.45% |
+| Dollar Index | 106.59 | +0.82% | +1.85% | +2.94% |
+| Gold | 3,641.80 | -2.58% | -4.21% | -5.48% |
+| Oil (WTI) | 78.28 | +2.89% | -4.55% | -8.68% |
+| Bitcoin | 42,914.00 | -4.64% | -8.42% | -33.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 357.64 | +2.20% | +13.04% | +7.27% |
-| TSLA | 361.20 | -1.36% | +3.49% | -4.88% |
-| PLTR | 180.25 | +1.29% | -4.33% | +12.38% |
-| META | 666.15 | +1.28% | +2.30% | +6.34% |
-| AMZN | 248.26 | -1.04% | -3.61% | -3.68% |
-| AAPL | 324.94 | -0.84% | -7.76% | -7.89% |
-| BRK-B | 558.14 | +0.70% | -2.34% | -5.85% |
-| NVDA | 119.85 | +0.53% | -9.77% | -23.24% |
-| MSFT | 423.87 | +0.38% | -7.43% | -18.17% |
-| JPM | 289.65 | -0.26% | -7.37% | -14.36% |
-| XOM | 146.69 | +0.04% | -10.18% | -12.09% |
-| GOOGL | 262.47 | -0.04% | -7.10% | -7.49% |
+| AVGO | 358.40 | +2.42% | +13.29% | +7.50% |
+| PLTR | 181.29 | +1.87% | -3.78% | +13.03% |
+| META | 668.50 | +1.64% | +2.66% | +6.72% |
+| TSLA | 362.39 | -1.04% | +3.83% | -4.57% |
+| MSFT | 425.86 | +0.85% | -7.00% | -17.79% |
+| NVDA | 120.16 | +0.79% | -9.53% | -23.04% |
+| BRK-B | 558.40 | +0.75% | -2.29% | -5.81% |
+| AMZN | 249.19 | -0.67% | -3.24% | -3.32% |
+| AAPL | 325.83 | -0.56% | -7.51% | -7.64% |
+| GOOGL | 263.70 | +0.43% | -6.67% | -7.06% |
+| XOM | 147.03 | +0.27% | -9.97% | -11.89% |
+| JPM | 290.88 | +0.16% | -6.98% | -14.00% |
 
-**Top gainers:** ALKS +23.04% · XENE +23.18% · FRVO +20.81% · WOR +16.61% · ORKA +14.87% · JBL +13.60% · GRAL +13.24% · CBRS +11.33%
-**Top losers:** AG -14.49% · RKLB -11.04% · AXSM -10.13% · MSTR -7.40% · PRAX -7.07% · TTAN -7.09% · MNSO -6.99% · HEI -6.87%
-**Most active:** NVDA +0.52% · ANT +0.65% · SNDK +7.63% · SPCX -1.71% · STLA -9.11% · INTC +1.52% · IREN -0.89% · GRAB -3.10%
+**Top gainers:** XENE +23.45% · ALKS +23.38% · FRVO +21.55% · WOR +15.79% · ORKA +14.79% · JBL +13.55% · GRAL +13.73% · EXK +12.24%
+**Top losers:** AG -13.60% · RKLB -10.45% · AXSM -9.71% · MSTR -7.03% · MNSO -6.55% · HEI -6.35% · PRAX -6.11% · TTAN -6.08%
+**Most active:** NVDA +0.79% · ANT +1.72% · SNDK +8.02% · SPCX -1.41% · STLA -9.14% · INTC +1.62% · IREN -0.63% · GRAB -2.65%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 11 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [RBCAA](https://www.sec.gov/Archives/edgar/data/1078587/000107858726000002/0001078587-26-000002-index.htm) | Trager Steve | 10% Owner, Director, EXECUTIVE CHAIR & CEO | $46.35M | 9.4 | +142.1% | 2026-12-14 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -129,12 +134,11 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Nordson outlines FY2027 sales of $3.245B-$3.365B with adjusted EPS of $12.85-$13.55, backed by $815M backlog](https://seekingalpha.com/news/4683468-nordson-outlines-fy2027-sales-of-3_245b-3_365b-with-adjusted-eps-of-12_85-13_55-backed-by?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology](https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html)
-- [Costco Wholesale shares snap seven-session losing streak](https://seekingalpha.com/news/4683461-costco-wholesale-shares-snap-seven-session-losing-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Google unveils AI model that finds software vulnerabilities, counters automated cyberattacks](https://seekingalpha.com/news/4683458-google-unveils-ai-model-that-finds-software-vulnerabilities-counters-automated-cyberattacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Leidos sensor technology advances in Lockheed Martin missile program](https://seekingalpha.com/news/4683465-leidos-sensor-technology-advances-in-lockheed-martin-missile-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Merck RSV shot approved for additional indication in EU](https://seekingalpha.com/news/4683464-merck-rsv-shot-granted-additional-indication-in-eu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia and Oracle among large-cap tech stocks with weakest momentum grades](https://seekingalpha.com/news/4683337-nvidia-and-oracle-among-large-cap-tech-stocks-with-weakest-momentum-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html)
+- [Market trends are still bearish, says Renaissance Macro’s Jeff deGraaf](https://seekingalpha.com/news/4683469-market-trends-are-still-bearish-says-renaissance-macro-s-jeff-degraaf?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters (update)](https://seekingalpha.com/news/4683427-openai-seeing-resistance-from-banks-for-expanded-credit-ahea-of-ipo-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Software stocks could stage a comeback next year — and these 6 were just named top picks](https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
