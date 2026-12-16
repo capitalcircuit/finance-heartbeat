@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:35 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:38 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,677.50 (−1.62%); WTI crude 78.79 (+3.56%).
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.58 (+0.82%); gold 3,678.50 (−1.59%); WTI crude 78.83 (+3.61%).
 The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
 
 **Volatility**
@@ -23,7 +23,7 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,989 (−2.88% in 24h, −32.6% in 30 days); Ether $1,352 (−3.80% in 24h, −25.7% in 30 days).
+Bitcoin $43,980 (−2.80% in 24h, −32.6% in 30 days); Ether $1,351 (−3.84% in 24h, −25.7% in 30 days).
 Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
@@ -40,10 +40,10 @@ Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.59 | +0.82% | +1.85% | +2.94% |
-| Gold | 3,677.50 | -1.62% | -3.27% | -4.55% |
-| Oil (WTI) | 78.79 | +3.56% | -3.93% | -8.08% |
-| Bitcoin | 43,989.00 | -2.88% | -6.35% | -32.23% |
+| Dollar Index | 106.58 | +0.82% | +1.85% | +2.93% |
+| Gold | 3,678.50 | -1.59% | -3.24% | -4.53% |
+| Oil (WTI) | 78.83 | +3.61% | -3.88% | -8.04% |
+| Bitcoin | 43,980.00 | -2.80% | -6.30% | -32.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,7 +65,7 @@ Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (4 new, 73 filings checked)
+## 🟢 Insider Buys (4 new, 94 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [OXM](https://www.sec.gov/Archives/edgar/data/1296939/000007528826000110/0000075288-26-000110-index.htm) | Chubb Thomas Caldecot Iii | CEO and President, Director | $60.42K | 6.8 | +7.4% | 2026-12-15 |
@@ -139,14 +139,14 @@ Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Toll Brothers declares $0.26 dividend](https://seekingalpha.com/news/4683598-toll-brothers-declares-0_26-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Americold Realty Trust declares $0.23 dividend](https://seekingalpha.com/news/4683596-americold-realty-trust-declares-0_23-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Winnebago declares $0.36 dividend](https://seekingalpha.com/news/4683594-winnebago-declares-0_36-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lennar Non-GAAP EPS of $0.79 misses by $0.64, revenue of $7.6B misses by $1.17B](https://seekingalpha.com/news/4683593-lennar-non-gaap-eps-of-0_79-misses-by-0_64-revenue-of-7_6b-misses-by-1_17b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AgomAb Therapeutics gains 11%, rebounding from longer-term slide](https://seekingalpha.com/news/4683504-agomab-therapeutics-gains-11-rebounding-from-longer-term-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Equinor delays expected restart of Visund platform by another four weeks](https://seekingalpha.com/news/4683578-equinor-delays-expected-restart-of-visund-platform-by-another-four-weeks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [McRae GAAP EPS of $1.22, revenue of $34.38M](https://seekingalpha.com/news/4683591-mcrae-gaap-eps-of-1_22-revenue-of-34_38m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Foghorn falls after Eli Lilly ends collaboration agreement](https://seekingalpha.com/news/4683590-foghorn-falls-after-eli-lilly-ends-collaboration-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Credit card delinquencies hold steady, charge-offs tick up: November Credit Pulse](https://seekingalpha.com/news/4683551-credit-card-delinquencies-hold-steady-charge-offs-tick-up-november-credit-pulse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement](https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html)
-- [Arqit Quantum slumps 14% as recent retreat resumes](https://seekingalpha.com/news/4683505-arqit-quantum-slumps-14-as-recent-retreat-resumes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Banner CEO Mark Grescovich to step down in 2027; successor revealed](https://seekingalpha.com/news/4683586-banner-ceo-mark-grescovich-to-step-down-in-2027-successor-revealed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [HBT Financial sets new $30M stock buyback plan](https://seekingalpha.com/news/4683584-hbt-financial-sets-new-30m-stock-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ReeXploration launches $0.3M non-brokered private placement offering](https://seekingalpha.com/news/4683579-reexploration-launches-03m-non-brokered-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
