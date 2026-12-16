@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.05% and Dow +0.34%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.71%, Nasdaq 100 +1.14% and Dow +0.35%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.08%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.93%.
 
 **Europe**
-Euro Stoxx 50 −0.44%; Germany DAX −0.52%; UK FTSE 100 −0.66%; France CAC 40 −0.74%.
+Euro Stoxx 50 −0.37%; Germany DAX −0.45%; UK FTSE 100 −0.57%; France CAC 40 −0.68%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.07 (+0.18%); Dollar-yuan (USD/CNY) 6.714 (+0.34%); Euro (EUR/USD) 1.072 (−0.47%); Oil (WTI) 76.46 (+0.50%); Gold 3,686.40 (−1.38%); 10-year Treasury yield 4.84%.
+Euro (EUR/USD) 1.072 (−0.46%); Oil (WTI) 76.48 (+0.53%); Gold 3,680.50 (−1.54%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
 China: Xi Jinping warns of ‘pitfalls’ as China builds modern industrial system
 Global: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
-Europe: Government to propose £150 fee on all households to fund BBC
+Europe: UK inflation rate remains at 3.6%
 
 **Crypto**
-Bitcoin $44,144 (−1.02% in 24h, −31.9% in 30 days); Ether $1,377 (+0.43% in 24h, −24.3% in 30 days).
-Total market value $1.67T (−1.42%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,135 (−1.22% in 24h, −31.9% in 30 days); Ether $1,377 (+0.24% in 24h, −24.3% in 30 days).
+Total market value $1.67T (−1.64%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -36,12 +36,12 @@ Total market value $1.67T (−1.42%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.39 | -0.89% | +11.73% | +6.46% |
+| VIX | 24.37 | -0.98% | +11.64% | +6.37% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.23 | +0.29% | +1.42% | +2.72% |
-| Gold | 3,685.80 | -1.40% | -3.05% | -4.34% |
-| Oil (WTI) | 76.46 | +0.50% | -6.77% | -10.80% |
-| Bitcoin | 44,144.00 | -1.02% | -6.19% | -32.12% |
+| Dollar Index | 106.29 | +0.35% | +1.48% | +2.78% |
+| Gold | 3,680.00 | -1.55% | -3.20% | -4.49% |
+| Oil (WTI) | 76.36 | +0.37% | -6.89% | -10.92% |
+| Bitcoin | 44,135.00 | -1.22% | -6.07% | -32.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,6 +126,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [European indexes retreat ahead of ECB policy decision](https://seekingalpha.com/news/4683134-european-stocks-retreat-ahead-of-ecb-policy-decision?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
