@@ -1,21 +1,21 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 1.31% at 6,983.94, with 319 of 503 stocks higher. Information Technology leads (+4.50%) and Consumer Staples lags (−0.30%).
+The S&P 500 is up 1.22% at 6,977.41, with 305 of 503 stocks higher. Information Technology leads (+4.31%) and Consumer Staples lags (−0.45%).
 
 **Market**
-Nasdaq +1.75% and Dow +0.57%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,669.70 (−1.83%); WTI crude 78.77 (+3.54%).
-The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
+Nasdaq +1.62%, Dow +0.46% and Russell 2000 +1.04%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.57 (+0.80%); gold 3,671.10 (−1.79%); WTI crude 78.85 (+3.64%).
+The outlier across assets is Dollar Index: +0.80%, a 2.5 standard deviation move.
 
 **Volatility**
-VIX 23.27 (−8.39%), below the S&P 500's 20-day realized volatility of 28.2%. The S&P 500 ETF (SPY) is 4.9% below its 200-day average; 2-day RSI 54.
+VIX 23.37 (−7.99%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.0% below its 200-day average; 2-day RSI 52.
 
 **Movers**
-Up: JBL +20.06% (reported earnings before the open); CIEN +13.69% (with other information technology stocks); P +12.78% (with other information technology stocks); SNDK +12.33% (with other information technology stocks).
-Down: LVS −5.95% (with other consumer discretionary stocks); PFE −4.04%; CMG −3.89% (with other consumer discretionary stocks); ACN −3.80% (earnings or outlook news).
-Heaviest volume against normal: JBL 3.0×.
+Up: JBL +20.23% (reported earnings before the open); CIEN +13.85% (with other information technology stocks); P +12.47% (with other information technology stocks); SNDK +12.43% (with other information technology stocks).
+Down: LVS −5.98% (with other consumer discretionary stocks); ACN −4.75% (earnings or outlook news); PFE −4.31%; CMG −4.23% (with other consumer discretionary stocks).
+Heaviest volume against normal: JBL 3.1×.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,902 (−3.36% in 24h, −32.7% in 30 days); Ether $1,353 (−3.80% in 24h, −25.8% in 30 days).
-Total market value $1.66T (−5.43%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,764 (−3.71% in 24h, −32.7% in 30 days); Ether $1,350 (−4.05% in 24h, −25.8% in 30 days).
+Total market value $1.65T (−5.56%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -34,42 +34,38 @@ Total market value $1.66T (−5.43%); Bitcoin share 53.2%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,983.94 | +1.31% | -3.78% | -5.83% |
-| Nasdaq | 23,509.81 | +1.75% | -2.30% | -4.08% |
-| Dow | 47,986.37 | +0.57% | -5.42% | -7.02% |
-| VIX | 23.27 | -8.39% | +12.25% | -8.60% |
+| S&P 500 | 6,977.41 | +1.22% | -3.87% | -5.92% |
+| Nasdaq | 23,481.49 | +1.62% | -2.42% | -4.20% |
+| Dow | 47,932.87 | +0.46% | -5.52% | -7.12% |
+| Russell 2000 | 2,612.32 | +1.04% | -4.48% | -4.76% |
+| VIX | 23.37 | -7.99% | +12.74% | -8.21% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.59 | +0.82% | +1.85% | +2.94% |
-| Gold | 3,669.70 | -1.83% | -3.47% | -4.76% |
-| Oil (WTI) | 78.77 | +3.54% | -3.95% | -8.11% |
-| Bitcoin | 43,902.00 | -3.36% | -6.36% | -32.24% |
+| Dollar Index | 106.57 | +0.80% | +1.83% | +2.92% |
+| Gold | 3,671.10 | -1.79% | -3.44% | -4.72% |
+| Oil (WTI) | 78.85 | +3.64% | -3.85% | -8.01% |
+| Bitcoin | 43,764.00 | -3.71% | -6.77% | -32.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 364.04 | +4.03% | +15.07% | +9.19% |
-| NVDA | 123.58 | +3.66% | -6.96% | -20.85% |
-| META | 678.79 | +3.20% | +4.24% | +8.36% |
-| PLTR | 183.13 | +2.91% | -2.80% | +14.18% |
-| GOOGL | 265.98 | +1.30% | -5.86% | -6.25% |
-| AAPL | 325.95 | -0.53% | -7.47% | -7.61% |
-| MSFT | 424.45 | +0.51% | -7.30% | -18.06% |
-| AMZN | 249.78 | -0.43% | -3.02% | -3.09% |
-| BRK-B | 556.53 | +0.41% | -2.62% | -6.13% |
-| JPM | 291.60 | +0.41% | -6.74% | -13.78% |
-| XOM | 146.86 | +0.16% | -10.07% | -11.99% |
-| TSLA | 365.87 | -0.09% | +4.83% | -3.65% |
+| AVGO | 363.53 | +3.88% | +14.91% | +9.04% |
+| NVDA | 123.28 | +3.41% | -7.18% | -21.04% |
+| PLTR | 182.88 | +2.76% | -2.94% | +14.02% |
+| GOOGL | 265.92 | +1.28% | -5.88% | -6.27% |
+| AAPL | 325.57 | -0.64% | -7.58% | -7.71% |
+| JPM | 291.80 | +0.48% | -6.68% | -13.72% |
+| AMZN | 249.96 | -0.36% | -2.95% | -3.02% |
+| BRK-B | 556.12 | +0.34% | -2.69% | -6.20% |
+| MSFT | 423.67 | +0.33% | -7.47% | -18.21% |
+| TSLA | 365.34 | -0.23% | +4.68% | -3.79% |
+| XOM | 146.64 | +0.01% | -10.21% | -12.12% |
 
-**Top gainers:** ALKS +28.71% · XENE +26.94% · FRVO +23.42% · JBL +20.04% · EXK +17.24% · CBRS +17.69% · WOR +16.41% · ORKA +16.79%
-**Top losers:** AG -10.24% · AXSM -9.26% · MNSO -7.87% · PRAX -7.76% · TTAN -6.58% · HEI -6.36% · PLBL -5.87% · LVS -5.94%
-**Most active:** NVDA +3.66% · ANT +2.85% · SPCX -0.40% · SNDK +12.25% · INTC +5.80% · IREN +4.60% · STLA -9.77% · NOK +3.69%
+**Top gainers:** ALKS +27.12% · XENE +25.94% · FRVO +22.59% · JBL +20.18% · CBRS +17.69% · EXK +17.39% · TXG +17.31% · ORKA +16.26%
+**Top losers:** AG -10.28% · AXSM -9.47% · PRAX -8.02% · MNSO -7.97% · TTAN -6.97% · HEI -6.33% · LVS -5.94% · PLBL -5.87%
+**Most active:** NVDA +3.41% · ANT +2.05% · SPCX -0.69% · SNDK +12.35% · INTC +5.81% · IREN +4.35% · STLA -9.77% · CRWV +14.48%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [NMZ](https://www.sec.gov/Archives/edgar/data/1266585/000122520826009692/0001225208-26-009692-index.htm) | Lamb David J | Chief Administrative Officer | $41.90K | 0.6 |  | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 7 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -133,8 +129,13 @@ Total market value $1.66T (−5.43%); Bitcoin share 53.2%; Fear & Greed index 6,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Navan & Abercrombie top mid-cap consumer discretionary stocks with A+ Momentum Grade](https://seekingalpha.com/news/4683084-navan-abercrombie-top-mid-cap-consumer-discretionary-stocks-with-a-momentum-grade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Kosmos Energy advances 11%, rebounding after recent slide](https://seekingalpha.com/news/4683517-kosmos-energy-advances-11-rebounding-after-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Howard Lutnick will testify Thursday. He's already started answering questions](https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html)
+- [Tech rally sparks 8% gain in MACOM Technology Solutions Holdings](https://seekingalpha.com/news/4683540-tech-rally-sparks-8-gain-in-macom-technology-solutions-holdings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bloom Energy climbs 8% alongside broad market rally](https://seekingalpha.com/news/4683547-bloom-energy-climbs-8-percent-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SharkNinja bags best Momentum Grade among large-cap consumer discretionary stocks](https://seekingalpha.com/news/4683075-sharkninja-bags-best-momentum-grade-among-large-cap-consumer-discretionary-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Astera Labs gains 12% amid tech rally, Piper Sandler coverage initiation](https://seekingalpha.com/news/4683544-astera-labs-gains-12-amid-tech-rally-piper-sandler-coverage-initiation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vishay Intertechnology climbs 7% amid a broad move higher in chip stocks](https://seekingalpha.com/news/4683521-vishay-intertechnology-climbs-7-amid-a-broad-move-higher-in-chip-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NN, Inc. gains 13% amid broad rally, humanoid robotics business wins](https://seekingalpha.com/news/4683518-nn-inc-gains-13-amid-broad-rally-humanoid-robotics-business-wins?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
