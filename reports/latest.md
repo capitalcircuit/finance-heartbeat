@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.70%, Nasdaq 100 +1.40%, Dow +0.20% and Russell 2000 +0.49%. Largest S&P 500 pre-market move: JBL +11.95%.
+U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.38%, Dow +0.12% and Russell 2000 +0.42%. Largest S&P 500 pre-market move: JBL +14.38%.
 
 **Movers**
-Up: JBL +11.95%; FLEX +5.78%; AMD +5.33%; BE +4.71%; MRVL +4.70%; CIEN +4.67%.
-Down: TXT −1.95%; NEM −1.84%; SPG −1.60%; GD −1.50%.
+Up: JBL +14.38%; AMD +5.62%; FLEX +5.57%; CIEN +4.67%; TER +4.63%; BE +4.47%.
+Down: TXT −1.95%; NEM −1.77%; SPG −1.60%; UNH −1.54%; GD −1.50%.
 
 **Macro**
-Oil (WTI) 77.26 (+1.55%); Gold 3,680.80 (−1.53%); 10-year Treasury yield 4.84%; Dollar index 106.33 (+0.57%).
+Oil (WTI) 77.48 (+1.84%); Gold 3,680.00 (−1.55%); 10-year Treasury yield 4.84%; Dollar index 106.28 (+0.53%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.54%; Germany DAX −0.52%; UK FTSE 100 −0.56%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.47%; Germany DAX −0.48%; UK FTSE 100 −0.55%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $44,204 (−3.54% in 24h, −31.9% in 30 days); Ether $1,375 (−1.92% in 24h, −24.0% in 30 days).
-Total market value $1.67T (−4.30%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,120 (−3.78% in 24h, −31.9% in 30 days); Ether $1,375 (−2.07% in 24h, −24.0% in 30 days).
+Total market value $1.67T (−4.41%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.67T (−4.30%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.39 | -0.89% | +11.73% | +6.46% |
+| VIX | 24.26 | -1.42% | +11.13% | +5.89% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.33 | +0.38% | +1.52% | +2.82% |
-| Gold | 3,680.10 | -1.55% | -3.20% | -4.49% |
-| Oil (WTI) | 77.27 | +1.56% | -5.78% | -9.86% |
-| Bitcoin | 44,204.00 | -3.54% | -5.78% | -31.82% |
+| Dollar Index | 106.28 | +0.34% | +1.48% | +2.78% |
+| Gold | 3,678.90 | -1.58% | -3.23% | -4.52% |
+| Oil (WTI) | 77.49 | +1.85% | -5.51% | -9.60% |
+| Bitcoin | 44,120.00 | -3.78% | -5.97% | -31.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,9 +56,9 @@ Total market value $1.67T (−4.30%); Bitcoin share 53.2%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -123,14 +123,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [YieldMax™ NVDA Option Income Strategy ETF declares $0.0698 dividend](https://seekingalpha.com/news/4683260-yieldmax-nvda-option-income-strategy-etf-declares-0_0698-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax Innovation Option Income Strategy ETF declares $0.1509 dividend](https://seekingalpha.com/news/4683259-yieldmax-innovation-option-income-strategy-etf-declares-0_1509-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax PLTR Option Income Strategy ETF declares $0.2974 dividend](https://seekingalpha.com/news/4683258-yieldmax-pltr-option-income-strategy-etf-declares-0_2974-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax PYPL Option Income Strategy ETF declares $0.1134 dividend](https://seekingalpha.com/news/4683257-yieldmax-pypl-option-income-strategy-etf-declares-0_1134-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax RBLX Option Income Strategy ETF declares $0.2217 dividend](https://seekingalpha.com/news/4683256-yieldmax-rblx-option-income-strategy-etf-declares-0_2217-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax RDDT Option Income Strategy ETF declares $0.0854 dividend](https://seekingalpha.com/news/4683255-yieldmax-rddt-option-income-strategy-etf-declares-0_0854-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax SMCI Option Income Strategy ETF declares $0.0308 dividend](https://seekingalpha.com/news/4683252-yieldmax-smci-option-income-strategy-etf-declares-0_0308-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html)
+- [Harmony Biosciences to buy Neurelis in $1.14B Epilepsy deal](https://seekingalpha.com/news/4683243-harmony-biosciences-to-buy-neurelis-in-114b-epilepsy-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market](https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
