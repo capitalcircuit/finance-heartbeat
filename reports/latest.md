@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +0.95% and Dow +0.28%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.26%) to Taiwan TAIEX (+1.69%).
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +0.89% and Dow +0.23%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.20%) to Taiwan TAIEX (+1.64%).
 
 **Asia**
-Japan Nikkei 225 −0.14%; Hong Kong Hang Seng −0.83%; China Shanghai Composite +0.13%; China Shenzhen Component +0.79%; South Korea KOSPI +0.98%; Taiwan TAIEX +1.69%; Australia ASX 200 −1.26%; India Sensex −0.66%.
+Japan Nikkei 225 −0.17%; Hong Kong Hang Seng −0.83%; China Shanghai Composite +0.13%; China Shenzhen Component +0.79%; South Korea KOSPI +0.83%; Taiwan TAIEX +1.64%; Australia ASX 200 −1.20%; India Sensex −0.84%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.94 (+0.10%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.074 (−0.20%); Oil (WTI) 76.68 (+0.79%); Gold 3,711.10 (−0.72%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.97 (+0.13%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.074 (−0.21%); Oil (WTI) 76.63 (+0.72%); Gold 3,711.80 (−0.70%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: With AI set to transform taxi services, drivers keep faith in human connection
@@ -21,8 +21,8 @@ Global: Nvidia’s Huang admitted to affairs with more foreign nationals, source
 Europe: Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
 
 **Crypto**
-Bitcoin $45,050 (+0.57% in 24h, −31.2% in 30 days); Ether $1,407 (+2.25% in 24h, −23.2% in 30 days).
-Total market value $1.70T (−2.59%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $45,004 (+0.40% in 24h, −31.2% in 30 days); Ether $1,406 (+2.09% in 24h, −23.2% in 30 days).
+Total market value $1.69T (−2.69%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -37,11 +37,10 @@ Total market value $1.70T (−2.59%); Bitcoin share 53.4%; Fear & Greed index 6,
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
-| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.99 | +0.06% | +1.19% | +2.49% |
-| Gold | 3,712.00 | +0.61% | -2.24% | -4.48% |
-| Oil (WTI) | 76.70 | -1.06% | -6.79% | -13.39% |
-| Bitcoin | 45,050.00 | +0.57% | -3.99% | -31.08% |
+| Dollar Index | 106.00 | +0.07% | +1.20% | +2.50% |
+| Gold | 3,711.90 | +0.60% | -2.24% | -4.49% |
+| Oil (WTI) | 76.65 | -1.12% | -6.85% | -13.45% |
+| Bitcoin | 45,004.00 | +0.40% | -4.07% | -31.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,9 +125,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [Nvidia’s Huang admitted to affairs with more foreign nationals, sources say](https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
