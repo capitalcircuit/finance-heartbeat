@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.68%, Nasdaq 100 +1.40%, Dow +0.13% and Russell 2000 +0.45%. Largest S&P 500 pre-market move: JBL +17.75%.
+U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.41%, Dow +0.09% and Russell 2000 +0.41%. Largest S&P 500 pre-market move: JBL +17.71%.
 
 **Movers**
-Up: JBL +17.75%; FLEX +7.96%; AMD +7.75%; TER +5.49%; BE +5.30%; CIEN +5.27%.
-Down: UNH −2.28%; NEM −2.02%; TXT −1.95%; SPG −1.60%; CRM −1.54%; GD −1.50%.
+Up: JBL +17.71%; AMD +6.79%; FLEX +6.61%; TER +5.57%; STX +5.35%; CIEN +5.28%.
+Down: PGR −6.50%; UNH −3.09%; NEM −2.36%; TXT −1.92%; SPG −1.60%; CTSH −1.59%.
 
 **Macro**
-Oil (WTI) 77.52 (+1.89%); Gold 3,679.10 (−1.58%); 10-year Treasury yield 4.84%; Dollar index 106.30 (+0.54%).
+Oil (WTI) 77.72 (+2.16%); Gold 3,666.80 (−1.91%); 10-year Treasury yield 4.84%; Dollar index 106.30 (+0.55%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.39%; Germany DAX −0.42%; UK FTSE 100 −0.48%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.39%; Germany DAX −0.41%; UK FTSE 100 −0.47%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $44,031 (−4.03% in 24h, −31.5% in 30 days); Ether $1,374 (−1.93% in 24h, −23.8% in 30 days).
-Total market value $1.67T (−5.29%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,901 (−4.16% in 24h, −31.5% in 30 days); Ether $1,372 (−2.20% in 24h, −23.8% in 30 days).
+Total market value $1.66T (−5.53%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,11 @@ Total market value $1.67T (−5.29%); Bitcoin share 53.1%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.27 | -1.38% | +11.18% | +5.94% |
+| VIX | 24.23 | -1.54% | +10.99% | +5.76% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.29 | +0.35% | +1.48% | +2.79% |
-| Gold | 3,679.20 | -1.58% | -3.22% | -4.51% |
-| Oil (WTI) | 77.46 | +1.81% | -5.55% | -9.64% |
-| Bitcoin | 44,031.00 | -4.03% | -6.17% | -32.10% |
+| Dollar Index | 106.30 | +0.36% | +1.49% | +2.79% |
+| Gold | 3,669.40 | -1.84% | -3.48% | -4.77% |
+| Bitcoin | 43,901.00 | -4.16% | -6.56% | -32.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,12 +57,8 @@ Total market value $1.67T (−5.29%); Bitcoin share 53.1%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (1 new, 12 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [VANI](https://www.sec.gov/Archives/edgar/data/1624919/000175392626002433/0001753926-26-002433-index.htm) | Williams Gregg | 10% Owner, Director | $352.82K | 1.0 | +0.6% | 2026-12-15 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 3 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -127,16 +122,13 @@ Total market value $1.67T (−5.29%); Bitcoin share 53.1%; Fear & Greed index 6,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Veralto raises dividend by 15.4% to $0.15](https://seekingalpha.com/news/4683288-veralto-raises-dividend-by-154-to-015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Freeport-McMoRan declares $0.15 dividend](https://seekingalpha.com/news/4683287-freeport-mcmoran-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says](https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories)
-- [Southern Michigan declares $0.17 dividend](https://seekingalpha.com/news/4683285-southern-michigan-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [John Wiley & Sons, Inc. declares $0.3575 dividend](https://seekingalpha.com/news/4683284-john-wiley-and-sons-inc-declares-0_3575-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [John Wiley & Sons declares $0.3575 dividend](https://seekingalpha.com/news/4683283-john-wiley-and-sons-declares-0_3575-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chicago Atlantic Real Estate Finance declares $0.47 dividend](https://seekingalpha.com/news/4683282-chicago-atlantic-real-estate-finance-declares-0_47-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Merck says Lipfendra outperformed in late-stage trial with cholesterol therapy](https://seekingalpha.com/news/4683278-merck-posts-late-stage-trial-win-lipfendra?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Apple is capping Siri AI just as it gives users more reasons to try it](https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html)
-- [The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.](https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories)
+- [Most undervalued real estate stocks to watch before year-end](https://seekingalpha.com/news/4683294-most-undervalued-real-estate-stocks-to-watch-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AppLovin to acquire Criteo for $1.5B in all-cash deal](https://seekingalpha.com/news/4683293-applovin-to-acquire-criteo-for-15b-in-all-cash-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Palatin Technologies announces pricing of $12M private placement financing](https://seekingalpha.com/news/4683268-palatin-technologies-announces-pricing-of-12m-private-placement-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AEye shares surge over 100% after announcing five-year agreement with Anduril Industries](https://seekingalpha.com/news/4683289-aeye-shares-surge-over-100-after-announcing-five-year-agreement-with-anduril-industries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dan Niles exits Nvidia, warns AI boom could follow dot-com bust pattern](https://seekingalpha.com/news/4683263-dan-niles-exits-nvidia-warns-ai-boom-could-follow-dot-com-bust-pattern?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Regency Silver signs exclusive royalty agreement with Aumontis](https://seekingalpha.com/news/4683241-regency-silver-signs-exclusive-royalty-agreement-with-aumontis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree gets SEC staff no-action letter, paving way for tokenized ETF shares](https://seekingalpha.com/news/4683261-wisdomtree-gets-sec-staff-no-action-letter-paving-way-for-tokenized-etf-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
