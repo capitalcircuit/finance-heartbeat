@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.46%, Nasdaq 100 +0.83%, Dow +0.08% and Russell 2000 +0.15%. Largest S&P 500 pre-market move: JBL +4.50%.
+U.S. index futures: S&P 500 +0.43%, Nasdaq 100 +0.79%, Dow +0.06% and Russell 2000 +0.14%. Largest S&P 500 pre-market move: SWKS +4.09%.
 
 **Movers**
-Up: JBL +4.50%; SWKS +4.09%; P +3.99%; STX +3.78%; SNDK +3.42%; NTAP +3.36%.
-Down: SLB −1.88%.
+Up: SWKS +4.09%; P +3.99%; JBL +3.94%; STX +3.78%; NTAP +3.36%; SNDK +3.25%.
+Down: SLB −1.88%; NEM −1.53%.
 
 **Macro**
-Oil (WTI) 77.03 (+1.25%); Gold 3,670.10 (−1.82%); 10-year Treasury yield 4.84%; Dollar index 106.29 (+0.54%).
+Oil (WTI) 76.89 (+1.06%); Gold 3,669.50 (−1.84%); 10-year Treasury yield 4.84%; Dollar index 106.31 (+0.55%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.82%; Germany DAX −0.78%; UK FTSE 100 −0.69%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.82%; Germany DAX −0.76%; UK FTSE 100 −0.67%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,694 (−3.72% in 24h, −32.0% in 30 days); Ether $1,366 (−1.50% in 24h, −23.9% in 30 days).
-Total market value $1.66T (−3.37%); Bitcoin share 52.9%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,766 (−3.54% in 24h, −32.0% in 30 days); Ether $1,370 (−1.10% in 24h, −23.9% in 30 days).
+Total market value $1.67T (−2.99%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.66T (−3.37%); Bitcoin share 52.9%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.64 | +0.12% | +12.87% | +7.55% |
+| VIX | 24.67 | +0.24% | +13.01% | +7.68% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.30 | +0.35% | +1.48% | +2.79% |
-| Gold | 3,671.20 | -1.79% | -3.44% | -4.72% |
-| Oil (WTI) | 76.87 | +1.04% | -6.27% | -10.32% |
-| Bitcoin | 43,694.00 | -3.72% | -6.85% | -32.60% |
+| Dollar Index | 106.29 | +0.35% | +1.48% | +2.79% |
+| Gold | 3,669.90 | -1.82% | -3.47% | -4.75% |
+| Oil (WTI) | 76.92 | +1.10% | -6.21% | -10.27% |
+| Bitcoin | 43,766.00 | -3.54% | -6.76% | -32.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,8 +58,12 @@ Total market value $1.66T (−3.37%); Bitcoin share 52.9%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 24 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 3 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BZUN](https://www.sec.gov/Archives/edgar/data/1975717/000110465926137550/0001104659-26-137550-index.htm) | Qiu Wenbin | Chief Executive Officer, Director | $39.63K | 6.8 | +0.7% | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.09M
@@ -89,8 +93,8 @@ _No new open-market insider buys above threshold._
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **LUMN** (Lumen Technologies, Inc.): 2 insiders, $301.18K
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $285.32K
+- **BZUN** (Baozun Inc.): 2 insiders, $260.72K
 - **EQBK** (EQUITY BANCSHARES INC): 2 insiders, $229.88K
-- **BZUN** (Baozun Inc.): 2 insiders, $221.09K
 - **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $220.74K
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $196.13K
 - **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
@@ -123,8 +127,9 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Praxis Precision Medicines falls as FDA rejects relutrigine application, citing clinical trial concerns](https://seekingalpha.com/news/4683172-praxis-precision-medicines-falls-as-fda-rejects-relutrigine-application-citing-clinical-trial-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [STMicro stock pops on Amazon Web Services, Almae deals](https://seekingalpha.com/news/4683173-stmicro-stock-pops-on-amazon-web-services-almae-deals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hindalco, Rio Tinto sign MoU to explore JV for aluminium smelting capacity expansion in India](https://seekingalpha.com/news/4683181-hindalco-rio-tinto-sign-mou-to-explore-jv-for-aluminium-smelting-capacity-expansion-in-india?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Meta launches Muse AI agent in India, targets WhatsApp's 500M users](https://seekingalpha.com/news/4683180-meta-launches-muse-ai-agent-in-india-targets-whatsapps-500m-users?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump made a fortune in crypto. Now billions in family wealth are evaporating](https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
