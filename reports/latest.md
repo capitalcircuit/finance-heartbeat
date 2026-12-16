@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.52%, Nasdaq 100 +1.32%, Dow −0.14% and Russell 2000 +0.23%. Largest S&P 500 pre-market move: JBL +18.97%.
+U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +1.32%, Dow −0.08% and Russell 2000 +0.28%. Largest S&P 500 pre-market move: JBL +19.01%.
 
 **Movers**
-Up: JBL +18.97%; STLD +7.18%; AMD +6.57%; FLEX +6.45%; KLAC +6.19%; TER +6.08%.
-Down: INCY −7.92%; UNH −3.52%; NEM −2.15%; CRM −1.84%; CB −1.80%; DIS −1.73%.
+Up: JBL +19.01%; FLEX +7.79%; STLD +7.18%; AMD +6.99%; KLAC +6.22%; TER +6.08%.
+Down: INCY −7.92%; UNH −3.54%; NEM −2.31%; CRM −1.76%; CB −1.75%; TXT −1.72%.
 
 **Macro**
-Oil (WTI) 78.00 (+2.52%); Gold 3,648.70 (−2.39%); 10-year Treasury yield 4.88%; Dollar index 106.32 (+0.57%).
+Oil (WTI) 78.07 (+2.62%); Gold 3,657.60 (−2.15%); 10-year Treasury yield 4.87%; Dollar index 106.27 (+0.52%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.60%; Germany DAX −0.73%; UK FTSE 100 −0.71%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.75%; Germany DAX −0.85%; UK FTSE 100 −0.76%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,775 (−4.42% in 24h, −31.5% in 30 days); Ether $1,366 (−2.24% in 24h, −23.8% in 30 days).
-Total market value $1.66T (−5.84%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,744 (−4.60% in 24h, −31.5% in 30 days); Ether $1,367 (−2.21% in 24h, −23.8% in 30 days).
+Total market value $1.65T (−5.83%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,16 +31,17 @@ Total market value $1.66T (−5.84%); Bitcoin share 53.1%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.38 | -4.02% | +17.61% | -4.24% |
-| 10Y Yield | 4.88 | +0.74% | -1.26% | -4.80% |
-| Dollar Index | 106.30 | +0.55% | +1.58% | +2.66% |
-| Gold | 3,646.50 | -2.45% | -4.08% | -5.36% |
-| Oil (WTI) | 77.85 | +2.33% | -5.07% | -9.18% |
-| Bitcoin | 43,775.00 | -4.42% | -6.77% | -32.54% |
+| VIX | 24.45 | -3.74% | +17.95% | -3.97% |
+| 10Y Yield | 4.87 | +0.66% | -1.34% | -4.88% |
+| Dollar Index | 106.27 | +0.52% | +1.55% | +2.63% |
+| Gold | 3,656.10 | -2.19% | -3.83% | -5.11% |
+| Oil (WTI) | 78.06 | +2.60% | -4.82% | -8.94% |
+| Bitcoin | 43,744.00 | -4.60% | -6.78% | -32.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
 | XOM | 146.63 | -3.04% | -9.90% | -14.05% |
 | GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
 | AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
@@ -57,7 +58,7 @@ Total market value $1.66T (−5.84%); Bitcoin share 53.1%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,11 +123,11 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [4 stocks to watch on Wednesday: ORCL, O, TSM, and UNH](https://seekingalpha.com/news/4683305-4-stocks-to-watch-on-wednesday-orcl-o-tsm-and-unh?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Snowflake competitor Databricks reaches $236B valuation with new $4B fundraising](https://seekingalpha.com/news/4683292-snowflake-competitor-databricks-reaches-236b-valuation-with-new-4b-fundraising-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Alkermes gains on mid-stage trial win for sleep therapy](https://seekingalpha.com/news/4683306-alkermes-posts-mid-stage-trial-win-sleep-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Salesforce downgraded at KeyBanc on software spending pressures](https://seekingalpha.com/news/4683304-salesforce-downgraded-at-keybanc-on-software-spending-pressures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chevron signs term sheets for Iraq's West Qurna 2, Nasiriyah oilfields](https://seekingalpha.com/news/4683300-chevron-signs-term-sheets-for-iraqs-west-qurna-2-nasiriyah-oilfields?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook](https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html)
+- [The timing of Cyber Monday factors into the Retail Sales report](https://seekingalpha.com/news/4683308-the-timing-of-cyber-monday-factors-into-the-retail-sales-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ServiceNow partners with BT to deliver its AI platform through sovereign cloud in UK](https://seekingalpha.com/news/4683302-servicenow-partners-with-bt-to-deliver-its-ai-platform-through-sovereign-cloud-in-uk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.](https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories)
+- [Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.](https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
