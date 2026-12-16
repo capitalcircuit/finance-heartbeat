@@ -1,29 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
+U.S. index futures: S&P 500 −0.19%, Nasdaq 100 −0.28% and Dow −0.25%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−2.36%) to India Sensex (−0.14%).
 
-**Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; gold 3,718.60 (+0.79%); WTI crude 75.88 (−2.12%).
+**Asia**
+South Korea KOSPI −2.36%; Australia ASX 200 −1.26%; India Sensex −0.14%.
 
-**Volatility**
-VIX 25.40 (+3.21%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
+**Europe**
+Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
-**Movers**
-Up: ORCL +9.86% (with other information technology stocks); DDOG +6.27% (with other information technology stocks); OKTA +5.20% (with other information technology stocks); ILMN +4.90% (regulatory news).
-Down: AZO −5.70% (with other consumer discretionary stocks); JKHY −5.36% (an analyst rating change); ULTA −5.12% (with other consumer discretionary stocks); NVR −4.96% (with other consumer discretionary stocks).
-Heaviest volume against normal: PFE 3.2×.
+**Macro**
+Dollar-yen (USD/JPY) 161.76 (+0.03%); Dollar-yuan (USD/CNY) 6.691 (+0.08%); Euro (EUR/USD) 1.076 (+0.15%); Oil (WTI) 75.92 (−0.21%); Gold 3,713.80 (−0.65%); 10-year Treasury yield 4.84%.
 
-**Filings**
-Cluster buying, 14 days: MTDR, 5 insiders, $1.21M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
-Largest insider purchases, 30 days: KNOP, $34.86M; COHR, $34.65M.
-Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
+**Headlines**
+Japan & Asia: Dollar briefly tops ¥162 in Tokyo
+China: China’s securities regulator launches probe into solar power tycoon Zhu Gongshan
+Global: Japan exports growth in November sharply misses estimates, imports overshoot expectations
+Europe: Credit union closes as members' savings returned
 
 **Crypto**
-Bitcoin $44,273 (−3.19% in 24h, −30.7% in 30 days); Ether $1,380 (−0.30% in 24h, −22.9% in 30 days).
-Total market value $1.67T (−3.99%); Bitcoin share 53.2%; Fear & Greed index 5, extreme fear (6 a day earlier).
+Bitcoin $44,357 (−3.05% in 24h, −32.1% in 30 days); Ether $1,381 (−0.24% in 24h, −24.5% in 30 days).
+Total market value $1.67T (−4.69%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -39,9 +38,10 @@ Total market value $1.67T (−3.99%); Bitcoin share 53.2%; Fear & Greed index 5,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Gold | 3,718.60 | +0.79% | -2.07% | -4.32% |
-| Oil (WTI) | 75.88 | -2.12% | -7.79% | -14.32% |
-| Bitcoin | 44,273.00 | -3.19% | -5.48% | -32.16% |
+| Dollar Index | 105.81 | -0.11% | +1.02% | +2.32% |
+| Gold | 3,717.30 | +0.75% | -2.10% | -4.35% |
+| Oil (WTI) | 75.87 | -2.13% | -7.80% | -14.33% |
+| Bitcoin | 44,357.00 | -3.05% | -5.52% | -32.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,30 +63,29 @@ Total market value $1.67T (−3.99%); Bitcoin share 53.2%; Fear & Greed index 5,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
+## 🟢 Insider Buys (3 new, 19 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [HBCP](https://www.sec.gov/Archives/edgar/data/1446381/000143642526000084/0001436425-26-000084-index.htm) | Guidry Darren E. | President | $27.01K | 5.7 | +2.5% | 2026-12-15 |
+| [BH](https://www.sec.gov/Archives/edgar/data/1726173/000092189526003344/0000921895-26-003344-index.htm) | Biglari, Sardar & Biglari Capital Corp. & Lion Fund, L.P. | 10% Owner, Chairman and CEO, Director | $3.98M | 5.6 | +1.5% | 2026-12-15 |
+| [SCM](https://www.sec.gov/Archives/edgar/data/1561515/000110465926137456/0001104659-26-137456-index.htm) | Ladd Robert T. | Director, President and CEO | $88.59K | 5.2 | +2.1% | 2026-12-15 |
+| [FLNC](https://www.sec.gov/Archives/edgar/data/1942815/000110465926137460/0001104659-26-137460-index.htm) | Falu Ricardo Manuel | Director | $49.99K | 2.2 |  | 2026-12-11 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
-- **MTDR** (Matador Resources Co): 5 insiders, $1.21M
+- **MTDR** (Matador Resources Co): 5 insiders, $1.09M
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
 - **CTRN** (Citi Trends Inc): 5 insiders, $371.52K
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
 - **REI** (RING ENERGY, INC.): 4 insiders, $351.85K
 - **OPAL** (OPAL Fuels Inc.): 4 insiders, $172.91K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
-- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $496.86K
+- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $276.86K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
-- **BHR** (Braemar Hotels & Resorts Inc.): 3 insiders, $246.16K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
 - **LFMD** (LifeMD, Inc.): 3 insiders, $172.47K
 - **OSTX** (OS Therapies Inc): 3 insiders, $113.90K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
-- **LRN** (Stride, Inc.): 2 insiders, $10.32M
-- **JBS** (JBS N.V.): 2 insiders, $9.49M
 - **ABTC** (American Bitcoin Corp.): 2 insiders, $6.43M
 - **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $2.29M
@@ -94,24 +93,21 @@ Total market value $1.67T (−3.99%); Bitcoin share 53.2%; Fear & Greed index 5,
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
-- **BKD** (Brookdale Senior Living Inc.): 2 insiders, $556.31K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
-- **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $484.29K
 - **HTLM** (HomesToLife Ltd): 2 insiders, $428.09K
 - **FRME** (FIRST MERCHANTS CORP): 2 insiders, $425.58K
-- **CWBC** (Community West Bancshares): 2 insiders, $410.69K
+- **CWBC** (Community West Bancshares): 2 insiders, $339.00K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **LUMN** (Lumen Technologies, Inc.): 2 insiders, $301.18K
-- **BZUN** (Baozun Inc.): 2 insiders, $290.38K
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $285.32K
-- **ADEA** (Adeia Inc.): 2 insiders, $260.97K
 - **EQBK** (EQUITY BANCSHARES INC): 2 insiders, $229.88K
-- **BMNR** (BITMINE IMMERSION TECHNOLOGIES, INC.): 2 insiders, $198.77K
+- **BZUN** (Baozun Inc.): 2 insiders, $221.09K
+- **PFLT** (PennantPark Floating Rate Capital Ltd.): 2 insiders, $220.74K
+- **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $196.13K
 - **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
-- **ORBS** (Eightco Holdings Inc.): 2 insiders, $130.35K
 - **TRBG** (Turbogen Ltd.): 2 insiders, $118.79K
 - **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
