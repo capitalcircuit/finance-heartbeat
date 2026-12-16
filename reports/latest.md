@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.18%, Nasdaq 100 −0.26% and Dow −0.21%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.99%) to Australia ASX 200 (−1.32%).
+U.S. index futures: S&P 500 −0.16%, Nasdaq 100 −0.21% and Dow −0.19%. In Asia, 0 of 3 indexes are higher, from Japan Nikkei 225 (−1.68%) to Australia ASX 200 (−1.38%).
 
 **Asia**
-Japan Nikkei 225 −1.50%; South Korea KOSPI −1.99%; Australia ASX 200 −1.32%.
+Japan Nikkei 225 −1.68%; South Korea KOSPI −1.63%; Australia ASX 200 −1.38%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.691 (+0.00%); Euro (EUR/USD) 1.076 (−0.03%); Oil (WTI) 75.91 (−0.22%); Gold 3,719.00 (−0.51%); 10-year Treasury yield 4.84%.
+Euro (EUR/USD) 1.077 (−0.01%); Oil (WTI) 75.97 (−0.14%); Gold 3,720.70 (−0.47%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
@@ -21,8 +21,8 @@ Global: Japan exports growth in November sharply misses estimates, imports overs
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,399 (−2.71% in 24h, −32.1% in 30 days); Ether $1,388 (−0.02% in 24h, −24.5% in 30 days).
-Total market value $1.68T (−4.41%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,434 (−2.45% in 24h, −32.1% in 30 days); Ether $1,386 (−0.18% in 24h, −24.5% in 30 days).
+Total market value $1.67T (−4.51%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +38,10 @@ Total market value $1.68T (−4.41%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.82 | -0.09% | +1.03% | +2.33% |
-| Gold | 3,718.90 | +0.79% | -2.06% | -4.31% |
-| Oil (WTI) | 75.93 | -2.05% | -7.73% | -14.26% |
-| Bitcoin | 44,399.00 | -2.71% | -5.30% | -32.02% |
+| Dollar Index | 105.83 | -0.08% | +1.05% | +2.35% |
+| Gold | 3,720.00 | +0.82% | -2.03% | -4.28% |
+| Oil (WTI) | 75.99 | -1.97% | -7.66% | -14.19% |
+| Bitcoin | 44,434.00 | -2.45% | -5.16% | -31.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.68T (−4.41%); Bitcoin share 53.3%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 15 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
