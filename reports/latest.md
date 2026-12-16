@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +1.36%, Dow −0.08% and Russell 2000 +0.35%. Largest S&P 500 pre-market move: JBL +20.40%.
+U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +1.50%, Dow −0.07% and Russell 2000 +0.38%. Largest S&P 500 pre-market move: JBL +20.90%.
 
 **Movers**
-Up: JBL +20.40%; FLEX +9.51%; AMD +7.59%; STLD +7.18%; STX +7.14%; WDC +6.48%.
-Down: INCY −7.92%; UNH −3.70%; NEM −2.52%; OMC −1.88%; PFE −1.84%; CRM −1.82%.
+Up: JBL +20.90%; FLEX +9.27%; STX +7.31%; AMD +6.84%; KLAC +6.74%; TER +6.37%.
+Down: INCY −7.92%; UNH −3.20%; NEM −2.52%; COIN −2.38%; GD −2.10%; VRTX −1.89%.
 
 **Macro**
-Oil (WTI) 77.96 (+2.47%); Gold 3,661.90 (−2.04%); 10-year Treasury yield 4.88%; Dollar index 106.31 (+0.55%).
+Oil (WTI) 78.04 (+2.58%); Gold 3,656.10 (−2.19%); 10-year Treasury yield 4.88%; Dollar index 106.36 (+0.60%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.54%; Germany DAX −0.68%; UK FTSE 100 −0.68%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.58%; Germany DAX −0.69%; UK FTSE 100 −0.67%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,656 (−3.68% in 24h, −31.7% in 30 days); Ether $1,365 (−1.71% in 24h, −23.9% in 30 days).
-Total market value $1.65T (−5.89%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,340 (−4.06% in 24h, −31.7% in 30 days); Ether $1,347 (−2.97% in 24h, −23.9% in 30 days).
+Total market value $1.64T (−6.37%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.65T (−5.89%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.27 | -4.45% | +17.08% | -4.67% |
-| 10Y Yield | 4.88 | +0.83% | -1.17% | -4.73% |
-| Dollar Index | 106.32 | +0.57% | +1.60% | +2.68% |
-| Gold | 3,663.40 | -2.00% | -3.64% | -4.92% |
-| Oil (WTI) | 78.00 | +2.52% | -4.89% | -9.01% |
-| Bitcoin | 43,656.00 | -3.68% | -6.98% | -32.69% |
+| VIX | 24.55 | -3.35% | +18.43% | -3.57% |
+| 10Y Yield | 4.88 | +0.79% | -1.22% | -4.76% |
+| Dollar Index | 106.35 | +0.59% | +1.62% | +2.70% |
+| Gold | 3,655.80 | -2.20% | -3.84% | -5.12% |
+| Oil (WTI) | 78.14 | +2.71% | -4.72% | -8.84% |
+| Bitcoin | 43,340.00 | -4.06% | -7.59% | -33.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,8 +58,12 @@ Total market value $1.65T (−5.89%); Bitcoin share 53.0%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 8 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [CLF](https://www.sec.gov/Archives/edgar/data/1880965/000076406526000127/0000764065-26-000127-index.htm) | Goncalves Celso L Jr | Director, President and CFO | $510.88K | 9.7 | +17.6% | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -68,7 +72,7 @@ _No new open-market insider buys above threshold._
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
 - **REI** (RING ENERGY, INC.): 4 insiders, $351.85K
 - **OPAL** (OPAL Fuels Inc.): 4 insiders, $172.91K
-- **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.32M
+- **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $276.86K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
@@ -123,12 +127,11 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [XTEND bags $10M contract with US defense customer](https://seekingalpha.com/news/4683319-xtend-bags-10m-contract-with-us-defense-customer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [These 10 materials stocks are the sector's best performers heading into year-end](https://seekingalpha.com/news/4683328-these-10-materials-stocks-are-the-sectors-best-performers-heading-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [APi Group eyes $10B revenue in 2027, buys Abu Dhabi's Progress Security Systems](https://seekingalpha.com/news/4683262-apg-eyes-10b-revenue-in-2027-buys-abu-dhabis-progress-security-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic in focus as Piper Sandler starts with Overweight rating](https://seekingalpha.com/news/4683327-anthropic-in-focus-as-piper-sandler-starts-with-overweight-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SpaceX veteran launches deep-space startup with $10M in funding](https://seekingalpha.com/news/4683320-spacex-veteran-launches-deep-space-startup-with-10m-in-funding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.](https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories)
+- [Cerebras Systems initiated with Positive rating, $150 price target at Susquehanna](https://seekingalpha.com/news/4683335-cerebras-systems-initiated-with-positive-rating-150-price-target-at-susquehanna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Industrial production continues to slide in November, rise was expected](https://seekingalpha.com/news/4683321-industrial-production-continues-to-slide-in-november-rise-was-expected?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
+- [Macau's casino dilemma: More day trippers, fewer whales](https://seekingalpha.com/news/4682276-macaus-casino-dilemma-more-day-trippers-fewer-whales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
