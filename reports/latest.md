@@ -1,33 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.43%, Nasdaq 100 +0.79% and Dow +0.07%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.46%, Nasdaq 100 +0.83%, Dow +0.08% and Russell 2000 +0.15%. Largest S&P 500 pre-market move: JBL +4.50%.
 
-**Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.09%.
-
-**Europe**
-Euro Stoxx 50 −0.78%; Germany DAX −0.76%; UK FTSE 100 −0.66%; France CAC 40 −1.12%.
+**Movers**
+Up: JBL +4.50%; SWKS +4.09%; P +3.99%; STX +3.78%; SNDK +3.42%; NTAP +3.36%.
+Down: SLB −1.88%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.10 (+0.21%); Dollar-yuan (USD/CNY) 6.7 (+0.14%); Euro (EUR/USD) 1.071 (−0.49%); Oil (WTI) 76.71 (+0.83%); Gold 3,673.20 (−1.74%); 10-year Treasury yield 4.84%.
+Oil (WTI) 77.03 (+1.25%); Gold 3,670.10 (−1.82%); 10-year Treasury yield 4.84%; Dollar index 106.29 (+0.54%).
 
-**Headlines**
-Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
-China: China’s AI investment quadruples in 2026, overtakes finance as top sector for capital
-Global: Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change
-Europe: The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
+**Overseas**
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.82%; Germany DAX −0.78%; UK FTSE 100 −0.69%.
+
+**Today**
+U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
+Earnings before the open: JBL, TTC, ABM.
+Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,732 (−3.48% in 24h, −32.0% in 30 days); Ether $1,367 (−1.31% in 24h, −24.2% in 30 days).
-Total market value $1.66T (−2.81%); Bitcoin share 52.9%; Fear & Greed index 6, extreme fear (5 a day earlier).
-
-**Watch next**
-- Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
-- Today before the open: Jabil Inc. (JBL) reports earnings; analysts expect EPS of $3.54.
-- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
+Bitcoin $43,694 (−3.72% in 24h, −32.0% in 30 days); Ether $1,366 (−1.50% in 24h, −23.9% in 30 days).
+Total market value $1.66T (−3.37%); Bitcoin share 52.9%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,12 +31,12 @@ Total market value $1.66T (−2.81%); Bitcoin share 52.9%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.62 | +0.04% | +12.78% | +7.46% |
+| VIX | 24.64 | +0.12% | +12.87% | +7.55% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.30 | +0.35% | +1.49% | +2.79% |
-| Gold | 3,673.30 | -1.73% | -3.38% | -4.66% |
-| Oil (WTI) | 76.73 | +0.85% | -6.44% | -10.49% |
-| Bitcoin | 43,732.00 | -3.48% | -6.93% | -32.65% |
+| Dollar Index | 106.30 | +0.35% | +1.48% | +2.79% |
+| Gold | 3,671.20 | -1.79% | -3.44% | -4.72% |
+| Oil (WTI) | 76.87 | +1.04% | -6.27% | -10.32% |
+| Bitcoin | 43,694.00 | -3.72% | -6.85% | -32.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +58,7 @@ Total market value $1.66T (−2.81%); Bitcoin share 52.9%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 24 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,8 +123,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs](https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories)
-- [Nvidia stock halves from October peak: More pain ahead?](https://seekingalpha.com/news/4683124-nvidia-stock-halves-from-october-peak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Praxis Precision Medicines falls as FDA rejects relutrigine application, citing clinical trial concerns](https://seekingalpha.com/news/4683172-praxis-precision-medicines-falls-as-fda-rejects-relutrigine-application-citing-clinical-trial-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [STMicro stock pops on Amazon Web Services, Almae deals](https://seekingalpha.com/news/4683173-stmicro-stock-pops-on-amazon-web-services-almae-deals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
