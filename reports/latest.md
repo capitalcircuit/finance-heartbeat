@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.57 (+0.81%); gold 3,679.70 (−1.56%); WTI crude 78.79 (+3.56%).
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.58 (+0.81%); gold 3,679.50 (−1.57%); WTI crude 78.76 (+3.52%).
 The outlier across assets is Dollar Index: +0.81%, a 2.5 standard deviation move.
 
 **Volatility**
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,977 (−2.85% in 24h, −32.6% in 30 days); Ether $1,350 (−3.89% in 24h, −25.7% in 30 days).
-Total market value $1.66T (−5.29%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,983 (−2.73% in 24h, −32.6% in 30 days); Ether $1,351 (−3.60% in 24h, −25.7% in 30 days).
+Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -40,10 +40,10 @@ Total market value $1.66T (−5.29%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.57 | +0.81% | +1.84% | +2.92% |
-| Gold | 3,679.70 | -1.56% | -3.21% | -4.50% |
-| Oil (WTI) | 78.79 | +3.56% | -3.93% | -8.08% |
-| Bitcoin | 43,977.00 | -2.85% | -6.23% | -32.15% |
+| Dollar Index | 106.58 | +0.81% | +1.84% | +2.92% |
+| Gold | 3,679.50 | -1.57% | -3.22% | -4.50% |
+| Oil (WTI) | 78.76 | +3.52% | -3.96% | -8.12% |
+| Bitcoin | 43,983.00 | -2.73% | -6.32% | -32.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,10 +63,16 @@ Total market value $1.66T (−5.29%); Bitcoin share 53.3%; Fear & Greed index 6,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 35 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (3 new, 30 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [TYGO](https://www.sec.gov/Archives/edgar/data/1855447/000121390026130158/0001213900-26-130158-index.htm) | Roeschlein Bill | Chief Financial Officer | $61.83K | 6.3 | +27.3% | 2026-12-15 |
+| [AMS](https://www.sec.gov/Archives/edgar/data/1609580/000143774926040049/0001437749-26-040049-index.htm) | Stachowiak Raymond C | 10% Owner, Director, Executive Chairman | $67.62K | 3.3 | +8.6% | 2026-12-15 |
+| [ITIC](https://www.sec.gov/Archives/edgar/data/1804353/000180435326000015/0001804353-26-000015-index.htm) | Parker, Jr. Elton C. | Director | $47.70K | 2.4 | +4.6% | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -132,11 +138,12 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year](https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories)
-- [Worthington outlines long-term targets including 6%-8% annual sales growth and 25% adjusted EBITDA margins](https://seekingalpha.com/news/4683606-worthington-outlines-long-term-targets-including-6-percentminus-8-percent-annual-sales-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Host Hotels & Resorts declares $0.20 dividend & special dividend of $0.20/share](https://seekingalpha.com/news/4683603-host-hotels-resorts-declares-020-dividend-special-dividend-of-020share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cenovus COO to retire, successor named](https://seekingalpha.com/news/4683599-cenovus-coo-to-retire-successor-named?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ICF gets Select Partner status in Anthropic's Claude Partner Network](https://seekingalpha.com/news/4683592-icf-gets-select-partner-status-in-anthropics-claude-partner-network?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Uber making another try at a branded credit card -- WSJ](https://seekingalpha.com/news/4683604-uber-making-another-try-at-a-branded-credit-card---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lennar stock tumbles as soft housing market leads to weak Q4 earnings and guidance](https://seekingalpha.com/news/4683569-lennar-stock-tumbles-as-soft-housing-market-leads-to-weak-q4-earnings-and-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Heico targets 15% annual net income growth as ETG anticipates 24%-26% FY27 operating margin](https://seekingalpha.com/news/4683613-heico-targets-15-percent-annual-net-income-growth-as-etg-anticipates-24-percentminus-26?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bank of America Corporation 4.125% DP PFD PP declares $0.2578 dividend](https://seekingalpha.com/news/4683612-bank-of-america-corporation-4_125-percent-dp-pfd-pp-declares-0_2578-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bank of America Corporation DP SH NCUM NN declares $0.2734 dividend](https://seekingalpha.com/news/4683611-bank-of-america-corporation-dp-sh-ncum-nn-declares-0_2734-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MillerKnoll declines 18% after hours amid quarterly results miss and outlook cut](https://seekingalpha.com/news/4683597-millerknoll-declines-18-percent-after-hours-amid-quarterly-results-miss-and-outlook-cut?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
