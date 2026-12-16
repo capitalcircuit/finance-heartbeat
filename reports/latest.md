@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 12:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 12:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.16% and Dow +0.26%. In Asia, 5 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.14%).
+U.S. index futures: S&P 500 +0.61%, Nasdaq 100 +1.00% and Dow +0.28%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 +0.08%; Hong Kong Hang Seng −0.65%; China Shanghai Composite +0.03%; China Shenzhen Component +0.66%; South Korea KOSPI +1.19%; Taiwan TAIEX +2.14%; Australia ASX 200 −1.32%; India Sensex −0.59%.
+Japan Nikkei 225 −0.05%; Hong Kong Hang Seng −0.74%; China Shanghai Composite −0.03%; China Shenzhen Component +0.43%; South Korea KOSPI +0.95%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.56%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.99 (+0.14%); Dollar-yuan (USD/CNY) 6.71 (+0.29%); Euro (EUR/USD) 1.074 (−0.20%); Oil (WTI) 76.46 (+0.50%); Gold 3,712.10 (−0.70%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.94 (+0.11%); Dollar-yuan (USD/CNY) 6.709 (+0.28%); Euro (EUR/USD) 1.074 (−0.21%); Oil (WTI) 76.37 (+0.38%); Gold 3,703.00 (−0.94%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Nvidia’s Huang admitted to sex with more foreign women, report says
@@ -21,8 +21,8 @@ Global: Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, 
 Europe: Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
 
 **Crypto**
-Bitcoin $44,904 (+1.18% in 24h, −30.9% in 30 days); Ether $1,409 (+2.68% in 24h, −22.9% in 30 days).
-Total market value $1.69T (−2.20%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,771 (+0.85% in 24h, −30.9% in 30 days); Ether $1,406 (+2.34% in 24h, −22.9% in 30 days).
+Total market value $1.69T (−2.41%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.20%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
-| Gold | 3,708.40 | -0.79% | -2.46% | -3.75% |
-| Oil (WTI) | 76.47 | +0.51% | -6.76% | -10.79% |
-| Bitcoin | 44,904.00 | +1.18% | -4.38% | -31.37% |
+| Dollar Index | 106.01 | +0.08% | +1.21% | +2.51% |
+| Gold | 3,702.90 | -0.94% | -2.60% | -3.90% |
+| Oil (WTI) | 76.39 | +0.41% | -6.85% | -10.88% |
+| Bitcoin | 44,771.00 | +0.85% | -4.53% | -31.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.69T (−2.20%); Bitcoin share 53.3%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -126,13 +126,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [First Farmers & Merchants declares $0.32 dividend](https://seekingalpha.com/news/4683110-first-farmers-and-merchants-declares-0_32-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Japan’s trade gap widens as imports outpace exports](https://seekingalpha.com/news/4683107-japans-trade-gap-widens-as-imports-outpace-exports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pembina Pipeline forecasts 2027 EBITDA of up to C$4.7B, plans C$1.27B in capital spending](https://seekingalpha.com/news/4683105-pembina-pipeline-forecasts-2027-ebitda-of-up-to-c47b-plans-c127b-in-capital-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Farmers & Merchants Bancorp declares $0.24 dividend](https://seekingalpha.com/news/4683108-farmers-and-merchants-bancorp-declares-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MSC Industrial Direct declares $0.89 dividend](https://seekingalpha.com/news/4683109-msc-industrial-direct-declares-0_89-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
