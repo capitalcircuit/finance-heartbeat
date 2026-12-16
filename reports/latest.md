@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.95% and Dow +0.33%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +0.89% and Dow +0.31%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.76%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.85%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.83%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.10 (+0.20%); Dollar-yuan (USD/CNY) 6.71 (+0.29%); Euro (EUR/USD) 1.074 (−0.23%); Oil (WTI) 76.52 (+0.58%); Gold 3,698.00 (−1.07%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.18 (+0.25%); Dollar-yuan (USD/CNY) 6.711 (+0.30%); Euro (EUR/USD) 1.074 (−0.26%); Oil (WTI) 76.52 (+0.58%); Gold 3,696.60 (−1.11%); 10-year Treasury yield 4.84%.
 
 **Headlines**
-Japan & Asia: Park24 CEO to resign in January over Times Car cyberattack
-China: Investors reassess Nvidia valuation after shares tumble 50% from all-time high
-Global: Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand
+Japan & Asia: China-exposed Japan chip stocks at risk on America’s Match Act
+China: The China mega-bridge set to break 5 world records just passed a milestone
+Global: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
 Europe: Government to propose £150 fee on all households to fund BBC
 
 **Crypto**
-Bitcoin $44,478 (+0.68% in 24h, −31.1% in 30 days); Ether $1,394 (+2.05% in 24h, −23.1% in 30 days).
-Total market value $1.68T (−1.45%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,476 (+0.88% in 24h, −31.2% in 30 days); Ether $1,392 (+2.07% in 24h, −23.2% in 30 days).
+Total market value $1.68T (−1.98%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -34,10 +34,11 @@ Total market value $1.68T (−1.45%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
-| Dollar Index | 106.05 | +0.13% | +1.25% | +2.56% |
-| Gold | 3,700.00 | -1.02% | -2.68% | -3.97% |
-| Oil (WTI) | 76.54 | +0.60% | -6.67% | -10.71% |
-| Bitcoin | 44,478.00 | +0.68% | -5.12% | -31.34% |
+| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
+| Dollar Index | 106.08 | +0.15% | +1.27% | +2.58% |
+| Gold | 3,697.00 | -1.10% | -2.76% | -4.05% |
+| Oil (WTI) | 76.52 | +0.58% | -6.69% | -10.73% |
+| Bitcoin | 44,476.00 | +0.88% | -5.38% | -31.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +58,7 @@ Total market value $1.68T (−1.45%); Bitcoin share 53.2%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -122,6 +123,10 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [Caesarstone files for Chapter 11 bankruptcy, secures up to $35M in DIP financing](https://seekingalpha.com/news/4683130-caesarstone-files-for-chapter-11-bankruptcy-secures-up-to-35m-in-dip-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tecogen jumps 10% after $150M AI infrastructure financing partnership](https://seekingalpha.com/news/4683113-tecogen-jumps-10-after-150m-ai-infrastructure-financing-partnership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
