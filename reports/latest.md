@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.51%, Nasdaq 100 +0.91% and Dow +0.24%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.54%, Nasdaq 100 +0.94% and Dow +0.26%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.81%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.97%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.75%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.94%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.04 (+0.17%); Dollar-yuan (USD/CNY) 6.707 (+0.24%); Euro (EUR/USD) 1.075 (−0.19%); Oil (WTI) 76.41 (+0.43%); Gold 3,702.80 (−0.94%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.05 (+0.18%); Dollar-yuan (USD/CNY) 6.707 (+0.25%); Euro (EUR/USD) 1.074 (−0.21%); Oil (WTI) 76.41 (+0.43%); Gold 3,698.10 (−1.07%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Japan’s trade deficit widens as energy imports offset exports
 China: Why China’s 10-year bond yield has fallen to a record low
-Global: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
+Global: ‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not
 Europe: UK inflation rate remains at 3.6%
 
 **Crypto**
-Bitcoin $43,976 (−0.51% in 24h, −31.1% in 30 days); Ether $1,386 (+1.39% in 24h, −23.1% in 30 days).
-Total market value $1.66T (−2.20%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,261 (+0.13% in 24h, −31.1% in 30 days); Ether $1,393 (+1.88% in 24h, −23.1% in 30 days).
+Total market value $1.67T (−2.10%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -35,10 +35,10 @@ Total market value $1.66T (−2.20%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.01 | +0.08% | +1.21% | +2.51% |
-| Gold | 3,701.30 | -0.98% | -2.64% | -3.94% |
-| Oil (WTI) | 76.43 | +0.46% | -6.80% | -10.84% |
-| Bitcoin | 43,976.00 | -0.51% | -6.31% | -32.20% |
+| Dollar Index | 106.03 | +0.10% | +1.23% | +2.53% |
+| Gold | 3,698.40 | -1.06% | -2.72% | -4.01% |
+| Oil (WTI) | 76.42 | +0.45% | -6.82% | -10.85% |
+| Bitcoin | 44,261.00 | +0.13% | -5.90% | -31.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,7 +50,6 @@ Total market value $1.66T (−2.20%); Bitcoin share 53.0%; Fear & Greed index 6,
 | MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
 | BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
 | JPM | 290.41 | -1.25% | -6.78% | -16.11% |
-| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
 | TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
 | AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
 | AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
@@ -125,8 +124,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Trump tells Xi U.S. is willing to export more chips to China, Xinhua says](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html)
-- [UK inflation holds at 3.6% in November, below expectations](https://seekingalpha.com/news/4683122-uk-inflation-holds-at-36-in-november-below-expectations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [K-Bro Linen declares CAD 0.10 dividend](https://seekingalpha.com/news/4683125-k-bro-linen-declares-cad-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
