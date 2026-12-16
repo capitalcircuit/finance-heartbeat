@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.53%, Nasdaq 100 +0.91% and Dow +0.16%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.43%, Nasdaq 100 +0.78% and Dow +0.05%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
 Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.09%.
 
 **Europe**
-Euro Stoxx 50 −0.69%; Germany DAX −0.80%; UK FTSE 100 −0.66%; France CAC 40 −1.03%.
+Euro Stoxx 50 −0.79%; Germany DAX −0.82%; UK FTSE 100 −0.72%; France CAC 40 −1.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.08 (+0.19%); Dollar-yuan (USD/CNY) 6.699 (+0.13%); Euro (EUR/USD) 1.071 (−0.48%); Oil (WTI) 76.61 (+0.70%); Gold 3,674.40 (−1.70%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.12 (+0.22%); Dollar-yuan (USD/CNY) 6.712 (+0.31%); Euro (EUR/USD) 1.071 (−0.49%); Oil (WTI) 76.72 (+0.84%); Gold 3,672.00 (−1.77%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
@@ -21,8 +21,8 @@ Global: Trump’s AI terminology makes it into the G20 declaration, which omits 
 Europe: The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
 
 **Crypto**
-Bitcoin $43,636 (−3.62% in 24h, −32.0% in 30 days); Ether $1,364 (−1.45% in 24h, −24.2% in 30 days).
-Total market value $1.66T (−2.64%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,631 (−3.71% in 24h, −32.0% in 30 days); Ether $1,364 (−1.58% in 24h, −24.2% in 30 days).
+Total market value $1.66T (−2.72%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -36,12 +36,12 @@ Total market value $1.66T (−2.64%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.53 | -0.33% | +12.37% | +7.07% |
+| VIX | 24.60 | -0.04% | +12.69% | +7.38% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.22 | +0.29% | +1.41% | +2.72% |
-| Gold | 3,675.60 | -1.67% | -3.32% | -4.60% |
-| Oil (WTI) | 76.57 | +0.64% | -6.63% | -10.67% |
-| Bitcoin | 43,636.00 | -3.62% | -6.99% | -32.70% |
+| Dollar Index | 106.28 | +0.34% | +1.47% | +2.77% |
+| Gold | 3,670.50 | -1.81% | -3.45% | -4.74% |
+| Oil (WTI) | 76.75 | +0.88% | -6.41% | -10.46% |
+| Bitcoin | 43,631.00 | -3.71% | -7.09% | -32.77% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.66T (−2.64%); Bitcoin share 53.0%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -128,8 +128,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?](https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories)
-- [Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist](https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories)
+- [AM Markets Need to Know: Trump backs Nvidia CEO, China chip scrutiny grows, and more](https://seekingalpha.com/news/4683177-am-markets-need-to-know-trump-backs-nvidia-ceo-china-chip-scrutiny-grows-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump's handling of AI gets low marks from most voters, CNBC survey shows](https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
