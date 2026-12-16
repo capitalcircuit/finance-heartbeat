@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.41%, Dow +0.09% and Russell 2000 +0.41%. Largest S&P 500 pre-market move: JBL +17.71%.
+U.S. index futures: S&P 500 +0.50%, Nasdaq 100 +1.26%, Dow −0.12% and Russell 2000 +0.28%. Largest S&P 500 pre-market move: JBL +18.49%.
 
 **Movers**
-Up: JBL +17.71%; AMD +6.79%; FLEX +6.61%; TER +5.57%; STX +5.35%; CIEN +5.28%.
-Down: PGR −6.50%; UNH −3.09%; NEM −2.36%; TXT −1.92%; SPG −1.60%; CTSH −1.59%.
+Up: JBL +18.49%; AMD +7.05%; FLEX +6.66%; KLAC +5.88%; STX +5.72%; TER +5.46%.
+Down: UNH −3.71%; PGR −2.41%; NEM −2.18%; DIS −1.81%; TXT −1.72%; COIN −1.66%.
 
 **Macro**
-Oil (WTI) 77.72 (+2.16%); Gold 3,666.80 (−1.91%); 10-year Treasury yield 4.84%; Dollar index 106.30 (+0.55%).
+Oil (WTI) 78.23 (+2.83%); Gold 3,658.70 (−2.12%); 10-year Treasury yield 4.84%; Dollar index 106.31 (+0.56%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.39%; Germany DAX −0.41%; UK FTSE 100 −0.47%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.49%; Germany DAX −0.59%; UK FTSE 100 −0.62%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $43,901 (−4.16% in 24h, −31.5% in 30 days); Ether $1,372 (−2.20% in 24h, −23.8% in 30 days).
-Total market value $1.66T (−5.53%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,861 (−4.11% in 24h, −31.5% in 30 days); Ether $1,373 (−2.00% in 24h, −23.8% in 30 days).
+Total market value $1.66T (−5.60%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,11 +31,12 @@ Total market value $1.66T (−5.53%); Bitcoin share 53.1%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.23 | -1.54% | +10.99% | +5.76% |
+| VIX | 24.28 | -4.41% | +17.12% | -4.63% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.30 | +0.36% | +1.49% | +2.79% |
-| Gold | 3,669.40 | -1.84% | -3.48% | -4.77% |
-| Bitcoin | 43,901.00 | -4.16% | -6.56% | -32.39% |
+| Dollar Index | 106.30 | +0.54% | +1.57% | +2.65% |
+| Gold | 3,656.60 | -2.18% | -3.82% | -5.10% |
+| Oil (WTI) | 78.23 | +2.83% | -4.61% | -8.74% |
+| Bitcoin | 43,861.00 | -4.11% | -6.63% | -32.44% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,9 +56,9 @@ Total market value $1.66T (−5.53%); Bitcoin share 53.1%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,13 +123,9 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Most undervalued real estate stocks to watch before year-end](https://seekingalpha.com/news/4683294-most-undervalued-real-estate-stocks-to-watch-before-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AppLovin to acquire Criteo for $1.5B in all-cash deal](https://seekingalpha.com/news/4683293-applovin-to-acquire-criteo-for-15b-in-all-cash-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Palatin Technologies announces pricing of $12M private placement financing](https://seekingalpha.com/news/4683268-palatin-technologies-announces-pricing-of-12m-private-placement-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AEye shares surge over 100% after announcing five-year agreement with Anduril Industries](https://seekingalpha.com/news/4683289-aeye-shares-surge-over-100-after-announcing-five-year-agreement-with-anduril-industries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dan Niles exits Nvidia, warns AI boom could follow dot-com bust pattern](https://seekingalpha.com/news/4683263-dan-niles-exits-nvidia-warns-ai-boom-could-follow-dot-com-bust-pattern?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Regency Silver signs exclusive royalty agreement with Aumontis](https://seekingalpha.com/news/4683241-regency-silver-signs-exclusive-royalty-agreement-with-aumontis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree gets SEC staff no-action letter, paving way for tokenized ETF shares](https://seekingalpha.com/news/4683261-wisdomtree-gets-sec-staff-no-action-letter-paving-way-for-tokenized-etf-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jushi Holdings raises $14.6M in registered direct offering](https://seekingalpha.com/news/4683298-jushi-holdings-raises-14_6m-in-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Auddia prices a $1.7M public offering at $1 per share](https://seekingalpha.com/news/4683296-auddia-prices-17m-public-offering-at-1-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PTL Limited announces 1-for-12 reverse stock split](https://seekingalpha.com/news/4683295-ptl-limited-announces-1-forminus-12-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
