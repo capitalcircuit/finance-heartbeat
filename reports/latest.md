@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,8 +6,8 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.56 (+0.80%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
-The outlier across assets is Dollar Index: +0.80%, a 2.5 standard deviation move.
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.57 (+0.81%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
+The outlier across assets is Dollar Index: +0.81%, a 2.5 standard deviation move.
 
 **Volatility**
 VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,042 (−1.90% in 24h, −32.4% in 30 days); Ether $1,357 (−2.98% in 24h, −25.8% in 30 days).
-Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,761 (−2.67% in 24h, −32.4% in 30 days); Ether $1,351 (−3.55% in 24h, −25.8% in 30 days).
+Total market value $1.65T (−5.14%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -40,10 +40,10 @@ Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.56 | +0.80% | +1.83% | +2.91% |
+| Dollar Index | 106.57 | +0.81% | +1.84% | +2.92% |
 | Gold | 3,676.50 | -1.65% | -3.30% | -4.58% |
 | Oil (WTI) | 78.72 | +3.47% | -4.01% | -8.17% |
-| Bitcoin | 44,042.00 | -1.90% | -6.16% | -32.09% |
+| Bitcoin | 43,761.00 | -2.67% | -6.46% | -32.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,13 +65,11 @@ Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (4 new, 22 filings checked)
+## 🟢 Insider Buys (2 new, 15 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [AOMC](https://www.sec.gov/Archives/edgar/data/2168137/000119312526499643/0001193125-26-499643-index.htm) | Albanese Tom | Director | $50.04K | 8.2 | +60.1% | 2026-12-16 |
-| [BUSE](https://www.sec.gov/Archives/edgar/data/1789719/000031448926000090/0000314489-26-000090-index.htm) | Jensen Karen M | Director | $121.00K | 7.1 | +5.5% | 2026-12-15 |
-| [OXM](https://www.sec.gov/Archives/edgar/data/1609088/000007528826000119/0000075288-26-000119-index.htm) | Ruperto Frank A | EVP | $267.47K | 5.9 |  | 2026-12-11 |
-| [NTRS](https://www.sec.gov/Archives/edgar/data/1478669/000147866926000024/0001478669-26-000024-index.htm) | Smith David Byron Jr | Director | $503.40K | 3.5 | +3.8% | 2026-12-14 |
+| [ABSI](https://www.sec.gov/Archives/edgar/data/1978991/000167268826000160/0001672688-26-000160-index.htm) | Van Houten Frans | Director | $356.50K | 5.1 | +68.1% | 2026-12-16 |
+| [PRPO](https://www.sec.gov/Archives/edgar/data/1711622/000110465926137954/0001104659-26-137954-index.htm) | Cohen David Seth | Director | $115.89K | 3.1 | +8.0% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -143,11 +141,7 @@ Total market value $1.66T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [AutoZone to buyback $1.5B shares](https://seekingalpha.com/news/4683624-autozone-to-buyback-15b-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dr. Phone Fix raises $1M through non-brokered debenture placement](https://seekingalpha.com/news/4683625-dr-phone-fix-raises-1m-through-non-brokered-debenture-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Mission Produce Q4 2026 Earnings Preview](https://seekingalpha.com/news/4683419-mission-produce-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Forward Industries Q4 2026 Earnings Preview](https://seekingalpha.com/news/4683421-forward-industries-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Scholastic Q2 2027 Earnings Preview](https://seekingalpha.com/news/4683415-scholastic-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TinOne announces C$4.25M private placement offering](https://seekingalpha.com/news/4683627-tinone-announces-c425m-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
