@@ -1,31 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Wed 5:11 AM ET)_
-
 **Bottom line**
-The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
+U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +1.04% and Dow +0.21%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
-**Market**
-Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 106.18 (+0.24%); gold 3,686.60 (−1.38%); WTI crude 76.54 (+0.60%).
+**Asia**
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.10%.
 
-**Volatility**
-VIX 24.45 (−0.65%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
+**Europe**
+Euro Stoxx 50 −0.64%; Germany DAX −0.78%; UK FTSE 100 −0.62%; France CAC 40 −0.93%.
 
-**Movers**
-Up: ORCL +9.86% (with other information technology stocks); DDOG +6.27% (with other information technology stocks); OKTA +5.20% (with other information technology stocks); ILMN +4.90% (regulatory news).
-Down: AZO −5.70% (with other consumer discretionary stocks); JKHY −5.36% (an analyst rating change); ULTA −5.12% (with other consumer discretionary stocks); NVR −4.96% (with other consumer discretionary stocks).
-Heaviest volume against normal: PFE 3.2×.
+**Macro**
+Dollar-yen (USD/JPY) 162.06 (+0.18%); Dollar-yuan (USD/CNY) 6.71 (+0.29%); Euro (EUR/USD) 1.072 (−0.42%); Oil (WTI) 76.51 (+0.57%); Gold 3,680.10 (−1.55%); 10-year Treasury yield 4.84%.
 
-**Filings**
-Cluster buying, 14 days: MTDR, 5 insiders, $1.09M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
-Largest insider purchases, 30 days: FLG, $50.08M; KNOP, $34.86M.
-Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
+**Headlines**
+Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
+China: China’s AI investment quadruples in 2026, overtakes finance as top sector for capital
+Global: Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change
+Europe: The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
 
 **Crypto**
-Bitcoin $43,856 (−2.42% in 24h, −32.0% in 30 days); Ether $1,369 (−0.52% in 24h, −24.2% in 30 days).
-Total market value $1.66T (−2.61%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,847 (−3.21% in 24h, −32.0% in 30 days); Ether $1,369 (−1.18% in 24h, −24.2% in 30 days).
+Total market value $1.66T (−2.50%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -35,32 +32,32 @@ Total market value $1.66T (−2.61%); Bitcoin share 53.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
-| Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
-| Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
-| Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
-| VIX | 24.42 | -0.77% | +11.86% | +6.59% |
-| 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
-| Dollar Index | 106.20 | +0.27% | +1.40% | +2.70% |
-| Gold | 3,687.10 | -1.36% | -3.02% | -4.31% |
-| Oil (WTI) | 76.39 | +0.41% | -6.85% | -10.88% |
-| Bitcoin | 44,021.00 | -2.21% | -6.31% | -32.20% |
+| S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
+| Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
+| Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
+| Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
+| VIX | 24.36 | -1.02% | +11.59% | +6.33% |
+| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
+| Dollar Index | 106.19 | +0.25% | +1.38% | +2.69% |
+| Gold | 3,681.30 | -1.52% | -3.17% | -4.46% |
+| Oil (WTI) | 76.51 | +0.57% | -6.71% | -10.74% |
+| Bitcoin | 43,847.00 | -3.21% | -6.57% | -32.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 659.14 | -4.10% | +1.31% | +5.70% |
-| TSLA | 362.57 | +3.84% | -1.51% | -8.78% |
-| NVDA | 123.62 | -3.07% | -5.54% | -25.62% |
-| JPM | 294.09 | -2.91% | -6.57% | -14.21% |
-| MSFT | 428.19 | -2.66% | -6.62% | -18.13% |
-| PLTR | 175.89 | -2.19% | -0.94% | +2.51% |
-| AAPL | 332.67 | -1.77% | -4.80% | -6.26% |
-| XOM | 151.23 | -0.86% | -6.73% | -10.93% |
-| GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
-| AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
-| AMZN | 253.28 | +0.35% | -0.78% | -5.29% |
-| BRK-B | 561.38 | +0.12% | -2.59% | -4.82% |
+| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
+| XOM | 146.63 | -3.04% | -9.90% | -14.05% |
+| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
+| AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
+| MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
+| BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
+| JPM | 290.41 | -1.25% | -6.78% | -16.11% |
+| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
+| TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
+| AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
+| AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
+| META | 657.72 | -0.22% | -0.44% | +2.50% |
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
@@ -129,11 +126,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead](https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html)
-- [The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom](https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories)
-- [Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change](https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
