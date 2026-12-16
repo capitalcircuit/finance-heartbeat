@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +1.02% and Dow +0.35%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.69%, Nasdaq 100 +1.07% and Dow +0.34%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.01%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.08%.
 
 **Europe**
-Euro Stoxx 50 −0.48%; Germany DAX −0.47%; UK FTSE 100 −0.56%; France CAC 40 −0.88%.
+Euro Stoxx 50 −0.58%; Germany DAX −0.64%; UK FTSE 100 −0.63%; France CAC 40 −0.85%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.14 (+0.23%); Dollar-yuan (USD/CNY) 6.715 (+0.36%); Euro (EUR/USD) 1.073 (−0.39%); Oil (WTI) 76.56 (+0.63%); Gold 3,689.80 (−1.29%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.10 (+0.20%); Dollar-yuan (USD/CNY) 6.713 (+0.34%); Euro (EUR/USD) 1.072 (−0.40%); Oil (WTI) 76.38 (+0.39%); Gold 3,686.10 (−1.39%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: China-exposed Japan chip stocks at risk from America’s Match Act
@@ -21,7 +21,7 @@ Global: Trump tells Xi U.S. is willing to export more chips to China, Xinhua say
 Europe: UK inflation rate remains at 3.6%
 
 **Crypto**
-Bitcoin $44,396 (+0.12% in 24h, −31.2% in 30 days); Ether $1,384 (+1.42% in 24h, −23.2% in 30 days).
+Bitcoin $44,292 (−0.55% in 24h, −31.2% in 30 days); Ether $1,382 (+0.91% in 24h, −23.2% in 30 days).
 Total market value $1.68T (−2.22%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
@@ -36,12 +36,12 @@ Total market value $1.68T (−2.22%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.48 | -0.53% | +12.14% | +6.85% |
+| VIX | 24.41 | -0.81% | +11.82% | +6.55% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.20 | +0.26% | +1.39% | +2.70% |
-| Gold | 3,692.70 | -1.21% | -2.87% | -4.16% |
-| Oil (WTI) | 76.58 | +0.66% | -6.62% | -10.66% |
-| Bitcoin | 44,396.00 | +0.12% | -5.49% | -31.61% |
+| Dollar Index | 106.23 | +0.29% | +1.42% | +2.73% |
+| Gold | 3,684.60 | -1.43% | -3.08% | -4.37% |
+| Oil (WTI) | 76.50 | +0.55% | -6.72% | -10.76% |
+| Bitcoin | 44,292.00 | -0.55% | -5.61% | -31.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,8 +128,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Enbridge completes exchange of Westcoast Energy medium-term notes for Enbridge notes](https://seekingalpha.com/news/4683167-enbridge-completes-exchange-of-westcoast-energy-medium-term-notes-for-enbridge-notes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Icahn Enterprises launches $300M tender offer to repurchase senior notes due 2029 and 2030](https://seekingalpha.com/news/4683166-icahn-enterprises-launches-300m-tender-offer-to-repurchase-senior-notes-due-2029-and-2030?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia chips worth more than $200M recovered from stolen trucks in California](https://seekingalpha.com/news/4683120-nvidia-chips-worth-more-than-200m-recovered-from-stolen-trucks-in-california?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Germany's manufacturing PMI falls to six-month low in December](https://seekingalpha.com/news/4683132-germany-manufacturing-pmi-falls-to-six-month-low-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
