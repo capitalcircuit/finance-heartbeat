@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.23%, Nasdaq 100 −0.40% and Dow −0.22%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−2.18%) to Australia ASX 200 (−1.40%).
+U.S. index futures: S&P 500 −0.18%, Nasdaq 100 −0.26% and Dow −0.21%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.99%) to Australia ASX 200 (−1.32%).
 
 **Asia**
-Japan Nikkei 225 −1.90%; South Korea KOSPI −2.18%; Australia ASX 200 −1.40%.
+Japan Nikkei 225 −1.50%; South Korea KOSPI −1.99%; Australia ASX 200 −1.32%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.83 (+0.04%); Dollar-yuan (USD/CNY) 6.691 (+0.00%); Euro (EUR/USD) 1.076 (−0.02%); Oil (WTI) 75.91 (−0.22%); Gold 3,717.40 (−0.55%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.691 (+0.00%); Euro (EUR/USD) 1.076 (−0.03%); Oil (WTI) 75.91 (−0.22%); Gold 3,719.00 (−0.51%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
@@ -21,8 +21,8 @@ Global: Japan exports growth in November sharply misses estimates, imports overs
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,589 (−2.50% in 24h, −32.1% in 30 days); Ether $1,392 (+0.19% in 24h, −24.5% in 30 days).
-Total market value $1.68T (−4.25%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,399 (−2.71% in 24h, −32.1% in 30 days); Ether $1,388 (−0.02% in 24h, −24.5% in 30 days).
+Total market value $1.68T (−4.41%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +38,10 @@ Total market value $1.68T (−4.25%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.81 | -0.11% | +1.02% | +2.32% |
-| Gold | 3,715.40 | +0.70% | -2.15% | -4.40% |
-| Oil (WTI) | 75.90 | -2.09% | -7.77% | -14.30% |
-| Bitcoin | 44,589.00 | -2.50% | -5.07% | -31.86% |
+| Dollar Index | 105.82 | -0.09% | +1.03% | +2.33% |
+| Gold | 3,718.90 | +0.79% | -2.06% | -4.31% |
+| Oil (WTI) | 75.93 | -2.05% | -7.73% | -14.26% |
+| Bitcoin | 44,399.00 | -2.71% | -5.30% | -32.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,9 +61,9 @@ Total market value $1.68T (−4.25%); Bitcoin share 53.3%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -125,10 +125,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [Japan exports growth in November sharply misses estimates, imports overshoot expectations](https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html)
-- [Starbucks CEO says the coffee giant's turnaround is gaining steam](https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
