@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 4:35 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,16 +6,16 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.83%); gold 3,675.30 (−1.68%); WTI crude 78.83 (+3.61%).
-The outlier across assets is Dollar Index: +0.83%, a 2.6 standard deviation move.
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,677.50 (−1.62%); WTI crude 78.79 (+3.56%).
+The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
 
 **Volatility**
-VIX 23.68 (−6.77%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
+VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
 
 **Movers**
 Up: JBL +20.99% (reported earnings before the open); CIEN +13.68% (with other information technology stocks); P +11.88% (with other information technology stocks); SNDK +11.87% (with other information technology stocks).
-Down: LVS −6.09% (with other consumer discretionary stocks); CMG −4.42% (with other consumer discretionary stocks); COIN −4.13% (Bitcoin −3.10%); PFE −4.10%.
-Heaviest volume against normal: JBL 3.9×.
+Down: LVS −6.09% (with other consumer discretionary stocks); CMG −4.42% (with other consumer discretionary stocks); COIN −4.13%; PFE −4.10%.
+Heaviest volume against normal: JBL 4.0×.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,863 (−3.10% in 24h, −32.6% in 30 days); Ether $1,350 (−3.94% in 24h, −25.7% in 30 days).
-Total market value $1.66T (−5.44%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,989 (−2.88% in 24h, −32.6% in 30 days); Ether $1,352 (−3.80% in 24h, −25.7% in 30 days).
+Total market value $1.66T (−5.23%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,12 +38,12 @@ Total market value $1.66T (−5.44%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 23.68 | -6.77% | +14.23% | -6.99% |
+| VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.59 | +0.83% | +1.86% | +2.94% |
-| Gold | 3,675.30 | -1.68% | -3.33% | -4.61% |
-| Oil (WTI) | 78.83 | +3.61% | -3.88% | -8.04% |
-| Bitcoin | 43,863.00 | -3.10% | -6.46% | -32.31% |
+| Dollar Index | 106.59 | +0.82% | +1.85% | +2.94% |
+| Gold | 3,677.50 | -1.62% | -3.27% | -4.55% |
+| Oil (WTI) | 78.79 | +3.56% | -3.93% | -8.08% |
+| Bitcoin | 43,989.00 | -2.88% | -6.35% | -32.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,13 +63,15 @@ Total market value $1.66T (−5.44%); Bitcoin share 53.2%; Fear & Greed index 6,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (2 new, 71 filings checked)
+## 🟢 Insider Buys (4 new, 73 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [DCGO](https://www.sec.gov/Archives/edgar/data/1822359/000162828026079749/0001628280-26-079749-index.htm) | Travers James M | Director | $28.50K | 3.0 | +38.4% | 2026-12-14 |
-| [MIND](https://www.sec.gov/Archives/edgar/data/1062154/000143774926040034/0001437749-26-040034-index.htm) | Blum Peter H | Director | $86.90K | 2.4 |  | 2026-12-15 |
+| [OXM](https://www.sec.gov/Archives/edgar/data/1296939/000007528826000110/0000075288-26-000110-index.htm) | Chubb Thomas Caldecot Iii | CEO and President, Director | $60.42K | 6.8 | +7.4% | 2026-12-15 |
+| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526499433/0001193125-26-499433-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $196.40K | 3.8 | +3.3% | 2026-12-15 |
+| [DCM](https://www.sec.gov/Archives/edgar/data/1212502/000121465926015519/0001214659-26-015519-index.htm) | Ault Milton C Iii | 10% Owner, Director | $40.91K | 2.6 | +16.5% | 2026-12-15 |
+| [MLP](https://www.sec.gov/Archives/edgar/data/1094581/000109458126000021/0001094581-26-000021-index.htm) | Case Stephen M | 10% Owner, Director | $58.96K | 1.8 |  | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -137,15 +139,14 @@ Total market value $1.66T (−5.44%); Bitcoin share 53.2%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Methode Electronics declares $0.05 dividend](https://seekingalpha.com/news/4683585-methode-electronics-declares-0_05-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Disney extends Jimmy Kimmel Live another year](https://seekingalpha.com/news/4683552-disney-extends-jimmy-kimmel-live-another-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lineage declares $0.5325 dividend](https://seekingalpha.com/news/4683583-lineage-declares-0_5325-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Zeta Global authorizes $400M stock buyback program](https://seekingalpha.com/news/4683575-zeta-global-authorizes-400m-stock-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Shoe Station Group declares $0.17 dividend](https://seekingalpha.com/news/4683581-shoe-station-group-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Shoe Station declares $0.17 dividend, authorizes new $50M buyback](https://seekingalpha.com/news/4683580-shoe-station-declares-0_17-dividend-authorizes-new-50m-buyback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000](https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html)
-- [Leonardo DRS restructures operations, names three group presidents](https://seekingalpha.com/news/4683571-leonardo-drs-restructures-operations-names-three-group-presidents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?](https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories)
+- [McRae GAAP EPS of $1.22, revenue of $34.38M](https://seekingalpha.com/news/4683591-mcrae-gaap-eps-of-1_22-revenue-of-34_38m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Foghorn falls after Eli Lilly ends collaboration agreement](https://seekingalpha.com/news/4683590-foghorn-falls-after-eli-lilly-ends-collaboration-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Credit card delinquencies hold steady, charge-offs tick up: November Credit Pulse](https://seekingalpha.com/news/4683551-credit-card-delinquencies-hold-steady-charge-offs-tick-up-november-credit-pulse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement](https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html)
+- [Arqit Quantum slumps 14% as recent retreat resumes](https://seekingalpha.com/news/4683505-arqit-quantum-slumps-14-as-recent-retreat-resumes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Banner CEO Mark Grescovich to step down in 2027; successor revealed](https://seekingalpha.com/news/4683586-banner-ceo-mark-grescovich-to-step-down-in-2027-successor-revealed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [HBT Financial sets new $30M stock buyback plan](https://seekingalpha.com/news/4683584-hbt-financial-sets-new-30m-stock-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ReeXploration launches $0.3M non-brokered private placement offering](https://seekingalpha.com/news/4683579-reexploration-launches-03m-non-brokered-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
