@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 2:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +0.98% and Dow +0.25%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +1.01% and Dow +0.35%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.69%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.96%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.67%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.92%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.05 (+0.17%); Dollar-yuan (USD/CNY) 6.708 (+0.26%); Euro (EUR/USD) 1.074 (−0.23%); Oil (WTI) 76.51 (+0.57%); Gold 3,702.40 (−0.96%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.02 (+0.16%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.074 (−0.21%); Oil (WTI) 76.46 (+0.50%); Gold 3,705.60 (−0.87%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Japan’s trade deficit widens as energy imports offset exports
 China: Why China’s 10-year bond yield has fallen to a record low
-Global: ‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not
-Europe: UK inflation rate remains at 3.6%
+Global: Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand
+Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,165 (−0.20% in 24h, −31.1% in 30 days); Ether $1,391 (+1.62% in 24h, −23.1% in 30 days).
-Total market value $1.67T (−1.87%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,437 (+0.41% in 24h, −31.1% in 30 days); Ether $1,395 (+1.91% in 24h, −23.1% in 30 days).
+Total market value $1.67T (−1.77%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -35,10 +35,10 @@ Total market value $1.67T (−1.87%); Bitcoin share 53.1%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.02 | +0.10% | +1.22% | +2.53% |
-| Gold | 3,704.20 | -0.91% | -2.57% | -3.86% |
-| Oil (WTI) | 76.50 | +0.55% | -6.72% | -10.76% |
-| Bitcoin | 44,165.00 | -0.20% | -5.83% | -31.85% |
+| Dollar Index | 106.05 | +0.12% | +1.25% | +2.55% |
+| Gold | 3,704.80 | -0.89% | -2.55% | -3.85% |
+| Oil (WTI) | 76.44 | +0.47% | -6.79% | -10.83% |
+| Bitcoin | 44,437.00 | +0.41% | -5.25% | -31.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,10 +54,11 @@ Total market value $1.67T (−1.87%); Bitcoin share 53.1%; Fear & Greed index 6,
 | TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
 | AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
 | AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
+| META | 657.72 | -0.22% | -0.44% | +2.50% |
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -124,8 +125,9 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [TSMC expands U.S. footprint with $22.6B Texas manufacturing campus](https://seekingalpha.com/news/4683112-tsmc-expands-us-footprint-with-226b-texas-manufacturing-campus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not](https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html)
+- [Whitecap Resources declares CAD 0.0617 dividend](https://seekingalpha.com/news/4683126-whitecap-resources-declares-cad-0_0617-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Extendicare declares CAD 0.0441 dividend](https://seekingalpha.com/news/4683128-extendicare-declares-cad-00441-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand](https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
