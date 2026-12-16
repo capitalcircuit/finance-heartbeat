@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.02% at 6,894.58, with 211 of 503 stocks higher. Information Technology leads (+1.72%) and Communication Services lags (−1.14%).
+The S&P 500 is up 0.05% at 6,896.67, with 219 of 503 stocks higher. Information Technology leads (+1.72%) and Communication Services lags (−0.98%).
 
 **Market**
-Nasdaq −0.13%, Dow −0.15% and Russell 2000 −0.21%. 10-year Treasury yield 4.87%, up 3 bp; dollar index 106.45 (+0.69%); gold 3,643.40 (−2.53%); WTI crude 77.81 (+2.27%).
-The outlier across assets is Dollar Index: +0.69%, a 2.1 standard deviation move.
+Nasdaq −0.05% and Dow −0.13%. 10-year Treasury yield 4.86%, up 2 bp; dollar index 106.45 (+0.70%); gold 3,643.60 (−2.53%); WTI crude 77.79 (+2.25%).
+The outlier across assets is Dollar Index: +0.70%, a 2.1 standard deviation move.
 
 **Volatility**
-VIX 24.97 (−1.69%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 5, oversold.
+VIX 25.35 (−0.20%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 7, oversold.
 
 **Movers**
-Up: JBL +14.32% (reported earnings before the open); TRMB +7.72% (earnings or outlook news); SNDK +6.83% (with other information technology stocks); FICO +6.31% (with other information technology stocks).
-Down: COIN −5.91% (Bitcoin −4.71%); ACN −4.97% (with other information technology stocks); TTWO −4.54% (with other communication services stocks); CRM −4.17% (with other information technology stocks).
+Up: JBL +14.08% (reported earnings before the open); TRMB +7.85% (earnings or outlook news); FICO +6.84% (with other information technology stocks); SNDK +6.72% (with other information technology stocks).
+Down: COIN −5.75% (Bitcoin −5.15%); ACN −5.11% (with other information technology stocks); TTWO −4.39% (with other communication services stocks); CRM −3.99% (earnings or outlook news).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $42,749 (−4.71% in 24h, −34.3% in 30 days); Ether $1,315 (−4.71% in 24h, −28.9% in 30 days).
-Total market value $1.63T (−6.40%); Bitcoin share 52.8%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $42,820 (−5.15% in 24h, −34.3% in 30 days); Ether $1,317 (−5.43% in 24h, −28.9% in 30 days).
+Total market value $1.63T (−6.29%); Bitcoin share 52.8%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -33,38 +33,37 @@ Total market value $1.63T (−6.40%); Bitcoin share 52.8%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,894.58 | +0.02% | -5.01% | -7.04% |
-| Nasdaq | 23,077.04 | -0.13% | -4.10% | -5.85% |
-| Dow | 47,641.35 | -0.15% | -6.10% | -7.69% |
-| Russell 2000 | 2,580.05 | -0.21% | -5.66% | -5.94% |
-| VIX | 24.97 | -1.69% | +20.45% | -1.92% |
-| 10Y Yield | 4.87 | +0.58% | -1.42% | -4.96% |
-| Dollar Index | 106.45 | +0.69% | +1.72% | +2.80% |
-| Gold | 3,643.40 | -2.53% | -4.17% | -5.44% |
-| Oil (WTI) | 77.81 | +2.27% | -5.12% | -9.23% |
-| Bitcoin | 42,749.00 | -4.71% | -9.08% | -34.21% |
+| S&P 500 | 6,896.67 | +0.05% | -4.98% | -7.01% |
+| Nasdaq | 23,093.91 | -0.05% | -4.03% | -5.78% |
+| Dow | 47,652.91 | -0.13% | -6.08% | -7.66% |
+| VIX | 25.35 | -0.20% | +22.29% | -0.43% |
+| 10Y Yield | 4.86 | +0.33% | -1.66% | -5.19% |
+| Dollar Index | 106.45 | +0.70% | +1.72% | +2.81% |
+| Gold | 3,643.60 | -2.53% | -4.16% | -5.43% |
+| Oil (WTI) | 77.79 | +2.25% | -5.15% | -9.25% |
+| Bitcoin | 42,820.00 | -5.15% | -9.15% | -34.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AMZN | 246.24 | -1.85% | -4.39% | -4.47% |
-| TSLA | 359.51 | -1.82% | +3.00% | -5.33% |
-| META | 666.07 | +1.27% | +2.29% | +6.33% |
-| AVGO | 354.05 | +1.17% | +11.91% | +6.19% |
-| AAPL | 324.07 | -1.10% | -8.01% | -8.14% |
-| GOOGL | 260.87 | -0.65% | -7.67% | -8.05% |
-| MSFT | 419.83 | -0.58% | -8.31% | -18.95% |
-| JPM | 289.09 | -0.45% | -7.55% | -14.52% |
-| BRK-B | 556.70 | +0.44% | -2.59% | -6.10% |
-| NVDA | 118.75 | -0.39% | -10.59% | -23.95% |
-| XOM | 146.19 | -0.30% | -10.49% | -12.40% |
-| PLTR | 178.44 | +0.27% | -5.29% | +11.25% |
+| AMZN | 246.38 | -1.79% | -4.34% | -4.41% |
+| TSLA | 360.38 | -1.58% | +3.26% | -5.10% |
+| META | 665.23 | +1.14% | +2.16% | +6.20% |
+| AAPL | 324.47 | -0.98% | -7.89% | -8.02% |
+| AVGO | 352.80 | +0.81% | +11.51% | +5.82% |
+| NVDA | 118.58 | -0.54% | -10.72% | -24.06% |
+| PLTR | 178.81 | +0.48% | -5.10% | +11.48% |
+| XOM | 146.08 | -0.38% | -10.55% | -12.46% |
+| BRK-B | 556.20 | +0.35% | -2.68% | -6.18% |
+| JPM | 289.39 | -0.35% | -7.45% | -14.43% |
+| MSFT | 421.25 | -0.24% | -8.00% | -18.68% |
+| GOOGL | 262.10 | -0.18% | -7.23% | -7.62% |
 
-**Top gainers:** XENE +24.50% · ALKS +19.89% · ORKA +16.82% · WOR +16.50% · FRVO +15.04% · JBL +14.48% · EXK +13.73% · MAAS +8.11%
-**Top losers:** AG -13.52% · RKLB -10.19% · AXSM -9.29% · MSTR -8.78% · TTAN -8.20% · PRAX -8.13% · HEI -7.98% · FLY -7.49%
-**Most active:** NVDA -0.39% · ANT -2.66% · SNDK +6.57% · SPCX -3.02% · STLA -9.77% · IREN -4.69% · INTC +0.58% · CRWV +4.39%
+**Top gainers:** XENE +24.16% · ALKS +20.99% · WOR +19.09% · FRVO +15.93% · ORKA +15.93% · JBL +14.16% · EXK +11.64% · CBRS +9.48%
+**Top losers:** AG -14.61% · AXSM -10.08% · RKLB -9.93% · PRAX -8.09% · TTAN -8.24% · MSTR -7.93% · HEI -7.47% · FLY -7.12%
+**Most active:** NVDA -0.53% · ANT -1.80% · SNDK +6.70% · SPCX -2.35% · STLA -9.44% · IREN -2.87% · INTC +0.79% · CRWV +5.50%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 13 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,16 +128,13 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Westrock Coffee tops small-cap consumer staples stocks by momentum, up 96% YTD](https://seekingalpha.com/news/4682471-westrock-coffee-tops-small-cap-consumer-staples-stocks-by-momentum-up-96-ytd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [STMicroelectronics climbs 8% amid expanded AWS supply agreement](https://seekingalpha.com/news/4683403-stmicroelectronics-climbs-8-percent-amid-expanded-aws-supply-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Brett Icahn resigns from Icahn Enterprises to focus on entrepreneurial opportunities](https://seekingalpha.com/news/4683417-brett-icahn-resigns-from-icahn-enterprises-to-focus-on-entrepreneurial-opportunities?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nebius downgraded at Baird as firm likes Digital Ocean, CoreWeave](https://seekingalpha.com/news/4683426-nebius-downgraded-at-baird-as-firm-likes-digital-ocean-coreweave?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oruka Therapeutics gains 14% alongside upsized $800M offering](https://seekingalpha.com/news/4683394-oruka-therapeutics-gains-14-alongside-upsized-800m-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Clinuvel Pharmaceuticals plummets 35% amid disappointing vitiligo study results](https://seekingalpha.com/news/4683389-clinuvel-pharmaceuticals-plummets-35-percent-amid-disappointing-vitiligo-study-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027](https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html)
-- [First Majestic Silver falls 14% alongside $2.6B Endeavour Silver deal announcement](https://seekingalpha.com/news/4683400-first-majestic-silver-falls-14-percent-alongside-2_6b-endeavour-silver-deal-announcement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it](https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories)
-- [Universal is bringing a Sphere venue to its Orlando Epic Universe park](https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html)
+- [Tron drops over 10% as recent gains cool](https://seekingalpha.com/news/4683441-tron-drops-over-10-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chefs' Warehouse, e.l.f. Beauty among top-rated momentum stocks, up 81%, 43% YTD](https://seekingalpha.com/news/4683179-chefs-warehouse-elf-beauty-among-top-rated-momentum-stocks-up-81-43-ytd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Twist Bioscience climbs 7%, reversing its one-month decline](https://seekingalpha.com/news/4683440-twist-bioscience-climbs-7-reversing-its-one-month-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron’s memory pricing power faces next test as Q1 earnings approach](https://seekingalpha.com/news/4683365-micron-s-memory-pricing-power-faces-next-test-as-q1-earnings-approach?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Axsome Therapeutics declines over 9% alongside commercial chief’s resignation notice](https://seekingalpha.com/news/4683434-axsome-therapeutics-declines-over-9-alongside-commercial-chiefs-resignation-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [York Space Systems sheds 12%, extending its losing streak and breaking below its 52-week low](https://seekingalpha.com/news/4683435-york-space-systems-sheds-12-percent-extending-its-losing-streak-and-breaking-below-its-52?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stellantis sinks 9% as suppliers reportedly face delayed payments](https://seekingalpha.com/news/4683401-stellantis-sinks-9-as-suppliers-reportedly-face-delayed-payments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
