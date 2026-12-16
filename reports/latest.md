@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.16%, Nasdaq 100 −0.21% and Dow −0.19%. In Asia, 0 of 3 indexes are higher, from Japan Nikkei 225 (−1.68%) to Australia ASX 200 (−1.38%).
+U.S. index futures: S&P 500 −0.34%, Nasdaq 100 −0.49% and Dow −0.35%. In Asia, 0 of 3 indexes are higher, from Japan Nikkei 225 (−1.66%) to South Korea KOSPI (−1.18%).
 
 **Asia**
-Japan Nikkei 225 −1.68%; South Korea KOSPI −1.63%; Australia ASX 200 −1.38%.
+Japan Nikkei 225 −1.66%; South Korea KOSPI −1.18%; Australia ASX 200 −1.31%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Euro (EUR/USD) 1.077 (−0.01%); Oil (WTI) 75.97 (−0.14%); Gold 3,720.70 (−0.47%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.74 (−0.02%); Dollar-yuan (USD/CNY) 6.691 (+0.00%); Euro (EUR/USD) 1.076 (−0.02%); Oil (WTI) 75.91 (−0.22%); Gold 3,716.70 (−0.57%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
 China: China’s securities regulator launches probe into solar power tycoon Zhu Gongshan
-Global: Japan exports growth in November sharply misses estimates, imports overshoot expectations
+Global: Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,434 (−2.45% in 24h, −32.1% in 30 days); Ether $1,386 (−0.18% in 24h, −24.5% in 30 days).
-Total market value $1.67T (−4.51%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,436 (−2.58% in 24h, −32.1% in 30 days); Ether $1,386 (−0.31% in 24h, −24.5% in 30 days).
+Total market value $1.68T (−4.51%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +38,10 @@ Total market value $1.67T (−4.51%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.83 | -0.08% | +1.05% | +2.35% |
-| Gold | 3,720.00 | +0.82% | -2.03% | -4.28% |
-| Oil (WTI) | 75.99 | -1.97% | -7.66% | -14.19% |
-| Bitcoin | 44,434.00 | -2.45% | -5.16% | -31.92% |
+| Dollar Index | 105.80 | -0.11% | +1.01% | +2.31% |
+| Gold | 3,718.60 | +0.79% | -2.07% | -4.32% |
+| Oil (WTI) | 75.95 | -2.03% | -7.70% | -14.24% |
+| Bitcoin | 44,436.00 | -2.58% | -5.12% | -31.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.67T (−4.51%); Bitcoin share 53.3%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (0 new, 15 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -125,6 +125,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [Teck charged by Chilean regulator over Quebrada Blanca dam safety breaches](https://seekingalpha.com/news/4683095-teck-charged-by-chilean-regulator-over-quebrada-blanca-dam-safety-breaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
