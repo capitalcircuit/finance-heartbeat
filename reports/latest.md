@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.24%, Nasdaq 100 −0.22% and Dow −0.41%. In Asia, 0 of 7 indexes are higher, from Australia ASX 200 (−1.68%) to China Shanghai Composite (−0.33%).
+U.S. index futures: S&P 500 +0.00%, Nasdaq 100 +0.17% and Dow −0.23%. In Asia, 0 of 7 indexes are higher, from Australia ASX 200 (−1.66%) to China Shanghai Composite (−0.34%).
 
 **Asia**
-Japan Nikkei 225 −1.23%; Hong Kong Hang Seng −1.47%; China Shanghai Composite −0.33%; China Shenzhen Component −0.36%; South Korea KOSPI −0.48%; Taiwan TAIEX −1.45%; Australia ASX 200 −1.68%.
+Japan Nikkei 225 −1.23%; Hong Kong Hang Seng −1.46%; China Shanghai Composite −0.34%; China Shenzhen Component −0.54%; South Korea KOSPI −0.43%; Taiwan TAIEX −1.42%; Australia ASX 200 −1.66%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.87 (+0.06%); Dollar-yuan (USD/CNY) 6.709 (+0.28%); Euro (EUR/USD) 1.075 (−0.16%); Oil (WTI) 76.25 (+0.22%); Gold 3,693.80 (−1.19%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.88 (+0.07%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.075 (−0.19%); Oil (WTI) 76.48 (+0.53%); Gold 3,704.10 (−0.91%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
@@ -21,8 +21,8 @@ Global: Japan exports growth in November sharply misses estimates, imports overs
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,508 (−2.48% in 24h, −31.4% in 30 days); Ether $1,384 (−0.56% in 24h, −23.5% in 30 days).
-Total market value $1.68T (−4.10%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,783 (−1.43% in 24h, −31.4% in 30 days); Ether $1,396 (+0.68% in 24h, −23.5% in 30 days).
+Total market value $1.69T (−3.65%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -33,21 +33,21 @@ Total market value $1.68T (−4.10%); Bitcoin share 53.3%; Fear & Greed index 6,
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
-| Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.97 | +0.04% | +1.17% | +2.47% |
-| Gold | 3,693.50 | +0.11% | -2.73% | -4.96% |
-| Oil (WTI) | 76.25 | -1.64% | -7.34% | -13.90% |
-| Bitcoin | 44,508.00 | -2.48% | -4.76% | -31.64% |
+| Dollar Index | 105.94 | +0.02% | +1.15% | +2.45% |
+| Gold | 3,703.90 | +0.39% | -2.45% | -4.69% |
+| Oil (WTI) | 76.42 | -1.42% | -7.13% | -13.71% |
+| Bitcoin | 44,783.00 | -1.43% | -4.35% | -31.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
 | XOM | 146.63 | -3.04% | -9.90% | -14.05% |
+| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
 | AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
 | MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
 | BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
@@ -60,9 +60,9 @@ Total market value $1.68T (−4.10%); Bitcoin share 53.3%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -125,6 +125,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [Bombardier's Montreal workers approve labor deal after two rejections](https://seekingalpha.com/news/4683096-bombardiers-montreal-workers-approve-labor-deal-after-two-rejections?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
