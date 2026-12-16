@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 7:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.32%, Nasdaq 100 −0.46% and Dow −0.32%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−2.36%) to Australia ASX 200 (−1.37%).
+U.S. index futures: S&P 500 −0.37%, Nasdaq 100 −0.59% and Dow −0.33%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−2.69%) to Australia ASX 200 (−1.37%).
 
 **Asia**
-Japan Nikkei 225 −1.45%; South Korea KOSPI −2.36%; Australia ASX 200 −1.37%.
+Japan Nikkei 225 −2.19%; South Korea KOSPI −2.69%; Australia ASX 200 −1.37%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.00%); Dollar-yuan (USD/CNY) 6.691 (+0.08%); Euro (EUR/USD) 1.076 (−0.04%); Oil (WTI) 75.90 (−0.24%); Gold 3,711.30 (−0.72%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.691 (+0.00%); Euro (EUR/USD) 1.076 (−0.03%); Oil (WTI) 75.88 (−0.26%); Gold 3,708.80 (−0.78%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
@@ -21,8 +21,8 @@ Global: Japan exports growth in November sharply misses estimates, imports overs
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,127 (−3.30% in 24h, −32.1% in 30 days); Ether $1,376 (−0.49% in 24h, −24.5% in 30 days).
-Total market value $1.67T (−4.84%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,345 (−2.82% in 24h, −32.1% in 30 days); Ether $1,383 (−0.09% in 24h, −24.5% in 30 days).
+Total market value $1.67T (−4.75%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -39,9 +39,9 @@ Total market value $1.67T (−4.84%); Bitcoin share 53.2%; Fear & Greed index 6,
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
 | Dollar Index | 105.81 | -0.11% | +1.02% | +2.32% |
-| Gold | 3,714.00 | +0.66% | -2.19% | -4.43% |
-| Oil (WTI) | 75.98 | -1.99% | -7.67% | -14.21% |
-| Bitcoin | 44,127.00 | -3.30% | -5.62% | -32.25% |
+| Gold | 3,711.00 | +0.58% | -2.27% | -4.51% |
+| Oil (WTI) | 75.88 | -2.12% | -7.79% | -14.32% |
+| Bitcoin | 44,345.00 | -2.82% | -5.38% | -32.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,7 +51,6 @@ Total market value $1.67T (−4.84%); Bitcoin share 53.2%; Fear & Greed index 6,
 | GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
 | AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
 | MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
-| BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
 | JPM | 290.41 | -1.25% | -6.78% | -16.11% |
 | PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
 | TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
@@ -63,10 +62,12 @@ Total market value $1.67T (−4.84%); Bitcoin share 53.2%; Fear & Greed index 6,
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
 **Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
 
-## 🟢 Insider Buys (1 new, 12 filings checked)
+## 🟢 Insider Buys (3 new, 8 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [SEVN](https://www.sec.gov/Archives/edgar/data/1452477/000110465926137462/0001104659-26-137462-index.htm) | Portnoy Adam D. | 10% Owner, Director | $504.79K | 2.2 | +1.6% | 2026-12-15 |
+| [FLG](https://www.sec.gov/Archives/edgar/data/2015237/000095014226003295/0000950142-26-003295-index.htm) | Liberty 77 Capital L.P. & Liberty Strategic Capital (Cen) Holdings, Llc & Libert | 10% Owner, Director | $50.08M | 6.4 | +7.3% | 2026-12-15 |
+| [NASDAQ:SVC](https://www.sec.gov/Archives/edgar/data/1273871/000110465926137466/0001104659-26-137466-index.htm) | Portnoy Adam D. | Director | $1.06M | 5.0 | +59.8% | 2026-12-14 |
+| [ILPT](https://www.sec.gov/Archives/edgar/data/1717307/000110465926137464/0001104659-26-137464-index.htm) | Portnoy Adam D. | Director | $887.01K | 4.4 | +20.1% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -129,6 +130,10 @@ Total market value $1.67T (−4.84%); Bitcoin share 53.2%; Fear & Greed index 6,
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [Crude oil slides to four-month lows as global oversupply concerns outweigh Hormuz risks](https://seekingalpha.com/news/4683093-crude-oil-slides-to-four-month-lows-as-global-oversupply-concerns-outweigh-hormuz-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Genasys expects software business to reach breakeven exiting fiscal '27 as CROWS addressable market cited at $175M](https://seekingalpha.com/news/4683094-genasys-expects-software-business-to-reach-breakeven-exiting-fiscal-27-as-crows-addressable?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
