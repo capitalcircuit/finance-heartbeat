@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 12:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 12:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +1.13% and Dow +0.26%. In Asia, 5 of 8 indexes are higher, from Australia ASX 200 (−1.27%) to Taiwan TAIEX (+1.94%).
+U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +1.13% and Dow +0.19%. In Asia, 5 of 8 indexes are higher, from Australia ASX 200 (−1.25%) to Taiwan TAIEX (+2.15%).
 
 **Asia**
-Japan Nikkei 225 +0.06%; Hong Kong Hang Seng −0.83%; China Shanghai Composite +0.13%; China Shenzhen Component +0.79%; South Korea KOSPI +0.63%; Taiwan TAIEX +1.94%; Australia ASX 200 −1.27%; India Sensex −0.56%.
+Japan Nikkei 225 +0.13%; Hong Kong Hang Seng −0.78%; China Shanghai Composite +0.14%; China Shenzhen Component +0.92%; South Korea KOSPI +0.87%; Taiwan TAIEX +2.15%; Australia ASX 200 −1.25%; India Sensex −0.59%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.02 (+0.16%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.074 (−0.21%); Oil (WTI) 76.52 (+0.58%); Gold 3,709.60 (−0.76%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.02 (+0.16%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.074 (−0.20%); Oil (WTI) 76.43 (+0.46%); Gold 3,708.10 (−0.80%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Nvidia’s Huang admitted to sex with more foreign women, report says
@@ -21,8 +21,8 @@ Global: Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, 
 Europe: Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
 
 **Crypto**
-Bitcoin $45,067 (+0.72% in 24h, −30.9% in 30 days); Ether $1,409 (+2.03% in 24h, −22.9% in 30 days).
-Total market value $1.69T (−2.16%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,994 (+0.57% in 24h, −30.9% in 30 days); Ether $1,407 (+1.94% in 24h, −22.9% in 30 days).
+Total market value $1.69T (−2.03%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -37,10 +37,11 @@ Total market value $1.69T (−2.16%); Bitcoin share 53.4%; Fear & Greed index 6,
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
-| Dollar Index | 106.00 | +0.08% | +1.21% | +2.51% |
-| Gold | 3,708.10 | +0.50% | -2.34% | -4.59% |
-| Oil (WTI) | 76.60 | -1.19% | -6.91% | -13.50% |
-| Bitcoin | 45,067.00 | +0.72% | -3.77% | -30.92% |
+| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
+| Dollar Index | 106.01 | +0.09% | +1.21% | +2.52% |
+| Gold | 3,708.90 | -0.78% | -2.44% | -3.74% |
+| Oil (WTI) | 76.42 | +0.45% | -6.82% | -10.85% |
+| Bitcoin | 44,994.00 | +0.57% | -4.10% | -31.16% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -127,8 +128,12 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war](https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html)
-- [Wednesday's Economic Calendar](https://seekingalpha.com/news/4682771-wednesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Taiwan Fund declares $18.2429 dividend](https://seekingalpha.com/news/4683104-taiwan-fund-declares-18_2429-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump says Nvidia’s Jensen Huang is 10 years ahead of rivals, warns against pushing him toward China](https://seekingalpha.com/news/4683098-trump-says-nvidias-jensen-huang-is-10-years-ahead-of-rivals-warns-against-pushing-him-toward-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ready Capital declares $0.10 dividend](https://seekingalpha.com/news/4683103-ready-capital-declares-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Skydance Corporation declares $0.05 dividend](https://seekingalpha.com/news/4683101-skydance-corporation-declares-0_05-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The Eastern Company declares $0.11 dividend](https://seekingalpha.com/news/4683102-the-eastern-company-declares-0_11-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GE Vernova doubles dividend to $1 per share](https://seekingalpha.com/news/4683100-ge-vernova-doubles-dividend-to-1-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
