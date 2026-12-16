@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 8:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.34%, Nasdaq 100 −0.47% and Dow −0.40%. In Asia, 0 of 5 indexes are higher, from Taiwan TAIEX (−2.53%) to Australia ASX 200 (−1.41%).
+U.S. index futures: S&P 500 −0.46%, Nasdaq 100 −0.64% and Dow −0.47%. In Asia, 0 of 7 indexes are higher, from Taiwan TAIEX (−3.03%) to China Shanghai Composite (−0.30%).
 
 **Asia**
-Japan Nikkei 225 −1.72%; Hong Kong Hang Seng −1.44%; South Korea KOSPI −1.76%; Taiwan TAIEX −2.53%; Australia ASX 200 −1.41%.
+Japan Nikkei 225 −1.83%; Hong Kong Hang Seng −1.47%; China Shanghai Composite −0.30%; China Shenzhen Component −0.44%; South Korea KOSPI −2.13%; Taiwan TAIEX −3.03%; Australia ASX 200 −1.47%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.70 (−0.04%); Dollar-yuan (USD/CNY) 6.705 (+0.20%); Euro (EUR/USD) 1.076 (−0.04%); Oil (WTI) 76.07 (−0.01%); Gold 3,709.30 (−0.77%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.72 (−0.03%); Dollar-yuan (USD/CNY) 6.705 (+0.21%); Euro (EUR/USD) 1.076 (−0.03%); Oil (WTI) 76.36 (+0.37%); Gold 3,706.30 (−0.85%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
@@ -21,8 +21,8 @@ Global: Japan exports growth in November sharply misses estimates, imports overs
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,551 (−2.22% in 24h, −32.1% in 30 days); Ether $1,387 (−0.16% in 24h, −24.5% in 30 days).
-Total market value $1.68T (−4.28%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,447 (−2.46% in 24h, −32.1% in 30 days); Ether $1,384 (−0.41% in 24h, −24.5% in 30 days).
+Total market value $1.68T (−4.29%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +38,10 @@ Total market value $1.68T (−4.28%); Bitcoin share 53.3%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.81 | -0.10% | +1.02% | +2.32% |
-| Gold | 3,708.00 | +0.50% | -2.35% | -4.59% |
-| Oil (WTI) | 76.01 | -1.95% | -7.63% | -14.17% |
-| Bitcoin | 44,551.00 | -2.22% | -4.89% | -31.73% |
+| Dollar Index | 105.83 | -0.08% | +1.04% | +2.34% |
+| Gold | 3,706.50 | +0.46% | -2.39% | -4.63% |
+| Oil (WTI) | 76.38 | -1.47% | -7.18% | -13.75% |
+| Bitcoin | 44,447.00 | -2.46% | -5.21% | -31.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,12 +61,12 @@ Total market value $1.68T (−4.28%); Bitcoin share 53.3%; Fear & Greed index 6,
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
+## 🟢 Insider Buys (1 new, 10 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [ONEW](https://www.sec.gov/Archives/edgar/data/1887311/000177292126000088/0001772921-26-000088-index.htm) | Singleton Philip Austin Jr. & Auburn Owmh, Lllp & Singleton Asset Management, Ll | Director, Executive Chairman, Member of 10% Ownership Group, See Remarks | $206.60K | 5.3 | +3.3% | 2026-12-11 |
+| [CVGI](https://www.sec.gov/Archives/edgar/data/1535760/000162828026079425/0001628280-26-079425-index.htm) | Niew Jeffrey | Director | $49.00K | 7.2 | +13.4% | 2026-12-14 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -106,6 +106,7 @@ Total market value $1.68T (−4.28%); Bitcoin share 53.3%; Fear & Greed index 6,
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
+- **CVGI** (Commercial Vehicle Group, Inc.): 2 insiders, $123.10K
 - **TRBG** (Turbogen Ltd.): 2 insiders, $118.79K
 - **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
@@ -129,9 +130,6 @@ Total market value $1.68T (−4.28%); Bitcoin share 53.3%; Fear & Greed index 6,
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang](https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
