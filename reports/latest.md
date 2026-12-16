@@ -1,27 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:06 AM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:11 AM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +1.06% and Dow +0.25%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
-**Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex +0.00%.
+**Market**
+Nasdaq −0.87%, Dow −1.62% and Russell 2000 −1.34%. 10-year Treasury yield 4.84%, down 2 bp; dollar index 106.18 (+0.24%); gold 3,686.60 (−1.38%); WTI crude 76.54 (+0.60%).
 
-**Europe**
-Euro Stoxx 50 −0.68%; Germany DAX −0.80%; UK FTSE 100 −0.67%; France CAC 40 −0.97%.
+**Volatility**
+VIX 24.45 (−0.65%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 6.1% below its 200-day average; 2-day RSI 4, oversold.
 
-**Macro**
-Dollar-yen (USD/JPY) 162.09 (+0.20%); Dollar-yuan (USD/CNY) 6.699 (+0.13%); Euro (EUR/USD) 1.073 (−0.39%); Oil (WTI) 76.51 (+0.57%); Gold 3,682.00 (−1.50%); 10-year Treasury yield 4.84%.
+**Movers**
+Up: ORCL +9.86% (with other information technology stocks); DDOG +6.27% (with other information technology stocks); OKTA +5.20% (with other information technology stocks); ILMN +4.90% (regulatory news).
+Down: AZO −5.70% (with other consumer discretionary stocks); JKHY −5.36% (an analyst rating change); ULTA −5.12% (with other consumer discretionary stocks); NVR −4.96% (with other consumer discretionary stocks).
+Heaviest volume against normal: PFE 3.2×.
 
-**Headlines**
-Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
-China: China’s AI investment quadruples in 2026, overtakes finance as top sector for capital
-Global: Trump tells Xi U.S. is willing to export more chips to China, Xinhua says
-Europe: The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
+**Filings**
+Cluster buying, 14 days: MTDR, 5 insiders, $1.09M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
+Largest insider purchases, 30 days: FLG, $50.08M; KNOP, $34.86M.
+Congress purchases by more than one member, 90 days: MSFT (4), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,775 (−2.71% in 24h, −32.0% in 30 days); Ether $1,366 (−0.70% in 24h, −24.2% in 30 days).
+Bitcoin $43,856 (−2.42% in 24h, −32.0% in 30 days); Ether $1,369 (−0.52% in 24h, −24.2% in 30 days).
 Total market value $1.66T (−2.61%); Bitcoin share 53.0%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
@@ -36,12 +37,12 @@ Total market value $1.66T (−2.61%); Bitcoin share 53.0%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.25 | -1.46% | +11.09% | +5.85% |
+| VIX | 24.45 | -0.65% | +12.00% | +6.72% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.20 | +0.27% | +1.40% | +2.70% |
-| Gold | 3,681.00 | -1.53% | -3.18% | -4.46% |
-| Oil (WTI) | 76.50 | +0.55% | -6.72% | -10.76% |
-| Bitcoin | 43,775.00 | -2.71% | -6.83% | -32.58% |
+| Dollar Index | 106.18 | +0.24% | +1.37% | +2.68% |
+| Gold | 3,686.60 | -1.38% | -3.03% | -4.32% |
+| Oil (WTI) | 76.54 | +0.60% | -6.67% | -10.71% |
+| Bitcoin | 43,856.00 | -2.42% | -6.31% | -32.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
