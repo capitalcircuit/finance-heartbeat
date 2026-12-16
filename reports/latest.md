@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,8 +6,8 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.56 (+0.80%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
-The outlier across assets is Dollar Index: +0.80%, a 2.5 standard deviation move.
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.56 (+0.79%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
+The outlier across assets is Dollar Index: +0.79%, a 2.4 standard deviation move.
 
 **Volatility**
 VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
@@ -19,12 +19,12 @@ Heaviest volume against normal: JBL 4.0×.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
-Largest insider purchases, 30 days: FLG, $50.08M; RBCAA, $46.35M.
+Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,980 (−2.85% in 24h, −32.4% in 30 days); Ether $1,350 (−3.80% in 24h, −25.8% in 30 days).
-Total market value $1.66T (−4.91%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,179 (−1.96% in 24h, −32.4% in 30 days); Ether $1,356 (−3.03% in 24h, −25.8% in 30 days).
+Total market value $1.67T (−4.57%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -40,10 +40,10 @@ Total market value $1.66T (−4.91%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.56 | +0.80% | +1.83% | +2.91% |
+| Dollar Index | 106.56 | +0.79% | +1.82% | +2.90% |
 | Gold | 3,676.50 | -1.65% | -3.30% | -4.58% |
 | Oil (WTI) | 78.72 | +3.47% | -4.01% | -8.17% |
-| Bitcoin | 43,980.00 | -2.85% | -6.37% | -32.24% |
+| Bitcoin | 44,179.00 | -1.96% | -5.94% | -31.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,11 +65,14 @@ Total market value $1.66T (−4.91%); Bitcoin share 53.2%; Fear & Greed index 6,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (2 new, 34 filings checked)
+## 🟢 Insider Buys (5 new, 50 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [CLBK](https://www.sec.gov/Archives/edgar/data/2115119/000176433726000008/0001764337-26-000008-index.htm) | Stahlin Paul | Director | $80.72K | 3.7 | +14.0% | 2026-12-14 |
-| [SIF](https://www.sec.gov/Archives/edgar/data/1754074/000175407426000004/0001754074-26-000004-index.htm) | Topline Capital Partners, Lp | 10% Owner | $2.11M | 3.3 | +16.2% | 2026-12-16 |
+| [TMC](https://www.sec.gov/Archives/edgar/data/2077938/000162828026079828/0001628280-26-079828-index.htm) | Hess Michael Bernard | Director | $1.89M | 7.0 | +12.9% | 2026-12-16 |
+| [INTR](https://www.sec.gov/Archives/edgar/data/1999388/000207097926000314/0002070979-26-000314-index.htm) | Horacio Stel Santiago | Chief Financial Officer | $150.82K | 4.2 |  | 2026-12-14 |
+| [ATEC](https://www.sec.gov/Archives/edgar/data/1719217/000171921726000004/0001719217-26-000004-index.htm) | Pelizzon David R | Director | $255.85K | 3.9 | +9.2% | 2026-12-15 |
+| [KDP](https://www.sec.gov/Archives/edgar/data/1531376/000153137626000015/0001531376-26-000015-index.htm) | Newlands William A | Director | $323.30K | 3.3 |  | 2026-12-15 |
+| [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000546/0001510281-26-000546-index.htm) | Saba Capital Management, L.P. | 10% Owner | $3.32M | 3.0 | +7.9% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -92,6 +95,7 @@ Total market value $1.66T (−4.91%); Bitcoin share 53.2%; Fear & Greed index 6,
 - **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
 - **TFIN** (Triumph Financial, Inc.): 2 insiders, $2.29M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $2.29M
+- **TMC** (TMC the metals Co Inc.): 2 insiders, $2.01M
 - **DEI** (Douglas Emmett Inc): 2 insiders, $2.00M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
@@ -137,9 +141,10 @@ Total market value $1.66T (−4.91%); Bitcoin share 53.2%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [J-Star Holding regains Nasdaq compliance; shares rise](https://seekingalpha.com/news/4683621-j-star-holding-regains-nasdaq-compliance-shares-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CEMATRIX reaffirms Q4 guidance; announces new contracts](https://seekingalpha.com/news/4683618-cematrix-reaffirms-q4-guidance-announces-new-contracts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CGI Non-GAAP EPS of C$8.98, revenue of C$16.57B](https://seekingalpha.com/news/4683620-cgi-non-gaap-eps-of-c898-revenue-of-c1657b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Metals Creek Resources files for approval of $1.05M private placement](https://seekingalpha.com/news/4683623-metals-creek-resources-files-for-approval-of-105m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Paragon Advanced Labs announces C$5M private placement offering](https://seekingalpha.com/news/4683622-paragon-advanced-labs-announces-c5m-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GSK agrees to buy lung disease biotech Clement in $1.4B deal](https://seekingalpha.com/news/4683619-gsk-agrees-to-buy-lung-disease-biotech-clement-in-14b-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jim Cramer calls Starbucks a buy as shares slide but business momentum builds](https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
