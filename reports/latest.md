@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 1:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 1:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +1.01% and Dow +0.22%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +1.07% and Dow +0.31%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.34%; Hong Kong Hang Seng −0.79%; China Shanghai Composite −0.10%; China Shenzhen Component +0.33%; South Korea KOSPI +0.62%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.73%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.67%; China Shanghai Composite +0.06%; China Shenzhen Component +0.50%; South Korea KOSPI +0.81%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.65%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.02 (+0.16%); Dollar-yuan (USD/CNY) 6.708 (+0.26%); Euro (EUR/USD) 1.074 (−0.25%); Oil (WTI) 76.36 (+0.37%); Gold 3,702.40 (−0.96%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.06 (+0.18%); Dollar-yuan (USD/CNY) 6.708 (+0.26%); Euro (EUR/USD) 1.074 (−0.25%); Oil (WTI) 76.42 (+0.45%); Gold 3,698.90 (−1.05%); 10-year Treasury yield 4.84%.
 
 **Headlines**
-Japan & Asia: Nvidia’s Huang admitted to sex with more foreign women, report says
+Japan & Asia: Japan’s trade deficit widens as energy imports offset exports
 China: Citadel Securities CEO joins Wall Street, crypto calls for justice over slain Chinese chef
 Global: Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war
-Europe: 'December is our harvest' - the traders gearing up for their busiest time of year
+Europe: 'December is our harvest' - the traders making hay at the busiest time of year
 
 **Crypto**
-Bitcoin $44,289 (+0.49% in 24h, −30.9% in 30 days); Ether $1,391 (+1.43% in 24h, −22.7% in 30 days).
-Total market value $1.68T (−2.58%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,423 (+1.34% in 24h, −30.9% in 30 days); Ether $1,393 (+2.41% in 24h, −22.7% in 30 days).
+Total market value $1.67T (−2.72%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,10 +38,10 @@ Total market value $1.68T (−2.58%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.03 | +0.11% | +1.24% | +2.54% |
-| Gold | 3,702.30 | -0.96% | -2.62% | -3.91% |
-| Oil (WTI) | 76.36 | +0.37% | -6.89% | -10.92% |
-| Bitcoin | 44,289.00 | +0.49% | -5.41% | -32.10% |
+| Dollar Index | 106.04 | +0.11% | +1.24% | +2.54% |
+| Gold | 3,698.70 | -1.05% | -2.71% | -4.00% |
+| Oil (WTI) | 76.46 | +0.50% | -6.77% | -10.80% |
+| Bitcoin | 44,423.00 | +1.34% | -5.36% | -32.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,6 +126,11 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 🏛️ New Congress Trades
+| Member | Ticker | Type | Amount | Traded | Owner |
+|---|---|---|---|---|---|
+| Mitch McConnell (KY) | [WFC](https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/) | BUY | $15,001 - $50,000 | 2026-12-01 | Spouse |
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
