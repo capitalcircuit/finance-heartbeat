@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.50%, Nasdaq 100 +1.08%, Dow +0.01% and Russell 2000 +0.26%. Largest S&P 500 pre-market move: JBL +4.71%.
+U.S. index futures: S&P 500 +0.58%, Nasdaq 100 +1.16%, Dow +0.09% and Russell 2000 +0.35%. Largest S&P 500 pre-market move: JBL +10.93%.
 
 **Movers**
-Up: JBL +4.71%; P +3.99%; MU +3.87%; WDC +3.86%; BE +3.85%; STX +3.78%.
-Down: SLB −1.88%; NEM −1.72%; SPG −1.60%.
+Up: JBL +10.93%; AMD +4.91%; MRVL +4.84%; BE +4.63%; TER +4.62%; MU +4.59%.
+Down: NEM −1.69%; SPG −1.60%; GD −1.50%.
 
 **Macro**
-Oil (WTI) 77.16 (+1.42%); Gold 3,677.10 (−1.63%); 10-year Treasury yield 4.84%; Dollar index 106.39 (+0.63%).
+Oil (WTI) 77.34 (+1.66%); Gold 3,674.80 (−1.69%); 10-year Treasury yield 4.84%; Dollar index 106.38 (+0.62%).
 
 **Overseas**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.65%; Germany DAX −0.65%; UK FTSE 100 −0.70%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; Shanghai Composite −0.15%; Euro Stoxx 50 −0.66%; Germany DAX −0.67%; UK FTSE 100 −0.67%.
 
 **Today**
 U.S. releases, ET: 7:00 AM MBA 30-Year Mortgage Rate; 7:00 AM MBA Mortgage Applications; 7:00 AM MBA Purchase Index; 7:00 AM Mortgage Market Index; 7:00 AM Mortgage Refinance Index; 8:30 AM Core Retail Sales (expected -0.1%, previous 0.6%).
@@ -21,8 +21,8 @@ Earnings before the open: JBL, TTC, ABM.
 Earnings after the close: LEN, LEN.B.
 
 **Crypto**
-Bitcoin $44,009 (−3.24% in 24h, −31.9% in 30 days); Ether $1,371 (−1.38% in 24h, −24.0% in 30 days).
-Total market value $1.67T (−4.64%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,218 (−3.48% in 24h, −31.9% in 30 days); Ether $1,374 (−1.95% in 24h, −24.0% in 30 days).
+Total market value $1.68T (−4.31%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.67T (−4.64%); Bitcoin share 53.1%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.56 | -0.20% | +12.51% | +7.20% |
+| VIX | 24.47 | -0.57% | +12.09% | +6.81% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.35 | +0.41% | +1.54% | +2.84% |
-| Gold | 3,678.00 | -1.61% | -3.26% | -4.54% |
-| Oil (WTI) | 77.11 | +1.35% | -5.97% | -10.04% |
-| Bitcoin | 44,009.00 | -3.24% | -6.30% | -32.20% |
+| Dollar Index | 106.37 | +0.43% | +1.56% | +2.87% |
+| Gold | 3,673.90 | -1.72% | -3.36% | -4.65% |
+| Oil (WTI) | 77.35 | +1.67% | -5.68% | -9.76% |
+| Bitcoin | 44,218.00 | -3.48% | -5.96% | -31.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,12 +61,12 @@ Total market value $1.67T (−4.64%); Bitcoin share 53.1%; Fear & Greed index 6,
 ## 🟢 Insider Buys (1 new, 5 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BRSL](https://www.sec.gov/Archives/edgar/data/1967798/000161976226000087/0001619762-26-000087-index.htm) | Drago Enrico | Director | $3.94M | 4.8 |  | 2026-12-15 |
+| [MTDR](https://www.sec.gov/Archives/edgar/data/1540655/000154065526000047/0001540655-26-000047-index.htm) | Foran Joseph Wm | Chairman and CEO, Director | $190.47K | 8.8 | +0.9% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
-- **MTDR** (Matador Resources Co): 5 insiders, $1.09M
+- **MTDR** (Matador Resources Co): 5 insiders, $1.28M
 - **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
 - **CTRN** (Citi Trends Inc): 5 insiders, $371.52K
 - **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
@@ -127,14 +127,14 @@ Total market value $1.67T (−4.64%); Bitcoin share 53.1%; Fear & Greed index 6,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [YieldMax JP Option Income Strategy ETF declares $0.041 dividend](https://seekingalpha.com/news/4683229-yieldmax-jp-option-income-strategy-etf-declares-0_041-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax INTC Option Income Strategy ETF declares $0.2191 dividend](https://seekingalpha.com/news/4683228-yieldmax-intc-option-income-strategy-etf-declares-0_2191-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rory McIlroy to design 2031 Ryder Cup golf course in Spain](https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html)
-- [YieldMax HOOD Option Income Strategy ETF declares $0.1983 dividend](https://seekingalpha.com/news/4683227-yieldmax-hood-option-income-strategy-etf-declares-0_1983-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax HIMS Option Income Strategy ETF declares $0.0489 dividend](https://seekingalpha.com/news/4683226-yieldmax-hims-option-income-strategy-etf-declares-0_0489-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax™ GOOGL Option Income Strategy ETF declares $0.0506 dividend](https://seekingalpha.com/news/4683225-yieldmax-googl-option-income-strategy-etf-declares-0_0506-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax GME Option Income Strategy ETF declares $0.1224 dividend](https://seekingalpha.com/news/4683224-yieldmax-gme-option-income-strategy-etf-declares-0_1224-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax Gold Miners Option Income Strategy ETF declares $0.0621 dividend](https://seekingalpha.com/news/4683223-yieldmax-gold-miners-option-income-strategy-etf-declares-0_0621-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Four state attorneys general sue leading AI companies over safety concerns](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html)
+- [Jabil Non-GAAP EPS of $4.96 beats by $0.91, revenue of $12.55B beats by $1.54B](https://seekingalpha.com/news/4683239-jabil-non-gaap-eps-of-4_96-beats-by-0_91-revenue-of-12_55b-beats-by-1_54b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [HSBC expects ~$8.5B reduction in China's Bank of Communications stake - report](https://seekingalpha.com/news/4683201-hsbc-expects-85b-reduction-in-chinas-bank-of-communications-stake---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xenon seizure therapy scores late-stage trial win in depression](https://seekingalpha.com/news/4683231-xenon-lead-drug-succeeds-trial-depression?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax™ NFLX Option Income Strategy ETF declares $0.0321 dividend](https://seekingalpha.com/news/4683238-yieldmax-nflx-option-income-strategy-etf-declares-0_0321-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax MU Option Income Strategy ETF declares $0.2112 dividend](https://seekingalpha.com/news/4683237-yieldmax-mu-option-income-strategy-etf-declares-0_2112-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax® MSTR Option Income Strategy ETF declares $0.0821 dividend](https://seekingalpha.com/news/4683236-yieldmax-mstr-option-income-strategy-etf-declares-0_0821-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax™ MSFT Option Income Strategy ETF declares $0.0481 dividend](https://seekingalpha.com/news/4683235-yieldmax-msft-option-income-strategy-etf-declares-0_0481-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
