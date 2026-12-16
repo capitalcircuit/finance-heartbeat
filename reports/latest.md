@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:33 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 10:33 AM ET)_
+
 **Bottom line**
 The S&P 500 is up 0.33% at 6,916.06, with 209 of 503 stocks higher. Information Technology leads (+2.27%) and Communication Services lags (−0.96%).
 
@@ -32,38 +34,37 @@ Total market value $1.63T (−6.22%); Bitcoin share 52.9%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,916.06 | +0.33% | -4.71% | -6.75% |
-| Nasdaq | 23,236.25 | +0.56% | -3.44% | -5.20% |
-| Dow | 47,677.26 | -0.08% | -6.03% | -7.62% |
-| Russell 2000 | 2,584.03 | -0.06% | -5.52% | -5.79% |
-| VIX | 24.56 | -3.31% | +18.48% | -3.53% |
-| 10Y Yield | 4.87 | +0.70% | -1.30% | -4.84% |
-| Dollar Index | 106.38 | +0.62% | +1.65% | +2.73% |
+| Nasdaq | 23,211.47 | +0.45% | -3.54% | -5.30% |
+| Dow | 47,683.60 | -0.06% | -6.01% | -7.60% |
+| Russell 2000 | 2,583.22 | -0.09% | -5.54% | -5.82% |
+| VIX | 24.53 | -3.43% | +18.33% | -3.65% |
+| 10Y Yield | 4.88 | +0.79% | -1.22% | -4.76% |
+| Dollar Index | 106.40 | +0.64% | +1.67% | +2.75% |
 | Gold | 3,651.10 | -2.33% | -3.96% | -5.24% |
-| Oil (WTI) | 77.86 | +2.34% | -5.06% | -9.17% |
-| Bitcoin | 42,975.00 | -3.99% | -8.67% | -33.91% |
+| Oil (WTI) | 77.85 | +2.33% | -5.07% | -9.18% |
+| Bitcoin | 42,942.00 | -4.33% | -8.70% | -33.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 359.62 | +2.76% | +13.67% | +7.86% |
-| META | 671.41 | +2.08% | +3.11% | +7.18% |
-| AMZN | 247.08 | -1.51% | -4.07% | -4.14% |
-| PLTR | 180.47 | +1.41% | -4.21% | +12.52% |
-| NVDA | 120.27 | +0.88% | -9.45% | -22.97% |
-| AAPL | 324.90 | -0.85% | -7.77% | -7.90% |
-| TSLA | 364.14 | -0.56% | +4.33% | -4.11% |
-| GOOGL | 261.29 | -0.49% | -7.52% | -7.91% |
-| MSFT | 420.44 | -0.44% | -8.18% | -18.83% |
-| XOM | 146.32 | -0.21% | -10.40% | -12.31% |
-| JPM | 289.86 | -0.19% | -7.30% | -14.30% |
-| BRK-B | 555.14 | +0.16% | -2.86% | -6.36% |
+| AVGO | 359.14 | +2.63% | +13.52% | +7.72% |
+| META | 669.83 | +1.84% | +2.87% | +6.93% |
+| AMZN | 246.66 | -1.68% | -4.23% | -4.30% |
+| PLTR | 180.09 | +1.20% | -4.42% | +12.28% |
+| AAPL | 324.44 | -0.99% | -7.90% | -8.03% |
+| GOOGL | 260.65 | -0.73% | -7.75% | -8.13% |
+| TSLA | 363.99 | -0.60% | +4.29% | -4.15% |
+| NVDA | 119.90 | +0.57% | -9.73% | -23.21% |
+| MSFT | 420.43 | -0.44% | -8.18% | -18.83% |
+| BRK-B | 555.63 | +0.25% | -2.78% | -6.28% |
+| XOM | 146.28 | -0.24% | -10.43% | -12.34% |
+| JPM | 289.92 | -0.17% | -7.28% | -14.28% |
 
-**Top gainers:** XENE +25.47% · ALKS +19.30% · WOR +18.32% · FRVO +14.81% · JBL +13.66% · EXK +13.81% · ORKA +12.83% · CBRS +11.81%
-**Top losers:** AG -13.55% · RKLB -9.70% · PRAX -8.00% · AXSM -7.55% · HEI -7.10% · MSTR -7.15% · TTAN -6.67% · HEI-A -6.56%
-**Most active:** NVDA +0.88% · ANT +1.42% · SNDK +9.02% · STLA -9.09% · SPCX -0.18% · IREN -0.97% · INTC +2.33% · CRWV +7.57%
+**Top gainers:** XENE +26.72% · ALKS +19.74% · WOR +18.81% · FRVO +14.71% · ORKA +13.52% · EXK +13.81% · JBL +13.75% · CBRS +11.70%
+**Top losers:** AG -13.51% · RKLB -9.81% · PRAX -8.31% · AXSM -8.08% · MSTR -7.73% · HEI -7.05% · TTAN -7.05% · HEI-A -6.31%
+**Most active:** NVDA +0.53% · ANT +1.08% · SNDK +8.52% · STLA -9.77% · SPCX +0.00% · IREN -1.62% · INTC +1.83% · CRWV +6.09%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -126,17 +127,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
-
-## 📰 Headlines
-- [Seagate Technology climbs 9% as technology and storage peers rise](https://seekingalpha.com/news/4683375-seagate-technology-climbs-9-percent-as-technology-and-storage-peers-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Crude inventory falls by 2.1M barrels for the week ended December 11 – EIA](https://seekingalpha.com/news/4683343-crude-inventory-falls-by-21m-barrels-for-the-week-ended-december-11-eia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Crude oil bounces off four-month lows on escalating Middle East tanker attacks](https://seekingalpha.com/news/4683360-crude-oil-bounces-off-four-month-lows-on-escalating-middle-east-tanker-attacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia being investigated by NY AG over Huang affairs: report](https://seekingalpha.com/news/4683367-nvidia-being-investigated-by-ny-ag-over-huang-affairs-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FactSet Research Systems Q1 2027 Earnings Preview](https://seekingalpha.com/news/4683410-factset-research-systems-q1-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Accenture Q1 Earnings Preview: Can AI Demand Drive Growth?](https://seekingalpha.com/news/4683339-accenture-q1-earnings-preview-can-ai-demand-drive-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.](https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories)
-- [WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner](https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html)
-- [General Mills Q2 2027 Earnings Preview](https://seekingalpha.com/news/4683406-general-mills-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
