@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.65%, Nasdaq 100 +0.99% and Dow +0.35%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
+U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +1.02% and Dow +0.35%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −0.90%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −0.77%; China Shanghai Composite −0.15%; China Shenzhen Component +0.32%; South Korea KOSPI +0.59%; Taiwan TAIEX +2.12%; Australia ASX 200 −1.32%; India Sensex −1.01%.
 
 **Europe**
-Euro Stoxx 50 −0.36%; Germany DAX −0.49%; UK FTSE 100 −0.41%; France CAC 40 −0.80%.
+Euro Stoxx 50 −0.48%; Germany DAX −0.47%; UK FTSE 100 −0.56%; France CAC 40 −0.88%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.09 (+0.20%); Dollar-yuan (USD/CNY) 6.714 (+0.34%); Euro (EUR/USD) 1.073 (−0.38%); Oil (WTI) 76.58 (+0.66%); Gold 3,691.40 (−1.25%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.14 (+0.23%); Dollar-yuan (USD/CNY) 6.715 (+0.36%); Euro (EUR/USD) 1.073 (−0.39%); Oil (WTI) 76.56 (+0.63%); Gold 3,689.80 (−1.29%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: China-exposed Japan chip stocks at risk from America’s Match Act
@@ -21,13 +21,13 @@ Global: Trump tells Xi U.S. is willing to export more chips to China, Xinhua say
 Europe: UK inflation rate remains at 3.6%
 
 **Crypto**
-Bitcoin $44,464 (+0.38% in 24h, −31.2% in 30 days); Ether $1,386 (+1.48% in 24h, −23.2% in 30 days).
-Total market value $1.68T (−2.05%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,396 (+0.12% in 24h, −31.2% in 30 days); Ether $1,384 (+1.42% in 24h, −23.2% in 30 days).
+Total market value $1.68T (−2.22%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
 - Today before the open: Jabil Inc. (JBL) reports earnings; analysts expect EPS of $3.54.
-- Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,12 +36,12 @@ Total market value $1.68T (−2.05%); Bitcoin share 53.2%; Fear & Greed index 6,
 | Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.44 | -0.69% | +11.96% | +6.68% |
+| VIX | 24.48 | -0.53% | +12.14% | +6.85% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.15 | +0.22% | +1.35% | +2.65% |
-| Gold | 3,689.90 | -1.29% | -2.94% | -4.23% |
+| Dollar Index | 106.20 | +0.26% | +1.39% | +2.70% |
+| Gold | 3,692.70 | -1.21% | -2.87% | -4.16% |
 | Oil (WTI) | 76.58 | +0.66% | -6.62% | -10.66% |
-| Bitcoin | 44,464.00 | +0.38% | -5.27% | -31.45% |
+| Bitcoin | 44,396.00 | +0.12% | -5.49% | -31.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,13 +128,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Germany's manufacturing PMI falls to six-month low in Decembe](https://seekingalpha.com/news/4683132-germany-manufacturing-pmi-falls-to-six-month-low-in-decembe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cohen & Steers Select Preferred and Income Fund declares $0.126 dividend](https://seekingalpha.com/news/4683155-cohen-and-steers-select-preferred-and-income-fund-declares-0_126-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cohen & Steers Limited Duration Preferred and Income Fund declares $0.131 dividend](https://seekingalpha.com/news/4683154-cohen-and-steers-limited-duration-preferred-and-income-fund-declares-0_131-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cohen & Steers Infrastructure Fund declares $0.165 dividend](https://seekingalpha.com/news/4683163-cohen-and-steers-infrastructure-fund-declares-0_165-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cohen & Steers Closed-End Opportunity Fund declares $0.096 dividend](https://seekingalpha.com/news/4683136-cohen-steers-closed-end-opportunity-fund-declares-0096-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund declares $0.134 dividend](https://seekingalpha.com/news/4683156-cohen-and-steers-tax-advantaged-preferred-securities-and-income-fund-declares-0_134-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cohen & Steers Total Return Realty Fund Inc declares $0.08 dividend](https://seekingalpha.com/news/4683157-cohen-and-steers-total-return-realty-fund-inc-declares-0_08-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Enbridge completes exchange of Westcoast Energy medium-term notes for Enbridge notes](https://seekingalpha.com/news/4683167-enbridge-completes-exchange-of-westcoast-energy-medium-term-notes-for-enbridge-notes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Icahn Enterprises launches $300M tender offer to repurchase senior notes due 2029 and 2030](https://seekingalpha.com/news/4683166-icahn-enterprises-launches-300m-tender-offer-to-repurchase-senior-notes-due-2029-and-2030?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
