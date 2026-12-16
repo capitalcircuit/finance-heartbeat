@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 9:26 AM ET)_
+
 **Bottom line**
 U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +1.50%, Dow −0.07% and Russell 2000 +0.38%. Largest S&P 500 pre-market move: JBL +20.90%.
 
@@ -27,43 +29,38 @@ Total market value $1.64T (−6.37%); Bitcoin share 53.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
-| Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
-| Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
+| Nasdaq | 23,303.13 | +0.85% | -3.16% | -4.92% |
+| Dow | 47,643.41 | -0.15% | -6.09% | -7.68% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.55 | -3.35% | +18.43% | -3.57% |
-| 10Y Yield | 4.88 | +0.79% | -1.22% | -4.76% |
-| Dollar Index | 106.35 | +0.59% | +1.62% | +2.70% |
-| Gold | 3,655.80 | -2.20% | -3.84% | -5.12% |
-| Oil (WTI) | 78.14 | +2.71% | -4.72% | -8.84% |
-| Bitcoin | 43,340.00 | -4.06% | -7.59% | -33.13% |
+| VIX | 24.51 | -3.50% | +18.23% | -3.73% |
+| 10Y Yield | 4.87 | +0.62% | -1.38% | -4.92% |
+| Dollar Index | 106.30 | +0.55% | +1.58% | +2.66% |
+| Gold | 3,660.60 | -2.07% | -3.71% | -4.99% |
+| Oil (WTI) | 77.98 | +2.50% | -4.91% | -9.03% |
+| Bitcoin | 43,497.00 | -3.19% | -7.48% | -33.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
-| XOM | 146.63 | -3.04% | -9.90% | -14.05% |
-| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
-| AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
-| MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
-| BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
-| JPM | 290.41 | -1.25% | -6.78% | -16.11% |
-| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
-| TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
-| AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
-| AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
-| META | 657.72 | -0.22% | -0.44% | +2.50% |
+| AVGO | 362.77 | +3.66% | +14.67% | +8.81% |
+| NVDA | 123.07 | +3.23% | -7.34% | -21.18% |
+| AAPL | 323.49 | -1.28% | -8.17% | -8.30% |
+| META | 665.58 | +1.20% | +2.21% | +6.25% |
+| PLTR | 180.03 | +1.16% | -4.45% | +12.25% |
+| AMZN | 247.96 | -1.16% | -3.72% | -3.80% |
+| BRK-B | 551.61 | -0.48% | -3.48% | -6.96% |
+| TSLA | 364.45 | -0.47% | +4.42% | -4.03% |
+| GOOGL | 261.34 | -0.47% | -7.50% | -7.89% |
+| JPM | 289.46 | -0.33% | -7.43% | -14.41% |
+| XOM | 147.04 | +0.28% | -9.96% | -11.88% |
+| MSFT | 421.82 | -0.11% | -7.88% | -18.57% |
 
-**Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
-**Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
+**Top gainers:** XENE +30.40% · FRVO +19.68% · ALKS +18.22% · JBL +14.58% · EXK +13.44% · CBRS +11.21% · WOR +12.88% · FLEX +9.92%
+**Top losers:** PRAX -9.18% · AG -12.45% · SLS -10.02% · ZGN -7.07% · WRBY -5.31% · HEI -5.30% · AXSM -5.01% · MNSO -5.47%
+**Most active:** NVDA +3.21% · ANT +2.80% · SNDK +7.41% · SPCX +0.58% · IREN +3.21% · STLA -7.46% · INTC +5.51% · ORCL +5.73%
 
-## 🟢 Insider Buys (1 new, 8 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [CLF](https://www.sec.gov/Archives/edgar/data/1880965/000076406526000127/0000764065-26-000127-index.htm) | Goncalves Celso L Jr | Director, President and CFO | $510.88K | 9.7 | +17.6% | 2026-12-15 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 8 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -127,11 +124,11 @@ Total market value $1.64T (−6.37%); Bitcoin share 53.0%; Fear & Greed index 6,
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Cerebras Systems initiated with Positive rating, $150 price target at Susquehanna](https://seekingalpha.com/news/4683335-cerebras-systems-initiated-with-positive-rating-150-price-target-at-susquehanna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Industrial production continues to slide in November, rise was expected](https://seekingalpha.com/news/4683321-industrial-production-continues-to-slide-in-november-rise-was-expected?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
-- [Macau's casino dilemma: More day trippers, fewer whales](https://seekingalpha.com/news/4682276-macaus-casino-dilemma-more-day-trippers-fewer-whales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories)
+- [Apple announces $8.5 billion deal with Micron for memory](https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html)
+- [Stock market mixed as investors eye rebound after selloff](https://seekingalpha.com/news/4683169-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dropbox confirms Alkarmi as CEO, Houston as Executive Chairman](https://seekingalpha.com/news/4683342-dropbox-confirms-alkarmi-as-ceo-houston-as-executive-chairman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fed's Bowman will focus on energy prices, AI buildout in informing monetary policy](https://seekingalpha.com/news/4683318-feds-bowman-will-focus-on-energy-prices-ai-buildout-in-informing-monetary-policy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [UnitedHealth leads peers lower after downbeat 2027 outlook](https://seekingalpha.com/news/4683345-unitedhealth-stock-falls-downbeat-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
