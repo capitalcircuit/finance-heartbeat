@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,7 +6,7 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,687.40 (−1.36%); WTI crude 78.77 (+3.54%).
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,682.00 (−1.50%); WTI crude 78.82 (+3.60%).
 The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
 
 **Volatility**
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,922 (−0.96% in 24h, −32.7% in 30 days); Ether $1,354 (−2.12% in 24h, −25.9% in 30 days).
-Total market value $1.66T (−4.72%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,909 (−0.76% in 24h, −32.7% in 30 days); Ether $1,355 (−1.85% in 24h, −25.9% in 30 days).
+Total market value $1.66T (−4.70%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -41,9 +41,9 @@ Total market value $1.66T (−4.72%); Bitcoin share 53.2%; Fear & Greed index 6,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,687.40 | -1.36% | -3.01% | -4.30% |
-| Oil (WTI) | 78.77 | +3.54% | -3.95% | -8.11% |
-| Bitcoin | 43,922.00 | -0.96% | -6.40% | -32.27% |
+| Gold | 3,682.00 | -1.50% | -3.15% | -4.44% |
+| Oil (WTI) | 78.82 | +3.60% | -3.89% | -8.05% |
+| Bitcoin | 43,909.00 | -0.76% | -6.26% | -32.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,8 +65,13 @@ Total market value $1.66T (−4.72%); Bitcoin share 53.2%; Fear & Greed index 6,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 12 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [LOGC](https://www.sec.gov/Archives/edgar/data/2064307/000119312526499802/0001193125-26-499802-index.htm) | Levy Paul S | Director | $967.81K | 6.5 | +8.4% | 2026-12-16 |
+| [LEE](https://www.sec.gov/Archives/edgar/data/2111899/000118301026000085/0001183010-26-000085-index.htm) | Hoffmann David Henry ⓟ | 10% Owner, Director | $41.42K | -0.4 | +0.8% | 2026-12-14 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -84,9 +89,9 @@ _No new open-market insider buys above threshold._
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
 - **ABTC** (American Bitcoin Corp.): 2 insiders, $6.43M
+- **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
 - **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
 - **TFIN** (Triumph Financial, Inc.): 2 insiders, $2.29M
-- **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $2.29M
 - **TMC** (TMC the metals Co Inc.): 2 insiders, $2.01M
 - **DEI** (Douglas Emmett Inc): 2 insiders, $2.00M
 - **NKLR** (Terra Innovatum Global N.V.): 2 insiders, $1.48M
@@ -135,6 +140,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Wheat futures fall on dollar strength; U.S. ethanol production hits record high](https://seekingalpha.com/news/4683629-wheat-futures-fall-on-dollar-strength-us-ethanol-production-hits-record-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
