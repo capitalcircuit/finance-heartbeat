@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 0.11% at 6,900.96, with 240 of 503 stocks higher. Information Technology leads (+1.88%) and Communication Services lags (−0.92%).
+The S&P 500 is up 0.47% at 6,925.68, with 294 of 503 stocks higher. Information Technology leads (+2.77%) and Communication Services lags (−0.64%).
 
 **Market**
-Nasdaq −0.01%, Dow −0.05% and Russell 2000 −0.23%. 10-year Treasury yield 4.87%, up 3 bp; dollar index 106.57 (+0.81%); gold 3,636.10 (−2.73%); WTI crude 77.83 (+2.30%).
+Nasdaq +0.43%, Dow +0.17% and Russell 2000 −0.26%. 10-year Treasury yield 4.87%, up 3 bp; dollar index 106.58 (+0.81%); gold 3,632.70 (−2.82%); WTI crude 78.01 (+2.54%).
 The outlier across assets is Dollar Index: +0.81%, a 2.5 standard deviation move.
 
 **Volatility**
-VIX 24.97 (−1.69%), below the S&P 500's 20-day realized volatility of 27.6%. The S&P 500 ETF (SPY) is 6.0% below its 200-day average; 2-day RSI 12.
+VIX 25.17 (−0.91%), below the S&P 500's 20-day realized volatility of 27.7%. The S&P 500 ETF (SPY) is 5.7% below its 200-day average; 2-day RSI 31.
 
 **Movers**
-Up: JBL +13.02% (reported earnings before the open); FICO +8.16% (with other information technology stocks); TRMB +7.89% (earnings or outlook news); SNDK +7.22% (with other information technology stocks).
-Down: COIN −6.12% (Bitcoin −4.91%); ACN −4.79% (with other information technology stocks); LVS −4.13% (with other consumer discretionary stocks); TTWO −3.77% (with other communication services stocks).
+Up: JBL +14.47% (reported earnings before the open); SNDK +8.91% (with other information technology stocks); TRMB +8.62% (earnings or outlook news); CIEN +8.49% (with other information technology stocks).
+Down: COIN −5.61% (Bitcoin −4.95%); ACN −4.58% (with other information technology stocks); LVS −3.89% (with other consumer discretionary stocks); TTWO −3.32% (with other communication services stocks).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
@@ -22,8 +22,8 @@ Largest insider purchases, 30 days: FLG, $50.08M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $42,595 (−4.91% in 24h, −34.3% in 30 days); Ether $1,306 (−5.36% in 24h, −28.9% in 30 days).
-Total market value $1.62T (−6.67%); Bitcoin share 52.8%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $42,698 (−4.95% in 24h, −34.3% in 30 days); Ether $1,311 (−5.18% in 24h, −28.9% in 30 days).
+Total market value $1.62T (−6.78%); Bitcoin share 52.8%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -33,36 +33,36 @@ Total market value $1.62T (−6.67%); Bitcoin share 52.8%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,900.96 | +0.11% | -4.92% | -6.95% |
-| Nasdaq | 23,103.28 | -0.01% | -3.99% | -5.74% |
-| Dow | 47,689.61 | -0.05% | -6.00% | -7.59% |
-| Russell 2000 | 2,579.68 | -0.23% | -5.67% | -5.95% |
-| VIX | 24.97 | -1.69% | +20.45% | -1.92% |
-| 10Y Yield | 4.87 | +0.66% | -1.34% | -4.88% |
-| Dollar Index | 106.57 | +0.81% | +1.84% | +2.92% |
-| Gold | 3,636.10 | -2.73% | -4.36% | -5.63% |
-| Oil (WTI) | 77.83 | +2.30% | -5.10% | -9.20% |
-| Bitcoin | 42,595.00 | -4.91% | -9.44% | -34.47% |
+| S&P 500 | 6,925.68 | +0.47% | -4.58% | -6.62% |
+| Nasdaq | 23,205.79 | +0.43% | -3.56% | -5.32% |
+| Dow | 47,796.39 | +0.17% | -5.79% | -7.39% |
+| Russell 2000 | 2,578.77 | -0.26% | -5.71% | -5.99% |
+| VIX | 25.17 | -0.91% | +21.42% | -1.14% |
+| 10Y Yield | 4.87 | +0.58% | -1.42% | -4.96% |
+| Dollar Index | 106.58 | +0.81% | +1.84% | +2.92% |
+| Gold | 3,632.70 | -2.82% | -4.45% | -5.72% |
+| Oil (WTI) | 78.01 | +2.54% | -4.88% | -8.99% |
+| Bitcoin | 42,698.00 | -4.95% | -9.15% | -34.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AMZN | 246.29 | -1.83% | -4.37% | -4.45% |
-| TSLA | 360.75 | -1.48% | +3.36% | -5.00% |
-| AVGO | 353.63 | +1.05% | +11.78% | +6.07% |
-| META | 664.37 | +1.01% | +2.03% | +6.06% |
-| AAPL | 324.68 | -0.92% | -7.83% | -7.97% |
-| PLTR | 179.21 | +0.70% | -4.88% | +11.73% |
-| NVDA | 118.67 | -0.46% | -10.65% | -24.00% |
-| XOM | 145.97 | -0.45% | -10.62% | -12.52% |
-| BRK-B | 556.65 | +0.43% | -2.60% | -6.11% |
-| GOOGL | 261.75 | -0.31% | -7.36% | -7.75% |
-| JPM | 289.69 | -0.25% | -7.36% | -14.35% |
-| MSFT | 422.42 | +0.03% | -7.75% | -18.45% |
+| AVGO | 357.51 | +2.16% | +13.00% | +7.23% |
+| PLTR | 180.36 | +1.35% | -4.27% | +12.45% |
+| META | 666.11 | +1.28% | +2.29% | +6.34% |
+| AMZN | 247.77 | -1.24% | -3.80% | -3.87% |
+| TSLA | 362.38 | -1.04% | +3.83% | -4.57% |
+| AAPL | 324.62 | -0.93% | -7.85% | -7.98% |
+| BRK-B | 557.15 | +0.52% | -2.51% | -6.02% |
+| XOM | 146.24 | -0.27% | -10.45% | -12.36% |
+| MSFT | 423.33 | +0.25% | -7.55% | -18.27% |
+| JPM | 289.80 | -0.21% | -7.32% | -14.31% |
+| NVDA | 119.37 | +0.13% | -10.13% | -23.55% |
+| GOOGL | 262.56 | -0.00% | -7.07% | -7.46% |
 
-**Top gainers:** XENE +23.38% · ALKS +21.37% · FRVO +16.15% · WOR +14.99% · ORKA +13.86% · JBL +12.84% · EXK +11.58% · CBRS +9.65%
-**Top losers:** AG -14.32% · RKLB -10.36% · AXSM -9.63% · MSTR -8.93% · TTAN -8.18% · PRAX -8.32% · HEI -8.21% · FLY -7.49%
-**Most active:** NVDA -0.45% · ANT -1.98% · SNDK +6.72% · SPCX -2.91% · STLA -9.11% · IREN -3.51% · INTC +0.64% · CRWV +4.81%
+**Top gainers:** XENE +23.62% · ALKS +22.56% · FRVO +19.85% · WOR +15.98% · JBL +14.62% · ORKA +14.06% · EXK +12.47% · CBRS +11.32%
+**Top losers:** AG -14.01% · AXSM -9.11% · RKLB -9.22% · MSTR -7.84% · TTAN -7.64% · HEI -7.13% · MNSO -6.99% · PRAX -6.73%
+**Most active:** NVDA +0.13% · ANT -0.53% · SNDK +8.71% · SPCX -2.37% · STLA -9.11% · IREN -1.01% · INTC +1.77% · CRWV +7.18%
 
 ## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
@@ -129,15 +129,12 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Abm targets 3.5%-4.5% organic growth and $4.15-$4.45 adjusted EPS in fiscal 2027 as it invests $25M in AI and robotics](https://seekingalpha.com/news/4683448-abm-targets-3_5-percentminus-4_5-percent-organic-growth-and-4_15-4_45-adjusted-eps-in-fiscal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Target, US Foods among top momentum-rated large-cap stocks, up 62%, 45% YTD](https://seekingalpha.com/news/4683176-target-us-foods-among-top-momentum-rated-large-cap-stocks-up-62-45-ytd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lutnick insists Commerce Department 'shut down limitless' Nvidia chip sales in 2025](https://seekingalpha.com/news/4683428-lutnick-insists-commerce-department-shut-down-limitless-nvidia-chip-sales-in-2025?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ServiceTitan slides 8%, extending monthly losses to nearly 24%](https://seekingalpha.com/news/4683437-servicetitan-slides-8-extending-monthly-losses-to-nearly-24?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jim Cramer's key to this oversold market and the chip stock 'you want to own'](https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html)
-- [OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters](https://seekingalpha.com/news/4683427-openai-seeing-resistance-from-banks-for-expanded-credit-ahea-of-ipo-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rocket Lab drops 10% alongside FCC approval of Iridium acquisition](https://seekingalpha.com/news/4683438-rocket-lab-drops-10-percent-alongside-fcc-approval-of-iridium-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jumia Technologies loses 14% after a four-day gain of just over 4%](https://seekingalpha.com/news/4683436-jumia-technologies-loses-14-after-a-four-day-gain-of-just-over-4?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Your doctor is probably distracted. How to make them listen to you anyway.](https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories)
+- [Pfizer wins broader EU label for Talzenna plus Xtandi in prostate cancer](https://seekingalpha.com/news/4683449-pfizer-wins-broader-eu-label-talzenna-plus-xtandi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fed rate hikes may not quickly bring down inflation — and could damage the economy instead](https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories)
+- [Canfor to sell two Georgia sawmills, part of Canadian forest tenure](https://seekingalpha.com/news/4683445-canfor-to-sell-two-georgia-sawmills-part-of-canadian-forest-tenure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns](https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories)
+- [Goldman Sachs, Apollo mull $17B chip debt deal for Anthropic - report](https://seekingalpha.com/news/4683447-goldman-sachs-apollo-mull-17b-chip-debt-deal-for-anthropic-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Midday Need to Know: U.S. retail sales stall, UnitedHealth slumps on 2027 outlook & more](https://seekingalpha.com/news/4683443-midday-need-to-know-us-retail-sales-stall-unitedhealth-slumps-on-2027-outlook-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
