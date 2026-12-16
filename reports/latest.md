@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 3:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 3:16 AM ET)_
+
 **Bottom line**
 U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +0.97% and Dow +0.36%. In Asia, 3 of 8 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+2.12%).
 
@@ -32,32 +34,31 @@ Total market value $1.67T (−2.15%); Bitcoin share 53.2%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
-| Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
-| Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
-| Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 25.40 | +3.21% | +16.35% | +10.87% |
-| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.09 | +0.16% | +1.29% | +2.59% |
-| Gold | 3,695.20 | -1.15% | -2.80% | -4.10% |
-| Oil (WTI) | 76.50 | +0.55% | -6.72% | -10.76% |
-| Bitcoin | 44,368.00 | +0.72% | -5.48% | -31.61% |
+| S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
+| Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
+| Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
+| Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
+| VIX | 24.61 | +5.85% | +5.80% | +27.51% |
+| 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
+| Dollar Index | 106.16 | +0.23% | +1.36% | +2.66% |
+| Gold | 3,691.40 | -1.25% | -2.90% | -4.19% |
+| Oil (WTI) | 76.59 | +0.67% | -6.61% | -10.65% |
+| Bitcoin | 44,496.00 | +1.44% | -5.28% | -31.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
-| XOM | 146.63 | -3.04% | -9.90% | -14.05% |
-| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
-| AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
-| MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
-| BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
-| JPM | 290.41 | -1.25% | -6.78% | -16.11% |
-| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
-| TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
-| AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
-| AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
-| META | 657.72 | -0.22% | -0.44% | +2.50% |
+| META | 659.14 | -4.10% | +1.31% | +5.70% |
+| TSLA | 362.57 | +3.84% | -1.51% | -8.78% |
+| NVDA | 123.62 | -3.07% | -5.54% | -25.62% |
+| JPM | 294.09 | -2.91% | -6.57% | -14.21% |
+| PLTR | 175.89 | -2.19% | -0.94% | +2.51% |
+| AAPL | 332.67 | -1.77% | -4.80% | -6.26% |
+| XOM | 151.23 | -0.86% | -6.73% | -10.93% |
+| GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
+| AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
+| AMZN | 253.28 | +0.35% | -0.78% | -5.29% |
+| BRK-B | 561.38 | +0.12% | -2.59% | -4.82% |
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
@@ -128,7 +129,7 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [LaFleur Minerals CEO Andrew Elinesky exits](https://seekingalpha.com/news/4683114-lafleur-minerals-ceo-andrew-elinesky-exits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oracle to refund $13.3B after canceling contracts due to U.S. AI chip rules](https://seekingalpha.com/news/4683127-oracle-to-refund-some-customer-prepayments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
