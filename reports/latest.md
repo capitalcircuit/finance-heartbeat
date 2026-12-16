@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:11 AM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:16 AM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 5:11 AM ET)_
+
 **Bottom line**
 The S&P 500 closed down 1.30% at 6,893.46, with 77 of 503 stocks higher. Information Technology led (−0.35%) and Consumer Discretionary lagged (−2.48%).
 
@@ -33,36 +35,36 @@ Total market value $1.66T (−2.61%); Bitcoin share 53.0%; Fear & Greed index 6,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
-| Nasdaq | 23,106.43 | -0.87% | -3.83% | -8.08% |
-| Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
-| Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
-| VIX | 24.45 | -0.65% | +12.00% | +6.72% |
-| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.18 | +0.24% | +1.37% | +2.68% |
-| Gold | 3,686.60 | -1.38% | -3.03% | -4.32% |
-| Oil (WTI) | 76.54 | +0.60% | -6.67% | -10.71% |
-| Bitcoin | 43,856.00 | -2.42% | -6.31% | -32.21% |
+| S&P 500 | 6,984.58 | -1.15% | -3.29% | -8.01% |
+| Nasdaq | 23,308.75 | -1.18% | -2.17% | -8.11% |
+| Dow | 48,499.55 | -1.01% | -3.81% | -7.26% |
+| Russell 2000 | 2,620.58 | -0.97% | -3.84% | -6.38% |
+| VIX | 24.42 | -0.77% | +11.86% | +6.59% |
+| 10Y Yield | 4.86 | -0.49% | -2.90% | -4.78% |
+| Dollar Index | 106.20 | +0.27% | +1.40% | +2.70% |
+| Gold | 3,687.10 | -1.36% | -3.02% | -4.31% |
+| Oil (WTI) | 76.39 | +0.41% | -6.85% | -10.88% |
+| Bitcoin | 44,021.00 | -2.21% | -6.31% | -32.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
-| XOM | 146.63 | -3.04% | -9.90% | -14.05% |
-| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
-| AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
-| MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
-| BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
-| JPM | 290.41 | -1.25% | -6.78% | -16.11% |
-| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
-| TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
-| AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
-| AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
-| META | 657.72 | -0.22% | -0.44% | +2.50% |
+| META | 659.14 | -4.10% | +1.31% | +5.70% |
+| TSLA | 362.57 | +3.84% | -1.51% | -8.78% |
+| NVDA | 123.62 | -3.07% | -5.54% | -25.62% |
+| JPM | 294.09 | -2.91% | -6.57% | -14.21% |
+| MSFT | 428.19 | -2.66% | -6.62% | -18.13% |
+| PLTR | 175.89 | -2.19% | -0.94% | +2.51% |
+| AAPL | 332.67 | -1.77% | -4.80% | -6.26% |
+| XOM | 151.23 | -0.86% | -6.73% | -10.93% |
+| GOOGL | 266.59 | -0.84% | -7.35% | -10.75% |
+| AVGO | 348.12 | -0.76% | +12.22% | -4.46% |
+| AMZN | 253.28 | +0.35% | -0.78% | -5.29% |
+| BRK-B | 561.38 | +0.12% | -2.59% | -4.82% |
 
 **Top gainers:** RLAY +16.50% · MANE +14.31% · NET +10.27% · ORCL +9.86% · IQMX +9.33% · FSLY +8.67% · LMND +8.52% · ABVX +8.47%
 **Top losers:** SLS -19.60% · ACI -11.24% · GRAL -11.19% · WRBY -10.83% · VIRT -10.56% · ZGN -8.20% · SHG -7.91% · HGV -7.77%
-**Most active:** NVDA -3.56% · ANT +4.88% · SPCX +1.57% · PFE -4.90% · ORCL +9.86% · SNDK -4.58% · SOFI -3.29% · INTC -1.04%
+**Most active:** NVDA -3.56% · ANT +4.88% · PFE -4.90% · SPCX +1.57% · ORCL +9.86% · SNDK -4.58% · INTC -1.04% · SOFI -3.29%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -127,6 +129,11 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+
+## 📰 Headlines
+- [The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead](https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html)
+- [The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom](https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories)
+- [Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change](https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
