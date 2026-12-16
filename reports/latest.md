@@ -1,32 +1,32 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 11:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 12:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.97% and Dow +0.22%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.24%) to Taiwan TAIEX (+2.03%).
+U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +1.13% and Dow +0.26%. In Asia, 5 of 8 indexes are higher, from Australia ASX 200 (−1.27%) to Taiwan TAIEX (+1.94%).
 
 **Asia**
-Japan Nikkei 225 −0.12%; Hong Kong Hang Seng −0.83%; China Shanghai Composite +0.13%; China Shenzhen Component +0.79%; South Korea KOSPI +0.71%; Taiwan TAIEX +2.03%; Australia ASX 200 −1.24%; India Sensex −0.62%.
+Japan Nikkei 225 +0.06%; Hong Kong Hang Seng −0.83%; China Shanghai Composite +0.13%; China Shenzhen Component +0.79%; South Korea KOSPI +0.63%; Taiwan TAIEX +1.94%; Australia ASX 200 −1.27%; India Sensex −0.56%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.98 (+0.13%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.074 (−0.20%); Oil (WTI) 76.58 (+0.66%); Gold 3,706.50 (−0.85%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 162.02 (+0.16%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.074 (−0.21%); Oil (WTI) 76.52 (+0.58%); Gold 3,709.60 (−0.76%); 10-year Treasury yield 4.84%.
 
 **Headlines**
-Japan & Asia: Japan unicorn’s 80% valuation cut is a lesson on the power of AI
-China: Big Short’s Michael Burry: China tech firms valued lower than even Depression-era stocks
-Global: Nvidia’s Huang admitted to affairs with more foreign nationals, sources say
+Japan & Asia: Nvidia’s Huang admitted to sex with more foreign women, report says
+China: Citadel Securities CEO joins Wall Street, crypto calls for justice over slain Chinese chef
+Global: Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war
 Europe: Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal
 
 **Crypto**
-Bitcoin $44,945 (+0.57% in 24h, −31.2% in 30 days); Ether $1,406 (+2.15% in 24h, −23.2% in 30 days).
-Total market value $1.69T (−2.81%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $45,067 (+0.72% in 24h, −30.9% in 30 days); Ether $1,409 (+2.03% in 24h, −22.9% in 30 days).
+Total market value $1.69T (−2.16%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
-- Wednesday before the open: Jabil Inc. (JBL) reports earnings; analysts expect EPS of $3.54.
+- Today, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
+- Today before the open: Jabil Inc. (JBL) reports earnings; analysts expect EPS of $3.54.
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 
 ## Market
@@ -37,11 +37,10 @@ Total market value $1.69T (−2.81%); Bitcoin share 53.4%; Fear & Greed index 6,
 | Dow | 47,713.51 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
-| 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 106.02 | +0.09% | +1.22% | +2.52% |
-| Gold | 3,705.10 | +0.42% | -2.42% | -4.66% |
-| Oil (WTI) | 76.56 | -1.24% | -6.96% | -13.55% |
-| Bitcoin | 44,945.00 | +0.57% | -4.13% | -31.19% |
+| Dollar Index | 106.00 | +0.08% | +1.21% | +2.51% |
+| Gold | 3,708.10 | +0.50% | -2.34% | -4.59% |
+| Oil (WTI) | 76.60 | -1.19% | -6.91% | -13.50% |
+| Bitcoin | 45,067.00 | +0.72% | -3.77% | -30.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,7 +127,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 
 ## 📰 Headlines
-- [Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M](https://seekingalpha.com/news/4683099-accenture-to-buy-japan-based-cybersecurity-firm-global-security-experts-for-667m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war](https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html)
+- [Wednesday's Economic Calendar](https://seekingalpha.com/news/4682771-wednesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
