@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 15, 2026 9:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.34%, Nasdaq 100 −0.36% and Dow −0.49%. In Asia, 0 of 7 indexes are higher, from Taiwan TAIEX (−2.21%) to China Shanghai Composite (−0.45%).
+U.S. index futures: S&P 500 −0.24%, Nasdaq 100 −0.22% and Dow −0.41%. In Asia, 0 of 7 indexes are higher, from Australia ASX 200 (−1.68%) to China Shanghai Composite (−0.33%).
 
 **Asia**
-Japan Nikkei 225 −1.61%; Hong Kong Hang Seng −1.64%; China Shanghai Composite −0.45%; China Shenzhen Component −0.54%; South Korea KOSPI −0.69%; Taiwan TAIEX −2.21%; Australia ASX 200 −1.56%.
+Japan Nikkei 225 −1.23%; Hong Kong Hang Seng −1.47%; China Shanghai Composite −0.33%; China Shenzhen Component −0.36%; South Korea KOSPI −0.48%; Taiwan TAIEX −1.45%; Australia ASX 200 −1.68%.
 
 **Europe**
 Euro Stoxx 50 −1.10%; Germany DAX −0.85%; UK FTSE 100 −1.42%; France CAC 40 −1.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.80 (+0.02%); Dollar-yuan (USD/CNY) 6.709 (+0.27%); Euro (EUR/USD) 1.075 (−0.19%); Oil (WTI) 76.33 (+0.33%); Gold 3,693.60 (−1.19%); 10-year Treasury yield 4.84%.
+Dollar-yen (USD/JPY) 161.87 (+0.06%); Dollar-yuan (USD/CNY) 6.709 (+0.28%); Euro (EUR/USD) 1.075 (−0.16%); Oil (WTI) 76.25 (+0.22%); Gold 3,693.80 (−1.19%); 10-year Treasury yield 4.84%.
 
 **Headlines**
 Japan & Asia: Dollar briefly tops ¥162 in Tokyo
@@ -21,8 +21,8 @@ Global: Japan exports growth in November sharply misses estimates, imports overs
 Europe: Tesco plans grocery deliveries by drone
 
 **Crypto**
-Bitcoin $44,656 (−2.02% in 24h, −31.4% in 30 days); Ether $1,388 (−0.22% in 24h, −23.5% in 30 days).
-Total market value $1.68T (−3.94%); Bitcoin share 53.4%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $44,508 (−2.48% in 24h, −31.4% in 30 days); Ether $1,384 (−0.56% in 24h, −23.5% in 30 days).
+Total market value $1.68T (−4.10%); Bitcoin share 53.3%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: Core Retail Sales and Retail Sales; economists expect Core Retail Sales of -0.1% (previous 0.6%).
@@ -38,17 +38,16 @@ Total market value $1.68T (−3.94%); Bitcoin share 53.4%; Fear & Greed index 6,
 | Russell 2000 | 2,585.55 | -1.34% | -4.82% | -7.34% |
 | VIX | 25.40 | +3.21% | +16.35% | +10.87% |
 | 10Y Yield | 4.84 | -0.41% | -3.30% | -6.11% |
-| Dollar Index | 105.92 | +0.00% | +1.13% | +2.43% |
-| Gold | 3,692.60 | +0.08% | -2.75% | -4.98% |
-| Oil (WTI) | 76.31 | -1.56% | -7.27% | -13.83% |
-| Bitcoin | 44,656.00 | -2.02% | -4.81% | -31.67% |
+| Dollar Index | 105.97 | +0.04% | +1.17% | +2.47% |
+| Gold | 3,693.50 | +0.11% | -2.73% | -4.96% |
+| Oil (WTI) | 76.25 | -1.64% | -7.34% | -13.90% |
+| Bitcoin | 44,508.00 | -2.48% | -4.76% | -31.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
 | XOM | 146.63 | -3.04% | -9.90% | -14.05% |
-| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
 | AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
 | MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
 | BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
