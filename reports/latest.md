@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 5:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,8 +6,8 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
 **Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.57 (+0.81%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
-The outlier across assets is Dollar Index: +0.81%, a 2.5 standard deviation move.
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.57 (+0.80%); gold 3,676.50 (−1.65%); WTI crude 78.72 (+3.47%).
+The outlier across assets is Dollar Index: +0.80%, a 2.5 standard deviation move.
 
 **Volatility**
 VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
@@ -23,8 +23,8 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $43,761 (−2.67% in 24h, −32.4% in 30 days); Ether $1,351 (−3.55% in 24h, −25.8% in 30 days).
-Total market value $1.65T (−5.14%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,944 (−2.16% in 24h, −32.7% in 30 days); Ether $1,355 (−3.16% in 24h, −25.9% in 30 days).
+Total market value $1.66T (−4.72%); Bitcoin share 53.2%; Fear & Greed index 6, extreme fear (5 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -40,10 +40,10 @@ Total market value $1.65T (−5.14%); Bitcoin share 53.1%; Fear & Greed index 6,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.57 | +0.81% | +1.84% | +2.92% |
+| Dollar Index | 106.57 | +0.80% | +1.83% | +2.92% |
 | Gold | 3,676.50 | -1.65% | -3.30% | -4.58% |
 | Oil (WTI) | 78.72 | +3.47% | -4.01% | -8.17% |
-| Bitcoin | 43,761.00 | -2.67% | -6.46% | -32.31% |
+| Bitcoin | 43,944.00 | -2.16% | -6.36% | -32.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,13 +63,13 @@ Total market value $1.65T (−5.14%); Bitcoin share 53.1%; Fear & Greed index 6,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (2 new, 15 filings checked)
+## 🟢 Insider Buys (2 new, 30 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [ABSI](https://www.sec.gov/Archives/edgar/data/1978991/000167268826000160/0001672688-26-000160-index.htm) | Van Houten Frans | Director | $356.50K | 5.1 | +68.1% | 2026-12-16 |
-| [PRPO](https://www.sec.gov/Archives/edgar/data/1711622/000110465926137954/0001104659-26-137954-index.htm) | Cohen David Seth | Director | $115.89K | 3.1 | +8.0% | 2026-12-15 |
+| [NRIM](https://www.sec.gov/Archives/edgar/data/1546223/000154622326000008/0001546223-26-000008-index.htm) | Huston Michael G. | Chairman, President & CEO, Director | $40.70K | 4.9 | +2.1% | 2026-12-15 |
+| [TCPC](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000548/0001510281-26-000548-index.htm) | Saba Capital Management, L.P. | 10% Owner | $59.68K | 0.3 | +0.2% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -141,7 +141,10 @@ Total market value $1.65T (−5.14%); Bitcoin share 53.1%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [TinOne announces C$4.25M private placement offering](https://seekingalpha.com/news/4683627-tinone-announces-c425m-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SideChannel outlines plan for positive operating cash flow in fiscal 2027 amid going concern disclosure](https://seekingalpha.com/news/4683628-sidechannel-outlines-plan-for-positive-operating-cash-flow-in-fiscal-2027-amid-going-concern?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Here are the major earnings before the open Thursday](https://seekingalpha.com/news/4683307-here-are-the-major-earnings-before-the-open-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Meta rolls out Muse Video 2 and Muse Image 2 models](https://seekingalpha.com/news/4683626-meta-rolls-out-muse-video-2-and-muse-image-2-models?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gold slips to two-week low as dollar rallies, yields tick higher](https://seekingalpha.com/news/4683617-gold-slips-to-two-week-low-as-dollar-rallies-yields-tick-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
