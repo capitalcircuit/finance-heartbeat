@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:17 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:24 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.24% at 7,129.96, with 364 of 503 stocks higher. Information Technology leads (+3.46%) and Consumer Staples lags (−0.16%).
+The S&P 500 is up 2.16% at 7,124.41, with 360 of 503 stocks higher. Information Technology leads (+3.21%) and Consumer Staples lags (−0.17%).
 
 **Market**
-Nasdaq +2.97%, Dow +1.27% and Russell 2000 +1.54%. 10-year Treasury yield 4.98%, up 9 bp; dollar index 106.34 (−0.26%); gold 3,681.80 (+1.18%); WTI crude 80.46 (+2.71%).
+Nasdaq +2.84%, Dow +1.29% and Russell 2000 +1.76%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.28 (−0.32%); gold 3,691.50 (+1.45%); WTI crude 80.53 (+2.80%).
 
 **Volatility**
-VIX 21.34 (−10.22%), below the S&P 500's 20-day realized volatility of 29.4%. The S&P 500 ETF (SPY) is 2.9% below its 200-day average; 2-day RSI 84.
+VIX 21.28 (−10.48%), below the S&P 500's 20-day realized volatility of 29.3%. The S&P 500 ETF (SPY) is 3.0% below its 200-day average; 2-day RSI 83.
 
 **Movers**
-Up: MRNA +22.11% (earnings or outlook news); BE +11.72% (Industrials sector +1.50%); HOOD +8.37% (Bitcoin +5.91%); STX +8.21% (with other information technology stocks).
-Down: LEN −4.13% (earnings or outlook news); CMG −3.19% (with other consumer discretionary stocks); ACN −2.95%; STLD −2.72% (earnings or outlook news).
+Up: MRNA +23.28% (earnings or outlook news); BE +11.49% (with other industrials stocks); STX +7.91% (with other information technology stocks); MPWR +7.78% (with other information technology stocks).
+Down: LEN −4.45% (earnings or outlook news); ACN −3.13% (with other information technology stocks); IT −3.10% (with other information technology stocks); STLD −2.92% (earnings or outlook news).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -21,43 +21,44 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,713 (+5.91% in 24h, −29.4% in 30 days); Ether $1,474 (+11.04% in 24h, −18.9% in 30 days).
+Bitcoin $45,417 (+5.48% in 24h, −29.4% in 30 days); Ether $1,463 (+10.61% in 24h, −18.9% in 30 days).
 Total market value $1.73T (+1.80%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,129.96 | +2.24% | +1.18% | -2.87% |
-| Nasdaq | 24,145.97 | +2.97% | +3.48% | -0.75% |
-| Dow | 48,526.61 | +1.27% | -1.27% | -4.40% |
-| Russell 2000 | 2,646.82 | +1.54% | -0.23% | -2.04% |
-| VIX | 21.34 | -10.22% | -18.64% | -13.11% |
-| 10Y Yield | 4.98 | +1.76% | +1.05% | -2.39% |
-| Dollar Index | 106.34 | -0.26% | +0.64% | +2.76% |
-| Gold | 3,681.80 | +1.18% | -1.71% | -4.72% |
-| Oil (WTI) | 80.46 | +2.71% | -1.77% | -6.45% |
-| Bitcoin | 45,713.00 | +5.91% | -4.19% | -29.72% |
+| S&P 500 | 7,124.41 | +2.16% | +1.10% | -2.94% |
+| Nasdaq | 24,115.54 | +2.84% | +3.35% | -0.87% |
+| Dow | 48,532.50 | +1.29% | -1.25% | -4.39% |
+| Russell 2000 | 2,652.57 | +1.76% | -0.02% | -1.82% |
+| VIX | 21.28 | -10.48% | -18.87% | -13.36% |
+| 10Y Yield | 4.97 | +1.63% | +0.93% | -2.51% |
+| Dollar Index | 106.28 | -0.32% | +0.58% | +2.69% |
+| Gold | 3,691.50 | +1.45% | -1.45% | -4.47% |
+| Oil (WTI) | 80.53 | +2.80% | -1.68% | -6.37% |
+| Bitcoin | 45,417.00 | +5.48% | -4.86% | -30.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 133.41 | +8.21% | +6.24% | -14.19% |
-| AVGO | 382.05 | +5.92% | +18.40% | +11.84% |
-| TSLA | 378.79 | +4.19% | +8.89% | -0.35% |
-| PLTR | 190.18 | +3.95% | +5.15% | +21.47% |
-| GOOGL | 276.12 | +3.81% | +1.52% | -1.46% |
-| META | 701.75 | +3.52% | +8.07% | +13.39% |
-| AMZN | 258.48 | +3.27% | +3.44% | +0.23% |
-| MSFT | 435.39 | +3.10% | -1.41% | -14.00% |
-| JPM | 297.29 | +1.81% | -1.94% | -9.90% |
-| XOM | 149.40 | +1.70% | -7.21% | -10.65% |
-| AAPL | 326.39 | -0.06% | -4.40% | -7.25% |
+| NVDA | 132.74 | +7.67% | +5.71% | -14.62% |
+| AVGO | 380.67 | +5.54% | +17.98% | +11.44% |
+| TSLA | 378.21 | +4.03% | +8.72% | -0.50% |
+| GOOGL | 275.61 | +3.61% | +1.33% | -1.64% |
+| META | 701.19 | +3.43% | +7.99% | +13.30% |
+| PLTR | 189.09 | +3.35% | +4.55% | +20.78% |
+| MSFT | 436.38 | +3.34% | -1.18% | -13.80% |
+| AMZN | 258.13 | +3.13% | +3.30% | +0.09% |
+| XOM | 149.37 | +1.68% | -7.23% | -10.67% |
+| JPM | 296.69 | +1.60% | -2.14% | -10.08% |
+| AAPL | 327.97 | +0.43% | -3.94% | -6.80% |
+| BRK-B | 559.24 | +0.19% | -0.77% | -4.69% |
 
-**Top gainers:** MRNA +21.09% · CIFR +19.04% · ASTS +13.29% · NVTS +12.64% · GLXY +12.53% · TEM +12.54% · BE +11.89% · KMX +12.15%
-**Top losers:** GRAL -5.55% · LEN-B -5.41% · PPC -4.32% · HNI -4.63% · LEN -3.98% · JBS -3.49% · CMG -3.36% · SPOT -3.15%
-**Most active:** NVDA +8.20% · CIFR +19.04% · SNDK +4.10% · IREN +11.23% · ANT +0.21% · SPCX +2.09% · INTC +7.31% · CRWV +9.50%
+**Top gainers:** MRNA +23.29% · CIFR +18.08% · KMX +13.50% · ASTS +11.99% · AGLT +13.55% · GLXY +11.53% · TEM +11.10% · BE +11.44%
+**Top losers:** GRAL -7.56% · LEN-B -5.01% · LEN -4.72% · HNI -4.46% · PPC -4.15% · FA -3.97% · JBS -3.82% · UNFI -3.67%
+**Most active:** NVDA +7.66% · CIFR +18.08% · SNDK +3.10% · IREN +10.78% · ANT -0.93% · SPCX +1.68% · INTC +6.47% · CRWV +9.27%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -126,12 +127,13 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Haemonetics raised to Overweight at J.P. Morgan on CSL deal](https://seekingalpha.com/news/4683888-haemonetics-upgraded-jp-morgan-csl-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nasdaq rises 3% as U.S. stocks fight to sustain a December rally](https://seekingalpha.com/news/4683879-sp500-dow-jones-nasdaq-composite-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [RTX’s Raytheon wins $1.9B Patriot air defense contract for Germany](https://seekingalpha.com/news/4683886-rtx-s-raytheon-wins-1_9b-patriot-air-defense-contract-for-germany?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Barclays seeks to boost transaction banking unit in US - report](https://seekingalpha.com/news/4683876-barclays-seeks-to-boost-transaction-banking-unit-in-us---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Boeing wins order for 20 UPS freighters amid air cargo fleet modernization](https://seekingalpha.com/news/4683885-boeing-wins-order-for-20-ups-freighters-for-air-cargo-fleet-modernization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Home Depot and Lowe's underperform after soft housing data](https://seekingalpha.com/news/4683882-home-depot-and-lowes-underperform-after-soft-housing-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer](https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories)
-- [PayPal evaluates strategic alternatives for Zettle: Axios Pro](https://seekingalpha.com/news/4683878-paypal-evaluates-strategic-alternatives-for-zettle-axios-pro?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic's Daniela Amodei becomes the richest self-made woman in America](https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html)
+- [Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains](https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
