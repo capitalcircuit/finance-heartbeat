@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:31 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 1.35% at 7,068.40, with 250 of 503 stocks higher. Information Technology leads (+2.66%) and Consumer Staples lags (−0.63%).
+The S&P 500 is up 1.45% at 7,075.21, with 296 of 503 stocks higher. Information Technology leads (+2.65%) and Consumer Staples lags (−0.20%).
 
 **Market**
-Nasdaq +1.90%, Dow +0.56% and Russell 2000 +0.82%. 10-year Treasury yield 4.95%, up 6 bp; dollar index 106.31 (−0.29%); gold 3,691.40 (+1.45%); WTI crude 80.49 (+2.74%).
+Nasdaq +1.99%, Dow +0.74% and Russell 2000 +0.82%. 10-year Treasury yield 4.95%, up 6 bp; dollar index 106.33 (−0.27%); gold 3,687.70 (+1.34%); WTI crude 80.47 (+2.72%).
 
 **Volatility**
-VIX 22.04 (−7.28%), below the S&P 500's 20-day realized volatility of 28.6%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 78.
+VIX 22.00 (−7.45%), below the S&P 500's 20-day realized volatility of 28.7%. The S&P 500 ETF (SPY) is 3.7% below its 200-day average; 2-day RSI 79.
 
 **Movers**
-Up: MRNA +13.34% (earnings or outlook news); BE +8.49% (with other industrials stocks); STX +7.71% (with other information technology stocks); NVDA +7.42% (with other chipmakers).
-Down: LEN −6.13%; STLD −3.91% (earnings or outlook news); PHM −2.74% (with other homebuilders); DHI −2.28% (with other consumer discretionary stocks).
+Up: MRNA +11.35% (earnings or outlook news); STX +9.11% (with other information technology stocks); BE +8.41% (with other industrials stocks); NVDA +8.24% (with other chipmakers).
+Down: LEN −4.56% (earnings or outlook news); STLD −4.03% (earnings or outlook news); CMG −3.53% (with other consumer discretionary stocks); TKO −2.74%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -21,7 +21,7 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,214 (+4.01% in 24h, −30.0% in 30 days); Ether $1,439 (+7.15% in 24h, −20.7% in 30 days).
+Bitcoin $45,169 (+3.95% in 24h, −30.0% in 30 days); Ether $1,439 (+7.12% in 24h, −20.7% in 30 days).
 Total market value $1.71T (−0.12%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -32,38 +32,38 @@ Total market value $1.71T (−0.12%); Bitcoin share 53.3%; Fear & Greed index 8,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,068.40 | +1.35% | +0.31% | -3.71% |
-| Nasdaq | 23,894.88 | +1.90% | +2.40% | -1.78% |
-| Dow | 48,184.48 | +0.56% | -1.96% | -5.07% |
+| S&P 500 | 7,075.21 | +1.45% | +0.41% | -3.61% |
+| Nasdaq | 23,914.20 | +1.99% | +2.48% | -1.70% |
+| Dow | 48,272.91 | +0.74% | -1.78% | -4.90% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.04 | -7.28% | -15.97% | -10.26% |
+| VIX | 22.00 | -7.45% | -16.13% | -10.42% |
 | 10Y Yield | 4.95 | +1.14% | +0.45% | -2.98% |
-| Dollar Index | 106.31 | -0.29% | +0.61% | +2.73% |
-| Gold | 3,691.40 | +1.45% | -1.45% | -4.47% |
-| Oil (WTI) | 80.49 | +2.74% | -1.73% | -6.42% |
-| Bitcoin | 45,214.00 | +4.01% | -5.00% | -30.31% |
+| Dollar Index | 106.33 | -0.27% | +0.63% | +2.75% |
+| Gold | 3,687.70 | +1.34% | -1.55% | -4.57% |
+| Oil (WTI) | 80.47 | +2.72% | -1.76% | -6.44% |
+| Bitcoin | 45,169.00 | +3.95% | -5.14% | -30.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 132.66 | +7.61% | +5.65% | -14.67% |
-| PLTR | 188.48 | +3.02% | +4.21% | +20.39% |
-| MSFT | 434.28 | +2.84% | -1.66% | -14.21% |
-| AVGO | 370.62 | +2.76% | +14.86% | +8.50% |
-| TSLA | 372.45 | +2.45% | +7.07% | -2.02% |
-| GOOGL | 272.17 | +2.32% | +0.07% | -2.87% |
-| META | 690.27 | +1.82% | +6.30% | +11.54% |
-| AMZN | 253.99 | +1.48% | +1.64% | -1.51% |
-| XOM | 148.66 | +1.19% | -7.67% | -11.10% |
-| JPM | 294.96 | +1.01% | -2.71% | -10.61% |
-| AAPL | 325.37 | -0.37% | -4.71% | -7.54% |
-| BRK-B | 556.23 | -0.35% | -1.30% | -5.20% |
+| NVDA | 132.60 | +7.56% | +5.60% | -14.70% |
+| PLTR | 188.53 | +3.05% | +4.24% | +20.42% |
+| MSFT | 433.83 | +2.73% | -1.76% | -14.30% |
+| AVGO | 370.42 | +2.70% | +14.80% | +8.44% |
+| TSLA | 372.50 | +2.46% | +7.08% | -2.00% |
+| GOOGL | 271.31 | +2.00% | -0.25% | -3.17% |
+| AMZN | 254.80 | +1.80% | +1.96% | -1.20% |
+| META | 688.75 | +1.60% | +6.07% | +11.29% |
+| XOM | 149.03 | +1.45% | -7.44% | -10.87% |
+| JPM | 294.99 | +1.02% | -2.70% | -10.60% |
+| AAPL | 325.55 | -0.31% | -4.65% | -7.49% |
+| BRK-B | 556.45 | -0.31% | -1.26% | -5.17% |
 
-**Top gainers:** ALKS +0.64% · FRVO +5.38% · TXG +6.32% · CBRS +1.38% · EXK +1.67% · GRAL +1.46% · MAAS +0.00% · CLS +4.28%
-**Top losers:** AG +1.29% · PRAX +0.32% · MNSO -8.11% · LEN -7.96% · GHC -0.34% · BETA +2.29% · KRYS +2.43% · LVS -0.29%
-**Most active:** ANT +1.59% · SPCX -0.07% · SNDK +5.62% · STLA -0.55% · NOK +3.05% · WULF +9.44% · F +0.31% · SOFI +2.59%
+**Top gainers:** MRNA +13.24% · CIFR +11.99% · ASTS +11.29% · NBIS +10.70% · NVTS +10.26% · IREN +9.68% · APLD +9.50% · ARM +10.72%
+**Top losers:** GRAL -5.97% · SHOP -5.63% · NAVN -5.29% · LEN -4.06% · HNI -4.36% · DNKEY -4.35% · FA -3.69% · WEGZY -3.78%
+**Most active:** NVDA +7.51% · SNDK +3.46% · IREN +9.68% · IRDM +0.77% · ANT +1.27% · CIFR +11.99% · SPCX +0.90% · INTC +5.67%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -132,13 +132,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?](https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories)
-- [AI drug discovery puts premium on proprietary data](https://seekingalpha.com/news/4683865-ai-drug-discovery-puts-premium-on-proprietary-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron, Wolfspeed enter $600M strategic pact](https://seekingalpha.com/news/4683866-micron-wolfspeed-enter-600m-strategic-pact?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [INVO Fertility authorizes $500K share repurchase program](https://seekingalpha.com/news/4683867-invo-fertility-authorizes-500k-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xenon extends gains as Deutsche Bank upgrades after depression trial win](https://seekingalpha.com/news/4683869-xenon-pharma-stock-upgraded-deutsche-bank?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Palo Alto Networks to acquire Clutch Security to strengthen AI security](https://seekingalpha.com/news/4683862-palo-alto-networks-to-acquire-clutch-security-to-strengthen-ai-security?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oklo, Lightbridge rise after extending MoU to explore nuclear fuel supply, recycling](https://seekingalpha.com/news/4683853-oklo-lightbridge-rise-after-extending-mou-to-explore-nuclear-fuel-supply-recycling?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stock market rides high as Wall Street looks to sustain rebound](https://seekingalpha.com/news/4683725-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
