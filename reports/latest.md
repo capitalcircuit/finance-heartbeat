@@ -1,26 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.28%, Nasdaq 100 +1.93%, Dow +0.66% and Russell 2000 +0.64%. Largest S&P 500 pre-market move: MRNA +26.55%.
+U.S. index futures: S&P 500 +1.29%, Nasdaq 100 +1.92%, Dow +0.63% and Russell 2000 +0.66%. Largest S&P 500 pre-market move: MRNA +26.38%.
 
 **Movers**
-Up: MRNA +26.55%; BE +5.40%; ACN +5.35%; VRT +5.13%; LRCX +5.11%; COIN +5.10%.
-Down: LEN −6.74%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
+Up: MRNA +26.38%; ACN +5.24%; COIN +5.23%; VRT +5.17%; TER +5.05%; BE +4.99%.
+Down: LEN −6.94%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 79.97 (+2.60%); Gold 3,700.30 (+1.69%); 10-year Treasury yield 4.89%; Dollar index 106.27 (−0.33%).
+Oil (WTI) 80.05 (+2.71%); Gold 3,697.40 (+1.61%); 10-year Treasury yield 4.89%; Dollar index 106.28 (−0.32%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.14%; Germany DAX +0.93%; UK FTSE 100 +0.37%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.15%; Germany DAX +0.96%; UK FTSE 100 +0.40%.
 
 **Today**
+U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,738 (+4.09% in 24h, −28.6% in 30 days); Ether $1,434 (+4.32% in 24h, −19.7% in 30 days).
+Bitcoin $45,676 (+3.95% in 24h, −28.6% in 30 days); Ether $1,432 (+4.33% in 24h, −19.7% in 30 days).
 Total market value $1.72T (+0.52%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -30,12 +31,12 @@ Total market value $1.72T (+0.52%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.17 | -6.73% | -15.48% | -9.73% |
+| VIX | 22.08 | -7.11% | -15.82% | -10.10% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.27 | -0.33% | +0.57% | +2.68% |
-| Gold | 3,700.20 | +1.69% | -1.22% | -4.24% |
-| Oil (WTI) | 80.06 | +2.20% | -2.26% | -6.92% |
-| Bitcoin | 45,738.00 | +4.09% | -4.03% | -29.60% |
+| Dollar Index | 106.27 | -0.33% | +0.57% | +2.69% |
+| Gold | 3,697.60 | +1.62% | -1.29% | -4.31% |
+| Oil (WTI) | 80.02 | +2.14% | -2.31% | -6.96% |
+| Bitcoin | 45,676.00 | +3.95% | -4.03% | -29.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,7 +56,7 @@ Total market value $1.72T (+0.52%); Bitcoin share 53.5%; Fear & Greed index 8, e
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -126,11 +127,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Anthropic is joining the Nasdaq 100. What does this mean?](https://seekingalpha.com/news/4681746-anthropic-is-joining-the-nasdaq-100-what-does-this-mean?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Merck, Moderna gain as cancer shot advances in bladder cancer](https://seekingalpha.com/news/4683768-merck-moderna-cancer-shot-advances-bladder-cancer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bumpy road ahead for Amazon as NYC votes on delivery bill](https://seekingalpha.com/news/4683729-bumpy-road-ahead-for-amazon-as-nyc-votes-on-delivery-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Coca-Cola Europacific Partners becomes the sole Coke bottler across the Nordics and Western Europe](https://seekingalpha.com/news/4683762-coca-cola-europacific-partners-becomes-the-sole-coke-bottler-across-the-nordics-and-western-europe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer](https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories)
+- [Bank of England holds interest rates at 4%, against expectations](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
