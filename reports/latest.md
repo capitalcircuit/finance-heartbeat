@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:20 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.38% at 7,139.92, with 373 of 503 stocks higher. Information Technology leads (+3.57%) and Consumer Staples lags (+0.10%).
+The S&P 500 is up 2.49% at 7,148.03, with 375 of 503 stocks higher. Information Technology leads (+3.75%) and Consumer Staples lags (+0.15%).
 
 **Market**
-Nasdaq +3.15%, Dow +1.60% and Russell 2000 +1.76%. 10-year Treasury yield 4.97%, up 7 bp; dollar index 106.27 (−0.33%); gold 3,691.40 (+1.45%); WTI crude 80.80 (+3.14%).
+Nasdaq +3.30%, Dow +1.70% and Russell 2000 +1.78%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.25 (−0.34%); gold 3,691.30 (+1.44%); WTI crude 80.76 (+3.09%).
 
 **Volatility**
-VIX 21.19 (−10.85%), below the S&P 500's 20-day realized volatility of 29.6%. The S&P 500 ETF (SPY) is 2.8% below its 200-day average; 2-day RSI 84.
+VIX 21.13 (−11.11%), below the S&P 500's 20-day realized volatility of 29.7%. The S&P 500 ETF (SPY) is 2.7% below its 200-day average; 2-day RSI 85.
 
 **Movers**
-Up: MRNA +25.46% (earnings or outlook news); BE +10.90% (Industrials sector +1.27%); NVDA +9.12% (with other chipmakers); HOOD +8.70% (Bitcoin +6.62%).
-Down: LEN −3.85% (earnings or outlook news); STLD −3.09% (earnings or outlook news); CMG −3.00% (with other consumer discretionary stocks); NDSN −2.76%.
+Up: MRNA +23.96% (earnings or outlook news); BE +11.68% (Industrials sector +1.39%); NVDA +9.75% (with other chipmakers); HOOD +9.02% (Bitcoin +6.32%).
+Down: LEN −3.61% (earnings or outlook news); STLD −3.01% (earnings or outlook news); CMG −2.99% (with other consumer discretionary stocks); GDDY −2.47%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -21,44 +21,44 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,558 (+6.62% in 24h, −30.0% in 30 days); Ether $1,468 (+11.79% in 24h, −19.2% in 30 days).
-Total market value $1.72T (+2.38%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,488 (+6.32% in 24h, −30.0% in 30 days); Ether $1,467 (+11.45% in 24h, −19.2% in 30 days).
+Total market value $1.72T (+2.48%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,139.92 | +2.38% | +1.32% | -2.73% |
-| Nasdaq | 24,187.80 | +3.15% | +3.66% | -0.58% |
-| Dow | 48,685.08 | +1.60% | -0.94% | -4.09% |
-| Russell 2000 | 2,652.54 | +1.76% | -0.02% | -1.83% |
-| VIX | 21.19 | -10.85% | -19.21% | -13.72% |
-| 10Y Yield | 4.97 | +1.47% | +0.77% | -2.67% |
-| Dollar Index | 106.27 | -0.33% | +0.57% | +2.69% |
-| Gold | 3,691.40 | +1.45% | -1.45% | -4.47% |
-| Oil (WTI) | 80.80 | +3.14% | -1.36% | -6.06% |
-| Bitcoin | 45,558.00 | +6.62% | -4.44% | -29.90% |
+| S&P 500 | 7,148.03 | +2.49% | +1.44% | -2.62% |
+| Nasdaq | 24,221.92 | +3.30% | +3.80% | -0.44% |
+| Dow | 48,728.87 | +1.70% | -0.85% | -4.00% |
+| Russell 2000 | 2,653.21 | +1.78% | +0.01% | -1.80% |
+| VIX | 21.13 | -11.11% | -19.44% | -13.97% |
+| 10Y Yield | 4.97 | +1.59% | +0.89% | -2.55% |
+| Dollar Index | 106.25 | -0.34% | +0.55% | +2.67% |
+| Gold | 3,691.30 | +1.44% | -1.45% | -4.47% |
+| Oil (WTI) | 80.76 | +3.09% | -1.40% | -6.10% |
+| Bitcoin | 45,488.00 | +6.32% | -4.43% | -29.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.63 | +9.21% | +7.22% | -13.40% |
-| AVGO | 379.13 | +5.12% | +17.50% | +10.99% |
-| GOOGL | 277.89 | +4.47% | +2.17% | -0.82% |
-| PLTR | 190.72 | +4.24% | +5.45% | +21.82% |
-| MSFT | 438.72 | +3.89% | -0.65% | -13.34% |
-| TSLA | 376.63 | +3.60% | +8.27% | -0.92% |
-| META | 700.97 | +3.40% | +7.95% | +13.27% |
-| AMZN | 257.85 | +3.02% | +3.19% | -0.02% |
-| JPM | 299.03 | +2.40% | -1.37% | -9.37% |
-| XOM | 149.60 | +1.84% | -7.09% | -10.53% |
-| AAPL | 327.96 | +0.43% | -3.95% | -6.81% |
-| BRK-B | 558.48 | +0.06% | -0.90% | -4.82% |
+| NVDA | 135.17 | +9.64% | +7.65% | -13.05% |
+| AVGO | 380.77 | +5.57% | +18.01% | +11.47% |
+| GOOGL | 278.45 | +4.68% | +2.38% | -0.62% |
+| PLTR | 190.53 | +4.14% | +5.34% | +21.70% |
+| MSFT | 438.99 | +3.95% | -0.59% | -13.28% |
+| META | 702.83 | +3.68% | +8.24% | +13.57% |
+| TSLA | 376.45 | +3.55% | +8.22% | -0.96% |
+| AMZN | 258.08 | +3.11% | +3.28% | +0.07% |
+| JPM | 299.42 | +2.54% | -1.24% | -9.26% |
+| XOM | 149.55 | +1.81% | -7.12% | -10.56% |
+| AAPL | 328.20 | +0.50% | -3.88% | -6.74% |
+| BRK-B | 558.91 | +0.13% | -0.82% | -4.75% |
 
-**Top gainers:** MRNA +25.29% · CIFR +16.59% · KMX +17.00% · AGLT +14.59% · GLXY +13.80% · INIO +12.67% · BMNR +12.32% · IREN +11.66%
-**Top losers:** GRAL -7.53% · FA -5.94% · HNI -5.02% · CAR -3.67% · JBS -4.22% · LEN-B -4.04% · WIX -3.92% · LEN -3.88%
-**Most active:** NVDA +9.21% · ANT +1.37% · CIFR +16.59% · IREN +11.68% · SNDK +3.99% · SPCX +1.79% · INTC +7.03% · CRWV +10.35%
+**Top gainers:** MRNA +24.42% · KMX +17.02% · AGLT +16.73% · CIFR +16.01% · GLXY +13.91% · INIO +13.86% · BMNR +12.81% · ALAB +12.31%
+**Top losers:** GRAL -9.09% · FA -6.53% · HNI -4.56% · JBS -4.50% · PPC -3.97% · LEN-B -4.13% · WIX -4.07% · CAR -3.58%
+**Most active:** NVDA +9.64% · ANT +1.67% · CIFR +16.01% · IREN +11.85% · SNDK +4.33% · SPCX +1.67% · INTC +7.25% · CRWV +10.67%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 13 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,15 +128,16 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Red Cat Holdings adds 17% as peers rise, rebounding from five-day slide](https://seekingalpha.com/news/4683930-red-cat-holdings-adds-17-percent-as-peers-rise-rebounding-from-five-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [DiaMedica Therapeutics advances 11%, rebounding after fall on Wednesday](https://seekingalpha.com/news/4683913-diamedica-therapeutics-advances-11-rebounding-after-fall-on-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Precision BioSciences advances 10%, reversing recent flat trading](https://seekingalpha.com/news/4683900-precision-biosciences-advances-10-percent-reversing-recent-flat-trading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Kyverna Therapeutics jumps 16%, extending two-day gains](https://seekingalpha.com/news/4683903-kyverna-therapeutics-jumps-16-extending-two-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tempus AI advances 9% amid broad market gains](https://seekingalpha.com/news/4683919-tempus-ai-advances-9-amid-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aterian jump 20% as shares break above 52-week high](https://seekingalpha.com/news/4683904-aterian-jump-20-as-shares-break-above-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Magic Empire Global tumbles 16% as 100-for-1 share consolidation takes effect](https://seekingalpha.com/news/4683924-magic-empire-global-tumbles-16-as-100-for-1-share-consolidation-takes-effect?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?](https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories)
-- [AI boom is driving up the cost of critical U.S. imports at the fastest pace on record](https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories)
+- [Aramark pulls the M&A lever in Europe](https://seekingalpha.com/news/4683940-aramark-pulls-the-ma-lever-in-europe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gold X2 Mining advances 14% on $50M royalty financing agreement](https://seekingalpha.com/news/4683901-gold-x2-mining-advances-14-on-50m-royalty-financing-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Congress passes bill banning Chinese vehicles in U.S., sends to Trump](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html)
+- [Galaxy Digital gains 13% amid ERCOT confirmation of 1.63 GW capacity](https://seekingalpha.com/news/4683910-galaxy-digital-gains-13-amid-ercot-confirmation-of-163-gw-capacity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SharonAI Holdings gains 16% as broader market rallies](https://seekingalpha.com/news/4683923-sharonai-holdings-gains-16-as-broader-market-rallies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Prime Medicine gains 8% alongside biotech peers and broader market advances](https://seekingalpha.com/news/4683905-prime-medicine-gains-8-alongside-biotech-peers-and-broader-market-advances?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Louisiana regulator approves Entergy's $15B plan to power Meta’s data center](https://seekingalpha.com/news/4683943-louisiana-regulator-approves-entergys-15b-plan-to-power-meta-s-data-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Enlight Renewable Energy climbs 8% amid agreement to acquire German developer](https://seekingalpha.com/news/4683920-enlight-renewable-energy-climbs-8-percent-amid-agreement-to-acquire-german-developer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oil prices surge 3% as Iran escalates attacks on Middle East tankers](https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html)
+- [We're adding to our position in a consumer stock that's out of favor](https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
