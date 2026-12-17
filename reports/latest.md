@@ -1,33 +1,33 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.61%, Nasdaq 100 +1.22% and Dow +0.16%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.91%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.31% and Dow +0.18%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.90%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.82%; Hong Kong Hang Seng −1.91%; China Shanghai Composite −0.33%; China Shenzhen Component +0.89%; South Korea KOSPI +2.02%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.29%.
+Japan Nikkei 225 +2.81%; Hong Kong Hang Seng −1.90%; China Shanghai Composite −0.34%; China Shenzhen Component +0.85%; South Korea KOSPI +2.10%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.26%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.99 (+2.11%); Gold 3,699.20 (+1.66%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.09 (−0.03%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 80.04 (+2.17%); Gold 3,700.90 (+1.71%); 10-year Treasury yield 4.89%.
 
 **Headlines**
-Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
+Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
 China: China’s Geely Holding explores 2 Volvo factory deals to widen global footprint
 Global: Wall Street is growing wary of AI debt. Here’s what it will still finance
 Europe: Rising food prices deepen pressure on families
 
 **Crypto**
-Bitcoin $45,042 (+0.88% in 24h, −30.7% in 30 days); Ether $1,402 (−0.04% in 24h, −23.6% in 30 days).
+Bitcoin $45,008 (+1.02% in 24h, −30.7% in 30 days); Ether $1,402 (+0.09% in 24h, −23.6% in 30 days).
 Total market value $1.69T (−2.35%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.35%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.49 | -0.12% | +0.78% | +2.90% |
-| Gold | 3,698.20 | +1.63% | -1.27% | -4.30% |
-| Oil (WTI) | 79.95 | +2.06% | -2.39% | -7.05% |
-| Bitcoin | 45,042.00 | +0.88% | -4.11% | -30.61% |
+| Dollar Index | 106.48 | -0.13% | +0.77% | +2.89% |
+| Gold | 3,697.20 | +1.60% | -1.30% | -4.32% |
+| Oil (WTI) | 80.03 | +2.16% | -2.30% | -6.95% |
+| Bitcoin | 45,008.00 | +1.02% | -4.17% | -30.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,6 +53,7 @@ Total market value $1.69T (−2.35%); Bitcoin share 53.4%; Fear & Greed index 8,
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
+| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
@@ -131,7 +132,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Damora Therapeutics prices $250M public offering at $30 per share](https://seekingalpha.com/news/4683640-damora-therapeutics-prices-250m-public-offering-at-30-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gentex secures five-year, $145.8M DLA contract for Army, Air Force, Navy helmets](https://seekingalpha.com/news/4683645-gentex-secures-five-year-1458m-dla-contract-for-army-air-force-navy-helmets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
