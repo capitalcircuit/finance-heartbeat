@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:52 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:04 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,19 +6,19 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information Technology led (+4.67%), Consumer Staples lagged (+0.34%).
 
 **Equities**
-Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
+Nasdaq Comp. +4.14% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.07 (−0.52%) · Gold 3,712.80 (+2.03%) · WTI 80.58 (+2.86%).
+UST 10Y 4.97% (+8 bp) · DXY 106.06 (−0.52%) · Gold 3,714.80 (+2.09%) · WTI 80.61 (+2.90%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
 VIX 20.38 (−3.39 pts); SPX 20-day realized 30.6%, implied discount of 10.2 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.12% (Bitcoin +4.41%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
-Laggards: LEN −5.49% (3.8x normal volume); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (with other information technology stocks).
-Relative volume (session vs. 20-day avg.): MRNA 4.3x, LEN 3.8x.
+Leaders: HOOD +12.12% (Bitcoin +4.19%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Laggards: LEN −5.49% (3.9x normal volume); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (earnings or outlook news).
+Relative volume (session vs. 20-day avg.): MRNA 4.4x, LEN 3.9x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -26,22 +26,21 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,922 (+4.41% 24h, −27.7% 30d) · ETH $1,491 (+10.40% 24h, −16.8% 30d).
-Total mkt cap $1.73T (+1.46%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,898 (+4.19% 24h, −28.2% 30d) · ETH $1,489 (+10.13% 24h, −17.2% 30d).
+Total mkt cap $1.73T (+1.49%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
-| Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.07 | -0.52% | +0.38% | +2.49% |
-| Gold | 3,712.80 | +2.03% | -0.88% | -3.92% |
-| Oil (WTI) | 80.58 | +2.86% | -1.62% | -6.31% |
-| Bitcoin | 45,922.00 | +4.41% | -3.51% | -29.22% |
+| Dollar Index | 106.06 | -0.52% | +0.37% | +2.49% |
+| Gold | 3,714.80 | +2.09% | -0.83% | -3.87% |
+| Oil (WTI) | 80.61 | +2.90% | -1.59% | -6.28% |
+| Bitcoin | 45,898.00 | +4.19% | -3.64% | -29.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,12 +60,15 @@ Total mkt cap $1.73T (+1.46%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · INTC +9.21% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (1 new, 128 filings checked)
+## 🟢 Insider Buys (4 new, 97 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [XPRO](https://www.sec.gov/Archives/edgar/data/2126198/000143774926040179/0001437749-26-040179-index.htm) | Jardon Michael | Director, President & CEO | $257.62K | 6.4 | +4.5% | 2026-12-17 |
+| [HTLM](https://www.sec.gov/Archives/edgar/data/2033154/000149315226057233/0001493152-26-057233-index.htm) | Phua Yong Tat | 10% Owner, Director | $59.84K | 6.0 | +28.2% | 2026-12-15 |
+| [HTLM](https://www.sec.gov/Archives/edgar/data/2033152/000149315226057232/0001493152-26-057232-index.htm) | Phua Yong Pin | 10% Owner, Director | $58.52K | 6.0 | +27.7% | 2026-12-15 |
+| [PACK](https://www.sec.gov/Archives/edgar/data/1712463/000215286626000001/0002152866-26-000001-index.htm) | Js Capital Management Llc & Soros Jonathan T Allan | 10% Owner | $17.36M | 5.0 | +15.2% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -98,9 +100,9 @@ Total mkt cap $1.73T (+1.46%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - **LIF** (Life360, Inc.): 2 insiders, $682.76K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
+- **HTLM** (HomesToLife Ltd): 2 insiders, $546.45K
 - **ABSI** (Absci Corp): 2 insiders, $507.33K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
-- **HTLM** (HomesToLife Ltd): 2 insiders, $428.09K
 - **FRME** (FIRST MERCHANTS CORP): 2 insiders, $425.58K
 - **OXM** (OXFORD INDUSTRIES INC): 2 insiders, $327.90K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
@@ -143,15 +145,17 @@ Total mkt cap $1.73T (+1.46%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [East West Bancorp replaces completed buyback with $500M plan](https://seekingalpha.com/news/4684151-east-west-bancorp-replaces-completed-buyback-with-500m-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Reko International Group Non-GAAP EPS of $0.13, revenue of $4.2M](https://seekingalpha.com/news/4684154-reko-international-group-non-gaap-eps-of-0_13-revenue-of-4_2m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Protara Therapeutics prices $75M public offering](https://seekingalpha.com/news/4684144-protara-therapeutics-prices-75m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron beats on earnings as revenue more than quadruples. Stock still drops](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html)
+- [First Commonwealth authorizes additional $25M share repurchase program](https://seekingalpha.com/news/4684157-first-commonwealth-authorizes-additional-25m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stocks to watch on Thursday after hours: NKE, MU, PRGS, ONB](https://seekingalpha.com/news/4684152-stocks-to-watch-on-thursday-after-hours-nke-mu-prgs-onb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nike's China woes persist, but investors find a silver lining in EPS, reaffirmed guidance](https://seekingalpha.com/news/4684096-nikes-china-woes-persist-but-investors-find-a-silver-lining-in-eps-reaffirmed-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron retreats 6% after hours following earnings, giving back some recent gains](https://seekingalpha.com/news/4684155-micron-retreats-6-after-hours-following-earnings-giving-back-some-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Eledon Pharmaceuticals announces proposed public offering](https://seekingalpha.com/news/4684156-eledon-pharmaceuticals-announces-proposed-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MetLife expands roles for several execs, including a head of strategy/AI](https://seekingalpha.com/news/4684143-metlife-expands-roles-for-several-execs-including-a-head-of-strategy-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NextDecade, TotalEnergies to advance development of Rio Grande LNG Train 6, RG2](https://seekingalpha.com/news/4684140-nextdecade-totalenergies-to-advance-development-of-rio-grande-lng-train-6-rg2?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Census data flashes a warning for Social Security and healthcare](https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories)
-- [Agencia Comercial Spirits Ltd GAAP EPS of -$0.30, revenue of $676.3M](https://seekingalpha.com/news/4684153-agencia-comercial-spirits-ltd-gaap-eps-of-0_30-revenue-of-676_3m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Kodiak Sciences prices $438.3M public offering of common stock](https://seekingalpha.com/news/4684146-kodiak-sciences-prices-4383m-public-offering-of-common-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories)
-- [Borqs Technologies reports 1H results](https://seekingalpha.com/news/4684150-borqs-technologies-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Progress Software sheds 11% after hours amid preliminary revenue shortfall](https://seekingalpha.com/news/4684128-progress-software-sheds-11-after-hours-amid-preliminary-revenue-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts](https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
