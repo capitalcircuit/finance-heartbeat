@@ -167,7 +167,8 @@ def sections(P, cong, inst, known, names):
         S[key] = {"path": f"/{key}", "route": route, "title": title + BRAND, "h1": h1, "desc": desc, "html": html, "mod": today, **more}
     ev = P.get("evidence") or {}
     E = ev.get("items") or []
-    V = {"held": "Held up", "mixed": "Mixed", "none": "No edge", "todo": "Not tested yet"}
+    V = {"held": "Held up", "mixed": "Mixed"}
+    E = [x for x in E if x["v"] in V]   # verified signals only (bot/main.py verified() already drops "No edge")
     SAY = {"held": "Yes, in our tests.", "mixed": "Only partly.", "none": "No, not in our tests.", "todo": "We haven't tested this yet."}
     res = lambda x: "" if not x.get("got") else f" Result: {x['got']} vs {x['vs']} ({x['unit']}; {x['n']})." if x.get("vs") else f" Result: {x['got']} {x['unit']} ({x['n']})."
     qa = [[x["q"], f"{SAY[x['v']]} The rule: {x['what'][0].lower() + x['what'][1:]}{res(x)} {x['why']}{' How we tested it: ' + x['how'] if x.get('how') else ''}"] for x in E if x.get("q")]
@@ -180,7 +181,7 @@ def sections(P, cong, inst, known, names):
         + ("<h3>Cluster buys: two or more insiders within 14 days</h3>" + table(["Stock", "Company", "Insiders", "Total bought", "Latest"], [[stock(c["ticker"], ins_ok), esc(names.get(c["ticker"]) or company(c["issuer"])), str(c["insiders"]), usd(c["total"]), day(c.get("last"))] for c in (P.get("clusters") or [])[:20]]) + "<h3>Largest purchases</h3>" if P.get("clusters") else "")
         + table(["Date", "Stock", "Company", "Insider", "Role", "Bought"],
         [[day(e["date"]), stock(e["ticker"], known), esc(names.get(e["ticker"]) or company(e.get("issuer"))), esc(person(e.get("owner"))), esc(e.get("roles") or ""), usd(e.get("value"))] for e in buys[:30]])
-        + '<p class="note">We tested whether following insider purchases works: <a href="/signal-scorecard#evidence/insider">see the result</a>.</p>',
+        ,
         faq=[["What is insider buying?", "Insider buying is when a company's officers, directors or owners of more than 10% buy its stock with their own money. They must report it to the SEC on Form 4 within two business days."],
              *([[q, a] for q, a in qa if q in ("Does following insider buying work?", "Do cluster buys by several insiders work?")])])
     latest = sorted(cong.get("trades", []), key=lambda t: (t["f"], t["d"]), reverse=True)[:25]
@@ -202,10 +203,10 @@ def sections(P, cong, inst, known, names):
         "<p>Managers with over $100 million in U.S. stocks report their holdings to the SEC every quarter on Form 13F. Choose a manager to see its largest positions and what changed. "
         "Some groups report through several companies (T. Rowe Price, Mitsubishi UFJ, Vanguard and Capital Group, for example); each files its own report, so each has its own page.</p>"
         + table(["Manager", "Reported value", "Positions", "Quarter ended", "Largest holdings"], [[f'<a href="{v["path"]}">{esc(v["h1"].removesuffix(" stock holdings"))}</a>', usd(v["val"]), f"{v['cnt']:,}", day(v["per"]), ", ".join(stock(t, known) for t in v["tops"])] for v in sorted(ins, key=lambda v: -v["val"])]))
-    add("signal-scorecard", "evidence", "Do Trading Signals Work? Insider Buying, Congress Trades, RSI & More, Tested", "Which trading signals work?",
-        "We tested popular trading signals on real prices, including insider buying, copying Congress, RSI and chart setups. See what held up and what didn't.",
-        f"<p>We tested {sum(x['v'] != 'todo' for x in E)} popular trading signals on historical prices. {sum(x['v'] == 'held' for x in E)} held up, {sum(x['v'] == 'mixed' for x in E)} had mixed results and "
-        f"{sum(x['v'] == 'none' for x in E)} showed no edge. Last updated {day(ev.get('updated'))}. Past results don't predict future returns.</p>"
+    add("signal-scorecard", "evidence", "Verified Trading Signals: Tested on Real Prices", "Verified signals",
+        "Trading signals that held up in tests on real prices: market dips, trend rules, oversold stocks, Bitcoin trend and more, with the sample and how each was tested.",
+        f"<p>{len(E)} trading signals passed our tests on historical prices. {sum(x['v'] == 'held' for x in E)} held up in every period tested and {sum(x['v'] == 'mixed' for x in E)} held up in part. "
+        f"Last updated {day(ev.get('updated'))}. Past results don't predict future returns.</p>"
         + table(["Signal", "Result", "Compared with", "What was measured", "Sample", "Verdict"], [[f'<span id="evidence/{x["id"]}">{esc(x["name"])}</span>', esc(x.get("got") or "–"), esc(x.get("vs") or "–"), esc(x.get("unit") or "–"), esc(x.get("n") or "–"), V[x["v"]]] for x in E]),
         faq=qa, article=ev.get("updated"))
     Fl = P.get("flow") or {}
@@ -215,7 +216,7 @@ def sections(P, cong, inst, known, names):
         rows = [[f'<a href="/signal-scorecard#evidence/{k}">{esc(nm[k]["name"])}</a>', "Firing" if m["on"] else "Not firing", esc(m["t"]), "–", V[nm[k]["v"]]] for k, m in Fl["mk"].items() if k in nm] \
             + [[f'<a href="/signal-scorecard#evidence/{k}">{esc(nm[k]["name"])}</a>', "Firing" if x["n"] else "Not firing", (f"{x['n']} stock{'s' if x['n'] != 1 else ''}: " if x["n"] else "") + ", ".join(stock(t, known) for t in x["now"][:6]), pt(x["wk"].get("ex")), V[nm[k]["v"]]] for k, x in Fl["sig"].items() if k in nm]
         add("signals-now", "now", "Trading Signals Firing Today: RSI, Insider Buying, Congress & More", "Signals now",
-            "Which popular trading signals are firing today, how they did over the last four weeks, and whether they held up in long tests. Updated through the day, free.",
+            "Which verified trading signals are firing today, how they did over the last four weeks, and how they held up in long tests. Updated through the day, free.",
             f"<p>Each signal below was tested on years of prices. The table shows whether its rule is met now (prices to {day(Fl['day'])}), how the last four weeks of cases did against the average S&amp;P 500 stock, in percentage points, and the long-run verdict. A few weeks is mostly luck.</p>"
             + table(["Signal", "Now", "Detail", "Last 4 weeks", "Long-run test"], rows))
         e = Fl["ern"]
@@ -238,19 +239,15 @@ def sections(P, cong, inst, known, names):
     R = tg.get("rows") or []
     side = lambda d: {1: "buying", -1: "selling"}.get((d or [0])[0], "–")
     add("moving-together", "together", "Stocks Insiders, Congress & Big Funds Are Buying or Selling Together", "Moving together",
-        "Stocks on which company insiders, members of Congress and large fund managers are on the same side, from official filings. Free, with a test of whether it helps.",
+        "Stocks on which company insiders, members of Congress and large fund managers are on the same side, from official filings. Free.",
         f"<p>Three groups report their trades: company insiders (last 90 days), members of Congress (reports from the last 180 days) and large managers (quarter ended {day(tg.get('period'))}). "
-        "A stock is listed when at least two lean the same way and none leans the other way. In our test, stocks that insiders and Congress both bought did not beat the average S&amp;P 500 stock.</p>"
+        "A stock is listed when at least two lean the same way and none leans the other way.</p>"
         + "".join(f"<h3>{h}</h3>" + table(["Stock", "Company", "Insiders", "Congress", "Large managers"], [[stock(r["t"], known), esc(r.get("n") or ""), side(r.get("i")), side(r.get("c")), side(r.get("q"))] for r in R if r["k"] == k][:40]) for k, h in (("up", "Buying"), ("dn", "Selling")) if any(r["k"] == k for r in R)))
     nm = {"ins": ("Insider trades shown", "SEC Form 4"), "miss": ("Insider trades that should be listed", "SEC daily index"), "house": ("House trades", "Clerk of the House"), "inst": ("Large managers' totals", "SEC Form 13F"), "px": ("Stock prices", "Nasdaq")}
     add("data-check", "check", "Data Check: Our Insider & Congress Numbers vs. Official Filings", "Data check",
         "A random sample of our insider, Congress, fund and price data compared with the official filings every day. Differences are published.",
         "<p>Once a day a separate program opens a random sample of official filings again and compares them with what this site shows. Differences are listed on this page.</p>"
         + (table(["What", "Official source", "Matches", "Checked"], [[a, b, f"{ck[k]['ok']:,}", f"{ck[k]['n']:,}"] for k, (a, b) in nm.items() if ck.get(k) and ck[k]["n"]]) if ck else ""))
-    bad = [x for x in E if x["v"] == "none"]
-    add("failed-signals", "evidence/none", "Trading Signals That Don't Work: Every One We Tested and Rejected", "Failed signals",
-        f"{len(bad)} popular trading signals that showed no edge in our tests, with the sample, the result and how each was tested.",
-        f"<p>We publish the tests that fail. These {len(bad)} signals did not reliably beat their comparison. Past results don't predict future returns.</p>" + "".join(f'<h3>{esc(x["name"])}</h3><p>{esc(x["what"])} Result: {esc(x["got"])}{" vs " + esc(x["vs"]) if x.get("vs") else ""} ({esc(x["unit"])}; {esc(x["n"])}). {esc(x["why"])}</p>' for x in bad), article=ev.get("updated"))
     eps = lambda v: "–" if v is None else f"{'−' if v < 0 else ''}${abs(v):.2f}"
     ern = (P.get("calendar") or {}).get("earnings") or []
     X = P.get("expect") or {}; F, Q = X.get("fed") or {}, X.get("opt") or {}
@@ -415,8 +412,8 @@ def home(P):
     if P.get("congress"):
         out.append("<h3>Latest Congress trades</h3>" + table(["Filed", "Member", "Stock", "Type", "Amount"], [[day(t["filed"]), esc(clean_name(t["politician"])), stock(t["ticker"], known), esc(t["type"].title()), esc(t["amount"])] for t in P["congress"][:8]]))
     out.append("<h3>More on Capital Circuit</h3><p>Capital Circuit is a free market research site built on public records. No account is needed.</p><ul>" + "".join(f'<li><a href="{u}">{t}</a>: {d}</li>' for u, t, d in (
-        ("/signal-scorecard", "Signal scorecard", "popular trading signals tested on real prices, including the ones that fail"),
-        ("/signals-now", "Signals now", "which tested signals are firing today"), ("/moving-together", "Moving together", "stocks insiders, Congress and large managers are buying or selling at the same time"), ("/data-check", "Data check", "our numbers against the official filings, every day"), ("/failed-signals", "Failed signals", "the ones that showed no edge"), ("/earnings-reactions", "Earnings reactions", "how stocks move after they report"),
+        ("/signal-scorecard", "Verified signals", "trading signals that held up in tests on real prices"),
+        ("/signals-now", "Signals now", "which verified signals are firing today"), ("/moving-together", "Moving together", "stocks insiders, Congress and large managers are buying or selling at the same time"), ("/data-check", "Data check", "our numbers against the official filings, every day"), ("/earnings-reactions", "Earnings reactions", "how stocks move after they report"),
         ("/public-flow", "Public flow", "insider and Congress buying compared with similar companies"), ("/disclosure-delays", "Disclosure delays", "how late trades are reported"),
         ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what House members and senators disclosed"),
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),

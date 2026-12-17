@@ -361,7 +361,7 @@ window.SCN = (() => {
   function note() {
     if (!J) return; const t = new Date(J.t);
     q$("#sc-note").innerHTML = `${ROWS.length.toLocaleString("en-US")} U.S.-listed companies that trade enough to matter, updated about every 10 minutes (last: ${t.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZone: "America/New_York" })} ET). Prices can be delayed 15 minutes. A dash means the number isn't available or wouldn't be meaningful, and it never matches a filter.
-      These screens find candidates to research. They don't predict which stocks will rise: <a href="/signal-scorecard">see which signals held up in our tests</a>. Not financial advice.`;
+      These screens find candidates to research. They don't predict which stocks will rise: <a href="/signal-scorecard">see the verified signals</a>. Not financial advice.`;
   }
   function draw() { if (!mounted) return; pres(); uni(); cats(); chips(); out(); note(); }
 

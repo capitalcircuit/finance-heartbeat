@@ -854,7 +854,7 @@
       <div class="menu" role="menu">
         <a role="menuitem" href="/stock-screener"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg></span><div><b>Stock Screener</b><small>3,300 U.S. stocks, 114 measures</small></div></a>
         <a role="menuitem" href="/oversold-stocks"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6 7 4-4 8 9M21 12v6h-6"/></svg></span><div><b>Oversold Stocks</b><small>S&amp;P 500 stocks down 15%+ in 30 days</small></div></a>
-        <a role="menuitem" href="/signal-scorecard"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM15 5.5h3V21H6V5.5h3M9 13l2 2 4-4.5"/></svg></span><div><b>Signal Scorecard</b><small>Which popular signals work, and which don't</small></div></a>
+        <a role="menuitem" href="/signal-scorecard"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM15 5.5h3V21H6V5.5h3M9 13l2 2 4-4.5"/></svg></span><div><b>Verified Signals</b><small>Signals that held up in tests on real prices</small></div></a>
         <a role="menuitem" href="/signals-now"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Signals Now</b><small>Which tested signals are firing today</small></div></a>
         <a role="menuitem" href="/strategy-tester"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Rule Tester</b><small>Backtest a rule on any ticker</small></div></a>
         <a role="menuitem" href="/earnings-reactions"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><div><b>Earnings Reactions</b><small>How stocks move after they report</small></div></a>
@@ -878,7 +878,7 @@
         <a role="menuitem" href="/savings"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span><div><b>High-Yield Savings</b><small>Earn more on your cash with SoFi</small></div></a>
       </div></div>
     <a class="nv" href="/crypto" data-g="crypto">Crypto</a>
-    <a class="nv" href="/signal-scorecard" data-g="evidence">Scorecard</a>
+    <a class="nv" href="/signal-scorecard" data-g="evidence">Verified Signals</a>
     <a class="nv nv-sofi" href="/savings" data-g="sofi">Savings</a>
   </nav>
     <button class="tb-btn theme-btn" id="theme-btn" aria-label="Switch light or dark mode" title="Light / dark mode"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
@@ -1143,7 +1143,7 @@
 
 <section class="view" id="view-about"><div class="about">
   <div class="card"><h2>What this is</h2><p>Capital Circuit is a free market dashboard built on public records: company insider filings, stock trades by members of Congress, fund holdings, company financial statements and market prices. No account is needed.</p>
-    <p>We also test popular trading signals on real prices and publish the results on the <a href="#evidence">Signal Scorecard</a>, including the ones that fail.</p></div>
+    <p>We also test trading signals on real prices and publish the ones that held up as <a href="#evidence">Verified Signals</a>.</p></div>
   <div class="card" id="about-data"><h2>Where the data comes from</h2><ul>
     <li><b>Insider trades, financial statements, fund holdings:</b> filings with the U.S. Securities and Exchange Commission (SEC EDGAR).</li>
     <li><b>Congress trades:</b> Clerk of the House and the Senate's disclosure site, checked about once an hour. Members have up to 45 days to report, and amounts are ranges. A few senators file on paper; those scans can't be read here.</li>
@@ -1156,7 +1156,7 @@
   <div class="card" id="about-choices"><h2>How we decide what to show</h2><ul>
     <li><b>Public records first.</b> If a filing exists, we use the filing and link to it.</li>
     <li><b>Show the delay.</b> Congress reports can be 45 days old, 13F filings 45 days after the quarter, defense contracts 90 days. The page says so next to the numbers.</li>
-    <li><b>Test it, then publish the result either way.</b> A popular signal can have a page here even when our test says it doesn't work. The page has to say that.</li>
+    <li><b>Test it before calling it a signal.</b> Only signals that held up in our tests, fully or in part, are listed as Verified Signals.</li>
     <li><b>No guesses dressed up as reasons.</b> If no rule explains a move, we say so.</li>
     <li><b>No paid placement.</b> The only paid links are the SoFi and Hyperliquid referrals, and they are labeled. The Hyperliquid link is hidden in the United States and other restricted places.</li></ul></div>
   <div class="card" id="about-fix"><h2>Corrections and checks</h2><ul>
@@ -1164,6 +1164,7 @@
     <li><b>Filing times.</b> Insider trades show when the SEC accepted the report. The House and the Senate publish only the day.</li>
     <li><b>Daily check.</b> A separate program compares a random sample with the official filings every day. <a href="/data-check">See the latest result</a>.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 17, 2026</b> The Scorecard is now Verified Signals: it lists only the signals that held up in our tests, fully or in part. The Failed Signals page is gone.</li>
     <li><b>Dec 16, 2026</b> Cleaner pages: fewer repeated disclaimers, plain section names on stock pages, short source lines, long notes shortened to one line (click to read). The stock you have open updates every 5 seconds during market hours.</li>
     <li><b>Dec 16, 2026</b> Crypto on phones: all list tabs (Big gain candles, Green in a row, Momentum) now fit on screen.</li>
     <li><b>Dec 15, 2026</b> Scorecard: its own menu item; each test opens to its rule, sample and method, and eight of them open in the Rule Tester. Data pages say where their numbers come from and how late they arrive.</li>
@@ -1216,7 +1217,7 @@
     <div class="fcols">
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
       <div><b>Markets</b><a href="/">Overview</a><a href="/world-markets">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a><a href="/market-expectations">What Markets Expect</a></div>
-      <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Signal Scorecard</a><a href="/signals-now">Signals Now</a><a href="/moving-together">Moving Together</a><a href="/failed-signals">Failed Signals</a><a href="/earnings-reactions">Earnings Reactions</a><a href="/public-flow">Public Flow</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
+      <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Verified Signals</a><a href="/signals-now">Signals Now</a><a href="/moving-together">Moving Together</a><a href="/earnings-reactions">Earnings Reactions</a><a href="/public-flow">Public Flow</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
       <div><b>My Money</b><a href="/portfolio">Portfolio</a><a href="/watchlist">Watchlist</a><a href="/savings">High-Yield Savings</a></div>
       <div><b>About</b><a href="/about">About &amp; data sources</a><a href="/data-check">Data check</a><a href="/about#about/brief">How the brief works</a><a href="/about#about/changes">Changes</a><a href="/about#about/privacy">Privacy</a><a href="/about#about/disclaimer">Disclaimer</a></div>
     </div>
@@ -1682,7 +1683,7 @@ function cxGreenCtl() {
       <div class="scroll"><table class="mini rgt"><thead><tr><th>${esc(iv)} candles</th><th class="r">Cases</th><th class="r">Lower 1 h later</th><th class="r">4 h</th><th class="r">24 h</th><th class="r">Average change, 24 h</th><th class="r">Average rise / fall, 24 h</th></tr></thead><tbody>
       ${rows.map(([k, n]) => { const x = grSet(iv, k); return x ? `<tr${k === "any" ? ' class="sub"' : ""}><td>${n}</td><td class="r">${x.n.toLocaleString("en-US")}</td><td class="r">${cell(x, 0)}</td><td class="r">${cell(x, 1)}</td><td class="r">${cell(x, 2)}</td><td class="r">${chg(x.h[2][1])}</td><td class="r"><span class="up">+${x.h[2][2].toFixed(1)}%</span> / <span class="down">−${Math.abs(x.h[2][3]).toFixed(1)}%</span></td></tr>` : ""; }).join("")}
       </tbody></table></div>
-      <p class="note">${esc(iv === "1h" ? G.hour.what : G.min.what)}, delisted coins included, $2 million or more traded in the 24 hours before. Measured from the open of the next candle, before fees. After a green run, coins were lower later slightly more often than at a random moment, but when they rose they rose further, so the average change was about the same as any moment: a short taken on these signals made nothing before fees and lost after them. <a href="#evidence/greenrun">On the Scorecard</a></p></details>` : ""}`;
+      <p class="note">${esc(iv === "1h" ? G.hour.what : G.min.what)}, delisted coins included, $2 million or more traded in the 24 hours before. Measured from the open of the next candle, before fees. After a green run, coins were lower later slightly more often than at a random moment, but when they rose they rose further, so the average change was about the same as any moment: a short taken on these signals made nothing before fees and lost after them.</p></details>` : ""}`;
   el.querySelectorAll("#gr-iv button").forEach(b => b.onclick = () => { CX.gi = b.dataset.k; if (CX.gk === "setup" && CX.gi !== "1h") CX.gk = "s3"; cxTable(); cxGreenLoad(); });
   el.querySelectorAll("#gr-k button").forEach(b => b.onclick = () => { CX.gk = b.dataset.k; if (CX.gk === "setup") CX.gi = "1h"; cxTable(); cxGreenLoad(); });
   const re = $("gr-re"); if (re) re.onclick = e => { e.preventDefault(); cxGreenLoad(true); };
@@ -2617,8 +2618,7 @@ async function insShow(arg) {
         <label>Company or person<input class="eq-sel" id="in-q" placeholder="CLF, Goncalves…" autocomplete="off"></label></div>
       <div class="flt-n"><span class="sub" id="in-n"></span><span class="xbar" id="in-x"></span></div><div class="fchips" id="in-sv" hidden></div>
       <div class="scroll" style="max-height:75vh"><table id="in-t"></table></div>
-      <div class="note">Insiders must report trades within two business days. This list has open-market purchases of $25,000 or more and sales of $2 million or more from the last year. Sales are often planned months ahead or done for taxes, so they say less than purchases. "Amended" means the person filed a corrected report (Form 4/A) and these are the corrected figures.
-        <a href="#evidence/cluster">Do cluster buys work? Not in our test of S&amp;P 500 stocks.</a></div></div>`;
+      <div class="note">Insiders must report trades within two business days. This list has open-market purchases of $25,000 or more and sales of $2 million or more from the last year. Sales are often planned months ahead or done for taxes, so they say less than purchases. "Amended" means the person filed a corrected report (Form 4/A) and these are the corrected figures.</div></div>`;
   let k = "cl", shown = [];
   const draw = () => {
     const p = +$("in-p").value, cut = new Date(Date.now() - p * 864e5).toISOString().slice(0, 10), w = $("in-w").value, v = +$("in-v").value, se = $("in-s").value, [lo, hi] = ($("in-c").value || ":").split(":"), q = $("in-q").value.trim().toLowerCase();
@@ -2658,7 +2658,7 @@ function flowLine(x) {
   const S = [["insiders", bv >= 1e5 && bv > sv && np(b) >= np(sl) ? 1 : sv >= 2e6 && sv > bv && np(sl) >= np(b) ? -1 : 0, bv >= 1e5 && sv >= 2e6], ["Congress", cb - cs >= 2 ? 1 : cs - cb >= 2 ? -1 : 0, cb >= 2 && cs >= 2], ["large managers", qs == null ? 0 : qs >= .55 ? 1 : qs <= .45 ? -1 : 0, qs != null]], split = S.filter(s => !s[1] && s[2]).map(s => s[0]);
   const up = S.filter(s => s[1] > 0).map(s => s[0]), dn = S.filter(s => s[1] < 0).map(s => s[0]), j = L => L.length < 2 ? L.join("") : L.slice(0, -1).join(", ") + " and " + L[L.length - 1], cap = s => s[0].toUpperCase() + s.slice(1);
   const h = up.length && dn.length ? "Conflicting" : up.length ? "Leaning to buying" : dn.length ? "Leaning to selling" : "Neutral", d = up.length && dn.length ? `${cap(j(up))} bought more than they sold; ${j(dn)} did the opposite.` : up.length ? `${cap(j(up))} bought more than they sold.` : dn.length ? `${cap(j(dn))} sold more than they bought.` : "No clear direction from insiders, Congress or large managers.", sp = (up.length || dn.length) && split.length ? ` ${cap(j(split))} ${split.length === 1 && split[0] === "Congress" ? "was" : "were"} split.` : "";
-  return `<p class="flw"><b>${h}.</b> ${d}${sp} <span class="sub"><a href="#evidence/none">Copying them hasn't beaten the market in our tests</a>.</span></p>`;
+  return `<p class="flw"><b>${h}.</b> ${d}${sp}</p>`;
 }
 function pgReact(x) {   // how this stock moved after its own reports (bot/reactions.py)
   const R = x.r, c = $("pg-react-card"); c.hidden = !R || R.length < 4; if (c.hidden) return;
@@ -2702,8 +2702,7 @@ async function pgRead(t) {
     <details id="rd-def"><summary>What these mean</summary><ul><li><b>S/N (signal-to-noise)</b> is the return divided by the volatility: the usual size of a move over that many days. Below 1 is ordinary noise. If prices moved at random, about 1 in 3 readings would be past 1 and 1 in 20 past 2.</li>
       <li><b>Trend</b> is the slope of the last 13 weeks of prices. It counts as up or down only when it is steeper than random moves would usually give.</li><li><b>Accelerating, slowing, easing, recovering and losing momentum</b> say how that slope is changing (its second derivative), for how many weeks, and whether the change is faint, moderate or strong.</li>
       <li><b>Against the S&amp;P 500</b> is the return minus SPY's. Improving: behind or level over six months, ahead over the last month. Weakening is the reverse. Leading and lagging mean the same side on both.</li>
-      <li><b>Options, when shown,</b> compare what options expiring in about a month are priced for with how much the stock moved in the last three months. Puts cost more than calls on most stocks. Upcoming earnings make options look expensive.</li></ul></details>
-    <div class="note">None of this says where the price goes next: we tested these labels and <a href="#evidence/trend">found no edge</a>.</div>`;
+      <li><b>Options, when shown,</b> compare what options expiring in about a month are priced for with how much the stock moved in the last three months. Puts cost more than calls on most stocks. Upcoming earnings make options look expensive.</li></ul></details>`;
   $("pg-sig").querySelectorAll(".term").forEach(a => a.onclick = e => { e.preventDefault(); e.stopPropagation(); $("rd-def").open = true; $("rd-def").scrollIntoView({ behavior: "smooth", block: "nearest" }); });
   if (still || /^\^|\./.test(t)) return;
   const J = await getJSON(`/api/options?s=${encodeURIComponent(t)}&n=1`), o = SRD.opt(J?.n, SRD.vol63(c)); if (CH.sym !== t || !o) return;
@@ -2817,8 +2816,7 @@ async function govShow() {
     <div class="card"><h2>Latest contracts of $25M+</h2><div class="seg seg-wrap" id="gov-f"><button class="on" data-k="">All</button><button data-k="new">New contracts</button><button data-k="dod">Defense</button><button data-k="civ">Other agencies</button></div>
       <div class="scroll"><table id="gov-a"></table></div>
       <div class="note">"Change" means money added to an existing contract. Defense contracts are published about 90 days after signing${G.dod_to ? ` (latest here: ${isoDay(G.dod_to)})` : ""}; other agencies take a few days.</div></div>
-    ${F.length ? `<div class="card"><h2>Defense ETFs</h2><div class="scroll"><table id="gov-e"></table></div><div class="note">Funds that hold many defense companies at once. They move with government budgets, and they can fall further than the market: in early 2020 ITA dropped 51%, the S&amp;P 500 34%.</div></div>` : ""}
-    <div class="card"><h2>Does buying after a contract win work?</h2><p><b>No reliable edge.</b> We tested 4,545 new contracts of $25 million or more since 2009. The stocks beat the S&amp;P 500 over the next month 50% of the time, by 0.3 points on average, and the extra return was gone after three months. <a href="#evidence/contracts">See the scorecard.</a> The test covers 77 companies, more than the list above, because it goes back to 2009 and includes companies that had few or no contracts in the latest 12 months.</p></div>`;
+    ${F.length ? `<div class="card"><h2>Defense ETFs</h2><div class="scroll"><table id="gov-e"></table></div><div class="note">Funds that hold many defense companies at once. They move with government budgets, and they can fall further than the market: in early 2020 ITA dropped 51%, the S&amp;P 500 34%.</div></div>` : ""}`;
   const draw = () => { const q = $("gov-q").value.trim().toLowerCase();
     table($("gov-t"), [
       {k: "t", t: "Company", f: x => `${sym(x.t)}<div class="nm">${esc(x.n)}</div>`},
@@ -2844,7 +2842,7 @@ async function polShow(sl) {
   const C = await getJSON("/congress.json");
   if (!C) { el.innerHTML = `<div class="card empty">Congress portfolio data arrives with the next update.</div>`; return; }
   const note = `<div class="note">From STOCK Act periodic transaction reports filed with the Clerk of the House and the Senate (last 2 years). Members report trades in dollar ranges, up to 45 days late;
-    amounts here use the middle of each range. "Estimated position" = disclosed buys minus sells, so stock owned before the window, in funds, or never traded isn't included. It is not their full portfolio. <a href="#evidence/congress">Does copying these trades work? See our test.</a></div>`;
+    amounts here use the middle of each range. "Estimated position" = disclosed buys minus sells, so stock owned before the window, in funds, or never traded isn't included. It is not their full portfolio.</div>`;
   if (!sl) {
     setTitle("Congress stock portfolios · Capital Circuit");
     const tick = {};
@@ -3156,7 +3154,7 @@ function sigCheck(t) {
     <b>Last 30 days</b><span>${sg(f.m1)}</span><b>vs 200-day average</b><span>${sg(f.t200)}${f.t200 == null ? "" : f.t200 >= 0 ? " · uptrend" : " · downtrend"}</span></div>`;
   const cell = v => `<b class="${v >= 0 ? "up" : "down"}">${p2(v)}</b>`;
   const rows = act.map(k => { const R = st.rules[k]; if (!R || !R["21"]) return ""; const s = R["21"];
-    const edge = s.t >= 2.5 && s.vs_avg > 0.2;
+    const edge = s.t >= 2.5 && s.vs_avg > 0.2; if (!edge) return "";   // verified setups only
     return `<div class="sigx"><div><b>${esc(SIG_LABEL[k] || k)}</b> <a href="#evidence/${/^RSI/.test(k) ? "rsi" : "oversold"}" class="badge" title="${edge ? `Over 30 days, beat the average stock by ${p2(s.vs_avg)}, but mostly before mid-2021; as a strategy it has trailed holding the same stocks since` : `Over 30 days, not reliably better than the average stock (t = ${s.t})`}">${edge ? "Mixed record" : "No proven edge"}</a></div>
       <table class="sigt"><thead><tr><th>What happened next</th>${HZ.map(h => `<th class="r">${esc(st.horizons[h])}</th>`).join("")}</tr></thead><tbody>
         <tr><td>Average return</td>${HZ.map(h => `<td class="r">${cell(R[h].avg)}</td>`).join("")}</tr>
@@ -3167,7 +3165,7 @@ function sigCheck(t) {
         <tr class="sub"><td>Typical S&amp;P 500 stock, average</td>${HZ.map(h => `<td class="r">${p2(B[h].avg)}</td>`).join("")}</tr>
       </tbody></table><div class="sub">${s.n.toLocaleString("en-US")} past cases.</div></div>`; }).join("");
   return `<div class="sub" style="margin:-2px 0 8px">Oversold check: today's readings, and what stocks in the same setup did next over the last 10 years</div>${rd}
-    ${rows || `<p class="sub" style="margin:10px 0 0">No oversold setup for ${esc(t)} today (it would need to be 5%+ below its 30-day average, down 15%+ in 30 days, or RSI under 30).
+    ${rows || `<p class="sub" style="margin:10px 0 0">No verified oversold setup for ${esc(t)} today (it would need to be 5%+ below its 30-day average, down 15%+ in 30 days, or RSI under 30).
       A typical S&amp;P 500 stock averaged ${p2(B["5"].avg)} over 1 week, ${p2(B["10"].avg)} over 2 weeks and ${p2(B["21"].avg)} over 30 days.</p>`}
     <p class="sub" style="margin:10px 0 0">Bought at the close the day after the signal; 1 week = 5 trading days, 2 weeks = 10, 30 days = 21. Returns include dividends.
       Tested ${esc(st.period)} on today's S&amp;P 500 members, so stocks that dropped out of the index are missing and results are likely a little too good.</p><div style="margin:14px 0 12px;border-top:1px solid var(--line)"></div>`;
@@ -3212,7 +3210,7 @@ const VHEAD = {
   filings: ["SEC filings", "Stakes over 5%, company news and IPOs, from the original filings."],
   tester: ["Rule tester", "Test a simple trading rule on any stock, ETF or coin, against just holding it."],
   gov: ["Government contractors", "Listed companies ranked by U.S. government contract dollars, with their latest large awards."],
-  evidence: ["Signal scorecard", "Published trading signals, backtested. Failures included."],
+  evidence: ["Verified signals", "Trading signals that held up in tests on real prices."],
   now: ["Signals now", "Which of the signals we tested are firing today, how they did lately, and how they did over years."],
   react: ["Earnings reactions", "How S&P 500 stocks moved after their reports, on the day and in the months after."],
   together: ["Moving together", "Stocks on which company insiders, members of Congress and large fund managers are on the same side, or on opposite sides."],
@@ -3788,7 +3786,7 @@ function finDraw() {
 const f1 = (v, d = 1, sfx = "") => v == null ? '<span class="sub">–</span>' : v.toFixed(d) + sfx;
 const sg = (v, d = 1) => v == null ? '<span class="sub">–</span>' : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v.toFixed(d)}%</span>`;
 let scLoading = null;
-const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=6"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
+const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=7"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
 async function scanCard(t) {   // stock pages: statistics grid + similar companies, from the market scanner
   const c = $("pg-scan-card"), pc = $("pg-peer-card"); c.hidden = pc.hidden = true; if (!t || !/^[A-Z]/.test(t)) return;
   const j = await getJSON(`/scan/${t[0]}.json`), r = j?.r?.[t]; if (!r || CH.sym !== t) return;
@@ -3805,7 +3803,7 @@ async function scanCard(t) {   // stock pages: statistics grid + similar compani
 }
 function scrShow(q) {   // #screener/f=gap~>~4&... opens a shared screen
   const r = (D.sigstats?.rules || {})["down 15%+ in 30 days"]?.["21"], b = D.sigstats?.baseline?.["21"], L = $("sc-lead"); L.hidden = q !== "oversold" || !r;
-  if (!L.hidden) L.innerHTML = `<b>Scorecard verdict: ${EV_V[(D.evidence?.items || []).find(x => x.id === "oversold")?.v || "mixed"][0].toLowerCase()}. Buying these stocks has trailed simply holding the same stocks since mid-2021.</b> <a href="#evidence/oversold">See the full test</a><br>
+  if (!L.hidden) L.innerHTML = `<b>Verified signal, record: ${EV_V[(D.evidence?.items || []).find(x => x.id === "oversold")?.v || "mixed"][0].toLowerCase()}. Buying these stocks has trailed simply holding the same stocks since mid-2021.</b> <a href="#evidence/oversold">See the full test</a><br>
     The list shows S&amp;P 500 stocks down 15% or more in 30 days. About 4 in 10 kept falling over the next 30 days, and the worst tenth lost more than ${Math.abs(r.p10).toFixed(0)}%. The average was a gain of ${r.avg}%, against ${b.avg}% for any stock, but most of that edge came before mid-2021.`;
   const el = $("sc-root"); if (!window.SCN) el.innerHTML = `<div class="skel" style="height:420px"></div>`;
   scLoad().then(() => { SCN.watch = { list: () => WL, toggle: s => { WL = WL.includes(s) ? WL.filter(x => x !== s) : [...WL, s].slice(-100); wlSave(); } };
@@ -3885,7 +3883,7 @@ function wlNews() {
   try { localStorage.setItem(WLN_KEY, JSON.stringify([...new Set([...E.map(e => e.id), ...seen])].slice(0, 600))); } catch (e) {}
   E.sort((a, b) => wlFresh.has(b.id) - wlFresh.has(a.id) || b.d.localeCompare(a.d));
   el.innerHTML = `<div class="wln"><div class="wln-h">What's new on your stocks</div>${E.length ? E.slice(0, 25).map(e => `<div class="wln-r"><a class="sym" href="${wlLink(e.s)}">${esc(e.s)}</a><span class="wln-k">${e.kind}</span>
-    <span class="wln-t">${e.txt}${wlFresh.has(e.id) ? ' <span class="badge">New</span>' : ""}</span>${e.ev ? `<a class="ev-l" href="#evidence/${e.ev}">Does it work?</a>` : "<span></span>"}<span class="sub">${fDay(e.d)}</span></div>`).join("")
+    <span class="wln-t">${e.txt}${wlFresh.has(e.id) ? ' <span class="badge">New</span>' : ""}</span>${e.ev && (D.evidence?.items || []).some(x => x.id === e.ev) ? `<a class="ev-l" href="#evidence/${e.ev}">Tested record</a>` : "<span></span>"}<span class="sub">${fDay(e.d)}</span></div>`).join("")
     : `<div class="sub">Nothing to report. Insider buys, Congress trades, earnings, ex-dividend dates and big moves on S&amp;P 500 stocks you follow show up here.</div>`}</div>`;
 }
 // Optional browser notifications (off until you turn them on). docs/alerts.json has everyone's newest filings; the match with your list happens here, so the list never leaves the browser.
@@ -3963,7 +3961,7 @@ function homeWL() {
   if (typeof lqApply === "function") lqApply();
 }
 // home page: hide or reorder sections, remembered in this browser
-const HM_KEY = "cc-home-v1", HM_T = { board: "Scoreboard", recap: "Market brief", hm2: "Heatmaps", strip: "Prices table", sc: "Do popular signals work?", movers: "Movers", ins: "Insider trades", con: "Congress trades", wl: "Your watchlist", cond: "S&P 500 conditions", news: "Headlines" };
+const HM_KEY = "cc-home-v1", HM_T = { board: "Scoreboard", recap: "Market brief", hm2: "Heatmaps", strip: "Prices table", sc: "Verified signals", movers: "Movers", ins: "Insider trades", con: "Congress trades", wl: "Your watchlist", cond: "S&P 500 conditions", news: "Headlines" };
 const HM_Z = { Top: ["board", "recap", "hm2"], Main: ["strip", "sc", "movers", "ins", "con"], Side: ["wl", "cond", "news"] }, hmE = k => document.querySelector(`#view-stocks [data-m="${k}"]`);
 const hmGet = () => { let v = {}; try { v = JSON.parse(localStorage.getItem(HM_KEY)) || {}; } catch (e) {} const off = Array.isArray(v.off) ? v.off : [], ord = {};
   for (const [z, L] of Object.entries(HM_Z)) { const o = (Array.isArray(v.ord?.[z]) ? v.ord[z] : []).filter(k => L.includes(k)); ord[z] = [...new Set([...o, ...L])]; } return { off, ord }; };
@@ -3989,7 +3987,7 @@ const CMDS = {
   DVD: ["calendar/dvd", "Ex-dividend calendar"], TOP: ["stocks/news", "Top headlines"], NEWS: ["stocks/news", "Top headlines"],
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
   INS: ["insiders", "Insider trades"], CG: ["politicians", "Congress trades"], INST: ["inst", "Institutional investors (13F)"], OVER: ["screener/oversold", "Oversold S&P 500 stocks"], SECT: ["sector", "Sectors"], LEAD: ["leaders", "Leaderboards"], HOME: ["stocks", "Market overview"], ABOUT: ["about", "About, sources and changes"],
-  NOW: ["now", "Signals now: which are firing"], REACT: ["react", "Earnings reactions"], TOG: ["together", "Moving together: insiders, Congress and funds on the same side"], CHECK: ["check", "Data check: our numbers against official filings"], FLOW: ["flow", "Public flow: buying vs. similar companies"], LAG: ["flow/lag", "How late insider and Congress reports arrive"], FAIL: ["evidence/none", "Failed signals"], GOV: ["gov", "Government contractors"], OPT: ["options", "Options activity"], FIL: ["filings", "Activist and passive stakes over 5%"], "8K": ["filings/ev", "Company news (8-K filings)"], IPO: ["filings/ipo", "IPO calendar"], BT: ["tester", "Rule tester: backtest on any ticker"], TEST: ["evidence", "Signal scorecard: what works"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
+  NOW: ["now", "Signals now: which are firing"], REACT: ["react", "Earnings reactions"], TOG: ["together", "Moving together: insiders, Congress and funds on the same side"], CHECK: ["check", "Data check: our numbers against official filings"], FLOW: ["flow", "Public flow: buying vs. similar companies"], LAG: ["flow/lag", "How late insider and Congress reports arrive"], GOV: ["gov", "Government contractors"], OPT: ["options", "Options activity"], FIL: ["filings", "Activist and passive stakes over 5%"], "8K": ["filings/ev", "Company news (8-K filings)"], IPO: ["filings/ipo", "IPO calendar"], BT: ["tester", "Rule tester: backtest on any ticker"], TEST: ["evidence", "Verified signals"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
   INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "SoFi savings"],
 };
 const SFN = { GP: ["", "Chart"], OMON: ["opt", "Options"], OPTIONS: ["opt", "Options"], SEC: ["sec", "SEC filings"], SI: ["short", "Short interest"], INS: ["ins", "Insider trades"], CG: ["cg", "Congress trades"], "13F": ["inst", "Changes by large managers"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
@@ -4190,19 +4188,18 @@ const EV_RT = {
   rsi2: ["r=rsi&n=2&a=10&b=70&t=1&s=AAPL", "Closest version: sells on RSI(2) above 70 instead of after 5 days."],
   setups: ["r=break&a=252&b=20&s=AAPL", "One of the tested patterns: the 52-week-high breakout."],
 };
-const EV_V = { held: ["Held up", "up"], mixed: ["Mixed", "mix"], none: ["No edge", "down"], todo: ["Not tested yet", "todo"] };
+const EV_V = { held: ["Held up", "up"], mixed: ["Mixed", "mix"] };   // "No edge" results are left off the site (bot/main.py verified())
 let evF = "";
 // extra return over the S&P 500 in the month after a signal, for signals of the last 1, 3 and 5 years (research/scorecard_recent.py)
 const evRec = (id, y) => ((D.evidence.recent || {}).rows || {})[id]?.[y], evNum = r => r ? `<span class="${r.ex >= 0 ? "up" : "down"}" title="${r.n.toLocaleString("en-US")} cases, ${r.beat}% beat the S&amp;P 500">${r.ex >= 0 ? "+" : "−"}${Math.abs(r.ex).toFixed(1)}</span>` : '<span class="sub">–</span>';
-(function homeSC() {   // home page: what worked and what didn't
-  const X = D.evidence, el = $("home-sc"); if (!X) { el.hidden = true; return; }
-  const by = Object.fromEntries(X.items.map(x => [x.id, x])), L = ["dip", "trend200", "btctrend", "oversold", "insider", "cluster", "congress", "contracts", "rsi", "setups"].map(k => by[k]).filter(Boolean);
-  const T = X.items.filter(x => x.v !== "todo"), wk = T[Math.floor((Date.now() / 864e5 + 3) / 7) % T.length], n = k => T.filter(x => x.v === k).length;
-  el.innerHTML = `<h2>Do popular signals work? <span class="tag">${T.length} tested: ${n("held")} held up, ${n("mixed")} mixed, ${n("none")} no edge</span> <a class="ev-l" href="#now">Firing now</a> <a class="ev-l" href="#evidence">Full scorecard</a></h2>
+(function homeSC() {   // home page: the verified signals
+  const X = D.evidence, el = $("home-sc"); if (!X || !X.items.length) { el.hidden = true; return; }
+  const T = X.items.filter(x => EV_V[x.v]), L = T, wk = T[Math.floor((Date.now() / 864e5 + 3) / 7) % T.length], n = k => T.filter(x => x.v === k).length;
+  el.innerHTML = `<h2>Verified signals <span class="tag">${n("held")} held up, ${n("mixed")} mixed</span> <a class="ev-l" href="#now">Firing now</a> <a class="ev-l" href="#evidence">All verified signals</a></h2>
     <div class="scroll"><table class="sc-h"><thead><tr><th>Signal</th><th>Verdict</th><th class="r">Last year</th><th class="r o">3 years</th><th class="r">5 years</th></tr></thead><tbody>${L.map(x =>
       `<tr><td><a href="#evidence/${x.id}">${esc(x.name)}</a></td><td><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span></td>${X.recent?.rows[x.id] ? ["1", "3", "5"].map(y => `<td class="r${y === "3" ? " o" : ""}">${evNum(evRec(x.id, y))}</td>`).join("") : `<td class="r sub" colspan="3" title="${esc(x.unit)}">${esc(x.got)}${x.vs ? " vs " + esc(x.vs) : ""}</td>`}</tr>`).join("")}</tbody></table></div>
     <div class="note">Year columns: average return in the month after a signal, minus the S&amp;P 500, in percentage points. ${X.recent ? `Any of the same stocks on any day: ${["1", "5"].map(y => evNum(evRec("_any", y)) + (y === "1" ? " over the last year, " : " over 5 years")).join("")}, so a signal has to beat that.` : ""}</div>
-    <p class="sc-w"><b>Popular idea this week: ${esc(wk.name)}.</b> ${esc(wk.what)} ${wk.got ? `Result: ${esc(wk.got)}${wk.vs ? " against " + esc(wk.vs) : ""} (${esc(wk.unit)}).` : ""} <a href="#evidence/${wk.id}">How we tested it</a></p>`;
+    <p class="sc-w"><b>Signal of the week: ${esc(wk.name)}.</b> ${esc(wk.what)} ${wk.got ? `Result: ${esc(wk.got)}${wk.vs ? " against " + esc(wk.vs) : ""} (${esc(wk.unit)}).` : ""} <a href="#evidence/${wk.id}">How we tested it</a></p>`;
 })();
 // the same signals in different markets (bot/evidence_regimes.json, made by research/regimes.py)
 function evReg() { const R = (D.evidence || {}).reg; if (!R) return "";
@@ -4212,26 +4209,26 @@ function evReg() { const R = (D.evidence || {}).reg; if (!R) return "";
   const rows = Object.entries(R.rows).map(([k, x]) => `<tr><td><a href="#evidence/${k}">${esc(nm[k] || k)}</a><div class="nm">since ${x.from.slice(0, 4)}</div></td>${C.map(([c]) => cell(x[c])).join("")}</tr>`).join("");
   return `<div class="card" id="ev-regimes"><h2>Does the market matter? <span class="tag">the same signals in different markets</span></h2><p class="ev-lead">Extra return over the average S&amp;P 500 stock in the month after a signal, in percentage points, split by the market on the day before buying. Grey numbers are too small or too erratic to tell from luck.</p>
     <div class="scroll" style="max-height:none"><table class="rgt" data-noclip="1"><thead><tr><th rowspan="2">Signal</th><th class="r" rowspan="2">All</th><th class="c" colspan="2">S&amp;P 500 vs its 200-day average</th><th class="c" colspan="2">VIX (expected swings)</th><th class="c" colspan="2">3-month Treasury rate</th></tr><tr>${C.slice(1).map(c => `<th class="r">${c[1]}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>
-    <div class="note">${cells.filter(Boolean).length} of ${cells.length} numbers stand out; about 1 in 20 would by luck alone. Buying oversold stocks is the only signal that helped in more than one kind of market. Insider, cluster and Congress buys didn't reliably help in any of them, in falling or nervous markets included. High and low rates cover two separate periods, so that split also compares years. Today's S&amp;P 500 companies, cases to ${isoDay(R.to)}. Point at a number for its sample.</div></div>`; }
+    <div class="note">${cells.filter(Boolean).length} of ${cells.length} numbers stand out; about 1 in 20 would by luck alone. High and low rates cover two separate periods, so that split also compares years. Today's S&amp;P 500 companies, cases to ${isoDay(R.to)}. Point at a number for its sample.</div></div>`; }
 function evShow(id) {
   const X = D.evidence, el = $("ev-root"); if (!X) { el.innerHTML = `<div class="card empty">The scorecard arrives with the next update.</div>`; return; }
   if (id) evF = EV_V[id] ? id : "";
-  const cnt = k => X.items.filter(x => x.v === k).length, tested = X.items.length - cnt("todo"), L = X.items.filter(x => !evF || x.v === evF);
-  el.innerHTML = `<div class="card"><p class="ev-lead">We tested ${tested} popular signals. <b>${cnt("held")} held up, ${cnt("mixed")} were mixed and ${cnt("none")} showed no edge.</b> None of the stock-picking signals reliably beat simply holding the market.</p>
-    <div class="seg seg-wrap" id="ev-f">${[["", "All"], ...Object.entries(EV_V).map(([k, v]) => [k, v[0]])].map(([k, t]) => `<button class="${evF === k ? "on" : ""}" data-k="${k}">${t} (${k ? cnt(k) : X.items.length})</button>`).join("")}</div>
-    <div class="scroll" style="max-height:none"><table class="evt" data-noclip="1"><thead><tr><th>Signal</th><th>Sample</th><th class="r">Result</th><th class="r">Benchmark</th><th>Measure</th><th class="r" title="Extra return over the S&amp;P 500 in the month after a signal, percentage points">1 yr</th><th class="r">3 yrs</th><th class="r">5 yrs</th><th>Verdict</th></tr></thead><tbody>${L.map(x => `<tr id="ev-${x.id}"><td><h3><a href="${esc(x.go)}">${esc(x.name)}</a></h3><p>${esc(x.what)}</p><p>${esc(x.why)}</p>${x.how && x.v !== "todo" ? `<details${x.id === id ? " open" : ""}><summary>Rule, sample and method</summary><dl class="ev-dl"><dt>Rule</dt><dd>${esc(x.what)}</dd>${x.n ? `<dt>Sample</dt><dd>${esc(x.n)}</dd>` : ""}<dt>Measured as</dt><dd>${esc(x.unit || "–")}</dd><dt>How it was tested</dt><dd>${esc(x.how)}</dd></dl>${EV_RT[x.id] ? `<a class="ev-rt" href="#tester/${EV_RT[x.id][0]}">Try it on any ticker in the Rule Tester</a> <span class="sub">${esc(EV_RT[x.id][1])}</span>` : ""}</details>` : ""}</td>
+  const I = X.items.filter(x => EV_V[x.v]), cnt = k => I.filter(x => x.v === k).length, L = I.filter(x => !evF || x.v === evF);
+  el.innerHTML = `<div class="card"><p class="ev-lead">${I.length} signals passed our tests on real prices. <b>${cnt("held")} held up in every period tested and ${cnt("mixed")} held up in part.</b></p>
+    <div class="seg seg-wrap" id="ev-f">${[["", "All"], ...Object.entries(EV_V).map(([k, v]) => [k, v[0]])].map(([k, t]) => `<button class="${evF === k ? "on" : ""}" data-k="${k}">${t} (${k ? cnt(k) : I.length})</button>`).join("")}</div>
+    <div class="scroll" style="max-height:none"><table class="evt" data-noclip="1"><thead><tr><th>Signal</th><th>Sample</th><th class="r">Result</th><th class="r">Benchmark</th><th>Measure</th><th class="r" title="Extra return over the S&amp;P 500 in the month after a signal, percentage points">1 yr</th><th class="r">3 yrs</th><th class="r">5 yrs</th><th>Verdict</th></tr></thead><tbody>${L.map(x => `<tr id="ev-${x.id}"><td><h3><a href="${esc(x.go)}">${esc(x.name)}</a></h3><p>${esc(x.what)}</p><p>${esc(x.why)}</p>${x.how ? `<details${x.id === id ? " open" : ""}><summary>Rule, sample and method</summary><dl class="ev-dl"><dt>Rule</dt><dd>${esc(x.what)}</dd>${x.n ? `<dt>Sample</dt><dd>${esc(x.n)}</dd>` : ""}<dt>Measured as</dt><dd>${esc(x.unit || "–")}</dd><dt>How it was tested</dt><dd>${esc(x.how)}</dd></dl>${EV_RT[x.id] ? `<a class="ev-rt" href="#tester/${EV_RT[x.id][0]}">Try it on any ticker in the Rule Tester</a> <span class="sub">${esc(EV_RT[x.id][1])}</span>` : ""}</details>` : ""}</td>
       <td class="m">${esc(x.kind)}${x.n ? "<br>" + esc(x.n) : ""}</td><td class="r">${esc(x.got || "–")}</td><td class="r">${esc(x.vs || "–")}</td><td class="m">${esc(x.unit || "")}</td>${["1", "3", "5"].map(y => `<td class="r">${evNum(evRec(x.id, y))}</td>`).join("")}<td><span class="ev-v ${EV_V[x.v][1]}">${EV_V[x.v][0]}</span></td></tr>`).join("")}</tbody></table></div>
       <div class="note">1, 3 and 5 yrs: average return in the month after a signal minus the S&amp;P 500, in percentage points, for signals from that period. The same stocks on any day: ${["1", "3", "5"].map(y => evNum(evRec("_any", y))).join(", ")}. A dash means the signal isn't about single stocks or there isn't enough history.</div></div>
     ${evReg()}
     <div class="card"><h2>How we test</h2><ul class="ev-how"><li>A signal is only acted on after it is public: the next day's close for stocks, and the day after disclosure for Congress trades.</li>
       <li>Every result is compared with doing nothing clever: holding the same stocks, coin or index over the same days.</li>
-      <li>"Held up" means it worked in separate time periods, not just on average. "No edge" means it did not reliably beat the comparison.</li>
+      <li>"Held up" means it worked in separate time periods, not just on average. "Mixed" means it worked in some periods or on some measures but not all. Signals that did not reliably beat the comparison are not listed.</li>
       <li>Stock tests use today's S&amp;P 500 companies, so companies that failed and left the index are missing. That makes the results look a little better than they really were. The index tests don't have this problem.</li>
       <li>Past results don't predict future returns. This is research, not financial advice. Last updated ${fDay(X.updated)}, ${X.updated.slice(0, 4)}.</li></ul></div>`;
   $("ev-f").querySelectorAll("button").forEach(b => b.onclick = () => { evF = b.dataset.k; evShow(""); });
   el.querySelectorAll(".evt tbody tr").forEach(tr => { const d = tr.querySelector("details"); if (!d) return; tr.classList.add("ev-x");   // a click anywhere on the row opens its details
     tr.onclick = e => { if (e.target.closest("a,summary,details") || getSelection().toString()) return; d.open = !d.open; }; });
-  setTitle("Signal scorecard: which trading signals work · Capital Circuit");
+  setTitle("Verified signals · Capital Circuit");
   const t = id && document.getElementById("ev-" + id); if (t) { t.classList.add("hit"); setTimeout(() => t.scrollIntoView({ block: "center" }), 60); }
 }
 
@@ -4257,7 +4254,7 @@ let lastShown = null;
 const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "now", "react", "flow", "together", "check", "about"];
 const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, now: a => flShow("now", a), react: a => flShow("react", a), flow: a => flShow("flow", a), together: a => tgShow("together", a), check: a => tgShow("check", a), insiders: insShow, evidence: evShow, screener: scrShow };
 // Real addresses for the main views (served by functions/_page.js, so they can be shared, bookmarked and found by search engines).
-const PATHS = { sofi: "/savings", portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", now: "/signals-now", react: "/earnings-reactions", "flow/lag": "/disclosure-delays", flow: "/public-flow", together: "/moving-together", check: "/data-check", "evidence/none": "/failed-signals", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar", "calendar/expect": "/market-expectations",
+const PATHS = { sofi: "/savings", portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", now: "/signals-now", react: "/earnings-reactions", "flow/lag": "/disclosure-delays", flow: "/public-flow", together: "/moving-together", check: "/data-check", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar", "calendar/expect": "/market-expectations",
   crypto: "/crypto", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
 const pathRoute = p => { p = p.replace(/\/+$/, "") || "/"; const s = p.match(/^\/stock\/([^/]+)$/); if (s) return "s/" + s[1];
   const d = p.match(/^\/(congress-trades|institutions)\/([a-z0-9-]+)$/); if (d) return (d[1] === "institutions" ? "inst/" : "politicians/") + d[2];

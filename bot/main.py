@@ -14,6 +14,15 @@ STATE = ROOT / "data" / "state.json"
 AI_JSON = ROOT / "docs" / "ai.json"  # latest market brief (bot/brief.py); open pages pick it up live
 
 
+
+def verified(ev):
+    """The site shows verified signals only: tests that held up or were mixed. "No edge" results stay in bot/evidence.json and research/."""
+    ev["items"] = [x for x in ev["items"] if x["v"] != "none"]
+    keep = {x["id"] for x in ev["items"]}
+    if (ev.get("reg") or {}).get("rows"):
+        ev["reg"]["rows"] = {k: v for k, v in ev["reg"]["rows"].items() if k in keep}
+    return ev
+
 def last_brief(state):
     """The newest published AI brief: {"time": label, "text": md, "crypto": md} or None."""
     try:
@@ -170,7 +179,7 @@ def main():
         "board": board_d, "expect": {k: exp_d[k] for k in ("fed", "opt") if exp_d.get(k)}, "crypto": cx, "perps": perps, "crypto_news": cx_news, "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
-        "evidence": {**json.loads((ROOT / "bot" / "evidence.json").read_text()), "recent": json.loads((ROOT / "bot" / "evidence_recent.json").read_text()), "reg": json.loads((ROOT / "bot" / "evidence_regimes.json").read_text()), "green": json.loads((ROOT / "bot" / "evidence_green.json").read_text())},
+        "evidence": verified({**json.loads((ROOT / "bot" / "evidence.json").read_text()), "recent": json.loads((ROOT / "bot" / "evidence_recent.json").read_text()), "reg": json.loads((ROOT / "bot" / "evidence_regimes.json").read_text()), "green": json.loads((ROOT / "bot" / "evidence_green.json").read_text())}),
         "sigstats": json.loads((ROOT / "bot" / "signal_stats.json").read_text()),
         "mgauge": mgauge, "mstats": json.loads((ROOT / "bot" / "market_stats.json").read_text()),
         "heat": [[x["symbol"], x["sector"], x["d1"]] for x in scr.get("all", []) if x.get("sector") not in (None, "", "Watchlist")],

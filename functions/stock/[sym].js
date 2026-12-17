@@ -90,7 +90,7 @@ export async function onRequestGet(ctx) {
     ${peers.length ? `<h3>Companies similar to ${esc(short)}</h3><div class="scroll"><table class="mini"><thead><tr><th>Stock</th><th>Company</th><th>Market cap</th><th>P/E</th><th>1 year</th></tr></thead><tbody>${peers.map(x => row([link(x[0]), esc(x[1]), usd(x[2]), n1(x[3]), pct(x[7])])).join("")}</tbody></table></div>` : ""}
     ${pr.about ? `<h3>What does ${esc(short)} do?</h3><p>${esc(pr.about.slice(0, 600))}${pr.about.length > 600 ? "…" : ""}</p>` : ""}
     ${news.length ? `<h3>Latest ${esc(sym)} news</h3><ul class="news">${news.map(n => `<li>${esc(n.title)} <span class="sub">· ${esc(n.source || "")}${n.time ? `, ${day(n.time)}` : ""}</span></li>`).join("")}</ul>` : ""}
-    <p class="note">Sources: SEC filings and Yahoo Finance. Data may be delayed. Not financial advice. <a href="/signal-scorecard">Which trading signals work?</a> · <a href="/stock-screener">Stock screener</a></p>` : "";
+    <p class="note">Sources: SEC filings and Yahoo Finance. Data may be delayed. Not financial advice. <a href="/signal-scorecard">Verified signals</a> · <a href="/stock-screener">Stock screener</a></p>` : "";
 
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "WebPage", "@id": canon, url: canon, name: title, description: desc, isPartOf: { "@id": `${SITE}/#website` },

@@ -1,12 +1,12 @@
 # Capital Circuit
 
-> Free market research site built on public records: SEC insider filings, stock disclosures by members of Congress, 13F fund holdings, company financial statements and market prices. It also tests popular trading signals on historical prices and publishes the results, including the ones that fail. No account needed. General information, not financial advice.
+> Free market research site built on public records: SEC insider filings, stock disclosures by members of Congress, 13F fund holdings, company financial statements and market prices. It also tests trading signals on historical prices and lists the ones that held up as Verified Signals. No account needed. General information, not financial advice.
 
 Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minutes. Every page below is readable without JavaScript.
 
 ## Main pages
 - [Stock market today](https://capitalcircuit.org/): index levels, movers with likely drivers, sector moves, latest filings
-- [Signal scorecard](https://capitalcircuit.org/signal-scorecard): which trading signals held up in tests, with samples, benchmarks, results for the last 1, 3 and 5 years and the test method
+- [Verified signals](https://capitalcircuit.org/signal-scorecard): trading signals that held up in tests, with samples, benchmarks, results for the last 1, 3 and 5 years and the test method
 - [Insider buying](https://capitalcircuit.org/insider-buying): one year of SEC Form 4 trades: cluster buys (2+ insiders within 14 days), purchases of $25K+, sales of $2M+
 - [Congress stock trades](https://capitalcircuit.org/congress-trades): trades disclosed by U.S. House members and senators, with days from trade to report and a page per member
 - [Institutional holdings](https://capitalcircuit.org/institutions): 13F holdings of large managers, what they bought and sold last quarter, with a page per manager
@@ -19,8 +19,7 @@ Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minu
 - [IPO calendar](https://capitalcircuit.org/ipo-calendar): expected, priced and newly filed U.S. IPOs
 - [Options activity](https://capitalcircuit.org/options-activity): put/call ratios, implied volatility and contracts trading above open interest
 - [Strategy tester](https://capitalcircuit.org/strategy-tester): backtest a simple rule on any ticker against holding it
-- [Signals now](https://capitalcircuit.org/signals-now): which tested signals are firing today, their last four weeks and their long-run verdict
-- [Failed signals](https://capitalcircuit.org/failed-signals): popular signals that showed no edge in our tests
+- [Signals now](https://capitalcircuit.org/signals-now): which verified signals are firing today, their last four weeks and their long-run verdict
 - [Earnings reactions](https://capitalcircuit.org/earnings-reactions): how S&P 500 stocks moved after their reports
 - [Public flow](https://capitalcircuit.org/public-flow): insider and Congress buying next to a similar company without it
 - [Disclosure delays](https://capitalcircuit.org/disclosure-delays): how late insiders and members of Congress report trades
