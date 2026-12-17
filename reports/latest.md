@@ -1,28 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.06%, Nasdaq 100 +1.53%, Dow +0.49% and Russell 2000 +0.59%. Largest S&P 500 pre-market move: MRNA +23.08%.
+U.S. index futures: S&P 500 +1.03%, Nasdaq 100 +1.54%, Dow +0.46% and Russell 2000 +0.53%. Largest S&P 500 pre-market move: MRNA +22.27%.
 
 **Movers**
-Up: MRNA +23.08%; BE +5.19%; ILMN +5.06%; VRT +4.90%; NVDA +4.80%; HOOD +4.72%.
-Down: LEN −7.52%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; RKT −1.65%.
+Up: MRNA +22.27%; ILMN +5.06%; BE +4.99%; NVDA +4.76%; HOOD +4.72%; P +4.71%.
+Down: LEN −7.07%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; HUM −1.76%.
 
 **Macro**
-Oil (WTI) 80.47 (+3.25%); Gold 3,703.70 (+1.78%); 10-year Treasury yield 4.94%; Dollar index 106.18 (−0.41%).
+Oil (WTI) 80.34 (+3.08%); Gold 3,701.20 (+1.71%); 10-year Treasury yield 4.94%; Dollar index 106.20 (−0.39%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.23%; Germany DAX +1.03%; UK FTSE 100 +0.56%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.10%; Germany DAX +0.96%; UK FTSE 100 +0.50%.
 
 **Today**
-U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,447 (+3.84% in 24h, −29.8% in 30 days); Ether $1,438 (+5.30% in 24h, −20.9% in 30 days).
-Total market value $1.71T (−0.30%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,482 (+3.90% in 24h, −29.8% in 30 days); Ether $1,440 (+5.28% in 24h, −20.9% in 30 days).
+Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,16 +30,17 @@ Total market value $1.71T (−0.30%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.14 | -6.86% | -15.59% | -9.85% |
-| 10Y Yield | 4.95 | +1.10% | +0.41% | -3.02% |
-| Dollar Index | 106.17 | -0.43% | +0.47% | +2.58% |
-| Gold | 3,703.30 | +1.77% | -1.13% | -4.16% |
-| Oil (WTI) | 80.50 | +2.76% | -1.72% | -6.41% |
-| Bitcoin | 45,447.00 | +3.84% | -4.54% | -29.98% |
+| VIX | 22.17 | -6.73% | -15.48% | -9.73% |
+| 10Y Yield | 4.95 | +1.02% | +0.32% | -3.10% |
+| Dollar Index | 106.21 | -0.38% | +0.51% | +2.63% |
+| Gold | 3,700.60 | +1.70% | -1.21% | -4.23% |
+| Oil (WTI) | 80.31 | +2.51% | -1.95% | -6.63% |
+| Bitcoin | 45,482.00 | +3.90% | -4.59% | -30.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
 | META | 677.91 | +3.07% | +4.11% | +8.22% |
 | AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
 | PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
@@ -57,7 +57,7 @@ Total market value $1.71T (−0.30%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -126,8 +126,10 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [The soup aisle is getting a makeover thanks to America’s unyielding quest for protein](https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories)
-- [European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)
+- [Micron downgraded at Wells Fargo on limited upside potential; AMD, Broadcom top picks](https://seekingalpha.com/news/4683838-micron-downgraded-at-wells-fargo-on-limited-upside-potential-amd-broadcom-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump family crypto holdings lose nearly $4B in paper wealth, plunging 88% this year](https://seekingalpha.com/news/4683830-trump-family-crypto-holdings-lose-nearly-4b-in-paper-wealth-plunging-88-this-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [5 stocks to watch on Thursday: MU, MRNA, MRK, AMZN, and NKE](https://seekingalpha.com/news/4683836-5-stocks-to-watch-on-thursday-mu-mrna-mrk-amzn-and-nke?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Altius announces $21.5M royalty investment to Great Bay Renewables](https://seekingalpha.com/news/4683818-altius-announces-215m-royalty-investment-to-great-bay-renewables?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
