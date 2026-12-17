@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.29%, Nasdaq 100 +1.96% and Dow +0.63%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.25%, Nasdaq 100 +1.91% and Dow +0.56%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.24%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.27%.
 
 **Europe**
-Euro Stoxx 50 +1.25%; Germany DAX +1.12%; UK FTSE 100 +0.34%; France CAC 40 +0.34%.
+Euro Stoxx 50 +1.38%; Germany DAX +1.27%; UK FTSE 100 +0.39%; France CAC 40 +0.46%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.97 (−0.11%); Dollar-yuan (USD/CNY) 6.698 (−0.19%); Euro (EUR/USD) 1.07 (+0.27%); Oil (WTI) 79.19 (+1.60%); Gold 3,702.60 (+1.75%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 161.93 (−0.14%); Dollar-yuan (USD/CNY) 6.698 (−0.19%); Euro (EUR/USD) 1.07 (+0.27%); Oil (WTI) 79.25 (+1.68%); Gold 3,699.70 (+1.67%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
 China: Chinese investment in East Timor declines after offshore field runs out of gas: analysts
-Global: Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites
-Europe: Poundland saved in last-minute rescue deal
+Global: Wall Street is growing wary of AI debt. Here’s what it will still finance
+Europe: Poundland rescued in last-minute deal that will save more than 10,000 jobs
 
 **Crypto**
-Bitcoin $44,959 (+2.51% in 24h, −30.5% in 30 days); Ether $1,407 (+2.81% in 24h, −23.4% in 30 days).
-Total market value $1.70T (−1.44%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,938 (+2.65% in 24h, −30.1% in 30 days); Ether $1,407 (+2.88% in 24h, −22.7% in 30 days).
+Total market value $1.70T (−1.49%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -36,12 +36,12 @@ Total market value $1.70T (−1.44%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.98 | -7.53% | -16.20% | -10.50% |
+| VIX | 21.96 | -7.61% | -16.28% | -10.59% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.26 | -0.34% | +0.56% | +2.67% |
-| Gold | 3,702.40 | +1.75% | -1.16% | -4.19% |
-| Oil (WTI) | 79.23 | +1.14% | -3.27% | -7.88% |
-| Bitcoin | 44,959.00 | +2.51% | -5.65% | -30.79% |
+| Dollar Index | 106.28 | -0.31% | +0.58% | +2.70% |
+| Gold | 3,699.90 | +1.68% | -1.23% | -4.25% |
+| Oil (WTI) | 79.18 | +1.07% | -3.33% | -7.94% |
+| Bitcoin | 44,938.00 | +2.65% | -5.70% | -30.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,9 +130,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [The stock market is pricing in almost double the recession risk that Wall Street economists see](https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
