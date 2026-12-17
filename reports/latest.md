@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.57%, Nasdaq 100 +0.98% and Dow +0.28%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.40%) to Taiwan TAIEX (+3.16%).
+U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +1.05% and Dow +0.27%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.54%) to Taiwan TAIEX (+3.05%).
 
 **Asia**
-Japan Nikkei 225 +2.57%; Hong Kong Hang Seng −0.27%; China Shanghai Composite +0.06%; China Shenzhen Component +0.85%; South Korea KOSPI +1.86%; Taiwan TAIEX +3.16%; Australia ASX 200 −1.40%.
+Japan Nikkei 225 +2.57%; Hong Kong Hang Seng −0.30%; China Shanghai Composite +0.04%; China Shenzhen Component +0.93%; South Korea KOSPI +1.68%; Taiwan TAIEX +3.05%; Australia ASX 200 −1.54%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.11 (−0.02%); Dollar-yuan (USD/CNY) 6.71 (−0.01%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 79.42 (+1.38%); Gold 3,699.20 (+1.66%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.71 (−0.01%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.54 (+1.53%); Gold 3,699.30 (+1.66%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global funds favor Japan stocks as 2027 playbooks move beyond AI
@@ -21,7 +21,7 @@ Global: Beyond the hype: The race to bring robots into everyday life in Asia
 Europe: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
 
 **Crypto**
-Bitcoin $44,875 (−0.02% in 24h, −30.4% in 30 days); Ether $1,392 (−0.49% in 24h, −23.4% in 30 days).
+Bitcoin $44,765 (−0.14% in 24h, −30.4% in 30 days); Ether $1,389 (−0.54% in 24h, −23.4% in 30 days).
 Total market value $1.69T (−2.40%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.40%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.47 | +0.71% | +1.74% | +2.82% |
-| Gold | 3,697.40 | -1.09% | -2.75% | -4.04% |
-| Oil (WTI) | 79.44 | +4.42% | -3.13% | -7.33% |
-| Bitcoin | 44,875.00 | -0.02% | -4.54% | -30.92% |
+| Dollar Index | 106.46 | +0.70% | +1.73% | +2.81% |
+| Gold | 3,701.10 | -0.99% | -2.65% | -3.94% |
+| Oil (WTI) | 79.45 | +4.43% | -3.12% | -7.31% |
+| Bitcoin | 44,765.00 | -0.14% | -4.75% | -31.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.69T (−2.40%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
