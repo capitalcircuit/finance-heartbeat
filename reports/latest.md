@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.29%, Nasdaq 100 +1.93%, Dow +0.59% and Russell 2000 +0.61%. Largest S&P 500 pre-market move: LEN −6.37%.
+U.S. index futures: S&P 500 +1.24%, Nasdaq 100 +1.90%, Dow +0.53% and Russell 2000 +0.54%. Largest S&P 500 pre-market move: LEN −6.96%.
 
 **Movers**
-Up: NVDA +5.78%; BE +5.55%; VRT +5.36%; COIN +5.35%; HOOD +5.31%; TER +5.09%.
-Down: LEN −6.37%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; ACN −2.15%; GD −1.67%.
+Up: NVDA +5.61%; COIN +5.46%; BE +5.43%; HOOD +5.11%; VRT +4.97%; LRCX +4.94%.
+Down: LEN −6.96%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; ACN −1.74%; GD −1.67%.
 
 **Macro**
-Oil (WTI) 79.46 (+1.95%); Gold 3,696.50 (+1.59%); 10-year Treasury yield 4.89%; Dollar index 106.28 (−0.31%).
+Oil (WTI) 79.78 (+2.36%); Gold 3,694.00 (+1.52%); 10-year Treasury yield 4.89%; Dollar index 106.28 (−0.32%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.28%; Germany DAX +1.18%; UK FTSE 100 +0.32%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.32%; Germany DAX +1.15%; UK FTSE 100 +0.39%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -21,8 +21,8 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,686 (+4.39% in 24h, −29.4% in 30 days); Ether $1,435 (+4.66% in 24h, −21.4% in 30 days).
-Total market value $1.72T (+0.36%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,716 (+4.32% in 24h, −29.4% in 30 days); Ether $1,436 (+4.79% in 24h, −21.4% in 30 days).
+Total market value $1.71T (+0.44%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.72T (+0.36%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.94 | -7.70% | -16.36% | -10.67% |
+| VIX | 21.96 | -7.61% | -16.28% | -10.59% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.28 | -0.32% | +0.58% | +2.70% |
-| Gold | 3,697.90 | +1.62% | -1.28% | -4.30% |
-| Oil (WTI) | 79.41 | +1.37% | -3.05% | -7.67% |
-| Bitcoin | 45,686.00 | +4.39% | -4.12% | -29.67% |
+| Dollar Index | 106.28 | -0.32% | +0.57% | +2.69% |
+| Gold | 3,696.60 | +1.59% | -1.31% | -4.34% |
+| Oil (WTI) | 79.67 | +1.70% | -2.73% | -7.37% |
+| Bitcoin | 45,716.00 | +4.32% | -3.89% | -29.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -127,8 +127,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Boyd Group Services raises dividend by 2% to CAD 0.159](https://seekingalpha.com/news/4683750-boyd-group-services-raises-dividend-by-2-to-cad-0159?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Methode Electronics to sell Hetronic business to Allgon for $100M](https://seekingalpha.com/news/4683749-methode-electronics-to-sell-hetronic-business-to-allgon-for-100m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TikTok fined $2 billion by EU over ‘harmful’ addictive app design](https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html)
+- [EU leaders agree to advance Ukraine's membership bid](https://seekingalpha.com/news/4683663-eu-leaders-agree-to-advance-ukraine-membership-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
