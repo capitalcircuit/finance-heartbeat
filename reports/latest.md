@@ -1,27 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.28%, Nasdaq 100 +1.88%, Dow +0.67% and Russell 2000 +0.81%. Largest S&P 500 pre-market move: MRNA +22.04%.
+U.S. index futures: S&P 500 +1.19%, Nasdaq 100 +1.75%, Dow +0.63% and Russell 2000 +0.72%. Largest S&P 500 pre-market move: MRNA +21.69%.
 
 **Movers**
-Up: MRNA +22.04%; ILMN +5.06%; BE +4.99%; HOOD +4.95%; P +4.93%; VRT +4.86%.
-Down: LEN −7.04%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; NOC −1.64%.
+Up: MRNA +21.69%; ILMN +5.06%; TER +4.77%; P +4.75%; HOOD +4.68%; KLAC +4.57%.
+Down: LEN −7.19%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 80.30 (+3.03%); Gold 3,703.80 (+1.79%); 10-year Treasury yield 4.89%; Dollar index 106.12 (−0.47%).
+Oil (WTI) 80.47 (+3.25%); Gold 3,706.10 (+1.85%); 10-year Treasury yield 4.89%; Dollar index 106.14 (−0.45%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.48%; Germany DAX +1.27%; UK FTSE 100 +0.78%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.44%; Germany DAX +1.21%; UK FTSE 100 +0.72%.
 
 **Today**
+U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,445 (+3.75% in 24h, −29.8% in 30 days); Ether $1,436 (+4.73% in 24h, −20.9% in 30 days).
-Total market value $1.71T (−0.13%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,535 (+3.86% in 24h, −29.8% in 30 days); Ether $1,439 (+4.94% in 24h, −20.9% in 30 days).
+Total market value $1.71T (−0.22%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +30,13 @@ Total market value $1.71T (−0.13%); Bitcoin share 53.4%; Fear & Greed index 8,
 | S&P 500 | 6,974.08 | +1.17% | -3.91% | -5.97% |
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
-| VIX | 21.87 | -7.99% | -16.62% | -10.95% |
+| Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
+| VIX | 21.98 | -7.53% | -16.20% | -10.50% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.13 | -0.46% | +0.43% | +2.55% |
-| Gold | 3,702.40 | +1.75% | -1.16% | -4.19% |
-| Oil (WTI) | 80.37 | +2.59% | -1.88% | -6.56% |
-| Bitcoin | 45,445.00 | +3.75% | -4.42% | -29.89% |
+| Dollar Index | 106.13 | -0.46% | +0.44% | +2.55% |
+| Gold | 3,707.80 | +1.90% | -1.01% | -4.05% |
+| Oil (WTI) | 80.42 | +2.66% | -1.82% | -6.50% |
+| Bitcoin | 45,535.00 | +3.86% | -4.49% | -29.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +56,7 @@ Total market value $1.71T (−0.13%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
@@ -123,11 +125,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [Allstate estimates $123M net catastrophe benefit for November on wildfire recovery](https://seekingalpha.com/news/4683816-allstate-estimates-123m-net-catastrophe-benefit-for-november-on-wildfire-recovery?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron's options price in 6.8% post-earnings swing; Wells Fargo cuts target](https://seekingalpha.com/news/4683800-microns-options-prices-in-68-post-earnings-swing-wells-fargo-cuts-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- ['Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend](https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
