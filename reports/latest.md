@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.72%, Nasdaq 100 +1.29% and Dow +0.32%. In Asia, 5 of 8 indexes are higher, from Hong Kong Hang Seng (−1.89%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.73%, Nasdaq 100 +1.33% and Dow +0.31%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.89%; China Shanghai Composite −0.45%; China Shenzhen Component +0.67%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex +0.02%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.56%; China Shenzhen Component +0.56%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.02%.
 
 **Europe**
-Euro Stoxx 50 −0.99%; Germany DAX −2.11%; France CAC 40 −2.47%.
+France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.14 (+0.00%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 79.70 (+1.74%); Gold 3,702.50 (+1.75%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.15 (+0.00%); Dollar-yuan (USD/CNY) 6.704 (−0.10%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 79.78 (+1.84%); Gold 3,702.00 (+1.74%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
-China: China’s Geely Holding explores 2 Volvo factory deals to widen global footprint
+China: China’s Pan-Asian Railway vision takes shape with Mekong River bridge deal
 Global: Wall Street is growing wary of AI debt. Here’s what it will still finance
 Europe: 'Life saver' soft play centres close as costs rise
 
 **Crypto**
-Bitcoin $45,127 (+1.94% in 24h, −30.7% in 30 days); Ether $1,405 (+1.19% in 24h, −23.6% in 30 days).
+Bitcoin $45,065 (+1.65% in 24h, −30.4% in 30 days); Ether $1,404 (+1.02% in 24h, −23.4% in 30 days).
 Total market value $1.70T (−2.17%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total market value $1.70T (−2.17%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.47 | -0.14% | +0.76% | +2.88% |
-| Gold | 3,700.80 | +1.70% | -1.20% | -4.23% |
-| Oil (WTI) | 79.66 | +1.68% | -2.75% | -7.38% |
-| Bitcoin | 45,127.00 | +1.94% | -3.82% | -30.40% |
+| Dollar Index | 106.50 | -0.11% | +0.79% | +2.91% |
+| Gold | 3,701.80 | +1.73% | -1.17% | -4.20% |
+| Oil (WTI) | 79.78 | +1.84% | -2.60% | -7.24% |
+| Bitcoin | 45,065.00 | +1.65% | -4.02% | -30.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,8 +132,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [MillerKnoll forecasts Q3 FY2027 EPS $0.28-$0.34 while reducing FY2027 sales outlook to $3.76B](https://seekingalpha.com/news/4683653-millerknoll-forecasts-q3-fy2027-eps-0_28-0_34-while-reducing-fy2027-sales-outlook-to-3_76b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Asia equity markets mostly rise on chipmaker boost; investors eye Micron earnings](https://seekingalpha.com/news/4683636-asia-equity-markets-climb-on-chipmaker-boost-investors-eye-micron-earnings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Protara Therapeutics plunges 21% premarket after pricing ~$75M public offering](https://seekingalpha.com/news/4683639-protara-therapeutics-plunges-21-premarket-after-pricing-75m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
