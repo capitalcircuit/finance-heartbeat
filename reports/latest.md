@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:01 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:12 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.79% at 7,168.32, with 400 of 503 stocks higher. Information Technology leads (+3.97%) and Consumer Staples lags (+0.22%).
+The S&P 500 is up 2.69% at 7,161.80, with 389 of 503 stocks higher. Information Technology leads (+3.89%) and Consumer Staples lags (+0.12%).
 
 **Market**
-Nasdaq +3.65%, Dow +1.92% and Russell 2000 +2.14%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.17 (−0.42%); gold 3,696.00 (+1.57%); WTI crude 81.19 (+3.64%).
-The outlier across assets is S&P 500: +2.79%, a 2.1 standard deviation move.
+Nasdaq +3.53%, Dow +1.86% and Russell 2000 +2.13%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.15 (−0.44%); WTI crude 81.10 (+3.52%).
+The outlier across assets is Bitcoin: +7.44%, a 2.2 standard deviation move.
 
 **Volatility**
-VIX 20.84 (−12.33%), below the S&P 500's 20-day realized volatility of 30.0%. The S&P 500 ETF (SPY) is 2.4% below its 200-day average; 2-day RSI 86.
+VIX 20.85 (−12.28%), below the S&P 500's 20-day realized volatility of 29.9%. The S&P 500 ETF (SPY) is 2.5% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +24.98% (earnings or outlook news); BE +11.88% (Industrials sector +1.62%); NVDA +10.73% (with other chipmakers); COHR +9.88% (with other information technology stocks).
-Down: NDSN −2.95%; STLD −2.95% (earnings or outlook news); IT −2.94%; GDDY −2.79%.
+Up: MRNA +23.71% (earnings or outlook news); BE +11.39% (Industrials sector +1.55%); NVDA +10.24% (with other chipmakers); HOOD +9.45% (Bitcoin +7.44%).
+Down: IT −2.96%; NDSN −2.81%; CMG −2.78%; GDDY −2.58%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -22,44 +22,43 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,726 (+6.83% in 24h, −28.6% in 30 days); Ether $1,479 (+12.87% in 24h, −17.0% in 30 days).
-Total market value $1.72T (+2.83%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $46,110 (+7.44% in 24h, −28.6% in 30 days); Ether $1,496 (+13.73% in 24h, −17.0% in 30 days).
+Total market value $1.74T (+3.62%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,168.32 | +2.79% | +1.73% | -2.35% |
-| Nasdaq | 24,303.30 | +3.65% | +4.15% | -0.10% |
-| Dow | 48,838.73 | +1.92% | -0.63% | -3.78% |
-| Russell 2000 | 2,662.49 | +2.14% | +0.36% | -1.46% |
-| VIX | 20.84 | -12.33% | -20.55% | -15.15% |
-| 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
-| Dollar Index | 106.17 | -0.42% | +0.48% | +2.59% |
-| Gold | 3,696.00 | +1.57% | -1.33% | -4.35% |
-| Oil (WTI) | 81.19 | +3.64% | -0.88% | -5.60% |
-| Bitcoin | 45,726.00 | +6.83% | -3.71% | -29.37% |
+| S&P 500 | 7,161.80 | +2.69% | +1.64% | -2.43% |
+| Nasdaq | 24,276.94 | +3.53% | +4.04% | -0.21% |
+| Dow | 48,809.58 | +1.86% | -0.69% | -3.84% |
+| Russell 2000 | 2,662.35 | +2.13% | +0.35% | -1.46% |
+| VIX | 20.85 | -12.28% | -20.51% | -15.11% |
+| 10Y Yield | 4.98 | +1.68% | +0.97% | -2.47% |
+| Dollar Index | 106.15 | -0.44% | +0.45% | +2.57% |
+| Oil (WTI) | 81.10 | +3.52% | -0.99% | -5.71% |
+| Bitcoin | 46,110.00 | +7.44% | -3.31% | -29.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.43 | +10.67% | +8.65% | -12.24% |
-| AVGO | 380.55 | +5.51% | +17.94% | +11.40% |
-| PLTR | 191.37 | +4.60% | +5.81% | +22.23% |
-| GOOGL | 278.11 | +4.55% | +2.25% | -0.75% |
-| MSFT | 441.11 | +4.46% | -0.11% | -12.87% |
+| NVDA | 135.76 | +10.12% | +8.11% | -12.67% |
+| AVGO | 380.22 | +5.42% | +17.84% | +11.31% |
+| PLTR | 191.40 | +4.61% | +5.82% | +22.25% |
+| GOOGL | 278.00 | +4.51% | +2.21% | -0.79% |
+| MSFT | 440.35 | +4.28% | -0.28% | -13.02% |
 | META | 706.48 | +4.21% | +8.80% | +14.16% |
-| TSLA | 377.62 | +3.87% | +8.55% | -0.66% |
-| AMZN | 258.85 | +3.42% | +3.59% | +0.37% |
-| JPM | 299.67 | +2.62% | -1.16% | -9.18% |
-| XOM | 149.82 | +1.99% | -6.95% | -10.40% |
-| AAPL | 329.01 | +0.75% | -3.64% | -6.51% |
-| BRK-B | 561.40 | +0.58% | -0.38% | -4.32% |
+| AMZN | 258.87 | +3.43% | +3.59% | +0.38% |
+| TSLA | 375.81 | +3.37% | +8.03% | -1.13% |
+| JPM | 299.63 | +2.61% | -1.17% | -9.19% |
+| XOM | 150.06 | +2.15% | -6.80% | -10.26% |
+| AAPL | 329.16 | +0.79% | -3.59% | -6.46% |
+| BRK-B | 561.66 | +0.63% | -0.34% | -4.28% |
 
-**Top gainers:** MRNA +24.60% · AGLT +19.29% · KMX +17.33% · CIFR +14.94% · BMNR +13.88% · GLXY +13.08% · CRDO +13.12% · ATEX +12.80%
-**Top losers:** GRAL -8.51% · FA -5.14% · HNI -5.02% · JBS -5.02% · PPC -4.62% · CAR -4.53% · SPOT -3.84% · WIX -3.44%
-**Most active:** NVDA +10.67% · ANT +2.36% · SNDK +6.76% · IREN +11.88% · CIFR +14.94% · SPCX +1.90% · INTC +7.94% · CRWV +9.59%
+**Top gainers:** MRNA +23.62% · AGLT +19.28% · KMX +16.31% · BMNR +14.61% · CIFR +13.35% · CRDO +12.52% · ALAB +12.41% · ATEX +11.63%
+**Top losers:** GRAL -8.77% · FA -5.59% · HNI -5.44% · JBS -5.20% · PPC -5.09% · CAR -5.02% · SPOT -4.07% · HTHT -3.71%
+**Most active:** NVDA +10.12% · ANT +2.35% · SNDK +5.76% · IREN +10.70% · CIFR +13.35% · SPCX +1.85% · INTC +7.66% · CRWV +8.72%
 
-## 🟢 Insider Buys (0 new, 13 filings checked)
+## 🟢 Insider Buys (0 new, 16 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -138,14 +137,15 @@ _No new open-market insider buys above threshold._
 | Mark Messmer (IN08) | [SVBT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf) | SELL | $1,001 - $15,000 | 2026-11-20 | Self |
 
 ## 📰 Headlines
+- [OpenAI eyes retail investors in new job posting ahead of expected IPO](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html)
+- [Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise](https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html)
+- [Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win](https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nike is set to report earnings after the bell. Here's what to expect](https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html)
 - [Nasdaq rises more than 3% as U.S. stocks fight to sustain a December rally](https://seekingalpha.com/news/4683879-sp500-dow-jones-nasdaq-composite-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [IREN Limited advances 12% amid a broad technology rally](https://seekingalpha.com/news/4683982-iren-limited-advances-12-percent-amid-a-broad-technology-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Rackspace Technology rallies 23% amid broad market gains](https://seekingalpha.com/news/4683909-rackspace-technology-rallies-23-percent-amid-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Navitas Semiconductor advances 11% alongside broad market gains](https://seekingalpha.com/news/4683928-navitas-semiconductor-advances-11-percent-alongside-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [ASE Technology Holding advances 8% amid broad market strength](https://seekingalpha.com/news/4683981-ase-technology-holding-advances-8-percent-amid-broad-market-strength?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Kopin Corporation gains 11% as shares rebound alongside broad market rally](https://seekingalpha.com/news/4683967-kopin-corporation-gains-11-percent-as-shares-rebound-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hudson Pacific Properties advances 13% with Google lease expansion at Rincon Center](https://seekingalpha.com/news/4683979-hudson-pacific-properties-advances-13-percent-with-google-lease-expansion-at-rincon-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise](https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
