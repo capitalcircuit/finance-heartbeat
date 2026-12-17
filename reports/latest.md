@@ -1,33 +1,33 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:41 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.59%, Nasdaq 100 +1.01% and Dow +0.23%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.25%).
+U.S. index futures: S&P 500 +0.57%, Nasdaq 100 +1.01% and Dow +0.21%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.24%).
 
 **Asia**
-Japan Nikkei 225 +2.69%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.63%; Taiwan TAIEX +3.25%; Australia ASX 200 −1.48%; India Sensex −0.62%.
+Japan Nikkei 225 +2.70%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.74%; Taiwan TAIEX +3.24%; Australia ASX 200 −1.48%; India Sensex −0.56%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.96 (+2.07%); Gold 3,701.00 (+1.71%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.08 (−0.04%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 79.94 (+2.04%); Gold 3,699.10 (+1.66%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
-China: Passing the baton: how one bank is bridging the wealth handover to the next generation
+China: US-China economic race in space
 Global: Singapore non-oil exports growth plunges in November, missing expectations by a wide margin
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,065 (+0.24% in 24h, −30.1% in 30 days); Ether $1,397 (−0.61% in 24h, −23.0% in 30 days).
-Total market value $1.70T (−2.62%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,044 (+0.47% in 24h, −30.1% in 30 days); Ether $1,397 (−0.38% in 24h, −23.0% in 30 days).
+Total market value $1.69T (−2.61%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
 - Thursday before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
-- Thursday before the open: Cintas Corporation (CTAS) reports earnings; analysts expect EPS of $1.36.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.70T (−2.62%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.51 | +0.74% | +1.77% | +2.85% |
-| Gold | 3,699.10 | -1.04% | -2.70% | -3.99% |
-| Oil (WTI) | 79.94 | +5.07% | -2.52% | -6.74% |
-| Bitcoin | 45,065.00 | +0.24% | -3.93% | -30.49% |
+| Dollar Index | 106.51 | +0.75% | +1.78% | +2.86% |
+| Gold | 3,699.40 | -1.04% | -2.69% | -3.99% |
+| Oil (WTI) | 79.95 | +5.09% | -2.51% | -6.73% |
+| Bitcoin | 45,044.00 | +0.47% | -4.15% | -30.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Goldman Sachs waives Musk lock-up on SpaceX shares for Trump accounts](https://seekingalpha.com/news/4683634-goldman-sachs-waives-musk-lock-up-on-spacex-shares-for-trump-accounts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
