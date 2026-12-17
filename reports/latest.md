@@ -1,33 +1,33 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:56 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.58%, Nasdaq 100 +1.02% and Dow +0.22%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.42%).
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +1.00% and Dow +0.20%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.55%).
 
 **Asia**
-Japan Nikkei 225 +2.76%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.63%; Taiwan TAIEX +3.42%; Australia ASX 200 −1.47%; India Sensex −0.56%.
+Japan Nikkei 225 +2.71%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.68%; Taiwan TAIEX +3.55%; Australia ASX 200 −1.50%; India Sensex −0.32%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.97 (+2.08%); Gold 3,699.00 (+1.65%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.09 (−0.03%); Dollar-yuan (USD/CNY) 6.705 (−0.08%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.92 (+2.02%); Gold 3,698.00 (+1.63%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
-China: US-China economic race in space
+China: AI drives office demand in China’s tech hubs – but only in certain districts
 Global: Singapore non-oil exports growth plunges in November, missing expectations by a wide margin
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,037 (+0.19% in 24h, −30.1% in 30 days); Ether $1,397 (−0.67% in 24h, −23.0% in 30 days).
+Bitcoin $44,976 (−0.02% in 24h, −30.8% in 30 days); Ether $1,395 (−0.91% in 24h, −23.8% in 30 days).
 Total market value $1.69T (−2.69%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
-- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
-- Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Thursday before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
+- Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Today before the open: Cintas Corporation (CTAS) reports earnings; analysts expect EPS of $1.36.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,8 +40,8 @@ Total market value $1.69T (−2.69%); Bitcoin share 53.4%; Fear & Greed index 8,
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.48 | +0.72% | +1.75% | +2.83% |
 | Gold | 3,698.60 | -1.06% | -2.71% | -4.01% |
-| Oil (WTI) | 79.97 | +5.11% | -2.49% | -6.71% |
-| Bitcoin | 45,037.00 | +0.19% | -4.23% | -30.70% |
+| Oil (WTI) | 79.86 | +4.97% | -2.62% | -6.84% |
+| Bitcoin | 44,976.00 | -0.02% | -4.20% | -30.68% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.69T (−2.69%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -130,9 +130,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [Trump vetos Epstein files disclosure bill - report](https://seekingalpha.com/news/4683635-trump-vetos-epstein-files-disclosure-bill-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
