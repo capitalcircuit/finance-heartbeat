@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 −0.02%, Nasdaq 100 −0.02% and Dow −0.03%. In Asia, 3 of 4 indexes are higher, from Australia ASX 200 (−1.35%) to Taiwan TAIEX (+3.24%).
+U.S. index futures: S&P 500 +0.07%, Nasdaq 100 +0.14% and Dow +0.02%. In Asia, 3 of 4 indexes are higher, from Australia ASX 200 (−1.42%) to Taiwan TAIEX (+3.27%).
 
 **Asia**
-Japan Nikkei 225 +1.66%; South Korea KOSPI +1.90%; Taiwan TAIEX +3.24%; Australia ASX 200 −1.35%.
+Japan Nikkei 225 +1.71%; South Korea KOSPI +1.65%; Taiwan TAIEX +3.27%; Australia ASX 200 −1.42%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.06 (−0.06%); Dollar-yuan (USD/CNY) 6.702 (−0.12%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 78.96 (+0.79%); Gold 3,681.80 (+1.18%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.06 (−0.06%); Dollar-yuan (USD/CNY) 6.712 (+0.02%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 78.89 (+0.70%); Gold 3,679.00 (+1.10%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
@@ -21,7 +21,7 @@ Global: Microsoft and Amazon join Trump's voluntary AI safety pact
 Europe: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
 
 **Crypto**
-Bitcoin $44,591 (+0.13% in 24h, −31.6% in 30 days); Ether $1,378 (−0.76% in 24h, −24.8% in 30 days).
+Bitcoin $44,627 (+0.33% in 24h, −31.6% in 30 days); Ether $1,380 (−0.45% in 24h, −24.8% in 30 days).
 Total market value $1.68T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -32,16 +32,16 @@ Total market value $1.68T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
+| S&P 500 | 6,974.08 | +1.17% | -3.91% | -5.97% |
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.51 | +0.75% | +1.78% | +2.86% |
-| Gold | 3,680.20 | -1.55% | -3.20% | -4.48% |
-| Oil (WTI) | 78.99 | +3.82% | -3.68% | -7.85% |
-| Bitcoin | 44,591.00 | +0.13% | -4.88% | -31.17% |
+| Dollar Index | 106.51 | +0.74% | +1.77% | +2.86% |
+| Gold | 3,676.70 | -1.64% | -3.29% | -4.58% |
+| Oil (WTI) | 78.86 | +3.65% | -3.84% | -8.00% |
+| Bitcoin | 44,627.00 | +0.33% | -4.77% | -31.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.68T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
