@@ -1,68 +1,73 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:46 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:53 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 3.00% at 7,183.50, with 390 of 503 stocks higher. Information Technology leads (+4.36%) and Consumer Staples lags (+0.16%).
+SPX +3.02% at 7,184.56 intraday; 397 of 503 constituents higher. Information Technology leads (+4.38%), Consumer Staples lags (+0.19%).
 
-**Market**
-Nasdaq +4.00%, Dow +2.05% and Russell 2000 +2.14%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.09 (−0.49%); gold 3,730.50 (+2.52%); WTI crude 80.66 (+2.96%).
-The outlier across assets is S&P 500: +3.00%, a 2.2 standard deviation move.
+**Equities**
+Nasdaq Comp. +4.01% · INDU +2.07% · RTY +2.15%. Internals: A/D 397/106 · 49% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.77% vs. index +3.02% (narrow leadership).
+
+**Rates, FX, commodities**
+UST 10Y 4.98% (+8 bp) · DXY 106.06 (−0.52%) · Gold 3,730.70 (+2.53%) · WTI 80.64 (+2.94%).
+Largest move vs. 60-day vol: SPX +3.02% (2.3σ).
 
 **Volatility**
-VIX 20.44 (−14.01%), below the S&P 500's 20-day realized volatility of 30.3%. The S&P 500 ETF (SPY) is 2.2% below its 200-day average; 2-day RSI 87.
+VIX 20.39 (−3.38 pts); SPX 20-day realized 30.4%, implied discount of 10.0 vol pts. SPY 2.2% below its 200-day MA; RSI(2) 87.
 
-**Movers**
-Up: MRNA +13.50% (earnings or outlook news); NVDA +11.85% (with other chipmakers); STX +11.32% (with other information technology stocks); BE +10.96% (an analyst rating change).
-Down: LEN −4.64% (earnings or outlook news); CMG −3.12% (with other consumer discretionary stocks); FICO −2.87%; RKT −2.80%.
-Heaviest volume against normal: MRNA 3.4×.
+**Single names**
+Leaders: MRNA +13.44% (earnings or outlook news); NVDA +11.94% (with other chipmakers); STX +11.42% (with other information technology stocks); BE +10.77% (an analyst rating change).
+Laggards: LEN −4.62% (earnings or outlook news); CMG −2.92% (with other consumer discretionary stocks); RKT −2.74%; FICO −2.69%.
+Relative volume (session vs. 20-day avg.): MRNA 3.5x.
 
-**Filings**
-Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
-Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
-Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
+Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
-**Crypto**
-Bitcoin $45,934 (+5.31% in 24h, −27.6% in 30 days); Ether $1,488 (+10.56% in 24h, −16.8% in 30 days).
-Total market value $1.73T (+2.15%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+**Digital assets**
+BTC $45,880 (+4.92% 24h, −27.6% 30d) · ETH $1,488 (+10.32% 24h, −16.8% 30d).
+Total mkt cap $1.73T (+2.17%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,183.50 | +3.00% | +1.94% | -2.14% |
-| Nasdaq | 24,387.43 | +4.00% | +4.51% | +0.24% |
-| Dow | 48,899.76 | +2.05% | -0.51% | -3.66% |
-| Russell 2000 | 2,662.46 | +2.14% | +0.36% | -1.46% |
-| VIX | 20.44 | -14.01% | -22.07% | -16.78% |
-| 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
-| Dollar Index | 106.09 | -0.49% | +0.40% | +2.52% |
-| Gold | 3,730.50 | +2.52% | -0.41% | -3.46% |
-| Oil (WTI) | 80.66 | +2.96% | -1.53% | -6.22% |
-| Bitcoin | 45,934.00 | +5.31% | -3.59% | -29.28% |
+| S&P 500 | 7,184.56 | +3.02% | +1.96% | -2.12% |
+| Nasdaq | 24,388.09 | +4.01% | +4.52% | +0.25% |
+| Dow | 48,910.52 | +2.07% | -0.48% | -3.64% |
+| Russell 2000 | 2,662.73 | +2.15% | +0.37% | -1.45% |
+| VIX | 20.39 | -14.22% | -22.26% | -16.98% |
+| 10Y Yield | 4.98 | +1.68% | +0.97% | -2.47% |
+| Dollar Index | 106.06 | -0.52% | +0.37% | +2.49% |
+| Gold | 3,730.70 | +2.53% | -0.40% | -3.45% |
+| Oil (WTI) | 80.64 | +2.94% | -1.55% | -6.24% |
+| Bitcoin | 45,880.00 | +4.92% | -3.66% | -29.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.92 | +11.88% | +9.84% | -11.28% |
-| AVGO | 384.83 | +6.70% | +19.27% | +12.66% |
-| PLTR | 194.42 | +6.26% | +7.49% | +24.18% |
-| GOOGL | 280.18 | +5.33% | +3.01% | -0.01% |
-| MSFT | 439.71 | +4.13% | -0.43% | -13.14% |
-| META | 704.99 | +3.99% | +8.57% | +13.92% |
-| AMZN | 259.48 | +3.67% | +3.84% | +0.62% |
-| JPM | 300.86 | +3.03% | -0.77% | -8.82% |
-| XOM | 150.06 | +2.15% | -6.80% | -10.26% |
-| BRK-B | 564.08 | +1.06% | +0.09% | -3.87% |
-| AAPL | 329.36 | +0.85% | -3.54% | -6.41% |
+| NVDA | 137.97 | +11.92% | +9.87% | -11.25% |
+| AVGO | 384.74 | +6.67% | +19.24% | +12.63% |
+| PLTR | 194.79 | +6.47% | +7.70% | +24.42% |
+| GOOGL | 280.01 | +5.27% | +2.95% | -0.07% |
+| MSFT | 440.14 | +4.23% | -0.33% | -13.06% |
+| META | 705.33 | +4.04% | +8.62% | +13.97% |
+| AMZN | 259.53 | +3.69% | +3.86% | +0.64% |
+| JPM | 300.93 | +3.05% | -0.74% | -8.80% |
+| TSLA | 374.29 | +2.95% | +7.59% | -1.53% |
+| XOM | 150.14 | +2.21% | -6.75% | -10.21% |
+| BRK-B | 563.75 | +1.00% | +0.03% | -3.92% |
+| AAPL | 329.03 | +0.75% | -3.63% | -6.50% |
 
-**Top gainers:** AGLT +23.02% · BMNR +15.91% · SITM +15.34% · GLXY +14.91% · CRDO +14.47% · PENG +14.34% · ALAB +14.17% · KMX +14.03%
-**Top losers:** GRAL -9.25% · PPC -5.83% · JBS -5.82% · LEN-B -4.77% · FA -4.82% · WIX -4.64% · LEN -4.64% · ORKA -4.12%
-**Most active:** NVDA +11.88% · ANT +6.27% · SPCX +3.02% · SNDK +5.37% · IREN +8.99% · CIFR +11.84% · INTC +8.14% · CRWV +9.73%
+**Top gainers:** AGLT +22.76% · BMNR +15.85% · SITM +14.91% · GLXY +14.80% · KMX +14.45% · CRDO +14.38% · PENG +14.11% · ALAB +13.68%
+**Top losers:** GRAL -9.31% · PPC -5.73% · JBS -5.28% · FA -5.43% · LEN-B -4.86% · ORKA -4.54% · LEN -4.60% · WIX -4.11%
+**Most active:** NVDA +11.92% · ANT +6.29% · SPCX +3.23% · SNDK +4.91% · IREN +8.54% · CIFR +11.53% · INTC +7.88% · CRWV +9.41%
 
-## 🟢 Insider Buys (1 new, 30 filings checked)
+## 🟢 Insider Buys (2 new, 32 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [GAIIX](https://www.sec.gov/Archives/edgar/data/2026098/000090019926000005/0000900199-26-000005-index.htm) | Gladstone David & Gladstone Companies, Inc. | 10% Owner, Chairman, Chief Executive Officer | $310.43K | 6.5 | +82.8% | 2026-12-17 |
+| [JMIA](https://www.sec.gov/Archives/edgar/data/2118544/000206982226000002/0002069822-26-000002-index.htm) | Hiridjee Hassanein Shahreza | 10% Owner, Director | $1.31M | 3.1 | +2.3% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -136,13 +141,12 @@ Total market value $1.73T (+2.15%); Bitcoin share 53.3%; Fear & Greed index 8, e
 
 ## 📰 Headlines
 - [Oil prices surge 4% as Iran escalates attacks on Middle East tankers](https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html)
+- [Tech rally sends Quantum Corp. higher by 15%](https://seekingalpha.com/news/4684055-tech-rally-sends-quantum-corp-higher-by-15?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Q32 Bio gains 14% alongside broader market advance](https://seekingalpha.com/news/4684056-q32-bio-gains-14-percent-alongside-broader-market-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says](https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories)
 - [Wave Life Sciences advances 13% as biotech peers rally](https://seekingalpha.com/news/4684057-wave-life-sciences-advances-13-percent-as-biotech-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Array Technologies raised ahead of Shoals merger, Solar Edge cut at Morgan Stanley](https://seekingalpha.com/news/4684049-array-technologies-raised-ahead-of-shoals-merger-solar-edge-cut-at-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Skydance Corporation advances 10% amid theatrical strategy spotlight](https://seekingalpha.com/news/4684060-skydance-corporation-advances-10-percent-amid-theatrical-strategy-spotlight?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CarMax targets instant offer eligibility above 95% while piloting reconditioning SaaS in fiscal 2028](https://seekingalpha.com/news/4684061-carmax-targets-instant-offer-eligibility-above-95-percent-while-piloting-reconditioning-saas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Morgan Stanley arm adds to its investment in fintech Ramp](https://seekingalpha.com/news/4684050-morgan-stanley-arm-adds-to-its-investment-in-fintech-ramp?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
