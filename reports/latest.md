@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.63%, Nasdaq 100 +1.13% and Dow +0.22%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.91%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.14% and Dow +0.26%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.92%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.91%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.04%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.92%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.05%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.11 (−0.02%); Dollar-yuan (USD/CNY) 6.712 (+0.02%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.84 (+1.91%); Gold 3,700.20 (+1.69%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.11 (−0.02%); Dollar-yuan (USD/CNY) 6.712 (+0.03%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.98 (+2.09%); Gold 3,703.10 (+1.77%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
@@ -18,13 +18,13 @@ Global: Wall Street is growing wary of AI debt. Here’s what it will still fina
 Europe: What we know about Andy Burnham's 10-year plan
 
 **Crypto**
-Bitcoin $45,099 (+2.46% in 24h, −30.4% in 30 days); Ether $1,405 (+1.30% in 24h, −23.4% in 30 days).
-Total market value $1.70T (−1.64%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,255 (+2.42% in 24h, −30.4% in 30 days); Ether $1,408 (+1.17% in 24h, −23.4% in 30 days).
+Total market value $1.70T (−1.44%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -35,10 +35,10 @@ Total market value $1.70T (−1.64%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.51 | -0.11% | +0.79% | +2.91% |
+| Dollar Index | 106.50 | -0.11% | +0.79% | +2.91% |
 | Gold | 3,701.50 | +1.72% | -1.18% | -4.21% |
-| Oil (WTI) | 79.83 | +1.90% | -2.54% | -7.19% |
-| Bitcoin | 45,099.00 | +2.46% | -3.81% | -30.40% |
+| Oil (WTI) | 79.94 | +2.04% | -2.41% | -7.06% |
+| Bitcoin | 45,255.00 | +2.42% | -4.98% | -30.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -129,7 +129,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Nidec GAAP EPS of ¥83.91, revenue of ¥1.53B](https://seekingalpha.com/news/4683657-nidec-gaap-eps-of-8391-revenue-of-153b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Value Line GAAP EPS of $0.41](https://seekingalpha.com/news/4683659-value-line-gaap-eps-of-041?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tuniu GAAP EPS of $0.15, revenue of $31.53M; gives Q4 outlook](https://seekingalpha.com/news/4683658-tuniu-gaap-eps-of-015-revenue-of-3153m-gives-q4-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
