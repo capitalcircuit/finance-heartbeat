@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:52 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:59 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +2.87% at 7,173.92 intraday; 393 of 503 constituents higher. Information Technology leads (+4.06%), Consumer Staples lags (+0.32%).
+SPX +3.04% at 7,185.95 intraday; 410 of 503 constituents higher. Information Technology leads (+4.66%), Consumer Staples lags (+0.28%).
 
 **Equities**
-Nasdaq Comp. +3.81% · INDU +1.97% · RTY +2.32%. Internals: A/D 393/110 · 49% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +1.63% vs. index +2.87% (narrow leadership).
+Nasdaq Comp. +3.91% · INDU +2.10% · RTY +2.24%. Internals: A/D 410/93 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.86% vs. index +3.04% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.56%) · Gold 3,730.90 (+2.53%) · WTI 80.61 (+2.90%).
-Largest move vs. 60-day vol: SPX +2.87% (2.1σ).
+UST 10Y 4.97% (+8 bp) · DXY 106.01 (−0.57%) · Gold 3,726.00 (+2.40%) · WTI 80.56 (+2.83%).
+Largest move vs. 60-day vol: SPX +3.04% (2.3σ).
 
 **Volatility**
-VIX 20.22 (−3.55 pts); SPX 20-day realized 30.1%, implied discount of 9.9 vol pts. SPY 2.3% below its 200-day MA; RSI(2) 86.
+VIX 20.28 (−3.49 pts); SPX 20-day realized 30.4%, implied discount of 10.1 vol pts. SPY 2.1% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: NVDA +11.50% (with other chipmakers); HOOD +10.93% (Bitcoin +5.19%); SKYD +10.68% (Communication Services sector +1.43%); STX +10.43% (with other information technology stocks).
-Laggards: LEN −5.26% (earnings or outlook news); TKO −4.41%; FICO −3.87%; FDS −3.17% (earnings or outlook news).
-Relative volume (session vs. 20-day avg.): MRNA 3.8x, LEN 3.1x.
+Leaders: HOOD +12.21% (Bitcoin +5.25%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.44% (with other information technology stocks).
+Laggards: LEN −5.55% (3.3x normal volume); TKO −4.88%; FICO −3.70% (with other information technology stocks); ACN −3.13% (earnings or outlook news).
+Relative volume (session vs. 20-day avg.): MRNA 4.0x, LEN 3.3x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -26,46 +26,50 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,066 (+5.19% 24h, −28.0% 30d) · ETH $1,487 (+9.95% 24h, −16.8% 30d).
-Total mkt cap $1.74T (+1.85%) · BTC dominance 53.4% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $46,060 (+5.25% 24h, −28.0% 30d) · ETH $1,488 (+10.04% 24h, −16.8% 30d).
+Total mkt cap $1.74T (+1.78%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,173.92 | +2.87% | +1.81% | -2.27% |
-| Nasdaq | 24,341.67 | +3.81% | +4.32% | +0.05% |
-| Dow | 48,860.24 | +1.97% | -0.59% | -3.74% |
-| Russell 2000 | 2,667.31 | +2.32% | +0.54% | -1.28% |
-| VIX | 20.22 | -14.93% | -22.91% | -17.67% |
+| S&P 500 | 7,185.95 | +3.04% | +1.98% | -2.11% |
+| Nasdaq | 24,364.91 | +3.91% | +4.42% | +0.15% |
+| Dow | 48,922.26 | +2.10% | -0.46% | -3.62% |
+| Russell 2000 | 2,665.14 | +2.24% | +0.46% | -1.36% |
+| VIX | 20.28 | -14.68% | -22.68% | -17.43% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.03 | -0.56% | +0.34% | +2.45% |
-| Gold | 3,730.90 | +2.53% | -0.40% | -3.45% |
-| Oil (WTI) | 80.61 | +2.90% | -1.59% | -6.28% |
-| Bitcoin | 46,066.00 | +5.19% | -3.22% | -29.01% |
+| Dollar Index | 106.01 | -0.57% | +0.33% | +2.44% |
+| Gold | 3,726.00 | +2.40% | -0.53% | -3.58% |
+| Oil (WTI) | 80.56 | +2.83% | -1.65% | -6.34% |
+| Bitcoin | 46,060.00 | +5.25% | -3.25% | -29.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.29 | +11.37% | +9.34% | -11.68% |
-| AVGO | 383.96 | +6.45% | +19.00% | +12.40% |
-| PLTR | 194.65 | +6.39% | +7.62% | +24.33% |
-| GOOGL | 279.17 | +4.95% | +2.64% | -0.37% |
-| MSFT | 438.88 | +3.93% | -0.62% | -13.31% |
-| META | 701.83 | +3.53% | +8.08% | +13.41% |
-| TSLA | 375.32 | +3.24% | +7.89% | -1.26% |
-| JPM | 299.94 | +2.72% | -1.07% | -9.10% |
-| XOM | 149.71 | +1.91% | -7.02% | -10.47% |
-| BRK-B | 564.79 | +1.19% | +0.22% | -3.74% |
-| AAPL | 328.07 | +0.46% | -3.91% | -6.77% |
+| NVDA | 137.59 | +11.61% | +9.57% | -11.49% |
+| AVGO | 387.98 | +7.57% | +20.24% | +13.58% |
+| PLTR | 194.34 | +6.22% | +7.45% | +24.13% |
+| GOOGL | 279.41 | +5.04% | +2.73% | -0.28% |
+| MSFT | 438.52 | +3.84% | -0.70% | -13.38% |
+| META | 702.36 | +3.61% | +8.16% | +13.49% |
+| AMZN | 259.14 | +3.54% | +3.70% | +0.48% |
+| TSLA | 375.33 | +3.24% | +7.89% | -1.26% |
+| JPM | 300.30 | +2.84% | -0.95% | -8.99% |
+| XOM | 149.81 | +1.98% | -6.95% | -10.40% |
+| BRK-B | 565.89 | +1.38% | +0.42% | -3.56% |
+| AAPL | 327.81 | +0.38% | -3.99% | -6.85% |
 
-**Top gainers:** AGLT +22.96% · BMNR +16.70% · CRDO +13.88% · GLXY +14.02% · KMX +13.57% · BRVE +13.56% · ALAB +13.48% · PENG +13.10%
-**Top losers:** GRAL -8.78% · FA -5.68% · JBS -5.42% · LEN -5.32% · PPC -5.09% · SPOT -5.21% · LEN-B -5.23% · CAR -5.02%
-**Most active:** NVDA +11.36% · ANT +5.78% · SPCX +3.48% · SNDK +3.83% · IREN +6.79% · CIFR +10.55% · INTC +7.80% · CRWV +8.34%
+**Top gainers:** AGLT +23.74% · BMNR +17.35% · GLXY +16.24% · CRDO +15.55% · ALAB +14.56% · SITM +13.98% · PENG +13.92% · KMX +14.12%
+**Top losers:** GRAL -8.44% · FA -6.32% · LEN -5.56% · PPC -5.26% · SPOT -5.18% · LEN-B -5.28% · JBS -5.06% · SPHR -5.02%
+**Most active:** NVDA +11.60% · ANT +4.17% · SPCX +3.51% · SNDK +4.60% · IREN +7.34% · INTC +8.88% · CIFR +12.97% · CRWV +9.54%
 
-## 🟢 Insider Buys (1 new, 25 filings checked)
+## 🟢 Insider Buys (4 new, 24 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [EML](https://www.sec.gov/Archives/edgar/data/1777180/000003110726000052/0000031107-26-000052-index.htm) | Scott Peggy | Director | $25.16K | 1.4 | +2.8% | 2026-12-16 |
+| [EML](https://www.sec.gov/Archives/edgar/data/1382281/000003110726000056/0000031107-26-000056-index.htm) | Galbato Chan | Director | $32.61K | 5.0 | +18.6% | 2026-12-16 |
+| [EML](https://www.sec.gov/Archives/edgar/data/1777180/000003110726000052/0000031107-26-000052-index.htm) | Scott Peggy | Director | $25.16K | 3.9 | +2.8% | 2026-12-16 |
+| [BGDE](https://www.sec.gov/Archives/edgar/data/2144081/000091228226001687/0000912282-26-001687-index.htm) | Endeavor Blockchain, Llc & Kilgore Joshua Allen & Smith Cody & Pm Squared Llc &  | 10% Owner, SEE REMARKS | $137.01K | 3.6 | +99.1% | 2026-12-16 |
+| [EML](https://www.sec.gov/Archives/edgar/data/1254583/000003110726000054/0000031107-26-000054-index.htm) | Mitarotonda James A | 10% Owner, Director | $35.96K | 3.6 | +2.3% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -84,6 +88,7 @@ Total mkt cap $1.74T (+1.85%) · BTC dominance 53.4% · Fear & Greed 8 (extreme 
 - **EQBK** (EQUITY BANCSHARES INC): 3 insiders, $292.00K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
+- **EML** (EASTERN CO): 3 insiders, $93.73K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
 - **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
@@ -138,12 +143,12 @@ Total mkt cap $1.74T (+1.85%) · BTC dominance 53.4% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [S&P topping 7,400 would be a big win for the bulls - BTIG](https://seekingalpha.com/news/4684084-s-and-p-topping-7400-would-be-a-big-win-for-the-bulls-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know](https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html)
+- [NeuroOne targets at least $12M fiscal 2027 revenue while extending Zimmer Biomet distribution through 2027](https://seekingalpha.com/news/4684083-neuroone-targets-at-least-12m-fiscal-2027-revenue-while-extending-zimmer-biomet-distribution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Negative international migration puts brakes on U.S. population growth](https://seekingalpha.com/news/4684072-negative-international-migration-puts-brakes-on-u-s-population-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Devon, Diamondback lead list of oil company downgrades at Citi as macro casts a cloud](https://seekingalpha.com/news/4684074-devon-diamondback-lead-list-of-oil-company-downgrades-at-citi-as-macro-casts-a-cloud?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally](https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories)
-- [Mechanical flows spark AI rotation as every PM 'has to own Anthropic' - Nomura](https://seekingalpha.com/news/4684077-mechanical-flows-spark-ai-rotation-as-every-pm-has-to-own-anthropic-nomura?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [DraftKings ranks lowest in worst Momentum Grade stocks in mid-cap consumer discretionary sector](https://seekingalpha.com/news/4683988-draftkings-ranks-lowest-in-worst-momentum-grade-stocks-in-mid-cap-consumer-discretionary?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record](https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories)
+- [Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions](https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
