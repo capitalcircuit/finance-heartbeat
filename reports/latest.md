@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +1.17% and Dow +0.21%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.64%, Nasdaq 100 +1.18% and Dow +0.21%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.94%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.47%; China Shenzhen Component +0.61%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.06%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.94%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex +0.00%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.15 (+0.00%); Dollar-yuan (USD/CNY) 6.713 (+0.03%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 79.95 (+2.06%); Gold 3,701.20 (+1.71%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.14 (−0.01%); Dollar-yuan (USD/CNY) 6.712 (+0.02%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 79.81 (+1.88%); Gold 3,701.60 (+1.73%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
@@ -18,33 +18,33 @@ Global: Wall Street is growing wary of AI debt. Here’s what it will still fina
 Europe: What we know about Andy Burnham's 10-year plan
 
 **Crypto**
-Bitcoin $45,097 (+2.57% in 24h, −30.4% in 30 days); Ether $1,405 (+1.52% in 24h, −23.4% in 30 days).
+Bitcoin $45,090 (+2.53% in 24h, −30.4% in 30 days); Ether $1,405 (+1.36% in 24h, −23.4% in 30 days).
 Total market value $1.70T (−1.63%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
+- Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,974.08 | +1.17% | -3.91% | -5.97% |
-| Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.51 | -0.10% | +0.79% | +2.92% |
-| Gold | 3,700.00 | +1.68% | -1.22% | -4.25% |
-| Oil (WTI) | 79.89 | +1.98% | -2.47% | -7.12% |
-| Bitcoin | 45,097.00 | +2.57% | -3.93% | -30.48% |
+| Dollar Index | 106.51 | -0.10% | +0.80% | +2.92% |
+| Gold | 3,702.00 | +1.74% | -1.17% | -4.20% |
+| Oil (WTI) | 79.79 | +1.85% | -2.59% | -7.23% |
+| Bitcoin | 45,090.00 | +2.53% | -3.96% | -30.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
 | META | 677.91 | +3.07% | +4.11% | +8.22% |
+| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
 | PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
@@ -57,7 +57,7 @@ Total market value $1.70T (−1.63%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -126,6 +126,10 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Check-Cap reports 1H results](https://seekingalpha.com/news/4683656-check-cap-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lottery.com reports Q3 results](https://seekingalpha.com/news/4683655-lotterycom-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
