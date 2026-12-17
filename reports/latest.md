@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:47 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:54 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.76% at 7,166.30, with 400 of 503 stocks higher. Information Technology leads (+4.07%) and Consumer Staples lags (+0.29%).
+The S&P 500 is up 2.78% at 7,167.76, with 406 of 503 stocks higher. Information Technology leads (+3.99%) and Consumer Staples lags (+0.33%).
 
 **Market**
-Nasdaq +3.64%, Dow +1.87% and Russell 2000 +2.13%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.20 (−0.39%); gold 3,695.40 (+1.56%); WTI crude 81.20 (+3.65%).
-The outlier across assets is S&P 500: +2.76%, a 2.1 standard deviation move.
+Nasdaq +3.67%, Dow +1.89% and Russell 2000 +2.15%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.18 (−0.41%); gold 3,695.70 (+1.56%); WTI crude 81.26 (+3.73%).
+The outlier across assets is S&P 500: +2.78%, a 2.1 standard deviation move.
 
 **Volatility**
 VIX 20.90 (−12.07%), below the S&P 500's 20-day realized volatility of 30.0%. The S&P 500 ETF (SPY) is 2.4% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +25.89% (earnings or outlook news); BE +12.13% (Industrials sector +1.62%); NVDA +10.52% (with other chipmakers); MPWR +9.72% (with other information technology stocks).
-Down: STLD −3.38% (earnings or outlook news); ACN −2.99%; CMG −2.83%; IT −2.79%.
+Up: MRNA +24.96% (earnings or outlook news); BE +12.15% (Industrials sector +1.61%); NVDA +10.68% (with other chipmakers); COHR +9.69% (with other information technology stocks).
+Down: ACN −3.31% (with other information technology stocks); STLD −3.19% (earnings or outlook news); IT −3.00% (with other information technology stocks); NDSN −2.90%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -22,44 +22,43 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,651 (+6.94% in 24h, −30.0% in 30 days); Ether $1,470 (+12.24% in 24h, −19.2% in 30 days).
+Bitcoin $45,708 (+6.78% in 24h, −30.0% in 30 days); Ether $1,475 (+12.59% in 24h, −19.2% in 30 days).
 Total market value $1.72T (+2.63%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,166.30 | +2.76% | +1.70% | -2.37% |
-| Nasdaq | 24,301.22 | +3.64% | +4.14% | -0.11% |
-| Dow | 48,811.91 | +1.87% | -0.69% | -3.84% |
-| Russell 2000 | 2,662.37 | +2.13% | +0.35% | -1.46% |
+| S&P 500 | 7,167.76 | +2.78% | +1.72% | -2.35% |
+| Nasdaq | 24,308.57 | +3.67% | +4.18% | -0.08% |
+| Dow | 48,824.01 | +1.89% | -0.66% | -3.81% |
+| Russell 2000 | 2,662.94 | +2.15% | +0.37% | -1.44% |
 | VIX | 20.90 | -12.07% | -20.32% | -14.90% |
-| 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
-| Dollar Index | 106.20 | -0.39% | +0.50% | +2.62% |
-| Gold | 3,695.40 | +1.56% | -1.35% | -4.37% |
-| Oil (WTI) | 81.20 | +3.65% | -0.87% | -5.59% |
-| Bitcoin | 45,651.00 | +6.94% | -4.13% | -29.67% |
+| 10Y Yield | 4.98 | +1.68% | +0.97% | -2.47% |
+| Dollar Index | 106.18 | -0.41% | +0.48% | +2.60% |
+| Gold | 3,695.70 | +1.56% | -1.34% | -4.36% |
+| Oil (WTI) | 81.26 | +3.73% | -0.79% | -5.52% |
+| Bitcoin | 45,708.00 | +6.78% | -3.83% | -29.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.25 | +10.52% | +8.50% | -12.36% |
-| AVGO | 380.66 | +5.54% | +17.98% | +11.43% |
-| GOOGL | 278.91 | +4.85% | +2.55% | -0.46% |
-| PLTR | 191.74 | +4.80% | +6.01% | +22.47% |
-| MSFT | 441.44 | +4.54% | -0.04% | -12.80% |
-| META | 705.22 | +4.03% | +8.61% | +13.95% |
-| TSLA | 377.52 | +3.84% | +8.52% | -0.68% |
-| AMZN | 258.77 | +3.39% | +3.55% | +0.34% |
-| JPM | 299.73 | +2.64% | -1.14% | -9.16% |
-| XOM | 149.60 | +1.84% | -7.08% | -10.53% |
-| AAPL | 328.33 | +0.54% | -3.84% | -6.70% |
-| BRK-B | 560.90 | +0.49% | -0.47% | -4.41% |
+| NVDA | 136.45 | +10.68% | +8.66% | -12.23% |
+| AVGO | 380.59 | +5.52% | +17.95% | +11.41% |
+| PLTR | 191.91 | +4.89% | +6.11% | +22.58% |
+| GOOGL | 278.25 | +4.61% | +2.31% | -0.69% |
+| TSLA | 378.19 | +4.02% | +8.72% | -0.50% |
+| META | 705.16 | +4.02% | +8.60% | +13.94% |
+| AMZN | 258.81 | +3.41% | +3.57% | +0.36% |
+| JPM | 299.65 | +2.62% | -1.16% | -9.19% |
+| XOM | 149.61 | +1.84% | -7.08% | -10.53% |
+| AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
+| BRK-B | 561.08 | +0.52% | -0.44% | -4.38% |
 
-**Top gainers:** MRNA +25.74% · AGLT +18.77% · KMX +16.31% · CIFR +16.29% · ATEX +13.58% · INIO +13.46% · GLXY +13.47% · BMNR +13.09%
-**Top losers:** GRAL -8.47% · FA -6.01% · HNI -5.38% · JBS -4.99% · PPC -4.46% · CAR -5.25% · LEN-B -3.44% · WIX -3.41%
-**Most active:** NVDA +10.52% · ANT +2.49% · IREN +11.91% · CIFR +16.29% · SNDK +4.55% · SPCX +2.03% · INTC +7.78% · CRWV +10.24%
+**Top gainers:** MRNA +24.92% · AGLT +19.79% · KMX +16.61% · CIFR +15.71% · BMNR +13.46% · GLXY +13.25% · ATEX +13.31% · INIO +12.99%
+**Top losers:** GRAL -8.68% · HNI -5.45% · FA -5.54% · JBS -4.99% · CAR -4.77% · PPC -4.49% · SPOT -3.69% · STLD -3.25%
+**Most active:** NVDA +10.68% · ANT +2.65% · IREN +11.83% · SNDK +5.75% · CIFR +15.72% · SPCX +2.19% · INTC +7.67% · CRWV +9.99%
 
-## 🟢 Insider Buys (0 new, 20 filings checked)
+## 🟢 Insider Buys (0 new, 19 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,13 +129,13 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Gyre Therapeutics drops 10% below 52-week low as China drug approval draws focus](https://seekingalpha.com/news/4683958-gyre-therapeutics-drops-10-percent-below-52-week-low-as-china-drug-approval-draws-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Energy Transfer gas pipeline for Oracle-OpenAI New Mexico data center wins FERC approval](https://seekingalpha.com/news/4683954-energy-transfer-gas-pipeline-for-oracle-openai-new-mexico-data-center-wins-ferc-approval?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bicara Therapeutics gains 10% amid broad market rally](https://seekingalpha.com/news/4683969-bicara-therapeutics-gains-10-percent-amid-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [EquipmentShare.com gains 10% alongside Forbes best-in-state recognition](https://seekingalpha.com/news/4683977-equipmentshare-com-gains-10-percent-alongside-forbes-best-in-state-recognition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OIO Group advances 12%, extending recent gains](https://seekingalpha.com/news/4683957-oio-group-advances-12-percent-extending-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ERock gains 13% alongside broad market advance](https://seekingalpha.com/news/4683970-erock-gains-13-percent-alongside-broad-market-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Apnimed climbs 12%, extending Wednesday's gain](https://seekingalpha.com/news/4683960-apnimed-climbs-12-extending-wednesdays-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kopin Corporation gains 11% as shares rebound alongside broad market rally](https://seekingalpha.com/news/4683967-kopin-corporation-gains-11-percent-as-shares-rebound-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hudson Pacific Properties advances 13% with Google lease expansion at Rincon Center](https://seekingalpha.com/news/4683979-hudson-pacific-properties-advances-13-percent-with-google-lease-expansion-at-rincon-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VNET Group gains 14% amid broad market and peer rally](https://seekingalpha.com/news/4683971-vnet-group-gains-14-percent-amid-broad-market-and-peer-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Applied Optoelectronics gains 10% amid broad technology rally](https://seekingalpha.com/news/4683980-applied-optoelectronics-gains-10-percent-amid-broad-technology-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anterix gains 14% as broad market advances, reversing previous losses](https://seekingalpha.com/news/4683973-anterix-gains-14-as-broad-market-advances-reversing-previous-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Alector gains 12% as one-month advance nears 19%](https://seekingalpha.com/news/4683966-alector-gains-12-percent-as-one-month-advance-nears-19-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [COMPASS Pathways gains 14% amid planned VA therapy donation](https://seekingalpha.com/news/4683965-compass-pathways-gains-14-percent-amid-planned-va-therapy-donation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
