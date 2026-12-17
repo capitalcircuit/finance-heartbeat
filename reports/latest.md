@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Thu 6:21 AM ET)_
+
 **Bottom line**
 U.S. index futures: S&P 500 +1.24%, Nasdaq 100 +1.90%, Dow +0.53% and Russell 2000 +0.54%. Largest S&P 500 pre-market move: LEN −6.96%.
 
@@ -31,12 +33,12 @@ Total market value $1.71T (+0.44%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.96 | -7.61% | -16.28% | -10.59% |
+| VIX | 21.98 | -7.53% | -16.20% | -10.50% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.28 | -0.32% | +0.57% | +2.69% |
-| Gold | 3,696.60 | +1.59% | -1.31% | -4.34% |
-| Oil (WTI) | 79.67 | +1.70% | -2.73% | -7.37% |
-| Bitcoin | 45,716.00 | +4.32% | -3.89% | -29.50% |
+| Dollar Index | 106.27 | -0.32% | +0.57% | +2.69% |
+| Gold | 3,691.70 | +1.45% | -1.44% | -4.46% |
+| Oil (WTI) | 79.85 | +1.93% | -2.51% | -7.16% |
+| Bitcoin | 45,732.00 | +4.11% | -4.00% | -29.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -127,8 +129,11 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [TikTok fined $2 billion by EU over ‘harmful’ addictive app design](https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html)
-- [EU leaders agree to advance Ukraine's membership bid](https://seekingalpha.com/news/4683663-eu-leaders-agree-to-advance-ukraine-membership-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global Net Lease, Inc. 6.875% PFD SER B declares $0.4297 dividend](https://seekingalpha.com/news/4683757-global-net-lease-inc-6_875-percent-pfd-ser-b-declares-0_4297-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global Net Lease, Inc. 7.375% CUM PFD E declares $0.4609 dividend](https://seekingalpha.com/news/4683756-global-net-lease-inc-7_375-percent-cum-pfd-e-declares-0_4609-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global Net Lease, Inc. 7.50% CUM PFD D declares $0.4688 dividend](https://seekingalpha.com/news/4683755-global-net-lease-inc-7_50-percent-cum-pfd-d-declares-0_4688-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global Net Lease Cum Red Preferred Registered Shs Series A declares $0.4531 dividend](https://seekingalpha.com/news/4683754-global-net-lease-cum-red-preferred-registered-shs-series-a-declares-0_4531-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Escalade acquires fishing accessories brand EGO Fishing](https://seekingalpha.com/news/4683752-escalade-acquires-fishing-accessories-brand-ego-fishing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
