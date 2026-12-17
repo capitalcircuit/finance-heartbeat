@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:05 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:10 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.25% and Dow +0.12%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.40%) to South Korea KOSPI (+1.96%).
+U.S. index futures: S&P 500 +0.22%, Nasdaq 100 +0.34% and Dow +0.14%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.44%) to South Korea KOSPI (+2.10%).
 
 **Asia**
-Japan Nikkei 225 +1.69%; South Korea KOSPI +1.96%; Australia ASX 200 −1.40%.
+Japan Nikkei 225 +1.63%; South Korea KOSPI +2.10%; Australia ASX 200 −1.44%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 78.77 (+0.55%); Gold 3,674.90 (+0.99%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.11 (−0.02%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 78.91 (+0.73%); Gold 3,686.80 (+1.32%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
@@ -21,7 +21,7 @@ Global: Senate passes bill banning Chinese automakers in U.S. through at least 2
 Europe: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress
 
 **Crypto**
-Bitcoin $44,608 (+0.40% in 24h, −31.6% in 30 days); Ether $1,376 (−0.62% in 24h, −24.8% in 30 days).
+Bitcoin $44,607 (+0.55% in 24h, −31.6% in 30 days); Ether $1,378 (−0.47% in 24h, −24.8% in 30 days).
 Total market value $1.69T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -39,9 +39,9 @@ Total market value $1.69T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.53 | +0.77% | +1.80% | +2.88% |
-| Gold | 3,677.40 | -1.62% | -3.27% | -4.56% |
-| Oil (WTI) | 78.75 | +3.51% | -3.98% | -8.13% |
-| Bitcoin | 44,608.00 | +0.40% | -4.93% | -31.21% |
+| Gold | 3,678.30 | -1.60% | -3.25% | -4.53% |
+| Oil (WTI) | 78.82 | +3.60% | -3.89% | -8.05% |
+| Bitcoin | 44,607.00 | +0.55% | -5.08% | -31.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,9 +61,9 @@ Total market value $1.69T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
+## 🟢 Insider Buys (0 new, 15 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
