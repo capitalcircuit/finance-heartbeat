@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:03 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.27% at 7,132.40, with 363 of 503 stocks higher. Information Technology leads (+3.45%) and Consumer Staples lags (−0.02%).
+The S&P 500 is up 2.38% at 7,139.92, with 373 of 503 stocks higher. Information Technology leads (+3.57%) and Consumer Staples lags (+0.10%).
 
 **Market**
-Nasdaq +3.00%, Dow +1.54% and Russell 2000 +1.78%. 10-year Treasury yield 4.97%, up 7 bp; dollar index 106.28 (−0.32%); gold 3,694.50 (+1.53%); WTI crude 80.59 (+2.87%).
+Nasdaq +3.15%, Dow +1.60% and Russell 2000 +1.76%. 10-year Treasury yield 4.97%, up 7 bp; dollar index 106.27 (−0.33%); gold 3,691.40 (+1.45%); WTI crude 80.80 (+3.14%).
 
 **Volatility**
-VIX 21.16 (−10.98%), below the S&P 500's 20-day realized volatility of 29.4%. The S&P 500 ETF (SPY) is 2.9% below its 200-day average; 2-day RSI 84.
+VIX 21.19 (−10.85%), below the S&P 500's 20-day realized volatility of 29.6%. The S&P 500 ETF (SPY) is 2.8% below its 200-day average; 2-day RSI 84.
 
 **Movers**
-Up: MRNA +24.26% (earnings or outlook news); BE +10.90% (Industrials sector +1.21%); NVDA +8.71% (with other chipmakers); STX +8.30% (with other information technology stocks).
-Down: LEN −4.23% (earnings or outlook news); CMG −3.29% (with other consumer discretionary stocks); STLD −3.24% (earnings or outlook news); NDSN −2.92%.
+Up: MRNA +25.46% (earnings or outlook news); BE +10.90% (Industrials sector +1.27%); NVDA +9.12% (with other chipmakers); HOOD +8.70% (Bitcoin +6.62%).
+Down: LEN −3.85% (earnings or outlook news); STLD −3.09% (earnings or outlook news); CMG −3.00% (with other consumer discretionary stocks); NDSN −2.76%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -21,44 +21,44 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,497 (+6.31% in 24h, −30.0% in 30 days); Ether $1,465 (+11.40% in 24h, −19.2% in 30 days).
-Total market value $1.72T (+1.24%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,558 (+6.62% in 24h, −30.0% in 30 days); Ether $1,468 (+11.79% in 24h, −19.2% in 30 days).
+Total market value $1.72T (+2.38%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,132.40 | +2.27% | +1.22% | -2.84% |
-| Nasdaq | 24,151.94 | +3.00% | +3.50% | -0.73% |
-| Dow | 48,653.21 | +1.54% | -1.01% | -4.15% |
-| Russell 2000 | 2,653.28 | +1.78% | +0.01% | -1.80% |
-| VIX | 21.16 | -10.98% | -19.33% | -13.84% |
+| S&P 500 | 7,139.92 | +2.38% | +1.32% | -2.73% |
+| Nasdaq | 24,187.80 | +3.15% | +3.66% | -0.58% |
+| Dow | 48,685.08 | +1.60% | -0.94% | -4.09% |
+| Russell 2000 | 2,652.54 | +1.76% | -0.02% | -1.83% |
+| VIX | 21.19 | -10.85% | -19.21% | -13.72% |
 | 10Y Yield | 4.97 | +1.47% | +0.77% | -2.67% |
-| Dollar Index | 106.28 | -0.32% | +0.58% | +2.70% |
-| Gold | 3,694.50 | +1.53% | -1.37% | -4.39% |
-| Oil (WTI) | 80.59 | +2.87% | -1.61% | -6.30% |
-| Bitcoin | 45,497.00 | +6.31% | -4.46% | -29.92% |
+| Dollar Index | 106.27 | -0.33% | +0.57% | +2.69% |
+| Gold | 3,691.40 | +1.45% | -1.45% | -4.47% |
+| Oil (WTI) | 80.80 | +3.14% | -1.36% | -6.06% |
+| Bitcoin | 45,558.00 | +6.62% | -4.44% | -29.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 133.96 | +8.66% | +6.68% | -13.83% |
-| AVGO | 378.06 | +4.82% | +17.17% | +10.67% |
-| GOOGL | 277.23 | +4.22% | +1.93% | -1.06% |
-| PLTR | 190.12 | +3.91% | +5.11% | +21.43% |
-| MSFT | 438.22 | +3.77% | -0.77% | -13.44% |
-| TSLA | 375.96 | +3.41% | +8.08% | -1.09% |
-| META | 700.37 | +3.31% | +7.86% | +13.17% |
-| AMZN | 257.79 | +2.99% | +3.16% | -0.04% |
-| JPM | 299.10 | +2.43% | -1.35% | -9.35% |
-| XOM | 149.62 | +1.85% | -7.07% | -10.52% |
-| BRK-B | 559.33 | +0.21% | -0.75% | -4.67% |
-| AAPL | 327.06 | +0.15% | -4.21% | -7.06% |
+| NVDA | 134.63 | +9.21% | +7.22% | -13.40% |
+| AVGO | 379.13 | +5.12% | +17.50% | +10.99% |
+| GOOGL | 277.89 | +4.47% | +2.17% | -0.82% |
+| PLTR | 190.72 | +4.24% | +5.45% | +21.82% |
+| MSFT | 438.72 | +3.89% | -0.65% | -13.34% |
+| TSLA | 376.63 | +3.60% | +8.27% | -0.92% |
+| META | 700.97 | +3.40% | +7.95% | +13.27% |
+| AMZN | 257.85 | +3.02% | +3.19% | -0.02% |
+| JPM | 299.03 | +2.40% | -1.37% | -9.37% |
+| XOM | 149.60 | +1.84% | -7.09% | -10.53% |
+| AAPL | 327.96 | +0.43% | -3.95% | -6.81% |
+| BRK-B | 558.48 | +0.06% | -0.90% | -4.82% |
 
-**Top gainers:** MRNA +24.40% · KMX +17.56% · CIFR +17.54% · AGLT +14.78% · GLXY +13.53% · BMNR +12.18% · INIO +11.81% · IREN +12.04%
-**Top losers:** GRAL -6.85% · FA -6.67% · HNI -5.81% · LEN-B -4.64% · LEN -4.25% · WIX -4.21% · JBS -3.89% · CAR -3.80%
-**Most active:** NVDA +8.66% · ANT +1.41% · CIFR +17.46% · IREN +12.08% · SNDK +3.83% · SPCX +1.83% · INTC +6.59% · CRWV +9.66%
+**Top gainers:** MRNA +25.29% · CIFR +16.59% · KMX +17.00% · AGLT +14.59% · GLXY +13.80% · INIO +12.67% · BMNR +12.32% · IREN +11.66%
+**Top losers:** GRAL -7.53% · FA -5.94% · HNI -5.02% · CAR -3.67% · JBS -4.22% · LEN-B -4.04% · WIX -3.92% · LEN -3.88%
+**Most active:** NVDA +9.21% · ANT +1.37% · CIFR +16.59% · IREN +11.68% · SNDK +3.99% · SPCX +1.79% · INTC +7.03% · CRWV +10.35%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,16 +128,15 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Red Cat Holdings adds 17% as peers rise, rebounding from five-day slide](https://seekingalpha.com/news/4683930-red-cat-holdings-adds-17-percent-as-peers-rise-rebounding-from-five-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [DiaMedica Therapeutics advances 11%, rebounding after fall on Wednesday](https://seekingalpha.com/news/4683913-diamedica-therapeutics-advances-11-rebounding-after-fall-on-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Precision BioSciences advances 10%, reversing recent flat trading](https://seekingalpha.com/news/4683900-precision-biosciences-advances-10-percent-reversing-recent-flat-trading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kyverna Therapeutics jumps 16%, extending two-day gains](https://seekingalpha.com/news/4683903-kyverna-therapeutics-jumps-16-extending-two-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tempus AI advances 9% amid broad market gains](https://seekingalpha.com/news/4683919-tempus-ai-advances-9-amid-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aterian jump 20% as shares break above 52-week high](https://seekingalpha.com/news/4683904-aterian-jump-20-as-shares-break-above-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Magic Empire Global tumbles 16% as 100-for-1 share consolidation takes effect](https://seekingalpha.com/news/4683924-magic-empire-global-tumbles-16-as-100-for-1-share-consolidation-takes-effect?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?](https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories)
-- [Generate Biomedicines advances 10% as major index ETFs move higher](https://seekingalpha.com/news/4683902-generate-biomedicines-advances-10-percent-as-major-index-etfs-move-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [How energy companies are reinventing power for AI demand – BofA Global Research](https://seekingalpha.com/news/4683949-how-energy-companies-are-reinventing-power-for-ai-demand-bofa-global-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AI boom is driving up the cost of critical U.S. imports at the fastest pace on record](https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories)
-- [Infleqtion advances 8% alongside broad market rally](https://seekingalpha.com/news/4683934-infleqtion-advances-8-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [House votes to override Trump veto of Epstein files bill](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)
-- [Waterstone Financial declares $0.17 dividend](https://seekingalpha.com/news/4683948-waterstone-financial-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bullish sentiment declines, while bearish views surge, showing the latest AAII survey](https://seekingalpha.com/news/4683889-bullish-sentiment-declines-while-bearish-views-surges-shows-latest-aaii-survey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SR BANCORP declares $0.06 dividend](https://seekingalpha.com/news/4683947-sr-bancorp-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pershing Square gains 9% as broad market rally lifts indexes](https://seekingalpha.com/news/4683936-pershing-square-gains-9-as-broad-market-rally-lifts-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
