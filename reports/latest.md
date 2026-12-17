@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.16%, Nasdaq 100 +1.79%, Dow +0.48% and Russell 2000 +0.52%. Largest S&P 500 pre-market move: MRNA +31.78%.
+U.S. index futures: S&P 500 +1.28%, Nasdaq 100 +1.93%, Dow +0.66% and Russell 2000 +0.64%. Largest S&P 500 pre-market move: MRNA +26.55%.
 
 **Movers**
-Up: MRNA +31.78%; ACN +5.92%; MRK +5.20%; BE +5.07%; COIN +4.89%; HOOD +4.88%.
-Down: LEN −6.81%; TKO −6.13%; GIS −4.95%; GRMN −2.71%; STLD −2.42%; GD −1.67%.
+Up: MRNA +26.55%; BE +5.40%; ACN +5.35%; VRT +5.13%; LRCX +5.11%; COIN +5.10%.
+Down: LEN −6.74%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 80.03 (+2.68%); Gold 3,699.70 (+1.67%); 10-year Treasury yield 4.89%; Dollar index 106.26 (−0.33%).
+Oil (WTI) 79.97 (+2.60%); Gold 3,700.30 (+1.69%); 10-year Treasury yield 4.89%; Dollar index 106.27 (−0.33%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.10%; Germany DAX +0.89%; UK FTSE 100 +0.34%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.14%; Germany DAX +0.93%; UK FTSE 100 +0.37%.
 
 **Today**
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,711 (+4.02% in 24h, −29.4% in 30 days); Ether $1,433 (+4.21% in 24h, −21.4% in 30 days).
-Total market value $1.72T (+0.41%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,738 (+4.09% in 24h, −28.6% in 30 days); Ether $1,434 (+4.32% in 24h, −19.7% in 30 days).
+Total market value $1.72T (+0.52%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.72T (+0.41%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.18 | -6.69% | -15.44% | -9.69% |
+| VIX | 22.17 | -6.73% | -15.48% | -9.73% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.27 | -0.33% | +0.57% | +2.68% |
-| Gold | 3,698.50 | +1.64% | -1.26% | -4.29% |
-| Oil (WTI) | 80.00 | +2.12% | -2.33% | -6.99% |
-| Bitcoin | 45,711.00 | +4.02% | -4.03% | -29.60% |
+| Gold | 3,700.20 | +1.69% | -1.22% | -4.24% |
+| Oil (WTI) | 80.06 | +2.20% | -2.26% | -6.92% |
+| Bitcoin | 45,738.00 | +4.09% | -4.03% | -29.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,10 +51,11 @@ Total market value $1.72T (+0.41%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
+| MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -125,9 +126,11 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial](https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html)
-- [Moderna’s stock soars 25% as cancer vaccine developde with Merck shows ‘encouraging’ results in bladder cancer](https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories)
-- [Mondelez has a venture capital arm looking for the next global snacking star](https://seekingalpha.com/news/4683765-mondelez-has-a-venture-capital-arm-looking-for-the-next-global-snacking-star?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic is joining the Nasdaq 100. What does this mean?](https://seekingalpha.com/news/4681746-anthropic-is-joining-the-nasdaq-100-what-does-this-mean?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Merck, Moderna gain as cancer shot advances in bladder cancer](https://seekingalpha.com/news/4683768-merck-moderna-cancer-shot-advances-bladder-cancer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bumpy road ahead for Amazon as NYC votes on delivery bill](https://seekingalpha.com/news/4683729-bumpy-road-ahead-for-amazon-as-nyc-votes-on-delivery-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Coca-Cola Europacific Partners becomes the sole Coke bottler across the Nordics and Western Europe](https://seekingalpha.com/news/4683762-coca-cola-europacific-partners-becomes-the-sole-coke-bottler-across-the-nordics-and-western-europe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer](https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
