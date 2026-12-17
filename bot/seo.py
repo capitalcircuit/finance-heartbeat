@@ -403,9 +403,15 @@ def home(P):
     S = P.get("screener") or {}
     for k, t in (("gainers", "Biggest S&amp;P 500 gainers today"), ("losers", "Biggest S&amp;P 500 losers today")):
         if S.get(k):
-            out.append(f"<h3>{t}</h3>" + table(["Stock", "Company", "Price", "1 day", "Likely driver"], [[stock(x["symbol"], known), esc(x["name"]), f"${x['price']:,.2f}", pc(x["d1"]), esc((x.get("why") or ["–"])[0])] for x in S[k][:8]]))
+            out.append(f"<h3>{t}</h3>" + table(["Stock", "Company", "Price", "1 day", "Likely driver"], [[stock(x["symbol"], known), esc(x["name"]), f"${x['price']:,.2f}", pc(x["d1"]), esc(next((w for w in x.get("why") or [] if not w.startswith("no clear driver")), "–"))] for x in S[k][:8]]))
     if P.get("huge_buys"):
-        out.append("<h3>Latest insider buying</h3>" + table(["Date", "Stock", "Insider", "Bought"], [[day(e["date"]), stock(e["ticker"], known), esc(person(e.get("owner"))), usd(e.get("value"))] for e in P["huge_buys"][:8]]))
+        g = {}   # one row per insider and stock (one person's run of buys otherwise fills the table), newest first
+        for e in P["huge_buys"]:
+            k = (e["ticker"], person(e.get("owner")))
+            r = g.setdefault(k, {"ticker": e["ticker"], "owner": k[1], "date": e["date"], "value": 0, "n": 0})
+            r["date"], r["value"], r["n"] = max(r["date"], e["date"]), r["value"] + (e.get("value") or 0), r["n"] + 1
+        rows = sorted(g.values(), key=lambda r: r["date"], reverse=True)[:8]
+        out.append("<h3>Latest insider buying</h3>" + table(["Latest", "Stock", "Insider", "Bought"], [[day(r["date"]), stock(r["ticker"], known), esc(r["owner"]), usd(r["value"]) + (f" ({r['n']} buys)" if r["n"] > 1 else "")] for r in rows]))
     if P.get("congress"):
         out.append("<h3>Latest Congress trades</h3>" + table(["Filed", "Member", "Stock", "Type", "Amount"], [[day(t["filed"]), esc(clean_name(t["politician"])), stock(t["ticker"], known), esc(t["type"].title()), esc(t["amount"])] for t in P["congress"][:8]]))
     out.append("<h3>More on Capital Circuit</h3><p>Capital Circuit is a free market research site built on public records. No account is needed.</p><ul>" + "".join(f'<li><a href="{u}">{t}</a>: {d}</li>' for u, t, d in (
@@ -414,7 +420,7 @@ def home(P):
         ("/public-flow", "Public flow", "insider and Congress buying compared with similar companies"), ("/disclosure-delays", "Disclosure delays", "how late trades are reported"),
         ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what House members and senators disclosed"),
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
-        ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/activist-stakes", "Activist stakes", "new 13D and 13G filings above 5%"), ("/8-k-filings", "8-K filings", "company news reported to the SEC"), ("/ipo-calendar", "IPO calendar", "expected, priced and newly filed"), ("/options-activity", "Options activity", "put/call ratios and unusual contracts"), ("/strategy-tester", "Rule tester", "backtest a rule on any ticker"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 100 measures"),
+        ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/activist-stakes", "Activist stakes", "new 13D and 13G filings above 5%"), ("/8-k-filings", "8-K filings", "company news reported to the SEC"), ("/ipo-calendar", "IPO calendar", "expected, priced and newly filed"), ("/options-activity", "Options activity", "put/call ratios and unusual contracts"), ("/strategy-tester", "Rule tester", "backtest a rule on any ticker"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 114 measures"),
         ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),
         ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/sectors", "Sectors", "performance of the 11 S&amp;P 500 sectors"), ("/leaderboards", "Leaderboards", "S&amp;P 500 companies ranked by dividends, margins and more"), ("/world-markets", "World markets", "indexes, rates, commodities"), ("/watchlist", "Watchlist", "saved in your browser"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
     return "".join(out)
