@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.29%, Nasdaq 100 +1.91%, Dow +0.71% and Russell 2000 +0.78%. Largest S&P 500 pre-market move: MRNA +25.36%.
+U.S. index futures: S&P 500 +1.34%, Nasdaq 100 +1.99%, Dow +0.73% and Russell 2000 +0.81%. Largest S&P 500 pre-market move: MRNA +22.45%.
 
 **Movers**
-Up: MRNA +25.36%; ACN +6.86%; FDS +6.11%; BE +5.90%; VRT +5.73%; TER +5.60%.
-Down: LEN −6.89%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; DHI −2.06%; NOC −1.64%.
+Up: MRNA +22.45%; ACN +6.53%; FDS +6.11%; BE +5.69%; TER +5.39%; VRT +5.34%.
+Down: LEN −7.53%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; PHM −2.35%; DHI −2.06%.
 
 **Macro**
-Oil (WTI) 79.85 (+2.45%); Gold 3,700.40 (+1.69%); 10-year Treasury yield 4.89%; Dollar index 106.27 (−0.32%).
+Oil (WTI) 79.90 (+2.51%); Gold 3,702.90 (+1.76%); 10-year Treasury yield 4.89%; Dollar index 106.23 (−0.36%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.36%; Germany DAX +1.19%; UK FTSE 100 +0.78%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.42%; Germany DAX +1.23%; UK FTSE 100 +0.87%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -21,7 +21,7 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,629 (+3.43% in 24h, −28.6% in 30 days); Ether $1,440 (+4.75% in 24h, −19.7% in 30 days).
+Bitcoin $45,623 (+3.38% in 24h, −28.6% in 30 days); Ether $1,440 (+4.70% in 24h, −19.7% in 30 days).
 Total market value $1.72T (+0.14%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +31,11 @@ Total market value $1.72T (+0.14%); Bitcoin share 53.4%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.97 | -7.57% | -16.24% | -10.55% |
+| VIX | 21.92 | -7.78% | -16.43% | -10.75% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.26 | -0.34% | +0.56% | +2.67% |
-| Gold | 3,703.30 | +1.77% | -1.13% | -4.16% |
-| Oil (WTI) | 79.84 | +1.91% | -2.53% | -7.17% |
-| Bitcoin | 45,629.00 | +3.43% | -4.09% | -29.65% |
+| Dollar Index | 106.24 | -0.36% | +0.54% | +2.65% |
+| Gold | 3,701.90 | +1.73% | -1.17% | -4.20% |
+| Bitcoin | 45,623.00 | +3.38% | -4.16% | -29.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,8 +44,10 @@ Total market value $1.72T (+0.14%); Bitcoin share 53.4%; Fear & Greed index 8, e
 | META | 677.91 | +3.07% | +4.11% | +8.22% |
 | AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
 | PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
+| GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
+| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
@@ -56,7 +57,7 @@ Total market value $1.72T (+0.14%); Bitcoin share 53.4%; Fear & Greed index 8, e
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -125,7 +126,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Senate passes bill banning Chinese automakers in U.S. until at least 2042](https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html)
+- [Cleveland Fed's Hammack says 'a few more' hikes are needed to head off inflationary mindset](https://seekingalpha.com/news/4683787-cleveland-feds-hammack-says-a-few-more-hikes-are-needed-to-head-off-inflationary-mindset?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Northland Power to sell two New York wind assets in $110M deal](https://seekingalpha.com/news/4683790-northland-power-to-sell-two-new-york-wind-assets-in-110m-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
