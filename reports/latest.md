@@ -1,21 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:50 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:57 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Thu 10:37 AM ET)_
-
 **Bottom line**
-The S&P 500 is up 2.34% at 7,137.19, with 365 of 503 stocks higher. Information Technology leads (+3.49%) and Consumer Staples lags (−0.14%).
+The S&P 500 is up 2.24% at 7,130.10, with 359 of 503 stocks higher. Information Technology leads (+3.35%) and Consumer Staples lags (−0.16%).
 
 **Market**
-Nasdaq +3.10%, Dow +1.61% and Russell 2000 +1.68%. 10-year Treasury yield 4.96%, up 6 bp; dollar index 106.29 (−0.31%); gold 3,687.60 (+1.34%); WTI crude 80.54 (+2.81%).
+Nasdaq +2.99%, Dow +1.50% and Russell 2000 +1.69%. 10-year Treasury yield 4.96%, up 7 bp; dollar index 106.31 (−0.29%); gold 3,688.80 (+1.37%); WTI crude 80.55 (+2.82%).
 
 **Volatility**
-VIX 21.29 (−10.43%), below the S&P 500's 20-day realized volatility of 29.5%. The S&P 500 ETF (SPY) is 2.8% below its 200-day average; 2-day RSI 84.
+VIX 21.20 (−10.81%), below the S&P 500's 20-day realized volatility of 29.4%. The S&P 500 ETF (SPY) is 2.9% below its 200-day average; 2-day RSI 84.
 
 **Movers**
-Up: MRNA +25.61% (earnings or outlook news); BE +10.74% (Industrials sector +1.32%); NVDA +8.96% (with other chipmakers); COHR +8.77% (with other information technology stocks).
-Down: LEN −4.35% (earnings or outlook news); CMG −3.53% (with other consumer discretionary stocks); STLD −2.77% (earnings or outlook news); FICO −2.46%.
+Up: MRNA +24.58% (earnings or outlook news); BE +11.75% (Industrials sector +1.14%); NVDA +8.73% (with other chipmakers); HOOD +8.28% (Bitcoin +6.07%).
+Down: LEN −4.12% (earnings or outlook news); CMG −3.21% (with other consumer discretionary stocks); STLD −3.20% (earnings or outlook news); FICO −2.79%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -23,44 +21,44 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,500 (+6.17% in 24h, −29.4% in 30 days); Ether $1,465 (+11.05% in 24h, −18.9% in 30 days).
+Bitcoin $45,427 (+6.07% in 24h, −29.4% in 30 days); Ether $1,464 (+11.43% in 24h, −18.9% in 30 days).
 Total market value $1.72T (+1.36%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,137.19 | +2.34% | +1.29% | -2.77% |
-| Nasdaq | 24,175.37 | +3.10% | +3.60% | -0.63% |
-| Dow | 48,686.13 | +1.61% | -0.94% | -4.08% |
-| Russell 2000 | 2,650.69 | +1.68% | -0.09% | -1.89% |
-| VIX | 21.29 | -10.43% | -18.83% | -13.31% |
-| 10Y Yield | 4.96 | +1.31% | +0.61% | -2.82% |
-| Dollar Index | 106.29 | -0.31% | +0.59% | +2.71% |
-| Gold | 3,687.60 | +1.34% | -1.55% | -4.57% |
-| Oil (WTI) | 80.54 | +2.81% | -1.67% | -6.36% |
-| Bitcoin | 45,500.00 | +6.17% | -4.39% | -29.86% |
+| S&P 500 | 7,130.10 | +2.24% | +1.19% | -2.87% |
+| Nasdaq | 24,148.59 | +2.99% | +3.49% | -0.74% |
+| Dow | 48,633.66 | +1.50% | -1.05% | -4.19% |
+| Russell 2000 | 2,650.77 | +1.69% | -0.09% | -1.89% |
+| VIX | 21.20 | -10.81% | -19.18% | -13.68% |
+| 10Y Yield | 4.96 | +1.39% | +0.69% | -2.74% |
+| Dollar Index | 106.31 | -0.29% | +0.60% | +2.72% |
+| Gold | 3,688.80 | +1.37% | -1.52% | -4.54% |
+| Oil (WTI) | 80.55 | +2.82% | -1.66% | -6.35% |
+| Bitcoin | 45,427.00 | +6.07% | -4.53% | -29.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.34 | +8.97% | +6.98% | -13.59% |
-| AVGO | 379.56 | +5.24% | +17.64% | +11.11% |
-| GOOGL | 277.50 | +4.32% | +2.03% | -0.96% |
-| MSFT | 438.72 | +3.89% | -0.65% | -13.34% |
-| TSLA | 377.43 | +3.81% | +8.50% | -0.71% |
-| PLTR | 189.78 | +3.73% | +4.93% | +21.22% |
-| AMZN | 258.53 | +3.29% | +3.46% | +0.25% |
-| META | 700.16 | +3.28% | +7.83% | +13.14% |
-| JPM | 298.52 | +2.23% | -1.54% | -9.53% |
-| XOM | 149.78 | +1.96% | -6.97% | -10.42% |
-| BRK-B | 559.12 | +0.17% | -0.79% | -4.71% |
-| AAPL | 326.87 | +0.09% | -4.26% | -7.12% |
+| NVDA | 134.06 | +8.74% | +6.76% | -13.77% |
+| AVGO | 378.96 | +5.07% | +17.45% | +10.94% |
+| GOOGL | 277.44 | +4.30% | +2.01% | -0.99% |
+| PLTR | 190.18 | +3.95% | +5.15% | +21.47% |
+| MSFT | 437.86 | +3.69% | -0.85% | -13.51% |
+| AMZN | 258.65 | +3.34% | +3.51% | +0.29% |
+| TSLA | 375.12 | +3.18% | +7.83% | -1.31% |
+| META | 698.86 | +3.09% | +7.63% | +12.93% |
+| JPM | 298.62 | +2.27% | -1.50% | -9.50% |
+| XOM | 149.56 | +1.81% | -7.11% | -10.56% |
+| BRK-B | 558.79 | +0.11% | -0.84% | -4.77% |
+| AAPL | 326.55 | -0.01% | -4.36% | -7.21% |
 
-**Top gainers:** MRNA +27.02% · CIFR +17.07% · KMX +16.53% · GLXY +14.96% · AGLT +13.38% · BMNR +12.13% · INIO +12.38% · ASTS +11.73%
-**Top losers:** GRAL -8.35% · FA -5.64% · HNI -5.42% · LEN-B -5.23% · LEN -4.23% · UNFI -4.20% · CAR -4.51% · WIX -3.87%
-**Most active:** NVDA +8.97% · CIFR +17.03% · ANT +1.29% · IREN +11.76% · SNDK +3.56% · SPCX +1.92% · INTC +7.00% · CRWV +10.20%
+**Top gainers:** MRNA +24.30% · CIFR +17.15% · KMX +16.52% · GLXY +14.63% · AGLT +14.11% · IREN +12.24% · BMNR +12.14% · INIO +11.88%
+**Top losers:** GRAL -8.09% · FA -5.92% · HNI -5.50% · LEN-B -4.69% · LEN -4.13% · CAR -4.73% · WIX -4.23% · JBS -3.82%
+**Most active:** NVDA +8.74% · CIFR +16.91% · ANT +0.77% · IREN +12.25% · SNDK +3.72% · SPCX +1.76% · INTC +6.66% · CRWV +10.24%
 
-## 🟢 Insider Buys (1 new, 10 filings checked)
+## 🟢 Insider Buys (1 new, 16 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [NTB](https://www.sec.gov/Archives/edgar/data/1829065/000165324226000190/0001653242-26-000190-index.htm) | Lynch Mark T | Director | $59.54K | 2.5 | +0.5% | 2026-12-15 |
@@ -134,16 +132,15 @@ Total market value $1.72T (+1.36%); Bitcoin share 53.2%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Infleqtion advances 8% alongside broad market rally](https://seekingalpha.com/news/4683934-infleqtion-advances-8-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [House votes to override Trump veto of Epstein files bill](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)
+- [Waterstone Financial declares $0.17 dividend](https://seekingalpha.com/news/4683948-waterstone-financial-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bullish sentiment declines, while bearish views surge, showing the latest AAII survey](https://seekingalpha.com/news/4683889-bullish-sentiment-declines-while-bearish-views-surges-shows-latest-aaii-survey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SR BANCORP declares $0.06 dividend](https://seekingalpha.com/news/4683947-sr-bancorp-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pershing Square gains 9% as broad market rally lifts indexes](https://seekingalpha.com/news/4683936-pershing-square-gains-9-as-broad-market-rally-lifts-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TPG Mortgage stock jumps after Cherry Hill Mortgage stockholders approve merger](https://seekingalpha.com/news/4683941-tpg-mortgage-stock-jumps-after-cherry-hill-mortgage-stockholders-approve-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Innio N.V. gains almost 12% as major indexes rally](https://seekingalpha.com/news/4683935-innio-nv-gains-almost-12-as-major-indexes-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing](https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories)
-- [Iambic Therapeutics rallies 21% as IND filing and Takeda milestone coincide](https://seekingalpha.com/news/4683932-iambic-therapeutics-rallies-21-as-ind-filing-and-takeda-milestone-coincide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CoreWeave picks up 9% amid Baird’s lower price target, maintained Overweight rating](https://seekingalpha.com/news/4683899-coreweave-picks-up-9-amid-bairds-lower-price-target-maintained-overweight-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [PowerCompute announces 1-for-6 reverse stock split to regain Nasdaq compliance](https://seekingalpha.com/news/4683872-powercompute-announces-1-forminus-6-reverse-stock-split-to-regain-nasdaq-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MasTec climbs 8% amid gains across infrastructure peers](https://seekingalpha.com/news/4683917-mastec-climbs-8-amid-gains-across-infrastructure-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [LIS Technologies advances 14% to a new 52-week high](https://seekingalpha.com/news/4683939-lis-technologies-advances-14-to-a-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CarMax gains 13% amid stronger-than-expected quarterly results](https://seekingalpha.com/news/4683912-carmax-gains-13-percent-amid-stronger-than-expected-quarterly-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review](https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html)
-- [NetApp climbs 7% as technology stocks advance](https://seekingalpha.com/news/4683914-netapp-climbs-7-as-technology-stocks-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
