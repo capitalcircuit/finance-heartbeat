@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:01 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.53%, Nasdaq 100 +0.91% and Dow +0.24%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.57%) to Taiwan TAIEX (+3.66%).
+U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +0.90% and Dow +0.25%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.52%) to Taiwan TAIEX (+3.54%).
 
 **Asia**
-Japan Nikkei 225 +2.52%; Hong Kong Hang Seng −0.25%; China Shanghai Composite −0.12%; China Shenzhen Component +0.16%; South Korea KOSPI +1.39%; Taiwan TAIEX +3.66%; Australia ASX 200 −1.57%; India Sensex −0.45%.
+Japan Nikkei 225 +2.55%; Hong Kong Hang Seng −0.29%; China Shanghai Composite −0.12%; China Shenzhen Component +0.16%; South Korea KOSPI +1.33%; Taiwan TAIEX +3.54%; Australia ASX 200 −1.52%; India Sensex −0.37%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.15 (+0.00%); Dollar-yuan (USD/CNY) 6.705 (−0.09%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.85 (+1.93%); Gold 3,697.50 (+1.61%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.13 (−0.01%); Dollar-yuan (USD/CNY) 6.714 (+0.06%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 79.88 (+1.97%); Gold 3,698.00 (+1.63%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal
@@ -21,13 +21,13 @@ Global: Singapore non-oil exports growth plunges in November, missing expectatio
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,061 (+0.26% in 24h, −30.1% in 30 days); Ether $1,396 (−0.67% in 24h, −23.0% in 30 days).
-Total market value $1.70T (−2.52%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,082 (+0.18% in 24h, −30.1% in 30 days); Ether $1,396 (−0.73% in 24h, −23.0% in 30 days).
+Total market value $1.69T (−2.59%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
-- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
 - Thursday before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Thursday before the open: Cintas Corporation (CTAS) reports earnings; analysts expect EPS of $1.36.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,9 +39,9 @@ Total market value $1.70T (−2.52%); Bitcoin share 53.5%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.49 | +0.73% | +1.76% | +2.84% |
-| Gold | 3,695.00 | -1.15% | -2.81% | -4.10% |
-| Oil (WTI) | 79.93 | +5.06% | -2.54% | -6.75% |
-| Bitcoin | 45,061.00 | +0.26% | -3.97% | -30.51% |
+| Gold | 3,699.10 | -1.04% | -2.70% | -3.99% |
+| Oil (WTI) | 79.85 | +4.96% | -2.63% | -6.85% |
+| Bitcoin | 45,082.00 | +0.18% | -3.92% | -30.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
