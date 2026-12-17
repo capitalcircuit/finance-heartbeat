@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:09 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:19 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +3.19% at 7,196.60 at the close; 416 of 503 constituents higher. Information Technology led (+4.68%), Consumer Staples lagged (+0.35%).
+SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information Technology led (+4.67%), Consumer Staples lagged (+0.34%).
 
 **Equities**
-Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.12%. Internals: A/D 416/87 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.91% vs. index +3.19% (narrow leadership).
+Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.04 (−0.54%) · Gold 3,724.00 (+2.34%) · WTI 80.60 (+2.88%).
+UST 10Y 4.97% (+8 bp) · DXY 106.05 (−0.53%) · Gold 3,720.60 (+2.25%) · WTI 80.70 (+3.01%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
-VIX 20.32 (−3.45 pts); SPX 20-day realized 30.6%, implied discount of 10.3 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
+VIX 20.25 (−3.52 pts); SPX 20-day realized 30.6%, implied discount of 10.4 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.12% (Bitcoin +5.20%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
-Laggards: LEN −5.62% (3.4x normal volume); TKO −4.80%; FICO −3.78%; ACN −2.99% (with other information technology stocks).
-Relative volume (session vs. 20-day avg.): MRNA 4.3x, LEN 3.4x.
+Leaders: HOOD +12.12% (Bitcoin +4.99%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Laggards: LEN −5.49% (3.8x normal volume); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (with other information technology stocks).
+Relative volume (session vs. 20-day avg.): MRNA 4.3x, LEN 3.8x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,073 (+5.20% 24h, −27.7% 30d) · ETH $1,490 (+10.36% 24h, −16.8% 30d).
-Total mkt cap $1.74T (+1.85%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,945 (+4.99% 24h, −27.7% 30d) · ETH $1,488 (+10.46% 24h, −16.8% 30d).
+Total mkt cap $1.73T (+1.57%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -35,13 +35,13 @@ Total mkt cap $1.74T (+1.85%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 | S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
-| Russell 2000 | 2,662.03 | +2.12% | +0.34% | -1.47% |
-| VIX | 20.32 | -14.51% | -22.53% | -17.26% |
+| Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
+| VIX | 20.25 | -14.81% | -22.80% | -17.55% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.04 | -0.54% | +0.35% | +2.47% |
-| Gold | 3,724.00 | +2.34% | -0.58% | -3.63% |
-| Oil (WTI) | 80.60 | +2.88% | -1.60% | -6.29% |
-| Bitcoin | 46,073.00 | +5.20% | -3.24% | -29.02% |
+| Dollar Index | 106.05 | -0.53% | +0.36% | +2.47% |
+| Gold | 3,720.60 | +2.25% | -0.67% | -3.72% |
+| Oil (WTI) | 80.70 | +3.01% | -1.48% | -6.17% |
+| Bitcoin | 45,945.00 | +4.99% | -3.50% | -29.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,23 +54,22 @@ Total mkt cap $1.74T (+1.85%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 | META | 703.80 | +3.82% | +8.39% | +13.72% |
 | AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
 | TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
-| JPM | 300.87 | +3.03% | -0.76% | -8.82% |
-| XOM | 150.11 | +2.19% | -6.77% | -10.23% |
-| BRK-B | 567.12 | +1.60% | +0.63% | -3.35% |
+| JPM | 300.90 | +3.04% | -0.75% | -8.81% |
+| XOM | 150.13 | +2.20% | -6.76% | -10.21% |
+| BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
 | AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
 
-**Top gainers:** AGLT +23.83% · BMNR +17.68% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · SITM +13.89% · PENG +14.07% · KMX +13.77%
-**Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.62% · PPC -5.16% · LEN-B -5.04% · SPHR -4.87% · JBS -4.91% · SPOT -4.98%
-**Most active:** NVDA +11.75% · ANT +4.64% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · INTC +9.21% · CIFR +12.90% · CRWV +9.44%
+**Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
+**Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
+**Most active:** NVDA +11.75% · ANT +4.64% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · INTC +9.21% · RIG +6.62%
 
-## 🟢 Insider Buys (6 new, 97 filings checked)
+## 🟢 Insider Buys (5 new, 149 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [ABSI](https://www.sec.gov/Archives/edgar/data/2001873/000167268826000162/0001672688-26-000162-index.htm) | Pangalos Menelas N | Director | $150.83K | 5.7 | +8.6% | 2026-12-16 |
-| [EML](https://www.sec.gov/Archives/edgar/data/1382281/000003110726000056/0000031107-26-000056-index.htm) | Galbato Chan | Director | $32.61K | 5.0 | +18.6% | 2026-12-16 |
 | [FISI](https://www.sec.gov/Archives/edgar/data/1221249/000119312526501306/0001193125-26-501306-index.htm) | Dorn Andrew W Jr | Director | $34.94K | 4.8 | +2.5% | 2026-12-17 |
-| [BGDE](https://www.sec.gov/Archives/edgar/data/2144081/000091228226001687/0000912282-26-001687-index.htm) | Endeavor Blockchain, Llc & Kilgore Joshua Allen & Smith Cody & Pm Squared Llc &  | 10% Owner, SEE REMARKS | $137.01K | 3.6 | +99.1% | 2026-12-16 |
-| [EML](https://www.sec.gov/Archives/edgar/data/1254583/000003110726000054/0000031107-26-000054-index.htm) | Mitarotonda James A | 10% Owner, Director | $35.96K | 3.6 | +2.3% | 2026-12-16 |
+| [TEN](https://www.sec.gov/Archives/edgar/data/1229508/000119312526501350/0001193125-26-501350-index.htm) | Tsakos Nikolaos | Chief Executive Officer, Director | $414.62K | 4.6 | +0.6% | 2026-12-15 |
+| [MIND](https://www.sec.gov/Archives/edgar/data/1062154/000143774926040168/0001437749-26-040168-index.htm) | Blum Peter H | Director | $35.00K | 3.0 | +5.1% | 2026-12-16 |
 | [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000059/0002119764-26-000059-index.htm) | Elsztain Alejandro Gustavo | Director | $37.66K | 2.1 | +1.7% | 2026-12-17 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -146,12 +145,15 @@ Total mkt cap $1.74T (+1.85%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Micron Q1 non-GAAP EPS of $39.93 beats by $1.49, revenue of $63.61B beats by $1.45B](https://seekingalpha.com/news/4684098-micron-q1-non-gaap-eps-of-3993-beats-by-149-revenue-of-6361b-beats-by-145b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Scholastic Non-GAAP EPS of $3.99 beats by $0.47, revenue of $572.9M beats by $12.89M](https://seekingalpha.com/news/4684099-scholastic-non-gaap-eps-of-3_99-beats-by-0_47-revenue-of-572_9m-beats-by-12_89m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [S&P topping 7,400 would be a big win for the bulls - BTIG](https://seekingalpha.com/news/4684084-s-and-p-topping-7400-would-be-a-big-win-for-the-bulls-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know](https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html)
-- [NeuroOne targets at least $12M fiscal 2027 revenue while extending Zimmer Biomet distribution through 2027](https://seekingalpha.com/news/4684083-neuroone-targets-at-least-12m-fiscal-2027-revenue-while-extending-zimmer-biomet-distribution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions](https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html)
+- [Progress Software sees Q4 revenue of roughly $288M](https://seekingalpha.com/news/4684107-progress-software-sees-q4-revenue-of-roughly-288m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron beats on earnings as revenue more than quadruples](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html)
+- [Nike GAAP EPS of $0.37 in-line, revenue of $11B misses by $100M](https://seekingalpha.com/news/4684113-nike-gaap-eps-of-0_37-in-line-revenue-of-11b-misses-by-100m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron in charts: DRAM, NAND Y/Y revenue growth slow down in Q1](https://seekingalpha.com/news/4684105-micron-in-charts-dram-nand-yy-revenue-growth-slow-down-in-q1?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nike misses earnings and revenue estimates as sales drop in all key markets](https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html)
+- [Advantage Solutions names Ken Hannah CFO, Chris Growe steps down](https://seekingalpha.com/news/4684104-advantage-solutions-names-ken-hannah-cfo-chris-growe-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BXP declares $0.70 dividend](https://seekingalpha.com/news/4684110-bxp-declares-0_70-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron declares $0.15 dividend](https://seekingalpha.com/news/4684108-micron-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Short sellers are ‘generally short-term wrong but long-term right,’ says S3 Partners’ Bob Sloan](https://seekingalpha.com/news/4684106-short-sellers-are-generally-short-term-wrong-but-long-term-right-says-s3-partners-bob-sloan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
