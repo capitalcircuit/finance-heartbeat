@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:17 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.27% at 7,132.57, with 360 of 503 stocks higher. Information Technology leads (+3.38%) and Consumer Staples lags (−0.19%).
+The S&P 500 is up 2.24% at 7,129.96, with 364 of 503 stocks higher. Information Technology leads (+3.46%) and Consumer Staples lags (−0.16%).
 
 **Market**
-Nasdaq +3.02%, Dow +1.30% and Russell 2000 +1.39%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.38 (−0.22%); gold 3,683.90 (+1.24%); WTI crude 80.51 (+2.77%).
+Nasdaq +2.97%, Dow +1.27% and Russell 2000 +1.54%. 10-year Treasury yield 4.98%, up 9 bp; dollar index 106.34 (−0.26%); gold 3,681.80 (+1.18%); WTI crude 80.46 (+2.71%).
 
 **Volatility**
-VIX 21.40 (−9.97%), below the S&P 500's 20-day realized volatility of 29.4%. The S&P 500 ETF (SPY) is 2.9% below its 200-day average; 2-day RSI 84.
+VIX 21.34 (−10.22%), below the S&P 500's 20-day realized volatility of 29.4%. The S&P 500 ETF (SPY) is 2.9% below its 200-day average; 2-day RSI 84.
 
 **Movers**
-Up: MRNA +18.46% (earnings or outlook news); BE +11.88% (Industrials sector +1.46%); HOOD +8.87% (Bitcoin +5.60%); NVDA +8.54% (with other chipmakers).
-Down: LEN −4.39% (earnings or outlook news); ACN −3.52% (with other information technology stocks); CMG −3.24% (with other consumer discretionary stocks); FICO −3.12% (with other information technology stocks).
+Up: MRNA +22.11% (earnings or outlook news); BE +11.72% (Industrials sector +1.50%); HOOD +8.37% (Bitcoin +5.91%); STX +8.21% (with other information technology stocks).
+Down: LEN −4.13% (earnings or outlook news); CMG −3.19% (with other consumer discretionary stocks); ACN −2.95%; STLD −2.72% (earnings or outlook news).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -21,44 +21,43 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,610 (+5.60% in 24h, −29.4% in 30 days); Ether $1,473 (+10.76% in 24h, −18.9% in 30 days).
-Total market value $1.72T (+1.86%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,713 (+5.91% in 24h, −29.4% in 30 days); Ether $1,474 (+11.04% in 24h, −18.9% in 30 days).
+Total market value $1.73T (+1.80%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,132.57 | +2.27% | +1.22% | -2.83% |
-| Nasdaq | 24,156.27 | +3.02% | +3.52% | -0.71% |
-| Dow | 48,540.24 | +1.30% | -1.24% | -4.37% |
-| Russell 2000 | 2,643.05 | +1.39% | -0.38% | -2.18% |
-| VIX | 21.40 | -9.97% | -18.41% | -12.87% |
-| 10Y Yield | 4.98 | +1.68% | +0.97% | -2.47% |
-| Dollar Index | 106.38 | -0.22% | +0.67% | +2.79% |
-| Gold | 3,683.90 | +1.24% | -1.65% | -4.67% |
-| Oil (WTI) | 80.51 | +2.77% | -1.71% | -6.39% |
-| Bitcoin | 45,610.00 | +5.60% | -3.98% | -29.56% |
+| S&P 500 | 7,129.96 | +2.24% | +1.18% | -2.87% |
+| Nasdaq | 24,145.97 | +2.97% | +3.48% | -0.75% |
+| Dow | 48,526.61 | +1.27% | -1.27% | -4.40% |
+| Russell 2000 | 2,646.82 | +1.54% | -0.23% | -2.04% |
+| VIX | 21.34 | -10.22% | -18.64% | -13.11% |
+| 10Y Yield | 4.98 | +1.76% | +1.05% | -2.39% |
+| Dollar Index | 106.34 | -0.26% | +0.64% | +2.76% |
+| Gold | 3,681.80 | +1.18% | -1.71% | -4.72% |
+| Oil (WTI) | 80.46 | +2.71% | -1.77% | -6.45% |
+| Bitcoin | 45,713.00 | +5.91% | -4.19% | -29.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 133.96 | +8.66% | +6.68% | -13.83% |
-| AVGO | 382.49 | +6.05% | +18.54% | +11.97% |
-| META | 706.33 | +4.19% | +8.78% | +14.13% |
-| PLTR | 190.53 | +4.14% | +5.34% | +21.70% |
-| TSLA | 378.36 | +4.07% | +8.76% | -0.46% |
-| GOOGL | 276.00 | +3.76% | +1.48% | -1.50% |
-| AMZN | 258.94 | +3.45% | +3.62% | +0.41% |
-| MSFT | 436.24 | +3.30% | -1.21% | -13.83% |
-| JPM | 297.75 | +1.97% | -1.79% | -9.76% |
-| XOM | 149.28 | +1.62% | -7.28% | -10.72% |
-| BRK-B | 560.58 | +0.43% | -0.53% | -4.46% |
-| AAPL | 327.01 | +0.13% | -4.22% | -7.08% |
+| NVDA | 133.41 | +8.21% | +6.24% | -14.19% |
+| AVGO | 382.05 | +5.92% | +18.40% | +11.84% |
+| TSLA | 378.79 | +4.19% | +8.89% | -0.35% |
+| PLTR | 190.18 | +3.95% | +5.15% | +21.47% |
+| GOOGL | 276.12 | +3.81% | +1.52% | -1.46% |
+| META | 701.75 | +3.52% | +8.07% | +13.39% |
+| AMZN | 258.48 | +3.27% | +3.44% | +0.23% |
+| MSFT | 435.39 | +3.10% | -1.41% | -14.00% |
+| JPM | 297.29 | +1.81% | -1.94% | -9.90% |
+| XOM | 149.40 | +1.70% | -7.21% | -10.65% |
+| AAPL | 326.39 | -0.06% | -4.40% | -7.25% |
 
-**Top gainers:** CIFR +20.11% · MRNA +17.56% · ASTS +13.64% · GLXY +13.09% · NVTS +12.88% · BE +11.92% · BMNR +12.01% · IREN +11.51%
-**Top losers:** GRAL -5.94% · HNI -5.05% · LEN-B -4.41% · LEN -4.39% · WIX -3.44% · STLD -2.81% · JBS -3.24% · CMG -3.19%
-**Most active:** NVDA +8.66% · CIFR +20.11% · SNDK +3.78% · IREN +11.51% · ANT +0.13% · SPCX +2.23% · INTC +7.00% · CRWV +9.50%
+**Top gainers:** MRNA +21.09% · CIFR +19.04% · ASTS +13.29% · NVTS +12.64% · GLXY +12.53% · TEM +12.54% · BE +11.89% · KMX +12.15%
+**Top losers:** GRAL -5.55% · LEN-B -5.41% · PPC -4.32% · HNI -4.63% · LEN -3.98% · JBS -3.49% · CMG -3.36% · SPOT -3.15%
+**Most active:** NVDA +8.20% · CIFR +19.04% · SNDK +4.10% · IREN +11.23% · ANT +0.21% · SPCX +2.09% · INTC +7.31% · CRWV +9.50%
 
-## 🟢 Insider Buys (0 new, 17 filings checked)
+## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -127,13 +126,12 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [RTX’s Raytheon wins $1.9B Patriot air defense contract for Germany](https://seekingalpha.com/news/4683886-rtx-s-raytheon-wins-1_9b-patriot-air-defense-contract-for-germany?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Barclays seeks to boost transaction banking unit in US - report](https://seekingalpha.com/news/4683876-barclays-seeks-to-boost-transaction-banking-unit-in-us---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Boeing wins order for 20 UPS freighters amid air cargo fleet modernization](https://seekingalpha.com/news/4683885-boeing-wins-order-for-20-ups-freighters-for-air-cargo-fleet-modernization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Home Depot and Lowe's underperform after soft housing data](https://seekingalpha.com/news/4683882-home-depot-and-lowes-underperform-after-soft-housing-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer](https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories)
 - [PayPal evaluates strategic alternatives for Zettle: Axios Pro](https://seekingalpha.com/news/4683878-paypal-evaluates-strategic-alternatives-for-zettle-axios-pro?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [These 30 stocks account for nearly half of U.S. equity wealth](https://seekingalpha.com/news/4683870-these-30-stocks-account-for-nearly-half-of-us-equity-wealth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Here are the major earnings after the close Thursday](https://seekingalpha.com/news/4683324-here-are-the-major-earnings-after-the-close-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gran Tierra shakes up executive team, completes $1.33B sale of Colombian and Ecuadorian businesses](https://seekingalpha.com/news/4683877-gran-tierra-shakes-up-executive-team-completes-1_33b-sale-of-colombian-and-ecuadorian?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cipher Digital secures final Base Load classification designation from ERCOT, shares up](https://seekingalpha.com/news/4683874-cipher-digital-secures-final-base-load-classification-designation-from-ercot-shares-up?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
