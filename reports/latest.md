@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.22%, Nasdaq 100 +1.91% and Dow +0.55%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.29%, Nasdaq 100 +1.96% and Dow +0.63%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.32%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.24%.
 
 **Europe**
-Euro Stoxx 50 +1.25%; Germany DAX +1.08%; UK FTSE 100 +0.30%; France CAC 40 +0.33%.
+Euro Stoxx 50 +1.25%; Germany DAX +1.12%; UK FTSE 100 +0.34%; France CAC 40 +0.34%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.94 (−0.13%); Dollar-yuan (USD/CNY) 6.698 (−0.19%); Euro (EUR/USD) 1.071 (+0.30%); Oil (WTI) 79.28 (+1.72%); Gold 3,701.50 (+1.72%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 161.97 (−0.11%); Dollar-yuan (USD/CNY) 6.698 (−0.19%); Euro (EUR/USD) 1.07 (+0.27%); Oil (WTI) 79.19 (+1.60%); Gold 3,702.60 (+1.75%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,7 +21,7 @@ Global: Jeep maker Stellantis falls behind Renault in market cap as Chinese comp
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,974 (+2.71% in 24h, −30.5% in 30 days); Ether $1,409 (+3.14% in 24h, −23.4% in 30 days).
+Bitcoin $44,959 (+2.51% in 24h, −30.5% in 30 days); Ether $1,407 (+2.81% in 24h, −23.4% in 30 days).
 Total market value $1.70T (−1.44%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -36,12 +36,12 @@ Total market value $1.70T (−1.44%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.02 | -7.36% | -16.05% | -10.34% |
+| VIX | 21.98 | -7.53% | -16.20% | -10.50% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.24 | -0.36% | +0.54% | +2.66% |
-| Gold | 3,701.00 | +1.71% | -1.20% | -4.22% |
-| Oil (WTI) | 79.30 | +1.23% | -3.19% | -7.80% |
-| Bitcoin | 44,974.00 | +2.71% | -5.59% | -30.75% |
+| Dollar Index | 106.26 | -0.34% | +0.56% | +2.67% |
+| Gold | 3,702.40 | +1.75% | -1.16% | -4.19% |
+| Oil (WTI) | 79.23 | +1.14% | -3.27% | -7.88% |
+| Bitcoin | 44,959.00 | +2.51% | -5.65% | -30.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,9 +132,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites](https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html)
-- [Biggest stock movers Thursday: TSM, LEN, and more](https://seekingalpha.com/news/4683723-biggest-stock-movers-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cognizant partners with VodafoneThree’s Vodafone Business on AI-enabled UK enterprise services](https://seekingalpha.com/news/4683727-cognizant-partners-with-vodafonethrees-vodafone-business-on-ai-enabled-uk-enterprise-services?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The stock market is pricing in almost double the recession risk that Wall Street economists see](https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
