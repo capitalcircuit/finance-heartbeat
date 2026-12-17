@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.87%, Nasdaq 100 +1.37% and Dow +0.44%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.93%, Nasdaq 100 +1.44% and Dow +0.49%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.32%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.26%.
 
 **Europe**
-Euro Stoxx 50 +1.06%; Germany DAX +1.09%; UK FTSE 100 +0.13%; France CAC 40 +0.31%.
+Euro Stoxx 50 +1.06%; Germany DAX +1.13%; UK FTSE 100 +0.18%; France CAC 40 +0.31%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.09 (−0.04%); Dollar-yuan (USD/CNY) 6.707 (−0.06%); Euro (EUR/USD) 1.07 (+0.27%); Oil (WTI) 79.37 (+1.31%); Gold 3,693.10 (+1.49%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.06 (−0.05%); Dollar-yuan (USD/CNY) 6.707 (−0.05%); Euro (EUR/USD) 1.07 (+0.26%); Oil (WTI) 79.23 (+1.66%); Gold 3,696.10 (+1.57%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
 China: Hong Kong needs further listing reforms to attract heavyweight foreign IPOs, Deloitte says
-Global: ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market
+Global: From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $45,194 (+1.82% in 24h, −29.9% in 30 days); Ether $1,409 (+1.78% in 24h, −22.9% in 30 days).
-Total market value $1.70T (−1.79%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,164 (+1.84% in 24h, −29.9% in 30 days); Ether $1,408 (+1.81% in 24h, −22.9% in 30 days).
+Total market value $1.70T (−1.70%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -36,12 +36,12 @@ Total market value $1.70T (−1.79%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.53 | -5.22% | -14.11% | -8.27% |
+| VIX | 22.52 | -5.26% | -14.14% | -8.31% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.35 | -0.26% | +0.64% | +2.76% |
-| Gold | 3,692.10 | +1.46% | -1.43% | -4.45% |
-| Oil (WTI) | 79.40 | +1.35% | -3.06% | -7.69% |
-| Bitcoin | 45,194.00 | +1.82% | -5.05% | -30.35% |
+| Dollar Index | 106.35 | -0.25% | +0.65% | +2.77% |
+| Gold | 3,693.30 | +1.50% | -1.40% | -4.42% |
+| Oil (WTI) | 79.31 | +1.24% | -3.17% | -7.79% |
+| Bitcoin | 45,164.00 | +1.84% | -5.25% | -30.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.70T (−1.79%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -130,6 +130,10 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Landis+Gyr plans $300M multiyear share buyback, cancels 8.49% treasury shares](https://seekingalpha.com/news/4683666-landisgyr-plans-300m-multiyear-share-buyback-cancels-849-treasury-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency](https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
