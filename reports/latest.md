@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:20 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:27 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.49% at 7,148.03, with 375 of 503 stocks higher. Information Technology leads (+3.75%) and Consumer Staples lags (+0.15%).
+The S&P 500 is up 2.55% at 7,152.07, with 382 of 503 stocks higher. Information Technology leads (+3.89%) and Consumer Staples lags (+0.15%).
 
 **Market**
-Nasdaq +3.30%, Dow +1.70% and Russell 2000 +1.78%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.25 (−0.34%); gold 3,691.30 (+1.44%); WTI crude 80.76 (+3.09%).
+Nasdaq +3.41%, Dow +1.71% and Russell 2000 +1.86%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.21 (−0.39%); gold 3,696.20 (+1.58%); WTI crude 80.89 (+3.26%).
 
 **Volatility**
-VIX 21.13 (−11.11%), below the S&P 500's 20-day realized volatility of 29.7%. The S&P 500 ETF (SPY) is 2.7% below its 200-day average; 2-day RSI 85.
+VIX 21.04 (−11.49%), below the S&P 500's 20-day realized volatility of 29.8%. The S&P 500 ETF (SPY) is 2.6% below its 200-day average; 2-day RSI 85.
 
 **Movers**
-Up: MRNA +23.96% (earnings or outlook news); BE +11.68% (Industrials sector +1.39%); NVDA +9.75% (with other chipmakers); HOOD +9.02% (Bitcoin +6.32%).
-Down: LEN −3.61% (earnings or outlook news); STLD −3.01% (earnings or outlook news); CMG −2.99% (with other consumer discretionary stocks); GDDY −2.47%.
+Up: MRNA +23.47% (earnings or outlook news); BE +11.68% (Industrials sector +1.46%); NVDA +10.10% (with other chipmakers); AMD +8.89% (with other chipmakers).
+Down: LEN −3.68% (earnings or outlook news); STLD −2.98% (earnings or outlook news); CMG −2.78% (with other consumer discretionary stocks); GDDY −2.68%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -21,44 +21,43 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,488 (+6.32% in 24h, −30.0% in 30 days); Ether $1,467 (+11.45% in 24h, −19.2% in 30 days).
+Bitcoin $45,557 (+6.80% in 24h, −30.0% in 30 days); Ether $1,466 (+11.76% in 24h, −19.2% in 30 days).
 Total market value $1.72T (+2.48%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,148.03 | +2.49% | +1.44% | -2.62% |
-| Nasdaq | 24,221.92 | +3.30% | +3.80% | -0.44% |
-| Dow | 48,728.87 | +1.70% | -0.85% | -4.00% |
-| Russell 2000 | 2,653.21 | +1.78% | +0.01% | -1.80% |
-| VIX | 21.13 | -11.11% | -19.44% | -13.97% |
-| 10Y Yield | 4.97 | +1.59% | +0.89% | -2.55% |
-| Dollar Index | 106.25 | -0.34% | +0.55% | +2.67% |
-| Gold | 3,691.30 | +1.44% | -1.45% | -4.47% |
-| Oil (WTI) | 80.76 | +3.09% | -1.40% | -6.10% |
-| Bitcoin | 45,488.00 | +6.32% | -4.43% | -29.89% |
+| S&P 500 | 7,152.07 | +2.55% | +1.50% | -2.57% |
+| Nasdaq | 24,247.78 | +3.41% | +3.91% | -0.33% |
+| Dow | 48,734.35 | +1.71% | -0.84% | -3.99% |
+| Russell 2000 | 2,655.38 | +1.86% | +0.09% | -1.72% |
+| VIX | 21.04 | -11.49% | -19.79% | -14.33% |
+| 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
+| Dollar Index | 106.21 | -0.39% | +0.51% | +2.63% |
+| Gold | 3,696.20 | +1.58% | -1.32% | -4.35% |
+| Oil (WTI) | 80.89 | +3.26% | -1.25% | -5.95% |
+| Bitcoin | 45,557.00 | +6.80% | -4.22% | -29.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.17 | +9.64% | +7.65% | -13.05% |
-| AVGO | 380.77 | +5.57% | +18.01% | +11.47% |
-| GOOGL | 278.45 | +4.68% | +2.38% | -0.62% |
-| PLTR | 190.53 | +4.14% | +5.34% | +21.70% |
-| MSFT | 438.99 | +3.95% | -0.59% | -13.28% |
-| META | 702.83 | +3.68% | +8.24% | +13.57% |
-| TSLA | 376.45 | +3.55% | +8.22% | -0.96% |
-| AMZN | 258.08 | +3.11% | +3.28% | +0.07% |
-| JPM | 299.42 | +2.54% | -1.24% | -9.26% |
-| XOM | 149.55 | +1.81% | -7.12% | -10.56% |
-| AAPL | 328.20 | +0.50% | -3.88% | -6.74% |
-| BRK-B | 558.91 | +0.13% | -0.82% | -4.75% |
+| NVDA | 135.76 | +10.12% | +8.12% | -12.67% |
+| AVGO | 381.30 | +5.72% | +18.17% | +11.62% |
+| GOOGL | 278.28 | +4.62% | +2.32% | -0.69% |
+| PLTR | 191.05 | +4.42% | +5.63% | +22.03% |
+| MSFT | 440.10 | +4.22% | -0.34% | -13.06% |
+| TSLA | 377.02 | +3.70% | +8.38% | -0.81% |
+| META | 702.76 | +3.67% | +8.23% | +13.56% |
+| AMZN | 258.11 | +3.12% | +3.29% | +0.09% |
+| JPM | 299.46 | +2.55% | -1.23% | -9.24% |
+| XOM | 149.42 | +1.72% | -7.20% | -10.64% |
+| AAPL | 327.52 | +0.29% | -4.07% | -6.93% |
 
-**Top gainers:** MRNA +24.42% · KMX +17.02% · AGLT +16.73% · CIFR +16.01% · GLXY +13.91% · INIO +13.86% · BMNR +12.81% · ALAB +12.31%
-**Top losers:** GRAL -9.09% · FA -6.53% · HNI -4.56% · JBS -4.50% · PPC -3.97% · LEN-B -4.13% · WIX -4.07% · CAR -3.58%
-**Most active:** NVDA +9.64% · ANT +1.67% · CIFR +16.01% · IREN +11.85% · SNDK +4.33% · SPCX +1.67% · INTC +7.25% · CRWV +10.67%
+**Top gainers:** MRNA +23.63% · CIFR +17.61% · KMX +17.05% · AGLT +16.54% · INIO +14.15% · GLXY +14.19% · ATEX +13.54% · BMNR +12.85%
+**Top losers:** GRAL -8.40% · FA -6.34% · HNI -4.83% · JBS -4.59% · LEN-B -4.24% · WIX -4.25% · PPC -4.10% · LEN -3.75%
+**Most active:** NVDA +10.11% · ANT +1.93% · CIFR +17.61% · IREN +12.24% · SNDK +4.29% · SPCX +1.87% · INTC +8.01% · CRWV +10.92%
 
-## 🟢 Insider Buys (0 new, 13 filings checked)
+## 🟢 Insider Buys (0 new, 18 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,14 +127,14 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Recursion Pharmaceuticals climbs 10%, rebounding from five-session slide](https://seekingalpha.com/news/4683911-recursion-pharmaceuticals-climbs-10-percent-rebounding-from-five-session-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Century Therapeutics gains 12% amid CNTY-813 IND submission](https://seekingalpha.com/news/4683915-century-therapeutics-gains-12-amid-cnty-813-ind-submission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sprouts Farmers Market, Albertsons rank rank worst on momentum, down 40%, 38% YTD](https://seekingalpha.com/news/4683175-sprouts-farmers-market-albertsons-rank-rank-worst-on-momentum-down-40-38-ytd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Aramark pulls the M&A lever in Europe](https://seekingalpha.com/news/4683940-aramark-pulls-the-ma-lever-in-europe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Gold X2 Mining advances 14% on $50M royalty financing agreement](https://seekingalpha.com/news/4683901-gold-x2-mining-advances-14-on-50m-royalty-financing-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Congress passes bill banning Chinese vehicles in U.S., sends to Trump](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html)
 - [Galaxy Digital gains 13% amid ERCOT confirmation of 1.63 GW capacity](https://seekingalpha.com/news/4683910-galaxy-digital-gains-13-amid-ercot-confirmation-of-163-gw-capacity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SharonAI Holdings gains 16% as broader market rallies](https://seekingalpha.com/news/4683923-sharonai-holdings-gains-16-as-broader-market-rallies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Prime Medicine gains 8% alongside biotech peers and broader market advances](https://seekingalpha.com/news/4683905-prime-medicine-gains-8-alongside-biotech-peers-and-broader-market-advances?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Louisiana regulator approves Entergy's $15B plan to power Meta’s data center](https://seekingalpha.com/news/4683943-louisiana-regulator-approves-entergys-15b-plan-to-power-meta-s-data-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Enlight Renewable Energy climbs 8% amid agreement to acquire German developer](https://seekingalpha.com/news/4683920-enlight-renewable-energy-climbs-8-percent-amid-agreement-to-acquire-german-developer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Oil prices surge 3% as Iran escalates attacks on Middle East tankers](https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html)
 - [We're adding to our position in a consumer stock that's out of favor](https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html)
 
