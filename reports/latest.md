@@ -1,21 +1,21 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:43 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:50 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 _(written Thu 10:37 AM ET)_
 
 **Bottom line**
-The S&P 500 is up 2.13% at 7,122.73, with 366 of 503 stocks higher. Information Technology leads (+3.10%) and Consumer Staples lags (−0.07%).
+The S&P 500 is up 2.34% at 7,137.19, with 365 of 503 stocks higher. Information Technology leads (+3.49%) and Consumer Staples lags (−0.14%).
 
 **Market**
-Nasdaq +2.77%, Dow +1.48% and Russell 2000 +1.68%. 10-year Treasury yield 4.97%, up 7 bp; dollar index 106.30 (−0.30%); gold 3,690.80 (+1.43%); WTI crude 80.40 (+2.63%).
+Nasdaq +3.10%, Dow +1.61% and Russell 2000 +1.68%. 10-year Treasury yield 4.96%, up 6 bp; dollar index 106.29 (−0.31%); gold 3,687.60 (+1.34%); WTI crude 80.54 (+2.81%).
 
 **Volatility**
-VIX 21.29 (−10.43%), below the S&P 500's 20-day realized volatility of 29.3%. The S&P 500 ETF (SPY) is 3.0% below its 200-day average; 2-day RSI 83.
+VIX 21.29 (−10.43%), below the S&P 500's 20-day realized volatility of 29.5%. The S&P 500 ETF (SPY) is 2.8% below its 200-day average; 2-day RSI 84.
 
 **Movers**
-Up: MRNA +23.66% (earnings or outlook news); BE +10.20% (Industrials sector +1.20%); STX +7.67% (with other information technology stocks); COHR +7.63% (with other information technology stocks).
-Down: LEN −4.59% (earnings or outlook news); STLD −3.40% (earnings or outlook news); CMG −3.34% (with other consumer discretionary stocks); FICO −3.03%.
+Up: MRNA +25.61% (earnings or outlook news); BE +10.74% (Industrials sector +1.32%); NVDA +8.96% (with other chipmakers); COHR +8.77% (with other information technology stocks).
+Down: LEN −4.35% (earnings or outlook news); CMG −3.53% (with other consumer discretionary stocks); STLD −2.77% (earnings or outlook news); FICO −2.46%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -23,46 +23,47 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,239 (+5.49% in 24h, −29.4% in 30 days); Ether $1,458 (+10.85% in 24h, −18.9% in 30 days).
-Total market value $1.71T (+1.16%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,500 (+6.17% in 24h, −29.4% in 30 days); Ether $1,465 (+11.05% in 24h, −18.9% in 30 days).
+Total market value $1.72T (+1.36%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| Nasdaq | 24,124.74 | +2.88% | +3.39% | -0.84% |
-| Dow | 48,629.83 | +1.49% | -1.06% | -4.20% |
-| Russell 2000 | 2,650.13 | +1.66% | -0.11% | -1.92% |
-| VIX | 21.26 | -10.56% | -18.95% | -13.44% |
-| 10Y Yield | 4.97 | +1.47% | +0.77% | -2.67% |
-| Dollar Index | 106.28 | -0.32% | +0.58% | +2.70% |
-| Gold | 3,688.50 | +1.37% | -1.53% | -4.55% |
-| Oil (WTI) | 80.47 | +2.72% | -1.76% | -6.44% |
-| Bitcoin | 45,386.00 | +6.09% | -4.39% | -29.87% |
+| S&P 500 | 7,137.19 | +2.34% | +1.29% | -2.77% |
+| Nasdaq | 24,175.37 | +3.10% | +3.60% | -0.63% |
+| Dow | 48,686.13 | +1.61% | -0.94% | -4.08% |
+| Russell 2000 | 2,650.69 | +1.68% | -0.09% | -1.89% |
+| VIX | 21.29 | -10.43% | -18.83% | -13.31% |
+| 10Y Yield | 4.96 | +1.31% | +0.61% | -2.82% |
+| Dollar Index | 106.29 | -0.31% | +0.59% | +2.71% |
+| Gold | 3,687.60 | +1.34% | -1.55% | -4.57% |
+| Oil (WTI) | 80.54 | +2.81% | -1.67% | -6.36% |
+| Bitcoin | 45,500.00 | +6.17% | -4.39% | -29.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 133.39 | +8.20% | +6.23% | -14.20% |
-| AVGO | 378.88 | +5.05% | +17.43% | +10.91% |
-| GOOGL | 276.35 | +3.89% | +1.61% | -1.37% |
-| MSFT | 437.85 | +3.68% | -0.85% | -13.51% |
-| TSLA | 376.57 | +3.58% | +8.25% | -0.93% |
-| PLTR | 189.41 | +3.53% | +4.72% | +20.99% |
-| META | 699.00 | +3.11% | +7.65% | +12.95% |
-| AMZN | 258.00 | +3.08% | +3.25% | +0.04% |
-| JPM | 298.24 | +2.13% | -1.63% | -9.61% |
+| NVDA | 134.34 | +8.97% | +6.98% | -13.59% |
+| AVGO | 379.56 | +5.24% | +17.64% | +11.11% |
+| GOOGL | 277.50 | +4.32% | +2.03% | -0.96% |
+| MSFT | 438.72 | +3.89% | -0.65% | -13.34% |
+| TSLA | 377.43 | +3.81% | +8.50% | -0.71% |
+| PLTR | 189.78 | +3.73% | +4.93% | +21.22% |
+| AMZN | 258.53 | +3.29% | +3.46% | +0.25% |
+| META | 700.16 | +3.28% | +7.83% | +13.14% |
+| JPM | 298.52 | +2.23% | -1.54% | -9.53% |
 | XOM | 149.78 | +1.96% | -6.97% | -10.42% |
-| BRK-B | 559.53 | +0.24% | -0.71% | -4.64% |
-| AAPL | 326.92 | +0.11% | -4.25% | -7.10% |
+| BRK-B | 559.12 | +0.17% | -0.79% | -4.71% |
+| AAPL | 326.87 | +0.09% | -4.26% | -7.12% |
 
-**Top gainers:** MRNA +26.16% · CIFR +16.77% · KMX +14.72% · GLXY +13.91% · AGLT +13.88% · INIO +11.81% · IREN +11.68% · ASTS +11.86%
-**Top losers:** GRAL -7.99% · HNI -5.69% · LEN-B -5.23% · FA -5.00% · LEN -4.05% · CAR -4.27% · JBS -3.97% · PPC -3.69%
-**Most active:** NVDA +8.20% · CIFR +16.77% · IREN +11.72% · SNDK +2.98% · ANT +0.34% · SPCX +1.93% · INTC +6.66% · CRWV +9.40%
+**Top gainers:** MRNA +27.02% · CIFR +17.07% · KMX +16.53% · GLXY +14.96% · AGLT +13.38% · BMNR +12.13% · INIO +12.38% · ASTS +11.73%
+**Top losers:** GRAL -8.35% · FA -5.64% · HNI -5.42% · LEN-B -5.23% · LEN -4.23% · UNFI -4.20% · CAR -4.51% · WIX -3.87%
+**Most active:** NVDA +8.97% · CIFR +17.03% · ANT +1.29% · IREN +11.76% · SNDK +3.56% · SPCX +1.92% · INTC +7.00% · CRWV +10.20%
 
-## 🟢 Insider Buys (1 new, 11 filings checked)
+## 🟢 Insider Buys (1 new, 10 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [CMCL](https://www.sec.gov/Archives/edgar/data/2118983/000211898326000003/0002118983-26-000003-index.htm) | Gapare Victor | 10% Owner, Director | $250.00K | 5.6 | +0.6% | 2026-12-16 |
+| [NTB](https://www.sec.gov/Archives/edgar/data/1829065/000165324226000190/0001653242-26-000190-index.htm) | Lynch Mark T | Director | $59.54K | 2.5 | +0.5% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -133,16 +134,16 @@ Total market value $1.71T (+1.16%); Bitcoin share 53.2%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing](https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories)
+- [Iambic Therapeutics rallies 21% as IND filing and Takeda milestone coincide](https://seekingalpha.com/news/4683932-iambic-therapeutics-rallies-21-as-ind-filing-and-takeda-milestone-coincide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CoreWeave picks up 9% amid Baird’s lower price target, maintained Overweight rating](https://seekingalpha.com/news/4683899-coreweave-picks-up-9-amid-bairds-lower-price-target-maintained-overweight-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PowerCompute announces 1-for-6 reverse stock split to regain Nasdaq compliance](https://seekingalpha.com/news/4683872-powercompute-announces-1-forminus-6-reverse-stock-split-to-regain-nasdaq-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MasTec climbs 8% amid gains across infrastructure peers](https://seekingalpha.com/news/4683917-mastec-climbs-8-amid-gains-across-infrastructure-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [LIS Technologies advances 14% to a new 52-week high](https://seekingalpha.com/news/4683939-lis-technologies-advances-14-to-a-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [CarMax gains 13% amid stronger-than-expected quarterly results](https://seekingalpha.com/news/4683912-carmax-gains-13-percent-amid-stronger-than-expected-quarterly-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review](https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html)
 - [NetApp climbs 7% as technology stocks advance](https://seekingalpha.com/news/4683914-netapp-climbs-7-as-technology-stocks-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Crude oil futures climb another 3% as Middle East shipping attacks threaten energy flows](https://seekingalpha.com/news/4683881-crude-oil-futures-climb-another-3-as-middle-east-shipping-attacks-threaten-energy-flows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [City Therapeutics climbs 15% as its advance continues](https://seekingalpha.com/news/4683933-city-therapeutics-climbs-15-as-its-advance-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Transocean climbs 7% as broader market and energy shares gain](https://seekingalpha.com/news/4683922-transocean-climbs-7-percent-as-broader-market-and-energy-shares-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Innovative Aerosystems climbs 19% amid fiscal Q4 results topping estimates](https://seekingalpha.com/news/4683906-innovative-aerosystems-climbs-19-percent-amid-fiscal-q4-results-topping-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MARA Holdings gains 12% alongside Bitcoin-mining peers](https://seekingalpha.com/news/4683921-mara-holdings-gains-12-percent-alongside-bitcoin-mining-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories)
-- [We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI](https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
