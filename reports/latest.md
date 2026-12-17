@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.27%, Nasdaq 100 +1.93%, Dow +0.66% and Russell 2000 +0.65%. Largest S&P 500 pre-market move: MRNA +27.89%.
+U.S. index futures: S&P 500 +1.30%, Nasdaq 100 +1.96%, Dow +0.68% and Russell 2000 +0.67%. Largest S&P 500 pre-market move: MRNA +27.52%.
 
 **Movers**
-Up: MRNA +27.89%; ACN +7.67%; FDS +6.02%; BE +5.51%; HOOD +5.50%; COIN +5.50%.
-Down: LEN −6.67%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
+Up: MRNA +27.52%; ACN +8.17%; FDS +6.02%; COIN +5.41%; BE +5.37%; HOOD +5.27%.
+Down: LEN −6.64%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 80.02 (+2.67%); Gold 3,696.40 (+1.58%); 10-year Treasury yield 4.89%; Dollar index 106.38 (−0.22%).
+Oil (WTI) 79.97 (+2.60%); Gold 3,700.90 (+1.71%); 10-year Treasury yield 4.89%; Dollar index 106.34 (−0.26%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.30%; Germany DAX +1.07%; UK FTSE 100 +0.69%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.34%; Germany DAX +1.11%; UK FTSE 100 +0.68%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -21,7 +21,7 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,698 (+4.00% in 24h, −28.6% in 30 days); Ether $1,439 (+5.16% in 24h, −19.7% in 30 days).
+Bitcoin $45,718 (+3.91% in 24h, −28.6% in 30 days); Ether $1,439 (+4.97% in 24h, −19.7% in 30 days).
 Total market value $1.72T (+0.21%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +31,12 @@ Total market value $1.72T (+0.21%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.03 | -7.32% | -16.01% | -10.30% |
+| VIX | 22.04 | -7.28% | -15.97% | -10.26% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.37 | -0.23% | +0.66% | +2.78% |
-| Gold | 3,699.40 | +1.67% | -1.24% | -4.26% |
-| Oil (WTI) | 80.00 | +2.12% | -2.33% | -6.99% |
-| Bitcoin | 45,698.00 | +4.00% | -3.96% | -29.55% |
+| Dollar Index | 106.35 | -0.25% | +0.65% | +2.77% |
+| Gold | 3,699.20 | +1.66% | -1.24% | -4.27% |
+| Oil (WTI) | 80.01 | +2.13% | -2.32% | -6.98% |
+| Bitcoin | 45,718.00 | +3.91% | -3.86% | -29.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,9 +56,9 @@ Total market value $1.72T (+0.21%); Bitcoin share 53.5%; Fear & Greed index 8, e
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 13 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -127,10 +127,10 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Exchange Income declares CAD 0.24 dividend](https://seekingalpha.com/news/4683778-exchange-income-declares-cad-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.](https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories)
-- [Accenture shares rise after Q1 beat on corporate AI spending](https://seekingalpha.com/news/4683764-accenture-shares-rise-after-q1-beat-on-corporate-ai-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why](https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html)
+- [Wabtec signs $370M locomotive deal with Grupo Mexico Transportes](https://seekingalpha.com/news/4683780-wabtec-signs-370m-locomotive-deal-with-grupo-mexico-transportes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Enlight to buy German renewables developer EEF in €370M deal](https://seekingalpha.com/news/4683774-enlight-to-buy-german-renewables-developer-eef-in-370m-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Transat GAAP EPS of -C$3.46, revenue of C$789.3M](https://seekingalpha.com/news/4683779-transat-gaap-eps-of--c346-revenue-of-c7893m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ten best performing healthcare stocks so far in 2026](https://seekingalpha.com/news/4683777-ten-best-performing-healthcare-stocks-so-far-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
