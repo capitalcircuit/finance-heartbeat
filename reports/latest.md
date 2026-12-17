@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +1.00% and Dow +0.17%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.51%).
+U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +1.00% and Dow +0.14%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.98%) to Taiwan TAIEX (+3.34%).
 
 **Asia**
-Japan Nikkei 225 +2.66%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.57%; Taiwan TAIEX +3.51%; Australia ASX 200 −1.47%; India Sensex −0.30%.
+Japan Nikkei 225 +2.57%; Hong Kong Hang Seng −1.98%; China Shanghai Composite −0.39%; China Shenzhen Component +0.78%; South Korea KOSPI +1.47%; Taiwan TAIEX +3.34%; Australia ASX 200 −1.52%; India Sensex −0.32%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.09 (−0.04%); Dollar-yuan (USD/CNY) 6.715 (+0.07%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.90 (+1.99%); Gold 3,698.10 (+1.63%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.09 (−0.03%); Dollar-yuan (USD/CNY) 6.715 (+0.07%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.90 (+1.99%); Gold 3,697.40 (+1.61%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
@@ -21,13 +21,13 @@ Global: Small businesses are betting against their own losses. Here’s how it c
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,010 (−0.12% in 24h, −30.8% in 30 days); Ether $1,395 (−0.97% in 24h, −23.8% in 30 days).
-Total market value $1.69T (−2.98%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,972 (+0.01% in 24h, −30.8% in 30 days); Ether $1,395 (−0.87% in 24h, −23.8% in 30 days).
+Total market value $1.69T (−3.01%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
-- Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
 - Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Today before the open: Cintas Corporation (CTAS) reports earnings; analysts expect EPS of $1.36.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.98%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.48 | -0.13% | +0.77% | +2.89% |
-| Gold | 3,698.20 | +1.63% | -1.27% | -4.30% |
-| Oil (WTI) | 79.91 | +2.00% | -2.44% | -7.09% |
-| Bitcoin | 45,010.00 | -0.12% | -4.14% | -30.63% |
+| Dollar Index | 106.50 | -0.12% | +0.78% | +2.90% |
+| Gold | 3,697.00 | +1.60% | -1.30% | -4.33% |
+| Oil (WTI) | 79.90 | +1.99% | -2.45% | -7.10% |
+| Bitcoin | 44,972.00 | +0.01% | -4.21% | -30.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,6 @@ Total market value $1.69T (−2.98%); Bitcoin share 53.4%; Fear & Greed index 8,
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
-| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
@@ -61,7 +60,7 @@ Total market value $1.69T (−2.98%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -132,8 +131,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Small businesses are betting against their own losses. Here’s how it could pay off](https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html)
-- [Thursday's Economic Calendar](https://seekingalpha.com/news/4683314-thursdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Exxon, partners approve $13.8B Papua LNG project](https://seekingalpha.com/news/4683633-exxon-partners-approve-13_8b-papua-lng-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump vetoes bill requiring release of more Epstein files](https://seekingalpha.com/news/4683635-trump-vetos-epstein-files-disclosure-bill-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
