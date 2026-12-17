@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.38%, Nasdaq 100 +0.59% and Dow +0.28%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.33%) to Taiwan TAIEX (+3.57%).
+U.S. index futures: S&P 500 +0.42%, Nasdaq 100 +0.64% and Dow +0.30%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.33%) to Taiwan TAIEX (+3.76%).
 
 **Asia**
-Japan Nikkei 225 +2.10%; Hong Kong Hang Seng −0.67%; China Shanghai Composite +0.28%; China Shenzhen Component +0.66%; South Korea KOSPI +1.93%; Taiwan TAIEX +3.57%; Australia ASX 200 −1.33%.
+Japan Nikkei 225 +2.20%; Hong Kong Hang Seng −0.87%; China Shanghai Composite +0.16%; China Shenzhen Component +0.67%; South Korea KOSPI +2.12%; Taiwan TAIEX +3.76%; Australia ASX 200 −1.33%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.04 (−0.06%); Dollar-yuan (USD/CNY) 6.71 (−0.01%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.13 (+1.01%); Gold 3,690.50 (+1.42%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.06 (−0.06%); Dollar-yuan (USD/CNY) 6.699 (−0.17%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 79.15 (+1.03%); Gold 3,694.10 (+1.52%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global funds favor Japan stocks as 2027 playbooks move beyond AI
 China: Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
-Global: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement
+Global: Beyond the hype: The race to bring robots into everyday life in Asia
 Europe: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
 
 **Crypto**
-Bitcoin $44,873 (+0.56% in 24h, −30.4% in 30 days); Ether $1,389 (−0.00% in 24h, −23.4% in 30 days).
+Bitcoin $44,839 (+0.56% in 24h, −30.4% in 30 days); Ether $1,389 (+0.13% in 24h, −23.4% in 30 days).
 Total market value $1.68T (−2.44%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,17 +38,16 @@ Total market value $1.68T (−2.44%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.51 | +0.74% | +1.77% | +2.86% |
-| Gold | 3,687.90 | -1.34% | -3.00% | -4.28% |
-| Oil (WTI) | 79.12 | +4.00% | -3.52% | -7.70% |
-| Bitcoin | 44,873.00 | +0.56% | -4.45% | -30.86% |
+| Dollar Index | 106.50 | +0.74% | +1.77% | +2.85% |
+| Gold | 3,693.80 | -1.19% | -2.84% | -4.13% |
+| Oil (WTI) | 79.25 | +4.17% | -3.37% | -7.55% |
+| Bitcoin | 44,839.00 | +0.56% | -4.40% | -30.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
 | META | 677.91 | +3.07% | +4.11% | +8.22% |
-| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
 | PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
@@ -63,7 +62,7 @@ Total market value $1.68T (−2.44%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,6 +129,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Beyond the hype: The race to bring robots into everyday life in Asia](https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
