@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:01 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +3.14% at 7,193.36 intraday; 402 of 503 constituents higher. Information Technology leads (+4.49%), Consumer Staples lags (+0.20%).
+SPX +3.11% at 7,190.88 intraday; 398 of 503 constituents higher. Information Technology leads (+4.51%), Consumer Staples lags (+0.23%).
 
 **Equities**
-Nasdaq Comp. +4.15% · INDU +2.15% · RTY +2.31%. Internals: A/D 402/101 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.84% vs. index +3.14% (narrow leadership).
+Nasdaq Comp. +4.13% · INDU +2.07% · RTY +2.31%. Internals: A/D 398/105 · 50% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +1.82% vs. index +3.11% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.06 (−0.52%) · Gold 3,731.10 (+2.54%) · WTI 80.64 (+2.94%).
-Largest move vs. 60-day vol: SPX +3.14% (2.3σ).
+UST 10Y 4.97% (+8 bp) · DXY 106.05 (−0.53%) · Gold 3,733.70 (+2.61%) · WTI 80.64 (+2.94%).
+Largest move vs. 60-day vol: SPX +3.11% (2.3σ).
 
 **Volatility**
-VIX 20.27 (−3.50 pts); SPX 20-day realized 30.5%, implied discount of 10.2 vol pts. SPY 2.1% below its 200-day MA; RSI(2) 87.
+VIX 20.18 (−3.59 pts); SPX 20-day realized 30.5%, implied discount of 10.3 vol pts. SPY 2.1% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: MRNA +14.11% (earnings or outlook news); NVDA +12.12% (with other chipmakers); STX +11.68% (with other information technology stocks); COHR +10.77% (with other information technology stocks).
-Laggards: LEN −4.41% (earnings or outlook news); RKT −3.35%; FICO −2.83%; CMG −2.78% (with other consumer discretionary stocks).
-Relative volume (session vs. 20-day avg.): MRNA 3.5x.
+Leaders: MRNA +14.52% (earnings or outlook news); NVDA +12.12% (with other chipmakers); STX +11.40% (with other information technology stocks); BE +11.19% (Industrials sector +1.70%).
+Laggards: LEN −4.72% (earnings or outlook news); RKT −3.25%; GDDY −2.97%; CMG −2.93% (with other consumer discretionary stocks).
+Relative volume (session vs. 20-day avg.): MRNA 3.6x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -26,47 +26,47 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,860 (+4.86% 24h, −28.0% 30d) · ETH $1,488 (+10.10% 24h, −16.8% 30d).
-Total mkt cap $1.73T (+2.03%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,816 (+4.68% 24h, −28.0% 30d) · ETH $1,490 (+10.18% 24h, −16.8% 30d).
+Total mkt cap $1.73T (+1.39%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,193.36 | +3.14% | +2.08% | -2.00% |
-| Nasdaq | 24,421.27 | +4.15% | +4.66% | +0.38% |
-| Dow | 48,947.52 | +2.15% | -0.41% | -3.57% |
-| Russell 2000 | 2,667.05 | +2.31% | +0.53% | -1.29% |
-| VIX | 20.27 | -14.72% | -22.72% | -17.47% |
+| S&P 500 | 7,190.88 | +3.11% | +2.05% | -2.04% |
+| Nasdaq | 24,418.03 | +4.13% | +4.64% | +0.37% |
+| Dow | 48,906.65 | +2.07% | -0.49% | -3.65% |
+| Russell 2000 | 2,666.87 | +2.31% | +0.52% | -1.30% |
+| VIX | 20.18 | -15.10% | -23.07% | -17.83% |
 | 10Y Yield | 4.97 | +1.63% | +0.93% | -2.51% |
-| Dollar Index | 106.06 | -0.52% | +0.37% | +2.48% |
-| Gold | 3,731.10 | +2.54% | -0.39% | -3.44% |
+| Dollar Index | 106.05 | -0.53% | +0.36% | +2.48% |
+| Gold | 3,733.70 | +2.61% | -0.32% | -3.38% |
 | Oil (WTI) | 80.64 | +2.94% | -1.55% | -6.24% |
-| Bitcoin | 45,860.00 | +4.86% | -3.65% | -29.32% |
+| Bitcoin | 45,816.00 | +4.68% | -3.77% | -29.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 138.27 | +12.16% | +10.11% | -11.06% |
-| AVGO | 386.49 | +7.15% | +19.78% | +13.14% |
-| PLTR | 195.05 | +6.61% | +7.84% | +24.58% |
-| GOOGL | 280.31 | +5.38% | +3.06% | +0.04% |
-| MSFT | 441.29 | +4.50% | -0.07% | -12.83% |
-| META | 706.00 | +4.14% | +8.73% | +14.08% |
-| AMZN | 259.93 | +3.85% | +4.02% | +0.79% |
-| TSLA | 375.54 | +3.30% | +7.95% | -1.20% |
-| JPM | 301.23 | +3.16% | -0.64% | -8.71% |
-| XOM | 150.23 | +2.27% | -6.70% | -10.15% |
-| BRK-B | 564.72 | +1.17% | +0.21% | -3.76% |
-| AAPL | 329.05 | +0.76% | -3.63% | -6.50% |
+| NVDA | 138.31 | +12.19% | +10.14% | -11.03% |
+| AVGO | 387.26 | +7.37% | +20.02% | +13.37% |
+| PLTR | 195.43 | +6.82% | +8.05% | +24.83% |
+| GOOGL | 280.18 | +5.33% | +3.01% | -0.01% |
+| MSFT | 440.82 | +4.39% | -0.18% | -12.92% |
+| META | 704.76 | +3.96% | +8.53% | +13.88% |
+| AMZN | 260.04 | +3.89% | +4.06% | +0.83% |
+| TSLA | 376.92 | +3.67% | +8.35% | -0.84% |
+| JPM | 300.34 | +2.85% | -0.94% | -8.98% |
+| XOM | 150.19 | +2.24% | -6.72% | -10.18% |
+| BRK-B | 564.67 | +1.16% | +0.20% | -3.76% |
+| AAPL | 328.20 | +0.50% | -3.87% | -6.74% |
 
-**Top gainers:** AGLT +21.50% · BMNR +15.94% · GLXY +15.02% · SITM +14.74% · CRDO +14.60% · MRNA +14.10% · ALAB +13.92% · PENG +13.87%
-**Top losers:** GRAL -8.81% · PPC -5.44% · FA -5.36% · JBS -5.42% · LEN-B -4.76% · CAR -4.70% · LEN -4.42% · SPOT -4.44%
-**Most active:** NVDA +12.16% · ANT +5.95% · SPCX +3.40% · SNDK +4.96% · IREN +9.07% · CIFR +11.59% · INTC +8.30% · CRWV +9.50%
+**Top gainers:** AGLT +20.33% · BMNR +16.32% · GLXY +14.80% · SITM +14.69% · MRNA +14.29% · CRDO +14.98% · ALAB +14.34% · KMX +14.05%
+**Top losers:** GRAL -8.85% · PPC -5.55% · FA -5.66% · JBS -5.20% · CAR -4.82% · LEN-B -4.94% · SPOT -4.62% · LEN -4.69%
+**Most active:** NVDA +12.19% · ANT +6.07% · SPCX +3.22% · SNDK +4.87% · IREN +9.50% · CIFR +11.61% · INTC +8.26% · CRWV +9.67%
 
-## 🟢 Insider Buys (1 new, 23 filings checked)
+## 🟢 Insider Buys (1 new, 25 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [JMIA](https://www.sec.gov/Archives/edgar/data/2118544/000206982226000002/0002069822-26-000002-index.htm) | Hiridjee Hassanein Shahreza | 10% Owner, Director | $1.31M | 3.1 | +2.3% | 2026-12-15 |
+| [COSM](https://www.sec.gov/Archives/edgar/data/1660125/000147793226007603/0001477932-26-007603-index.htm) | Siokas Grigorios | 10% Owner, Chief Executive Officer, Director | $75.00K | 5.4 | +4.0% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -139,12 +139,13 @@ Total mkt cap $1.73T (+2.03%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Oregon Bancorp declares $0.20 dividend](https://seekingalpha.com/news/4684070-oregon-bancorp-declares-0_20-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cintas targets $12.24B-$12.30B fiscal 2027 revenue as it raises adjusted EPS outlook to $5.55-$5.61](https://seekingalpha.com/news/4684067-cintas-targets-12_24b-12_30b-fiscal-2027-revenue-as-it-raises-adjusted-eps-outlook-to-5_55?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Ero Copper started Neutral at J.P. Morgan, with next chapter 'still distant'](https://seekingalpha.com/news/4684063-ero-copper-started-neutral-at-j-p-morgan-with-next-chapter-still-distant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [MapLight Therapeutics gains 16%, as biotech stocks surge](https://seekingalpha.com/news/4684054-maplight-therapeutics-gains-16-as-biotech-stocks-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Bgin Blockchain jumps 26%, extending rebound](https://seekingalpha.com/news/4684053-bgin-blockchain-jumps-26-extending-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Lennar forecasts about 70,000 home deliveries in fiscal 2027 amid weaker demand](https://seekingalpha.com/news/4684065-lennar-forecasts-about-70000-home-deliveries-in-fiscal-2027-amid-weaker-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Innovative Aerosystems outlines $27M-$29M Q1 2027 revenue outlook while targeting $250M midterm revenue](https://seekingalpha.com/news/4684064-innovative-aerosystems-outlines-27m-29m-q1-2027-revenue-outlook-while-targeting-250m-midterm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tech rally sends Quantum Corp. higher by 15%](https://seekingalpha.com/news/4684055-tech-rally-sends-quantum-corp-higher-by-15?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
