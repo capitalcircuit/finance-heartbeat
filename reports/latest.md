@@ -1,33 +1,30 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.73%, Nasdaq 100 +1.33% and Dow +0.31%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.69%, Nasdaq 100 +1.24% and Dow +0.29%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.87%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.56%; China Shenzhen Component +0.56%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.02%.
-
-**Europe**
-France CAC 40 −2.47%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.87%; China Shanghai Composite −0.45%; China Shenzhen Component +0.61%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.03%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.15 (+0.00%); Dollar-yuan (USD/CNY) 6.704 (−0.10%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 79.78 (+1.84%); Gold 3,702.00 (+1.74%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.16 (+0.01%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 79.90 (+1.99%); Gold 3,699.10 (+1.66%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
-China: China’s Pan-Asian Railway vision takes shape with Mekong River bridge deal
+China: China’s pan-Asian railway vision takes shape with Mekong River bridge deal
 Global: Wall Street is growing wary of AI debt. Here’s what it will still finance
 Europe: 'Life saver' soft play centres close as costs rise
 
 **Crypto**
-Bitcoin $45,065 (+1.65% in 24h, −30.4% in 30 days); Ether $1,404 (+1.02% in 24h, −23.4% in 30 days).
-Total market value $1.70T (−2.17%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,047 (+2.04% in 24h, −30.4% in 30 days); Ether $1,404 (+1.23% in 24h, −23.4% in 30 days).
+Total market value $1.70T (−1.63%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
+- Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +35,10 @@ Total market value $1.70T (−2.17%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.50 | -0.11% | +0.79% | +2.91% |
-| Gold | 3,701.80 | +1.73% | -1.17% | -4.20% |
-| Oil (WTI) | 79.78 | +1.84% | -2.60% | -7.24% |
-| Bitcoin | 45,065.00 | +1.65% | -4.02% | -30.54% |
+| Dollar Index | 106.51 | -0.10% | +0.80% | +2.92% |
+| Gold | 3,701.00 | +1.71% | -1.20% | -4.22% |
+| Oil (WTI) | 79.82 | +1.89% | -2.55% | -7.20% |
+| Bitcoin | 45,047.00 | +2.04% | -3.93% | -30.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +58,7 @@ Total market value $1.70T (−2.17%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -132,7 +129,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Protara Therapeutics plunges 21% premarket after pricing ~$75M public offering](https://seekingalpha.com/news/4683639-protara-therapeutics-plunges-21-premarket-after-pricing-75m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Skanska secures additional GBP 1.285B for European infrastructure project](https://seekingalpha.com/news/4683654-skanska-secures-additional-gbp-1285b-for-european-infrastructure-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
