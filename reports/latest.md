@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:28 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information
 Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.05 (−0.54%) · Gold 3,720.20 (+2.24%) · WTI 80.61 (+2.90%).
+UST 10Y 4.97% (+8 bp) · DXY 106.06 (−0.53%) · Gold 3,720.00 (+2.23%) · WTI 80.62 (+2.91%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
-VIX 20.39 (−3.38 pts); SPX 20-day realized 30.6%, implied discount of 10.2 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
+VIX 20.38 (−3.39 pts); SPX 20-day realized 30.6%, implied discount of 10.2 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.12% (Bitcoin +4.47%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Leaders: HOOD +12.12% (Bitcoin +4.42%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
 Laggards: LEN −5.49% (3.8x normal volume); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (with other information technology stocks).
 Relative volume (session vs. 20-day avg.): MRNA 4.3x, LEN 3.8x.
 
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,932 (+4.47% 24h, −27.7% 30d) · ETH $1,488 (+10.13% 24h, −16.8% 30d).
+BTC $45,922 (+4.42% 24h, −27.7% 30d) · ETH $1,491 (+10.36% 24h, −16.8% 30d).
 Total mkt cap $1.73T (+1.51%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
@@ -36,12 +36,12 @@ Total mkt cap $1.73T (+1.51%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.39 | -14.22% | -22.26% | -16.98% |
+| VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.05 | -0.54% | +0.36% | +2.47% |
-| Gold | 3,720.20 | +2.24% | -0.68% | -3.73% |
-| Oil (WTI) | 80.61 | +2.90% | -1.59% | -6.28% |
-| Bitcoin | 45,932.00 | +4.47% | -3.54% | -29.24% |
+| Dollar Index | 106.06 | -0.53% | +0.37% | +2.48% |
+| Gold | 3,720.00 | +2.23% | -0.69% | -3.73% |
+| Oil (WTI) | 80.62 | +2.91% | -1.57% | -6.27% |
+| Bitcoin | 45,922.00 | +4.42% | -3.58% | -29.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,12 +63,13 @@ Total mkt cap $1.73T (+1.51%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · INTC +9.21% · RIG +6.62%
 
-## 🟢 Insider Buys (3 new, 150 filings checked)
+## 🟢 Insider Buys (4 new, 150 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [TSSI](https://www.sec.gov/Archives/edgar/data/1369119/000165495426010638/0001654954-26-010638-index.htm) | Woodward Peter H | Director | $288.50K | 5.7 | +4117.6% | 2026-12-15 |
-| [TEN](https://www.sec.gov/Archives/edgar/data/1229508/000119312526501350/0001193125-26-501350-index.htm) | Tsakos Nikolaos | Chief Executive Officer, Director | $414.62K | 4.6 | +0.6% | 2026-12-15 |
-| [MIND](https://www.sec.gov/Archives/edgar/data/1062154/000143774926040168/0001437749-26-040168-index.htm) | Blum Peter H | Director | $35.00K | 3.0 | +5.1% | 2026-12-16 |
+| [LIF](https://www.sec.gov/Archives/edgar/data/1942029/000158176026000219/0001581760-26-000219-index.htm) | Antonoff Lauren | Chief Executive Officer, Director | $515.70K | 9.5 | +5.4% | 2026-12-16 |
+| [PYYX](https://www.sec.gov/Archives/edgar/data/1313756/000090266426004882/0000902664-26-004882-index.htm) | Owl Creek Asset Management, L.P. & Altman Jeffrey A | 10% Owner | $14.75M | 5.9 | +113.1% | 2026-12-15 |
+| [TCBX](https://www.sec.gov/Archives/edgar/data/1890874/000119312526501389/0001193125-26-501389-index.htm) | Bonnen Dennis | Director | $50.20K | 5.0 | +1.0% | 2026-12-17 |
+| [PLUG](https://www.sec.gov/Archives/edgar/data/1893770/000110465926138483/0001104659-26-138483-index.htm) | Crespo Jose Luis | CEO & President, Director | $50.25K | 4.2 | +12.3% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -97,6 +98,7 @@ Total mkt cap $1.73T (+1.51%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - **NKLR** (Terra Innovatum Global N.V.): 2 insiders, $1.48M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
+- **LIF** (Life360, Inc.): 2 insiders, $682.76K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
 - **ABSI** (Absci Corp): 2 insiders, $507.33K
@@ -120,6 +122,7 @@ Total mkt cap $1.73T (+1.51%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - **CVGI** (Commercial Vehicle Group, Inc.): 2 insiders, $123.10K
 - **TRBG** (Turbogen Ltd.): 2 insiders, $118.79K
 - **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
+- **TCBX** (Third Coast Bancshares, Inc.): 2 insiders, $99.97K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
 - **DLHC** (DLH Holdings Corp.): 2 insiders, $98.55K
 - **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
@@ -143,17 +146,15 @@ Total mkt cap $1.73T (+1.51%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Micron beats on earnings as revenue more than quadruples](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html)
-- [Onto Innovation advances 11% as chip stocks rally](https://seekingalpha.com/news/4684087-onto-innovation-advances-11-as-chip-stocks-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘Higher for longer’ still the base case, expect rotation away from growth to continue, says SA Analyst](https://seekingalpha.com/news/4684122-higher-for-longer-still-the-base-case-expect-rotation-away-from-growth-to-continue-says-sa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Calamos Dynamic Convertible and Income Fund declares $0.195 dividend](https://seekingalpha.com/news/4684124-calamos-dynamic-convertible-and-income-fund-declares-0_195-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Earnings Snapshot: Nike Q2 revenue falls 11% as China sales slump; reaffirms FY27 sales guide](https://seekingalpha.com/news/4684123-earnings-snapshot-nike-q2-revenue-falls-11-as-china-sales-slump-reaffirms-fy27-sales-guide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Whirlpool gains 10% amid $258M debt repurchase](https://seekingalpha.com/news/4684089-whirlpool-gains-10-amid-258m-debt-repurchase?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Axos Financial adds $100 million to stock repurchase authorization](https://seekingalpha.com/news/4684111-axos-financial-adds-100-million-to-stock-repurchase-authorization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nike misses earnings and revenue estimates as sales drop in all key markets](https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html)
-- [Calamos Global Dynamic Income Fund declares $0.06 dividend](https://seekingalpha.com/news/4684121-calamos-global-dynamic-income-fund-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rithm Capital Corp. 8.75 CUM SER F declares $0.5469 dividend](https://seekingalpha.com/news/4684138-rithm-capital-corp-8_75-cum-ser-f-declares-0_5469-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rithm Capital Corp. 8.750 CUM SER E declares $0.5469 dividend](https://seekingalpha.com/news/4684136-rithm-capital-corp-8_750-cum-ser-e-declares-0_5469-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rithm Capital Corp.PD declares $0.6814 dividend](https://seekingalpha.com/news/4684134-rithm-capital-corp-pd-declares-0_6814-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ondas gains 13%, continuing recent rebound](https://seekingalpha.com/news/4684091-ondas-gains-13-continuing-recent-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rithm Capital Corp. 6.375 PFD SER C declares $0.5998 dividend](https://seekingalpha.com/news/4684133-rithm-capital-corp-6_375-pfd-ser-c-declares-0_5998-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rithm Capital Corp. 7.125 SR B PFDp declares $0.6427 dividend](https://seekingalpha.com/news/4684132-rithm-capital-corp-7_125-sr-b-pfdp-declares-0_6427-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [NYC Council passes delivery bill that targets Amazon’s package network](https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html)
 - ['That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html)
+- [Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays](https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
