@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.22%, Nasdaq 100 +1.86% and Dow +0.52%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.21%, Nasdaq 100 +1.86% and Dow +0.51%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
 Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.27%.
 
 **Europe**
-Euro Stoxx 50 +1.16%; Germany DAX +1.05%; UK FTSE 100 +0.22%; France CAC 40 +0.24%.
+Euro Stoxx 50 +1.20%; Germany DAX +1.12%; UK FTSE 100 +0.26%; France CAC 40 +0.28%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.92 (−0.14%); Dollar-yuan (USD/CNY) 6.706 (−0.07%); Euro (EUR/USD) 1.071 (+0.33%); Oil (WTI) 79.31 (+1.76%); Gold 3,698.90 (+1.65%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 161.89 (−0.16%); Dollar-yuan (USD/CNY) 6.706 (−0.07%); Euro (EUR/USD) 1.071 (+0.38%); Oil (WTI) 79.15 (+1.55%); Gold 3,694.30 (+1.53%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Jeep maker Stellantis falls behind Renault in market cap as Chinese comp
 Europe: Poundland rescued in last-minute deal that will save more than 10,000 jobs
 
 **Crypto**
-Bitcoin $45,594 (+4.44% in 24h, −30.1% in 30 days); Ether $1,424 (+4.43% in 24h, −22.7% in 30 days).
-Total market value $1.70T (−0.47%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,480 (+4.05% in 24h, −30.1% in 30 days); Ether $1,423 (+4.20% in 24h, −22.7% in 30 days).
+Total market value $1.71T (+0.13%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,10 +38,10 @@ Total market value $1.70T (−0.47%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 21.88 | -7.95% | -16.58% | -10.91% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.29 | -0.31% | +0.58% | +2.70% |
-| Gold | 3,700.80 | +1.70% | -1.20% | -4.23% |
-| Oil (WTI) | 79.30 | +1.23% | -3.19% | -7.80% |
-| Bitcoin | 45,594.00 | +4.44% | -4.23% | -29.75% |
+| Dollar Index | 106.28 | -0.32% | +0.58% | +2.70% |
+| Gold | 3,695.70 | +1.56% | -1.34% | -4.36% |
+| Oil (WTI) | 79.29 | +1.21% | -3.20% | -7.81% |
+| Bitcoin | 45,480.00 | +4.05% | -4.57% | -30.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,12 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Top Glove Corporation Bhd. reports Q1 results](https://seekingalpha.com/news/4683740-top-glove-corporation-bhd-reports-q1-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Davion Healthcare P.L.C. GAAP EPS of -C$0.06](https://seekingalpha.com/news/4683739-davion-healthcare-plc-gaap-eps-of-c006?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Neptune Digital Assets reports FY results](https://seekingalpha.com/news/4683738-neptune-digital-assets-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds](https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
