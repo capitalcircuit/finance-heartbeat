@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:39 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.85% at 7,172.90, with 378 of 503 stocks higher. Information Technology leads (+4.19%) and Consumer Staples lags (+0.05%).
+The S&P 500 is up 3.00% at 7,183.50, with 390 of 503 stocks higher. Information Technology leads (+4.36%) and Consumer Staples lags (+0.16%).
 
 **Market**
-Nasdaq +3.85%, Dow +1.90% and Russell 2000 +2.17%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.13 (−0.46%); gold 3,726.80 (+2.42%); WTI crude 80.90 (+3.27%).
-The outlier across assets is S&P 500: +2.85%, a 2.1 standard deviation move.
+Nasdaq +4.00%, Dow +2.05% and Russell 2000 +2.14%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.09 (−0.49%); gold 3,730.50 (+2.52%); WTI crude 80.66 (+2.96%).
+The outlier across assets is S&P 500: +3.00%, a 2.2 standard deviation move.
 
 **Volatility**
-VIX 20.41 (−14.14%), below the S&P 500's 20-day realized volatility of 30.1%. The S&P 500 ETF (SPY) is 2.4% below its 200-day average; 2-day RSI 86.
+VIX 20.44 (−14.01%), below the S&P 500's 20-day realized volatility of 30.3%. The S&P 500 ETF (SPY) is 2.2% below its 200-day average; 2-day RSI 87.
 
 **Movers**
-Up: MRNA +13.33% (earnings or outlook news); NVDA +11.52% (with other chipmakers); BE +11.01% (an analyst rating change); STX +10.96% (with other information technology stocks).
-Down: LEN −4.66% (earnings or outlook news); CMG −3.41% (with other consumer discretionary stocks); RKT −3.05%; IT −2.78%.
+Up: MRNA +13.50% (earnings or outlook news); NVDA +11.85% (with other chipmakers); STX +11.32% (with other information technology stocks); BE +10.96% (an analyst rating change).
+Down: LEN −4.64% (earnings or outlook news); CMG −3.12% (with other consumer discretionary stocks); FICO −2.87%; RKT −2.80%.
 Heaviest volume against normal: MRNA 3.4×.
 
 **Filings**
@@ -23,45 +23,48 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,927 (+5.66% in 24h, −27.6% in 30 days); Ether $1,486 (+10.65% in 24h, −16.8% in 30 days).
+Bitcoin $45,934 (+5.31% in 24h, −27.6% in 30 days); Ether $1,488 (+10.56% in 24h, −16.8% in 30 days).
 Total market value $1.73T (+2.15%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,172.90 | +2.85% | +1.79% | -2.28% |
-| Nasdaq | 24,351.53 | +3.85% | +4.36% | +0.10% |
-| Dow | 48,826.80 | +1.90% | -0.65% | -3.81% |
-| Russell 2000 | 2,663.30 | +2.17% | +0.39% | -1.43% |
-| VIX | 20.41 | -14.14% | -22.19% | -16.90% |
-| 10Y Yield | 4.98 | +1.68% | +0.97% | -2.47% |
-| Dollar Index | 106.13 | -0.46% | +0.43% | +2.55% |
-| Gold | 3,726.80 | +2.42% | -0.51% | -3.56% |
-| Oil (WTI) | 80.90 | +3.27% | -1.23% | -5.94% |
-| Bitcoin | 45,927.00 | +5.66% | -3.62% | -29.30% |
+| S&P 500 | 7,183.50 | +3.00% | +1.94% | -2.14% |
+| Nasdaq | 24,387.43 | +4.00% | +4.51% | +0.24% |
+| Dow | 48,899.76 | +2.05% | -0.51% | -3.66% |
+| Russell 2000 | 2,662.46 | +2.14% | +0.36% | -1.46% |
+| VIX | 20.44 | -14.01% | -22.07% | -16.78% |
+| 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
+| Dollar Index | 106.09 | -0.49% | +0.40% | +2.52% |
+| Gold | 3,730.50 | +2.52% | -0.41% | -3.46% |
+| Oil (WTI) | 80.66 | +2.96% | -1.53% | -6.22% |
+| Bitcoin | 45,934.00 | +5.31% | -3.59% | -29.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.50 | +11.53% | +9.50% | -11.55% |
-| AVGO | 384.34 | +6.56% | +19.12% | +12.51% |
-| PLTR | 194.09 | +6.08% | +7.31% | +23.97% |
-| GOOGL | 279.94 | +5.24% | +2.93% | -0.09% |
-| META | 706.16 | +4.17% | +8.75% | +14.11% |
-| MSFT | 439.26 | +4.02% | -0.53% | -13.23% |
-| AMZN | 259.19 | +3.55% | +3.72% | +0.50% |
-| JPM | 300.43 | +2.88% | -0.91% | -8.95% |
-| TSLA | 372.78 | +2.54% | +7.16% | -1.93% |
-| XOM | 149.87 | +2.02% | -6.92% | -10.37% |
-| BRK-B | 563.06 | +0.88% | -0.09% | -4.04% |
-| AAPL | 328.63 | +0.63% | -3.75% | -6.61% |
+| NVDA | 137.92 | +11.88% | +9.84% | -11.28% |
+| AVGO | 384.83 | +6.70% | +19.27% | +12.66% |
+| PLTR | 194.42 | +6.26% | +7.49% | +24.18% |
+| GOOGL | 280.18 | +5.33% | +3.01% | -0.01% |
+| MSFT | 439.71 | +4.13% | -0.43% | -13.14% |
+| META | 704.99 | +3.99% | +8.57% | +13.92% |
+| AMZN | 259.48 | +3.67% | +3.84% | +0.62% |
+| JPM | 300.86 | +3.03% | -0.77% | -8.82% |
+| XOM | 150.06 | +2.15% | -6.80% | -10.26% |
+| BRK-B | 564.08 | +1.06% | +0.09% | -3.87% |
+| AAPL | 329.36 | +0.85% | -3.54% | -6.41% |
 
-**Top gainers:** AGLT +22.95% · BMNR +15.34% · GLXY +14.80% · SITM +14.50% · CRDO +14.06% · ALAB +14.05% · PENG +13.93% · KMX +13.46%
-**Top losers:** GRAL -9.15% · PPC -5.73% · JBS -5.75% · LEN-B -5.24% · FA -4.91% · ORKA -4.84% · LEN -4.68% · WIX -4.55%
-**Most active:** NVDA +11.53% · ANT +6.06% · SPCX +2.99% · IREN +8.87% · SNDK +4.98% · CIFR +11.99% · INTC +7.52% · CRWV +9.31%
+**Top gainers:** AGLT +23.02% · BMNR +15.91% · SITM +15.34% · GLXY +14.91% · CRDO +14.47% · PENG +14.34% · ALAB +14.17% · KMX +14.03%
+**Top losers:** GRAL -9.25% · PPC -5.83% · JBS -5.82% · LEN-B -4.77% · FA -4.82% · WIX -4.64% · LEN -4.64% · ORKA -4.12%
+**Most active:** NVDA +11.88% · ANT +6.27% · SPCX +3.02% · SNDK +5.37% · IREN +8.99% · CIFR +11.84% · INTC +8.14% · CRWV +9.73%
 
-## 🟢 Insider Buys (0 new, 23 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 30 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [GAIIX](https://www.sec.gov/Archives/edgar/data/2026098/000090019926000005/0000900199-26-000005-index.htm) | Gladstone David & Gladstone Companies, Inc. | 10% Owner, Chairman, Chief Executive Officer | $310.43K | 6.5 | +82.8% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -132,9 +135,14 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Oil prices surge 4% as Iran escalates attacks on Middle East tankers](https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html)
+- [Q32 Bio gains 14% alongside broader market advance](https://seekingalpha.com/news/4684056-q32-bio-gains-14-percent-alongside-broader-market-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says](https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories)
+- [Wave Life Sciences advances 13% as biotech peers rally](https://seekingalpha.com/news/4684057-wave-life-sciences-advances-13-percent-as-biotech-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Array Technologies raised ahead of Shoals merger, Solar Edge cut at Morgan Stanley](https://seekingalpha.com/news/4684049-array-technologies-raised-ahead-of-shoals-merger-solar-edge-cut-at-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Skydance Corporation advances 10% amid theatrical strategy spotlight](https://seekingalpha.com/news/4684060-skydance-corporation-advances-10-percent-amid-theatrical-strategy-spotlight?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [CarMax targets instant offer eligibility above 95% while piloting reconditioning SaaS in fiscal 2028](https://seekingalpha.com/news/4684061-carmax-targets-instant-offer-eligibility-above-95-percent-while-piloting-reconditioning-saas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Morgan Stanley arm adds to its investment in fintech Ramp](https://seekingalpha.com/news/4684050-morgan-stanley-arm-adds-to-its-investment-in-fintech-ramp?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Moderna retreats as analysts curb expectations for cancer shot in bladder cancer](https://seekingalpha.com/news/4684052-moderna-retreats-cancer-shot-data-bladder-cance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
