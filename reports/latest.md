@@ -1,21 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Thu 6:21 AM ET)_
-
 **Bottom line**
-U.S. index futures: S&P 500 +1.24%, Nasdaq 100 +1.90%, Dow +0.53% and Russell 2000 +0.54%. Largest S&P 500 pre-market move: LEN −6.96%.
+U.S. index futures: S&P 500 +1.21%, Nasdaq 100 +1.86%, Dow +0.50% and Russell 2000 +0.53%. Largest S&P 500 pre-market move: LEN −6.90%.
 
 **Movers**
-Up: NVDA +5.61%; COIN +5.46%; BE +5.43%; HOOD +5.11%; VRT +4.97%; LRCX +4.94%.
-Down: LEN −6.96%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; ACN −1.74%; GD −1.67%.
+Up: BE +5.13%; NVDA +5.05%; COIN +5.00%; HOOD +4.95%; SNDK +4.57%; TER +4.52%.
+Down: LEN −6.90%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 79.78 (+2.36%); Gold 3,694.00 (+1.52%); 10-year Treasury yield 4.89%; Dollar index 106.28 (−0.32%).
+Oil (WTI) 79.81 (+2.40%); Gold 3,694.40 (+1.53%); 10-year Treasury yield 4.89%; Dollar index 106.27 (−0.33%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.32%; Germany DAX +1.15%; UK FTSE 100 +0.39%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.22%; Germany DAX +1.02%; UK FTSE 100 +0.35%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -23,8 +21,8 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,716 (+4.32% in 24h, −29.4% in 30 days); Ether $1,436 (+4.79% in 24h, −21.4% in 30 days).
-Total market value $1.71T (+0.44%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,694 (+3.84% in 24h, −29.4% in 30 days); Ether $1,432 (+3.87% in 24h, −21.4% in 30 days).
+Total market value $1.72T (+0.52%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,12 +31,12 @@ Total market value $1.71T (+0.44%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.98 | -7.53% | -16.20% | -10.50% |
+| VIX | 22.08 | -7.11% | -15.82% | -10.10% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.27 | -0.32% | +0.57% | +2.69% |
-| Gold | 3,691.70 | +1.45% | -1.44% | -4.46% |
-| Oil (WTI) | 79.85 | +1.93% | -2.51% | -7.16% |
-| Bitcoin | 45,732.00 | +4.11% | -4.00% | -29.58% |
+| Dollar Index | 106.26 | -0.33% | +0.56% | +2.68% |
+| Gold | 3,693.10 | +1.49% | -1.41% | -4.43% |
+| Oil (WTI) | 79.74 | +1.79% | -2.65% | -7.29% |
+| Bitcoin | 45,694.00 | +3.84% | -4.13% | -29.68% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -129,11 +127,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Global Net Lease, Inc. 6.875% PFD SER B declares $0.4297 dividend](https://seekingalpha.com/news/4683757-global-net-lease-inc-6_875-percent-pfd-ser-b-declares-0_4297-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Global Net Lease, Inc. 7.375% CUM PFD E declares $0.4609 dividend](https://seekingalpha.com/news/4683756-global-net-lease-inc-7_375-percent-cum-pfd-e-declares-0_4609-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Global Net Lease, Inc. 7.50% CUM PFD D declares $0.4688 dividend](https://seekingalpha.com/news/4683755-global-net-lease-inc-7_50-percent-cum-pfd-d-declares-0_4688-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Global Net Lease Cum Red Preferred Registered Shs Series A declares $0.4531 dividend](https://seekingalpha.com/news/4683754-global-net-lease-cum-red-preferred-registered-shs-series-a-declares-0_4531-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Escalade acquires fishing accessories brand EGO Fishing](https://seekingalpha.com/news/4683752-escalade-acquires-fishing-accessories-brand-ego-fishing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first](https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories)
+- [Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund](https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
