@@ -1,33 +1,33 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.46%, Nasdaq 100 +0.80% and Dow +0.18%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.52%) to Taiwan TAIEX (+3.66%).
+U.S. index futures: S&P 500 +0.53%, Nasdaq 100 +0.91% and Dow +0.24%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.57%) to Taiwan TAIEX (+3.66%).
 
 **Asia**
-Japan Nikkei 225 +2.51%; Hong Kong Hang Seng −0.32%; China Shanghai Composite −0.12%; China Shenzhen Component +0.16%; South Korea KOSPI +1.37%; Taiwan TAIEX +3.66%; Australia ASX 200 −1.52%; India Sensex −0.16%.
+Japan Nikkei 225 +2.52%; Hong Kong Hang Seng −0.25%; China Shanghai Composite −0.12%; China Shenzhen Component +0.16%; South Korea KOSPI +1.39%; Taiwan TAIEX +3.66%; Australia ASX 200 −1.57%; India Sensex −0.45%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.16 (+0.00%); Dollar-yuan (USD/CNY) 6.715 (+0.07%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 79.94 (+2.04%); Gold 3,697.20 (+1.60%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.15 (+0.00%); Dollar-yuan (USD/CNY) 6.705 (−0.09%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.85 (+1.93%); Gold 3,697.50 (+1.61%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal
-China: Bridgewater’s flagship China fund may post first annual loss amid stock rout
+China: Passing the baton: how one bank is bridging the wealth handover to the next generation
 Global: Singapore non-oil exports growth plunges in November, missing expectations by a wide margin
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,051 (+0.72% in 24h, −30.9% in 30 days); Ether $1,396 (−0.31% in 24h, −23.5% in 30 days).
+Bitcoin $45,061 (+0.26% in 24h, −30.1% in 30 days); Ether $1,396 (−0.67% in 24h, −23.0% in 30 days).
 Total market value $1.70T (−2.52%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
 - Thursday before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
-- Thursday before the open: Cintas Corporation (CTAS) reports earnings; analysts expect EPS of $1.36.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,9 +39,9 @@ Total market value $1.70T (−2.52%); Bitcoin share 53.5%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.49 | +0.73% | +1.76% | +2.84% |
-| Gold | 3,695.50 | -1.14% | -2.80% | -4.09% |
-| Oil (WTI) | 79.96 | +5.10% | -2.50% | -6.72% |
-| Bitcoin | 45,051.00 | +0.72% | -4.00% | -30.53% |
+| Gold | 3,695.00 | -1.15% | -2.81% | -4.10% |
+| Oil (WTI) | 79.93 | +5.06% | -2.54% | -6.75% |
+| Bitcoin | 45,061.00 | +0.26% | -3.97% | -30.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.70T (−2.52%); Bitcoin share 53.5%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -130,9 +130,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [Singapore non-oil exports growth plunges in November, missing expectations by a wide margin](https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
