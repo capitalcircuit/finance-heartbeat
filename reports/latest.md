@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:56 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:05 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.95% at 7,179.75, with 395 of 503 stocks higher. Information Technology leads (+4.28%) and Consumer Staples lags (+0.13%).
+The S&P 500 is up 2.84% at 7,172.03, with 375 of 503 stocks higher. Information Technology leads (+4.20%) and Consumer Staples lags (−0.03%).
 
 **Market**
-Nasdaq +3.94%, Dow +1.99% and Russell 2000 +2.27%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.17 (−0.42%); gold 3,723.10 (+2.32%); WTI crude 80.52 (+2.78%).
-The outlier across assets is S&P 500: +2.95%, a 2.2 standard deviation move.
+Nasdaq +3.83%, Dow +1.88% and Russell 2000 +2.25%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.16 (−0.43%); gold 3,728.30 (+2.46%); WTI crude 80.70 (+3.01%).
+The outlier across assets is S&P 500: +2.84%, a 2.1 standard deviation move.
 
 **Volatility**
-VIX 20.49 (−13.80%), below the S&P 500's 20-day realized volatility of 30.3%. The S&P 500 ETF (SPY) is 2.2% below its 200-day average; 2-day RSI 86.
+VIX 20.48 (−13.84%), below the S&P 500's 20-day realized volatility of 30.1%. The S&P 500 ETF (SPY) is 2.4% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +19.09% (earnings or outlook news); NVDA +11.48% (with other chipmakers); BE +11.36% (an analyst rating change); MPWR +10.52% (with other information technology stocks).
-Down: LEN −3.58% (earnings or outlook news); IT −3.48% (with other information technology stocks); ACN −3.02% (with other information technology stocks); NDSN −2.91%.
+Up: MRNA +17.91% (earnings or outlook news); NVDA +11.83% (with other chipmakers); BE +11.75% (an analyst rating change); MPWR +10.58% (with other information technology stocks).
+Down: LEN −4.20% (2.5x normal volume); IT −3.63% (with other information technology stocks); ACN −3.30% (earnings or outlook news); CMG −3.13% (with other consumer discretionary stocks).
 Heaviest volume against normal: MRNA 3.2×.
 
 **Filings**
@@ -23,44 +23,43 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,167 (+6.56% in 24h, −27.5% in 30 days); Ether $1,487 (+11.05% in 24h, −16.1% in 30 days).
-Total market value $1.74T (+3.68%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $46,113 (+6.28% in 24h, −27.6% in 30 days); Ether $1,484 (+10.60% in 24h, −16.8% in 30 days).
+Total market value $1.74T (+3.71%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,179.75 | +2.95% | +1.89% | -2.19% |
-| Nasdaq | 24,373.22 | +3.94% | +4.45% | +0.18% |
-| Dow | 48,871.71 | +1.99% | -0.56% | -3.72% |
-| Russell 2000 | 2,665.82 | +2.27% | +0.48% | -1.33% |
-| VIX | 20.49 | -13.80% | -21.88% | -16.57% |
+| S&P 500 | 7,172.03 | +2.84% | +1.78% | -2.30% |
+| Nasdaq | 24,345.80 | +3.83% | +4.33% | +0.07% |
+| Dow | 48,814.86 | +1.88% | -0.68% | -3.83% |
+| Russell 2000 | 2,665.39 | +2.25% | +0.47% | -1.35% |
+| VIX | 20.48 | -13.84% | -21.92% | -16.61% |
 | 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
-| Dollar Index | 106.17 | -0.42% | +0.48% | +2.59% |
-| Gold | 3,723.10 | +2.32% | -0.61% | -3.65% |
-| Oil (WTI) | 80.52 | +2.78% | -1.70% | -6.38% |
-| Bitcoin | 46,167.00 | +6.56% | -3.06% | -28.89% |
+| Dollar Index | 106.16 | -0.43% | +0.46% | +2.58% |
+| Gold | 3,728.30 | +2.46% | -0.47% | -3.52% |
+| Oil (WTI) | 80.70 | +3.01% | -1.48% | -6.17% |
+| Bitcoin | 46,113.00 | +6.28% | -3.16% | -28.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.45 | +11.49% | +9.46% | -11.58% |
-| AVGO | 384.85 | +6.70% | +19.27% | +12.66% |
-| PLTR | 193.71 | +5.87% | +7.10% | +23.73% |
-| GOOGL | 279.66 | +5.14% | +2.82% | -0.19% |
-| META | 708.36 | +4.49% | +9.09% | +14.46% |
-| MSFT | 440.45 | +4.30% | -0.26% | -12.99% |
-| TSLA | 377.05 | +3.71% | +8.39% | -0.81% |
-| AMZN | 259.15 | +3.54% | +3.71% | +0.49% |
-| JPM | 300.57 | +2.93% | -0.86% | -8.91% |
-| XOM | 149.51 | +1.78% | -7.14% | -10.59% |
-| BRK-B | 563.71 | +0.99% | +0.03% | -3.93% |
-| AAPL | 328.89 | +0.71% | -3.67% | -6.54% |
+| NVDA | 137.69 | +11.69% | +9.66% | -11.43% |
+| AVGO | 384.41 | +6.58% | +19.14% | +12.53% |
+| PLTR | 193.66 | +5.85% | +7.07% | +23.69% |
+| GOOGL | 279.36 | +5.02% | +2.71% | -0.30% |
+| META | 706.16 | +4.17% | +8.75% | +14.10% |
+| MSFT | 439.86 | +4.16% | -0.40% | -13.11% |
+| AMZN | 259.24 | +3.58% | +3.74% | +0.52% |
+| TSLA | 375.76 | +3.36% | +8.02% | -1.14% |
+| JPM | 300.36 | +2.86% | -0.93% | -8.97% |
+| XOM | 149.60 | +1.84% | -7.09% | -10.53% |
+| BRK-B | 563.51 | +0.96% | -0.01% | -3.96% |
 
-**Top gainers:** AGLT +23.15% · MRNA +18.90% · BMNR +15.53% · SITM +14.69% · ALAB +14.48% · CRDO +13.70% · PENG +13.41% · KMX +13.56%
-**Top losers:** GRAL -8.47% · WIX -5.83% · FA -5.57% · PPC -5.37% · SPHR -5.17% · JBS -4.99% · SPOT -4.52% · HNI -4.10%
-**Most active:** NVDA +11.49% · ANT +4.72% · IREN +9.48% · SNDK +5.80% · SPCX +2.82% · CIFR +11.79% · INTC +8.45% · CRWV +9.11%
+**Top gainers:** AGLT +22.37% · MRNA +17.95% · BMNR +15.53% · SITM +14.75% · ALAB +14.24% · KMX +13.89% · GLXY +13.58% · CRDO +13.62%
+**Top losers:** GRAL -8.93% · PPC -5.85% · WIX -5.92% · FA -5.71% · JBS -5.31% · SPOT -4.69% · SPHR -3.62% · HNI -4.18%
+**Most active:** NVDA +11.69% · ANT +4.78% · IREN +9.28% · SPCX +2.48% · SNDK +5.48% · CIFR +11.91% · INTC +8.29% · CRWV +9.10%
 
-## 🟢 Insider Buys (0 new, 26 filings checked)
+## 🟢 Insider Buys (0 new, 21 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,13 +130,14 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)
+- [Microchip Technology climbs 6% alongside broad technology advance](https://seekingalpha.com/news/4684025-microchip-technology-climbs-6-alongside-broad-technology-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Synopsys climbs 5% amid broader market rally](https://seekingalpha.com/news/4684034-synopsys-climbs-5-amid-broader-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tradr 2X Long NVTS Daily ETF declares $0.0165 dividend](https://seekingalpha.com/news/4684033-tradr-2x-long-nvts-daily-etf-declares-0_0165-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tradr 2X Short SNDK Daily ETF declares $1.018 dividend](https://seekingalpha.com/news/4684032-tradr-2x-short-sndk-daily-etf-declares-1_018-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tradr 2X Short NBIS Daily ETF declares $3.057 dividend](https://seekingalpha.com/news/4684031-tradr-2x-short-nbis-daily-etf-declares-3_057-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Google partners with Intel, Nivida, Apple to increase efficiency of on-device AI](https://seekingalpha.com/news/4684018-google-partners-with-intel-nivida-apple-to-increase-efficiency-of-on-device-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Roundhill Russell 2000 0DTE Covered Call Strat ETF declares $0.1094 dividend](https://seekingalpha.com/news/4684030-roundhill-russell-2000-0dte-covered-call-strat-etf-declares-0_1094-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill Nasdaq-100 0DTE Covered Call Strat ETF declares $0.1223 dividend](https://seekingalpha.com/news/4684029-roundhill-nasdaqminus-100-0dte-covered-call-strat-etf-declares-0_1223-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill S&P 500 0DTE Covered Call Strategy ETF declares $0.1388 dividend](https://seekingalpha.com/news/4684028-roundhill-s-and-p-500-0dte-covered-call-strategy-etf-declares-0_1388-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MGM Resorts International climbs 5% as broader market advances](https://seekingalpha.com/news/4684026-mgm-resorts-international-climbs-5-as-broader-market-advances?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Principal International Equity ETF declares $0.5323 dividend](https://seekingalpha.com/news/4684027-principal-international-equity-etf-declares-0_5323-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cadence Design Systems climbs 5% amid broader market rally](https://seekingalpha.com/news/4684020-cadence-design-systems-climbs-5-amid-broader-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
