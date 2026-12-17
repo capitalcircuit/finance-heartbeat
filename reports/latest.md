@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.25%, Nasdaq 100 +1.91% and Dow +0.56%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.22%, Nasdaq 100 +1.85% and Dow +0.55%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.27%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.28%.
 
 **Europe**
-Euro Stoxx 50 +1.38%; Germany DAX +1.27%; UK FTSE 100 +0.39%; France CAC 40 +0.46%.
+Euro Stoxx 50 +1.36%; Germany DAX +1.27%; UK FTSE 100 +0.39%; France CAC 40 +0.43%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.93 (−0.14%); Dollar-yuan (USD/CNY) 6.698 (−0.19%); Euro (EUR/USD) 1.07 (+0.27%); Oil (WTI) 79.25 (+1.68%); Gold 3,699.70 (+1.67%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 161.93 (−0.13%); Dollar-yuan (USD/CNY) 6.707 (−0.05%); Euro (EUR/USD) 1.07 (+0.26%); Oil (WTI) 79.22 (+1.64%); Gold 3,697.50 (+1.61%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,7 +21,7 @@ Global: Wall Street is growing wary of AI debt. Here’s what it will still fina
 Europe: Poundland rescued in last-minute deal that will save more than 10,000 jobs
 
 **Crypto**
-Bitcoin $44,938 (+2.65% in 24h, −30.1% in 30 days); Ether $1,407 (+2.88% in 24h, −22.7% in 30 days).
+Bitcoin $44,970 (+2.74% in 24h, −30.1% in 30 days); Ether $1,408 (+3.05% in 24h, −22.7% in 30 days).
 Total market value $1.70T (−1.49%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -36,12 +36,12 @@ Total market value $1.70T (−1.49%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.96 | -7.61% | -16.28% | -10.59% |
+| VIX | 21.92 | -7.78% | -16.43% | -10.75% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.28 | -0.31% | +0.58% | +2.70% |
-| Gold | 3,699.90 | +1.68% | -1.23% | -4.25% |
-| Oil (WTI) | 79.18 | +1.07% | -3.33% | -7.94% |
-| Bitcoin | 44,938.00 | +2.65% | -5.70% | -30.83% |
+| Dollar Index | 106.28 | -0.32% | +0.58% | +2.70% |
+| Gold | 3,699.50 | +1.67% | -1.24% | -4.26% |
+| Oil (WTI) | 79.16 | +1.05% | -3.36% | -7.96% |
+| Bitcoin | 44,970.00 | +2.74% | -5.33% | -30.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
