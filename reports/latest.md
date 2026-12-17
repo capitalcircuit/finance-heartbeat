@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:12 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.33%, Nasdaq 100 +1.95%, Dow +0.71% and Russell 2000 +0.80%. Largest S&P 500 pre-market move: MRNA +22.27%.
+U.S. index futures: S&P 500 +1.33%, Nasdaq 100 +1.94%, Dow +0.70% and Russell 2000 +0.78%. Largest S&P 500 pre-market move: MRNA +21.53%.
 
 **Movers**
-Up: MRNA +22.27%; P +5.42%; TER +5.39%; BE +5.35%; SNDK +5.31%; ACN +5.23%.
-Down: LEN −7.54%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; PHM −2.36%; DHI −2.13%.
+Up: MRNA +21.53%; P +5.42%; SNDK +5.41%; TER +5.39%; BE +5.31%; VRT +5.09%.
+Down: LEN −7.24%; TKO −6.13%; GRMN −2.71%; PHM −2.36%; DHI −2.13%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 80.39 (+3.14%); Gold 3,710.40 (+1.97%); 10-year Treasury yield 4.89%; Dollar index 106.14 (−0.45%).
+Oil (WTI) 80.42 (+3.18%); Gold 3,715.20 (+2.10%); 10-year Treasury yield 4.89%; Dollar index 106.16 (−0.43%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.36%; Germany DAX +1.15%; UK FTSE 100 +0.77%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.41%; Germany DAX +1.18%; UK FTSE 100 +0.75%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -21,7 +21,7 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,549 (+3.64% in 24h, −29.8% in 30 days); Ether $1,440 (+4.84% in 24h, −20.9% in 30 days).
+Bitcoin $45,562 (+3.86% in 24h, −29.8% in 30 days); Ether $1,441 (+5.03% in 24h, −20.9% in 30 days).
 Total market value $1.72T (−0.07%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +31,12 @@ Total market value $1.72T (−0.07%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.95 | -7.66% | -16.32% | -10.63% |
+| VIX | 21.90 | -7.87% | -16.51% | -10.83% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.14 | -0.45% | +0.44% | +2.56% |
-| Gold | 3,710.80 | +1.98% | -0.93% | -3.97% |
-| Oil (WTI) | 80.25 | +2.44% | -2.03% | -6.70% |
-| Bitcoin | 45,549.00 | +3.64% | -4.33% | -29.82% |
+| Dollar Index | 106.15 | -0.44% | +0.45% | +2.57% |
+| Gold | 3,713.70 | +2.06% | -0.86% | -3.89% |
+| Oil (WTI) | 80.36 | +2.58% | -1.89% | -6.57% |
+| Bitcoin | 45,562.00 | +3.86% | -4.38% | -29.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,9 +56,9 @@ Total market value $1.72T (−0.07%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -127,9 +127,11 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [J.Jill enters agreement with largest shareholder to support $25M buyback program](https://seekingalpha.com/news/4683810-j-jill-enters-agreement-with-largest-shareholder-to-support-25m-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll](https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories)
-- [Music labels seek to challenge OpenAI court win in India over AI training: report](https://seekingalpha.com/news/4683801-music-labels-seek-to-challenge-openai-court-win-in-india-over-ai-training-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [European Central Bank follows Fed with interest rate hike](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)
+- [Micron's options prices in 6.8% post-earnings swing; Wells Fargo cuts target](https://seekingalpha.com/news/4683800-microns-options-prices-in-68-post-earnings-swing-wells-fargo-cuts-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ramp Metals increases private placement to $4.78M](https://seekingalpha.com/news/4683813-ramp-metals-increases-private-placement-to-4_78m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Arqit Quantum reports FY results](https://seekingalpha.com/news/4683814-arqit-quantum-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Microbix Biosystems GAAP EPS of -$0.03, revenue of $16.60M beats by $13.44M](https://seekingalpha.com/news/4683812-microbix-biosystems-gaap-eps-of-0_03-revenue-of-16_60m-beats-by-13_44m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
