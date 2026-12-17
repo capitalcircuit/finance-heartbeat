@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:21 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:28 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +3.14% at 7,193.22 intraday; 400 of 503 constituents higher. Information Technology leads (+4.63%), Consumer Staples lags (+0.27%).
+SPX +3.13% at 7,192.19 intraday; 403 of 503 constituents higher. Information Technology leads (+4.64%), Consumer Staples lags (+0.26%).
 
 **Equities**
-Nasdaq Comp. +4.12% · INDU +2.15% · RTY +2.32%. Internals: A/D 400/103 · 50% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +1.83% vs. index +3.14% (narrow leadership).
+Nasdaq Comp. +4.12% · INDU +2.11% · RTY +2.32%. Internals: A/D 403/100 · 50% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +1.86% vs. index +3.13% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.55%) · Gold 3,728.60 (+2.47%) · WTI 80.62 (+2.91%).
-Largest move vs. 60-day vol: SPX +3.14% (2.3σ).
+UST 10Y 4.97% (+8 bp) · DXY 106.05 (−0.54%) · Gold 3,728.90 (+2.48%) · WTI 80.69 (+3.00%).
+Largest move vs. 60-day vol: SPX +3.13% (2.3σ).
 
 **Volatility**
-VIX 20.16 (−3.61 pts); SPX 20-day realized 30.5%, implied discount of 10.3 vol pts. SPY 2.1% below its 200-day MA; RSI(2) 87.
+SPY 2.1% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: NVDA +12.20% (with other chipmakers); MRNA +11.96% (earnings or outlook news); STX +11.51% (with other information technology stocks); COHR +11.33% (with other information technology stocks).
-Laggards: LEN −4.65% (earnings or outlook news); RKT −3.35%; FICO −3.05%; TKO −2.96%.
-Relative volume (session vs. 20-day avg.): MRNA 3.6x.
+Leaders: NVDA +12.09% (with other chipmakers); MRNA +12.05% (earnings or outlook news); COHR +11.53% (with other information technology stocks); BE +11.34% (Industrials sector +1.79%).
+Laggards: LEN −4.52% (earnings or outlook news); TKO −3.41%; RKT −3.32%; FICO −3.16%.
+Relative volume (session vs. 20-day avg.): MRNA 3.7x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -26,48 +26,46 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,919 (+5.07% 24h, −28.0% 30d) · ETH $1,490 (+10.30% 24h, −16.8% 30d).
-Total mkt cap $1.74T (+1.61%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $46,075 (+5.30% 24h, −28.0% 30d) · ETH $1,492 (+10.38% 24h, −16.8% 30d).
+Total mkt cap $1.74T (+1.82%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,193.22 | +3.14% | +2.08% | -2.01% |
-| Nasdaq | 24,413.69 | +4.12% | +4.63% | +0.35% |
-| Dow | 48,948.40 | +2.15% | -0.41% | -3.57% |
-| Russell 2000 | 2,667.21 | +2.32% | +0.53% | -1.28% |
-| VIX | 20.16 | -15.19% | -23.14% | -17.92% |
+| S&P 500 | 7,192.19 | +3.13% | +2.07% | -2.02% |
+| Nasdaq | 24,413.50 | +4.12% | +4.62% | +0.35% |
+| Dow | 48,928.42 | +2.11% | -0.45% | -3.61% |
+| Russell 2000 | 2,667.12 | +2.32% | +0.53% | -1.29% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.03 | -0.55% | +0.34% | +2.45% |
-| Gold | 3,728.60 | +2.47% | -0.46% | -3.51% |
-| Oil (WTI) | 80.62 | +2.91% | -1.57% | -6.27% |
-| Bitcoin | 45,919.00 | +5.07% | -3.28% | -29.05% |
+| Dollar Index | 106.05 | -0.54% | +0.36% | +2.47% |
+| Gold | 3,728.90 | +2.48% | -0.45% | -3.50% |
+| Oil (WTI) | 80.69 | +3.00% | -1.49% | -6.19% |
+| Bitcoin | 46,075.00 | +5.30% | -3.18% | -28.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 138.31 | +12.20% | +10.15% | -11.03% |
-| AVGO | 385.83 | +6.97% | +19.58% | +12.95% |
-| PLTR | 195.58 | +6.90% | +8.13% | +24.92% |
-| GOOGL | 280.48 | +5.44% | +3.12% | +0.10% |
-| MSFT | 440.77 | +4.38% | -0.19% | -12.93% |
-| META | 702.51 | +3.63% | +8.19% | +13.51% |
-| AMZN | 259.29 | +3.60% | +3.76% | +0.54% |
-| TSLA | 376.47 | +3.55% | +8.22% | -0.96% |
-| JPM | 301.05 | +3.10% | -0.70% | -8.76% |
-| XOM | 150.28 | +2.30% | -6.67% | -10.13% |
-| BRK-B | 564.62 | +1.16% | +0.19% | -3.77% |
-| AAPL | 328.71 | +0.66% | -3.72% | -6.59% |
+| NVDA | 138.25 | +12.14% | +10.10% | -11.07% |
+| PLTR | 195.75 | +6.99% | +8.23% | +25.04% |
+| AVGO | 385.77 | +6.96% | +19.56% | +12.93% |
+| GOOGL | 280.44 | +5.43% | +3.11% | +0.09% |
+| MSFT | 440.08 | +4.21% | -0.34% | -13.07% |
+| META | 703.24 | +3.74% | +8.30% | +13.63% |
+| AMZN | 259.27 | +3.59% | +3.76% | +0.54% |
+| TSLA | 376.59 | +3.58% | +8.26% | -0.93% |
+| JPM | 300.65 | +2.96% | -0.83% | -8.88% |
+| XOM | 150.34 | +2.34% | -6.63% | -10.09% |
+| BRK-B | 564.42 | +1.12% | +0.16% | -3.81% |
+| AAPL | 328.78 | +0.68% | -3.71% | -6.57% |
 
-**Top gainers:** AGLT +20.72% · BMNR +16.64% · CRDO +15.86% · GLXY +15.08% · KMX +15.30% · SITM +14.69% · ALAB +14.51% · PENG +13.83%
-**Top losers:** GRAL -8.87% · FA -5.85% · JBS -5.42% · PPC -4.99% · CAR -4.94% · LEN-B -4.80% · SPOT -4.66% · TGLS -4.52%
-**Most active:** NVDA +12.20% · ANT +5.75% · SPCX +2.70% · SNDK +5.31% · IREN +9.60% · CIFR +11.91% · INTC +8.44% · CRWV +9.00%
+**Top gainers:** AGLT +22.28% · BMNR +16.93% · CRDO +16.23% · GLXY +15.74% · ALAB +14.81% · KMX +14.75% · SITM +14.56% · PENG +14.35%
+**Top losers:** GRAL -9.26% · FA -5.96% · JBS -5.24% · CAR -5.02% · LEN-B -4.86% · PPC -4.72% · LEN -4.60% · TGLS -4.59%
+**Most active:** NVDA +12.14% · ANT +5.82% · SPCX +2.86% · SNDK +5.67% · IREN +9.56% · CIFR +12.22% · INTC +8.52% · CRWV +8.95%
 
-## 🟢 Insider Buys (3 new, 24 filings checked)
+## 🟢 Insider Buys (2 new, 14 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [EQBK](https://www.sec.gov/Archives/edgar/data/2133000/000213300026000009/0002133000-26-000009-index.htm) | Rogerson Donald Scott | Director | $62.12K | 6.0 | +14.8% | 2026-12-16 |
-| [COSM](https://www.sec.gov/Archives/edgar/data/1660125/000147793226007603/0001477932-26-007603-index.htm) | Siokas Grigorios | 10% Owner, Chief Executive Officer, Director | $75.00K | 5.4 | +4.0% | 2026-12-16 |
 | [TPYTX](https://www.sec.gov/Archives/edgar/data/2036272/000153153626000003/0001531536-26-000003-index.htm) | Rogers Victoria B | Director | $50.00K | 1.7 |  | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -141,12 +139,13 @@ Total mkt cap $1.74T (+1.61%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Donegal Group declares $0.175 dividend](https://seekingalpha.com/news/4684079-donegal-group-declares-0_175-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Donegal Group declares $0.1925 dividend](https://seekingalpha.com/news/4684078-donegal-group-declares-0_1925-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Northeast Community Bancorp declares $0.25/share & special cash dividend of $0.25 /share](https://seekingalpha.com/news/4684076-northeast-community-bancorp-declares-025share-special-cash-dividend-of-025-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nike gets worst Momentum Grade among large-cap consumer discretionary stocks](https://seekingalpha.com/news/4683875-nike-gets-worst-momentum-grade-among-large-cap-consumer-discretionary-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Meta's 2027 strategy includes push into enterprise AI services](https://seekingalpha.com/news/4684066-metas-2027-strategy-includes-push-into-enterprise-ai-services?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [New York Times declares $0.23 dividend](https://seekingalpha.com/news/4684073-new-york-times-declares-0_23-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Senate overrides Trump’s veto of Epstein files making it law](https://seekingalpha.com/news/4684071-senate-overrides-trumps-veto-of-epstein-files-making-it-law?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oregon Bancorp declares $0.20 dividend](https://seekingalpha.com/news/4684070-oregon-bancorp-declares-0_20-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cintas targets $12.24B-$12.30B fiscal 2027 revenue as it raises adjusted EPS outlook to $5.55-$5.61](https://seekingalpha.com/news/4684067-cintas-targets-12_24b-12_30b-fiscal-2027-revenue-as-it-raises-adjusted-eps-outlook-to-5_55?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
