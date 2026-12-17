@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.19%, Nasdaq 100 +1.77% and Dow +0.55%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.17%, Nasdaq 100 +1.77% and Dow +0.49%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
 Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.27%.
 
 **Europe**
-Euro Stoxx 50 +1.33%; Germany DAX +1.24%; UK FTSE 100 +0.36%; France CAC 40 +0.40%.
+Euro Stoxx 50 +1.27%; Germany DAX +1.19%; UK FTSE 100 +0.30%; France CAC 40 +0.34%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.94 (−0.13%); Dollar-yuan (USD/CNY) 6.706 (−0.07%); Euro (EUR/USD) 1.071 (+0.29%); Oil (WTI) 79.37 (+1.83%); Gold 3,704.60 (+1.81%); 10-year Treasury yield 4.89%.
+Euro (EUR/USD) 1.071 (+0.29%); Oil (WTI) 79.27 (+1.71%); Gold 3,704.10 (+1.79%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
-China: Chinese investment in East Timor declines after offshore field runs out of gas: analysts
+China: Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss
 Global: Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites
 Europe: Poundland rescued in last-minute deal that will save more than 10,000 jobs
 
 **Crypto**
-Bitcoin $45,175 (+3.03% in 24h, −30.1% in 30 days); Ether $1,412 (+3.19% in 24h, −22.7% in 30 days).
-Total market value $1.70T (−0.55%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,259 (+3.47% in 24h, −30.1% in 30 days); Ether $1,412 (+3.27% in 24h, −22.7% in 30 days).
+Total market value $1.70T (−0.47%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -36,12 +36,12 @@ Total market value $1.70T (−0.55%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.88 | -7.95% | -16.58% | -10.91% |
+| VIX | 21.85 | -8.08% | -16.70% | -11.03% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.28 | -0.32% | +0.57% | +2.69% |
-| Gold | 3,704.70 | +1.81% | -1.10% | -4.13% |
-| Oil (WTI) | 79.22 | +1.12% | -3.28% | -7.89% |
-| Bitcoin | 45,175.00 | +3.03% | -5.09% | -30.38% |
+| Dollar Index | 106.27 | -0.32% | +0.57% | +2.69% |
+| Gold | 3,704.80 | +1.81% | -1.09% | -4.13% |
+| Oil (WTI) | 79.32 | +1.25% | -3.16% | -7.78% |
+| Bitcoin | 45,259.00 | +3.47% | -4.51% | -29.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,8 +53,8 @@ Total market value $1.70T (−0.55%); Bitcoin share 53.3%; Fear & Greed index 8,
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
+| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
-| AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
 | MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
 
@@ -131,8 +131,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Tactical Resources Corp. GAAP EPS of $0.19](https://seekingalpha.com/news/4683736-tactical-resources-corp-gaap-eps-of-019?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Klarna's long-time investor Heartland buys 9.2M shares for ~$128M](https://seekingalpha.com/news/4683732-klarnas-long-time-investor-heartland-buys-92m-shares-for-128m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Yuanbao GAAP EPADS of $1.39, revenue of $214.2M](https://seekingalpha.com/news/4683737-yuanbao-gaap-epads-of-139-revenue-of-2142m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
