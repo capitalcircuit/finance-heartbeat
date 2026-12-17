@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.03%, Nasdaq 100 +1.54%, Dow +0.46% and Russell 2000 +0.53%. Largest S&P 500 pre-market move: MRNA +22.27%.
+U.S. index futures: S&P 500 +1.05%, Nasdaq 100 +1.54%, Dow +0.44% and Russell 2000 +0.50%. Largest S&P 500 pre-market move: MRNA +21.72%.
 
 **Movers**
-Up: MRNA +22.27%; ILMN +5.06%; BE +4.99%; NVDA +4.76%; HOOD +4.72%; P +4.71%.
-Down: LEN −7.07%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; HUM −1.76%.
+Up: MRNA +21.72%; ILMN +5.06%; NVDA +5.04%; BE +4.99%; VRT +4.92%; HOOD +4.79%.
+Down: LEN −7.59%; TKO −6.13%; GRMN −2.71%; PHM −2.30%; RKT −2.14%; DHI −1.99%.
 
 **Macro**
-Oil (WTI) 80.34 (+3.08%); Gold 3,701.20 (+1.71%); 10-year Treasury yield 4.94%; Dollar index 106.20 (−0.39%).
+Oil (WTI) 80.43 (+3.19%); Gold 3,696.80 (+1.59%); 10-year Treasury yield 4.94%; Dollar index 106.17 (−0.42%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.10%; Germany DAX +0.96%; UK FTSE 100 +0.50%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.08%; Germany DAX +0.90%; UK FTSE 100 +0.46%.
 
 **Today**
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,482 (+3.90% in 24h, −29.8% in 30 days); Ether $1,440 (+5.28% in 24h, −20.9% in 30 days).
+Bitcoin $45,534 (+3.97% in 24h, −29.8% in 30 days); Ether $1,442 (+5.43% in 24h, −20.9% in 30 days).
 Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -30,12 +30,12 @@ Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.17 | -6.73% | -15.48% | -9.73% |
-| 10Y Yield | 4.95 | +1.02% | +0.32% | -3.10% |
-| Dollar Index | 106.21 | -0.38% | +0.51% | +2.63% |
-| Gold | 3,700.60 | +1.70% | -1.21% | -4.23% |
-| Oil (WTI) | 80.31 | +2.51% | -1.95% | -6.63% |
-| Bitcoin | 45,482.00 | +3.90% | -4.59% | -30.01% |
+| VIX | 22.20 | -6.60% | -15.36% | -9.61% |
+| 10Y Yield | 4.94 | +0.90% | +0.20% | -3.21% |
+| Dollar Index | 106.19 | -0.40% | +0.49% | +2.61% |
+| Gold | 3,695.20 | +1.55% | -1.35% | -4.37% |
+| Oil (WTI) | 80.40 | +2.63% | -1.84% | -6.52% |
+| Bitcoin | 45,534.00 | +3.97% | -4.41% | -29.88% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -47,7 +47,6 @@ Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8,
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
-| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
@@ -57,7 +56,7 @@ Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -126,10 +125,10 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Micron downgraded at Wells Fargo on limited upside potential; AMD, Broadcom top picks](https://seekingalpha.com/news/4683838-micron-downgraded-at-wells-fargo-on-limited-upside-potential-amd-broadcom-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump family crypto holdings lose nearly $4B in paper wealth, plunging 88% this year](https://seekingalpha.com/news/4683830-trump-family-crypto-holdings-lose-nearly-4b-in-paper-wealth-plunging-88-this-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [5 stocks to watch on Thursday: MU, MRNA, MRK, AMZN, and NKE](https://seekingalpha.com/news/4683836-5-stocks-to-watch-on-thursday-mu-mrna-mrk-amzn-and-nke?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Altius announces $21.5M royalty investment to Great Bay Renewables](https://seekingalpha.com/news/4683818-altius-announces-215m-royalty-investment-to-great-bay-renewables?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids](https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html)
+- [ReTo Eco-Solutions announces 1-for-50 share consolidation](https://seekingalpha.com/news/4683840-reto-eco-solutions-announces-1-forminus-50-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Alarum Technologies GAAP EPS of -$0.45, revenue of $12.33M](https://seekingalpha.com/news/4683841-alarum-technologies-gaap-eps-of-0_45-revenue-of-12_33m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Elbit Systems gets defense contracts worth around $5B](https://seekingalpha.com/news/4683835-elbit-systems-gets-defense-contracts-worth-around-5b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
