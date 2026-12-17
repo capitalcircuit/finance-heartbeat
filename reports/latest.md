@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:55 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:58 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.28%, Nasdaq 100 +0.45% and Dow +0.18%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.28%) to Taiwan TAIEX (+3.50%).
+U.S. index futures: S&P 500 +0.28%, Nasdaq 100 +0.46% and Dow +0.20%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.21%) to Taiwan TAIEX (+3.39%).
 
 **Asia**
-Japan Nikkei 225 +2.06%; Hong Kong Hang Seng −0.86%; China Shanghai Composite +0.19%; China Shenzhen Component +0.73%; South Korea KOSPI +2.12%; Taiwan TAIEX +3.50%; Australia ASX 200 −1.28%.
+Japan Nikkei 225 +2.21%; Hong Kong Hang Seng −0.84%; China Shanghai Composite +0.18%; China Shenzhen Component +0.74%; South Korea KOSPI +2.04%; Taiwan TAIEX +3.39%; Australia ASX 200 −1.21%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.09 (−0.04%); Dollar-yuan (USD/CNY) 6.709 (−0.02%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 79.17 (+1.06%); Gold 3,685.80 (+1.29%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.71 (−0.01%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 79.15 (+1.03%); Gold 3,684.90 (+1.27%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion
@@ -21,8 +21,8 @@ Global: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal fun
 Europe: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
 
 **Crypto**
-Bitcoin $44,921 (+0.74% in 24h, −31.6% in 30 days); Ether $1,390 (+0.09% in 24h, −24.8% in 30 days).
-Total market value $1.70T (−1.72%); Bitcoin share 53.6%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,968 (+0.98% in 24h, −31.6% in 30 days); Ether $1,390 (+0.20% in 24h, −24.8% in 30 days).
+Total market value $1.69T (−2.02%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,10 +38,10 @@ Total market value $1.70T (−1.72%); Bitcoin share 53.6%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.49 | +0.73% | +1.76% | +2.84% |
-| Gold | 3,689.70 | -1.29% | -2.95% | -4.24% |
-| Oil (WTI) | 79.15 | +4.04% | -3.49% | -7.66% |
-| Bitcoin | 44,921.00 | +0.74% | -4.20% | -30.68% |
+| Dollar Index | 106.50 | +0.74% | +1.77% | +2.85% |
+| Gold | 3,685.20 | -1.42% | -3.07% | -4.36% |
+| Oil (WTI) | 79.18 | +4.07% | -3.45% | -7.63% |
+| Bitcoin | 44,968.00 | +0.98% | -4.25% | -30.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.70T (−1.72%); Bitcoin share 53.6%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 13 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
