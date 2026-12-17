@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.12%, Nasdaq 100 +0.22% and Dow +0.05%. In Asia, 3 of 5 indexes are higher, from Australia ASX 200 (−1.43%) to Taiwan TAIEX (+3.20%).
+U.S. index futures: S&P 500 +0.15%, Nasdaq 100 +0.25% and Dow +0.08%. In Asia, 4 of 7 indexes are higher, from Australia ASX 200 (−1.39%) to Taiwan TAIEX (+2.92%).
 
 **Asia**
-Japan Nikkei 225 +1.82%; Hong Kong Hang Seng −0.52%; South Korea KOSPI +1.33%; Taiwan TAIEX +3.20%; Australia ASX 200 −1.43%.
+Japan Nikkei 225 +1.91%; Hong Kong Hang Seng −0.52%; China Shanghai Composite −0.29%; China Shenzhen Component +0.53%; South Korea KOSPI +1.49%; Taiwan TAIEX +2.92%; Australia ASX 200 −1.39%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.07 (−0.05%); Dollar-yuan (USD/CNY) 6.709 (−0.03%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 78.97 (+0.80%); Gold 3,684.50 (+1.26%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.08 (−0.04%); Dollar-yuan (USD/CNY) 6.708 (−0.03%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 79.05 (+0.91%); Gold 3,684.90 (+1.27%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion
 China: Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
-Global: U.S. and South Korean officials reject claims Washington wanted a piece of Samsung
+Global: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement
 Europe: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
 
 **Crypto**
-Bitcoin $44,761 (+0.36% in 24h, −31.6% in 30 days); Ether $1,382 (−0.41% in 24h, −24.8% in 30 days).
+Bitcoin $45,076 (+1.37% in 24h, −31.6% in 30 days); Ether $1,390 (+0.36% in 24h, −24.8% in 30 days).
 Total market value $1.69T (−2.46%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,16 +38,17 @@ Total market value $1.69T (−2.46%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.50 | +0.74% | +1.77% | +2.85% |
-| Gold | 3,683.30 | -1.47% | -3.12% | -4.40% |
-| Oil (WTI) | 79.00 | +3.84% | -3.67% | -7.84% |
-| Bitcoin | 44,761.00 | +0.36% | -4.57% | -30.94% |
+| Dollar Index | 106.51 | +0.74% | +1.77% | +2.85% |
+| Gold | 3,684.10 | -1.44% | -3.10% | -4.38% |
+| Oil (WTI) | 78.97 | +3.80% | -3.71% | -7.87% |
+| Bitcoin | 45,076.00 | +1.37% | -3.91% | -30.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
 | META | 677.91 | +3.07% | +4.11% | +8.22% |
+| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
 | PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
@@ -62,12 +63,8 @@ Total market value $1.69T (−2.46%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [CE](https://www.sec.gov/Archives/edgar/data/2000660/000200066026000006/0002000660-26-000006-index.htm) | Kyrish Chuck | SVP & CFO | $124.52K | 9.1 | +10.3% | 2026-12-15 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 3 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
