@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +0.92% and Dow +0.22%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.12%).
+U.S. index futures: S&P 500 +0.54%, Nasdaq 100 +0.93% and Dow +0.22%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.12%).
 
 **Asia**
-Japan Nikkei 225 +2.66%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.79%; Taiwan TAIEX +3.12%; Australia ASX 200 −1.45%; India Sensex −0.49%.
+Japan Nikkei 225 +2.65%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.78%; Taiwan TAIEX +3.12%; Australia ASX 200 −1.45%; India Sensex −0.55%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.13 (−0.01%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.97 (+2.08%); Gold 3,700.70 (+1.70%); 10-year Treasury yield 4.89%.
+Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 79.93 (+2.03%); Gold 3,701.40 (+1.72%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
@@ -21,7 +21,7 @@ Global: Singapore non-oil exports growth plunges in November, missing expectatio
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,004 (−0.07% in 24h, −30.1% in 30 days); Ether $1,396 (−0.76% in 24h, −23.0% in 30 days).
+Bitcoin $45,021 (+0.02% in 24h, −30.1% in 30 days); Ether $1,397 (−0.71% in 24h, −23.0% in 30 days).
 Total market value $1.69T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.48 | +0.72% | +1.74% | +2.83% |
-| Gold | 3,700.50 | -1.01% | -2.66% | -3.96% |
-| Oil (WTI) | 79.97 | +5.11% | -2.49% | -6.71% |
-| Bitcoin | 45,004.00 | -0.07% | -4.07% | -30.58% |
+| Dollar Index | 106.48 | +0.72% | +1.75% | +2.83% |
+| Gold | 3,702.30 | -0.96% | -2.62% | -3.91% |
+| Oil (WTI) | 79.90 | +5.02% | -2.57% | -6.79% |
+| Bitcoin | 45,021.00 | +0.02% | -4.11% | -30.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,13 +54,14 @@ Total market value $1.69T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8,
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
 | JPM | 292.01 | +0.55% | -6.61% | -13.66% |
+| AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
 | MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
