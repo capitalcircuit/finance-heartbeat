@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.94%, Nasdaq 100 +1.47% and Dow +0.50%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.90%, Nasdaq 100 +1.39% and Dow +0.47%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.19%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.20%.
 
 **Europe**
-Euro Stoxx 50 +1.18%; Germany DAX +1.23%; UK FTSE 100 +0.25%; France CAC 40 +0.40%.
+Euro Stoxx 50 +1.15%; Germany DAX +1.19%; UK FTSE 100 +0.25%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.707 (−0.05%); Euro (EUR/USD) 1.07 (+0.27%); Oil (WTI) 79.20 (+1.62%); Gold 3,698.20 (+1.63%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.07 (−0.05%); Dollar-yuan (USD/CNY) 6.708 (−0.03%); Euro (EUR/USD) 1.07 (+0.24%); Oil (WTI) 79.25 (+1.68%); Gold 3,701.20 (+1.71%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Modi’s mega trade deals could turn India into a $2 trillion export pow
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $45,073 (+1.77% in 24h, −29.9% in 30 days); Ether $1,405 (+1.61% in 24h, −22.9% in 30 days).
-Total market value $1.70T (−1.70%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,868 (+1.45% in 24h, −30.5% in 30 days); Ether $1,402 (+1.69% in 24h, −23.4% in 30 days).
+Total market value $1.70T (−1.93%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -36,12 +36,12 @@ Total market value $1.70T (−1.70%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.48 | -5.43% | -14.30% | -8.47% |
+| VIX | 22.39 | -5.81% | -14.64% | -8.84% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.31 | -0.29% | +0.61% | +2.73% |
-| Gold | 3,695.90 | +1.57% | -1.33% | -4.36% |
-| Oil (WTI) | 79.17 | +1.06% | -3.35% | -7.95% |
-| Bitcoin | 45,073.00 | +1.77% | -5.34% | -30.57% |
+| Dollar Index | 106.33 | -0.27% | +0.63% | +2.75% |
+| Gold | 3,697.40 | +1.61% | -1.29% | -4.32% |
+| Oil (WTI) | 79.19 | +1.09% | -3.32% | -7.93% |
+| Bitcoin | 44,868.00 | +1.45% | -5.83% | -30.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.70T (−1.70%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -130,6 +130,10 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Modi’s mega trade deals could turn India into a $2 trillion export powerhouse](https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html)
+- [Senate passes bill to ban Chinese cars until 2042; House vote next](https://seekingalpha.com/news/4683662-senate-passes-bill-to-ban-chinese-cars?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
