@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:37 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:43 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Thu 10:37 AM ET)_
+
 **Bottom line**
 The S&P 500 is up 2.13% at 7,122.73, with 366 of 503 stocks higher. Information Technology leads (+3.10%) and Consumer Staples lags (−0.07%).
 
@@ -27,42 +29,40 @@ Total market value $1.71T (+1.16%); Bitcoin share 53.2%; Fear & Greed index 8, e
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,122.73 | +2.13% | +1.08% | -2.97% |
-| Nasdaq | 24,098.14 | +2.77% | +3.27% | -0.95% |
-| Dow | 48,624.10 | +1.48% | -1.07% | -4.21% |
-| Russell 2000 | 2,650.67 | +1.68% | -0.09% | -1.90% |
-| VIX | 21.29 | -10.43% | -18.83% | -13.31% |
+| Nasdaq | 24,124.74 | +2.88% | +3.39% | -0.84% |
+| Dow | 48,629.83 | +1.49% | -1.06% | -4.20% |
+| Russell 2000 | 2,650.13 | +1.66% | -0.11% | -1.92% |
+| VIX | 21.26 | -10.56% | -18.95% | -13.44% |
 | 10Y Yield | 4.97 | +1.47% | +0.77% | -2.67% |
-| Dollar Index | 106.30 | -0.30% | +0.59% | +2.71% |
-| Gold | 3,690.80 | +1.43% | -1.47% | -4.49% |
-| Oil (WTI) | 80.40 | +2.63% | -1.84% | -6.52% |
-| Bitcoin | 45,239.00 | +5.49% | -5.20% | -30.46% |
+| Dollar Index | 106.28 | -0.32% | +0.58% | +2.70% |
+| Gold | 3,688.50 | +1.37% | -1.53% | -4.55% |
+| Oil (WTI) | 80.47 | +2.72% | -1.76% | -6.44% |
+| Bitcoin | 45,386.00 | +6.09% | -4.39% | -29.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 132.54 | +7.51% | +5.55% | -14.74% |
-| AVGO | 378.55 | +4.95% | +17.32% | +10.82% |
-| GOOGL | 276.65 | +4.00% | +1.72% | -1.27% |
-| TSLA | 376.44 | +3.54% | +8.21% | -0.97% |
-| PLTR | 189.17 | +3.39% | +4.59% | +20.83% |
-| MSFT | 436.30 | +3.32% | -1.20% | -13.82% |
-| AMZN | 258.38 | +3.23% | +3.40% | +0.19% |
-| META | 698.10 | +2.98% | +7.51% | +12.80% |
-| JPM | 298.38 | +2.18% | -1.58% | -9.57% |
-| XOM | 149.74 | +1.93% | -7.00% | -10.45% |
-| BRK-B | 559.76 | +0.28% | -0.67% | -4.60% |
-| AAPL | 326.95 | +0.12% | -4.24% | -7.09% |
+| NVDA | 133.39 | +8.20% | +6.23% | -14.20% |
+| AVGO | 378.88 | +5.05% | +17.43% | +10.91% |
+| GOOGL | 276.35 | +3.89% | +1.61% | -1.37% |
+| MSFT | 437.85 | +3.68% | -0.85% | -13.51% |
+| TSLA | 376.57 | +3.58% | +8.25% | -0.93% |
+| PLTR | 189.41 | +3.53% | +4.72% | +20.99% |
+| META | 699.00 | +3.11% | +7.65% | +12.95% |
+| AMZN | 258.00 | +3.08% | +3.25% | +0.04% |
+| JPM | 298.24 | +2.13% | -1.63% | -9.61% |
+| XOM | 149.78 | +1.96% | -6.97% | -10.42% |
+| BRK-B | 559.53 | +0.24% | -0.71% | -4.64% |
+| AAPL | 326.92 | +0.11% | -4.25% | -7.10% |
 
-**Top gainers:** MRNA +24.63% · CIFR +15.63% · GLXY +13.19% · KMX +13.68% · AGLT +11.28% · ASTS +11.51% · IREN +10.46% · INIO +11.30%
-**Top losers:** GRAL -7.93% · HNI -5.57% · LEN-B -5.12% · FA -4.84% · LEN -4.59% · PPC -3.90% · JBS -3.78% · CMG -3.43%
-**Most active:** NVDA +7.52% · CIFR +15.63% · IREN +10.46% · SNDK +2.62% · ANT -0.34% · SPCX +1.81% · INTC +6.28% · CRWV +8.88%
+**Top gainers:** MRNA +26.16% · CIFR +16.77% · KMX +14.72% · GLXY +13.91% · AGLT +13.88% · INIO +11.81% · IREN +11.68% · ASTS +11.86%
+**Top losers:** GRAL -7.99% · HNI -5.69% · LEN-B -5.23% · FA -5.00% · LEN -4.05% · CAR -4.27% · JBS -3.97% · PPC -3.69%
+**Most active:** NVDA +8.20% · CIFR +16.77% · IREN +11.72% · SNDK +2.98% · ANT +0.34% · SPCX +1.93% · INTC +6.66% · CRWV +9.40%
 
-## 🟢 Insider Buys (2 new, 11 filings checked)
+## 🟢 Insider Buys (1 new, 11 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [CMCL](https://www.sec.gov/Archives/edgar/data/2118983/000211898326000003/0002118983-26-000003-index.htm) | Gapare Victor | 10% Owner, Director | $250.00K | 5.6 | +0.6% | 2026-12-16 |
-| [CMCL](https://www.sec.gov/Archives/edgar/data/2112450/000211245026000003/0002112450-26-000003-index.htm) | Chester Adam David Mark | General Counsel | $31.29K | 5.2 | +5.9% | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -105,7 +105,6 @@ Total market value $1.71T (+1.16%); Bitcoin share 53.2%; Fear & Greed index 8, e
 - **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
 - **CE** (Celanese Corp): 2 insiders, $174.37K
 - **BUSE** (FIRST BUSEY CORP /NV/): 2 insiders, $146.30K
-- **CMCL** (Caledonia Mining Corp Plc): 2 insiders, $135.29K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $130.68K
@@ -134,15 +133,16 @@ Total market value $1.71T (+1.16%); Bitcoin share 53.2%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Nvidia’s stock heads for for its biggest gain since the day of Jensen Huang’s return](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories)
-- [Howard Hughes Holdings climbs 7%, rebounding after a five-day slide](https://seekingalpha.com/news/4683895-howard-hughes-holdings-climbs-7-percent-rebounding-after-a-five-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Uniti Group climbs 11%, rebounding after a three-day slide](https://seekingalpha.com/news/4683898-uniti-group-climbs-11-rebounding-after-a-three-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FormFactor climbs 8% alongside semiconductor peers](https://seekingalpha.com/news/4683892-formfactor-climbs-8-percent-alongside-semiconductor-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pending home sales fall less than expected in November](https://seekingalpha.com/news/4683887-pending-home-sales-fall-less-than-expected-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. natural gas inventory net change of -55 Bcf for week ended December 11 – EIA](https://seekingalpha.com/news/4683896-us-natural-gas-inventory-net-change-of--55-bcf-for-week-ended-december-11-eia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CarMax gains 13% amid stronger-than-expected quarterly results](https://seekingalpha.com/news/4683912-carmax-gains-13-percent-amid-stronger-than-expected-quarterly-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review](https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html)
+- [NetApp climbs 7% as technology stocks advance](https://seekingalpha.com/news/4683914-netapp-climbs-7-as-technology-stocks-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Crude oil futures climb another 3% as Middle East shipping attacks threaten energy flows](https://seekingalpha.com/news/4683881-crude-oil-futures-climb-another-3-as-middle-east-shipping-attacks-threaten-energy-flows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [City Therapeutics climbs 15% as its advance continues](https://seekingalpha.com/news/4683933-city-therapeutics-climbs-15-as-its-advance-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Transocean climbs 7% as broader market and energy shares gain](https://seekingalpha.com/news/4683922-transocean-climbs-7-percent-as-broader-market-and-energy-shares-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Innovative Aerosystems climbs 19% amid fiscal Q4 results topping estimates](https://seekingalpha.com/news/4683906-innovative-aerosystems-climbs-19-percent-amid-fiscal-q4-results-topping-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MARA Holdings gains 12% alongside Bitcoin-mining peers](https://seekingalpha.com/news/4683921-mara-holdings-gains-12-percent-alongside-bitcoin-mining-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories)
 - [We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI](https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories)
-- [NetApp climbs 7% amid broad technology sector advance](https://seekingalpha.com/news/4683938-netapp-climbs-7-percent-amid-broad-technology-sector-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Coherent climbs 7% amid broad gains in technology shares](https://seekingalpha.com/news/4683893-coherent-climbs-7-percent-amid-broad-gains-in-technology-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
