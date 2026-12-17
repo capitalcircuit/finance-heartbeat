@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.65%, Nasdaq 100 +1.14% and Dow +0.23%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.03%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.09% and Dow +0.27%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.11%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.03%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.08%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.11%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.14 (+0.00%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.82 (+1.89%); Gold 3,702.30 (+1.75%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.16 (+0.01%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.76 (+1.81%); Gold 3,701.00 (+1.71%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
 China: Beijing confirms further extension of US-China trade truce
-Global: Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote
+Global: ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $45,216 (+1.65% in 24h, −30.4% in 30 days); Ether $1,406 (+0.83% in 24h, −23.4% in 30 days).
-Total market value $1.70T (−1.42%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,187 (+1.48% in 24h, −29.9% in 30 days); Ether $1,407 (+0.90% in 24h, −22.9% in 30 days).
+Total market value $1.70T (−1.43%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -35,10 +35,10 @@ Total market value $1.70T (−1.42%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.47 | -0.14% | +0.76% | +2.88% |
-| Gold | 3,704.00 | +1.79% | -1.12% | -4.15% |
-| Oil (WTI) | 79.82 | +1.89% | -2.55% | -7.20% |
-| Bitcoin | 45,216.00 | +1.65% | -4.97% | -30.30% |
+| Dollar Index | 106.44 | -0.17% | +0.73% | +2.85% |
+| Gold | 3,702.90 | +1.76% | -1.15% | -4.17% |
+| Oil (WTI) | 79.75 | +1.80% | -2.64% | -7.28% |
+| Bitcoin | 45,187.00 | +1.48% | -5.34% | -30.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total market value $1.70T (−1.42%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
