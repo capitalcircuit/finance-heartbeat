@@ -1,27 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:31 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.33%, Nasdaq 100 +1.99%, Dow +0.71% and Russell 2000 +0.76%. Largest S&P 500 pre-market move: MRNA +28.95%.
+U.S. index futures: S&P 500 +1.32%, Nasdaq 100 +1.94%, Dow +0.74% and Russell 2000 +0.75%. Largest S&P 500 pre-market move: MRNA +26.79%.
 
 **Movers**
-Up: MRNA +28.95%; ACN +6.39%; FDS +6.02%; COIN +5.60%; VRT +5.47%; BE +5.40%.
-Down: LEN −6.66%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
+Up: MRNA +26.79%; ACN +6.82%; FDS +6.02%; BE +5.61%; COIN +5.60%; P +5.58%.
+Down: LEN −6.50%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; NOC −1.64%; DHI −1.61%.
 
 **Macro**
-Oil (WTI) 79.94 (+2.57%); Gold 3,707.40 (+1.89%); 10-year Treasury yield 4.89%; Dollar index 106.30 (−0.29%).
+Oil (WTI) 79.85 (+2.45%); Gold 3,701.90 (+1.73%); 10-year Treasury yield 4.89%; Dollar index 106.30 (−0.30%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.39%; Germany DAX +1.15%; UK FTSE 100 +0.73%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.43%; Germany DAX +1.23%; UK FTSE 100 +0.80%.
 
 **Today**
-U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,762 (+3.79% in 24h, −28.6% in 30 days); Ether $1,440 (+5.02% in 24h, −19.7% in 30 days).
+Bitcoin $45,806 (+3.72% in 24h, −28.6% in 30 days); Ether $1,442 (+4.92% in 24h, −19.7% in 30 days).
 Total market value $1.72T (+0.27%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -33,10 +32,10 @@ Total market value $1.72T (+0.27%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 21.95 | -7.66% | -16.32% | -10.63% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.33 | -0.27% | +0.62% | +2.74% |
-| Gold | 3,703.90 | +1.79% | -1.12% | -4.15% |
-| Oil (WTI) | 79.97 | +2.08% | -2.37% | -7.02% |
-| Bitcoin | 45,762.00 | +3.79% | -3.82% | -29.45% |
+| Dollar Index | 106.30 | -0.30% | +0.59% | +2.71% |
+| Gold | 3,702.80 | +1.76% | -1.15% | -4.18% |
+| Oil (WTI) | 79.83 | +1.90% | -2.54% | -7.19% |
+| Bitcoin | 45,806.00 | +3.72% | -3.90% | -29.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,6 +44,7 @@ Total market value $1.72T (+0.27%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | META | 677.91 | +3.07% | +4.11% | +8.22% |
 | AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
 | PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
+| GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
 | JPM | 292.01 | +0.55% | -6.61% | -13.66% |
@@ -55,9 +55,9 @@ Total market value $1.72T (+0.27%); Bitcoin share 53.5%; Fear & Greed index 8, e
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -126,8 +126,10 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Bullish gets regulatory approvals needed to close Equiniti deal next month](https://seekingalpha.com/news/4683781-bullish-gets-regulatory-approvals-needed-to-close-equiniti-deal-next-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Earnings Snapshot: General Mills reports mixed FQ2 results, reaffirms outlook](https://seekingalpha.com/news/4683784-earnings-snapshot-general-mills-reports-mixed-fq2-results-reaffirms-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The U.S.-Colombia trade deal is a positive development for coffee sellers](https://seekingalpha.com/news/4683782-the-us-colombia-trade-deal-is-a-positive-development-for-coffee-sellers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FuelCell Energy Non-GAAP EPS of -$0.58 misses by $0.21, revenue of $52.7M beats by $5.79M](https://seekingalpha.com/news/4683788-fuelcell-energy-non-gaap-eps-of-0_58-misses-by-0_21-revenue-of-52_7m-beats-by-5_79m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [COMPASS Pathways mulls donating psychedelic therapy to VA pending FDA nod](https://seekingalpha.com/news/4683785-compass-donate-psychedelic-therapy-va?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [T1 Energy prices equity offering to raise $80.25M](https://seekingalpha.com/news/4683783-t1-energy-prices-equity-offering-to-raise-8025m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
