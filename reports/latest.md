@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:22 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:30 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.72% at 7,163.94, with 396 of 503 stocks higher. Information Technology leads (+3.88%) and Consumer Staples lags (+0.15%).
+The S&P 500 is up 2.76% at 7,166.43, with 403 of 503 stocks higher. Information Technology leads (+4.03%) and Consumer Staples lags (+0.15%).
 
 **Market**
-Nasdaq +3.57%, Dow +1.83% and Russell 2000 +2.13%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.14 (−0.45%); gold 3,706.40 (+1.86%); WTI crude 80.94 (+3.32%).
-The outlier across assets is Bitcoin: +7.38%, a 2.2 standard deviation move.
+Nasdaq +3.63%, Dow +1.88% and Russell 2000 +2.06%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.18 (−0.41%); gold 3,713.70 (+2.06%); WTI crude 81.04 (+3.45%).
+The outlier across assets is Bitcoin: +7.71%, a 2.3 standard deviation move.
 
 **Volatility**
-VIX 20.82 (−12.41%), below the S&P 500's 20-day realized volatility of 30.0%. The S&P 500 ETF (SPY) is 2.5% below its 200-day average; 2-day RSI 86.
+VIX 20.90 (−12.07%), below the S&P 500's 20-day realized volatility of 30.0%. The S&P 500 ETF (SPY) is 2.4% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +24.94% (earnings or outlook news); BE +11.18% (Industrials sector +1.53%); NVDA +10.10% (with other chipmakers); HOOD +9.64% (Bitcoin +7.38%).
-Down: NDSN −3.25%; IT −2.93%; STLD −2.87% (earnings or outlook news); CMG −2.72%.
+Up: MRNA +21.24% (earnings or outlook news); BE +11.26% (Industrials sector +1.57%); NVDA +10.30% (with other chipmakers); HOOD +9.80% (Bitcoin +7.71%).
+Down: NDSN −3.33%; ACN −2.88%; CMG −2.88%; STLD −2.87% (earnings or outlook news).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -22,44 +22,43 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,093 (+7.38% in 24h, −28.6% in 30 days); Ether $1,495 (+13.73% in 24h, −17.0% in 30 days).
-Total market value $1.74T (+3.58%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $46,218 (+7.71% in 24h, −28.6% in 30 days); Ether $1,497 (+13.82% in 24h, −17.0% in 30 days).
+Total market value $1.74T (+3.83%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,163.94 | +2.72% | +1.67% | -2.41% |
-| Nasdaq | 24,286.38 | +3.57% | +4.08% | -0.17% |
-| Dow | 48,794.12 | +1.83% | -0.72% | -3.87% |
-| Russell 2000 | 2,662.33 | +2.13% | +0.35% | -1.46% |
-| VIX | 20.82 | -12.41% | -20.63% | -15.23% |
-| 10Y Yield | 4.97 | +1.63% | +0.93% | -2.51% |
-| Dollar Index | 106.14 | -0.45% | +0.45% | +2.56% |
-| Gold | 3,706.40 | +1.86% | -1.05% | -4.08% |
-| Oil (WTI) | 80.94 | +3.32% | -1.18% | -5.89% |
-| Bitcoin | 46,093.00 | +7.38% | -3.06% | -28.89% |
+| S&P 500 | 7,166.43 | +2.76% | +1.70% | -2.37% |
+| Nasdaq | 24,299.70 | +3.63% | +4.14% | -0.12% |
+| Dow | 48,819.39 | +1.88% | -0.67% | -3.82% |
+| Russell 2000 | 2,660.38 | +2.06% | +0.28% | -1.54% |
+| VIX | 20.90 | -12.07% | -20.32% | -14.90% |
+| 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
+| Dollar Index | 106.18 | -0.41% | +0.48% | +2.60% |
+| Gold | 3,713.70 | +2.06% | -0.86% | -3.89% |
+| Oil (WTI) | 81.04 | +3.45% | -1.06% | -5.78% |
+| Bitcoin | 46,218.00 | +7.71% | -2.93% | -28.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.01 | +10.33% | +8.32% | -12.51% |
-| AVGO | 381.78 | +5.85% | +18.32% | +11.76% |
-| PLTR | 191.43 | +4.63% | +5.84% | +22.27% |
-| GOOGL | 277.85 | +4.45% | +2.16% | -0.84% |
-| META | 707.62 | +4.38% | +8.98% | +14.34% |
-| MSFT | 440.13 | +4.23% | -0.33% | -13.06% |
-| AMZN | 259.33 | +3.61% | +3.78% | +0.56% |
-| TSLA | 376.09 | +3.45% | +8.11% | -1.06% |
-| JPM | 299.88 | +2.69% | -1.09% | -9.12% |
-| XOM | 150.08 | +2.16% | -6.79% | -10.24% |
-| AAPL | 329.15 | +0.79% | -3.60% | -6.47% |
-| BRK-B | 561.72 | +0.64% | -0.32% | -4.27% |
+| NVDA | 135.88 | +10.22% | +8.21% | -12.60% |
+| AVGO | 381.92 | +5.89% | +18.37% | +11.80% |
+| PLTR | 192.12 | +5.01% | +6.22% | +22.72% |
+| GOOGL | 277.98 | +4.50% | +2.20% | -0.79% |
+| META | 708.35 | +4.49% | +9.09% | +14.46% |
+| MSFT | 440.06 | +4.21% | -0.35% | -13.07% |
+| AMZN | 259.59 | +3.72% | +3.88% | +0.66% |
+| JPM | 300.32 | +2.85% | -0.94% | -8.98% |
+| XOM | 150.05 | +2.14% | -6.81% | -10.26% |
+| AAPL | 329.39 | +0.86% | -3.53% | -6.40% |
+| BRK-B | 562.05 | +0.70% | -0.27% | -4.21% |
 
-**Top gainers:** MRNA +24.80% · AGLT +19.94% · BMNR +14.69% · KMX +14.33% · CIFR +12.97% · CRDO +13.20% · ALAB +13.01% · PENG +12.04%
-**Top losers:** GRAL -8.22% · FA -6.11% · JBS -5.28% · CAR -5.23% · HNI -4.75% · PPC -4.86% · SPOT -4.11% · HTHT -3.77%
-**Most active:** NVDA +10.31% · ANT +2.59% · SNDK +5.65% · IREN +10.15% · CIFR +12.97% · SPCX +1.97% · INTC +8.06% · CRWV +8.65%
+**Top gainers:** AGLT +22.18% · MRNA +21.56% · KMX +15.26% · BMNR +14.58% · CIFR +13.72% · CRDO +13.16% · ALAB +13.10% · SITM +12.68%
+**Top losers:** GRAL -7.54% · FA -6.41% · JBS -5.13% · CAR -5.00% · PPC -4.46% · SPOT -4.13% · HNI -3.91% · UNFI -3.77%
+**Most active:** NVDA +10.23% · ANT +2.20% · SNDK +5.66% · IREN +10.29% · CIFR +13.72% · SPCX +2.18% · INTC +7.80% · CRWV +8.68%
 
-## 🟢 Insider Buys (0 new, 24 filings checked)
+## 🟢 Insider Buys (0 new, 23 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,14 +129,14 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Elroy Air initiated at Overweight by Cantor on defense opportunities](https://seekingalpha.com/news/4683997-elroy-air-initiated-at-overweight-by-cantor-on-defense-opportunities?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AT&T settles with state AGs over data breaches](https://seekingalpha.com/news/4683989-att-settles-with-state-ags-over-data-breaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Accenture anticipates 3% to 6% FY 2027 local-currency revenue growth while updating EPS to $14.11 to $14.53 on FX](https://seekingalpha.com/news/4683995-accenture-anticipates-3-percent-to-6-percent-fy-2027-local-currency-revenue-growth-while?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Repsol to partner with Indian energy firms to develop Venezuelan oil block](https://seekingalpha.com/news/4683990-repsol-to-partner-with-indian-energy-firms-to-develop-venezuelan-oil-block?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)
 - [Long-term mortgage rates fall to lowest level in one month](https://seekingalpha.com/news/4683991-long-term-mortgage-rates-fall-to-lowest-level-in-one-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI eyes retail investors in new job posting ahead of expected IPO](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html)
 - [Stellantis responds to speculation over capital increase and supplier payments](https://seekingalpha.com/news/4683986-stellantis-responds-to-speculation-over-capital-increase-and-supplier-payments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AppLovin's proposed Criteo acquisition to boost customer base: Needham](https://seekingalpha.com/news/4683992-applovins-proposed-criteo-acquisition-to-boost-customer-base-needham?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [House overrides Trump veto of bill forcing release of Epstein files](https://seekingalpha.com/news/4683993-house-overrides-trump-veto-of-bill-forcing-release-of-epstein-files?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win](https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nike is set to report earnings after the bell. Here's what to expect](https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
