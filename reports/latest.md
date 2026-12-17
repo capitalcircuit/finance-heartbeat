@@ -1,28 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:16 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.11%, Nasdaq 100 +0.10% and Dow +0.12%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.43%) to Japan Nikkei 225 (+1.21%).
+U.S. index futures: S&P 500 +0.14%, Nasdaq 100 +0.10% and Dow +0.15%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.46%) to South Korea KOSPI (+1.80%).
 
 **Asia**
-Japan Nikkei 225 +1.21%; South Korea KOSPI +0.59%; Australia ASX 200 −1.43%.
+Japan Nikkei 225 +1.30%; South Korea KOSPI +1.80%; Australia ASX 200 −1.46%.
 
 **Europe**
-Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%.
+Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.15 (+0.00%); Dollar-yuan (USD/CNY) 6.701 (+0.16%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 78.77 (+0.55%); Gold 3,676.60 (+1.04%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.12 (−0.01%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 78.76 (+0.54%); Gold 3,682.60 (+1.20%); 10-year Treasury yield 4.89%.
 
 **Headlines**
-Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
 China: Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
 Global: Senate passes bill banning Chinese automakers in U.S. through at least 2042
-Europe: My £83 a year pension forecast was a shock - it's never too late to start saving
+Europe: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress
 
 **Crypto**
-Bitcoin $43,984 (−0.34% in 24h, −32.6% in 30 days); Ether $1,358 (−1.37% in 24h, −25.6% in 30 days).
-Total market value $1.67T (−3.43%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $43,856 (−1.23% in 24h, −32.6% in 30 days); Ether $1,355 (−2.16% in 24h, −25.6% in 30 days).
+Total market value $1.66T (−3.63%); Bitcoin share 53.1%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -39,9 +38,8 @@ Total market value $1.67T (−3.43%); Bitcoin share 53.2%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,677.10 | -1.63% | -3.28% | -4.57% |
-| Oil (WTI) | 78.78 | +3.55% | -3.94% | -8.10% |
-| Bitcoin | 43,984.00 | -0.34% | -6.37% | -32.25% |
+| Gold | 3,682.60 | -1.48% | -3.14% | -4.42% |
+| Bitcoin | 43,856.00 | -1.23% | -6.52% | -32.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,10 +59,14 @@ Total market value $1.67T (−3.43%); Bitcoin share 53.2%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 6 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [NREF](https://www.sec.gov/Archives/edgar/data/1786248/000143774926040073/0001437749-26-040073-index.htm) | Mcgraner Matt | See Remarks | $202.38K | 4.3 | +7.1% | 2026-12-16 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -131,7 +133,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Senate passes bill banning Chinese automakers in U.S. through at least 2042](https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html)
+- [Energy Services of America to buy Pritchard Electric in $7.5M all-stock deal](https://seekingalpha.com/news/4683630-energy-services-of-america-to-buy-pritchard-electric-in-75m-all-stock-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
