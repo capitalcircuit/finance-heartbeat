@@ -1,33 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.27%, Nasdaq 100 +1.93% and Dow +0.58%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.28%, Nasdaq 100 +1.92%, Dow +0.60% and Russell 2000 +0.57%. Largest S&P 500 pre-market move: LEN −6.44%.
 
-**Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.27%.
-
-**Europe**
-Euro Stoxx 50 +1.26%; Germany DAX +1.17%; UK FTSE 100 +0.30%; France CAC 40 +0.33%.
+**Movers**
+Up: BE +5.63%; HOOD +5.22%; NVDA +5.21%; COIN +5.20%; TER +5.09%; VRT +5.06%.
+Down: LEN −6.44%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; ACN −1.79%; GD −1.67%.
 
 **Macro**
-Euro (EUR/USD) 1.071 (+0.29%); Oil (WTI) 79.29 (+1.73%); Gold 3,698.60 (+1.64%); 10-year Treasury yield 4.89%.
+Oil (WTI) 79.26 (+1.69%); Gold 3,697.00 (+1.60%); 10-year Treasury yield 4.89%; Dollar index 106.24 (−0.35%).
 
-**Headlines**
-Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
-China: Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss
-Global: Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China
-Europe: Poundland rescued in last-minute deal that will save more than 10,000 jobs
+**Overseas**
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.16%; Germany DAX +1.09%; UK FTSE 100 +0.26%.
+
+**Today**
+U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
+Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
+Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,380 (+3.82% in 24h, −30.1% in 30 days); Ether $1,421 (+4.00% in 24h, −22.7% in 30 days).
-Total market value $1.71T (−0.06%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
-
-**Watch next**
-- Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
-- Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
+Bitcoin $45,383 (+3.92% in 24h, −29.4% in 30 days); Ether $1,422 (+4.11% in 24h, −21.4% in 30 days).
+Total market value $1.71T (−0.11%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,12 +31,11 @@ Total market value $1.71T (−0.06%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.92 | -7.78% | -16.43% | -10.75% |
+| VIX | 21.93 | -7.74% | -16.39% | -10.71% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.20 | -0.39% | +0.51% | +2.62% |
-| Gold | 3,699.10 | +1.66% | -1.25% | -4.27% |
-| Oil (WTI) | 79.30 | +1.23% | -3.19% | -7.80% |
-| Bitcoin | 45,380.00 | +3.82% | -4.70% | -30.09% |
+| Dollar Index | 106.23 | -0.36% | +0.53% | +2.65% |
+| Gold | 3,696.00 | +1.57% | -1.33% | -4.35% |
+| Bitcoin | 45,383.00 | +3.92% | -4.38% | -29.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +55,7 @@ Total market value $1.71T (−0.06%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -132,7 +126,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [US would not sell China AI chips more advanced than Nvidia's H200, says Bessent](https://seekingalpha.com/news/4683743-us-would-not-sell-china-ai-chips-more-advanced-than-nvidias-h200-says-bessent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CarMax Non-GAAP EPS of $0.76 beats by $0.32, revenue of $6.7B beats by $20M](https://seekingalpha.com/news/4683746-carmax-non-gaap-eps-of-0_76-beats-by-0_32-revenue-of-6_7b-beats-by-20m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
