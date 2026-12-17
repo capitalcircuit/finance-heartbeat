@@ -1,15 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +1.10% and Dow +0.27%. In Asia, 3 of 7 indexes are higher, from Hong Kong Hang Seng (−2.05%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.71%, Nasdaq 100 +1.17% and Dow +0.30%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.01%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.05%; China Shanghai Composite −0.46%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.35%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.01%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.37%.
+
+**Europe**
+Euro Stoxx 50 +0.74%; UK FTSE 100 +0.13%; France CAC 40 +0.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.703 (−0.11%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 79.93 (+2.03%); Gold 3,691.90 (+1.46%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.712 (+0.02%); Euro (EUR/USD) 1.069 (+0.13%); Oil (WTI) 79.92 (+2.02%); Gold 3,692.40 (+1.47%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
@@ -18,7 +21,7 @@ Global: ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,964 (+1.33% in 24h, −29.9% in 30 days); Ether $1,403 (+1.13% in 24h, −22.9% in 30 days).
+Bitcoin $45,109 (+1.70% in 24h, −29.9% in 30 days); Ether $1,405 (+1.37% in 24h, −22.9% in 30 days).
 Total market value $1.70T (−2.05%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -35,10 +38,10 @@ Total market value $1.70T (−2.05%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.50 | -0.11% | +0.79% | +2.91% |
-| Gold | 3,695.40 | +1.56% | -1.35% | -4.37% |
-| Oil (WTI) | 79.90 | +1.99% | -2.45% | -7.10% |
-| Bitcoin | 44,964.00 | +1.33% | -5.42% | -30.62% |
+| Dollar Index | 106.52 | -0.10% | +0.80% | +2.92% |
+| Gold | 3,691.60 | +1.45% | -1.45% | -4.47% |
+| Oil (WTI) | 79.99 | +2.11% | -2.34% | -7.00% |
+| Bitcoin | 45,109.00 | +1.70% | -5.13% | -30.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +61,7 @@ Total market value $1.70T (−2.05%); Bitcoin share 53.3%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -127,12 +130,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [Elbit Systems missiles selected for German Armed Forces modernization program](https://seekingalpha.com/news/4683661-elbit-systems-missiles-selected-for-german-armed-forces-modernization-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market](https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html)
-- [Imperial Brands rejects £28.8B third bid from Altria and Japan Tobacco](https://seekingalpha.com/news/4683664-imperial-brands-rejects-288b-third-bid-from-altria-and-japan-tobacco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nidec GAAP EPS of ¥83.91, revenue of ¥1.53T](https://seekingalpha.com/news/4683657-nidec-gaap-eps-of-8391-revenue-of-153t?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
