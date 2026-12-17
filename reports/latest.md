@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.27%, Nasdaq 100 +1.90%, Dow +0.59% and Russell 2000 +0.56%. Largest S&P 500 pre-market move: LEN −6.41%.
+U.S. index futures: S&P 500 +1.27%, Nasdaq 100 +1.90%, Dow +0.57% and Russell 2000 +0.57%. Largest S&P 500 pre-market move: LEN −6.74%.
 
 **Movers**
-Up: BE +5.73%; COIN +5.46%; HOOD +5.42%; VRT +5.41%; NVDA +5.35%; TER +5.09%.
-Down: LEN −6.41%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; ACN −1.90%; GD −1.67%.
+Up: BE +5.72%; HOOD +5.59%; COIN +5.58%; VRT +5.48%; NVDA +5.48%; TER +5.09%.
+Down: LEN −6.74%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; ACN −1.90%; GD −1.67%.
 
 **Macro**
-Oil (WTI) 79.33 (+1.78%); Gold 3,695.40 (+1.56%); 10-year Treasury yield 4.89%; Dollar index 106.26 (−0.33%).
+Oil (WTI) 79.42 (+1.90%); Gold 3,698.30 (+1.64%); 10-year Treasury yield 4.89%; Dollar index 106.27 (−0.33%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.24%; Germany DAX +1.15%; UK FTSE 100 +0.28%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.25%; Germany DAX +1.17%; UK FTSE 100 +0.30%.
 
 **Today**
-U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts (expected 1.260M, previous 1.309M); 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
+U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,594 (+4.24% in 24h, −29.4% in 30 days); Ether $1,426 (+4.22% in 24h, −21.4% in 30 days).
+Bitcoin $45,664 (+4.13% in 24h, −29.4% in 30 days); Ether $1,434 (+4.81% in 24h, −21.4% in 30 days).
 Total market value $1.72T (+0.36%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +31,12 @@ Total market value $1.72T (+0.36%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.92 | -7.78% | -16.43% | -10.75% |
+| VIX | 21.95 | -7.66% | -16.32% | -10.63% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.26 | -0.33% | +0.56% | +2.68% |
-| Gold | 3,696.00 | +1.57% | -1.33% | -4.35% |
-| Oil (WTI) | 79.26 | +1.17% | -3.24% | -7.85% |
-| Bitcoin | 45,594.00 | +4.24% | -4.14% | -29.68% |
+| Dollar Index | 106.27 | -0.33% | +0.56% | +2.68% |
+| Gold | 3,697.20 | +1.60% | -1.30% | -4.32% |
+| Oil (WTI) | 79.44 | +1.40% | -3.02% | -7.64% |
+| Bitcoin | 45,664.00 | +4.13% | -3.98% | -29.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,12 +56,12 @@ Total market value $1.72T (+0.36%); Bitcoin share 53.5%; Fear & Greed index 8, e
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (1 new, 28 filings checked)
+## 🟢 Insider Buys (1 new, 2 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [XTIA](https://www.sec.gov/Archives/edgar/data/1840143/000121390026130243/0001213900-26-130243-index.htm) | Evans Allan Thomas | Director | $62.00K | 4.8 | +100.0% | 2026-12-16 |
+| [USAR](https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/0001458423-26-000014-index.htm) | Blitzer Michael | Director | $2.80M | 7.4 | +32.3% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -131,8 +131,7 @@ Total market value $1.72T (+0.36%); Bitcoin share 53.5%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy](https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html)
-- [New York City Council votes on delivery bill Amazon has fought for months](https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html)
+- [AM Markets Need to Know: Burry pivots on Nvidia, China car ban advances, and more](https://seekingalpha.com/news/4683745-am-markets-need-to-know-burry-pivots-on-nvidia-china-car-ban-advances-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
