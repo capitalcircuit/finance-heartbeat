@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.10%, Nasdaq 100 +1.78% and Dow +0.47%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.21%, Nasdaq 100 +1.92% and Dow +0.53%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.34%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.31%.
 
 **Europe**
-Euro Stoxx 50 +1.27%; Germany DAX +1.11%; UK FTSE 100 +0.32%; France CAC 40 +0.40%.
+Euro Stoxx 50 +1.25%; Germany DAX +1.09%; UK FTSE 100 +0.32%; France CAC 40 +0.36%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.91 (−0.15%); Dollar-yuan (USD/CNY) 6.708 (−0.04%); Euro (EUR/USD) 1.071 (+0.33%); Oil (WTI) 79.35 (+1.81%); Gold 3,701.80 (+1.73%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 161.97 (−0.11%); Dollar-yuan (USD/CNY) 6.708 (−0.04%); Euro (EUR/USD) 1.071 (+0.30%); Oil (WTI) 79.38 (+1.85%); Gold 3,701.00 (+1.71%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
 China: Chinese investment in East Timor declines after offshore field runs out of gas: analysts
 Global: Modi’s mega trade deals could turn India into a $2 trillion export powerhouse
-Europe: Rising demand for charity's food and fuel vouchers
+Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,965 (+2.57% in 24h, −30.5% in 30 days); Ether $1,409 (+3.23% in 24h, −23.4% in 30 days).
+Bitcoin $44,957 (+2.59% in 24h, −30.5% in 30 days); Ether $1,409 (+3.18% in 24h, −23.4% in 30 days).
 Total market value $1.69T (−1.49%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -36,12 +36,12 @@ Total market value $1.69T (−1.49%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.19 | -6.65% | -15.40% | -9.65% |
+| VIX | 22.15 | -6.82% | -15.55% | -9.81% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.25 | -0.34% | +0.55% | +2.67% |
-| Gold | 3,700.60 | +1.70% | -1.21% | -4.23% |
-| Oil (WTI) | 79.38 | +1.33% | -3.09% | -7.71% |
-| Bitcoin | 44,965.00 | +2.57% | -5.57% | -30.73% |
+| Dollar Index | 106.27 | -0.33% | +0.57% | +2.69% |
+| Gold | 3,701.10 | +1.71% | -1.19% | -4.22% |
+| Oil (WTI) | 79.37 | +1.31% | -3.10% | -7.72% |
+| Bitcoin | 44,957.00 | +2.59% | -5.56% | -30.73% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,7 +132,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Nickel 28 Capital GAAP EPS of $0.01](https://seekingalpha.com/news/4683726-nickel-28-capital-gaap-eps-of-001?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SS&C Technologies to join S&P MidCap 400; KBR, Miami International to join S&P SmallCap 600](https://seekingalpha.com/news/4683728-ssc-technologies-to-join-sp-midcap-400-kbr-miami-international-to-join-sp-smallcap-600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
