@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:22 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:29 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information
 Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.55%) · Gold 3,712.80 (+2.03%) · WTI 80.48 (+2.73%).
+UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.55%) · Gold 3,711.40 (+2.00%) · WTI 80.42 (+2.66%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
 VIX 20.38 (−3.39 pts); SPX 20-day realized 30.6%, implied discount of 10.2 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.12% (Bitcoin +3.13%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Leaders: HOOD +12.12% (Financials sector +1.89%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
 Laggards: LEN −5.49% (3.9x normal volume); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (earnings or outlook news).
 Relative volume (session vs. 20-day avg.): MRNA 4.4x, LEN 3.9x.
 
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,369 (+3.13% 24h, −28.9% 30d) · ETH $1,459 (+7.48% 24h, −18.3% 30d).
-Total mkt cap $1.71T (+0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,246 (+2.79% 24h, −28.9% 30d) · ETH $1,454 (+7.19% 24h, −18.3% 30d).
+Total mkt cap $1.70T (−0.01%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,9 +39,9 @@ Total mkt cap $1.71T (+0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extreme 
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Gold | 3,712.80 | +2.03% | -0.88% | -3.92% |
-| Oil (WTI) | 80.48 | +2.73% | -1.75% | -6.43% |
-| Bitcoin | 45,369.00 | +3.13% | -4.53% | -29.97% |
+| Gold | 3,711.40 | +2.00% | -0.92% | -3.95% |
+| Oil (WTI) | 80.42 | +2.66% | -1.82% | -6.50% |
+| Bitcoin | 45,246.00 | +2.79% | -5.13% | -30.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,13 +61,13 @@ Total mkt cap $1.71T (+0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extreme 
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (3 new, 38 filings checked)
+## 🟢 Insider Buys (3 new, 20 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [EML](https://www.sec.gov/Archives/edgar/data/1193147/000003110726000058/0000031107-26-000058-index.htm) | Everets John | Director | $25.88K | 3.9 | +0.6% | 2026-12-16 |
-| [SJT](https://www.sec.gov/Archives/edgar/data/2077837/000110465926138595/0001104659-26-138595-index.htm) | Oliver Eric L & Softvest, Lp & Softvest Gp I, Llc | 10% Owner | $528.31K | 1.2 | +1.9% | 2026-12-16 |
+| [SST](https://www.sec.gov/Archives/edgar/data/1805833/000162828026080179/0001628280-26-080179-index.htm) | Blend L Michael | CEO & Chairman, Director | $40.39K | 2.6 |  | 2026-12-17 |
 | [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000551/0001510281-26-000551-index.htm) | Saba Capital Management, L.P. | 10% Owner | $219.28K | 0.8 | +0.5% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -149,9 +149,6 @@ Total mkt cap $1.71T (+0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extreme 
 - [South Bow to buy remaining 50% of Grand Rapids pipeline system in $640M deal](https://seekingalpha.com/news/4684172-south-bow-to-buy-remaining-50-percent-of-grand-rapids-pipeline-system-in-640m-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared](https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html)
 - [FDA approves Novo's next-generation obesity injection, Glemway](https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html)
-- [Chip stocks just entered a new bull market. Here’s what history says could happen next.](https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories)
-- [Move over, Wegovy. Americans will have a new weight-loss shot to choose from.](https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories)
-- [Here are the major earnings before the open Friday](https://seekingalpha.com/news/4683766-here-are-the-major-earnings-before-the-open-friday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
