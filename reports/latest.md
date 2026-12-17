@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:25 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:32 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information
 Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.08 (−0.50%) · Gold 3,714.20 (+2.07%) · WTI 80.64 (+2.94%).
+UST 10Y 4.97% (+8 bp) · DXY 106.10 (−0.48%) · Gold 3,714.20 (+2.07%) · WTI 80.64 (+2.94%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
 VIX 20.38 (−3.39 pts); SPX 20-day realized 30.6%, implied discount of 10.2 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.12% (Bitcoin +3.74%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Leaders: HOOD +12.12% (Bitcoin +3.41%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
 Laggards: LEN −5.49% (earnings or outlook news); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (earnings or outlook news).
 Relative volume (session vs. 20-day avg.): MRNA 4.4x, LEN 3.9x.
 
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,637 (+3.74% 24h, −28.2% 30d) · ETH $1,473 (+9.11% 24h, −17.2% 30d).
-Total mkt cap $1.73T (+1.29%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,568 (+3.41% 24h, −28.2% 30d) · ETH $1,472 (+8.88% 24h, −17.2% 30d).
+Total mkt cap $1.72T (+0.80%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total mkt cap $1.73T (+1.29%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.08 | -0.50% | +0.39% | +2.51% |
+| Dollar Index | 106.10 | -0.48% | +0.41% | +2.52% |
 | Gold | 3,714.20 | +2.07% | -0.84% | -3.88% |
 | Oil (WTI) | 80.64 | +2.94% | -1.55% | -6.24% |
-| Bitcoin | 45,637.00 | +3.74% | -4.27% | -29.78% |
+| Bitcoin | 45,568.00 | +3.41% | -4.21% | -29.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,12 +61,12 @@ Total mkt cap $1.73T (+1.29%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (2 new, 64 filings checked)
+## 🟢 Insider Buys (2 new, 65 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [XPRO](https://www.sec.gov/Archives/edgar/data/2126198/000143774926040180/0001437749-26-040180-index.htm) | Drummond Robert Wayne Jr | Director | $102.09K | 7.5 | +10.5% | 2026-12-17 |
+| [AKA](https://www.sec.gov/Archives/edgar/data/1879556/000162828026080122/0001628280-26-080122-index.htm) | Long Ciaran Joseph | CHIEF EXECUTIVE OFFICER | $49.95K | 3.7 | +4.5% | 2026-12-15 |
 | [LYCA](https://www.sec.gov/Archives/edgar/data/1872564/000187256426000016/0001872564-26-000016-index.htm) | Burroughs Amy L. | Director | $503.96K | 2.7 |  | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -145,15 +145,12 @@ Total mkt cap $1.73T (+1.29%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.](https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories)
+- [Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest](https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories)
 - [PreveCeutical proposes private placement of up to $300,000](https://seekingalpha.com/news/4684164-preveceutical-proposes-private-placement-of-up-to-300000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Altius Minerals increases share buyback authorization to 2.35M shares](https://seekingalpha.com/news/4684163-altius-minerals-increases-share-buyback-authorization-to-2_35m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Cashmere Valley Bank names Len Devaisher CEO, effective January 1](https://seekingalpha.com/news/4684160-cashmere-valley-bank-names-len-devaisher-ceo-effective-january-1?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Blackberry Non-GAAP EPS of $0.09 beats by $0.04, revenue of $163.7M beats by $13.38M](https://seekingalpha.com/news/4684161-blackberry-non-gaap-eps-of-0_09-beats-by-0_04-revenue-of-163_7m-beats-by-13_38m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide](https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html)
-- [Enghouse Systems Q4 GAAP EPS of $0.34, revenue of $112.58M](https://seekingalpha.com/news/4684159-enghouse-systems-q4-gaap-eps-of-034-revenue-of-11258m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hertz Energy cancels $50K subscription, closes $1.22M offering](https://seekingalpha.com/news/4684148-hertz-energy-cancels-50k-subscription-closes-122m-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FuelCell Energy expects Q1 2027 revenue $20M-$24M while reevaluating Q4 2027 adjusted EBITDA target](https://seekingalpha.com/news/4684158-fuelcell-energy-expects-q1-2027-revenue-20m-24m-while-reevaluating-q4-2027-adjusted-ebitda?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.](https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
