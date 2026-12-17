@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.69%, Nasdaq 100 +1.12% and Dow +0.29%. In Asia, 3 of 6 indexes are higher, from Hong Kong Hang Seng (−2.07%) to Japan Nikkei 225 (+2.99%).
+U.S. index futures: S&P 500 +0.67%, Nasdaq 100 +1.10% and Dow +0.27%. In Asia, 3 of 7 indexes are higher, from Hong Kong Hang Seng (−2.05%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.07%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; India Sensex −1.36%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.05%; China Shanghai Composite −0.46%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.35%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.14 (+0.00%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.93 (+2.03%); Gold 3,698.00 (+1.63%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.703 (−0.11%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 79.93 (+2.03%); Gold 3,691.90 (+1.46%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
@@ -18,7 +18,7 @@ Global: ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,982 (+1.27% in 24h, −29.9% in 30 days); Ether $1,402 (+0.83% in 24h, −22.9% in 30 days).
+Bitcoin $44,964 (+1.33% in 24h, −29.9% in 30 days); Ether $1,403 (+1.13% in 24h, −22.9% in 30 days).
 Total market value $1.70T (−2.05%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -31,14 +31,14 @@ Total market value $1.70T (−2.05%); Bitcoin share 53.3%; Fear & Greed index 8,
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,974.08 | +1.17% | -3.91% | -5.97% |
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
-| Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
+| Dow | 47,916.40 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.48 | -0.14% | +0.76% | +2.89% |
-| Gold | 3,702.20 | +1.74% | -1.16% | -4.19% |
-| Oil (WTI) | 79.74 | +1.79% | -2.65% | -7.29% |
-| Bitcoin | 44,982.00 | +1.27% | -5.47% | -30.66% |
+| Dollar Index | 106.50 | -0.11% | +0.79% | +2.91% |
+| Gold | 3,695.40 | +1.56% | -1.35% | -4.37% |
+| Oil (WTI) | 79.90 | +1.99% | -2.45% | -7.10% |
+| Bitcoin | 44,964.00 | +1.33% | -5.42% | -30.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -129,8 +129,10 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Elbit Systems missiles selected for German Armed Forces modernization program](https://seekingalpha.com/news/4683661-elbit-systems-missiles-selected-for-german-armed-forces-modernization-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market](https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html)
 - [Imperial Brands rejects £28.8B third bid from Altria and Japan Tobacco](https://seekingalpha.com/news/4683664-imperial-brands-rejects-288b-third-bid-from-altria-and-japan-tobacco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nidec GAAP EPS of ¥83.91, revenue of ¥1.53T](https://seekingalpha.com/news/4683657-nidec-gaap-eps-of-8391-revenue-of-153t?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
