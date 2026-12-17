@@ -1,21 +1,21 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:26 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:34 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 3.00% at 7,183.59, with 410 of 503 stocks higher. Information Technology leads (+4.28%) and Consumer Staples lags (+0.17%).
+The S&P 500 is up 3.02% at 7,184.97, with 405 of 503 stocks higher. Information Technology leads (+4.20%) and Consumer Staples lags (+0.20%).
 
 **Market**
-Nasdaq +3.93%, Dow +2.06% and Russell 2000 +2.23%. 10-year Treasury yield 4.98%, up 9 bp; dollar index 106.18 (−0.42%); gold 3,735.10 (+2.65%); WTI crude 80.81 (+3.15%).
-The outlier across assets is Bitcoin: +8.37%, a 2.5 standard deviation move.
+Nasdaq +3.99%, Dow +2.08% and Russell 2000 +2.23%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.16 (−0.43%); gold 3,734.50 (+2.63%); WTI crude 80.69 (+3.00%).
+The outlier across assets is Bitcoin: +8.41%, a 2.5 standard deviation move.
 
 **Volatility**
-VIX 20.56 (−13.50%), below the S&P 500's 20-day realized volatility of 30.3%. The S&P 500 ETF (SPY) is 2.2% below its 200-day average; 2-day RSI 87.
+VIX 20.51 (−13.71%), below the S&P 500's 20-day realized volatility of 30.4%. The S&P 500 ETF (SPY) is 2.2% below its 200-day average; 2-day RSI 87.
 
 **Movers**
-Up: MRNA +20.00% (earnings or outlook news); NVDA +11.84% (with other chipmakers); BE +11.67% (an analyst rating change); MPWR +10.61% (with other information technology stocks).
-Down: STLD −3.76% (earnings or outlook news); IT −3.34%; ACN −2.88% (with other information technology stocks); GDDY −2.75% (with other information technology stocks).
-Heaviest volume against normal: MRNA 3.0×.
+Up: MRNA +19.96% (earnings or outlook news); NVDA +11.79% (with other chipmakers); BE +11.44% (an analyst rating change); MPWR +10.51% (with other information technology stocks).
+Down: ACN −3.71% (with other information technology stocks); IT −3.40% (with other information technology stocks); LEN −2.97% (earnings or outlook news); STLD −2.92% (earnings or outlook news).
+Heaviest volume against normal: MRNA 3.1×.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -23,49 +23,45 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,186 (+8.37% in 24h, −27.5% in 30 days); Ether $1,484 (+12.51% in 24h, −16.1% in 30 days).
-Total market value $1.74T (+4.18%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $46,234 (+8.41% in 24h, −27.5% in 30 days); Ether $1,489 (+12.74% in 24h, −16.1% in 30 days).
+Total market value $1.73T (+3.77%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,183.59 | +3.00% | +1.94% | -2.14% |
-| Nasdaq | 24,370.53 | +3.93% | +4.44% | +0.17% |
-| Dow | 48,904.97 | +2.06% | -0.50% | -3.65% |
-| Russell 2000 | 2,664.79 | +2.23% | +0.44% | -1.37% |
-| VIX | 20.56 | -13.50% | -21.62% | -16.29% |
-| 10Y Yield | 4.98 | +1.76% | +1.05% | -2.39% |
-| Dollar Index | 106.18 | -0.42% | +0.48% | +2.60% |
-| Gold | 3,735.10 | +2.65% | -0.29% | -3.34% |
-| Oil (WTI) | 80.81 | +3.15% | -1.34% | -6.05% |
-| Bitcoin | 46,186.00 | +8.37% | -3.07% | -28.90% |
+| S&P 500 | 7,184.97 | +3.02% | +1.96% | -2.12% |
+| Nasdaq | 24,384.76 | +3.99% | +4.50% | +0.23% |
+| Dow | 48,915.06 | +2.08% | -0.48% | -3.63% |
+| Russell 2000 | 2,664.88 | +2.23% | +0.45% | -1.37% |
+| VIX | 20.51 | -13.71% | -21.81% | -16.49% |
+| 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
+| Dollar Index | 106.16 | -0.43% | +0.46% | +2.58% |
+| Gold | 3,734.50 | +2.63% | -0.30% | -3.36% |
+| Oil (WTI) | 80.69 | +3.00% | -1.49% | -6.19% |
+| Bitcoin | 46,234.00 | +8.41% | -2.92% | -28.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.85 | +11.82% | +9.78% | -11.32% |
-| AVGO | 385.57 | +6.90% | +19.50% | +12.87% |
+| NVDA | 137.88 | +11.84% | +9.80% | -11.31% |
+| AVGO | 384.80 | +6.69% | +19.26% | +12.65% |
 | PLTR | 193.19 | +5.59% | +6.81% | +23.40% |
-| GOOGL | 278.50 | +4.70% | +2.40% | -0.61% |
-| META | 707.67 | +4.39% | +8.98% | +14.35% |
-| MSFT | 440.64 | +4.35% | -0.22% | -12.96% |
-| TSLA | 377.15 | +3.74% | +8.42% | -0.78% |
-| AMZN | 259.00 | +3.48% | +3.65% | +0.43% |
-| JPM | 301.28 | +3.17% | -0.63% | -8.69% |
-| XOM | 149.69 | +1.90% | -7.03% | -10.48% |
-| BRK-B | 563.93 | +1.03% | +0.07% | -3.89% |
-| AAPL | 329.63 | +0.94% | -3.46% | -6.33% |
+| GOOGL | 279.22 | +4.97% | +2.66% | -0.35% |
+| META | 708.84 | +4.56% | +9.16% | +14.54% |
+| MSFT | 441.05 | +4.44% | -0.12% | -12.88% |
+| TSLA | 377.25 | +3.77% | +8.45% | -0.75% |
+| AMZN | 259.26 | +3.58% | +3.75% | +0.53% |
+| JPM | 300.91 | +3.05% | -0.75% | -8.80% |
+| XOM | 149.62 | +1.85% | -7.07% | -10.52% |
+| BRK-B | 563.96 | +1.04% | +0.07% | -3.89% |
+| AAPL | 329.46 | +0.88% | -3.51% | -6.38% |
 
-**Top gainers:** AGLT +22.37% · MRNA +19.89% · BMNR +14.82% · KMX +14.70% · ALAB +14.26% · SITM +14.33% · CRDO +13.64% · PENG +13.47%
-**Top losers:** GRAL -8.72% · FA -6.01% · PPC -5.87% · WIX -5.67% · JBS -5.31% · SPOT -4.55% · STLD -3.70% · HTHT -3.90%
-**Most active:** NVDA +11.82% · ANT +3.27% · SNDK +6.23% · IREN +9.85% · SPCX +2.38% · CIFR +12.06% · INTC +7.96% · CRWV +8.72%
+**Top gainers:** AGLT +23.24% · MRNA +20.12% · BMNR +15.67% · KMX +14.47% · ALAB +14.32% · SITM +13.94% · CRDO +13.59% · PENG +13.03%
+**Top losers:** GRAL -8.85% · FA -6.06% · PPC -5.53% · WIX -5.62% · JBS -4.99% · SPOT -4.61% · SPHR -4.67% · HTHT -3.80%
+**Most active:** NVDA +11.84% · ANT +3.49% · SNDK +6.21% · IREN +9.56% · SPCX +2.70% · CIFR +11.58% · INTC +8.03% · CRWV +8.51%
 
-## 🟢 Insider Buys (1 new, 19 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [VDTA](https://www.sec.gov/Archives/edgar/data/2116336/000211633626000004/0002116336-26-000004-index.htm) | Soni Deven | 10% Owner, Chairman, President and CEO, Director | $251.00K | 4.9 | +3.2% | 2026-11-02 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 28 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -135,10 +131,10 @@ Total market value $1.74T (+4.18%); Bitcoin share 53.5%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Ecopetrol shifts focus back to oil and gas in 2027-30 investment plan](https://seekingalpha.com/news/4684017-ecopetrol-shifts-focus-back-to-oil-and-gas-in-2027-30-investment-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TROOPS advances 20% extending gains to fourth session](https://seekingalpha.com/news/4684012-troops-advances-20-extending-gains-to-fourth-session?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars](https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories)
 - [Lowe's plans to act as a venture capitalist for start-ups in its industry](https://seekingalpha.com/news/4683329-lowes-plans-to-act-as-a-venture-capitalist-for-start-ups-in-its-industry?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Veraxa Biotech AG gains 14% amid first-half earnings report](https://seekingalpha.com/news/4684013-veraxa-biotech-ag-gains-14-amid-first-half-earnings-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FCC eases broadcast ownership rules in media review](https://seekingalpha.com/news/4684004-fcc-eases-broadcast-ownership-rules-in-media-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI boom reaches peak in 2026; payroll numbers above 100K are gone – JPMorgan](https://seekingalpha.com/news/4684016-ai-boom-reaches-peak-in-2026-payroll-numbers-above-100k-are-gone-jpmorgan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
