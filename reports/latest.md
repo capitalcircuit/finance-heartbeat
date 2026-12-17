@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:39 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:42 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.44%, Nasdaq 100 +0.73% and Dow +0.24%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+3.21%).
+U.S. index futures: S&P 500 +0.48%, Nasdaq 100 +0.82% and Dow +0.25%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.35%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +2.55%; Hong Kong Hang Seng −0.35%; China Shanghai Composite +0.09%; China Shenzhen Component +1.08%; South Korea KOSPI +2.15%; Taiwan TAIEX +3.21%; Australia ASX 200 −1.32%.
+Japan Nikkei 225 +2.58%; Hong Kong Hang Seng −0.28%; China Shanghai Composite +0.13%; China Shenzhen Component +1.10%; South Korea KOSPI +2.19%; Taiwan TAIEX +3.18%; Australia ASX 200 −1.35%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 79.58 (+1.58%); Gold 3,696.10 (+1.57%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.71 (−0.01%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 79.41 (+1.37%); Gold 3,695.60 (+1.56%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global funds favor Japan stocks as 2027 playbooks move beyond AI
@@ -21,7 +21,7 @@ Global: Beyond the hype: The race to bring robots into everyday life in Asia
 Europe: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
 
 **Crypto**
-Bitcoin $44,841 (+0.34% in 24h, −30.4% in 30 days); Ether $1,391 (+0.08% in 24h, −23.4% in 30 days).
+Bitcoin $44,907 (+0.16% in 24h, −30.4% in 30 days); Ether $1,393 (−0.17% in 24h, −23.4% in 30 days).
 Total market value $1.68T (−2.59%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,9 +38,10 @@ Total market value $1.68T (−2.59%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Gold | 3,700.20 | -1.01% | -2.67% | -3.97% |
-| Oil (WTI) | 79.44 | +4.42% | -3.13% | -7.33% |
-| Bitcoin | 44,841.00 | +0.34% | -4.33% | -30.77% |
+| Dollar Index | 106.47 | +0.71% | +1.74% | +2.82% |
+| Gold | 3,693.00 | -1.21% | -2.86% | -4.15% |
+| Oil (WTI) | 79.48 | +4.47% | -3.08% | -7.28% |
+| Bitcoin | 44,907.00 | +0.16% | -4.52% | -30.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,7 +63,7 @@ Total market value $1.68T (−2.59%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (1 new, 2 filings checked)
+## 🟢 Insider Buys (1 new, 3 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [LOBO](https://www.sec.gov/Archives/edgar/data/1932072/000149315226057100/0001493152-26-057100-index.htm) | Xu Huajian | 10% Owner, CEO/Chairman, Director | $2.20M | 8.3 | +1618.0% | 2026-12-14 |
