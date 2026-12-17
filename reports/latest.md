@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 1.45% at 7,075.21, with 296 of 503 stocks higher. Information Technology leads (+2.65%) and Consumer Staples lags (−0.20%).
+The S&P 500 is up 1.62% at 7,087.25, with 313 of 503 stocks higher. Information Technology leads (+2.58%) and Consumer Staples lags (−0.16%).
 
 **Market**
-Nasdaq +1.99%, Dow +0.74% and Russell 2000 +0.82%. 10-year Treasury yield 4.95%, up 6 bp; dollar index 106.33 (−0.27%); gold 3,687.70 (+1.34%); WTI crude 80.47 (+2.72%).
+Nasdaq +2.26%, Dow +0.86% and Russell 2000 +0.82%. 10-year Treasury yield 4.95%, up 6 bp; dollar index 106.32 (−0.28%); gold 3,689.50 (+1.39%); WTI crude 80.41 (+2.64%).
 
 **Volatility**
-VIX 22.00 (−7.45%), below the S&P 500's 20-day realized volatility of 28.7%. The S&P 500 ETF (SPY) is 3.7% below its 200-day average; 2-day RSI 79.
+VIX 22.02 (−7.36%), below the S&P 500's 20-day realized volatility of 28.8%. The S&P 500 ETF (SPY) is 3.5% below its 200-day average; 2-day RSI 80.
 
 **Movers**
-Up: MRNA +11.35% (earnings or outlook news); STX +9.11% (with other information technology stocks); BE +8.41% (with other industrials stocks); NVDA +8.24% (with other chipmakers).
-Down: LEN −4.56% (earnings or outlook news); STLD −4.03% (earnings or outlook news); CMG −3.53% (with other consumer discretionary stocks); TKO −2.74%.
+Up: MRNA +9.55% (earnings or outlook news); BE +8.78% (with other industrials stocks); STX +8.48% (with other information technology stocks); NVDA +7.66% (with other chipmakers).
+Down: STLD −5.19% (earnings or outlook news); LEN −5.14% (earnings or outlook news); ACN −2.64% (reported earnings before the open); CMG −2.62% (with other consumer discretionary stocks).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -21,8 +21,8 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,169 (+3.95% in 24h, −30.0% in 30 days); Ether $1,439 (+7.12% in 24h, −20.7% in 30 days).
-Total market value $1.71T (−0.12%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,267 (+4.18% in 24h, −30.0% in 30 days); Ether $1,441 (+7.41% in 24h, −20.7% in 30 days).
+Total market value $1.71T (−0.15%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
@@ -32,36 +32,36 @@ Total market value $1.71T (−0.12%); Bitcoin share 53.3%; Fear & Greed index 8,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,075.21 | +1.45% | +0.41% | -3.61% |
-| Nasdaq | 23,914.20 | +1.99% | +2.48% | -1.70% |
-| Dow | 48,272.91 | +0.74% | -1.78% | -4.90% |
+| S&P 500 | 7,087.25 | +1.62% | +0.58% | -3.45% |
+| Nasdaq | 23,977.46 | +2.26% | +2.76% | -1.44% |
+| Dow | 48,329.37 | +0.86% | -1.67% | -4.79% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.00 | -7.45% | -16.13% | -10.42% |
+| VIX | 22.02 | -7.36% | -16.05% | -10.34% |
 | 10Y Yield | 4.95 | +1.14% | +0.45% | -2.98% |
-| Dollar Index | 106.33 | -0.27% | +0.63% | +2.75% |
-| Gold | 3,687.70 | +1.34% | -1.55% | -4.57% |
-| Oil (WTI) | 80.47 | +2.72% | -1.76% | -6.44% |
-| Bitcoin | 45,169.00 | +3.95% | -5.14% | -30.42% |
+| Dollar Index | 106.32 | -0.28% | +0.61% | +2.73% |
+| Gold | 3,689.50 | +1.39% | -1.50% | -4.52% |
+| Oil (WTI) | 80.41 | +2.64% | -1.83% | -6.51% |
+| Bitcoin | 45,267.00 | +4.18% | -4.97% | -30.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 132.60 | +7.56% | +5.60% | -14.70% |
-| PLTR | 188.53 | +3.05% | +4.24% | +20.42% |
-| MSFT | 433.83 | +2.73% | -1.76% | -14.30% |
-| AVGO | 370.42 | +2.70% | +14.80% | +8.44% |
-| TSLA | 372.50 | +2.46% | +7.08% | -2.00% |
-| GOOGL | 271.31 | +2.00% | -0.25% | -3.17% |
-| AMZN | 254.80 | +1.80% | +1.96% | -1.20% |
-| META | 688.75 | +1.60% | +6.07% | +11.29% |
-| XOM | 149.03 | +1.45% | -7.44% | -10.87% |
-| JPM | 294.99 | +1.02% | -2.70% | -10.60% |
-| AAPL | 325.55 | -0.31% | -4.65% | -7.49% |
-| BRK-B | 556.45 | -0.31% | -1.26% | -5.17% |
+| NVDA | 132.81 | +7.73% | +5.76% | -14.57% |
+| META | 701.24 | +3.44% | +7.99% | +13.31% |
+| TSLA | 375.50 | +3.29% | +7.94% | -1.21% |
+| PLTR | 188.84 | +3.21% | +4.40% | +20.62% |
+| AVGO | 372.05 | +3.15% | +15.31% | +8.91% |
+| MSFT | 435.43 | +3.11% | -1.40% | -13.99% |
+| GOOGL | 273.03 | +2.64% | +0.39% | -2.56% |
+| AMZN | 255.79 | +2.20% | +2.36% | -0.81% |
+| XOM | 149.14 | +1.52% | -7.37% | -10.81% |
+| JPM | 295.24 | +1.11% | -2.62% | -10.52% |
+| BRK-B | 557.52 | -0.12% | -1.07% | -4.98% |
+| AAPL | 326.77 | +0.06% | -4.29% | -7.14% |
 
-**Top gainers:** MRNA +13.24% · CIFR +11.99% · ASTS +11.29% · NBIS +10.70% · NVTS +10.26% · IREN +9.68% · APLD +9.50% · ARM +10.72%
-**Top losers:** GRAL -5.97% · SHOP -5.63% · NAVN -5.29% · LEN -4.06% · HNI -4.36% · DNKEY -4.35% · FA -3.69% · WEGZY -3.78%
-**Most active:** NVDA +7.51% · SNDK +3.46% · IREN +9.68% · IRDM +0.77% · ANT +1.27% · CIFR +11.99% · SPCX +0.90% · INTC +5.67%
+**Top gainers:** CIFR +14.24% · NBIS +11.05% · ASTS +11.87% · NVTS +10.91% · ARM +9.95% · IREN +10.75% · MRNA +10.23% · STX +8.49%
+**Top losers:** GRAL -4.48% · NAVN -3.89% · HNI -4.56% · STLD -5.07% · LEN -4.57% · DNKEY -4.35% · NTSK -3.77% · WEGZY -3.78%
+**Most active:** NVDA +7.65% · SNDK +2.70% · IREN +10.75% · CIFR +14.24% · ANT +0.87% · SPCX +1.89% · IRDM +0.77% · INTC +5.63%
 
 ## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
@@ -132,7 +132,10 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Stock market rides high as Wall Street looks to sustain rebound](https://seekingalpha.com/news/4683725-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10 small-cap U.S. materials stocks lagging on momentum grades include HUN, OLN, CC](https://seekingalpha.com/news/4683802-10-small-cap-us-materials-stocks-lagging-on-momentum-grades-include-hun-oln-cc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan's bankers for the ultra rich are getting a small army of AI agents](https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html)
+- [SpaceX shares could reach Trump Accounts Tuesday, Musk says](https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html)
+- [Proptech funding falls in 2026, but construction is a clear winner](https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
