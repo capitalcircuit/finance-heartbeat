@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:18 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.21%, Nasdaq 100 +1.83% and Dow +0.52%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.22%, Nasdaq 100 +1.85% and Dow +0.54%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.13%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.16%.
 
 **Europe**
-Euro Stoxx 50 +1.30%; Germany DAX +1.21%; UK FTSE 100 +0.34%; France CAC 40 +0.36%.
+Euro Stoxx 50 +1.29%; Germany DAX +1.20%; UK FTSE 100 +0.33%; France CAC 40 +0.37%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.92 (−0.14%); Dollar-yuan (USD/CNY) 6.697 (−0.21%); Euro (EUR/USD) 1.07 (+0.28%); Oil (WTI) 79.09 (+1.48%); Gold 3,700.10 (+1.68%); 10-year Treasury yield 4.89%.
+Euro (EUR/USD) 1.071 (+0.30%); Oil (WTI) 79.06 (+1.44%); Gold 3,699.10 (+1.66%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Jeep maker Stellantis falls behind Renault in market cap as Chinese comp
 Europe: Poundland rescued in last-minute deal that will save more than 10,000 jobs
 
 **Crypto**
-Bitcoin $45,109 (+2.48% in 24h, −30.1% in 30 days); Ether $1,411 (+2.81% in 24h, −22.7% in 30 days).
-Total market value $1.70T (−0.69%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,204 (+2.73% in 24h, −30.1% in 30 days); Ether $1,412 (+2.95% in 24h, −22.7% in 30 days).
+Total market value $1.70T (−0.55%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -39,9 +39,9 @@ Total market value $1.70T (−0.69%); Bitcoin share 53.3%; Fear & Greed index 8,
 | VIX | 21.88 | -7.95% | -16.58% | -10.91% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.31 | -0.29% | +0.60% | +2.72% |
-| Gold | 3,701.00 | +1.71% | -1.20% | -4.22% |
-| Oil (WTI) | 79.09 | +0.96% | -3.44% | -8.05% |
-| Bitcoin | 45,109.00 | +2.48% | -5.21% | -30.47% |
+| Gold | 3,698.90 | +1.65% | -1.25% | -4.28% |
+| Oil (WTI) | 79.06 | +0.92% | -3.48% | -8.08% |
+| Bitcoin | 45,204.00 | +2.73% | -5.08% | -30.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,6 +132,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?](https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories)
 - [TotalEnergies, partners commit to Papua LNG project](https://seekingalpha.com/news/4683730-totalenergies-partners-commit-to-papua-lng-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
