@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 1.94% at 7,109.16, with 342 of 503 stocks higher. Information Technology leads (+2.94%) and Consumer Staples lags (−0.21%).
+The S&P 500 is up 2.03% at 7,115.90, with 347 of 503 stocks higher. Information Technology leads (+3.03%) and Consumer Staples lags (−0.25%).
 
 **Market**
-Nasdaq +2.72%, Dow +0.91% and Russell 2000 +0.93%. 10-year Treasury yield 4.96%, up 6 bp; dollar index 106.31 (−0.29%); gold 3,693.00 (+1.49%); WTI crude 80.59 (+2.87%).
+Nasdaq +2.86%, Dow +1.01% and Russell 2000 +1.07%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.39 (−0.21%); gold 3,693.30 (+1.50%); WTI crude 80.60 (+2.88%).
 
 **Volatility**
-VIX 21.77 (−8.41%), below the S&P 500's 20-day realized volatility of 29.1%. The S&P 500 ETF (SPY) is 3.2% below its 200-day average; 2-day RSI 82.
+VIX 21.68 (−8.79%), below the S&P 500's 20-day realized volatility of 29.2%. The S&P 500 ETF (SPY) is 3.1% below its 200-day average; 2-day RSI 82.
 
 **Movers**
-Up: MRNA +11.93% (earnings or outlook news); BE +9.32% (earnings or outlook news); NVDA +9.08% (with other chipmakers); STX +8.67% (with other information technology stocks).
-Down: LEN −4.93% (earnings or outlook news); STLD −3.81% (earnings or outlook news); ACN −3.33% (reported earnings before the open); CMG −2.65% (with other consumer discretionary stocks).
+Up: MRNA +12.15% (earnings or outlook news); BE +10.67% (earnings or outlook news); STX +9.22% (with other information technology stocks); NVDA +9.10% (with other chipmakers).
+Down: STLD −4.90% (earnings or outlook news); LEN −4.76% (earnings or outlook news); ACN −3.16% (reported earnings before the open); WDAY −2.69% (with other information technology stocks).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -21,7 +21,7 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,296 (+4.50% in 24h, −30.0% in 30 days); Ether $1,443 (+7.78% in 24h, −20.7% in 30 days).
+Bitcoin $45,952 (+5.60% in 24h, −30.0% in 30 days); Ether $1,476 (+9.49% in 24h, −20.7% in 30 days).
 Total market value $1.71T (+0.00%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -32,35 +32,36 @@ Total market value $1.71T (+0.00%); Bitcoin share 53.3%; Fear & Greed index 8, e
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,109.16 | +1.94% | +0.89% | -3.15% |
-| Nasdaq | 24,087.31 | +2.72% | +3.23% | -0.99% |
-| Dow | 48,352.50 | +0.91% | -1.62% | -4.74% |
-| Russell 2000 | 2,630.95 | +0.93% | -0.83% | -2.62% |
-| VIX | 21.77 | -8.41% | -17.00% | -11.36% |
-| 10Y Yield | 4.96 | +1.27% | +0.57% | -2.86% |
-| Dollar Index | 106.31 | -0.29% | +0.61% | +2.72% |
-| Gold | 3,693.00 | +1.49% | -1.41% | -4.43% |
-| Oil (WTI) | 80.59 | +2.87% | -1.61% | -6.30% |
-| Bitcoin | 45,296.00 | +4.50% | -4.68% | -30.08% |
+| S&P 500 | 7,115.90 | +2.03% | +0.98% | -3.06% |
+| Nasdaq | 24,120.17 | +2.86% | +3.37% | -0.86% |
+| Dow | 48,399.70 | +1.01% | -1.52% | -4.65% |
+| Russell 2000 | 2,634.60 | +1.07% | -0.69% | -2.49% |
+| VIX | 21.68 | -8.79% | -17.35% | -11.73% |
+| 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
+| Dollar Index | 106.39 | -0.21% | +0.68% | +2.81% |
+| Gold | 3,693.30 | +1.50% | -1.40% | -4.42% |
+| Oil (WTI) | 80.60 | +2.88% | -1.60% | -6.29% |
+| Bitcoin | 45,952.00 | +5.60% | -3.32% | -29.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 378.22 | +4.86% | +17.22% | +10.72% |
-| META | 710.43 | +4.80% | +9.41% | +14.79% |
-| TSLA | 377.76 | +3.91% | +8.59% | -0.62% |
-| PLTR | 189.74 | +3.71% | +4.90% | +21.19% |
-| GOOGL | 275.63 | +3.62% | +1.34% | -1.63% |
-| MSFT | 435.70 | +3.18% | -1.34% | -13.93% |
-| AMZN | 256.41 | +2.45% | +2.61% | -0.57% |
-| XOM | 149.74 | +1.93% | -7.00% | -10.45% |
-| JPM | 295.28 | +1.12% | -2.61% | -10.51% |
-| BRK-B | 558.39 | +0.04% | -0.92% | -4.84% |
-| AAPL | 326.61 | +0.01% | -4.34% | -7.19% |
+| NVDA | 134.65 | +9.22% | +7.23% | -13.39% |
+| AVGO | 380.57 | +5.51% | +17.95% | +11.41% |
+| META | 712.16 | +5.05% | +9.67% | +15.07% |
+| TSLA | 379.19 | +4.30% | +9.00% | -0.24% |
+| PLTR | 190.42 | +4.08% | +5.28% | +21.63% |
+| GOOGL | 276.19 | +3.83% | +1.55% | -1.43% |
+| MSFT | 434.68 | +2.93% | -1.57% | -14.14% |
+| AMZN | 256.58 | +2.52% | +2.68% | -0.51% |
+| XOM | 149.40 | +1.70% | -7.21% | -10.65% |
+| JPM | 295.45 | +1.18% | -2.55% | -10.46% |
+| BRK-B | 559.42 | +0.22% | -0.73% | -4.66% |
+| AAPL | 327.04 | +0.14% | -4.21% | -7.07% |
 
-**Top gainers:** CIFR +19.65% · MRNA +12.19% · ASTS +11.56% · NBIS +11.37% · ARM +10.92% · IREN +10.63% · NVTS +10.48% · GLXY +10.42%
-**Top losers:** LEN -5.26% · GRAL -5.57% · HNI -4.70% · MRP -4.40% · STLD -3.77% · WEGZY -3.78% · ACN -3.78% · FA -3.41%
-**Most active:** NVDA +9.14% · IREN +10.63% · CIFR +19.65% · SNDK +2.48% · ANT +1.40% · SPCX +1.92% · INTC +6.77% · IRDM +0.00%
+**Top gainers:** CIFR +21.06% · MRNA +12.24% · ASTS +12.79% · NVTS +12.57% · BMNR +12.36% · ARM +11.58% · GLXY +11.64% · IREN +11.47%
+**Top losers:** LEN-B -5.11% · GRAL -6.22% · LEN -4.75% · HNI -4.51% · STLD -4.50% · MRP -4.25% · WEGZY -3.78% · ACN -3.49%
+**Most active:** NVDA +9.15% · CIFR +21.06% · IREN +11.47% · SNDK +3.38% · SPCX +2.40% · ANT +1.91% · INTC +7.03% · CRWV +9.64%
 
 ## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
@@ -131,8 +132,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Stellantis recalls nearly 88,000 US vehicles over brake, air bag defects](https://seekingalpha.com/news/4683864-stellantis-recalls-nearly-88000-us-vehicles-over-brake-air-bag-defects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron to invest $25B in Marcy, New York for high-bandwidth memory site](https://seekingalpha.com/news/4683873-micron-to-invest-25b-in-marcy-new-york-for-high-bandwidth-memory-site?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OpenAI's first hardware device delayed to March or April: report](https://seekingalpha.com/news/4683861-openais-first-hardware-device-delayed-to-march-or-april-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
