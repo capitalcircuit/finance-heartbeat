@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:31 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.07%, Nasdaq 100 +0.14% and Dow +0.02%. In Asia, 3 of 4 indexes are higher, from Australia ASX 200 (−1.42%) to Taiwan TAIEX (+3.27%).
+U.S. index futures: S&P 500 +0.12%, Nasdaq 100 +0.22% and Dow +0.05%. In Asia, 3 of 5 indexes are higher, from Australia ASX 200 (−1.43%) to Taiwan TAIEX (+3.20%).
 
 **Asia**
-Japan Nikkei 225 +1.71%; South Korea KOSPI +1.65%; Taiwan TAIEX +3.27%; Australia ASX 200 −1.42%.
+Japan Nikkei 225 +1.82%; Hong Kong Hang Seng −0.52%; South Korea KOSPI +1.33%; Taiwan TAIEX +3.20%; Australia ASX 200 −1.43%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.06 (−0.06%); Dollar-yuan (USD/CNY) 6.712 (+0.02%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 78.89 (+0.70%); Gold 3,679.00 (+1.10%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.07 (−0.05%); Dollar-yuan (USD/CNY) 6.709 (−0.03%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 78.97 (+0.80%); Gold 3,684.50 (+1.26%); 10-year Treasury yield 4.89%.
 
 **Headlines**
-Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
+Japan & Asia: Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion
 China: Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
-Global: Microsoft and Amazon join Trump's voluntary AI safety pact
+Global: U.S. and South Korean officials reject claims Washington wanted a piece of Samsung
 Europe: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
 
 **Crypto**
-Bitcoin $44,627 (+0.33% in 24h, −31.6% in 30 days); Ether $1,380 (−0.45% in 24h, −24.8% in 30 days).
-Total market value $1.68T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,761 (+0.36% in 24h, −31.6% in 30 days); Ether $1,382 (−0.41% in 24h, −24.8% in 30 days).
+Total market value $1.69T (−2.46%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,17 +38,16 @@ Total market value $1.68T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.51 | +0.74% | +1.77% | +2.86% |
-| Gold | 3,676.70 | -1.64% | -3.29% | -4.58% |
-| Oil (WTI) | 78.86 | +3.65% | -3.84% | -8.00% |
-| Bitcoin | 44,627.00 | +0.33% | -4.77% | -31.09% |
+| Dollar Index | 106.50 | +0.74% | +1.77% | +2.85% |
+| Gold | 3,683.30 | -1.47% | -3.12% | -4.40% |
+| Oil (WTI) | 79.00 | +3.84% | -3.67% | -7.84% |
+| Bitcoin | 44,761.00 | +0.36% | -4.57% | -30.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
 | META | 677.91 | +3.07% | +4.11% | +8.22% |
-| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
 | PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
@@ -63,8 +62,12 @@ Total market value $1.68T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 3 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [CE](https://www.sec.gov/Archives/edgar/data/2000660/000200066026000006/0002000660-26-000006-index.htm) | Kyrish Chuck | SVP & CFO | $124.52K | 9.1 | +10.3% | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -102,6 +105,7 @@ _No new open-market insider buys above threshold._
 - **BHR** (Braemar Hotels & Resorts Inc.): 2 insiders, $196.13K
 - **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
 - **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
+- **CE** (Celanese Corp): 2 insiders, $174.37K
 - **BUSE** (FIRST BUSEY CORP /NV/): 2 insiders, $146.30K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **PRFX** (PRF Technologies Ltd.): 2 insiders, $132.43K
