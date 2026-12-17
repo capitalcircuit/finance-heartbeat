@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:16 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.58%, Nasdaq 100 +0.95% and Dow +0.30%. In Asia, 4 of 7 indexes are higher, from Australia ASX 200 (−1.55%) to Taiwan TAIEX (+3.32%).
+U.S. index futures: S&P 500 +0.61%, Nasdaq 100 +0.99% and Dow +0.32%. In Asia, 4 of 7 indexes are higher, from Australia ASX 200 (−1.54%) to Taiwan TAIEX (+3.36%).
 
 **Asia**
-Japan Nikkei 225 +2.57%; Hong Kong Hang Seng −0.36%; China Shanghai Composite −0.09%; China Shenzhen Component +0.44%; South Korea KOSPI +1.92%; Taiwan TAIEX +3.32%; Australia ASX 200 −1.55%.
+Japan Nikkei 225 +2.57%; Hong Kong Hang Seng −0.38%; China Shanghai Composite −0.09%; China Shenzhen Component +0.34%; South Korea KOSPI +2.00%; Taiwan TAIEX +3.36%; Australia ASX 200 −1.54%.
 
-**Volatility**
-VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
+**Europe**
+Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.713 (+0.03%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.72 (+1.76%); Gold 3,693.50 (+1.50%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.13 (−0.01%); Dollar-yuan (USD/CNY) 6.715 (+0.07%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 79.83 (+1.90%); Gold 3,697.40 (+1.61%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global funds favor Japan stocks as 2027 playbooks move beyond AI
@@ -21,7 +21,7 @@ Global: Singapore export growth plunges sharply in November, missing expectation
 Europe: Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $44,888 (+0.24% in 24h, −30.9% in 30 days); Ether $1,395 (−0.30% in 24h, −23.5% in 30 days).
+Bitcoin $44,808 (+0.13% in 24h, −30.9% in 30 days); Ether $1,392 (−0.54% in 24h, −23.5% in 30 days).
 Total market value $1.69T (−2.77%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.77%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.50 | +0.74% | +1.77% | +2.85% |
-| Gold | 3,693.50 | -1.19% | -2.85% | -4.14% |
-| Oil (WTI) | 79.68 | +4.73% | -2.84% | -7.05% |
-| Bitcoin | 44,888.00 | +0.24% | -4.50% | -30.89% |
+| Dollar Index | 106.49 | +0.73% | +1.76% | +2.84% |
+| Gold | 3,695.60 | -1.14% | -2.79% | -4.09% |
+| Oil (WTI) | 79.76 | +4.84% | -2.74% | -6.95% |
+| Bitcoin | 44,808.00 | +0.13% | -4.60% | -30.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Singapore export growth plunges sharply in November, missing expectations by a wide margin](https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
