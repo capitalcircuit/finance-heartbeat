@@ -1,27 +1,29 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:11 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:14 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +1.00% and Dow +0.29%. In Asia, 4 of 7 indexes are higher, from Australia ASX 200 (−1.56%) to Taiwan TAIEX (+3.38%).
+The S&P 500 closed up 1.17% at 6,974.08, with 303 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
 
-**Asia**
-Japan Nikkei 225 +2.57%; Hong Kong Hang Seng −0.36%; China Shanghai Composite −0.06%; China Shenzhen Component +0.51%; South Korea KOSPI +1.87%; Taiwan TAIEX +3.38%; Australia ASX 200 −1.56%.
+**Market**
+Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.49 (+0.73%); gold 3,692.90 (−1.21%); WTI crude 79.75 (+4.82%).
+The outlier across assets is Dollar Index: +0.73%, a 2.2 standard deviation move.
 
-**Europe**
-Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
+**Volatility**
+VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
 
-**Macro**
-Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.712 (+0.02%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 79.69 (+1.72%); Gold 3,693.20 (+1.49%); 10-year Treasury yield 4.89%.
+**Movers**
+Up: JBL +20.99% (reported earnings before the open); CIEN +13.68% (with other information technology stocks); P +11.88% (with other information technology stocks); SNDK +11.87% (with other information technology stocks).
+Down: LVS −6.09% (with other consumer discretionary stocks); CMG −4.42% (with other consumer discretionary stocks); COIN −4.13%; PFE −4.10%.
+Heaviest volume against normal: JBL 4.0×.
 
-**Headlines**
-Japan & Asia: Global funds favor Japan stocks as 2027 playbooks move beyond AI
-China: Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
-Global: Beyond the hype: The race to bring robots into everyday life in Asia
-Europe: Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks
+**Filings**
+Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
+Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
+Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $44,833 (+0.17% in 24h, −30.9% in 30 days); Ether $1,392 (−0.40% in 24h, −23.5% in 30 days).
+Bitcoin $44,919 (+0.30% in 24h, −30.9% in 30 days); Ether $1,395 (−0.27% in 24h, −23.5% in 30 days).
 Total market value $1.68T (−3.04%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -39,8 +41,9 @@ Total market value $1.68T (−3.04%); Bitcoin share 53.3%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.49 | +0.73% | +1.76% | +2.84% |
-| Gold | 3,697.20 | -1.09% | -2.75% | -4.04% |
-| Bitcoin | 44,833.00 | +0.17% | -4.36% | -30.80% |
+| Gold | 3,692.90 | -1.21% | -2.86% | -4.16% |
+| Oil (WTI) | 79.75 | +4.82% | -2.76% | -6.96% |
+| Bitcoin | 44,919.00 | +0.30% | -4.33% | -30.77% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
