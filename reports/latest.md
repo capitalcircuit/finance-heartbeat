@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:58 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 8:58 PM ET)_
+
 **Bottom line**
 U.S. index futures: S&P 500 +0.28%, Nasdaq 100 +0.46% and Dow +0.20%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.21%) to Taiwan TAIEX (+3.39%).
 
@@ -39,31 +41,31 @@ Total market value $1.69T (−2.02%); Bitcoin share 53.5%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.50 | +0.74% | +1.77% | +2.85% |
-| Gold | 3,685.20 | -1.42% | -3.07% | -4.36% |
-| Oil (WTI) | 79.18 | +4.07% | -3.45% | -7.63% |
-| Bitcoin | 44,968.00 | +0.98% | -4.25% | -30.71% |
+| Gold | 3,684.50 | -1.43% | -3.09% | -4.37% |
+| Oil (WTI) | 79.23 | +4.14% | -3.39% | -7.57% |
+| Bitcoin | 44,991.00 | +0.90% | -4.15% | -30.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
-| META | 677.91 | +3.07% | +4.11% | +8.22% |
-| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
-| PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
-| GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
-| TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
-| BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
-| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
-| AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
-| AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
-| XOM | 146.90 | +0.18% | -10.05% | -11.97% |
-| MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
+| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
+| XOM | 146.63 | -3.04% | -9.90% | -14.05% |
+| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
+| AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
+| MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
+| BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
+| JPM | 290.41 | -1.25% | -6.78% | -16.11% |
+| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
+| TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
+| AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
+| AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
+| META | 657.72 | -0.22% | -0.44% | +2.50% |
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 13 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
