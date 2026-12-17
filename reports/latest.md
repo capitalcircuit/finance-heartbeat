@@ -1,21 +1,21 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:24 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.88% at 7,174.67, with 390 of 503 stocks higher. Information Technology leads (+4.10%) and Consumer Staples lags (+0.14%).
+The S&P 500 is up 2.80% at 7,169.22, with 378 of 503 stocks higher. Information Technology leads (+4.04%) and Consumer Staples lags (+0.12%).
 
 **Market**
-Nasdaq +3.82%, Dow +1.96% and Russell 2000 +2.17%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.11 (−0.47%); gold 3,729.60 (+2.50%); WTI crude 80.78 (+3.11%).
-The outlier across assets is S&P 500: +2.88%, a 2.1 standard deviation move.
+Nasdaq +3.75%, Dow +1.88% and Russell 2000 +2.18%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.11 (−0.48%); gold 3,729.60 (+2.50%); WTI crude 80.71 (+3.03%).
+The outlier across assets is S&P 500: +2.80%, a 2.1 standard deviation move.
 
 **Volatility**
-VIX 20.49 (−13.80%), below the S&P 500's 20-day realized volatility of 30.2%. The S&P 500 ETF (SPY) is 2.3% below its 200-day average; 2-day RSI 86.
+VIX 20.45 (−13.97%), below the S&P 500's 20-day realized volatility of 30.1%. The S&P 500 ETF (SPY) is 2.4% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +14.93% (earnings or outlook news); NVDA +11.66% (with other chipmakers); BE +10.77% (an analyst rating change); STX +10.66% (with other information technology stocks).
-Down: LEN −4.73% (earnings or outlook news); CMG −3.21% (with other consumer discretionary stocks); IT −2.92%; RKT −2.74%.
-Heaviest volume against normal: MRNA 3.3×.
+Up: MRNA +13.30% (earnings or outlook news); NVDA +11.40% (with other chipmakers); BE +10.56% (an analyst rating change); STX +10.40% (with other information technology stocks).
+Down: LEN −5.04% (earnings or outlook news); CMG −3.29% (with other consumer discretionary stocks); RKT −2.93%; WST −2.93%.
+Heaviest volume against normal: MRNA 3.4×.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -23,49 +23,45 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,089 (+5.85% in 24h, −27.6% in 30 days); Ether $1,489 (+10.80% in 24h, −16.8% in 30 days).
-Total market value $1.74T (+2.51%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,928 (+5.42% in 24h, −27.6% in 30 days); Ether $1,484 (+10.36% in 24h, −16.8% in 30 days).
+Total market value $1.73T (+2.21%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,174.67 | +2.88% | +1.82% | -2.26% |
-| Nasdaq | 24,344.98 | +3.82% | +4.33% | +0.07% |
-| Dow | 48,854.47 | +1.96% | -0.60% | -3.75% |
-| Russell 2000 | 2,663.30 | +2.17% | +0.39% | -1.43% |
-| VIX | 20.49 | -13.80% | -21.88% | -16.57% |
-| 10Y Yield | 4.98 | +1.68% | +0.97% | -2.47% |
-| Dollar Index | 106.11 | -0.47% | +0.42% | +2.54% |
+| S&P 500 | 7,169.22 | +2.80% | +1.74% | -2.33% |
+| Nasdaq | 24,328.85 | +3.75% | +4.26% | +0.00% |
+| Dow | 48,817.23 | +1.88% | -0.67% | -3.83% |
+| Russell 2000 | 2,663.53 | +2.18% | +0.40% | -1.42% |
+| VIX | 20.45 | -13.97% | -22.04% | -16.73% |
+| 10Y Yield | 4.97 | +1.63% | +0.93% | -2.51% |
+| Dollar Index | 106.11 | -0.48% | +0.42% | +2.53% |
 | Gold | 3,729.60 | +2.50% | -0.43% | -3.48% |
-| Oil (WTI) | 80.78 | +3.11% | -1.38% | -6.08% |
-| Bitcoin | 46,089.00 | +5.85% | -3.21% | -29.00% |
+| Oil (WTI) | 80.71 | +3.03% | -1.47% | -6.16% |
+| Bitcoin | 45,928.00 | +5.42% | -3.60% | -29.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.57 | +11.60% | +9.56% | -11.50% |
-| AVGO | 384.14 | +6.50% | +19.05% | +12.45% |
-| PLTR | 193.79 | +5.92% | +7.14% | +23.78% |
-| GOOGL | 279.70 | +5.15% | +2.84% | -0.18% |
-| MSFT | 439.87 | +4.16% | -0.39% | -13.11% |
-| META | 704.45 | +3.91% | +8.49% | +13.83% |
-| AMZN | 259.29 | +3.60% | +3.76% | +0.54% |
-| JPM | 300.50 | +2.91% | -0.88% | -8.93% |
-| TSLA | 373.42 | +2.71% | +7.34% | -1.76% |
-| XOM | 149.98 | +2.10% | -6.85% | -10.30% |
-| BRK-B | 563.77 | +1.00% | +0.04% | -3.92% |
-| AAPL | 328.93 | +0.72% | -3.66% | -6.53% |
+| NVDA | 137.56 | +11.58% | +9.55% | -11.51% |
+| AVGO | 383.67 | +6.37% | +18.91% | +12.32% |
+| PLTR | 193.75 | +5.90% | +7.12% | +23.76% |
+| GOOGL | 279.95 | +5.24% | +2.93% | -0.09% |
+| MSFT | 438.87 | +3.93% | -0.62% | -13.31% |
+| META | 704.11 | +3.86% | +8.43% | +13.77% |
+| AMZN | 259.04 | +3.50% | +3.66% | +0.45% |
+| JPM | 300.44 | +2.89% | -0.90% | -8.95% |
+| TSLA | 373.10 | +2.62% | +7.25% | -1.84% |
+| XOM | 149.89 | +2.04% | -6.91% | -10.36% |
+| BRK-B | 563.40 | +0.94% | -0.03% | -3.98% |
+| AAPL | 328.76 | +0.67% | -3.71% | -6.58% |
 
-**Top gainers:** AGLT +21.79% · BMNR +15.43% · MRNA +14.94% · SITM +14.12% · GLXY +14.47% · ALAB +14.08% · KMX +13.92% · CRDO +13.54%
-**Top losers:** GRAL -8.66% · PPC -5.83% · JBS -5.60% · WIX -5.40% · FA -4.89% · LEN-B -4.75% · LEN -4.58% · HTHT -4.10%
-**Most active:** NVDA +11.61% · ANT +5.40% · IREN +9.40% · SPCX +2.80% · SNDK +4.93% · CIFR +11.84% · INTC +7.88% · CRWV +9.18%
+**Top gainers:** AGLT +22.08% · BMNR +14.87% · MRNA +13.49% · GLXY +14.36% · SITM +14.22% · ALAB +13.86% · KMX +13.60% · CRDO +13.52%
+**Top losers:** GRAL -8.77% · PPC -6.20% · JBS -5.75% · WIX -4.98% · FA -5.47% · LEN-B -5.10% · LEN -4.76% · ORKA -4.71%
+**Most active:** NVDA +11.57% · ANT +5.46% · SPCX +2.71% · IREN +8.91% · SNDK +4.58% · CIFR +12.37% · INTC +7.51% · CRWV +8.97%
 
-## 🟢 Insider Buys (1 new, 40 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [NWFL](https://www.sec.gov/Archives/edgar/data/1306488/000119312526500974/0001193125-26-500974-index.htm) | Matergia Ralph A | Director | $30.57K | 4.7 | +3.3% | 2026-12-15 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 27 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -136,16 +132,12 @@ Total market value $1.74T (+2.51%); Bitcoin share 53.4%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Moderna retreats as analysts curb expectations for cancer shot in bladder cancer](https://seekingalpha.com/news/4684052-moderna-retreats-cancer-shot-data-bladder-cance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Axon Enterprise climbs 5%, recovering from recent losing streak](https://seekingalpha.com/news/4684051-axon-enterprise-climbs-5-recovering-from-recent-losing-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers](https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html)
 - [Nvidia options did something interesting during Lutnick's testimony](https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html)
 - [Why a late winter could boost Ross Stores](https://seekingalpha.com/news/4684044-why-a-late-winter-could-boost-ross-stores?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks](https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories)
-- [Comfort Systems USA adds 5%, joining peer gains and broader market rally](https://seekingalpha.com/news/4684048-comfort-systems-usa-adds-5-percent-joining-peer-gains-and-broader-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia considers revenue sharing with cloud firms under its new GPU leasing plan: report](https://seekingalpha.com/news/4684035-nvidia-considers-revenue-sharing-with-cloud-firms-under-its-new-gpu-leasing-plan-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vanguard Long-Term Tax-Exempt Bond ETF declares $0.353 dividend](https://seekingalpha.com/news/4684047-vanguard-long-term-tax-exempt-bond-etf-declares-0_353-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vanguard Intermediate-Term Tax-Exempt Bond ETF declares $0.2774 dividend](https://seekingalpha.com/news/4684046-vanguard-intermediate-term-tax-exempt-bond-etf-declares-0_2774-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vanguard Short Duration Tax-Exempt Bond ETF declares $0.2177 dividend](https://seekingalpha.com/news/4684045-vanguard-short-duration-tax-exempt-bond-etf-declares-0_2177-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
