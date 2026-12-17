@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.25%, Nasdaq 100 +1.85%, Dow +0.63% and Russell 2000 +0.70%. Largest S&P 500 pre-market move: MRNA +20.55%.
+U.S. index futures: S&P 500 +1.25%, Nasdaq 100 +1.84%, Dow +0.65% and Russell 2000 +0.72%. Largest S&P 500 pre-market move: MRNA +21.65%.
 
 **Movers**
-Up: MRNA +20.55%; BE +5.69%; TER +5.60%; LRCX +5.37%; SNDK +5.22%; VRT +5.14%.
-Down: LEN −7.67%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; PHM −2.36%; DHI −2.13%.
+Up: MRNA +21.65%; P +5.87%; BE +5.50%; SNDK +5.42%; VRT +5.38%; LRCX +5.37%.
+Down: LEN −7.53%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; PHM −2.36%; DHI −2.13%.
 
 **Macro**
-Oil (WTI) 80.03 (+2.68%); Gold 3,703.60 (+1.78%); 10-year Treasury yield 4.89%; Dollar index 106.17 (−0.42%).
+Oil (WTI) 80.13 (+2.81%); Gold 3,708.20 (+1.91%); 10-year Treasury yield 4.89%; Dollar index 106.10 (−0.49%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.39%; Germany DAX +1.17%; UK FTSE 100 +0.77%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.33%; Germany DAX +1.14%; UK FTSE 100 +0.78%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -21,7 +21,7 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,568 (+3.43% in 24h, −29.8% in 30 days); Ether $1,440 (+4.68% in 24h, −20.9% in 30 days).
+Bitcoin $45,551 (+3.42% in 24h, −29.8% in 30 days); Ether $1,441 (+4.83% in 24h, −20.9% in 30 days).
 Total market value $1.71T (+0.11%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +31,12 @@ Total market value $1.71T (+0.11%); Bitcoin share 53.4%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.88 | -7.95% | -16.58% | -10.91% |
+| VIX | 21.91 | -7.82% | -16.47% | -10.79% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.17 | -0.42% | +0.47% | +2.59% |
-| Gold | 3,703.80 | +1.79% | -1.12% | -4.15% |
-| Oil (WTI) | 79.94 | +2.04% | -2.41% | -7.06% |
-| Bitcoin | 45,568.00 | +3.43% | -4.31% | -29.81% |
+| Dollar Index | 106.16 | -0.43% | +0.46% | +2.58% |
+| Gold | 3,704.90 | +1.82% | -1.09% | -4.12% |
+| Oil (WTI) | 80.05 | +2.18% | -2.27% | -6.93% |
+| Bitcoin | 45,551.00 | +3.42% | -4.33% | -29.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -127,12 +127,13 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Robinhood applies to become national trust bank](https://seekingalpha.com/news/4683786-robinhood-applies-to-become-national-trust-bank?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IM Cannabis secures global license for plant-extract delivery technology](https://seekingalpha.com/news/4683806-im-cannabis-secures-global-license-for-plant-extract-delivery-technology?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Medtronic bets on IVL technology in $80M Spectrumedics investment](https://seekingalpha.com/news/4683804-medtronic-invests-80m-spectrumedics?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Loblaw raises stake in EQB to 24.97%](https://seekingalpha.com/news/4683803-loblaw-raises-stake-in-eqb-to-24_97-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Tech profits left the rest of the world on read](https://seekingalpha.com/news/4683799-tech-profits-left-the-rest-of-the-world-on-read?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [DXL Group maintains opposition to FullBeauty merger](https://seekingalpha.com/news/4683798-dxl-group-maintains-opposition-to-fullbeauty-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [10 small-cap U.S. materials stocks with strongest momentum grades include MYE, SCL, FTK, SXC](https://seekingalpha.com/news/4683797-10-mid-cap-us-materials-stocks-with-strongest-momentum-grades-include-mye-scl-ftk-sxc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [General Mills in charts: Q2 shows sequential strength across North America, but Y/Y pressure remains](https://seekingalpha.com/news/4683795-general-mills-in-charts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [General Mills reports mixed Q2 results as higher costs weigh on margins](https://seekingalpha.com/news/4683776-general-mills-reports-mixed-q2-results-as-higher-costs-weigh-on-margins?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
