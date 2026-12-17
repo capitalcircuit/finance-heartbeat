@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:45 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:52 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information
 Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.07 (−0.51%) · Gold 3,716.50 (+2.14%) · WTI 80.61 (+2.90%).
+UST 10Y 4.97% (+8 bp) · DXY 106.07 (−0.52%) · Gold 3,712.80 (+2.03%) · WTI 80.58 (+2.86%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
 VIX 20.38 (−3.39 pts); SPX 20-day realized 30.6%, implied discount of 10.2 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.12% (Bitcoin +4.25%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Leaders: HOOD +12.12% (Bitcoin +4.41%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
 Laggards: LEN −5.49% (3.8x normal volume); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (with other information technology stocks).
 Relative volume (session vs. 20-day avg.): MRNA 4.3x, LEN 3.8x.
 
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,866 (+4.25% 24h, −27.7% 30d) · ETH $1,488 (+10.19% 24h, −16.8% 30d).
-Total mkt cap $1.73T (+1.49%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,922 (+4.41% 24h, −27.7% 30d) · ETH $1,491 (+10.40% 24h, −16.8% 30d).
+Total mkt cap $1.73T (+1.46%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total mkt cap $1.73T (+1.49%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.07 | -0.51% | +0.38% | +2.49% |
-| Gold | 3,716.50 | +2.14% | -0.78% | -3.82% |
-| Oil (WTI) | 80.61 | +2.90% | -1.59% | -6.28% |
-| Bitcoin | 45,866.00 | +4.25% | -3.65% | -29.32% |
+| Dollar Index | 106.07 | -0.52% | +0.38% | +2.49% |
+| Gold | 3,712.80 | +2.03% | -0.88% | -3.92% |
+| Oil (WTI) | 80.58 | +2.86% | -1.62% | -6.31% |
+| Bitcoin | 45,922.00 | +4.41% | -3.51% | -29.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,8 +63,12 @@ Total mkt cap $1.73T (+1.49%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · INTC +9.21% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 150 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 128 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [XPRO](https://www.sec.gov/Archives/edgar/data/2126198/000143774926040179/0001437749-26-040179-index.htm) | Jardon Michael | Director, President & CEO | $257.62K | 6.4 | +4.5% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -139,14 +143,15 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [New York City approves a first-of-its-kind bill to regulate Amazon's delivery practices](https://seekingalpha.com/news/4684139-new-york-city-approves-a-first-of-its-kind-bill-to-regulate-amazons-delivery-practices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CubeSmart raises quarterly dividend by 1.9% to  $0.54/share](https://seekingalpha.com/news/4684145-cubesmart-raises-quarterly-dividend-by-19-to-054share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [IonQ gains 10% as technology shares broadly advance](https://seekingalpha.com/news/4684093-ionq-gains-10-percent-as-technology-shares-broadly-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Bancorp declares $0.38 dividend](https://seekingalpha.com/news/4684142-first-bancorp-declares-0_38-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MFA Financial declares $0.27 dividend](https://seekingalpha.com/news/4684141-mfa-financial-declares-0_27-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Quantum Computing climbs 12% amid broad tech rally](https://seekingalpha.com/news/4684094-quantum-computing-climbs-12-percent-amid-broad-tech-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron Q1 revenue surges 366%, while margins strengthen](https://seekingalpha.com/news/4684082-micron-q1-revenue-surges-366-while-margins-strengthen?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays](https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html)
+- [East West Bancorp replaces completed buyback with $500M plan](https://seekingalpha.com/news/4684151-east-west-bancorp-replaces-completed-buyback-with-500m-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Reko International Group Non-GAAP EPS of $0.13, revenue of $4.2M](https://seekingalpha.com/news/4684154-reko-international-group-non-gaap-eps-of-0_13-revenue-of-4_2m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Protara Therapeutics prices $75M public offering](https://seekingalpha.com/news/4684144-protara-therapeutics-prices-75m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Census data flashes a warning for Social Security and healthcare](https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories)
+- [Agencia Comercial Spirits Ltd GAAP EPS of -$0.30, revenue of $676.3M](https://seekingalpha.com/news/4684153-agencia-comercial-spirits-ltd-gaap-eps-of-0_30-revenue-of-676_3m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kodiak Sciences prices $438.3M public offering of common stock](https://seekingalpha.com/news/4684146-kodiak-sciences-prices-4383m-public-offering-of-common-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories)
+- [Borqs Technologies reports 1H results](https://seekingalpha.com/news/4684150-borqs-technologies-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Progress Software sheds 11% after hours amid preliminary revenue shortfall](https://seekingalpha.com/news/4684128-progress-software-sheds-11-after-hours-amid-preliminary-revenue-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
