@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:12 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:22 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information
 Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.05 (−0.54%) · Gold 3,715.80 (+2.12%) · WTI 80.56 (+2.83%).
+UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.55%) · Gold 3,712.80 (+2.03%) · WTI 80.48 (+2.73%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
 VIX 20.38 (−3.39 pts); SPX 20-day realized 30.6%, implied discount of 10.2 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.12% (Bitcoin +3.61%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Leaders: HOOD +12.12% (Bitcoin +3.13%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
 Laggards: LEN −5.49% (3.9x normal volume); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (earnings or outlook news).
 Relative volume (session vs. 20-day avg.): MRNA 4.4x, LEN 3.9x.
 
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,460 (+3.61% 24h, −28.9% 30d) · ETH $1,465 (+8.21% 24h, −18.3% 30d).
-Total mkt cap $1.71T (+0.42%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,369 (+3.13% 24h, −28.9% 30d) · ETH $1,459 (+7.48% 24h, −18.3% 30d).
+Total mkt cap $1.71T (+0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total mkt cap $1.71T (+0.42%) · BTC dominance 53.2% · Fear & Greed 8 (extreme 
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.05 | -0.54% | +0.35% | +2.47% |
-| Gold | 3,715.80 | +2.12% | -0.80% | -3.84% |
-| Oil (WTI) | 80.56 | +2.83% | -1.65% | -6.34% |
-| Bitcoin | 45,460.00 | +3.61% | -4.46% | -29.92% |
+| Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
+| Gold | 3,712.80 | +2.03% | -0.88% | -3.92% |
+| Oil (WTI) | 80.48 | +2.73% | -1.75% | -6.43% |
+| Bitcoin | 45,369.00 | +3.13% | -4.53% | -29.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,14 +63,12 @@ Total mkt cap $1.71T (+0.42%) · BTC dominance 53.2% · Fear & Greed 8 (extreme 
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (5 new, 41 filings checked)
+## 🟢 Insider Buys (3 new, 38 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [JUSH](https://www.sec.gov/Archives/edgar/data/1909747/000162828026080160/0001628280-26-080160-index.htm) | Cacioppo James | 10% Owner, Chief Executive Officer, Director | $10.00M | 7.5 | +316.6% | 2026-12-16 |
-| [CRGY](https://www.sec.gov/Archives/edgar/data/1866175/000186617526000151/0001866175-26-000151-index.htm) | Rowland Marcus C | Director | $88.99K | 4.9 | +18.5% | 2026-12-15 |
-| [FSCO](https://www.sec.gov/Archives/edgar/data/1568194/000110465926138589/0001104659-26-138589-index.htm) | Forman Michael C. | Director, See Remarks | $638.39K | 3.6 |  | 2026-12-15 |
-| [MXF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000550/0001510281-26-000550-index.htm) | Saba Capital Management, L.P. | 10% Owner | $654.25K | 2.1 | +1.1% | 2026-12-16 |
+| [EML](https://www.sec.gov/Archives/edgar/data/1193147/000003110726000058/0000031107-26-000058-index.htm) | Everets John | Director | $25.88K | 3.9 | +0.6% | 2026-12-16 |
 | [SJT](https://www.sec.gov/Archives/edgar/data/2077837/000110465926138595/0001104659-26-138595-index.htm) | Oliver Eric L & Softvest, Lp & Softvest Gp I, Llc | 10% Owner | $528.31K | 1.2 | +1.9% | 2026-12-16 |
+| [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000551/0001510281-26-000551-index.htm) | Saba Capital Management, L.P. | 10% Owner | $219.28K | 0.8 | +0.5% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -83,13 +81,13 @@ Total mkt cap $1.71T (+0.42%) · BTC dominance 53.2% · Fear & Greed 8 (extreme 
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 4 insiders, $384.86K
 - **OPAL** (OPAL Fuels Inc.): 4 insiders, $172.91K
 - **OSTX** (OS Therapies Inc): 4 insiders, $164.47K
+- **EML** (EASTERN CO): 4 insiders, $119.61K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
 - **XRN** (Chiron Real Estate Inc.): 3 insiders, $1.44M
 - **CMCL** (Caledonia Mining Corp Plc): 3 insiders, $385.29K
 - **EQBK** (EQUITY BANCSHARES INC): 3 insiders, $292.00K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
-- **EML** (EASTERN CO): 3 insiders, $93.73K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
 - **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
@@ -148,11 +146,12 @@ Total mkt cap $1.71T (+0.42%) · BTC dominance 53.2% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [South Bow to buy remaining 50% of Grand Rapids pipeline system in $640M deal](https://seekingalpha.com/news/4684172-south-bow-to-buy-remaining-50-percent-of-grand-rapids-pipeline-system-in-640m-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared](https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html)
+- [FDA approves Novo's next-generation obesity injection, Glemway](https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html)
 - [Chip stocks just entered a new bull market. Here’s what history says could happen next.](https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories)
 - [Move over, Wegovy. Americans will have a new weight-loss shot to choose from.](https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories)
 - [Here are the major earnings before the open Friday](https://seekingalpha.com/news/4683766-here-are-the-major-earnings-before-the-open-friday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Novo gains FDA approval of CagriSema](https://seekingalpha.com/news/4684170-novo-gains-fda-approval-of-cagrisema?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Primis Financial reauthorizes repurchases of up to 750,000 shares](https://seekingalpha.com/news/4684166-primis-financial-reauthorizes-repurchases-of-up-to-750000-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
