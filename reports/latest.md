@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:34 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 3.02% at 7,184.97, with 405 of 503 stocks higher. Information Technology leads (+4.20%) and Consumer Staples lags (+0.20%).
+The S&P 500 is up 2.93% at 7,178.11, with 389 of 503 stocks higher. Information Technology leads (+4.16%) and Consumer Staples lags (+0.07%).
 
 **Market**
-Nasdaq +3.99%, Dow +2.08% and Russell 2000 +2.23%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.16 (−0.43%); gold 3,734.50 (+2.63%); WTI crude 80.69 (+3.00%).
-The outlier across assets is Bitcoin: +8.41%, a 2.5 standard deviation move.
+Nasdaq +3.92%, Dow +1.97% and Russell 2000 +2.27%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.16 (−0.43%); gold 3,727.60 (+2.44%); WTI crude 80.62 (+2.91%).
+The outlier across assets is Bitcoin: +7.50%, a 2.2 standard deviation move.
 
 **Volatility**
-VIX 20.51 (−13.71%), below the S&P 500's 20-day realized volatility of 30.4%. The S&P 500 ETF (SPY) is 2.2% below its 200-day average; 2-day RSI 87.
+VIX 20.50 (−13.76%), below the S&P 500's 20-day realized volatility of 30.2%. The S&P 500 ETF (SPY) is 2.3% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +19.96% (earnings or outlook news); NVDA +11.79% (with other chipmakers); BE +11.44% (an analyst rating change); MPWR +10.51% (with other information technology stocks).
-Down: ACN −3.71% (with other information technology stocks); IT −3.40% (with other information technology stocks); LEN −2.97% (earnings or outlook news); STLD −2.92% (earnings or outlook news).
+Up: MRNA +18.75% (earnings or outlook news); NVDA +11.32% (with other chipmakers); BE +11.30% (an analyst rating change); MPWR +10.21% (with other information technology stocks).
+Down: ACN −3.74% (with other information technology stocks); IT −3.62% (with other information technology stocks); LEN −3.20% (earnings or outlook news); GDDY −2.80% (with other information technology stocks).
 Heaviest volume against normal: MRNA 3.1×.
 
 **Filings**
@@ -23,44 +23,44 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,234 (+8.41% in 24h, −27.5% in 30 days); Ether $1,489 (+12.74% in 24h, −16.1% in 30 days).
-Total market value $1.73T (+3.77%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $46,131 (+7.50% in 24h, −27.5% in 30 days); Ether $1,488 (+12.29% in 24h, −16.1% in 30 days).
+Total market value $1.74T (+3.81%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,184.97 | +3.02% | +1.96% | -2.12% |
-| Nasdaq | 24,384.76 | +3.99% | +4.50% | +0.23% |
-| Dow | 48,915.06 | +2.08% | -0.48% | -3.63% |
-| Russell 2000 | 2,664.88 | +2.23% | +0.45% | -1.37% |
-| VIX | 20.51 | -13.71% | -21.81% | -16.49% |
+| S&P 500 | 7,178.11 | +2.93% | +1.87% | -2.21% |
+| Nasdaq | 24,366.94 | +3.92% | +4.43% | +0.16% |
+| Dow | 48,859.36 | +1.97% | -0.59% | -3.74% |
+| Russell 2000 | 2,666.06 | +2.27% | +0.49% | -1.33% |
+| VIX | 20.50 | -13.76% | -21.85% | -16.53% |
 | 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
 | Dollar Index | 106.16 | -0.43% | +0.46% | +2.58% |
-| Gold | 3,734.50 | +2.63% | -0.30% | -3.36% |
-| Oil (WTI) | 80.69 | +3.00% | -1.49% | -6.19% |
-| Bitcoin | 46,234.00 | +8.41% | -2.92% | -28.79% |
+| Gold | 3,727.60 | +2.44% | -0.49% | -3.54% |
+| Oil (WTI) | 80.62 | +2.91% | -1.57% | -6.27% |
+| Bitcoin | 46,131.00 | +7.50% | -3.18% | -28.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.88 | +11.84% | +9.80% | -11.31% |
-| AVGO | 384.80 | +6.69% | +19.26% | +12.65% |
-| PLTR | 193.19 | +5.59% | +6.81% | +23.40% |
-| GOOGL | 279.22 | +4.97% | +2.66% | -0.35% |
-| META | 708.84 | +4.56% | +9.16% | +14.54% |
-| MSFT | 441.05 | +4.44% | -0.12% | -12.88% |
-| TSLA | 377.25 | +3.77% | +8.45% | -0.75% |
-| AMZN | 259.26 | +3.58% | +3.75% | +0.53% |
-| JPM | 300.91 | +3.05% | -0.75% | -8.80% |
-| XOM | 149.62 | +1.85% | -7.07% | -10.52% |
-| BRK-B | 563.96 | +1.04% | +0.07% | -3.89% |
-| AAPL | 329.46 | +0.88% | -3.51% | -6.38% |
+| NVDA | 137.51 | +11.54% | +9.51% | -11.55% |
+| AVGO | 384.39 | +6.58% | +19.13% | +12.53% |
+| PLTR | 193.26 | +5.63% | +6.85% | +23.44% |
+| GOOGL | 279.53 | +5.09% | +2.78% | -0.24% |
+| META | 708.33 | +4.49% | +9.08% | +14.46% |
+| MSFT | 440.74 | +4.37% | -0.19% | -12.94% |
+| AMZN | 259.24 | +3.58% | +3.74% | +0.52% |
+| TSLA | 376.56 | +3.57% | +8.25% | -0.93% |
+| JPM | 300.49 | +2.90% | -0.89% | -8.93% |
+| XOM | 149.55 | +1.80% | -7.12% | -10.56% |
+| BRK-B | 563.54 | +0.96% | -0.00% | -3.96% |
+| AAPL | 328.90 | +0.71% | -3.67% | -6.54% |
 
-**Top gainers:** AGLT +23.24% · MRNA +20.12% · BMNR +15.67% · KMX +14.47% · ALAB +14.32% · SITM +13.94% · CRDO +13.59% · PENG +13.03%
-**Top losers:** GRAL -8.85% · FA -6.06% · PPC -5.53% · WIX -5.62% · JBS -4.99% · SPOT -4.61% · SPHR -4.67% · HTHT -3.80%
-**Most active:** NVDA +11.84% · ANT +3.49% · SNDK +6.21% · IREN +9.56% · SPCX +2.70% · CIFR +11.58% · INTC +8.03% · CRWV +8.51%
+**Top gainers:** AGLT +23.04% · MRNA +18.44% · BMNR +15.24% · ALAB +14.42% · SITM +14.16% · KMX +14.43% · CRDO +13.72% · PENG +13.07%
+**Top losers:** GRAL -9.06% · FA -6.37% · WIX -5.88% · PPC -5.58% · SPHR -5.25% · JBS -5.13% · SPOT -4.40% · HTHT -3.95%
+**Most active:** NVDA +11.53% · ANT +4.13% · SNDK +6.09% · IREN +9.03% · SPCX +2.93% · CIFR +11.21% · INTC +8.00% · CRWV +8.31%
 
-## 🟢 Insider Buys (0 new, 28 filings checked)
+## 🟢 Insider Buys (0 new, 30 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,10 +131,13 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Anthropic releases hundreds of AI-driven biological ideas for further research](https://seekingalpha.com/news/4684019-anthropic-posts-a-trove-ai-driven-biology-ideas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Loaded for 2027: Academy Sports' guns and ammo, blue-collar appeal earns an upgrade](https://seekingalpha.com/news/4683987-loaded-for-2027-academy-sports-guns-and-ammo-blue-collar-appeal-earns-an-upgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Carnival Q4 Earnings Preview: FY27 outlook, booking momentum in focus](https://seekingalpha.com/news/4683890-carnival-q4-earnings-preview-fy27-outlook-booking-momentum-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Ecopetrol shifts focus back to oil and gas in 2027-30 investment plan](https://seekingalpha.com/news/4684017-ecopetrol-shifts-focus-back-to-oil-and-gas-in-2027-30-investment-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [TROOPS advances 20% extending gains to fourth session](https://seekingalpha.com/news/4684012-troops-advances-20-extending-gains-to-fourth-session?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars](https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories)
-- [Lowe's plans to act as a venture capitalist for start-ups in its industry](https://seekingalpha.com/news/4683329-lowes-plans-to-act-as-a-venture-capitalist-for-start-ups-in-its-industry?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant](https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
