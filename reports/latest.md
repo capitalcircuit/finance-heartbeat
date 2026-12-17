@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.05%, Nasdaq 100 +1.54%, Dow +0.44% and Russell 2000 +0.50%. Largest S&P 500 pre-market move: MRNA +21.72%.
+U.S. index futures: S&P 500 +1.03%, Nasdaq 100 +1.57%, Dow +0.44% and Russell 2000 +0.52%. Largest S&P 500 pre-market move: MRNA +23.05%.
 
 **Movers**
-Up: MRNA +21.72%; ILMN +5.06%; NVDA +5.04%; BE +4.99%; VRT +4.92%; HOOD +4.79%.
-Down: LEN −7.59%; TKO −6.13%; GRMN −2.71%; PHM −2.30%; RKT −2.14%; DHI −1.99%.
+Up: MRNA +23.05%; P +5.32%; NVDA +5.09%; ILMN +5.06%; VRT +4.97%; BE +4.92%.
+Down: LEN −7.80%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; RKT −2.14%; DHI −1.98%.
 
 **Macro**
-Oil (WTI) 80.43 (+3.19%); Gold 3,696.80 (+1.59%); 10-year Treasury yield 4.94%; Dollar index 106.17 (−0.42%).
+Oil (WTI) 80.28 (+3.00%); Gold 3,694.20 (+1.52%); 10-year Treasury yield 4.95%; Dollar index 106.23 (−0.36%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.08%; Germany DAX +0.90%; UK FTSE 100 +0.46%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.98%; Germany DAX +0.76%; UK FTSE 100 +0.39%.
 
 **Today**
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,534 (+3.97% in 24h, −29.8% in 30 days); Ether $1,442 (+5.43% in 24h, −20.9% in 30 days).
-Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,513 (+3.93% in 24h, −30.0% in 30 days); Ether $1,444 (+5.58% in 24h, −20.7% in 30 days).
+Total market value $1.71T (−0.19%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.20 | -6.60% | -15.36% | -9.61% |
-| 10Y Yield | 4.94 | +0.90% | +0.20% | -3.21% |
-| Dollar Index | 106.19 | -0.40% | +0.49% | +2.61% |
-| Gold | 3,695.20 | +1.55% | -1.35% | -4.37% |
-| Oil (WTI) | 80.40 | +2.63% | -1.84% | -6.52% |
-| Bitcoin | 45,534.00 | +3.97% | -4.41% | -29.88% |
+| VIX | 22.23 | -6.48% | -15.25% | -9.49% |
+| 10Y Yield | 4.94 | +0.98% | +0.28% | -3.14% |
+| Dollar Index | 106.19 | -0.41% | +0.49% | +2.61% |
+| Gold | 3,694.60 | +1.53% | -1.37% | -4.39% |
+| Oil (WTI) | 80.45 | +2.69% | -1.78% | -6.46% |
+| Bitcoin | 45,513.00 | +3.93% | -4.52% | -29.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -47,6 +47,7 @@ Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8,
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
+| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
@@ -54,9 +55,9 @@ Total market value $1.71T (−0.31%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -125,10 +126,9 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids](https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html)
-- [ReTo Eco-Solutions announces 1-for-50 share consolidation](https://seekingalpha.com/news/4683840-reto-eco-solutions-announces-1-forminus-50-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Alarum Technologies GAAP EPS of -$0.45, revenue of $12.33M](https://seekingalpha.com/news/4683841-alarum-technologies-gaap-eps-of-0_45-revenue-of-12_33m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Elbit Systems gets defense contracts worth around $5B](https://seekingalpha.com/news/4683835-elbit-systems-gets-defense-contracts-worth-around-5b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tenaya Therapeutics announces CTO and CMO departures](https://seekingalpha.com/news/4683844-tenaya-therapeutics-announces-cto-and-cmo-departures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [China SXT Pharmaceuticals announces 1-for-25 share consolidation](https://seekingalpha.com/news/4683843-china-sxt-pharmaceuticals-announces-1-forminus-25-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [US import prices unexpectedly rise, while export prices fall](https://seekingalpha.com/news/4683839-us-import-prices-unexpectedly-rise-while-export-prices-fall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
