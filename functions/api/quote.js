@@ -1,7 +1,7 @@
 // Cloudflare Pages Function: GET /api/quote?s=AAPL,MSFT,^GSPC,BTC-USD
 // Live quotes for up to 60 symbols in one call: regular price and change, market state, and pre-market /
 // after-hours prices. Stocks/ETFs/indices from Yahoo's quote API (needs the cookie+crumb session kept by info.js);
-// major coins from CoinGecko so the 24h change matches the Crypto tab. Edge-cached 15 s.
+// major coins from CoinGecko so the 24h change matches the Crypto tab. Edge-cached 15 s (5 s for &f=1, one symbol).
 import { session } from "./info.js";
 
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36";
@@ -37,9 +37,10 @@ export async function onRequestGet({ request, waitUntil }) {
   const syms = [...new Set((url.searchParams.get("s") || "").toUpperCase().split(",")
     .map((s) => s.replace(/[^A-Z0-9.\-^=]/g, "").slice(0, 20)).filter(Boolean))].slice(0, 60);
   if (!syms.length) return json({ error: "bad request" }, 400, 60);
+  const ttl = url.searchParams.get("f") === "1" && syms.length === 1 ? 5 : 15;   // f=1: the one stock a visitor has open, refreshed every 5 s
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__quote3/${[...syms].sort().join(",")}`);
+  const key = new Request(`https://capitalcircuit.org/__quote3/${[...syms].sort().join(",")}${ttl === 5 ? "~f" : ""}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -63,7 +64,7 @@ export async function onRequestGet({ request, waitUntil }) {
     if (c?.usd != null) q[s] = { ...(q[s] || {}), price: n(c.usd), pct: n(c.usd_24h_change), chg: null, prev: null,
       time: c.last_updated_at ?? null, state: "24H", type: "CRYPTOCURRENCY", pre: null, post: null };
   }
-  const res = json({ time: Math.floor(Date.now() / 1000), q }, 200, 15);
+  const res = json({ time: Math.floor(Date.now() / 1000), q }, 200, ttl);
   waitUntil(cache.put(key, res.clone()));
   return res;
 }

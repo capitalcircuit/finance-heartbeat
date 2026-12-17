@@ -1,6 +1,6 @@
 // Capital Circuit timer. GitHub's own cron never fires on this repo, so this Cloudflare Worker runs every 5 minutes
 // and starts the GitHub Actions workflows. Times are New York time (handles daylight saving):
-//   data  (heartbeat.yml):    every 10 min (:05, :15, ...) around the clock, every day; daily wrap 6:15 PM
+//   data  (heartbeat.yml):    every 5 min around the clock, every day (since 2026-12-16; was 10); daily wrap 6:15 PM
 //   brief (heartbeat-ai.yml): :20 and :50 around the clock from Sunday 7 PM to Friday 6 PM (overnight, pre-market and
 //                             market briefs), hourly at :50 on weekends; daily wrap 6:35 PM; nothing else 6-7 PM
 //                             (so the evening wrap stays up until the first overnight brief)
@@ -17,7 +17,7 @@ export function nyTime(d) {
 export function plan(d) {
   const { h, m, wd } = nyTime(d), out = [];
   if (h === 18 && m === 15) out.push(["heartbeat.yml", "daily"]);
-  else if (m % 10 === 5) out.push(["heartbeat.yml", "hourly"]);
+  else if (m % 5 === 0) out.push(["heartbeat.yml", "hourly"]);
   // trading week = Sunday 7 PM (Asia's Monday) to Friday 6 PM
   const week = (wd >= 1 && wd <= 4) || (wd === 5 && h < 18) || (wd === 0 && h >= 19);
   if (h === 18) { if (m === 35) out.push(["heartbeat-ai.yml", "daily"]); }
@@ -46,7 +46,7 @@ export default {
     console.log(d.toISOString(), res.join(" | "));
   },
   async fetch() {
-    return new Response("Capital Circuit timer: starts the data run every 10 min around the clock and the brief every 30 min (hourly on weekends).\n",
+    return new Response("Capital Circuit timer: starts the data run every 5 min around the clock and the brief every 30 min (hourly on weekends).\n",
       { headers: { "content-type": "text/plain" } });
   },
 };

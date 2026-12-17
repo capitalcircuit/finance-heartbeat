@@ -788,9 +788,11 @@
 .drv { font-size:11.5px; line-height:1.5; margin-top:2px; max-width:430px; white-space:normal } .drv-h { color:var(--muted); overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical }
 .drv .sub,.why .sub { font-size:inherit } .rk { font-weight:600; margin-right:3px } .rk-common,.rk-company { color:var(--strong) } .rk-group,.rk-clue { color:var(--muted) }
 .sc-h a,.sc-w a,.note a,.evt summary { color:var(--strong)!important; text-decoration:underline; text-decoration-color:var(--line2); text-underline-offset:3px } .sc-h td { padding-top:5px!important; padding-bottom:5px!important } .sc-h .ev-v { font-size:12.5px; margin:0 } .sc-w { margin:10px 0 0; line-height:1.5; font-size:13px }
-.evt details { margin-top:4px; font-size:12.5px } .evt tr.ev-x { cursor:pointer } .ev-dl { margin:6px 0 8px; display:grid; grid-template-columns:max-content 1fr; gap:4px 12px; max-width:80ch } .ev-dl dt { color:var(--muted) } .ev-dl dd { margin:0; line-height:1.5 } .ev-rt { color:var(--strong)!important; text-decoration:underline; text-underline-offset:3px; font-weight:600 }
+.evt details { margin-top:4px; font-size:12.5px } .evt tr.ev-x { cursor:pointer } .fkeys a b { display:none !important }
+.ev-dl { margin:6px 0 8px; display:grid; grid-template-columns:max-content 1fr; gap:4px 12px; max-width:80ch } .ev-dl dt { color:var(--muted) } .ev-dl dd { margin:0; line-height:1.5 } .ev-rt { color:var(--strong)!important; text-decoration:underline; text-underline-offset:3px; font-weight:600 }
 @media (max-width:760px){ #cx-tabs,#gr-k,#gr-iv { display:flex; flex-wrap:wrap; width:100%; max-width:100%; height:auto } #cx-tabs button,#gr-iv button { flex:1 1 auto; white-space:nowrap } #gr-k button { flex:1 1 30% } }
-.vlag { margin:-4px 0 14px; display:flex; flex-wrap:wrap; gap:4px 18px; font-size:12px; color:var(--muted) } .vlag b { font-weight:600; color:var(--text) } .vlag[hidden] { display:none }
+.vlag { margin:-6px 0 12px; font-size:11.5px; color:var(--muted) } .vlag[hidden] { display:none }
+.note.nclip { display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical; overflow:hidden; cursor:pointer } .note.nclip:hover { color:var(--soft) } .note.nopen { -webkit-line-clamp:unset; display:block; cursor:auto }
 @media (max-width:760px){ .ev-dl { grid-template-columns:1fr } .ev-dl dt { margin-top:4px } } .evt summary { cursor:pointer; color:var(--muted); text-decoration:underline }
 .rd { margin:0 0 10px } .rd>div { display:grid; grid-template-columns:150px 1fr; gap:2px 14px; padding:5px 0; border-bottom:1px solid var(--line2) } .rd dt { font-size:12px } .rd dd { margin:0; font-weight:600; font-size:13px } .rd dd .sub { font-weight:400 } .term { color:var(--muted); text-decoration:underline dotted; text-underline-offset:3px } .rd-h { display:inline-block; width:52px; text-align:left; margin-left:4px } #pg-read { margin:0; font-size:14px; line-height:1.55; max-width:78ch } #rd-def { margin-top:10px; font-size:12.5px } #rd-def summary { cursor:pointer; color:var(--muted) } #rd-def ul { margin:8px 0 0; padding-left:18px } #rd-def li { margin:0 0 6px } @media (max-width:600px) { .rd>div { grid-template-columns:1fr } }
 .cx-dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--up); margin-right:6px } html[data-view="crypto"] .subbar .upd-stocks { display:none!important } .cx-pick { border-bottom:1px solid var(--line) } @media (max-width:640px) { #cx-table.clip tbody tr:nth-child(n+11):nth-child(-n+30) { display:table-row } }
@@ -1049,7 +1051,7 @@
         <label>Return before fees (%/yr)<input id="ix-ret" type="number" min="0" max="20" step="0.5" value="7"></label>
       </div>
       <div class="scroll"><table id="ix-out"></table></div>
-      <div class="sub" style="margin-top:8px">Example return only; real returns vary and can be negative. Fees are taken every year, so small differences compound.</div></div>
+      <div class="sub" style="margin-top:8px">Example only; real returns vary.</div></div>
     <div class="card"><h2>Index fund basics</h2><ul class="facts">
       <li><b>ETF vs mutual fund</b>: same idea. ETFs trade all day like a stock; mutual funds price once after the close and may need a minimum to start.</li>
       <li><b>Expense ratio</b>: 0.03% = $3 a year per $10,000. Cheaper is better when funds track the same index.</li>
@@ -1162,6 +1164,7 @@
     <li><b>Filing times.</b> Insider trades show when the SEC accepted the report. The House and the Senate publish only the day.</li>
     <li><b>Daily check.</b> A separate program compares a random sample with the official filings every day. <a href="/data-check">See the latest result</a>.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 16, 2026</b> Cleaner pages: fewer repeated disclaimers, plain section names on stock pages, short source lines, long notes shortened to one line (click to read). The stock you have open updates every 5 seconds during market hours.</li>
     <li><b>Dec 16, 2026</b> Crypto on phones: all list tabs (Big gain candles, Green in a row, Momentum) now fit on screen.</li>
     <li><b>Dec 15, 2026</b> Scorecard: its own menu item; each test opens to its rule, sample and method, and eight of them open in the Rule Tester. Data pages say where their numbers come from and how late they arrive.</li>
     <li><b>Dec 15, 2026</b> Crypto: "Short setup (tested)" in the Green in a row list (coins below their 7-day average with 3 or more green hours in a row), with its record on the Scorecard.</li>
@@ -1703,7 +1706,7 @@ function cxGreen() {
     {k: "v", t: "Volume (24h)", r: 1, f: c => usd(c.v)},
     {t: "Lower 1 h later, past", r: 1, f: past},
   ], rows, CX.gLoad || !CX.gData ? "Loading candles from Hyperliquid…" : k === "setup" ? `None of the ${CX.gData.n} busiest perps is below its 7-day average with 3 or more green hours in a row right now.` : k === "all" ? "Hyperliquid didn't send candles. Try Refresh in a minute." : `None of the ${CX.gData.n} busiest perps has ${k[0] === "s" ? k[1] + " or more closed green " + iv + " candles in a row" : "risen " + k[1] + "% or more in the last " + w} right now.`);
-  if (k === "setup") { const T = (D.evidence.items || []).find(x => x.id === "shortsetup"); $("cx-note").innerHTML = `Coins below their 7-day average (the last 168 hourly closes) that closed 3 or more green hours in a row. The tested setup: short after the 3rd green hour, take 5%, stop 8%, out within 7 days. ${T ? esc(T.short) + ' <a href="#evidence/shortsetup">How we tested it</a>' : ""} Information, not a trade signal.`; return; }
+  if (k === "setup") { const T = (D.evidence.items || []).find(x => x.id === "shortsetup"); $("cx-note").innerHTML = `Coins below their 7-day average (the last 168 hourly closes) that closed 3 or more green hours in a row. The tested setup: short after the 3rd green hour, take 5%, stop 8%, out within 7 days. ${T ? esc(T.short) + ' <a href="#evidence/shortsetup">How we tested it</a>' : ""}`; return; }
   $("cx-note").textContent = `Closed ${iv} candles only: a candle is green when it closed above its open. "Candle now" is the one still running. "Lower 1 h later, past" is how often coins were lower an hour after the same signal in the backtest, next to any moment. Information, not a trade signal.`;
 }
 // ---- momentum ranking: the bot's daily 28-day returns (completed UTC days) of Hyperliquid perps with $5M+ average daily volume ----
@@ -2296,6 +2299,16 @@ async function lqPoll() {
   }
   LQ.timer = setTimeout(lqPoll, busyHours() ? 15e3 : 60e3);
 }
+// the one stock page a visitor has open: its price every 5 s from 4 AM to 8 PM ET on weekdays (the other quotes stay at 15 s)
+setInterval(async () => {
+  if (PG_KIND !== "s" || !CH.sym || /=/.test(CH.sym) || document.hidden || !busyHours() || !$("page").classList.contains("on") || !location.protocol.startsWith("http")) return;
+  const s = CH.sym, r = await fetch(`/api/quote?s=${encodeURIComponent(s)}&f=1`).then(r => r.ok ? r.json() : null).catch(() => null);
+  if (!r?.q?.[s] || s !== CH.sym) return; Object.assign(LQ.data, r.q, LQ.live); LQ.last = Date.now(); lqApply(); const v = LQ.subs.get("page"); if (v) try { v.fn(); } catch (e) {}
+}, 5e3);
+// long notes under tables show one line; a click opens the rest
+function noteClip(root) { (root || document).querySelectorAll(".note:not(.nclip):not(.nopen)").forEach(n => { if (n.offsetParent && n.scrollHeight > 26) { n.classList.add("nclip"); n.title = "Click to read the rest"; } }); }
+document.addEventListener("click", e => { const n = e.target.closest(".note.nclip"); if (!n || e.target.closest("a")) return; n.classList.remove("nclip"); n.classList.add("nopen"); n.title = ""; });
+new MutationObserver(() => { clearTimeout(noteClip.t); noteClip.t = setTimeout(noteClip, 150); }).observe(document.body, { childList: true, subtree: true });
 LQ.sub = (key, syms, fn) => { LQ.subs.set(key, { syms, fn }); if (syms.some(x => !LQ.data[x])) LQ.kick(); else fn(); };
 LQ.unsub = key => LQ.subs.delete(key);
 LQ.kick = () => { if (Date.now() - Math.max(LQ.last, LQ.tried) > 2500) { clearTimeout(LQ.timer); LQ.timer = setTimeout(lqPoll, 120); } };
@@ -2645,7 +2658,7 @@ function flowLine(x) {
   const S = [["insiders", bv >= 1e5 && bv > sv && np(b) >= np(sl) ? 1 : sv >= 2e6 && sv > bv && np(sl) >= np(b) ? -1 : 0, bv >= 1e5 && sv >= 2e6], ["Congress", cb - cs >= 2 ? 1 : cs - cb >= 2 ? -1 : 0, cb >= 2 && cs >= 2], ["large managers", qs == null ? 0 : qs >= .55 ? 1 : qs <= .45 ? -1 : 0, qs != null]], split = S.filter(s => !s[1] && s[2]).map(s => s[0]);
   const up = S.filter(s => s[1] > 0).map(s => s[0]), dn = S.filter(s => s[1] < 0).map(s => s[0]), j = L => L.length < 2 ? L.join("") : L.slice(0, -1).join(", ") + " and " + L[L.length - 1], cap = s => s[0].toUpperCase() + s.slice(1);
   const h = up.length && dn.length ? "Conflicting" : up.length ? "Leaning to buying" : dn.length ? "Leaning to selling" : "Neutral", d = up.length && dn.length ? `${cap(j(up))} bought more than they sold; ${j(dn)} did the opposite.` : up.length ? `${cap(j(up))} bought more than they sold.` : dn.length ? `${cap(j(dn))} sold more than they bought.` : "No clear direction from insiders, Congress or large managers.", sp = (up.length || dn.length) && split.length ? ` ${cap(j(split))} ${split.length === 1 && split[0] === "Congress" ? "was" : "were"} split.` : "";
-  return `<p class="flw"><b>${h}.</b> ${d}${sp} <span class="sub">This is what they did, not a forecast: <a href="#evidence/none">copying insiders or Congress hasn't beaten the market in our tests</a>.</span></p>`;
+  return `<p class="flw"><b>${h}.</b> ${d}${sp} <span class="sub"><a href="#evidence/none">Copying them hasn't beaten the market in our tests</a>.</span></p>`;
 }
 function pgReact(x) {   // how this stock moved after its own reports (bot/reactions.py)
   const R = x.r, c = $("pg-react-card"); c.hidden = !R || R.length < 4; if (c.hidden) return;
@@ -2681,7 +2694,7 @@ async function pgRead(t) {
   const bench = !/^(SPY|\^GSPC)$/.test(t), [d, b] = await Promise.all([getChart(t, "2y").catch(() => null), bench ? getChart("SPY", "2y").catch(() => null) : null, rdLoad().catch(() => {})]); if (CH.sym !== t) return;
   const c = d && (d.a || d.c); if (!window.SRD || !c || c.length < 22) { rc.hidden = sc.hidden = true; return; }
   const still = SRD.still(c), S = SRD.sn(c), tr = still ? null : SRD.trend(c), R = still || !b ? null : SRD.rs(d.t, c, b.t, b.a || b.c), L = still ? ["This fund barely moves in price, so trend and signal-to-noise say little about it."] : SRD.read(esc(t[0] === "^" ? allStocks[t]?.name || "This index" : t), S, tr, R);
-  rc.hidden = L.length < 2 && !still; $("pg-read").innerHTML = L.join(" "); $("pg-read-d").textContent = "what the price did, not a forecast"; $("pg-sig-d").textContent = "daily closes, dividends included";
+  rc.hidden = true; $("pg-read").innerHTML = L.join(" "); $("pg-read-d").textContent = ""; $("pg-sig-d").textContent = "daily closes, dividends included";
   const term = s => `<a href="#" class="term" data-t="1">${s}</a>`, num = v => `<span class="${v >= 0 ? "up" : "down"}">${SRD.p1(v)}</span>`, how = s => Math.abs(s) < 1 ? "noise" : Math.abs(s) < 2 ? "notable" : "strong";
   const line = (k, v, id) => `<div${id ? ` id="${id}"` : ""}><dt>${k}</dt><dd>${v}</dd></div>`;
   $("pg-sig").innerHTML = `<dl class="rd">${tr ? line(term("Trend"), `${SRD.DIR[tr.dir]} · ${SRD.turn(tr)}${tr.way ? ` <span class="sub">(${SRD.wk(tr.weeks)}, ${tr.size})</span>` : ""}`) : ""}${R ? line(term("Against the S&amp;P 500"), `${R.label} <span class="sub">(${SRD.p1(R.m6).replace("%", "")} points over 6 months, ${SRD.p1(R.m1).replace("%", "")} over 1 month)</span>`) : ""}</dl>
@@ -2993,7 +3006,7 @@ function ldShow(b) {
         <select class="eq-sel" id="ld-n"><option>25</option><option>50</option><option>100</option><option value="999">All</option></select></div>
       <h2 id="ld-title" style="margin-top:12px"></h2><div class="scroll" style="max-height:75vh"><table id="ld-table"></table></div>
       <div class="note">From SEC 10-K / 10-Q filings (trailing 12 months, balance sheet = latest quarter), refreshed daily. Banks and insurers don't report current
-        assets and liabilities, so they get no liquidity ratio or balance-sheet score. Click a column header to re-sort. For information only, not financial advice.</div></div>`;
+        assets and liabilities, so they get no liquidity ratio or balance-sheet score. Click a column header to re-sort.</div></div>`;
   $("ld-boards").innerHTML = LB.map(x => `<button class="${x[0] === LBS.b ? "on" : ""}" data-b="${x[0]}">${esc(x[1])}</button>`).join("");
   $("ld-boards").querySelectorAll("button").forEach(btn => btn.onclick = () => { location.hash = "leaders/" + btn.dataset.b; });
   $("ld-sec").value = LBS.sec; $("ld-cap").value = String(LBS.cap); $("ld-n").value = String(LBS.n);
@@ -3157,8 +3170,7 @@ function sigCheck(t) {
     ${rows || `<p class="sub" style="margin:10px 0 0">No oversold setup for ${esc(t)} today (it would need to be 5%+ below its 30-day average, down 15%+ in 30 days, or RSI under 30).
       A typical S&amp;P 500 stock averaged ${p2(B["5"].avg)} over 1 week, ${p2(B["10"].avg)} over 2 weeks and ${p2(B["21"].avg)} over 30 days.</p>`}
     <p class="sub" style="margin:10px 0 0">Bought at the close the day after the signal; 1 week = 5 trading days, 2 weeks = 10, 30 days = 21. Returns include dividends.
-      Tested ${esc(st.period)} on today's S&amp;P 500 members, so stocks that dropped out of the index are missing and results are likely a little too good.
-      Past patterns, not a forecast or advice.</p><div style="margin:14px 0 12px;border-top:1px solid var(--line)"></div>`;
+      Tested ${esc(st.period)} on today's S&amp;P 500 members, so stocks that dropped out of the index are missing and results are likely a little too good.</p><div style="margin:14px 0 12px;border-top:1px solid var(--line)"></div>`;
 }
 function ourStock(t) {
   const r = allStocks[t] || {}, L = [];
@@ -3182,6 +3194,7 @@ function setTitle(t) { document.title = curRoute() === firstRoute ? PAGE_TITLE :
 let lastView = "stocks";
 // Stock pages use a terminal look; the crypto tab and coin pages use an exchange look. Everything else follows the site theme.
 let PG_KIND = null;
+// codes (GP, DES...) still work in the search box; the links show plain names
 const FKEYS = [["GP", "", "Chart"], ["DES", "about", "Profile"], ["FA", "fin", "Financials"], ["ERN", "ern", "Earnings"], ["DVD", "dvd", "Dividends"],
   ["ANR", "val", "Analysts"], ["INS", "ins", "Insiders"], ["CG", "cg", "Congress"], ["HDS", "own", "Holders"], ["SI", "short", "Short int."], ["OMON", "opt", "Options"], ["SEC", "sec", "Filings"], ["CN", "news", "News"], ["COMP", "comp", "Compare"]];
 const VHEAD = {
@@ -3210,24 +3223,23 @@ const VHEAD = {
 };
 // where each page's data comes from and how late it arrives (shown under the page heading)
 const LAG = {
-  politicians: [["House Clerk, Senate eFD", "reported up to 45 days after the trade, later with extensions"], ["", "amounts are ranges"]],
-  insiders: [["SEC Form 4", "due within 2 business days of the trade"]],
-  inst: [["SEC 13F", "filed up to 45 days after each quarter ends; holdings as of the quarter's last day"]],
-  gov: [["USAspending.gov", "defense contracts published about 90 days late"]],
-  together: [["SEC Form 4", "2 business days"], ["House and Senate reports", "up to 45 days"], ["13F", "up to 45 days after the quarter"]],
-  flow: [["SEC Form 4", "2 business days"], ["House and Senate reports", "up to 45 days"], ["13F", "up to 45 days after the quarter"]],
-  now: [["SEC Form 4", "2 business days"], ["House and Senate reports", "up to 45 days"], ["prices", "Yahoo Finance, may be delayed"]],
-  filings: [["SEC EDGAR", "read every 10 minutes"], ["IPO dates", "Nasdaq and NYSE calendars"]],
-  options: [["Yahoo Finance", "read once a day after the close"]],
-  screener: [["prices", "Yahoo Finance, may be delayed"], ["statements", "SEC filings"]],
-  react: [["earnings dates", "Nasdaq"], ["prices", "Yahoo Finance"]],
-  crypto: [["prices", "Hyperliquid, live"], ["market values", "CoinGecko, up to 2 minutes old"]],
-  evidence: [["past data", "each test names its source and period"]],
+  politicians: "House Clerk and Senate filings · reported up to 45 days after the trade",
+  insiders: "SEC Form 4 · filed within 2 business days",
+  inst: "SEC 13F · filed up to 45 days after quarter end",
+  gov: "USAspending.gov · defense awards appear about 90 days late",
+  together: "SEC Form 4, 13F, House and Senate filings",
+  flow: "SEC Form 4, 13F, House and Senate filings",
+  now: "SEC Form 4, House and Senate filings, Yahoo Finance prices",
+  filings: "SEC EDGAR, Nasdaq and NYSE IPO calendars",
+  options: "Yahoo Finance · once a day after the close",
+  screener: "Yahoo Finance prices, SEC filings",
+  react: "Nasdaq earnings dates, Yahoo Finance prices",
+  crypto: "Hyperliquid (live), CoinGecko",
 };
 function viewHead(v) { document.documentElement.dataset.view = v; const lg = LAG[v]; $("vlag").hidden = !lg;
-  if (lg) $("vlag").innerHTML = lg.map(([a, b]) => `<span>${a ? `<b>${esc(a)}</b>${b ? ": " : ""}` : ""}${esc(b)}</span>`).join("");  // views with their own page heading (institutions, Congress, sectors, leaderboards) hide this one
+  if (lg) $("vlag").textContent = "Source: " + lg;  // views with their own page heading (institutions, Congress, sectors, leaderboards) hide this one
   const h = VHEAD[v]; $("vh").hidden = !h; if (!h) return;
-  $("vh-t").textContent = h[0]; $("vh-d").textContent = typeof h[1] === "function" ? h[1]() : h[1];
+  $("vh-t").textContent = h[0]; $("vh-d").textContent = typeof h[1] === "function" ? h[1]() : ""; $("vh-d").hidden = typeof h[1] !== "function";
 }
 function setSkin() {
   const sk = PG_KIND === "s" ? "term" : PG_KIND === "c" ? "hl" : "";
@@ -3244,7 +3256,7 @@ function openPage(kind, t) {
   $("pg-ours").innerHTML = `<h2>Signals</h2>` + (isCoin ? ourCoin(r) : ourStock(t));
   $("pg-ours").hidden = !isCoin && !!$("pg-ours").querySelector(":scope > .empty");
   PG_KIND = isCoin ? "c" : "s"; setSkin();
-  $("pg-title").dataset.kind = isCoin ? "" : t.startsWith("^") ? "Index" : r && (r.fund_cat || r.category) ? "US Fund" : "US Equity";
+  $("pg-title").dataset.kind = "";
   $("pg-fkeys").innerHTML = isCoin ? "" : FKEYS.filter(f => !t.startsWith("^") || ["GP", "CN", "COMP"].includes(f[0])).map(([k, sec, lbl]) => `<a href="#s/${encodeURIComponent(t)}${sec ? "/" + sec : ""}" data-sec="${sec}"><b>${k}</b>${lbl}</a>`).join("");
   $("pg-mbar").innerHTML = isCoin && r ? [["Price", `$<span data-lp="${esc(t)}-USD">${fmtP(r.price)}</span>`], ["24h change", `<span data-lc="${esc(t)}-USD">${pct(r.d1)}</span>`], ["7d change", pct(r.d7)], ["30d change", pct(r.m1)],
     ["24h volume", usd(r.volume)], ["Market cap", usd(r.mcap)], ["Rank", "#" + (r.rank ?? "–")], ["From all-time high", pct(r.ath_off)]]
@@ -3445,7 +3457,7 @@ async function loadInfo(sym, isCoin, name) {
     ["Consensus", rating ? `<b style="color:var(--text)">${esc(rating)}</b>` : null],
     ["Avg price target", `${money(A.target)} ${up != null ? pct(up) : ""}`],
     ["Target range", A.targetLow ? `${money(A.targetLow)} – ${money(A.targetHigh)}` : null],
-  ]) + `<div class="note">Analyst targets are opinions, often wrong, and not advice.</div>` : "";
+  ]) + `` : "";
   const vHtml = kv(vRows) + aBlock;
   if (isCoin || !/<span>/.test(vHtml)) $("pg-val-card").hidden = true; else $("pg-val").innerHTML = vHtml;
 
