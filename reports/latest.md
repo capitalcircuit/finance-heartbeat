@@ -1,27 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.14%, Nasdaq 100 +0.10% and Dow +0.15%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.46%) to South Korea KOSPI (+1.80%).
+U.S. index futures: S&P 500 +0.16%, Nasdaq 100 +0.16% and Dow +0.12%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.33%) to South Korea KOSPI (+1.61%).
 
 **Asia**
-Japan Nikkei 225 +1.30%; South Korea KOSPI +1.80%; Australia ASX 200 −1.46%.
+Japan Nikkei 225 +1.48%; South Korea KOSPI +1.61%; Australia ASX 200 −1.33%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.12 (−0.01%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 78.76 (+0.54%); Gold 3,682.60 (+1.20%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.11 (−0.03%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.067 (−0.01%); Oil (WTI) 78.77 (+0.55%); Gold 3,680.20 (+1.14%); 10-year Treasury yield 4.89%.
 
 **Headlines**
+Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
 China: Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
-Global: Senate passes bill banning Chinese automakers in U.S. through at least 2042
+Global: Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet
 Europe: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress
 
 **Crypto**
-Bitcoin $43,856 (−1.23% in 24h, −32.6% in 30 days); Ether $1,355 (−2.16% in 24h, −25.6% in 30 days).
-Total market value $1.66T (−3.63%); Bitcoin share 53.1%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,294 (−0.72% in 24h, −32.6% in 30 days); Ether $1,365 (−1.90% in 24h, −25.6% in 30 days).
+Total market value $1.67T (−3.03%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -33,13 +34,14 @@ Total market value $1.66T (−3.63%); Bitcoin share 53.1%; Fear & Greed index 8,
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
-| Dow | 47,713.50 | -1.62% | -5.96% | -8.85% |
+| Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,682.60 | -1.48% | -3.14% | -4.42% |
-| Bitcoin | 43,856.00 | -1.23% | -6.52% | -32.36% |
+| Gold | 3,678.40 | -1.60% | -3.25% | -4.53% |
+| Oil (WTI) | 78.76 | +3.52% | -3.96% | -8.12% |
+| Bitcoin | 44,294.00 | -0.72% | -5.38% | -31.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,12 +63,8 @@ Total market value $1.66T (−3.63%); Bitcoin share 53.1%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [NREF](https://www.sec.gov/Archives/edgar/data/1786248/000143774926040073/0001437749-26-040073-index.htm) | Mcgraner Matt | See Remarks | $202.38K | 4.3 | +7.1% | 2026-12-16 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 18 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -131,9 +129,6 @@ Total market value $1.66T (−3.63%); Bitcoin share 53.1%; Fear & Greed index 8,
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [Energy Services of America to buy Pritchard Electric in $7.5M all-stock deal](https://seekingalpha.com/news/4683630-energy-services-of-america-to-buy-pritchard-electric-in-75m-all-stock-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
