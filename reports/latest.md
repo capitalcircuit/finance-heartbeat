@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.14%, Nasdaq 100 +1.70%, Dow +0.51% and Russell 2000 +0.66%. Largest S&P 500 pre-market move: MRNA +21.88%.
+U.S. index futures: S&P 500 +1.17%, Nasdaq 100 +1.73%, Dow +0.53% and Russell 2000 +0.67%. Largest S&P 500 pre-market move: MRNA +22.28%.
 
 **Movers**
-Up: MRNA +21.88%; BE +5.76%; NVDA +5.34%; FDS +5.12%; ILMN +5.06%; TER +5.05%.
-Down: LEN −7.14%; TKO −6.13%; GRMN −2.71%; RKT −2.20%; DHI −1.98%; PHM −1.95%.
+Up: MRNA +22.28%; STX +6.34%; NVDA +5.72%; BE +5.69%; TER +5.55%; VRT +5.24%.
+Down: LEN −7.24%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.24%; NVR −1.67%.
 
 **Macro**
-Oil (WTI) 80.60 (+3.41%); Gold 3,689.00 (+1.38%); 10-year Treasury yield 4.95%; Dollar index 106.34 (−0.26%).
+Oil (WTI) 80.52 (+3.31%); Gold 3,689.50 (+1.39%); 10-year Treasury yield 4.95%; Dollar index 106.30 (−0.30%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.12%; Germany DAX +0.92%; UK FTSE 100 +0.47%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.12%; Germany DAX +0.90%; UK FTSE 100 +0.47%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.3%); 8:30 AM Housing Starts (expected 1.260M, previous 1.282M); 8:30 AM Import Price Index (expected -0.4%, previous 1.1%); 8:30 AM Initial Jobless Claims (expected 195K, previous 195K).
@@ -21,7 +21,7 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,277 (+4.02% in 24h, −30.0% in 30 days); Ether $1,443 (+5.98% in 24h, −20.7% in 30 days).
+Bitcoin $45,238 (+4.36% in 24h, −30.0% in 30 days); Ether $1,441 (+6.98% in 24h, −20.7% in 30 days).
 Total market value $1.71T (+0.08%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +31,12 @@ Total market value $1.71T (+0.08%); Bitcoin share 53.3%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.12 | -6.94% | -15.67% | -9.93% |
+| VIX | 22.06 | -7.19% | -15.90% | -10.18% |
 | 10Y Yield | 4.95 | +1.10% | +0.41% | -3.02% |
-| Dollar Index | 106.36 | -0.25% | +0.65% | +2.77% |
-| Gold | 3,683.20 | +1.22% | -1.67% | -4.68% |
-| Oil (WTI) | 80.62 | +2.91% | -1.57% | -6.27% |
-| Bitcoin | 45,277.00 | +4.02% | -4.94% | -30.27% |
+| Dollar Index | 106.32 | -0.28% | +0.61% | +2.73% |
+| Gold | 3,688.80 | +1.37% | -1.52% | -4.54% |
+| Oil (WTI) | 80.53 | +2.80% | -1.68% | -6.37% |
+| Bitcoin | 45,238.00 | +4.36% | -5.00% | -30.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,13 +51,14 @@ Total market value $1.71T (+0.08%); Bitcoin share 53.3%; Fear & Greed index 8, e
 | JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
+| XOM | 146.90 | +0.18% | -10.05% | -11.97% |
 | MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -126,10 +127,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Allstate board authorizes $5B in stock buybacks](https://seekingalpha.com/news/4683857-allstate-board-authorizes-5b-in-stock-buybacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iFabric CFO Hilton Price retires; Clarissa Chan named interim CFO](https://seekingalpha.com/news/4683847-ifabric-cfo-hilton-price-retires-clarissa-chan-named-interim-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Webull expands partnership with X to bring real-time posts on its trading platform](https://seekingalpha.com/news/4683859-webull-expands-partnership-with-x-to-bring-real-time-posts-on-its-trading-platform?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SANGRIX announces $36.36M private placement](https://seekingalpha.com/news/4683858-sangrix-announces-36_36m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPX Technologies acquires Aries Industries for approximately $61M](https://seekingalpha.com/news/4683863-spx-technologies-acquires-aries-industries-for-approximately-61m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
