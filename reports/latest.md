@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:16 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.54%, Nasdaq 100 +0.83% and Dow +0.39%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+3.68%).
+U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.91% and Dow +0.43%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.29%) to Taiwan TAIEX (+3.69%).
 
 **Asia**
-Japan Nikkei 225 +2.27%; Hong Kong Hang Seng −0.80%; China Shanghai Composite +0.06%; China Shenzhen Component +0.69%; South Korea KOSPI +2.08%; Taiwan TAIEX +3.68%; Australia ASX 200 −1.32%.
+Japan Nikkei 225 +2.45%; Hong Kong Hang Seng −0.58%; China Shanghai Composite +0.11%; China Shenzhen Component +0.87%; South Korea KOSPI +1.84%; Taiwan TAIEX +3.69%; Australia ASX 200 −1.29%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.09 (−0.04%); Dollar-yuan (USD/CNY) 6.708 (−0.03%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.25 (+1.16%); Gold 3,697.20 (+1.60%); 10-year Treasury yield 4.89%.
+Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 79.22 (+1.12%); Gold 3,701.50 (+1.72%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global funds favor Japan stocks as 2027 playbooks move beyond AI
@@ -21,7 +21,7 @@ Global: Beyond the hype: The race to bring robots into everyday life in Asia
 Europe: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
 
 **Crypto**
-Bitcoin $44,837 (+0.59% in 24h, −30.4% in 30 days); Ether $1,388 (+0.22% in 24h, −23.4% in 30 days).
+Bitcoin $44,813 (+0.55% in 24h, −30.4% in 30 days); Ether $1,389 (+0.30% in 24h, −23.4% in 30 days).
 Total market value $1.69T (−2.49%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.49%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.49 | +0.73% | +1.76% | +2.84% |
-| Gold | 3,697.00 | -1.10% | -2.76% | -4.05% |
-| Oil (WTI) | 79.25 | +4.17% | -3.37% | -7.55% |
-| Bitcoin | 44,837.00 | +0.59% | -4.56% | -30.94% |
+| Dollar Index | 106.46 | +0.70% | +1.73% | +2.81% |
+| Gold | 3,695.70 | -1.13% | -2.79% | -4.08% |
+| Oil (WTI) | 79.22 | +4.13% | -3.40% | -7.58% |
+| Bitcoin | 44,813.00 | +0.55% | -4.43% | -30.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,6 @@ Total market value $1.69T (−2.49%); Bitcoin share 53.4%; Fear & Greed index 8,
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
-| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
@@ -61,14 +60,10 @@ Total market value $1.69T (−2.49%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (1 new, 1 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [NMM](https://www.sec.gov/Archives/edgar/data/1415921/000119312526500151/0001193125-26-500151-index.htm) | Frangou Angeliki ⓟ | 10% Owner, Director, See Remarks | $1.16M | 0.6 | +0.3% | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 1 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
