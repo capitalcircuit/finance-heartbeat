@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.29%, Nasdaq 100 +1.92%, Dow +0.63% and Russell 2000 +0.66%. Largest S&P 500 pre-market move: MRNA +26.38%.
+U.S. index futures: S&P 500 +1.24%, Nasdaq 100 +1.88%, Dow +0.56% and Russell 2000 +0.58%. Largest S&P 500 pre-market move: MRNA +29.42%.
 
 **Movers**
-Up: MRNA +26.38%; ACN +5.24%; COIN +5.23%; VRT +5.17%; TER +5.05%; BE +4.99%.
-Down: LEN −6.94%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
+Up: MRNA +29.42%; ACN +5.46%; BE +5.45%; COIN +5.27%; STX +5.18%; VRT +5.17%.
+Down: LEN −6.81%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 80.05 (+2.71%); Gold 3,697.40 (+1.61%); 10-year Treasury yield 4.89%; Dollar index 106.28 (−0.32%).
+Oil (WTI) 80.04 (+2.69%); Gold 3,695.70 (+1.56%); 10-year Treasury yield 4.89%; Dollar index 106.33 (−0.27%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.15%; Germany DAX +0.96%; UK FTSE 100 +0.40%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.16%; Germany DAX +0.97%; UK FTSE 100 +0.40%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -21,8 +21,8 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,676 (+3.95% in 24h, −28.6% in 30 days); Ether $1,432 (+4.33% in 24h, −19.7% in 30 days).
-Total market value $1.72T (+0.52%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,677 (+3.84% in 24h, −28.6% in 30 days); Ether $1,434 (+4.52% in 24h, −19.7% in 30 days).
+Total market value $1.72T (+0.13%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total market value $1.72T (+0.52%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.08 | -7.11% | -15.82% | -10.10% |
+| VIX | 22.03 | -7.32% | -16.01% | -10.30% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.27 | -0.33% | +0.57% | +2.69% |
-| Gold | 3,697.60 | +1.62% | -1.29% | -4.31% |
-| Oil (WTI) | 80.02 | +2.14% | -2.31% | -6.96% |
-| Bitcoin | 45,676.00 | +3.95% | -4.03% | -29.61% |
+| Dollar Index | 106.37 | -0.23% | +0.67% | +2.79% |
+| Gold | 3,696.80 | +1.59% | -1.31% | -4.33% |
+| Oil (WTI) | 80.07 | +2.21% | -2.25% | -6.91% |
+| Bitcoin | 45,677.00 | +3.84% | -3.98% | -29.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +52,6 @@ Total market value $1.72T (+0.52%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
-| MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
@@ -127,7 +126,12 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Bank of England holds interest rates at 4%, against expectations](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)
+- [Accenture declares $1.71 dividend](https://seekingalpha.com/news/4683775-accenture-declares-171-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CarMax rallies as strategic changes start to pay off](https://seekingalpha.com/news/4683769-carmax-rallies-as-strategic-changes-start-to-pay-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FactSet Research Systems Non-GAAP EPS of $5.25 beats by $0.25, revenue of $643.7M in-line](https://seekingalpha.com/news/4683771-factset-research-systems-non-gaap-eps-of-5_25-beats-by-0_25-revenue-of-643_7m-in-line?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bank of England ditches rate hike, holds interest rates at 4%](https://seekingalpha.com/news/4683753-bank-of-england-ditches-rate-hike-holds-interest-rates-at-4?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [General Mills reports mixed Q2 results; reaffirms FY27 outlook](https://seekingalpha.com/news/4683772-general-mills-reports-mixed-q2-results-reaffirms-fy27-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ATS Corp. names Todd Patriacca as CFO](https://seekingalpha.com/news/4683767-ats-corp-names-todd-patriacca-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
