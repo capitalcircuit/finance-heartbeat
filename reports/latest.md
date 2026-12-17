@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.53%, Nasdaq 100 +1.00% and Dow +0.17%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.08%) to Taiwan TAIEX (+3.33%).
+U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +1.03% and Dow +0.19%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.07%) to Taiwan TAIEX (+3.47%).
 
 **Asia**
-Japan Nikkei 225 +2.61%; Hong Kong Hang Seng −2.08%; China Shanghai Composite −0.46%; China Shenzhen Component +0.69%; South Korea KOSPI +1.48%; Taiwan TAIEX +3.33%; Australia ASX 200 −1.53%; India Sensex −0.22%.
+Japan Nikkei 225 +2.70%; Hong Kong Hang Seng −2.07%; China Shanghai Composite −0.36%; China Shenzhen Component +0.90%; South Korea KOSPI +1.49%; Taiwan TAIEX +3.47%; Australia ASX 200 −1.59%; India Sensex −0.20%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.08 (−0.04%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.97 (+2.08%); Gold 3,700.50 (+1.70%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.09 (−0.04%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.98 (+2.09%); Gold 3,700.40 (+1.69%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
@@ -21,13 +21,13 @@ Global: Small businesses are betting against their own losses. Here’s how it c
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,073 (+0.13% in 24h, −30.8% in 30 days); Ether $1,399 (−0.76% in 24h, −23.8% in 30 days).
+Bitcoin $45,063 (+0.24% in 24h, −30.8% in 30 days); Ether $1,401 (−0.57% in 24h, −23.8% in 30 days).
 Total market value $1.69T (−2.89%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
+- Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
-- Wednesday, 10:00 AM ET: Dallas Fed PCE.
+- Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.89%); Bitcoin share 53.5%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.50 | -0.11% | +0.78% | +2.91% |
-| Gold | 3,698.70 | +1.65% | -1.26% | -4.28% |
-| Oil (WTI) | 79.96 | +2.07% | -2.38% | -7.03% |
-| Bitcoin | 45,073.00 | +0.13% | -4.05% | -30.57% |
+| Dollar Index | 106.49 | -0.12% | +0.78% | +2.90% |
+| Gold | 3,700.30 | +1.69% | -1.21% | -4.24% |
+| Oil (WTI) | 79.98 | +2.09% | -2.36% | -7.01% |
+| Bitcoin | 45,063.00 | +0.24% | -4.03% | -30.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
