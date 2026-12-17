@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.48%, Nasdaq 100 +0.91% and Dow +0.12%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.99%) to Taiwan TAIEX (+3.34%).
+U.S. index futures: S&P 500 +0.53%, Nasdaq 100 +1.00% and Dow +0.17%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.08%) to Taiwan TAIEX (+3.33%).
 
 **Asia**
-Japan Nikkei 225 +2.65%; Hong Kong Hang Seng −1.99%; China Shanghai Composite −0.37%; China Shenzhen Component +0.88%; South Korea KOSPI +1.50%; Taiwan TAIEX +3.34%; Australia ASX 200 −1.53%; India Sensex −0.26%.
+Japan Nikkei 225 +2.61%; Hong Kong Hang Seng −2.08%; China Shanghai Composite −0.46%; China Shenzhen Component +0.69%; South Korea KOSPI +1.48%; Taiwan TAIEX +3.33%; Australia ASX 200 −1.53%; India Sensex −0.22%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.11 (−0.03%); Dollar-yuan (USD/CNY) 6.715 (+0.07%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.93 (+2.03%); Gold 3,696.70 (+1.59%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.08 (−0.04%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.97 (+2.08%); Gold 3,700.50 (+1.70%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
@@ -21,13 +21,13 @@ Global: Small businesses are betting against their own losses. Here’s how it c
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,061 (+0.10% in 24h, −30.8% in 30 days); Ether $1,398 (−0.78% in 24h, −23.8% in 30 days).
-Total market value $1.69T (−3.01%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,073 (+0.13% in 24h, −30.8% in 30 days); Ether $1,399 (−0.76% in 24h, −23.8% in 30 days).
+Total market value $1.69T (−2.89%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
-- Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
+- Wednesday, 10:00 AM ET: Dallas Fed PCE.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,9 +39,9 @@ Total market value $1.69T (−3.01%); Bitcoin share 53.4%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.50 | -0.11% | +0.78% | +2.91% |
-| Gold | 3,696.10 | +1.57% | -1.33% | -4.35% |
-| Oil (WTI) | 79.92 | +2.02% | -2.43% | -7.08% |
-| Bitcoin | 45,061.00 | +0.10% | -4.07% | -30.58% |
+| Gold | 3,698.70 | +1.65% | -1.26% | -4.28% |
+| Oil (WTI) | 79.96 | +2.07% | -2.38% | -7.03% |
+| Bitcoin | 45,073.00 | +0.13% | -4.05% | -30.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.69T (−3.01%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
