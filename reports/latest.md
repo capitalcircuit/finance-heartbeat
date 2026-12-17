@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.55%, Nasdaq 100 +0.90% and Dow +0.25%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.52%) to Taiwan TAIEX (+3.54%).
+U.S. index futures: S&P 500 +0.57%, Nasdaq 100 +0.94% and Dow +0.25%. In Asia, 3 of 6 indexes are higher, from Hong Kong Hang Seng (−1.89%) to Taiwan TAIEX (+3.01%).
 
 **Asia**
-Japan Nikkei 225 +2.55%; Hong Kong Hang Seng −0.29%; China Shanghai Composite −0.12%; China Shenzhen Component +0.16%; South Korea KOSPI +1.33%; Taiwan TAIEX +3.54%; Australia ASX 200 −1.52%; India Sensex −0.37%.
+Japan Nikkei 225 +2.68%; Hong Kong Hang Seng −1.89%; South Korea KOSPI +1.53%; Taiwan TAIEX +3.01%; Australia ASX 200 −1.51%; India Sensex −0.41%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.13 (−0.01%); Dollar-yuan (USD/CNY) 6.714 (+0.06%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 79.88 (+1.97%); Gold 3,698.00 (+1.63%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.14 (+0.00%); Dollar-yuan (USD/CNY) 6.714 (+0.06%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.93 (+2.03%); Gold 3,701.10 (+1.71%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal
@@ -21,27 +21,27 @@ Global: Singapore non-oil exports growth plunges in November, missing expectatio
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,082 (+0.18% in 24h, −30.1% in 30 days); Ether $1,396 (−0.73% in 24h, −23.0% in 30 days).
+Bitcoin $45,065 (+0.24% in 24h, −30.1% in 30 days); Ether $1,396 (−0.57% in 24h, −23.0% in 30 days).
 Total market value $1.69T (−2.59%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
+- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
 - Thursday before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
-- Thursday before the open: Cintas Corporation (CTAS) reports earnings; analysts expect EPS of $1.36.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,974.08 | +1.17% | -3.91% | -5.97% |
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
-| Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
+| Dow | 47,916.40 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.49 | +0.73% | +1.76% | +2.84% |
-| Gold | 3,699.10 | -1.04% | -2.70% | -3.99% |
-| Oil (WTI) | 79.85 | +4.96% | -2.63% | -6.85% |
-| Bitcoin | 45,082.00 | +0.18% | -3.92% | -30.47% |
+| Dollar Index | 106.47 | +0.71% | +1.74% | +2.82% |
+| Gold | 3,700.30 | -1.01% | -2.67% | -3.96% |
+| Oil (WTI) | 79.90 | +1.99% | -2.45% | -7.10% |
+| Bitcoin | 45,065.00 | +0.24% | -4.13% | -30.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
