@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:49 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:55 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.88% at 7,175.05, with 402 of 503 stocks higher. Information Technology leads (+4.13%) and Consumer Staples lags (+0.18%).
+The S&P 500 is up 2.88% at 7,175.19, with 408 of 503 stocks higher. Information Technology leads (+4.12%) and Consumer Staples lags (+0.25%).
 
 **Market**
-Nasdaq +3.77%, Dow +2.04% and Russell 2000 +2.17%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.18 (−0.41%); gold 3,722.20 (+2.29%); WTI crude 80.42 (+2.66%).
-The outlier across assets is Bitcoin: +7.51%, a 2.2 standard deviation move.
+Nasdaq +3.76%, Dow +2.04% and Russell 2000 +2.19%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.19 (−0.40%); gold 3,723.50 (+2.33%); WTI crude 80.60 (+2.88%).
+The outlier across assets is Bitcoin: +8.08%, a 2.4 standard deviation move.
 
 **Volatility**
-VIX 20.69 (−12.96%), below the S&P 500's 20-day realized volatility of 30.2%. The S&P 500 ETF (SPY) is 2.3% below its 200-day average; 2-day RSI 86.
+VIX 20.63 (−13.21%), below the S&P 500's 20-day realized volatility of 30.2%. The S&P 500 ETF (SPY) is 2.3% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +20.95% (earnings or outlook news); BE +11.27% (Industrials sector +1.63%); NVDA +10.57% (with other chipmakers); HOOD +9.91% (Bitcoin +7.51%).
-Down: IT −3.27% (with other information technology stocks); ACN −3.25% (with other information technology stocks); NDSN −3.17%; LEN −3.02% (2.1x normal volume).
+Up: MRNA +21.81% (earnings or outlook news); BE +11.17% (Industrials sector +1.69%); NVDA +10.56% (with other chipmakers); HOOD +9.85% (Bitcoin +8.08%).
+Down: IT −3.71% (with other information technology stocks); ACN −3.55% (with other information technology stocks); NDSN −3.14%; GDDY −3.02% (with other information technology stocks).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -22,45 +22,49 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,207 (+7.51% in 24h, −28.6% in 30 days); Ether $1,492 (+13.01% in 24h, −17.0% in 30 days).
+Bitcoin $46,172 (+8.08% in 24h, −28.6% in 30 days); Ether $1,491 (+13.44% in 24h, −17.0% in 30 days).
 Total market value $1.74T (+3.75%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,175.05 | +2.88% | +1.82% | -2.25% |
-| Nasdaq | 24,333.68 | +3.77% | +4.28% | +0.02% |
-| Dow | 48,892.73 | +2.04% | -0.52% | -3.68% |
-| Russell 2000 | 2,663.35 | +2.17% | +0.39% | -1.43% |
-| VIX | 20.69 | -12.96% | -21.12% | -15.76% |
+| S&P 500 | 7,175.19 | +2.88% | +1.83% | -2.25% |
+| Nasdaq | 24,330.61 | +3.76% | +4.27% | +0.01% |
+| Dow | 48,895.70 | +2.04% | -0.51% | -3.67% |
+| Russell 2000 | 2,663.88 | +2.19% | +0.41% | -1.41% |
+| VIX | 20.63 | -13.21% | -21.35% | -16.00% |
 | 10Y Yield | 4.98 | +1.68% | +0.97% | -2.47% |
-| Dollar Index | 106.18 | -0.41% | +0.48% | +2.60% |
-| Gold | 3,722.20 | +2.29% | -0.63% | -3.67% |
-| Oil (WTI) | 80.42 | +2.66% | -1.82% | -6.50% |
-| Bitcoin | 46,207.00 | +7.51% | -3.00% | -28.85% |
+| Dollar Index | 106.19 | -0.40% | +0.49% | +2.61% |
+| Gold | 3,723.50 | +2.33% | -0.60% | -3.64% |
+| Oil (WTI) | 80.60 | +2.88% | -1.60% | -6.29% |
+| Bitcoin | 46,172.00 | +8.08% | -2.94% | -28.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.24 | +10.51% | +8.49% | -12.37% |
-| AVGO | 383.65 | +6.37% | +18.90% | +12.31% |
-| PLTR | 192.94 | +5.45% | +6.67% | +23.24% |
-| GOOGL | 278.37 | +4.65% | +2.35% | -0.65% |
-| META | 708.67 | +4.54% | +9.14% | +14.51% |
-| MSFT | 440.75 | +4.37% | -0.19% | -12.94% |
-| AMZN | 260.13 | +3.93% | +4.10% | +0.87% |
-| TSLA | 376.88 | +3.67% | +8.34% | -0.85% |
-| JPM | 300.97 | +3.07% | -0.73% | -8.79% |
-| XOM | 150.07 | +2.16% | -6.79% | -10.25% |
-| AAPL | 329.14 | +0.79% | -3.60% | -6.47% |
-| BRK-B | 562.48 | +0.77% | -0.19% | -4.14% |
+| NVDA | 136.22 | +10.49% | +8.48% | -12.38% |
+| AVGO | 383.42 | +6.30% | +18.83% | +12.24% |
+| PLTR | 192.87 | +5.41% | +6.63% | +23.19% |
+| GOOGL | 278.13 | +4.56% | +2.26% | -0.74% |
+| META | 708.53 | +4.52% | +9.12% | +14.49% |
+| MSFT | 440.27 | +4.26% | -0.30% | -13.03% |
+| AMZN | 259.79 | +3.80% | +3.96% | +0.74% |
+| TSLA | 377.36 | +3.79% | +8.48% | -0.72% |
+| JPM | 301.09 | +3.11% | -0.69% | -8.75% |
+| XOM | 150.08 | +2.16% | -6.79% | -10.24% |
+| AAPL | 329.38 | +0.86% | -3.53% | -6.40% |
+| BRK-B | 562.63 | +0.80% | -0.16% | -4.11% |
 
-**Top gainers:** AGLT +22.08% · MRNA +21.20% · BMNR +15.01% · KMX +15.10% · ALAB +13.96% · SITM +13.39% · CRDO +13.07% · PENG +12.57%
-**Top losers:** GRAL -8.39% · FA -6.20% · WIX -5.88% · JBS -4.91% · SPOT -4.28% · PPC -4.10% · HNI -4.17% · UNFI -4.05%
-**Most active:** NVDA +10.51% · ANT +2.80% · SNDK +6.16% · IREN +9.11% · SPCX +2.36% · CIFR +11.84% · INTC +8.03% · CRWV +7.80%
+**Top gainers:** AGLT +23.39% · MRNA +22.28% · BMNR +15.23% · KMX +14.23% · ALAB +14.13% · CRDO +13.50% · SITM +13.67% · PENG +12.46%
+**Top losers:** GRAL -8.57% · FA -6.55% · WIX -5.64% · JBS -4.86% · SPOT -4.93% · HNI -4.39% · PPC -4.14% · UNFI -3.60%
+**Most active:** NVDA +10.50% · ANT +3.04% · SNDK +5.73% · IREN +9.32% · SPCX +2.26% · CIFR +12.22% · INTC +8.11% · CRWV +7.99%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 20 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [TFSL](https://www.sec.gov/Archives/edgar/data/1936663/000193666326000012/0001936663-26-000012-index.htm) | Weir Daniel F | Director | $231.16K | 5.1 | +33.0% | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -129,10 +133,17 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
+## 🏛️ New Congress Trades
+| Member | Ticker | Type | Amount | Traded | Owner |
+|---|---|---|---|---|---|
+| Grace Meng (NY06) | [LHX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf) | SELL | $1,001 - $15,000 | 2026-11-16 | Self |
+| Grace Meng (NY06) | [GOOGL](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf) | BUY | $1,001 - $15,000 | 2026-11-20 | Self |
+| Grace Meng (NY06) | [GOOGL](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf) | BUY | $1,001 - $15,000 | 2026-11-20 | Self |
+| Mark Messmer (IN08) | [SVBT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf) | SELL | $1,001 - $15,000 | 2026-11-20 | Self |
+
 ## 📰 Headlines
 - [Schwab takes 'thinkorswim' desktop offline after finding activity warranting review](https://seekingalpha.com/news/4683996-schwab-takes-thinkorswim-desktop-offline-after-finding-activity-warranting-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Beyond Meat falls amid short pitch from Fugazi Research](https://seekingalpha.com/news/4683985-beyond-meat-falls-amid-short-pitch-from-fugazi-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan's list of 33 top value stocks to buy for 2027](https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
