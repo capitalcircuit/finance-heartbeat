@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.24%, Nasdaq 100 +0.29% and Dow +0.17%. In Asia, 1 of 2 indexes are higher, from Australia ASX 200 (−1.36%) to South Korea KOSPI (+0.59%).
+U.S. index futures: S&P 500 +0.11%, Nasdaq 100 +0.10% and Dow +0.12%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.43%) to Japan Nikkei 225 (+1.21%).
 
 **Asia**
-South Korea KOSPI +0.59%; Australia ASX 200 −1.36%.
+Japan Nikkei 225 +1.21%; South Korea KOSPI +0.59%; Australia ASX 200 −1.43%.
 
 **Europe**
-Euro Stoxx 50 −0.99%.
+Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.12 (+0.22%); Dollar-yuan (USD/CNY) 6.701 (+0.16%); Euro (EUR/USD) 1.068 (−0.82%); Oil (WTI) 78.83 (+0.63%); Gold 3,677.30 (+1.06%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.15 (+0.00%); Dollar-yuan (USD/CNY) 6.701 (+0.16%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 78.77 (+0.55%); Gold 3,676.60 (+1.04%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
 China: Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
-Global: Europe’s major central banks poised to follow the Fed with year-end rate hikes
+Global: Senate passes bill banning Chinese automakers in U.S. through at least 2042
 Europe: My £83 a year pension forecast was a shock - it's never too late to start saving
 
 **Crypto**
-Bitcoin $43,975 (−0.79% in 24h, −32.6% in 30 days); Ether $1,358 (−1.58% in 24h, −25.6% in 30 days).
-Total market value $1.66T (−3.42%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $43,984 (−0.34% in 24h, −32.6% in 30 days); Ether $1,358 (−1.37% in 24h, −25.6% in 30 days).
+Total market value $1.67T (−3.43%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -32,16 +32,16 @@ Total market value $1.66T (−3.42%); Bitcoin share 53.2%; Fear & Greed index 8,
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,974.08 | +1.17% | -3.91% | -5.97% |
+| S&P 500 | 6,893.46 | -1.30% | -5.01% | -8.84% |
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
-| Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
+| Dow | 47,713.50 | -1.62% | -5.96% | -8.85% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,678.40 | -1.60% | -3.25% | -4.53% |
-| Oil (WTI) | 78.81 | +3.59% | -3.90% | -8.06% |
-| Bitcoin | 43,975.00 | -0.79% | -6.34% | -32.22% |
+| Gold | 3,677.10 | -1.63% | -3.28% | -4.57% |
+| Oil (WTI) | 78.78 | +3.55% | -3.94% | -8.10% |
+| Bitcoin | 43,984.00 | -0.34% | -6.37% | -32.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,7 +131,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Senate passes bill banning Chinese automakers in U.S.](https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html)
+- [Senate passes bill banning Chinese automakers in U.S. through at least 2042](https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
