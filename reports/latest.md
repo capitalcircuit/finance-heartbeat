@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.98%, Nasdaq 100 +1.59% and Dow +0.41%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.96%, Nasdaq 100 +1.59% and Dow +0.38%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.19%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.21%.
 
 **Europe**
-Euro Stoxx 50 +1.14%; Germany DAX +1.06%; UK FTSE 100 +0.24%; France CAC 40 +0.37%.
+Euro Stoxx 50 +1.07%; Germany DAX +0.96%; UK FTSE 100 +0.21%; France CAC 40 +0.26%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.99 (−0.10%); Dollar-yuan (USD/CNY) 6.709 (−0.03%); Euro (EUR/USD) 1.071 (+0.31%); Oil (WTI) 79.44 (+1.92%); Gold 3,698.80 (+1.65%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 161.99 (−0.10%); Dollar-yuan (USD/CNY) 6.699 (−0.17%); Euro (EUR/USD) 1.071 (+0.30%); Oil (WTI) 79.38 (+1.85%); Gold 3,699.30 (+1.66%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
-China: Hong Kong needs further listing reforms to attract heavyweight foreign IPOs, Deloitte says
+China: Chinese investment in East Timor declines after offshore field runs out of gas: analysts
 Global: Modi’s mega trade deals could turn India into a $2 trillion export powerhouse
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,803 (+2.49% in 24h, −30.5% in 30 days); Ether $1,403 (+3.10% in 24h, −23.4% in 30 days).
-Total market value $1.69T (−1.68%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,931 (+2.65% in 24h, −30.5% in 30 days); Ether $1,411 (+3.60% in 24h, −23.4% in 30 days).
+Total market value $1.69T (−1.68%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -36,12 +36,12 @@ Total market value $1.69T (−1.68%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.26 | -6.35% | -15.14% | -9.36% |
+| VIX | 22.23 | -6.48% | -15.25% | -9.49% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.33 | -0.27% | +0.62% | +2.74% |
-| Gold | 3,695.60 | +1.56% | -1.34% | -4.36% |
-| Oil (WTI) | 79.48 | +1.46% | -2.97% | -7.59% |
-| Bitcoin | 44,803.00 | +2.49% | -5.73% | -30.85% |
+| Dollar Index | 106.28 | -0.32% | +0.58% | +2.70% |
+| Gold | 3,698.70 | +1.65% | -1.26% | -4.28% |
+| Oil (WTI) | 79.40 | +1.35% | -3.06% | -7.69% |
+| Bitcoin | 44,931.00 | +2.65% | -5.36% | -30.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,9 +130,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [Stock futures gain as Wall Street looks to sustain rebound](https://seekingalpha.com/news/4683725-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
