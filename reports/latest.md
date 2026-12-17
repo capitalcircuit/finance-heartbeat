@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.90%, Nasdaq 100 +1.39% and Dow +0.47%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.88%, Nasdaq 100 +1.37% and Dow +0.45%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.20%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.23%.
 
 **Europe**
-Euro Stoxx 50 +1.15%; Germany DAX +1.19%; UK FTSE 100 +0.25%; France CAC 40 +0.32%.
+Euro Stoxx 50 +1.16%; Germany DAX +1.15%; UK FTSE 100 +0.25%; France CAC 40 +0.31%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.07 (−0.05%); Dollar-yuan (USD/CNY) 6.708 (−0.03%); Euro (EUR/USD) 1.07 (+0.24%); Oil (WTI) 79.25 (+1.68%); Gold 3,701.20 (+1.71%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.09 (−0.04%); Dollar-yuan (USD/CNY) 6.709 (−0.02%); Euro (EUR/USD) 1.07 (+0.24%); Oil (WTI) 79.35 (+1.81%); Gold 3,698.00 (+1.63%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,7 +21,7 @@ Global: Modi’s mega trade deals could turn India into a $2 trillion export pow
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,868 (+1.45% in 24h, −30.5% in 30 days); Ether $1,402 (+1.69% in 24h, −23.4% in 30 days).
+Bitcoin $44,875 (+1.73% in 24h, −30.5% in 30 days); Ether $1,402 (+1.83% in 24h, −23.4% in 30 days).
 Total market value $1.70T (−1.93%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -36,12 +36,11 @@ Total market value $1.70T (−1.93%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.39 | -5.81% | -14.64% | -8.84% |
-| 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.33 | -0.27% | +0.63% | +2.75% |
-| Gold | 3,697.40 | +1.61% | -1.29% | -4.32% |
-| Oil (WTI) | 79.19 | +1.09% | -3.32% | -7.93% |
-| Bitcoin | 44,868.00 | +1.45% | -5.83% | -30.93% |
+| VIX | 22.37 | -5.89% | -14.72% | -8.92% |
+| Dollar Index | 106.32 | -0.28% | +0.61% | +2.73% |
+| Gold | 3,701.00 | +1.71% | -1.20% | -4.22% |
+| Oil (WTI) | 79.28 | +1.20% | -3.21% | -7.82% |
+| Bitcoin | 44,875.00 | +1.73% | -5.70% | -30.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,8 +131,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Modi’s mega trade deals could turn India into a $2 trillion export powerhouse](https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html)
-- [Senate passes bill to ban Chinese cars until 2042; House vote next](https://seekingalpha.com/news/4683662-senate-passes-bill-to-ban-chinese-cars?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Starcore International Mines GAAP EPS of C$0.03, revenue of C$14.19M](https://seekingalpha.com/news/4683724-starcore-international-mines-gaap-eps-of-c003-revenue-of-c1419m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
