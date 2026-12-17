@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:21 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 9:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +0.91% and Dow +0.43%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.29%) to Taiwan TAIEX (+3.69%).
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +0.89% and Dow +0.34%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.32%) to Taiwan TAIEX (+3.69%).
 
 **Asia**
-Japan Nikkei 225 +2.45%; Hong Kong Hang Seng −0.58%; China Shanghai Composite +0.11%; China Shenzhen Component +0.87%; South Korea KOSPI +1.84%; Taiwan TAIEX +3.69%; Australia ASX 200 −1.29%.
+Japan Nikkei 225 +2.61%; Hong Kong Hang Seng −0.44%; China Shanghai Composite +0.12%; China Shenzhen Component +0.96%; South Korea KOSPI +2.10%; Taiwan TAIEX +3.69%; Australia ASX 200 −1.32%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 79.22 (+1.12%); Gold 3,701.50 (+1.72%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.708 (−0.04%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.30 (+1.23%); Gold 3,699.00 (+1.65%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global funds favor Japan stocks as 2027 playbooks move beyond AI
@@ -21,8 +21,8 @@ Global: Beyond the hype: The race to bring robots into everyday life in Asia
 Europe: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal
 
 **Crypto**
-Bitcoin $44,813 (+0.55% in 24h, −30.4% in 30 days); Ether $1,389 (+0.30% in 24h, −23.4% in 30 days).
-Total market value $1.69T (−2.49%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,809 (+0.35% in 24h, −30.4% in 30 days); Ether $1,390 (+0.15% in 24h, −23.4% in 30 days).
+Total market value $1.68T (−2.57%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -39,9 +39,9 @@ Total market value $1.69T (−2.49%); Bitcoin share 53.4%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.46 | +0.70% | +1.73% | +2.81% |
-| Gold | 3,695.70 | -1.13% | -2.79% | -4.08% |
+| Gold | 3,702.70 | -0.95% | -2.61% | -3.90% |
 | Oil (WTI) | 79.22 | +4.13% | -3.40% | -7.58% |
-| Bitcoin | 44,813.00 | +0.55% | -4.43% | -30.84% |
+| Bitcoin | 44,809.00 | +0.35% | -4.49% | -30.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,6 +53,7 @@ Total market value $1.69T (−2.49%); Bitcoin share 53.4%; Fear & Greed index 8,
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
 | TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
 | BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
+| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
 | AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
 | AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
 | XOM | 146.90 | +0.18% | -10.05% | -11.97% |
@@ -62,7 +63,7 @@ Total market value $1.69T (−2.49%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
