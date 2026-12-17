@@ -1,65 +1,61 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:34 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:40 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.64% at 7,158.35, with 399 of 503 stocks higher. Information Technology leads (+3.97%) and Consumer Staples lags (+0.28%).
+The S&P 500 is up 2.71% at 7,162.88, with 402 of 503 stocks higher. Information Technology leads (+4.01%) and Consumer Staples lags (+0.29%).
 
 **Market**
-Nasdaq +3.51%, Dow +1.80% and Russell 2000 +1.98%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.16 (−0.44%); gold 3,696.10 (+1.57%); WTI crude 80.79 (+3.13%).
-The outlier across assets is Bitcoin: +6.85%, a 2.0 standard deviation move.
+Nasdaq +3.56%, Dow +1.85% and Russell 2000 +2.09%. 10-year Treasury yield 4.97%, up 8 bp; dollar index 106.18 (−0.41%); gold 3,694.20 (+1.52%); WTI crude 81.01 (+3.41%).
+The outlier across assets is S&P 500: +2.71%, a 2.0 standard deviation move.
 
 **Volatility**
-VIX 20.97 (−11.78%), below the S&P 500's 20-day realized volatility of 29.9%. The S&P 500 ETF (SPY) is 2.6% below its 200-day average; 2-day RSI 85.
+VIX 20.93 (−11.95%), below the S&P 500's 20-day realized volatility of 29.9%. The S&P 500 ETF (SPY) is 2.5% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +26.89% (earnings or outlook news); BE +11.57% (Industrials sector +1.55%); NVDA +9.69% (with other chipmakers); MPWR +9.31% (with other information technology stocks).
-Down: LEN −3.19% (earnings or outlook news); STLD −2.80% (earnings or outlook news); CMG −2.76% (with other consumer discretionary stocks); GDDY −2.52%.
+Up: MRNA +25.97% (earnings or outlook news); BE +11.80% (Industrials sector +1.60%); NVDA +10.07% (with other chipmakers); MPWR +9.71% (with other information technology stocks).
+Down: LEN −3.12% (earnings or outlook news); CMG −2.83% (with other consumer discretionary stocks); IT −2.71%; GDDY −2.68%.
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
 Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
-**Crypto**
-Bitcoin $45,571 (+6.85% in 24h, −30.0% in 30 days); Ether $1,467 (+12.15% in 24h, −19.2% in 30 days).
-Total market value $1.72T (+2.61%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
-
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,158.35 | +2.64% | +1.59% | -2.48% |
-| Nasdaq | 24,271.19 | +3.51% | +4.01% | -0.24% |
-| Dow | 48,778.26 | +1.80% | -0.75% | -3.90% |
-| Russell 2000 | 2,658.32 | +1.98% | +0.20% | -1.61% |
-| VIX | 20.97 | -11.78% | -20.05% | -14.62% |
-| 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.16 | -0.44% | +0.46% | +2.58% |
-| Gold | 3,696.10 | +1.57% | -1.33% | -4.35% |
-| Oil (WTI) | 80.79 | +3.13% | -1.37% | -6.07% |
-| Bitcoin | 45,571.00 | +6.85% | -4.37% | -29.85% |
+| S&P 500 | 7,162.88 | +2.71% | +1.65% | -2.42% |
+| Nasdaq | 24,283.83 | +3.56% | +4.07% | -0.18% |
+| Dow | 48,804.80 | +1.85% | -0.70% | -3.85% |
+| Russell 2000 | 2,661.22 | +2.09% | +0.31% | -1.50% |
+| VIX | 20.93 | -11.95% | -20.21% | -14.78% |
+| 10Y Yield | 4.97 | +1.59% | +0.89% | -2.55% |
+| Dollar Index | 106.18 | -0.41% | +0.48% | +2.60% |
+| Gold | 3,694.20 | +1.52% | -1.38% | -4.40% |
+| Oil (WTI) | 81.01 | +3.41% | -1.10% | -5.81% |
+| Bitcoin | 45,648.00 | +3.77% | -4.10% | -29.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.22 | +9.69% | +7.68% | -13.02% |
-| AVGO | 380.35 | +5.45% | +17.88% | +11.34% |
-| GOOGL | 278.59 | +4.73% | +2.43% | -0.57% |
-| PLTR | 191.25 | +4.53% | +5.74% | +22.15% |
-| MSFT | 440.69 | +4.36% | -0.21% | -12.95% |
-| META | 704.89 | +3.98% | +8.55% | +13.90% |
-| TSLA | 377.25 | +3.77% | +8.45% | -0.75% |
-| AMZN | 258.54 | +3.30% | +3.46% | +0.25% |
-| JPM | 299.69 | +2.63% | -1.15% | -9.17% |
-| XOM | 149.30 | +1.63% | -7.27% | -10.71% |
-| AAPL | 328.63 | +0.63% | -3.75% | -6.61% |
-| BRK-B | 560.20 | +0.36% | -0.59% | -4.53% |
+| NVDA | 135.71 | +10.08% | +8.08% | -12.70% |
+| AVGO | 379.68 | +5.27% | +17.67% | +11.15% |
+| GOOGL | 278.76 | +4.80% | +2.49% | -0.51% |
+| PLTR | 191.31 | +4.56% | +5.77% | +22.20% |
+| MSFT | 441.39 | +4.52% | -0.05% | -12.81% |
+| TSLA | 378.54 | +4.12% | +8.82% | -0.41% |
+| META | 705.49 | +4.07% | +8.65% | +14.00% |
+| AMZN | 258.46 | +3.27% | +3.43% | +0.22% |
+| JPM | 299.56 | +2.58% | -1.20% | -9.21% |
+| XOM | 149.65 | +1.87% | -7.06% | -10.50% |
+| AAPL | 328.63 | +0.63% | -3.75% | -6.62% |
+| BRK-B | 560.73 | +0.46% | -0.50% | -4.44% |
 
-**Top gainers:** MRNA +26.69% · CIFR +17.37% · AGLT +18.00% · KMX +16.67% · GLXY +13.91% · INIO +13.75% · ATEX +13.62% · BMNR +12.48%
-**Top losers:** GRAL -8.47% · FA -5.38% · HNI -5.26% · JBS -4.80% · PPC -4.32% · LEN-B -3.32% · CAR -3.77% · SPOT -3.38%
-**Most active:** NVDA +9.69% · ANT +2.85% · CIFR +17.37% · IREN +11.58% · SNDK +4.35% · SPCX +1.98% · INTC +7.55% · CRWV +10.37%
+**Top gainers:** MRNA +26.13% · AGLT +18.78% · KMX +16.77% · CIFR +16.54% · INIO +14.11% · GLXY +14.30% · ATEX +13.50% · BMNR +12.85%
+**Top losers:** GRAL -8.34% · FA -6.01% · HNI -5.25% · JBS -5.06% · PPC -4.89% · CAR -4.47% · SPOT -3.57% · LEN-B -3.32%
+**Most active:** NVDA +10.11% · ANT +2.59% · CIFR +16.54% · IREN +11.38% · SNDK +4.42% · SPCX +2.30% · INTC +7.43% · CRWV +10.23%
 
-## 🟢 Insider Buys (2 new, 18 filings checked)
+## 🟢 Insider Buys (2 new, 20 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [ASYS](https://www.sec.gov/Archives/edgar/data/2136935/000213693526000010/0002136935-26-000010-index.htm) | Shechter Guy | President & CEO | $29.98K | 8.5 | +43.2% | 2026-12-15 |
@@ -135,14 +131,15 @@ Total market value $1.72T (+2.61%); Bitcoin share 53.3%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [ECB officials leave door open to further rate hikes - report](https://seekingalpha.com/news/4683950-ecb-officials-leave-door-open-to-further-rate-hikes---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Iambic rallies as Takeda deal triggers $4M milestone payment](https://seekingalpha.com/news/4683953-iambic-jumps-takeda-deal-triggers-4m-payment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tech sector on track for biggest two-day gain since April 2025](https://seekingalpha.com/news/4683952-tech-sector-on-track-for-biggest-two-day-gain-since-april-2025?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [General Mills, Hormel Foods among worst momentum-rated consumer staples, down 34%, 21% YTD](https://seekingalpha.com/news/4683182-general-mills-hormel-foods-among-worst-momentum-rated-consumer-staples-down-34-21-ytd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rumble advances over 11% as broader market gains, extending five-day rise](https://seekingalpha.com/news/4683908-rumble-advances-over-11-as-broader-market-gains-extending-five-day-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Accelevation Holdings advances 12% as broader market climbs](https://seekingalpha.com/news/4683959-accelevation-holdings-advances-12-percent-as-broader-market-climbs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ADARx Pharmaceuticals climbs 11%, extending from Wednesday's rise](https://seekingalpha.com/news/4683961-adarx-pharmaceuticals-climbs-11-extending-from-wednesdays-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Seaport Therapeutics gains 14% as shares rebound from three-day slide](https://seekingalpha.com/news/4683962-seaport-therapeutics-gains-14-as-shares-rebound-from-three-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Freedom Holding advances over 9% alongside broader market gains](https://seekingalpha.com/news/4683968-freedom-holding-advances-over-9-alongside-broader-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Twenty One Capital gains 11% amid broad market rally](https://seekingalpha.com/news/4683972-twenty-one-capital-gains-11-percent-amid-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Workers who are exposed to AI have greater pessimism about their job security – NY Fed Research](https://seekingalpha.com/news/4683984-workers-who-are-exposed-to-ai-have-greater-pessimism-about-their-job-security-ny-fed-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AIFU Inc. gains 13% alongside broader market strength](https://seekingalpha.com/news/4683963-aifu-inc-gains-13-percent-alongside-broader-market-strength?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t](https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories)
 - [How to protect your money and data from AI threats — and prepare for outages](https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html)
-- [Ginkgo Bioworks gains 10% amid broad market advance](https://seekingalpha.com/news/4683918-ginkgo-bioworks-gains-10-percent-amid-broad-market-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
