@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.72%, Nasdaq 100 +1.23% and Dow +0.31%. In Asia, 5 of 8 indexes are higher, from Hong Kong Hang Seng (−1.93%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.17% and Dow +0.22%. In Asia, 5 of 8 indexes are higher, from Hong Kong Hang Seng (−1.95%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.93%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex +0.09%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.95%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex +0.04%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.09 (−0.03%); Dollar-yuan (USD/CNY) 6.713 (+0.03%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 79.92 (+2.02%); Gold 3,705.50 (+1.83%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.05 (−0.06%); Dollar-yuan (USD/CNY) 6.713 (+0.03%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.83 (+1.90%); Gold 3,702.40 (+1.75%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
@@ -18,8 +18,8 @@ Global: Trump vetoes Epstein files bill ahead of midnight deadline, House plans 
 Europe: What we know about Andy Burnham's 10-year plan
 
 **Crypto**
-Bitcoin $45,183 (+2.33% in 24h, −30.4% in 30 days); Ether $1,406 (+1.16% in 24h, −23.4% in 30 days).
-Total market value $1.70T (−1.44%); Bitcoin share 53.4%.
+Bitcoin $45,205 (+2.30% in 24h, −30.4% in 30 days); Ether $1,407 (+1.20% in 24h, −23.4% in 30 days).
+Total market value $1.70T (−1.52%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -35,10 +35,10 @@ Total market value $1.70T (−1.44%); Bitcoin share 53.4%.
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.49 | -0.12% | +0.78% | +2.90% |
-| Gold | 3,706.00 | +1.85% | -1.06% | -4.09% |
-| Oil (WTI) | 79.93 | +2.03% | -2.42% | -7.07% |
-| Bitcoin | 45,183.00 | +2.33% | -5.16% | -30.43% |
+| Dollar Index | 106.50 | -0.11% | +0.78% | +2.91% |
+| Gold | 3,703.00 | +1.76% | -1.14% | -4.17% |
+| Oil (WTI) | 79.87 | +1.95% | -2.49% | -7.14% |
+| Bitcoin | 45,205.00 | +2.30% | -5.10% | -30.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
