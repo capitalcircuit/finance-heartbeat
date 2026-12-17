@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.16%, Nasdaq 100 +0.16% and Dow +0.12%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.33%) to South Korea KOSPI (+1.61%).
+U.S. index futures: S&P 500 +0.27%, Nasdaq 100 +0.33% and Dow +0.21%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.33%) to South Korea KOSPI (+1.70%).
 
 **Asia**
-Japan Nikkei 225 +1.48%; South Korea KOSPI +1.61%; Australia ASX 200 −1.33%.
+Japan Nikkei 225 +1.66%; South Korea KOSPI +1.70%; Australia ASX 200 −1.33%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.11 (−0.03%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.067 (−0.01%); Oil (WTI) 78.77 (+0.55%); Gold 3,680.20 (+1.14%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.08 (−0.04%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.067 (−0.02%); Oil (WTI) 78.75 (+0.52%); Gold 3,685.80 (+1.29%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
 China: Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
-Global: Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet
+Global: Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready
 Europe: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress
 
 **Crypto**
-Bitcoin $44,294 (−0.72% in 24h, −32.6% in 30 days); Ether $1,365 (−1.90% in 24h, −25.6% in 30 days).
-Total market value $1.67T (−3.03%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,419 (−0.28% in 24h, −32.6% in 30 days); Ether $1,371 (−1.34% in 24h, −25.6% in 30 days).
+Total market value $1.67T (−2.73%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -39,9 +39,9 @@ Total market value $1.67T (−3.03%); Bitcoin share 53.3%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,678.40 | -1.60% | -3.25% | -4.53% |
-| Oil (WTI) | 78.76 | +3.52% | -3.96% | -8.12% |
-| Bitcoin | 44,294.00 | -0.72% | -5.38% | -31.53% |
+| Gold | 3,682.50 | -1.49% | -3.14% | -4.43% |
+| Oil (WTI) | 78.73 | +3.48% | -4.00% | -8.15% |
+| Bitcoin | 44,419.00 | -0.28% | -5.29% | -31.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,9 +61,9 @@ Total market value $1.67T (−3.03%); Bitcoin share 53.3%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 18 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
