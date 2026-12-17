@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +1.11% and Dow +0.24%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.96%) to Taiwan TAIEX (+3.61%).
+U.S. index futures: S&P 500 +0.56%, Nasdaq 100 +1.04% and Dow +0.20%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.92%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.76%; Hong Kong Hang Seng −1.96%; China Shanghai Composite −0.37%; China Shenzhen Component +0.87%; South Korea KOSPI +1.95%; Taiwan TAIEX +3.61%; Australia ASX 200 −1.59%; India Sensex −0.26%.
+Japan Nikkei 225 +2.82%; Hong Kong Hang Seng −1.92%; China Shanghai Composite −0.26%; China Shenzhen Component +1.02%; South Korea KOSPI +1.87%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.27%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.714 (+0.06%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.98 (+2.09%); Gold 3,696.60 (+1.59%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.714 (+0.05%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.98 (+2.09%); Gold 3,699.20 (+1.66%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
@@ -21,13 +21,13 @@ Global: Small businesses are betting against their own losses. Here’s how it c
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $44,961 (+0.39% in 24h, −30.8% in 30 days); Ether $1,401 (−0.42% in 24h, −23.8% in 30 days).
-Total market value $1.69T (−2.85%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,018 (+0.52% in 24h, −30.8% in 30 days); Ether $1,402 (−0.29% in 24h, −23.8% in 30 days).
+Total market value $1.69T (−2.86%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
-- Today before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,8 +39,9 @@ Total market value $1.69T (−2.85%); Bitcoin share 53.4%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.49 | -0.12% | +0.78% | +2.90% |
-| Oil (WTI) | 79.96 | +2.07% | -2.38% | -7.03% |
-| Bitcoin | 44,961.00 | +0.39% | -4.28% | -30.74% |
+| Gold | 3,700.80 | +1.70% | -1.20% | -4.23% |
+| Oil (WTI) | 79.97 | +2.08% | -2.37% | -7.02% |
+| Bitcoin | 45,018.00 | +0.52% | -4.08% | -30.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +61,7 @@ Total market value $1.69T (−2.85%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -131,7 +132,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Australia’s consumer inflation expectations eased to 4.8% in December](https://seekingalpha.com/news/4683637-australia-s-consumer-inflation-expectations-eased-to-4_8-percent-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Australia’s November unemployment rate dips to 4.8%, below forecasts](https://seekingalpha.com/news/4683638-australias-november-unemployment-rate-dips-to-48-below-forecasts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
