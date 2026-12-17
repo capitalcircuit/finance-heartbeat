@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:37 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:44 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information
 Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.55%) · Gold 3,709.40 (+1.94%) · WTI 80.35 (+2.57%).
+UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.55%) · WTI 80.43 (+2.67%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $44,911 (+2.28% 24h, −28.9% 30d) · ETH $1,444 (+6.66% 24h, −18.3% 30d).
-Total mkt cap $1.70T (−0.01%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,628 (+1.60% 24h, −28.9% 30d) · ETH $1,432 (+5.78% 24h, −18.3% 30d).
+Total mkt cap $1.69T (−0.68%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,9 +39,8 @@ Total mkt cap $1.70T (−0.01%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Gold | 3,709.40 | +1.94% | -0.97% | -4.01% |
-| Oil (WTI) | 80.35 | +2.57% | -1.90% | -6.58% |
-| Bitcoin | 44,911.00 | +2.28% | -5.85% | -30.94% |
+| Oil (WTI) | 80.43 | +2.67% | -1.81% | -6.49% |
+| Bitcoin | 44,628.00 | +1.60% | -6.09% | -31.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,13 +60,12 @@ Total mkt cap $1.70T (−0.01%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (3 new, 26 filings checked)
+## 🟢 Insider Buys (2 new, 26 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [TRIN](https://www.sec.gov/Archives/edgar/data/1796795/000119312526501656/0001193125-26-501656-index.htm) | Brown Kyle Steven | CEO, President and CIO, Director | $55.12K | 6.2 | +0.5% | 2026-12-15 |
-| [SST](https://www.sec.gov/Archives/edgar/data/1805833/000162828026080179/0001628280-26-080179-index.htm) | Blend L Michael | CEO & Chairman, Director | $40.39K | 2.6 |  | 2026-12-17 |
 | [LEO](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000552/0001510281-26-000552-index.htm) | Saba Capital Management, L.P. | 10% Owner | $443.76K | 1.1 | +1.1% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -145,6 +143,9 @@ Total mkt cap $1.70T (−0.01%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Japan core inflation surges to highest in a year as markets brace for BOJ decision](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
