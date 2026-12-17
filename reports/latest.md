@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.27%, Nasdaq 100 +0.33% and Dow +0.21%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.33%) to South Korea KOSPI (+1.70%).
+U.S. index futures: S&P 500 +0.13%, Nasdaq 100 +0.18% and Dow +0.10%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.36%) to South Korea KOSPI (+1.68%).
 
 **Asia**
-Japan Nikkei 225 +1.66%; South Korea KOSPI +1.70%; Australia ASX 200 −1.33%.
+Japan Nikkei 225 +1.49%; South Korea KOSPI +1.68%; Australia ASX 200 −1.36%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.08 (−0.04%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.067 (−0.02%); Oil (WTI) 78.75 (+0.52%); Gold 3,685.80 (+1.29%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.06 (−0.05%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 78.71 (+0.47%); Gold 3,678.90 (+1.10%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
 China: Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
-Global: Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready
+Global: Senate passes bill banning Chinese automakers in U.S. through at least 2042
 Europe: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress
 
 **Crypto**
-Bitcoin $44,419 (−0.28% in 24h, −32.6% in 30 days); Ether $1,371 (−1.34% in 24h, −25.6% in 30 days).
-Total market value $1.67T (−2.73%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,330 (−0.07% in 24h, −32.6% in 30 days); Ether $1,368 (−1.30% in 24h, −25.6% in 30 days).
+Total market value $1.67T (−2.88%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,10 +38,10 @@ Total market value $1.67T (−2.73%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,682.50 | -1.49% | -3.14% | -4.43% |
-| Oil (WTI) | 78.73 | +3.48% | -4.00% | -8.15% |
-| Bitcoin | 44,419.00 | -0.28% | -5.29% | -31.47% |
+| Dollar Index | 106.56 | +0.80% | +1.83% | +2.91% |
+| Gold | 3,681.10 | -1.52% | -3.17% | -4.46% |
+| Oil (WTI) | 78.71 | +3.46% | -4.02% | -8.18% |
+| Bitcoin | 44,330.00 | -0.07% | -5.45% | -31.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,9 +61,9 @@ Total market value $1.67T (−2.73%); Bitcoin share 53.3%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,6 +129,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready](https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
