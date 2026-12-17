@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:00 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:05 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.15%, Nasdaq 100 +0.22% and Dow +0.09%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.39%) to South Korea KOSPI (+1.81%).
+U.S. index futures: S&P 500 +0.18%, Nasdaq 100 +0.25% and Dow +0.12%. In Asia, 2 of 3 indexes are higher, from Australia ASX 200 (−1.40%) to South Korea KOSPI (+1.96%).
 
 **Asia**
-Japan Nikkei 225 +1.62%; South Korea KOSPI +1.81%; Australia ASX 200 −1.39%.
+Japan Nikkei 225 +1.69%; South Korea KOSPI +1.96%; Australia ASX 200 −1.40%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.08 (−0.04%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 78.75 (+0.52%); Gold 3,677.20 (+1.06%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.701 (−0.14%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 78.77 (+0.55%); Gold 3,674.90 (+0.99%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
@@ -21,8 +21,8 @@ Global: Senate passes bill banning Chinese automakers in U.S. through at least 2
 Europe: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress
 
 **Crypto**
-Bitcoin $44,331 (−0.16% in 24h, −31.6% in 30 days); Ether $1,369 (−1.33% in 24h, −24.8% in 30 days).
-Total market value $1.67T (−2.88%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,608 (+0.40% in 24h, −31.6% in 30 days); Ether $1,376 (−0.62% in 24h, −24.8% in 30 days).
+Total market value $1.69T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,10 +38,10 @@ Total market value $1.67T (−2.88%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.56 | +0.79% | +1.82% | +2.90% |
-| Gold | 3,678.00 | -1.61% | -3.26% | -4.54% |
-| Oil (WTI) | 78.71 | +3.46% | -4.02% | -8.18% |
-| Bitcoin | 44,331.00 | -0.16% | -5.45% | -31.59% |
+| Dollar Index | 106.53 | +0.77% | +1.80% | +2.88% |
+| Gold | 3,677.40 | -1.62% | -3.27% | -4.56% |
+| Oil (WTI) | 78.75 | +3.51% | -3.98% | -8.13% |
+| Bitcoin | 44,608.00 | +0.40% | -4.93% | -31.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.67T (−2.88%); Bitcoin share 53.3%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 14 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,7 +131,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [U.S. refineries likely to slow down next year, which could lift pump prices](https://seekingalpha.com/news/4683631-us-refineries-likely-to-slow-down-next-year-which-could-lift-pump-prices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. refineries likely to slow down next year, lifting pump prices, Phillips 66 CEO says](https://seekingalpha.com/news/4683631-us-refineries-likely-to-slow-down-next-year-which-could-lift-pump-prices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
