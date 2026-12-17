@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.09% and Dow +0.27%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.11%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.69%, Nasdaq 100 +1.12% and Dow +0.29%. In Asia, 3 of 6 indexes are higher, from Hong Kong Hang Seng (−2.07%) to Japan Nikkei 225 (+2.99%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.11%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.07%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.07%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; India Sensex −1.36%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.16 (+0.01%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.76 (+1.81%); Gold 3,701.00 (+1.71%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.14 (+0.00%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.93 (+2.03%); Gold 3,698.00 (+1.63%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
@@ -18,8 +18,8 @@ Global: ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $45,187 (+1.48% in 24h, −29.9% in 30 days); Ether $1,407 (+0.90% in 24h, −22.9% in 30 days).
-Total market value $1.70T (−1.43%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,982 (+1.27% in 24h, −29.9% in 30 days); Ether $1,402 (+0.83% in 24h, −22.9% in 30 days).
+Total market value $1.70T (−2.05%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -35,10 +35,10 @@ Total market value $1.70T (−1.43%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.44 | -0.17% | +0.73% | +2.85% |
-| Gold | 3,702.90 | +1.76% | -1.15% | -4.17% |
-| Oil (WTI) | 79.75 | +1.80% | -2.64% | -7.28% |
-| Bitcoin | 45,187.00 | +1.48% | -5.34% | -30.56% |
+| Dollar Index | 106.48 | -0.14% | +0.76% | +2.89% |
+| Gold | 3,702.20 | +1.74% | -1.16% | -4.19% |
+| Oil (WTI) | 79.74 | +1.79% | -2.65% | -7.29% |
+| Bitcoin | 44,982.00 | +1.27% | -5.47% | -30.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -127,6 +127,10 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market](https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html)
+- [Imperial Brands rejects £28.8B third bid from Altria and Japan Tobacco](https://seekingalpha.com/news/4683664-imperial-brands-rejects-288b-third-bid-from-altria-and-japan-tobacco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
