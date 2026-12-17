@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:31 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.19%, Nasdaq 100 +1.75%, Dow +0.63% and Russell 2000 +0.72%. Largest S&P 500 pre-market move: MRNA +21.69%.
+U.S. index futures: S&P 500 +1.19%, Nasdaq 100 +1.72%, Dow +0.63% and Russell 2000 +0.69%. Largest S&P 500 pre-market move: MRNA +21.80%.
 
 **Movers**
-Up: MRNA +21.69%; ILMN +5.06%; TER +4.77%; P +4.75%; HOOD +4.68%; KLAC +4.57%.
-Down: LEN −7.19%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; NOC −1.64%.
+Up: MRNA +21.80%; ILMN +5.06%; HOOD +4.78%; TER +4.75%; P +4.71%; FCX +4.61%.
+Down: LEN −7.11%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 80.47 (+3.25%); Gold 3,706.10 (+1.85%); 10-year Treasury yield 4.89%; Dollar index 106.14 (−0.45%).
+Oil (WTI) 80.53 (+3.32%); Gold 3,711.00 (+1.98%); 10-year Treasury yield 4.95%; Dollar index 106.13 (−0.46%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.44%; Germany DAX +1.21%; UK FTSE 100 +0.72%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.44%; Germany DAX +1.23%; UK FTSE 100 +0.74%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -21,7 +21,7 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,535 (+3.86% in 24h, −29.8% in 30 days); Ether $1,439 (+4.94% in 24h, −20.9% in 30 days).
+Bitcoin $45,476 (+3.70% in 24h, −29.8% in 30 days); Ether $1,436 (+4.75% in 24h, −20.9% in 30 days).
 Total market value $1.71T (−0.22%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +31,12 @@ Total market value $1.71T (−0.22%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 21.98 | -7.53% | -16.20% | -10.50% |
-| 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.13 | -0.46% | +0.44% | +2.55% |
-| Gold | 3,707.80 | +1.90% | -1.01% | -4.05% |
-| Oil (WTI) | 80.42 | +2.66% | -1.82% | -6.50% |
-| Bitcoin | 45,535.00 | +3.86% | -4.49% | -29.94% |
+| VIX | 21.99 | -7.49% | -16.16% | -10.46% |
+| 10Y Yield | 4.95 | +1.06% | +0.37% | -3.06% |
+| Dollar Index | 106.15 | -0.44% | +0.46% | +2.57% |
+| Gold | 3,708.90 | +1.93% | -0.99% | -4.02% |
+| Oil (WTI) | 80.51 | +2.77% | -1.71% | -6.39% |
+| Bitcoin | 45,476.00 | +3.70% | -4.49% | -29.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,8 +58,12 @@ Total market value $1.71T (−0.22%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 1 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [MAIA](https://www.sec.gov/Archives/edgar/data/1913253/000187831326000109/0001878313-26-000109-index.htm) | Guerrero Ramiro | Director | $100.81K | 2.5 | +12.2% | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -125,6 +129,10 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [SolarMax Technology launches solar panel manufacturing venture](https://seekingalpha.com/news/4683805-solarmax-technology-launches-solar-panel-manufacturing-venture?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bausch + Lomb announces executive departures in organizational shakeup](https://seekingalpha.com/news/4683828-bausch-lomb-announces-executive-departures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
