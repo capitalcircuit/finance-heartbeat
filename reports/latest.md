@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:41 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:49 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.93% at 7,178.11, with 389 of 503 stocks higher. Information Technology leads (+4.16%) and Consumer Staples lags (+0.07%).
+The S&P 500 is up 2.90% at 7,176.25, with 381 of 503 stocks higher. Information Technology leads (+4.22%) and Consumer Staples lags (−0.03%).
 
 **Market**
-Nasdaq +3.92%, Dow +1.97% and Russell 2000 +2.27%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.16 (−0.43%); gold 3,727.60 (+2.44%); WTI crude 80.62 (+2.91%).
-The outlier across assets is Bitcoin: +7.50%, a 2.2 standard deviation move.
+Nasdaq +3.92%, Dow +1.93% and Russell 2000 +2.33%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.16 (−0.44%); gold 3,723.80 (+2.34%); WTI crude 80.73 (+3.05%).
+The outlier across assets is S&P 500: +2.90%, a 2.2 standard deviation move.
 
 **Volatility**
-VIX 20.50 (−13.76%), below the S&P 500's 20-day realized volatility of 30.2%. The S&P 500 ETF (SPY) is 2.3% below its 200-day average; 2-day RSI 86.
+VIX 20.45 (−13.97%), below the S&P 500's 20-day realized volatility of 30.2%. The S&P 500 ETF (SPY) is 2.3% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +18.75% (earnings or outlook news); NVDA +11.32% (with other chipmakers); BE +11.30% (an analyst rating change); MPWR +10.21% (with other information technology stocks).
-Down: ACN −3.74% (with other information technology stocks); IT −3.62% (with other information technology stocks); LEN −3.20% (earnings or outlook news); GDDY −2.80% (with other information technology stocks).
+Up: MRNA +18.49% (earnings or outlook news); BE +11.81% (an analyst rating change); NVDA +11.71% (with other chipmakers); MPWR +10.59% (with other information technology stocks).
+Down: LEN −3.86% (earnings or outlook news); ACN −3.77% (with other information technology stocks); IT −3.72% (with other information technology stocks); GDDY −3.00% (with other information technology stocks).
 Heaviest volume against normal: MRNA 3.1×.
 
 **Filings**
@@ -23,44 +23,44 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,131 (+7.50% in 24h, −27.5% in 30 days); Ether $1,488 (+12.29% in 24h, −16.1% in 30 days).
-Total market value $1.74T (+3.81%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $46,109 (+6.90% in 24h, −27.5% in 30 days); Ether $1,487 (+11.90% in 24h, −16.1% in 30 days).
+Total market value $1.74T (+3.68%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,178.11 | +2.93% | +1.87% | -2.21% |
-| Nasdaq | 24,366.94 | +3.92% | +4.43% | +0.16% |
-| Dow | 48,859.36 | +1.97% | -0.59% | -3.74% |
-| Russell 2000 | 2,666.06 | +2.27% | +0.49% | -1.33% |
-| VIX | 20.50 | -13.76% | -21.85% | -16.53% |
+| S&P 500 | 7,176.25 | +2.90% | +1.84% | -2.24% |
+| Nasdaq | 24,368.49 | +3.92% | +4.43% | +0.16% |
+| Dow | 48,841.19 | +1.93% | -0.63% | -3.78% |
+| Russell 2000 | 2,667.56 | +2.33% | +0.55% | -1.27% |
+| VIX | 20.45 | -13.97% | -22.04% | -16.73% |
 | 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
-| Dollar Index | 106.16 | -0.43% | +0.46% | +2.58% |
-| Gold | 3,727.60 | +2.44% | -0.49% | -3.54% |
-| Oil (WTI) | 80.62 | +2.91% | -1.57% | -6.27% |
-| Bitcoin | 46,131.00 | +7.50% | -3.18% | -28.98% |
+| Dollar Index | 106.16 | -0.44% | +0.46% | +2.58% |
+| Gold | 3,723.80 | +2.34% | -0.59% | -3.63% |
+| Oil (WTI) | 80.73 | +3.05% | -1.44% | -6.14% |
+| Bitcoin | 46,109.00 | +6.90% | -3.12% | -28.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.51 | +11.54% | +9.51% | -11.55% |
-| AVGO | 384.39 | +6.58% | +19.13% | +12.53% |
-| PLTR | 193.26 | +5.63% | +6.85% | +23.44% |
-| GOOGL | 279.53 | +5.09% | +2.78% | -0.24% |
-| META | 708.33 | +4.49% | +9.08% | +14.46% |
-| MSFT | 440.74 | +4.37% | -0.19% | -12.94% |
-| AMZN | 259.24 | +3.58% | +3.74% | +0.52% |
-| TSLA | 376.56 | +3.57% | +8.25% | -0.93% |
-| JPM | 300.49 | +2.90% | -0.89% | -8.93% |
-| XOM | 149.55 | +1.80% | -7.12% | -10.56% |
-| BRK-B | 563.54 | +0.96% | -0.00% | -3.96% |
-| AAPL | 328.90 | +0.71% | -3.67% | -6.54% |
+| NVDA | 137.66 | +11.66% | +9.63% | -11.45% |
+| AVGO | 384.48 | +6.60% | +19.16% | +12.55% |
+| PLTR | 193.58 | +5.80% | +7.03% | +23.65% |
+| GOOGL | 279.86 | +5.21% | +2.90% | -0.12% |
+| META | 709.30 | +4.63% | +9.23% | +14.61% |
+| MSFT | 440.43 | +4.29% | -0.27% | -13.00% |
+| TSLA | 376.80 | +3.64% | +8.32% | -0.87% |
+| AMZN | 259.11 | +3.52% | +3.69% | +0.47% |
+| JPM | 300.38 | +2.87% | -0.92% | -8.96% |
+| XOM | 149.35 | +1.67% | -7.24% | -10.68% |
+| BRK-B | 562.88 | +0.84% | -0.12% | -4.07% |
+| AAPL | 328.70 | +0.65% | -3.73% | -6.60% |
 
-**Top gainers:** AGLT +23.04% · MRNA +18.44% · BMNR +15.24% · ALAB +14.42% · SITM +14.16% · KMX +14.43% · CRDO +13.72% · PENG +13.07%
-**Top losers:** GRAL -9.06% · FA -6.37% · WIX -5.88% · PPC -5.58% · SPHR -5.25% · JBS -5.13% · SPOT -4.40% · HTHT -3.95%
-**Most active:** NVDA +11.53% · ANT +4.13% · SNDK +6.09% · IREN +9.03% · SPCX +2.93% · CIFR +11.21% · INTC +8.00% · CRWV +8.31%
+**Top gainers:** AGLT +23.25% · MRNA +18.65% · BMNR +15.55% · ALAB +14.82% · SITM +14.74% · CRDO +13.63% · PENG +13.39% · KMX +13.24%
+**Top losers:** GRAL -8.58% · WIX -5.89% · FA -5.73% · PPC -5.53% · JBS -5.13% · SPHR -5.14% · SPOT -4.55% · HTHT -3.97%
+**Most active:** NVDA +11.68% · ANT +4.25% · IREN +9.90% · SNDK +6.00% · SPCX +2.83% · CIFR +12.97% · INTC +8.38% · CRWV +9.67%
 
-## 🟢 Insider Buys (0 new, 30 filings checked)
+## 🟢 Insider Buys (0 new, 25 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,12 +131,13 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Cadence Design Systems climbs 5% amid broader market rally](https://seekingalpha.com/news/4684020-cadence-design-systems-climbs-5-amid-broader-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Entergy Texas 5.375% Prfd A declares $0.3359 dividend](https://seekingalpha.com/news/4684024-entergy-texas-5_375-percent-prfd-a-declares-0_3359-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bank of South Carolina declares $0.15 dividend](https://seekingalpha.com/news/4684023-bank-of-south-carolina-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bank of South Carolina declares $0.25 dividend](https://seekingalpha.com/news/4684022-bank-of-south-carolina-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Washington Trust Bancorp declares $0.56 dividend](https://seekingalpha.com/news/4684021-washington-trust-bancorp-declares-0_56-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Quanta Services climbs 7% amid broad market rally](https://seekingalpha.com/news/4684015-quanta-services-climbs-7-percent-amid-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Anthropic releases hundreds of AI-driven biological ideas for further research](https://seekingalpha.com/news/4684019-anthropic-posts-a-trove-ai-driven-biology-ideas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Loaded for 2027: Academy Sports' guns and ammo, blue-collar appeal earns an upgrade](https://seekingalpha.com/news/4683987-loaded-for-2027-academy-sports-guns-and-ammo-blue-collar-appeal-earns-an-upgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Carnival Q4 Earnings Preview: FY27 outlook, booking momentum in focus](https://seekingalpha.com/news/4683890-carnival-q4-earnings-preview-fy27-outlook-booking-momentum-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ecopetrol shifts focus back to oil and gas in 2027-30 investment plan](https://seekingalpha.com/news/4684017-ecopetrol-shifts-focus-back-to-oil-and-gas-in-2027-30-investment-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TROOPS advances 20% extending gains to fourth session](https://seekingalpha.com/news/4684012-troops-advances-20-extending-gains-to-fourth-session?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars](https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories)
 - [Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant](https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html)
 
 ---
