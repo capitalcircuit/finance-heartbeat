@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:21 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.05%, Nasdaq 100 +0.11% and Dow +0.02%. In Asia, 3 of 4 indexes are higher, from Australia ASX 200 (−1.36%) to Taiwan TAIEX (+2.76%).
+U.S. index futures: S&P 500 −0.02%, Nasdaq 100 −0.02% and Dow −0.03%. In Asia, 3 of 4 indexes are higher, from Australia ASX 200 (−1.35%) to Taiwan TAIEX (+3.24%).
 
 **Asia**
-Japan Nikkei 225 +1.83%; South Korea KOSPI +2.07%; Taiwan TAIEX +2.76%; Australia ASX 200 −1.36%.
+Japan Nikkei 225 +1.66%; South Korea KOSPI +1.90%; Taiwan TAIEX +3.24%; Australia ASX 200 −1.35%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.04 (−0.06%); Dollar-yuan (USD/CNY) 6.702 (−0.12%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.21 (+1.11%); Gold 3,688.80 (+1.37%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.06 (−0.06%); Dollar-yuan (USD/CNY) 6.702 (−0.12%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 78.96 (+0.79%); Gold 3,681.80 (+1.18%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
 China: Scaling a ‘crown jewel’: China pushes cruise ship serial production with Shanghai base
-Global: Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000
+Global: Microsoft and Amazon join Trump's voluntary AI safety pact
 Europe: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
 
 **Crypto**
-Bitcoin $44,587 (+0.31% in 24h, −31.6% in 30 days); Ether $1,379 (−0.62% in 24h, −24.8% in 30 days).
-Total market value $1.68T (−2.74%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,591 (+0.13% in 24h, −31.6% in 30 days); Ether $1,378 (−0.76% in 24h, −24.8% in 30 days).
+Total market value $1.68T (−2.68%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,10 +38,10 @@ Total market value $1.68T (−2.74%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.52 | +0.75% | +1.78% | +2.87% |
-| Gold | 3,688.00 | -1.34% | -2.99% | -4.28% |
-| Oil (WTI) | 79.15 | +4.04% | -3.49% | -7.66% |
-| Bitcoin | 44,587.00 | +0.31% | -5.22% | -31.42% |
+| Dollar Index | 106.51 | +0.75% | +1.78% | +2.86% |
+| Gold | 3,680.20 | -1.55% | -3.20% | -4.48% |
+| Oil (WTI) | 78.99 | +3.82% | -3.68% | -7.85% |
+| Bitcoin | 44,591.00 | +0.13% | -4.88% | -31.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +63,7 @@ Total market value $1.68T (−2.74%); Bitcoin share 53.4%; Fear & Greed index 8,
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
 **Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,9 +129,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?](https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
