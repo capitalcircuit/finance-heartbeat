@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.00%, Nasdaq 100 +1.60% and Dow +0.46%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.98%, Nasdaq 100 +1.59% and Dow +0.41%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.24%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.19%.
 
 **Europe**
-Euro Stoxx 50 +1.16%; Germany DAX +1.07%; UK FTSE 100 +0.24%; France CAC 40 +0.38%.
+Euro Stoxx 50 +1.14%; Germany DAX +1.06%; UK FTSE 100 +0.24%; France CAC 40 +0.37%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.02 (−0.08%); Dollar-yuan (USD/CNY) 6.709 (−0.02%); Euro (EUR/USD) 1.071 (+0.32%); Oil (WTI) 79.46 (+1.95%); Gold 3,697.00 (+1.60%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 161.99 (−0.10%); Dollar-yuan (USD/CNY) 6.709 (−0.03%); Euro (EUR/USD) 1.071 (+0.31%); Oil (WTI) 79.44 (+1.92%); Gold 3,698.80 (+1.65%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,7 +21,7 @@ Global: Modi’s mega trade deals could turn India into a $2 trillion export pow
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,904 (+2.82% in 24h, −30.5% in 30 days); Ether $1,404 (+3.35% in 24h, −23.4% in 30 days).
+Bitcoin $44,803 (+2.49% in 24h, −30.5% in 30 days); Ether $1,403 (+3.10% in 24h, −23.4% in 30 days).
 Total market value $1.69T (−1.68%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -36,12 +36,12 @@ Total market value $1.69T (−1.68%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.32 | -6.10% | -14.91% | -9.12% |
+| VIX | 22.26 | -6.35% | -15.14% | -9.36% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.32 | -0.28% | +0.62% | +2.74% |
-| Gold | 3,695.40 | +1.56% | -1.35% | -4.37% |
-| Oil (WTI) | 79.55 | +1.54% | -2.88% | -7.51% |
-| Bitcoin | 44,904.00 | +2.82% | -5.75% | -30.86% |
+| Dollar Index | 106.33 | -0.27% | +0.62% | +2.74% |
+| Gold | 3,695.60 | +1.56% | -1.34% | -4.36% |
+| Oil (WTI) | 79.48 | +1.46% | -2.97% | -7.59% |
+| Bitcoin | 44,803.00 | +2.49% | -5.73% | -30.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Stock futures gain as Wall Street looks to sustain rebound](https://seekingalpha.com/news/4683725-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
