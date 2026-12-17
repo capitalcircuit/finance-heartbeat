@@ -1,19 +1,19 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.09%, Nasdaq 100 +1.55%, Dow +0.54% and Russell 2000 +0.61%. Largest S&P 500 pre-market move: MRNA +22.71%.
+U.S. index futures: S&P 500 +1.06%, Nasdaq 100 +1.53%, Dow +0.49% and Russell 2000 +0.59%. Largest S&P 500 pre-market move: MRNA +23.08%.
 
 **Movers**
-Up: MRNA +22.71%; ILMN +5.06%; TER +4.75%; HOOD +4.74%; P +4.71%; COIN +4.63%.
-Down: LEN −7.53%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; NOC −1.64%.
+Up: MRNA +23.08%; BE +5.19%; ILMN +5.06%; VRT +4.90%; NVDA +4.80%; HOOD +4.72%.
+Down: LEN −7.52%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.13%; RKT −1.65%.
 
 **Macro**
-Oil (WTI) 80.48 (+3.26%); Gold 3,704.50 (+1.81%); 10-year Treasury yield 4.95%; Dollar index 106.15 (−0.44%).
+Oil (WTI) 80.47 (+3.25%); Gold 3,703.70 (+1.78%); 10-year Treasury yield 4.94%; Dollar index 106.18 (−0.41%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.38%; Germany DAX +1.16%; UK FTSE 100 +0.65%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.23%; Germany DAX +1.03%; UK FTSE 100 +0.56%.
 
 **Today**
 U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
@@ -21,7 +21,7 @@ Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,488 (+3.89% in 24h, −29.8% in 30 days); Ether $1,439 (+5.30% in 24h, −20.9% in 30 days).
+Bitcoin $45,447 (+3.84% in 24h, −29.8% in 30 days); Ether $1,438 (+5.30% in 24h, −20.9% in 30 days).
 Total market value $1.71T (−0.30%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,17 +31,17 @@ Total market value $1.71T (−0.30%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.05 | -7.24% | -15.94% | -10.22% |
-| 10Y Yield | 4.95 | +1.06% | +0.37% | -3.06% |
-| Dollar Index | 106.18 | -0.41% | +0.48% | +2.60% |
-| Gold | 3,699.40 | +1.67% | -1.24% | -4.26% |
+| VIX | 22.14 | -6.86% | -15.59% | -9.85% |
+| 10Y Yield | 4.95 | +1.10% | +0.41% | -3.02% |
+| Dollar Index | 106.17 | -0.43% | +0.47% | +2.58% |
+| Gold | 3,703.30 | +1.77% | -1.13% | -4.16% |
 | Oil (WTI) | 80.50 | +2.76% | -1.72% | -6.41% |
-| Bitcoin | 45,488.00 | +3.89% | -4.56% | -29.99% |
+| Bitcoin | 45,447.00 | +3.84% | -4.54% | -29.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
+| META | 677.91 | +3.07% | +4.11% | +8.22% |
 | AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
 | PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
 | GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
@@ -55,9 +55,9 @@ Total market value $1.71T (−0.30%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -126,13 +126,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Shake Shack enters Indonesia as global expansion continues](https://seekingalpha.com/news/4683820-shake-shack-enters-indonesia-as-global-expansion-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nucor rises, Steel Dynamics slides after issuing Q4 guidance](https://seekingalpha.com/news/4683819-nucor-rises-steel-dynamics-slides-after-issuing-q4-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pizza Pizza Royalty declares CAD 0.0675 dividend](https://seekingalpha.com/news/4683834-pizza-pizza-royalty-declares-cad-00675-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Philly Fed Manufacturing Index unexpectedly falls in December](https://seekingalpha.com/news/4683822-philly-fed-manufacturing-index-unexpectedly-falls-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CleanSpark advances 585 MW Texas data center projects; shares surge](https://seekingalpha.com/news/4683827-cleanspark-advances-585-mw-texas-data-center-projects-shares-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [NeuroOne Medical Technologies GAAP EPS of -$0.92 misses by $0.21, revenue of $10.52M beats by $0.26M](https://seekingalpha.com/news/4683832-neuroone-medical-technologies-gaap-eps-of-0_92-misses-by-0_21-revenue-of-10_52m-beats-by?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Initial jobless claims unexpectedly decline in prior week](https://seekingalpha.com/news/4683815-initial-jobless-claims-unexpectedly-decline-in-prior-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The soup aisle is getting a makeover thanks to America’s unyielding quest for protein](https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories)
+- [European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
