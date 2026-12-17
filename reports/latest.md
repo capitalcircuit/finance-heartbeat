@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:48 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 5:55 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information
 Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.05 (−0.53%) · Gold 3,714.20 (+2.07%) · WTI 80.64 (+2.94%).
+UST 10Y 4.97% (+8 bp) · DXY 106.08 (−0.51%) · Gold 3,714.20 (+2.07%) · WTI 80.64 (+2.94%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
 VIX 20.38 (−3.39 pts); SPX 20-day realized 30.6%, implied discount of 10.2 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.12% (Bitcoin +3.88%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Leaders: HOOD +12.12% (Bitcoin +4.26%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
 Laggards: LEN −5.49% (earnings or outlook news); TKO −4.86%; FICO −3.78% (with other information technology stocks); ACN −3.13% (earnings or outlook news).
 Relative volume (session vs. 20-day avg.): MRNA 4.4x, LEN 3.9x.
 
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,725 (+3.88% 24h, −28.2% 30d) · ETH $1,474 (+8.67% 24h, −17.2% 30d).
-Total mkt cap $1.72T (+0.94%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,734 (+4.26% 24h, −28.2% 30d) · ETH $1,475 (+9.01% 24h, −17.2% 30d).
+Total mkt cap $1.72T (+1.01%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,10 +38,10 @@ Total mkt cap $1.72T (+0.94%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.05 | -0.53% | +0.36% | +2.48% |
+| Dollar Index | 106.08 | -0.51% | +0.38% | +2.50% |
 | Gold | 3,714.20 | +2.07% | -0.84% | -3.88% |
 | Oil (WTI) | 80.64 | +2.94% | -1.55% | -6.24% |
-| Bitcoin | 45,725.00 | +3.88% | -3.89% | -29.50% |
+| Bitcoin | 45,734.00 | +4.26% | -3.98% | -29.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,14 +61,10 @@ Total mkt cap $1.72T (+0.94%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (1 new, 26 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [GRX](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000549/0001510281-26-000549-index.htm) | Saba Capital Management, L.P. | 10% Owner | $28.59K | -0.0 | +0.1% | 2026-12-16 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 31 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -144,9 +140,9 @@ Total mkt cap $1.72T (+0.94%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [DIRTT renews share buyback program for up to 9.82M shares](https://seekingalpha.com/news/4684169-dirtt-renews-share-buyback-program-for-up-to-9_82m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gold bounces off two-week low on weaker dollar, short-covering](https://seekingalpha.com/news/4684162-gold-bounces-of-two-week-low-on-weaker-dollar-short-covering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Reitmans (Canada) GAAP EPS of C$0.02, revenue of C$192.4M](https://seekingalpha.com/news/4684168-reitmans-canada-gaap-eps-of-c002-revenue-of-c1924m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ascend Wellness repurchases 5.6% of shares outstanding under the new buyback program](https://seekingalpha.com/news/4684167-ascend-wellness-repurchases-5_6-percent-of-shares-outstanding-under-new-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Leon's Furniture says cyber incident disrupted Black Friday sales](https://seekingalpha.com/news/4684165-leons-furniture-says-cyber-incident-disrupted-black-friday-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
