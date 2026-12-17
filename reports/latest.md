@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.98%, Nasdaq 100 +1.57% and Dow +0.46%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.00%, Nasdaq 100 +1.60% and Dow +0.46%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.22%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.24%.
 
 **Europe**
-Euro Stoxx 50 +1.03%; Germany DAX +0.99%; UK FTSE 100 +0.13%; France CAC 40 +0.21%.
+Euro Stoxx 50 +1.16%; Germany DAX +1.07%; UK FTSE 100 +0.24%; France CAC 40 +0.38%.
 
 **Macro**
-Euro (EUR/USD) 1.07 (+0.26%); Oil (WTI) 79.50 (+2.00%); Gold 3,695.30 (+1.55%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.02 (−0.08%); Dollar-yuan (USD/CNY) 6.709 (−0.02%); Euro (EUR/USD) 1.071 (+0.32%); Oil (WTI) 79.46 (+1.95%); Gold 3,697.00 (+1.60%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Modi’s mega trade deals could turn India into a $2 trillion export pow
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,803 (+1.50% in 24h, −30.5% in 30 days); Ether $1,401 (+1.69% in 24h, −23.4% in 30 days).
-Total market value $1.70T (−1.61%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,904 (+2.82% in 24h, −30.5% in 30 days); Ether $1,404 (+3.35% in 24h, −23.4% in 30 days).
+Total market value $1.69T (−1.68%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -36,12 +36,12 @@ Total market value $1.70T (−1.61%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.36 | -5.93% | -14.75% | -8.96% |
+| VIX | 22.32 | -6.10% | -14.91% | -9.12% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.35 | -0.25% | +0.64% | +2.76% |
-| Gold | 3,695.90 | +1.57% | -1.33% | -4.36% |
-| Oil (WTI) | 79.50 | +1.48% | -2.94% | -7.57% |
-| Bitcoin | 44,803.00 | +1.50% | -5.72% | -30.84% |
+| Dollar Index | 106.32 | -0.28% | +0.62% | +2.74% |
+| Gold | 3,695.40 | +1.56% | -1.35% | -4.37% |
+| Oil (WTI) | 79.55 | +1.54% | -2.88% | -7.51% |
+| Bitcoin | 44,904.00 | +2.82% | -5.75% | -30.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total market value $1.70T (−1.61%); Bitcoin share 53.3%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
