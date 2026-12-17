@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:51 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 10:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.44%, Nasdaq 100 +0.78% and Dow +0.16%. In Asia, 4 of 7 indexes are higher, from Australia ASX 200 (−1.57%) to Taiwan TAIEX (+3.46%).
+U.S. index futures: S&P 500 +0.46%, Nasdaq 100 +0.80% and Dow +0.18%. In Asia, 4 of 8 indexes are higher, from Australia ASX 200 (−1.52%) to Taiwan TAIEX (+3.66%).
 
 **Asia**
-Japan Nikkei 225 +2.54%; Hong Kong Hang Seng −0.33%; China Shanghai Composite −0.12%; China Shenzhen Component +0.16%; South Korea KOSPI +1.45%; Taiwan TAIEX +3.46%; Australia ASX 200 −1.57%.
+Japan Nikkei 225 +2.51%; Hong Kong Hang Seng −0.32%; China Shanghai Composite −0.12%; China Shenzhen Component +0.16%; South Korea KOSPI +1.37%; Taiwan TAIEX +3.66%; Australia ASX 200 −1.52%; India Sensex −0.16%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.17 (+0.01%); Dollar-yuan (USD/CNY) 6.705 (−0.07%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.89 (+1.98%); Gold 3,692.50 (+1.48%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.16 (+0.00%); Dollar-yuan (USD/CNY) 6.715 (+0.07%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 79.94 (+2.04%); Gold 3,697.20 (+1.60%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Shareholders urge Chubu Electric to sue former execs over nuclear plant scandal
@@ -21,13 +21,13 @@ Global: Singapore non-oil exports growth plunges in November, missing expectatio
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,037 (+0.66% in 24h, −30.9% in 30 days); Ether $1,396 (−0.28% in 24h, −23.5% in 30 days).
-Total market value $1.70T (−2.57%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,051 (+0.72% in 24h, −30.9% in 30 days); Ether $1,396 (−0.31% in 24h, −23.5% in 30 days).
+Total market value $1.70T (−2.52%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
-- Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
 - Thursday after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
 - Thursday before the open: Accenture plc (ACN) reports earnings; analysts expect EPS of $3.90.
+- Thursday before the open: Cintas Corporation (CTAS) reports earnings; analysts expect EPS of $1.36.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -38,9 +38,10 @@ Total market value $1.70T (−2.57%); Bitcoin share 53.5%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Gold | 3,693.10 | -1.20% | -2.86% | -4.15% |
-| Oil (WTI) | 79.84 | +4.94% | -2.65% | -6.86% |
-| Bitcoin | 45,037.00 | +0.66% | -4.12% | -30.62% |
+| Dollar Index | 106.49 | +0.73% | +1.76% | +2.84% |
+| Gold | 3,695.50 | -1.14% | -2.80% | -4.09% |
+| Oil (WTI) | 79.96 | +5.10% | -2.50% | -6.72% |
+| Bitcoin | 45,051.00 | +0.72% | -4.00% | -30.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -129,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Singapore non-oil exports growth plunges in November, missing expectations by a wide margin](https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
