@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.61%, Nasdaq 100 +1.12% and Dow +0.24%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.02%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.61%, Nasdaq 100 +1.19% and Dow +0.18%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.88%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.78%; Hong Kong Hang Seng −2.02%; China Shanghai Composite −0.38%; China Shenzhen Component +0.83%; South Korea KOSPI +1.78%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.25%.
+Japan Nikkei 225 +2.77%; Hong Kong Hang Seng −1.88%; China Shanghai Composite −0.33%; China Shenzhen Component +0.89%; South Korea KOSPI +1.91%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.32%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.713 (+0.03%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.94 (+2.04%); Gold 3,697.20 (+1.60%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.713 (+0.04%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 80.04 (+2.17%); Gold 3,697.70 (+1.62%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
 China: China’s Geely Holding explores 2 Volvo factory deals to widen global footprint
 Global: Wall Street is growing wary of AI debt. Here’s what it will still finance
-Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
+Europe: 'The moment I realised I couldn't feed my family'
 
 **Crypto**
-Bitcoin $45,048 (+0.70% in 24h, −30.7% in 30 days); Ether $1,403 (−0.12% in 24h, −23.6% in 30 days).
+Bitcoin $45,008 (+0.65% in 24h, −30.7% in 30 days); Ether $1,402 (−0.13% in 24h, −23.6% in 30 days).
 Total market value $1.70T (−2.35%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -34,13 +34,13 @@ Total market value $1.70T (−2.35%); Bitcoin share 53.4%; Fear & Greed index 8,
 |---|---:|---:|---:|---:|
 | S&P 500 | 6,974.08 | +1.17% | -3.91% | -5.97% |
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
+| Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.49 | -0.12% | +0.77% | +2.90% |
-| Gold | 3,696.60 | +1.59% | -1.31% | -4.34% |
-| Oil (WTI) | 79.94 | +2.04% | -2.41% | -7.06% |
-| Bitcoin | 45,048.00 | +0.70% | -4.13% | -30.63% |
+| Dollar Index | 106.49 | -0.12% | +0.78% | +2.90% |
+| Gold | 3,697.10 | +1.60% | -1.30% | -4.32% |
+| Oil (WTI) | 80.02 | +2.14% | -2.31% | -6.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +60,7 @@ Total market value $1.70T (−2.35%); Bitcoin share 53.4%; Fear & Greed index 8,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -131,9 +131,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [T1 Energy drops 13% premarket after launching public offering of stock and warrants](https://seekingalpha.com/news/4683641-t1-energy-drops-13-premarket-after-launching-public-offering-of-stock-and-warrants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Michael Burry buys long-dated Nvidia calls to hedge against rebound](https://seekingalpha.com/news/4683643-michael-burry-buys-long-dated-nvidia-calls-to-hedge-against-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Musk calls report of SpaceX-Broadcom AI chip 'not true'](https://seekingalpha.com/news/4683648-musk-calls-report-of-spacex-broadcom-ai-chip-not-true?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street is growing wary of AI debt. Here’s what it will still finance](https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
