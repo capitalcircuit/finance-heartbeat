@@ -1,20 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 8:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Wed 8:41 PM ET)_
-
 **Bottom line**
-U.S. index futures: S&P 500 +0.15%, Nasdaq 100 +0.25% and Dow +0.08%. In Asia, 4 of 7 indexes are higher, from Australia ASX 200 (−1.39%) to Taiwan TAIEX (+2.92%).
+U.S. index futures: S&P 500 +0.27%, Nasdaq 100 +0.46% and Dow +0.16%. In Asia, 5 of 7 indexes are higher, from Australia ASX 200 (−1.35%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +1.91%; Hong Kong Hang Seng −0.52%; China Shanghai Composite −0.29%; China Shenzhen Component +0.53%; South Korea KOSPI +1.49%; Taiwan TAIEX +2.92%; Australia ASX 200 −1.39%.
+Japan Nikkei 225 +2.06%; Hong Kong Hang Seng −0.79%; China Shanghai Composite +0.22%; China Shenzhen Component +0.75%; South Korea KOSPI +1.83%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.35%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.08 (−0.04%); Dollar-yuan (USD/CNY) 6.708 (−0.03%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 79.05 (+0.91%); Gold 3,684.90 (+1.27%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.07 (−0.05%); Dollar-yuan (USD/CNY) 6.71 (−0.01%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 79.18 (+1.07%); Gold 3,690.30 (+1.42%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion
@@ -23,8 +21,8 @@ Global: Dr. Oz missed ethics deadline, sold hospital bonds on day of federal fun
 Europe: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI
 
 **Crypto**
-Bitcoin $45,076 (+1.37% in 24h, −31.6% in 30 days); Ether $1,390 (+0.36% in 24h, −24.8% in 30 days).
-Total market value $1.69T (−2.46%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,882 (+0.96% in 24h, −31.6% in 30 days); Ether $1,388 (+0.27% in 24h, −24.8% in 30 days).
+Total market value $1.70T (−1.72%); Bitcoin share 53.6%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -41,32 +39,36 @@ Total market value $1.69T (−2.46%); Bitcoin share 53.4%; Fear & Greed index 8,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.48 | +0.72% | +1.75% | +2.83% |
-| Gold | 3,691.60 | -1.24% | -2.90% | -4.19% |
-| Oil (WTI) | 79.07 | +3.93% | -3.58% | -7.76% |
-| Bitcoin | 45,205.00 | +1.70% | -3.80% | -30.38% |
+| Gold | 3,690.00 | -1.29% | -2.94% | -4.23% |
+| Oil (WTI) | 79.13 | +4.01% | -3.51% | -7.69% |
+| Bitcoin | 44,882.00 | +0.96% | -4.43% | -30.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 119.22 | -3.56% | -8.19% | -26.79% |
-| XOM | 146.63 | -3.04% | -9.90% | -14.05% |
-| GOOGL | 262.57 | -1.51% | -7.72% | -11.22% |
-| AAPL | 327.68 | -1.50% | -7.45% | -8.02% |
-| MSFT | 422.28 | -1.38% | -11.45% | -19.39% |
-| BRK-B | 554.25 | -1.27% | -4.00% | -6.53% |
-| JPM | 290.41 | -1.25% | -6.78% | -16.11% |
-| PLTR | 177.96 | +1.18% | -3.50% | +5.93% |
-| TSLA | 366.18 | +1.00% | +0.41% | -6.16% |
-| AMZN | 250.87 | -0.95% | -3.30% | -5.92% |
-| AVGO | 349.95 | +0.53% | +12.15% | +0.85% |
-| META | 657.72 | -0.22% | -0.44% | +2.50% |
+| NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
+| META | 677.91 | +3.07% | +4.11% | +8.22% |
+| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
+| PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
+| GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
+| TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
+| BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
+| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
+| AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
+| AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
+| XOM | 146.90 | +0.18% | -10.05% | -11.97% |
+| MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 1 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [API](https://www.sec.gov/Archives/edgar/data/1843236/000119312526500096/0001193125-26-500096-index.htm) | Zhao Bin ⓟ | Chief Executive Officer, Director | $153.23K | 3.4 | +1.5% | 2026-12-15 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -134,8 +136,7 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [U.S. and South Korean officials reject claims Washington wanted a piece of Samsung](https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html)
-- [Microsoft and Amazon join Trump's voluntary AI safety pact](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html)
+- [Europe’s major central banks poised to follow the Fed with year-end rate hikes](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
