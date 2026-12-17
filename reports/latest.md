@@ -1,27 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.12%, Nasdaq 100 +1.74%, Dow +0.41% and Russell 2000 +0.49%. Largest S&P 500 pre-market move: LEN −7.14%.
+U.S. index futures: S&P 500 +1.13%, Nasdaq 100 +1.75%, Dow +0.43% and Russell 2000 +0.51%. Largest S&P 500 pre-market move: MRNA +17.79%.
 
 **Movers**
-Up: BE +5.20%; COIN +5.08%; NVDA +4.99%; HOOD +4.72%; TER +4.52%; STX +4.50%.
-Down: LEN −7.14%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
+Up: MRNA +17.79%; ACN +5.37%; BE +5.17%; COIN +4.92%; NVDA +4.75%; HOOD +4.67%.
+Down: LEN −6.58%; TKO −6.13%; GRMN −2.71%; STLD −2.42%; GD −1.67%; NOC −1.64%.
 
 **Macro**
-Oil (WTI) 79.82 (+2.41%); Gold 3,694.00 (+1.52%); 10-year Treasury yield 4.89%; Dollar index 106.29 (−0.31%).
+Oil (WTI) 79.90 (+2.51%); Gold 3,695.30 (+1.55%); 10-year Treasury yield 4.89%; Dollar index 106.28 (−0.32%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.17%; Germany DAX +0.95%; UK FTSE 100 +0.36%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.15%; Germany DAX +0.94%; UK FTSE 100 +0.38%.
 
 **Today**
-U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,686 (+3.98% in 24h, −29.4% in 30 days); Ether $1,430 (+3.99% in 24h, −21.4% in 30 days).
+Bitcoin $45,659 (+4.01% in 24h, −29.4% in 30 days); Ether $1,430 (+4.05% in 24h, −21.4% in 30 days).
 Total market value $1.72T (+0.45%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +30,12 @@ Total market value $1.72T (+0.45%); Bitcoin share 53.5%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.09 | -7.07% | -15.78% | -10.06% |
+| VIX | 22.14 | -6.86% | -15.59% | -9.85% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.30 | -0.30% | +0.60% | +2.72% |
-| Gold | 3,691.50 | +1.45% | -1.45% | -4.47% |
+| Dollar Index | 106.28 | -0.31% | +0.58% | +2.70% |
+| Gold | 3,695.80 | +1.57% | -1.33% | -4.36% |
 | Oil (WTI) | 79.84 | +1.91% | -2.53% | -7.17% |
-| Bitcoin | 45,686.00 | +3.98% | -4.06% | -29.62% |
+| Bitcoin | 45,659.00 | +4.01% | -4.11% | -29.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,14 +55,10 @@ Total market value $1.72T (+0.45%); Bitcoin share 53.5%; Fear & Greed index 8, e
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
-## 🟢 Insider Buys (1 new, 2 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [YSG](https://www.sec.gov/Archives/edgar/data/1819580/000119312526500273/0001193125-26-500273-index.htm) | Yang Donghao | Chief Financial Officer, Director | $178.36K | 3.3 | +1.6% | 2026-12-16 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -131,10 +126,7 @@ Total market value $1.72T (+0.45%); Bitcoin share 53.5%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Stellantis hits fresh low as China competition bites, investors question turnaround plan](https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html)
-- [Parsons names L3Harris executive Tony Calderon as next CFO](https://seekingalpha.com/news/4683759-parsons-names-l3harris-executive-tony-calderon-as-next-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Whirlpool repurchases $258M in debt](https://seekingalpha.com/news/4683758-whirlpool-repurchases-258m-in-debt?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stellantis loses market value lead over Renault as shares plunge 75%](https://seekingalpha.com/news/4683734-stellantis-loses-market-value-lead-over-renault-as-shares-plunge-75?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Accenture beats top-line and bottom-line estimates; initiates Q2 and updates FY27 outlook](https://seekingalpha.com/news/4683763-accenture-beats-top-line-and-bottom-line-estimates-initiates-q2-and-updates-fy27-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
