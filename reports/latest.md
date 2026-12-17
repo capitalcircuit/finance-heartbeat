@@ -1,64 +1,69 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.17%, Nasdaq 100 +1.73%, Dow +0.53% and Russell 2000 +0.67%. Largest S&P 500 pre-market move: MRNA +22.28%.
+The S&P 500 is up 1.35% at 7,068.40, with 250 of 503 stocks higher. Information Technology leads (+2.66%) and Consumer Staples lags (−0.63%).
+
+**Market**
+Nasdaq +1.90%, Dow +0.56% and Russell 2000 +0.82%. 10-year Treasury yield 4.95%, up 6 bp; dollar index 106.31 (−0.29%); gold 3,691.40 (+1.45%); WTI crude 80.49 (+2.74%).
+
+**Volatility**
+VIX 22.04 (−7.28%), below the S&P 500's 20-day realized volatility of 28.6%. The S&P 500 ETF (SPY) is 3.8% below its 200-day average; 2-day RSI 78.
 
 **Movers**
-Up: MRNA +22.28%; STX +6.34%; NVDA +5.72%; BE +5.69%; TER +5.55%; VRT +5.24%.
-Down: LEN −7.24%; TKO −6.13%; GRMN −2.71%; PHM −2.35%; DHI −2.24%; NVR −1.67%.
+Up: MRNA +13.34% (earnings or outlook news); BE +8.49% (with other industrials stocks); STX +7.71% (with other information technology stocks); NVDA +7.42% (with other chipmakers).
+Down: LEN −6.13%; STLD −3.91% (earnings or outlook news); PHM −2.74% (with other homebuilders); DHI −2.28% (with other consumer discretionary stocks).
 
-**Macro**
-Oil (WTI) 80.52 (+3.31%); Gold 3,689.50 (+1.39%); 10-year Treasury yield 4.95%; Dollar index 106.30 (−0.30%).
-
-**Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.12%; Germany DAX +0.90%; UK FTSE 100 +0.47%.
-
-**Today**
-U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.3%); 8:30 AM Housing Starts (expected 1.260M, previous 1.282M); 8:30 AM Import Price Index (expected -0.4%, previous 1.1%); 8:30 AM Initial Jobless Claims (expected 195K, previous 195K).
-Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
-Earnings after the close: MU, NKE, BB.
+**Filings**
+Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
+Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
+Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $45,238 (+4.36% in 24h, −30.0% in 30 days); Ether $1,441 (+6.98% in 24h, −20.7% in 30 days).
-Total market value $1.71T (+0.08%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,214 (+4.01% in 24h, −30.0% in 30 days); Ether $1,439 (+7.15% in 24h, −20.7% in 30 days).
+Total market value $1.71T (−0.12%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+
+**Watch next**
+- Today after the close: Micron Technology, Inc. (MU) reports earnings; analysts expect EPS of $38.22.
+- Wednesday, 8:30 AM ET: Core PCE Price Index and Core PCE Prices; economists expect Core PCE Prices of 2.50% (previous 3.30%).
+- Wednesday, 10:00 AM ET: Dallas Fed PCE.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 6,974.08 | +1.17% | -3.91% | -5.97% |
-| Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
-| Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
+| S&P 500 | 7,068.40 | +1.35% | +0.31% | -3.71% |
+| Nasdaq | 23,894.88 | +1.90% | +2.40% | -1.78% |
+| Dow | 48,184.48 | +0.56% | -1.96% | -5.07% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.06 | -7.19% | -15.90% | -10.18% |
-| 10Y Yield | 4.95 | +1.10% | +0.41% | -3.02% |
-| Dollar Index | 106.32 | -0.28% | +0.61% | +2.73% |
-| Gold | 3,688.80 | +1.37% | -1.52% | -4.54% |
-| Oil (WTI) | 80.53 | +2.80% | -1.68% | -6.37% |
-| Bitcoin | 45,238.00 | +4.36% | -5.00% | -30.31% |
+| VIX | 22.04 | -7.28% | -15.97% | -10.26% |
+| 10Y Yield | 4.95 | +1.14% | +0.45% | -2.98% |
+| Dollar Index | 106.31 | -0.29% | +0.61% | +2.73% |
+| Gold | 3,691.40 | +1.45% | -1.45% | -4.47% |
+| Oil (WTI) | 80.49 | +2.74% | -1.73% | -6.42% |
+| Bitcoin | 45,214.00 | +4.01% | -5.00% | -30.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
-| META | 677.91 | +3.07% | +4.11% | +8.22% |
-| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
-| PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
-| GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
-| TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
-| BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
-| JPM | 292.01 | +0.55% | -6.61% | -13.66% |
-| AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
-| AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
-| XOM | 146.90 | +0.18% | -10.05% | -11.97% |
-| MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
+| NVDA | 132.66 | +7.61% | +5.65% | -14.67% |
+| PLTR | 188.48 | +3.02% | +4.21% | +20.39% |
+| MSFT | 434.28 | +2.84% | -1.66% | -14.21% |
+| AVGO | 370.62 | +2.76% | +14.86% | +8.50% |
+| TSLA | 372.45 | +2.45% | +7.07% | -2.02% |
+| GOOGL | 272.17 | +2.32% | +0.07% | -2.87% |
+| META | 690.27 | +1.82% | +6.30% | +11.54% |
+| AMZN | 253.99 | +1.48% | +1.64% | -1.51% |
+| XOM | 148.66 | +1.19% | -7.67% | -11.10% |
+| JPM | 294.96 | +1.01% | -2.71% | -10.61% |
+| AAPL | 325.37 | -0.37% | -4.71% | -7.54% |
+| BRK-B | 556.23 | -0.35% | -1.30% | -5.20% |
 
-**Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
-**Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Top gainers:** ALKS +0.64% · FRVO +5.38% · TXG +6.32% · CBRS +1.38% · EXK +1.67% · GRAL +1.46% · MAAS +0.00% · CLS +4.28%
+**Top losers:** AG +1.29% · PRAX +0.32% · MNSO -8.11% · LEN -7.96% · GHC -0.34% · BETA +2.29% · KRYS +2.43% · LVS -0.29%
+**Most active:** ANT +1.59% · SPCX -0.07% · SNDK +5.62% · STLA -0.55% · NOK +3.05% · WULF +9.44% · F +0.31% · SOFI +2.59%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -127,7 +132,13 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [SPX Technologies acquires Aries Industries for approximately $61M](https://seekingalpha.com/news/4683863-spx-technologies-acquires-aries-industries-for-approximately-61m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?](https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories)
+- [AI drug discovery puts premium on proprietary data](https://seekingalpha.com/news/4683865-ai-drug-discovery-puts-premium-on-proprietary-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron, Wolfspeed enter $600M strategic pact](https://seekingalpha.com/news/4683866-micron-wolfspeed-enter-600m-strategic-pact?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [INVO Fertility authorizes $500K share repurchase program](https://seekingalpha.com/news/4683867-invo-fertility-authorizes-500k-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xenon extends gains as Deutsche Bank upgrades after depression trial win](https://seekingalpha.com/news/4683869-xenon-pharma-stock-upgraded-deutsche-bank?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Palo Alto Networks to acquire Clutch Security to strengthen AI security](https://seekingalpha.com/news/4683862-palo-alto-networks-to-acquire-clutch-security-to-strengthen-ai-security?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oklo, Lightbridge rise after extending MoU to explore nuclear fuel supply, recycling](https://seekingalpha.com/news/4683853-oklo-lightbridge-rise-after-extending-mou-to-explore-nuclear-fuel-supply-recycling?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
