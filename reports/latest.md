@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:31 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.71%, Nasdaq 100 +1.23% and Dow +0.29%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.91%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.72%, Nasdaq 100 +1.23% and Dow +0.31%. In Asia, 5 of 8 indexes are higher, from Hong Kong Hang Seng (−1.93%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.91%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.02%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.93%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex +0.09%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.13 (−0.01%); Dollar-yuan (USD/CNY) 6.712 (+0.02%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 79.92 (+2.02%); Gold 3,702.90 (+1.76%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.09 (−0.03%); Dollar-yuan (USD/CNY) 6.713 (+0.03%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 79.92 (+2.02%); Gold 3,705.50 (+1.83%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
@@ -18,8 +18,8 @@ Global: Trump vetoes Epstein files bill ahead of midnight deadline, House plans 
 Europe: What we know about Andy Burnham's 10-year plan
 
 **Crypto**
-Bitcoin $45,203 (+2.40% in 24h, −30.4% in 30 days); Ether $1,407 (+1.19% in 24h, −23.4% in 30 days).
-Total market value $1.70T (−1.44%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,183 (+2.33% in 24h, −30.4% in 30 days); Ether $1,406 (+1.16% in 24h, −23.4% in 30 days).
+Total market value $1.70T (−1.44%); Bitcoin share 53.4%.
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -35,10 +35,10 @@ Total market value $1.70T (−1.44%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.48 | -0.13% | +0.76% | +2.89% |
-| Gold | 3,702.40 | +1.75% | -1.16% | -4.19% |
-| Oil (WTI) | 79.96 | +2.07% | -2.38% | -7.03% |
-| Bitcoin | 45,203.00 | +2.40% | -5.19% | -30.45% |
+| Dollar Index | 106.49 | -0.12% | +0.78% | +2.90% |
+| Gold | 3,706.00 | +1.85% | -1.06% | -4.09% |
+| Oil (WTI) | 79.93 | +2.03% | -2.42% | -7.07% |
+| Bitcoin | 45,183.00 | +2.33% | -5.16% | -30.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -127,10 +127,6 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)
-- [Barnwell GAAP EPS of -$0.01, revenue of $3.01M](https://seekingalpha.com/news/4683660-barnwell-gaap-eps-of--001-revenue-of-301m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
