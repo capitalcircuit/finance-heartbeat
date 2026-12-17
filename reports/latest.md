@@ -1,27 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.12%, Nasdaq 100 +1.64%, Dow +0.49% and Russell 2000 +0.60%. Largest S&P 500 pre-market move: MRNA +22.96%.
+U.S. index futures: S&P 500 +1.17%, Nasdaq 100 +1.70%, Dow +0.54% and Russell 2000 +0.64%. Largest S&P 500 pre-market move: MRNA +21.77%.
 
 **Movers**
-Up: MRNA +22.96%; NVDA +5.52%; BE +5.24%; VRT +5.17%; ILMN +5.06%; P +5.04%.
-Down: LEN −7.46%; TKO −6.13%; GRMN −2.71%; RKT −2.21%; DHI −1.98%; PHM −1.83%.
+Up: MRNA +21.77%; BE +5.69%; NVDA +5.65%; FDS +5.12%; ILMN +5.06%; TER +5.05%.
+Down: LEN −6.69%; TKO −6.13%; GRMN −2.71%; RKT −2.14%; DHI −1.98%; PHM −1.95%.
 
 **Macro**
-Oil (WTI) 80.57 (+3.37%); Gold 3,692.60 (+1.48%); 10-year Treasury yield 4.95%; Dollar index 106.31 (−0.29%).
+Oil (WTI) 80.66 (+3.49%); Gold 3,685.00 (+1.27%); 10-year Treasury yield 4.95%; Dollar index 106.32 (−0.28%).
 
 **Overseas**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.09%; Germany DAX +0.89%; UK FTSE 100 +0.45%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; Shanghai Composite −0.46%; Euro Stoxx 50 +1.14%; Germany DAX +0.95%; UK FTSE 100 +0.51%.
 
 **Today**
-U.S. releases, ET: 8:30 AM Building Permits (expected 1.310M, previous 1.297M); 8:30 AM Continuing Jobless Claims; 8:30 AM Export Price Index (expected -0.8%, previous 1.1%); 8:30 AM Housing Starts; 8:30 AM Import Price Index; 8:30 AM Initial Jobless Claims (expected 195K, previous 193K).
 Earnings before the open: ACN, CTAS, GIS, FDS, KMX.
 Earnings after the close: MU, NKE, BB.
 
 **Crypto**
-Bitcoin $45,344 (+3.77% in 24h, −30.0% in 30 days); Ether $1,443 (+5.68% in 24h, −20.7% in 30 days).
+Bitcoin $45,367 (+3.91% in 24h, −30.0% in 30 days); Ether $1,447 (+6.00% in 24h, −20.7% in 30 days).
 Total market value $1.71T (+0.11%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
@@ -31,12 +30,12 @@ Total market value $1.71T (+0.11%); Bitcoin share 53.3%; Fear & Greed index 8, e
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.18 | -6.69% | -15.44% | -9.69% |
+| VIX | 22.09 | -7.07% | -15.78% | -10.06% |
 | 10Y Yield | 4.95 | +1.06% | +0.37% | -3.06% |
-| Dollar Index | 106.30 | -0.30% | +0.60% | +2.72% |
-| Gold | 3,693.10 | +1.49% | -1.41% | -4.43% |
-| Oil (WTI) | 80.54 | +2.81% | -1.67% | -6.36% |
-| Bitcoin | 45,344.00 | +3.77% | -4.73% | -30.11% |
+| Dollar Index | 106.31 | -0.29% | +0.61% | +2.72% |
+| Gold | 3,688.70 | +1.37% | -1.52% | -4.54% |
+| Oil (WTI) | 80.71 | +3.03% | -1.47% | -6.16% |
+| Bitcoin | 45,367.00 | +3.91% | -4.76% | -30.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +55,7 @@ Total market value $1.71T (+0.11%); Bitcoin share 53.3%; Fear & Greed index 8, e
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.36% · GRAB -2.55%
 
 ## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
@@ -127,12 +126,12 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Newmark acquires Canadian real estate brokerage business](https://seekingalpha.com/news/4683845-newmark-acquires-canadian-real-estate-brokerage-business?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OceanaGold refinances and upsizes its revolving credit facility to $300M](https://seekingalpha.com/news/4683854-oceanagold-refinances-and-upsizes-revolving-credit-facility-to-300m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report](https://seekingalpha.com/news/4683851-chinese-ai-companies-seek-to-cut-memory-chip-orders-from-samsung-sk-hynix-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Marwynn signs 25-year PPA for solar, battery storage project](https://seekingalpha.com/news/4683796-marwynn-signs-25-year-ppa-for-solar-battery-storage-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CitroTech names Kevin Schaff as CRO, Thomas Chilcott as CFO](https://seekingalpha.com/news/4683837-citrotech-names-kevin-schaff-as-cro-thomas-chilcott-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jim Cramer's top 10 things to watch in the stock market Thursday](https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html)
+- [Alpha Tau gets FDA nod for pilot study of Alpha DaRT in brain tumors](https://seekingalpha.com/news/4683850-alpha-tau-gets-fda-nod-for-pilot-study-of-alpha-dart-in-brain-tumors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wells Fargo upgraded at J.P. Morgan, M&T Bank downgraded](https://seekingalpha.com/news/4683811-wells-fargo-upgraded-at-j-p-morgan-m-and-t-bank-downgraded?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bets on Lutnick's exit rise as Senate hearing begins](https://seekingalpha.com/news/4683852-bets-on-lutnicks-exit-rise-as-senate-hearing-begins?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Future Vision II to voluntarily delist units from Nasdaq](https://seekingalpha.com/news/4683856-future-vision-ii-to-voluntarily-delist-units-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The VIP events topping the calendar for the ultra-wealthy in 2027](https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html)
+- [Willis Lease Finance completes reincorporation from Delaware to Nevada](https://seekingalpha.com/news/4683855-willis-lease-finance-completes-reincorporation-from-delaware-to-nevada?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
