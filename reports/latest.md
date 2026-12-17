@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 2:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.66%, Nasdaq 100 +1.14% and Dow +0.26%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.92%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +0.71%, Nasdaq 100 +1.23% and Dow +0.29%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.91%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.92%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.05%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −1.91%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −0.02%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.11 (−0.02%); Dollar-yuan (USD/CNY) 6.712 (+0.03%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.98 (+2.09%); Gold 3,703.10 (+1.77%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.13 (−0.01%); Dollar-yuan (USD/CNY) 6.712 (+0.02%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 79.92 (+2.02%); Gold 3,702.90 (+1.76%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Global confectionery and soda giants oppose India’s near-school food curbs
-China: China’s pan-Asian railway vision takes shape with Mekong River bridge deal
-Global: Wall Street is growing wary of AI debt. Here’s what it will still finance
+China: Beijing confirms further extension of US-China trade truce
+Global: Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote
 Europe: What we know about Andy Burnham's 10-year plan
 
 **Crypto**
-Bitcoin $45,255 (+2.42% in 24h, −30.4% in 30 days); Ether $1,408 (+1.17% in 24h, −23.4% in 30 days).
+Bitcoin $45,203 (+2.40% in 24h, −30.4% in 30 days); Ether $1,407 (+1.19% in 24h, −23.4% in 30 days).
 Total market value $1.70T (−1.44%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -35,10 +35,10 @@ Total market value $1.70T (−1.44%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.50 | -0.11% | +0.79% | +2.91% |
-| Gold | 3,701.50 | +1.72% | -1.18% | -4.21% |
-| Oil (WTI) | 79.94 | +2.04% | -2.41% | -7.06% |
-| Bitcoin | 45,255.00 | +2.42% | -4.98% | -30.30% |
+| Dollar Index | 106.48 | -0.13% | +0.76% | +2.89% |
+| Gold | 3,702.40 | +1.75% | -1.16% | -4.19% |
+| Oil (WTI) | 79.96 | +2.07% | -2.38% | -7.03% |
+| Bitcoin | 45,203.00 | +2.40% | -5.19% | -30.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -129,8 +129,8 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Value Line GAAP EPS of $0.41](https://seekingalpha.com/news/4683659-value-line-gaap-eps-of-041?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tuniu GAAP EPS of $0.15, revenue of $31.53M; gives Q4 outlook](https://seekingalpha.com/news/4683658-tuniu-gaap-eps-of-015-revenue-of-3153m-gives-q4-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)
+- [Barnwell GAAP EPS of -$0.01, revenue of $3.01M](https://seekingalpha.com/news/4683660-barnwell-gaap-eps-of--001-revenue-of-301m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
