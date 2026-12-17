@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 3:59 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:09 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +3.04% at 7,185.95 intraday; 410 of 503 constituents higher. Information Technology leads (+4.66%), Consumer Staples lags (+0.28%).
+SPX +3.19% at 7,196.60 at the close; 416 of 503 constituents higher. Information Technology led (+4.68%), Consumer Staples lagged (+0.35%).
 
 **Equities**
-Nasdaq Comp. +3.91% · INDU +2.10% · RTY +2.24%. Internals: A/D 410/93 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.86% vs. index +3.04% (narrow leadership).
+Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.12%. Internals: A/D 416/87 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.91% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.01 (−0.57%) · Gold 3,726.00 (+2.40%) · WTI 80.56 (+2.83%).
-Largest move vs. 60-day vol: SPX +3.04% (2.3σ).
+UST 10Y 4.97% (+8 bp) · DXY 106.04 (−0.54%) · Gold 3,724.00 (+2.34%) · WTI 80.60 (+2.88%).
+Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
-VIX 20.28 (−3.49 pts); SPX 20-day realized 30.4%, implied discount of 10.1 vol pts. SPY 2.1% below its 200-day MA; RSI(2) 87.
+VIX 20.32 (−3.45 pts); SPX 20-day realized 30.6%, implied discount of 10.3 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
 
 **Single names**
-Leaders: HOOD +12.21% (Bitcoin +5.25%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.44% (with other information technology stocks).
-Laggards: LEN −5.55% (3.3x normal volume); TKO −4.88%; FICO −3.70% (with other information technology stocks); ACN −3.13% (earnings or outlook news).
-Relative volume (session vs. 20-day avg.): MRNA 4.0x, LEN 3.3x.
+Leaders: HOOD +12.12% (Bitcoin +5.20%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
+Laggards: LEN −5.62% (3.4x normal volume); TKO −4.80%; FICO −3.78%; ACN −2.99% (with other information technology stocks).
+Relative volume (session vs. 20-day avg.): MRNA 4.3x, LEN 3.4x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -26,50 +26,52 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,060 (+5.25% 24h, −28.0% 30d) · ETH $1,488 (+10.04% 24h, −16.8% 30d).
-Total mkt cap $1.74T (+1.78%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $46,073 (+5.20% 24h, −27.7% 30d) · ETH $1,490 (+10.36% 24h, −16.8% 30d).
+Total mkt cap $1.74T (+1.85%) · BTC dominance 53.3% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,185.95 | +3.04% | +1.98% | -2.11% |
-| Nasdaq | 24,364.91 | +3.91% | +4.42% | +0.15% |
-| Dow | 48,922.26 | +2.10% | -0.46% | -3.62% |
-| Russell 2000 | 2,665.14 | +2.24% | +0.46% | -1.36% |
-| VIX | 20.28 | -14.68% | -22.68% | -17.43% |
+| S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
+| Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
+| Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
+| Russell 2000 | 2,662.03 | +2.12% | +0.34% | -1.47% |
+| VIX | 20.32 | -14.51% | -22.53% | -17.26% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.01 | -0.57% | +0.33% | +2.44% |
-| Gold | 3,726.00 | +2.40% | -0.53% | -3.58% |
-| Oil (WTI) | 80.56 | +2.83% | -1.65% | -6.34% |
-| Bitcoin | 46,060.00 | +5.25% | -3.25% | -29.03% |
+| Dollar Index | 106.04 | -0.54% | +0.35% | +2.47% |
+| Gold | 3,724.00 | +2.34% | -0.58% | -3.63% |
+| Oil (WTI) | 80.60 | +2.88% | -1.60% | -6.29% |
+| Bitcoin | 46,073.00 | +5.20% | -3.24% | -29.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.59 | +11.61% | +9.57% | -11.49% |
-| AVGO | 387.98 | +7.57% | +20.24% | +13.58% |
-| PLTR | 194.34 | +6.22% | +7.45% | +24.13% |
-| GOOGL | 279.41 | +5.04% | +2.73% | -0.28% |
-| MSFT | 438.52 | +3.84% | -0.70% | -13.38% |
-| META | 702.36 | +3.61% | +8.16% | +13.49% |
-| AMZN | 259.14 | +3.54% | +3.70% | +0.48% |
-| TSLA | 375.33 | +3.24% | +7.89% | -1.26% |
-| JPM | 300.30 | +2.84% | -0.95% | -8.99% |
-| XOM | 149.81 | +1.98% | -6.95% | -10.40% |
-| BRK-B | 565.89 | +1.38% | +0.42% | -3.56% |
-| AAPL | 327.81 | +0.38% | -3.99% | -6.85% |
+| NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
+| AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
+| PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
+| GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
+| MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
+| META | 703.80 | +3.82% | +8.39% | +13.72% |
+| AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
+| TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
+| JPM | 300.87 | +3.03% | -0.76% | -8.82% |
+| XOM | 150.11 | +2.19% | -6.77% | -10.23% |
+| BRK-B | 567.12 | +1.60% | +0.63% | -3.35% |
+| AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
 
-**Top gainers:** AGLT +23.74% · BMNR +17.35% · GLXY +16.24% · CRDO +15.55% · ALAB +14.56% · SITM +13.98% · PENG +13.92% · KMX +14.12%
-**Top losers:** GRAL -8.44% · FA -6.32% · LEN -5.56% · PPC -5.26% · SPOT -5.18% · LEN-B -5.28% · JBS -5.06% · SPHR -5.02%
-**Most active:** NVDA +11.60% · ANT +4.17% · SPCX +3.51% · SNDK +4.60% · IREN +7.34% · INTC +8.88% · CIFR +12.97% · CRWV +9.54%
+**Top gainers:** AGLT +23.83% · BMNR +17.68% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · SITM +13.89% · PENG +14.07% · KMX +13.77%
+**Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.62% · PPC -5.16% · LEN-B -5.04% · SPHR -4.87% · JBS -4.91% · SPOT -4.98%
+**Most active:** NVDA +11.75% · ANT +4.64% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · INTC +9.21% · CIFR +12.90% · CRWV +9.44%
 
-## 🟢 Insider Buys (4 new, 24 filings checked)
+## 🟢 Insider Buys (6 new, 97 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
+| [ABSI](https://www.sec.gov/Archives/edgar/data/2001873/000167268826000162/0001672688-26-000162-index.htm) | Pangalos Menelas N | Director | $150.83K | 5.7 | +8.6% | 2026-12-16 |
 | [EML](https://www.sec.gov/Archives/edgar/data/1382281/000003110726000056/0000031107-26-000056-index.htm) | Galbato Chan | Director | $32.61K | 5.0 | +18.6% | 2026-12-16 |
-| [EML](https://www.sec.gov/Archives/edgar/data/1777180/000003110726000052/0000031107-26-000052-index.htm) | Scott Peggy | Director | $25.16K | 3.9 | +2.8% | 2026-12-16 |
+| [FISI](https://www.sec.gov/Archives/edgar/data/1221249/000119312526501306/0001193125-26-501306-index.htm) | Dorn Andrew W Jr | Director | $34.94K | 4.8 | +2.5% | 2026-12-17 |
 | [BGDE](https://www.sec.gov/Archives/edgar/data/2144081/000091228226001687/0000912282-26-001687-index.htm) | Endeavor Blockchain, Llc & Kilgore Joshua Allen & Smith Cody & Pm Squared Llc &  | 10% Owner, SEE REMARKS | $137.01K | 3.6 | +99.1% | 2026-12-16 |
 | [EML](https://www.sec.gov/Archives/edgar/data/1254583/000003110726000054/0000031107-26-000054-index.htm) | Mitarotonda James A | 10% Owner, Director | $35.96K | 3.6 | +2.3% | 2026-12-16 |
+| [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000059/0002119764-26-000059-index.htm) | Elsztain Alejandro Gustavo | Director | $37.66K | 2.1 | +1.7% | 2026-12-17 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -77,11 +79,11 @@ Total mkt cap $1.74T (+1.78%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
 - **CTRN** (Citi Trends Inc): 5 insiders, $371.52K
 - **LFMD** (LifeMD, Inc.): 5 insiders, $311.02K
+- **FISI** (FINANCIAL INSTITUTIONS INC): 5 insiders, $195.36K
 - **REI** (RING ENERGY, INC.): 4 insiders, $397.49K
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 4 insiders, $384.86K
 - **OPAL** (OPAL Fuels Inc.): 4 insiders, $172.91K
 - **OSTX** (OS Therapies Inc): 4 insiders, $164.47K
-- **FISI** (FINANCIAL INSTITUTIONS INC): 4 insiders, $160.42K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
 - **XRN** (Chiron Real Estate Inc.): 3 insiders, $1.44M
 - **CMCL** (Caledonia Mining Corp Plc): 3 insiders, $385.29K
@@ -100,6 +102,7 @@ Total mkt cap $1.74T (+1.78%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
+- **ABSI** (Absci Corp): 2 insiders, $507.33K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
 - **HTLM** (HomesToLife Ltd): 2 insiders, $428.09K
 - **FRME** (FIRST MERCHANTS CORP): 2 insiders, $425.58K
@@ -143,11 +146,11 @@ Total mkt cap $1.74T (+1.78%) · BTC dominance 53.3% · Fear & Greed 8 (extreme 
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Micron Q1 non-GAAP EPS of $39.93 beats by $1.49, revenue of $63.61B beats by $1.45B](https://seekingalpha.com/news/4684098-micron-q1-non-gaap-eps-of-3993-beats-by-149-revenue-of-6361b-beats-by-145b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Scholastic Non-GAAP EPS of $3.99 beats by $0.47, revenue of $572.9M beats by $12.89M](https://seekingalpha.com/news/4684099-scholastic-non-gaap-eps-of-3_99-beats-by-0_47-revenue-of-572_9m-beats-by-12_89m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [S&P topping 7,400 would be a big win for the bulls - BTIG](https://seekingalpha.com/news/4684084-s-and-p-topping-7400-would-be-a-big-win-for-the-bulls-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know](https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html)
 - [NeuroOne targets at least $12M fiscal 2027 revenue while extending Zimmer Biomet distribution through 2027](https://seekingalpha.com/news/4684083-neuroone-targets-at-least-12m-fiscal-2027-revenue-while-extending-zimmer-biomet-distribution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Negative international migration puts brakes on U.S. population growth](https://seekingalpha.com/news/4684072-negative-international-migration-puts-brakes-on-u-s-population-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Devon, Diamondback lead list of oil company downgrades at Citi as macro casts a cloud](https://seekingalpha.com/news/4684074-devon-diamondback-lead-list-of-oil-company-downgrades-at-citi-as-macro-casts-a-cloud?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions](https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html)
 
 ---
