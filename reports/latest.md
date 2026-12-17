@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:51 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 11:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.59%, Nasdaq 100 +1.03% and Dow +0.23%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.44%).
+U.S. index futures: S&P 500 +0.58%, Nasdaq 100 +1.02% and Dow +0.22%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.86%) to Taiwan TAIEX (+3.42%).
 
 **Asia**
-Japan Nikkei 225 +2.72%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.74%; Taiwan TAIEX +3.44%; Australia ASX 200 −1.48%; India Sensex −0.43%.
+Japan Nikkei 225 +2.76%; Hong Kong Hang Seng −1.86%; China Shanghai Composite −0.41%; China Shenzhen Component +0.70%; South Korea KOSPI +1.63%; Taiwan TAIEX +3.42%; Australia ASX 200 −1.47%; India Sensex −0.56%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.11 (−0.03%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 79.97 (+2.08%); Gold 3,699.70 (+1.67%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.12 (−0.02%); Dollar-yuan (USD/CNY) 6.715 (+0.06%); Euro (EUR/USD) 1.068 (+0.06%); Oil (WTI) 79.97 (+2.08%); Gold 3,699.00 (+1.65%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
@@ -21,8 +21,8 @@ Global: Singapore non-oil exports growth plunges in November, missing expectatio
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,035 (+0.20% in 24h, −30.1% in 30 days); Ether $1,397 (−0.60% in 24h, −23.0% in 30 days).
-Total market value $1.69T (−2.61%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $45,037 (+0.19% in 24h, −30.1% in 30 days); Ether $1,397 (−0.67% in 24h, −23.0% in 30 days).
+Total market value $1.69T (−2.69%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -38,10 +38,10 @@ Total market value $1.69T (−2.61%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.50 | +0.74% | +1.77% | +2.85% |
-| Gold | 3,698.80 | -1.05% | -2.71% | -4.00% |
-| Oil (WTI) | 79.95 | +5.09% | -2.51% | -6.73% |
-| Bitcoin | 45,035.00 | +0.20% | -4.04% | -30.57% |
+| Dollar Index | 106.48 | +0.72% | +1.75% | +2.83% |
+| Gold | 3,698.60 | -1.06% | -2.71% | -4.01% |
+| Oil (WTI) | 79.97 | +5.11% | -2.49% | -6.71% |
+| Bitcoin | 45,037.00 | +0.19% | -4.23% | -30.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Trump vetos Epstein files disclosure bill - report](https://seekingalpha.com/news/4683635-trump-vetos-epstein-files-disclosure-bill-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
