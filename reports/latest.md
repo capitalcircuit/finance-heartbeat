@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 4:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +1.21%, Nasdaq 100 +1.92% and Dow +0.53%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
+U.S. index futures: S&P 500 +1.22%, Nasdaq 100 +1.91% and Dow +0.55%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.06%) to Taiwan TAIEX (+3.35%).
 
 **Asia**
-Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.31%.
+Japan Nikkei 225 +2.99%; Hong Kong Hang Seng −2.06%; China Shanghai Composite −0.46%; China Shenzhen Component +0.60%; South Korea KOSPI +2.26%; Taiwan TAIEX +3.35%; Australia ASX 200 −1.59%; India Sensex −1.32%.
 
 **Europe**
-Euro Stoxx 50 +1.25%; Germany DAX +1.09%; UK FTSE 100 +0.32%; France CAC 40 +0.36%.
+Euro Stoxx 50 +1.25%; Germany DAX +1.08%; UK FTSE 100 +0.30%; France CAC 40 +0.33%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.97 (−0.11%); Dollar-yuan (USD/CNY) 6.708 (−0.04%); Euro (EUR/USD) 1.071 (+0.30%); Oil (WTI) 79.38 (+1.85%); Gold 3,701.00 (+1.71%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 161.94 (−0.13%); Dollar-yuan (USD/CNY) 6.698 (−0.19%); Euro (EUR/USD) 1.071 (+0.30%); Oil (WTI) 79.28 (+1.72%); Gold 3,701.50 (+1.72%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
 China: Chinese investment in East Timor declines after offshore field runs out of gas: analysts
-Global: Modi’s mega trade deals could turn India into a $2 trillion export powerhouse
+Global: Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites
 Europe: Poundland saved in last-minute rescue deal
 
 **Crypto**
-Bitcoin $44,957 (+2.59% in 24h, −30.5% in 30 days); Ether $1,409 (+3.18% in 24h, −23.4% in 30 days).
-Total market value $1.69T (−1.49%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $44,974 (+2.71% in 24h, −30.5% in 30 days); Ether $1,409 (+3.14% in 24h, −23.4% in 30 days).
+Total market value $1.70T (−1.44%); Bitcoin share 53.3%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -36,12 +36,12 @@ Total market value $1.69T (−1.49%); Bitcoin share 53.3%; Fear & Greed index 8,
 | Nasdaq | 23,448.50 | +1.48% | -2.56% | -4.33% |
 | Dow | 47,916.42 | +0.43% | -5.56% | -7.15% |
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
-| VIX | 22.15 | -6.82% | -15.55% | -9.81% |
+| VIX | 22.02 | -7.36% | -16.05% | -10.34% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.27 | -0.33% | +0.57% | +2.69% |
-| Gold | 3,701.10 | +1.71% | -1.19% | -4.22% |
-| Oil (WTI) | 79.37 | +1.31% | -3.10% | -7.72% |
-| Bitcoin | 44,957.00 | +2.59% | -5.56% | -30.73% |
+| Dollar Index | 106.24 | -0.36% | +0.54% | +2.66% |
+| Gold | 3,701.00 | +1.71% | -1.20% | -4.22% |
+| Oil (WTI) | 79.30 | +1.23% | -3.19% | -7.80% |
+| Bitcoin | 44,974.00 | +2.71% | -5.59% | -30.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,7 +132,9 @@ _No new open-market insider buys above threshold._
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [SS&C Technologies to join S&P MidCap 400; KBR, Miami International to join S&P SmallCap 600](https://seekingalpha.com/news/4683728-ssc-technologies-to-join-sp-midcap-400-kbr-miami-international-to-join-sp-smallcap-600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites](https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html)
+- [Biggest stock movers Thursday: TSM, LEN, and more](https://seekingalpha.com/news/4683723-biggest-stock-movers-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cognizant partners with VodafoneThree’s Vodafone Business on AI-enabled UK enterprise services](https://seekingalpha.com/news/4683727-cognizant-partners-with-vodafonethrees-vodafone-business-on-ai-enabled-uk-enterprise-services?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
