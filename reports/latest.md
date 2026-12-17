@@ -1,30 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 16, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 16, 2026 7:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 closed up 1.17% at 6,974.08, with 301 of 503 stocks higher. Information Technology led (+4.13%) and Consumer Staples lagged (−0.53%).
+U.S. index futures: S&P 500 +0.24%, Nasdaq 100 +0.29% and Dow +0.17%. In Asia, 1 of 2 indexes are higher, from Australia ASX 200 (−1.36%) to South Korea KOSPI (+0.59%).
 
-**Market**
-Nasdaq +1.48%, Dow +0.43% and Russell 2000 +0.82%. 10-year Treasury yield 4.89%, up 6 bp; dollar index 106.59 (+0.82%); gold 3,682.00 (−1.50%); WTI crude 78.82 (+3.60%).
-The outlier across assets is Dollar Index: +0.82%, a 2.5 standard deviation move.
+**Asia**
+South Korea KOSPI +0.59%; Australia ASX 200 −1.36%.
 
-**Volatility**
-VIX 23.77 (−6.42%), below the S&P 500's 20-day realized volatility of 28.1%. The S&P 500 ETF (SPY) is 5.1% below its 200-day average; 2-day RSI 50.
+**Europe**
+Euro Stoxx 50 −0.99%.
 
-**Movers**
-Up: JBL +20.99% (reported earnings before the open); CIEN +13.68% (with other information technology stocks); P +11.88% (with other information technology stocks); SNDK +11.87% (with other information technology stocks).
-Down: LVS −6.09% (with other consumer discretionary stocks); CMG −4.42% (with other consumer discretionary stocks); COIN −4.13%; PFE −4.10%.
-Heaviest volume against normal: JBL 4.0×.
+**Macro**
+Dollar-yen (USD/JPY) 162.12 (+0.22%); Dollar-yuan (USD/CNY) 6.701 (+0.16%); Euro (EUR/USD) 1.068 (−0.82%); Oil (WTI) 78.83 (+0.63%); Gold 3,677.30 (+1.06%); 10-year Treasury yield 4.89%.
 
-**Filings**
-Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; GPRE, 5 insiders, $437.54K; CTRN, 5 insiders, $371.52K.
-Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
-Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
+**Headlines**
+Japan & Asia: Nidec fails to get auditor nod again as delisting risk grows
+China: Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey
+Global: Europe’s major central banks poised to follow the Fed with year-end rate hikes
+Europe: My £83 a year pension forecast was a shock - it's never too late to start saving
 
 **Crypto**
-Bitcoin $43,909 (−0.76% in 24h, −32.7% in 30 days); Ether $1,355 (−1.85% in 24h, −25.9% in 30 days).
-Total market value $1.66T (−4.70%); Bitcoin share 53.1%; Fear & Greed index 6, extreme fear (5 a day earlier).
+Bitcoin $43,975 (−0.79% in 24h, −32.6% in 30 days); Ether $1,358 (−1.58% in 24h, −25.6% in 30 days).
+Total market value $1.66T (−3.42%); Bitcoin share 53.2%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims; economists expect Initial Jobless Claims of 195K (previous 193K).
@@ -41,9 +39,9 @@ Total market value $1.66T (−4.70%); Bitcoin share 53.1%; Fear & Greed index 6,
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
 | Dollar Index | 106.59 | +0.82% | +1.85% | +2.93% |
-| Gold | 3,682.00 | -1.50% | -3.15% | -4.44% |
-| Oil (WTI) | 78.82 | +3.60% | -3.89% | -8.05% |
-| Bitcoin | 43,909.00 | -0.76% | -6.26% | -32.17% |
+| Gold | 3,678.40 | -1.60% | -3.25% | -4.53% |
+| Oil (WTI) | 78.81 | +3.59% | -3.90% | -8.06% |
+| Bitcoin | 43,975.00 | -0.79% | -6.34% | -32.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,32 +61,25 @@ Total market value $1.66T (−4.70%); Bitcoin share 53.1%; Fear & Greed index 6,
 
 **Top gainers:** ALKS +27.20% · XENE +24.88% · FRVO +22.59% · JBL +20.99% · WOR +19.61% · TXG +17.47% · CBRS +17.11% · EXK +16.27%
 **Top losers:** AG -10.96% · AXSM -9.79% · PRAX -8.57% · MNSO -8.11% · GHC -6.64% · BETA -6.51% · KRYS -6.39% · LVS -6.09%
-**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · SNDK +11.87% · INTC +4.54% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
+**Most active:** NVDA +3.41% · ANT +1.69% · SPCX -1.37% · INTC +4.54% · SNDK +11.87% · IREN +3.80% · CRWV +14.35% · GRAB -2.55%
 
-## 🟢 Insider Buys (2 new, 12 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [LOGC](https://www.sec.gov/Archives/edgar/data/2064307/000119312526499802/0001193125-26-499802-index.htm) | Levy Paul S | Director | $967.81K | 6.5 | +8.4% | 2026-12-16 |
-| [LEE](https://www.sec.gov/Archives/edgar/data/2111899/000118301026000085/0001183010-26-000085-index.htm) | Hoffmann David Henry ⓟ | 10% Owner, Director | $41.42K | -0.4 | +0.8% | 2026-12-14 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 6 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
-- **GPRE** (Green Plains Inc.): 5 insiders, $437.54K
 - **CTRN** (Citi Trends Inc): 5 insiders, $371.52K
 - **LFMD** (LifeMD, Inc.): 5 insiders, $311.02K
-- **XRN** (Chiron Real Estate Inc.): 4 insiders, $1.53M
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 4 insiders, $384.86K
 - **REI** (RING ENERGY, INC.): 4 insiders, $351.85K
 - **OPAL** (OPAL Fuels Inc.): 4 insiders, $172.91K
 - **OSTX** (OS Therapies Inc): 4 insiders, $164.47K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 4 insiders, $160.42K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
+- **XRN** (Chiron Real Estate Inc.): 3 insiders, $1.44M
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
-- **ABTC** (American Bitcoin Corp.): 2 insiders, $6.43M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
 - **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
 - **TFIN** (Triumph Financial, Inc.): 2 insiders, $2.29M
@@ -102,7 +93,6 @@ Total market value $1.66T (−4.70%); Bitcoin share 53.1%; Fear & Greed index 6,
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
 - **HTLM** (HomesToLife Ltd): 2 insiders, $428.09K
 - **FRME** (FIRST MERCHANTS CORP): 2 insiders, $425.58K
-- **CWBC** (Community West Bancshares): 2 insiders, $339.00K
 - **OXM** (OXFORD INDUSTRIES INC): 2 insiders, $327.90K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **LUMN** (Lumen Technologies, Inc.): 2 insiders, $301.18K
@@ -121,7 +111,6 @@ Total market value $1.66T (−4.70%); Bitcoin share 53.1%; Fear & Greed index 6,
 - **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
 - **DLHC** (DLH Holdings Corp.): 2 insiders, $98.55K
-- **OXBR** (OXBRIDGE RE HOLDINGS Ltd): 2 insiders, $91.59K
 - **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
 
 ## 🔴 Large Insider Sells
@@ -142,7 +131,7 @@ Total market value $1.66T (−4.70%); Bitcoin share 53.1%; Fear & Greed index 6,
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Wheat futures fall on dollar strength; U.S. ethanol production hits record high](https://seekingalpha.com/news/4683629-wheat-futures-fall-on-dollar-strength-us-ethanol-production-hits-record-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Senate passes bill banning Chinese automakers in U.S.](https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
