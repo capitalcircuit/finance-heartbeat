@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:55 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:02 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.88% at 7,175.19, with 408 of 503 stocks higher. Information Technology leads (+4.12%) and Consumer Staples lags (+0.25%).
+The S&P 500 is up 2.93% at 7,178.58, with 406 of 503 stocks higher. Information Technology leads (+4.20%) and Consumer Staples lags (+0.20%).
 
 **Market**
-Nasdaq +3.76%, Dow +2.04% and Russell 2000 +2.19%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.19 (−0.40%); gold 3,723.50 (+2.33%); WTI crude 80.60 (+2.88%).
-The outlier across assets is Bitcoin: +8.08%, a 2.4 standard deviation move.
+Nasdaq +3.84%, Dow +2.07% and Russell 2000 +2.20%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.15 (−0.44%); gold 3,728.50 (+2.47%); WTI crude 80.58 (+2.86%).
+The outlier across assets is Bitcoin: +8.42%, a 2.5 standard deviation move.
 
 **Volatility**
-VIX 20.63 (−13.21%), below the S&P 500's 20-day realized volatility of 30.2%. The S&P 500 ETF (SPY) is 2.3% below its 200-day average; 2-day RSI 86.
+VIX 20.59 (−13.38%), below the S&P 500's 20-day realized volatility of 30.2%. The S&P 500 ETF (SPY) is 2.3% below its 200-day average; 2-day RSI 86.
 
 **Movers**
-Up: MRNA +21.81% (earnings or outlook news); BE +11.17% (Industrials sector +1.69%); NVDA +10.56% (with other chipmakers); HOOD +9.85% (Bitcoin +8.08%).
-Down: IT −3.71% (with other information technology stocks); ACN −3.55% (with other information technology stocks); NDSN −3.14%; GDDY −3.02% (with other information technology stocks).
+Up: MRNA +21.91% (earnings or outlook news); BE +11.38% (Industrials sector +1.71%); NVDA +10.93% (with other chipmakers); HOOD +10.06% (Bitcoin +8.42%).
+Down: IT −3.59% (with other information technology stocks); ACN −3.47% (with other information technology stocks); NDSN −3.17%; GDDY −3.16% (with other information technology stocks).
 
 **Filings**
 Cluster buying, 14 days: MTDR, 5 insiders, $1.28M; CTRN, 5 insiders, $371.52K; LFMD, 5 insiders, $311.02K.
@@ -22,44 +22,44 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,172 (+8.08% in 24h, −28.6% in 30 days); Ether $1,491 (+13.44% in 24h, −17.0% in 30 days).
-Total market value $1.74T (+3.75%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
+Bitcoin $46,256 (+8.42% in 24h, −27.5% in 30 days); Ether $1,492 (+13.55% in 24h, −16.1% in 30 days).
+Total market value $1.74T (+3.78%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,175.19 | +2.88% | +1.83% | -2.25% |
-| Nasdaq | 24,330.61 | +3.76% | +4.27% | +0.01% |
-| Dow | 48,895.70 | +2.04% | -0.51% | -3.67% |
-| Russell 2000 | 2,663.88 | +2.19% | +0.41% | -1.41% |
-| VIX | 20.63 | -13.21% | -21.35% | -16.00% |
-| 10Y Yield | 4.98 | +1.68% | +0.97% | -2.47% |
-| Dollar Index | 106.19 | -0.40% | +0.49% | +2.61% |
-| Gold | 3,723.50 | +2.33% | -0.60% | -3.64% |
-| Oil (WTI) | 80.60 | +2.88% | -1.60% | -6.29% |
-| Bitcoin | 46,172.00 | +8.08% | -2.94% | -28.80% |
+| S&P 500 | 7,178.58 | +2.93% | +1.87% | -2.21% |
+| Nasdaq | 24,348.83 | +3.84% | +4.35% | +0.08% |
+| Dow | 48,906.58 | +2.07% | -0.49% | -3.65% |
+| Russell 2000 | 2,664.24 | +2.20% | +0.42% | -1.39% |
+| VIX | 20.59 | -13.38% | -21.50% | -16.16% |
+| 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
+| Dollar Index | 106.15 | -0.44% | +0.46% | +2.57% |
+| Gold | 3,728.50 | +2.47% | -0.46% | -3.51% |
+| Oil (WTI) | 80.58 | +2.86% | -1.62% | -6.31% |
+| Bitcoin | 46,256.00 | +8.42% | -2.86% | -28.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.22 | +10.49% | +8.48% | -12.38% |
-| AVGO | 383.42 | +6.30% | +18.83% | +12.24% |
-| PLTR | 192.87 | +5.41% | +6.63% | +23.19% |
-| GOOGL | 278.13 | +4.56% | +2.26% | -0.74% |
-| META | 708.53 | +4.52% | +9.12% | +14.49% |
-| MSFT | 440.27 | +4.26% | -0.30% | -13.03% |
-| AMZN | 259.79 | +3.80% | +3.96% | +0.74% |
-| TSLA | 377.36 | +3.79% | +8.48% | -0.72% |
-| JPM | 301.09 | +3.11% | -0.69% | -8.75% |
-| XOM | 150.08 | +2.16% | -6.79% | -10.24% |
-| AAPL | 329.38 | +0.86% | -3.53% | -6.40% |
-| BRK-B | 562.63 | +0.80% | -0.16% | -4.11% |
+| NVDA | 136.73 | +10.91% | +8.89% | -12.05% |
+| AVGO | 384.24 | +6.53% | +19.09% | +12.48% |
+| PLTR | 192.99 | +5.48% | +6.70% | +23.27% |
+| GOOGL | 278.05 | +4.53% | +2.23% | -0.77% |
+| META | 708.32 | +4.49% | +9.08% | +14.45% |
+| MSFT | 440.51 | +4.31% | -0.25% | -12.98% |
+| AMZN | 259.97 | +3.87% | +4.03% | +0.81% |
+| TSLA | 376.91 | +3.67% | +8.35% | -0.84% |
+| JPM | 301.22 | +3.15% | -0.65% | -8.71% |
+| XOM | 150.06 | +2.15% | -6.80% | -10.26% |
+| AAPL | 329.35 | +0.85% | -3.54% | -6.41% |
+| BRK-B | 562.73 | +0.82% | -0.15% | -4.10% |
 
-**Top gainers:** AGLT +23.39% · MRNA +22.28% · BMNR +15.23% · KMX +14.23% · ALAB +14.13% · CRDO +13.50% · SITM +13.67% · PENG +12.46%
-**Top losers:** GRAL -8.57% · FA -6.55% · WIX -5.64% · JBS -4.86% · SPOT -4.93% · HNI -4.39% · PPC -4.14% · UNFI -3.60%
-**Most active:** NVDA +10.50% · ANT +3.04% · SNDK +5.73% · IREN +9.32% · SPCX +2.26% · CIFR +12.22% · INTC +8.11% · CRWV +7.99%
+**Top gainers:** MRNA +21.94% · AGLT +21.43% · BMNR +15.10% · ALAB +14.56% · KMX +14.76% · SITM +13.80% · CRDO +13.77% · PENG +12.73%
+**Top losers:** GRAL -8.25% · FA -6.41% · WIX -5.95% · JBS -4.99% · SPOT -4.90% · HNI -4.42% · PPC -4.15% · HTHT -3.90%
+**Most active:** NVDA +10.91% · ANT +3.93% · SNDK +5.84% · IREN +8.91% · SPCX +2.38% · CIFR +11.15% · INTC +8.14% · CRWV +8.08%
 
-## 🟢 Insider Buys (1 new, 20 filings checked)
+## 🟢 Insider Buys (1 new, 27 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [TFSL](https://www.sec.gov/Archives/edgar/data/1936663/000193666326000012/0001936663-26-000012-index.htm) | Weir Daniel F | Director | $231.16K | 5.1 | +33.0% | 2026-12-15 |
@@ -142,8 +142,13 @@ Total market value $1.74T (+3.75%); Bitcoin share 53.4%; Fear & Greed index 8, e
 | Mark Messmer (IN08) | [SVBT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf) | SELL | $1,001 - $15,000 | 2026-11-20 | Self |
 
 ## 📰 Headlines
-- [Schwab takes 'thinkorswim' desktop offline after finding activity warranting review](https://seekingalpha.com/news/4683996-schwab-takes-thinkorswim-desktop-offline-after-finding-activity-warranting-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Beyond Meat falls amid short pitch from Fugazi Research](https://seekingalpha.com/news/4683985-beyond-meat-falls-amid-short-pitch-from-fugazi-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corning climbs 6% amid broad market rally](https://seekingalpha.com/news/4684006-corning-climbs-6-percent-amid-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Microsoft Copilot growth slowed sharply in September quarter: report](https://seekingalpha.com/news/4684007-microsoft-copilot-growth-slowed-sharply-in-september-quarter-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NXP Semiconductors climbs 6%; Roth Capital Partners started coverage with Buy](https://seekingalpha.com/news/4684005-nxp-semiconductors-climbs-6-roth-capital-partners-started-coverage-with-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Akamai downgraded to Sector Weight over uncertainty in cloud infrastructure business: KeyBanc](https://seekingalpha.com/news/4684002-akamai-downgraded-to-sector-weight-over-uncertainty-in-cloud-infrastructure-business-keybanc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NANO Nuclear reports $563M cash position, eyes 2027 NRC construction approval](https://seekingalpha.com/news/4684001-nano-nuclear-reports-563m-cash-position-eyes-2027-nrc-construction-approval?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [General Mills outlines $3b cost-savings plan through fiscal '30 as McNabb targets a return to profitable growth](https://seekingalpha.com/news/4684009-general-mills-outlines-3b-cost-savings-plan-through-fiscal-30-as-mcnabb-targets-a-return-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FactSet outlines path to 36%+ adjusted operating margin by fiscal 2029 as MCP adoption rises above 800 clients](https://seekingalpha.com/news/4684008-factset-outlines-path-to-36-percent-adjusted-operating-margin-by-fiscal-2029-as-mcp-adoption?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
