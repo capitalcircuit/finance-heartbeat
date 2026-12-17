@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 12:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. index futures: S&P 500 +0.60%, Nasdaq 100 +1.10% and Dow +0.21%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−2.07%) to Taiwan TAIEX (+3.61%).
+U.S. index futures: S&P 500 +0.62%, Nasdaq 100 +1.11% and Dow +0.24%. In Asia, 4 of 8 indexes are higher, from Hong Kong Hang Seng (−1.96%) to Taiwan TAIEX (+3.61%).
 
 **Asia**
-Japan Nikkei 225 +2.80%; Hong Kong Hang Seng −2.07%; China Shanghai Composite −0.36%; China Shenzhen Component +0.93%; South Korea KOSPI +1.79%; Taiwan TAIEX +3.61%; Australia ASX 200 −1.59%; India Sensex −0.22%.
+Japan Nikkei 225 +2.76%; Hong Kong Hang Seng −1.96%; China Shanghai Composite −0.37%; China Shenzhen Component +0.87%; South Korea KOSPI +1.95%; Taiwan TAIEX +3.61%; Australia ASX 200 −1.59%; India Sensex −0.26%.
 
 **Europe**
 Euro Stoxx 50 −0.99%; Germany DAX −2.11%; UK FTSE 100 −2.43%; France CAC 40 −2.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.714 (+0.06%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.94 (+2.04%); Gold 3,695.00 (+1.54%); 10-year Treasury yield 4.89%.
+Dollar-yen (USD/JPY) 162.10 (−0.03%); Dollar-yuan (USD/CNY) 6.714 (+0.06%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 79.98 (+2.09%); Gold 3,696.60 (+1.59%); 10-year Treasury yield 4.89%.
 
 **Headlines**
 Japan & Asia: Google to pay $1 billion and let U.S. schools limit AI in searches
@@ -21,7 +21,7 @@ Global: Small businesses are betting against their own losses. Here’s how it c
 Europe: Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks
 
 **Crypto**
-Bitcoin $45,065 (+0.36% in 24h, −30.8% in 30 days); Ether $1,403 (−0.38% in 24h, −23.8% in 30 days).
+Bitcoin $44,961 (+0.39% in 24h, −30.8% in 30 days); Ether $1,401 (−0.42% in 24h, −23.8% in 30 days).
 Total market value $1.69T (−2.85%); Bitcoin share 53.4%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 **Watch next**
@@ -38,10 +38,9 @@ Total market value $1.69T (−2.85%); Bitcoin share 53.4%; Fear & Greed index 8,
 | Russell 2000 | 2,606.77 | +0.82% | -4.68% | -4.96% |
 | VIX | 23.77 | -6.42% | +14.66% | -6.64% |
 | 10Y Yield | 4.89 | +1.16% | -0.85% | -4.41% |
-| Dollar Index | 106.50 | -0.12% | +0.78% | +2.90% |
-| Gold | 3,695.60 | +1.56% | -1.34% | -4.36% |
-| Oil (WTI) | 79.94 | +2.04% | -2.41% | -7.06% |
-| Bitcoin | 45,065.00 | +0.36% | -4.18% | -30.66% |
+| Dollar Index | 106.49 | -0.12% | +0.78% | +2.90% |
+| Oil (WTI) | 79.96 | +2.07% | -2.38% | -7.03% |
+| Bitcoin | 44,961.00 | +0.39% | -4.28% | -30.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +129,9 @@ _No new open-market insider buys above threshold._
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+
+## 📰 Headlines
+- [Australia’s consumer inflation expectations eased to 4.8% in December](https://seekingalpha.com/news/4683637-australia-s-consumer-inflation-expectations-eased-to-4_8-percent-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
