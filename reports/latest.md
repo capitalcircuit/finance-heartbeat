@@ -1,20 +1,20 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:19 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 1:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-The S&P 500 is up 2.99% at 7,182.53, with 406 of 503 stocks higher. Information Technology leads (+4.13%) and Consumer Staples lags (+0.15%).
+The S&P 500 is up 3.00% at 7,183.59, with 410 of 503 stocks higher. Information Technology leads (+4.28%) and Consumer Staples lags (+0.17%).
 
 **Market**
-Nasdaq +3.90%, Dow +2.05% and Russell 2000 +2.21%. 10-year Treasury yield 4.98%, up 8 bp; dollar index 106.18 (−0.41%); gold 3,733.00 (+2.59%); WTI crude 80.73 (+3.05%).
-The outlier across assets is Bitcoin: +8.96%, a 2.6 standard deviation move.
+Nasdaq +3.93%, Dow +2.06% and Russell 2000 +2.23%. 10-year Treasury yield 4.98%, up 9 bp; dollar index 106.18 (−0.42%); gold 3,735.10 (+2.65%); WTI crude 80.81 (+3.15%).
+The outlier across assets is Bitcoin: +8.37%, a 2.5 standard deviation move.
 
 **Volatility**
-VIX 20.58 (−13.42%), below the S&P 500's 20-day realized volatility of 30.3%. The S&P 500 ETF (SPY) is 2.2% below its 200-day average; 2-day RSI 87.
+VIX 20.56 (−13.50%), below the S&P 500's 20-day realized volatility of 30.3%. The S&P 500 ETF (SPY) is 2.2% below its 200-day average; 2-day RSI 87.
 
 **Movers**
-Up: MRNA +20.66% (earnings or outlook news); NVDA +11.62% (with other chipmakers); BE +11.15% (an analyst rating change); MPWR +10.04% (with other information technology stocks).
-Down: STLD −3.22% (earnings or outlook news); IT −3.11%; GDDY −2.84% (with other information technology stocks); NDSN −2.70%.
+Up: MRNA +20.00% (earnings or outlook news); NVDA +11.84% (with other chipmakers); BE +11.67% (an analyst rating change); MPWR +10.61% (with other information technology stocks).
+Down: STLD −3.76% (earnings or outlook news); IT −3.34%; ACN −2.88% (with other information technology stocks); GDDY −2.75% (with other information technology stocks).
 Heaviest volume against normal: MRNA 3.0×.
 
 **Filings**
@@ -23,44 +23,44 @@ Largest insider purchases, 30 days: RBCAA, $46.35M; KNOP, $34.86M.
 Congress purchases by more than one member, 90 days: MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Crypto**
-Bitcoin $46,346 (+8.96% in 24h, −27.5% in 30 days); Ether $1,489 (+13.29% in 24h, −16.1% in 30 days).
+Bitcoin $46,186 (+8.37% in 24h, −27.5% in 30 days); Ether $1,484 (+12.51% in 24h, −16.1% in 30 days).
 Total market value $1.74T (+4.18%); Bitcoin share 53.5%; Fear & Greed index 8, extreme fear (6 a day earlier).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,182.53 | +2.99% | +1.93% | -2.15% |
-| Nasdaq | 24,364.13 | +3.90% | +4.41% | +0.15% |
-| Dow | 48,896.51 | +2.05% | -0.51% | -3.67% |
-| Russell 2000 | 2,664.41 | +2.21% | +0.43% | -1.39% |
-| VIX | 20.58 | -13.42% | -21.54% | -16.21% |
-| 10Y Yield | 4.98 | +1.72% | +1.01% | -2.43% |
-| Dollar Index | 106.18 | -0.41% | +0.48% | +2.60% |
-| Gold | 3,733.00 | +2.59% | -0.34% | -3.40% |
-| Oil (WTI) | 80.73 | +3.05% | -1.44% | -6.14% |
-| Bitcoin | 46,346.00 | +8.96% | -2.72% | -28.65% |
+| S&P 500 | 7,183.59 | +3.00% | +1.94% | -2.14% |
+| Nasdaq | 24,370.53 | +3.93% | +4.44% | +0.17% |
+| Dow | 48,904.97 | +2.06% | -0.50% | -3.65% |
+| Russell 2000 | 2,664.79 | +2.23% | +0.44% | -1.37% |
+| VIX | 20.56 | -13.50% | -21.62% | -16.29% |
+| 10Y Yield | 4.98 | +1.76% | +1.05% | -2.39% |
+| Dollar Index | 106.18 | -0.42% | +0.48% | +2.60% |
+| Gold | 3,735.10 | +2.65% | -0.29% | -3.34% |
+| Oil (WTI) | 80.81 | +3.15% | -1.34% | -6.05% |
+| Bitcoin | 46,186.00 | +8.37% | -3.07% | -28.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.65 | +11.65% | +9.62% | -11.46% |
-| AVGO | 384.64 | +6.64% | +19.21% | +12.60% |
-| PLTR | 193.16 | +5.57% | +6.79% | +23.38% |
-| GOOGL | 278.50 | +4.70% | +2.40% | -0.60% |
-| MSFT | 441.37 | +4.52% | -0.05% | -12.81% |
-| META | 708.33 | +4.49% | +9.08% | +14.46% |
+| NVDA | 137.85 | +11.82% | +9.78% | -11.32% |
+| AVGO | 385.57 | +6.90% | +19.50% | +12.87% |
+| PLTR | 193.19 | +5.59% | +6.81% | +23.40% |
+| GOOGL | 278.50 | +4.70% | +2.40% | -0.61% |
+| META | 707.67 | +4.39% | +8.98% | +14.35% |
+| MSFT | 440.64 | +4.35% | -0.22% | -12.96% |
 | TSLA | 377.15 | +3.74% | +8.42% | -0.78% |
-| AMZN | 259.49 | +3.67% | +3.84% | +0.62% |
-| JPM | 301.21 | +3.15% | -0.65% | -8.71% |
-| XOM | 149.99 | +2.10% | -6.84% | -10.30% |
-| BRK-B | 564.09 | +1.06% | +0.09% | -3.86% |
-| AAPL | 329.84 | +1.00% | -3.39% | -6.27% |
+| AMZN | 259.00 | +3.48% | +3.65% | +0.43% |
+| JPM | 301.28 | +3.17% | -0.63% | -8.69% |
+| XOM | 149.69 | +1.90% | -7.03% | -10.48% |
+| BRK-B | 563.93 | +1.03% | +0.07% | -3.89% |
+| AAPL | 329.63 | +0.94% | -3.46% | -6.33% |
 
-**Top gainers:** MRNA +20.89% · AGLT +21.40% · BMNR +15.43% · KMX +14.64% · ALAB +13.99% · SITM +13.83% · CRDO +13.35% · PENG +12.54%
-**Top losers:** GRAL -8.48% · FA -6.07% · WIX -5.72% · PPC -5.86% · JBS -5.20% · SPOT -4.24% · HTHT -3.92% · HNI -4.01%
-**Most active:** NVDA +11.65% · ANT +3.05% · SNDK +6.31% · IREN +10.41% · SPCX +2.34% · CIFR +12.67% · INTC +7.73% · CRWV +8.64%
+**Top gainers:** AGLT +22.37% · MRNA +19.89% · BMNR +14.82% · KMX +14.70% · ALAB +14.26% · SITM +14.33% · CRDO +13.64% · PENG +13.47%
+**Top losers:** GRAL -8.72% · FA -6.01% · PPC -5.87% · WIX -5.67% · JBS -5.31% · SPOT -4.55% · STLD -3.70% · HTHT -3.90%
+**Most active:** NVDA +11.82% · ANT +3.27% · SNDK +6.23% · IREN +9.85% · SPCX +2.38% · CIFR +12.06% · INTC +7.96% · CRWV +8.72%
 
-## 🟢 Insider Buys (1 new, 17 filings checked)
+## 🟢 Insider Buys (1 new, 19 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [VDTA](https://www.sec.gov/Archives/edgar/data/2116336/000211633626000004/0002116336-26-000004-index.htm) | Soni Deven | 10% Owner, Chairman, President and CEO, Director | $251.00K | 4.9 | +3.2% | 2026-11-02 |
@@ -135,13 +135,10 @@ Total market value $1.74T (+4.18%); Bitcoin share 53.5%; Fear & Greed index 8, e
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Lowe's plans to act as a venture capitalist for start-ups in its industry](https://seekingalpha.com/news/4683329-lowes-plans-to-act-as-a-venture-capitalist-for-start-ups-in-its-industry?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Veraxa Biotech AG gains 14% amid first-half earnings report](https://seekingalpha.com/news/4684013-veraxa-biotech-ag-gains-14-amid-first-half-earnings-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [FCC eases broadcast ownership rules in media review](https://seekingalpha.com/news/4684004-fcc-eases-broadcast-ownership-rules-in-media-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AI boom reaches peak in 2026; payroll numbers above 100K are gone – JPMorgan](https://seekingalpha.com/news/4684016-ai-boom-reaches-peak-in-2026-payroll-numbers-above-100k-are-gone-jpmorgan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Boeing’s Starliner targets January launch as NASA begins flight readiness reviews](https://seekingalpha.com/news/4684014-boeing-s-starliner-targets-january-launch-as-nasa-begins-flight-readiness-reviews?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Coinbase Global climbs 7% as broader market rally lifts shares after recent losses](https://seekingalpha.com/news/4684011-coinbase-global-climbs-7-percent-as-broader-market-rally-lifts-shares-after-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch](https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html)
-- [State Department takes some systems offline after potential security incident: report](https://seekingalpha.com/news/4684010-state-department-takes-some-systems-offline-after-potential-security-incident-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
