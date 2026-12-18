@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:03 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:13 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.44% · NQ −0.74% · YM −0.18%. In Asia, 7 of 7 indexes are higher, from South Korea KOSPI (+0.23%) to Taiwan TAIEX (+1.44%).
+U.S. equity futures: ES −0.49% · NQ −0.83% · YM −0.20%. In Asia, 7 of 7 indexes are higher, from South Korea KOSPI (+0.29%) to Taiwan TAIEX (+1.95%).
 
 **Asia**
-Japan Nikkei 225 +1.18%; Hong Kong Hang Seng +1.11%; China Shanghai Composite +0.50%; China Shenzhen Component +0.49%; South Korea KOSPI +0.23%; Taiwan TAIEX +1.44%; Australia ASX 200 +0.57%.
+Japan Nikkei 225 +1.29%; Hong Kong Hang Seng +1.18%; China Shanghai Composite +0.58%; China Shenzhen Component +0.69%; South Korea KOSPI +0.29%; Taiwan TAIEX +1.95%; Australia ASX 200 +0.57%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.22 (−0.15%); Dollar-yuan (USD/CNY) 6.708 (+0.15%); Euro (EUR/USD) 1.074 (+0.05%); Oil (WTI) 80.70 (−0.26%); Gold 3,728.40 (−0.17%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.11 (−0.22%); Dollar-yuan (USD/CNY) 6.708 (+0.16%); Euro (EUR/USD) 1.074 (+0.09%); Oil (WTI) 80.66 (−0.31%); Gold 3,720.10 (−0.39%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Micron's beat-and-raise wasn't enough. What's hitting the stock and how 
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,119 (+0.50% 24h, −30.2% 30d) · ETH $1,446 (+4.05% 24h, −20.4% 30d).
-Total mkt cap $1.70T (−0.79%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,947 (+0.18% 24h, −30.2% 30d) · ETH $1,442 (+3.75% 24h, −20.4% 30d).
+Total mkt cap $1.70T (−2.26%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.70T (−0.79%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.96 | -0.62% | +0.27% | +2.38% |
-| Gold | 3,726.00 | +2.40% | -0.53% | -3.58% |
-| Oil (WTI) | 80.67 | +2.97% | -1.51% | -6.21% |
-| Bitcoin | 45,119.00 | +0.50% | -5.28% | -30.52% |
+| Dollar Index | 105.93 | -0.65% | +0.24% | +2.35% |
+| Gold | 3,726.70 | +2.42% | -0.51% | -3.56% |
+| Oil (WTI) | 80.73 | +3.05% | -1.44% | -6.14% |
+| Bitcoin | 44,947.00 | +0.18% | -5.55% | -30.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,8 +58,12 @@ Total mkt cap $1.70T (−0.79%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 23 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [TMCR](https://www.sec.gov/Archives/edgar/data/2122616/000110465926138682/0001104659-26-138682-index.htm) | Paes-Braga Brian | 10% Owner, Chairman & CEO, Director | $210.76K | 4.8 |  | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -133,8 +137,7 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Activist Elliott increasing pressure on PepsiCo - WSJ](https://seekingalpha.com/news/4684179-activist-elliott-increasing-pressure-on-pepsico-wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it](https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html)
+- [Micron expects low-20% bit growth through 2028 while guiding flat 87% margins amid fab start-up costs](https://seekingalpha.com/news/4684181-micron-expects-lowminus-20-percent-bit-growth-through-2028-while-guiding-flat-87-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
