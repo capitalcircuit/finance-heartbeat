@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:59 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:12 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.41% · NQ −0.88% · YM −0.08%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.13%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.38% · NQ −0.87% · YM −0.04%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.38%) to Taiwan TAIEX (+4.12%).
 
 **Asia**
-Japan Nikkei 225 +1.09%; Hong Kong Hang Seng +0.45%; China Shanghai Composite +0.11%; China Shenzhen Component −0.05%; South Korea KOSPI +0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.67%; India Sensex −0.13%.
+Japan Nikkei 225 +1.21%; Hong Kong Hang Seng +0.32%; China Shanghai Composite −0.16%; China Shenzhen Component −0.38%; South Korea KOSPI +0.17%; Taiwan TAIEX +4.12%; Australia ASX 200 +0.72%; India Sensex −0.07%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.00 (−0.28%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.073 (+0.02%); Oil (WTI) 80.56 (−0.43%); Gold 3,689.80 (−1.20%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.00 (−0.28%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.073 (+0.03%); Oil (WTI) 80.53 (−0.47%); Gold 3,691.20 (−1.16%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,8 +21,8 @@ Global: How managers can coach their teams as AI changes the job
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,573 (−0.90% 24h, −30.4% 30d) · ETH $1,424 (+2.09% 24h, −20.8% 30d).
-Total mkt cap $1.69T (−3.15%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,498 (−1.03% 24h, −30.8% 30d) · ETH $1,424 (+2.10% 24h, −21.0% 30d).
+Total mkt cap $1.69T (−3.07%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−3.15%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.98 | -0.60% | +0.30% | +2.41% |
-| Gold | 3,689.50 | +1.39% | -1.50% | -4.52% |
-| Oil (WTI) | 80.52 | +2.78% | -1.70% | -6.38% |
-| Bitcoin | 44,573.00 | -0.90% | -6.37% | -31.32% |
+| Dollar Index | 105.98 | -0.07% | +0.44% | +2.04% |
+| Gold | 3,688.60 | -1.23% | -1.47% | -1.42% |
+| Oil (WTI) | 80.54 | -1.19% | +4.33% | -3.27% |
+| Bitcoin | 44,498.00 | -1.03% | -6.51% | -31.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,8 +134,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Chimera Investment slashes dividend by 33.3% to $0.30 a share](https://seekingalpha.com/news/4684187-chimera-investment-slashes-dividend-by-333-to-030-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [NXG Cushing Midstream Energy Fund declares $1.38 special dividend](https://seekingalpha.com/news/4684186-nxg-cushing-midstream-energy-fund-declares-138-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [How managers can coach their teams as AI changes the job](https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html)
+- [Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear](https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html)
+- [Friday’s Economic Calendar](https://seekingalpha.com/news/4683833-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
