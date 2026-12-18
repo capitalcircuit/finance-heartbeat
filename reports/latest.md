@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:37 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:48 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,10 +24,6 @@ Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52
 Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
-**Digital assets**
-BTC $45,752 (+1.95% 24h, −26.6% 30d) · ETH $1,516 (+5.21% 24h, −13.8% 30d).
-Total mkt cap $1.73T (−2.61%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
-
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
@@ -40,7 +36,7 @@ Total mkt cap $1.73T (−2.61%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 45,752.00 | +1.95% | -3.73% | -27.27% |
+| Bitcoin | 45,755.49 | +2.20% | -3.85% | -27.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +57,7 @@ Total mkt cap $1.73T (−2.61%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
 
-## 🟢 Insider Buys (1 new, 22 filings checked)
+## 🟢 Insider Buys (1 new, 29 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [DSM](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000555/0001510281-26-000555-index.htm) | Saba Capital Management, L.P. | 10% Owner | $1.14M | 1.6 | +3.8% | 2026-12-17 |
@@ -146,8 +142,6 @@ Total mkt cap $1.73T (−2.61%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 
 ## 📰 Headlines
 - [U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid](https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html)
-- [Jim Cramer’s guide to investing: two lessons every investor should learn](https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html)
-- [Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion](https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
