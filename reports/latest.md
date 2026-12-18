@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:55 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:05 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.17% · NQ −0.44% · YM +0.10% · RTY +0.07%. Largest SPX constituent move pre-market: MU −5.89%.
+U.S. equity futures: ES −0.24% · NQ −0.50% · YM +0.03% · RTY +0.00%. Largest SPX constituent move pre-market: MU −6.25%.
 
 **Movers**
-Up: DRI +3.08%; TRGP +3.02%; PNW +2.72%; PANW +2.48%; CRWD +2.08%; ACN +1.71%.
-Down: MU −5.89%; SNDK −5.58%; COIN −3.80%; DELL −3.47%; NKE −3.11%; HOOD −3.08%.
+Up: DRI +4.80%; PANW +2.41%; PNW +2.23%; CRWD +2.03%; ACN +1.83%; ADP +1.60%.
+Down: MU −6.25%; SNDK −5.83%; COIN −3.95%; DELL −3.62%; NKE −3.25%; HOOD −3.16%.
 
 **Macro**
-Oil (WTI) 80.28 (−0.78%); Gold 3,675.40 (−1.59%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
+Oil (WTI) 80.34 (−0.70%); Gold 3,676.40 (−1.56%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.67%; Germany DAX +0.71%; UK FTSE 100 +0.41%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.61%; Germany DAX +0.66%; UK FTSE 100 +0.39%.
 
 **Crypto**
-BTC $44,360 (−2.79% 24h, −30.8% 30d) · ETH $1,434 (−0.46% 24h, −20.3% 30d).
-Total mkt cap $1.66T (−6.20%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,285 (−2.79% 24h, −31.0% 30d) · ETH $1,432 (−0.69% 24h, −20.5% 30d).
+Total mkt cap $1.65T (−6.25%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -28,10 +28,10 @@ Total mkt cap $1.66T (−6.20%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.73 | +1.72% | -10.84% | -27.11% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.12 | +0.07% | +0.58% | +2.18% |
-| Gold | 3,676.30 | -1.56% | -1.80% | -1.75% |
-| Oil (WTI) | 80.34 | -1.44% | +4.07% | -3.51% |
-| Bitcoin | 44,360.00 | -2.79% | -6.98% | -29.72% |
+| Dollar Index | 106.17 | +0.11% | +0.63% | +2.23% |
+| Gold | 3,674.00 | -1.62% | -1.86% | -1.81% |
+| Oil (WTI) | 80.33 | -1.45% | +4.05% | -3.52% |
+| Bitcoin | 44,285.00 | -2.79% | -7.00% | -29.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,9 +51,9 @@ Total mkt cap $1.66T (−6.20%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,14 +129,15 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Dividend Roundup: Oracle, Caterpillar, AT&T, Broadcom, and more](https://seekingalpha.com/news/4684262-dividend-roundup-oracle-caterpillar-att-broadcom-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Principal Financial CEO sees AI usage in early December security incident - report](https://seekingalpha.com/news/4684360-principal-financial-ceo-sees-ai-usage-in-early-december-security-incident---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Arrowhead bid to expand Redemplo label accepted for U.S. priority review](https://seekingalpha.com/news/4684370-arrowhead-redemplo-label-expansion-under-fda-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sharon AI secures $400M from Brookfield to fund 68K NVIDIA GPU rollouts](https://seekingalpha.com/news/4684369-sharon-ai-secures-400m-from-brookfield-to-fund-68k-nvidia-gpu-rollouts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Darden Restaurants’ sales rise 6% as Olive Garden bounces back](https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html)
+- [Micron dips on guidance: What Wall Street's saying](https://seekingalpha.com/news/4684349-micron-dips-on-guidance-what-wall-streets-saying?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [IREN secures base load classification for 3.2 GW of Texas projects](https://seekingalpha.com/news/4684362-iren-secures-base-load-classification-for-32-gw-of-texas-projects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [CytoSorbents regains Nasdaq compliance](https://seekingalpha.com/news/4684361-cytosorbents-regains-nasdaq-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Impala Platinum to buy Sibanye-Stillwater's 50% stake in Zimbabwe JV for $220M](https://seekingalpha.com/news/4684358-impala-platinum-to-buy-sibanye-stillwaters-50-stake-in-zimbabwe-jv-for-220m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand](https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html)
-- [Olive Garden strikes a landmark delivery partnership with Uber](https://seekingalpha.com/news/4684356-olive-garden-strikes-a-landmark-delivery-partnership-with-uber?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project](https://seekingalpha.com/news/4684350-jpmorgan-bank-of-america-help-finance-21b-japan-backed-us-chip-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ATS Corp. sets buyback plan](https://seekingalpha.com/news/4684351-ats-corp-sets-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The ‘leading indicator of leading indicators’ is flashing warning signs about profit growth next year](https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
