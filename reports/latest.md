@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:21 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:34 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.39% · NQ −0.60% · YM −0.18%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.36% · NQ −0.65% · YM −0.08%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.30%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.33%.
 
 **Europe**
-Euro Stoxx 50 −0.15%; Germany DAX +0.02%; UK FTSE 100 −0.03%; France CAC 40 −0.14%.
+Euro Stoxx 50 −0.04%; Germany DAX +0.10%; UK FTSE 100 +0.10%; France CAC 40 −0.01%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.27 (−0.11%); Dollar-yuan (USD/CNY) 6.702 (+0.07%); Euro (EUR/USD) 1.072 (−0.06%); Oil (WTI) 80.38 (−0.66%); Gold 3,689.40 (−1.21%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.33 (−0.08%); Dollar-yuan (USD/CNY) 6.704 (+0.09%); Euro (EUR/USD) 1.072 (−0.11%); Oil (WTI) 80.24 (−0.83%); Gold 3,687.60 (−1.26%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
-China: From bullish bets to brutal losses: 5 figures that caught investors’ eyes
+China: How China’s exporters can turn foreign rivals into customers
 Global: CD sales are surging — here's why Gen Z are driving a physical music revival
-Europe: Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed
+Europe: Grand Theft Auto VI release boosts UK retail sales
 
 **Crypto**
-BTC $44,731 (−0.89% 24h, −30.7% 30d) · ETH $1,429 (+1.65% 24h, −21.0% 30d).
-Total mkt cap $1.69T (−3.28%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,601 (−1.18% 24h, −30.7% 30d) · ETH $1,430 (+1.62% 24h, −21.0% 30d).
+Total mkt cap $1.69T (−3.45%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−3.28%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.38 | -14.26% | -22.30% | -17.02% |
+| VIX | 21.15 | +3.78% | -9.03% | -25.63% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.08 | +0.03% | +0.54% | +2.14% |
-| Gold | 3,690.40 | -1.18% | -1.42% | -1.38% |
-| Oil (WTI) | 80.45 | -1.30% | +4.21% | -3.37% |
-| Bitcoin | 44,731.00 | -0.89% | -5.94% | -28.94% |
+| Gold | 3,688.90 | -1.22% | -1.46% | -1.42% |
+| Oil (WTI) | 80.26 | -1.53% | +3.96% | -3.60% |
+| Bitcoin | 44,601.00 | -1.18% | -6.29% | -29.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
