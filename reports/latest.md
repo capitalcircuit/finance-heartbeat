@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:20 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:33 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.10% · NQ −0.26% · YM +0.11% · RTY +0.11%. Largest SPX constituent move pre-market: MU −4.94%.
+U.S. equity futures: ES −0.07% · NQ −0.26% · YM +0.14% · RTY +0.15%. Largest SPX constituent move pre-market: MU −5.50%.
 
 **Movers**
-Up: PANW +3.09%; CRWD +2.45%; MRNA +2.42%; ACN +1.71%; PPG +1.54%.
-Down: MU −4.94%; SNDK −4.84%; COIN −3.24%; DELL −3.11%; HOOD −2.61%; P −2.53%.
+Up: PANW +2.68%; DRI +2.65%; CRWD +2.58%; MRNA +2.25%; FTNT +1.92%; ACN +1.79%.
+Down: MU −5.50%; SNDK −5.41%; COIN −3.41%; DELL −3.33%; NKE −3.30%; INTC −2.87%.
 
 **Macro**
-Oil (WTI) 80.12 (−0.98%); Gold 3,675.50 (−1.58%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
+Oil (WTI) 80.15 (−0.94%); Gold 3,673.90 (−1.63%); 10-year Treasury yield 4.97%; Dollar index 106.16 (+0.11%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.70%; Germany DAX +0.75%; UK FTSE 100 +0.45%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.68%; Germany DAX +0.73%; UK FTSE 100 +0.38%.
 
 **Crypto**
-BTC $44,499 (−2.65% 24h, −30.8% 30d) · ETH $1,440 (+0.04% 24h, −20.3% 30d).
-Total mkt cap $1.66T (−6.03%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,437 (−3.03% 24h, −30.8% 30d) · ETH $1,437 (−0.40% 24h, −20.3% 30d).
+Total mkt cap $1.66T (−6.01%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -25,12 +25,12 @@ Total mkt cap $1.66T (−6.03%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.71 | +1.62% | -10.92% | -27.18% |
+| VIX | 20.70 | +1.57% | -10.97% | -27.22% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.12 | +0.06% | +0.58% | +2.17% |
-| Gold | 3,672.40 | -1.67% | -1.90% | -1.86% |
-| Oil (WTI) | 80.10 | -1.73% | +3.76% | -3.80% |
-| Bitcoin | 44,499.00 | -2.65% | -6.54% | -29.40% |
+| Dollar Index | 106.13 | +0.07% | +0.59% | +2.18% |
+| Gold | 3,674.20 | -1.62% | -1.86% | -1.81% |
+| Oil (WTI) | 80.19 | -1.62% | +3.87% | -3.69% |
+| Bitcoin | 44,437.00 | -3.03% | -6.72% | -29.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,15 +52,8 @@ Total mkt cap $1.66T (−6.03%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (4 new, 24 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [SPTX](https://www.sec.gov/Archives/edgar/data/2042347/000119312526502104/0001193125-26-502104-index.htm) | Torres Denice | Director | $49.99K | 3.7 | +55.5% | 2026-05-04 |
-| [SPTX](https://www.sec.gov/Archives/edgar/data/2127496/000119312526502097/0001193125-26-502097-index.htm) | Gladstein Lana | General Counsel | $200.00K | 3.3 | +33.2% | 2026-05-04 |
-| [SPTX](https://www.sec.gov/Archives/edgar/data/2042347/000119312526502099/0001193125-26-502099-index.htm) | Peterson Sandra E | Director | $299.99K | 2.5 |  | 2026-05-04 |
-| [SPTX](https://www.sec.gov/Archives/edgar/data/2042347/000119312526502102/0001193125-26-502102-index.htm) | Hombach Robert J. | Director | $249.98K | 2.4 |  | 2026-05-04 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 8 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -135,18 +128,14 @@ Total mkt cap $1.66T (−6.03%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [AMG names Jeffrey W. Parker CFO, succeeding Dava E. Ritchea](https://seekingalpha.com/news/4684348-amg-names-jeffrey-w-parker-cfo-succeeding-dava-e-ritchea?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Genuine Parts faces tougher 2027 outlook as JPMorgan downgrades to Neutral](https://seekingalpha.com/news/4684330-genuine-parts-faces-tougher-2027-outlook-as-jpmorgan-downgrades-to-neutral?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Keurig Dr Pepper lands a bull rating from BTIG on beverage value unlock potential](https://seekingalpha.com/news/4684347-keurig-dr-pepper-lands-a-bull-rating-from-btig-on-beverage-value-unlock-potential?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron falls after solid results, buyback amid peak worries; files for mixed shelf](https://seekingalpha.com/news/4684291-micron-falls-after-solid-results-buyback-amid-peak-worries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hyperscale Data, Inc. 13% CUM RED PFD declares $0.2708 dividend](https://seekingalpha.com/news/4684357-hyperscale-data-inc-13-percent-cum-red-pfd-declares-0_2708-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vita Coco is called a beverage sector outperformer by BTIG](https://seekingalpha.com/news/4684352-vita-coco-is-called-a-beverage-sector-outperformer-by-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PermRock Royalty Trust dividend declines by 7.1% to $0.0079](https://seekingalpha.com/news/4684355-permrock-royalty-trust-dividend-declines-by-71-to-00079?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Big Banc Split Corp - Preferred Shares declares CAD 0.0625 dividend](https://seekingalpha.com/news/4684354-big-banc-split-corp-preferred-shares-declares-cad-0_0625-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Big Banc Split Corp declares CAD 0.12 dividend](https://seekingalpha.com/news/4684353-big-banc-split-corp-declares-cad-0_12-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These 10 communication services stocks have outperformed in 2026, led by Anterix](https://seekingalpha.com/news/4684344-these-10-communication-services-stocks-have-outperformed-in-2026-led-by-anterix?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.](https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories)
-- [CNB Community Bancorp raises quarterly dividend by 3% and declares $0.20 special dividend](https://seekingalpha.com/news/4684346-cnb-community-bancorp-raises-quarterly-dividend-by-3-and-declares-020-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron offers year-end reassurance on AI buildout. But skepticism remains](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html)
-- [Bain-owned data centre to end Malaysia deal with Zenlayer amid U.S. chip curbs: report](https://seekingalpha.com/news/4684340-bain-owned-data-centre-to-end-malaysia-deal-with-zenlayer-amid-us-chip-curbs-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Darden Restaurants declares $1.62 dividend](https://seekingalpha.com/news/4684345-darden-restaurants-declares-162-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Winnebago Non-GAAP EPS of $0.22 misses by $0.11, revenue of $633.1M misses by $10.34M](https://seekingalpha.com/news/4684343-winnebago-non-gaap-eps-of-0_22-misses-by-0_11-revenue-of-633_1m-misses-by-10_34m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Airlines bet on the rich like never before to fuel profits for years to come](https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html)
-- [What’s next for Nvidia after Lutnick’s grilling in Congress](https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html)
-- [This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.](https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
