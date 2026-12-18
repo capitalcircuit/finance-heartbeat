@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:18 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:30 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.32% · NQ −0.54% · YM −0.09%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.20% · NQ −0.43% · YM +0.04%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.40%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.38%.
 
 **Europe**
-Euro Stoxx 50 +0.15%; Germany DAX +0.21%; UK FTSE 100 +0.10%; France CAC 40 +0.14%.
+Euro Stoxx 50 +0.30%; Germany DAX +0.37%; UK FTSE 100 +0.18%; France CAC 40 +0.24%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.42 (−0.02%); Dollar-yuan (USD/CNY) 6.704 (+0.10%); Euro (EUR/USD) 1.072 (−0.08%); Oil (WTI) 80.01 (−1.11%); Gold 3,672.90 (−1.65%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.37 (−0.05%); Dollar-yuan (USD/CNY) 6.704 (+0.09%); Euro (EUR/USD) 1.072 (−0.06%); Oil (WTI) 79.93 (−1.21%); Gold 3,671.70 (−1.68%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,8 +21,8 @@ Global: CD sales are surging — here's why Gen Z are driving a physical music r
 Europe: Grand Theft Auto VI release boosts UK retail sales
 
 **Crypto**
-BTC $44,595 (−0.62% 24h, −31.1% 30d) · ETH $1,429 (+1.82% 24h, −21.1% 30d).
-Total mkt cap $1.69T (−3.16%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,584 (−0.78% 24h, −31.1% 30d) · ETH $1,431 (+1.38% 24h, −21.1% 30d).
+Total mkt cap $1.69T (−3.22%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−3.16%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.95 | +2.80% | -9.89% | -26.34% |
+| VIX | 20.93 | +2.70% | -9.98% | -26.41% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.07 | +0.02% | +0.53% | +2.13% |
-| Gold | 3,672.10 | -1.67% | -1.91% | -1.87% |
-| Oil (WTI) | 79.96 | -1.90% | +3.58% | -3.96% |
-| Bitcoin | 44,595.00 | -0.62% | -6.36% | -29.25% |
+| Dollar Index | 106.11 | +0.05% | +0.57% | +2.16% |
+| Gold | 3,666.60 | -1.82% | -2.06% | -2.01% |
+| Oil (WTI) | 79.93 | -1.94% | +3.54% | -4.00% |
+| Bitcoin | 44,584.00 | -0.78% | -6.06% | -29.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.69T (−3.16%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -137,11 +137,6 @@ _No new open-market insider buys above threshold._
 - [Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade](https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories)
 - [Nasdaq futures fall as Micron earnings disappoint investors](https://seekingalpha.com/news/4684253-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares CMBS ETF declares monthly distribution of $0.1606](https://seekingalpha.com/news/4684261-ishares-cmbs-etf-declares-monthly-distribution-of-01606?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares AAA CLO Active ETF declares monthly distribution of $0.2404](https://seekingalpha.com/news/4684260-ishares-aaa-clo-active-etf-declares-monthly-distribution-of-02404?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tesla Cybercab crash: Police say robotaxi took 'evasive action'](https://seekingalpha.com/news/4684222-tesla-cybercab-crash-police-say-robotaxi-took-evasive-action?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares J.P. Morgan EM Corporate Bond ETF declares monthly distribution of $0.216309](https://seekingalpha.com/news/4684259-ishares-jp-morgan-em-corporate-bond-etf-declares-monthly-distribution-of-0216309?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Short-Term California Muni Active ETF declares monthly distribution of $0.1278](https://seekingalpha.com/news/4684258-ishares-short-term-california-muni-active-etf-declares-monthly-distribution-of-01278?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Total USD Fixed Income Market ETF declares monthly distribution of $0.2048](https://seekingalpha.com/news/4684257-ishares-total-usd-fixed-income-market-etf-declares-monthly-distribution-of-02048?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
