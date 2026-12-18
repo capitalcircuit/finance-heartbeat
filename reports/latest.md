@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:38 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:45 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.52% · NQ −0.95% · YM −0.20%. In Asia, 6 of 7 indexes are higher, from South Korea KOSPI (−0.12%) to Hong Kong Hang Seng (+1.10%).
+U.S. equity futures: ES −0.57% · NQ −1.05% · YM −0.21%. In Asia, 6 of 7 indexes are higher, from China Shenzhen Component (−0.06%) to Hong Kong Hang Seng (+1.03%).
 
 **Asia**
-Japan Nikkei 225 +0.95%; Hong Kong Hang Seng +1.10%; China Shanghai Composite +0.48%; China Shenzhen Component +0.26%; South Korea KOSPI −0.12%; Taiwan TAIEX +0.95%; Australia ASX 200 +0.66%.
+Japan Nikkei 225 +0.98%; Hong Kong Hang Seng +1.03%; China Shanghai Composite +0.29%; China Shenzhen Component −0.06%; South Korea KOSPI +0.14%; Taiwan TAIEX +0.94%; Australia ASX 200 +0.54%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.09 (−0.22%); Dollar-yuan (USD/CNY) 6.707 (+0.15%); Euro (EUR/USD) 1.074 (+0.05%); Oil (WTI) 80.63 (−0.35%); Gold 3,703.50 (−0.83%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.03 (−0.26%); Dollar-yuan (USD/CNY) 6.706 (+0.13%); Euro (EUR/USD) 1.074 (+0.05%); Oil (WTI) 80.54 (−0.46%); Gold 3,696.80 (−1.01%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Japan core inflation surges to highest in a year as markets brace for BO
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,424 (−0.97% 24h, −30.2% 30d) · ETH $1,422 (+2.13% 24h, −20.4% 30d).
-Total mkt cap $1.69T (−2.79%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,315 (−1.15% 24h, −30.2% 30d) · ETH $1,416 (+1.96% 24h, −20.4% 30d).
+Total mkt cap $1.69T (−3.12%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−2.79%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.94 | -0.64% | +0.26% | +2.37% |
-| Gold | 3,711.60 | +2.00% | -0.91% | -3.95% |
-| Oil (WTI) | 80.65 | +2.95% | -1.54% | -6.23% |
-| Bitcoin | 44,424.00 | -0.97% | -6.61% | -31.49% |
+| Dollar Index | 105.94 | -0.63% | +0.26% | +2.37% |
+| Gold | 3,700.70 | +1.70% | -1.20% | -4.23% |
+| Oil (WTI) | 80.62 | +2.91% | -1.57% | -6.27% |
+| Bitcoin | 44,315.00 | -1.15% | -6.89% | -31.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.69T (−2.79%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 12 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
