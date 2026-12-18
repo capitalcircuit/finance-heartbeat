@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:31 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:38 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.53% · NQ −0.95% · YM −0.21%. In Asia, 6 of 7 indexes are higher, from South Korea KOSPI (−0.09%) to Taiwan TAIEX (+1.37%).
+U.S. equity futures: ES −0.52% · NQ −0.95% · YM −0.20%. In Asia, 6 of 7 indexes are higher, from South Korea KOSPI (−0.12%) to Hong Kong Hang Seng (+1.10%).
 
 **Asia**
-Japan Nikkei 225 +0.96%; Hong Kong Hang Seng +1.16%; China Shanghai Composite +0.46%; China Shenzhen Component +0.25%; South Korea KOSPI −0.09%; Taiwan TAIEX +1.37%; Australia ASX 200 +0.60%.
+Japan Nikkei 225 +0.95%; Hong Kong Hang Seng +1.10%; China Shanghai Composite +0.48%; China Shenzhen Component +0.26%; South Korea KOSPI −0.12%; Taiwan TAIEX +0.95%; Australia ASX 200 +0.66%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Euro (EUR/USD) 1.074 (+0.06%); Oil (WTI) 80.67 (−0.30%); Gold 3,712.30 (−0.60%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.09 (−0.22%); Dollar-yuan (USD/CNY) 6.707 (+0.15%); Euro (EUR/USD) 1.074 (+0.05%); Oil (WTI) 80.63 (−0.35%); Gold 3,703.50 (−0.83%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,7 +21,7 @@ Global: Japan core inflation surges to highest in a year as markets brace for BO
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,640 (−0.25% 24h, −30.2% 30d) · ETH $1,430 (+3.04% 24h, −20.4% 30d).
+BTC $44,424 (−0.97% 24h, −30.2% 30d) · ETH $1,422 (+2.13% 24h, −20.4% 30d).
 Total mkt cap $1.69T (−2.79%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−2.79%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.92 | -0.65% | +0.24% | +2.35% |
-| Gold | 3,716.60 | +2.14% | -0.78% | -3.82% |
-| Oil (WTI) | 80.64 | +2.94% | -1.55% | -6.24% |
-| Bitcoin | 44,640.00 | -0.25% | -6.48% | -31.40% |
+| Dollar Index | 105.94 | -0.64% | +0.26% | +2.37% |
+| Gold | 3,711.60 | +2.00% | -0.91% | -3.95% |
+| Oil (WTI) | 80.65 | +2.95% | -1.54% | -6.23% |
+| Bitcoin | 44,424.00 | -0.97% | -6.61% | -31.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,20 +51,14 @@ Total mkt cap $1.69T (−2.79%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
 | JPM | 300.90 | +3.04% | -0.75% | -8.81% |
 | XOM | 150.13 | +2.20% | -6.76% | -10.21% |
-| BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
 | AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (2 new, 13 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [TMCR](https://www.sec.gov/Archives/edgar/data/2122768/000110465926138684/0001104659-26-138684-index.htm) | O'Neill Brian Thomas | Director | $54.61K | 4.7 | +8.5% | 2026-12-16 |
-| [NMM](https://www.sec.gov/Archives/edgar/data/1415921/000119312526501828/0001193125-26-501828-index.htm) | Frangou Angeliki ⓟ | 10% Owner, Director, See Remarks | $905.61K | 0.5 | +0.2% | 2026-12-15 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 6 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
