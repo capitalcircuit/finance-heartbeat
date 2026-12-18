@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:12 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:23 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.41% · NQ −0.77% · YM −0.02%. In Asia, 2 of 3 indexes are higher, from South Korea KOSPI (−0.24%) to Japan Nikkei 225 (+0.88%).
+U.S. equity futures: ES −0.33% · NQ −0.72% · YM +0.04%. In Asia, 3 of 3 indexes are higher, from South Korea KOSPI (+0.05%) to Japan Nikkei 225 (+1.10%).
 
 **Asia**
-Japan Nikkei 225 +0.88%; South Korea KOSPI −0.24%; Australia ASX 200 +0.44%.
+Japan Nikkei 225 +1.10%; South Korea KOSPI +0.05%; Australia ASX 200 +0.44%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.60 (+0.09%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.073 (−0.03%); Oil (WTI) 80.54 (−0.46%); Gold 3,712.50 (−0.59%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.61 (+0.10%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.073 (−0.03%); Oil (WTI) 80.54 (−0.46%); Gold 3,708.60 (−0.70%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
-China: Bessent renews push to cut US pharmaceutical reliance on China despite industry pushback
+China: C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom
 Global: Japan core inflation surges to highest in a year as markets brace for BOJ decision
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,121 (+2.54% 24h, −30.8% 30d) · ETH $1,448 (+6.60% 24h, −20.8% 30d).
-Total mkt cap $1.71T (−0.49%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,331 (+3.28% 24h, −30.8% 30d) · ETH $1,455 (+7.24% 24h, −20.8% 30d).
+Total mkt cap $1.71T (−0.12%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,8 +34,9 @@ Total mkt cap $1.71T (−0.49%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Oil (WTI) | 80.46 | +2.71% | -1.77% | -6.45% |
-| Bitcoin | 45,121.00 | +2.54% | -5.08% | -30.37% |
+| Gold | 3,707.80 | +1.90% | -1.01% | -4.05% |
+| Oil (WTI) | 80.56 | +2.83% | -1.65% | -6.34% |
+| Bitcoin | 45,331.00 | +3.28% | -5.07% | -30.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,9 +58,10 @@ Total mkt cap $1.71T (−0.49%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (2 new, 25 filings checked)
+## 🟢 Insider Buys (3 new, 21 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
+| [IE](https://www.sec.gov/Archives/edgar/data/1954440/000110465926138625/0001104659-26-138625-index.htm) | Melvin Joseph Taylor | Director, President and CEO | $150.32K | 5.4 | +4.0% | 2026-12-17 |
 | [BPRE](https://www.sec.gov/Archives/edgar/data/1551047/000139834426021945/0001398344-26-021945-index.htm) | Kamfar Ramin | Director | $3.79M | 4.6 | +8.3% | 2026-12-17 |
 | [TCPC](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000554/0001510281-26-000554-index.htm) | Saba Capital Management, L.P. | 10% Owner | $880.27K | 1.4 | +2.4% | 2026-12-16 |
 
