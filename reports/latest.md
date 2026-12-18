@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:31 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:38 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.35% · NQ −0.82% · YM +0.04%. In Asia, 3 of 3 indexes are higher, from South Korea KOSPI (+0.41%) to Japan Nikkei 225 (+1.46%).
+U.S. equity futures: ES −0.33% · NQ −0.73% · YM +0.04%. In Asia, 3 of 3 indexes are higher, from South Korea KOSPI (+0.03%) to Japan Nikkei 225 (+1.49%).
 
 **Asia**
-Japan Nikkei 225 +1.46%; South Korea KOSPI +0.41%; Australia ASX 200 +0.53%.
+Japan Nikkei 225 +1.49%; South Korea KOSPI +0.03%; Australia ASX 200 +0.64%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.54 (+0.05%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.073 (−0.01%); Oil (WTI) 80.53 (−0.47%); Gold 3,705.60 (−0.78%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.52 (+0.04%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (−0.01%); Oil (WTI) 80.55 (−0.44%); Gold 3,710.40 (−0.65%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,7 +21,7 @@ Global: Japan core inflation surges to highest in a year as markets brace for BO
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,266 (+2.50% 24h, −30.8% 30d) · ETH $1,450 (+6.48% 24h, −20.8% 30d).
+BTC $45,234 (+2.01% 24h, −30.8% 30d) · ETH $1,449 (+5.89% 24h, −20.8% 30d).
 Total mkt cap $1.71T (−0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
@@ -34,9 +34,9 @@ Total mkt cap $1.71T (−0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Gold | 3,708.60 | +1.92% | -0.99% | -4.03% |
-| Oil (WTI) | 80.54 | +2.81% | -1.67% | -6.36% |
-| Bitcoin | 45,266.00 | +2.50% | -4.68% | -30.08% |
+| Gold | 3,705.80 | +1.84% | -1.07% | -4.10% |
+| Oil (WTI) | 80.53 | +2.80% | -1.68% | -6.37% |
+| Bitcoin | 45,234.00 | +2.01% | -5.15% | -30.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,12 +55,11 @@ Total mkt cap $1.71T (−0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (2 new, 13 filings checked)
+## 🟢 Insider Buys (1 new, 23 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [IE](https://www.sec.gov/Archives/edgar/data/1954440/000110465926138625/0001104659-26-138625-index.htm) | Melvin Joseph Taylor | Director, President and CEO | $150.32K | 5.4 | +4.0% | 2026-12-17 |
 | [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000057/0001666120-26-000057-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.67M | 4.5 | +2.2% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -135,6 +134,9 @@ Total mkt cap $1.71T (−0.27%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+
+## 📰 Headlines
+- [Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure](https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
