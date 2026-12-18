@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:47 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:58 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.43% at 7,299.60 intraday; 423 of 503 constituents higher. Communication Services leads (+2.24%), Utilities lags (+0.51%).
+SPX +1.40% at 7,297.67 intraday; 402 of 503 constituents higher. Communication Services leads (+2.36%), Real Estate lags (+0.20%).
 
 **Equities**
-Nasdaq Comp. +1.65% · INDU +1.35% · RTY +0.91%. Internals: A/D 423/80 · 53% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.19% vs. index +1.43%.
+Nasdaq Comp. +1.81% · INDU +1.24% · RTY +0.88%. Internals: A/D 402/101 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.10% vs. index +1.40%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.33 (+0.26%) · Gold 3,670.10 (−1.73%).
+UST 10Y 4.98% (+1 bp) · DXY 106.36 (+0.29%) · Gold 3,670.60 (−1.71%) · WTI 80.98 (−0.65%).
 
 **Volatility**
-VIX 17.55 (−2.83 pts); SPX 20-day realized 30.1%, implied discount of 12.6 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 17.50 (−2.88 pts); SPX 20-day realized 30.1%, implied discount of 12.6 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: APP +9.42% (with other communication services stocks); CCL +7.96% (with other cruise lines); NCLH +7.57% (with other cruise lines); RDDT +7.10% (deal news).
-Laggards: MU −6.56% (earnings or outlook news); NKE −5.81% (with other consumer discretionary stocks); SNDK −5.63% (earnings or outlook news); WDC −4.51% (with other information technology stocks).
+Leaders: APP +9.41% (with other communication services stocks); NCLH +7.02% (with other cruise lines); RDDT +7.02% (deal news); CCL +6.54% (with other cruise lines).
+Laggards: NKE −6.45% (with other consumer discretionary stocks); MU −6.30% (earnings or outlook news); TWLO −4.66% (with other information technology stocks); SNDK −4.55% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,43 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,499 (−1.34% 24h, −27.6% 30d) · ETH $1,494 (+0.39% 24h, −15.4% 30d).
-Total mkt cap $1.72T (−3.22%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,559 (−1.07% 24h, −27.6% 30d) · ETH $1,494 (+0.41% 24h, −15.4% 30d).
+Total mkt cap $1.72T (−3.33%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,299.60 | +1.43% | +3.30% | -0.33% |
-| Nasdaq | 24,823.91 | +1.65% | +5.24% | +1.61% |
-| Dow | 49,635.08 | +1.35% | +1.31% | -1.12% |
-| Russell 2000 | 2,692.16 | +0.91% | +1.74% | -0.82% |
-| VIX | 17.55 | -13.89% | -24.52% | -38.29% |
+| S&P 500 | 7,297.67 | +1.40% | +3.28% | -0.35% |
+| Nasdaq | 24,861.49 | +1.81% | +5.40% | +1.77% |
+| Dow | 49,582.95 | +1.24% | +1.20% | -1.23% |
+| Russell 2000 | 2,691.34 | +0.88% | +1.71% | -0.85% |
+| VIX | 17.50 | -14.13% | -24.73% | -38.47% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.33 | +0.26% | +0.78% | +2.38% |
-| Gold | 3,670.10 | -1.73% | -1.97% | -1.92% |
-| Bitcoin | 45,499.00 | -1.34% | -4.48% | -27.84% |
+| Dollar Index | 106.36 | +0.29% | +0.81% | +2.41% |
+| Gold | 3,670.60 | -1.71% | -1.95% | -1.91% |
+| Oil (WTI) | 80.98 | -0.65% | +4.90% | -2.74% |
+| Bitcoin | 45,559.00 | -1.07% | -4.24% | -27.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.19 | +4.82% | +13.55% | +30.33% |
-| TSLA | 388.32 | +3.27% | +11.21% | +1.20% |
-| MSFT | 453.06 | +3.16% | +2.99% | -10.87% |
-| AAPL | 337.38 | +2.63% | -0.38% | -4.28% |
-| XOM | 153.64 | +2.34% | +0.72% | -4.32% |
-| AMZN | 265.15 | +2.20% | +5.06% | -0.97% |
-| BRK-B | 576.69 | +1.78% | +2.85% | +0.36% |
-| NVDA | 140.03 | +1.64% | +9.80% | -7.24% |
-| META | 713.09 | +1.32% | +3.75% | +15.69% |
-| JPM | 304.57 | +1.22% | +0.55% | -6.03% |
-| GOOGL | 282.58 | +0.95% | +5.11% | +0.05% |
-| AVGO | 391.09 | +0.52% | +11.49% | +10.46% |
+| PLTR | 204.34 | +4.90% | +13.63% | +30.43% |
+| TSLA | 393.18 | +4.56% | +12.60% | +2.47% |
+| MSFT | 452.06 | +2.93% | +2.76% | -11.06% |
+| XOM | 154.03 | +2.60% | +0.98% | -4.08% |
+| AAPL | 336.76 | +2.44% | -0.56% | -4.45% |
+| NVDA | 140.95 | +2.31% | +10.52% | -6.63% |
+| AMZN | 263.99 | +1.76% | +4.60% | -1.40% |
+| BRK-B | 575.91 | +1.64% | +2.71% | +0.22% |
+| JPM | 304.46 | +1.18% | +0.52% | -6.06% |
+| META | 711.19 | +1.05% | +3.47% | +15.38% |
+| GOOGL | 282.31 | +0.85% | +5.01% | -0.05% |
+| AVGO | 391.14 | +0.54% | +11.50% | +10.48% |
 
-**Top gainers:** RGTI +15.45% · QNT +14.23% · IQMX +13.07% · FLY +12.56% · DAN +11.19% · IONQ +10.15% · ATEN +10.00% · QBTS +10.09%
-**Top losers:** BRVE -12.27% · PRAX -12.30% · KOD -8.67% · MU -6.61% · RCUS -6.17% · RHP -6.48% · CELC -6.03% · NKE -5.98%
-**Most active:** NVDA +1.64% · ANT +7.68% · SNDK -5.58% · SPCX +0.04% · INTC -0.72% · IREN +5.91% · AAPL +2.63% · BB +9.65%
+**Top gainers:** RGTI +17.64% · QNT +16.65% · ANT +11.89% · QBTS +11.96% · FLY +11.82% · DAN +11.73% · IONQ +11.16% · ATEN +10.02%
+**Top losers:** PRAX -13.35% · KOD -9.85% · XENE -6.93% · RHP -6.13% · RCUS -6.26% · BRVE -6.83% · KEP -5.97% · NKE -6.33%
+**Most active:** NVDA +2.31% · ANT +11.91% · SPCX +1.03% · SNDK -4.60% · INTC +0.35% · IREN +7.54% · AAPL +2.45% · BB +8.75%
 
-## 🟢 Insider Buys (0 new, 46 filings checked)
+## 🟢 Insider Buys (0 new, 28 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -138,9 +139,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy?](https://seekingalpha.com/news/4684735-sa-asks-alphabet-hit-a-52-week-low-this-week-is-now-the-time-to-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk](https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories)
 - [Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says](https://seekingalpha.com/news/4684736-tesla-awarded-40m-semiconductor-grant-for-gigafactory-texas-gov-abbott-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Marston's holder, Bradley L. Radoff, pushes for the sale of the company](https://seekingalpha.com/news/4684707-marstons-holder-bradley-l-radoff-pushes-for-sale-of-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fiera Capital stock rises on dual-class share structure termination, executive chair transition](https://seekingalpha.com/news/4684701-fiera-capital-stock-rises-on-dual-class-share-structure-termination-executive-chair-transition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
