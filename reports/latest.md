@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 1:06 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 1:19 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.48% · NQ −1.01% · YM −0.12%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.75%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.47% · NQ −0.97% · YM −0.11%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.00%; Hong Kong Hang Seng +0.10%; China Shanghai Composite −0.28%; China Shenzhen Component −0.75%; South Korea KOSPI −0.56%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.23%.
+Japan Nikkei 225 +0.94%; Hong Kong Hang Seng +0.10%; China Shanghai Composite −0.31%; China Shenzhen Component −0.77%; South Korea KOSPI −0.67%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.39%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 160.81 (−0.40%); Dollar-yuan (USD/CNY) 6.702 (+0.06%); Euro (EUR/USD) 1.074 (+0.12%); Oil (WTI) 80.65 (−0.32%); Gold 3,690.50 (−1.18%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 160.83 (−0.39%); Dollar-yuan (USD/CNY) 6.7 (+0.04%); Euro (EUR/USD) 1.075 (+0.16%); Oil (WTI) 80.50 (−0.51%); Gold 3,692.90 (−1.12%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
 China: Nomura out to capitalise on Hong Kong IPO rebound by hiring PNB Paribas’ Parekh: sources
-Global: CD sales are surging — here's why Gen Z are driving a physical music revival
+Global: Why South Korea’s central bank is staring at a potential strike for the first time in 76 years
 Europe: 'Judge me on the cost of living' says PM
 
 **Crypto**
-BTC $44,874 (−0.36% 24h, −30.4% 30d) · ETH $1,433 (+2.16% 24h, −20.6% 30d).
-Total mkt cap $1.70T (−2.95%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,960 (−0.10% 24h, −30.4% 30d) · ETH $1,434 (+2.26% 24h, −20.6% 30d).
+Total mkt cap $1.69T (−2.93%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,15 +33,16 @@ Total mkt cap $1.70T (−2.95%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.91 | -0.13% | +0.38% | +1.97% |
-| Gold | 3,690.50 | -1.18% | -1.42% | -1.37% |
-| Oil (WTI) | 80.54 | -1.19% | +4.33% | -3.27% |
-| Bitcoin | 44,874.00 | -0.36% | -5.90% | -30.97% |
+| Dollar Index | 105.88 | -0.16% | +0.35% | +1.94% |
+| Gold | 3,692.60 | -1.12% | -1.36% | -1.32% |
+| Oil (WTI) | 80.63 | -1.08% | +4.44% | -3.16% |
+| Bitcoin | 44,960.00 | -0.10% | -5.58% | -30.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
+| AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
 | PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
 | GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
 | MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
@@ -51,7 +52,6 @@ Total mkt cap $1.70T (−2.95%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | JPM | 300.90 | +3.04% | -0.75% | -8.81% |
 | XOM | 150.13 | +2.20% | -6.76% | -10.21% |
 | BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
-| AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
@@ -133,10 +133,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Spartacus Metals names Holgren Lai CFO, succeeding Harry Nijjar](https://seekingalpha.com/news/4684183-spartacus-metals-names-holgren-lai-cfo-succeeding-harry-nijjar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dimon pushes JPMorgan toward post-quantum encryption by July: Reuters](https://seekingalpha.com/news/4684203-dimon-pushes-jpmorgan-toward-post-quantum-encryption-by-july-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [CD sales are surging — here's why Gen Z are driving a physical music revival](https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html)
 - [Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook](https://seekingalpha.com/news/4684188-asian-markets-mixed-after-boj-hikes-rate-to-15-us-futures-dip-on-micron-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Prelude Therapeutics prices ~$35M public offering of shares](https://seekingalpha.com/news/4684192-prelude-therapeutics-prices-35m-public-offering-of-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Byline Bancorp to buy F.N.B.C. of La Grange in $66.5M all-stock deal](https://seekingalpha.com/news/4684200-byline-bancorp-to-buy-fnbc-of-la-grange-in-665m-all-stock-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
