@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 9:03 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.20% · NQ −0.58% · YM +0.01% · RTY −0.07%. Largest SPX constituent move pre-market: SNDK −6.88%.
+U.S. equity futures: ES −0.17% · NQ −0.46% · YM +0.02% · RTY −0.03%. Largest SPX constituent move pre-market: SNDK −6.91%.
 
 **Movers**
-Up: DRI +3.94%; PANW +2.79%; CRWD +2.34%; FTNT +1.91%; ACN +1.85%; PNW +1.76%.
-Down: SNDK −6.88%; MU −6.60%; EMR −5.47%; COIN −4.14%; DELL −3.20%; GLW −3.11%.
+Up: DRI +4.39%; PANW +2.88%; ACN +2.53%; MRNA +2.35%; CRWD +2.33%; CCL +2.28%.
+Down: SNDK −6.91%; MU −6.61%; EMR −5.47%; COIN −3.68%; DELL −2.89%; NEM −2.87%.
 
 **Macro**
-Oil (WTI) 80.91 (+0.00%); Gold 3,653.00 (−2.18%); 10-year Treasury yield 4.98%; Dollar index 106.28 (+0.22%).
+Oil (WTI) 81.03 (+0.15%); Gold 3,654.40 (−2.15%); 10-year Treasury yield 4.99%; Dollar index 106.32 (+0.26%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.41%; Germany DAX +0.51%; UK FTSE 100 +0.29%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.41%; Germany DAX +0.53%; UK FTSE 100 +0.29%.
 
 **Crypto**
-BTC $44,053 (−3.04% 24h, −31.3% 30d) · ETH $1,425 (−1.32% 24h, −20.6% 30d).
-Total mkt cap $1.68T (−5.03%) · BTC dominance 52.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,004 (−2.98% 24h, −31.3% 30d) · ETH $1,426 (−1.44% 24h, −20.6% 30d).
+Total mkt cap $1.68T (−5.11%) · BTC dominance 52.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,11 @@ Total mkt cap $1.68T (−5.03%) · BTC dominance 52.8% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.70 | +1.57% | -10.97% | -27.22% |
+| VIX | 20.46 | +0.39% | -12.00% | -28.06% |
 | 10Y Yield | 4.98 | +0.24% | +2.05% | -1.64% |
-| Dollar Index | 106.28 | +0.21% | +0.73% | +2.33% |
-| Gold | 3,658.10 | -2.05% | -2.29% | -2.24% |
-| Oil (WTI) | 80.80 | -0.87% | +4.66% | -2.95% |
-| Bitcoin | 44,053.00 | -3.04% | -7.60% | -30.19% |
+| Dollar Index | 106.27 | +0.21% | +0.72% | +2.32% |
+| Gold | 3,657.30 | -2.07% | -2.31% | -2.26% |
+| Bitcoin | 44,004.00 | -2.98% | -7.49% | -30.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,14 +50,10 @@ Total mkt cap $1.68T (−5.03%) · BTC dominance 52.8% · Fear & Greed 10 (extre
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (1 new, 8 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [ELUT](https://www.sec.gov/Archives/edgar/data/1708527/000130407926000016/0001304079-26-000016-index.htm) | Ferguson Matthew | CHIEF FINANCIAL OFFICER | $71.40K | 3.4 | +14.1% | 2026-12-17 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 19 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -134,14 +129,14 @@ Total mkt cap $1.68T (−5.03%) · BTC dominance 52.8% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [BofA's breadth rule flashes first buy signal since late 2022](https://seekingalpha.com/news/4684418-bofas-breadth-rule-flashes-first-buy-signal-since-late-2022?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [RTX taps GM to make Tomahawk cruise missile parts](https://seekingalpha.com/news/4684409-rtx-taps-gm-to-make-tomahawk-cruise-missile-parts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Progressive to acquire Fetch Pet Insurance for ~$1.2B](https://seekingalpha.com/news/4684419-progressive-to-acquire-fetch-pet-insurance-for-12b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nike's split decision: North America resilience vs. a China problem that won't quit](https://seekingalpha.com/news/4684367-nikes-split-decision-north-america-resilience-vs-a-china-problem-that-wont-quit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [4 stocks to watch on Friday: NVDA, KDP, NVO, and QCOM](https://seekingalpha.com/news/4684380-4-stocks-to-watch-on-friday-nvda-kdp-nvo-and-qcom?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Our top 10 things to watch in the stock market Friday](https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html)
 - [Intel in spotlight as GF Securities lowers price target on PC weakness, margin concerns](https://seekingalpha.com/news/4684408-intel-in-spotlight-as-gf-securities-lowers-price-target-on-pc-weakness-margin-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Franklin Genomic Advancements ETF declares $0.0093 dividend](https://seekingalpha.com/news/4684417-franklin-genomic-advancements-etf-declares-00093-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Darden gains as Olive Garden sales growth supports higher FY27 outlook](https://seekingalpha.com/news/4684365-darden-gains-as-olive-garden-sales-growth-supports-higher-fy27-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Franklin U.S. Small Cap Multifactor Index ETF declares $0.297 dividend](https://seekingalpha.com/news/4684416-franklin-u-s-small-cap-multifactor-index-etf-declares-0_297-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Franklin U.S. Mid Cap Multifactor Index ETF declares $0.4671 dividend](https://seekingalpha.com/news/4684415-franklin-u-s-mid-cap-multifactor-index-etf-declares-0_4671-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Franklin Core U.S. Enhanced Equity ETF declares $0.3172 dividend](https://seekingalpha.com/news/4684414-franklin-core-us-enhanced-equity-etf-declares-03172-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tuttle Capital Memory Stack Income Blast ETF declares $0.06 dividend](https://seekingalpha.com/news/4684413-tuttle-capital-memory-stack-income-blast-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia is making AI cloud providers police their customers’ customers, documents show](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html)
+- [Franklin Genomic Advancements ETF declares $0.00929 dividend](https://seekingalpha.com/news/4684417-franklin-genomic-advancements-etf-declares-00093-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
