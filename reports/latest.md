@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:45 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.45% · NQ −0.94% · YM −0.10%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+3.93%).
+U.S. equity futures: ES −0.49% · NQ −1.02% · YM −0.12%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.82%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.14%; Hong Kong Hang Seng +0.15%; China Shanghai Composite −0.30%; China Shenzhen Component −0.77%; South Korea KOSPI −0.20%; Taiwan TAIEX +3.93%; Australia ASX 200 +0.76%; India Sensex +0.31%.
+Japan Nikkei 225 +1.09%; Hong Kong Hang Seng +0.11%; China Shanghai Composite −0.30%; China Shenzhen Component −0.82%; South Korea KOSPI −0.10%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.31%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 160.90 (−0.34%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.074 (+0.08%); Oil (WTI) 80.73 (−0.22%); Gold 3,692.80 (−1.12%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 160.85 (−0.37%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.074 (+0.08%); Oil (WTI) 80.59 (−0.40%); Gold 3,690.10 (−1.19%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
 China: Nomura out to capitalise on Hong Kong IPO rebound by hiring PNB Paribas’ Parekh: sources
 Global: How managers can coach their teams as AI changes the job
-Europe: Crypto thefts soar past $9bn to new high, researchers say
+Europe: 'Judge me on the cost of living' says PM
 
 **Crypto**
-BTC $44,753 (−0.58% 24h, −30.8% 30d) · ETH $1,430 (+2.02% 24h, −21.0% 30d).
-Total mkt cap $1.70T (−2.70%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,742 (−0.63% 24h, −30.8% 30d) · ETH $1,429 (+1.96% 24h, −21.0% 30d).
+Total mkt cap $1.69T (−2.71%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,18 +30,18 @@ Total mkt cap $1.70T (−2.70%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
+| Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.93 | -0.12% | +0.40% | +1.99% |
-| Gold | 3,692.80 | -1.12% | -1.36% | -1.31% |
-| Oil (WTI) | 80.49 | -1.25% | +4.26% | -3.33% |
-| Bitcoin | 44,753.00 | -0.58% | -6.02% | -31.07% |
+| Dollar Index | 105.89 | -0.15% | +0.36% | +1.96% |
+| Gold | 3,693.40 | -1.10% | -1.34% | -1.30% |
+| Oil (WTI) | 80.63 | -1.08% | +4.44% | -3.16% |
+| Bitcoin | 44,742.00 | -0.63% | -6.08% | -31.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
-| AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
 | PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
 | GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
 | MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
@@ -133,6 +133,8 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Prelude Therapeutics prices ~$35M public offering of shares](https://seekingalpha.com/news/4684192-prelude-therapeutics-prices-35m-public-offering-of-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Byline Bancorp to buy F.N.B.C. of La Grange in $66.5M all-stock deal](https://seekingalpha.com/news/4684200-byline-bancorp-to-buy-fnbc-of-la-grange-in-665m-all-stock-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast](https://seekingalpha.com/news/4684198-japans-november-inflation-climbs-to-25-core-cpi-matches-26-forecast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Renesas Electronics to acquire PLM software firm Aras for $2.25B in cash](https://seekingalpha.com/news/4684199-renesas-electronics-to-acquire-plm-software-firm-aras-for-225b-in-cash?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
