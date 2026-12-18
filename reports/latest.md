@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:13 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:27 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,695 (+0.53% 24h, −26.6% 30d) · ETH $1,518 (+3.70% 24h, −13.8% 30d).
-Total mkt cap $1.73T (−2.43%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,593 (+0.72% 24h, −26.6% 30d) · ETH $1,514 (+4.09% 24h, −13.8% 30d).
+Total mkt cap $1.73T (−2.62%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.73T (−2.43%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 45,695.00 | +0.53% | -3.97% | -27.45% |
+| Bitcoin | 45,593.00 | +0.72% | -4.06% | -27.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,14 +62,8 @@ Total mkt cap $1.73T (−2.43%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · RHP -6.20% · MU -6.22%
 **Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
 
-## 🟢 Insider Buys (3 new, 76 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [ANGX](https://www.sec.gov/Archives/edgar/data/1865200/000186520026000116/0001865200-26-000116-index.htm) | Sarowitz Steven I | Director | $2.67M | 5.4 | +26.7% | 2026-12-17 |
-| [FMAO](https://www.sec.gov/Archives/edgar/data/1884414/000119312526503467/0001193125-26-503467-index.htm) | Vernon David P | Director | $25.01K | 4.6 | +1.6% | 2026-12-17 |
-| [BWG](https://www.sec.gov/Archives/edgar/data/1504545/000031498426000054/0000314984-26-000054-index.htm) | Thrivent Financial For Lutherans | 10% Owner | $7.00M | 2.3 |  | 2026-12-15 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 14 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -148,10 +142,8 @@ Total mkt cap $1.73T (−2.43%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Quest Diagnostics data breach impacts 2.45M customers](https://seekingalpha.com/news/4684803-quest-diagnostics-data-breach-impacts-2_45m-customers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sparta Capital CEO resigns](https://seekingalpha.com/news/4684804-sparta-capital-ceo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gold resumes sharp slide on Fed rate-hike outlook](https://seekingalpha.com/news/4684791-gold-resumes-sharp-slide-on-fed-rate-hike-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth](https://seekingalpha.com/news/4684802-carnival-forecasts-2027-net-income-of-3_4b-on-3_2-percent-normalized-yield-growth-and-1_8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jim Cramer’s guide to investing: two lessons every investor should learn](https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html)
+- [Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion](https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
