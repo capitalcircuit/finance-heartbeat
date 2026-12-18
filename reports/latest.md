@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:49 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.44% · NQ −0.88% · YM −0.16%. In Asia, 7 of 7 indexes are higher, from South Korea KOSPI (+0.02%) to Hong Kong Hang Seng (+1.31%).
+U.S. equity futures: ES −0.45% · NQ −0.88% · YM −0.17%. In Asia, 7 of 7 indexes are higher, from South Korea KOSPI (+0.48%) to Taiwan TAIEX (+1.71%).
 
 **Asia**
-Japan Nikkei 225 +1.23%; Hong Kong Hang Seng +1.31%; China Shanghai Composite +0.41%; China Shenzhen Component +0.57%; South Korea KOSPI +0.02%; Taiwan TAIEX +1.29%; Australia ASX 200 +0.52%.
+Japan Nikkei 225 +1.33%; Hong Kong Hang Seng +1.14%; China Shanghai Composite +0.53%; China Shenzhen Component +0.71%; South Korea KOSPI +0.48%; Taiwan TAIEX +1.71%; Australia ASX 200 +0.50%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Euro (EUR/USD) 1.074 (+0.06%); Oil (WTI) 80.69 (−0.27%); Gold 3,728.50 (−0.16%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.19 (−0.17%); Dollar-yuan (USD/CNY) 6.709 (+0.17%); Euro (EUR/USD) 1.074 (+0.10%); Oil (WTI) 80.66 (−0.31%); Gold 3,724.70 (−0.27%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,7 +21,7 @@ Global: Micron's beat-and-raise wasn't enough. What's hitting the stock and how 
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,314 (+0.96% 24h, −30.4% 30d) · ETH $1,452 (+4.59% 24h, −20.5% 30d).
+BTC $45,259 (+0.61% 24h, −30.4% 30d) · ETH $1,450 (+4.23% 24h, −20.5% 30d).
 Total mkt cap $1.71T (−0.59%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.71T (−0.59%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.94 | -0.64% | +0.25% | +2.36% |
-| Gold | 3,724.70 | +2.36% | -0.56% | -3.61% |
-| Oil (WTI) | 80.64 | +2.94% | -1.55% | -6.24% |
-| Bitcoin | 45,314.00 | +0.96% | -4.81% | -30.17% |
+| Dollar Index | 105.95 | -0.63% | +0.27% | +2.38% |
+| Gold | 3,730.20 | +2.51% | -0.42% | -3.47% |
+| Oil (WTI) | 80.75 | +3.08% | -1.42% | -6.12% |
+| Bitcoin | 45,259.00 | +0.61% | -5.02% | -30.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.71T (−0.59%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,6 +131,10 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+
+## 📰 Headlines
+- [Activist Elliott increasing pressure on PepsiCo - WSJ](https://seekingalpha.com/news/4684179-activist-elliott-increasing-pressure-on-pepsico-wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it](https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
