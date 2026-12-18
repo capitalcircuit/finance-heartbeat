@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:46 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:53 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.29% · NQ −0.64% · YM +0.04%. In Asia, 3 of 3 indexes are higher, from South Korea KOSPI (+0.48%) to Japan Nikkei 225 (+1.54%).
+U.S. equity futures: ES −0.28% · NQ −0.61% · YM +0.06%. In Asia, 3 of 3 indexes are higher, from South Korea KOSPI (+0.39%) to Japan Nikkei 225 (+1.85%).
 
 **Asia**
-Japan Nikkei 225 +1.54%; South Korea KOSPI +0.48%; Australia ASX 200 +0.60%.
+Japan Nikkei 225 +1.85%; South Korea KOSPI +0.39%; Australia ASX 200 +0.64%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Euro (EUR/USD) 1.073 (+0.00%); Oil (WTI) 80.61 (−0.37%); Gold 3,707.70 (−0.72%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.33 (−0.07%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (+0.03%); Oil (WTI) 80.63 (−0.35%); Gold 3,709.30 (−0.68%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Japan core inflation surges to highest in a year as markets brace for BO
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,151 (+1.68% 24h, −30.8% 30d) · ETH $1,447 (+5.50% 24h, −20.8% 30d).
-Total mkt cap $1.70T (−0.36%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,131 (+1.79% 24h, −30.8% 30d) · ETH $1,447 (+5.72% 24h, −20.8% 30d).
+Total mkt cap $1.71T (−0.37%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,9 +34,9 @@ Total mkt cap $1.70T (−0.36%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Gold | 3,708.70 | +1.92% | -0.99% | -4.02% |
-| Oil (WTI) | 80.58 | +2.86% | -1.62% | -6.31% |
-| Bitcoin | 45,151.00 | +1.68% | -5.10% | -30.39% |
+| Gold | 3,709.00 | +1.93% | -0.98% | -4.02% |
+| Oil (WTI) | 80.59 | +2.87% | -1.61% | -6.30% |
+| Bitcoin | 45,131.00 | +1.79% | -5.19% | -30.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -47,7 +47,6 @@ Total mkt cap $1.70T (−0.36%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
 | MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
 | META | 703.80 | +3.82% | +8.39% | +13.72% |
-| AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
 | TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
 | JPM | 300.90 | +3.04% | -0.75% | -8.81% |
 | XOM | 150.13 | +2.20% | -6.76% | -10.21% |
@@ -58,7 +57,7 @@ Total mkt cap $1.70T (−0.36%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 26 filings checked)
+## 🟢 Insider Buys (0 new, 18 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -133,8 +132,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Forward Industries outlines fiscal 2027 plan to keep costs at or below run-rate target while hardening Solana-linked balance sheet](https://seekingalpha.com/news/4684176-forward-industries-outlines-fiscal-2027-plan-to-keep-costs-at-or-below-run-rate-target-while?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Scholastic reaffirms FY2027 outlook for 2%-4% revenue growth and $135M-$145M adjusted EBITDA as CEO transition set for year-end](https://seekingalpha.com/news/4684175-scholastic-reaffirms-fy2027-outlook-for-2-percentminus-4-percent-revenue-growth-and-135m-145m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping](https://seekingalpha.com/news/4684174-crude-oil-caps-biggest-two-day-gain-in-three-months-as-iran-ramps-up-attacks-on-shipping?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure](https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
