@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:25 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:35 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.36% · NQ −0.88% · YM −0.02%. In Asia, 6 of 8 indexes are higher, from China Shenzhen Component (−0.44%) to Taiwan TAIEX (+4.14%).
+U.S. equity futures: ES −0.49% · NQ −1.01% · YM −0.11%. In Asia, 6 of 8 indexes are higher, from China Shenzhen Component (−0.70%) to Taiwan TAIEX (+4.20%).
 
 **Asia**
-Japan Nikkei 225 +1.32%; Hong Kong Hang Seng +0.32%; China Shanghai Composite −0.11%; China Shenzhen Component −0.44%; South Korea KOSPI +0.01%; Taiwan TAIEX +4.14%; Australia ASX 200 +0.72%; India Sensex +0.09%.
+Japan Nikkei 225 +1.21%; Hong Kong Hang Seng +0.21%; China Shanghai Composite −0.24%; China Shenzhen Component −0.70%; South Korea KOSPI +0.20%; Taiwan TAIEX +4.20%; Australia ASX 200 +0.76%; India Sensex +0.15%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 160.90 (−0.35%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.074 (+0.04%); Oil (WTI) 80.45 (−0.57%); Gold 3,696.10 (−1.03%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 160.89 (−0.35%); Dollar-yuan (USD/CNY) 6.706 (+0.12%); Euro (EUR/USD) 1.074 (+0.05%); Oil (WTI) 80.48 (−0.53%); Gold 3,692.10 (−1.14%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,22 +21,21 @@ Global: How managers can coach their teams as AI changes the job
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,546 (−1.19% 24h, −30.8% 30d) · ETH $1,424 (+1.78% 24h, −21.0% 30d).
-Total mkt cap $1.69T (−3.01%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,676 (−0.80% 24h, −30.8% 30d) · ETH $1,426 (+1.86% 24h, −21.0% 30d).
+Total mkt cap $1.69T (−3.12%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
-| Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.97 | -0.08% | +0.43% | +2.03% |
-| Gold | 3,693.50 | -1.10% | -1.34% | -1.29% |
-| Oil (WTI) | 80.51 | -1.23% | +4.29% | -3.30% |
-| Bitcoin | 44,546.00 | -1.19% | -6.51% | -31.42% |
+| Dollar Index | 105.94 | -0.10% | +0.41% | +2.00% |
+| Gold | 3,695.60 | -1.04% | -1.28% | -1.24% |
+| Oil (WTI) | 80.44 | -1.31% | +4.20% | -3.39% |
+| Bitcoin | 44,676.00 | -0.80% | -6.14% | -31.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,9 +135,6 @@ _No new open-market insider buys above threshold._
 ## 📰 Headlines
 - [Sembcorp to retail up to 700 MW to Micron in Singapore through 2042](https://seekingalpha.com/news/4684197-sembcorp-to-retail-up-to-700-mw-to-micron-in-singapore-through-2042?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Bank of Japan raises key rate 25bps to 1.5%, highest since 1995](https://seekingalpha.com/news/4684196-bank-of-japan-raises-key-rate-25bps-to-15-highest-since-1995?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [How managers can coach their teams as AI changes the job](https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html)
-- [Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear](https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html)
-- [Friday’s Economic Calendar](https://seekingalpha.com/news/4683833-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
