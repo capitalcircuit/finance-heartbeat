@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 2:59 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:12 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.51% at 7,305.05 intraday; 433 of 503 constituents higher. Communication Services leads (+2.36%), Utilities lags (+0.34%).
+SPX +1.44% at 7,300.51 intraday; 419 of 503 constituents higher. Communication Services leads (+2.24%), Utilities lags (+0.36%).
 
 **Equities**
-INDU +1.47% · RTY +0.76%. Internals: A/D 433/70 · 54% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.29% vs. index +1.51%.
+Nasdaq Comp. +1.63% · INDU +1.42% · RTY +0.85%. Internals: A/D 419/84 · 54% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.23% vs. index +1.44%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.30 (+0.23%) · Gold 3,670.80 (−1.71%) · WTI 80.76 (−0.92%).
+UST 10Y 4.98% (+1 bp) · DXY 106.29 (+0.23%) · Gold 3,671.10 (−1.70%) · WTI 80.71 (−0.98%).
 
 **Volatility**
-VIX 17.59 (−2.79 pts); SPX 20-day realized 30.2%, implied discount of 12.6 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 17.35 (−3.03 pts); SPX 20-day realized 30.1%, implied discount of 12.8 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: APP +8.77% (with other communication services stocks); CCL +7.92% (with other cruise lines); RDDT +7.92% (deal news); NCLH +7.26% (with other cruise lines).
-Laggards: SNDK −7.05% (earnings or outlook news); MU −6.29% (earnings or outlook news); NKE −5.03%; WDC −4.60% (with other information technology stocks).
+Leaders: APP +9.75% (with other communication services stocks); RDDT +8.29% (deal news); CCL +7.77% (with other cruise lines); NCLH +7.57% (with other cruise lines).
+Laggards: SNDK −7.19% (earnings or outlook news); MU −6.62% (earnings or outlook news); NKE −5.06%; WDC −4.90% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,48 +24,45 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,655 (−0.43% 24h, −27.5% 30d) · ETH $1,496 (+0.61% 24h, −15.2% 30d).
-Total mkt cap $1.72T (−3.51%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,658 (−0.38% 24h, −27.6% 30d) · ETH $1,498 (+0.54% 24h, −15.4% 30d).
+Total mkt cap $1.72T (−3.15%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,305.05 | +1.51% | +3.38% | -0.25% |
-| Dow | 49,693.26 | +1.47% | +1.43% | -1.01% |
-| Russell 2000 | 2,688.07 | +0.76% | +1.58% | -0.97% |
-| VIX | 17.59 | -13.69% | -24.34% | -38.15% |
+| S&P 500 | 7,300.51 | +1.44% | +3.32% | -0.32% |
+| Nasdaq | 24,819.10 | +1.63% | +5.22% | +1.59% |
+| Dow | 49,670.68 | +1.42% | +1.38% | -1.05% |
+| Russell 2000 | 2,690.62 | +0.85% | +1.68% | -0.87% |
+| VIX | 17.35 | -14.87% | -25.38% | -38.99% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.30 | +0.23% | +0.75% | +2.35% |
-| Gold | 3,670.80 | -1.71% | -1.95% | -1.90% |
-| Oil (WTI) | 80.76 | -0.92% | +4.61% | -3.00% |
-| Bitcoin | 45,655.00 | -0.43% | -3.94% | -27.43% |
+| Dollar Index | 106.29 | +0.23% | +0.74% | +2.34% |
+| Gold | 3,671.10 | -1.70% | -1.94% | -1.89% |
+| Oil (WTI) | 80.71 | -0.98% | +4.55% | -3.06% |
+| Bitcoin | 45,658.00 | -0.38% | -4.20% | -27.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 203.80 | +4.62% | +13.33% | +30.08% |
-| TSLA | 389.04 | +3.46% | +11.42% | +1.39% |
-| MSFT | 453.16 | +3.18% | +3.01% | -10.85% |
-| AAPL | 337.75 | +2.75% | -0.26% | -4.17% |
-| AMZN | 266.40 | +2.69% | +5.55% | -0.50% |
-| XOM | 153.52 | +2.26% | +0.64% | -4.40% |
-| BRK-B | 575.42 | +1.55% | +2.62% | +0.14% |
-| NVDA | 139.91 | +1.55% | +9.70% | -7.32% |
-| META | 713.91 | +1.44% | +3.87% | +15.82% |
-| JPM | 305.19 | +1.42% | +0.75% | -5.84% |
-| GOOGL | 283.04 | +1.11% | +5.28% | +0.21% |
-| AVGO | 390.53 | +0.38% | +11.33% | +10.30% |
+| PLTR | 203.69 | +4.56% | +13.27% | +30.01% |
+| TSLA | 388.94 | +3.43% | +11.39% | +1.36% |
+| MSFT | 453.35 | +3.22% | +3.06% | -10.81% |
+| AAPL | 337.47 | +2.66% | -0.35% | -4.25% |
+| XOM | 153.68 | +2.36% | +0.75% | -4.30% |
+| AMZN | 265.52 | +2.35% | +5.20% | -0.83% |
+| NVDA | 140.25 | +1.80% | +9.98% | -7.09% |
+| JPM | 305.28 | +1.46% | +0.79% | -5.81% |
+| META | 713.80 | +1.42% | +3.85% | +15.81% |
+| BRK-B | 574.42 | +1.38% | +2.44% | -0.03% |
+| GOOGL | 282.98 | +1.09% | +5.25% | +0.19% |
+| AVGO | 390.57 | +0.39% | +11.34% | +10.31% |
 
-**Top gainers:** IQMX +18.62% · QNT +13.98% · RGTI +13.29% · MGRT +10.41% · FLY +10.08% · NTSK +9.38% · ATEN +9.26% · BB +9.14%
-**Top losers:** BRVE -11.67% · PRAX -11.23% · KOD -8.05% · XENE -7.20% · SNDK -7.05% · MU -6.42% · CELC -6.45% · RCUS -5.30%
-**Most active:** NVDA +1.55% · ANT +6.28% · SNDK -7.05% · SPCX -1.03% · INTC -0.13% · IREN +3.94% · AAPL +2.75% · BB +9.14%
+**Top gainers:** IQMX +16.08% · RGTI +14.27% · QNT +13.86% · FLY +10.50% · APP +9.84% · IONQ +9.64% · QBTS +9.44% · ATEN +9.18%
+**Top losers:** BRVE -12.15% · PRAX -10.88% · KOD -7.81% · SNDK -7.23% · XENE -7.25% · CELC -6.98% · MU -6.72% · RCUS -6.64%
+**Most active:** NVDA +1.80% · ANT +6.14% · SNDK -7.23% · SPCX -0.52% · INTC -0.54% · IREN +5.00% · AAPL +2.66% · BB +9.44%
 
-## 🟢 Insider Buys (1 new, 40 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [FMFG](https://www.sec.gov/Archives/edgar/data/1958843/000163168026000002/0001631680-26-000002-index.htm) | Renbaum Barry J. & Renbaum Carol Ellen | 10% Owner | $13.07M | 2.6 | +2.1% | 2026-12-16 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 50 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -142,13 +139,15 @@ Total mkt cap $1.72T (−3.51%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Carlyle CEO said to be granted $56M worth of stock awards](https://seekingalpha.com/news/4684685-carlyle-ceo-said-to-be-granted-56m-worth-of-stock-awards?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Intermediate Govt/Credit Bond ETF declares $0.3538 dividend](https://seekingalpha.com/news/4684699-ishares-intermediate-govt-credit-bond-etf-declares-0_3538-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares 25+ Year Treasury STRIPS Bond ETF declares $0.1545 dividend](https://seekingalpha.com/news/4684698-ishares-25-plus-year-treasury-strips-bond-etf-declares-0_1545-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares U.S. Treasury Bond ETF declares $0.0763 dividend](https://seekingalpha.com/news/4684696-ishares-u-s-treasury-bond-etf-declares-0_0763-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares 1-10 Year Treasury Bond ETF declares $0.058 dividend](https://seekingalpha.com/news/4684695-ishares-1minus-10-year-treasury-bond-etf-declares-0_058-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares US & Intl High Yield Corp Bond ETF declares $0.3311 dividend](https://seekingalpha.com/news/4684694-ishares-us-and-intl-high-yield-corp-bond-etf-declares-0_3311-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Floating Rate Bond ETF declares $0.2001 dividend](https://seekingalpha.com/news/4684693-ishares-floating-rate-bond-etf-declares-0_2001-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SA Asks: Stellantis just hit a new 52-week low. Is the stock a buy?](https://seekingalpha.com/news/4684677-sa-asks-stellantis-just-hit-a-new-52-week-low-is-the-stock-a-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares iBonds Dec 2032 Term Muni Bond ETF declares $0.0577 dividend](https://seekingalpha.com/news/4684717-ishares-ibonds-dec-2032-term-muni-bond-etf-declares-0_0577-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares iBonds Dec 2031 Term Muni Bond ETF declares $0.0512 dividend](https://seekingalpha.com/news/4684716-ishares-ibonds-dec-2031-term-muni-bond-etf-declares-0_0512-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares iBonds Dec 2030 Term Muni Bond ETF declares $0.0616 dividend](https://seekingalpha.com/news/4684715-ishares-ibonds-dec-2030-term-muni-bond-etf-declares-0_0616-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares iBonds Dec 2029 Term Muni Bond ETF declares $0.0559 dividend](https://seekingalpha.com/news/4684714-ishares-ibonds-dec-2029-term-muni-bond-etf-declares-0_0559-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares iBonds Dec 2028 Term Muni Bond ETF declares $0.0557 dividend](https://seekingalpha.com/news/4684713-ishares-ibonds-dec-2028-term-muni-bond-etf-declares-0_0557-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)
+- [iShares iBonds Dec 2027 Term Muni Bond ETF declares $0.0554 dividend](https://seekingalpha.com/news/4684712-ishares-ibonds-dec-2027-term-muni-bond-etf-declares-0_0554-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning](https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
