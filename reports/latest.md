@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:45 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.19% · NQ −0.46% · YM +0.09% · RTY −0.02%. Largest SPX constituent move pre-market: MU −5.43%.
+U.S. equity futures: ES −0.18% · NQ −0.43% · YM +0.08% · RTY −0.02%. Largest SPX constituent move pre-market: MU −5.27%.
 
 **Movers**
-Up: MRNA +2.46%; PANW +2.01%; ACN +1.83%; PPG +1.54%.
-Down: MU −5.43%; SNDK −5.34%; DELL −3.92%; COIN −3.46%; NKE −3.29%; SMCI −2.91%.
+Up: PANW +2.79%; CRWD +2.17%; ACN +1.64%; PPG +1.54%.
+Down: MU −5.27%; SNDK −4.90%; DELL −3.41%; NKE −3.41%; COIN −3.18%; P −2.53%.
 
 **Macro**
-Oil (WTI) 80.15 (−0.94%); Gold 3,666.90 (−1.81%); 10-year Treasury yield 4.97%; Dollar index 106.10 (+0.06%).
+Oil (WTI) 80.16 (−0.93%); Gold 3,665.40 (−1.85%); 10-year Treasury yield 4.97%; Dollar index 106.09 (+0.05%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.64%; Germany DAX +0.73%; UK FTSE 100 +0.45%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.63%; Germany DAX +0.68%; UK FTSE 100 +0.43%.
 
 **Crypto**
-BTC $44,427 (−2.66% 24h, −30.9% 30d) · ETH $1,440 (+0.75% 24h, −20.6% 30d).
-Total mkt cap $1.66T (−5.71%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,481 (−2.75% 24h, −30.9% 30d) · ETH $1,440 (+0.51% 24h, −20.6% 30d).
+Total mkt cap $1.66T (−5.63%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.66T (−5.71%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.86 | +2.36% | -10.28% | -26.65% |
+| VIX | 20.84 | +2.26% | -10.37% | -26.72% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.11 | +0.06% | +0.57% | +2.17% |
-| Gold | 3,669.40 | -1.75% | -1.98% | -1.94% |
-| Oil (WTI) | 80.22 | -1.58% | +3.91% | -3.65% |
-| Bitcoin | 44,427.00 | -2.66% | -6.60% | -29.44% |
+| Dollar Index | 106.10 | +0.05% | +0.56% | +2.15% |
+| Gold | 3,664.30 | -1.88% | -2.12% | -2.07% |
+| Oil (WTI) | 80.16 | -1.66% | +3.83% | -3.72% |
+| Bitcoin | 44,481.00 | -2.75% | -6.53% | -29.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,18 +45,15 @@ Total mkt cap $1.66T (−5.71%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
 | JPM | 300.90 | +3.04% | -0.75% | -8.81% |
 | XOM | 150.13 | +2.20% | -6.76% | -10.21% |
+| BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
 | AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (1 new, 10 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BZUN](https://www.sec.gov/Archives/edgar/data/1975717/000110465926138835/0001104659-26-138835-index.htm) | Qiu Wenbin | Chief Executive Officer, Director | $39.59K | 6.8 | +0.7% | 2026-12-17 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 8 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -131,13 +128,13 @@ Total mkt cap $1.66T (−5.71%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [iShares Core 1-5 Year USD Bond ETF declares $0.1917 dividend](https://seekingalpha.com/news/4684309-ishares-core-1minus-5-year-usd-bond-etf-declares-0_1917-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares BBB Rated Corporate Bond ETF declares $0.3677 dividend](https://seekingalpha.com/news/4684313-ishares-bbb-rated-corporate-bond-etf-declares-0_3677-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares MBS ETF declares $0.384 dividend](https://seekingalpha.com/news/4684314-ishares-mbs-etf-declares-0_384-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Short Maturity Municipal Bond Active ETF declares $0.1166 dividend](https://seekingalpha.com/news/4684315-ishares-short-maturity-municipal-bond-active-etf-declares-0_1166-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares National Muni Bond ETF declares $0.3049 dividend](https://seekingalpha.com/news/4684316-ishares-national-muni-bond-etf-declares-0_3049-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Short Duration Bond Active ETF declares $0.2142 dividend](https://seekingalpha.com/news/4684317-ishares-short-duration-bond-active-etf-declares-0_2142-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares New York Muni Bond ETF declares $0.1537 dividend](https://seekingalpha.com/news/4684318-ishares-new-york-muni-bond-etf-declares-0_1537-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [UK plans to abolish House of Lords; Lord Speaker warns of U.S.-style gridlock](https://seekingalpha.com/news/4684223-uk-burnham-plans-to-abolish-house-of-lords?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Netlist, Sandisk and Micron lead technology stock winners in 2026](https://seekingalpha.com/news/4684328-netlist-sandisk-and-micron-lead-technology-stock-winners-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CTT Pharma announces $500K note and warrant financing, $2.5M S-1 equity agreement](https://seekingalpha.com/news/4684334-ctt-pharma-announces-500k-note-and-warrant-financing-25m-s-1-equity-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic rolls out voice dictation, live translation in Claude app](https://seekingalpha.com/news/4684339-anthropic-rolls-out-voice-dictation-live-translation-in-claude-app?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Short-Term National Muni Bond ETF declares $0.2363 dividend](https://seekingalpha.com/news/4684338-ishares-short-term-national-muni-bond-etf-declares-0_2363-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares 20+ Year Treasury Bond ETF declares $0.3256 dividend](https://seekingalpha.com/news/4684329-ishares-20-plus-year-treasury-bond-etf-declares-0_3256-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares TIPS Bond ETF declares $0.4447 dividend](https://seekingalpha.com/news/4684332-ishares-tips-bond-etf-declares-0_4447-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller](https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories)
 
 ---
