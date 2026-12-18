@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:37 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:48 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,13 +9,13 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.08% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,669.10 (−1.75%) · WTI 80.95 (−0.69%).
+UST 10Y 4.98% (+1 bp) · DXY 106.45 (+0.38%) · Gold 3,674.10 (−1.62%) · WTI 80.94 (−0.70%).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.51% (earnings or outlook news).
+Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.51% (with other cruise lines).
 Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (earnings or outlook news).
 Relative volume (session vs. 20-day avg.): ARE 14.8x, KMB 12.2x, MOS 11.5x.
 
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,574 (−0.74% 24h, −27.3% 30d) · ETH $1,500 (+0.56% 24h, −14.8% 30d).
-Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,673 (−0.59% 24h, −27.3% 30d) · ETH $1,503 (+0.86% 24h, −14.8% 30d).
+Total mkt cap $1.72T (−3.55%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,10 +37,10 @@ Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.44 | +0.37% | +0.88% | +2.48% |
-| Gold | 3,669.10 | -1.75% | -1.99% | -1.95% |
-| Oil (WTI) | 80.95 | -0.69% | +4.86% | -2.77% |
-| Bitcoin | 45,574.00 | -0.74% | -4.21% | -27.63% |
+| Dollar Index | 106.45 | +0.38% | +0.89% | +2.49% |
+| Gold | 3,674.10 | -1.62% | -1.86% | -1.81% |
+| Oil (WTI) | 80.94 | -0.70% | +4.84% | -2.79% |
+| Bitcoin | 45,673.00 | -0.59% | -4.09% | -27.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,7 +50,6 @@ Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
-| NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
@@ -59,16 +58,18 @@ Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
-**Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · SPCX +1.04% · SNDK -4.38% · ROIV -1.47% · T +3.78% · RIG +4.28% · NFLX +1.74%
+**Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · RHP -6.20% · MU -6.22%
+**Most active:** NVDA +2.50% · ANT +12.78% · SPCX +1.04% · SNDK -4.38% · ROIV -1.47% · CRWV +7.56% · T +3.78% · RIG +4.28%
 
-## 🟢 Insider Buys (5 new, 150 filings checked)
+## 🟢 Insider Buys (7 new, 150 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526503318/0001193125-26-503318-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $464.43K | 5.2 | +6.8% | 2026-12-17 |
-| [SCM](https://www.sec.gov/Archives/edgar/data/1561515/000110465926139139/0001104659-26-139139-index.htm) | Ladd Robert T. | Director, President and CEO | $55.80K | 4.2 | +1.4% | 2026-12-16 |
+| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000058/0001666120-26-000058-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.67M | 3.7 | +2.2% | 2026-12-17 |
 | [FUSE](https://www.sec.gov/Archives/edgar/data/2168766/000119248226000589/0001192482-26-000589-index.htm) | Consilium Frontier Equity Fund, L.P. & Consilium Investment Management, Llc & Co | 10% Owner | $1.00M | 3.5 | +13.1% | 2025-12-23 |
 | [DCM](https://www.sec.gov/Archives/edgar/data/1212502/000121465926015640/0001214659-26-015640-index.htm) | Ault Milton C Iii | 10% Owner, Director | $30.08K | 3.5 | +104.1% | 2026-12-17 |
+| [ZVIA](https://www.sec.gov/Archives/edgar/data/1854139/000179254926000043/0001792549-26-000043-index.htm) | Topline Capital Management, Llc & Mcbirney Collin | See Explanation in Footnotes | $1.16M | 3.3 | +19.4% | 2026-12-18 |
+| [AMS](https://www.sec.gov/Archives/edgar/data/1609580/000143774926040306/0001437749-26-040306-index.htm) | Stachowiak Raymond C | 10% Owner, Director, Executive Chairman | $56.29K | 3.3 | +6.1% | 2026-12-17 |
 | [PINE](https://www.sec.gov/Archives/edgar/data/1786117/000002379526000003/0000023795-26-000003-index.htm) | Cto Realty Growth, Inc. ⓟ | 10% Owner | $357.45K | 0.1 | +7.1% | 2026-12-17 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -148,13 +149,16 @@ Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards](https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories)
+- [Totec Resources prices C$100,200 non-brokered private placement](https://seekingalpha.com/news/4684788-totec-resources-prices-c100200-non-brokered-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic soars 12% to close above $2 trillion market cap for the first time](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)
+- [Nasdaq jumps ~6% for the week as tech stocks lead rally](https://seekingalpha.com/news/4684790-nasdaq-jumps-6-for-the-week-as-tech-stocks-lead-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Totec Resources announces $0.10M non-brokered flow-through private placement offering](https://seekingalpha.com/news/4684789-totec-resources-announces-010m-non-brokered-flow-through-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Marijuana stocks slide after judge recommends against rescheduling for recreational weed](https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories)
 - [The European Equity Fund Inc declares $1.3718 dividend](https://seekingalpha.com/news/4684787-the-european-equity-fund-inc-declares-1_3718-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Joby Aviation gains 13% as peers rally](https://seekingalpha.com/news/4684760-joby-aviation-gains-13-as-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [New Germany Fund Inc. declares $0.0307 dividend](https://seekingalpha.com/news/4684786-new-germany-fund-inc-declares-0_0307-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Token Cat faces Nasdaq deficiency notice after 30-day price breach](https://seekingalpha.com/news/4684783-token-cat-faces-nasdaq-deficiency-notice-after-30-day-price-breach?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Virtus Artificial Intelligence & Technology Opportunities Fund declares $1.51 dividend](https://seekingalpha.com/news/4684785-virtus-artificial-intelligence-and-technology-opportunities-fund-declares-1_51-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Virtus Equity & Convertible Income Fund declares $1.011 dividend](https://seekingalpha.com/news/4684784-virtus-equity-and-convertible-income-fund-declares-1_011-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Grandstand gets Nasdaq noncompliance notice](https://seekingalpha.com/news/4684777-grandstand-gets-nasdaq-noncompliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
