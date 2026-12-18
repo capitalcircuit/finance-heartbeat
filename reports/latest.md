@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:01 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:15 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.16% at 7,280.24 intraday; 446 of 503 constituents higher. Communication Services leads (+2.47%), Utilities lags (+0.73%).
+SPX +1.26% at 7,287.60 intraday; 448 of 503 constituents higher. Communication Services leads (+2.55%), Utilities lags (+0.64%).
 
 **Equities**
-Nasdaq Comp. +1.04% · INDU +1.40% · RTY +0.83%. Internals: A/D 446/57 · 54% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +1.39% vs. index +1.16%.
+Nasdaq Comp. +1.21% · INDU +1.43% · RTY +0.94%. Internals: A/D 448/55 · 54% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +1.43% vs. index +1.26%.
 
 **Rates, FX, commodities**
-UST 10Y 4.99% (+2 bp) · DXY 106.39 (+0.32%) · Gold 3,652.00 (−2.21%) · WTI 81.33 (−0.22%).
+UST 10Y 4.99% (+2 bp) · DXY 106.34 (+0.28%) · Gold 3,655.90 (−2.11%) · WTI 81.22 (−0.36%).
 
 **Volatility**
-VIX 18.70 (−1.68 pts); SPX 20-day realized 30.0%, implied discount of 11.3 vol pts. SPY 1.2% below its 200-day MA; RSI(2) 91 (overbought).
+VIX 18.44 (−1.94 pts); SPX 20-day realized 30.0%, implied discount of 11.6 vol pts. SPY 1.2% below its 200-day MA; RSI(2) 91 (overbought).
 
 **Single names**
-Leaders: FTNT +9.14% (with other information technology stocks); CRWD +8.53% (with other information technology stocks); FFIV +7.85% (with other information technology stocks); PANW +7.51% (with other information technology stocks).
-Laggards: MU −9.71% (earnings or outlook news); SNDK −9.22% (earnings or outlook news); WDC −6.25% (with other information technology stocks); STX −4.80% (with other information technology stocks).
+Leaders: FTNT +8.69% (with other information technology stocks); CRWD +8.58% (with other information technology stocks); FFIV +7.65% (with other information technology stocks); CHTR +7.46% (with other communication services stocks).
+Laggards: MU −9.02% (earnings or outlook news); SNDK −8.81% (earnings or outlook news); WDC −5.89% (with other information technology stocks); STX −4.61% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,273 (−0.47% 24h, −29.0% 30d) · ETH $1,493 (+1.92% 24h, −15.9% 30d).
-Total mkt cap $1.71T (−4.16%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,125 (−0.84% 24h, −29.0% 30d) · ETH $1,487 (+1.23% 24h, −15.9% 30d).
+Total mkt cap $1.72T (−3.14%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,280.24 | +1.16% | +3.03% | -0.59% |
-| Nasdaq | 24,674.91 | +1.04% | +4.61% | +1.00% |
-| Dow | 49,661.50 | +1.40% | +1.36% | -1.07% |
-| Russell 2000 | 2,690.13 | +0.83% | +1.66% | -0.89% |
-| VIX | 18.70 | -8.24% | -19.57% | -34.25% |
-| 10Y Yield | 4.99 | +0.32% | +2.13% | -1.56% |
-| Dollar Index | 106.39 | +0.32% | +0.84% | +2.44% |
-| Gold | 3,652.00 | -2.21% | -2.45% | -2.40% |
-| Oil (WTI) | 81.33 | -0.22% | +5.35% | -2.32% |
-| Bitcoin | 45,273.00 | -0.47% | -4.90% | -28.15% |
+| S&P 500 | 7,287.60 | +1.26% | +3.13% | -0.49% |
+| Nasdaq | 24,716.04 | +1.21% | +4.78% | +1.17% |
+| Dow | 49,676.46 | +1.43% | +1.39% | -1.04% |
+| Russell 2000 | 2,692.85 | +0.94% | +1.76% | -0.79% |
+| VIX | 18.44 | -9.52% | -20.69% | -35.16% |
+| 10Y Yield | 4.99 | +0.36% | +2.17% | -1.52% |
+| Dollar Index | 106.34 | +0.28% | +0.79% | +2.39% |
+| Gold | 3,655.90 | -2.11% | -2.35% | -2.30% |
+| Oil (WTI) | 81.22 | -0.36% | +5.21% | -2.45% |
+| Bitcoin | 45,125.00 | -0.84% | -5.11% | -28.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.75 | +5.11% | +13.86% | +30.69% |
-| TSLA | 389.20 | +3.50% | +11.46% | +1.43% |
-| MSFT | 449.45 | +2.33% | +2.17% | -11.58% |
-| AMZN | 265.18 | +2.21% | +5.07% | -0.96% |
-| AAPL | 335.69 | +2.12% | -0.87% | -4.75% |
-| XOM | 153.16 | +2.02% | +0.41% | -4.62% |
-| BRK-B | 575.85 | +1.63% | +2.70% | +0.21% |
-| META | 714.15 | +1.47% | +3.90% | +15.86% |
-| JPM | 304.94 | +1.34% | +0.67% | -5.92% |
-| NVDA | 136.89 | -0.64% | +7.34% | -9.32% |
-| GOOGL | 281.48 | +0.56% | +4.70% | -0.34% |
-| AVGO | 387.88 | -0.30% | +10.57% | +9.56% |
+| PLTR | 205.32 | +5.40% | +14.17% | +31.05% |
+| TSLA | 392.37 | +4.35% | +12.37% | +2.25% |
+| MSFT | 450.38 | +2.55% | +2.38% | -11.39% |
+| AMZN | 265.47 | +2.33% | +5.18% | -0.85% |
+| AAPL | 336.15 | +2.26% | -0.74% | -4.62% |
+| XOM | 153.30 | +2.11% | +0.50% | -4.53% |
+| BRK-B | 576.39 | +1.72% | +2.79% | +0.31% |
+| JPM | 305.08 | +1.39% | +0.72% | -5.87% |
+| META | 712.86 | +1.29% | +3.71% | +15.65% |
+| GOOGL | 281.84 | +0.69% | +4.83% | -0.21% |
+| NVDA | 137.37 | -0.29% | +7.72% | -9.00% |
+| AVGO | 389.48 | +0.11% | +11.03% | +10.01% |
 
-**Top gainers:** BB +13.66% · QNT +11.64% · TENB +10.30% · RDWR +10.68% · RGTI +10.18% · ATEN +9.97% · NTSK +9.84% · FTNT +9.16%
-**Top losers:** BRVE -13.93% · MU -9.62% · SNDK -9.14% · AAOI -7.01% · WDC -6.16% · KOD -6.23% · KEP -5.87% · RHP -5.62%
-**Most active:** NVDA -0.65% · ANT +3.88% · SNDK -9.13% · SPCX -1.34% · INTC -2.53% · BB +13.71% · IREN +2.50% · MU -9.62%
+**Top gainers:** BB +13.28% · QNT +12.02% · LEGN +10.82% · NTSK +10.65% · RDWR +10.12% · RGTI +10.04% · TENB +9.79% · ATEN +9.75%
+**Top losers:** BRVE -13.19% · PRAX -9.83% · MU -9.06% · SNDK -8.88% · KOD -6.97% · AAOI -6.51% · WDC -6.23% · RHP -6.05%
+**Most active:** NVDA -0.29% · ANT +3.87% · SNDK -8.88% · SPCX -1.07% · INTC -2.09% · IREN +2.77% · BB +13.28% · MU -9.06%
 
-## 🟢 Insider Buys (2 new, 52 filings checked)
+## 🟢 Insider Buys (2 new, 143 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [BBCI](https://www.sec.gov/Archives/edgar/data/2159016/000149315226057312/0001493152-26-057312-index.htm) | Loo See Yuen | 10% Owner, Chief Executive Officer, Director | $665.18K | 6.3 | +19.9% | 2026-12-18 |
@@ -142,27 +142,16 @@ Total mkt cap $1.71T (−4.16%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
-## 🏛️ New Congress Trades
-| Member | Ticker | Type | Amount | Traded | Owner |
-|---|---|---|---|---|---|
-| Thomas H. Kean (NJ07) | [MTZ](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf) | BUY | $1,001 - $15,000 | 2026-11-03 | Self |
-| Thomas H. Kean (NJ07) | [NVT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf) | SELL | $1,001 - $15,000 | 2026-11-03 | Self |
-| Thomas H. Kean (NJ07) | [FIS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf) | SELL | $1,001 - $15,000 | 2026-11-10 | Self |
-| Thomas H. Kean (NJ07) | [TLN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf) | BUY | $1,001 - $15,000 | 2026-11-10 | Self |
-| Thomas H. Kean (NJ07) | [ESAB](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf) | SELL | $1,001 - $15,000 | 2026-11-12 | Self |
-| Thomas H. Kean (NJ07) | [AKAM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf) | BUY | $1,001 - $15,000 | 2026-11-25 | Self |
-| Thomas H. Kean (NJ07) | [SYK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf) | SELL | $1,001 - $15,000 | 2026-11-30 | Self |
-
 ## 📰 Headlines
-- [FAA stoppage spread through airline industry but impacted carriers uniquely](https://seekingalpha.com/news/4684476-faa-stoppage-spread-through-airline-industry-but-impacted-carriers-uniquely?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Netskope picks up 9% as cybersecurity peers advance and shares hit a 52-week high](https://seekingalpha.com/news/4684519-netskope-picks-up-9-percent-as-cybersecurity-peers-advance-and-shares-hit-a-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Thursday’s rally was not a follow-through day as volume was lower in the exchanges – analyst](https://seekingalpha.com/news/4684520-thursday-s-rally-was-not-a-follow-through-day-as-volume-was-lower-in-the-exchanges-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chaince Digital drops 11% alongside valuation-focused analysis](https://seekingalpha.com/news/4684511-chaince-digital-drops-11-alongside-valuation-focused-analysis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Braveheart Bio drops over 11%, its first decline after a solid rally](https://seekingalpha.com/news/4684510-braveheart-bio-drops-over-11-its-first-decline-after-a-solid-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Perella Weinberg Partners plunges 23% to new 52-week low](https://seekingalpha.com/news/4684451-perella-weinberg-partners-plunges-23-to-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Basic materials stocks flash contrarian Buy signal as put/call ratio nears key threshold](https://seekingalpha.com/news/4684522-basic-materials-stocks-flash-contrarian-buy-signal-as-putcall-ratio-nears-key-threshold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Norwegian Cruise Line Holdings climbs nearly 6% alongside cruise peers](https://seekingalpha.com/news/4684495-norwegian-cruise-line-holdings-climbs-nearly-6-alongside-cruise-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Saab secures $2.1B order from Brazil for 16 more Gripen fighter jets worth $2.1B](https://seekingalpha.com/news/4684503-saab-secures-21b-order-from-brazil-for-16-more-gripen-fighter-jets-worth-21b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtend AI Robotics tumbles 20%, giving back gains from its monthly rally](https://seekingalpha.com/news/4684485-xtend-ai-robotics-tumbles-20-percent-giving-back-gains-from-its-monthly-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fortinet climbs 8% as cybersecurity peers gain, extending one-month rally](https://seekingalpha.com/news/4684486-fortinet-climbs-8-percent-as-cybersecurity-peers-gain-extending-one-month-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Western Digital retreats over 6% as storage peers also lose ground](https://seekingalpha.com/news/4684521-western-digital-retreats-over-6-as-storage-peers-also-lose-ground?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Radware advances 10% as cybersecurity peers gain, breaking 52-week high](https://seekingalpha.com/news/4684514-radware-advances-10-percent-as-cybersecurity-peers-gain-breaking-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Google launches Gemini Helium AI model that can cut coding costs](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html)
 - [Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade](https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories)
-- [Prelude Therapeutics jumps 23% amid offering, development plans](https://seekingalpha.com/news/4684454-prelude-therapeutics-jumps-23-amid-offering-development-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Inside the intensive training NFL players endure — for second careers in broadcasting](https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
