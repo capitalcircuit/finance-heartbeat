@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 2:02 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 2:15 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.50% · NQ −1.00% · YM −0.12%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.73%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.35% · NQ −0.77% · YM −0.02%. In Asia, 4 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.12%; China Shanghai Composite −0.14%; China Shenzhen Component −0.73%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.24%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.00%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.10 (−0.22%); Dollar-yuan (USD/CNY) 6.701 (+0.06%); Euro (EUR/USD) 1.074 (+0.10%); Oil (WTI) 80.49 (−0.52%); Gold 3,690.20 (−1.19%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.21 (−0.15%); Dollar-yuan (USD/CNY) 6.703 (+0.08%); Euro (EUR/USD) 1.073 (−0.01%); Oil (WTI) 80.64 (−0.33%); Gold 3,691.20 (−1.16%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -18,8 +18,8 @@ Global: Why South Korea’s central bank is staring at a potential strike for th
 Europe: 'Judge me on the cost of living' says PM
 
 **Crypto**
-BTC $44,804 (−0.56% 24h, −30.7% 30d) · ETH $1,429 (+1.77% 24h, −21.2% 30d).
-Total mkt cap $1.69T (−3.08%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,784 (−0.68% 24h, −30.7% 30d) · ETH $1,430 (+1.76% 24h, −21.2% 30d).
+Total mkt cap $1.69T (−2.98%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.69T (−3.08%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.87 | -0.17% | +0.34% | +1.94% |
-| Gold | 3,691.70 | -1.15% | -1.39% | -1.34% |
-| Oil (WTI) | 80.55 | -1.18% | +4.34% | -3.25% |
-| Bitcoin | 44,804.00 | -0.56% | -5.83% | -30.92% |
+| Dollar Index | 105.88 | -0.16% | +0.35% | +1.94% |
+| Gold | 3,689.40 | -1.21% | -1.45% | -1.40% |
+| Oil (WTI) | 80.68 | -1.02% | +4.51% | -3.10% |
+| Bitcoin | 44,784.00 | -0.68% | -5.80% | -28.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,13 +131,13 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Musk, SpaceX commit to additional monthly shares for U.S. children](https://seekingalpha.com/news/4684202-musk-spacex-commit-to-additional-monthly-shares-for-us-children?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oshkosh Defense and four others split $96.80M DLA contract for JLTV parts](https://seekingalpha.com/news/4684194-oshkosh-defense-and-four-others-split-9680m-dla-contract-for-jltv-parts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [World Cup goes to Netflix: Exclusive U.S. rights for 2030, 2034](https://seekingalpha.com/news/4684212-world-cup-goes-to-netflix-exclusive-us-rights-for-2030-2034?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [ALPS Intermediate Municipal Bond ETF declares quarterly distribution of $0.0790](https://seekingalpha.com/news/4684218-alps-intermediate-municipal-bond-etf-declares-quarterly-distribution-of-00790?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [ALPS Smith Core Plus Bond ETF declares monthly distribution of $0.1094](https://seekingalpha.com/news/4684217-alps-smith-core-plus-bond-etf-declares-monthly-distribution-of-01094?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [ALPS O’Shares U.S. Small-Cap Quality Dividend ETF declares monthly distribution of $0.1152](https://seekingalpha.com/news/4684216-alps-oshares-us-small-cap-quality-dividend-etf-declares-monthly-distribution-of-01152?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [ALPS O’Shares U.S. Quality Dividend ETF declares monthly distribution of $0.0862](https://seekingalpha.com/news/4684215-alps-oshares-us-quality-dividend-etf-declares-monthly-distribution-of-00862?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RiverFront Dynamic US Dividend Advantage ETF declares monthly distribution of $0.3137](https://seekingalpha.com/news/4684214-riverfront-dynamic-us-dividend-advantage-etf-declares-monthly-distribution-of-03137?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RiverFront Dynamic Core Income ETF declares monthly distribution of $0.0939](https://seekingalpha.com/news/4684213-riverfront-dynamic-core-income-etf-declares-monthly-distribution-of-00939?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [NASB Financial GAAP EPS of $1.50, revenue of $25.96M](https://seekingalpha.com/news/4684210-nasb-financial-gaap-eps-of-150-revenue-of-2596m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
