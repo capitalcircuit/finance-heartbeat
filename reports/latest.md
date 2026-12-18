@@ -1,28 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 5:48 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 5:58 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.22% · NQ −0.46% · YM +0.02%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.27% · NQ −0.52% · YM −0.01% · RTY −0.11%. Largest SPX constituent move pre-market: MU −6.06%.
 
-**Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.14%.
-
-**Europe**
-Euro Stoxx 50 +0.47%; Germany DAX +0.50%; UK FTSE 100 +0.29%; France CAC 40 +0.42%.
+**Movers**
+Up: ACN +2.41%; MRNA +1.93%; PANW +1.62%; CRWD +1.58%; PPG +1.54%.
+Down: MU −6.06%; SNDK −6.04%; DELL −4.40%; COIN −3.33%; SMCI −3.30%; NKE −3.20%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.45 (−0.01%); Dollar-yuan (USD/CNY) 6.694 (−0.05%); Euro (EUR/USD) 1.072 (−0.10%); Oil (WTI) 80.15 (−0.94%); Gold 3,665.40 (−1.85%); 10-year Treasury yield 4.97%.
+Oil (WTI) 80.17 (−0.91%); Gold 3,666.40 (−1.83%); 10-year Treasury yield 4.97%; Dollar index 106.09 (+0.05%).
 
-**Headlines**
-Japan & Asia: ‘Kidults’ make their mark on toy market
-China: BYD takes Jaguar Land Rover to British court, seeks to defend right to sell Ti7 SUV
-Global: Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction
-Europe: Flood of console sales for GTA 6 drives up UK retail activity
+**Overseas**
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.43%; Germany DAX +0.49%; UK FTSE 100 +0.25%.
 
 **Crypto**
-BTC $44,592 (−1.82% 24h, −31.3% 30d) · ETH $1,441 (+1.34% 24h, −21.2% 30d).
-Total mkt cap $1.66T (−5.19%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,587 (−1.84% 24h, −31.3% 30d) · ETH $1,439 (+1.10% 24h, −21.2% 30d).
+Total mkt cap $1.66T (−4.75%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,13 +25,12 @@ Total mkt cap $1.66T (−5.19%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
-| Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.84 | +2.26% | -10.37% | -26.72% |
+| VIX | 20.83 | +2.21% | -10.41% | -26.76% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.09 | +0.04% | +0.55% | +2.15% |
-| Gold | 3,664.70 | -1.87% | -2.11% | -2.06% |
-| Oil (WTI) | 80.09 | -1.74% | +3.74% | -3.81% |
-| Bitcoin | 44,592.00 | -1.82% | -6.38% | -29.27% |
+| Dollar Index | 106.11 | +0.05% | +0.56% | +2.16% |
+| Gold | 3,664.50 | -1.88% | -2.12% | -2.07% |
+| Oil (WTI) | 80.10 | -1.73% | +3.76% | -3.80% |
+| Bitcoin | 44,587.00 | -1.84% | -6.29% | -29.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +43,7 @@ Total mkt cap $1.66T (−5.19%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | META | 703.80 | +3.82% | +8.39% | +13.72% |
 | AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
 | TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
+| JPM | 300.90 | +3.04% | -0.75% | -8.81% |
 | XOM | 150.13 | +2.20% | -6.76% | -10.21% |
 | BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
 | AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
@@ -133,8 +128,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Four Seasons Education Non-GAAP EPADS of $0.76, revenue of $20.5M](https://seekingalpha.com/news/4684295-four-seasons-education-non-gaap-epads-of-076-revenue-of-205m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Here Non-GAAP EPS of -$0.03, revenue of $13.16M](https://seekingalpha.com/news/4684294-here-non-gaap-eps-of--003-revenue-of-1316m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Granite REIT declares CAD 0.1028 dividend](https://seekingalpha.com/news/4684293-granite-reit-declares-cad-01028-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Quadruple witching: Largest options expiration on deck](https://seekingalpha.com/news/4684224-quadruple-witching-largest-options-expiration-on-deck?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
