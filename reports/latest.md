@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 9:59 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:09 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.51% · NQ −0.93% · YM −0.19%. In Asia, 7 of 7 indexes are higher, from China Shenzhen Component (+0.03%) to Japan Nikkei 225 (+0.98%).
+U.S. equity futures: ES −0.49% · NQ −0.90% · YM −0.18%. In Asia, 7 of 7 indexes are higher, from South Korea KOSPI (+0.26%) to Hong Kong Hang Seng (+1.03%).
 
 **Asia**
-Japan Nikkei 225 +0.98%; Hong Kong Hang Seng +0.98%; China Shanghai Composite +0.36%; China Shenzhen Component +0.03%; South Korea KOSPI +0.18%; Taiwan TAIEX +0.98%; Australia ASX 200 +0.52%.
+Japan Nikkei 225 +0.98%; Hong Kong Hang Seng +1.03%; China Shanghai Composite +0.50%; China Shenzhen Component +0.30%; South Korea KOSPI +0.26%; Taiwan TAIEX +0.98%; Australia ASX 200 +0.51%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.13 (−0.20%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.074 (+0.04%); Oil (WTI) 80.67 (−0.30%); Gold 3,697.30 (−1.00%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.13 (−0.20%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.074 (+0.04%); Oil (WTI) 80.65 (−0.32%); Gold 3,696.80 (−1.01%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Japan’s listed company count set for biggest drop since 2013
-China: China’s youth unemployment rate falls again as Beijing steps up jobs push
-Global: Japan core inflation surges to highest in a year as markets brace for BOJ decision
+China: Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million
+Global: Japan raises rates to fresh 31-year high as core inflation surges to highest in a year
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,467 (−0.54% 24h, −30.8% 30d) · ETH $1,420 (+2.17% 24h, −21.2% 30d).
-Total mkt cap $1.69T (−3.09%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,476 (−0.93% 24h, −30.8% 30d) · ETH $1,419 (+1.84% 24h, −21.2% 30d).
+Total mkt cap $1.68T (−2.82%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -32,10 +32,10 @@ Total mkt cap $1.69T (−3.09%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.93 | -0.65% | +0.25% | +2.36% |
-| Gold | 3,700.20 | +1.69% | -1.22% | -4.24% |
-| Oil (WTI) | 80.61 | +2.90% | -1.59% | -6.28% |
-| Bitcoin | 44,467.00 | -0.54% | -6.57% | -31.46% |
+| Dollar Index | 105.99 | -0.59% | +0.30% | +2.42% |
+| Gold | 3,698.10 | +1.63% | -1.27% | -4.30% |
+| Oil (WTI) | 80.69 | +3.00% | -1.49% | -6.19% |
+| Bitcoin | 44,476.00 | -0.93% | -6.74% | -31.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,7 +133,7 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest](https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories)
+- [Japan raises rates to fresh 31-year high as core inflation surges to highest in a year](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
