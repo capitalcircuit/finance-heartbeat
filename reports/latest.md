@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 9:50 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 10:00 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.36% at 7,222.27 intraday; 398 of 503 constituents higher. Communication Services leads (+1.48%), Health Care lags (+0.03%).
+SPX +0.29% at 7,217.67 intraday; 383 of 503 constituents higher. Energy leads (+1.45%), Information Technology lags (−0.01%).
 
 **Equities**
-Nasdaq Comp. +0.34% · INDU +0.51% · RTY −0.10%. Internals: A/D 398/105 · 52% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +0.70% vs. index +0.36%.
+Nasdaq Comp. +0.16% · INDU +0.48% · RTY +0.33%. Internals: A/D 383/120 · 52% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +0.55% vs. index +0.29%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.36 (+0.29%) · Gold 3,651.90 (−2.21%) · WTI 80.80 (−0.87%).
+UST 10Y 4.99% (+2 bp) · DXY 106.38 (+0.31%) · Gold 3,651.50 (−2.23%) · WTI 80.76 (−0.92%).
 
 **Volatility**
-VIX 20.14 (−0.24 pts); SPX 20-day realized 29.7%, implied discount of 9.6 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 86.
+SPY 2.1% below its 200-day MA; RSI(2) 84.
 
 **Single names**
-Leaders: OKTA +5.82% (with other information technology stocks); PANW +5.57% (deal news); APP +5.51% (with other communication services stocks); FTNT +5.51% (with other information technology stocks).
-Laggards: MU −8.83% (earnings or outlook news); SNDK −7.10% (earnings or outlook news); MRNA −5.24%; NKE −4.84% (earnings or outlook news).
+Leaders: PANW +6.09% (with other information technology stocks); FTNT +5.80% (with other information technology stocks); APP +5.44% (with other communication services stocks); CRWD +5.40% (with other information technology stocks).
+Laggards: SNDK −9.97% (earnings or outlook news); MU −9.73% (with other chipmakers); MRNA −5.70%; WDC −5.27% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,45 +24,48 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,257 (−0.49% 24h, −31.3% 30d) · ETH $1,478 (+1.93% 24h, −20.6% 30d).
-Total mkt cap $1.69T (−4.36%) · BTC dominance 52.9% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,731 (−2.69% 24h, −30.1% 30d) · ETH $1,461 (−1.33% 24h, −18.5% 30d).
+Total mkt cap $1.70T (−3.24%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,222.27 | +0.36% | +2.21% | -1.38% |
-| Nasdaq | 24,502.25 | +0.34% | +3.88% | +0.30% |
-| Dow | 49,225.75 | +0.51% | +0.47% | -1.94% |
-| Russell 2000 | 2,665.20 | -0.10% | +0.72% | -1.81% |
-| VIX | 20.14 | -1.18% | -13.38% | -29.18% |
-| 10Y Yield | 4.98 | +0.28% | +2.09% | -1.60% |
-| Dollar Index | 106.36 | +0.29% | +0.81% | +2.41% |
-| Gold | 3,651.90 | -2.21% | -2.45% | -2.41% |
-| Oil (WTI) | 80.80 | -0.87% | +4.66% | -2.95% |
-| Bitcoin | 45,257.00 | -0.49% | -5.20% | -28.38% |
+| S&P 500 | 7,217.67 | +0.29% | +2.14% | -1.45% |
+| Nasdaq | 24,458.85 | +0.16% | +3.69% | +0.12% |
+| Dow | 49,209.47 | +0.48% | +0.44% | -1.97% |
+| Russell 2000 | 2,676.61 | +0.33% | +1.15% | -1.39% |
+| 10Y Yield | 4.99 | +0.40% | +2.21% | -1.48% |
+| Dollar Index | 106.38 | +0.31% | +0.82% | +2.42% |
+| Gold | 3,651.50 | -2.23% | -2.46% | -2.42% |
+| Oil (WTI) | 80.76 | -0.92% | +4.61% | -3.00% |
+| Bitcoin | 44,731.00 | -2.69% | -5.90% | -28.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 203.00 | +4.21% | +12.88% | +29.57% |
-| TSLA | 391.80 | +4.19% | +12.21% | +2.11% |
-| MSFT | 446.90 | +1.75% | +1.59% | -12.08% |
-| NVDA | 135.75 | -1.47% | +6.45% | -10.08% |
-| META | 713.52 | +1.38% | +3.81% | +15.76% |
-| XOM | 151.64 | +1.01% | -0.59% | -5.57% |
-| GOOGL | 277.69 | -0.80% | +3.29% | -1.68% |
-| BRK-B | 571.04 | +0.78% | +1.84% | -0.62% |
-| JPM | 303.17 | +0.75% | +0.09% | -6.46% |
-| AMZN | 260.64 | +0.47% | +3.27% | -2.65% |
-| AAPL | 328.90 | +0.05% | -2.88% | -6.68% |
-| AVGO | 388.86 | -0.05% | +10.85% | +9.83% |
+| PLTR | 204.68 | +5.07% | +13.82% | +30.64% |
+| TSLA | 388.93 | +3.43% | +11.39% | +1.36% |
+| MSFT | 445.56 | +1.45% | +1.28% | -12.34% |
+| NVDA | 135.90 | -1.36% | +6.56% | -9.98% |
+| META | 712.85 | +1.29% | +3.71% | +15.65% |
+| GOOGL | 276.73 | -1.14% | +2.93% | -2.02% |
+| XOM | 151.83 | +1.13% | -0.47% | -5.45% |
+| AMZN | 262.25 | +1.09% | +3.91% | -2.05% |
+| BRK-B | 571.61 | +0.88% | +1.94% | -0.52% |
+| JPM | 302.67 | +0.59% | -0.08% | -6.61% |
+| AVGO | 386.88 | -0.56% | +10.29% | +9.27% |
+| AAPL | 330.42 | +0.51% | -2.43% | -6.25% |
 
-**Top gainers:** BB +14.86% · NTSK +8.80% · RBRK +8.08% · QNT +9.12% · KMX +7.85% · QBTS +7.67% · RGTI +7.20% · S +6.52%
-**Top losers:** MU -8.73% · SNDK -6.99% · KEP -5.97% · NKE -5.23% · SKHY -5.43% · MRNA -5.19% · GDS -4.65% · RHP -4.76%
-**Most active:** NVDA -1.44% · ANT +2.14% · SNDK -6.99% · IREN +3.11% · SPCX +0.05% · INTC -1.78% · BB +14.86% · AAPL +0.06%
+**Top gainers:** BB +13.88% · QNT +10.06% · MAAS +8.56% · KMX +7.24% · NTSK +8.19% · RDWR +7.19% · SONO +6.41% · CORZ +6.33%
+**Top losers:** MU -9.25% · SNDK -9.55% · GDS -6.11% · AAOI -6.50% · SKHY -6.18% · KEP -6.07% · CRDO -5.58% · IQMX -5.74%
+**Most active:** NVDA -1.36% · ANT +1.77% · SNDK -9.55% · BB +13.75% · SPCX -1.60% · IREN +1.75% · INTC -3.37% · AAPL +0.52%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 11 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [PYXS](https://www.sec.gov/Archives/edgar/data/2103811/000091957426008500/0000919574-26-008500-index.htm) | Gordonmd Global Investments Lp & Gordonmd Long Biased Master Fund Lp & Gordonmd  | 10% Owner | $244.93K | 1.4 | +0.8% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -138,13 +141,15 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)
-- [Del Monte names Mohammed Abbas CEO; Mohammad Abu-Ghazaleh steps down](https://seekingalpha.com/news/4684430-del-monte-names-mohammed-abbas-ceo-mohammad-abu-ghazaleh-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Beyond Meat shares fall as founder Ethan Brown exits CEO role amid sales slump](https://seekingalpha.com/news/4684420-beyond-meat-shares-fall-as-founder-ethan-brown-exits-ceo-role-amid-sales-slump?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cruise stocks gain as Carnival beats profit outlook, sees strong booking trends in 2027](https://seekingalpha.com/news/4684366-cruise-stocks-gain-as-carnival-beats-profit-outlook-sees-strong-booking-trends-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtrackers MSCI Emerging Markets Hedged Equity ETF declares semi-annual distribution of $0.0728](https://seekingalpha.com/news/4684446-xtrackers-msci-emerging-markets-hedged-equity-etf-declares-semi-annual-distribution-of-00728?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oppenheimer upgrades Goldman Sachs, Morgan Stanley, Wells Fargo, Citi on valuation](https://seekingalpha.com/news/4684436-oppenheimer-upgrades-goldman-sachs-morgan-stanley-wells-fargo-citi-on-valuation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NuShares Short-Term REIT ETF declares $0.2238 dividend](https://seekingalpha.com/news/4684445-nushares-short-term-reit-etf-declares-0_2238-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry](https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html)
+- [Nuveen ESG Dividend ETF declares $0.3051 dividend](https://seekingalpha.com/news/4684442-nuveen-esg-dividend-etf-declares-0_3051-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tech, Mag 7 lift U.S. weekly ETF inflows to six-month high - Wells Fargo](https://seekingalpha.com/news/4684437-tech-mag-7-lift-us-weekly-etf-inflows-to-six-month-high---wells-fargo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting](https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html)
-- [Mission Produce projects $43M-$53M first-half FY2027 adjusted EBITDA as Calavo synergies target $15M-$20M](https://seekingalpha.com/news/4684429-mission-produce-projects-43m-53m-first-half-fy2027-adjusted-ebitda-as-calavo-synergies-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron’s days of blowout earnings forecasts may be in the past](https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories)
-- [Stock market mixed as Micron earnings disappoint investors](https://seekingalpha.com/news/4684253-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Medical bills are piling up, and so is support for universal healthcare](https://seekingalpha.com/news/4684372-medical-bills-are-piling-up-and-so-is-support-for-universal-healthcare?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
