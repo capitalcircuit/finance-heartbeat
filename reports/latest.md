@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:12 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:25 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.38% · NQ −0.87% · YM −0.04%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.38%) to Taiwan TAIEX (+4.12%).
+U.S. equity futures: ES −0.36% · NQ −0.88% · YM −0.02%. In Asia, 6 of 8 indexes are higher, from China Shenzhen Component (−0.44%) to Taiwan TAIEX (+4.14%).
 
 **Asia**
-Japan Nikkei 225 +1.21%; Hong Kong Hang Seng +0.32%; China Shanghai Composite −0.16%; China Shenzhen Component −0.38%; South Korea KOSPI +0.17%; Taiwan TAIEX +4.12%; Australia ASX 200 +0.72%; India Sensex −0.07%.
+Japan Nikkei 225 +1.32%; Hong Kong Hang Seng +0.32%; China Shanghai Composite −0.11%; China Shenzhen Component −0.44%; South Korea KOSPI +0.01%; Taiwan TAIEX +4.14%; Australia ASX 200 +0.72%; India Sensex +0.09%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.00 (−0.28%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.073 (+0.03%); Oil (WTI) 80.53 (−0.47%); Gold 3,691.20 (−1.16%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 160.90 (−0.35%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.074 (+0.04%); Oil (WTI) 80.45 (−0.57%); Gold 3,696.10 (−1.03%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,8 +21,8 @@ Global: How managers can coach their teams as AI changes the job
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,498 (−1.03% 24h, −30.8% 30d) · ETH $1,424 (+2.10% 24h, −21.0% 30d).
-Total mkt cap $1.69T (−3.07%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,546 (−1.19% 24h, −30.8% 30d) · ETH $1,424 (+1.78% 24h, −21.0% 30d).
+Total mkt cap $1.69T (−3.01%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−3.07%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.98 | -0.07% | +0.44% | +2.04% |
-| Gold | 3,688.60 | -1.23% | -1.47% | -1.42% |
-| Oil (WTI) | 80.54 | -1.19% | +4.33% | -3.27% |
-| Bitcoin | 44,498.00 | -1.03% | -6.51% | -31.42% |
+| Dollar Index | 105.97 | -0.08% | +0.43% | +2.03% |
+| Gold | 3,693.50 | -1.10% | -1.34% | -1.29% |
+| Oil (WTI) | 80.51 | -1.23% | +4.29% | -3.30% |
+| Bitcoin | 44,546.00 | -1.19% | -6.51% | -31.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,6 +134,8 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Sembcorp to retail up to 700 MW to Micron in Singapore through 2042](https://seekingalpha.com/news/4684197-sembcorp-to-retail-up-to-700-mw-to-micron-in-singapore-through-2042?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bank of Japan raises key rate 25bps to 1.5%, highest since 1995](https://seekingalpha.com/news/4684196-bank-of-japan-raises-key-rate-25bps-to-15-highest-since-1995?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [How managers can coach their teams as AI changes the job](https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html)
 - [Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear](https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html)
 - [Friday’s Economic Calendar](https://seekingalpha.com/news/4683833-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
