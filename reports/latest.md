@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:09 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.41% · NQ −0.69% · YM −0.17%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.39% · NQ −0.60% · YM −0.18%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.09%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.17%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.30%.
 
 **Europe**
-Euro Stoxx 50 −0.18%; Germany DAX +0.01%; UK FTSE 100 +0.15%; France CAC 40 −0.06%.
+Euro Stoxx 50 −0.15%; Germany DAX +0.02%; UK FTSE 100 −0.03%; France CAC 40 −0.14%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.29 (−0.10%); Dollar-yuan (USD/CNY) 6.702 (+0.07%); Euro (EUR/USD) 1.072 (−0.09%); Oil (WTI) 80.45 (−0.57%); Gold 3,692.90 (−1.12%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.27 (−0.11%); Dollar-yuan (USD/CNY) 6.702 (+0.07%); Euro (EUR/USD) 1.072 (−0.06%); Oil (WTI) 80.38 (−0.66%); Gold 3,689.40 (−1.21%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,8 +21,8 @@ Global: CD sales are surging — here's why Gen Z are driving a physical music r
 Europe: Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed
 
 **Crypto**
-BTC $44,810 (−0.38% 24h, −30.7% 30d) · ETH $1,432 (+2.08% 24h, −21.0% 30d).
-Total mkt cap $1.69T (−3.21%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,731 (−0.89% 24h, −30.7% 30d) · ETH $1,429 (+1.65% 24h, −21.0% 30d).
+Total mkt cap $1.69T (−3.28%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−3.21%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.03 | -0.02% | +0.49% | +2.08% |
-| Gold | 3,688.30 | -1.24% | -1.48% | -1.43% |
-| Oil (WTI) | 80.57 | -1.15% | +4.37% | -3.23% |
-| Bitcoin | 44,810.00 | -0.38% | -5.76% | -28.80% |
+| Dollar Index | 106.08 | +0.03% | +0.54% | +2.14% |
+| Gold | 3,690.40 | -1.18% | -1.42% | -1.38% |
+| Oil (WTI) | 80.45 | -1.30% | +4.21% | -3.37% |
+| Bitcoin | 44,731.00 | -0.89% | -5.94% | -28.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,6 +132,9 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+
+## 📰 Headlines
+- [Qualcomm confirms global job cuts, expects 5% layoff at Alphawave unit](https://seekingalpha.com/news/4684219-qualcomm-confirms-global-job-cuts-expects-5-layoff-at-alphawave-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
