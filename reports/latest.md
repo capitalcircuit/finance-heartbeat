@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:52 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:59 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.42% · NQ −0.89% · YM −0.09%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.13%) to Taiwan TAIEX (+4.34%).
+U.S. equity futures: ES −0.41% · NQ −0.88% · YM −0.08%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.13%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.18%; Hong Kong Hang Seng +0.45%; China Shanghai Composite +0.11%; China Shenzhen Component −0.05%; South Korea KOSPI +0.18%; Taiwan TAIEX +4.34%; Australia ASX 200 +0.64%; India Sensex −0.13%.
+Japan Nikkei 225 +1.09%; Hong Kong Hang Seng +0.45%; China Shanghai Composite +0.11%; China Shenzhen Component −0.05%; South Korea KOSPI +0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.67%; India Sensex −0.13%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.02 (−0.27%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (+0.02%); Oil (WTI) 80.52 (−0.48%); Gold 3,689.80 (−1.20%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.00 (−0.28%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.073 (+0.02%); Oil (WTI) 80.56 (−0.43%); Gold 3,689.80 (−1.20%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
-China: Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million
-Global: Japan raises rates to fresh 31-year high as core inflation surges to highest in a year
+China: Nomura out to capitalise on Hong Kong IPO rebound by hiring PNB Paribas’ Parekh: sources
+Global: How managers can coach their teams as AI changes the job
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,484 (−1.11% 24h, −30.4% 30d) · ETH $1,422 (+1.92% 24h, −20.8% 30d).
+BTC $44,573 (−0.90% 24h, −30.4% 30d) · ETH $1,424 (+2.09% 24h, −20.8% 30d).
 Total mkt cap $1.69T (−3.15%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−3.15%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.99 | -0.59% | +0.30% | +2.41% |
-| Gold | 3,691.60 | +1.45% | -1.45% | -4.47% |
+| Dollar Index | 105.98 | -0.60% | +0.30% | +2.41% |
+| Gold | 3,689.50 | +1.39% | -1.50% | -4.52% |
 | Oil (WTI) | 80.52 | +2.78% | -1.70% | -6.38% |
-| Bitcoin | 44,484.00 | -1.11% | -6.38% | -31.33% |
+| Bitcoin | 44,573.00 | -0.90% | -6.37% | -31.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.69T (−3.15%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,8 +136,6 @@ _No new open-market insider buys above threshold._
 ## 📰 Headlines
 - [Chimera Investment slashes dividend by 33.3% to $0.30 a share](https://seekingalpha.com/news/4684187-chimera-investment-slashes-dividend-by-333-to-030-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [NXG Cushing Midstream Energy Fund declares $1.38 special dividend](https://seekingalpha.com/news/4684186-nxg-cushing-midstream-energy-fund-declares-138-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Enghouse Systems declares CAD 0.31 dividend](https://seekingalpha.com/news/4684185-enghouse-systems-declares-cad-031-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street declares $0.92 dividend](https://seekingalpha.com/news/4684184-state-street-declares-092-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
