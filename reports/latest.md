@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:34 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:44 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.36% · NQ −0.65% · YM −0.08%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.31% · NQ −0.57% · YM −0.07%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
 Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.33%.
 
 **Europe**
-Euro Stoxx 50 −0.04%; Germany DAX +0.10%; UK FTSE 100 +0.10%; France CAC 40 −0.01%.
+Euro Stoxx 50 +0.07%; Germany DAX +0.21%; UK FTSE 100 +0.12%; France CAC 40 +0.10%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.33 (−0.08%); Dollar-yuan (USD/CNY) 6.704 (+0.09%); Euro (EUR/USD) 1.072 (−0.11%); Oil (WTI) 80.24 (−0.83%); Gold 3,687.60 (−1.26%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.34 (−0.07%); Dollar-yuan (USD/CNY) 6.704 (+0.09%); Euro (EUR/USD) 1.072 (−0.12%); Oil (WTI) 80.32 (−0.73%); Gold 3,686.80 (−1.28%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,8 +21,8 @@ Global: CD sales are surging — here's why Gen Z are driving a physical music r
 Europe: Grand Theft Auto VI release boosts UK retail sales
 
 **Crypto**
-BTC $44,601 (−1.18% 24h, −30.7% 30d) · ETH $1,430 (+1.62% 24h, −21.0% 30d).
-Total mkt cap $1.69T (−3.45%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,598 (−1.33% 24h, −30.7% 30d) · ETH $1,429 (+1.46% 24h, −21.0% 30d).
+Total mkt cap $1.69T (−3.46%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−3.45%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 21.15 | +3.78% | -9.03% | -25.63% |
+| VIX | 21.12 | +3.63% | -9.16% | -25.74% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.08 | +0.03% | +0.54% | +2.14% |
-| Gold | 3,688.90 | -1.22% | -1.46% | -1.42% |
-| Oil (WTI) | 80.26 | -1.53% | +3.96% | -3.60% |
-| Bitcoin | 44,601.00 | -1.18% | -6.29% | -29.20% |
+| Dollar Index | 106.06 | +0.01% | +0.52% | +2.12% |
+| Gold | 3,685.60 | -1.31% | -1.55% | -1.50% |
+| Oil (WTI) | 80.39 | -1.37% | +4.13% | -3.45% |
+| Bitcoin | 44,598.00 | -1.33% | -6.38% | -29.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,7 +44,6 @@ Total mkt cap $1.69T (−3.45%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
 | AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
 | PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
-| GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
 | MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
 | META | 703.80 | +3.82% | +8.39% | +13.72% |
 | AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
@@ -132,9 +131,6 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
-
-## 📰 Headlines
-- [Qualcomm confirms global job cuts, expects 5% layoff at Alphawave unit](https://seekingalpha.com/news/4684219-qualcomm-confirms-global-job-cuts-expects-5-layoff-at-alphawave-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
