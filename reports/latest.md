@@ -1,30 +1,30 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:01 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:10 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 _(written Thu 7:53 PM ET)_
 
 **Bottom line**
-U.S. equity futures: ES −0.28% · NQ −0.61% · YM +0.06%. In Asia, 3 of 3 indexes are higher, from South Korea KOSPI (+0.39%) to Japan Nikkei 225 (+1.85%).
+U.S. equity futures: ES −0.41% · NQ −0.79% · YM −0.08%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.66%) to Japan Nikkei 225 (+1.60%).
 
 **Asia**
-Japan Nikkei 225 +1.85%; South Korea KOSPI +0.39%; Australia ASX 200 +0.64%.
+Japan Nikkei 225 +1.60%; South Korea KOSPI +1.52%; Australia ASX 200 +0.66%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.33 (−0.07%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (+0.03%); Oil (WTI) 80.63 (−0.35%); Gold 3,709.30 (−0.68%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.33 (−0.08%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.074 (+0.08%); Oil (WTI) 80.38 (−0.66%); Gold 3,715.10 (−0.52%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
-China: C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom
+China: China, Poland central banks lead purchases of gold even as some nations offload reserves
 Global: Japan core inflation surges to highest in a year as markets brace for BOJ decision
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,131 (+1.79% 24h, −30.8% 30d) · ETH $1,447 (+5.72% 24h, −20.8% 30d).
-Total mkt cap $1.71T (−0.37%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,226 (+1.47% 24h, −30.4% 30d) · ETH $1,450 (+5.27% 24h, −20.5% 30d).
+Total mkt cap $1.70T (−0.77%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -35,31 +35,32 @@ Total mkt cap $1.71T (−0.37%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Gold | 3,710.80 | +1.98% | -0.93% | -3.97% |
-| Oil (WTI) | 80.59 | +2.87% | -1.61% | -6.30% |
-| Bitcoin | 45,158.00 | +1.92% | -4.91% | -30.25% |
+| Dollar Index | 105.98 | -0.60% | +0.29% | +2.41% |
+| Gold | 3,721.10 | +2.26% | -0.66% | -3.70% |
+| Oil (WTI) | 80.51 | +2.77% | -1.71% | -6.39% |
+| Bitcoin | 45,226.00 | +1.47% | -5.16% | -30.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
-| META | 677.91 | +3.07% | +4.11% | +8.22% |
-| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
-| PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
-| GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
-| TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
-| BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
-| AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
-| AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
-| XOM | 146.90 | +0.18% | -10.05% | -11.97% |
-| MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
+| NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
+| AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
+| PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
+| GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
+| MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
+| META | 703.80 | +3.82% | +8.39% | +13.72% |
+| AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
+| TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
+| JPM | 300.90 | +3.04% | -0.75% | -8.81% |
+| XOM | 150.13 | +2.20% | -6.76% | -10.21% |
+| BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
+| AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (1 new, 35 filings checked)
+## 🟢 Insider Buys (1 new, 41 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [FECOF](https://www.sec.gov/Archives/edgar/data/1818416/000090514826005387/0000905148-26-005387-index.htm) | First Eagle Investment Management, Llc | Investment Adviser | $9.99M | 3.5 |  | 2025-04-17 |
@@ -138,8 +139,8 @@ Total mkt cap $1.71T (−0.37%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Forward Industries outlines fiscal 2027 plan to keep costs at or below run-rate target while hardening Solana-linked balance sheet](https://seekingalpha.com/news/4684176-forward-industries-outlines-fiscal-2027-plan-to-keep-costs-at-or-below-run-rate-target-while?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Scholastic reaffirms FY2027 outlook for 2%-4% revenue growth and $135M-$145M adjusted EBITDA as CEO transition set for year-end](https://seekingalpha.com/news/4684175-scholastic-reaffirms-fy2027-outlook-for-2-percentminus-4-percent-revenue-growth-and-135m-145m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GTIM outlines three-part Bad Daddy’s turnaround plan while discontinuing quarterly calls beginning fiscal 2027](https://seekingalpha.com/news/4684178-gtim-outlines-three-part-bad-daddy-s-turnaround-plan-while-discontinuing-quarterly-calls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nike reaffirms FY27 adjusted EPS $1.15-$1.35 while targeting $2.5B Pace savings by FY31](https://seekingalpha.com/news/4684177-nike-reaffirms-fy27-adjusted-eps-1_15-1_35-while-targeting-2_5b-pace-savings-by-fy31?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
