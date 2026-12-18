@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 1:19 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 1:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.47% · NQ −0.97% · YM −0.11%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.43% · NQ −0.92% · YM −0.10%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.71%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +0.94%; Hong Kong Hang Seng +0.10%; China Shanghai Composite −0.31%; China Shenzhen Component −0.77%; South Korea KOSPI −0.67%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.39%.
+Japan Nikkei 225 +1.02%; Hong Kong Hang Seng +0.22%; China Shanghai Composite −0.32%; China Shenzhen Component −0.71%; South Korea KOSPI −0.64%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.26%.
 
 **Europe**
-Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
+Euro Stoxx 50 +1.72%; Germany DAX +1.42%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 160.83 (−0.39%); Dollar-yuan (USD/CNY) 6.7 (+0.04%); Euro (EUR/USD) 1.075 (+0.16%); Oil (WTI) 80.50 (−0.51%); Gold 3,692.90 (−1.12%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 160.80 (−0.40%); Dollar-yuan (USD/CNY) 6.7 (+0.04%); Euro (EUR/USD) 1.075 (+0.14%); Oil (WTI) 80.58 (−0.41%); Gold 3,692.90 (−1.12%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,8 +21,8 @@ Global: Why South Korea’s central bank is staring at a potential strike for th
 Europe: 'Judge me on the cost of living' says PM
 
 **Crypto**
-BTC $44,960 (−0.10% 24h, −30.4% 30d) · ETH $1,434 (+2.26% 24h, −20.6% 30d).
-Total mkt cap $1.69T (−2.93%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,864 (−0.30% 24h, −30.4% 30d) · ETH $1,430 (+2.05% 24h, −20.6% 30d).
+Total mkt cap $1.69T (−2.82%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−2.93%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.88 | -0.16% | +0.35% | +1.94% |
-| Gold | 3,692.60 | -1.12% | -1.36% | -1.32% |
-| Oil (WTI) | 80.63 | -1.08% | +4.44% | -3.16% |
-| Bitcoin | 44,960.00 | -0.10% | -5.58% | -30.74% |
+| Dollar Index | 105.82 | -0.21% | +0.30% | +1.89% |
+| Gold | 3,695.00 | -1.06% | -1.30% | -1.25% |
+| Oil (WTI) | 80.55 | -1.18% | +4.34% | -3.25% |
+| Bitcoin | 44,864.00 | -0.30% | -5.84% | -30.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,10 +133,11 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [General Dynamics unit wins $11.36M Navy launcher system contract](https://seekingalpha.com/news/4684189-general-dynamics-unit-wins-1136m-navy-launcher-system-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Foxconn, Rakuten Medical said to develop AI software for cancer therapy](https://seekingalpha.com/news/4684204-foxconn-rakuten-medical-said-to-develop-ai-software-for-cancer-therapy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Why South Korea’s central bank is staring at a potential strike for the first time in 76 years](https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html)
 - [Spartacus Metals names Holgren Lai CFO, succeeding Harry Nijjar](https://seekingalpha.com/news/4684183-spartacus-metals-names-holgren-lai-cfo-succeeding-harry-nijjar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Dimon pushes JPMorgan toward post-quantum encryption by July: Reuters](https://seekingalpha.com/news/4684203-dimon-pushes-jpmorgan-toward-post-quantum-encryption-by-july-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CD sales are surging — here's why Gen Z are driving a physical music revival](https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html)
-- [Asian markets mixed after BOJ hikes rate to 1.5%; U.S. futures dip on Micron outlook](https://seekingalpha.com/news/4684188-asian-markets-mixed-after-boj-hikes-rate-to-15-us-futures-dip-on-micron-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
