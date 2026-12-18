@@ -1,24 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 9:29 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 9:39 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information Technology led (+4.51%), Consumer Staples lagged (+0.34%).
+SPX +0.05% at 7,199.87 intraday; 379 of 503 constituents higher. Energy leads (+1.10%), Health Care lags (−0.01%).
 
 **Equities**
-Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.88% vs. index +3.19% (narrow leadership).
+Nasdaq Comp. −0.06% · INDU +0.21% · RTY +2.34%. Internals: A/D 379/124 · 51% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.44% vs. index +0.05%.
 
 **Rates, FX, commodities**
-UST 10Y 4.99% (+2 bp) · DXY 106.29 (+0.22%) · Gold 3,659.80 (−2.00%) · WTI 80.81 (−0.86%).
-Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
+UST 10Y 4.99% (+2 bp) · DXY 106.32 (+0.25%) · Gold 3,656.40 (−2.09%) · WTI 80.81 (−0.86%).
 
 **Volatility**
-VIX 20.32 (−0.06 pts); SPX 20-day realized 30.6%, implied discount of 10.3 vol pts. SPY 2.0% below its 200-day MA; RSI(2) 87.
+VIX 20.20 (−0.18 pts); SPX 20-day realized 29.7%, implied discount of 9.5 vol pts. SPY 2.4% below its 200-day MA; RSI(2) 75.
 
 **Single names**
-Leaders: HOOD +12.12% (Financials sector +1.91%); NVDA +11.75% (with other chipmakers); AMD +11.60% (with other chipmakers); MPWR +11.38% (with other information technology stocks).
-Laggards: SNDK −7.62% (earnings or outlook news); LEN −5.49% (earnings or outlook news); TKO −4.86%; FICO −3.78% (with other information technology stocks).
-Relative volume (session vs. 20-day avg.): MRNA 4.4x, LEN 3.9x.
+Leaders: OKTA +6.67% (with other information technology stocks); RDDT +6.12% (with other communication services stocks); PANW +5.97% (deal news); CRWD +5.60% (with other information technology stocks).
+Laggards: MU −8.28% (earnings or outlook news); SNDK −7.51% (earnings or outlook news); NKE −5.56% (earnings or outlook news); HAS −5.00% (with other consumer discretionary stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -26,44 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $44,182 (−2.29% 24h, −31.3% 30d) · ETH $1,434 (−0.31% 24h, −20.6% 30d).
-Total mkt cap $1.68T (−4.94%) · BTC dominance 52.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,374 (−1.96% 24h, −31.3% 30d) · ETH $1,442 (−0.01% 24h, −20.6% 30d).
+Total mkt cap $1.69T (−4.55%) · BTC dominance 52.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
-| Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
-| Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
+| S&P 500 | 7,199.87 | +0.05% | +1.89% | -1.69% |
+| Nasdaq | 24,406.32 | -0.06% | +3.47% | -0.10% |
+| Dow | 49,078.05 | +0.21% | +0.17% | -2.23% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.32 | -0.29% | -12.60% | -28.55% |
+| VIX | 20.20 | -0.88% | -13.12% | -28.97% |
 | 10Y Yield | 4.99 | +0.32% | +2.13% | -1.56% |
-| Dollar Index | 106.29 | +0.22% | +0.74% | +2.34% |
-| Gold | 3,659.80 | -2.00% | -2.24% | -2.19% |
+| Dollar Index | 106.32 | +0.25% | +0.76% | +2.36% |
+| Gold | 3,656.40 | -2.09% | -2.33% | -2.28% |
 | Oil (WTI) | 80.81 | -0.86% | +4.68% | -2.94% |
-| Bitcoin | 44,182.00 | -2.29% | -7.12% | -29.83% |
+| Bitcoin | 44,374.00 | -1.96% | -6.85% | -29.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
-| AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
-| PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
-| GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
-| MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
-| META | 703.80 | +3.82% | +8.39% | +13.72% |
-| AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
-| TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
-| JPM | 300.90 | +3.04% | -0.75% | -8.81% |
-| XOM | 150.13 | +2.20% | -6.76% | -10.21% |
-| BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
-| AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
+| PLTR | 199.09 | +2.20% | +10.71% | +27.08% |
+| TSLA | 380.78 | +1.26% | +9.05% | -0.77% |
+| XOM | 152.00 | +1.24% | -0.36% | -5.35% |
+| NVDA | 136.16 | -1.16% | +6.77% | -9.80% |
+| MSFT | 443.94 | +1.08% | +0.92% | -12.66% |
+| GOOGL | 277.08 | -1.01% | +3.06% | -1.90% |
+| META | 710.57 | +0.96% | +3.38% | +15.28% |
+| JPM | 302.46 | +0.52% | -0.14% | -6.68% |
+| BRK-B | 569.46 | +0.50% | +1.56% | -0.90% |
+| AAPL | 327.10 | -0.50% | -3.41% | -7.19% |
+| AVGO | 387.88 | -0.30% | +10.57% | +9.55% |
+| AMZN | 260.17 | +0.28% | +3.08% | -2.83% |
 
-**Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
-**Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Top gainers:** RBRK +8.26% · BB +9.12% · NTSK +8.35% · RDDT +7.00% · QBTS +7.08% · QNT +7.68% · KMX +6.02% · OKTA +6.87%
+**Top losers:** MU -8.35% · SNDK -7.29% · KEP -5.63% · SKHY -5.24% · NKE -5.50% · HAS -5.14% · GDS -4.69% · NLST -3.17%
+**Most active:** NVDA -1.16% · SNDK -7.26% · ANT +1.33% · IRDM +0.00% · INTC -2.59% · AAPL -0.50% · SPCX +0.36% · IREN +0.64%
 
-## 🟢 Insider Buys (0 new, 21 filings checked)
+## 🟢 Insider Buys (0 new, 13 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -140,16 +138,17 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Copper price forecast for 2027: Can the metals market's fading AI trade rally?](https://www.cnbc.com/2026/12/18/copper-price-forecast.html)
+- [Mission Produce projects $43M-$53M first-half FY2027 adjusted EBITDA as Calavo synergies target $15M-$20M](https://seekingalpha.com/news/4684429-mission-produce-projects-43m-53m-first-half-fy2027-adjusted-ebitda-as-calavo-synergies-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)
+- [Micron’s days of blowout earnings forecasts may be in the past](https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories)
+- [Stock market mixed as Micron earnings disappoint investors](https://seekingalpha.com/news/4684253-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Medical bills are piling up, and so is support for universal healthcare](https://seekingalpha.com/news/4684372-medical-bills-are-piling-up-and-so-is-support-for-universal-healthcare?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Carnival in charts: Passengers carried reach 3.2M in FQ4; occupancy at 102%](https://seekingalpha.com/news/4684423-carnival-in-charts-passengers-carried-reaches-32m-in-fq4-occupancy-at-102?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Fiserv launches post-quantum security practice for banks, credit unions to confront cyber threats](https://seekingalpha.com/news/4684422-fiserv-launches-post-quantum-security-practice-for-banks-credit-unions-to-confront-cyber-threats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Moderna on pace for third highest best-performing stock in a year since '96](https://seekingalpha.com/news/4684427-moderna-on-pace-for-third-highest-best-performing-stock-in-a-year-since-96?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Inside Wealth: Family offices butt heads as they try to boost headcount](https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html)
 - [Carnival raises dividend by 33.3% to $0.20](https://seekingalpha.com/news/4684426-carnival-raises-dividend-by-333-to-020?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Wells Fargo names CrowdStrike, Oracle among top software picks for 2027](https://seekingalpha.com/news/4684421-wells-fargo-names-crowdstrike-oracle-among-top-software-picks-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Copper price forecast for 2027: Can the metals market's fading AI trade rally?](https://www.cnbc.com/2026/12/18/copper-price-forecast.html)
-- [Carnival Non-GAAP EPS of $0.24 beats by $0.02, revenue of $6.46B misses by $10M](https://seekingalpha.com/news/4684424-carnival-non-gaap-eps-of-0_24-beats-by-0_02-revenue-of-6_46b-misses-by-10m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Goldman banker's ties to Pentagon attract Democrats' attention - report](https://seekingalpha.com/news/4684364-goldman-bankers-ties-to-pentagon-attract-democrats-attention---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Our top 10 things to watch in the stock market Friday](https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
