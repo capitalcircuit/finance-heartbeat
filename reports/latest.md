@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:09 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:22 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.46% at 7,301.33 at the close; 405 of 503 constituents higher. Communication Services led (+2.42%), Real Estate lagged (+0.16%).
+SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communication Services led (+2.44%), Real Estate lagged (+0.14%).
 
 **Equities**
-Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.71%. Internals: A/D 405/98 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.08% vs. index +1.46%.
+Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.08% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.47 (+0.39%) · Gold 3,665.60 (−1.85%) · WTI 80.91 (−0.74%).
+UST 10Y 4.98% (+1 bp) · DXY 106.41 (+0.34%) · Gold 3,670.80 (−1.71%) · WTI 81.02 (−0.60%).
 
 **Volatility**
-VIX 17.50 (−2.88 pts); SPX 20-day realized 30.1%, implied discount of 12.6 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 17.21 (−3.17 pts); SPX 20-day realized 30.1%, implied discount of 12.9 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: APP +9.25% (with other communication services stocks); RDDT +7.28% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.44% (with other cruise lines).
-Laggards: NKE −6.53% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.69% (with other information technology stocks); SNDK −4.38% (earnings or outlook news).
-Relative volume (session vs. 20-day avg.): KMB 5.2x, HLT 5.2x, GM 5.0x.
+Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.51% (earnings or outlook news).
+Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (earnings or outlook news).
+Relative volume (session vs. 20-day avg.): ARE 14.8x, KMB 12.2x, HLT 11.5x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,500 (−1.22% 24h, −27.3% 30d) · ETH $1,494 (+0.20% 24h, −14.8% 30d).
-Total mkt cap $1.73T (−3.49%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,589 (−0.78% 24h, −27.3% 30d) · ETH $1,495 (+0.47% 24h, −14.8% 30d).
+Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,13 +34,13 @@ Total mkt cap $1.73T (−3.49%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
-| Russell 2000 | 2,686.91 | +0.71% | +1.54% | -1.01% |
-| VIX | 17.50 | -14.13% | -24.73% | -38.47% |
+| Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
+| VIX | 17.21 | -15.55% | -25.98% | -39.49% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.47 | +0.39% | +0.91% | +2.51% |
-| Gold | 3,665.60 | -1.85% | -2.09% | -2.04% |
-| Oil (WTI) | 80.91 | -0.74% | +4.81% | -2.82% |
-| Bitcoin | 45,500.00 | -1.22% | -4.39% | -27.77% |
+| Dollar Index | 106.41 | +0.34% | +0.85% | +2.46% |
+| Gold | 3,670.80 | -1.71% | -1.95% | -1.90% |
+| Oil (WTI) | 81.02 | -0.60% | +4.95% | -2.69% |
+| Bitcoin | 45,589.00 | -0.78% | -4.24% | -27.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,28 +48,25 @@ Total mkt cap $1.73T (−3.49%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
+| XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
-| XOM | 154.21 | +2.72% | +1.09% | -3.97% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
-| BRK-B | 577.67 | +1.95% | +3.02% | +0.53% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
+| BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
-| JPM | 304.33 | +1.14% | +0.47% | -6.10% |
+| JPM | 304.23 | +1.11% | +0.44% | -6.13% |
 | GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
-**Top gainers:** RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · DAN +11.83% · QBTS +11.80% · IONQ +11.32% · IQMX +7.15%
-**Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.53% · RCUS -6.61% · MU -6.22% · RHP -6.22%
-**Most active:** SPCX +1.04% · NVDA +2.50% · ANT +12.78% · SNDK -4.38% · INTC +0.36% · IREN +7.51% · AAPL +2.75% · BB +8.67%
+**Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
+**Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
+**Most active:** NVDA +2.50% · ANT +12.78% · SPCX +1.04% · SNDK -4.38% · ROIV -1.47% · CRWV +7.56% · T +3.78% · RIG +4.28%
 
-## 🟢 Insider Buys (5 new, 114 filings checked)
+## 🟢 Insider Buys (2 new, 150 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [TLSI](https://www.sec.gov/Archives/edgar/data/1826667/000162828026080377/0001628280-26-080377-index.htm) | Stansky Michael P | Director | $321.50K | 6.5 | +50.1% | 2026-12-18 |
-| [MDAI](https://www.sec.gov/Archives/edgar/data/1993856/000121390026130900/0001213900-26-130900-index.htm) | Dimaio John Michael | Director | $100.20K | 3.0 | +2.1% | 2026-09-23 |
-| [MDAI](https://www.sec.gov/Archives/edgar/data/1993856/000121390026130899/0001213900-26-130899-index.htm) | Dimaio John Michael | Director | $53.20K | 2.7 | +1.1% | 2026-09-21 |
-| [MDAI](https://www.sec.gov/Archives/edgar/data/1993856/000121390026130901/0001213900-26-130901-index.htm) | Dimaio John Michael | Director | $51.84K | 2.7 | +1.1% | 2026-09-28 |
-| [MDAI](https://www.sec.gov/Archives/edgar/data/1993856/000121390026130902/0001213900-26-130902-index.htm) | Dimaio John Michael | Director | $50.58K | 2.7 | +1.2% | 2026-09-11 |
+| [SCM](https://www.sec.gov/Archives/edgar/data/1561515/000110465926139139/0001104659-26-139139-index.htm) | Ladd Robert T. | Director, President and CEO | $55.80K | 4.2 | +1.4% | 2026-12-16 |
+| [PSEC](https://www.sec.gov/Archives/edgar/data/1315319/000131531926000004/0001315319-26-000004-index.htm) | Stark Eugene S | Director | $26.75K | 2.9 | +33.3% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -148,9 +145,13 @@ Total mkt cap $1.73T (−3.49%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Kandal M Venture receives Nasdaq noncompliance notice](https://seekingalpha.com/news/4684765-kandal-m-venture-receives-nasdaq-noncompliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy?](https://seekingalpha.com/news/4684735-sa-asks-alphabet-hit-a-52-week-low-this-week-is-now-the-time-to-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk](https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories)
+- [Franklin Templeton raises quarterly dividend by 3% to  $0.34/share](https://seekingalpha.com/news/4684778-franklin-templeton-raises-quarterly-dividend-by-3-to-034share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The ‘bearish with a chance of meatbulls’ forecast came true – SA Analyst](https://seekingalpha.com/news/4684774-the-bearish-with-a-chance-of-meatbulls-forecast-came-true-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oklo posts another gain, climbs 9%](https://seekingalpha.com/news/4684755-oklo-posts-another-gain-climbs-9?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [S&P 500 logs strong weekly advance as AI stocks fuel rally](https://seekingalpha.com/news/4684691-sp-500-logs-strong-weekly-advance-as-ai-stocks-fuel-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Growing recession fears lurk in stock-yield lockstep - economist](https://seekingalpha.com/news/4684767-growing-recession-fears-lurk-in-stock-yield-lockstep---economist?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic gains 12% as Nasdaq 100 inclusion approaches](https://seekingalpha.com/news/4684756-anthropic-gains-12-as-nasdaq-100-inclusion-approaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Central & eastern europe fund declares $0.7515 dividend](https://seekingalpha.com/news/4684773-central-and-eastern-europe-fund-declares-0_7515-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
