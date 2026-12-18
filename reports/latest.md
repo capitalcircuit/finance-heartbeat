@@ -1,36 +1,37 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:33 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:44 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.07% · NQ −0.26% · YM +0.14% · RTY +0.15%. Largest SPX constituent move pre-market: MU −5.50%.
+U.S. equity futures: ES −0.17% · NQ −0.44% · YM +0.10% · RTY +0.08%. Largest SPX constituent move pre-market: MU −5.58%.
 
 **Movers**
-Up: PANW +2.68%; DRI +2.65%; CRWD +2.58%; MRNA +2.25%; FTNT +1.92%; ACN +1.79%.
-Down: MU −5.50%; SNDK −5.41%; COIN −3.41%; DELL −3.33%; NKE −3.30%; INTC −2.87%.
+Up: DRI +3.08%; PANW +2.87%; PNW +2.72%; CRWD +2.40%; ACN +1.77%; FTNT +1.75%.
+Down: MU −5.58%; SNDK −5.34%; COIN −3.52%; NKE −3.37%; DELL −3.11%; INTC −2.85%.
 
 **Macro**
-Oil (WTI) 80.15 (−0.94%); Gold 3,673.90 (−1.63%); 10-year Treasury yield 4.97%; Dollar index 106.16 (+0.11%).
+Oil (WTI) 80.30 (−0.75%); Gold 3,674.90 (−1.60%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.68%; Germany DAX +0.73%; UK FTSE 100 +0.38%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.77%; Germany DAX +0.83%; UK FTSE 100 +0.47%.
 
 **Crypto**
-BTC $44,437 (−3.03% 24h, −30.8% 30d) · ETH $1,437 (−0.40% 24h, −20.3% 30d).
-Total mkt cap $1.66T (−6.01%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,455 (−2.57% 24h, −30.8% 30d) · ETH $1,437 (−0.11% 24h, −20.3% 30d).
+Total mkt cap $1.66T (−6.08%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.70 | +1.57% | -10.97% | -27.22% |
+| VIX | 20.65 | +1.32% | -11.18% | -27.39% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.13 | +0.07% | +0.59% | +2.18% |
-| Gold | 3,674.20 | -1.62% | -1.86% | -1.81% |
-| Oil (WTI) | 80.19 | -1.62% | +3.87% | -3.69% |
-| Bitcoin | 44,437.00 | -3.03% | -6.72% | -29.53% |
+| Dollar Index | 106.18 | +0.12% | +0.63% | +2.23% |
+| Gold | 3,672.10 | -1.67% | -1.91% | -1.87% |
+| Oil (WTI) | 80.15 | -1.67% | +3.82% | -3.74% |
+| Bitcoin | 44,455.00 | -2.57% | -6.62% | -29.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,14 +129,14 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Impala Platinum to buy Sibanye-Stillwater's 50% stake in Zimbabwe JV for $220M](https://seekingalpha.com/news/4684358-impala-platinum-to-buy-sibanye-stillwaters-50-stake-in-zimbabwe-jv-for-220m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand](https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html)
+- [Olive Garden strikes a landmark delivery partnership with Uber](https://seekingalpha.com/news/4684356-olive-garden-strikes-a-landmark-delivery-partnership-with-uber?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project](https://seekingalpha.com/news/4684350-jpmorgan-bank-of-america-help-finance-21b-japan-backed-us-chip-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ATS Corp. sets buyback plan](https://seekingalpha.com/news/4684351-ats-corp-sets-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Micron falls after solid results, buyback amid peak worries; files for mixed shelf](https://seekingalpha.com/news/4684291-micron-falls-after-solid-results-buyback-amid-peak-worries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Hyperscale Data, Inc. 13% CUM RED PFD declares $0.2708 dividend](https://seekingalpha.com/news/4684357-hyperscale-data-inc-13-percent-cum-red-pfd-declares-0_2708-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Vita Coco is called a beverage sector outperformer by BTIG](https://seekingalpha.com/news/4684352-vita-coco-is-called-a-beverage-sector-outperformer-by-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [PermRock Royalty Trust dividend declines by 7.1% to $0.0079](https://seekingalpha.com/news/4684355-permrock-royalty-trust-dividend-declines-by-71-to-00079?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Big Banc Split Corp - Preferred Shares declares CAD 0.0625 dividend](https://seekingalpha.com/news/4684354-big-banc-split-corp-preferred-shares-declares-cad-0_0625-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Big Banc Split Corp declares CAD 0.12 dividend](https://seekingalpha.com/news/4684353-big-banc-split-corp-declares-cad-0_12-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [These 10 communication services stocks have outperformed in 2026, led by Anterix](https://seekingalpha.com/news/4684344-these-10-communication-services-stocks-have-outperformed-in-2026-led-by-anterix?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.](https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
