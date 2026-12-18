@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:52 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:03 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.60% at 7,311.40 intraday; 468 of 503 constituents higher. Communication Services leads (+2.60%), Utilities lags (+0.91%).
+SPX +1.63% at 7,314.02 intraday; 464 of 503 constituents higher. Communication Services leads (+2.54%), Utilities lags (+0.77%).
 
 **Equities**
-Nasdaq Comp. +1.53% · INDU +1.78% · RTY +1.03%. Internals: A/D 468/35 · 55% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +1.72% vs. index +1.60%.
+Nasdaq Comp. +1.61% · INDU +1.73% · RTY +1.20%. Internals: A/D 464/39 · 55% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +1.70% vs. index +1.63%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.30 (+0.23%) · Gold 3,665.10 (−1.86%) · WTI 80.86 (−0.80%).
+UST 10Y 4.98% (+1 bp) · DXY 106.26 (+0.20%) · Gold 3,668.30 (−1.78%) · WTI 80.70 (−0.99%).
 
 **Volatility**
-VIX 18.03 (−2.35 pts); SPX 20-day realized 30.2%, implied discount of 12.2 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 18.02 (−2.36 pts); SPX 20-day realized 30.2%, implied discount of 12.2 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: FTNT +7.33% (with other information technology stocks); DRI +7.32% (with other consumer discretionary stocks); CRWD +7.15% (with other information technology stocks); CHTR +7.14% (with other communication services stocks).
-Laggards: SNDK −8.63% (earnings or outlook news); MU −8.31% (earnings or outlook news); WDC −5.48% (with other information technology stocks); STX −4.55% (with other information technology stocks).
+Leaders: CHTR +7.48% (with other communication services stocks); CRWD +7.10% (with other information technology stocks); FTNT +7.05% (with other information technology stocks); CCL +6.92% (earnings or outlook news).
+Laggards: SNDK −7.72% (earnings or outlook news); MU −7.51% (earnings or outlook news); WDC −4.59% (with other information technology stocks); NKE −4.37%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,45 +24,49 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,643 (−0.18% 24h, −29.0% 30d) · ETH $1,504 (+1.93% 24h, −15.9% 30d).
-Total mkt cap $1.72T (−2.43%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,454 (−0.91% 24h, −27.9% 30d) · ETH $1,501 (+1.01% 24h, −15.0% 30d).
+Total mkt cap $1.72T (−3.11%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,311.40 | +1.60% | +3.47% | -0.17% |
-| Nasdaq | 24,793.72 | +1.53% | +5.11% | +1.49% |
-| Dow | 49,844.83 | +1.78% | +1.74% | -0.70% |
-| Russell 2000 | 2,695.40 | +1.03% | +1.86% | -0.70% |
-| VIX | 18.03 | -11.53% | -22.45% | -36.60% |
-| 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.30 | +0.23% | +0.74% | +2.34% |
-| Gold | 3,665.10 | -1.86% | -2.10% | -2.05% |
-| Oil (WTI) | 80.86 | -0.80% | +4.74% | -2.88% |
-| Bitcoin | 45,643.00 | -0.18% | -4.25% | -27.67% |
+| S&P 500 | 7,314.02 | +1.63% | +3.51% | -0.13% |
+| Nasdaq | 24,812.92 | +1.61% | +5.19% | +1.57% |
+| Dow | 49,820.36 | +1.73% | +1.69% | -0.75% |
+| Russell 2000 | 2,699.85 | +1.20% | +2.03% | -0.53% |
+| VIX | 18.02 | -11.58% | -22.49% | -36.64% |
+| 10Y Yield | 4.98 | +0.20% | +2.01% | -1.68% |
+| Dollar Index | 106.26 | +0.20% | +0.71% | +2.31% |
+| Gold | 3,668.30 | -1.78% | -2.01% | -1.97% |
+| Oil (WTI) | 80.70 | -0.99% | +4.53% | -3.07% |
+| Bitcoin | 45,454.00 | -0.91% | -4.41% | -27.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.71 | +5.08% | +13.83% | +30.66% |
-| TSLA | 391.30 | +4.06% | +12.06% | +1.97% |
-| AAPL | 338.57 | +2.99% | -0.02% | -3.94% |
-| XOM | 153.98 | +2.56% | +0.94% | -4.11% |
-| AMZN | 265.97 | +2.52% | +5.38% | -0.66% |
-| MSFT | 449.94 | +2.45% | +2.28% | -11.48% |
-| BRK-B | 576.96 | +1.82% | +2.90% | +0.41% |
-| JPM | 306.20 | +1.76% | +1.09% | -5.52% |
-| META | 712.24 | +1.20% | +3.62% | +15.55% |
-| AVGO | 391.82 | +0.71% | +11.69% | +10.67% |
+| PLTR | 204.88 | +5.17% | +13.93% | +30.77% |
+| TSLA | 391.68 | +4.16% | +12.17% | +2.07% |
+| AAPL | 337.49 | +2.66% | -0.34% | -4.25% |
+| XOM | 154.02 | +2.59% | +0.97% | -4.08% |
+| AMZN | 266.01 | +2.54% | +5.40% | -0.65% |
+| MSFT | 449.54 | +2.35% | +2.19% | -11.56% |
+| JPM | 306.18 | +1.75% | +1.08% | -5.53% |
+| BRK-B | 576.46 | +1.74% | +2.81% | +0.32% |
+| META | 714.34 | +1.50% | +3.93% | +15.89% |
+| AVGO | 393.49 | +1.14% | +12.17% | +11.14% |
+| NVDA | 138.92 | +0.83% | +8.93% | -7.98% |
 | GOOGL | 281.85 | +0.69% | +4.84% | -0.21% |
-| NVDA | 138.34 | +0.41% | +8.48% | -8.36% |
 
-**Top gainers:** BB +13.74% · LEGN +12.81% · RGTI +10.84% · QNT +10.37% · RDWR +10.04% · NTSK +9.79% · TENB +9.57% · DAN +9.33%
-**Top losers:** BRVE -12.55% · PRAX -8.67% · SNDK -8.89% · MU -8.36% · KOD -7.27% · RHP -5.95% · AAOI -5.77% · KEP -5.73%
-**Most active:** NVDA +0.41% · ANT +4.29% · SNDK -8.89% · SPCX -0.63% · INTC -1.43% · IREN +3.87% · BB +13.74% · AAPL +2.99%
+**Top gainers:** BB +14.69% · LEGN +11.68% · QNT +11.34% · RGTI +10.93% · NTSK +9.60% · DAN +9.86% · RDWR +9.38% · TENB +9.32%
+**Top losers:** BRVE -12.22% · PRAX -9.28% · SNDK -7.82% · KOD -7.74% · MU -7.54% · RHP -5.95% · AAOI -5.55% · KEP -5.73%
+**Most active:** NVDA +0.86% · ANT +4.37% · SNDK -7.82% · SPCX -1.02% · INTC -0.65% · IREN +3.71% · BB +14.69% · AAPL +2.66%
 
-## 🟢 Insider Buys (0 new, 29 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 38 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BORR](https://www.sec.gov/Archives/edgar/data/2115154/000162828026080296/0001628280-26-080296-index.htm) | Mawjee Jehan | Chief Accounting Officer | $166.00K | 4.7 | +172.9% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -87,6 +91,7 @@ _No new open-market insider buys above threshold._
 - **DEI** (Douglas Emmett Inc): 2 insiders, $2.00M
 - **NKLR** (Terra Innovatum Global N.V.): 2 insiders, $1.48M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
+- **BORR** (Borr Drilling Ltd): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
 - **LIF** (Life360, Inc.): 2 insiders, $682.76K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
@@ -138,14 +143,15 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [EU clears Boston Scientific's $14.5B purchase of Penumbra](https://seekingalpha.com/news/4684506-eu-clears-boston-scientifics-145b-purchase-of-penumbra?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Can Glemway help Novo top Lilly in obesity drug market?](https://seekingalpha.com/news/4684542-can-glemway-help-novo-top-lilly-in-obesity-drug-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FlexShares Morningstar Emerging Markets Factor Tilt Index Fund declares quarterly distribution of $1.3473](https://seekingalpha.com/news/4684546-flexshares-morningstar-emerging-markets-factor-tilt-index-fund-declares-quarterly-distribution-of-13473?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FlexShares Morningstar Developed Markets ex-US Factor Tilt Index Fund declares quarterly distribution of $0.7775](https://seekingalpha.com/news/4684545-flexshares-morningstar-developed-markets-ex-us-factor-tilt-index-fund-declares-quarterly-distribution-of-07775?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oracle in focus as UBS gives more in-depth insight into Project Jupiter](https://seekingalpha.com/news/4684534-oracle-in-focus-as-ubs-gives-deeper-insight-into-project-jupiter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FlexShares Morningstar U.S. Market Factor Tilt Index Fund declares quarterly distribution of $1.1037](https://seekingalpha.com/news/4684544-flexshares-morningstar-us-market-factor-tilt-index-fund-declares-quarterly-distribution-of-11037?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI deflation, rate pressures cloud 2027 macro risks - Goldman](https://seekingalpha.com/news/4684524-ai-deflation-rate-pressures-cloud-2027-macro-risks-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.](https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories)
+- [Cambria Micro and SmallCap Shareholder Yield ETF declares $0.2284 dividend](https://seekingalpha.com/news/4684555-cambria-micro-and-smallcap-shareholder-yield-etf-declares-0_2284-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Purpose Strategic Yield Fund declares $0.4127 dividend](https://seekingalpha.com/news/4684553-purpose-strategic-yield-fund-declares-0_4127-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cambria Tail Risk ETF declares $0.1204 dividend](https://seekingalpha.com/news/4684552-cambria-tail-risk-etf-declares-0_1204-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cambria Tactical Yield ETF declares $0.2726 dividend](https://seekingalpha.com/news/4684551-cambria-tactical-yield-etf-declares-0_2726-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cambria Value and Momentum ETF declares $0.0863 dividend](https://seekingalpha.com/news/4684550-cambria-value-and-momentum-etf-declares-0_0863-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [We're buying again in a market still oversold even after Thursday's incredible rally](https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html)
+- [Atlanta Fed risks losing 2027 vote on Fed as president search hits setback - report](https://seekingalpha.com/news/4684530-atlanta-fed-risks-losing-2027-vote-on-fed-as-president-search-hits-setback-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Coinbase's third-party vendor faces security incident; COIN systems, customer funds secure](https://seekingalpha.com/news/4684540-coinbases-third-party-vendor-faces-security-incident-coin-systems-customer-funds-secure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize](https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
