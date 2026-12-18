@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:39 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:50 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.50% at 7,304.21 intraday; 455 of 503 constituents higher. Energy leads (+2.26%), Utilities lags (+0.60%).
+SPX +1.35% at 7,293.54 intraday; 440 of 503 constituents higher. Communication Services leads (+2.13%), Utilities lags (+0.52%).
 
 **Equities**
-Nasdaq Comp. +1.55% · INDU +1.58% · RTY +1.18%. Internals: A/D 455/48 · 54% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +1.43% vs. index +1.50%.
+Nasdaq Comp. +1.39% · INDU +1.41% · RTY +1.16%. Internals: A/D 440/63 · 54% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.26% vs. index +1.35%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.31 (+0.25%) · Gold 3,663.10 (−1.91%).
+UST 10Y 4.98% (+1 bp) · DXY 106.32 (+0.25%) · Gold 3,668.80 (−1.76%) · WTI 81.14 (−0.45%).
 
 **Volatility**
-VIX 17.89 (−2.49 pts); SPX 20-day realized 30.2%, implied discount of 12.3 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 17.90 (−2.48 pts); SPX 20-day realized 30.1%, implied discount of 12.2 vol pts. SPY 1.1% below its 200-day MA; RSI(2) 91 (overbought).
 
 **Single names**
-Leaders: DRI +6.95% (with other consumer discretionary stocks); APP +6.86% (with other communication services stocks); RDDT +6.85% (with other communication services stocks); CHTR +6.77% (with other communication services stocks).
-Laggards: SNDK −8.30% (earnings or outlook news); MU −7.60% (earnings or outlook news); WDC −5.04% (with other information technology stocks); STX −3.93% (with other information technology stocks).
+Leaders: RDDT +7.30% (with other communication services stocks); APP +6.91% (with other communication services stocks); CCL +6.90% (with other cruise lines); CHTR +6.52% (with other communication services stocks).
+Laggards: SNDK −8.55% (earnings or outlook news); MU −7.66% (earnings or outlook news); WDC −5.22% (with other information technology stocks); NKE −4.16% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,45 +24,47 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,576 (−1.37% 24h, −27.9% 30d) · ETH $1,495 (+0.02% 24h, −15.0% 30d).
-Total mkt cap $1.71T (−3.47%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,649 (−1.11% 24h, −27.9% 30d) · ETH $1,495 (+0.29% 24h, −15.0% 30d).
+Total mkt cap $1.72T (−2.92%) · BTC dominance 53.2% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,304.21 | +1.50% | +3.37% | -0.27% |
-| Nasdaq | 24,798.56 | +1.55% | +5.13% | +1.51% |
-| Dow | 49,745.37 | +1.58% | +1.53% | -0.90% |
-| Russell 2000 | 2,699.21 | +1.18% | +2.00% | -0.56% |
-| VIX | 17.89 | -12.22% | -23.05% | -37.10% |
+| S&P 500 | 7,293.54 | +1.35% | +3.22% | -0.41% |
+| Nasdaq | 24,759.32 | +1.39% | +4.97% | +1.35% |
+| Dow | 49,665.25 | +1.41% | +1.37% | -1.06% |
+| Russell 2000 | 2,698.78 | +1.16% | +1.99% | -0.57% |
+| VIX | 17.90 | -12.17% | -23.01% | -37.06% |
 | 10Y Yield | 4.98 | +0.28% | +2.09% | -1.60% |
-| Dollar Index | 106.31 | +0.25% | +0.76% | +2.36% |
-| Gold | 3,663.10 | -1.91% | -2.15% | -2.11% |
-| Bitcoin | 45,576.00 | -1.37% | -4.04% | -27.51% |
+| Dollar Index | 106.32 | +0.25% | +0.77% | +2.37% |
+| Gold | 3,668.80 | -1.76% | -2.00% | -1.95% |
+| Oil (WTI) | 81.14 | -0.45% | +5.10% | -2.55% |
+| Bitcoin | 45,649.00 | -1.11% | -4.04% | -27.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.25 | +4.85% | +13.58% | +30.37% |
-| TSLA | 391.38 | +4.08% | +12.09% | +2.00% |
-| AAPL | 337.47 | +2.66% | -0.35% | -4.25% |
-| AMZN | 265.44 | +2.32% | +5.17% | -0.86% |
-| MSFT | 449.27 | +2.29% | +2.13% | -11.61% |
-| XOM | 153.57 | +2.29% | +0.68% | -4.37% |
-| JPM | 305.94 | +1.68% | +1.01% | -5.60% |
-| META | 714.53 | +1.53% | +3.96% | +15.92% |
-| BRK-B | 574.43 | +1.38% | +2.45% | -0.03% |
-| NVDA | 139.66 | +1.37% | +9.51% | -7.49% |
-| GOOGL | 282.87 | +1.05% | +5.21% | +0.15% |
-| AVGO | 391.91 | +0.73% | +11.72% | +10.69% |
+| PLTR | 203.95 | +4.70% | +13.41% | +30.18% |
+| TSLA | 390.34 | +3.81% | +11.79% | +1.73% |
+| AAPL | 337.11 | +2.55% | -0.46% | -4.35% |
+| XOM | 153.45 | +2.21% | +0.60% | -4.44% |
+| AMZN | 265.08 | +2.18% | +5.03% | -0.99% |
+| MSFT | 448.56 | +2.13% | +1.97% | -11.75% |
+| JPM | 305.75 | +1.61% | +0.94% | -5.66% |
+| META | 713.38 | +1.36% | +3.79% | +15.74% |
+| BRK-B | 573.77 | +1.26% | +2.33% | -0.15% |
+| NVDA | 139.10 | +0.96% | +9.07% | -7.86% |
+| GOOGL | 282.43 | +0.90% | +5.05% | -0.00% |
+| AVGO | 390.92 | +0.48% | +11.44% | +10.41% |
 
-**Top gainers:** LEGN +14.28% · QNT +12.82% · RGTI +12.31% · BB +10.97% · IQMX +10.91% · DAN +9.99% · ATEN +9.13% · COCO +8.93%
-**Top losers:** BRVE -11.90% · PRAX -9.14% · SNDK -8.27% · MU -7.50% · KOD -7.54% · KEP -6.02% · RHP -6.11% · BEAM -5.24%
-**Most active:** NVDA +1.37% · ANT +4.62% · SNDK -8.27% · SPCX -0.80% · INTC -0.77% · IREN +3.65% · AAPL +2.65% · BB +10.97%
+**Top gainers:** QNT +13.07% · IQMX +12.51% · RGTI +12.27% · LEGN +13.23% · BB +10.07% · QBTS +8.58% · IONQ +8.50% · ATEN +8.64%
+**Top losers:** BRVE -10.42% · PRAX -10.18% · SNDK -8.47% · KOD -8.23% · MU -7.47% · RHP -6.25% · KEP -6.12% · WDC -5.18%
+**Most active:** NVDA +0.94% · ANT +4.58% · SNDK -8.47% · SPCX -0.95% · INTC -0.84% · IREN +3.56% · AAPL +2.53% · BB +10.08%
 
-## 🟢 Insider Buys (1 new, 30 filings checked)
+## 🟢 Insider Buys (2 new, 99 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
+| [BORR](https://www.sec.gov/Archives/edgar/data/2116137/000162828026080305/0001628280-26-080305-index.htm) | Snowling Harvey Edward | Chief Operating Officer | $249.00K | 6.9 | +102.8% | 2026-12-17 |
 | [PRTA](https://www.sec.gov/Archives/edgar/data/1559053/000104546326000031/0001045463-26-000031-index.htm) | Scully William P | 10% Owner | $1.03M | 3.0 | +12.8% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -78,6 +80,7 @@ Total mkt cap $1.71T (−3.47%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - **FISI** (FINANCIAL INSTITUTIONS INC): 4 insiders, $157.44K
 - **EML** (EASTERN CO): 4 insiders, $119.61K
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
+- **BORR** (Borr Drilling Ltd): 3 insiders, $1.33M
 - **CMCL** (Caledonia Mining Corp Plc): 3 insiders, $385.29K
 - **EQBK** (EQUITY BANCSHARES INC): 3 insiders, $292.00K
 - **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
@@ -90,7 +93,6 @@ Total mkt cap $1.71T (−3.47%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - **DEI** (Douglas Emmett Inc): 2 insiders, $2.00M
 - **NKLR** (Terra Innovatum Global N.V.): 2 insiders, $1.48M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
-- **BORR** (Borr Drilling Ltd): 2 insiders, $1.08M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
 - **LIF** (Life360, Inc.): 2 insiders, $682.76K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
@@ -142,13 +144,16 @@ Total mkt cap $1.71T (−3.47%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [CSP declares $0.03 dividend](https://seekingalpha.com/news/4684604-csp-declares-0_03-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers S&P 500 Growth Scored & Screened ETF declares $0.0923 dividend](https://seekingalpha.com/news/4684603-xtrackers-s-and-p-500-growth-scored-and-screened-etf-declares-0_0923-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers Europe Market Leaders ETF declares $0.0523 dividend](https://seekingalpha.com/news/4684602-xtrackers-europe-market-leaders-etf-declares-0_0523-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers S&P 100 Ex Top 20 ETF declares $0.2391 dividend](https://seekingalpha.com/news/4684600-xtrackers-s-and-p-100-ex-top-20-etf-declares-0_2391-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [M Split declares CAD 0.0313 dividend](https://seekingalpha.com/news/4684601-m-split-declares-cad-0_0313-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Reddit extends Google data licensing agreement by 120 days as talks continue](https://seekingalpha.com/news/4684488-reddit-extends-google-data-licensing-agreement-by-120-days-as-talks-continue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers S&P Dividend Aristocrats Screened ETF declares $0.2916 dividend](https://seekingalpha.com/news/4684599-xtrackers-s-and-p-dividend-aristocrats-screened-etf-declares-0_2916-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend](https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html)
+- [Here’s the setup for tech stocks to rally through the end of the year](https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories)
+- [Praxis back in red as FDA posts drug rejection letter](https://seekingalpha.com/news/4684608-praxis-falls-fda-posts-drug-rejection-letter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Goodvision AI Holding Limited reports FY results](https://seekingalpha.com/news/4684609-goodvision-ai-holding-limited-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne](https://seekingalpha.com/news/4684605-the-fed-is-fighting-a-boom-it-mistakes-for-inflation-says-wellington-altus-s-james-e-thorne?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [United Energy Corp. reports Q3 preliminary  results](https://seekingalpha.com/news/4684607-united-energy-corp-reports-q3-preliminary-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Midday Need to Know: U.S. consumer sentiment improves, memory stocks retreat & more](https://seekingalpha.com/news/4684549-midday-need-to-know-us-consumer-sentiment-improves-memory-stocks-retreat-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Leifras Co., Ltd. GAAP EPS of $0.07, revenue of $60.7M](https://seekingalpha.com/news/4684606-leifras-co-ltd-gaap-eps-of-0_07-revenue-of-60_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lawmakers question BlackRock over $1.1B stake in GEO Group, CoreCivic](https://seekingalpha.com/news/4684566-lawmakers-question-blackrock-ceo-over-11b-stake-in-geo-group-corecivic?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'](https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
