@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 1:28 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 1:39 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.39% at 7,296.66 intraday; 433 of 503 constituents higher. Communication Services leads (+2.23%), Utilities lags (+0.40%).
+SPX +1.29% at 7,289.79 intraday; 422 of 503 constituents higher. Communication Services leads (+2.19%), Utilities lags (+0.36%).
 
 **Equities**
-Nasdaq Comp. +1.51% · INDU +1.33% · RTY +0.79%. Internals: A/D 433/70 · 54% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.27% vs. index +1.39%.
+Nasdaq Comp. +1.40% · INDU +1.25% · RTY +0.78%. Internals: A/D 422/81 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.20% vs. index +1.29%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.28 (+0.22%) · Gold 3,676.70 (−1.55%) · WTI 81.08 (−0.53%).
+UST 10Y 4.98% (+1 bp) · DXY 106.27 (+0.21%) · Gold 3,677.70 (−1.52%) · WTI 81.21 (−0.37%).
 
 **Volatility**
-VIX 18.15 (−2.23 pts); SPX 20-day realized 30.1%, implied discount of 12.0 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 91 (overbought).
+SPY 1.1% below its 200-day MA; RSI(2) 91 (overbought).
 
 **Single names**
-Leaders: RDDT +8.33% (with other communication services stocks); APP +7.39% (with other communication services stocks); CCL +7.29% (earnings or outlook news); NCLH +6.88% (with other cruise lines).
-Laggards: SNDK −7.29% (earnings or outlook news); MU −5.58% (earnings or outlook news); WDC −4.69% (earnings or outlook news); NKE −4.61% (with other consumer discretionary stocks).
+Leaders: RDDT +7.56% (deal news); APP +7.51% (with other communication services stocks); CCL +7.07% (earnings or outlook news); CHTR +6.87% (with other communication services stocks).
+Laggards: SNDK −7.29% (earnings or outlook news); MU −5.90% (earnings or outlook news); NKE −4.88% (with other consumer discretionary stocks); WDC −4.43% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,876 (−0.64% 24h, −27.2% 30d) · ETH $1,505 (+1.34% 24h, −14.4% 30d).
-Total mkt cap $1.73T (−3.45%) · BTC dominance 53.2% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,809 (−0.67% 24h, −27.2% 30d) · ETH $1,501 (+0.92% 24h, −14.4% 30d).
+Total mkt cap $1.74T (−3.32%) · BTC dominance 53.2% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,296.66 | +1.39% | +3.26% | -0.37% |
-| Nasdaq | 24,790.02 | +1.51% | +5.10% | +1.47% |
-| Dow | 49,624.19 | +1.33% | +1.29% | -1.14% |
-| Russell 2000 | 2,688.81 | +0.79% | +1.61% | -0.94% |
-| VIX | 18.15 | -10.94% | -21.94% | -36.18% |
-| 10Y Yield | 4.98 | +0.20% | +2.01% | -1.68% |
-| Dollar Index | 106.28 | +0.22% | +0.73% | +2.33% |
-| Gold | 3,676.70 | -1.55% | -1.79% | -1.74% |
-| Oil (WTI) | 81.08 | -0.53% | +5.03% | -2.62% |
-| Bitcoin | 45,876.00 | -0.64% | -3.61% | -27.18% |
+| S&P 500 | 7,289.79 | +1.29% | +3.16% | -0.46% |
+| Nasdaq | 24,762.31 | +1.40% | +4.98% | +1.36% |
+| Dow | 49,583.71 | +1.25% | +1.20% | -1.22% |
+| Russell 2000 | 2,688.69 | +0.78% | +1.61% | -0.94% |
+| 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
+| Dollar Index | 106.27 | +0.21% | +0.72% | +2.32% |
+| Gold | 3,677.70 | -1.52% | -1.76% | -1.72% |
+| Oil (WTI) | 81.21 | -0.37% | +5.19% | -2.46% |
+| Bitcoin | 45,809.00 | -0.67% | -3.87% | -27.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 203.66 | +4.55% | +13.25% | +29.99% |
-| TSLA | 389.53 | +3.59% | +11.56% | +1.51% |
-| AAPL | 337.89 | +2.79% | -0.22% | -4.13% |
-| AMZN | 266.11 | +2.57% | +5.44% | -0.61% |
-| XOM | 153.35 | +2.14% | +0.53% | -4.50% |
+| PLTR | 203.42 | +4.43% | +13.12% | +29.84% |
+| TSLA | 388.96 | +3.44% | +11.40% | +1.37% |
+| AAPL | 337.49 | +2.66% | -0.34% | -4.24% |
+| AMZN | 265.80 | +2.46% | +5.31% | -0.72% |
+| XOM | 153.39 | +2.17% | +0.56% | -4.48% |
 | MSFT | 448.18 | +2.04% | +1.88% | -11.83% |
-| META | 714.24 | +1.48% | +3.91% | +15.88% |
-| JPM | 305.27 | +1.45% | +0.78% | -5.81% |
-| BRK-B | 573.90 | +1.29% | +2.35% | -0.12% |
-| NVDA | 139.32 | +1.12% | +9.24% | -7.71% |
-| GOOGL | 282.41 | +0.89% | +5.05% | -0.01% |
-| AVGO | 389.94 | +0.23% | +11.16% | +10.14% |
+| META | 714.03 | +1.45% | +3.88% | +15.84% |
+| JPM | 305.10 | +1.39% | +0.72% | -5.87% |
+| BRK-B | 573.79 | +1.27% | +2.33% | -0.14% |
+| NVDA | 138.87 | +0.80% | +8.89% | -8.01% |
+| GOOGL | 282.04 | +0.76% | +4.91% | -0.14% |
+| AVGO | 389.07 | +0.01% | +10.91% | +9.89% |
 
-**Top gainers:** QNT +14.24% · IQMX +12.84% · RGTI +13.16% · LEGN +12.12% · IONQ +9.26% · ATEN +9.16% · NTSK +9.32% · QBTS +8.90%
-**Top losers:** PRAX -9.12% · BRVE -7.69% · KOD -7.89% · SNDK -7.34% · KEP -5.92% · MU -5.59% · RHP -5.66% · AAOI -5.28%
-**Most active:** NVDA +1.13% · ANT +5.49% · SNDK -7.34% · SPCX -0.90% · INTC -0.47% · IREN +3.94% · AAPL +2.79% · BB +7.22%
+**Top gainers:** IQMX +13.78% · QNT +13.82% · RGTI +13.16% · LEGN +12.84% · IONQ +9.56% · NTSK +8.85% · ATEN +8.84% · QBTS +8.64%
+**Top losers:** PRAX -9.02% · KOD -8.10% · BRVE -7.65% · SNDK -7.46% · RHP -6.27% · KEP -5.83% · XENE -5.76% · MAAS -7.03%
+**Most active:** NVDA +0.80% · ANT +5.27% · SNDK -7.46% · SPCX -0.94% · INTC -0.67% · IREN +3.67% · AAPL +2.66% · BB +5.29%
 
-## 🟢 Insider Buys (0 new, 26 filings checked)
+## 🟢 Insider Buys (0 new, 32 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -139,12 +138,14 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Micron's 10-Q offers interesting insight into buyback, margins, more: Wells Fargo](https://seekingalpha.com/news/4684622-microns-10-q-offers-interesting-insight-into-buyback-margins-more-wells-fargo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Commerce Department adds 47 new names to Entity List, including Megaspeed Indonesia](https://seekingalpha.com/news/4684620-commerce-department-adds-47-new-names-to-entity-list-including-megaspeed-indonesia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Akamai Technologies climbs 5% despite KeyBank's downgrade](https://seekingalpha.com/news/4684623-akamai-technologies-climbs-5-despite-keybanc-downgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [We traveled to Italy on a Social Security budget — and saved hundreds using AI](https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories)
-- [Charter Communications climbs 7% amid broad market gains](https://seekingalpha.com/news/4684618-charter-communications-climbs-7-percent-amid-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fidelity Yield Enhanced Equity ETF declares $0.616 dividend](https://seekingalpha.com/news/4684619-fidelity-yield-enhanced-equity-etf-declares-0_616-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Booz Allen Hamilton climbs 5%; recovers from five-day losing streak](https://seekingalpha.com/news/4684631-booz-allen-hamilton-climbs-5-recovers-from-five-day-losing-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Warren Buffett’s will is full of information — but is it too much information?](https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories)
+- [Fidelity Hedged Equity ETF declares $0.065 dividend](https://seekingalpha.com/news/4684632-fidelity-hedged-equity-etf-declares-0065-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Mosaic climbs 5% as fertilizer peers advance](https://seekingalpha.com/news/4684625-mosaic-climbs-5-as-fertilizer-peers-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fidelity Magellan ETF declares $0.023 dividend](https://seekingalpha.com/news/4684630-fidelity-magellan-etf-declares-0023-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Darden expects $13.75B sales and $11.20-$11.35 EPS as it rolls out exclusive Uber partnership](https://seekingalpha.com/news/4684629-darden-expects-13_75b-sales-and-11_20-11_35-eps-as-it-rolls-out-exclusive-uber-partnership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Okta climbs 5% alongside gains across cybersecurity peers](https://seekingalpha.com/news/4684627-okta-climbs-5-percent-alongside-gains-across-cybersecurity-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fidelity Clean Energy ETF declares $0.051 dividend](https://seekingalpha.com/news/4684628-fidelity-clean-energy-etf-declares-0_051-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
