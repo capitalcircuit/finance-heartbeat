@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:18 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:30 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.28% · NQ −0.54% · YM −0.10% · RTY −0.09%. Largest SPX constituent move pre-market: DRI +7.17%.
+U.S. equity futures: ES −0.25% · NQ −0.56% · YM −0.02% · RTY −0.04%. Largest SPX constituent move pre-market: DRI +7.33%.
 
 **Movers**
-Up: DRI +7.17%; PNW +2.23%; PANW +2.00%; ACN +1.62%; ADP +1.60%; PPG +1.54%.
-Down: MU −6.08%; SNDK −5.98%; COIN −4.24%; DELL −3.47%; HOOD −3.42%; NKE −3.32%.
+Up: DRI +7.33%; PNW +2.23%; PANW +2.08%; CRWD +1.72%; ADP +1.60%; PPG +1.54%.
+Down: MU −6.33%; SNDK −6.08%; COIN −4.24%; HOOD −3.59%; DELL −3.58%; NKE −3.26%.
 
 **Macro**
-Oil (WTI) 80.33 (−0.72%); Gold 3,672.10 (−1.67%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
+Oil (WTI) 80.39 (−0.64%); Gold 3,669.30 (−1.75%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.46%; Germany DAX +0.54%; UK FTSE 100 +0.29%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.40%; Germany DAX +0.46%; UK FTSE 100 +0.26%.
 
 **Crypto**
-BTC $43,990 (−3.45% 24h, −31.0% 30d) · ETH $1,427 (−1.09% 24h, −20.5% 30d).
-Total mkt cap $1.66T (−6.29%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $43,953 (−3.43% 24h, −31.0% 30d) · ETH $1,428 (−0.73% 24h, −20.5% 30d).
+Total mkt cap $1.65T (−6.61%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.66T (−6.29%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.78 | +1.96% | -10.62% | -26.93% |
+| VIX | 20.82 | +2.16% | -10.45% | -26.79% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.17 | +0.11% | +0.62% | +2.22% |
-| Gold | 3,670.30 | -1.72% | -1.96% | -1.91% |
-| Oil (WTI) | 80.31 | -1.47% | +4.03% | -3.54% |
-| Bitcoin | 43,990.00 | -3.45% | -7.79% | -30.33% |
+| Dollar Index | 106.13 | +0.07% | +0.58% | +2.18% |
+| Gold | 3,669.30 | -1.75% | -1.99% | -1.94% |
+| Oil (WTI) | 80.39 | -1.37% | +4.13% | -3.45% |
+| Bitcoin | 43,953.00 | -3.43% | -7.65% | -30.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,7 +43,6 @@ Total mkt cap $1.66T (−6.29%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
 | META | 703.80 | +3.82% | +8.39% | +13.72% |
 | AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
-| TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
 | JPM | 300.90 | +3.04% | -0.75% | -8.81% |
 | XOM | 150.13 | +2.20% | -6.76% | -10.21% |
 | BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
@@ -51,9 +50,9 @@ Total mkt cap $1.66T (−6.29%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 12 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,16 +128,17 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Agrion upsizes offering to $935,000](https://seekingalpha.com/news/4684387-agrion-upsizes-offering-to-935000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Paramount Gold secures final permits for Grassy Mountain gold project](https://seekingalpha.com/news/4684386-paramount-gold-secures-final-permits-for-grassy-mountain-gold-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic is set to join the Nasdaq-100. The shares should be in demand next week](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html)
+- [Xtrackers MSCI All World ex US Hedged Equity ETF declares semi-annual distribution of $0.1730](https://seekingalpha.com/news/4684397-xtrackers-msci-all-world-ex-us-hedged-equity-etf-declares-semi-annual-distribution-of-01730?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia is making AI cloud providers police their customers’ customer, documents show](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html)
+- [AXIS Capital upgraded to Buy at BofA Securities on valuation](https://seekingalpha.com/news/4684376-axis-capital-upgraded-to-buy-at-bofa-securities-on-valuation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brink’s offloads NoteMachine/TestLink UK to receive CMA approval for NCR Atleos](https://seekingalpha.com/news/4684363-brinks-offloads-notemachinetestlink-uk-to-receive-cma-approval-for-ncr-atleos?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lilly to beat Novo in obesity pill rollout in some EU markets](https://seekingalpha.com/news/4684383-lilly-to-beat-novo-obesity-pill-rollout-eu-states?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Vanguard ESG International Stock ETF declares $0.3518 dividend](https://seekingalpha.com/news/4684392-vanguard-esg-international-stock-etf-declares-0_3518-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vanguard Developed Markets ex-US Value Index ETF declares $0.5795 dividend](https://seekingalpha.com/news/4684390-vanguard-developed-markets-ex-us-value-index-etf-declares-0_5795-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vanguard Developed Markets ex-US Growth Index ETF declares $0.2442 dividend](https://seekingalpha.com/news/4684389-vanguard-developed-markets-ex-us-growth-index-etf-declares-0_2442-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)
-- [Vanguard ESG U.S. Stock ETF declares $0.3587 dividend](https://seekingalpha.com/news/4684388-vanguard-esg-u-s-stock-etf-declares-0_3587-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Accenture in focus on back of Jefferies upgrade](https://seekingalpha.com/news/4684371-accenture-in-focus-on-back-of-jefferies-upgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gabelli Dividend & Income Trust declares $0.27 dividend](https://seekingalpha.com/news/4684385-gabelli-dividend-and-income-trust-declares-0_27-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sterling Infrastructure to acquire Birdsong Construction for $405M](https://seekingalpha.com/news/4684381-sterling-infrastructure-to-acquire-birdsong-construction-for-405m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AI profits are ‘on steroids,’ and bad news is around the corner if there’s a decline in spending, says famed short seller](https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories)
-- [The ‘leading indicator of leading indicators’ is flashing warning signs about profit growth next year](https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
