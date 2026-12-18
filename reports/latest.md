@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:53 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 9:03 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.29% · NQ −0.66% · YM −0.04% · RTY −0.05%. Largest SPX constituent move pre-market: MU −6.68%.
+U.S. equity futures: ES −0.20% · NQ −0.58% · YM +0.01% · RTY −0.07%. Largest SPX constituent move pre-market: SNDK −6.88%.
 
 **Movers**
-Up: DRI +5.81%; PANW +2.50%; CRWD +2.34%; ACN +1.97%; FTNT +1.90%; PNW +1.76%.
-Down: MU −6.68%; SNDK −6.56%; EMR −5.47%; COIN −4.22%; DELL −3.56%; HOOD −3.54%.
+Up: DRI +3.94%; PANW +2.79%; CRWD +2.34%; FTNT +1.91%; ACN +1.85%; PNW +1.76%.
+Down: SNDK −6.88%; MU −6.60%; EMR −5.47%; COIN −4.14%; DELL −3.20%; GLW −3.11%.
 
 **Macro**
-Oil (WTI) 80.85 (−0.07%); Gold 3,660.10 (−1.99%); 10-year Treasury yield 4.98%; Dollar index 106.23 (+0.17%).
+Oil (WTI) 80.91 (+0.00%); Gold 3,653.00 (−2.18%); 10-year Treasury yield 4.98%; Dollar index 106.28 (+0.22%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.31%; Germany DAX +0.37%; UK FTSE 100 +0.20%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.41%; Germany DAX +0.51%; UK FTSE 100 +0.29%.
 
 **Crypto**
-BTC $43,880 (−3.51% 24h, −31.0% 30d) · ETH $1,420 (−1.40% 24h, −20.5% 30d).
-Total mkt cap $1.67T (−5.29%) · BTC dominance 52.7% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,053 (−3.04% 24h, −31.3% 30d) · ETH $1,425 (−1.32% 24h, −20.6% 30d).
+Total mkt cap $1.68T (−5.03%) · BTC dominance 52.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.67T (−5.29%) · BTC dominance 52.7% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.75 | +1.82% | -10.75% | -27.04% |
-| 10Y Yield | 4.99 | +0.32% | +2.13% | -1.56% |
-| Dollar Index | 106.20 | +0.14% | +0.65% | +2.25% |
-| Gold | 3,660.00 | -2.00% | -2.24% | -2.19% |
-| Oil (WTI) | 80.63 | -1.08% | +4.44% | -3.16% |
-| Bitcoin | 43,880.00 | -3.51% | -7.64% | -30.23% |
+| VIX | 20.70 | +1.57% | -10.97% | -27.22% |
+| 10Y Yield | 4.98 | +0.24% | +2.05% | -1.64% |
+| Dollar Index | 106.28 | +0.21% | +0.73% | +2.33% |
+| Gold | 3,658.10 | -2.05% | -2.29% | -2.24% |
+| Oil (WTI) | 80.80 | -0.87% | +4.66% | -2.95% |
+| Bitcoin | 44,053.00 | -3.04% | -7.60% | -30.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,11 +53,9 @@ Total mkt cap $1.67T (−5.29%) · BTC dominance 52.7% · Fear & Greed 10 (extre
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (3 new, 8 filings checked)
+## 🟢 Insider Buys (1 new, 8 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [LIS](https://www.sec.gov/Archives/edgar/data/2011890/000149315226057296/0001493152-26-057296-index.htm) | Yu Jiang & I Financial Ventures Group Llc | 10% Owner, CEO and Chairman, Director | $246.00K | 6.9 | +0.5% | 2026-12-17 |
-| [LIS](https://www.sec.gov/Archives/edgar/data/2162160/000149315226057295/0001493152-26-057295-index.htm) | Liebenberg Christo Johannes | President | $246.00K | 5.9 | +1.7% | 2026-12-17 |
 | [ELUT](https://www.sec.gov/Archives/edgar/data/1708527/000130407926000016/0001304079-26-000016-index.htm) | Ferguson Matthew | CHIEF FINANCIAL OFFICER | $71.40K | 3.4 | +14.1% | 2026-12-17 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -136,17 +134,14 @@ Total mkt cap $1.67T (−5.29%) · BTC dominance 52.7% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Intel in spotlight as GF Securities lowers price target on PC weakness, margin concerns](https://seekingalpha.com/news/4684408-intel-in-spotlight-as-gf-securities-lowers-price-target-on-pc-weakness-margin-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Franklin Genomic Advancements ETF declares $0.0093 dividend](https://seekingalpha.com/news/4684417-franklin-genomic-advancements-etf-declares-00093-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Darden gains as Olive Garden sales growth supports higher FY27 outlook](https://seekingalpha.com/news/4684365-darden-gains-as-olive-garden-sales-growth-supports-higher-fy27-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Franklin U.S. Small Cap Multifactor Index ETF declares $0.297 dividend](https://seekingalpha.com/news/4684416-franklin-u-s-small-cap-multifactor-index-etf-declares-0_297-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Franklin U.S. Mid Cap Multifactor Index ETF declares $0.4671 dividend](https://seekingalpha.com/news/4684415-franklin-u-s-mid-cap-multifactor-index-etf-declares-0_4671-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Franklin Core U.S. Enhanced Equity ETF declares $0.3172 dividend](https://seekingalpha.com/news/4684414-franklin-core-us-enhanced-equity-etf-declares-03172-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tuttle Capital Memory Stack Income Blast ETF declares $0.06 dividend](https://seekingalpha.com/news/4684413-tuttle-capital-memory-stack-income-blast-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nvidia is making AI cloud providers police their customers’ customers, documents show](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html)
-- [Tuttle Capital Photonics Income Blast ETF declares $0.07 dividend](https://seekingalpha.com/news/4684412-tuttle-capital-photonics-income-blast-etf-declares-0_07-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tuttle Capital Innovation 100 Income & Hedge ETF declares $0.07 dividend](https://seekingalpha.com/news/4684411-tuttle-capital-innovation-100-income-and-hedge-etf-declares-0_07-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Wolters Kluwer Legal & Regulatory acquires Zeno for up to €30M](https://seekingalpha.com/news/4684402-wolters-kluwer-legal-regulatory-acquires-zeno-for-up-to-30m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tuttle Capital Space Industry Income Blast ETF declares $0.06 dividend](https://seekingalpha.com/news/4684410-tuttle-capital-space-industry-income-blast-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Franklin International Aggregate Bond ETF declares $0.4382 dividend](https://seekingalpha.com/news/4684407-franklin-international-aggregate-bond-etf-declares-0_4382-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Allspring Utilities and High Income Fund declares $0.0852 dividend](https://seekingalpha.com/news/4684406-allspring-utilities-and-high-income-fund-declares-0_0852-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Allspring Multi-Sector Income Fund declares $0.0715 dividend](https://seekingalpha.com/news/4684405-allspring-multi-sector-income-fund-declares-0_0715-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound](https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html)
-- [Anthropic is set to join the Nasdaq-100. The shares should be in demand](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html)
-- [Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access](https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
