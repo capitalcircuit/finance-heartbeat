@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 10:28 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 10:39 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.68% at 7,245.50 intraday; 411 of 503 constituents higher. Communication Services leads (+1.95%), Utilities lags (+0.00%).
+SPX +0.78% at 7,252.49 intraday; 419 of 503 constituents higher. Communication Services leads (+2.00%), Utilities lags (+0.34%).
 
 **Equities**
-Nasdaq Comp. +0.65% · INDU +0.97% · RTY +0.60%. Internals: A/D 411/92 · 52% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +0.91% vs. index +0.68%.
+Nasdaq Comp. +0.72% · INDU +1.00% · RTY +0.66%. Internals: A/D 419/84 · 53% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +1.00% vs. index +0.78%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.36 (+0.29%) · Gold 3,650.80 (−2.24%) · WTI 81.34 (−0.21%).
+UST 10Y 4.98% (+1 bp) · DXY 106.39 (+0.32%) · Gold 3,650.90 (−2.24%) · WTI 81.36 (−0.18%).
 
 **Volatility**
-VIX 19.18 (−1.20 pts); SPX 20-day realized 29.8%, implied discount of 10.6 vol pts. SPY 1.7% below its 200-day MA; RSI(2) 89.
+VIX 19.02 (−1.36 pts); SPX 20-day realized 29.8%, implied discount of 10.8 vol pts. SPY 1.6% below its 200-day MA; RSI(2) 89.
 
 **Single names**
-Leaders: FTNT +8.49% (with other information technology stocks); CRWD +8.35% (with other information technology stocks); PANW +7.10% (with other information technology stocks); NCLH +6.96% (with other cruise lines).
-Laggards: MU −9.83% (earnings or outlook news); SNDK −9.59% (earnings or outlook news); WDC −5.99% (with other information technology stocks); STX −5.21% (with other information technology stocks).
+Leaders: FTNT +8.89% (with other information technology stocks); CRWD +8.58% (with other information technology stocks); PANW +7.76% (with other information technology stocks); FFIV +7.38% (with other information technology stocks).
+Laggards: MU −10.43% (earnings or outlook news); SNDK −10.20% (earnings or outlook news); WDC −6.60% (with other information technology stocks); NKE −5.48%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,244 (−0.13% 24h, −30.1% 30d) · ETH $1,476 (+1.21% 24h, −18.5% 30d).
-Total mkt cap $1.71T (−4.38%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,998 (−0.32% 24h, −30.1% 30d) · ETH $1,473 (+1.15% 24h, −18.5% 30d).
+Total mkt cap $1.70T (−4.27%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,245.50 | +0.68% | +2.54% | -1.07% |
-| Nasdaq | 24,578.79 | +0.65% | +4.20% | +0.61% |
-| Dow | 49,450.57 | +0.97% | +0.93% | -1.49% |
-| Russell 2000 | 2,683.94 | +0.60% | +1.43% | -1.12% |
-| VIX | 19.18 | -5.89% | -17.51% | -32.56% |
+| S&P 500 | 7,252.49 | +0.78% | +2.64% | -0.97% |
+| Nasdaq | 24,597.04 | +0.72% | +4.28% | +0.68% |
+| Dow | 49,464.41 | +1.00% | +0.96% | -1.46% |
+| Russell 2000 | 2,685.47 | +0.66% | +1.49% | -1.06% |
+| VIX | 19.02 | -6.67% | -18.19% | -33.12% |
 | 10Y Yield | 4.98 | +0.24% | +2.05% | -1.64% |
-| Dollar Index | 106.36 | +0.29% | +0.81% | +2.41% |
-| Gold | 3,650.80 | -2.24% | -2.48% | -2.43% |
-| Oil (WTI) | 81.34 | -0.21% | +5.36% | -2.31% |
-| Bitcoin | 45,244.00 | -0.13% | -5.32% | -28.47% |
+| Dollar Index | 106.39 | +0.32% | +0.83% | +2.44% |
+| Gold | 3,650.90 | -2.24% | -2.48% | -2.43% |
+| Oil (WTI) | 81.36 | -0.18% | +5.39% | -2.28% |
+| Bitcoin | 44,998.00 | -0.32% | -5.55% | -28.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 205.34 | +5.41% | +14.18% | +31.06% |
-| TSLA | 388.75 | +3.38% | +11.34% | +1.31% |
-| AMZN | 264.79 | +2.07% | +4.91% | -1.10% |
-| MSFT | 448.23 | +2.06% | +1.89% | -11.82% |
-| AAPL | 334.35 | +1.71% | -1.27% | -5.14% |
-| META | 715.00 | +1.59% | +4.02% | +16.00% |
-| XOM | 152.32 | +1.46% | -0.14% | -5.14% |
-| NVDA | 136.02 | -1.27% | +6.66% | -9.90% |
-| BRK-B | 572.91 | +1.11% | +2.17% | -0.30% |
-| AVGO | 384.96 | -1.05% | +9.74% | +8.73% |
-| JPM | 303.62 | +0.90% | +0.24% | -6.32% |
-| GOOGL | 279.47 | -0.16% | +3.95% | -1.05% |
+| PLTR | 205.03 | +5.25% | +14.01% | +30.87% |
+| TSLA | 386.82 | +2.87% | +10.78% | +0.81% |
+| AAPL | 335.79 | +2.15% | -0.84% | -4.73% |
+| MSFT | 448.52 | +2.12% | +1.96% | -11.76% |
+| AMZN | 264.63 | +2.00% | +4.85% | -1.16% |
+| XOM | 152.60 | +1.65% | +0.04% | -4.97% |
+| META | 714.14 | +1.47% | +3.90% | +15.86% |
+| BRK-B | 573.42 | +1.20% | +2.26% | -0.21% |
+| NVDA | 136.34 | -1.04% | +6.91% | -9.68% |
+| JPM | 303.64 | +0.91% | +0.24% | -6.32% |
+| AVGO | 387.24 | -0.47% | +10.39% | +9.37% |
+| GOOGL | 278.90 | -0.36% | +3.74% | -1.25% |
 
-**Top gainers:** BB +11.87% · QNT +12.30% · RGTI +12.10% · NTSK +9.25% · TENB +8.81% · RDWR +9.00% · ATEN +8.63% · QBTS +9.01%
-**Top losers:** MU -9.83% · SNDK -9.48% · CRDO -7.17% · AAOI -6.69% · KEP -6.07% · SKHY -5.99% · IQMX -5.73% · BRVE -6.26%
-**Most active:** NVDA -1.25% · SNDK -9.48% · ANT +4.05% · SPCX -1.66% · INTC -4.09% · BB +11.87% · IREN +1.36% · MU -9.83%
+**Top gainers:** BB +14.38% · QNT +11.81% · RGTI +10.65% · RDWR +10.07% · ATEN +9.43% · TENB +9.32% · FTNT +8.75% · NTSK +9.22%
+**Top losers:** SNDK -10.28% · MU -10.51% · BRVE -9.08% · AAOI -7.87% · CRDO -7.08% · WDC -6.52% · SKHY -6.49% · KEP -6.21%
+**Most active:** NVDA -1.03% · ANT +4.72% · SNDK -10.28% · INTC -3.44% · SPCX -1.64% · BB +14.38% · IREN +1.02% · MU -10.51%
 
-## 🟢 Insider Buys (0 new, 32 filings checked)
+## 🟢 Insider Buys (0 new, 26 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -138,15 +138,14 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Family offices butt heads as they try to boost headcount](https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html)
+- [Apple Hospitality declares $0.08 dividend](https://seekingalpha.com/news/4684504-apple-hospitality-declares-0_08-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Advantage Solutions drops 11% amid CFO transition](https://seekingalpha.com/news/4684448-advantage-solutions-drops-11-amid-cfo-transition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CarMax continues gains following Q3 earnings and revenue beats](https://seekingalpha.com/news/4684480-carmax-contiunes-gains-following-q3-earnings-and-revenue-beats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [trivago climbs 14%, rebounding from recent losses](https://seekingalpha.com/news/4684449-trivago-climbs-14-percent-rebounding-from-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bristow Group climbs 7%, continuing recent rebound](https://seekingalpha.com/news/4684450-bristow-group-climbs-7-continuing-recent-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nuveen ESG Small-Cap ETF declares $0.5819 dividend](https://seekingalpha.com/news/4684494-nuveen-esg-small-cap-etf-declares-0_5819-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nuveen ESG Mid-Cap Value ETF declares $0.7503 dividend](https://seekingalpha.com/news/4684493-nuveen-esg-mid-cap-value-etf-declares-0_7503-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nuveen ESG Large-Cap Value ETF declares $0.8545 dividend](https://seekingalpha.com/news/4684492-nuveen-esg-large-cap-value-etf-declares-0_8545-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Methode Electronics climbs 12%, continuing post-investor day rally](https://seekingalpha.com/news/4684456-methode-electronics-climbs-12-continuing-post-investor-day-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nuveen ESG Large-Cap Growth ETF declares $0.1763 dividend](https://seekingalpha.com/news/4684491-nuveen-esg-large-cap-growth-etf-declares-0_1763-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nuveen ESG Large Cap ETF declares $0.4034 dividend](https://seekingalpha.com/news/4684489-nuveen-esg-large-cap-etf-declares-0_4034-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nuveen ESG Large Cap ETF declares $0.234 dividend](https://seekingalpha.com/news/4684490-nuveen-esg-large-cap-etf-declares-0_234-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html)
-- [If I retire right before Christmas at age 75, do I have to take my RMD immediately?](https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories)
 - [Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet](https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html)
 
 ---
