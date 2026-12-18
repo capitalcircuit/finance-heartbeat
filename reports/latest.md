@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:35 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:45 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.49% · NQ −1.01% · YM −0.11%. In Asia, 6 of 8 indexes are higher, from China Shenzhen Component (−0.70%) to Taiwan TAIEX (+4.20%).
+U.S. equity futures: ES −0.45% · NQ −0.94% · YM −0.10%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+3.93%).
 
 **Asia**
-Japan Nikkei 225 +1.21%; Hong Kong Hang Seng +0.21%; China Shanghai Composite −0.24%; China Shenzhen Component −0.70%; South Korea KOSPI +0.20%; Taiwan TAIEX +4.20%; Australia ASX 200 +0.76%; India Sensex +0.15%.
+Japan Nikkei 225 +1.14%; Hong Kong Hang Seng +0.15%; China Shanghai Composite −0.30%; China Shenzhen Component −0.77%; South Korea KOSPI −0.20%; Taiwan TAIEX +3.93%; Australia ASX 200 +0.76%; India Sensex +0.31%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 160.89 (−0.35%); Dollar-yuan (USD/CNY) 6.706 (+0.12%); Euro (EUR/USD) 1.074 (+0.05%); Oil (WTI) 80.48 (−0.53%); Gold 3,692.10 (−1.14%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 160.90 (−0.34%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.074 (+0.08%); Oil (WTI) 80.73 (−0.22%); Gold 3,692.80 (−1.12%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,21 +21,21 @@ Global: How managers can coach their teams as AI changes the job
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,676 (−0.80% 24h, −30.8% 30d) · ETH $1,426 (+1.86% 24h, −21.0% 30d).
-Total mkt cap $1.69T (−3.12%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,753 (−0.58% 24h, −30.8% 30d) · ETH $1,430 (+2.02% 24h, −21.0% 30d).
+Total mkt cap $1.70T (−2.70%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
-| Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
+| Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.94 | -0.10% | +0.41% | +2.00% |
-| Gold | 3,695.60 | -1.04% | -1.28% | -1.24% |
-| Oil (WTI) | 80.44 | -1.31% | +4.20% | -3.39% |
-| Bitcoin | 44,676.00 | -0.80% | -6.14% | -31.15% |
+| Dollar Index | 105.93 | -0.12% | +0.40% | +1.99% |
+| Gold | 3,692.80 | -1.12% | -1.36% | -1.31% |
+| Oil (WTI) | 80.49 | -1.25% | +4.26% | -3.33% |
+| Bitcoin | 44,753.00 | -0.58% | -6.02% | -31.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,7 +55,7 @@ Total mkt cap $1.69T (−3.12%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -133,8 +133,8 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Sembcorp to retail up to 700 MW to Micron in Singapore through 2042](https://seekingalpha.com/news/4684197-sembcorp-to-retail-up-to-700-mw-to-micron-in-singapore-through-2042?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bank of Japan raises key rate 25bps to 1.5%, highest since 1995](https://seekingalpha.com/news/4684196-bank-of-japan-raises-key-rate-25bps-to-15-highest-since-1995?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Japan’s November inflation climbs to 2.5%, core CPI matches 2.6% forecast](https://seekingalpha.com/news/4684198-japans-november-inflation-climbs-to-25-core-cpi-matches-26-forecast?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Renesas Electronics to acquire PLM software firm Aras for $2.25B in cash](https://seekingalpha.com/news/4684199-renesas-electronics-to-acquire-plm-software-firm-aras-for-225b-in-cash?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
