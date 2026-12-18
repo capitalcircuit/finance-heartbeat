@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:01 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:13 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,693 (+0.20% 24h, −26.6% 30d) · ETH $1,519 (+3.39% 24h, −13.8% 30d).
-Total mkt cap $1.73T (−2.82%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,695 (+0.53% 24h, −26.6% 30d) · ETH $1,518 (+3.70% 24h, −13.8% 30d).
+Total mkt cap $1.73T (−2.43%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.73T (−2.82%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 45,693.00 | +0.20% | -4.17% | -27.60% |
+| Bitcoin | 45,695.00 | +0.53% | -3.97% | -27.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,10 +59,10 @@ Total mkt cap $1.73T (−2.82%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
-**Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
+**Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · RHP -6.20% · MU -6.22%
 **Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
 
-## 🟢 Insider Buys (3 new, 66 filings checked)
+## 🟢 Insider Buys (3 new, 76 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [ANGX](https://www.sec.gov/Archives/edgar/data/1865200/000186520026000116/0001865200-26-000116-index.htm) | Sarowitz Steven I | Director | $2.67M | 5.4 | +26.7% | 2026-12-17 |
