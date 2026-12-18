@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:42 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:52 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.47% at 7,302.41 intraday; 462 of 503 constituents higher. Communication Services leads (+2.60%), Utilities lags (+0.86%).
+SPX +1.60% at 7,311.40 intraday; 468 of 503 constituents higher. Communication Services leads (+2.60%), Utilities lags (+0.91%).
 
 **Equities**
-Nasdaq Comp. +1.37% · INDU +1.70% · RTY +0.96%. Internals: A/D 462/41 · 55% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +1.69% vs. index +1.47%.
+Nasdaq Comp. +1.53% · INDU +1.78% · RTY +1.03%. Internals: A/D 468/35 · 55% above 200-day MA · 6 within 1% of 52-week high · avg. constituent +1.72% vs. index +1.60%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.31 (+0.25%) · Gold 3,663.40 (−1.91%) · WTI 80.91 (−0.74%).
+UST 10Y 4.98% (+1 bp) · DXY 106.30 (+0.23%) · Gold 3,665.10 (−1.86%) · WTI 80.86 (−0.80%).
 
 **Volatility**
-VIX 18.11 (−2.27 pts); SPX 20-day realized 30.1%, implied discount of 12.0 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 18.03 (−2.35 pts); SPX 20-day realized 30.2%, implied discount of 12.2 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: FTNT +8.04% (with other information technology stocks); CRWD +7.77% (with other information technology stocks); CHTR +7.36% (with other communication services stocks); DRI +7.13% (with other consumer discretionary stocks).
-Laggards: SNDK −8.85% (earnings or outlook news); MU −8.47% (earnings or outlook news); WDC −5.50% (with other information technology stocks); STX −4.69% (with other information technology stocks).
+Leaders: FTNT +7.33% (with other information technology stocks); DRI +7.32% (with other consumer discretionary stocks); CRWD +7.15% (with other information technology stocks); CHTR +7.14% (with other communication services stocks).
+Laggards: SNDK −8.63% (earnings or outlook news); MU −8.31% (earnings or outlook news); WDC −5.48% (with other information technology stocks); STX −4.55% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,43 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,468 (−0.60% 24h, −29.0% 30d) · ETH $1,492 (+1.42% 24h, −15.9% 30d).
-Total mkt cap $1.72T (−2.80%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,643 (−0.18% 24h, −29.0% 30d) · ETH $1,504 (+1.93% 24h, −15.9% 30d).
+Total mkt cap $1.72T (−2.43%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,302.41 | +1.47% | +3.34% | -0.29% |
-| Nasdaq | 24,754.36 | +1.37% | +4.94% | +1.33% |
-| Dow | 49,807.80 | +1.70% | +1.66% | -0.78% |
-| Russell 2000 | 2,693.44 | +0.96% | +1.79% | -0.77% |
-| VIX | 18.11 | -11.14% | -22.11% | -36.32% |
-| 10Y Yield | 4.98 | +0.24% | +2.05% | -1.64% |
-| Dollar Index | 106.31 | +0.25% | +0.76% | +2.36% |
-| Gold | 3,663.40 | -1.91% | -2.14% | -2.10% |
-| Oil (WTI) | 80.91 | -0.74% | +4.81% | -2.82% |
-| Bitcoin | 45,468.00 | -0.60% | -4.31% | -27.71% |
+| S&P 500 | 7,311.40 | +1.60% | +3.47% | -0.17% |
+| Nasdaq | 24,793.72 | +1.53% | +5.11% | +1.49% |
+| Dow | 49,844.83 | +1.78% | +1.74% | -0.70% |
+| Russell 2000 | 2,695.40 | +1.03% | +1.86% | -0.70% |
+| VIX | 18.03 | -11.53% | -22.45% | -36.60% |
+| 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
+| Dollar Index | 106.30 | +0.23% | +0.74% | +2.34% |
+| Gold | 3,665.10 | -1.86% | -2.10% | -2.05% |
+| Oil (WTI) | 80.86 | -0.80% | +4.74% | -2.88% |
+| Bitcoin | 45,643.00 | -0.18% | -4.25% | -27.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.88 | +5.17% | +13.93% | +30.77% |
-| TSLA | 390.30 | +3.79% | +11.78% | +1.71% |
-| AAPL | 338.28 | +2.91% | -0.11% | -4.02% |
-| AMZN | 265.98 | +2.52% | +5.38% | -0.66% |
-| MSFT | 450.03 | +2.47% | +2.30% | -11.46% |
-| XOM | 153.83 | +2.46% | +0.85% | -4.20% |
-| BRK-B | 577.30 | +1.88% | +2.96% | +0.47% |
-| JPM | 306.04 | +1.71% | +1.04% | -5.58% |
-| GOOGL | 281.46 | +0.55% | +4.69% | -0.35% |
-| AVGO | 390.04 | +0.25% | +11.19% | +10.17% |
-| NVDA | 137.67 | -0.07% | +7.95% | -8.80% |
+| PLTR | 204.71 | +5.08% | +13.83% | +30.66% |
+| TSLA | 391.30 | +4.06% | +12.06% | +1.97% |
+| AAPL | 338.57 | +2.99% | -0.02% | -3.94% |
+| XOM | 153.98 | +2.56% | +0.94% | -4.11% |
+| AMZN | 265.97 | +2.52% | +5.38% | -0.66% |
+| MSFT | 449.94 | +2.45% | +2.28% | -11.48% |
+| BRK-B | 576.96 | +1.82% | +2.90% | +0.41% |
+| JPM | 306.20 | +1.76% | +1.09% | -5.52% |
+| META | 712.24 | +1.20% | +3.62% | +15.55% |
+| AVGO | 391.82 | +0.71% | +11.69% | +10.67% |
+| GOOGL | 281.85 | +0.69% | +4.84% | -0.21% |
+| NVDA | 138.34 | +0.41% | +8.48% | -8.36% |
 
-**Top gainers:** BB +13.15% · LEGN +13.23% · RGTI +10.27% · QNT +9.80% · NTSK +9.85% · RDWR +9.60% · TENB +9.22% · KMX +8.97%
-**Top losers:** BRVE -13.28% · PRAX -10.16% · SNDK -8.91% · MU -8.59% · AAOI -6.70% · KOD -6.33% · RHP -5.91% · KEP -5.83%
-**Most active:** NVDA -0.07% · ANT +4.55% · SNDK -8.91% · SPCX -0.71% · INTC -2.07% · IREN +2.12% · BB +13.15% · MU -8.59%
+**Top gainers:** BB +13.74% · LEGN +12.81% · RGTI +10.84% · QNT +10.37% · RDWR +10.04% · NTSK +9.79% · TENB +9.57% · DAN +9.33%
+**Top losers:** BRVE -12.55% · PRAX -8.67% · SNDK -8.89% · MU -8.36% · KOD -7.27% · RHP -5.95% · AAOI -5.77% · KEP -5.73%
+**Most active:** NVDA +0.41% · ANT +4.29% · SNDK -8.89% · SPCX -0.63% · INTC -1.43% · IREN +3.87% · BB +13.74% · AAPL +2.99%
 
-## 🟢 Insider Buys (0 new, 34 filings checked)
+## 🟢 Insider Buys (0 new, 29 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,14 +138,14 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [EU clears Boston Scientific's $14.5B purchase of Penumbra](https://seekingalpha.com/news/4684506-eu-clears-boston-scientifics-145b-purchase-of-penumbra?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Can Glemway help Novo top Lilly in obesity drug market?](https://seekingalpha.com/news/4684542-can-glemway-help-novo-top-lilly-in-obesity-drug-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FlexShares Morningstar Emerging Markets Factor Tilt Index Fund declares quarterly distribution of $1.3473](https://seekingalpha.com/news/4684546-flexshares-morningstar-emerging-markets-factor-tilt-index-fund-declares-quarterly-distribution-of-13473?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FlexShares Morningstar Developed Markets ex-US Factor Tilt Index Fund declares quarterly distribution of $0.7775](https://seekingalpha.com/news/4684545-flexshares-morningstar-developed-markets-ex-us-factor-tilt-index-fund-declares-quarterly-distribution-of-07775?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oracle in focus as UBS gives more in-depth insight into Project Jupiter](https://seekingalpha.com/news/4684534-oracle-in-focus-as-ubs-gives-deeper-insight-into-project-jupiter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FlexShares Morningstar U.S. Market Factor Tilt Index Fund declares quarterly distribution of $1.1037](https://seekingalpha.com/news/4684544-flexshares-morningstar-us-market-factor-tilt-index-fund-declares-quarterly-distribution-of-11037?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AI deflation, rate pressures cloud 2027 macro risks - Goldman](https://seekingalpha.com/news/4684524-ai-deflation-rate-pressures-cloud-2027-macro-risks-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FlexShares Emerging Markets Quality Low Volatility Index Fund declares quarterly distribution of $0.2766](https://seekingalpha.com/news/4684543-flexshares-emerging-markets-quality-low-volatility-index-fund-declares-quarterly-distribution-of-02766?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.](https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories)
-- [FlexShares Developed Markets ex-US Quality Low Volatility Index Fund declares quarterly distribution of $0.1957](https://seekingalpha.com/news/4684541-flexshares-developed-markets-ex-us-quality-low-volatility-index-fund-declares-quarterly-distribution-of-01957?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FlexShares US Quality Low Volatility Index Fund declares quarterly distribution of $0.1957](https://seekingalpha.com/news/4684539-flexshares-us-quality-low-volatility-index-fund-declares-quarterly-distribution-of-01957?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FlexShares US Quality Large Cap Index Fund declares quarterly distribution of $0.5123](https://seekingalpha.com/news/4684538-flexshares-us-quality-large-cap-index-fund-declares-quarterly-distribution-of-05123?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FlexShares Quality Dividend Index Fund declares quarterly distribution of $0.5312](https://seekingalpha.com/news/4684537-flexshares-quality-dividend-index-fund-declares-monthly-distribution-of-05312?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FlexShares Quality Dividend Defensive Index Fund declares quarterly distribution of $0.5025](https://seekingalpha.com/news/4684535-flexshares-quality-dividend-defensive-index-fund-declares-quarterly-distribution-of-05025?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
