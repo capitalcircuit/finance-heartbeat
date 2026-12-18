@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:13 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:22 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.41% · NQ −0.84% · YM −0.11%. In Asia, 5 of 7 indexes are higher, from India Sensex (−0.44%) to Taiwan TAIEX (+4.00%).
+U.S. equity futures: ES −0.36% · NQ −0.80% · YM −0.07%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.43%) to Taiwan TAIEX (+3.76%).
 
 **Asia**
-Japan Nikkei 225 +1.06%; Hong Kong Hang Seng +0.45%; China Shenzhen Component −0.05%; South Korea KOSPI +0.14%; Taiwan TAIEX +4.00%; Australia ASX 200 +0.50%; India Sensex −0.44%.
+Japan Nikkei 225 +1.25%; Hong Kong Hang Seng +0.45%; China Shanghai Composite +0.11%; China Shenzhen Component −0.05%; South Korea KOSPI +0.17%; Taiwan TAIEX +3.76%; Australia ASX 200 +0.50%; India Sensex −0.43%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.03 (−0.26%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (+0.02%); Oil (WTI) 80.69 (−0.27%); Gold 3,694.30 (−1.08%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.09 (−0.22%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (+0.00%); Oil (WTI) 80.66 (−0.31%); Gold 3,693.20 (−1.11%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S.
@@ -21,8 +21,8 @@ Global: Japan raises rates to fresh 31-year high as core inflation surges to hig
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,717 (−0.46% 24h, −30.4% 30d) · ETH $1,427 (+2.43% 24h, −20.8% 30d).
-Total mkt cap $1.69T (−2.88%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,686 (−0.68% 24h, −30.4% 30d) · ETH $1,427 (+2.24% 24h, −20.8% 30d).
+Total mkt cap $1.69T (−2.93%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−2.88%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.97 | -0.61% | +0.28% | +2.39% |
-| Gold | 3,692.80 | +1.48% | -1.41% | -4.44% |
-| Oil (WTI) | 80.72 | +3.04% | -1.45% | -6.15% |
-| Bitcoin | 44,717.00 | -0.46% | -6.03% | -31.07% |
+| Dollar Index | 105.97 | -0.61% | +0.28% | +2.40% |
+| Gold | 3,695.10 | +1.55% | -1.35% | -4.38% |
+| Oil (WTI) | 80.68 | +2.99% | -1.50% | -6.20% |
+| Bitcoin | 44,686.00 | -0.68% | -6.12% | -31.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,6 +132,9 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+
+## 📰 Headlines
+- [BlackBerry raises fiscal 2027 outlook to $635M-$643M revenue and $171M-$179M adjusted EBITDA, backed by QNX momentum](https://seekingalpha.com/news/4684182-blackberry-raises-fiscal-2027-outlook-to-635m-643m-revenue-and-171m-179m-adjusted-ebitda?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
