@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 2:37 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 2:47 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.34% at 7,292.72 intraday; 424 of 503 constituents higher. Communication Services leads (+2.25%), Utilities lags (+0.35%).
+SPX +1.41% at 7,298.40 intraday; 425 of 503 constituents higher. Communication Services leads (+2.25%), Utilities lags (+0.25%).
 
 **Equities**
-Nasdaq Comp. +1.50% · INDU +1.36% · RTY +0.68%. Internals: A/D 424/79 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.15% vs. index +1.34%.
+Nasdaq Comp. +1.59% · INDU +1.40% · RTY +0.71%. Internals: A/D 425/78 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.19% vs. index +1.41%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.31 (+0.25%) · Gold 3,667.40 (−1.80%) · WTI 80.70 (−0.99%).
+UST 10Y 4.98% (+1 bp) · DXY 106.28 (+0.21%) · Gold 3,671.60 (−1.69%) · WTI 80.63 (−1.08%).
 
 **Volatility**
-VIX 17.80 (−2.58 pts); SPX 20-day realized 30.1%, implied discount of 12.3 vol pts. SPY 1.1% below its 200-day MA; RSI(2) 91 (overbought).
+VIX 17.76 (−2.62 pts); SPX 20-day realized 30.1%, implied discount of 12.3 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 91 (overbought).
 
 **Single names**
-Leaders: APP +7.95% (with other communication services stocks); RDDT +7.25% (deal news); CCL +6.98% (earnings or outlook news); NCLH +6.77% (with other cruise lines).
-Laggards: SNDK −7.38% (earnings or outlook news); MU −6.84% (earnings or outlook news); NKE −5.29% (with other consumer discretionary stocks); WDC −4.73% (earnings or outlook news).
+Leaders: APP +7.96% (with other communication services stocks); RDDT +7.53% (deal news); CCL +6.97% (earnings or outlook news); NCLH +6.66% (with other cruise lines).
+Laggards: SNDK −7.04% (earnings or outlook news); MU −6.56% (earnings or outlook news); NKE −5.04% (with other consumer discretionary stocks); WDC −4.70% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,45 +24,48 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,737 (−0.50% 24h, −27.5% 30d) · ETH $1,501 (+0.94% 24h, −15.2% 30d).
-Total mkt cap $1.73T (−3.21%) · BTC dominance 53.2% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,617 (−0.66% 24h, −27.5% 30d) · ETH $1,499 (+0.69% 24h, −15.2% 30d).
+Total mkt cap $1.73T (−3.31%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,292.72 | +1.34% | +3.21% | -0.42% |
-| Nasdaq | 24,786.45 | +1.50% | +5.08% | +1.46% |
-| Dow | 49,637.92 | +1.36% | +1.31% | -1.12% |
-| Russell 2000 | 2,685.99 | +0.68% | +1.51% | -1.04% |
-| VIX | 17.80 | -12.66% | -23.44% | -37.41% |
-| 10Y Yield | 4.98 | +0.20% | +2.01% | -1.68% |
-| Dollar Index | 106.31 | +0.25% | +0.76% | +2.36% |
-| Gold | 3,667.40 | -1.80% | -2.04% | -1.99% |
-| Oil (WTI) | 80.70 | -0.99% | +4.53% | -3.07% |
-| Bitcoin | 45,737.00 | -0.50% | -4.01% | -27.48% |
+| S&P 500 | 7,298.40 | +1.41% | +3.29% | -0.34% |
+| Nasdaq | 24,808.62 | +1.59% | +5.17% | +1.55% |
+| Dow | 49,660.36 | +1.40% | +1.36% | -1.07% |
+| Russell 2000 | 2,686.68 | +0.71% | +1.53% | -1.02% |
+| VIX | 17.76 | -12.86% | -23.61% | -37.55% |
+| 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
+| Dollar Index | 106.28 | +0.21% | +0.73% | +2.33% |
+| Gold | 3,671.60 | -1.69% | -1.93% | -1.88% |
+| Oil (WTI) | 80.63 | -1.08% | +4.44% | -3.16% |
+| Bitcoin | 45,617.00 | -0.66% | -4.17% | -27.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 203.60 | +4.52% | +13.22% | +29.95% |
-| TSLA | 388.55 | +3.33% | +11.28% | +1.26% |
-| AAPL | 337.97 | +2.81% | -0.20% | -4.11% |
-| MSFT | 451.24 | +2.74% | +2.58% | -11.22% |
-| AMZN | 266.00 | +2.53% | +5.39% | -0.65% |
-| XOM | 153.24 | +2.07% | +0.46% | -4.57% |
-| BRK-B | 574.35 | +1.36% | +2.43% | -0.05% |
-| JPM | 304.87 | +1.32% | +0.65% | -5.94% |
-| META | 712.92 | +1.30% | +3.72% | +15.66% |
-| NVDA | 139.12 | +0.98% | +9.08% | -7.85% |
-| GOOGL | 282.60 | +0.96% | +5.11% | +0.05% |
-| AVGO | 390.13 | +0.28% | +11.21% | +10.19% |
+| PLTR | 203.90 | +4.67% | +13.38% | +30.14% |
+| TSLA | 388.68 | +3.36% | +11.32% | +1.29% |
+| AAPL | 338.06 | +2.84% | -0.17% | -4.08% |
+| MSFT | 451.54 | +2.81% | +2.64% | -11.16% |
+| AMZN | 266.26 | +2.63% | +5.50% | -0.55% |
+| XOM | 153.42 | +2.19% | +0.58% | -4.46% |
+| BRK-B | 574.97 | +1.47% | +2.54% | +0.06% |
+| JPM | 304.80 | +1.30% | +0.63% | -5.96% |
+| NVDA | 139.47 | +1.23% | +9.36% | -7.61% |
+| GOOGL | 282.69 | +0.99% | +5.15% | +0.09% |
+| AVGO | 390.61 | +0.40% | +11.35% | +10.33% |
 
-**Top gainers:** IQMX +17.65% · QNT +13.67% · RGTI +13.56% · ATEN +9.75% · BB +9.39% · IONQ +9.41% · QBTS +8.87% · NTSK +8.49%
-**Top losers:** BRVE -11.97% · PRAX -10.74% · KOD -8.65% · SNDK -7.31% · XENE -7.21% · MU -6.83% · AAOI -6.20% · CELC -5.94%
-**Most active:** NVDA +0.98% · ANT +6.17% · SNDK -7.31% · SPCX -0.87% · INTC -0.53% · IREN +3.39% · AAPL +2.81% · BB +9.39%
+**Top gainers:** IQMX +18.91% · RGTI +13.62% · QNT +13.62% · FLY +9.70% · IONQ +9.17% · ATEN +9.28% · QBTS +8.58% · BB +9.06%
+**Top losers:** BRVE -12.51% · PRAX -10.46% · KOD -8.73% · XENE -7.26% · SNDK -7.08% · MU -6.63% · CELC -6.30% · RCUS -6.20%
+**Most active:** NVDA +1.24% · ANT +6.45% · SNDK -7.08% · SPCX -0.82% · INTC -0.35% · IREN +3.37% · AAPL +2.84% · BB +9.06%
 
-## 🟢 Insider Buys (0 new, 38 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 37 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [FMFG](https://www.sec.gov/Archives/edgar/data/1958843/000163168026000002/0001631680-26-000002-index.htm) | Renbaum Barry J. & Renbaum Carol Ellen | 10% Owner | $13.07M | 2.6 | +2.1% | 2026-12-16 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -139,14 +142,14 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Fidelity Fundamental Developed International ETF declares $0.186 dividend](https://seekingalpha.com/news/4684675-fidelity-fundamental-developed-international-etf-declares-0186-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Schwab Core Bond ETF declares monthly distribution of $0.0956](https://seekingalpha.com/news/4684673-schwab-core-bond-etf-declares-monthly-distribution-of-00956?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Core International Aggregate Bond ETF declares $1.0285 dividend](https://seekingalpha.com/news/4684684-ishares-core-international-aggregate-bond-etf-declares-1_0285-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Perella Weinberg shares sink as senior healthcare rainmakers reportedly mull leaving for rival](https://seekingalpha.com/news/4684658-perella-weinberg-shares-sink-as-senior-healthcare-rainmakers-reportedly-mull-leaving-for-rival?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bespoke's screen of AI cost-cutting candidates](https://seekingalpha.com/news/4684676-bespokes-screen-of-ai-cost-cutting-candidates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fidelity Targeted Emerging Markets Factor ETF declares $0.461 dividend](https://seekingalpha.com/news/4684683-fidelity-targeted-emerging-markets-factor-etf-declares-0461-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fidelity International Multifactor ETF declares $0.222 dividend](https://seekingalpha.com/news/4684682-fidelity-international-multifactor-etf-declares-0222-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fidelity Electric Vehicles and Future Transportation ETF declares $0.03 dividend](https://seekingalpha.com/news/4684681-fidelity-electric-vehicles-and-future-transportation-etf-declares-003-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fidelity Stocks for Inflation ETF declares $0.632 dividend](https://seekingalpha.com/news/4684680-fidelity-stocks-for-inflation-etf-declares-0632-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain](https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html)
-- [Schwab Mortgage-Backed Securities ETF declares monthly distribution of $0.1039](https://seekingalpha.com/news/4684672-schwab-mortgage-backed-securities-etf-declares-monthly-distribution-of-01039?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nike declines 6% following fiscal Q2 results](https://seekingalpha.com/news/4684664-nike-declines-6-following-fiscal-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Schwab Ultra-Short Income ETF declares monthly distribution of $0.0825](https://seekingalpha.com/news/4684671-schwab-ultra-short-income-etf-declares-monthly-distribution-of-00825?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Schwab High Yield Bond ETF declares monthly distribution of $0.1533](https://seekingalpha.com/news/4684670-schwab-high-yield-bond-etf-declares-monthly-distribution-of-01533?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Schwab Municipal Bond ETF declares monthly distribution of $0.0713](https://seekingalpha.com/news/4684669-schwab-municipal-bond-etf-declares-monthly-distribution-of-00713?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Amazon signs deal with rival Zipline to boost drone deliveries](https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html)
 
 ---
