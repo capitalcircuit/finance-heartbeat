@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:53 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Thu 7:53 PM ET)_
+
 **Bottom line**
 U.S. equity futures: ES −0.28% · NQ −0.61% · YM +0.06%. In Asia, 3 of 3 indexes are higher, from South Korea KOSPI (+0.39%) to Japan Nikkei 225 (+1.85%).
 
@@ -34,31 +36,35 @@ Total mkt cap $1.71T (−0.37%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Gold | 3,709.00 | +1.93% | -0.98% | -4.02% |
+| Gold | 3,710.80 | +1.98% | -0.93% | -3.97% |
 | Oil (WTI) | 80.59 | +2.87% | -1.61% | -6.30% |
-| Bitcoin | 45,131.00 | +1.79% | -5.19% | -30.46% |
+| Bitcoin | 45,158.00 | +1.92% | -4.91% | -30.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
-| AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
-| PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
-| GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
-| MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
-| META | 703.80 | +3.82% | +8.39% | +13.72% |
-| TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
-| JPM | 300.90 | +3.04% | -0.75% | -8.81% |
-| XOM | 150.13 | +2.20% | -6.76% | -10.21% |
-| BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
-| AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
+| NVDA | 123.28 | +3.41% | -7.18% | -21.05% |
+| META | 677.91 | +3.07% | +4.11% | +8.22% |
+| AVGO | 360.68 | +3.07% | +14.01% | +8.18% |
+| PLTR | 182.96 | +2.81% | -2.89% | +14.07% |
+| GOOGL | 266.00 | +1.31% | -5.85% | -6.25% |
+| TSLA | 363.56 | -0.72% | +4.17% | -4.26% |
+| BRK-B | 558.17 | +0.71% | -2.33% | -5.85% |
+| AAPL | 326.57 | -0.34% | -7.30% | -7.43% |
+| AMZN | 250.29 | -0.23% | -2.82% | -2.89% |
+| XOM | 146.90 | +0.18% | -10.05% | -11.97% |
+| MSFT | 422.29 | +0.00% | -7.77% | -18.48% |
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 18 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 35 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [FECOF](https://www.sec.gov/Archives/edgar/data/1818416/000090514826005387/0000905148-26-005387-index.htm) | First Eagle Investment Management, Llc | Investment Adviser | $9.99M | 3.5 |  | 2025-04-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -134,7 +140,6 @@ _No new open-market insider buys above threshold._
 ## 📰 Headlines
 - [Forward Industries outlines fiscal 2027 plan to keep costs at or below run-rate target while hardening Solana-linked balance sheet](https://seekingalpha.com/news/4684176-forward-industries-outlines-fiscal-2027-plan-to-keep-costs-at-or-below-run-rate-target-while?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Scholastic reaffirms FY2027 outlook for 2%-4% revenue growth and $135M-$145M adjusted EBITDA as CEO transition set for year-end](https://seekingalpha.com/news/4684175-scholastic-reaffirms-fy2027-outlook-for-2-percentminus-4-percent-revenue-growth-and-135m-145m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping](https://seekingalpha.com/news/4684174-crude-oil-caps-biggest-two-day-gain-in-three-months-as-iran-ramps-up-attacks-on-shipping?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
