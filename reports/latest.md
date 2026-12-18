@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 2:27 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 2:38 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.35% · NQ −0.71% · YM −0.05%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.39% · NQ −0.80% · YM −0.05%. In Asia, 4 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.11%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.20%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng −0.01%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.16%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.18 (−0.17%); Dollar-yuan (USD/CNY) 6.703 (+0.08%); Euro (EUR/USD) 1.073 (−0.02%); Oil (WTI) 80.62 (−0.36%); Gold 3,687.50 (−1.26%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.25 (−0.13%); Dollar-yuan (USD/CNY) 6.704 (+0.10%); Euro (EUR/USD) 1.072 (−0.09%); Oil (WTI) 80.46 (−0.56%); Gold 3,690.80 (−1.17%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -18,8 +18,8 @@ Global: CD sales are surging — here's why Gen Z are driving a physical music r
 Europe: 'Judge me on the cost of living' says PM
 
 **Crypto**
-BTC $44,790 (−1.04% 24h, −30.7% 30d) · ETH $1,428 (+1.41% 24h, −21.2% 30d).
-Total mkt cap $1.70T (−2.99%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,846 (−0.71% 24h, −30.7% 30d) · ETH $1,430 (+1.72% 24h, −21.2% 30d).
+Total mkt cap $1.69T (−3.06%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,16 +30,15 @@ Total mkt cap $1.70T (−2.99%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.97 | -0.08% | +0.43% | +2.03% |
-| Gold | 3,686.80 | -1.28% | -1.52% | -1.47% |
-| Oil (WTI) | 80.74 | -0.94% | +4.59% | -3.03% |
-| Bitcoin | 44,790.00 | -1.04% | -5.82% | -28.85% |
+| Dollar Index | 106.02 | -0.03% | +0.48% | +2.08% |
+| Gold | 3,690.10 | -1.19% | -1.43% | -1.38% |
+| Oil (WTI) | 80.67 | -1.03% | +4.49% | -3.11% |
+| Bitcoin | 44,846.00 | -0.71% | -5.84% | -28.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
-| AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
 | PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
 | GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
 | MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
@@ -131,11 +130,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [6K to go public in $550M merger with D. Boral Acquisition](https://seekingalpha.com/news/4684206-6k-to-go-public-in-550m-merger-with-d-boral-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [UK retail sales rebound in November as Black Friday boosts spending](https://seekingalpha.com/news/4684220-uk-retail-sales-rebound-in-november-as-black-friday-boosts-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [VSE Corporation unit wins $11.20M DLA contract for TF-33 fuel pump housings](https://seekingalpha.com/news/4684191-vse-corporation-unit-wins-1120m-dla-contract-for-tf-33-fuel-pump-housings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Musk, SpaceX commit to additional monthly shares for U.S. children](https://seekingalpha.com/news/4684202-musk-spacex-commit-to-additional-monthly-shares-for-us-children?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oshkosh Defense and four others split $96.80M DLA contract for JLTV parts](https://seekingalpha.com/news/4684194-oshkosh-defense-and-four-others-split-9680m-dla-contract-for-jltv-parts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [World Cup goes to Netflix: Exclusive U.S. rights for 2030, 2034](https://seekingalpha.com/news/4684212-world-cup-goes-to-netflix-exclusive-us-rights-for-2030-2034?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
