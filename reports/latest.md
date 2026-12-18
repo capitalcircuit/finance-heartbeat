@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:41 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.16% · NQ −0.37% · YM +0.09%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.18% · NQ −0.40% · YM +0.02%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.36%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.48%.
 
 **Europe**
-Euro Stoxx 50 +0.55%; Germany DAX +0.60%; UK FTSE 100 +0.40%; France CAC 40 +0.46%.
+Euro Stoxx 50 +0.50%; Germany DAX +0.58%; UK FTSE 100 +0.41%; France CAC 40 +0.43%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.46 (+0.00%); Dollar-yuan (USD/CNY) 6.694 (−0.06%); Euro (EUR/USD) 1.073 (−0.04%); Oil (WTI) 80.02 (−1.10%); Gold 3,669.40 (−1.75%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.50 (+0.03%); Dollar-yuan (USD/CNY) 6.694 (−0.06%); Euro (EUR/USD) 1.073 (−0.02%); Oil (WTI) 80.05 (−1.06%); Gold 3,667.50 (−1.80%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,8 +21,8 @@ Global: CD sales are surging — here's why Gen Z are driving a physical music r
 Europe: Grand Theft Auto VI release boosts UK retail sales
 
 **Crypto**
-BTC $44,622 (−0.76% 24h, −31.1% 30d) · ETH $1,432 (+1.64% 24h, −21.1% 30d).
-Total mkt cap $1.69T (−3.07%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,474 (−1.17% 24h, −31.1% 30d) · ETH $1,428 (+1.36% 24h, −21.1% 30d).
+Total mkt cap $1.68T (−3.26%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−3.07%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.85 | +2.31% | -10.32% | -26.69% |
+| VIX | 20.80 | +2.06% | -10.54% | -26.86% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.07 | +0.02% | +0.53% | +2.13% |
-| Gold | 3,672.10 | -1.67% | -1.91% | -1.87% |
-| Oil (WTI) | 79.97 | -1.89% | +3.59% | -3.95% |
-| Bitcoin | 44,622.00 | -0.76% | -6.32% | -29.23% |
+| Gold | 3,669.80 | -1.74% | -1.97% | -1.93% |
+| Oil (WTI) | 80.03 | -1.82% | +3.67% | -3.88% |
+| Bitcoin | 44,474.00 | -1.17% | -6.56% | -29.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,13 +134,14 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [iShares ESG Aware U.S. Aggregate Bond ETF declares monthly distribution of $0.1767](https://seekingalpha.com/news/4684270-ishares-esg-aware-us-aggregate-bond-etf-declares-monthly-distribution-of-01767?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Enhanced Short-Term Bond Active ETF declares monthly distribution of $1.1186](https://seekingalpha.com/news/4684269-ishares-enhanced-short-term-bond-active-etf-declares-monthly-distribution-of-11186?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares California Muni Bond ETF declares monthly distribution of $0.1500](https://seekingalpha.com/news/4684268-ishares-california-muni-bond-etf-declares-monthly-distribution-of-01500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares GNMA Bond ETF declares monthly distribution of $0.1784](https://seekingalpha.com/news/4684280-ishares-gnma-bond-etf-declares-monthly-distribution-of-01784?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Government Money Market ETF declares monthly distribution of $0.0751](https://seekingalpha.com/news/4684279-ishares-government-money-market-etf-declares-monthly-distribution-of-00751?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Peter Thiel’s fund backs London AI start-up Vertical in $15M seed round](https://seekingalpha.com/news/4684264-peter-thiels-fund-backs-london-ai-start-up-vertical-in-15m-seed-round?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares US & Intl High Yield Corp Bond ETF declares monthly distribution of $0.3311](https://seekingalpha.com/news/4684278-ishares-us-intl-high-yield-corp-bond-etf-declares-monthly-distribution-of-03311?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Floating Rate Bond ETF declares monthly distribution of $0.2001](https://seekingalpha.com/news/4684277-ishares-floating-rate-bond-etf-declares-monthly-distribution-of-02001?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ackman says stocks are 'stupid cheap' again](https://seekingalpha.com/news/4684267-ackman-says-stocks-are-stupid-cheap-again?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- ["iShares Fallen Angels USD Bond ETF declares monthly distribution of $0.159282	"](https://seekingalpha.com/news/4684276-ishares-fallen-angels-usd-bond-etf-declares-monthly-distribution-of-0159282?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year](https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories)
-- [Europe markets in green as central bank decisions shape sentiment](https://seekingalpha.com/news/4684265-europe-markets-in-green-as-central-bank-decisions-shape-sentiment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [S&P 500's October peak has mixed record, with bruising dips](https://seekingalpha.com/news/4684266-sp-500s-october-peak-has-mixed-record-with-bruising-dips?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Biggest stock movers Friday: BB, MU, and more](https://seekingalpha.com/news/4684263-biggest-stock-movers-friday-bb-mu-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
