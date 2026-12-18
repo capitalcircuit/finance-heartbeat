@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:21 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:34 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.21% · NQ −0.46% · YM +0.04% · RTY −0.04%. Largest SPX constituent move pre-market: MU −5.71%.
+U.S. equity futures: ES −0.22% · NQ −0.48% · YM +0.04% · RTY −0.03%. Largest SPX constituent move pre-market: MU −5.76%.
 
 **Movers**
-Up: MRNA +2.31%; ACN +1.96%; PANW +1.72%; PPG +1.54%.
-Down: MU −5.71%; SNDK −5.63%; DELL −4.19%; COIN −3.41%; NKE −3.26%; SMCI −2.99%.
+Up: MRNA +2.45%; ACN +2.02%; PANW +1.91%; PPG +1.54%.
+Down: MU −5.76%; SNDK −5.57%; DELL −3.99%; COIN −3.37%; NKE −3.23%; SMCI −3.11%.
 
 **Macro**
-Oil (WTI) 80.01 (−1.11%); Gold 3,667.50 (−1.80%); 10-year Treasury yield 4.97%; Dollar index 106.10 (+0.06%).
+Oil (WTI) 80.13 (−0.96%); Gold 3,668.90 (−1.76%); 10-year Treasury yield 4.97%; Dollar index 106.12 (+0.07%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.50%; Germany DAX +0.61%; UK FTSE 100 +0.37%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.53%; Germany DAX +0.62%; UK FTSE 100 +0.37%.
 
 **Crypto**
-BTC $44,601 (−2.55% 24h, −30.9% 30d) · ETH $1,441 (+0.10% 24h, −20.6% 30d).
-Total mkt cap $1.66T (−5.47%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,482 (−2.65% 24h, −30.9% 30d) · ETH $1,440 (+0.67% 24h, −20.6% 30d).
+Total mkt cap $1.66T (−5.67%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,11 +26,12 @@ Total mkt cap $1.66T (−5.47%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.87 | +2.40% | -10.24% | -26.62% |
+| VIX | 20.83 | +2.21% | -10.41% | -26.76% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.11 | +0.05% | +0.57% | +2.16% |
-| Gold | 3,668.60 | -1.77% | -2.01% | -1.96% |
-| Oil (WTI) | 79.92 | -1.95% | +3.52% | -4.01% |
+| Dollar Index | 106.13 | +0.07% | +0.59% | +2.18% |
+| Gold | 3,668.00 | -1.78% | -2.02% | -1.97% |
+| Oil (WTI) | 80.12 | -1.71% | +3.78% | -3.77% |
+| Bitcoin | 44,482.00 | -2.65% | -6.56% | -29.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,15 +46,18 @@ Total mkt cap $1.66T (−5.47%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
 | JPM | 300.90 | +3.04% | -0.75% | -8.81% |
 | XOM | 150.13 | +2.20% | -6.76% | -10.21% |
-| BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
 | AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 44 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 18 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BZUN](https://www.sec.gov/Archives/edgar/data/1975717/000110465926138835/0001104659-26-138835-index.htm) | Qiu Wenbin | Chief Executive Officer, Director | $39.59K | 6.8 | +0.7% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -91,7 +95,7 @@ _No new open-market insider buys above threshold._
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
 - **LUMN** (Lumen Technologies, Inc.): 2 insiders, $301.18K
 - **TMCR** (Metals Royalty Co Inc.): 2 insiders, $265.37K
-- **BZUN** (Baozun Inc.): 2 insiders, $220.89K
+- **BZUN** (Baozun Inc.): 2 insiders, $260.48K
 - **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
 - **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
 - **CE** (Celanese Corp): 2 insiders, $174.37K
@@ -128,12 +132,13 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Tokyo Lifestyle GAAP EPS of $0.12, revenue of $309.6M](https://seekingalpha.com/news/4684299-tokyo-lifestyle-gaap-eps-of-012-revenue-of-3096m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sanofi, Regeneron’s Dupixent wins Japan approval as first biologic for young children with chronic spontaneous urticaria](https://seekingalpha.com/news/4684207-sanofi-regenerons-dupixent-wins-japan-approval-as-first-biologic-for-young-children-with-chronic-spontaneous-urticaria?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AM Markets Need to Know: Netflix wins FIFA rights, Musk expands pledge, and more](https://seekingalpha.com/news/4684290-am-markets-need-to-know-netflix-wins-fifa-rights-musk-expands-pledge-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Drahi’s Optimum files for Chapter 11 bankruptcy protection](https://seekingalpha.com/news/4684292-drahis-optimum-files-for-chapter-11-bankruptcy-protection?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chinese lithium futures eye biggest weekly gain in 4 months on restocking hopes, still down YTD](https://seekingalpha.com/news/4684193-chinese-lithium-futures-eye-biggest-weekly-gain-in-4-months-on-restocking-hopes-still-down-ytd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micron falls after solid results, buyback amid peak worries](https://seekingalpha.com/news/4684291-micron-falls-after-solid-results-buyback-amid-peak-worries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The unionization push at Starbucks continues five years after the first store unionized](https://seekingalpha.com/news/4684062-the-unionization-push-at-starbucks-continues-five-years-after-the-first-store-unionized?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Intermediate Muni Income Active ETF declares $0.0739 dividend](https://seekingalpha.com/news/4684308-ishares-intermediate-muni-income-active-etf-declares-0_0739-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Core 5-10 Year USD Bond ETF declares $0.1927 dividend](https://seekingalpha.com/news/4684307-ishares-core-5minus-10-year-usd-bond-etf-declares-0_1927-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Core 10+ Year USD Bond ETF declares $0.2144 dividend](https://seekingalpha.com/news/4684306-ishares-core-10-plus-year-usd-bond-etf-declares-0_2144-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares 1-5 Year Investment Grade Corporate Bond ETF declares $0.2167 dividend](https://seekingalpha.com/news/4684305-ishares-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_2167-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares 10+ Year Investment Grade Corporate Bond ETF declares $0.2308 dividend](https://seekingalpha.com/news/4684304-ishares-10-plus-year-investment-grade-corporate-bond-etf-declares-0_2308-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares 5-10 Year Investment Grade Corporate Bond ETF declares $0.2372 dividend](https://seekingalpha.com/news/4684303-ishares-5minus-10-year-investment-grade-corporate-bond-etf-declares-0_2372-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
