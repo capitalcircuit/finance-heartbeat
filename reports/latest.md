@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:05 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:18 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.24% · NQ −0.50% · YM +0.03% · RTY +0.00%. Largest SPX constituent move pre-market: MU −6.25%.
+U.S. equity futures: ES −0.28% · NQ −0.54% · YM −0.10% · RTY −0.09%. Largest SPX constituent move pre-market: DRI +7.17%.
 
 **Movers**
-Up: DRI +4.80%; PANW +2.41%; PNW +2.23%; CRWD +2.03%; ACN +1.83%; ADP +1.60%.
-Down: MU −6.25%; SNDK −5.83%; COIN −3.95%; DELL −3.62%; NKE −3.25%; HOOD −3.16%.
+Up: DRI +7.17%; PNW +2.23%; PANW +2.00%; ACN +1.62%; ADP +1.60%; PPG +1.54%.
+Down: MU −6.08%; SNDK −5.98%; COIN −4.24%; DELL −3.47%; HOOD −3.42%; NKE −3.32%.
 
 **Macro**
-Oil (WTI) 80.34 (−0.70%); Gold 3,676.40 (−1.56%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
+Oil (WTI) 80.33 (−0.72%); Gold 3,672.10 (−1.67%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.61%; Germany DAX +0.66%; UK FTSE 100 +0.39%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.46%; Germany DAX +0.54%; UK FTSE 100 +0.29%.
 
 **Crypto**
-BTC $44,285 (−2.79% 24h, −31.0% 30d) · ETH $1,432 (−0.69% 24h, −20.5% 30d).
-Total mkt cap $1.65T (−6.25%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $43,990 (−3.45% 24h, −31.0% 30d) · ETH $1,427 (−1.09% 24h, −20.5% 30d).
+Total mkt cap $1.66T (−6.29%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.65T (−6.25%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.73 | +1.72% | -10.84% | -27.11% |
+| VIX | 20.78 | +1.96% | -10.62% | -26.93% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.17 | +0.11% | +0.63% | +2.23% |
-| Gold | 3,674.00 | -1.62% | -1.86% | -1.81% |
-| Oil (WTI) | 80.33 | -1.45% | +4.05% | -3.52% |
-| Bitcoin | 44,285.00 | -2.79% | -7.00% | -29.74% |
+| Dollar Index | 106.17 | +0.11% | +0.62% | +2.22% |
+| Gold | 3,670.30 | -1.72% | -1.96% | -1.91% |
+| Oil (WTI) | 80.31 | -1.47% | +4.03% | -3.54% |
+| Bitcoin | 43,990.00 | -3.45% | -7.79% | -30.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.65T (−6.25%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,14 +129,15 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Dividend Roundup: Oracle, Caterpillar, AT&T, Broadcom, and more](https://seekingalpha.com/news/4684262-dividend-roundup-oracle-caterpillar-att-broadcom-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Principal Financial CEO sees AI usage in early December security incident - report](https://seekingalpha.com/news/4684360-principal-financial-ceo-sees-ai-usage-in-early-december-security-incident---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Arrowhead bid to expand Redemplo label accepted for U.S. priority review](https://seekingalpha.com/news/4684370-arrowhead-redemplo-label-expansion-under-fda-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sharon AI secures $400M from Brookfield to fund 68K NVIDIA GPU rollouts](https://seekingalpha.com/news/4684369-sharon-ai-secures-400m-from-brookfield-to-fund-68k-nvidia-gpu-rollouts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Darden Restaurants’ sales rise 6% as Olive Garden bounces back](https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html)
-- [Micron dips on guidance: What Wall Street's saying](https://seekingalpha.com/news/4684349-micron-dips-on-guidance-what-wall-streets-saying?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [IREN secures base load classification for 3.2 GW of Texas projects](https://seekingalpha.com/news/4684362-iren-secures-base-load-classification-for-32-gw-of-texas-projects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CytoSorbents regains Nasdaq compliance](https://seekingalpha.com/news/4684361-cytosorbents-regains-nasdaq-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vanguard ESG International Stock ETF declares $0.3518 dividend](https://seekingalpha.com/news/4684392-vanguard-esg-international-stock-etf-declares-0_3518-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vanguard Developed Markets ex-US Value Index ETF declares $0.5795 dividend](https://seekingalpha.com/news/4684390-vanguard-developed-markets-ex-us-value-index-etf-declares-0_5795-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vanguard Developed Markets ex-US Growth Index ETF declares $0.2442 dividend](https://seekingalpha.com/news/4684389-vanguard-developed-markets-ex-us-growth-index-etf-declares-0_2442-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)
+- [Vanguard ESG U.S. Stock ETF declares $0.3587 dividend](https://seekingalpha.com/news/4684388-vanguard-esg-u-s-stock-etf-declares-0_3587-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Accenture in focus on back of Jefferies upgrade](https://seekingalpha.com/news/4684371-accenture-in-focus-on-back-of-jefferies-upgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gabelli Dividend & Income Trust declares $0.27 dividend](https://seekingalpha.com/news/4684385-gabelli-dividend-and-income-trust-declares-0_27-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sterling Infrastructure to acquire Birdsong Construction for $405M](https://seekingalpha.com/news/4684381-sterling-infrastructure-to-acquire-birdsong-construction-for-405m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI profits are ‘on steroids,’ and bad news is around the corner if there’s a decline in spending, says famed short seller](https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories)
 - [The ‘leading indicator of leading indicators’ is flashing warning signs about profit growth next year](https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories)
 
 ---
