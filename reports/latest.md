@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:30 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:43 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.25% · NQ −0.56% · YM −0.02% · RTY −0.04%. Largest SPX constituent move pre-market: DRI +7.33%.
+U.S. equity futures: ES −0.29% · NQ −0.60% · YM −0.08% · RTY −0.07%. Largest SPX constituent move pre-market: DRI +7.05%.
 
 **Movers**
-Up: DRI +7.33%; PNW +2.23%; PANW +2.08%; CRWD +1.72%; ADP +1.60%; PPG +1.54%.
-Down: MU −6.33%; SNDK −6.08%; COIN −4.24%; HOOD −3.59%; DELL −3.58%; NKE −3.26%.
+Up: DRI +7.05%; PNW +2.23%; PANW +2.23%; CRWD +1.72%; ADP +1.60%; FTNT +1.56%.
+Down: MU −6.67%; SNDK −6.49%; COIN −4.16%; DELL −3.59%; HOOD −3.37%; INTC −3.26%.
 
 **Macro**
-Oil (WTI) 80.39 (−0.64%); Gold 3,669.30 (−1.75%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
+Oil (WTI) 80.74 (−0.21%); Gold 3,656.50 (−2.09%); 10-year Treasury yield 4.98%; Dollar index 106.22 (+0.17%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.40%; Germany DAX +0.46%; UK FTSE 100 +0.26%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.34%; Germany DAX +0.40%; UK FTSE 100 +0.22%.
 
 **Crypto**
-BTC $43,953 (−3.43% 24h, −31.0% 30d) · ETH $1,428 (−0.73% 24h, −20.5% 30d).
-Total mkt cap $1.65T (−6.61%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $43,917 (−3.44% 24h, −31.0% 30d) · ETH $1,425 (−1.12% 24h, −20.5% 30d).
+Total mkt cap $1.68T (−5.22%) · BTC dominance 52.7% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.65T (−6.61%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.82 | +2.16% | -10.45% | -26.79% |
-| 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.13 | +0.07% | +0.58% | +2.18% |
-| Gold | 3,669.30 | -1.75% | -1.99% | -1.94% |
-| Oil (WTI) | 80.39 | -1.37% | +4.13% | -3.45% |
-| Bitcoin | 43,953.00 | -3.43% | -7.65% | -30.23% |
+| VIX | 20.77 | +1.91% | -10.67% | -26.97% |
+| 10Y Yield | 4.97 | +0.08% | +1.88% | -1.80% |
+| Dollar Index | 106.18 | +0.12% | +0.64% | +2.23% |
+| Gold | 3,661.90 | -1.95% | -2.19% | -2.14% |
+| Oil (WTI) | 80.58 | -1.14% | +4.38% | -3.22% |
+| Bitcoin | 43,917.00 | -3.44% | -7.77% | -30.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,8 +52,13 @@ Total mkt cap $1.65T (−6.61%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 12 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [LIS](https://www.sec.gov/Archives/edgar/data/2011890/000149315226057296/0001493152-26-057296-index.htm) | Yu Jiang & I Financial Ventures Group Llc | 10% Owner, CEO and Chairman, Director | $246.00K | 6.9 | +0.5% | 2026-12-17 |
+| [LIS](https://www.sec.gov/Archives/edgar/data/2162160/000149315226057295/0001493152-26-057295-index.htm) | Liebenberg Christo Johannes | President | $246.00K | 5.9 | +1.7% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -84,6 +89,7 @@ _No new open-market insider buys above threshold._
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
 - **HTLM** (HomesToLife Ltd): 2 insiders, $546.45K
 - **ABSI** (Absci Corp): 2 insiders, $507.33K
+- **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
 - **FRME** (FIRST MERCHANTS CORP): 2 insiders, $425.58K
 - **XPRO** (Expro Ltd): 2 insiders, $359.71K
@@ -128,17 +134,17 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Agrion upsizes offering to $935,000](https://seekingalpha.com/news/4684387-agrion-upsizes-offering-to-935000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Paramount Gold secures final permits for Grassy Mountain gold project](https://seekingalpha.com/news/4684386-paramount-gold-secures-final-permits-for-grassy-mountain-gold-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic is set to join the Nasdaq-100. The shares should be in demand next week](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html)
-- [Xtrackers MSCI All World ex US Hedged Equity ETF declares semi-annual distribution of $0.1730](https://seekingalpha.com/news/4684397-xtrackers-msci-all-world-ex-us-hedged-equity-etf-declares-semi-annual-distribution-of-01730?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound](https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html)
+- [Asana, Figma downgraded at KeyBanc Capital](https://seekingalpha.com/news/4684400-asana-figma-downgraded-at-keybanc-capital?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Signet Jewelers announces transition of Chief Operating and Financial Officer Joan Hilson](https://seekingalpha.com/news/4684399-signet-jewelers-announces-transition-of-chief-operating-and-financial-officer-joan-hilson?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Franklin Senior Loan ETF declares $0.1622 dividend](https://seekingalpha.com/news/4684401-franklin-senior-loan-etf-declares-0_1622-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic is set to join the Nasdaq-100. The shares should be in demand](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html)
+- [Tilray to acquire Carlsberg’s Canadian business for over $500M](https://seekingalpha.com/news/4684394-tilray-acquire-carlsbergs-canadian-business?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush](https://seekingalpha.com/news/4684391-anthropic-looking-to-borrow-17b-for-nvidia-chips-a-sign-ai-spending-continues-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Canada retail sales edge down 0.20% MoM in November](https://seekingalpha.com/news/4684398-canada-retail-sales-edge-down-020-mom-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. current account deficit widens more than expected in Q3](https://seekingalpha.com/news/4684395-us-current-account-deficit-widens-more-than-expected-in-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nvidia is making AI cloud providers police their customers’ customer, documents show](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html)
-- [AXIS Capital upgraded to Buy at BofA Securities on valuation](https://seekingalpha.com/news/4684376-axis-capital-upgraded-to-buy-at-bofa-securities-on-valuation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Brink’s offloads NoteMachine/TestLink UK to receive CMA approval for NCR Atleos](https://seekingalpha.com/news/4684363-brinks-offloads-notemachinetestlink-uk-to-receive-cma-approval-for-ncr-atleos?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lilly to beat Novo in obesity pill rollout in some EU markets](https://seekingalpha.com/news/4684383-lilly-to-beat-novo-obesity-pill-rollout-eu-states?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vanguard ESG International Stock ETF declares $0.3518 dividend](https://seekingalpha.com/news/4684392-vanguard-esg-international-stock-etf-declares-0_3518-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories)
-- [AI profits are ‘on steroids,’ and bad news is around the corner if there’s a decline in spending, says famed short seller](https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories)
+- [Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access](https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
