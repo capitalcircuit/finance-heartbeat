@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:42 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:49 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.48% · NQ −0.86% · YM −0.21%. In Asia, 6 of 7 indexes are higher, from South Korea KOSPI (−0.02%) to Hong Kong Hang Seng (+1.27%).
+U.S. equity futures: ES −0.44% · NQ −0.88% · YM −0.16%. In Asia, 7 of 7 indexes are higher, from South Korea KOSPI (+0.02%) to Hong Kong Hang Seng (+1.31%).
 
 **Asia**
-Japan Nikkei 225 +1.12%; Hong Kong Hang Seng +1.27%; China Shanghai Composite +0.32%; China Shenzhen Component +0.79%; South Korea KOSPI −0.02%; Taiwan TAIEX +1.25%; Australia ASX 200 +0.56%.
+Japan Nikkei 225 +1.23%; Hong Kong Hang Seng +1.31%; China Shanghai Composite +0.41%; China Shenzhen Component +0.57%; South Korea KOSPI +0.02%; Taiwan TAIEX +1.29%; Australia ASX 200 +0.52%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.29 (−0.10%); Dollar-yuan (USD/CNY) 6.707 (+0.14%); Euro (EUR/USD) 1.074 (+0.06%); Oil (WTI) 80.64 (−0.33%); Gold 3,722.90 (−0.31%); 10-year Treasury yield 4.97%.
+Euro (EUR/USD) 1.074 (+0.06%); Oil (WTI) 80.69 (−0.27%); Gold 3,728.50 (−0.16%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
 China: China, Poland central banks lead purchases of gold even as some nations offload reserves
-Global: Japan core inflation surges to highest in a year as markets brace for BOJ decision
+Global: Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,426 (+0.74% 24h, −30.4% 30d) · ETH $1,455 (+4.60% 24h, −20.5% 30d).
-Total mkt cap $1.71T (−0.50%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,314 (+0.96% 24h, −30.4% 30d) · ETH $1,452 (+4.59% 24h, −20.5% 30d).
+Total mkt cap $1.71T (−0.59%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.71T (−0.50%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.95 | -0.63% | +0.26% | +2.38% |
-| Gold | 3,724.40 | +2.35% | -0.57% | -3.62% |
-| Oil (WTI) | 80.49 | +2.74% | -1.73% | -6.42% |
-| Bitcoin | 45,426.00 | +0.74% | -4.75% | -30.13% |
+| Dollar Index | 105.94 | -0.64% | +0.25% | +2.36% |
+| Gold | 3,724.70 | +2.36% | -0.56% | -3.61% |
+| Oil (WTI) | 80.64 | +2.94% | -1.55% | -6.24% |
+| Bitcoin | 45,314.00 | +0.96% | -4.81% | -30.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,9 +56,9 @@ Total mkt cap $1.71T (−0.50%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,9 +131,6 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
-
-## 📰 Headlines
-- [Micron projects fiscal Q2 revenue of $68B as it outlines $25B Marcy packaging plan](https://seekingalpha.com/news/4684180-micron-projects-fiscal-q2-revenue-of-68b-as-it-outlines-25b-marcy-packaging-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
