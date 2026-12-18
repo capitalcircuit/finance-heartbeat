@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 5:30 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,752 (+0.33% 24h, −26.4% 30d) · ETH $1,516 (+2.84% 24h, −12.9% 30d).
-Total mkt cap $1.73T (−2.84%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,693 (+0.20% 24h, −26.6% 30d) · ETH $1,519 (+3.39% 24h, −13.8% 30d).
+Total mkt cap $1.73T (−2.82%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.73T (−2.84%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 45,752.00 | +0.33% | -3.85% | -27.36% |
+| Bitcoin | 45,693.00 | +0.20% | -4.17% | -27.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,17 +60,14 @@ Total mkt cap $1.73T (−2.84%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
+**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
 
-## 🟢 Insider Buys (6 new, 80 filings checked)
+## 🟢 Insider Buys (3 new, 66 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [ELUT](https://www.sec.gov/Archives/edgar/data/1957360/000110465926139192/0001104659-26-139192-index.htm) | Rakin Kevin & Highcape Partners Gp Ii, Llc & Highcape Partners Gp Ii, L.P. & Hig | 10% Owner, Director | $321.00K | 5.5 | +110.1% | 2026-12-17 |
-| [IESC](https://www.sec.gov/Archives/edgar/data/2039454/000203945426000009/0002039454-26-000009-index.htm) | Fouts John Louis | Director | $444.95K | 5.1 | +50.0% | 2026-12-16 |
-| [FMAO](https://www.sec.gov/Archives/edgar/data/1242645/000119312526503415/0001193125-26-503415-index.htm) | Allen Gregory R | Director | $30.83K | 4.2 | +230.9% | 2026-12-17 |
-| [FSCO](https://www.sec.gov/Archives/edgar/data/1568194/000110465926139213/0001104659-26-139213-index.htm) | Forman Michael C. | Director, See Remarks | $729.12K | 3.6 |  | 2026-12-16 |
-| [FSSL](https://www.sec.gov/Archives/edgar/data/2065812/000110465926139202/0001104659-26-139202-index.htm) | Goldstein Richard I | Director | $39.55K | 2.6 | +17.5% | 2026-12-16 |
-| [EP](https://www.sec.gov/Archives/edgar/data/1670677/000107261326000974/0001072613-26-000974-index.htm) | Mulacek Phil E | 10% Owner, Director | $73.81K | 1.4 | +2.4% | 2026-12-17 |
+| [ANGX](https://www.sec.gov/Archives/edgar/data/1865200/000186520026000116/0001865200-26-000116-index.htm) | Sarowitz Steven I | Director | $2.67M | 5.4 | +26.7% | 2026-12-17 |
+| [FMAO](https://www.sec.gov/Archives/edgar/data/1884414/000119312526503467/0001193125-26-503467-index.htm) | Vernon David P | Director | $25.01K | 4.6 | +1.6% | 2026-12-17 |
+| [BWG](https://www.sec.gov/Archives/edgar/data/1504545/000031498426000054/0000314984-26-000054-index.htm) | Thrivent Financial For Lutherans | 10% Owner | $7.00M | 2.3 |  | 2026-12-15 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -130,6 +127,7 @@ Total mkt cap $1.73T (−2.84%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - **USCB** (USCB FINANCIAL HOLDINGS, INC.): 2 insiders, $99.93K
 - **DLHC** (DLH Holdings Corp.): 2 insiders, $98.55K
 - **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
+- **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
 - **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
 
 ## 🔴 Large Insider Sells
@@ -150,14 +148,10 @@ Total mkt cap $1.73T (−2.84%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
-- [Lumine Group appoints new COO](https://seekingalpha.com/news/4684801-lumine-group-appoints-new-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Opportunity Bancorp names Darryl Rensmon as CEO](https://seekingalpha.com/news/4684800-opportunity-bancorp-names-darryl-rensmon-as-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bragg Gaming Group receives Nasdaq notice of noncompliance](https://seekingalpha.com/news/4684799-bragg-gaming-group-receives-nasdaq-notice-of-noncompliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Navient adds $100M to share repurchase authorization](https://seekingalpha.com/news/4684798-navient-adds-100m-to-share-repurchase-authorization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Principal Real Estate Income Fund renews share repurchase program](https://seekingalpha.com/news/4684795-principal-real-estate-income-fund-renews-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ChargePoint extends recent rally with another 14% advance](https://seekingalpha.com/news/4684747-chargepoint-extends-recent-rally-with-another-14-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pimco Monthly Enhanced Income Fund declares CAD 0.0717 dividend](https://seekingalpha.com/news/4684797-pimco-monthly-enhanced-income-fund-declares-cad-0_0717-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA](https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories)
+- [Quest Diagnostics data breach impacts 2.45M customers](https://seekingalpha.com/news/4684803-quest-diagnostics-data-breach-impacts-2_45m-customers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sparta Capital CEO resigns](https://seekingalpha.com/news/4684804-sparta-capital-ceo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gold resumes sharp slide on Fed rate-hike outlook](https://seekingalpha.com/news/4684791-gold-resumes-sharp-slide-on-fed-rate-hike-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Carnival forecasts 2027 net income of $3.4B on 3.2% normalized yield growth and 1.8% unit cost growth](https://seekingalpha.com/news/4684802-carnival-forecasts-2027-net-income-of-3_4b-on-3_2-percent-normalized-yield-growth-and-1_8?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
