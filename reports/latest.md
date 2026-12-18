@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:04 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 11:13 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.43% · NQ −0.87% · YM −0.12%. In Asia, 5 of 7 indexes are higher, from India Sensex (−0.42%) to Taiwan TAIEX (+4.11%).
+U.S. equity futures: ES −0.41% · NQ −0.84% · YM −0.11%. In Asia, 5 of 7 indexes are higher, from India Sensex (−0.44%) to Taiwan TAIEX (+4.00%).
 
 **Asia**
-Japan Nikkei 225 +1.17%; Hong Kong Hang Seng +0.47%; China Shenzhen Component −0.11%; South Korea KOSPI +0.22%; Taiwan TAIEX +4.11%; Australia ASX 200 +0.57%; India Sensex −0.42%.
+Japan Nikkei 225 +1.06%; Hong Kong Hang Seng +0.45%; China Shenzhen Component −0.05%; South Korea KOSPI +0.14%; Taiwan TAIEX +4.00%; Australia ASX 200 +0.50%; India Sensex −0.44%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.06 (−0.24%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (+0.03%); Oil (WTI) 80.73 (−0.22%); Gold 3,692.20 (−1.14%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.03 (−0.26%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (+0.02%); Oil (WTI) 80.69 (−0.27%); Gold 3,694.30 (−1.08%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S.
@@ -21,22 +21,22 @@ Global: Japan raises rates to fresh 31-year high as core inflation surges to hig
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,700 (−0.85% 24h, −30.4% 30d) · ETH $1,426 (+2.15% 24h, −20.8% 30d).
-Total mkt cap $1.69T (−2.44%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,717 (−0.46% 24h, −30.4% 30d) · ETH $1,427 (+2.43% 24h, −20.8% 30d).
+Total mkt cap $1.69T (−2.88%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
-| Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
+| Dow | 48,973.80 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.97 | -0.61% | +0.29% | +2.40% |
-| Gold | 3,696.80 | +1.59% | -1.31% | -4.33% |
-| Oil (WTI) | 80.64 | +2.94% | -1.55% | -6.24% |
-| Bitcoin | 44,700.00 | -0.85% | -6.10% | -31.12% |
+| Dollar Index | 105.97 | -0.61% | +0.28% | +2.39% |
+| Gold | 3,692.80 | +1.48% | -1.41% | -4.44% |
+| Oil (WTI) | 80.72 | +3.04% | -1.45% | -6.15% |
+| Bitcoin | 44,717.00 | -0.46% | -6.03% | -31.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.69T (−2.44%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
