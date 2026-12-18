@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:37 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:47 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.45% at 7,300.92 intraday; 433 of 503 constituents higher. Communication Services leads (+2.39%), Utilities lags (+0.64%).
+SPX +1.43% at 7,299.60 intraday; 423 of 503 constituents higher. Communication Services leads (+2.24%), Utilities lags (+0.51%).
 
 **Equities**
-Nasdaq Comp. +1.67% · INDU +1.38% · RTY +0.74%. Internals: A/D 433/70 · 54% above 200-day MA · 3 within 1% of 52-week high · avg. constituent +1.34% vs. index +1.45%.
+Nasdaq Comp. +1.65% · INDU +1.35% · RTY +0.91%. Internals: A/D 423/80 · 53% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.19% vs. index +1.43%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.31 (+0.25%) · Gold 3,671.80 (−1.68%) · WTI 80.92 (−0.72%).
+UST 10Y 4.98% (+1 bp) · DXY 106.33 (+0.26%) · Gold 3,670.10 (−1.73%).
 
 **Volatility**
-VIX 17.53 (−2.85 pts); SPX 20-day realized 30.1%, implied discount of 12.6 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 17.55 (−2.83 pts); SPX 20-day realized 30.1%, implied discount of 12.6 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: APP +10.09% (with other communication services stocks); CCL +8.26% (with other cruise lines); RDDT +8.09% (deal news); NCLH +7.54% (with other cruise lines).
-Laggards: MU −6.70% (earnings or outlook news); SNDK −6.32% (earnings or outlook news); NKE −5.45%; WDC −4.71% (with other information technology stocks).
+Leaders: APP +9.42% (with other communication services stocks); CCL +7.96% (with other cruise lines); NCLH +7.57% (with other cruise lines); RDDT +7.10% (deal news).
+Laggards: MU −6.56% (earnings or outlook news); NKE −5.81% (with other consumer discretionary stocks); SNDK −5.63% (earnings or outlook news); WDC −4.51% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,614 (−0.94% 24h, −27.6% 30d) · ETH $1,500 (+0.62% 24h, −15.4% 30d).
-Total mkt cap $1.73T (−3.09%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,499 (−1.34% 24h, −27.6% 30d) · ETH $1,494 (+0.39% 24h, −15.4% 30d).
+Total mkt cap $1.72T (−3.22%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,300.92 | +1.45% | +3.32% | -0.31% |
-| Nasdaq | 24,828.91 | +1.67% | +5.26% | +1.63% |
-| Dow | 49,650.46 | +1.38% | +1.34% | -1.09% |
-| Russell 2000 | 2,687.72 | +0.74% | +1.57% | -0.98% |
-| VIX | 17.53 | -13.98% | -24.60% | -38.36% |
+| S&P 500 | 7,299.60 | +1.43% | +3.30% | -0.33% |
+| Nasdaq | 24,823.91 | +1.65% | +5.24% | +1.61% |
+| Dow | 49,635.08 | +1.35% | +1.31% | -1.12% |
+| Russell 2000 | 2,692.16 | +0.91% | +1.74% | -0.82% |
+| VIX | 17.55 | -13.89% | -24.52% | -38.29% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.31 | +0.25% | +0.76% | +2.36% |
-| Gold | 3,671.80 | -1.68% | -1.92% | -1.87% |
-| Oil (WTI) | 80.92 | -0.72% | +4.82% | -2.81% |
-| Bitcoin | 45,614.00 | -0.94% | -4.19% | -27.62% |
+| Dollar Index | 106.33 | +0.26% | +0.78% | +2.38% |
+| Gold | 3,670.10 | -1.73% | -1.97% | -1.92% |
+| Bitcoin | 45,499.00 | -1.34% | -4.48% | -27.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 203.57 | +4.50% | +13.20% | +29.94% |
-| TSLA | 389.22 | +3.51% | +11.47% | +1.43% |
-| MSFT | 452.64 | +3.06% | +2.89% | -10.95% |
-| AAPL | 337.26 | +2.59% | -0.41% | -4.31% |
-| XOM | 153.63 | +2.33% | +0.71% | -4.33% |
-| AMZN | 264.83 | +2.08% | +4.93% | -1.09% |
-| NVDA | 139.99 | +1.61% | +9.77% | -7.26% |
-| BRK-B | 575.00 | +1.48% | +2.55% | +0.07% |
-| META | 713.20 | +1.33% | +3.76% | +15.71% |
-| JPM | 304.78 | +1.29% | +0.62% | -5.96% |
-| GOOGL | 282.89 | +1.06% | +5.22% | +0.16% |
-| AVGO | 390.28 | +0.32% | +11.25% | +10.23% |
+| PLTR | 204.19 | +4.82% | +13.55% | +30.33% |
+| TSLA | 388.32 | +3.27% | +11.21% | +1.20% |
+| MSFT | 453.06 | +3.16% | +2.99% | -10.87% |
+| AAPL | 337.38 | +2.63% | -0.38% | -4.28% |
+| XOM | 153.64 | +2.34% | +0.72% | -4.32% |
+| AMZN | 265.15 | +2.20% | +5.06% | -0.97% |
+| BRK-B | 576.69 | +1.78% | +2.85% | +0.36% |
+| NVDA | 140.03 | +1.64% | +9.80% | -7.24% |
+| META | 713.09 | +1.32% | +3.75% | +15.69% |
+| JPM | 304.57 | +1.22% | +0.55% | -6.03% |
+| GOOGL | 282.58 | +0.95% | +5.11% | +0.05% |
+| AVGO | 391.09 | +0.52% | +11.49% | +10.46% |
 
-**Top gainers:** IQMX +16.29% · RGTI +14.93% · QNT +14.58% · FLY +11.90% · DAN +11.57% · BB +11.19% · IONQ +10.29% · APP +10.03%
-**Top losers:** BRVE -12.66% · PRAX -12.19% · KOD -8.65% · XENE -6.62% · MU -6.68% · RCUS -6.34% · SNDK -6.31% · KEP -5.88%
-**Most active:** NVDA +1.62% · ANT +8.25% · SNDK -6.31% · SPCX -0.06% · INTC -0.63% · IREN +5.57% · AAPL +2.59% · BB +11.19%
+**Top gainers:** RGTI +15.45% · QNT +14.23% · IQMX +13.07% · FLY +12.56% · DAN +11.19% · IONQ +10.15% · ATEN +10.00% · QBTS +10.09%
+**Top losers:** BRVE -12.27% · PRAX -12.30% · KOD -8.67% · MU -6.61% · RCUS -6.17% · RHP -6.48% · CELC -6.03% · NKE -5.98%
+**Most active:** NVDA +1.64% · ANT +7.68% · SNDK -5.58% · SPCX +0.04% · INTC -0.72% · IREN +5.91% · AAPL +2.63% · BB +9.65%
 
-## 🟢 Insider Buys (0 new, 62 filings checked)
+## 🟢 Insider Buys (0 new, 46 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -139,13 +138,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says](https://seekingalpha.com/news/4684736-tesla-awarded-40m-semiconductor-grant-for-gigafactory-texas-gov-abbott-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Marston's holder, Bradley L. Radoff, pushes for the sale of the company](https://seekingalpha.com/news/4684707-marstons-holder-bradley-l-radoff-pushes-for-sale-of-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Fiera Capital stock rises on dual-class share structure termination, executive chair transition](https://seekingalpha.com/news/4684701-fiera-capital-stock-rises-on-dual-class-share-structure-termination-executive-chair-transition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Broad USD Floating Rate Loan ETF declares $0.3268 dividend](https://seekingalpha.com/news/4684732-ishares-broad-usd-floating-rate-loan-etf-declares-0_3268-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Broad USD High Yield Corporate Bond ETF declares $0.2309 dividend](https://seekingalpha.com/news/4684731-ishares-broad-usd-high-yield-corporate-bond-etf-declares-0_2309-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares U.S. Fixed Income Balanced Risk Systematic ETF declares $0.3971 dividend](https://seekingalpha.com/news/4684730-ishares-u-s-fixed-income-balanced-risk-systematic-etf-declares-0_3971-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Short Duration High Yield Muni Active ETF declares $0.1021 dividend](https://seekingalpha.com/news/4684729-ishares-short-duration-high-yield-muni-active-etf-declares-0_1021-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Securitized Income Active ETF declares $0.2447 dividend](https://seekingalpha.com/news/4684728-ishares-securitized-income-active-etf-declares-0_2447-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Short Duration Bond Active ETF declares $0.2142 dividend](https://seekingalpha.com/news/4684727-ishares-short-duration-bond-active-etf-declares-0_2142-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
