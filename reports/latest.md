@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 1:31 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 1:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.43% · NQ −0.92% · YM −0.10%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.71%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.48% · NQ −0.99% · YM −0.13%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.89%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.02%; Hong Kong Hang Seng +0.22%; China Shanghai Composite −0.32%; China Shenzhen Component −0.71%; South Korea KOSPI −0.64%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.26%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.15%; China Shanghai Composite −0.37%; China Shenzhen Component −0.89%; South Korea KOSPI −0.45%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.21%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 160.80 (−0.40%); Dollar-yuan (USD/CNY) 6.7 (+0.04%); Euro (EUR/USD) 1.075 (+0.14%); Oil (WTI) 80.58 (−0.41%); Gold 3,692.90 (−1.12%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 160.92 (−0.33%); Dollar-yuan (USD/CNY) 6.701 (+0.05%); Euro (EUR/USD) 1.074 (+0.12%); Oil (WTI) 80.71 (−0.25%); Gold 3,691.60 (−1.15%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
@@ -21,8 +21,8 @@ Global: Why South Korea’s central bank is staring at a potential strike for th
 Europe: 'Judge me on the cost of living' says PM
 
 **Crypto**
-BTC $44,864 (−0.30% 24h, −30.4% 30d) · ETH $1,430 (+2.05% 24h, −20.6% 30d).
-Total mkt cap $1.69T (−2.82%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,771 (−0.81% 24h, −30.4% 30d) · ETH $1,428 (+1.70% 24h, −20.6% 30d).
+Total mkt cap $1.69T (−3.02%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−2.82%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.82 | -0.21% | +0.30% | +1.89% |
-| Gold | 3,695.00 | -1.06% | -1.30% | -1.25% |
-| Oil (WTI) | 80.55 | -1.18% | +4.34% | -3.25% |
-| Bitcoin | 44,864.00 | -0.30% | -5.84% | -30.93% |
+| Dollar Index | 105.86 | -0.18% | +0.33% | +1.92% |
+| Gold | 3,690.80 | -1.17% | -1.41% | -1.37% |
+| Oil (WTI) | 80.65 | -1.06% | +4.47% | -3.13% |
+| Bitcoin | 44,771.00 | -0.81% | -5.98% | -31.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,10 +52,11 @@ Total mkt cap $1.69T (−2.82%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | JPM | 300.90 | +3.04% | -0.75% | -8.81% |
 | XOM | 150.13 | +2.20% | -6.76% | -10.21% |
 | BRK-B | 566.62 | +1.51% | +0.54% | -3.43% |
+| AAPL | 328.73 | +0.66% | -3.72% | -6.59% |
 
 **Top gainers:** AGLT +23.83% · BMNR +17.35% · GLXY +16.19% · CRDO +15.66% · ALAB +14.66% · PENG +14.07% · KMX +13.90% · SITM +13.89%
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
-**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
+**Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -133,11 +134,11 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Huntington Ingalls Industries wins $16.64M Navy contract modification](https://seekingalpha.com/news/4684190-huntington-ingalls-industries-wins-1664m-navy-contract-modification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [RTX unit wins $134.06M U.S. Army contract for Qatar Patriot radar support](https://seekingalpha.com/news/4684195-rtx-unit-wins-13406m-us-army-contract-for-qatar-patriot-radar-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [General Dynamics unit wins $11.36M Navy launcher system contract](https://seekingalpha.com/news/4684189-general-dynamics-unit-wins-1136m-navy-launcher-system-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Foxconn, Rakuten Medical said to develop AI software for cancer therapy](https://seekingalpha.com/news/4684204-foxconn-rakuten-medical-said-to-develop-ai-software-for-cancer-therapy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Why South Korea’s central bank is staring at a potential strike for the first time in 76 years](https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html)
-- [Spartacus Metals names Holgren Lai CFO, succeeding Harry Nijjar](https://seekingalpha.com/news/4684183-spartacus-metals-names-holgren-lai-cfo-succeeding-harry-nijjar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dimon pushes JPMorgan toward post-quantum encryption by July: Reuters](https://seekingalpha.com/news/4684203-dimon-pushes-jpmorgan-toward-post-quantum-encryption-by-july-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
