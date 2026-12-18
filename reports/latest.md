@@ -1,37 +1,36 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:07 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:20 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.09% · NQ −0.24% · YM +0.11% · RTY +0.04%. Largest SPX constituent move pre-market: MU −5.28%.
+U.S. equity futures: ES −0.10% · NQ −0.26% · YM +0.11% · RTY +0.11%. Largest SPX constituent move pre-market: MU −4.94%.
 
 **Movers**
-Up: PANW +2.60%; CRWD +2.21%; MRNA +1.86%; ACN +1.71%; PPG +1.54%.
-Down: MU −5.28%; SNDK −5.14%; COIN −3.29%; DELL −3.27%; NKE −3.26%; DRI −2.83%.
+Up: PANW +3.09%; CRWD +2.45%; MRNA +2.42%; ACN +1.71%; PPG +1.54%.
+Down: MU −4.94%; SNDK −4.84%; COIN −3.24%; DELL −3.11%; HOOD −2.61%; P −2.53%.
 
 **Macro**
-Oil (WTI) 80.18 (−0.90%); Gold 3,671.30 (−1.69%); 10-year Treasury yield 4.97%; Dollar index 106.12 (+0.07%).
+Oil (WTI) 80.12 (−0.98%); Gold 3,675.50 (−1.58%); 10-year Treasury yield 4.97%; Dollar index 106.14 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.67%; Germany DAX +0.71%; UK FTSE 100 +0.43%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.70%; Germany DAX +0.75%; UK FTSE 100 +0.45%.
 
 **Crypto**
-BTC $44,503 (−2.68% 24h, −30.8% 30d) · ETH $1,438 (+0.34% 24h, −20.3% 30d).
-Total mkt cap $1.66T (−6.06%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,499 (−2.65% 24h, −30.8% 30d) · ETH $1,440 (+0.04% 24h, −20.3% 30d).
+Total mkt cap $1.66T (−6.03%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,196.60 | +3.19% | +2.13% | -1.96% |
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.82 | +2.16% | -10.45% | -26.79% |
+| VIX | 20.71 | +1.62% | -10.92% | -27.18% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.12 | +0.06% | +0.58% | +2.17% |
-| Gold | 3,668.40 | -1.77% | -2.01% | -1.96% |
-| Oil (WTI) | 80.22 | -1.58% | +3.91% | -3.65% |
-| Bitcoin | 44,503.00 | -2.68% | -6.56% | -29.41% |
+| Gold | 3,672.40 | -1.67% | -1.90% | -1.86% |
+| Oil (WTI) | 80.10 | -1.73% | +3.76% | -3.80% |
+| Bitcoin | 44,499.00 | -2.65% | -6.54% | -29.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +52,7 @@ Total mkt cap $1.66T (−6.06%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (4 new, 20 filings checked)
+## 🟢 Insider Buys (4 new, 24 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [SPTX](https://www.sec.gov/Archives/edgar/data/2042347/000119312526502104/0001193125-26-502104-index.htm) | Torres Denice | Director | $49.99K | 3.7 | +55.5% | 2026-05-04 |
@@ -136,17 +135,18 @@ Total mkt cap $1.66T (−6.06%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Nanobiotix tumbles on delay for J&J-partnered cancer study](https://seekingalpha.com/news/4684341-nanobiotix-tumbles-delay-jj-led-cancer-study?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AMG names Jeffrey W. Parker CFO, succeeding Dava E. Ritchea](https://seekingalpha.com/news/4684348-amg-names-jeffrey-w-parker-cfo-succeeding-dava-e-ritchea?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Genuine Parts faces tougher 2027 outlook as JPMorgan downgrades to Neutral](https://seekingalpha.com/news/4684330-genuine-parts-faces-tougher-2027-outlook-as-jpmorgan-downgrades-to-neutral?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Keurig Dr Pepper lands a bull rating from BTIG on beverage value unlock potential](https://seekingalpha.com/news/4684347-keurig-dr-pepper-lands-a-bull-rating-from-btig-on-beverage-value-unlock-potential?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.](https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories)
+- [CNB Community Bancorp raises quarterly dividend by 3% and declares $0.20 special dividend](https://seekingalpha.com/news/4684346-cnb-community-bancorp-raises-quarterly-dividend-by-3-and-declares-020-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Micron offers year-end reassurance on AI buildout. But skepticism remains](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html)
+- [Bain-owned data centre to end Malaysia deal with Zenlayer amid U.S. chip curbs: report](https://seekingalpha.com/news/4684340-bain-owned-data-centre-to-end-malaysia-deal-with-zenlayer-amid-us-chip-curbs-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Darden Restaurants declares $1.62 dividend](https://seekingalpha.com/news/4684345-darden-restaurants-declares-162-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Winnebago Non-GAAP EPS of $0.22 misses by $0.11, revenue of $633.1M misses by $10.34M](https://seekingalpha.com/news/4684343-winnebago-non-gaap-eps-of-0_22-misses-by-0_11-revenue-of-633_1m-misses-by-10_34m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Airlines bet on the rich like never before to fuel profits for years to come](https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html)
 - [What’s next for Nvidia after Lutnick’s grilling in Congress](https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html)
 - [This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.](https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories)
-- [UK plans to abolish House of Lords; Lord Speaker warns of U.S.-style gridlock](https://seekingalpha.com/news/4684223-uk-burnham-plans-to-abolish-house-of-lords?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Netlist, Sandisk and Micron lead technology stock winners in 2026](https://seekingalpha.com/news/4684328-netlist-sandisk-and-micron-lead-technology-stock-winners-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CTT Pharma announces $500K note and warrant financing, $2.5M S-1 equity agreement](https://seekingalpha.com/news/4684334-ctt-pharma-announces-500k-note-and-warrant-financing-25m-s-1-equity-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic rolls out voice dictation, live translation in Claude app](https://seekingalpha.com/news/4684339-anthropic-rolls-out-voice-dictation-live-translation-in-claude-app?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Short-Term National Muni Bond ETF declares $0.2363 dividend](https://seekingalpha.com/news/4684338-ishares-short-term-national-muni-bond-etf-declares-0_2363-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares 20+ Year Treasury Bond ETF declares $0.3256 dividend](https://seekingalpha.com/news/4684329-ishares-20-plus-year-treasury-bond-etf-declares-0_3256-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
