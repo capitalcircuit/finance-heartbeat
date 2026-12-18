@@ -1,20 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:10 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:20 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Thu 7:53 PM ET)_
-
 **Bottom line**
-U.S. equity futures: ES −0.41% · NQ −0.79% · YM −0.08%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.66%) to Japan Nikkei 225 (+1.60%).
+U.S. equity futures: ES −0.45% · NQ −0.85% · YM −0.16%. In Asia, 4 of 4 indexes are higher, from Australia ASX 200 (+0.76%) to Taiwan TAIEX (+2.18%).
 
 **Asia**
-Japan Nikkei 225 +1.60%; South Korea KOSPI +1.52%; Australia ASX 200 +0.66%.
+Japan Nikkei 225 +1.60%; South Korea KOSPI +1.12%; Taiwan TAIEX +2.18%; Australia ASX 200 +0.76%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.33 (−0.08%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.074 (+0.08%); Oil (WTI) 80.38 (−0.66%); Gold 3,715.10 (−0.52%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.29 (−0.10%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.074 (+0.08%); Oil (WTI) 80.42 (−0.61%); Gold 3,717.80 (−0.45%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -23,8 +21,8 @@ Global: Japan core inflation surges to highest in a year as markets brace for BO
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,226 (+1.47% 24h, −30.4% 30d) · ETH $1,450 (+5.27% 24h, −20.5% 30d).
-Total mkt cap $1.70T (−0.77%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,246 (+1.65% 24h, −30.4% 30d) · ETH $1,449 (+5.19% 24h, −20.5% 30d).
+Total mkt cap $1.71T (−0.72%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -35,10 +33,10 @@ Total mkt cap $1.70T (−0.77%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.98 | -0.60% | +0.29% | +2.41% |
-| Gold | 3,721.10 | +2.26% | -0.66% | -3.70% |
-| Oil (WTI) | 80.51 | +2.77% | -1.71% | -6.39% |
-| Bitcoin | 45,226.00 | +1.47% | -5.16% | -30.43% |
+| Dollar Index | 105.95 | -0.62% | +0.27% | +2.38% |
+| Gold | 3,719.60 | +2.22% | -0.70% | -3.74% |
+| Oil (WTI) | 80.43 | +2.67% | -1.81% | -6.49% |
+| Bitcoin | 45,246.00 | +1.65% | -4.94% | -30.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -47,7 +45,6 @@ Total mkt cap $1.70T (−0.77%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
 | PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
 | GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
-| MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
 | META | 703.80 | +3.82% | +8.39% | +13.72% |
 | AMZN | 259.43 | +3.65% | +3.82% | +0.60% |
 | TSLA | 376.03 | +3.43% | +8.09% | -1.07% |
@@ -60,12 +57,8 @@ Total mkt cap $1.70T (−0.77%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (1 new, 41 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [FECOF](https://www.sec.gov/Archives/edgar/data/1818416/000090514826005387/0000905148-26-005387-index.htm) | First Eagle Investment Management, Llc | Investment Adviser | $9.99M | 3.5 |  | 2025-04-17 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 18 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
