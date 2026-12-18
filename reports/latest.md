@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:22 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:37 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,15 +9,15 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.08% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.41 (+0.34%) · Gold 3,670.80 (−1.71%) · WTI 81.02 (−0.60%).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,669.10 (−1.75%) · WTI 80.95 (−0.69%).
 
 **Volatility**
-VIX 17.21 (−3.17 pts); SPX 20-day realized 30.1%, implied discount of 12.9 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
 Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.51% (earnings or outlook news).
 Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (earnings or outlook news).
-Relative volume (session vs. 20-day avg.): ARE 14.8x, KMB 12.2x, HLT 11.5x.
+Relative volume (session vs. 20-day avg.): ARE 14.8x, KMB 12.2x, MOS 11.5x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -25,7 +25,7 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,589 (−0.78% 24h, −27.3% 30d) · ETH $1,495 (+0.47% 24h, −14.8% 30d).
+BTC $45,574 (−0.74% 24h, −27.3% 30d) · ETH $1,500 (+0.56% 24h, −14.8% 30d).
 Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
@@ -35,12 +35,12 @@ Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.21 | -15.55% | -25.98% | -39.49% |
+| VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.41 | +0.34% | +0.85% | +2.46% |
-| Gold | 3,670.80 | -1.71% | -1.95% | -1.90% |
-| Oil (WTI) | 81.02 | -0.60% | +4.95% | -2.69% |
-| Bitcoin | 45,589.00 | -0.78% | -4.24% | -27.66% |
+| Dollar Index | 106.44 | +0.37% | +0.88% | +2.48% |
+| Gold | 3,669.10 | -1.75% | -1.99% | -1.95% |
+| Oil (WTI) | 80.95 | -0.69% | +4.86% | -2.77% |
+| Bitcoin | 45,574.00 | -0.74% | -4.21% | -27.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,13 +60,16 @@ Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · SPCX +1.04% · SNDK -4.38% · ROIV -1.47% · CRWV +7.56% · T +3.78% · RIG +4.28%
+**Most active:** NVDA +2.50% · ANT +12.78% · SPCX +1.04% · SNDK -4.38% · ROIV -1.47% · T +3.78% · RIG +4.28% · NFLX +1.74%
 
-## 🟢 Insider Buys (2 new, 150 filings checked)
+## 🟢 Insider Buys (5 new, 150 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
+| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526503318/0001193125-26-503318-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $464.43K | 5.2 | +6.8% | 2026-12-17 |
 | [SCM](https://www.sec.gov/Archives/edgar/data/1561515/000110465926139139/0001104659-26-139139-index.htm) | Ladd Robert T. | Director, President and CEO | $55.80K | 4.2 | +1.4% | 2026-12-16 |
-| [PSEC](https://www.sec.gov/Archives/edgar/data/1315319/000131531926000004/0001315319-26-000004-index.htm) | Stark Eugene S | Director | $26.75K | 2.9 | +33.3% | 2026-12-16 |
+| [FUSE](https://www.sec.gov/Archives/edgar/data/2168766/000119248226000589/0001192482-26-000589-index.htm) | Consilium Frontier Equity Fund, L.P. & Consilium Investment Management, Llc & Co | 10% Owner | $1.00M | 3.5 | +13.1% | 2025-12-23 |
+| [DCM](https://www.sec.gov/Archives/edgar/data/1212502/000121465926015640/0001214659-26-015640-index.htm) | Ault Milton C Iii | 10% Owner, Director | $30.08K | 3.5 | +104.1% | 2026-12-17 |
+| [PINE](https://www.sec.gov/Archives/edgar/data/1786117/000002379526000003/0000023795-26-000003-index.htm) | Cto Realty Growth, Inc. ⓟ | 10% Owner | $357.45K | 0.1 | +7.1% | 2026-12-17 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -145,13 +148,13 @@ Total mkt cap $1.73T (−3.58%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Franklin Templeton raises quarterly dividend by 3% to  $0.34/share](https://seekingalpha.com/news/4684778-franklin-templeton-raises-quarterly-dividend-by-3-to-034share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The ‘bearish with a chance of meatbulls’ forecast came true – SA Analyst](https://seekingalpha.com/news/4684774-the-bearish-with-a-chance-of-meatbulls-forecast-came-true-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oklo posts another gain, climbs 9%](https://seekingalpha.com/news/4684755-oklo-posts-another-gain-climbs-9?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [S&P 500 logs strong weekly advance as AI stocks fuel rally](https://seekingalpha.com/news/4684691-sp-500-logs-strong-weekly-advance-as-ai-stocks-fuel-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Growing recession fears lurk in stock-yield lockstep - economist](https://seekingalpha.com/news/4684767-growing-recession-fears-lurk-in-stock-yield-lockstep---economist?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic gains 12% as Nasdaq 100 inclusion approaches](https://seekingalpha.com/news/4684756-anthropic-gains-12-as-nasdaq-100-inclusion-approaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Central & eastern europe fund declares $0.7515 dividend](https://seekingalpha.com/news/4684773-central-and-eastern-europe-fund-declares-0_7515-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The European Equity Fund Inc declares $1.3718 dividend](https://seekingalpha.com/news/4684787-the-european-equity-fund-inc-declares-1_3718-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Joby Aviation gains 13% as peers rally](https://seekingalpha.com/news/4684760-joby-aviation-gains-13-as-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [New Germany Fund Inc. declares $0.0307 dividend](https://seekingalpha.com/news/4684786-new-germany-fund-inc-declares-0_0307-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Token Cat faces Nasdaq deficiency notice after 30-day price breach](https://seekingalpha.com/news/4684783-token-cat-faces-nasdaq-deficiency-notice-after-30-day-price-breach?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Virtus Artificial Intelligence & Technology Opportunities Fund declares $1.51 dividend](https://seekingalpha.com/news/4684785-virtus-artificial-intelligence-and-technology-opportunities-fund-declares-1_51-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Virtus Equity & Convertible Income Fund declares $1.011 dividend](https://seekingalpha.com/news/4684784-virtus-equity-and-convertible-income-fund-declares-1_011-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Grandstand gets Nasdaq noncompliance notice](https://seekingalpha.com/news/4684777-grandstand-gets-nasdaq-noncompliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
