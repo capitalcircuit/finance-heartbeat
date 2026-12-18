@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:00 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 7:12 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.45% · NQ −0.83% · YM −0.06%. In Asia, 2 of 3 indexes are higher, from India Sensex (−1.27%) to South Korea KOSPI (+2.26%).
+U.S. equity futures: ES −0.41% · NQ −0.77% · YM −0.02%. In Asia, 2 of 3 indexes are higher, from South Korea KOSPI (−0.24%) to Japan Nikkei 225 (+0.88%).
 
 **Asia**
-South Korea KOSPI +2.26%; Australia ASX 200 +0.64%; India Sensex −1.27%.
+Japan Nikkei 225 +0.88%; South Korea KOSPI −0.24%; Australia ASX 200 +0.44%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Euro (EUR/USD) 1.073 (−0.01%); Oil (WTI) 80.45 (−0.57%); Gold 3,710.00 (−0.66%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.60 (+0.09%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.073 (−0.03%); Oil (WTI) 80.54 (−0.46%); Gold 3,712.50 (−0.59%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Japan core inflation surges to highest in a year as markets brace for BO
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $44,775 (+1.67% 24h, −30.8% 30d) · ETH $1,436 (+5.57% 24h, −20.8% 30d).
-Total mkt cap $1.69T (−0.91%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $45,121 (+2.54% 24h, −30.8% 30d) · ETH $1,448 (+6.60% 24h, −20.8% 30d).
+Total mkt cap $1.71T (−0.49%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,9 +34,8 @@ Total mkt cap $1.69T (−0.91%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Gold | 3,713.40 | +2.05% | -0.86% | -3.90% |
-| Oil (WTI) | 80.39 | +2.62% | -1.86% | -6.53% |
-| Bitcoin | 44,775.00 | +1.67% | -5.91% | -30.98% |
+| Oil (WTI) | 80.46 | +2.71% | -1.77% | -6.45% |
+| Bitcoin | 45,121.00 | +2.54% | -5.08% | -30.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,12 +57,11 @@ Total mkt cap $1.69T (−0.91%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (3 new, 16 filings checked)
+## 🟢 Insider Buys (2 new, 25 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [CRK](https://www.sec.gov/Archives/edgar/data/2033484/000203348426000001/0002033484-26-000001-index.htm) | Jwj Bes, Llc | 10% Owner | $8.28M | 4.4 | +0.4% | 2026-12-17 |
-| [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000063/0002119764-26-000063-index.htm) | Elsztain Alejandro Gustavo | Director | $38.51K | 2.1 | +1.7% | 2026-12-17 |
-| [DSM](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000553/0001510281-26-000553-index.htm) | Saba Capital Management, L.P. | 10% Owner | $119.40K | 0.6 | +0.4% | 2026-12-16 |
+| [BPRE](https://www.sec.gov/Archives/edgar/data/1551047/000139834426021945/0001398344-26-021945-index.htm) | Kamfar Ramin | Director | $3.79M | 4.6 | +8.3% | 2026-12-17 |
+| [TCPC](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000554/0001510281-26-000554-index.htm) | Saba Capital Management, L.P. | 10% Owner | $880.27K | 1.4 | +2.4% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -137,9 +135,6 @@ Total mkt cap $1.69T (−0.91%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
-
-## 📰 Headlines
-- [Chilean regulator charges Anglo American over Los Bronces mine pollution](https://seekingalpha.com/news/4684173-chilean-regulator-charges-anglo-american-over-los-bronces-mine-pollution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
