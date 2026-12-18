@@ -1,22 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:58 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 4:09 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.40% at 7,297.67 intraday; 402 of 503 constituents higher. Communication Services leads (+2.36%), Real Estate lags (+0.20%).
+SPX +1.46% at 7,301.33 at the close; 405 of 503 constituents higher. Communication Services led (+2.42%), Real Estate lagged (+0.16%).
 
 **Equities**
-Nasdaq Comp. +1.81% · INDU +1.24% · RTY +0.88%. Internals: A/D 402/101 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.10% vs. index +1.40%.
+Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.71%. Internals: A/D 405/98 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.08% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.36 (+0.29%) · Gold 3,670.60 (−1.71%) · WTI 80.98 (−0.65%).
+UST 10Y 4.98% (+1 bp) · DXY 106.47 (+0.39%) · Gold 3,665.60 (−1.85%) · WTI 80.91 (−0.74%).
 
 **Volatility**
-VIX 17.50 (−2.88 pts); SPX 20-day realized 30.1%, implied discount of 12.6 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 17.50 (−2.88 pts); SPX 20-day realized 30.1%, implied discount of 12.6 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: APP +9.41% (with other communication services stocks); NCLH +7.02% (with other cruise lines); RDDT +7.02% (deal news); CCL +6.54% (with other cruise lines).
-Laggards: NKE −6.45% (with other consumer discretionary stocks); MU −6.30% (earnings or outlook news); TWLO −4.66% (with other information technology stocks); SNDK −4.55% (earnings or outlook news).
+Leaders: APP +9.25% (with other communication services stocks); RDDT +7.28% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.44% (with other cruise lines).
+Laggards: NKE −6.53% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.69% (with other information technology stocks); SNDK −4.38% (earnings or outlook news).
+Relative volume (session vs. 20-day avg.): KMB 5.2x, HLT 5.2x, GM 5.0x.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,45 +25,53 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,559 (−1.07% 24h, −27.6% 30d) · ETH $1,494 (+0.41% 24h, −15.4% 30d).
-Total mkt cap $1.72T (−3.33%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,500 (−1.22% 24h, −27.3% 30d) · ETH $1,494 (+0.20% 24h, −14.8% 30d).
+Total mkt cap $1.73T (−3.49%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,297.67 | +1.40% | +3.28% | -0.35% |
-| Nasdaq | 24,861.49 | +1.81% | +5.40% | +1.77% |
-| Dow | 49,582.95 | +1.24% | +1.20% | -1.23% |
-| Russell 2000 | 2,691.34 | +0.88% | +1.71% | -0.85% |
+| S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
+| Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
+| Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
+| Russell 2000 | 2,686.91 | +0.71% | +1.54% | -1.01% |
 | VIX | 17.50 | -14.13% | -24.73% | -38.47% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.36 | +0.29% | +0.81% | +2.41% |
-| Gold | 3,670.60 | -1.71% | -1.95% | -1.91% |
-| Oil (WTI) | 80.98 | -0.65% | +4.90% | -2.74% |
-| Bitcoin | 45,559.00 | -1.07% | -4.24% | -27.66% |
+| Dollar Index | 106.47 | +0.39% | +0.91% | +2.51% |
+| Gold | 3,665.60 | -1.85% | -2.09% | -2.04% |
+| Oil (WTI) | 80.91 | -0.74% | +4.81% | -2.82% |
+| Bitcoin | 45,500.00 | -1.22% | -4.39% | -27.77% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.34 | +4.90% | +13.63% | +30.43% |
-| TSLA | 393.18 | +4.56% | +12.60% | +2.47% |
-| MSFT | 452.06 | +2.93% | +2.76% | -11.06% |
-| XOM | 154.03 | +2.60% | +0.98% | -4.08% |
-| AAPL | 336.76 | +2.44% | -0.56% | -4.45% |
-| NVDA | 140.95 | +2.31% | +10.52% | -6.63% |
-| AMZN | 263.99 | +1.76% | +4.60% | -1.40% |
-| BRK-B | 575.91 | +1.64% | +2.71% | +0.22% |
-| JPM | 304.46 | +1.18% | +0.52% | -6.06% |
-| META | 711.19 | +1.05% | +3.47% | +15.38% |
-| GOOGL | 282.31 | +0.85% | +5.01% | -0.05% |
-| AVGO | 391.14 | +0.54% | +11.50% | +10.48% |
+| PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
+| TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
+| MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
+| AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
+| XOM | 154.21 | +2.72% | +1.09% | -3.97% |
+| NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
+| BRK-B | 577.67 | +1.95% | +3.02% | +0.53% |
+| AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
+| META | 712.46 | +1.23% | +3.65% | +15.59% |
+| JPM | 304.33 | +1.14% | +0.47% | -6.10% |
+| GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
+| AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
-**Top gainers:** RGTI +17.64% · QNT +16.65% · ANT +11.89% · QBTS +11.96% · FLY +11.82% · DAN +11.73% · IONQ +11.16% · ATEN +10.02%
-**Top losers:** PRAX -13.35% · KOD -9.85% · XENE -6.93% · RHP -6.13% · RCUS -6.26% · BRVE -6.83% · KEP -5.97% · NKE -6.33%
-**Most active:** NVDA +2.31% · ANT +11.91% · SPCX +1.03% · SNDK -4.60% · INTC +0.35% · IREN +7.54% · AAPL +2.45% · BB +8.75%
+**Top gainers:** RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · DAN +11.83% · QBTS +11.80% · IONQ +11.32% · IQMX +7.15%
+**Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.53% · RCUS -6.61% · MU -6.22% · RHP -6.22%
+**Most active:** SPCX +1.04% · NVDA +2.50% · ANT +12.78% · SNDK -4.38% · INTC +0.36% · IREN +7.51% · AAPL +2.75% · BB +8.67%
 
-## 🟢 Insider Buys (0 new, 28 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (5 new, 114 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [TLSI](https://www.sec.gov/Archives/edgar/data/1826667/000162828026080377/0001628280-26-080377-index.htm) | Stansky Michael P | Director | $321.50K | 6.5 | +50.1% | 2026-12-18 |
+| [MDAI](https://www.sec.gov/Archives/edgar/data/1993856/000121390026130900/0001213900-26-130900-index.htm) | Dimaio John Michael | Director | $100.20K | 3.0 | +2.1% | 2026-09-23 |
+| [MDAI](https://www.sec.gov/Archives/edgar/data/1993856/000121390026130899/0001213900-26-130899-index.htm) | Dimaio John Michael | Director | $53.20K | 2.7 | +1.1% | 2026-09-21 |
+| [MDAI](https://www.sec.gov/Archives/edgar/data/1993856/000121390026130901/0001213900-26-130901-index.htm) | Dimaio John Michael | Director | $51.84K | 2.7 | +1.1% | 2026-09-28 |
+| [MDAI](https://www.sec.gov/Archives/edgar/data/1993856/000121390026130902/0001213900-26-130902-index.htm) | Dimaio John Michael | Director | $50.58K | 2.7 | +1.2% | 2026-09-11 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -139,10 +148,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Kandal M Venture receives Nasdaq noncompliance notice](https://seekingalpha.com/news/4684765-kandal-m-venture-receives-nasdaq-noncompliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy?](https://seekingalpha.com/news/4684735-sa-asks-alphabet-hit-a-52-week-low-this-week-is-now-the-time-to-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk](https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories)
-- [Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says](https://seekingalpha.com/news/4684736-tesla-awarded-40m-semiconductor-grant-for-gigafactory-texas-gov-abbott-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Marston's holder, Bradley L. Radoff, pushes for the sale of the company](https://seekingalpha.com/news/4684707-marstons-holder-bradley-l-radoff-pushes-for-sale-of-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
