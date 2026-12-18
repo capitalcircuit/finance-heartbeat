@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:20 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 8:28 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.45% · NQ −0.85% · YM −0.16%. In Asia, 4 of 4 indexes are higher, from Australia ASX 200 (+0.76%) to Taiwan TAIEX (+2.18%).
+U.S. equity futures: ES −0.48% · NQ −0.87% · YM −0.20%. In Asia, 4 of 4 indexes are higher, from South Korea KOSPI (+0.62%) to Taiwan TAIEX (+1.75%).
 
 **Asia**
-Japan Nikkei 225 +1.60%; South Korea KOSPI +1.12%; Taiwan TAIEX +2.18%; Australia ASX 200 +0.76%.
+Japan Nikkei 225 +1.54%; South Korea KOSPI +0.62%; Taiwan TAIEX +1.75%; Australia ASX 200 +0.69%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.29 (−0.10%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.074 (+0.08%); Oil (WTI) 80.42 (−0.61%); Gold 3,717.80 (−0.45%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.29 (−0.10%); Dollar-yuan (USD/CNY) 6.706 (+0.12%); Euro (EUR/USD) 1.074 (+0.09%); Oil (WTI) 80.39 (−0.64%); Gold 3,723.10 (−0.31%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects third bid from Altria and Japan Tobacco
@@ -21,7 +21,7 @@ Global: Japan core inflation surges to highest in a year as markets brace for BO
 Europe: Amazon versus Walmart – the race for faster delivery
 
 **Crypto**
-BTC $45,246 (+1.65% 24h, −30.4% 30d) · ETH $1,449 (+5.19% 24h, −20.5% 30d).
+BTC $45,345 (+1.47% 24h, −30.4% 30d) · ETH $1,452 (+5.04% 24h, −20.5% 30d).
 Total mkt cap $1.71T (−0.72%) · BTC dominance 53.2% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.71T (−0.72%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.95 | -0.62% | +0.27% | +2.38% |
-| Gold | 3,719.60 | +2.22% | -0.70% | -3.74% |
-| Oil (WTI) | 80.43 | +2.67% | -1.81% | -6.49% |
-| Bitcoin | 45,246.00 | +1.65% | -4.94% | -30.27% |
+| Dollar Index | 105.95 | -0.63% | +0.27% | +2.38% |
+| Gold | 3,718.10 | +2.18% | -0.74% | -3.78% |
+| Oil (WTI) | 80.38 | +2.60% | -1.87% | -6.55% |
+| Bitcoin | 45,345.00 | +1.47% | -4.88% | -30.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.71T (−0.72%) · BTC dominance 53.2% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 18 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,10 +130,6 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
-
-## 📰 Headlines
-- [GTIM outlines three-part Bad Daddy’s turnaround plan while discontinuing quarterly calls beginning fiscal 2027](https://seekingalpha.com/news/4684178-gtim-outlines-three-part-bad-daddy-s-turnaround-plan-while-discontinuing-quarterly-calls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nike reaffirms FY27 adjusted EPS $1.15-$1.35 while targeting $2.5B Pace savings by FY31](https://seekingalpha.com/news/4684177-nike-reaffirms-fy27-adjusted-eps-1_15-1_35-while-targeting-2_5b-pace-savings-by-fy31?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
