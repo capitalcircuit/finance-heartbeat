@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:09 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:20 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.49% · NQ −0.90% · YM −0.18%. In Asia, 7 of 7 indexes are higher, from South Korea KOSPI (+0.26%) to Hong Kong Hang Seng (+1.03%).
+U.S. equity futures: ES −0.45% · NQ −0.86% · YM −0.14%. In Asia, 6 of 7 indexes are higher, from China Shenzhen Component (−0.03%) to Taiwan TAIEX (+1.03%).
 
 **Asia**
-Japan Nikkei 225 +0.98%; Hong Kong Hang Seng +1.03%; China Shanghai Composite +0.50%; China Shenzhen Component +0.30%; South Korea KOSPI +0.26%; Taiwan TAIEX +0.98%; Australia ASX 200 +0.51%.
+Japan Nikkei 225 +0.98%; Hong Kong Hang Seng +0.96%; China Shanghai Composite +0.33%; China Shenzhen Component −0.03%; South Korea KOSPI +0.33%; Taiwan TAIEX +1.03%; Australia ASX 200 +0.54%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.13 (−0.20%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.074 (+0.04%); Oil (WTI) 80.65 (−0.32%); Gold 3,696.80 (−1.01%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.15 (−0.19%); Dollar-yuan (USD/CNY) 6.706 (+0.12%); Euro (EUR/USD) 1.073 (+0.03%); Oil (WTI) 80.67 (−0.30%); Gold 3,696.70 (−1.01%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Japan’s listed company count set for biggest drop since 2013
@@ -21,8 +21,8 @@ Global: Japan raises rates to fresh 31-year high as core inflation surges to hig
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,476 (−0.93% 24h, −30.8% 30d) · ETH $1,419 (+1.84% 24h, −21.2% 30d).
-Total mkt cap $1.68T (−2.82%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,412 (−0.80% 24h, −30.8% 30d) · ETH $1,417 (+1.99% 24h, −21.2% 30d).
+Total mkt cap $1.68T (−2.89%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,18 +31,18 @@ Total mkt cap $1.68T (−2.82%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
+| VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.99 | -0.59% | +0.30% | +2.42% |
-| Gold | 3,698.10 | +1.63% | -1.27% | -4.30% |
-| Oil (WTI) | 80.69 | +3.00% | -1.49% | -6.19% |
-| Bitcoin | 44,476.00 | -0.93% | -6.74% | -31.59% |
+| Dollar Index | 105.94 | -0.64% | +0.25% | +2.37% |
+| Gold | 3,696.60 | +1.59% | -1.31% | -4.34% |
+| Oil (WTI) | 80.65 | +2.95% | -1.54% | -6.23% |
+| Bitcoin | 44,412.00 | -0.80% | -6.60% | -31.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
 | AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
-| PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
 | GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
 | MSFT | 439.20 | +4.00% | -0.54% | -13.24% |
 | META | 703.80 | +3.82% | +8.39% | +13.72% |
@@ -57,7 +57,7 @@ Total mkt cap $1.68T (−2.82%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 22 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
