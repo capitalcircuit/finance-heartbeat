@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:44 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 6:53 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +3.19% at 7,196.60 at the close; 414 of 503 constituents higher. Information
 Nasdaq Comp. +4.14% · INDU +2.21% · RTY +2.34%. Internals: A/D 414/89 · 50% above 200-day MA · 5 within 1% of 52-week high · avg. constituent +1.90% vs. index +3.19% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.55%) · WTI 80.43 (+2.67%).
+UST 10Y 4.97% (+8 bp) · DXY 106.03 (−0.55%) · Gold 3,712.00 (+2.01%) · WTI 80.44 (+2.68%).
 Largest move vs. 60-day vol: SPX +3.19% (2.4σ).
 
 **Volatility**
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $44,628 (+1.60% 24h, −28.9% 30d) · ETH $1,432 (+5.78% 24h, −18.3% 30d).
-Total mkt cap $1.69T (−0.68%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,685 (+1.73% 24h, −28.9% 30d) · ETH $1,434 (+5.84% 24h, −18.3% 30d).
+Total mkt cap $1.69T (−0.95%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,8 +39,9 @@ Total mkt cap $1.69T (−0.68%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.03 | -0.55% | +0.34% | +2.46% |
-| Oil (WTI) | 80.43 | +2.67% | -1.81% | -6.49% |
-| Bitcoin | 44,628.00 | +1.60% | -6.09% | -31.11% |
+| Gold | 3,712.00 | +2.01% | -0.90% | -3.94% |
+| Oil (WTI) | 80.44 | +2.68% | -1.79% | -6.48% |
+| Bitcoin | 44,685.00 | +1.73% | -6.00% | -31.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,11 +63,12 @@ Total mkt cap $1.69T (−0.68%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (2 new, 26 filings checked)
+## 🟢 Insider Buys (3 new, 13 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [TRIN](https://www.sec.gov/Archives/edgar/data/1796795/000119312526501656/0001193125-26-501656-index.htm) | Brown Kyle Steven | CEO, President and CIO, Director | $55.12K | 6.2 | +0.5% | 2026-12-15 |
-| [LEO](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000552/0001510281-26-000552-index.htm) | Saba Capital Management, L.P. | 10% Owner | $443.76K | 1.1 | +1.1% | 2026-12-16 |
+| [CRK](https://www.sec.gov/Archives/edgar/data/2033484/000203348426000001/0002033484-26-000001-index.htm) | Jwj Bes, Llc | 10% Owner | $8.28M | 4.4 | +0.4% | 2026-12-17 |
+| [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000063/0002119764-26-000063-index.htm) | Elsztain Alejandro Gustavo | Director | $38.51K | 2.1 | +1.7% | 2026-12-17 |
+| [DSM](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000553/0001510281-26-000553-index.htm) | Saba Capital Management, L.P. | 10% Owner | $119.40K | 0.6 | +0.4% | 2026-12-16 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -145,6 +147,7 @@ Total mkt cap $1.69T (−0.68%) · BTC dominance 53.1% · Fear & Greed 8 (extrem
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 
 ## 📰 Headlines
+- [Chilean regulator charges Anglo American over Los Bronces mine pollution](https://seekingalpha.com/news/4684173-chilean-regulator-charges-anglo-american-over-los-bronces-mine-pollution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Japan core inflation surges to highest in a year as markets brace for BOJ decision](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html)
 
 ---
