@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:16 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 12:29 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.56% at 7,309.10 intraday; 462 of 503 constituents higher. Energy leads (+2.44%), Utilities lags (+0.84%).
+SPX +1.59% at 7,310.98 intraday; 463 of 503 constituents higher. Energy leads (+2.44%), Utilities lags (+0.76%).
 
 **Equities**
-Nasdaq Comp. +1.54% · INDU +1.69% · RTY +1.23%. Internals: A/D 462/41 · 55% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +1.60% vs. index +1.56%.
+Nasdaq Comp. +1.58% · INDU +1.71% · RTY +1.23%. Internals: A/D 463/40 · 55% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +1.61% vs. index +1.59%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.27 (+0.20%) · Gold 3,667.10 (−1.81%) · WTI 80.93 (−0.71%).
+UST 10Y 4.98% (+1 bp) · DXY 106.28 (+0.22%) · Gold 3,664.50 (−1.88%) · WTI 80.86 (−0.80%).
 
 **Volatility**
-VIX 18.04 (−2.34 pts); SPX 20-day realized 30.2%, implied discount of 12.2 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 92 (overbought).
+VIX 17.93 (−2.45 pts); SPX 20-day realized 30.2%, implied discount of 12.3 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: DRI +7.19% (with other consumer discretionary stocks); CCL +6.82% (with other cruise lines); CHTR +6.73% (with other communication services stocks); CRWD +6.64% (with other information technology stocks).
-Laggards: SNDK −8.57% (earnings or outlook news); MU −7.86% (earnings or outlook news); WDC −4.97% (with other information technology stocks); STX −4.21% (with other information technology stocks).
+Leaders: DRI +7.31% (with other consumer discretionary stocks); CHTR +7.18% (with other communication services stocks); CRWD +7.13% (with other information technology stocks); CCL +6.94% (earnings or outlook news).
+Laggards: SNDK −8.90% (earnings or outlook news); MU −7.91% (earnings or outlook news); WDC −5.19% (with other information technology stocks); STX −4.09% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52K); LFMD (5 insiders, $311.02K).
@@ -24,49 +24,45 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,316 (−1.64% 24h, −27.9% 30d) · ETH $1,490 (−0.20% 24h, −15.0% 30d).
-Total mkt cap $1.72T (−3.36%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,322 (−1.85% 24h, −27.9% 30d) · ETH $1,487 (−0.58% 24h, −15.0% 30d).
+Total mkt cap $1.72T (−3.44%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,309.10 | +1.56% | +3.44% | -0.20% |
-| Nasdaq | 24,795.12 | +1.54% | +5.12% | +1.50% |
-| Dow | 49,803.43 | +1.69% | +1.65% | -0.79% |
-| Russell 2000 | 2,700.63 | +1.23% | +2.06% | -0.50% |
-| VIX | 18.04 | -11.48% | -22.41% | -36.57% |
+| S&P 500 | 7,310.98 | +1.59% | +3.46% | -0.17% |
+| Nasdaq | 24,804.96 | +1.58% | +5.16% | +1.54% |
+| Dow | 49,810.32 | +1.71% | +1.67% | -0.77% |
+| Russell 2000 | 2,700.77 | +1.23% | +2.06% | -0.50% |
+| VIX | 17.93 | -12.02% | -22.88% | -36.95% |
 | 10Y Yield | 4.98 | +0.24% | +2.05% | -1.64% |
-| Dollar Index | 106.27 | +0.20% | +0.72% | +2.32% |
-| Gold | 3,667.10 | -1.81% | -2.05% | -2.00% |
-| Oil (WTI) | 80.93 | -0.71% | +4.83% | -2.80% |
-| Bitcoin | 45,316.00 | -1.64% | -4.80% | -28.08% |
+| Dollar Index | 106.28 | +0.22% | +0.73% | +2.33% |
+| Gold | 3,664.50 | -1.88% | -2.12% | -2.07% |
+| Oil (WTI) | 80.86 | -0.80% | +4.74% | -2.88% |
+| Bitcoin | 45,322.00 | -1.85% | -4.80% | -28.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.53 | +4.99% | +13.73% | +30.55% |
-| TSLA | 392.06 | +4.26% | +12.28% | +2.17% |
-| AAPL | 337.78 | +2.75% | -0.26% | -4.16% |
-| AMZN | 266.03 | +2.54% | +5.40% | -0.64% |
-| XOM | 153.89 | +2.50% | +0.89% | -4.17% |
-| MSFT | 449.30 | +2.30% | +2.13% | -11.61% |
-| JPM | 306.28 | +1.79% | +1.12% | -5.50% |
-| BRK-B | 575.83 | +1.63% | +2.69% | +0.21% |
-| META | 714.20 | +1.48% | +3.91% | +15.87% |
-| AVGO | 392.49 | +0.88% | +11.88% | +10.86% |
-| NVDA | 138.97 | +0.87% | +8.97% | -7.94% |
-| GOOGL | 281.76 | +0.66% | +4.80% | -0.24% |
+| PLTR | 204.52 | +4.99% | +13.73% | +30.54% |
+| TSLA | 391.73 | +4.18% | +12.19% | +2.09% |
+| AAPL | 338.03 | +2.83% | -0.18% | -4.09% |
+| XOM | 153.86 | +2.48% | +0.87% | -4.18% |
+| AMZN | 265.86 | +2.48% | +5.33% | -0.70% |
+| MSFT | 449.95 | +2.45% | +2.28% | -11.48% |
+| JPM | 306.47 | +1.85% | +1.18% | -5.44% |
+| BRK-B | 575.61 | +1.59% | +2.66% | +0.17% |
+| META | 714.26 | +1.49% | +3.92% | +15.88% |
+| NVDA | 139.38 | +1.16% | +9.29% | -7.67% |
+| AVGO | 392.48 | +0.88% | +11.88% | +10.85% |
+| GOOGL | 282.10 | +0.78% | +4.93% | -0.12% |
 
-**Top gainers:** LEGN +15.06% · BB +14.87% · RGTI +12.36% · QNT +11.88% · DAN +10.23% · ATEN +9.63% · NTSK +9.43% · IONQ +9.75%
-**Top losers:** BRVE -14.12% · PRAX -11.21% · SNDK -8.58% · MU -7.98% · KOD -7.45% · RHP -5.92% · KEP -5.90% · AAOI -5.62%
-**Most active:** NVDA +0.89% · ANT +4.32% · SNDK -8.57% · SPCX -1.31% · INTC -1.09% · IREN +4.24% · AAPL +2.75% · BB +14.87%
+**Top gainers:** LEGN +18.07% · BB +13.79% · QNT +12.70% · RGTI +12.27% · DAN +10.10% · IQMX +8.97% · NTSK +9.77% · ATEN +9.70%
+**Top losers:** BRVE -12.74% · PRAX -10.85% · SNDK -8.97% · MU -7.94% · KOD -7.40% · KEP -6.07% · RHP -5.98% · AAOI -5.69%
+**Most active:** NVDA +1.17% · ANT +4.42% · SNDK -8.97% · SPCX -1.52% · INTC -1.01% · IREN +3.07% · AAPL +2.84% · STLA +1.60%
 
-## 🟢 Insider Buys (1 new, 65 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BORR](https://www.sec.gov/Archives/edgar/data/2115154/000162828026080296/0001628280-26-080296-index.htm) | Mawjee Jehan | Chief Accounting Officer | $166.00K | 4.7 | +172.9% | 2026-12-17 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 59 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -154,16 +150,14 @@ Total mkt cap $1.72T (−3.36%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | Thomas H. Kean (NJ07) | [SYK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf) | SELL | $1,001 - $15,000 | 2026-11-30 | Self |
 
 ## 📰 Headlines
-- [OpenAI's new GPT-Live-1.2 model listens, speaks and sees 'all at once'](https://seekingalpha.com/news/4684536-openais-new-gpt-liveminus-1_2-model-listens-speaks-and-sees-all-at-once?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Prime Dividend declares CAD 0.1147 dividend](https://seekingalpha.com/news/4684565-prime-dividend-declares-cad-0_1147-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Canadian Life Companies Split declares CAD 0.0583 dividend](https://seekingalpha.com/news/4684577-canadian-life-companies-split-declares-cad-0_0583-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Canadian Life Companies Split declares CAD 0.10 dividend](https://seekingalpha.com/news/4684576-canadian-life-companies-split-declares-cad-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Canadian Banc Corp. PFD declares CAD 0.0538 dividend](https://seekingalpha.com/news/4684575-canadian-banc-corp-pfd-declares-cad-0_0538-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Canadian Banc declares CAD 0.1808 dividend](https://seekingalpha.com/news/4684574-canadian-banc-declares-cad-0_1808-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [North American Financial 15 Split Corp. 5.25% PFD SHS declares CAD 0.0625 dividend](https://seekingalpha.com/news/4684573-north-american-financial-15-split-corp-5_25-percent-pfd-shs-declares-cad-0_0625-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [North American Financial 15 Split declares CAD 0.1134 dividend](https://seekingalpha.com/news/4684571-north-american-financial-15-split-declares-cad-0_1134-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [New Commerce Split Fund Mmer6415 7.5 12/01/2029 Fix Cad Corporate declares CAD 0.0313 dividend](https://seekingalpha.com/news/4684570-new-commerce-split-fund-mmer6415-7_5-12-01-2029-fix-cad-corporate-declares-cad-0_0313?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Prediction market odds of Lutnick leaving Commerce fall after Senate hearing](https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html)
-- [Huachen AI Parking stock crashes after it prices $4M share offering](https://seekingalpha.com/news/4684561-huachen-ai-parking-stock-crashes-after-it-prices-4m-share-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cambria Global Real Estate ETF declares $0.7146 dividend](https://seekingalpha.com/news/4684564-cambria-global-real-estate-etf-declares-0_7146-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cambria Fixed Income Trend ETF declares $0.2237 dividend](https://seekingalpha.com/news/4684563-cambria-fixed-income-trend-etf-declares-0_2237-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cambria Emerging Shareholder Yield ETF declares $0.8372 dividend](https://seekingalpha.com/news/4684562-cambria-emerging-shareholder-yield-etf-declares-0_8372-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Zhibao Technology sets 1-for-30 reverse stock split to meet Nasdaq rules](https://seekingalpha.com/news/4684554-zhibao-technology-sets-1-for-30-reverse-stock-split-to-meet-nasdaq-rules?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [We're buying again in a market still oversold even after Thursday's incredible rally](https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html)
-- [SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize](https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
