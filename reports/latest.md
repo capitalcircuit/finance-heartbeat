@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:44 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 3:54 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.31% · NQ −0.57% · YM −0.07%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.29% · NQ −0.50% · YM −0.04%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.33%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.31%.
 
 **Europe**
-Euro Stoxx 50 +0.07%; Germany DAX +0.21%; UK FTSE 100 +0.12%; France CAC 40 +0.10%.
+Euro Stoxx 50 +0.19%; Germany DAX +0.33%; UK FTSE 100 +0.24%; France CAC 40 +0.21%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.34 (−0.07%); Dollar-yuan (USD/CNY) 6.704 (+0.09%); Euro (EUR/USD) 1.072 (−0.12%); Oil (WTI) 80.32 (−0.73%); Gold 3,686.80 (−1.28%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.40 (−0.04%); Dollar-yuan (USD/CNY) 6.704 (+0.09%); Euro (EUR/USD) 1.072 (−0.10%); Oil (WTI) 80.28 (−0.78%); Gold 3,684.10 (−1.35%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
-China: How China’s exporters can turn foreign rivals into customers
+China: Congress gets tough on China, US disputes Xi-Trump summary, chip curbs in limbo
 Global: CD sales are surging — here's why Gen Z are driving a physical music revival
 Europe: Grand Theft Auto VI release boosts UK retail sales
 
 **Crypto**
-BTC $44,598 (−1.33% 24h, −30.7% 30d) · ETH $1,429 (+1.46% 24h, −21.0% 30d).
-Total mkt cap $1.69T (−3.46%) · BTC dominance 53.0% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,724 (−0.73% 24h, −30.7% 30d) · ETH $1,433 (+2.07% 24h, −21.0% 30d).
+Total mkt cap $1.70T (−3.32%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−3.46%) · BTC dominance 53.0% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 21.12 | +3.63% | -9.16% | -25.74% |
+| VIX | 21.04 | +3.24% | -9.51% | -26.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
 | Dollar Index | 106.06 | +0.01% | +0.52% | +2.12% |
-| Gold | 3,685.60 | -1.31% | -1.55% | -1.50% |
-| Oil (WTI) | 80.39 | -1.37% | +4.13% | -3.45% |
-| Bitcoin | 44,598.00 | -1.33% | -6.38% | -29.27% |
+| Gold | 3,687.20 | -1.27% | -1.51% | -1.46% |
+| Oil (WTI) | 80.29 | -1.50% | +4.00% | -3.57% |
+| Bitcoin | 44,724.00 | -0.73% | -6.03% | -29.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,6 +131,15 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+
+## 📰 Headlines
+- [iShares Floating Rate Loan Active ETF declares monthly distribution of $0.2634](https://seekingalpha.com/news/4684255-ishares-floating-rate-loan-active-etf-declares-monthly-distribution-of-02634?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares High Yield Active ETF declares monthly distribution of $0.1971](https://seekingalpha.com/news/4684254-ishares-high-yield-active-etf-declares-monthly-distribution-of-01971?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Emerging Markets Bond Active ETF declares monthly distribution of $0.315200](https://seekingalpha.com/news/4684252-ishares-emerging-markets-bond-active-etf-declares-monthly-distribution-of-0315200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Flexible Income Active ETF declares monthly distribution of $0.5196](https://seekingalpha.com/news/4684251-ishares-flexible-income-active-etf-declares-monthly-distribution-of-05196?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Global Green Bond ETF declares monthly distribution of $0.1921](https://seekingalpha.com/news/4684250-ishares-global-green-bond-etf-declares-monthly-distribution-of-01921?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares J.P. Morgan Broad USD Emerging Markets Bond ETF declares monthly distribution of $0.2813](https://seekingalpha.com/news/4684249-ishares-jp-morgan-broad-usd-emerging-markets-bond-etf-declares-monthly-distribution-of-02813?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares BBB-B CLO Active ETF declares monthly distribution of $0.2950](https://seekingalpha.com/news/4684248-ishares-bbb-b-clo-active-etf-declares-monthly-distribution-of-02950?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
