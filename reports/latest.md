@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 5:00 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 5:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.08% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.45 (+0.38%) · Gold 3,674.60 (−1.61%) · WTI 81.03 (−0.59%).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,675.10 (−1.59%) · WTI 81.05 (−0.56%).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 92 (overbought).
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,988 (+0.14% 24h, −26.4% 30d) · ETH $1,525 (+2.42% 24h, −12.9% 30d).
-Total mkt cap $1.73T (−3.35%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $45,927 (+0.16% 24h, −26.4% 30d) · ETH $1,526 (+2.63% 24h, −12.9% 30d).
+Total mkt cap $1.74T (−2.55%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,10 +37,10 @@ Total mkt cap $1.73T (−3.35%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.45 | +0.38% | +0.89% | +2.49% |
-| Gold | 3,674.60 | -1.61% | -1.85% | -1.80% |
-| Oil (WTI) | 81.03 | -0.59% | +4.96% | -2.68% |
-| Bitcoin | 45,988.00 | +0.14% | -3.35% | -26.98% |
+| Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
+| Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
+| Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
+| Bitcoin | 45,927.00 | +0.16% | -3.54% | -27.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,6 +50,7 @@ Total mkt cap $1.73T (−3.35%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
+| NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
@@ -59,15 +60,15 @@ Total mkt cap $1.73T (−3.35%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · RHP -6.20% · MU -6.22%
-**Most active:** NVDA +2.50% · ANT +12.78% · SPCX +1.04% · SNDK -4.38% · ROIV -1.47% · CRWV +7.56% · T +3.78% · RIG +4.28%
+**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
 
-## 🟢 Insider Buys (4 new, 84 filings checked)
+## 🟢 Insider Buys (4 new, 83 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000058/0001666120-26-000058-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.67M | 3.7 | +2.2% | 2026-12-17 |
-| [ZVIA](https://www.sec.gov/Archives/edgar/data/1854139/000179254926000043/0001792549-26-000043-index.htm) | Topline Capital Management, Llc & Mcbirney Collin | See Explanation in Footnotes | $1.16M | 3.3 | +19.4% | 2026-12-18 |
-| [AMS](https://www.sec.gov/Archives/edgar/data/1609580/000143774926040306/0001437749-26-040306-index.htm) | Stachowiak Raymond C | 10% Owner, Director, Executive Chairman | $56.29K | 3.3 | +6.1% | 2026-12-17 |
+| [ELUT](https://www.sec.gov/Archives/edgar/data/1957360/000110465926139192/0001104659-26-139192-index.htm) | Rakin Kevin & Highcape Partners Gp Ii, Llc & Highcape Partners Gp Ii, L.P. & Hig | 10% Owner, Director | $321.00K | 5.5 | +110.1% | 2026-12-17 |
+| [FMAO](https://www.sec.gov/Archives/edgar/data/1242645/000119312526503415/0001193125-26-503415-index.htm) | Allen Gregory R | Director | $30.83K | 4.2 | +230.9% | 2026-12-17 |
 | [ZVIA](https://www.sec.gov/Archives/edgar/data/1854139/000175407426000006/0001754074-26-000006-index.htm) | Topline Capital Partners, Lp | 10% Owner | $1.16M | 2.8 | +19.4% | 2026-12-18 |
+| [EP](https://www.sec.gov/Archives/edgar/data/1670677/000107261326000974/0001072613-26-000974-index.htm) | Mulacek Phil E | 10% Owner, Director | $73.81K | 1.4 | +2.4% | 2026-12-17 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -104,6 +105,7 @@ Total mkt cap $1.73T (−3.35%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $487.66K
 - **FRME** (FIRST MERCHANTS CORP): 2 insiders, $425.58K
+- **ELUT** (ELUTIA INC.): 2 insiders, $392.40K
 - **XPRO** (Expro Ltd): 2 insiders, $359.71K
 - **OXM** (OXFORD INDUSTRIES INC): 2 insiders, $327.90K
 - **TMS** (Teamshares Inc): 2 insiders, $327.63K
@@ -129,6 +131,7 @@ Total mkt cap $1.73T (−3.35%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
 
 ## 🔴 Large Insider Sells
+- [SYY](https://www.sec.gov/Archives/edgar/data/2168014/000114036126048884/0001140361-26-048884-index.htm) Ki Atlantic Holdings Limited (10% Owner): $5.05B @ $75.67
 - [MDLN](https://www.sec.gov/Archives/edgar/data/2094484/000119312526478553/0001193125-26-478553-index.htm) Bcp 8 Holdings Mozart Manager L.L.C. & Bma Viii L.L.C. & Blackstone Holdings Ii  (10% Owner): $821.60M @ $35.06
 - [MDLN](https://www.sec.gov/Archives/edgar/data/1901930/000119312526478548/0001193125-26-478548-index.htm) Hellman & Friedman Capital Partners X (Parallel), L.P. & Hfcp X (Parallel-A), L. (10% Owner): $789.52M @ $35.06
 - [PRMB](https://www.sec.gov/Archives/edgar/data/1988010/000149315226053505/0001493152-26-053505-index.htm) Lee Tony W (10% Owner, Director): $614.87M @ $23.32
@@ -143,17 +146,16 @@ Total mkt cap $1.73T (−3.35%) · BTC dominance 53.1% · Fear & Greed 10 (extre
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-- [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Anthropic soars 12% to close above $2 trillion market cap for the first time](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)
-- [SolarEdge Technologies accelerates recent gains, rises 10%](https://seekingalpha.com/news/4684743-solaredge-technologies-accelerates-recent-gains-rises-10?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards](https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories)
-- [NuScale Power climbs 16% alongside broader market gains](https://seekingalpha.com/news/4684748-nuscale-power-climbs-16-percent-alongside-broader-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Totec Resources prices C$100,200 non-brokered private placement](https://seekingalpha.com/news/4684788-totec-resources-prices-c100200-non-brokered-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nasdaq jumps ~6% for the week as tech stocks lead rally](https://seekingalpha.com/news/4684790-nasdaq-jumps-6-for-the-week-as-tech-stocks-lead-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Totec Resources announces $0.10M non-brokered flow-through private placement offering](https://seekingalpha.com/news/4684789-totec-resources-announces-010m-non-brokered-flow-through-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Marijuana stocks slide after judge recommends against rescheduling for recreational weed](https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories)
+- [Navient adds $100M to share repurchase authorization](https://seekingalpha.com/news/4684798-navient-adds-100m-to-share-repurchase-authorization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Principal Real Estate Income Fund renews share repurchase program](https://seekingalpha.com/news/4684795-principal-real-estate-income-fund-renews-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ChargePoint extends recent rally with another 14% advance](https://seekingalpha.com/news/4684747-chargepoint-extends-recent-rally-with-another-14-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pimco Monthly Enhanced Income Fund declares CAD 0.0717 dividend](https://seekingalpha.com/news/4684797-pimco-monthly-enhanced-income-fund-declares-cad-0_0717-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PIMCO Global Income Opportunities Fund - Unit - Class A declares CAD 0.0569 dividend](https://seekingalpha.com/news/4684796-pimco-global-income-opportunities-fund-unit-class-a-declares-cad-0_0569-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Builders Capital Mortgage declares CAD 0.20 dividend](https://seekingalpha.com/news/4684794-builders-capital-mortgage-declares-cad-0_20-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PIMCO Dynamic Income Strategy Fund declares $3.82 dividend](https://seekingalpha.com/news/4684793-pimco-dynamic-income-strategy-fund-declares-3_82-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA](https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
