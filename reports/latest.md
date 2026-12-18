@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:08 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.26% · NQ −0.52% · YM −0.02% · RTY −0.10%. Largest SPX constituent move pre-market: MU −5.69%.
+U.S. equity futures: ES −0.21% · NQ −0.46% · YM +0.04% · RTY −0.04%. Largest SPX constituent move pre-market: MU −5.71%.
 
 **Movers**
-Up: ACN +2.41%; MRNA +2.25%; PANW +1.69%; CRWD +1.58%; PPG +1.54%.
-Down: MU −5.69%; SNDK −5.54%; DELL −4.29%; COIN −3.28%; NKE −3.17%; SMCI −2.99%.
+Up: MRNA +2.31%; ACN +1.96%; PANW +1.72%; PPG +1.54%.
+Down: MU −5.71%; SNDK −5.63%; DELL −4.19%; COIN −3.41%; NKE −3.26%; SMCI −2.99%.
 
 **Macro**
-Oil (WTI) 79.92 (−1.22%); Gold 3,671.20 (−1.70%); 10-year Treasury yield 4.97%; Dollar index 106.10 (+0.05%).
+Oil (WTI) 80.01 (−1.11%); Gold 3,667.50 (−1.80%); 10-year Treasury yield 4.97%; Dollar index 106.10 (+0.06%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.38%; Germany DAX +0.48%; UK FTSE 100 +0.27%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.50%; Germany DAX +0.61%; UK FTSE 100 +0.37%.
 
 **Crypto**
-BTC $44,616 (−2.13% 24h, −30.9% 30d) · ETH $1,443 (+0.88% 24h, −20.6% 30d).
-Total mkt cap $1.66T (−5.44%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,601 (−2.55% 24h, −30.9% 30d) · ETH $1,441 (+0.10% 24h, −20.6% 30d).
+Total mkt cap $1.66T (−5.47%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,11 @@ Total mkt cap $1.66T (−5.44%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.88 | +2.45% | -10.19% | -26.58% |
+| VIX | 20.87 | +2.40% | -10.24% | -26.62% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.09 | +0.04% | +0.55% | +2.15% |
-| Gold | 3,668.80 | -1.76% | -2.00% | -1.95% |
-| Oil (WTI) | 80.07 | -1.77% | +3.72% | -3.83% |
-| Bitcoin | 44,616.00 | -2.13% | -6.24% | -29.17% |
+| Dollar Index | 106.11 | +0.05% | +0.57% | +2.16% |
+| Gold | 3,668.60 | -1.77% | -2.01% | -1.96% |
+| Oil (WTI) | 79.92 | -1.95% | +3.52% | -4.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +52,7 @@ Total mkt cap $1.66T (−5.44%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · CIFR +12.90% · IREN +7.32% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 30 filings checked)
+## 🟢 Insider Buys (0 new, 44 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -129,13 +128,12 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Tokyo Lifestyle GAAP EPS of $0.12, revenue of $309.6M](https://seekingalpha.com/news/4684299-tokyo-lifestyle-gaap-eps-of-012-revenue-of-3096m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Sanofi, Regeneron’s Dupixent wins Japan approval as first biologic for young children with chronic spontaneous urticaria](https://seekingalpha.com/news/4684207-sanofi-regenerons-dupixent-wins-japan-approval-as-first-biologic-for-young-children-with-chronic-spontaneous-urticaria?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AM Markets Need to Know: Netflix wins FIFA rights, Musk expands pledge, and more](https://seekingalpha.com/news/4684290-am-markets-need-to-know-netflix-wins-fifa-rights-musk-expands-pledge-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Drahi’s Optimum files for Chapter 11 bankruptcy protection](https://seekingalpha.com/news/4684292-drahis-optimum-files-for-chapter-11-bankruptcy-protection?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Chinese lithium futures eye biggest weekly gain in 4 months on restocking hopes, still down YTD](https://seekingalpha.com/news/4684193-chinese-lithium-futures-eye-biggest-weekly-gain-in-4-months-on-restocking-hopes-still-down-ytd?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Micron falls after solid results, buyback amid peak worries](https://seekingalpha.com/news/4684291-micron-falls-after-solid-results-buyback-amid-peak-worries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Four Seasons Education Non-GAAP EPADS of $0.76, revenue of $20.5M](https://seekingalpha.com/news/4684295-four-seasons-education-non-gaap-epads-of-076-revenue-of-205m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Here Non-GAAP EPS of -$0.03, revenue of $13.16M](https://seekingalpha.com/news/4684294-here-non-gaap-eps-of--003-revenue-of-1316m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
