@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 5:01 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 5:14 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.20% · NQ −0.43% · YM +0.01%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
+U.S. equity futures: ES −0.28% · NQ −0.55% · YM −0.03%. In Asia, 5 of 8 indexes are higher, from China Shenzhen Component (−0.77%) to Taiwan TAIEX (+4.26%).
 
 **Asia**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.44%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.07%; China Shenzhen Component −0.77%; South Korea KOSPI −0.06%; Taiwan TAIEX +4.26%; Australia ASX 200 +0.76%; India Sensex +0.45%.
 
 **Europe**
-Euro Stoxx 50 +0.43%; Germany DAX +0.47%; UK FTSE 100 +0.41%; France CAC 40 +0.43%.
+Euro Stoxx 50 +0.45%; Germany DAX +0.49%; UK FTSE 100 +0.41%; France CAC 40 +0.43%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.51 (+0.04%); Dollar-yuan (USD/CNY) 6.703 (+0.09%); Euro (EUR/USD) 1.072 (−0.08%); Oil (WTI) 80.33 (−0.72%); Gold 3,669.40 (−1.75%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.52 (+0.04%); Dollar-yuan (USD/CNY) 6.693 (−0.06%); Euro (EUR/USD) 1.072 (−0.10%); Oil (WTI) 80.33 (−0.72%); Gold 3,663.60 (−1.90%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: ‘Kidults’ make their mark on toy market
 China: BYD takes Jaguar Land Rover to British court, seeks to defend right to sell Ti7 SUV
-Global: Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction
+Global: Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz
 Europe: Flood of console sales for GTA 6 drives up UK retail activity
 
 **Crypto**
-BTC $44,296 (−1.45% 24h, −31.3% 30d) · ETH $1,424 (+1.12% 24h, −21.2% 30d).
-Total mkt cap $1.68T (−3.56%) · BTC dominance 52.9% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,223 (−1.97% 24h, −31.3% 30d) · ETH $1,423 (+0.86% 24h, −21.2% 30d).
+Total mkt cap $1.68T (−3.75%) · BTC dominance 52.9% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,11 +31,12 @@ Total mkt cap $1.68T (−3.56%) · BTC dominance 52.9% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.81 | +2.11% | -10.49% | -26.83% |
+| VIX | 20.82 | +2.16% | -10.45% | -26.79% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
+| Dollar Index | 106.08 | +0.03% | +0.54% | +2.14% |
 | Gold | 3,667.20 | -1.80% | -2.04% | -2.00% |
-| Oil (WTI) | 80.06 | -1.78% | +3.70% | -3.84% |
-| Bitcoin | 44,296.00 | -1.45% | -6.96% | -29.71% |
+| Oil (WTI) | 80.32 | -1.46% | +4.04% | -3.53% |
+| Bitcoin | 44,223.00 | -1.97% | -7.05% | -29.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,14 +134,15 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [iShares Intermediate Government/Credit Bond ETF declares monthly distribution of $0.353828](https://seekingalpha.com/news/4684289-ishares-intermediate-governmentcredit-bond-etf-declares-monthly-distribution-of-0353828?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares High Yield Muni Active ETF declares monthly distribution of $0.4182](https://seekingalpha.com/news/4684288-ishares-high-yield-muni-active-etf-declares-monthly-distribution-of-04182?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares BB Rated Corporate Bond ETF declares monthly distribution of $0.2476](https://seekingalpha.com/news/4684287-ishares-bb-rated-corporate-bond-etf-declares-monthly-distribution-of-02476?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction](https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html)
+- [iShares High Yield Bond Factor ETF declares monthly distribution of $0.2872](https://seekingalpha.com/news/4684286-ishares-high-yield-bond-factor-etf-declares-monthly-distribution-of-02872?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares iBoxx $ High Yield Corporate Bond ETF declares monthly distribution of $0.4214](https://seekingalpha.com/news/4684285-ishares-iboxx-high-yield-corporate-bond-etf-declares-monthly-distribution-of-04214?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares ESG Advanced High Yield Corporate Bond ETF declares monthly distribution of $0.2511](https://seekingalpha.com/news/4684284-ishares-esg-advanced-high-yield-corporate-bond-etf-declares-monthly-distribution-of-02511?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares Core International Aggregate Bond ETF declares monthly distribution of $1.028549](https://seekingalpha.com/news/4684283-ishares-core-international-aggregate-bond-etf-declares-monthly-distribution-of-1028549?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)
-- [iShares 25+ Year Treasury STRIPS Bond ETF declares monthly distribution of $0.1545](https://seekingalpha.com/news/4684282-ishares-25-year-treasury-strips-bond-etf-declares-monthly-distribution-of-01545?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares U.S. Treasury Bond ETF declares monthly distribution of $0.0763](https://seekingalpha.com/news/4684281-ishares-us-treasury-bond-etf-declares-monthly-distribution-of-00763?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares GNMA Bond ETF declares monthly distribution of $0.1784](https://seekingalpha.com/news/4684280-ishares-gnma-bond-etf-declares-monthly-distribution-of-01784?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Government Money Market ETF declares monthly distribution of $0.0751](https://seekingalpha.com/news/4684279-ishares-government-money-market-etf-declares-monthly-distribution-of-00751?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
