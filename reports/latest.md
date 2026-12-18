@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:42 PM ET
+# 📈 Finance Heartbeat — Thu Dec 17, 2026 10:49 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.42% · NQ −0.89% · YM −0.08%. In Asia, 6 of 7 indexes are higher, from China Shenzhen Component (−0.11%) to Japan Nikkei 225 (+1.26%).
+U.S. equity futures: ES −0.37% · NQ −0.81% · YM −0.05%. In Asia, 6 of 7 indexes are higher, from China Shenzhen Component (−0.11%) to Japan Nikkei 225 (+1.15%).
 
 **Asia**
-Japan Nikkei 225 +1.26%; Hong Kong Hang Seng +0.80%; China Shanghai Composite +0.28%; China Shenzhen Component −0.11%; South Korea KOSPI +0.32%; Taiwan TAIEX +0.74%; Australia ASX 200 +0.53%.
+Japan Nikkei 225 +1.15%; Hong Kong Hang Seng +0.84%; China Shanghai Composite +0.28%; China Shenzhen Component −0.11%; South Korea KOSPI +0.26%; Taiwan TAIEX +0.49%; Australia ASX 200 +0.52%.
 
 **Europe**
 Euro Stoxx 50 +1.72%; Germany DAX +1.42%; UK FTSE 100 +0.95%; France CAC 40 +0.77%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.11 (−0.21%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.073 (+0.02%); Oil (WTI) 80.66 (−0.31%); Gold 3,695.70 (−1.04%); 10-year Treasury yield 4.97%.
+Dollar-yen (USD/JPY) 161.12 (−0.21%); Dollar-yuan (USD/CNY) 6.705 (+0.11%); Euro (EUR/USD) 1.073 (+0.02%); Oil (WTI) 80.68 (−0.28%); Gold 3,696.10 (−1.03%); 10-year Treasury yield 4.97%.
 
 **Headlines**
 Japan & Asia: Bank of Japan takes rates to a 31-year high
@@ -21,8 +21,8 @@ Global: Japan raises rates to fresh 31-year high as core inflation surges to hig
 Europe: Crypto thefts soar past $9bn to new high, researchers say
 
 **Crypto**
-BTC $44,531 (−1.14% 24h, −30.8% 30d) · ETH $1,422 (+1.86% 24h, −21.2% 30d).
-Total mkt cap $1.69T (−2.64%) · BTC dominance 53.0% · Fear & Greed 8 (extreme fear; prior 6).
+BTC $44,701 (−0.77% 24h, −30.8% 30d) · ETH $1,426 (+2.16% 24h, −21.2% 30d).
+Total mkt cap $1.70T (−2.47%) · BTC dominance 53.1% · Fear & Greed 8 (extreme fear; prior 6).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−2.64%) · BTC dominance 53.0% · Fear & Greed 8 (extrem
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
 | VIX | 20.38 | -14.26% | -22.30% | -17.02% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 105.96 | -0.62% | +0.28% | +2.39% |
-| Gold | 3,697.00 | +1.60% | -1.30% | -4.33% |
-| Oil (WTI) | 80.68 | +2.99% | -1.50% | -6.20% |
-| Bitcoin | 44,531.00 | -1.14% | -6.34% | -31.29% |
+| Dollar Index | 105.96 | -0.62% | +0.27% | +2.38% |
+| Gold | 3,696.10 | +1.57% | -1.33% | -4.35% |
+| Oil (WTI) | 80.65 | +2.95% | -1.54% | -6.23% |
+| Bitcoin | 44,701.00 | -0.77% | -6.10% | -31.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
