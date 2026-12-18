@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:56 AM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:07 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.18% · NQ −0.43% · YM +0.08% · RTY −0.02%. Largest SPX constituent move pre-market: MU −5.27%.
+U.S. equity futures: ES −0.09% · NQ −0.24% · YM +0.11% · RTY +0.04%. Largest SPX constituent move pre-market: MU −5.28%.
 
 **Movers**
-Up: PANW +2.79%; CRWD +2.17%; ACN +1.64%; PPG +1.54%.
-Down: MU −5.27%; SNDK −4.90%; DELL −3.41%; NKE −3.41%; COIN −3.18%; P −2.53%.
+Up: PANW +2.60%; CRWD +2.21%; MRNA +1.86%; ACN +1.71%; PPG +1.54%.
+Down: MU −5.28%; SNDK −5.14%; COIN −3.29%; DELL −3.27%; NKE −3.26%; DRI −2.83%.
 
 **Macro**
-Oil (WTI) 80.16 (−0.93%); Gold 3,665.40 (−1.85%); 10-year Treasury yield 4.97%; Dollar index 106.09 (+0.05%).
+Oil (WTI) 80.18 (−0.90%); Gold 3,671.30 (−1.69%); 10-year Treasury yield 4.97%; Dollar index 106.12 (+0.07%).
 
 **Overseas**
-Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.63%; Germany DAX +0.68%; UK FTSE 100 +0.43%.
+Japan Nikkei 225 +1.20%; Hong Kong Hang Seng +0.23%; Shanghai Composite −0.07%; Euro Stoxx 50 +0.67%; Germany DAX +0.71%; UK FTSE 100 +0.43%.
 
 **Crypto**
-BTC $44,481 (−2.75% 24h, −30.9% 30d) · ETH $1,440 (+0.51% 24h, −20.6% 30d).
-Total mkt cap $1.66T (−5.63%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
+BTC $44,503 (−2.68% 24h, −30.8% 30d) · ETH $1,438 (+0.34% 24h, −20.3% 30d).
+Total mkt cap $1.66T (−6.06%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 8).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,16 +26,17 @@ Total mkt cap $1.66T (−5.63%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | Nasdaq | 24,420.18 | +4.14% | +4.65% | +0.38% |
 | Dow | 48,973.79 | +2.21% | -0.36% | -3.52% |
 | Russell 2000 | 2,667.86 | +2.34% | +0.56% | -1.26% |
-| VIX | 20.84 | +2.26% | -10.37% | -26.72% |
+| VIX | 20.82 | +2.16% | -10.45% | -26.79% |
 | 10Y Yield | 4.97 | +1.55% | +0.85% | -2.59% |
-| Dollar Index | 106.10 | +0.05% | +0.56% | +2.15% |
-| Gold | 3,664.30 | -1.88% | -2.12% | -2.07% |
-| Oil (WTI) | 80.16 | -1.66% | +3.83% | -3.72% |
-| Bitcoin | 44,481.00 | -2.75% | -6.53% | -29.39% |
+| Dollar Index | 106.12 | +0.06% | +0.58% | +2.17% |
+| Gold | 3,668.40 | -1.77% | -2.01% | -1.96% |
+| Oil (WTI) | 80.22 | -1.58% | +3.91% | -3.65% |
+| Bitcoin | 44,503.00 | -2.68% | -6.56% | -29.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| NVDA | 137.77 | +11.75% | +9.72% | -11.38% |
 | AVGO | 389.05 | +7.87% | +20.58% | +13.89% |
 | PLTR | 194.80 | +6.47% | +7.70% | +24.43% |
 | GOOGL | 279.92 | +5.23% | +2.92% | -0.10% |
@@ -52,8 +53,15 @@ Total mkt cap $1.66T (−5.63%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 **Top losers:** GRAL -8.52% · FA -6.18% · LEN -5.49% · PPC -5.16% · SPOT -4.96% · JBS -4.95% · SPHR -4.90% · TKO -4.86%
 **Most active:** NVDA +11.75% · ANT +4.64% · INTC +9.21% · SPCX +3.53% · SNDK +4.93% · IREN +7.32% · CIFR +12.90% · RIG +6.62%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (4 new, 20 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [SPTX](https://www.sec.gov/Archives/edgar/data/2042347/000119312526502104/0001193125-26-502104-index.htm) | Torres Denice | Director | $49.99K | 3.7 | +55.5% | 2026-05-04 |
+| [SPTX](https://www.sec.gov/Archives/edgar/data/2127496/000119312526502097/0001193125-26-502097-index.htm) | Gladstein Lana | General Counsel | $200.00K | 3.3 | +33.2% | 2026-05-04 |
+| [SPTX](https://www.sec.gov/Archives/edgar/data/2042347/000119312526502099/0001193125-26-502099-index.htm) | Peterson Sandra E | Director | $299.99K | 2.5 |  | 2026-05-04 |
+| [SPTX](https://www.sec.gov/Archives/edgar/data/2042347/000119312526502102/0001193125-26-502102-index.htm) | Hombach Robert J. | Director | $249.98K | 2.4 |  | 2026-05-04 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -128,14 +136,17 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Nanobiotix tumbles on delay for J&J-partnered cancer study](https://seekingalpha.com/news/4684341-nanobiotix-tumbles-delay-jj-led-cancer-study?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron offers year-end reassurance on AI buildout. But skepticism remains](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html)
+- [Airlines bet on the rich like never before to fuel profits for years to come](https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html)
+- [What’s next for Nvidia after Lutnick’s grilling in Congress](https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html)
+- [This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.](https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories)
 - [UK plans to abolish House of Lords; Lord Speaker warns of U.S.-style gridlock](https://seekingalpha.com/news/4684223-uk-burnham-plans-to-abolish-house-of-lords?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Netlist, Sandisk and Micron lead technology stock winners in 2026](https://seekingalpha.com/news/4684328-netlist-sandisk-and-micron-lead-technology-stock-winners-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [CTT Pharma announces $500K note and warrant financing, $2.5M S-1 equity agreement](https://seekingalpha.com/news/4684334-ctt-pharma-announces-500k-note-and-warrant-financing-25m-s-1-equity-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Anthropic rolls out voice dictation, live translation in Claude app](https://seekingalpha.com/news/4684339-anthropic-rolls-out-voice-dictation-live-translation-in-claude-app?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares Short-Term National Muni Bond ETF declares $0.2363 dividend](https://seekingalpha.com/news/4684338-ishares-short-term-national-muni-bond-etf-declares-0_2363-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares 20+ Year Treasury Bond ETF declares $0.3256 dividend](https://seekingalpha.com/news/4684329-ishares-20-plus-year-treasury-bond-etf-declares-0_3256-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares TIPS Bond ETF declares $0.4447 dividend](https://seekingalpha.com/news/4684332-ishares-tips-bond-etf-declares-0_4447-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller](https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
