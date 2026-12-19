@@ -1164,6 +1164,7 @@
     <li><b>Filing times.</b> Insider trades show when the SEC accepted the report. The House and the Senate publish only the day.</li>
     <li><b>Daily check.</b> A separate program compares a random sample with the official filings every day. <a href="/data-check">See the latest result</a>.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
     <li><b>Dec 17, 2026</b> The Scorecard is now Verified Signals: it lists only the signals that held up in our tests, fully or in part. The Failed Signals page is gone.</li>
     <li><b>Dec 17, 2026</b> Market brief in desk shorthand (SPX, UST 10Y, DXY, vol points, implied vs realized), with market internals: advance/decline, share above the 200-day MA, 52-week highs, average constituent vs index. Column and section names use standard terms.</li>
     <li><b>Dec 16, 2026</b> Cleaner pages: fewer repeated disclaimers, plain section names on stock pages, short source lines, long notes shortened to one line (click to read). The stock you have open updates every 5 seconds during market hours.</li>
@@ -1617,7 +1618,7 @@ async function cxPerps() {
   await ccLoad().catch(() => {}); const H = window.CCX ? await CCX.perps() : {}, L = Object.entries(H);
   if (L.length) { const im = Object.fromEntries(CX.rows.map(c => [c.s, c.img])), q = CX.q0 || {};
     CX.perp = L.map(([s, h]) => ({ s, n: PERP[s]?.n || s, img: im[s], p: q[s]?.p ?? h.px, tx: q[s]?.tx, d1: h.prev ? (h.px / h.prev - 1) * 100 : null, v: h.vol, f: h.fund * 100, oi: h.oi, lev: h.lev, hc: PERP[s]?.hc, mo: PERP[s]?.mo })); }
-  if (CX.tab === "perp" || CX.tab === "mom") cxTable(); cxFeed();
+  if (CX.tab === "perp" || CX.tab === "mom" || CX.tab === "fund") cxTable(); cxFeed();
 }
 // biggest hourly gain of the last 24 hours: closed candles from the bot's hourly scan, plus the hour that is running now (live price against the last hourly close)
 function bigGain(c) {
@@ -1728,11 +1729,76 @@ function cxMom() {
   ], rows, CX.perp.length ? "The daily ranking isn't ready yet; it's made once a day after midnight UTC." : "Loading Hyperliquid's list…");
   $("cx-note").textContent = `${n} Hyperliquid perps with $5 million or more average daily volume over 30 days and 60+ days of trading. Returns are close to close on completed UTC days, recalculated once a day. Information, not a trade signal: the rule's record is mixed and depends on a few extreme weeks.`;
 }
+// ---- funding: every Hyperliquid perp's funding now, Binance/Bybit predicted rates, spot market on Hyperliquid, 7-day average for the largest; read by the visitor's browser ----
+const hlInfo = b => fetch("https://api.hyperliquid.xyz/info", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(r => { if (!r.ok) throw r.status; return r.json(); });
+async function cxFundLoad(force) {
+  if (CX.fLoad || !location.protocol.startsWith("http")) return;
+  if (!force && CX.fd && Date.now() - CX.fd.at < 60e3) return;
+  CX.fLoad = 1; if (CX.tab === "fund") cxTable();
+  try {
+    if (!CX.perp.length) await cxPerps();
+    const H = await CCX.perps(), mark = Object.fromEntries(Object.entries(H).map(([s, h]) => [s, h.k > 1 ? null : h.px]));   // Hyperliquid's own mark (live quotes can belong to another coin with the same ticker)
+    const [[sm, sc], pred] = await Promise.all([hlInfo({ type: "spotMetaAndAssetCtxs" }), hlInfo({ type: "predictedFundings" })]);
+    const tok = Object.fromEntries(sm.tokens.map(t => [t.index, t.name])), byc = Object.fromEntries(sc.map(c => [c.coin, c])), spot = {};
+    for (const u of sm.universe) {
+      const b = tok[u.tokens[0]], q = tok[u.tokens[1]], c = byc[u.name]; if (!c || !["USDC", "USDH", "USDT0", "USDE"].includes(q)) continue;
+      const s = mark[b] ? b : b?.[0] === "U" && mark[b.slice(1)] ? b.slice(1) : null, px = +c.markPx, v = +c.dayNtlVlm || 0;
+      if (!s || !px || Math.abs(px / mark[s] - 1) > .2) continue;   // same ticker, different token
+      if (!spot[s] || v > spot[s].v) spot[s] = { v, pair: b + "/" + q };
+    }
+    const pr = {};
+    for (const [s0, L] of pred) { const s = /^k[A-Z]/.test(s0) ? s0.slice(1) : s0, o = {}; for (const [ex, x] of L) if (x && x.fundingRate != null) o[ex] = +x.fundingRate / (x.fundingIntervalHours || 8) * 100; pr[s] = o; }
+    CX.fd = { at: Date.now(), spot, pr, h7: CX.fd?.h7 || {} };
+  } catch (e) {} finally { CX.fLoad = 0; }
+  if (CX.tab === "fund") { cxTable(); cxFeed(); }
+  if (CX.fd) cxFund7();
+}
+async function cxFund7() {   // 7-day average funding for the 12 largest perps by open interest: one request each, 400 ms apart, kept 30 min
+  const KEY = "cc-fund7-v1"; let c = {}; try { c = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+  if (c.at && Date.now() - c.at < 30 * 60e3) { CX.fd.h7 = c.d; if (CX.tab === "fund") cxTable(); return; }
+  if (CX.f7run) return; CX.f7run = 1; const d = {}, top = CX.perp.slice().sort((a, b) => (b.oi || 0) - (a.oi || 0)).slice(0, 12).map(c => c.s);
+  try { for (const s of top) { try { const r = await hlInfo({ type: "fundingHistory", coin: s, startTime: Date.now() - 7 * 864e5 });
+      if (r.length) d[s] = r.reduce((a, x) => a + +x.fundingRate, 0) / r.length * 100; } catch (e) { if (e === 429) break; } await new Promise(ok => setTimeout(ok, 400)); }
+    localStorage.setItem(KEY, JSON.stringify({ at: Date.now(), d }));
+  } catch (e) {} finally { CX.f7run = 0; }
+  CX.fd.h7 = d; if (CX.tab === "fund") cxTable();
+}
+function cxFund() {
+  const el = $("cx-big"); el.hidden = false; $("cx-moreb").hidden = true; const F = CX.fd || { spot: {}, pr: {}, h7: {} }, k = CX.fk || "all";
+  const pq = CX.q.trim().toLowerCase(), yr = v => v == null ? null : v * 8760;
+  el.innerHTML = `<div class="seg" id="fd-k">${[["all", "All perps"], ["spot", "Spot market on Hyperliquid"], ["neg", "Negative funding"]].map(([x, n]) => `<button type="button" class="${k === x ? "on" : ""}" aria-pressed="${k === x}" data-k="${x}">${n}</button>`).join("")}</div>
+    <span class="sub">${CX.fLoad ? "Loading funding…" : CX.fd ? `Read ${new Date(CX.fd.at).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })} · <a href="#" id="fd-re">Refresh</a>` : ""}</span>
+    <details class="gr-bt"><summary><b>How long funding lasted, in past data:</b> the last week's rate was a fair guide to the next month. <span class="sub">Show the record</span></summary>
+      <div class="scroll"><table class="mini rgt"><thead><tr><th>Average funding, last 7 days</th><th class="r">Next 30 days, average</th><th class="r">Next 30 days, median</th><th class="r">Next 30 days below zero</th><th class="r">Cases (coin-days)</th></tr></thead><tbody>
+      ${[["Below 0%/yr", -5.3, -2.0, 58, 1899], ["0 to 5%/yr", 5.9, 6.0, 19, 1285], ["5 to 10%/yr", 8.9, 8.6, 8, 3114], ["10 to 20%/yr", 13.2, 10.9, 4, 3782], ["20 to 40%/yr", 23.1, 16.9, 2, 1347], ["40%/yr and more", 44.8, 39.1, 1, 1063]]
+        .map(([n, a, m, p, c]) => `<tr><td>${n}</td><td class="r">${chg(a, 1)}/yr</td><td class="r">${chg(m, 1)}/yr</td><td class="r">${p}%</td><td class="r">${c.toLocaleString("en-US")}</td></tr>`).join("")}
+      </tbody></table></div>
+      <p class="note">Hourly Hyperliquid funding of 15 large perps, 2023 to December 2026, annualized, % of the position's value. High rates usually fell back about halfway within a month but stayed positive. Collecting it needs an offsetting position (for example the same coin on spot), which has its own costs and risks: fees, price gaps between the two legs, margin calls on the perp side, and the exchange itself.</p></details>`;
+  el.querySelectorAll("#fd-k button").forEach(b => b.onclick = () => { CX.fk = b.dataset.k; cxTable(); });
+  const re = $("fd-re"); if (re) re.onclick = e => { e.preventDefault(); cxFundLoad(true); };
+  let rows = CX.perp.filter(c => c.f != null && (!pq || (c.s + " " + c.n).toLowerCase().includes(pq))).map(c => { const p = F.pr[c.s] || {}, sp = F.spot[c.s];
+    return { ...c, fy: yr(c.f), f7: yr(F.h7[c.s]), bin: yr(p.BinPerp), byb: yr(p.BybitPerp), sv: sp?.v, sp: sp?.pair, oiu: c.oi || 0 }; });
+  if (k === "spot") rows = rows.filter(c => c.sp); if (k === "neg") rows = rows.filter(c => c.f < 0);
+  rows.sort((a, b) => k === "neg" ? a.f - b.f : b.oiu - a.oiu);
+  table($("cx-table"), [
+    {k: "s", t: "Perp", f: c => `<a class="cx-coin" href="#c/${encodeURIComponent(c.s)}">${cIcon(c, 26)}<span><b>${esc(c.s)}-USDC</b><small>${esc(c.n === c.s ? "" : c.n)}</small></span></a>`},
+    {k: "f", t: "Funding, 1h", r: 1, f: c => chg(c.f, 4)},
+    {k: "fy", t: "Yearly at this rate", r: 1, f: c => chg(c.fy, 1)},
+    {k: "f7", t: "7-day average, yearly", r: 1, f: c => chg(c.f7, 1)},
+    {k: "bin", t: "Binance, yearly", r: 1, f: c => chg(c.bin, 1)},
+    {k: "byb", t: "Bybit, yearly", r: 1, f: c => chg(c.byb, 1)},
+    {k: "oiu", t: "Open interest", r: 1, f: c => usd(c.oiu)},
+    {k: "v", t: "Volume (24h)", r: 1, f: c => usd(c.v)},
+    {k: "sv", t: "Spot on Hyperliquid (24h vol.)", r: 1, f: c => c.sp ? `<span class="sub">${esc(c.sp)}</span> ${usd(c.sv)}` : '<span class="sub">–</span>'},
+  ], rows, !CX.perp.length || CX.fLoad && !CX.fd ? "Loading funding from Hyperliquid…" : pq ? "No perp matches that search." : k === "neg" ? "No perp has negative funding right now." : "Hyperliquid's list isn't available right now.");
+  $("cx-note").textContent = `Funding on Hyperliquid is paid every hour: plus means longs pay shorts. "Yearly at this rate" assumes this hour's rate stays the same, which it rarely does. Binance and Bybit columns are their next predicted payments, converted to the same yearly scale; empty where they don't list the coin. The 7-day average is shown for the 12 perps with the most open interest. "Spot on Hyperliquid" names the spot pair of the same token (tokens with the same ticker but a different price are left out). Information, not a trade signal.`;
+}
 const cxAll = () => { const h = new Set(CX.rows.map(c => c.s)); return [...CX.rows, ...CX.rest.filter(c => !h.has(c.s))]; };
 function cxTable() {
   const all = cxAll(), pr = qPair(CX.q), pq = (pr || CX.q.trim()).toLowerCase(), hit = c => pr ? c.s === pr : (c.s + " " + c.n).toLowerCase().includes(pq);
   if (CX.tab === "green") return cxGreen();
   if (CX.tab === "mom") return cxMom();
+  if (CX.tab === "fund") return cxFund();
   cxBig(CX.tab === "perp"); $("cx-moreb").hidden = true; if (CX.tab === "perp" || pq && !all.some(hit) && CX.perp.some(hit)) { cxNote(); return cxPerpTable(CX.perp.filter(c => !pq || hit(c)).sort((a, b) => (b.v || 0) - (a.v || 0))); }
   let rows = all.filter(c => !CX.hide || !isStable(c) || (CX.tab === "all" || CX.tab === "vol") && /^USD[TC]$/.test(c.s));   // Tether and USDC are among the largest coins: always listed
   const q = pq; if (q) rows = all.filter(hit);
@@ -1754,8 +1820,8 @@ function cxTable() {
     {t: "Last 7 days", r: 1, f: c => areaSpark(c.spark, 120, 34, (c.d7 ?? 0) >= 0)},
   ], rows, q ? "No coin matches that search." : "Crypto data not available this run.");
 }
-$("cx-tabs").innerHTML = [["all", "All"], ["gain", "Gainers"], ["lose", "Losers"], ["vol", "Top volume"], ["week", "7-day winners"], ["perp", "Hyperliquid perps"], ["big", "Big gain candles"], ["green", "Green in a row"], ["mom", "Momentum"]].map(([k, t], i) => `<button class="${i ? "" : "on"}" data-k="${k}">${t}</button>`).join("");
-$("cx-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("cx-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); CX.tab = b.dataset.k; CX.big = 0; if (CX.tab === "big") { CX.tab = "perp"; CX.big = 10; } CX.max = 100; $("cx-table").parentElement.scrollTop = 0; cxTable(); if (CX.tab !== "green" && CX.tab !== "mom") cxNote(); if (CX.tab === "perp" || CX.tab === "mom") cxPerps(); else if (CX.tab === "green") cxGreenLoad(); else cxFeed(); });
+$("cx-tabs").innerHTML = [["all", "All"], ["gain", "Gainers"], ["lose", "Losers"], ["vol", "Top volume"], ["week", "7-day winners"], ["perp", "Hyperliquid perps"], ["big", "Big gain candles"], ["green", "Green in a row"], ["mom", "Momentum"], ["fund", "Funding"]].map(([k, t], i) => `<button class="${i ? "" : "on"}" data-k="${k}">${t}</button>`).join("");
+$("cx-tabs").querySelectorAll("button").forEach(b => b.onclick = () => { $("cx-tabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); CX.tab = b.dataset.k; CX.big = 0; if (CX.tab === "big") { CX.tab = "perp"; CX.big = 10; } CX.max = 100; $("cx-table").parentElement.scrollTop = 0; cxTable(); if (!["green", "mom", "fund"].includes(CX.tab)) cxNote(); if (CX.tab === "perp" || CX.tab === "mom") cxPerps(); else if (CX.tab === "fund") { cxPerps(); cxFundLoad(); } else if (CX.tab === "green") cxGreenLoad(); else cxFeed(); });
 $("cx-stable").onchange = e => { CX.hide = e.target.checked; cxTable(); };
 $("cx-q").oninput = e => { CX.q = e.target.value; cxTable(); clearTimeout(CX.qt); CX.qt = setTimeout(cxFeed, 600); };
 // Market caps, 1h/7d changes and 7-day lines: CoinGecko, asked from the visitor's browser (it blocks Cloudflare's shared
@@ -1778,12 +1844,12 @@ async function cxPoll() {
   const old = Object.fromEntries(CX.rows.map(c => [c.id, c]));
   CX.rows = rows.map(c => ({ ...c, spark: c.spark?.length ? c.spark : old[c.id]?.spark || [] }));
   cxLive(CX.q0 || {}, true); CX.board = Date.now();
-  cxDraw(); if (CX.tab !== "green" && CX.tab !== "mom") cxNote(); if (CX.tab === "perp" || CX.tab === "mom") cxPerps(); else if (CX.tab === "green") cxGreenLoad(); else cxFeed();
+  cxDraw(); if (!["green", "mom", "fund"].includes(CX.tab)) cxNote(); if (CX.tab === "perp" || CX.tab === "mom") cxPerps(); else if (CX.tab === "fund") { cxPerps(); cxFundLoad(); } else if (CX.tab === "green") cxGreenLoad(); else cxFeed();
 }
-const cxFeed = () => { if (window.CCX && CX.timer && !PG_KIND) CCX.feed.watch([...CX.rows.filter(c => !isStable(c)), ...(CX.tab === "perp" || CX.tab === "green" || CX.tab === "mom" || CX.q ? CX.perp : []), ...cxAll().filter(c => c.x && !isStable(c))].map(c => ({ s: c.s, p: c.p, x: c.x })), q => cxLive(q)); };   // again after each board update: new coins, fresh reference prices
+const cxFeed = () => { if (window.CCX && CX.timer && !PG_KIND) CCX.feed.watch([...CX.rows.filter(c => !isStable(c)), ...(CX.tab === "perp" || CX.tab === "green" || CX.tab === "mom" || CX.tab === "fund" || CX.q ? CX.perp : []), ...cxAll().filter(c => c.x && !isStable(c))].map(c => ({ s: c.s, p: c.p, x: c.x })), q => cxLive(q)); };   // again after each board update: new coins, fresh reference prices
 document.addEventListener("visibilitychange", () => { if (!document.hidden && CX.timer && Date.now() - (CX.board || 0) > 60e3) cxPoll(); });
 function cxNote() {
-  if (CX.tab === "green" || CX.tab === "mom") return;
+  if (CX.tab === "green" || CX.tab === "mom" || CX.tab === "fund") return;
   if (CX.tab === "perp") { $("cx-note").textContent = `All ${CX.perp.length} perpetual futures on Hyperliquid's main exchange, by 24-hour volume. Prices are the mark price, live. Funding is paid every hour: plus means longs pay shorts. The yearly figure assumes this hour's rate stays the same, which it rarely does.`; return; }
   const n = Object.keys(CX.q0 || {}).length, t = new Date(CX.board || Date.parse(D.generated || "") || Date.now());
   $("cx-note").textContent = `The ${cxAll().length.toLocaleString("en-US")} largest coins by market cap. ${n ? `${n} coins update live from Hyperliquid (Coinbase or Gate.io for coins it doesn't list); the rest, plus` : "Prices,"} market caps, volumes and 7-day moves are from CoinGecko. Coins outside the top 100 that no exchange feed covers are refreshed about every 40 minutes. When two coins share a ticker, the larger one is listed. Top 100${CX.board ? " updated " + t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : ""}.`;
