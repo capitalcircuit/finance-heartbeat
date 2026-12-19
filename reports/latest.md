@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 9:16 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 9:29 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -10,7 +10,6 @@ Nasdaq Comp. +1.92% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA
 
 **Rates, FX, commodities**
 UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
-Largest move vs. 60-day vol: Bitcoin +7.41% (2.2σ).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
@@ -26,7 +25,7 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,275 (+7.41% 24h, −25.9% 30d) · ETH $1,563 (+9.56% 24h, −13.4% 30d).
+BTC $47,233 (+6.86% 24h, −25.9% 30d) · ETH $1,560 (+8.56% 24h, −13.4% 30d).
 Total mkt cap $1.78T (+2.68%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
@@ -40,7 +39,7 @@ Total mkt cap $1.78T (+2.68%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,275.00 | +7.41% | +3.47% | -23.61% |
+| Bitcoin | 47,233.00 | +6.86% | +3.35% | -23.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -135,7 +134,7 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [The economy is beset by high inflation and an AI backlash. Will the new year be better?](https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories)
+- [Gen Zers nearing 30 feel ready to grow up. Will the world let them?](https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
