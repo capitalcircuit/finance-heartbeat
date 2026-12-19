@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 8:43 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 8:53 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,8 +9,8 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
-Largest move vs. 60-day vol: Bitcoin +7.57% (2.2σ).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · WTI 80.69 (−1.01%).
+Largest move vs. 60-day vol: Bitcoin +7.63% (2.2σ).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,180 (+7.57% 24h, −26.2% 30d) · ETH $1,558 (+9.50% 24h, −13.5% 30d).
-Total mkt cap $1.77T (+2.08%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,254 (+7.63% 24h, −26.2% 30d) · ETH $1,560 (+9.83% 24h, −13.5% 30d).
+Total mkt cap $1.77T (+2.14%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,9 +39,8 @@ Total mkt cap $1.77T (+2.08%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
-| Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,180.00 | +7.57% | +3.27% | -23.77% |
+| Bitcoin | 47,254.00 | +7.63% | +3.50% | -23.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +48,7 @@ Total mkt cap $1.77T (+2.08%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
+| XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
@@ -136,7 +136,6 @@ _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
 - [Why this bond-market indicator suggests the stock market’s selloff has further to go](https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories)
-- [Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw](https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
