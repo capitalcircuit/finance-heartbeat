@@ -125,3 +125,12 @@ beta, downside beta, coskewness, correlation with BTC, price level, age, weekday
 - MARKET TIMING (16 market-level variables vs next week's universe short): nothing significant in two periods (best: total volume 7d/30d rho -0.38 in P1, +0.03 / +0.10 after).
 - Conclusion: the cross-section is predictable in ranks (a strong, stable volatility factor), but with SHORTS ONLY it doesn't become money, even risk-weighted or vol-neutralised.
   The textbook way to monetise it is long low-vol / short high-vol (market-neutral), which needs a long leg: untested here because the owner trades short only.
+
+## "Guaranteed" profit on Hyperliquid: funding spread vs Binance, HLP vault (2026-12-19, research/hl_arb.py -> hl_arb.txt)
+- Cross-exchange funding spread (same coin short on one venue, long on the other: no price risk), 14 coins, hourly Hyperliquid funding vs Binance, Dec 2023-Nov 2026 (2023 = December only).
+  Always short Hyperliquid / long Binance: +6.6%/yr of notional on average, ~90% of months up, worst month -1%; but shrinking every year: +16.7% (2024), +6.7% (2025), +3.3% (2026; BTC +2.2, SOL +1.1, TRUMP -3.0).
+  Two venues need about 2x the notional as margin, so on capital roughly half: ~1.5-2%/yr in 2026, below a T-bill. Switching sides by the trailing 7-day spread lost (-2.4%/yr in 2026); only when >= 10%/yr: -1.1%.
+- HLP vault (public API, ~13-day points): +60% (Jun-Dec 2023), +79% (2024), +19% (2025), +10% (2026 to Dec 19); worst drawdown -5.8% (Nov 2023); current APR field 3.6%.
+  Not risk-free: it is the exchange's market maker and liquidation backstop; the 13-day spacing hides shorter dips and one-off incidents. Returns have fallen each year.
+- Spot-perp carry, BTC+ETH (2026-12-11 section above): Hyperliquid +3.6/+19.0/+7.5/+4.2% per year on capital.
+- Nothing here is guaranteed: each depends on funding staying positive and on the venues staying solvent; 2026 yields are near cash.
