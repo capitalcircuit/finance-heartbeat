@@ -176,7 +176,7 @@ def main():
         "indices": mkt.get("indices", []), "screener": {k: v for k, v in scr.items() if k != "all"},
         "huge_buys": huge, "clusters": clusters, "cluster_tickers": sorted(cl_t), "sells": sells, "news": state.get("news_log", heads)[:15],
         "congress": sorted(cg_log, key=lambda t: t["filed"], reverse=True)[:400],
-        "board": board_d, "expect": {k: exp_d[k] for k in ("fed", "opt") if exp_d.get(k)}, "crypto": cx, "perps": perps, "crypto_news": cx_news, "funds": fd,
+        "board": board_d, "expect": {k: exp_d[k] for k in ("fed", "opt") if exp_d.get(k)}, "crypto": cx, "perps": perps, "crypto_news": state.get("crypto_news_log", cx_news)[:12], "funds": fd,
         "names": [[x["symbol"], x["name"]] for x in scr.get("all", [])],  # instant stock search
         "calendar": cal, "curve": curve, "fscreen": fscreen,
         "evidence": verified({**json.loads((ROOT / "bot" / "evidence.json").read_text()), "recent": json.loads((ROOT / "bot" / "evidence_recent.json").read_text()), "reg": json.loads((ROOT / "bot" / "evidence_regimes.json").read_text()), "green": json.loads((ROOT / "bot" / "evidence_green.json").read_text())}),

@@ -14,7 +14,7 @@ from .insiders import UA
 from .util import http
 
 SEARCH = "https://efts.sec.gov/LATEST/search-index?"
-HDR = {"Accept": "application/json", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
+HDR = {"Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
 EV_DAYS, OWN_DAYS = 30, 180
 # 8-K item numbers in plain words (same list in the page)
 K8 = { "1.01": "Signed a major agreement", "1.02": "Ended a major agreement", "1.03": "Bankruptcy", "1.05": "Cybersecurity incident", "2.01": "Completed a purchase or sale", "2.02": "Earnings results", "2.03": "Took on new debt", "2.04": "Debt called early", "2.05": "Restructuring or layoffs", "2.06": "Asset write-down", "3.01": "Delisting notice", "3.02": "Sold unregistered shares", "3.03": "Changed shareholder rights",

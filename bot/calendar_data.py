@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 from .util import http
 
 NASDAQ = "https://api.nasdaq.com/api/calendar/{kind}?date={day}"
-HDR = {"Accept": "application/json", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
+HDR = {"Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
 TREASURY = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
             "{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv")
 TENORS = ["1 Mo", "3 Mo", "6 Mo", "1 Yr", "2 Yr", "3 Yr", "5 Yr", "7 Yr", "10 Yr", "20 Yr", "30 Yr"]

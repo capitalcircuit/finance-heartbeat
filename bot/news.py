@@ -31,8 +31,9 @@ def fetch(cfg, state, limit=15, feeds=None, key="seen_news"):
                 seen[h] = 1; items.append(every[h])
     state[key] = list(seen)[-3000:]
     items.sort(key=lambda i: -i["ts"])
-    if key == "seen_news":   # the page shows the latest headlines, not only the ones that are new in this run
-        cut = time.time() - 3 * 86400
-        log = {i["title"].lower(): i for i in [*state.get("news_log", []), *every.values()] if i["ts"] > cut}
-        state["news_log"] = sorted(log.values(), key=lambda i: -i["ts"])[:40]
+    # the page shows the latest headlines of the last 3 days, not only the ones that are new in this run (runs are minutes apart)
+    lk = key.removeprefix("seen_") + "_log"   # news_log, crypto_news_log
+    cut = time.time() - 3 * 86400
+    log = {i["title"].lower(): i for i in [*state.get(lk, []), *every.values()] if i["ts"] > cut}
+    state[lk] = sorted(log.values(), key=lambda i: -i["ts"])[:40]
     return items[:limit]
