@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 7:00 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 7:13 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,200 (+6.14% 24h, −26.0% 30d) · ETH $1,563 (+8.62% 24h, −13.3% 30d).
-Total mkt cap $1.78T (+3.53%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,141 (+5.88% 24h, −26.0% 30d) · ETH $1,562 (+8.57% 24h, −13.3% 30d).
+Total mkt cap $1.77T (+3.52%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,7 +39,7 @@ Total mkt cap $1.78T (+3.53%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,200.00 | +6.14% | +3.10% | -23.89% |
+| Bitcoin | 47,141.00 | +5.88% | +3.15% | -23.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,14 +134,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog](https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Deja Brew: Is there 1980s Starbucks magic in Pura Vida Miami?](https://seekingalpha.com/news/4684396-deja-brew-is-there-1980s-starbucks-magic-in-pura-vida-miami?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - ['Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus](https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html)
-- [ALPS Sector Dividend Dogs ETF declares quarterly distribution of $0.6613](https://seekingalpha.com/news/4684842-alps-sector-dividend-dogs-etf-declares-quarterly-distribution-of-06613?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ALPS REIT Dividend Dogs ETF declares quarterly distribution of $0.5910](https://seekingalpha.com/news/4684841-alps-reit-dividend-dogs-etf-declares-quarterly-distribution-of-05910?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ALPS International Sector Dividend Dogs ETF declares quarterly distribution of $0.3500](https://seekingalpha.com/news/4684840-alps-international-sector-dividend-dogs-etf-declares-quarterly-distribution-of-03500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ALPS Emerging Sector Dividend Dogs ETF declares quarterly distribution of $0.5232](https://seekingalpha.com/news/4684839-alps-emerging-sector-dividend-dogs-etf-declares-quarterly-distribution-of-05232?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ALPS Electrification Infrastructure ETF declares quarterly distribution of $0.1309](https://seekingalpha.com/news/4684838-alps-electrification-infrastructure-etf-declares-quarterly-distribution-of-01309?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ALPS Clean Energy ETF declares quarterly distribution of $0.0836](https://seekingalpha.com/news/4684837-alps-clean-energy-etf-declares-quarterly-distribution-of-00836?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ALPS Active REIT ETF declares quarterly distribution of $0.1784](https://seekingalpha.com/news/4684836-alps-active-reit-etf-declares-quarterly-distribution-of-01784?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
