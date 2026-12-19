@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 7:13 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 7:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
 Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.51% (with other cruise lines).
-Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (with other information technology stocks).
+Laggards: NKE −6.65% (earnings or outlook news); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (with other information technology stocks).
 Relative volume (session vs. 20-day avg.): ARE 15.4x, MOS 13.4x, KMB 12.3x.
 
 **Disclosed flows**
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,141 (+5.88% 24h, −26.0% 30d) · ETH $1,562 (+8.57% 24h, −13.3% 30d).
-Total mkt cap $1.77T (+3.52%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,107 (+5.82% 24h, −26.0% 30d) · ETH $1,561 (+8.49% 24h, −13.3% 30d).
+Total mkt cap $1.77T (+3.48%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,9 +37,10 @@ Total mkt cap $1.77T (+3.52%) · BTC dominance 53.4% · Fear & Greed 12 (extreme
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
+| Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,141.00 | +5.88% | +3.15% | -23.85% |
+| Bitcoin | 47,107.00 | +5.82% | +3.08% | -23.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,7 +137,6 @@ _No new open-market insider buys above threshold._
 ## 📰 Headlines
 - [KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog](https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Deja Brew: Is there 1980s Starbucks magic in Pura Vida Miami?](https://seekingalpha.com/news/4684396-deja-brew-is-there-1980s-starbucks-magic-in-pura-vida-miami?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- ['Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus](https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
