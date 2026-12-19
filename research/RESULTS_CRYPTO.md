@@ -89,3 +89,16 @@ Filters fixed in advance (BTC < 50/200-day avg, 60%+ of coins below their 50-day
   Random shorts on the same coins: +0.14% (40 coins, 2021 -3,720 units) and +0.21%. The alt-index filter adds little (+0.34% / +0.26%).
   Caveats: chosen after looking at 1,584 combinations; t below 2; +0.3% per trade is thin if real slippage is above 0.15%; 11-14 trades a day on 40 coins, 100+ on 840.
   Weak lead, paper-trade only.
+
+## Quant-style factor screen for shorts: IC, decile books, composite, stops (2026-12-18, research/quant_ic.py, quant_stop.py)
+904 Binance perps incl. delisted, daily from hourly, Dec 2023-Nov 2026, universe $5M+ 30-day volume and 21+ days listed (median 308 coins/day). 24 signals fixed in advance.
+Step 1, rank IC with the next 7 days' return (price + funding), t on non-overlapping weeks, train to Jun 2025 / test after / test entered one day late:
+- Real and stable in ranks: idio volatility 28d (IC -0.125 / -0.100 / -0.101, t -6.6 / -6.5 / -6.4), volatility 28d (t -4.9 / -6.7 / -6.6), biggest day in 28d "MAX" (t -5.0 / -5.8 / -5.8),
+  skew (t -2.6 / -2.2 / -2.8), size, funding 3d, and coin age (younger coins rank worse, t +4.9 / +2.0 / +2.4). Short-term returns, RSI, distance from averages: about nothing, gone one day late.
+Step 2/3, money: shorting the worst-ranked 10% weekly (1x, 0.075%/side + funding) did NOT beat shorting the whole universe in the test half for any of these signals.
+  The 7-signal composite (chosen on train): test IC t 4.1, but the book +6%/yr vs the universe -3%/yr; one day late -31%/yr; Deflated Sharpe P(real) = 0.06.
+  Why: lottery coins fall more often (the rank effect is real) but a few explode 100-500%, which wipes out the average. Capping each coin-week at +-50% showed +162%/yr, Sharpe 3.3: NOT tradable.
+- quant_stop.py, real hourly stops (gap fills at the open, +0.10% slippage): stops of +15/25/35/50% do not rescue it. In the test half every signal book lost to the universe short (-10 to -62%/yr vs it);
+  2026 -40 to -69%/yr while the universe short made +19 to +24%. The volatile coins spike through the stop and then fall without you.
+- Conclusion: the classic crypto "low volatility / MAX" anomaly shows up in RANKS but not in short P&L; the right tail of shorted alts is the binding constraint. Not a short strategy.
+  It may still be useful as a filter of what NOT to short (the high-volatility decile is the worst place for a short with a stop), untested as such.

@@ -1,0 +1,45 @@
+904 coins; weekly from 2024-01-30; train to 2025-06-30, test after. Hourly stops with gap fills, 0.15% + 0.10% stop slippage + funding.
+
+=== stop none ===   whole universe short: train -7.6%/yr  test +4.2%/yr
+  idio volatility 28d      train   +19.1%/yr Sh +0.19 dd   -69% | vs all  +26.8 t +0.90  test   -50.2%/yr Sh -0.67 dd   -73% | vs all  -54.5 t -0.92
+  biggest day 28d (MAX)    train    +8.0%/yr Sh +0.08 dd   -69% | vs all  +15.6 t +0.55  test    -5.5%/yr Sh -0.09 dd   -55% | vs all   -9.7 t -0.20
+  volatility 28d           train   +11.7%/yr Sh +0.11 dd   -69% | vs all  +19.3 t +0.59  test   -20.8%/yr Sh -0.29 dd   -57% | vs all  -25.0 t -0.45
+  composite (7 signals)    train   +31.2%/yr Sh +0.32 dd   -65% | vs all  +38.8 t +1.49  test    +0.9%/yr Sh +0.01 dd   -62% | vs all   -3.3 t -0.06
+=== stop +50% ===   whole universe short: train -1.3%/yr  test +10.3%/yr
+  idio volatility 28d      train   +26.3%/yr Sh +0.28 dd   -62% | vs all  +27.6 t +1.04  test   -47.8%/yr Sh -0.86 dd   -65% | vs all  -58.1 t -1.56
+  biggest day 28d (MAX)    train   +29.6%/yr Sh +0.32 dd   -61% | vs all  +30.9 t +1.33  test   -51.4%/yr Sh -0.94 dd   -68% | vs all  -61.7 t -1.77
+  volatility 28d           train   +19.8%/yr Sh +0.21 dd   -62% | vs all  +21.2 t +0.74  test   -37.0%/yr Sh -0.66 dd   -64% | vs all  -47.4 t -1.37
+  composite (7 signals)    train   +32.9%/yr Sh +0.36 dd   -56% | vs all  +34.2 t +1.41  test   -18.9%/yr Sh -0.34 dd   -58% | vs all  -29.2 t -0.82
+=== stop +35% ===   whole universe short: train +1.0%/yr  test +11.7%/yr
+  idio volatility 28d      train   +14.9%/yr Sh +0.17 dd   -58% | vs all  +13.9 t +0.56  test   -34.7%/yr Sh -0.67 dd   -61% | vs all  -46.4 t -1.31
+  biggest day 28d (MAX)    train   +20.6%/yr Sh +0.24 dd   -58% | vs all  +19.6 t +0.92  test   -49.4%/yr Sh -0.98 dd   -69% | vs all  -61.2 t -1.84
+  volatility 28d           train    +9.9%/yr Sh +0.11 dd   -58% | vs all   +8.9 t +0.34  test   -21.5%/yr Sh -0.42 dd   -61% | vs all  -33.2 t -1.01
+  composite (7 signals)    train   +21.5%/yr Sh +0.25 dd   -54% | vs all  +20.6 t +0.89  test   -14.0%/yr Sh -0.27 dd   -58% | vs all  -25.7 t -0.78
+=== stop +25% ===   whole universe short: train +6.1%/yr  test +15.3%/yr
+  idio volatility 28d      train    +4.0%/yr Sh +0.05 dd   -56% | vs all   -2.1 t -0.08  test   -35.3%/yr Sh -0.71 dd   -59% | vs all  -50.6 t -1.44
+  biggest day 28d (MAX)    train    +5.1%/yr Sh +0.06 dd   -59% | vs all   -1.0 t -0.04  test   -45.5%/yr Sh -0.95 dd   -65% | vs all  -60.8 t -1.85
+  volatility 28d           train    +0.4%/yr Sh +0.00 dd   -59% | vs all   -5.7 t -0.21  test   -23.2%/yr Sh -0.47 dd   -57% | vs all  -38.6 t -1.17
+  composite (7 signals)    train    +7.2%/yr Sh +0.09 dd   -53% | vs all   +1.1 t +0.04  test   -16.0%/yr Sh -0.33 dd   -55% | vs all  -31.4 t -0.98
+=== stop +15% ===   whole universe short: train +3.0%/yr  test +20.7%/yr
+  idio volatility 28d      train    -4.3%/yr Sh -0.07 dd   -53% | vs all   -7.3 t -0.33  test   -21.9%/yr Sh -0.57 dd   -56% | vs all  -42.6 t -1.39
+  biggest day 28d (MAX)    train   -14.8%/yr Sh -0.22 dd   -56% | vs all  -17.8 t -0.93  test   -33.0%/yr Sh -0.88 dd   -59% | vs all  -53.7 t -1.91
+  volatility 28d           train    -6.8%/yr Sh -0.10 dd   -54% | vs all   -9.7 t -0.43  test   -10.9%/yr Sh -0.28 dd   -53% | vs all  -31.6 t -1.10
+  composite (7 signals)    train    -8.5%/yr Sh -0.13 dd   -55% | vs all  -11.4 t -0.52  test    +1.1%/yr Sh +0.03 dd   -45% | vs all  -19.6 t -0.68
+
+Robustness (one day late, worst 20%, $20M+ coins, by year):
+  idio volatility 28d stop +35%  1 day late: train   +47.6%/yr Sh +0.61 dd   -52% | vs all  +43.1 t +1.88  test   -29.7%/yr Sh -0.60 dd   -63% | vs all  -45.8 t -1.46
+  idio volatility 28d stop +35%  $20M+:      train    +7.7%/yr Sh +0.09 dd   -60% | vs all   -0.8 t -0.03  test    -7.5%/yr Sh -0.11 dd   -69% | vs all  -31.8 t -0.64
+  idio volatility 28d stop +35%  worst 20%:  train   +15.6%/yr Sh +0.17 dd   -61% | vs all  +14.6 t +0.83  test   -56.7%/yr Sh -1.15 dd   -70% | vs all  -68.5 t -2.95
+     by year (book/all, %/yr): 2024: -33/-59  2025: +64/+56  2026: -69/+19   months up 51%
+  idio volatility 28d stop +25%  1 day late: train   +42.3%/yr Sh +0.58 dd   -52% | vs all  +34.0 t +1.56  test   -25.6%/yr Sh -0.54 dd   -65% | vs all  -43.3 t -1.39
+  idio volatility 28d stop +25%  $20M+:      train    -6.8%/yr Sh -0.08 dd   -62% | vs all  -18.8 t -0.65  test   -12.7%/yr Sh -0.21 dd   -65% | vs all  -36.1 t -0.79
+  idio volatility 28d stop +25%  worst 20%:  train   +12.4%/yr Sh +0.15 dd   -54% | vs all   +6.4 t +0.34  test   -48.6%/yr Sh -1.08 dd   -66% | vs all  -64.0 t -2.88
+     by year (book/all, %/yr): 2024: -45/-51  2025: +53/+56  2026: -61/+24   months up 57%
+  composite (7 signals) stop +35%  1 day late: train   +46.0%/yr Sh +0.59 dd   -52% | vs all  +41.4 t +1.77  test    -6.4%/yr Sh -0.13 dd   -56% | vs all  -22.4 t -0.76
+  composite (7 signals) stop +35%  $20M+:      train   +13.2%/yr Sh +0.15 dd   -56% | vs all   +4.7 t +0.16  test   -11.4%/yr Sh -0.17 dd   -62% | vs all  -35.7 t -0.75
+  composite (7 signals) stop +35%  worst 20%:  train   +12.5%/yr Sh +0.14 dd   -63% | vs all  +11.5 t +0.64  test   -23.9%/yr Sh -0.47 dd   -59% | vs all  -35.6 t -1.67
+     by year (book/all, %/yr): 2024: -29/-59  2025: +81/+56  2026: -48/+19   months up 63%
+  composite (7 signals) stop +25%  1 day late: train   +35.8%/yr Sh +0.49 dd   -55% | vs all  +27.6 t +1.25  test    +0.6%/yr Sh +0.01 dd   -53% | vs all  -17.1 t -0.61
+  composite (7 signals) stop +25%  $20M+:      train    -5.0%/yr Sh -0.06 dd   -62% | vs all  -17.0 t -0.61  test    -7.6%/yr Sh -0.12 dd   -64% | vs all  -31.1 t -0.68
+  composite (7 signals) stop +25%  worst 20%:  train    +5.0%/yr Sh +0.06 dd   -59% | vs all   -1.1 t -0.06  test   -22.5%/yr Sh -0.48 dd   -54% | vs all  -37.8 t -1.79
+     by year (book/all, %/yr): 2024: -41/-51  2025: +62/+56  2026: -40/+24   months up 60%

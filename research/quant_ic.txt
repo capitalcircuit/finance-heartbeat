@@ -1,0 +1,72 @@
+904 coins, 1096 days 2023-12-01 - 2026-11-30; universe median 308 coins/day
+Train 2023-12-01 - 2025-06-30, test 2025-07-01 - 2026-11-30. Forward horizon 7 days, price + funding.
+
+STEP 1  Rank IC with next-7-day return (negative = high values fall more). t on non-overlapping weeks.
+24 signals tested; at |t| >= 2.5 chance alone gives about 0.3 per half.
+signal                      IC train      t   IC test      t  test 1d late      t  same sign?
+idio volatility 28d           -0.125  -6.58    -0.100  -6.45        -0.101  -6.43  yes
+biggest day 28d (MAX)         -0.090  -5.00    -0.079  -5.76        -0.082  -5.77  yes
+volatility 28d                -0.115  -4.90    -0.100  -6.74        -0.102  -6.64  yes
+funding 3d                    -0.051  -4.21    -0.024  -1.97        -0.022  -1.74  yes
+size (log volume)             -0.046  -2.74    -0.020  -2.13        -0.015  -1.58  yes
+skew 28d                      -0.032  -2.61    -0.026  -2.23        -0.031  -2.75  yes
+funding 28d                   -0.034  -2.37    +0.004  +0.34        +0.002  +0.16  no
+return 7d                     -0.043  -2.07    -0.024  -1.60        -0.004  -0.25  yes
+vs 7d avg                     -0.043  -1.95    -0.022  -1.40        +0.001  +0.07  no
+funding change 3d-28d         -0.022  -1.81    -0.025  -3.03        -0.019  -2.14  yes
+return 3d                     -0.033  -1.67    -0.007  -0.49        +0.006  +0.38  no
+beta to BTC 56d               -0.037  -1.30    -0.036  -1.46        -0.033  -1.44  yes
+RSI 14                        -0.019  -1.30    -0.017  -1.29        -0.015  -1.09  yes
+volume 3d / 30d               -0.019  -1.27    -0.011  -0.91        -0.001  -0.06  yes
+return 1d                     -0.021  -1.14    -0.032  -2.27        -0.000  -0.03  yes
+up days of last 7             -0.015  -1.11    -0.019  -1.80        -0.004  -0.34  yes
+return 56d                    -0.020  -0.95    +0.006  +0.35        +0.007  +0.46  no
+vs 28d avg                    -0.014  -0.68    -0.009  -0.58        +0.002  +0.14  no
+return 28d                    +0.004  +0.20    -0.006  -0.32        -0.006  -0.35  no
+off all-time high             +0.019  +0.77    +0.040  +2.08        +0.040  +2.35  yes
+off 28d high                  +0.022  +0.97    +0.037  +2.28        +0.043  +2.85  yes
+illiquidity (Amihud)          +0.018  +1.01    -0.030  -2.74        -0.034  -2.94  no
+return 28d skip 7d            +0.037  +2.11    +0.016  +0.92        +0.004  +0.22  yes
+age (log days listed)         +0.080  +4.92    +0.039  +2.01        +0.048  +2.43  yes
+
+STEP 2  Weekly short book per signal: short the worst-ranked 10% (direction set by TRAIN IC), 1x, costs + funding.
+short the whole universe           train    -2.2%/yr  Sharpe -0.02  t -0.03  worst drop  -72.2%  weeks up  51%
+                                   test     +9.7%/yr  Sharpe +0.16  t +0.19  worst drop  -53.2%  weeks up  52%
+return 1d                  train  +12.4%/yr (vs all  +14.5, t +0.35)  test  +26.7%/yr (vs all  +17.0, t +0.34)
+return 3d                  train  +23.1%/yr (vs all  +25.3, t +0.85)  test   -4.2%/yr (vs all  -13.9, t -0.34)
+return 7d                  train  +34.6%/yr (vs all  +36.8, t +1.06)  test  +11.2%/yr (vs all   +1.5, t +0.03)
+return 28d                 train  +54.6%/yr (vs all  +56.8, t +2.20)  test  +31.0%/yr (vs all  +21.3, t +0.56)
+return 56d                 train  +12.7%/yr (vs all  +14.9, t +0.53)  test  -72.2%/yr (vs all  -81.9, t -1.65)
+return 28d skip 7d         train  +36.1%/yr (vs all  +38.3, t +1.16)  test  +12.0%/yr (vs all   +2.3, t +0.06)
+vs 7d avg                  train   +5.0%/yr (vs all   +7.2, t +0.20)  test  +34.3%/yr (vs all  +24.6, t +0.60)
+vs 28d avg                 train   +1.3%/yr (vs all   +3.5, t +0.10)  test  -17.9%/yr (vs all  -27.6, t -0.58)
+off 28d high               train  +53.8%/yr (vs all  +56.0, t +1.90)  test  +29.4%/yr (vs all  +19.7, t +0.50)
+off all-time high          train   -6.4%/yr (vs all   -4.2, t -0.10)  test  +54.9%/yr (vs all  +45.2, t +1.60)
+biggest day 28d (MAX)      train  +13.3%/yr (vs all  +15.5, t +0.55)  test   +0.1%/yr (vs all   -9.6, t -0.20)
+skew 28d                   train  +10.8%/yr (vs all  +13.0, t +0.52)  test  +12.1%/yr (vs all   +2.4, t +0.06)
+volatility 28d             train  +17.3%/yr (vs all  +19.5, t +0.59)  test  -15.1%/yr (vs all  -24.8, t -0.45)
+beta to BTC 56d            train  -50.6%/yr (vs all  -48.4, t -1.13)  test -149.6%/yr (vs all -159.3, t -1.02)
+idio volatility 28d        train  +24.7%/yr (vs all  +26.9, t +0.90)  test  -44.5%/yr (vs all  -54.2, t -0.92)
+volume 3d / 30d            train   +4.9%/yr (vs all   +7.0, t +0.23)  test  +39.1%/yr (vs all  +29.4, t +0.76)
+size (log volume)          train  +18.8%/yr (vs all  +21.0, t +0.73)  test  +51.2%/yr (vs all  +41.5, t +1.12)
+illiquidity (Amihud)       train   +8.5%/yr (vs all  +10.7, t +0.40)  test  +47.9%/yr (vs all  +38.2, t +1.54)
+funding 3d                 train  +25.0%/yr (vs all  +27.2, t +1.03)  test -207.6%/yr (vs all -217.3, t -1.40)
+funding 28d                train  +12.3%/yr (vs all  +14.5, t +0.53)  test  -95.2%/yr (vs all -104.9, t -2.25)
+funding change 3d-28d      train  +30.1%/yr (vs all  +32.3, t +1.25)  test  +22.2%/yr (vs all  +12.5, t +0.36)
+RSI 14                     train  +11.3%/yr (vs all  +13.5, t +0.44)  test  -19.8%/yr (vs all  -29.5, t -0.61)
+up days of last 7          train   -7.4%/yr (vs all   -5.2, t -0.21)  test  +20.3%/yr (vs all  +10.6, t +0.25)
+age (log days listed)      train  +53.9%/yr (vs all  +56.1, t +2.67)  test -194.7%/yr (vs all -204.4, t -1.32)
+
+STEP 3  Composite of the 7 signals with |train t| >= 2.5 (chosen on train only): biggest day 28d (MAX), skew 28d, volatility 28d, idio volatility 28d, size (log volume), funding 3d, age (log days listed)
+composite IC (vs return, want < 0 for the score): train -0.096... test +0.064 (t +4.09)
+  base (10%, enter at signal close)    test    +6.4%/yr  Sharpe +0.09  t +0.11  worst drop  -61.2%  weeks up  56% | vs whole universe   -3.3%/yr t -0.06
+  enter one day late                   test   -31.3%/yr  Sharpe -0.42  t -0.49  worst drop  -71.0%  weeks up  52% | vs whole universe  -51.0%/yr t -0.95
+  short worst 20%                      test    -7.4%/yr  Sharpe -0.13  t -0.15  worst drop  -46.4%  weeks up  52% | vs whole universe  -17.1%/yr t -0.50
+  each coin-week capped at +-50%       test  +162.4%/yr  Sharpe +3.25  t +3.85  worst drop  -19.6%  weeks up  71% | vs whole universe +152.7%/yr t +4.34
+  best/worst 1% coin-weeks clipped     test   +82.6%/yr  Sharpe +1.54  t +1.83  worst drop  -33.9%  weeks up  60% | vs whole universe  +72.9%/yr t +1.87
+  $20M+ volume coins only              test   -40.6%/yr  Sharpe -0.34  t -0.40  worst drop  -90.5%  weeks up  58% | vs universe  -76.7%/yr t -0.86
+  by year (composite short / whole-universe short / difference, % per year):
+    2024:   -25.0 /   -56.5 /   +31.4  (49 weeks)
+    2025:   +79.6 /   +53.3 /   +26.4  (52 weeks)
+    2026:    +5.9 /   +11.8 /    -5.9  (46 weeks)
+  Deflated Sharpe on the excess over the universe short: P(real) = 0.06 (luck threshold Sharpe 1.29/yr for 25 tries)
