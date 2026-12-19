@@ -1,0 +1,436 @@
+904 coins, 1096 days (2023-12-01 - 2026-11-30); universe median 309; 89 features; built in 14s
+P1 = Dec 2023-Dec 2024 (discovery), P2 = 2025 (validation), P3 = 2026 (holdout).
+
+PART 1  Rank IC screen: 267 feature x horizon tests. Benjamini-Hochberg (10% FDR) on P1 keeps 141.
+PASS (|t|>=2 same sign in P1, P2 and P2 one day late): 77. Under pure chance ~0.2 would pass.
+IC < 0 = high values fall more (good to short high); IC > 0 = short LOW values.
+feature                         h   P1 IC      t   P2 IC      t P2 late t |   P3 IC      t P3 late t
+MAX hour 7d                     1  -0.075  -7.29  -0.086 -10.54     -9.85 |  -0.064 -10.68     -9.11
+idio vol 28d                    1  -0.077  -7.00  -0.092 -10.52    -10.11 |  -0.057  -7.68     -7.19
+realized skew 7d                1  -0.057  -8.67  -0.053  -9.92     -7.46 |  -0.035  -6.34     -4.07
+upside semivol 7d               1  -0.090  -7.23  -0.099  -9.84     -9.09 |  -0.070 -10.56     -9.17
+MAX day 28d                     1  -0.064  -6.26  -0.072  -9.74     -9.18 |  -0.051  -7.94     -7.20
+MAX avg top3 28d                1  -0.069  -6.27  -0.079  -9.49     -8.95 |  -0.054  -8.12     -7.40
+Parkinson vol 7d                1  -0.087  -6.52  -0.100  -9.42     -8.99 |  -0.071 -10.13     -9.23
+realized vol 7d (hourly)        1  -0.086  -6.47  -0.098  -9.13     -8.66 |  -0.069 -10.09     -9.06
+vol 28d                         1  -0.070  -5.50  -0.088  -8.98     -8.61 |  -0.057  -8.30     -7.87
+above 28d low                   1  -0.067  -8.51  -0.062  -8.30     -6.38 |  -0.050  -6.92     -4.76
+vol 7d                          1  -0.059  -5.26  -0.082  -8.28     -7.47 |  -0.061  -9.36     -8.69
+day range                       1  -0.070  -5.92  -0.080  -8.06     -7.63 |  -0.077 -10.89     -8.97
+price-volume corr 28d           1  -0.046  -6.68  -0.051  -7.89     -7.18 |  -0.033  -4.77     -3.97
+volume variation 30d            1  -0.031  -4.75  -0.058  -7.64     -7.13 |  -0.042  -5.55     -4.97
+vol 90d                         1  -0.067  -4.96  -0.072  -7.37     -7.36 |  -0.061  -8.60     -8.32
+idio share of variance          1  -0.053  -8.10  -0.064  -7.22     -7.00 |  -0.034  -3.56     -3.11
+funding vol 28d                 1  -0.034  -5.70  -0.040  -7.17     -6.91 |  -0.037  -5.72     -5.18
+volume 30d / 90d                1  -0.029  -4.46  -0.035  -6.61     -6.16 |  -0.012  -2.01     -1.28
+skew 28d                        1  -0.033  -4.76  -0.037  -6.61     -6.16 |  -0.026  -4.74     -4.03
+abs return per volume 1d        1  -0.025  -2.83  -0.043  -5.40     -5.09 |  -0.048  -7.20     -6.32
+signed volume 7d                1  -0.036  -6.26  -0.027  -5.24     -2.75 |  -0.016  -2.66     -1.43
+volume 7d / 30d                 1  -0.024  -3.58  -0.022  -4.13     -2.97 |  -0.016  -2.66     -1.29
+volume share change 7d          1  -0.023  -3.44  -0.022  -4.00     -2.79 |  -0.015  -2.53     -1.15
+kurt 28d                        1  -0.017  -2.79  -0.023  -3.95     -3.64 |  -0.020  -3.48     -3.21
+ret 28d / vol                   1  -0.037  -4.84  -0.027  -3.40     -2.31 |  -0.019  -2.46     -1.30
+log dollar volume 30d           1  -0.039  -4.61  -0.018  -3.20     -2.88 |  -0.000  -0.03     +0.28
+funding 1d                      1  -0.018  -3.22  -0.014  -2.92     -2.18 |  -0.000  -0.08     -1.71
+hourly autocorr 7d              1  -0.021  -3.65  -0.012  -2.44     -3.11 |  -0.017  -3.32     -1.96
+days since 28d high             1  +0.029  +4.46  +0.019  +3.28     +2.98 |  +0.016  +2.47     +1.19
+max drawdown 28d                1  +0.034  +2.62  +0.059  +5.37     +5.57 |  +0.045  +6.53     +6.80
+MIN day 28d                     1  +0.042  +3.61  +0.067  +6.73     +6.76 |  +0.044  +6.60     +6.67
+corr with BTC 28d               1  +0.056  +8.98  +0.065  +7.29     +7.04 |  +0.039  +3.94     +3.44
+log age                         1  +0.044  +4.70  +0.061  +7.79     +7.83 |  +0.006  +0.56     +0.55
+downside semivol share 7d       1  +0.064  +9.25  +0.055  +9.46     +6.44 |  +0.039  +6.17     +3.93
+MAX hour 7d                     3  -0.073  -4.06  -0.108  -8.27     -7.02 |  -0.074  -7.09     -7.14
+upside semivol 7d               3  -0.090  -4.09  -0.120  -7.58     -6.05 |  -0.082  -7.17     -7.29
+idio vol 28d                    3  -0.085  -4.47  -0.109  -7.56     -6.57 |  -0.071  -5.54     -5.94
+Parkinson vol 7d                3  -0.092  -4.00  -0.123  -7.36     -6.07 |  -0.085  -7.35     -7.30
+realized vol 7d (hourly)        3  -0.088  -3.82  -0.121  -7.16     -5.87 |  -0.083  -7.18     -6.94
+MAX day 28d                     3  -0.067  -3.70  -0.083  -6.80     -5.81 |  -0.061  -5.24     -5.25
+MAX avg top3 28d                3  -0.073  -3.72  -0.092  -6.70     -5.61 |  -0.066  -5.50     -5.63
+vol 28d                         3  -0.075  -3.38  -0.109  -6.65     -5.65 |  -0.072  -5.93     -6.44
+realized skew 7d                3  -0.056  -4.72  -0.054  -6.39     -5.03 |  -0.033  -3.42     -3.83
+day range                       3  -0.068  -3.36  -0.106  -6.39     -5.10 |  -0.087  -7.24     -7.05
+vol 7d                          3  -0.056  -2.89  -0.099  -5.87     -5.08 |  -0.072  -6.57     -6.74
+vol 90d                         3  -0.073  -2.96  -0.088  -5.29     -4.69 |  -0.077  -6.11     -6.89
+volume variation 30d            3  -0.028  -2.65  -0.059  -4.69     -4.32 |  -0.045  -3.47     -3.18
+volume 30d / 90d                3  -0.035  -3.30  -0.041  -4.67     -4.29 |  -0.012  -1.10     -0.71
+idio share of variance          3  -0.069  -5.92  -0.067  -4.44     -4.66 |  -0.037  -2.37     -2.00
+above 28d low                   3  -0.065  -4.82  -0.051  -4.23     -2.82 |  -0.048  -4.05     -3.44
+price-volume corr 28d           3  -0.038  -2.92  -0.047  -4.14     -3.84 |  -0.036  -3.05     -2.41
+funding vol 28d                 3  -0.041  -3.65  -0.035  -3.60     -3.56 |  -0.047  -4.18     -3.86
+skew 28d                        3  -0.032  -2.43  -0.034  -3.54     -3.93 |  -0.031  -3.19     -2.35
+funding 1d                      3  -0.028  -2.89  -0.020  -2.36     -2.23 |  -0.014  -1.44     -1.52
+corr with BTC 28d               3  +0.070  +6.45  +0.069  +4.54     +4.63 |  +0.040  +2.43     +2.06
+log age                         3  +0.050  +2.98  +0.072  +5.08     +5.31 |  +0.007  +0.42     +0.73
+downside semivol share 7d       3  +0.061  +5.02  +0.050  +5.39     +3.94 |  +0.034  +3.15     +3.68
+MIN day 28d                     3  +0.046  +2.17  +0.093  +5.52     +4.78 |  +0.054  +4.76     +5.85
+idio vol 28d                    7  -0.107  -4.13  -0.128  -5.78     -6.19 |  -0.095  -5.35     -5.05
+MAX hour 7d                     7  -0.082  -3.42  -0.117  -5.35     -5.36 |  -0.097  -6.21     -5.66
+Parkinson vol 7d                7  -0.108  -3.43  -0.138  -5.19     -5.30 |  -0.102  -6.15     -5.88
+upside semivol 7d               7  -0.096  -3.30  -0.129  -4.94     -5.12 |  -0.101  -6.17     -5.55
+realized vol 7d (hourly)        7  -0.099  -3.14  -0.135  -4.93     -5.05 |  -0.100  -5.88     -5.51
+vol 28d                         7  -0.092  -3.08  -0.127  -4.89     -5.38 |  -0.095  -5.21     -4.84
+MAX avg top3 28d                7  -0.087  -3.47  -0.104  -4.77     -5.74 |  -0.084  -4.79     -4.08
+MAX day 28d                     7  -0.087  -3.86  -0.093  -4.58     -5.69 |  -0.079  -4.63     -4.05
+vol 7d                          7  -0.058  -2.06  -0.108  -3.98     -4.07 |  -0.082  -4.86     -4.96
+idio share of variance          7  -0.088  -4.88  -0.086  -3.93     -4.13 |  -0.041  -1.90     -1.77
+vol 90d                         7  -0.096  -2.82  -0.100  -3.85     -4.41 |  -0.107  -6.09     -6.25
+volume 30d / 90d                7  -0.036  -2.27  -0.052  -3.75     -3.49 |  -0.004  -0.27     -0.13
+realized skew 7d                7  -0.045  -3.11  -0.054  -3.68     -2.76 |  -0.044  -3.09     -3.06
+price-volume corr 28d           7  -0.051  -2.66  -0.058  -3.37     -3.91 |  -0.026  -1.49     -1.35
+skew 28d                        7  -0.041  -2.48  -0.042  -2.93     -2.97 |  -0.023  -1.52     -1.21
+funding vol 28d                 7  -0.054  -3.27  -0.039  -2.66     -3.03 |  -0.051  -3.37     -2.97
+MIN day 28d                     7  +0.061  +2.01  +0.102  +3.81     +4.09 |  +0.083  +4.82     +5.30
+corr with BTC 28d               7  +0.088  +5.00  +0.087  +3.86     +4.23 |  +0.043  +1.95     +1.78
+log age                         7  +0.069  +3.23  +0.088  +4.28     +4.02 |  +0.033  +1.25     +0.82
+(all tests: research/quant_deep_ic.csv)
+
+PART 2  Short books for each passing feature (worst 10%, rebalanced every h days, 0.075%/side + funding). Excess = book - whole-universe short with the same weighting.
+        ew = equal weight, iv = inverse-volatility weight, vn = volatility-neutral signal (+ iv weight). 'late' = picks one day old.
+  whole-universe short: ew/7d: P1 -7% P2 +62% P3 +2%  iv/7d: P1 -10% P2 +68% P3 +16%
+  ret 28d / vol (h=1, short HIGH values)
+    ew: P1    -20% ex   -12 t-0.4 late   -14 | P2     -6% ex   -69 t-1.7 late   -45 | P3   -149% ex  -152 t-2.5 late  -180
+    iv: P1    -10% ex    +0 t+0.0 late    +2 | P2     +9% ex   -65 t-1.8 late   -57 | P3   -112% ex  -126 t-2.9 late  -133
+    vn: P1    -28% ex   -17 t-0.5 late   -12 | P2    +20% ex   -54 t-1.5 late   -42 | P3    -69% ex   -83 t-2.6 late   -81
+  above 28d low (h=1, short HIGH values)
+    ew: P1     -3% ex    +4 t+0.1 late   -23 | P2    -51% ex  -115 t-2.1 late  -108 | P3    -98% ex  -101 t-1.5 late  -136
+    iv: P1    -10% ex    +0 t+0.0 late   -33 | P2    -44% ex  -119 t-2.3 late  -111 | P3   -114% ex  -129 t-1.9 late  -153
+    vn: P1     -4% ex    +7 t+0.2 late   +10 | P2    +21% ex   -54 t-1.8 late   -32 | P3    -60% ex   -74 t-2.2 late   -74
+  above 28d low (h=3, short HIGH values)
+    ew: P1     -7% ex    +0 t+0.0 late   -10 | P2    -42% ex  -107 t-1.2 late  -113 | P3    -60% ex   -65 t-0.6 late  -129
+    iv: P1    -20% ex    -9 t-0.1 late   -16 | P2    -47% ex  -110 t-1.3 late  -112 | P3    -55% ex   -72 t-0.6 late  -121
+    vn: P1     +2% ex   +12 t+0.3 late    -1 | P2    +31% ex   -32 t-0.6 late   -48 | P3    -23% ex   -40 t-0.7 late   -56
+  days since 28d high (h=1, short LOW values)
+    ew: P1     +1% ex    +8 t+0.3 late    -5 | P2    -26% ex   -89 t-2.2 late   -52 | P3    -91% ex   -93 t-1.7 late   -85
+    iv: P1    -18% ex    -8 t-0.3 late    -5 | P2    +14% ex   -61 t-1.8 late   -42 | P3    -37% ex   -52 t-1.3 late   -63
+    vn: P1     +4% ex   +14 t+0.5 late   -43 | P2    +30% ex   -44 t-1.3 late   -34 | P3    -35% ex   -49 t-1.5 late   -60
+  max drawdown 28d (h=1, short LOW values)
+    ew: P1     +4% ex   +11 t+0.3 late    -1 | P2     +7% ex   -56 t-1.1 late   -63 | P3    -10% ex   -12 t-0.2 late   +31
+    iv: P1     +1% ex   +12 t+0.3 late    -0 | P2     +2% ex   -72 t-1.5 late   -80 | P3    +28% ex   +13 t+0.3 late   +41
+    vn: P1     +3% ex   +13 t+0.6 late   +22 | P2    +35% ex   -39 t-1.8 late   -27 | P3    +38% ex   +24 t+1.0 late   +13
+  vol 7d (h=1, short HIGH values)
+    ew: P1    -23% ex   -16 t-0.4 late   -27 | P2    -78% ex  -141 t-2.3 late   -78 | P3    -66% ex   -68 t-1.0 late   -63
+    iv: P1    -22% ex   -12 t-0.3 late   -23 | P2    -62% ex  -137 t-2.4 late   -79 | P3    -69% ex   -83 t-1.3 late   -52
+    vn: P1    -59% ex   -48 t-2.2 late   -52 | P2    +60% ex   -15 t-0.7 late   -25 | P3    -18% ex   -33 t-1.2 late    -3
+  vol 7d (h=3, short HIGH values)
+    ew: P1    -19% ex   -12 t-0.2 late   -31 | P2     -4% ex   -68 t-0.7 late   -62 | P3    -21% ex   -26 t-0.2 late   -63
+    iv: P1    -23% ex   -13 t-0.2 late   -32 | P2     -4% ex   -67 t-0.7 late   -55 | P3     +2% ex   -15 t-0.1 late   -54
+    vn: P1    -51% ex   -40 t-1.1 late   -16 | P2    +65% ex    +3 t+0.1 late    +1 | P3    +17% ex    +1 t+0.0 late    +6
+  vol 7d (h=7, short HIGH values)
+    ew: P1    -22% ex   -16 t-0.2 late    +8 | P2     +4% ex   -57 t-0.4 late   -33 | P3   -104% ex  -106 t-0.6 late  -102
+    iv: P1    -25% ex   -15 t-0.2 late   +13 | P2     +1% ex   -67 t-0.5 late   -43 | P3    -85% ex  -102 t-0.6 late  -100
+    vn: P1    -12% ex    -2 t-0.0 late    +3 | P2    +57% ex   -11 t-0.2 late   -27 | P3     -3% ex   -20 t-0.3 late    -3
+  vol 28d (h=1, short HIGH values)
+    ew: P1     +2% ex    +9 t+0.2 late   +12 | P2     +2% ex   -61 t-1.1 late   -56 | P3   -106% ex  -108 t-1.6 late   -85
+    iv: P1     +1% ex   +12 t+0.3 late   +17 | P2     +1% ex   -73 t-1.3 late   -73 | P3   -118% ex  -132 t-2.0 late   -92
+    vn: P1    -25% ex   -14 t-0.4 late   -69 | P2    +22% ex   -52 t-1.2 late   -53 | P3    -54% ex   -69 t-1.7 late   -56
+  vol 28d (h=3, short HIGH values)
+    ew: P1    +12% ex   +19 t+0.3 late   +14 | P2    +39% ex   -26 t-0.3 late   -27 | P3    -90% ex   -95 t-0.8 late   -66
+    iv: P1    +11% ex   +21 t+0.3 late   +15 | P2    +23% ex   -39 t-0.4 late   -41 | P3    -94% ex  -110 t-1.0 late   -72
+    vn: P1    -48% ex   -38 t-0.7 late   -25 | P2     -1% ex   -64 t-0.9 late    +5 | P3    -43% ex   -59 t-0.8 late   -51
+  vol 28d (h=7, short HIGH values)
+    ew: P1    +23% ex   +30 t+0.3 late   +34 | P2    +22% ex   -39 t-0.3 late   -33 | P3    -98% ex  -100 t-0.6 late   -88
+    iv: P1    +25% ex   +35 t+0.3 late   +39 | P2     +6% ex   -62 t-0.4 late   -54 | P3    -74% ex   -90 t-0.6 late   -86
+    vn: P1    -19% ex    -9 t-0.1 late    -9 | P2    +69% ex    +1 t+0.0 late   -28 | P3     -9% ex   -25 t-0.2 late   -33
+  vol 90d (h=1, short HIGH values)
+    ew: P1    -11% ex    -3 t-0.1 late   -11 | P2    -42% ex  -105 t-2.2 late   -82 | P3    -31% ex   -33 t-0.5 late   -41
+    iv: P1    -15% ex    -4 t-0.1 late    -9 | P2    -22% ex   -97 t-2.4 late   -76 | P3     +0% ex   -14 t-0.3 late   -14
+    vn: P1    -11% ex    -0 t-0.0 late    +1 | P2    +81% ex    +6 t+0.3 late    +9 | P3    +46% ex   +32 t+1.4 late   +30
+  vol 90d (h=3, short HIGH values)
+    ew: P1    -19% ex   -12 t-0.2 late   -21 | P2    -26% ex   -91 t-1.1 late   -93 | P3    -22% ex   -26 t-0.2 late   -27
+    iv: P1    -21% ex   -11 t-0.2 late   -23 | P2    -34% ex   -97 t-1.4 late   -92 | P3    +16% ex    -0 t-0.0 late    +9
+    vn: P1     -6% ex    +4 t+0.1 late   +18 | P2    +79% ex   +17 t+0.5 late    +3 | P3    +49% ex   +32 t+0.8 late   +35
+  vol 90d (h=7, short HIGH values)
+    ew: P1    -15% ex    -8 t-0.1 late   -19 | P2    -30% ex   -91 t-0.7 late   -66 | P3    -30% ex   -32 t-0.2 late    -7
+    iv: P1    -17% ex    -7 t-0.1 late   -17 | P2    -23% ex   -91 t-0.8 late   -68 | P3    +52% ex   +35 t+0.2 late   +42
+    vn: P1     -6% ex    +3 t+0.1 late    +2 | P2    +67% ex    -1 t-0.0 late    +6 | P3    +69% ex   +53 t+0.8 late   +47
+  idio vol 28d (h=1, short HIGH values)
+    ew: P1     +6% ex   +14 t+0.4 late    +5 | P2     +5% ex   -59 t-1.0 late   -60 | P3    -97% ex  -100 t-1.5 late   -90
+    iv: P1     +7% ex   +18 t+0.5 late   +11 | P2     +2% ex   -73 t-1.3 late   -77 | P3   -106% ex  -120 t-1.8 late   -96
+    vn: P1    -10% ex    +0 t+0.0 late    -4 | P2    +69% ex    -5 t-0.2 late   -12 | P3    +37% ex   +23 t+1.2 late    -0
+  idio vol 28d (h=3, short HIGH values)
+    ew: P1     +6% ex   +13 t+0.2 late   +16 | P2    +26% ex   -38 t-0.4 late   -45 | P3    -97% ex  -102 t-0.9 late   -89
+    iv: P1     +5% ex   +16 t+0.2 late   +18 | P2     +1% ex   -61 t-0.6 late   -66 | P3   -104% ex  -120 t-1.0 late  -103
+    vn: P1     -9% ex    +1 t+0.0 late   +16 | P2    +54% ex    -9 t-0.2 late    -6 | P3    +28% ex   +11 t+0.3 late    +3
+  idio vol 28d (h=7, short HIGH values)
+    ew: P1    +18% ex   +25 t+0.3 late   +34 | P2    +35% ex   -26 t-0.2 late   -26 | P3   -105% ex  -107 t-0.6 late   -96
+    iv: P1    +19% ex   +28 t+0.3 late   +38 | P2    +23% ex   -45 t-0.3 late   -42 | P3    -83% ex   -99 t-0.6 late   -94
+    vn: P1     -1% ex    +9 t+0.2 late   +14 | P2    +77% ex    +9 t+0.1 late    -0 | P3    +19% ex    +2 t+0.0 late    +5
+  idio share of variance (h=1, short HIGH values)
+    ew: P1    +19% ex   +26 t+1.0 late   +39 | P2     +1% ex   -62 t-1.3 late   -60 | P3    -92% ex   -94 t-2.3 late  -123
+    iv: P1    +11% ex   +21 t+0.8 late   +28 | P2    +32% ex   -42 t-1.0 late   -41 | P3    -65% ex   -80 t-2.5 late   -94
+    vn: P1     -8% ex    +2 t+0.1 late   +18 | P2    +55% ex   -19 t-0.5 late    -9 | P3    -12% ex   -26 t-1.0 late   -40
+  idio share of variance (h=3, short HIGH values)
+    ew: P1    +27% ex   +34 t+0.8 late   +50 | P2    -14% ex   -79 t-0.9 late   -66 | P3    -86% ex   -90 t-1.2 late  -123
+    iv: P1    +13% ex   +23 t+0.5 late   +38 | P2     -8% ex   -71 t-0.9 late   -60 | P3    -42% ex   -59 t-1.0 late   -78
+    vn: P1     +0% ex   +10 t+0.2 late   +29 | P2    +37% ex   -26 t-0.4 late    -8 | P3     +3% ex   -14 t-0.3 late   -21
+  idio share of variance (h=7, short HIGH values)
+    ew: P1    +45% ex   +52 t+0.8 late   +47 | P2    +51% ex   -11 t-0.1 late   -24 | P3   -102% ex  -104 t-1.0 late  -102
+    iv: P1    +28% ex   +38 t+0.6 late   +38 | P2    +39% ex   -28 t-0.3 late   -35 | P3    -56% ex   -72 t-0.9 late   -72
+    vn: P1     +3% ex   +13 t+0.2 late   +16 | P2    +77% ex    +9 t+0.1 late    -2 | P3     +8% ex    -8 t-0.1 late    -7
+  MAX day 28d (h=1, short HIGH values)
+    ew: P1    -12% ex    -4 t-0.1 late    +1 | P2    +30% ex   -33 t-0.6 late    -9 | P3    -73% ex   -75 t-1.2 late   -74
+    iv: P1    -14% ex    -3 t-0.1 late    +6 | P2    +49% ex   -26 t-0.6 late   -13 | P3    -74% ex   -88 t-1.4 late   -90
+    vn: P1    -23% ex   -12 t-0.7 late   -23 | P2    +58% ex   -16 t-0.8 late   -28 | P3     +2% ex   -12 t-0.6 late    +8
+  MAX day 28d (h=3, short HIGH values)
+    ew: P1     -8% ex    -0 t-0.0 late    -3 | P2    +73% ex    +9 t+0.1 late    +5 | P3    -78% ex   -83 t-0.8 late  -107
+    iv: P1    -11% ex    -1 t-0.0 late    -6 | P2    +73% ex   +10 t+0.1 late    +6 | P3    -77% ex   -94 t-0.9 late  -118
+    vn: P1    -25% ex   -14 t-0.4 late   -18 | P2    +48% ex   -14 t-0.4 late   -22 | P3     +8% ex    -8 t-0.2 late    +7
+  MAX day 28d (h=7, short HIGH values)
+    ew: P1     +3% ex   +10 t+0.1 late   +15 | P2    +38% ex   -24 t-0.2 late   +13 | P3   -113% ex  -115 t-0.7 late  -100
+    iv: P1     -1% ex    +9 t+0.1 late   +14 | P2    +33% ex   -35 t-0.3 late    +1 | P3    -93% ex  -109 t-0.7 late  -119
+    vn: P1    -19% ex    -9 t-0.2 late   -18 | P2    +53% ex   -15 t-0.3 late   -12 | P3    -11% ex   -27 t-0.5 late    -3
+  MIN day 28d (h=1, short LOW values)
+    ew: P1    +34% ex   +42 t+1.3 late   +30 | P2    -14% ex   -77 t-1.3 late   -74 | P3    -76% ex   -79 t-1.3 late   -68
+    iv: P1    +34% ex   +45 t+1.4 late   +36 | P2    -10% ex   -84 t-1.6 late   -82 | P3    -60% ex   -75 t-1.4 late   -60
+    vn: P1     -7% ex    +4 t+0.2 late    +9 | P2    +91% ex   +17 t+0.7 late   +17 | P3    +36% ex   +22 t+1.1 late   +35
+  MIN day 28d (h=3, short LOW values)
+    ew: P1    +32% ex   +40 t+0.7 late   +26 | P2     +3% ex   -61 t-0.6 late   -76 | P3    -56% ex   -61 t-0.6 late   -56
+    iv: P1    +30% ex   +41 t+0.8 late   +26 | P2     -3% ex   -65 t-0.7 late   -83 | P3    -45% ex   -62 t-0.7 late   -51
+    vn: P1     -9% ex    +1 t+0.0 late    +5 | P2    +92% ex   +30 t+0.7 late    +9 | P3    +36% ex   +19 t+0.6 late   +13
+  MIN day 28d (h=7, short LOW values)
+    ew: P1    +17% ex   +24 t+0.3 late   +23 | P2    -11% ex   -72 t-0.5 late   -72 | P3    -66% ex   -68 t-0.4 late   -54
+    iv: P1    +16% ex   +26 t+0.3 late   +26 | P2    -25% ex   -93 t-0.6 late   -87 | P3    -42% ex   -58 t-0.4 late   -24
+    vn: P1    -14% ex    -4 t-0.1 late    -0 | P2    +58% ex   -10 t-0.2 late    -2 | P3    +53% ex   +37 t+0.7 late   +37
+  MAX avg top3 28d (h=1, short HIGH values)
+    ew: P1     -1% ex    +7 t+0.2 late    +8 | P2     +1% ex   -63 t-1.1 late   -41 | P3    -61% ex   -64 t-0.9 late   -49
+    iv: P1     +0% ex   +11 t+0.3 late    +7 | P2     +8% ex   -67 t-1.3 late   -55 | P3    -55% ex   -70 t-1.0 late   -41
+    vn: P1    -19% ex    -9 t-0.4 late   -31 | P2    +73% ex    -1 t-0.1 late    -8 | P3     -2% ex   -16 t-0.7 late   -19
+  MAX avg top3 28d (h=3, short HIGH values)
+    ew: P1     +4% ex   +12 t+0.2 late   +11 | P2    +48% ex   -17 t-0.2 late   -25 | P3    -43% ex   -47 t-0.4 late   -79
+    iv: P1     +3% ex   +14 t+0.2 late   +11 | P2    +41% ex   -22 t-0.2 late   -23 | P3    -24% ex   -41 t-0.4 late   -79
+    vn: P1    -28% ex   -18 t-0.5 late   -16 | P2    +60% ex    -3 t-0.1 late    +1 | P3     -8% ex   -25 t-0.6 late    -6
+  MAX avg top3 28d (h=7, short HIGH values)
+    ew: P1     +4% ex   +11 t+0.1 late   +15 | P2    +18% ex   -44 t-0.3 late    -1 | P3    -86% ex   -88 t-0.5 late   -59
+    iv: P1     +1% ex   +11 t+0.1 late   +15 | P2     +6% ex   -62 t-0.5 late   -14 | P3    -50% ex   -67 t-0.4 late   -52
+    vn: P1    -39% ex   -29 t-0.5 late   -34 | P2    +66% ex    -2 t-0.0 late   -13 | P3    +10% ex    -6 t-0.1 late   -15
+  skew 28d (h=1, short HIGH values)
+    ew: P1     -9% ex    -1 t-0.1 late    -4 | P2    +81% ex   +18 t+0.4 late   +18 | P3    -40% ex   -42 t-0.8 late   -56
+    iv: P1    -12% ex    -2 t-0.1 late   -15 | P2    +83% ex    +9 t+0.3 late    -7 | P3    -22% ex   -36 t-0.8 late   -46
+    vn: P1     -8% ex    +3 t+0.1 late   -17 | P2    +57% ex   -18 t-0.6 late   -33 | P3     -3% ex   -17 t-0.8 late   -13
+  skew 28d (h=3, short HIGH values)
+    ew: P1     -4% ex    +3 t+0.1 late    -6 | P2    +87% ex   +22 t+0.3 late   +25 | P3    -29% ex   -34 t-0.4 late   -28
+    iv: P1    -19% ex    -9 t-0.2 late   -27 | P2    +70% ex    +8 t+0.1 late    +4 | P3    -23% ex   -40 t-0.6 late   -17
+    vn: P1    -23% ex   -13 t-0.3 late   -18 | P2    +52% ex   -11 t-0.2 late   -24 | P3    +12% ex    -5 t-0.1 late   +10
+  skew 28d (h=7, short HIGH values)
+    ew: P1    -14% ex    -7 t-0.1 late    +0 | P2    +58% ex    -4 t-0.0 late    +5 | P3    -64% ex   -66 t-0.6 late   -41
+    iv: P1    -28% ex   -19 t-0.3 late   -11 | P2    +29% ex   -39 t-0.5 late   -22 | P3    -17% ex   -33 t-0.3 late   -44
+    vn: P1    -24% ex   -15 t-0.2 late   -23 | P2    +38% ex   -30 t-0.4 late   -33 | P3    +23% ex    +7 t+0.1 late    +3
+  kurt 28d (h=1, short HIGH values)
+    ew: P1     +9% ex   +16 t+0.7 late   -12 | P2    +84% ex   +20 t+0.5 late   +12 | P3    -31% ex   -34 t-0.8 late   -36
+    iv: P1    -14% ex    -4 t-0.2 late   -28 | P2    +78% ex    +3 t+0.1 late    -8 | P3    -24% ex   -38 t-1.0 late   -39
+    vn: P1    -23% ex   -13 t-0.5 late   -23 | P2    +53% ex   -22 t-0.8 late   -12 | P3     -2% ex   -17 t-0.8 late   -16
+  realized vol 7d (hourly) (h=1, short HIGH values)
+    ew: P1    -32% ex   -25 t-0.5 late   -25 | P2    -43% ex  -106 t-1.6 late   -91 | P3    -96% ex   -98 t-1.3 late  -122
+    iv: P1    -33% ex   -23 t-0.5 late   -24 | P2    -14% ex   -88 t-1.4 late   -85 | P3    -80% ex   -95 t-1.3 late  -141
+    vn: P1    -23% ex   -13 t-0.6 late   -15 | P2    +65% ex   -10 t-0.4 late    -7 | P3     +9% ex    -5 t-0.2 late   -29
+  realized vol 7d (hourly) (h=3, short HIGH values)
+    ew: P1    -31% ex   -23 t-0.3 late   -13 | P2    -10% ex   -75 t-0.7 late   -69 | P3   -113% ex  -118 t-1.0 late  -134
+    iv: P1    -36% ex   -25 t-0.3 late   -16 | P2    -17% ex   -79 t-0.7 late   -76 | P3   -116% ex  -132 t-1.1 late  -153
+    vn: P1    -20% ex    -9 t-0.3 late    +1 | P2    +71% ex    +8 t+0.2 late    +4 | P3     +7% ex   -10 t-0.2 late    -5
+  realized vol 7d (hourly) (h=7, short HIGH values)
+    ew: P1    -25% ex   -18 t-0.2 late    +6 | P2    -42% ex  -104 t-0.6 late   -94 | P3   -123% ex  -125 t-0.7 late  -100
+    iv: P1    -31% ex   -21 t-0.2 late    +6 | P2    -49% ex  -117 t-0.7 late  -115 | P3    -92% ex  -108 t-0.7 late   -85
+    vn: P1    -28% ex   -19 t-0.3 late    -0 | P2    +77% ex    +9 t+0.2 late   +12 | P3    +12% ex    -4 t-0.1 late    +3
+  downside semivol share 7d (h=1, short LOW values)
+    ew: P1    +48% ex   +55 t+1.8 late    +4 | P2    +37% ex   -26 t-0.6 late   -29 | P3    -73% ex   -76 t-1.3 late  -104
+    iv: P1    +35% ex   +46 t+1.6 late   -11 | P2    +45% ex   -30 t-0.8 late   -34 | P3    -52% ex   -66 t-1.6 late   -98
+    vn: P1     -9% ex    +1 t+0.1 late   -26 | P2    +39% ex   -36 t-1.2 late   -17 | P3    -34% ex   -48 t-1.5 late   -62
+  downside semivol share 7d (h=3, short LOW values)
+    ew: P1    +26% ex   +34 t+0.6 late    -6 | P2    +50% ex   -15 t-0.2 late   -25 | P3    -62% ex   -67 t-0.7 late   -93
+    iv: P1     +5% ex   +15 t+0.3 late    -5 | P2    +58% ex    -5 t-0.1 late   -20 | P3    -57% ex   -73 t-1.1 late   -99
+    vn: P1    -24% ex   -14 t-0.3 late   -14 | P2    +72% ex    +9 t+0.2 late   -12 | P3    -30% ex   -46 t-0.8 late   -66
+  upside semivol 7d (h=1, short HIGH values)
+    ew: P1    -16% ex    -8 t-0.2 late   -10 | P2    -15% ex   -78 t-1.2 late  -104 | P3   -110% ex  -113 t-1.5 late  -144
+    iv: P1    -16% ex    -5 t-0.1 late   -14 | P2     +8% ex   -66 t-1.1 late   -94 | P3    -95% ex  -109 t-1.5 late  -149
+    vn: P1    -23% ex   -13 t-0.6 late   -24 | P2    +74% ex    +0 t+0.0 late    -0 | P3     -1% ex   -16 t-0.5 late   -23
+  upside semivol 7d (h=3, short HIGH values)
+    ew: P1    -21% ex   -13 t-0.2 late   -11 | P2    +14% ex   -51 t-0.5 late   -80 | P3   -122% ex  -127 t-1.0 late  -122
+    iv: P1    -30% ex   -19 t-0.3 late   -14 | P2    +13% ex   -50 t-0.5 late   -89 | P3   -106% ex  -123 t-1.0 late  -128
+    vn: P1    -23% ex   -13 t-0.3 late    -1 | P2    +82% ex   +19 t+0.4 late   +24 | P3     +8% ex    -9 t-0.2 late   -21
+  upside semivol 7d (h=7, short HIGH values)
+    ew: P1     -2% ex    +5 t+0.0 late   +13 | P2    -32% ex   -93 t-0.6 late   -88 | P3   -118% ex  -120 t-0.7 late  -127
+    iv: P1    -10% ex    -0 t-0.0 late   +12 | P2    -25% ex   -93 t-0.6 late   -92 | P3    -95% ex  -112 t-0.7 late  -118
+    vn: P1    -31% ex   -21 t-0.4 late    -3 | P2    +96% ex   +28 t+0.6 late   +22 | P3    +29% ex   +13 t+0.2 late   +20
+  realized skew 7d (h=1, short HIGH values)
+    ew: P1    +32% ex   +39 t+1.5 late    +2 | P2    +40% ex   -23 t-0.6 late    +6 | P3    -81% ex   -84 t-1.6 late  -115
+    iv: P1    +13% ex   +24 t+0.9 late   -12 | P2    +47% ex   -27 t-0.8 late    -1 | P3    -44% ex   -58 t-1.6 late   -76
+    vn: P1    -27% ex   -16 t-0.7 late   -33 | P2    +52% ex   -22 t-0.8 late    +2 | P3    -16% ex   -31 t-1.1 late   -53
+  realized skew 7d (h=3, short HIGH values)
+    ew: P1    +13% ex   +21 t+0.5 late   +10 | P2    +73% ex    +9 t+0.1 late   +29 | P3    -68% ex   -72 t-0.8 late   -78
+    iv: P1    -11% ex    -1 t-0.0 late   +12 | P2    +74% ex   +11 t+0.2 late   +19 | P3    -24% ex   -41 t-0.7 late   -69
+    vn: P1    -36% ex   -25 t-0.6 late   -22 | P2    +81% ex   +18 t+0.4 late   +10 | P3    -14% ex   -31 t-0.7 late   -55
+  realized skew 7d (h=7, short HIGH values)
+    ew: P1    +14% ex   +21 t+0.3 late   +19 | P2    +60% ex    -2 t-0.0 late   +28 | P3    -33% ex   -35 t-0.3 late   -22
+    iv: P1    +12% ex   +22 t+0.4 late   +28 | P2    +62% ex    -6 t-0.1 late   +19 | P3     +2% ex   -15 t-0.2 late   -35
+    vn: P1    -10% ex    -1 t-0.0 late    +1 | P2    +69% ex    +1 t+0.0 late    +5 | P3     -2% ex   -18 t-0.3 late   -24
+  Parkinson vol 7d (h=1, short HIGH values)
+    ew: P1    -34% ex   -27 t-0.6 late   -11 | P2    -24% ex   -88 t-1.3 late   -75 | P3    -83% ex   -86 t-1.1 late  -101
+    iv: P1    -35% ex   -24 t-0.5 late   -10 | P2     -9% ex   -83 t-1.3 late   -71 | P3    -54% ex   -69 t-0.9 late   -97
+    vn: P1    -21% ex   -10 t-0.4 late   -13 | P2    +80% ex    +6 t+0.3 late    -6 | P3    +26% ex   +11 t+0.4 late   -10
+  Parkinson vol 7d (h=3, short HIGH values)
+    ew: P1    -13% ex    -5 t-0.1 late    +3 | P2     +3% ex   -62 t-0.6 late   -74 | P3    -80% ex   -85 t-0.7 late  -117
+    iv: P1    -17% ex    -7 t-0.1 late    +6 | P2     +3% ex   -60 t-0.6 late   -72 | P3    -62% ex   -78 t-0.6 late  -115
+    vn: P1    -22% ex   -11 t-0.3 late    +3 | P2    +64% ex    +1 t+0.0 late   +12 | P3    +15% ex    -2 t-0.0 late   +12
+  Parkinson vol 7d (h=7, short HIGH values)
+    ew: P1    -13% ex    -6 t-0.1 late   +13 | P2    -26% ex   -88 t-0.5 late   -66 | P3   -114% ex  -116 t-0.6 late  -115
+    iv: P1    -15% ex    -5 t-0.0 late   +12 | P2    -33% ex  -101 t-0.6 late   -78 | P3    -84% ex  -100 t-0.6 late  -100
+    vn: P1    -27% ex   -18 t-0.3 late    -9 | P2    +80% ex   +12 t+0.2 late    +0 | P3    +29% ex   +12 t+0.2 late    +8
+  day range (h=1, short HIGH values)
+    ew: P1    -22% ex   -15 t-0.4 late   -69 | P2    -75% ex  -139 t-2.3 late  -156 | P3    -72% ex   -74 t-1.0 late   -95
+    iv: P1    -19% ex    -8 t-0.2 late   -64 | P2    -75% ex  -149 t-2.9 late  -139 | P3    -84% ex   -98 t-1.3 late  -117
+    vn: P1    -57% ex   -46 t-2.1 late   -58 | P2    +34% ex   -41 t-1.7 late   -61 | P3    -41% ex   -55 t-1.8 late   -31
+  day range (h=3, short HIGH values)
+    ew: P1    -29% ex   -21 t-0.3 late   -26 | P2    -41% ex  -105 t-1.0 late  -106 | P3    -34% ex   -38 t-0.3 late   -59
+    iv: P1    -34% ex   -23 t-0.4 late   -31 | P2    -40% ex  -103 t-1.1 late   -97 | P3    -31% ex   -47 t-0.4 late   -72
+    vn: P1    -48% ex   -37 t-0.9 late   -27 | P2    +60% ex    -3 t-0.1 late   -22 | P3     -2% ex   -19 t-0.3 late   -10
+  MAX hour 7d (h=1, short HIGH values)
+    ew: P1     +8% ex   +16 t+0.4 late   -25 | P2    +33% ex   -31 t-0.5 late   -40 | P3   -126% ex  -128 t-1.7 late  -158
+    iv: P1     -2% ex    +9 t+0.3 late   -31 | P2    +57% ex   -17 t-0.4 late   -31 | P3    -85% ex  -100 t-1.6 late  -153
+    vn: P1     -2% ex    +9 t+0.5 late   -29 | P2    +70% ex    -4 t-0.2 late   +13 | P3     +1% ex   -13 t-0.5 late   -56
+  MAX hour 7d (h=3, short HIGH values)
+    ew: P1    -17% ex    -9 t-0.2 late   -25 | P2    +63% ex    -2 t-0.0 late   -24 | P3   -132% ex  -137 t-1.1 late  -136
+    iv: P1    -29% ex   -18 t-0.3 late   -25 | P2    +65% ex    +3 t+0.0 late    -9 | P3   -101% ex  -118 t-1.2 late  -135
+    vn: P1    -22% ex   -11 t-0.3 late   -17 | P2    +89% ex   +27 t+0.7 late   +37 | P3    -16% ex   -32 t-0.8 late   -41
+  MAX hour 7d (h=7, short HIGH values)
+    ew: P1    -18% ex   -12 t-0.1 late    +4 | P2    +31% ex   -30 t-0.2 late   -32 | P3   -145% ex  -147 t-0.8 late  -116
+    iv: P1    -32% ex   -22 t-0.3 late    +4 | P2    +30% ex   -38 t-0.3 late   -36 | P3   -119% ex  -135 t-0.9 late  -105
+    vn: P1     -6% ex    +3 t+0.1 late    +4 | P2   +101% ex   +33 t+0.7 late   +37 | P3    +13% ex    -4 t-0.1 late    -5
+  hourly autocorr 7d (h=1, short HIGH values)
+    ew: P1    +56% ex   +63 t+2.5 late    +2 | P2    +25% ex   -38 t-1.1 late   -14 | P3    -13% ex   -16 t-0.4 late    -2
+    iv: P1    +52% ex   +63 t+2.6 late    -2 | P2    +46% ex   -29 t-1.1 late   -18 | P3    -24% ex   -39 t-1.4 late   -24
+    vn: P1    +49% ex   +60 t+2.7 late    -4 | P2    +83% ex    +8 t+0.3 late    +5 | P3    -24% ex   -38 t-1.4 late   -35
+  log dollar volume 30d (h=1, short HIGH values)
+    ew: P1     -1% ex    +6 t+0.2 late    +5 | P2    +41% ex   -22 t-0.6 late   -14 | P3    +21% ex   +19 t+0.5 late   +24
+    iv: P1     -9% ex    +2 t+0.1 late    +2 | P2    +47% ex   -27 t-1.2 late   -27 | P3    +36% ex   +21 t+1.2 late   +19
+    vn: P1    -25% ex   -14 t-0.6 late   -18 | P2    +39% ex   -35 t-1.5 late   -33 | P3    +36% ex   +22 t+1.3 late   +23
+  volume 7d / 30d (h=1, short HIGH values)
+    ew: P1     -6% ex    +1 t+0.0 late   -18 | P2     +5% ex   -58 t-1.2 late   -16 | P3    -16% ex   -19 t-0.3 late   -48
+    iv: P1     -5% ex    +6 t+0.2 late   -13 | P2    +47% ex   -28 t-0.8 late   -13 | P3    -26% ex   -40 t-0.9 late   -70
+    vn: P1    -16% ex    -5 t-0.2 late   -12 | P2    +25% ex   -49 t-1.3 late   -38 | P3    -32% ex   -46 t-0.9 late   -45
+  volume 30d / 90d (h=1, short HIGH values)
+    ew: P1     +4% ex   +12 t+0.4 late    +4 | P2    +78% ex   +15 t+0.3 late   +26 | P3    -53% ex   -56 t-1.1 late   -55
+    iv: P1     +0% ex   +11 t+0.4 late    +9 | P2   +102% ex   +27 t+0.8 late   +26 | P3     +0% ex   -14 t-0.4 late   -16
+    vn: P1     +3% ex   +14 t+0.7 late    +3 | P2    +48% ex   -26 t-1.0 late   -29 | P3     -2% ex   -16 t-0.6 late   -16
+  volume 30d / 90d (h=3, short HIGH values)
+    ew: P1     +7% ex   +15 t+0.3 late    +5 | P2    +86% ex   +22 t+0.3 late   +35 | P3    -76% ex   -81 t-1.0 late   -65
+    iv: P1     -1% ex   +10 t+0.2 late    +5 | P2   +109% ex   +46 t+0.7 late   +48 | P3    -18% ex   -34 t-0.5 late   -29
+    vn: P1     -4% ex    +6 t+0.2 late    -5 | P2    +53% ex   -10 t-0.2 late    -4 | P3    -10% ex   -27 t-0.6 late   -19
+  volume 30d / 90d (h=7, short HIGH values)
+    ew: P1     -5% ex    +1 t+0.0 late   +12 | P2    +70% ex    +8 t+0.1 late   +13 | P3    -46% ex   -48 t-0.4 late   -43
+    iv: P1    -16% ex    -6 t-0.1 late    +2 | P2    +82% ex   +14 t+0.1 late    +4 | P3     +0% ex   -16 t-0.2 late   -14
+    vn: P1    -16% ex    -7 t-0.1 late    -8 | P2    +39% ex   -29 t-0.4 late   -22 | P3     +0% ex   -16 t-0.2 late    -7
+  volume variation 30d (h=1, short HIGH values)
+    ew: P1    +20% ex   +27 t+1.0 late    +2 | P2    +24% ex   -39 t-0.9 late    -2 | P3    -40% ex   -43 t-0.9 late   -61
+    iv: P1    +15% ex   +26 t+1.0 late    +3 | P2    +55% ex   -19 t-0.6 late    -4 | P3     -9% ex   -23 t-0.6 late   -46
+    vn: P1    -12% ex    -1 t-0.1 late   -15 | P2    +72% ex    -2 t-0.1 late    +1 | P3    +18% ex    +4 t+0.2 late    -6
+  volume variation 30d (h=3, short HIGH values)
+    ew: P1    -10% ex    -3 t-0.1 late    -9 | P2    +53% ex   -12 t-0.2 late   +19 | P3    -22% ex   -27 t-0.4 late   -44
+    iv: P1    -19% ex    -8 t-0.2 late    -9 | P2    +51% ex   -12 t-0.2 late    +2 | P3    +14% ex    -3 t-0.0 late   -12
+    vn: P1    -27% ex   -17 t-0.5 late   -16 | P2    +68% ex    +6 t+0.1 late    +5 | P3    +23% ex    +6 t+0.2 late    +6
+  price-volume corr 28d (h=1, short HIGH values)
+    ew: P1    -33% ex   -26 t-0.9 late   -35 | P2    +35% ex   -29 t-0.7 late   -19 | P3    -27% ex   -29 t-0.5 late   -32
+    iv: P1    -22% ex   -11 t-0.4 late   -24 | P2    +62% ex   -12 t-0.4 late   -15 | P3    -34% ex   -49 t-1.2 late   -35
+    vn: P1    -27% ex   -16 t-0.7 late   -34 | P2    +58% ex   -16 t-0.6 late   -11 | P3     -8% ex   -22 t-0.8 late    +3
+  price-volume corr 28d (h=3, short HIGH values)
+    ew: P1    -29% ex   -22 t-0.4 late   -32 | P2    +43% ex   -22 t-0.3 late    -5 | P3     +7% ex    +2 t+0.0 late   -25
+    iv: P1    -28% ex   -17 t-0.3 late   -23 | P2    +43% ex   -19 t-0.3 late    -4 | P3     +5% ex   -12 t-0.2 late   -12
+    vn: P1    -27% ex   -16 t-0.4 late   -20 | P2    +50% ex   -13 t-0.3 late    -9 | P3    +24% ex    +7 t+0.2 late   +14
+  price-volume corr 28d (h=7, short HIGH values)
+    ew: P1    -29% ex   -22 t-0.3 late   -20 | P2    +33% ex   -29 t-0.3 late   -25 | P3    -11% ex   -13 t-0.1 late   -25
+    iv: P1    -28% ex   -18 t-0.2 late   -19 | P2    +34% ex   -33 t-0.4 late   -24 | P3    +18% ex    +2 t+0.0 late   -28
+    vn: P1    -37% ex   -27 t-0.4 late   -24 | P2    +51% ex   -17 t-0.2 late    -5 | P3    +39% ex   +22 t+0.4 late    -9
+  signed volume 7d (h=1, short HIGH values)
+    ew: P1    +18% ex   +26 t+0.9 late   -18 | P2    -22% ex   -85 t-1.9 late   -56 | P3    -95% ex   -98 t-1.7 late   -47
+    iv: P1     +5% ex   +16 t+0.6 late   -11 | P2     +6% ex   -68 t-2.0 late   -53 | P3    -43% ex   -57 t-1.6 late   -24
+    vn: P1    -13% ex    -2 t-0.1 late   -21 | P2    +40% ex   -34 t-1.0 late   -37 | P3     -9% ex   -24 t-0.8 late   -18
+  volume share change 7d (h=1, short HIGH values)
+    ew: P1     -7% ex    +1 t+0.0 late   -18 | P2     +6% ex   -58 t-1.2 late   -18 | P3    -21% ex   -23 t-0.4 late   -49
+    iv: P1     -6% ex    +5 t+0.1 late   -12 | P2    +45% ex   -29 t-0.8 late   -15 | P3    -29% ex   -44 t-0.9 late   -71
+    vn: P1    -16% ex    -5 t-0.2 late   -12 | P2    +25% ex   -49 t-1.3 late   -38 | P3    -32% ex   -46 t-0.9 late   -45
+  abs return per volume 1d (h=1, short HIGH values)
+    ew: P1    -20% ex   -12 t-0.4 late   -73 | P2    -66% ex  -129 t-2.4 late  -172 | P3   -164% ex  -166 t-2.4 late   -84
+    iv: P1    -43% ex   -32 t-1.0 late   -80 | P2    -35% ex  -109 t-2.4 late  -158 | P3   -144% ex  -158 t-2.6 late   -87
+    vn: P1    -37% ex   -26 t-1.0 late   -67 | P2     -5% ex   -80 t-2.6 late   -90 | P3    -69% ex   -84 t-2.5 late   -47
+  funding 1d (h=1, short HIGH values)
+    ew: P1     +9% ex   +16 t+0.6 late    -4 | P2    +15% ex   -48 t-1.0 late   -99 | P3    -96% ex   -98 t-1.9 late   -87
+    iv: P1     +6% ex   +17 t+0.8 late    -9 | P2    +16% ex   -59 t-1.4 late   -63 | P3   -108% ex  -123 t-2.7 late  -111
+    vn: P1    +14% ex   +25 t+1.2 late    -2 | P2    +16% ex   -59 t-1.8 late   -54 | P3    -94% ex  -109 t-3.4 late   -69
+  funding 1d (h=3, short HIGH values)
+    ew: P1    +21% ex   +29 t+0.7 late   +12 | P2     -7% ex   -71 t-0.9 late   -90 | P3   -106% ex  -111 t-1.2 late  -178
+    iv: P1    +20% ex   +30 t+0.8 late   +13 | P2     +9% ex   -54 t-0.7 late   -68 | P3   -113% ex  -129 t-1.6 late  -168
+    vn: P1    +20% ex   +31 t+0.9 late   +13 | P2     -4% ex   -67 t-1.1 late   -57 | P3    -75% ex   -91 t-1.5 late   -82
+  funding vol 28d (h=1, short HIGH values)
+    ew: P1    +26% ex   +33 t+1.2 late   +31 | P2     +6% ex   -57 t-1.3 late   -43 | P3     -5% ex    -7 t-0.1 late   -29
+    iv: P1    +15% ex   +25 t+1.0 late   +18 | P2    +33% ex   -42 t-1.2 late   -29 | P3     +3% ex   -12 t-0.3 late   -26
+    vn: P1    +16% ex   +27 t+1.2 late    +5 | P2    +55% ex   -19 t-0.8 late   -11 | P3    +27% ex   +13 t+0.7 late   +15
+  funding vol 28d (h=3, short HIGH values)
+    ew: P1    +13% ex   +21 t+0.5 late   +21 | P2    +10% ex   -55 t-0.7 late   -59 | P3     +1% ex    -4 t-0.0 late    +3
+    iv: P1     -3% ex    +7 t+0.2 late   +10 | P2    +17% ex   -46 t-0.8 late   -54 | P3     +4% ex   -13 t-0.2 late    -4
+    vn: P1     +7% ex   +17 t+0.4 late   +10 | P2    +48% ex   -15 t-0.3 late   -29 | P3    +36% ex   +20 t+0.6 late   +30
+  funding vol 28d (h=7, short HIGH values)
+    ew: P1    +19% ex   +26 t+0.4 late   +24 | P2     +1% ex   -60 t-0.6 late   -42 | P3     +4% ex    +2 t+0.0 late   +15
+    iv: P1     +9% ex   +19 t+0.3 late   +15 | P2    +11% ex   -57 t-0.7 late   -42 | P3    +14% ex    -2 t-0.0 late   +18
+    vn: P1     +9% ex   +19 t+0.3 late    +8 | P2    +44% ex   -24 t-0.4 late   -22 | P3    +46% ex   +29 t+0.6 late   +36
+  corr with BTC 28d (h=1, short LOW values)
+    ew: P1    +40% ex   +47 t+1.7 late   +47 | P2    -18% ex   -81 t-1.5 late   -91 | P3    -84% ex   -86 t-1.5 late  -134
+    iv: P1    +19% ex   +30 t+1.0 late   +35 | P2    -15% ex   -89 t-1.8 late   -96 | P3    -57% ex   -71 t-1.4 late   -86
+    vn: P1    -19% ex    -8 t-0.3 late    -4 | P2    +59% ex   -15 t-0.4 late   -14 | P3    -17% ex   -32 t-1.0 late   -31
+  corr with BTC 28d (h=3, short LOW values)
+    ew: P1    +28% ex   +36 t+0.7 late   +51 | P2    -21% ex   -86 t-0.9 late   -73 | P3   -116% ex  -120 t-1.2 late  -139
+    iv: P1    +14% ex   +24 t+0.5 late   +40 | P2    -52% ex  -115 t-1.3 late  -103 | P3    -62% ex   -78 t-0.9 late   -95
+    vn: P1    -12% ex    -2 t-0.0 late   +18 | P2    +32% ex   -31 t-0.5 late   -18 | P3     -0% ex   -17 t-0.3 late   -18
+  corr with BTC 28d (h=7, short LOW values)
+    ew: P1    +17% ex   +24 t+0.3 late   +18 | P2    +19% ex   -43 t-0.3 late   -42 | P3    -96% ex   -98 t-0.7 late  -100
+    iv: P1     -0% ex   +10 t+0.1 late    +4 | P2     +5% ex   -63 t-0.5 late   -69 | P3    -76% ex   -92 t-0.7 late   -71
+    vn: P1    -13% ex    -3 t-0.0 late    +5 | P2    +55% ex   -13 t-0.1 late   -10 | P3     -2% ex   -18 t-0.2 late   -13
+  log age (h=1, short LOW values)
+    ew: P1    +37% ex   +44 t+1.2 late   +44 | P2     -3% ex   -67 t-1.3 late   -67 | P3    -19% ex   -22 t-0.5 late   -22
+    iv: P1    +23% ex   +34 t+1.0 late   +34 | P2     +6% ex   -68 t-1.6 late   -68 | P3    +12% ex    -3 t-0.1 late    -3
+    vn: P1    +13% ex   +24 t+0.9 late   +21 | P2    +48% ex   -26 t-0.9 late   -13 | P3    +28% ex   +14 t+0.5 late    -2
+  log age (h=3, short LOW values)
+    ew: P1    +32% ex   +40 t+0.6 late   +40 | P2     +5% ex   -60 t-0.7 late   -60 | P3    -19% ex   -23 t-0.3 late   -23
+    iv: P1    +18% ex   +28 t+0.5 late   +28 | P2     +8% ex   -55 t-0.7 late   -55 | P3    +10% ex    -7 t-0.1 late    -7
+    vn: P1    +11% ex   +22 t+0.4 late   +19 | P2    +50% ex   -12 t-0.2 late   -19 | P3    +16% ex    -1 t-0.0 late    +6
+  log age (h=7, short LOW values)
+    ew: P1    +37% ex   +44 t+0.5 late   +44 | P2     +4% ex   -58 t-0.4 late   -58 | P3    -25% ex   -28 t-0.2 late   -28
+    iv: P1    +25% ex   +34 t+0.4 late   +34 | P2     +7% ex   -60 t-0.5 late   -60 | P3     +1% ex   -15 t-0.2 late   -15
+    vn: P1    +14% ex   +24 t+0.3 late   +14 | P2    +56% ex   -12 t-0.2 late    -8 | P3    +25% ex    +9 t+0.1 late    +7
+
+  Books with positive excess (on time AND one day late) in P1 and P2, and their P3 holdout:
+    vol 90d h=3 vn: P3 excess +32%/yr t +0.78, one day late +35%/yr
+    MIN day 28d h=1 vn: P3 excess +22%/yr t +1.14, one day late +35%/yr
+    MIN day 28d h=3 vn: P3 excess +19%/yr t +0.57, one day late +13%/yr
+    realized skew 7d h=3 ew: P3 excess -72%/yr t -0.85, one day late -78%/yr
+    MAX hour 7d h=7 vn: P3 excess -4%/yr t -0.06, one day late -5%/yr
+    volume 30d / 90d h=1 ew: P3 excess -56%/yr t -1.15, one day late -55%/yr
+    volume 30d / 90d h=1 iv: P3 excess -14%/yr t -0.39, one day late -16%/yr
+    volume 30d / 90d h=3 ew: P3 excess -81%/yr t -0.97, one day late -65%/yr
+    volume 30d / 90d h=3 iv: P3 excess -34%/yr t -0.52, one day late -29%/yr
+    volume 30d / 90d h=7 ew: P3 excess -48%/yr t -0.40, one day late -43%/yr
+
+PART 3  Walk-forward models on all features (cross-sectional percentile ranks), target = rank of next-7-day return.
+  trees ew: P2: IC +0.111 (t +5.9) book    +47%/yr ex   -21 t -0.2 late ex   +15 | P3: IC +0.117 (t +7.6) book    +35%/yr ex   +33 t +0.2 late ex   +48
+  trees iv: P2: IC +0.111 (t +5.9) book    +49%/yr ex   -25 t -0.2 late ex    -6 | P3: IC +0.117 (t +7.6) book    +31%/yr ex   +14 t +0.1 late ex   +22
+  ridge ew: P2: IC +0.119 (t +5.2) book     +2%/yr ex   -66 t -0.5 late ex   -34 | P3: IC +0.103 (t +6.4) book    -58%/yr ex   -60 t -0.4 late ex   -90
+  ridge iv: P2: IC +0.119 (t +5.2) book     -6%/yr ex   -81 t -0.6 late ex   -77 | P3: IC +0.103 (t +6.4) book    -30%/yr ex   -46 t -0.4 late ex   -69
+  trees lean most on: Parkinson vol 7d (-0.65), realized vol 7d (hourly) (-0.64), upside semivol 7d (-0.64), idio vol 28d (-0.60), vol 28d (-0.57), MAX hour 7d (-0.55), MAX avg top3 28d (-0.51), vol 7d (-0.50), day range (-0.49), MAX day 28d (-0.47)
+
+PART 4  Market timing: market-level variables vs NEXT week's whole-universe short (inverse-vol weighted), weekly, non-overlapping.
+  BTC vs 20d avg               P1 rho -0.05 (p 0.77) | P2 rho +0.15 (p 0.30) | P3 rho -0.14 (p 0.35)
+  BTC vs 50d avg               P1 rho -0.06 (p 0.71) | P2 rho +0.03 (p 0.81) | P3 rho -0.11 (p 0.48)
+  BTC vs 200d avg              P1 rho -0.02 (p 0.92) | P2 rho +0.15 (p 0.30) | P3 rho +0.22 (p 0.14)
+  BTC 7d return                P1 rho -0.01 (p 0.97) | P2 rho +0.15 (p 0.30) | P3 rho -0.27 (p 0.07)
+  BTC 28d return               P1 rho -0.14 (p 0.36) | P2 rho +0.01 (p 0.93) | P3 rho -0.06 (p 0.69)
+  BTC 28d vol                  P1 rho -0.09 (p 0.58) | P2 rho +0.04 (p 0.80) | P3 rho -0.26 (p 0.08)
+  alt index 28d return         P1 rho -0.07 (p 0.65) | P2 rho +0.07 (p 0.63) | P3 rho -0.05 (p 0.74)
+  alts vs BTC 28d              P1 rho +0.13 (p 0.38) | P2 rho +0.01 (p 0.94) | P3 rho -0.01 (p 0.95)
+  % coins above 28d avg        P1 rho +0.02 (p 0.91) | P2 rho +0.05 (p 0.72) | P3 rho -0.20 (p 0.18)
+  avg funding 7d               P1 rho +0.08 (p 0.60) | P2 rho +0.21 (p 0.13) | P3 rho +0.21 (p 0.15)
+  funding dispersion           P1 rho -0.19 (p 0.22) | P2 rho -0.24 (p 0.09) | P3 rho -0.19 (p 0.21)
+  return dispersion 7d         P1 rho -0.06 (p 0.71) | P2 rho -0.31 (p 0.02) | P3 rho -0.16 (p 0.29)
+  avg correlation with BTC     P1 rho +0.08 (p 0.61) | P2 rho -0.15 (p 0.28) | P3 rho +0.06 (p 0.71)
+  total volume 7d / 30d        P1 rho -0.38 (p 0.01) | P2 rho +0.03 (p 0.82) | P3 rho +0.10 (p 0.50)
+  universe size change 28d     P1 rho -0.10 (p 0.52) | P2 rho +0.09 (p 0.54) | P3 rho +0.05 (p 0.74)
+  avg MAX day 28d              P1 rho +0.01 (p 0.94) | P2 rho +0.04 (p 0.80) | P3 rho -0.32 (p 0.03)
+
+Done in 119s

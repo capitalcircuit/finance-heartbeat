@@ -111,3 +111,17 @@ pass = excess > 0 with t >= 2 in BOTH train (to Jun 2025) and test. 36 versions 
 - BTC lead-lag (BTC hour <= -1.5%, coin hasn't followed): coins catch up no more than random (excess -0.3 to +0.1%). Relative weakness on BTC up days: nothing (t -1.2 to -0.0).
 - Around funding settlement with funding >= 0.05%: no price drift (excess 0.00%/+0.01% over 25,000 events). Day of week: Saturday close train t 2.7, test t 0.6; the rest ~0.
 - Blow-off exhaustion (up 50%+ in 7 days, first red day): worse than random in test (-1.6 to -2.8%, t -2.1 to -2.7). Breakdown below the 28-day low while BTC < 50-day avg: about random (+0.0/+0.4%).
+
+## Deep screen: 89 features, discovery / validation / holdout, ML, market timing (2026-12-18, research/quant_deep.py -> quant_deep.txt, quant_deep_ic.csv)
+904 perps, daily from hourly, P1 = Dec 2023-Dec 2024 (discovery), P2 = 2025 (validation), P3 = 2026 (holdout). 89 features (returns 1-90 d, residual momentum, trend R2, range position, drawdowns,
+daily + hourly realized vol, semivariance, realized skew/kurtosis, Parkinson, close location, intraday autocorrelation, variance ratio, volume shocks, signed volume, Amihud, funding level/vol/z/dispersion,
+beta, downside beta, coskewness, correlation with BTC, price level, age, weekday seasonality) x 1/3/7-day horizons = 267 tests; t on non-overlapping periods.
+- PREDICTION: 77 tests pass (|t| >= 2 same sign in P1, P2 and P2 one day late; chance ~0.2), and almost all hold in the 2026 holdout (t -4 to -11). But they are ONE factor:
+  volatility / lottery (hourly upside semivol, Parkinson vol, biggest hour, idio vol, day range, skew, MAX), plus its mirror (high correlation with BTC, deep recent drawdown = fall less).
+  Walk-forward gradient-boosted trees on all 89 features (monthly refit, 8-day gap): IC +0.11 in 2025 and +0.12 in 2026 (t 5.9 / 7.6), leaning on the same volatility features.
+- MONEY: none of it beats shorting the whole universe. 30 passing features x 3 books (equal weight, inverse-vol weight, vol-neutral signal): 10 had positive excess in P1 and P2 on time AND one day late;
+  in the 2026 holdout 3 stayed positive (vol 90d / MIN day 28d, vol-neutral: +19 to +32%/yr excess, t 0.6-1.1) and 7 lost (-4 to -81%/yr). Trees: 2026 book +31 to +35%/yr, excess over the universe short +14 to +33%/yr, t 0.1-0.2;
+  2025 excess -21 / -25%/yr. Ridge: negative. The rank signal is about the median coin; the short P&L is set by the few that explode.
+- MARKET TIMING (16 market-level variables vs next week's universe short): nothing significant in two periods (best: total volume 7d/30d rho -0.38 in P1, +0.03 / +0.10 after).
+- Conclusion: the cross-section is predictable in ranks (a strong, stable volatility factor), but with SHORTS ONLY it doesn't become money, even risk-weighted or vol-neutralised.
+  The textbook way to monetise it is long low-vol / short high-vol (market-neutral), which needs a long leg: untested here because the owner trades short only.
