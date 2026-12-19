@@ -1,9 +1,7 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 12:08 PM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 12:20 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Sat 11:46 AM ET)_
-
 **Bottom line**
 SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communication Services led (+2.48%), Real Estate lagged (+0.16%).
 
@@ -27,12 +25,13 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,117 (+3.90% 24h, −25.2% 30d) · ETH $1,561 (+4.17% 24h, −12.3% 30d).
-Total mkt cap $1.77T (−0.02%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,000 (+3.61% 24h, −25.2% 30d) · ETH $1,557 (+4.60% 24h, −12.3% 30d).
+Total mkt cap $1.77T (−0.25%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
@@ -41,7 +40,7 @@ Total mkt cap $1.77T (−0.02%) · BTC dominance 53.4% · Fear & Greed 12 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,117.00 | +3.90% | +3.20% | -23.81% |
+| Bitcoin | 47,000.00 | +3.61% | +3.20% | -23.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
