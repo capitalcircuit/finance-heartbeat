@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:48 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 6:58 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,6 +24,10 @@ Insider cluster buys (14d): MTDR (5 insiders, $1.28M); CTRN (5 insiders, $371.52
 Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
+**Digital assets**
+BTC $45,751 (+2.32% 24h, −26.6% 30d) · ETH $1,516 (+5.68% 24h, −13.8% 30d).
+Total mkt cap $1.73T (−2.41%) · BTC dominance 53.1% · Fear & Greed 10 (extreme fear; prior 8).
+
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
@@ -36,7 +40,7 @@ Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2),
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 45,755.49 | +2.20% | -3.85% | -27.36% |
+| Bitcoin | 45,751.00 | +2.32% | -3.93% | -27.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,8 +48,8 @@ Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2),
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
+| XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
-| NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
@@ -55,12 +59,12 @@ Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2),
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
+**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
 
-## 🟢 Insider Buys (1 new, 29 filings checked)
+## 🟢 Insider Buys (1 new, 18 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [DSM](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000555/0001510281-26-000555-index.htm) | Saba Capital Management, L.P. | 10% Owner | $1.14M | 1.6 | +3.8% | 2026-12-17 |
+| [PFX](https://www.sec.gov/Archives/edgar/data/1490349/000121390026131061/0001213900-26-131061-index.htm) | Lorber David A | 10% Owner, CHAIRMAN AND CEO, Director | $196.84K | 4.3 | +1.8% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -139,9 +143,6 @@ Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2),
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
-
-## 📰 Headlines
-- [U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid](https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
