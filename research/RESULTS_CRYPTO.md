@@ -102,3 +102,12 @@ Step 2/3, money: shorting the worst-ranked 10% weekly (1x, 0.075%/side + funding
   2026 -40 to -69%/yr while the universe short made +19 to +24%. The volatile coins spike through the stop and then fall without you.
 - Conclusion: the classic crypto "low volatility / MAX" anomaly shows up in RANKS but not in short P&L; the right tail of shorted alts is the binding constraint. Not a short strategy.
   It may still be useful as a filter of what NOT to short (the high-volatility decile is the worst place for a short with a stop), untested as such.
+
+## Event-driven short methods (2026-12-18, research/quant_events.py -> quant_events.txt)
+Same 904 perps, hourly, real hourly stops with gap fills, 0.15% + funding. Each short is compared with 20 random universe coins shorted at the SAME hour (same hold/stop), t over weekly averages,
+pass = excess > 0 with t >= 2 in BOTH train (to Jun 2025) and test. 36 versions of 7 methods, all fixed in advance. **None passed.**
+- New listings (653 perps listed inside the data; short 1/3/7/14 days after the first candle, hold 7/30 d, stop none/+50%): strong in train (day 1, 30 d: +10.8% vs random, t 2.7;
+  day 1, 7 d, stop 50%: +5.3%, t 2.7) and gone in test (-8.5% to +1.1%, t -1.1 to +0.7). 2024 listings dumped; 2025-26 listings didn't any more than other coins.
+- BTC lead-lag (BTC hour <= -1.5%, coin hasn't followed): coins catch up no more than random (excess -0.3 to +0.1%). Relative weakness on BTC up days: nothing (t -1.2 to -0.0).
+- Around funding settlement with funding >= 0.05%: no price drift (excess 0.00%/+0.01% over 25,000 events). Day of week: Saturday close train t 2.7, test t 0.6; the rest ~0.
+- Blow-off exhaustion (up 50%+ in 7 days, first red day): worse than random in test (-1.6 to -2.8%, t -2.1 to -2.7). Breakdown below the 28-day low while BTC < 50-day avg: about random (+0.0/+0.4%).
