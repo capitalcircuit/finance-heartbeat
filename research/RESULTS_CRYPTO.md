@@ -185,3 +185,13 @@ Costs 0.24% round trip (HIP-3 taker 0.09%/side + slippage). The oracle follows t
   Caveats: 4 variants per coin chosen now; Binance prices stand in for Hyperliquid spot (thinner books, wider spreads); 5-minute bars miss some fills inside a bar.
 - RSI(2) < 10 above the 200-day average (buy at close, exit close > 5-day avg or RSI(2) > 70; T-bills while out): SPY +7.4 / +8.3%/yr vs hold +10.5% (worst drop -15% vs -55%),
   QQQ +6.2 / +7.4% vs +8.3% (-15% vs -83%), GLD +3.8 / +4.4% vs +10.1%. 69-82% wins, invested 11-15% of days. Lower risk, lower return; in 2010-2026 well behind holding (SPY +5.6-6.2% vs +14.0%).
+
+## What pays TODAY (2026-12-19 snapshot, research/today.py -> today.txt)
+Market: BTC $45,724 (Dec 18 close), 25% below its 50-day avg (since Oct 21), -44% in 90 days, 30-day vol ~80%/yr; ETH -14%, SOL -20% below their 50-day; HYPE about flat (30d -0.7%).
+- Carry (spot + 1x short perp on Hyperliquid): BTC/ETH/SOL/HYPE/ZEC/PUMP/ENA at Hyperliquid's baseline +0.00125%/h (+10.9%/yr) this hour; last 7 days +6 to +11%/yr.
+  History (15 coins 2023-26): trailing 7d at +5-10%/yr -> next 30 days +8.9%/yr on average (negative 8% of the time); +10-20% -> +13.2%. So expected now ~+7-9%/yr of notional
+  = ~3.5-4.5% on capital (spot + 1x margin), about the T-bill rate (4.24% on Dec 11). PURR pays more (7d +29%/yr; history for +20-40%: next 30d +23%/yr) but spot trades ~$1M/day.
+- Grid: last month's choppiness (efficiency ratio) does NOT predict grid months (corr -0.06 to +0.12 for BTC/ETH/SOL), so no "grid weather" signal.
+- BTC trend rule: below the 50-day average -> cash (for longs) since Oct 21.
+- Shorts: when BTC was 20%+ below its 50-day avg (22 episodes since 2020), the next 7/30 days averaged +2.8% / +2.6% (down 42-43% of the time): stretched drops bounced slightly more often than they extended.
+- HLP APR field 3.6%.
