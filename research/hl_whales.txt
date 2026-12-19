@@ -1,0 +1,103 @@
+1. Leaderboard: 48,368 accounts listed (Hyperliquid lists accounts above a size floor; the many small accounts are not in it).
+   PnL     +100M to +1000000M:     14 accounts, sum +2.49B
+   PnL      +10M to     +100M:    291 accounts, sum +7.28B
+   PnL       +1M to      +10M:  2,116 accounts, sum +6.00B
+   PnL       +0M to       +1M: 19,038 accounts, sum +2.69B
+   PnL       -1M to       +0M: 25,820 accounts, sum -2.40B
+   PnL      -10M to       -1M:  1,022 accounts, sum -2.70B
+   PnL -1000000M to      -10M:     67 accounts, sum -1.41B
+   profitable: 42% of listed accounts; top 10 = 11% of all listed profits; top 100 = 36%
+
+2. Top 60 winners by all-time PnL
+   acct         name             PnL $M  perp $M pvol $B     bp      since  top3 maker fills/d  hold h  long PnL short PnL   top coin   lev   net  style
+   0x5b5d..c060                   311.2    311.2     6.2  502.9 2025-02-26  1.09  0.19   41338     nan     +0.01     +7.93    SOL  32%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x4ec8..9a80                   259.6      0.0     0.0    nan 2026-03-11   nan  1.00     386     nan     +0.00     +0.00   @107 100%   nan  +nan  spot / token holdings (little perp PnL)
+   0x393d..2109                   251.0      0.0     0.0    nan 2025-07-16   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0xecb6..2b00                   243.0    217.7   308.8    7.0 2024-01-24  0.44  0.85   86369     nan     +0.01     -0.41    BTC  12%   2.8  -2.5  high-frequency / arbitrage
+   0xb83d..6e36                   241.2    241.2     6.3  382.9 2025-02-26  0.90  0.79    7356     0.0     +0.00    +49.74   @107  20%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x7fda..17d1 BobbyBigSize      207.0    191.4    24.4   78.6 2024-10-02  0.58  0.86   21697     nan     -0.11     -0.26   HYPE  44%   6.6  -5.2  directional active trader
+   0x9794..333b SMARTEST          144.1      0.0     0.0    nan 2024-10-16   nan  0.25       0     nan     +0.00     +0.00   @107  50%   nan  +nan  spot / token holdings (little perp PnL)
+   0xdfc2..f303                   141.5     91.5     0.0    nan 2023-05-10  0.57   nan     nan     nan     +0.00     +0.00          0%   0.0  +0.0  exchange vault (HLP)
+   0x87f9..e2cf                   124.8      0.0     0.0    5.3 2025-06-18  1.00  1.00    3405     0.0     +0.00     +0.01    BTC 100%   0.0  +0.0  spot / token holdings (little perp PnL)
+   0x880a..311c x.com/SilkBtc     123.4    118.7     6.4  184.2 2024-10-23  0.92  0.99     500     0.2     +0.31     +0.09 xyz:NBIS  20%   9.7  +9.7  few big bets (most PnL in 3 periods)
+   0x20c2..44f5                   122.5    103.2     1.1  954.0 2024-09-25  0.82  0.20     102     nan     -0.00    +26.58    ETH 100%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x45d2..4029                   112.6    105.7     0.7 1417.6 2024-01-03  0.66  0.00     104     nan     +0.00     +0.81    ZEC  27%  15.2 -15.2  few big bets (most PnL in 3 periods)
+   0x2ea1..23f4                   106.3    106.3     1.5  722.4 2025-08-20  1.00   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  few big bets (most PnL in 3 periods)
+   0xbdfa..5c50                   101.8     -0.8     0.1  -65.1 2023-09-13  0.61  0.98    2610     0.1     -0.00     -0.00 io:SNDK  61%   nan  +nan  spot / token holdings (little perp PnL)
+   0x488d..fe08                    99.8      0.0     0.0    nan 2025-12-03   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0x493d..63e3                    98.7      0.0     0.0    nan 2024-12-04   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0xbde2..60b1                    97.5      0.6     0.0  286.4 2024-12-04  2.87   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0x4e14..0eab                    97.1      0.3     0.2   19.3 2023-08-30  5.95  0.96       1     nan     -0.40     +0.00    ETH  33%   nan  +nan  spot / token holdings (little perp PnL)
+   0xa312..ad1e NAKED SHORTS O     93.8     86.8     1.7  512.4 2024-11-13  0.81  0.31     134   133.9     -0.49     -2.93   NEAR  22%   6.3  +2.7  few big bets (most PnL in 3 periods)
+   0x2e3d..dd14                    84.7     84.7     3.3  254.0 2023-08-09  0.92  0.90       8     0.0     +0.20     -0.01    TST  75%   0.0  +0.0  few big bets (most PnL in 3 periods)
+   0xd475..1a91                    83.6     70.9     4.3  163.2 2025-01-22  1.21  0.95     200     nan     -0.00     -0.39    LIT  40%  10.1 -10.1  few big bets (most PnL in 3 periods)
+   0x8af7..fa05                    75.1     68.3     5.0  137.0 2024-02-28  0.53  0.81      90    25.6     +4.74     +4.31    ZEC  18%   5.7  +1.9  directional active trader
+   0xcfdb..fff4                    74.5      1.0     0.0  329.0 2024-12-04  1.10  0.91       3     nan     +0.00     +0.00   @254  71%   nan  +nan  spot / token holdings (little perp PnL)
+   0x13c5..28be                    74.2     -0.0     0.0   -8.4 2024-04-17  1.00  0.87       4     nan     +0.00     +0.00   @107  59%   nan  +nan  spot / token holdings (little perp PnL)
+   0x0d44..8c0b                    72.9     -0.0     0.0    nan 2025-04-16  1.00   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0x03b9..30fa                    72.2      0.5    20.9    0.2 2024-01-10  0.92  0.67     288     0.0     -0.00     -0.00   ONDO  10%   0.0  +0.0  spot / token holdings (little perp PnL)
+   0x5115..fac2 jefe               71.7     -0.6     0.0 -1289.4 2024-11-13  1.42   nan     nan     nan     +0.00     +0.00          0%   0.0  +0.0  spot / token holdings (little perp PnL)
+   0x4eb8..7819                    70.0      0.0     0.0    nan 2026-04-08   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0x05ca..c655                    66.8      0.0     0.0    nan 2025-11-12   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0x659d..9d63                    65.3      0.0     0.0    nan 2026-10-21   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0x8e09..70c9 憨巴小龙               65.3     64.6     1.5  437.1 2024-12-11  0.53  0.50      42    39.3     -0.13     +1.47 xyz:ANT  27%  16.0 -16.0  directional active trader
+   0x5d2f..9bb7                    64.6     64.6     1.8  368.5 2024-12-25  0.97  0.99      21   209.1     +3.25    +18.31 xyz:XYZ100  39%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x7dac..f410                    61.9      6.1     0.3  232.1 2024-04-10  1.55  0.43    3393     nan     +0.00     +0.00   @107 100%   nan  +nan  spot / token holdings (little perp PnL)
+   0x7737..bf66                    60.3     19.6     2.7   71.9 2023-08-23  0.94  0.96    1638     nan     +0.00     +0.00    XMR  64%   5.8  -5.8  few big bets (most PnL in 3 periods)
+   0x35d1..acb1                    59.1     59.1     0.6  972.3 2025-07-23  0.83  0.00    1042     nan     +0.00     +0.28   PUMP  36%   0.6  +0.5  few big bets (most PnL in 3 periods)
+   0x023a..2355 Auros              58.7     59.1   238.9    2.5 2024-05-29  0.61  0.94     983     nan     -0.44     +0.53  ASTER  26%   3.8  -0.5  market maker
+   0x856c..910d                    56.3     29.1     4.6   63.0 2024-12-11  1.03  0.99     255     nan     -0.05     +0.25    ENA  72%   7.8  -5.9  few big bets (most PnL in 3 periods)
+   0x656c..6525                    56.1      1.5     0.5   31.7 2024-05-22  3.67   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0xfc66..ca06                    56.0     49.3    68.6    7.2 2025-10-15  0.72  0.90   19253     nan     +0.21     -0.39 xyz:XYZ100  16%   2.3  -1.1  high-frequency / arbitrage
+   0x1419..2d5f                    53.3      0.0     0.0    nan 2024-08-14   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0x8553..737f                    53.3      0.0     0.0    nan 2025-11-12   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0xb695..a92d                    52.3     52.2     0.5 1036.1 2026-08-26  0.67  1.00    1040     nan     +0.95     +7.44 xyz:ANT  36%   4.2  -4.2  few big bets (most PnL in 3 periods)
+   0xe867..c78e                    49.9      3.5     1.3   26.5 2024-02-14  1.30  0.89      34     8.7     +0.60     +1.17   HYPE  25%   7.7  +7.7  spot / token holdings (little perp PnL)
+   0x939f..04d2                    49.7     26.2     2.7   96.2 2025-07-16  1.12  0.98      32    12.0    -10.58     -0.12   HYPE  45%   7.0  -1.6  few big bets (most PnL in 3 periods)
+   0xfc27..9d9d                    47.8     47.6    16.2   29.3 2026-04-08  0.73  0.20    9667     0.3     +0.09     -0.16 xyz:ANT  20%   4.4  -4.1  few big bets (most PnL in 3 periods)
+   0x15a4..dfdb                    47.7     47.4     1.8  258.9 2026-02-11  0.73  0.68       4     9.9    +22.47    +27.75    ETH  47%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x03b3..7ed7                    46.5     -0.3     0.0  -73.7 2024-05-01  3.41  0.00     209     nan     +0.00     +0.00   @107 100%   nan  +nan  spot / token holdings (little perp PnL)
+   0x0104..703a                    46.2     46.2   194.3    2.4 2023-05-10  1.06  0.70   19819     0.5     +0.01     -0.01   HYPE   4%   0.9  -0.1  high-frequency / arbitrage
+   0x62bc..fa22                    44.9      0.0     0.0    nan 2025-04-09   nan   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  spot / token holdings (little perp PnL)
+   0xbee9..72ad                    44.5      0.1     0.1    6.5 2023-05-31  1.93  0.71   10473     nan     +0.00     +0.00   @591 100%   nan  +nan  spot / token holdings (little perp PnL)
+   0xdf95..7d72                    44.5     44.1     1.0  451.7 2026-06-10  0.99  0.06   19950     0.0     +0.01     +0.02   GALA   7%   9.2  -8.4  few big bets (most PnL in 3 periods)
+   0x0e8b..aab9                    44.3     -0.0     0.0    nan 2024-07-10  1.00  0.00       0     nan     +0.00     +0.00   @107 100%   nan  +nan  spot / token holdings (little perp PnL)
+   0xda3c..9f15                    43.3      1.9     0.1  369.6 2024-12-11  0.71   nan     nan     nan     +0.00     +0.00          0%   0.0  +0.0  spot / token holdings (little perp PnL)
+   0x8196..5836                    42.7      0.0     0.0    0.0 2023-09-06   nan  1.00      13     nan     +0.00     +0.00   @107 100%   nan  +nan  spot / token holdings (little perp PnL)
+   0x162c..8185 ABC                42.7     19.5   141.2    1.4 2024-10-30  0.25  0.19    8608     nan     +0.00     +0.00   @107 100%   0.0  +0.0  high-frequency / arbitrage
+   0x4f76..ad5a                    42.6     38.6     0.3 1304.9 2025-06-18  1.37  1.00     316     nan     +0.00     +0.00   @107 100%   nan  +nan  few big bets (most PnL in 3 periods)
+   0xa87a..71b7                    41.1     26.9     0.2 1687.9 2024-01-24  1.00  0.67       1     nan     -0.01     +2.44    ETH  44%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x418a..8888                    41.1     41.1     1.2  329.4 2025-07-23  0.50  1.00     171   212.2     +0.08     +6.49    ENA  46%   nan  +nan  directional swing / position trader
+   0x0f99..9867                    40.6      1.4     0.1  257.7 2023-10-25  2.48  0.96       5     nan     +0.02     +0.00   @107  91%   nan  +nan  spot / token holdings (little perp PnL)
+   0xff4c..463c                    39.3      2.3    23.8    1.0 2024-01-31  0.83  0.99     173     0.0     +0.00     +0.00    BTC  42%   0.0  +0.0  spot / token holdings (little perp PnL)
+
+   By style: directional active trader: 3 accounts, total $347M, perp $324M; directional swing / position trader: 1 accounts, total $41M, perp $41M; exchange vault (HLP): 1 accounts, total $142M, perp $92M; few big bets (most PnL in 3 periods): 20 accounts, total $1,845M, perp $1,684M; high-frequency / arbitrage: 4 accounts, total $388M, perp $333M; market maker: 1 accounts, total $59M, perp $59M; spot / token holdings (little perp PnL): 30 accounts, total $2,463M, perp $17M
+   Perp trading PnL of the group: $2,551M of $5,285M total (48%)
+   median: PnL/volume 150.1 bp, maker share 0.87, top-3-period share 0.96, holding 0.4 h, current leverage 4.2x
+
+2. 20 biggest losers by all-time PnL
+   acct         name             PnL $M  perp $M pvol $B     bp      since  top3 maker fills/d  hold h  long PnL short PnL   top coin   lev   net  style
+   0x5078..edb6 James Wynn        -22.1    -23.4    19.0  -12.3 2025-03-19  4.33  0.03       4    14.9     -0.03     +0.03 xyz:SP500  43%   nan  +nan  few big bets (most PnL in 3 periods)
+   0xf967..14eb                   -22.9    -22.9     7.7  -29.8 2023-12-20  0.64  0.88       1     nan     +0.00     -0.29   HYPE  91%   0.0  +0.0  few big bets (most PnL in 3 periods)
+   0x77dd..e0e9                   -23.5    -23.5     0.4 -566.2 2026-08-26  0.99  0.99      57     nan    -21.90     +0.00    ETH  84%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x20b1..08a6                   -23.5    -23.5     0.1 -2100.6 2025-04-30  0.94   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x8ea8..edbc                   -24.6    -24.6     0.3 -706.8 2026-02-04  0.96  0.37       2    12.7    -22.33     +0.90    BTC  53%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x7b7f..dee2 beatmaker1@pro    -24.6    -25.2   202.8   -1.2 2025-02-19  1.44  0.69   29912     0.1     +0.00     -0.01   HYPE  28%   0.0  -0.0  high-frequency / arbitrage
+   0x940d..ce4c                   -25.3    -27.1     2.1 -129.9 2024-05-22  0.91   nan     nan     nan     +0.00     +0.00          0%   0.0  +0.0  few big bets (most PnL in 3 periods)
+   0x916e..ed32                   -28.8    -28.8     3.3  -86.4 2025-06-25  0.86   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x46e3..bab8                   -29.5    -29.5     2.0 -146.9 2025-05-21  0.91  0.00       4    13.7     -7.84     -0.00 xyz:GOLD  39%   0.0  +0.0  few big bets (most PnL in 3 periods)
+   0xc2a3..e5f2                   -30.6    -31.8     3.9  -81.5 2025-10-15  1.43   nan     nan     nan     +0.00     +0.00          0%   0.0  +0.0  few big bets (most PnL in 3 periods)
+   0x153c..319a                   -32.8    -32.8     0.7 -480.3 2025-01-29  0.75  0.86       8     nan     -5.71     -0.07    TAO  21%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x64b7..9da9                   -33.7    -33.6     2.1 -158.7 2026-09-23  0.81  0.97     437     9.6    -16.09     +0.04 xyz:GOLD  55%   7.5  +5.3  few big bets (most PnL in 3 periods)
+   0x020c..5872 MachiBigBrothe    -36.0    -36.0    15.9  -22.6 2025-05-21  1.66  0.42     151     3.7     -7.92     +0.00    ETH  72%   nan  +nan  few big bets (most PnL in 3 periods)
+   0xa2ce..3126                   -36.1    -46.8     1.6 -284.4 2024-08-07  0.87  0.98      23   759.3     -7.79     +1.70 xyz:BRENTOIL  15%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x1f25..f925                   -36.3    -36.3    25.4  -14.3 2025-06-11  1.28  0.89     358     0.8     -5.07     +4.91    BTC 100%   nan  +nan  few big bets (most PnL in 3 periods)
+   0xeadc..9d55                   -36.5    -36.5     1.4 -265.4 2024-09-11  1.06  0.95      55  1854.3    -29.57     -1.99    SOL  12%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x8def..2dae                   -42.6    -27.5     2.2 -123.2 2024-06-26  1.79  0.00   11743     nan     +0.00     +0.00   @182 100%   nan  +nan  few big bets (most PnL in 3 periods)
+   0xa523..75aa                   -44.0    -44.0     2.7 -160.7 2025-08-20  0.90   nan     nan     nan     +0.00     +0.00          0%   nan  +nan  few big bets (most PnL in 3 periods)
+   0x94d3..3814                   -44.1    -44.2    20.7  -21.4 2025-12-24  1.19  0.63      48     3.3     +3.29    -10.47    BTC  33%   0.8  -0.8  few big bets (most PnL in 3 periods)
+   0xb317..83ae                  -128.9   -128.9     5.2 -245.8 2025-10-15  2.83  0.98      60     nan   -221.95     +0.00    ETH  71%   nan  +nan  few big bets (most PnL in 3 periods)
+
+   By style: few big bets (most PnL in 3 periods): 19 accounts, total $-702M, perp $-702M; high-frequency / arbitrage: 1 accounts, total $-25M, perp $-25M
+   Perp trading PnL of the group: $-727M of $-726M total (100%)
+   median: PnL/volume -138.4 bp, maker share 0.86, top-3-period share 0.97, holding 11.2 h, current leverage 0.0x

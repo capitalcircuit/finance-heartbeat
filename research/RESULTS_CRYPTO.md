@@ -147,3 +147,17 @@ taker buy/sell ratio, taker buy volume and trade count per hour, perp premium ov
   but -1.2% in 2024, and negative with stops. None passes.
 - Walk-forward trees with these 32 features added: IC barely changes (+0.115 / +0.120 vs +0.111 / +0.117); short book no better.
 - Same lesson as volatility: positioning tells you which coins the MEDIAN trade favours, but short P&L is decided by squeezes. Crowded longs win most of the time and lose big.
+
+## Who made $100-300M on Hyperliquid, and how (2026-12-19, research/hl_whales.py -> hl_whales.txt, hl_whales.csv)
+Public leaderboard (48,368 listed accounts) + info API for the top 60 winners and 20 biggest losers (portfolio, last ~10,000 fills, open positions). Addresses shortened; styles, not people.
+- Leaderboard: 14 accounts above +$100M, 291 at +$10-100M; 67 below -$10M; 42% of listed accounts are profitable (busted small accounts fall off the list, so this flatters the crowd).
+- HALF the top-60 "profit" is not trading: $2.55B of $5.29B is perp PnL; 31 of 60 made theirs on spot holdings (mostly HYPE, "@107": the Nov 2024 airdrop and its rise), with ~0 perp volume.
+- Perp winners, by style (fixed rules):
+  - Few big bets (20 accounts; median 96% of the PnL in their 3 best ~2-week periods): the two largest (+$311M, +$241M, both started 2025-02-26) made it mostly on shorts in a handful of periods;
+    press reports tie the biggest short wins to the Oct 10, 2025 crash, with insider suspicions. Same profile as the losers.
+  - Market makers / high-frequency (5 accounts, +$46-218M each): 1-7 bp of PnL per $ traded on $70-310B of volume, 70-95% maker fills, up to 86,000 fills a day, steady (best 3 periods 25-72%). Needs infrastructure, rebates, co-location.
+  - Large active traders (e.g. +$191M on $24B, 79 bp, 86% maker): directional with limit orders, 5-16x current leverage.
+  - HLP vault +$92M perp.
+- The 20 biggest losers (-$22M to -$129M) look like the big-bet winners: 19 of 20 lost most of it in 3 periods, median 86% maker fills, 11-hour holds. One lost $129M after a reported ~$200M short win (Oct 2025) by going long ETH.
+- Takeaways: the steady money is market making (infrastructure), the biggest directional fortunes came from a few huge leveraged bets around news (survivorship: the same bets made the biggest losers), and
+  a large share was the HYPE airdrop. Almost every top account trades with LIMIT orders (median 87% maker), i.e. pays the 0.015% maker fee instead of 0.045% taker, or earns rebates.
