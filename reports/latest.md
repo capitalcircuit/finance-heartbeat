@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 9:53 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 10:04 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,801 (+5.31% 24h, −25.5% 30d) · ETH $1,555 (+9.55% 24h, −12.4% 30d).
-Total mkt cap $1.76T (+0.11%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $46,671 (+4.60% 24h, −25.6% 30d) · ETH $1,555 (+9.14% 24h, −12.6% 30d).
+Total mkt cap $1.76T (+1.21%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,14 +40,13 @@ Total mkt cap $1.76T (+0.11%) · BTC dominance 53.3% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 46,801.00 | +5.31% | -1.85% | -25.85% |
+| Bitcoin | 46,671.00 | +4.60% | -1.95% | -25.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
-| MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
