@@ -164,3 +164,11 @@ Public leaderboard (48,368 listed accounts) + info API for the top 60 winners an
 - Market makers on the leaderboard (accounts with $20B+ volume and |PnL/volume| < 10 bp): 47 accounts = 53% of all listed volume, $6.7T traded, +$902M combined; 39 of 47 profitable.
   Most earn 0.5-2.5 bp per $ traded (0.005-0.025%), about the size of the 0.015% maker fee a retail account pays; they live on fee tiers/rebates. Largest: +$243M on $345B (7 bp), +$125M on $661B (1.9 bp),
   Auros +$59M on $247B (2.4 bp). Several are inactive now (no volume this month); the worst lost $25M on $211B.
+
+## Stock perps (HIP-3 xyz): do off-hours moves overshoot? (2026-12-19, research/xyz_gap.py -> xyz_gap.txt)
+38 US stock/ETF/index perps, hourly, May 19 - Dec 18, 2026 (149 sessions, 4,776 stock-sessions). Off-hours move = perp 16:00 ET -> 9:00 ET next session (median 1.4%).
+Costs 0.24% round trip (HIP-3 taker 0.09%/side + slippage). The oracle follows the perp off-hours (premium ~0.05% at all hours), so there is no frozen price to arbitrage.
+- No overshoot: the next session does not undo the off-hours move (slope vs same-day average -0.02 to +0.04, t -0.7 to +1.2; if anything it continues).
+- Short at 9:00 after an off-hours rise of 1-3%: -0.09% to -1.09% per trade after costs; vs shorting every stock at the same time +0.1 to +0.2% (t ~2 only for the 9->10 exit, too small for 0.24% costs).
+- Weekends from Sunday 20:00: rises KEPT going into Monday 10:00 (shorts -0.6% / -1.2% / -2.0% gross after +1/2/3% weekend rises; 15-26 Mondays, small sample).
+- Shorting every stock perp 9:00->16:00: -0.15% per trade. Earlier (2026-12-11, xyz_carry.py): funding carry on hedgeable US stocks -0.5%/yr. No short edge found in stock perps.
