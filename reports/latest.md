@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 11:46 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 11:57 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Sat 11:46 AM ET)_
+
 **Bottom line**
 SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communication Services led (+2.48%), Real Estate lagged (+0.16%).
 
@@ -31,7 +33,6 @@ Total mkt cap $1.77T (+0.31%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
@@ -40,12 +41,13 @@ Total mkt cap $1.77T (+0.31%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,191.00 | +3.30% | +3.20% | -23.81% |
+| Bitcoin | 47,193.00 | +3.65% | +3.20% | -23.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
+| TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
@@ -59,7 +61,7 @@ Total mkt cap $1.77T (+0.31%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
+**Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
