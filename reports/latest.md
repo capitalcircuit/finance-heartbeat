@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 8:53 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 9:03 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,15 +9,15 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · WTI 80.69 (−1.01%).
-Largest move vs. 60-day vol: Bitcoin +7.63% (2.2σ).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
+Largest move vs. 60-day vol: Bitcoin +7.46% (2.2σ).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
 Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.51% (with other cruise lines).
-Laggards: NKE −6.65% (earnings or outlook news); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (with other information technology stocks).
+Laggards: NKE −6.65% (earnings or outlook news); MU −6.22% (earnings or outlook news); TWLO −4.67% (with other information technology stocks); SNDK −4.38% (with other information technology stocks).
 Relative volume (session vs. 20-day avg.): ARE 15.4x, MOS 13.4x, KMB 12.3x.
 
 **Disclosed flows**
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,254 (+7.63% 24h, −26.2% 30d) · ETH $1,560 (+9.83% 24h, −13.5% 30d).
-Total mkt cap $1.77T (+2.14%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,285 (+7.46% 24h, −25.9% 30d) · ETH $1,563 (+9.78% 24h, −13.4% 30d).
+Total mkt cap $1.78T (+2.25%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.77T (+2.14%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,254.00 | +7.63% | +3.50% | -23.59% |
+| Bitcoin | 47,285.00 | +7.46% | +3.45% | -23.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +60,7 @@ Total mkt cap $1.77T (+2.14%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
+**Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -135,7 +135,7 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Why this bond-market indicator suggests the stock market’s selloff has further to go](https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories)
+- [The economy is beset by high inflation and an AI backlash. Will the new year be better?](https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
