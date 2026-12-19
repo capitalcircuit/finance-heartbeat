@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 8:20 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 8:32 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -10,7 +10,7 @@ Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% a
 
 **Rates, FX, commodities**
 UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
-Largest move vs. 60-day vol: Bitcoin +7.38% (2.1σ).
+Largest move vs. 60-day vol: Bitcoin +7.46% (2.2σ).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,249 (+7.38% 24h, −26.2% 30d) · ETH $1,562 (+9.38% 24h, −13.5% 30d).
-Total mkt cap $1.77T (+2.28%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,232 (+7.46% 24h, −26.2% 30d) · ETH $1,558 (+9.10% 24h, −13.5% 30d).
+Total mkt cap $1.78T (+2.25%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -41,7 +41,7 @@ Total mkt cap $1.77T (+2.28%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,249.00 | +7.38% | +3.39% | -23.67% |
+| Bitcoin | 47,232.00 | +7.46% | +3.21% | -23.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,7 +49,6 @@ Total mkt cap $1.77T (+2.28%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
-| XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
@@ -136,10 +135,7 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM](https://seekingalpha.com/news/4684733-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-for-2027-jpm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds](https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html)
-- [The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'](https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html)
-- [Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.](https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories)
+- [Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw](https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
