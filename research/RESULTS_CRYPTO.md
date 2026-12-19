@@ -195,3 +195,7 @@ Market: BTC $45,724 (Dec 18 close), 25% below its 50-day avg (since Oct 21), -44
 - BTC trend rule: below the 50-day average -> cash (for longs) since Oct 21.
 - Shorts: when BTC was 20%+ below its 50-day avg (22 episodes since 2020), the next 7/30 days averaged +2.8% / +2.6% (down 42-43% of the time): stretched drops bounced slightly more often than they extended.
 - HLP APR field 3.6%.
+- PURR carry detail (2026-12-19, Hyperliquid API: funding Nov 2025 - Dec 2026, l2Book, daily candles): monthly funding +11 to +38%/yr of notional, 58 weeks averaging +0.45%/week (~23%/yr),
+  only 2 weeks negative (worst -0.08%), 2% of hours negative, 85% of hours at the +10.9%/yr baseline (the average comes from spikes). On capital (spot + 1x margin) ~11-12%/yr.
+  Capacity is tiny: visible books (top 20 levels) hold ~$10K (spot) and ~$1.4-2K (perp) within 1% of mid; spreads 0.18-0.26%. PURR -50% in 90 days, biggest rise +59% in a day, +124% in a week
+  (a 1x short would need margin added in such a week).
