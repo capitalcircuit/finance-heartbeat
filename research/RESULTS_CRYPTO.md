@@ -172,3 +172,16 @@ Costs 0.24% round trip (HIP-3 taker 0.09%/side + slippage). The oracle follows t
 - Short at 9:00 after an off-hours rise of 1-3%: -0.09% to -1.09% per trade after costs; vs shorting every stock at the same time +0.1 to +0.2% (t ~2 only for the 9->10 exit, too small for 0.24% costs).
 - Weekends from Sunday 20:00: rises KEPT going into Monday 10:00 (shorts -0.6% / -1.2% / -2.0% gross after +1/2/3% weekend rises; 15-26 Mondays, small sample).
 - Shorting every stock perp 9:00->16:00: -0.15% per trade. Earlier (2026-12-11, xyz_carry.py): funding carry on hedgeable US stocks -0.5%/yr. No short edge found in stock perps.
+
+## Pasted "best automated yield" ideas (2026-12-19, research/paste_strats.py -> paste_strats.txt)
+- Hyperliquid spot + 1x short perp (cash-and-carry), hourly funding, maker fees 0.11% round trip + 0.02% basis, capital = 2x notional:
+  always on: HYPE +19.6%/yr of notional = +9.8% on capital (2024-26; 2026 alone +9.4% notional = ~4.7% on capital), BTC +3.8%, ETH +3.5%, SOL +1.5% on capital (2025-26).
+  The pasted entry rule (enter when funding repays fees within 12 h = >= 0.0092%/h, exit when < 0) did WORSE everywhere: HYPE +5.8%, BTC/ETH/SOL +0.2 to +0.4% on capital
+  (in position only 4-34% of hours; high funding doesn't last); exiting at half the entry level lost (-0.1 to -4.3%). Taker fees cost another ~0.8 points on HYPE.
+- Spot grid, 5-minute Binance candles 2021-Nov 2026, trade-through fills, maker 0.04%, $250 orders on $10,000, start 50/50:
+  fixed grid stops working once price leaves it (ETH sold out in early 2021 and sat in cash: +8% total). Re-centered after 7 days without a fill:
+  BTC 2%: +13.8%/yr, worst drop -36% (50/50 hold +7.5%/yr, -54%); ETH 2%: +19.1%/yr, -46% (hold +8.6%, -71%); SOL 2%: +8.8%/yr, -79% (hold +71.9%/yr: the grid sold the 2021 run).
+  Grid "profit" from matched trades ($12-50K) is largely given back on inventory bought into falls; 2026: -4 to -21%. Not zero-risk: no liquidation, but -36% to -86% drops.
+  Caveats: 4 variants per coin chosen now; Binance prices stand in for Hyperliquid spot (thinner books, wider spreads); 5-minute bars miss some fills inside a bar.
+- RSI(2) < 10 above the 200-day average (buy at close, exit close > 5-day avg or RSI(2) > 70; T-bills while out): SPY +7.4 / +8.3%/yr vs hold +10.5% (worst drop -15% vs -55%),
+  QQQ +6.2 / +7.4% vs +8.3% (-15% vs -83%), GLD +3.8 / +4.4% vs +10.1%. 69-82% wins, invested 11-15% of days. Lower risk, lower return; in 2010-2026 well behind holding (SPY +5.6-6.2% vs +14.0%).

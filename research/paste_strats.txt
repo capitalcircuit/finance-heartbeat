@@ -1,0 +1,52 @@
+A. Hyperliquid spot + 1x short perp (funding carry). % per year; 'on capital' = half of 'on notional'.
+  HYPE always on (maker)                          on notional  +19.6%/yr (funding +19.6, costs 0.1), on capital  +9.8%/yr, in position 100% of hours, 1 round trips | by year (gross, notional): 2024 +118.8 2025 +22.1 2026 +9.4
+  HYPE enter >= 0.0092%/h, exit < 0 (maker)       on notional  +11.6%/yr (funding +13.4, costs 1.7), on capital  +5.8%/yr, in position  34% of hours, 27 round trips | by year (gross, notional): 2024 +117.1 2025 +16.6 2026 +2.0
+  HYPE enter >= 0.0092%/h, exit < half (maker)    on notional   -8.7%/yr (funding +7.0, costs 15.7), on capital  -4.3%/yr, in position   6% of hours, 243 round trips | by year (gross, notional): 2024 +97.5 2025 +6.8 2026 +0.2
+  HYPE enter >= 0.0092%/h, exit < 0 (taker fees)  on notional  +10.0%/yr (funding +13.4, costs 3.3), on capital  +5.0%/yr, in position  34% of hours, 27 round trips | by year (gross, notional): 2024 +117.1 2025 +16.6 2026 +2.0
+  BTC  always on (maker)                          on notional   +7.6%/yr (funding +7.7, costs 0.1), on capital  +3.8%/yr, in position 100% of hours, 1 round trips | by year (gross, notional): 2025 +10.0 2026 +5.6
+  BTC  enter >= 0.0092%/h, exit < 0 (maker)       on notional   +0.7%/yr (funding +1.1, costs 0.4), on capital  +0.4%/yr, in position   5% of hours, 5 round trips | by year (gross, notional): 2025 +2.3 2026 +0.0
+  BTC  enter >= 0.0092%/h, exit < half (maker)    on notional   -0.4%/yr (funding +0.2, costs 0.6), on capital  -0.2%/yr, in position   0% of hours, 8 round trips | by year (gross, notional): 2025 +0.3 2026 +0.0
+  BTC  enter >= 0.0092%/h, exit < 0 (taker fees)  on notional   +0.4%/yr (funding +1.1, costs 0.7), on capital  +0.2%/yr, in position   5% of hours, 5 round trips | by year (gross, notional): 2025 +2.3 2026 +0.0
+  ETH  always on (maker)                          on notional   +6.9%/yr (funding +7.0, costs 0.1), on capital  +3.5%/yr, in position 100% of hours, 1 round trips | by year (gross, notional): 2025 +8.4 2026 +5.8
+  ETH  enter >= 0.0092%/h, exit < 0 (maker)       on notional   +0.8%/yr (funding +1.0, costs 0.2), on capital  +0.4%/yr, in position   4% of hours, 3 round trips | by year (gross, notional): 2025 +2.1 2026 +0.0
+  ETH  enter >= 0.0092%/h, exit < half (maker)    on notional   -0.2%/yr (funding +0.2, costs 0.4), on capital  -0.1%/yr, in position   0% of hours, 6 round trips | by year (gross, notional): 2025 +0.5 2026 +0.0
+  ETH  enter >= 0.0092%/h, exit < 0 (taker fees)  on notional   +0.6%/yr (funding +1.0, costs 0.4), on capital  +0.3%/yr, in position   4% of hours, 3 round trips | by year (gross, notional): 2025 +2.1 2026 +0.0
+  SOL  always on (maker)                          on notional   +3.1%/yr (funding +3.1, costs 0.1), on capital  +1.5%/yr, in position 100% of hours, 1 round trips | by year (gross, notional): 2025 +6.8 2026 +0.9
+  SOL  enter >= 0.0092%/h, exit < 0 (maker)       on notional   +0.7%/yr (funding +1.0, costs 0.3), on capital  +0.3%/yr, in position   4% of hours, 3 round trips | by year (gross, notional): 2025 +2.1 2026 +0.2
+  SOL  enter >= 0.0092%/h, exit < half (maker)    on notional   -0.2%/yr (funding +0.2, costs 0.4), on capital  -0.1%/yr, in position   0% of hours, 5 round trips | by year (gross, notional): 2025 +0.6 2026 +0.0
+  SOL  enter >= 0.0092%/h, exit < 0 (taker fees)  on notional   +0.5%/yr (funding +1.0, costs 0.5), on capital  +0.2%/yr, in position   4% of hours, 3 round trips | by year (gross, notional): 2025 +2.1 2026 +0.2
+  Also: always-on carry in the funding table above includes negative-funding hours (shorts pay longs).
+
+B. Spot grid (5-minute candles, trade-through fills, maker 0.04%), $10,000, $250 per order, start 50/50.
+  BTC step 1% fixed      : grid     +82% total (+10.7%/yr, worst drop -31%), 3,291 buys / 3,313 sells, matched-trade profit $7,563; 50/50 hold +53% (+7.5%/yr, -54%); 100% coin +106% (-77%)
+     by year, grid vs 50/50 hold: 2021 +36/+30 2022 -23/-39 2023 +75/+57 2024 +1/+72 2025 -0/-5 2026 -0/-24
+  BTC step 2% fixed      : grid     +94% total (+11.9%/yr, worst drop -25%), 1,648 buys / 1,673 sells, matched-trade profit $7,904; 50/50 hold +53% (+7.5%/yr, -54%); 100% coin +106% (-77%)
+     by year, grid vs 50/50 hold: 2021 +51/+30 2022 -17/-39 2023 +51/+57 2024 +3/+72 2025 -0/-5 2026 -1/-24
+  BTC step 1% re-centered: grid     +35% total (+5.2%/yr, worst drop -56%), 8,432 buys / 8,339 sells, matched-trade profit $18,796; 50/50 hold +53% (+7.5%/yr, -54%); 100% coin +106% (-77%)
+     by year, grid vs 50/50 hold: 2021 +50/+30 2022 -44/-39 2023 +41/+57 2024 +20/+72 2025 +8/-5 2026 -12/-24
+  BTC step 2% re-centered: grid    +115% total (+13.8%/yr, worst drop -36%), 2,689 buys / 2,679 sells, matched-trade profit $12,374; 50/50 hold +53% (+7.5%/yr, -54%); 100% coin +106% (-77%)
+     by year, grid vs 50/50 hold: 2021 +60/+30 2022 -28/-39 2023 +68/+57 2024 +12/+72 2025 +2/-5 2026 -4/-24
+  ETH step 1% fixed      : grid      +8% total (+1.3%/yr, worst drop -4%), 47 buys / 69 sells, matched-trade profit $108; 50/50 hold +63% (+8.6%/yr, -71%); 100% coin +126% (-82%)
+     by year, grid vs 50/50 hold: 2021 +10/+199 2022 -2/-56 2023 +1/+56 2024 +1/+35 2025 -0/-9 2026 -1/-35
+  ETH step 2% fixed      : grid     +36% total (+5.4%/yr, worst drop -6%), 442 buys / 467 sells, matched-trade profit $2,120; 50/50 hold +63% (+8.6%/yr, -71%); 100% coin +126% (-82%)
+     by year, grid vs 50/50 hold: 2021 +29/+199 2022 +5/-56 2023 +1/+56 2024 +1/+35 2025 -0/-9 2026 -2/-35
+  ETH step 1% re-centered: grid    +134% total (+15.5%/yr, worst drop -64%), 14,668 buys / 14,545 sells, matched-trade profit $33,262; 50/50 hold +63% (+8.6%/yr, -71%); 100% coin +126% (-82%)
+     by year, grid vs 50/50 hold: 2021 +98/+199 2022 -30/-56 2023 +34/+56 2024 +22/+35 2025 +20/-9 2026 -13/-35
+  ETH step 2% re-centered: grid    +181% total (+19.1%/yr, worst drop -46%), 4,515 buys / 4,490 sells, matched-trade profit $21,194; 50/50 hold +63% (+8.6%/yr, -71%); 100% coin +126% (-82%)
+     by year, grid vs 50/50 hold: 2021 +81/+199 2022 -13/-56 2023 +43/+56 2024 +20/+35 2025 +10/-9 2026 -6/-35
+  SOL step 1% fixed      : grid     +49% total (+7.0%/yr, worst drop -56%), 155 buys / 177 sells, matched-trade profit $356; 50/50 hold +2361% (+71.9%/yr, -96%); 100% coin +4722% (-97%)
+     by year, grid vs 50/50 hold: 2021 +104/+5600 2022 -44/-93 2023 +45/+800 2024 +30/+85 2025 -17/-34 2026 -16/-41
+  SOL step 2% fixed      : grid     +84% total (+10.9%/yr, worst drop -60%), 300 buys / 325 sells, matched-trade profit $1,439; 50/50 hold +2361% (+71.9%/yr, -96%); 100% coin +4722% (-97%)
+     by year, grid vs 50/50 hold: 2021 +161/+5600 2022 -48/-93 2023 +54/+800 2024 +33/+85 2025 -18/-34 2026 -18/-41
+  SOL step 1% re-centered: grid     +57% total (+7.9%/yr, worst drop -86%), 22,200 buys / 22,001 sells, matched-trade profit $49,975; 50/50 hold +2361% (+71.9%/yr, -96%); 100% coin +4722% (-97%)
+     by year, grid vs 50/50 hold: 2021 +156/+5600 2022 -82/-93 2023 +76/+800 2024 +97/+85 2025 +24/-34 2026 -21/-41
+  SOL step 2% re-centered: grid     +65% total (+8.8%/yr, worst drop -79%), 7,367 buys / 7,238 sells, matched-trade profit $34,388; 50/50 hold +2361% (+71.9%/yr, -96%); 100% coin +4722% (-97%)
+     by year, grid vs 50/50 hold: 2021 +127/+5600 2022 -74/-93 2023 +90/+800 2024 +40/+85 2025 +15/-34 2026 -10/-41
+
+C. RSI(2) < 10 above the 200-day average, buy at the close; cash earns T-bills while out; 0.02% per side.
+  SPY exit close > 5-day avg:  +7.4%/yr, worst drop  -15% | buy & hold +10.5%/yr,  -55% | 268 trades, wins 76%, avg +0.62%, 3.4 days, invested 11% of days | halves +9.9/+5.6 vs hold +7.1/+14.0 (1993-2010, 2010-2026)
+  SPY exit RSI(2) > 70      :  +8.3%/yr, worst drop  -15% | buy & hold +10.5%/yr,  -55% | 255 trades, wins 82%, avg +0.77%, 4.6 days, invested 14% of days | halves +11.0/+6.2 vs hold +7.1/+14.0 (1993-2010, 2010-2026)
+  QQQ exit close > 5-day avg:  +6.2%/yr, worst drop  -15% | buy & hold  +8.3%/yr,  -83% | 214 trades, wins 69%, avg +0.55%, 3.7 days, invested 12% of days | halves +6.4/+6.6 vs hold -1.1/+18.4 (1999-2013, 2013-2026)
+  QQQ exit RSI(2) > 70      :  +7.4%/yr, worst drop  -15% | buy & hold  +8.3%/yr,  -83% | 207 trades, wins 73%, avg +0.74%, 4.8 days, invested 15% of days | halves +8.0/+7.5 vs hold -1.1/+18.4 (1999-2013, 2013-2026)
+  GLD exit close > 5-day avg:  +3.8%/yr, worst drop  -14% | buy & hold +10.1%/yr,  -46% | 140 trades, wins 73%, avg +0.36%, 4.3 days, invested 11% of days | halves +3.5/+4.6 vs hold +9.7/+10.4 (2005-2016, 2016-2026)
+  GLD exit RSI(2) > 70      :  +4.4%/yr, worst drop  -16% | buy & hold +10.1%/yr,  -46% | 134 trades, wins 73%, avg +0.48%, 5.6 days, invested 14% of days | halves +4.4/+5.0 vs hold +9.7/+10.4 (2005-2016, 2016-2026)
