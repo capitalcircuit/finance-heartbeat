@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:00 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:12 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,675.10 (−1.59%) · WTI 81.05 (−0.56%).
+UST 10Y 4.98% (+1 bp) · DXY 106.29 (+0.23%) · Gold 3,675.10 (−1.59%) · WTI 81.05 (−0.56%).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
@@ -25,22 +25,21 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,916 (+4.99% 24h, −25.0% 30d) · ETH $1,558 (+9.20% 24h, −11.9% 30d).
-Total mkt cap $1.77T (+1.51%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $46,971 (+5.04% 24h, −25.0% 30d) · ETH $1,556 (+9.01% 24h, −11.9% 30d).
+Total mkt cap $1.77T (+1.27%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
-| Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
+| Dow | 49,574.60 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.39 | -14.67% | -25.20% | -29.19% |
+| VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
+| Dollar Index | 106.29 | +0.23% | +0.74% | +2.34% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 46,916.00 | +4.99% | -1.43% | -25.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -135,10 +134,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Xtrackers MSCI EAFE High Dividend Yield Equity ETF declares $0.1816 dividend](https://seekingalpha.com/news/4684811-xtrackers-msci-eafe-high-dividend-yield-equity-etf-declares-0_1816-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers MSCI USA ESG Leaders Equity ETF declares $0.315 dividend](https://seekingalpha.com/news/4684810-xtrackers-msci-usa-esg-leaders-equity-etf-declares-0_315-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers Russell 1000 US QARP ETF declares $0.2927 dividend](https://seekingalpha.com/news/4684809-xtrackers-russell-1000-us-qarp-etf-declares-0_2927-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers Russell US Multifactor ETF declares $0.446 dividend](https://seekingalpha.com/news/4684808-xtrackers-russell-us-multifactor-etf-declares-0_446-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Flanigan's GAAP EPS of $4.32, revenue of $22.69M](https://seekingalpha.com/news/4684829-flanigans-gaap-eps-of-4_32-revenue-of-22_69m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Davis Commodities Limited GAAP EPS of $0.03, revenue of $95.03M](https://seekingalpha.com/news/4684828-davis-commodities-limited-gaap-eps-of-0_03-revenue-of-95_03m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ottawa Savings Bancorp declares $0.15 dividend](https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtrackers FTSE Developed ex US Multifactor ETF declares $0.5957 dividend](https://seekingalpha.com/news/4684825-xtrackers-ftse-developed-ex-us-multifactor-etf-declares-0_5957-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
