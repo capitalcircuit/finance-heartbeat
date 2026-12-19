@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 10:04 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 10:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,671 (+4.60% 24h, −25.6% 30d) · ETH $1,555 (+9.14% 24h, −12.6% 30d).
-Total mkt cap $1.76T (+1.21%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $46,751 (+5.22% 24h, −25.6% 30d) · ETH $1,555 (+9.75% 24h, −12.6% 30d).
+Total mkt cap $1.76T (+1.27%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.76T (+1.21%) · BTC dominance 53.3% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 46,671.00 | +4.60% | -1.95% | -25.93% |
+| Bitcoin | 46,751.00 | +5.22% | -1.73% | -25.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,7 +49,7 @@ Total mkt cap $1.76T (+1.21%) · BTC dominance 53.3% · Fear & Greed 12 (extreme
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
-| NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
+| AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
@@ -58,7 +58,7 @@ Total mkt cap $1.76T (+1.21%) · BTC dominance 53.3% · Fear & Greed 12 (extreme
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
+**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
 
 ## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
