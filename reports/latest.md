@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 7:59 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,183 (+2.31% 24h, −26.5% 30d) · ETH $1,542 (+6.47% 24h, −13.7% 30d).
-Total mkt cap $1.75T (+0.00%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $46,313 (+2.54% 24h, −26.7% 30d) · ETH $1,544 (+6.64% 24h, −13.1% 30d).
+Total mkt cap $1.75T (−0.72%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.75T (+0.00%) · BTC dominance 53.1% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 46,183.00 | +2.31% | -2.88% | -26.63% |
+| Bitcoin | 46,313.00 | +2.54% | -2.70% | -26.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,9 +60,9 @@ Total mkt cap $1.75T (+0.00%) · BTC dominance 53.1% · Fear & Greed 12 (extreme
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
+**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
 
-## 🟢 Insider Buys (1 new, 15 filings checked)
+## 🟢 Insider Buys (1 new, 19 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [TCPC](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000558/0001510281-26-000558-index.htm) | Saba Capital Management, L.P. | 10% Owner | $1.13M | 1.6 | +3.2% | 2026-12-17 |
@@ -137,9 +137,6 @@ Total mkt cap $1.75T (+0.00%) · BTC dominance 53.1% · Fear & Greed 12 (extreme
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
-
-## 📰 Headlines
-- [Oil prices mixed Friday after ending week higher on Middle East attacks](https://seekingalpha.com/news/4684806-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
