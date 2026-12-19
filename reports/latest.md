@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:12 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:25 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,971 (+5.04% 24h, −25.0% 30d) · ETH $1,556 (+9.01% 24h, −11.9% 30d).
-Total mkt cap $1.77T (+1.27%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $46,977 (+5.04% 24h, −25.0% 30d) · ETH $1,556 (+8.96% 24h, −11.9% 30d).
+Total mkt cap $1.77T (+1.35%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,6 +40,7 @@ Total mkt cap $1.77T (+1.27%) · BTC dominance 53.4% · Fear & Greed 12 (extreme
 | Dollar Index | 106.29 | +0.23% | +0.74% | +2.34% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
+| Bitcoin | 46,977.00 | +5.04% | -1.38% | -25.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,10 +135,12 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Sunrise New Energy GAAP EPS of -$5.86, revenue of $31.31M](https://seekingalpha.com/news/4684832-sunrise-new-energy-gaap-eps-of-5_86-revenue-of-31_31m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lion Group GAAP EPS of $0.00, revenue of $306.7M](https://seekingalpha.com/news/4684831-lion-group-gaap-eps-of-0_00-revenue-of-306_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [InnSuites Hospitality Trust GAAP EPS of $0.01, revenue of $2.10M](https://seekingalpha.com/news/4684830-innsuites-hospitality-trust-gaap-eps-of-0_01-revenue-of-2_10m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Flanigan's GAAP EPS of $4.32, revenue of $22.69M](https://seekingalpha.com/news/4684829-flanigans-gaap-eps-of-4_32-revenue-of-22_69m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Davis Commodities Limited GAAP EPS of $0.03, revenue of $95.03M](https://seekingalpha.com/news/4684828-davis-commodities-limited-gaap-eps-of-0_03-revenue-of-95_03m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Ottawa Savings Bancorp declares $0.15 dividend](https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers FTSE Developed ex US Multifactor ETF declares $0.5957 dividend](https://seekingalpha.com/news/4684825-xtrackers-ftse-developed-ex-us-multifactor-etf-declares-0_5957-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
