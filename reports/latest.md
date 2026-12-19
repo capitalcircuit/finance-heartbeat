@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 10:49 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:00 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,795 (+4.83% 24h, −25.6% 30d) · ETH $1,556 (+9.23% 24h, −12.6% 30d).
-Total mkt cap $1.77T (+1.50%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $46,916 (+4.99% 24h, −25.0% 30d) · ETH $1,558 (+9.20% 24h, −11.9% 30d).
+Total mkt cap $1.77T (+1.51%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.77T (+1.50%) · BTC dominance 53.4% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 46,795.00 | +4.83% | -1.50% | -25.58% |
+| Bitcoin | 46,916.00 | +4.99% | -1.43% | -25.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +60,7 @@ Total mkt cap $1.77T (+1.50%) · BTC dominance 53.4% · Fear & Greed 12 (extreme
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
+**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -133,6 +133,12 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+
+## 📰 Headlines
+- [Xtrackers MSCI EAFE High Dividend Yield Equity ETF declares $0.1816 dividend](https://seekingalpha.com/news/4684811-xtrackers-msci-eafe-high-dividend-yield-equity-etf-declares-0_1816-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtrackers MSCI USA ESG Leaders Equity ETF declares $0.315 dividend](https://seekingalpha.com/news/4684810-xtrackers-msci-usa-esg-leaders-equity-etf-declares-0_315-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtrackers Russell 1000 US QARP ETF declares $0.2927 dividend](https://seekingalpha.com/news/4684809-xtrackers-russell-1000-us-qarp-etf-declares-0_2927-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtrackers Russell US Multifactor ETF declares $0.446 dividend](https://seekingalpha.com/news/4684808-xtrackers-russell-us-multifactor-etf-declares-0_446-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
