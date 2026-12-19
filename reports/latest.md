@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 6:39 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 6:50 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,226 (+6.26% 24h, −26.2% 30d) · ETH $1,568 (+8.81% 24h, −13.2% 30d).
-Total mkt cap $1.78T (+3.58%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,176 (+6.14% 24h, −26.2% 30d) · ETH $1,564 (+8.62% 24h, −13.2% 30d).
+Total mkt cap $1.77T (+3.48%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.78T (+3.58%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,226.00 | +6.26% | +3.34% | -23.71% |
+| Bitcoin | 47,176.00 | +6.14% | +3.34% | -23.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -135,8 +135,13 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [ALPS O’Shares International Developed Quality Dividend ETF declares quarterly distribution of $0.0947](https://seekingalpha.com/news/4684835-alps-oshares-international-developed-quality-dividend-etf-declares-quarterly-distribution-of-00947?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ALPS Active Equity Opportunity ETF declares quarterly distribution of $0.1487](https://seekingalpha.com/news/4684834-alps-active-equity-opportunity-etf-declares-quarterly-distribution-of-01487?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ALPS Sector Dividend Dogs ETF declares quarterly distribution of $0.6613](https://seekingalpha.com/news/4684842-alps-sector-dividend-dogs-etf-declares-quarterly-distribution-of-06613?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ALPS REIT Dividend Dogs ETF declares quarterly distribution of $0.5910](https://seekingalpha.com/news/4684841-alps-reit-dividend-dogs-etf-declares-quarterly-distribution-of-05910?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ALPS International Sector Dividend Dogs ETF declares quarterly distribution of $0.3500](https://seekingalpha.com/news/4684840-alps-international-sector-dividend-dogs-etf-declares-quarterly-distribution-of-03500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ALPS Emerging Sector Dividend Dogs ETF declares quarterly distribution of $0.5232](https://seekingalpha.com/news/4684839-alps-emerging-sector-dividend-dogs-etf-declares-quarterly-distribution-of-05232?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ALPS Electrification Infrastructure ETF declares quarterly distribution of $0.1309](https://seekingalpha.com/news/4684838-alps-electrification-infrastructure-etf-declares-quarterly-distribution-of-01309?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ALPS Clean Energy ETF declares quarterly distribution of $0.0836](https://seekingalpha.com/news/4684837-alps-clean-energy-etf-declares-quarterly-distribution-of-00836?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ALPS Active REIT ETF declares quarterly distribution of $0.1784](https://seekingalpha.com/news/4684836-alps-active-reit-etf-declares-quarterly-distribution-of-01784?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
