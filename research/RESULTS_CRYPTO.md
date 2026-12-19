@@ -161,3 +161,6 @@ Public leaderboard (48,368 listed accounts) + info API for the top 60 winners an
 - The 20 biggest losers (-$22M to -$129M) look like the big-bet winners: 19 of 20 lost most of it in 3 periods, median 86% maker fills, 11-hour holds. One lost $129M after a reported ~$200M short win (Oct 2025) by going long ETH.
 - Takeaways: the steady money is market making (infrastructure), the biggest directional fortunes came from a few huge leveraged bets around news (survivorship: the same bets made the biggest losers), and
   a large share was the HYPE airdrop. Almost every top account trades with LIMIT orders (median 87% maker), i.e. pays the 0.015% maker fee instead of 0.045% taker, or earns rebates.
+- Market makers on the leaderboard (accounts with $20B+ volume and |PnL/volume| < 10 bp): 47 accounts = 53% of all listed volume, $6.7T traded, +$902M combined; 39 of 47 profitable.
+  Most earn 0.5-2.5 bp per $ traded (0.005-0.025%), about the size of the 0.015% maker fee a retail account pays; they live on fee tiers/rebates. Largest: +$243M on $345B (7 bp), +$125M on $661B (1.9 bp),
+  Auros +$59M on $247B (2.4 bp). Several are inactive now (no volume this month); the worst lost $25M on $211B.
