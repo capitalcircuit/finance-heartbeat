@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:25 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 11:35 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.29 (+0.23%) · Gold 3,675.10 (−1.59%) · WTI 81.05 (−0.56%).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,675.10 (−1.59%) · WTI 81.05 (−0.56%).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,977 (+5.04% 24h, −25.0% 30d) · ETH $1,556 (+8.96% 24h, −11.9% 30d).
-Total mkt cap $1.77T (+1.35%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,004 (+5.19% 24h, −25.0% 30d) · ETH $1,558 (+9.21% 24h, −11.9% 30d).
+Total mkt cap $1.77T (+1.38%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -35,12 +35,12 @@ Total mkt cap $1.77T (+1.35%) · BTC dominance 53.4% · Fear & Greed 12 (extreme
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.60 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.39 | -14.67% | -25.20% | -38.85% |
+| VIX | 17.39 | -14.67% | -25.20% | -29.19% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.29 | +0.23% | +0.74% | +2.34% |
+| Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 46,977.00 | +5.04% | -1.38% | -25.49% |
+| Bitcoin | 47,004.00 | +5.19% | -1.42% | -25.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +60,7 @@ Total mkt cap $1.77T (+1.35%) · BTC dominance 53.4% · Fear & Greed 12 (extreme
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
+**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -138,9 +138,6 @@ _No new open-market insider buys above threshold._
 - [Sunrise New Energy GAAP EPS of -$5.86, revenue of $31.31M](https://seekingalpha.com/news/4684832-sunrise-new-energy-gaap-eps-of-5_86-revenue-of-31_31m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Lion Group GAAP EPS of $0.00, revenue of $306.7M](https://seekingalpha.com/news/4684831-lion-group-gaap-eps-of-0_00-revenue-of-306_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [InnSuites Hospitality Trust GAAP EPS of $0.01, revenue of $2.10M](https://seekingalpha.com/news/4684830-innsuites-hospitality-trust-gaap-eps-of-0_01-revenue-of-2_10m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Flanigan's GAAP EPS of $4.32, revenue of $22.69M](https://seekingalpha.com/news/4684829-flanigans-gaap-eps-of-4_32-revenue-of-22_69m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Davis Commodities Limited GAAP EPS of $0.03, revenue of $95.03M](https://seekingalpha.com/news/4684828-davis-commodities-limited-gaap-eps-of-0_03-revenue-of-95_03m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ottawa Savings Bancorp declares $0.15 dividend](https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
