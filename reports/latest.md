@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 1:47 AM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 1:57 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
 
 **Rates, FX, commodities**
-DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,010 (+4.92% 24h, −25.9% 30d) · ETH $1,566 (+9.62% 24h, −12.9% 30d).
-Total mkt cap $1.77T (+1.35%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,037 (+4.89% 24h, −25.9% 30d) · ETH $1,566 (+9.63% 24h, −12.9% 30d).
+Total mkt cap $1.77T (+1.33%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,11 @@ Total mkt cap $1.77T (+1.35%) · BTC dominance 53.4% · Fear & Greed 12 (extreme
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
+| 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,010.00 | +4.92% | -1.24% | -25.39% |
+| Bitcoin | 47,037.00 | +4.89% | -1.20% | -25.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,9 +133,6 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
-
-## 📰 Headlines
-- [Countries are racing to build small nuclear reactors. They disagree on who should pay](https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
