@@ -14,6 +14,27 @@ from .institutions import tidy
 
 SITE = "https://capitalcircuit.org"
 BRAND = " | Capital Circuit"
+
+
+def fit(*variants, n=60):
+    """Search-result title: the first variant that fits n characters with the brand, else without it (Google cuts longer titles)."""
+    for v in variants:
+        if len(v + BRAND) <= n:
+            return v + BRAND
+    for v in variants:
+        if len(v) <= n:
+            return v
+    return variants[-1][:n].rsplit(" ", 1)[0]
+
+
+def clip(d, n=155):
+    """Description of at most n characters, cut after a whole sentence when one fits, else at a word."""
+    d = " ".join(d.split())
+    if len(d) <= n:
+        return d
+    c = d[:n]
+    i = c.rfind(". ")
+    return c[:i + 1] if i >= 90 else c[:n - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 MIN_TRADES = 3   # members with fewer disclosed trades don't get a page (too little to read)
 _ENTITY = re.compile(r"\bS\.?A\.?(?=\s|$|,)|\bC\.V\.|\b(llc|inc|corp|corporation|co|company|capital|funds?|trust|lp|partners|partnership|management|holdings|group|ltd|limited|"
                      r"foundation|bank|advis[oe]rs|investments?|associates|plc|sa|ag|nv|gmbh|ventures|equity|master|offshore|family)\b|,", re.I)
@@ -105,10 +126,10 @@ def members(cong, known, names):
                  'the trade, and this is not a full portfolio. <a href="/congress-trades">All members of Congress</a> · '
                  '<a href="/signal-scorecard#evidence/congress">Does copying Congress trades work?</a></p>')
         yield f"congress-{p['slug']}", {
-            "path": f"/congress-trades/{p['slug']}", "route": f"politicians/{p['slug']}", "title": f"{n} Stock Trades and Disclosed Buys & Sells{BRAND}",
+            "path": f"/congress-trades/{p['slug']}", "route": f"politicians/{p['slug']}", "title": fit(f"{n} Stock Trades ({str(p['last'])[:4]}): Buys & Sells", f"{n} Stock Trades", f"{n} Trades"),
             "h1": f"{n} stock trades", "mod": str(p["last"])[:10],
-            "desc": f"{n}{f' ({dist})' if dist else ''} disclosed {p['trades']} stock trades in two years: {p['buys']} buys, {p['sells']} sells."
-                    + (f" Largest net purchases: {top}." if top else "") + " Dates, amounts and filings, free.", "html": html}
+            "desc": clip(f"{n}{f' ({dist})' if dist else ''} disclosed {p['trades']} stock trades in two years: {p['buys']} buys, {p['sells']} sells, latest filed {day(str(p['last'])[:10])}."
+                    + (f" Largest net purchases: {top}." if top else "")), "html": html}
 
 
 def institutions(inst_dir, known, names):
@@ -133,9 +154,10 @@ def institutions(inst_dir, known, names):
                  'positions. <a href="/institutions">All institutions</a></p>')
         top = ", ".join(h["t"] for h in x["h"][:3] if h.get("t"))
         yield f"inst-{slug}", {
-            "path": f"/institutions/{slug}", "route": f"inst/{slug}", "title": f"{n} Stock Holdings, {q} 13F: Top Positions, Buys & Sells{BRAND}",
+            "path": f"/institutions/{slug}", "route": f"inst/{slug}", "title": fit(f"{n} 13F Holdings ({q}): Top Buys & Sells", f"{n} 13F Holdings ({q})", f"{n} Holdings ({q})"), "org": n, "noindex": x["count"] < 5,
             "h1": f"{n} stock holdings", "mod": x["filed"], "val": x["value"], "cnt": x["count"], "per": x["period"], "tops": [h["t"] for h in x["h"][:3] if h.get("t")],
-            "desc": f"{n} held {usd(x['value'])} in {x['count']:,} U.S. stock positions ({q} 13F). Top holdings: {top}. See what it bought and sold.", "html": html}
+            "desc": clip(f"{n} held {usd(x['value'])} in {x['count']:,} U.S. stocks on {day(x['period'])} (13F filed {day(x['filed'])}). Top holdings: {top}."
+                         + (f" Biggest buy: {x['buys'][0].get('t') or x['buys'][0]['n']}." if x.get("buys") else "")), "html": html}
 
 
 def _world(P):
@@ -154,6 +176,27 @@ def _world(P):
     return head + "<h3>Stock indexes</h3>" + mk("index", "Index") + "<h3>Currencies</h3>" + mk("fx", "Pair") + "<h3>Commodities</h3>" + mk("com", "Commodity")
 
 
+_Y = date.today().year
+TITLES = {   # hand-written search titles, 60 characters or less with the brand where it fits; the main search words first
+    "data-check": ("Data Check: Our Numbers vs. Official Filings",), "moving-together": ("Stocks Insiders, Congress & Funds Buy Together",),
+    "8-k-filings": ("Latest 8-K Filings: Company News Sent to the SEC",), "about": ("About Capital Circuit: Sources & Methods",),
+    "activist-stakes": ("Activist Stakes: Latest 13D & 13G Filings",), "congress-trades": (f"Congress Stock Trades ({_Y}): Latest Buys & Sells",),
+    "crypto": ("Live Crypto Prices, Charts & Funding Rates",), "disclosure-delays": ("How Late Are Insider & Congress Trade Reports?",),
+    "earnings-calendar": ("Earnings Calendar This Week: Dates & EPS Estimates",), "earnings-reactions": ("How Stocks Move After Earnings, by Company",),
+    "etf-screener": ("ETF & Mutual Fund Screener: Returns, Fees, Yields",), "government-contractors": (f"Largest U.S. Government Contractors ({_Y})",),
+    "heatmap": ("S&P 500 Heatmap Today: Stocks by Sector & Size",), "index-funds": (f"Cheapest S&P 500 Index Funds Compared ({_Y})",),
+    "insider-buying": ("Insider Buying Today: CEO & Director Purchases",), "institutions": ("13F Institutional Holdings: What Big Funds Own",),
+    "ipo-calendar": ("IPO Calendar: Upcoming IPOs & New Filings",), "leaderboards": ("S&P 500 Leaderboards: Dividends, Margins, Cash",),
+    "market-expectations": ("Fed Rate Odds & Market-Implied Ranges",), "options-activity": ("Options Activity: Put/Call Ratios & Unusual Volume",),
+    "oversold-stocks": ("Oversold S&P 500 Stocks Today, With Track Record",), "portfolio": ("Free Portfolio Tracker, No Account Needed",),
+    "public-flow": ("Insider & Congress Buying vs. Similar Companies",), "savings": ("High-Yield Savings Calculator",),
+    "sectors": ("S&P 500 Sector Performance Today: All 11 Sectors",), "signal-scorecard": ("Verified Trading Signals, Tested on Real Prices",),
+    "signals-now": ("Trading Signals Firing Today",), "stock-screener": ("Free Stock Screener: 114 Measures, 3,300 Stocks",),
+    "strategy-tester": ("Free Strategy Tester: Backtest Any Stock",), "watchlist": ("Free Stock Watchlist With Insider Trades & News",),
+    "world-markets": ("World Stock Markets, Currencies & Yields Today",),
+}
+
+
 def sections(P, cong, inst, known, names):
     """The main pages. inst / cong = the pages already built, so the lists link to pages that exist."""
     today = date.today().isoformat()
@@ -164,7 +207,7 @@ def sections(P, cong, inst, known, names):
     def add(key, route, title, h1, desc, html, **more):
         if "<table" in html:
             html = stamp + html
-        S[key] = {"path": f"/{key}", "route": route, "title": title + BRAND, "h1": h1, "desc": desc, "html": html, "mod": today, **more}
+        S[key] = {"path": f"/{key}", "route": route, "title": fit(*TITLES[key]) if key in TITLES else fit(title), "h1": h1, "desc": clip(desc), "html": html, "mod": today, **more}
     ev = P.get("evidence") or {}
     E = ev.get("items") or []
     V = {"held": "Held up", "mixed": "Mixed"}
@@ -505,7 +548,8 @@ def build(docs, P):
             f.unlink()
     today = date.today().isoformat()
     names = {s: n for s, n in P.get("names") or []}
-    urls = [("/", today)] + [(v["path"], v["mod"]) for v in pages.values()] + [(f"/stock/{quote(s, safe='')}", today) for s in dict.fromkeys([*names, *funds, *scanned(docs)])]
+    sess = str(P.get("sess") or today)[:10]   # stock pages change with each trading day, not each calendar day
+    urls = [("/", today)] + [(v["path"], v["mod"]) for v in pages.values() if not v.get("noindex")] + [(f"/stock/{quote(s, safe='')}", sess) for s in dict.fromkeys([*names, *funds, *scanned(docs)])]
     (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{m}</lastmod></url>" for u, m in urls) + "</urlset>\n")
     print(f"  seo: {len(pages)} pages, {len(urls)} sitemap entries")

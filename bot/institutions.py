@@ -229,8 +229,24 @@ def _by_ticker(rows, match):
     return out
 
 
+def _thousands(pairs, price):
+    """Some filers still report 13F values in thousands of dollars (the rule since 2023 is dollars; Baupost's Q3 2026 13F showed $5.0M for ~$5B).
+    pairs = [(ticker, value, shares)]: True when the median price / (value per share) is near 1,000."""
+    from statistics import median
+    r = [price[t] / (v / sh) for t, v, sh in pairs if t in price and v and sh]
+    return len(r) >= 3 and 300 < median(r) < 3000
+
+
+def _scale(rows, match):
+    if _thousands([(match.known.get(cu), r["v"], r["sh"]) for cu, r in rows.items()], match.price):
+        for r in rows.values():
+            r["v"] *= 1000
+    return rows
+
+
 def build(cik, sec_name, yname, cur, prev, match, now, before):
     """cur/prev = (period, filed, accession); now/before = their parsed tables. Returns the manager's page data."""
+    now, before = _scale(dict(now), match), _scale(dict(before), match)
     now, before = _by_ticker(now, match), _by_ticker(before, match)
     tick = {k: r["t"] for k, r in list(now.items()) + list(before.items())}
     total = sum(r["v"] for r in now.values()) or 1
@@ -377,6 +393,10 @@ def run(universe, out_dir, cusip_path, stock_symbols, budget_s=150, refresh_days
     except Exception as e:
         print(f"  institutions: no SEC names ({e})")
     match = Matcher(universe, known, alt)
+    for sl, m in idx["inst"].items():   # pages saved before _scale() existed: rebuild the ones in thousands
+        f = out_dir / f"{sl}.json"
+        if m.get("acc") and f.exists() and _thousands([(h.get("t"), h["v"], h["sh"]) for h in json.loads(f.read_text()).get("h", [])[:60]], match.price):
+            m["acc"] = None
     cited = idx.get("counts", {})
     order = sorted(idx["inst"].items(), key=lambda kv: (kv[1]["acc"] is not None, -sum(c for n, c in cited.items() if names.get(n) == kv[0])))
     done = 0

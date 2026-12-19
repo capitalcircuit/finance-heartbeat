@@ -37,13 +37,15 @@ export async function onRequestGet(ctx) {
   const hit = await cache.match(key);
   if (hit) return hit;
 
-  const [page, fin, d, shard] = await Promise.all([
+  const [page, fin, d, shard, gov] = await Promise.all([
     asset(env, url, "index.html"),
     asset(env, url, `fin/${sym}.json`).then(r => r.ok ? r.json() : null).catch(() => null),
     info({ request: new Request(`${SITE}/api/info?s=${encodeURIComponent(sym)}`), waitUntil: p => ctx.waitUntil(p) })
       .then(r => r.ok ? r.json() : null).catch(() => null),
     /^[A-Z]/.test(sym) ? asset(env, url, `scan/${sym[0]}.json`).then(r => r.ok ? r.json() : null).catch(() => null) : null,
+    asset(env, url, "gov.json").then(r => r.ok ? r.json() : null).catch(() => null),
   ]);
+  const govI = (gov?.co || []).findIndex(x => x.t === sym), govR = govI >= 0 ? gov.co[govI] : null;   // links the company to the contractors ranking
   const known = d && d.name;
   const name = known ? d.name : sym, canon = `${SITE}/stock/${encodeURIComponent(sym)}`;
   const isCoin = d?.type === "CRYPTOCURRENCY" || /^[A-Z0-9]+-USD$/.test(sym);
@@ -52,11 +54,16 @@ export async function onRequestGet(ctx) {
   const price = st.p ?? d?.analysts?.price, v = d?.valuation || {}, dv = d?.dividend || {}, er = d?.earnings || {}, pr = d?.profile || {};
   const now = Date.now() / 1000, nextErn = (er.next || []).find(t => t > now - 86400);
 
-  const title = `${name} (${sym}) ${isCoin ? "Price Today, Live Chart & News" : isFund ? "Price, Fees & Holdings" : "Stock Price, Dividends & Earnings Date"} | Capital Circuit`;
+  const fitT = (...vs) => vs.find(v => (v + " | Capital Circuit").length <= 60)?.concat(" | Capital Circuit") || vs.find(v => v.length <= 60) || vs[vs.length - 1].slice(0, 60);   // like seo.fit()
+  const nm = name.replace(/ USD$/, "").replace(/,? (Inc\.?|Corporation|Corp\.?|Company|Co\.|Ltd\.?|plc|N\.V\.|S\.A\.|Holdings?)$/i, "");
+  const title = isCoin ? fitT(`${nm} (${sym.replace(/-USD$/, "")}) Price Today & Live Chart`, `${nm} Price Today`)
+    : isFund ? fitT(`${sym}: ${nm} Price, Fees & Holdings`, `${sym}: ${nm} Price & Fees`, `${sym} Price & Fees`)
+    : fitT(`${nm} (${sym}) Stock Price, Earnings & Dividends`, `${nm} (${sym}) Stock Price & Earnings`, `${nm} (${sym}) Stock Price`, `${sym} Stock Price & Earnings Date`);
   const bits = [price != null && `${sym} trades near $${price.toFixed(2)}`, v.marketCap && `market cap ${usd(v.marketCap)}`,
     v.pe && `P/E ${v.pe.toFixed(1)}`, dv.yield && `dividend yield ${(dv.yield * 100).toFixed(2)}%`,
     nextErn && `next earnings ${er.estimated ? "around " : ""}${day(nextErn)}`].filter(Boolean);
-  const desc = `${name} (${sym}) live chart, news${isCoin ? " and market value" : isFund ? ", fees and dividends" : ", dividends and earnings"}${bits.length ? ": " + bits.join(", ") : ""}. Free, no sign-up.`.slice(0, 300);
+  const desc0 = `${name} (${sym}) live chart, news${isCoin ? " and market value" : isFund ? ", fees and dividends" : ", dividends and earnings"}${bits.length ? ": " + bits.join(", ") : ""}.`;
+  const desc = desc0.length <= 155 ? desc0 : desc0.slice(0, 154).replace(/[ ,;:]+\S*$/, "") + "…";
 
   const A = fin?.annual, rev = A?.rows?.revenue || [], ni = A?.rows?.netinc || [], k = (A?.labels?.length || 0) - 1;
   const g1 = k > 0 && rev[k] != null && rev[k - 1] > 0 ? (rev[k] / rev[k - 1] - 1) * 100 : null, cap = st.cap ?? v.marketCap, pe = st.pe ?? v.pe, an = d?.analysts || {};
@@ -88,6 +95,7 @@ export async function onRequestGet(ctx) {
     ${faqHtml(qa)}
     ${k >= 1 ? `<h3>${esc(sym)} revenue and profit by fiscal year</h3><div class="scroll"><table class="mini"><thead><tr><th>Fiscal year</th><th>Revenue</th><th>Net income</th><th>Free cash flow</th></tr></thead><tbody>${A.labels.map((l, i) => row([esc(l), ...[rev[i], ni[i], A.rows.fcf?.[i]].map(x => x == null ? null : x < 0 ? "−" + usd(-x) : usd(x))])).reverse().join("")}</tbody></table></div>` : ""}
     ${peers.length ? `<h3>Companies similar to ${esc(short)}</h3><div class="scroll"><table class="mini"><thead><tr><th>Stock</th><th>Company</th><th>Market cap</th><th>P/E</th><th>1 year</th></tr></thead><tbody>${peers.map(x => row([link(x[0]), esc(x[1]), usd(x[2]), n1(x[3]), pct(x[7])])).join("")}</tbody></table></div>` : ""}
+    ${govR ? `<h3>${esc(short)} and U.S. government contracts</h3><p>${esc(short)} ranks #${govI + 1} among <a href="/government-contractors">the largest listed U.S. government contractors</a>, with ${usd(govR.c)} in contract dollars in the 12 months to ${esc(isoDay(gov.to))}${govR.sh != null ? `, about ${Math.round(govR.sh)}% of its yearly sales` : ""}. Source: USAspending.gov.</p>` : ""}
     ${pr.about ? `<h3>What does ${esc(short)} do?</h3><p>${esc(pr.about.slice(0, 600))}${pr.about.length > 600 ? "…" : ""}</p>` : ""}
     ${news.length ? `<h3>Latest ${esc(sym)} news</h3><ul class="news">${news.map(n => `<li>${esc(n.title)} <span class="sub">· ${esc(n.source || "")}${n.time ? `, ${day(n.time)}` : ""}</span></li>`).join("")}</ul>` : ""}
     <p class="note">Sources: SEC filings and Yahoo Finance. Data may be delayed. Not financial advice. <a href="/signal-scorecard">Verified signals</a> · <a href="/stock-screener">Stock screener</a></p>` : "";

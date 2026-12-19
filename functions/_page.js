@@ -26,6 +26,7 @@ export async function servePage(ctx, key, known = false) {
   const crumbs = [["Capital Circuit", SITE + "/"], ...(parts.length > 1 ? [[parts[0] === "institutions" ? "Institutional holdings" : "Congress stock trades", `${SITE}/${parts[0]}`]] : []), [meta.h1, canon]];
   const org = { "@id": `${SITE}/#org` }, faq = meta.faq || [];
   const web = { "@type": "WebPage", "@id": canon, url: canon, name: meta.title, description: meta.desc, dateModified: meta.mod,
+    ...(meta.org ? { about: { "@type": "Organization", name: meta.org, description: `Investment manager that files SEC Form 13F${meta.val ? `; reported ${meta.cnt} U.S. stock positions as of ${meta.per}` : ""}.` } } : {}),
     isPartOf: { "@id": `${SITE}/#website` }, breadcrumb: { "@type": "BreadcrumbList", itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) } };
   const ld = { "@context": "https://schema.org", "@graph": [web,
     ...(meta.article ? [{ "@type": "Article", headline: meta.title.replace(/ \| Capital Circuit$/, ""), description: meta.desc, dateModified: meta.article, author: org, publisher: org, image: `${SITE}/og.png`, mainEntityOfPage: { "@id": canon } }] : []),
@@ -36,6 +37,7 @@ export async function servePage(ctx, key, known = false) {
     .on('meta[property="og:title"]', attr("content", meta.title)).on('meta[property="og:description"]', attr("content", meta.desc)).on('meta[property="og:url"]', attr("content", canon))
     .on('meta[name="twitter:title"]', attr("content", meta.title)).on('meta[name="twitter:description"]', attr("content", meta.desc))
     .on('link[rel="canonical"]', attr("href", canon))
+    .on('meta[name="robots"]', attr("content", meta.noindex ? "noindex, follow" : "index, follow, max-image-preview:large"))   // thin pages stay reachable but out of search
     .on("h1#vh-t", text(meta.h1))
     .on("head", { element(e) { e.append(`<meta name="cc-route" content="${esc(meta.route)}"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>`, { html: true }); } })
     .on("section#seo", section(meta.html || faq.length ? `<h2>${esc(meta.h1)}</h2>${meta.html}${faqHtml(faq)}` : ""))
