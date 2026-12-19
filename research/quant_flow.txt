@@ -1,0 +1,250 @@
+904 coins, flow files for 904; metric coverage on universe days: 100%, premium 99%, taker 100%
+
+PART 1  96 tests; PASS: 28 (chance ~0.1). IC < 0 = high values fall more.
+feature                                   h   P1 IC      t   P2 IC      t P2 late |   P3 IC      t   late
+OI 3d x price 3d (both up = crowded)      1  -0.039  -6.58  -0.032  -6.64   -3.02 |  -0.031  -5.86  -3.08 PASS
+avg trade size vs 30d                     1  -0.027  -4.73  -0.033  -8.05   -5.34 |  -0.034  -6.24  -3.40 PASS
+trades 1d / 30d                           1  -0.029  -4.33  -0.021  -3.80   -1.35 |  -0.033  -4.69  -1.56
+top position / all accounts               1  -0.021  -4.14  -0.013  -2.83   -2.62 |  +0.000  +0.09  +0.09 PASS
+OI change 7d                              1  -0.019  -4.08  -0.023  -6.08   -4.09 |  -0.015  -3.34  -2.45 PASS
+taker buy share 1d - 30d                  1  -0.018  -3.57  -0.009  -2.22   -0.84 |  -0.016  -3.87  -0.61
+OI change 3d                              1  -0.015  -3.29  -0.001  -0.34   +0.12 |  -0.011  -2.47  -2.25
+premium 3d avg                            1  -0.016  -2.95  -0.014  -2.59   -2.81 |  +0.012  +1.63  +1.33 PASS
+premium 1d avg                            1  -0.013  -2.53  -0.014  -2.69   -3.61 |  +0.009  +1.19  +0.99 PASS
+premium last hour                         1  -0.011  -2.19  -0.018  -3.90   -2.55 |  +0.003  +0.48  +1.16 PASS
+premium minus funding                     1  -0.010  -2.09  -0.034  -6.38   -7.30 |  -0.003  -0.41  +0.21 PASS
+premium rank x return 7d                  1  -0.009  -1.52  -0.016  -2.70   -1.11 |  -0.019  -3.16  -1.67
+taker buy share 1d                        1  -0.007  -1.18  -0.005  -1.16   +0.48 |  -0.006  -1.26  +1.35
+top-trader position L/S                   1  -0.008  -1.02  +0.016  +3.23   +2.96 |  +0.014  +3.03  +2.54
+OI value / 30d volume change 7d           1  -0.005  -0.86  +0.018  +3.49   +4.27 |  +0.012  +2.42  +1.92
+top-trader position L/S z vs 30d          1  -0.004  -0.67  +0.002  +0.52   +0.33 |  +0.011  +2.76  +2.23
+top-trader position L/S change 3d         1  -0.003  -0.65  +0.007  +1.80   +1.13 |  +0.002  +0.53  +0.00
+premium change 3d                         1  -0.003  -0.54  -0.005  -1.38   -2.46 |  -0.001  -0.22  -3.85
+taker buy share 7d                        1  -0.003  -0.43  -0.010  -1.95   -0.77 |  +0.001  +0.26  +1.29
+OI change 1d                              1  -0.002  -0.40  -0.004  -1.21   +2.92 |  -0.000  -0.11  -0.12
+premium z vs 30d                          1  +0.003  +0.71  -0.003  -0.58   -2.05 |  -0.006  -1.10  -1.82
+taker buy/sell ratio change 3d            1  +0.007  +1.20  +0.015  +3.46   +1.79 |  +0.025  +4.20  +4.14
+OI change 7d - price change 7d            1  +0.009  +1.60  +0.003  +0.49   -1.03 |  +0.008  +1.36  -0.11
+all-accounts L/S change 3d                1  +0.015  +2.80  +0.014  +3.00   +2.47 |  +0.011  +2.14  +0.56 PASS
+all-accounts L/S                          1  +0.021  +2.87  +0.029  +3.85   +3.54 |  +0.007  +1.13  +0.88 PASS
+top-trader acct L/S change 3d             1  +0.016  +2.88  +0.012  +2.69   +2.69 |  +0.011  +2.15  +0.62 PASS
+top-trader acct L/S                       1  +0.028  +3.55  +0.036  +4.81   +4.54 |  +0.009  +1.29  +0.97 PASS
+taker buy/sell ratio z vs 30d             1  +0.023  +4.08  +0.033  +7.38   +4.39 |  +0.027  +4.97  +4.03 PASS
+top-trader acct L/S z vs 30d              1  +0.026  +4.13  +0.024  +5.10   +5.04 |  +0.009  +1.75  +0.75 PASS
+all-accounts L/S z vs 30d                 1  +0.025  +4.14  +0.025  +5.55   +5.37 |  +0.007  +1.40  +0.32 PASS
+OI value / 30d volume                     1  +0.037  +4.22  +0.052  +7.47   +7.45 |  +0.036  +6.13  +5.83 PASS
+taker buy/sell ratio                      1  +0.057  +7.12  +0.043  +7.93   +6.24 |  +0.044  +7.76  +6.21 PASS
+OI 3d x price 3d (both up = crowded)      3  -0.041  -4.53  -0.026  -3.01   -2.28 |  -0.028  -2.98  -1.70 PASS
+premium 3d avg                            3  -0.027  -3.07  -0.022  -2.23   -2.86 |  +0.013  +0.91  +0.81 PASS
+top position / all accounts               3  -0.025  -2.98  -0.015  -1.88   -2.07 |  +0.007  +0.82  +0.56
+OI change 3d                              3  -0.022  -2.94  -0.008  -1.11   -0.92 |  -0.013  -1.66  -1.82
+avg trade size vs 30d                     3  -0.027  -2.81  -0.032  -4.52   -3.66 |  -0.037  -3.79  -2.89 PASS
+OI change 7d                              3  -0.021  -2.69  -0.027  -3.77   -3.09 |  -0.015  -2.11  -0.85 PASS
+premium 1d avg                            3  -0.018  -2.12  -0.024  -2.62   -3.08 |  +0.005  +0.37  +0.20 PASS
+premium rank x return 7d                  3  -0.020  -1.96  -0.004  -0.41   +0.47 |  -0.017  -1.41  -1.68
+premium last hour                         3  -0.017  -1.91  -0.020  -2.53   -2.44 |  +0.001  +0.10  -0.30
+trades 1d / 30d                           3  -0.019  -1.61  -0.014  -1.43   +0.33 |  -0.031  -2.53  -1.59
+OI change 1d                              3  -0.010  -1.41  -0.003  -0.58   -0.73 |  -0.003  -0.38  -1.16
+top-trader position L/S z vs 30d          3  -0.011  -1.29  -0.002  -0.30   -0.82 |  +0.012  +1.74  +1.65
+top-trader position L/S                   3  -0.014  -1.13  +0.009  +1.10   +0.90 |  +0.015  +1.80  +1.06
+top-trader position L/S change 3d         3  -0.009  -1.10  +0.007  +1.04   -0.10 |  +0.004  +0.52  -0.09
+premium minus funding                     3  -0.010  -1.09  -0.041  -4.35   -4.93 |  -0.001  -0.05  -0.12
+OI value / 30d volume change 7d           3  -0.007  -0.69  +0.023  +2.95   +2.73 |  +0.005  +0.59  +1.19
+taker buy share 1d - 30d                  3  -0.005  -0.60  -0.009  -1.22   -0.27 |  -0.007  -1.00  +0.15
+premium change 3d                         3  -0.002  -0.20  -0.008  -1.24   -1.79 |  -0.022  -2.68  -1.86
+premium z vs 30d                          3  +0.001  +0.12  -0.013  -1.63   -2.22 |  -0.010  -1.10  -1.31
+taker buy share 7d                        3  +0.008  +0.59  +0.003  +0.34   +0.46 |  +0.010  +1.19  +1.08
+taker buy share 1d                        3  +0.008  +0.69  +0.003  +0.33   +0.97 |  +0.005  +0.67  +1.49
+taker buy/sell ratio change 3d            3  +0.008  +0.77  +0.011  +1.48   +0.59 |  +0.037  +3.87  +3.21
+OI change 7d - price change 7d            3  +0.010  +1.12  -0.014  -1.58   -1.94 |  +0.011  +1.30  +1.14
+all-accounts L/S                          3  +0.017  +1.26  +0.023  +1.72   +1.78 |  -0.002  -0.23  -0.48
+top-trader acct L/S                       3  +0.023  +1.62  +0.030  +2.28   +2.37 |  -0.001  -0.09  -0.45
+top-trader acct L/S z vs 30d              3  +0.016  +1.65  +0.034  +4.75   +3.83 |  -0.001  -0.15  -0.51
+top-trader acct L/S change 3d             3  +0.014  +1.71  +0.028  +4.07   +2.89 |  +0.010  +1.23  +0.95
+all-accounts L/S change 3d                3  +0.015  +1.86  +0.025  +3.49   +2.59 |  +0.006  +0.80  +0.62
+all-accounts L/S z vs 30d                 3  +0.018  +1.89  +0.034  +4.80   +3.79 |  -0.006  -0.66  -1.07
+taker buy/sell ratio z vs 30d             3  +0.021  +2.24  +0.030  +3.86   +1.49 |  +0.036  +3.82  +3.39
+OI value / 30d volume                     3  +0.040  +2.67  +0.059  +5.10   +4.90 |  +0.050  +5.08  +5.18 PASS
+taker buy/sell ratio                      3  +0.061  +4.08  +0.044  +4.38   +3.91 |  +0.059  +6.45  +5.12 PASS
+premium 3d avg                            7  -0.035  -2.62  -0.031  -2.37   -3.11 |  -0.007  -0.31  +0.03 PASS
+premium 1d avg                            7  -0.031  -2.35  -0.027  -2.03   -2.73 |  -0.009  -0.44  -0.28 PASS
+OI 3d x price 3d (both up = crowded)      7  -0.029  -2.20  -0.026  -2.01   -1.55 |  -0.022  -1.50  -0.93
+top position / all accounts               7  -0.028  -2.06  -0.026  -1.78   -2.16 |  +0.009  +0.64  +1.15
+premium last hour                         7  -0.028  -2.04  -0.023  -1.68   -2.49 |  -0.008  -0.51  +0.23
+OI change 7d                              7  -0.022  -1.74  -0.035  -3.86   -3.12 |  -0.004  -0.33  -0.04
+premium minus funding                     7  -0.019  -1.58  -0.052  -4.22   -4.74 |  -0.017  -0.77  -0.25
+top-trader position L/S z vs 30d          7  -0.019  -1.51  -0.011  -1.07   -2.22 |  +0.019  +1.95  +2.62
+avg trade size vs 30d                     7  -0.020  -1.49  -0.046  -3.79   -2.15 |  -0.023  -1.95  -0.52
+premium rank x return 7d                  7  -0.017  -1.23  +0.010  +0.68   +0.08 |  -0.022  -1.45  -1.24
+top-trader position L/S                   7  -0.022  -1.20  +0.010  +0.81   -0.08 |  +0.005  +0.35  +1.30
+premium change 3d                         7  -0.012  -0.88  -0.002  -0.18   -0.06 |  +0.003  +0.30  -0.45
+OI change 7d - price change 7d            7  -0.009  -0.68  -0.042  -2.84   -2.90 |  +0.014  +1.04  +1.52
+top-trader position L/S change 3d         7  -0.007  -0.57  +0.011  +1.11   -0.26 |  +0.011  +0.98  +0.55
+taker buy share 1d - 30d                  7  -0.006  -0.54  +0.007  +0.71   +1.66 |  +0.000  +0.02  +0.17
+all-accounts L/S change 3d                7  -0.006  -0.46  +0.034  +3.03   +3.36 |  -0.001  -0.09  -0.70
+OI value / 30d volume change 7d           7  -0.007  -0.43  +0.034  +3.27   +2.20 |  +0.009  +0.69  +0.28
+OI change 3d                              7  -0.002  -0.14  -0.017  -1.70   -1.35 |  +0.005  +0.42  +1.84
+top-trader acct L/S change 3d             7  -0.002  -0.13  +0.038  +3.34   +3.23 |  +0.004  +0.31  -0.57
+taker buy/sell ratio change 3d            7  -0.000  -0.01  +0.023  +2.13   +1.71 |  +0.008  +0.75  +0.72
+premium z vs 30d                          7  +0.001  +0.10  -0.002  -0.11   -0.17 |  -0.000  -0.01  -0.78
+trades 1d / 30d                           7  +0.001  +0.10  +0.001  +0.06   +1.18 |  -0.001  -0.08  +0.12
+all-accounts L/S z vs 30d                 7  +0.004  +0.27  +0.033  +2.77   +2.27 |  -0.009  -0.66  -1.46
+top-trader acct L/S z vs 30d              7  +0.004  +0.28  +0.036  +3.25   +2.36 |  -0.006  -0.47  -1.09
+all-accounts L/S                          7  +0.014  +0.67  +0.035  +1.66   +1.22 |  -0.016  -1.02  -1.07
+taker buy/sell ratio z vs 30d             7  +0.009  +0.78  +0.031  +2.95   +2.19 |  +0.001  +0.04  +0.04
+top-trader acct L/S                       7  +0.020  +0.88  +0.042  +2.04   +1.67 |  -0.020  -1.25  -1.23
+OI change 1d                              7  +0.011  +0.96  -0.000  -0.00   +0.49 |  +0.006  +0.72  +0.85
+taker buy share 1d                        7  +0.019  +1.05  +0.017  +1.48   +2.64 |  +0.017  +1.41  +2.00
+taker buy share 7d                        7  +0.034  +1.57  +0.008  +0.64   +1.76 |  +0.022  +1.63  +1.54
+OI value / 30d volume                     7  +0.055  +2.37  +0.067  +3.82   +4.08 |  +0.075  +4.96  +4.40 PASS
+taker buy/sell ratio                      7  +0.060  +3.34  +0.056  +3.85   +3.33 |  +0.043  +3.52  +3.03 PASS
+
+PART 2  Short books for passing features (worst 10%, every h days, 0.075%/side + funding); excess vs whole-universe short, same weighting; late = one day old picks.
+  OI change 7d (h=1, short HIGH)
+    ew: P1    -12% ex    -5 t-0.2 late   -18 | P2    +38% ex   -26 t-0.6 late   -13 | P3     -5% ex    -8 t-0.1 late    -9
+    iv: P1    -27% ex   -17 t-0.8 late   -16 | P2    +68% ex    -6 t-0.2 late   -27 | P3    -13% ex   -28 t-0.8 late   -35
+    vn: P1    -36% ex   -25 t-1.0 late   -18 | P2    +53% ex   -22 t-0.7 late   -24 | P3    -38% ex   -52 t-1.3 late   -52
+  OI change 7d (h=3, short HIGH)
+    ew: P1     -2% ex    +6 t+0.1 late   -25 | P2    +65% ex    +0 t+0.0 late   -17 | P3    +35% ex   +30 t+0.4 late   +65
+    iv: P1    -15% ex    -5 t-0.1 late   -15 | P2    +83% ex   +20 t+0.4 late    +1 | P3    +13% ex    -4 t-0.1 late    +8
+    vn: P1    -26% ex   -15 t-0.4 late    -3 | P2    +68% ex    +5 t+0.1 late    -9 | P3    -15% ex   -32 t-0.5 late    -6
+  OI value / 30d volume (h=1, short LOW)
+    ew: P1     -4% ex    +3 t+0.1 late    -4 | P2    +30% ex   -34 t-0.7 late    -8 | P3    -10% ex   -13 t-0.3 late   +12
+    iv: P1    -12% ex    -1 t-0.0 late   -13 | P2    +36% ex   -38 t-1.1 late   -21 | P3    +35% ex   +21 t+0.6 late   +39
+    vn: P1    -24% ex   -13 t-0.6 late   -20 | P2    +68% ex    -7 t-0.4 late    +0 | P3    +45% ex   +31 t+1.8 late   +42
+  OI value / 30d volume (h=3, short LOW)
+    ew: P1     -2% ex    +6 t+0.1 late    +7 | P2    +73% ex    +8 t+0.1 late   +10 | P3     +5% ex    +1 t+0.0 late   +22
+    iv: P1    -10% ex    +0 t+0.0 late    -7 | P2    +56% ex    -7 t-0.1 late   -12 | P3    +51% ex   +35 t+0.6 late   +45
+    vn: P1    -33% ex   -22 t-0.6 late   -14 | P2    +66% ex    +3 t+0.1 late    -4 | P3    +61% ex   +44 t+1.4 late   +40
+  OI value / 30d volume (h=7, short LOW)
+    ew: P1     -2% ex    +5 t+0.1 late   +13 | P2    +24% ex   -38 t-0.3 late   -30 | P3    +16% ex   +14 t+0.1 late   +21
+    iv: P1    -21% ex   -11 t-0.1 late    -2 | P2    +11% ex   -57 t-0.6 late   -53 | P3    +52% ex   +35 t+0.4 late   +41
+    vn: P1    -26% ex   -16 t-0.3 late   -19 | P2    +56% ex   -12 t-0.2 late   -13 | P3    +64% ex   +47 t+1.0 late   +39
+  OI 3d x price 3d (both up = crowded) (h=1, short HIGH)
+    ew: P1    +24% ex   +31 t+1.1 late   -11 | P2    -56% ex  -119 t-2.7 late  -102 | P3    -96% ex   -99 t-1.8 late   -59
+    iv: P1     +3% ex   +14 t+0.5 late   -19 | P2    -39% ex  -113 t-3.3 late   -79 | P3    -55% ex   -69 t-1.8 late   -65
+    vn: P1     -6% ex    +5 t+0.2 late   -17 | P2    -19% ex   -93 t-2.4 late   -64 | P3    -43% ex   -57 t-1.6 late   -47
+  OI 3d x price 3d (both up = crowded) (h=3, short HIGH)
+    ew: P1     -8% ex    +0 t+0.0 late   -25 | P2    -24% ex   -89 t-1.2 late   -66 | P3    -24% ex   -29 t-0.4 late   -42
+    iv: P1    -20% ex   -10 t-0.2 late   -21 | P2     +6% ex   -57 t-0.9 late   -43 | P3    -13% ex   -30 t-0.5 late   -44
+    vn: P1    -18% ex    -8 t-0.2 late   -22 | P2    +42% ex   -21 t-0.3 late   -39 | P3    -28% ex   -44 t-0.8 late   -39
+  top-trader acct L/S (h=1, short LOW)
+    ew: P1    -45% ex   -38 t-1.1 late   -28 | P2    -31% ex   -94 t-2.1 late   -75 | P3    -86% ex   -89 t-1.9 late   -77
+    iv: P1    -48% ex   -38 t-1.1 late   -25 | P2    +10% ex   -64 t-1.8 late   -56 | P3    -50% ex   -65 t-2.0 late   -53
+    vn: P1    -52% ex   -41 t-1.3 late   -41 | P2    +43% ex   -32 t-1.0 late   -28 | P3    -17% ex   -32 t-1.3 late   -39
+  top-trader acct L/S change 3d (h=1, short LOW)
+    ew: P1    -49% ex   -42 t-1.5 late   -58 | P2    -15% ex   -79 t-2.1 late   +25 | P3    -24% ex   -26 t-0.6 late   -53
+    iv: P1    -64% ex   -54 t-2.1 late   -67 | P2     +5% ex   -69 t-2.4 late    -7 | P3    -15% ex   -29 t-1.1 late   -72
+    vn: P1    -58% ex   -47 t-1.8 late   -86 | P2    +25% ex   -50 t-1.9 late    -8 | P3    -26% ex   -41 t-1.5 late   -63
+  top-trader acct L/S z vs 30d (h=1, short LOW)
+    ew: P1    -54% ex   -46 t-1.5 late   -55 | P2    +18% ex   -46 t-1.2 late   -18 | P3    -22% ex   -25 t-0.6 late   -60
+    iv: P1    -74% ex   -63 t-2.2 late   -70 | P2    +26% ex   -48 t-1.9 late   -31 | P3     -8% ex   -22 t-0.9 late   -59
+    vn: P1    -77% ex   -66 t-2.6 late   -72 | P2    +40% ex   -35 t-1.6 late   -28 | P3     -6% ex   -20 t-1.0 late   -40
+  all-accounts L/S (h=1, short LOW)
+    ew: P1    -40% ex   -33 t-1.0 late   -22 | P2    -11% ex   -74 t-1.7 late   -69 | P3    -52% ex   -54 t-1.5 late   -73
+    iv: P1    -45% ex   -34 t-1.1 late   -25 | P2    +28% ex   -46 t-1.4 late   -43 | P3     -4% ex   -19 t-0.7 late   -38
+    vn: P1    -39% ex   -29 t-1.0 late   -32 | P2    +72% ex    -2 t-0.1 late   -16 | P3     +2% ex   -12 t-0.6 late    -3
+  all-accounts L/S change 3d (h=1, short LOW)
+    ew: P1    -72% ex   -65 t-2.4 late   -63 | P2    -20% ex   -83 t-2.4 late    +4 | P3    -15% ex   -17 t-0.4 late   -55
+    iv: P1    -84% ex   -73 t-3.1 late   -64 | P2    +11% ex   -63 t-2.5 late   -25 | P3    -15% ex   -29 t-1.1 late   -65
+    vn: P1    -76% ex   -65 t-2.6 late   -81 | P2    +28% ex   -47 t-1.9 late   -16 | P3    -21% ex   -35 t-1.3 late   -52
+  all-accounts L/S z vs 30d (h=1, short LOW)
+    ew: P1    -47% ex   -40 t-1.4 late   -46 | P2    +37% ex   -26 t-0.7 late   +10 | P3    -11% ex   -14 t-0.4 late   -69
+    iv: P1    -65% ex   -54 t-2.3 late   -63 | P2    +61% ex   -13 t-0.5 late    -6 | P3     +6% ex    -8 t-0.4 late   -52
+    vn: P1    -64% ex   -53 t-2.3 late   -58 | P2    +61% ex   -14 t-0.7 late    -7 | P3     -3% ex   -17 t-0.8 late   -24
+  taker buy/sell ratio (h=1, short LOW)
+    ew: P1    -24% ex   -16 t-0.6 late    -5 | P2    +20% ex   -43 t-1.0 late   -63 | P3    +41% ex   +39 t+0.7 late    +3
+    iv: P1    -30% ex   -19 t-0.7 late    -5 | P2    +33% ex   -41 t-1.5 late   -65 | P3    +46% ex   +32 t+0.7 late   -24
+    vn: P1    -42% ex   -31 t-1.6 late   -30 | P2    +37% ex   -38 t-1.9 late   -64 | P3    -31% ex   -45 t-2.0 late   -36
+  taker buy/sell ratio (h=3, short LOW)
+    ew: P1     +4% ex   +12 t+0.2 late   +39 | P2    +34% ex   -30 t-0.4 late   -72 | P3    +64% ex   +59 t+0.6 late    -5
+    iv: P1     -2% ex    +9 t+0.2 late   +35 | P2    +43% ex   -20 t-0.4 late   -66 | P3    +52% ex   +35 t+0.5 late   -12
+    vn: P1    -25% ex   -15 t-0.5 late    -5 | P2    +39% ex   -24 t-0.7 late   -15 | P3    +14% ex    -2 t-0.1 late    -9
+  taker buy/sell ratio (h=7, short LOW)
+    ew: P1     +5% ex   +11 t+0.1 late    +6 | P2    +33% ex   -28 t-0.3 late   -33 | P3    +22% ex   +19 t+0.1 late    -1
+    iv: P1     -3% ex    +7 t+0.1 late    -2 | P2    +40% ex   -28 t-0.4 late   -39 | P3    +30% ex   +14 t+0.2 late    +5
+    vn: P1    -22% ex   -12 t-0.2 late    -7 | P2    +45% ex   -23 t-0.5 late   -32 | P3     +9% ex    -7 t-0.2 late    -1
+  taker buy/sell ratio z vs 30d (h=1, short LOW)
+    ew: P1    -56% ex   -49 t-2.5 late   -23 | P2    +43% ex   -20 t-0.5 late   -37 | P3    -18% ex   -20 t-0.4 late    -2
+    iv: P1    -50% ex   -39 t-2.1 late   -23 | P2    +47% ex   -27 t-1.0 late   -47 | P3    -10% ex   -25 t-0.8 late   -20
+    vn: P1    -53% ex   -42 t-2.3 late   -24 | P2    +53% ex   -22 t-0.9 late   -41 | P3    -62% ex   -77 t-2.6 late   -58
+  top position / all accounts (h=1, short HIGH)
+    ew: P1    -31% ex   -24 t-1.0 late   -21 | P2     +4% ex   -60 t-1.8 late   -32 | P3    -42% ex   -44 t-1.5 late   -34
+    iv: P1    -30% ex   -19 t-0.9 late   -15 | P2    +57% ex   -17 t-0.6 late   -16 | P3     +1% ex   -13 t-0.6 late   -16
+    vn: P1    -12% ex    -1 t-0.1 late    -8 | P2    +72% ex    -3 t-0.1 late    -7 | P3    +16% ex    +2 t+0.1 late    +6
+  avg trade size vs 30d (h=1, short HIGH)
+    ew: P1    -37% ex   -30 t-0.9 late   -44 | P2    -37% ex  -101 t-2.4 late   -46 | P3    -28% ex   -30 t-0.5 late   -25
+    iv: P1    -43% ex   -33 t-1.2 late   -50 | P2     +8% ex   -66 t-2.2 late   -23 | P3    -22% ex   -36 t-1.0 late   -53
+    vn: P1    -43% ex   -32 t-1.2 late   -45 | P2     -6% ex   -81 t-2.4 late   -49 | P3    -26% ex   -41 t-1.1 late   -63
+  avg trade size vs 30d (h=3, short HIGH)
+    ew: P1    -22% ex   -14 t-0.3 late   -44 | P2    +33% ex   -32 t-0.5 late   -26 | P3    +29% ex   +25 t+0.3 late   -57
+    iv: P1    -37% ex   -27 t-0.5 late   -36 | P2    +58% ex    -4 t-0.1 late    -8 | P3     +7% ex    -9 t-0.2 late   -59
+    vn: P1    -43% ex   -32 t-0.7 late   -37 | P2    +47% ex   -16 t-0.3 late   -33 | P3     +6% ex   -11 t-0.2 late   -50
+  premium 1d avg (h=1, short HIGH)
+    ew: P1    -35% ex   -28 t-1.2 late    +7 | P2     -2% ex   -65 t-1.3 late  -134 | P3   -113% ex  -114 t-2.2 late   -84
+    iv: P1    -36% ex   -25 t-1.3 late   +17 | P2     -7% ex   -81 t-1.8 late  -116 | P3    -96% ex  -108 t-2.5 late  -115
+    vn: P1    -24% ex   -13 t-0.7 late    -2 | P2    -17% ex   -92 t-2.6 late  -100 | P3    -62% ex   -74 t-2.3 late   -69
+  premium 1d avg (h=3, short HIGH)
+    ew: P1     -6% ex    +1 t+0.0 late   -10 | P2    -19% ex   -83 t-1.0 late  -134 | P3   -107% ex  -112 t-1.3 late  -155
+    iv: P1     +1% ex   +11 t+0.3 late    +1 | P2    -24% ex   -87 t-1.1 late  -137 | P3    -89% ex  -106 t-1.4 late  -145
+    vn: P1     -9% ex    +1 t+0.0 late    -6 | P2    -27% ex   -89 t-1.3 late   -97 | P3    -43% ex   -59 t-1.1 late   -71
+  premium 1d avg (h=7, short HIGH)
+    ew: P1    -20% ex   -13 t-0.2 late   +15 | P2    -52% ex  -113 t-0.8 late  -123 | P3    -94% ex   -96 t-0.8 late  -196
+    iv: P1     -9% ex    +1 t+0.0 late   +36 | P2    -18% ex   -86 t-0.7 late  -111 | P3    -71% ex   -87 t-0.8 late  -124
+    vn: P1     -1% ex    +9 t+0.2 late   +17 | P2    +10% ex   -58 t-0.6 late   -66 | P3    -21% ex   -37 t-0.5 late   -64
+  premium last hour (h=1, short HIGH)
+    ew: P1    -29% ex   -21 t-1.0 late   -12 | P2    +37% ex   -26 t-0.7 late  -119 | P3   -103% ex  -103 t-1.9 late  -101
+    iv: P1    -36% ex   -25 t-1.3 late   -15 | P2    +20% ex   -55 t-1.9 late  -115 | P3    -86% ex   -98 t-2.4 late  -104
+    vn: P1    -16% ex    -5 t-0.2 late   -23 | P2    +36% ex   -39 t-1.5 late   -92 | P3    -53% ex   -65 t-2.2 late   -86
+  premium 3d avg (h=1, short HIGH)
+    ew: P1    -12% ex    -5 t-0.2 late   -24 | P2    -51% ex  -114 t-2.2 late  -141 | P3    -84% ex   -87 t-1.6 late  -126
+    iv: P1     -8% ex    +3 t+0.2 late   -12 | P2    -45% ex  -120 t-2.7 late  -125 | P3    -77% ex   -93 t-2.1 late  -119
+    vn: P1    -12% ex    -2 t-0.1 late   -10 | P2    -27% ex  -101 t-2.6 late   -94 | P3    -44% ex   -60 t-1.7 late   -58
+  premium 3d avg (h=3, short HIGH)
+    ew: P1    -16% ex    -8 t-0.2 late    -6 | P2    -51% ex  -116 t-1.4 late  -129 | P3   -145% ex  -156 t-1.7 late  -167
+    iv: P1     -6% ex    +4 t+0.1 late    +4 | P2    -63% ex  -126 t-1.5 late  -134 | P3   -112% ex  -136 t-1.7 late  -159
+    vn: P1    -18% ex    -8 t-0.2 late    -6 | P2    -19% ex   -82 t-1.2 late   -92 | P3    -55% ex   -78 t-1.3 late   -73
+  premium 3d avg (h=7, short HIGH)
+    ew: P1     -1% ex    +6 t+0.1 late    -9 | P2    -35% ex   -97 t-0.7 late  -102 | P3   -144% ex  -147 t-1.0 late  -169
+    iv: P1    +14% ex   +24 t+0.4 late    +7 | P2    -15% ex   -83 t-0.7 late  -101 | P3    -88% ex  -104 t-0.9 late  -108
+    vn: P1     +1% ex   +11 t+0.2 late    +1 | P2     -4% ex   -72 t-0.7 late   -58 | P3    -46% ex   -63 t-0.7 late   -82
+  premium minus funding (h=1, short HIGH)
+    ew: P1    -31% ex   -23 t-1.1 late    +6 | P2    -35% ex   -98 t-2.0 late  -155 | P3    -98% ex   -98 t-1.9 late   -87
+    iv: P1    -27% ex   -17 t-0.9 late   +13 | P2    -27% ex  -102 t-2.6 late  -139 | P3    -85% ex   -97 t-2.4 late   -88
+    vn: P1    -33% ex   -22 t-1.2 late    -4 | P2    -10% ex   -84 t-3.0 late   -70 | P3    -30% ex   -43 t-1.5 late   -76
+  Positive excess on time and late in P1 and P2 -> P3 holdout:
+    OI value / 30d volume h=3 ew: P3 +1%/yr t +0.01, late +22%/yr
+
+PART 3  Crowded-long events: short at the UTC close, hourly stop (gap fill), 0.15% + 0.10% stop slippage + funding; vs 20 random universe shorts at the same close.
+  E1 OI +20% in 3d and price +10% in 3d | 3d stop None           P1 n 1254  -0.49% ex  +0.33% t +0.29 med  +1.0% | P2 n 1674  -0.51% ex  -1.58% t -1.62 med  +3.4% | P3 n 1468  -0.55% ex  -0.57% t -1.12 med  +3.8%
+  E1 OI +20% in 3d and price +10% in 3d | 7d stop None           P1 n 1174  -1.99% ex  -0.81% t -1.30 med  +1.1% | P2 n 1563  -0.52% ex  -1.40% t -1.73 med  +6.1% | P3 n 1371  -0.97% ex  -1.58% t -1.45 med  +5.9%
+  E1 OI +20% in 3d and price +10% in 3d | 7d stop 0.35           P1 n 1174  -1.39% ex  +0.26% t -0.78 med  +0.6% | P2 n 1563  +0.80% ex  -0.64% t -1.45 med  +4.7% | P3 n 1371  -0.60% ex  -0.28% t -0.81 med  +3.9%
+  E1 OI +20% in 3d and price +10% in 3d | 7d stop 0.2            P1 n 1174  -1.13% ex  +0.21% t -1.04 med  -0.7% | P2 n 1563  +0.70% ex  -0.53% t -1.39 med  +2.9% | P3 n 1371  -0.55% ex  -0.29% t -0.89 med  +0.7%
+  E2 E1 and premium in top 10% of the day | 3d stop None         P1 n  255  -1.26% ex  -0.46% t -0.52 med  +0.3% | P2 n  338  -4.70% ex  -5.78% t -1.07 med  +3.8% | P3 n  305  -3.13% ex  -3.34% t -1.13 med  +4.9%
+  E2 E1 and premium in top 10% of the day | 7d stop None         P1 n  250  -2.22% ex  -0.72% t -1.08 med  +2.3% | P2 n  327  -6.46% ex  -8.53% t -1.30 med  +6.6% | P3 n  294  -8.23% ex  -7.76% t -1.57 med  +3.8%
+  E2 E1 and premium in top 10% of the day | 7d stop 0.35         P1 n  250  -1.60% ex  -0.91% t -1.18 med  +1.3% | P2 n  327  -0.16% ex  -1.87% t -1.48 med  +3.6% | P3 n  294  -3.67% ex  -3.69% t -2.03 med  -2.7%
+  E2 E1 and premium in top 10% of the day | 7d stop 0.2          P1 n  250  -0.87% ex  +0.10% t -0.15 med  -0.6% | P2 n  327  +0.03% ex  -1.64% t -1.56 med  -3.1% | P3 n  294  -3.04% ex  -2.61% t -1.79 med -19.2%
+  E3 OI +30% in 7d, price -5%..+5% | 3d stop None                P1 n  515  -1.22% ex  -0.40% t -0.65 med  -0.3% | P2 n  817  -1.49% ex  -1.43% t -1.10 med  +0.7% | P3 n  940  +0.57% ex  +0.45% t +0.93 med  +0.6%
+  E3 OI +30% in 7d, price -5%..+5% | 7d stop None                P1 n  476  -2.03% ex  -0.33% t -0.59 med  -0.4% | P2 n  730  -1.67% ex  -2.60% t -1.28 med  +3.2% | P3 n  780  +0.77% ex  +1.37% t +0.80 med  +1.3%
+  E3 OI +30% in 7d, price -5%..+5% | 7d stop 0.35                P1 n  476  -2.45% ex  -0.85% t -1.30 med  -0.8% | P2 n  730  +0.69% ex  -0.39% t -0.65 med  +3.0% | P3 n  780  +0.43% ex  +0.10% t -0.46 med  +1.1%
+  E3 OI +30% in 7d, price -5%..+5% | 7d stop 0.2                 P1 n  476  -1.90% ex  -0.54% t -0.83 med  -1.2% | P2 n  730  +0.43% ex  -0.36% t -0.99 med  +2.2% | P3 n  780  +0.14% ex  -0.35% t -0.99 med  +0.5%
+  E4 all-accounts L/S top 5% and price +10% in 7d | 3d stop None P1 n  351  -0.12% ex  +0.48% t +0.44 med  -0.1% | P2 n  434  -1.04% ex  -1.37% t +0.03 med  +1.4% | P3 n  237  +0.63% ex  +0.82% t +0.53 med  +3.0%
+  E4 all-accounts L/S top 5% and price +10% in 7d | 7d stop None P1 n  267  -1.82% ex  -1.38% t -0.14 med  -0.5% | P2 n  348  +0.24% ex  -1.94% t -0.63 med  +4.7% | P3 n  193  +1.79% ex  +1.48% t -0.72 med  +4.5%
+  E4 all-accounts L/S top 5% and price +10% in 7d | 7d stop 0.35 P1 n  267  -1.61% ex  +0.28% t +0.60 med  -0.6% | P2 n  348  +1.53% ex  +0.44% t +0.17 med  +4.5% | P3 n  193  +0.27% ex  +0.80% t -0.30 med  +2.8%
+  E4 all-accounts L/S top 5% and price +10% in 7d | 7d stop 0.2  P1 n  267  -1.55% ex  -0.44% t +0.17 med  -1.1% | P2 n  348  +1.25% ex  +0.06% t -0.18 med  +4.1% | P3 n  193  +1.03% ex  +1.10% t -0.37 med  +1.7%
+  E5 taker buy share >= 55% and price +15% in 1d | 3d stop None  only 7 trades
+  E5 taker buy share >= 55% and price +15% in 1d | 7d stop None  only 7 trades
+  E5 taker buy share >= 55% and price +15% in 1d | 7d stop 0.35  only 7 trades
+  E5 taker buy share >= 55% and price +15% in 1d | 7d stop 0.2   only 7 trades
+  E6 OI -15% in a day after +20% in 7d | 3d stop None            P1 n  381  -2.76% ex  -1.20% t -1.47 med  -0.6% | P2 n  570  +1.47% ex  +1.39% t +1.78 med  +3.6% | P3 n  560  +1.51% ex  +1.89% t +1.13 med  +3.2%
+  E6 OI -15% in a day after +20% in 7d | 7d stop None            P1 n  354  -3.27% ex  -0.71% t -1.40 med  +1.2% | P2 n  534  +1.09% ex  -0.10% t +0.33 med  +7.6% | P3 n  510  +1.00% ex  +0.66% t +0.38 med  +5.1%
+  E6 OI -15% in a day after +20% in 7d | 7d stop 0.35            P1 n  354  -2.17% ex  +0.20% t -0.21 med  +1.0% | P2 n  534  +0.87% ex  -0.15% t -0.51 med  +6.7% | P3 n  510  -2.46% ex  -1.79% t -1.62 med  +2.6%
+  E6 OI -15% in a day after +20% in 7d | 7d stop 0.2             P1 n  354  -1.89% ex  +0.38% t -0.55 med  +0.1% | P2 n  534  +1.45% ex  +0.66% t +0.14 med  +4.1% | P3 n  510  -2.27% ex  -2.19% t -2.14 med  -1.7%
+
+PART 4  Walk-forward trees: price features only vs price + flow features (target rank of next-7-day return), short worst 10% weekly.
+  price only    ew: P2: IC +0.111 (t +5.9) book   +47%/yr ex   -21 t -0.2 | P3: IC +0.117 (t +7.6) book   +35%/yr ex   +33 t +0.2
+  price only    iv: P2: IC +0.111 (t +5.9) book   +49%/yr ex   -25 t -0.2 | P3: IC +0.117 (t +7.6) book   +31%/yr ex   +14 t +0.1
+  price + flow  ew: P2: IC +0.115 (t +6.0) book   +48%/yr ex   -20 t -0.2 | P3: IC +0.120 (t +7.4) book    -5%/yr ex    -7 t -0.0
+  price + flow  iv: P2: IC +0.115 (t +6.0) book   +60%/yr ex   -15 t -0.1 | P3: IC +0.120 (t +7.4) book   +12%/yr ex    -4 t -0.0
+
+Done in 228s

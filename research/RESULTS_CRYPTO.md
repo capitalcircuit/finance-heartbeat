@@ -134,3 +134,16 @@ beta, downside beta, coskewness, correlation with BTC, price level, age, weekday
   Not risk-free: it is the exchange's market maker and liquidation backstop; the 13-day spacing hides shorter dips and one-off incidents. Returns have fallen each year.
 - Spot-perp carry, BTC+ETH (2026-12-11 section above): Hyperliquid +3.6/+19.0/+7.5/+4.2% per year on capital.
 - Nothing here is guaranteed: each depends on funding staying positive and on the venues staying solvent; 2026 yields are near cash.
+
+## Positioning and order flow: open interest, long/short ratios, taker flow, basis (2026-12-19, research/bn_fetch_flow.py, quant_flow.py -> quant_flow.txt, quant_flow_ic.csv)
+New data from data.binance.vision for every universe coin-day (343,992 days of 5-minute metrics, 904 perps, Dec 2023-Nov 2026): open interest, top-trader and all-account long/short ratios,
+taker buy/sell ratio, taker buy volume and trade count per hour, perp premium over the index. 32 features x 1/3/7 days; P1 2024 / P2 2025 / P3 2026 holdout, as quant_deep.py.
+- Ranks: 28 pass P1+P2 (chance ~0.1). Strongest and still alive in 2026: taker buy/sell ratio (IC +0.04 to +0.06, t +4 to +8 in all three; heavy taker buying keeps outperforming = don't short it),
+  OI value / 30d volume (+0.04 to +0.07, t +4 to +7: high open interest per unit of volume does better), OI up AND price up over 3 days (crowded longs: IC -0.03, t -6 / -7 / -6 = they do worse in rank),
+  average trade size jump (-0.03, t -5 / -8 / -6). Long/short-ratio and premium signals passed 2024-25 and faded in 2026.
+- Money: no short book beat shorting the whole universe in all periods. Crowded longs (OI x price) ranked worse but the short book lost 57-119%/yr vs the universe in 2025-26: the tail again.
+- Crowded-long events vs random shorts at the same close (hourly stops): OI +20% and price +10% in 3 days: 4,500 trades, MEDIAN short +1 to +6%, AVERAGE -0.5 to -2% (squeezes); + premium in the top 10%: worse
+  (-3 to -8%); OI +30% with price flat: ~0; retail long/short in the top 5% after +10%: +0.4 to +1.5% vs random, t below 0.6; OI -15% in a day after a +20% week: +1.4/+1.9% vs random (3 d) in 2025-26
+  but -1.2% in 2024, and negative with stops. None passes.
+- Walk-forward trees with these 32 features added: IC barely changes (+0.115 / +0.120 vs +0.111 / +0.117); short book no better.
+- Same lesson as volatility: positioning tells you which coins the MEDIAN trade favours, but short P&L is decided by squeezes. Crowded longs win most of the time and lose big.
