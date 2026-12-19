@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Fri Dec 18, 2026 8:57 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,110 (+3.95% 24h, −26.7% 30d) · ETH $1,566 (+7.94% 24h, −13.1% 30d).
-Total mkt cap $1.78T (+0.77%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 10).
+BTC $47,010 (+4.00% 24h, −26.7% 30d) · ETH $1,564 (+7.96% 24h, −13.1% 30d).
+Total mkt cap $1.77T (+0.44%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,13 +40,12 @@ Total mkt cap $1.78T (+0.77%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,675.10 | -1.59% | -1.83% | -1.79% |
 | Oil (WTI) | 81.05 | -0.56% | +4.99% | -2.65% |
-| Bitcoin | 47,110.00 | +3.95% | -1.18% | -25.34% |
+| Bitcoin | 47,010.00 | +4.00% | -1.25% | -25.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
-| TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
@@ -62,8 +61,12 @@ Total mkt cap $1.78T (+0.77%) · BTC dominance 53.5% · Fear & Greed 12 (extreme
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · CRWV +7.56% · RIG +4.28%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 5 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [DAL](https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.htm) | Berkshire Hathaway Inc | 10% Owner | $308.42M | 4.5 | +5.8% | 2026-12-18 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
