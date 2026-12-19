@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Sat Dec 19, 2026 3:00 PM ET
+# 📈 Finance Heartbeat — Sat Dec 19, 2026 3:13 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Sat 3:00 PM ET)_
+
 **Bottom line**
 SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communication Services led (+2.48%), Real Estate lagged (+0.16%).
 
@@ -31,7 +33,6 @@ Total mkt cap $1.77T (−0.88%) · BTC dominance 53.4% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
@@ -39,7 +40,8 @@ Total mkt cap $1.77T (−0.88%) · BTC dominance 53.4% · Fear & Greed 12 (extre
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
-| Bitcoin | 46,889.00 | +2.65% | +2.62% | -24.24% |
+| Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
+| Bitcoin | 46,869.00 | +2.74% | +2.57% | -24.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
