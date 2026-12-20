@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 1:12 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 1:24 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,721 (+0.07% 24h, −21.5% 30d) · ETH $1,543 (+0.46% 24h, −5.9% 30d).
-Total mkt cap $1.73T (−4.70%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,755 (+0.11% 24h, −21.5% 30d) · ETH $1,544 (+0.38% 24h, −5.9% 30d).
+Total mkt cap $1.73T (−4.72%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.73T (−4.70%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Dollar Index | 106.29 | +0.23% | +0.74% | +2.34% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,721.00 | +0.07% | +5.68% | -20.50% |
+| Bitcoin | 46,755.00 | +0.11% | +5.62% | -20.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -135,7 +135,11 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+- [3 big things we're watching in the holiday-shortened trading week ahead](https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html)
+- ['Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations](https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html)
 - [Hochul vetoes N.Y. surveillance pricing ban in victory for retailers, tech companies](https://seekingalpha.com/news/4684872-hochul-vetoes-n-y-surveillance-pricing-ban-in-victory-for-retailers-tech-companies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16](https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
