@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 1:24 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 1:35 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.29 (+0.23%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
@@ -25,7 +25,7 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,755 (+0.11% 24h, −21.5% 30d) · ETH $1,544 (+0.38% 24h, −5.9% 30d).
+BTC $46,708 (−0.03% 24h, −21.5% 30d) · ETH $1,542 (+0.23% 24h, −5.9% 30d).
 Total mkt cap $1.73T (−4.72%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
@@ -37,10 +37,10 @@ Total mkt cap $1.73T (−4.72%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.29 | +0.23% | +0.74% | +2.34% |
+| Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,755.00 | +0.11% | +5.62% | -20.55% |
+| Bitcoin | 46,708.00 | -0.03% | +5.60% | -20.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -138,7 +138,6 @@ _No new open-market insider buys above threshold._
 - [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 - [3 big things we're watching in the holiday-shortened trading week ahead](https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html)
 - ['Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations](https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html)
-- [Hochul vetoes N.Y. surveillance pricing ban in victory for retailers, tech companies](https://seekingalpha.com/news/4684872-hochul-vetoes-n-y-surveillance-pricing-ban-in-victory-for-retailers-tech-companies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16](https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html)
 
 ---
