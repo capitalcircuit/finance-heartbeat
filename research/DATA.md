@@ -40,3 +40,5 @@ Norgate (survivorship-free stock lists). Check each one's licence before showing
 1. Rebuild hourly candles from it and compare with ~/pump-fade/data/binance (bn_fetch_ticks.py output matched WIFUSDT Nov 2026 exactly).
 2. Look for gaps (missing hours/days) and timestamps in micro- vs milliseconds (Binance switched some files to microseconds).
 3. Delisted symbols present? A backtest on today's survivors overstates every long strategy and understates shorts' losses.
+| Binance perps 1-minute klines (o/h/l/c, quote vol, taker buy quote vol), ~83 coins that were top-40 by volume in 2025-26 | ~/research-data/bn_1m/*.npz | Jan 2025 - Oct 2026 | bn_fetch_1m.py |
+| US stocks/ETFs hourly (23 names incl. NVDA, TSLA, COIN, MSTR, IBIT, QQQ, SMH, GLD, TLT, UUP), Yahoo, research only | ~/research-data/stocks_1h.pkl | Jan 2024 - Dec 2026 | inline yfinance (see leadlag.py docstring) |

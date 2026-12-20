@@ -209,3 +209,25 @@ Binance perps hourly (40 large coins, 2020-2026) sampled at the US close, Yahoo 
 - Pairs trading, 10 most correlated coin pairs re-picked monthly, |z| >= 2: market-neutral +0.05% / -0.23% per trade (nothing). Short-only rich leg: by year it tracks the market (-5% 2020, -3.9% 2021, +2.4% 2022, -2% 2023, +3.1% 2026) = beta, not an edge.
 - Regime (BTC-QQQ 60d corr >= 0.4 and QQQ under its 50-day): shorting BTC 5 days ~0 in both halves.
 Conclusion: correlations are real and useful for RISK (a QQQ selloff hits crypto the same day; coins don't hedge each other), not for timing trades.
+
+## Lead-lag deep dive: top-50 perps + 23 US stocks (2026-12-20)
+Scripts: research/leadlag.py (IC map), leadlag_b.py (stocks <-> crypto, exact timing), leadlag_c.py (cost grid), leadlag_r.py (robustness),
+leadlag_ls.py (rank long/short), leadlag_m.py (1-minute BTC -> alts). Universe = top 50 Binance perps by previous-30-day volume, re-picked
+monthly (344 coins over time, delisted included). Discovery Dec 2023-2024, validation 2025, holdout 2026.
+- RANK effect is real and stable: coins that ran ahead of the market / their 5 most correlated peers over 1-24 h do worse next 1-24 h
+  (rank IC +0.02 to +0.04, t 3-11 in all three periods). This is short-term reversal, not "BTC leads, alts follow": btcgap, peergap,
+  mktgap and the coin's own return all carry the same information.
+- But it does NOT become money: hourly books earn +0.03% gross per trade vs 0.10% costs; rank-weighted long/short over all 50
+  (daily/8h/4h rebalance, real turnover costs + funding) = noise in 2025/2026 (t -1.0 to +1.0). Fat tails (squeezes of shorted
+  leaders, crashes of bought laggards) decide the P&L, not the rank.
+- Short-only "short the 3 top-50 coins up most vs the top-50 average over 24 h, hold 24 h" passed the preset bar in absolute terms
+  (2025 +0.81%/trade t 2.1, 2026 +0.89% t 2.4) but vs shorting the whole top 50 only +0.3% (t 1.1) both years = mostly the 2025-26
+  alt decline. Risk: worst coin -196% in 24 h, worst day -40%, max drawdown -78%. BTC-hedged t 2.5/1.8/1.6. Not an edge to trade.
+- US stocks -> crypto next hour: nothing (|corr| < 0.06, signs flip by period). Crypto hour -> next S&P 500 hour: +0.03 every period
+  (BTC/ETH -> SPY/QQQ/MSFT) = real but ~0.01% per hour, far below costs.
+- 1-minute BTC -> alts (leadlag_m.py, Binance 1m Jan 2025-Oct 2026, first 39 coins of the download, 212k coin-events after BTC 1-minute moves
+  >= 0.25%): alts do catch up in BTC's direction, but by +0.01 to +0.07% gross (laggards ~ the same), under the 0.09% taker round trip.
+  Pooled means that look large (+2% at 15 m after 0.5% BTC moves in 2025) come from a handful of crash days; per-day averages are
+  negative in every version, short-only included (t -0.3 to -10). Maker execution would be needed AND would be adversely selected.
+Conclusion of the deep dive: the lead-lag/reversal structure exists, but nothing in it pays after costs in a form the owner can trade
+(short only). Biggest honest finding: crypto now moves as one asset (alts 0.8-0.93 with BTC), so several alt shorts = one big BTC bet.
