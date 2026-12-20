@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 12:51 AM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 1:02 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -16,7 +16,7 @@ VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol
 
 **Single names**
 Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (deal news); NCLH +6.96% (with other cruise lines); CCL +6.51% (with other cruise lines).
-Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22% (earnings or outlook news); TWLO −4.67% (with other information technology stocks); SNDK −4.38% (with other information technology stocks).
+Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (with other information technology stocks).
 Relative volume (session vs. 20-day avg.): ARE 15.4x, MOS 13.4x, KMB 12.3x.
 
 **Disclosed flows**
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,393 (−1.53% 24h, −25.3% 30d) · ETH $1,544 (−1.54% 24h, −11.5% 30d).
-Total mkt cap $1.75T (−3.69%) · BTC dominance 53.2% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,466 (−1.25% 24h, −24.5% 30d) · ETH $1,546 (−1.25% 24h, −10.4% 30d).
+Total mkt cap $1.75T (−3.63%) · BTC dominance 53.2% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.75T (−3.69%) · BTC dominance 53.2% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,393.00 | -1.53% | +1.44% | -25.12% |
+| Bitcoin | 46,466.00 | -1.25% | +1.68% | -24.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
