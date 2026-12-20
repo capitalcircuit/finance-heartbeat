@@ -510,6 +510,102 @@ def screener_table(docs, known):
             [[stock(r["s"], known), esc(r["n"]), f"${r['p']:,.2f}", pc(r.get("d1")), pc(r.get("m1")), pc(r.get("y1")), usd(r.get("cap")), f1(r.get("pe")), "–" if r.get("rsi") is None else f"{r['rsi']:.0f}"] for r in rows[:100]]), len(rows), 0)
 
 
+
+# Ready-made screens with their own addresses (/stock-screener/<slug>). Filters use the same keys and units as docs/screener.js
+# (a missing value never matches); "route" opens the same screen in the app. Lists to research, never presented as signals.
+# [slug, h1, title variants, what it is (sentence), filters, sort key (- = high first), shown columns, faq]
+SCREENS = [
+    ["stocks-congress-is-buying", "Stocks Congress is buying", ("Stocks Congress Is Buying: Latest Disclosed Purchases", "Stocks Congress Is Buying"),
+     "Stocks that at least one member of Congress disclosed buying in the last 45 days, under the STOCK Act.", {"cg": [1, None]}, "-cg", ["cg", "ib", "m1", "pe"],
+     [["Where does this data come from?", "Members of Congress must report stock trades within 45 days under the STOCK Act. We read the House and Senate disclosures and count each member once per stock."],
+      ["Do stocks bought by Congress beat the market?", "Our own test of following disclosed Congress purchases is on the signal scorecard. Reports arrive up to 45 days late, so the buy is often old news by the time it is public."]]],
+    ["stocks-with-several-insiders-buying", "Stocks with several insiders buying", ("Stocks With Several Insiders Buying (Cluster Buys)", "Cluster Insider Buying: Stocks"),
+     "Stocks where two or more different executives, directors or large owners bought shares on the open market in the last 30 days (SEC Form 4).", {"inb": [2, None]}, "-ib", ["inb", "ib", "hi", "cap"],
+     [["What is a cluster buy?", "A cluster buy is when several insiders at the same company buy its stock within a short time, usually counted as two or more in 30 days."]]],
+    ["insiders-buying-the-dip", "Insiders buying the dip", ("Insiders Buying the Dip: Stocks 20%+ Below Their High", "Insiders Buying the Dip"),
+     "Stocks 20% or more below their 52-week high where insiders bought $50,000 or more in the last 30 days.", {"ib": [5e4, None], "hi": [None, -20]}, "-ib", ["ib", "inb", "hi", "m3"], []],
+    ["stocks-big-funds-are-buying", "Stocks big funds are buying", ("Stocks Big Funds Are Buying: 13F Adds vs Cuts", "Stocks Big Funds Are Buying"),
+     "S&P 500 stocks where at least 15 more of the large 13F managers we track added shares than cut them last quarter.", {"mg": [15, None]}, "-mg", ["mg", "nh", "m3", "pe"],
+     [["How current is 13F data?", "Managers file 13F reports up to 45 days after each quarter ends, so these holdings can be up to four and a half months old."]]],
+    ["most-shorted-stocks", "Most shorted stocks", ("Most Shorted Stocks: Highest Short Interest (% of Float)", "Most Shorted Stocks"),
+     "Stocks with 20% or more of their freely traded shares sold short, worth $300 million or more.", {"sf": [20, None], "cap": [3e8, None]}, "-sf", ["sf", "dtc", "ssc", "m1"],
+     [["What is short interest?", "Short interest is the number of shares sold short and not yet bought back, shown here as a share of the float. Exchanges report it twice a month, so it lags by about two weeks."],
+      ["What is days to cover?", "Shares sold short divided by average daily volume: roughly how many days of normal trading it would take for all short sellers to buy back."]]],
+    ["short-interest-rising", "Short interest rising", ("Short Interest Rising: Stocks Shorts Are Piling Into", "Short Interest Rising"),
+     "Stocks where short interest grew 25% or more in a month and now covers at least 8% of the float.", {"ssc": [25, None], "sf": [8, None]}, "-ssc", ["ssc", "sf", "dtc", "m1"], []],
+    ["high-dividend-stocks", "High dividend stocks", ("High Dividend Stocks: 3–8% Yields With Manageable Debt", "High Dividend Stocks"),
+     "Profitable companies worth $2 billion or more that yield 3% to 8%, with net debt under 3.5 times EBITDA.", {"dy": [3, 8], "nd": [None, 3.5], "nm": [5, None], "cap": [2e9, None]}, "-dy", ["dy", "nd", "pe", "y1"],
+     [["Why leave out yields above 8%?", "Very high yields often mean the share price has fallen because investors expect a dividend cut."]]],
+    ["undervalued-stocks", "Deep value stocks", ("Undervalued Stocks: EV/EBITDA Under 8, 8%+ FCF Yield", "Deep Value Stocks"),
+     "Companies worth $300 million or more with EV/EBITDA under 8 and a free cash flow yield of 8% or more.", {"ee": [None, 8], "fy": [8, None], "cap": [3e8, None]}, "-fy", ["ee", "fy", "pe", "de"], []],
+    ["stocks-buying-back-shares", "Stocks buying back shares", ("Stocks Buying Back Shares: Share Count Down 3%+", "Stocks Buying Back Shares"),
+     "Companies whose share count fell 3% or more over the past year, from SEC filings.", {"shc": [None, -3]}, "shc", ["shc", "dy", "fy", "pe"], []],
+    ["stocks-near-52-week-high", "Stocks near their 52-week high", ("Stocks Near 52-Week Highs Today", "Stocks Near 52-Week Highs"),
+     "Stocks worth $2 billion or more trading within 3% of their 52-week high.", {"hi": [-3, None], "cap": [2e9, None]}, "-rs", ["hi", "rs", "m3", "y1"], []],
+    ["stocks-near-52-week-low", "Stocks near their 52-week low", ("Stocks Near 52-Week Lows Today", "Stocks Near 52-Week Lows"),
+     "Stocks worth $2 billion or more trading within 5% of their 52-week low.", {"lo": [None, 5], "cap": [2e9, None]}, "lo", ["lo", "hi", "m3", "pe"], []],
+    ["momentum-stocks", "Momentum stocks", ("Momentum Stocks: Up 40%+ Over 12 Months", "Momentum Stocks"),
+     "Stocks worth $2 billion or more, up 40% or more over 12 months (skipping the latest month) and above their 200-day average.", {"mom": [40, None], "cap": [2e9, None], "t200": [0, None]}, "-mom", ["mom", "rs", "t200", "pe"], []],
+    ["low-volatility-stocks", "Low volatility stocks", ("Low Volatility Stocks: Beta Under 0.7", "Low Volatility Stocks"),
+     "Stocks worth $2 billion or more with a beta under 0.7 and yearly volatility under 22%.", {"beta": [None, 0.7], "vol1": [None, 22], "cap": [2e9, None]}, "beta", ["beta", "vol1", "dy", "y1"], []],
+    ["quality-growth-stocks", "Quality growth stocks", ("Quality Growth Stocks: 15%+ Growth, Margins and ROE", "Quality Growth Stocks"),
+     "Companies worth $1 billion or more with revenue up 15%+, and operating margin and return on equity both 15%+.", {"rg": [15, None], "om": [15, None], "roe": [15, None], "cap": [1e9, None]}, "-rg", ["rg", "om", "roe", "pe"], []],
+    ["unusual-volume-stocks", "Unusual volume stocks", ("Unusual Volume Stocks Today: 3x Normal Volume", "Unusual Volume Stocks"),
+     "Stocks trading at three times their normal volume for the time of day, with $10 million or more traded.", {"rv": [3, None], "dv": [1e7, None]}, "-rv", ["rv", "d1", "dv", "cap"], []],
+]
+FMT = {"cg": ("Congress buyers", "n"), "ib": ("Insiders bought", "$"), "inb": ("Insiders", "n"), "hi": ("From 52w high", "%"), "lo": ("Above 52w low", "%"), "m1": ("1 month", "%"), "m3": ("3 months", "%"),
+       "y1": ("1 year", "%"), "mom": ("12–1 month", "%"), "pe": ("P/E", "x"), "cap": ("Market cap", "$"), "mg": ("Funds adding − cutting", "n+"), "nh": ("Held by funds", "%0"), "sf": ("Short % float", "%0"),
+       "dtc": ("Days to cover", "x"), "ssc": ("Short change, 1 mo", "%"), "dy": ("Dividend yield", "%2"), "nd": ("Net debt / EBITDA", "x"), "ee": ("EV/EBITDA", "x"), "fy": ("FCF yield", "%2"),
+       "de": ("Debt / equity", "x"), "shc": ("Share count, 1 yr", "%"), "rs": ("RS rank", "n"), "t200": ("vs 200-day", "%"), "beta": ("Beta", "x"), "vol1": ("Volatility", "%0"),
+       "rg": ("Revenue growth", "%"), "om": ("Operating margin", "%0"), "roe": ("ROE", "%0"), "rv": ("Relative volume", "x"), "d1": ("Today", "%"), "dv": ("Traded today", "$")}
+
+
+def _f(k, v):
+    if v is None:
+        return "–"
+    t = FMT[k][1]
+    return (usd(v) if t == "$" else f"{v:+.1f}%" if t == "%" else f"{v:.0f}%" if t == "%0" else f"{v:.2f}%" if t == "%2" else f"{v:.1f}" if t == "x"
+            else f"{v:+.0f}" if t == "n+" else f"{v:.0f}")
+
+
+def _route(f, sort):
+    """The app's share-link format (docs/screener.js pack/unpack, v=2)."""
+    num = lambda v: str(int(v)) if float(v).is_integer() else f"{v}"
+    parts = [f"{k}~{op}~{num(v)}" for k, (a, b) in f.items() for op, v in ((">", a), ("<", b)) if v is not None]
+    k = sort.lstrip("-")
+    return f"screener/v=2&f={','.join(parts)}&s={k}~{-1 if sort.startswith('-') else 1}"
+
+
+def screens(docs, known, sess):
+    """Pages for SCREENS, from the last scan. Fewer than 5 matches = noindex (thin page), but still reachable."""
+    try:
+        J = json.loads((Path(docs) / "scan.json").read_text())
+        rows = [dict(zip(J["cols"], r)) for r in J["rows"]]
+    except Exception:
+        return {}, ""
+    today, out = date.today().isoformat(), {}
+    asof = f" as of {day(sess)}" if sess else ""
+    for slug, h1, titles, what, f, sort, show, faq in SCREENS:
+        k = sort.lstrip("-")
+        hit = [r for r in rows if all(r.get(m) is not None and (a is None or r[m] >= a) and (b is None or r[m] <= b) for m, (a, b) in f.items())]
+        hit.sort(key=lambda r: (r.get(k) is None, -(r.get(k) or 0) if sort.startswith("-") else (r.get(k) or 0)))
+        n = len(hit)
+        top = ", ".join(r["s"] for r in hit[:3])
+        html = (f"<p>{esc(what)} <b>{n} stock{'s' if n != 1 else ''} match{'es' if n == 1 else ''}{esc(asof)}.</b> "
+                f'<a href="/stock-screener#{esc(_route(f, sort))}">Open this screen in the stock screener</a> to sort, add filters, save it or download it as CSV.</p>'
+                + (table(["Stock", "Company", "Price", *[FMT[c][0] for c in show]],
+                         [[stock(r["s"], known), esc(r.get("n") or ""), f"${r['p']:,.2f}" if r.get("p") else "–", *[_f(c, r.get(c)) for c in show]] for r in hit[:50]])
+                   if n else "<p>No stocks match right now. The list refreshes about every 10 minutes during the trading day.</p>")
+                + '<p class="note">A list to research, not a recommendation or a prediction. Screens like this one have not been shown to beat the market; '
+                  'see <a href="/signal-scorecard">which signals held up in our tests</a>. Not financial advice.</p>'
+                + "<h3>More ready-made screens</h3><p>" + " · ".join(f'<a href="/stock-screener/{s}">{esc(h)}</a>' for s, h, *_ in SCREENS if s != slug) + "</p>")
+        desc = f"{n} {h1[0].lower() + h1[1:]}{asof}" + (f", led by {top}" if top else "") + f". {what} Free, updated through the day."
+        out[f"scr-{slug}"] = {"path": f"/stock-screener/{slug}", "route": _route(f, sort), "title": fit(*titles), "h1": h1, "desc": clip(desc),
+                              "html": html, "mod": today, "faq": faq, "noindex": n < 5}
+    hub = "<h3>Ready-made screens</h3><p>" + " · ".join(f'<a href="/stock-screener/{s}">{esc(h)}</a>' for s, h, *_ in SCREENS) + "</p>"
+    return out, hub
+
+
 def build(docs, P):
     docs, out = Path(docs), Path(docs) / "seo"
     out.mkdir(parents=True, exist_ok=True)
@@ -537,10 +633,12 @@ def build(docs, P):
     except Exception:
         pass
     html, n, _ = screener_table(docs, known)
-    P = {**P, "scr_html": html, "scr_n": round(n, -2)}
+    scr_pages, hub = screens(docs, known, P.get("sess"))
+    P = {**P, "scr_html": hub + html, "scr_n": round(n, -2)}
     pages = dict(members(cong, known, names))
     pages.update(institutions(docs / "inst", known, names))
     pages.update(sections(P, cong, pages, known, names))
+    pages.update(scr_pages)
     for k, v in pages.items():
         (out / f"{k}.json").write_text(json.dumps(v, separators=(",", ":")))
     for f in out.glob("*.json"):

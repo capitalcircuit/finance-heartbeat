@@ -23,7 +23,7 @@ export async function servePage(ctx, key, known = false) {
   if (!meta && known && page.ok) return new Response(page.body, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
   if (!meta) { const r = await ctx.env.ASSETS.fetch(new URL("/404", url)); return new Response(r.body, { status: 404, headers: { "content-type": "text/html; charset=utf-8" } }); }
   const canon = SITE + meta.path, parts = meta.path.split("/").filter(Boolean);
-  const crumbs = [["Capital Circuit", SITE + "/"], ...(parts.length > 1 ? [[parts[0] === "institutions" ? "Institutional holdings" : "Congress stock trades", `${SITE}/${parts[0]}`]] : []), [meta.h1, canon]];
+  const crumbs = [["Capital Circuit", SITE + "/"], ...(parts.length > 1 ? [[{ institutions: "Institutional holdings", "stock-screener": "Stock screener" }[parts[0]] || "Congress stock trades", `${SITE}/${parts[0]}`]] : []), [meta.h1, canon]];
   const org = { "@id": `${SITE}/#org` }, faq = meta.faq || [];
   const web = { "@type": "WebPage", "@id": canon, url: canon, name: meta.title, description: meta.desc, dateModified: meta.mod,
     ...(meta.org ? { about: { "@type": "Organization", name: meta.org, description: `Investment manager that files SEC Form 13F${meta.val ? `; reported ${meta.cnt} U.S. stock positions as of ${meta.per}` : ""}.` } } : {}),

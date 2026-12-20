@@ -50,6 +50,7 @@
     "/index-funds",
     "/etf-screener",
     "/stock-screener",
+    "/stock-screener/*",
     "/oversold-stocks",
     "/government-contractors",
     "/about",
