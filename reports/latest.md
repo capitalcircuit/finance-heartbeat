@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 4:44 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 4:55 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communicati
 Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
 
 **Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%).
+UST 10Y 4.98% (+1 bp) · DXY 106.44 (+0.37%) · Gold 3,677.90 (−1.52%) · WTI 80.69 (−1.01%).
 
 **Volatility**
 VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
 Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (with other communication services stocks); NCLH +6.96% (with other cruise lines); CCL +6.51% (with other cruise lines).
-Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (an analyst rating change).
+Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (with other information technology stocks).
 Relative volume (session vs. 20-day avg.): ARE 15.4x, MOS 13.4x, KMB 12.3x.
 
 **Disclosed flows**
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,311 (−1.85% 24h, −20.4% 30d) · ETH $1,536 (−1.57% 24h, −3.9% 30d).
-Total mkt cap $1.71T (−5.50%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,319 (−1.95% 24h, −20.4% 30d) · ETH $1,536 (−1.72% 24h, −3.9% 30d).
+Total mkt cap $1.72T (−5.44%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.71T (−5.50%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,311.00 | -1.85% | +4.64% | -21.28% |
+| Bitcoin | 46,319.00 | -1.95% | +4.73% | -21.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
