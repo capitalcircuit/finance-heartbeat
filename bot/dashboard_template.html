@@ -1164,6 +1164,7 @@
     <li><b>Filing times.</b> Insider trades show when the SEC accepted the report. The House and the Senate publish only the day.</li>
     <li><b>Daily check.</b> A separate program compares a random sample with the official filings every day. <a href="/data-check">See the latest result</a>.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 20, 2026</b> Coin pages: Key stats and the technical snapshot now work for coins with less than a year of history (such as USELESS), and kPEPE-style addresses open the right coin.</li>
     <li><b>Dec 20, 2026</b> Stock screener: describe a screen in plain words ("profitable small caps with insider buying", "tech with P/E under 20", "Congress bought") and download any result as a CSV file.</li>
     <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
     <li><b>Dec 17, 2026</b> The Scorecard is now Verified Signals: it lists only the signals that held up in our tests, fully or in part. The Failed Signals page is gone.</li>
@@ -1985,8 +1986,8 @@ const chartCache = {};
 const LIVE = {"1d": 60e3, "5d": 60e3};   // intraday data re-fetched this often while visible
 // coins: two years of daily prices come from Hyperliquid (Gate.io for coins it doesn't list), like the chart; Yahoo when it has under a year of history or neither lists the coin
 const coinHist = async s => { const b = s.replace(/-USD$/, ""), c = allCoins[b] || (PERP[b] && { name: PERP[b].n, price: PERP[b].p }); if (b === s || !c) return null;
-  try { await ccLoad(); const d = await CCX.hist(b, c.price, 730); return d && (d.t.length >= 366 || d.meta.exchange === "Gate.io") ? { ...d, meta: { ...d.meta, name: c.name } } : null; } catch (e) { return null; } };
-const getChart = (s, r, fresh, iv) => { if (r === "2y" && !iv && !fresh && s.endsWith("-USD")) return chartCache[s + "|hl"] ||= coinHist(s).then(d => d || getYahoo(s, r, fresh, iv)).catch(e => { chartCache[s + "|hl"] = null; throw e; });
+  try { await ccLoad(); const d = await CCX.hist(b, c.price, 730); return d && d.t.length >= 20 ? { ...d, short: d.t.length < 366 && d.meta.exchange !== "Gate.io", meta: { ...d.meta, name: c.name } } : null; } catch (e) { return null; } };
+const getChart = (s, r, fresh, iv) => { if (r === "2y" && !iv && !fresh && s.endsWith("-USD")) return chartCache[s + "|hl"] ||= coinHist(s).then(d => !d ? getYahoo(s, r, fresh, iv) : !d.short ? d : getYahoo(s, r, fresh, iv).catch(() => d)).catch(e => { chartCache[s + "|hl"] = null; throw e; });
   return getYahoo(s, r, fresh, iv); };
 const getYahoo = (s, r, fresh, iv) => { const k = s + "|" + r + "|" + (iv || "");
   return (fresh ? chartCache[k] = null : 0, chartCache[k] ||= fetch(`/api/chart?s=${encodeURIComponent(s)}&r=${r}${iv ? "&i=" + iv : ""}`)
@@ -2262,7 +2263,10 @@ async function loadStats() {
   $("pg-stats").innerHTML = `<div class="empty">Loading…</div>`; $("pg-tech").innerHTML = `<div class="empty">Loading…</div>`;
   let d;
   try { d = await getChart(sym, "2y"); } catch (e) {
-    $("pg-stats").innerHTML = $("pg-tech").innerHTML = `<div class="empty">Available once the site is served by Cloudflare.</div>`; return;
+    if (sym !== CH.sym) return;
+    const b = sym.replace(/-USD$/, ""), pp = PERP[b], cc = allCoins[b], fr = (D.fscreen || []).find(x => x.s === sym), px = cc?.price ?? pp?.p ?? fr?.p, kv = [["Price", px != null ? fmtP(px) : null], ["Change today", (cc?.d1 ?? fr?.d1) != null ? pct(cc?.d1 ?? fr.d1) : null], ["Volume (24h)", cc?.volume ? fmtV(cc.volume) : null], ["Market value", cc?.mcap ? fmtV(cc.mcap) : null]].filter(x => x[1]);
+    $("pg-stats").innerHTML = kv.length ? `<div class="kv">${kv.map(([k, v]) => `<b>${k}</b><span>${v}</span>`).join("")}</div>` : `<div class="empty">Price history didn't load. <a href="#" onclick="loadStats();return false">Try again</a></div>`;
+    $("pg-tech").innerHTML = `<div class="empty">Needs daily price history, which isn't available for this symbol right now. <a href="#" onclick="loadStats();return false">Try again</a></div>`; return;
   }
   if (sym !== CH.sym) return;
   const m = d.meta || {}, c = d.c, N = c.length, last = c[N - 1];
@@ -2274,7 +2278,7 @@ async function loadStats() {
     <b>Day range</b><span>${fmtP(m.dayLow)} – ${fmtP(m.dayHigh)}</span>
     <b>Volume</b><span>${fmtV(m.volume)}</span>
     ${PG_KIND === "c" ? "" : `<b>Exchange</b><span>${esc(m.exchange || "–")}</span>`}</div>
-    <div style="margin-top:12px" class="sub">52-week range</div>
+    <div style="margin-top:12px" class="sub">${N < 250 ? `Range since ${new Date(d.t[0] * 1000).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })} (${N} days of history)` : "52-week range"}</div>
     <div class="rng"><div style="left:${Math.min(100, Math.max(0, pos)).toFixed(1)}%"></div></div>
     <div class="sub" style="display:flex;justify-content:space-between"><span>${fmtP(lo52)}</span><span>${pos.toFixed(0)}% of range</span><span>${fmtP(hi52)}</span></div>`;
 
@@ -4343,7 +4347,8 @@ function route() {
   const m = h.match(/^([sc])\/([^/]+)(?:\/(\w+)(?:\/(.+))?)?$/);
   if (m && !mcDone && (m[1] === "c" || /-USD[CT]?$/i.test(m[2])) && !Object.hasOwn(allCoins, m[2].replace(/-USD[CT]?$/i, "").toUpperCase())) { moreCoins().then(route); return; }   // a smaller coin: its details come first
   if (m && m[1] === "s" && /-USD[CT]?$/i.test(m[2]) && isCoinSym(m[2].replace(/-USD[CT]?$/i, "").toUpperCase())) { m[1] = "c"; m[2] = m[2].replace(/-USD[CT]?$/i, ""); }   // coins have their own page, not a company page
-  if (m) { const t = m[2].toUpperCase(); if (CH.label !== t || !$("page").classList.contains("on")) openPage(m[1], t); if (m[3]) pgFocus(m[3], m[4]); return; }
+  if (m) { let t = m[2].toUpperCase(); if (m[1] === "c" && !isCoinSym(t) && /^K./.test(t) && isCoinSym(t.slice(1))) t = t.slice(1);   // Hyperliquid's kPEPE is listed here as PEPE (price per coin)
+    if (CH.label !== t || !$("page").classList.contains("on")) openPage(m[1], t); if (m[3]) pgFocus(m[3], m[4]); return; }
   closePage();
   const [v, sec] = h.split("/");
   if (VHEAD[v] && v !== "stocks") setTitle(VHEAD[v][0] + " · Capital Circuit");
