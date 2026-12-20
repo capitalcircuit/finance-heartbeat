@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 9:43 AM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 9:53 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,236 (−2.19% 24h, −23.4% 30d) · ETH $1,528 (−2.10% 24h, −10.0% 30d).
-Total mkt cap $1.75T (−4.35%) · BTC dominance 53.2% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,165 (−2.36% 24h, −23.4% 30d) · ETH $1,525 (−2.22% 24h, −10.0% 30d).
+Total mkt cap $1.74T (−4.51%) · BTC dominance 53.2% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.75T (−4.35%) · BTC dominance 53.2% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,236.00 | -2.19% | +4.48% | -21.40% |
+| Bitcoin | 46,165.00 | -2.36% | +4.20% | -21.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +49,7 @@ Total mkt cap $1.75T (−4.35%) · BTC dominance 53.2% · Fear & Greed 13 (extre
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
+| AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
@@ -134,6 +135,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [iShares iBonds Oct 2030 Term TIPS ETF declares quarterly distribution of $0.395059](https://seekingalpha.com/news/4684861-ishares-ibonds-oct-2030-term-tips-etf-declares-quarterly-distribution-of-0395059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Israel’s Finance Ministry warns military draft exemptions could cost economy billions](https://seekingalpha.com/news/4684858-israel-s-finance-ministry-warns-military-draft-exemptions-could-cost-economy-billions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares iBonds Oct 2029 Term TIPS ETF declares quarterly distribution of $0.391343](https://seekingalpha.com/news/4684859-ishares-ibonds-oct-2029-term-tips-etf-declares-quarterly-distribution-of-00000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Senate passes tougher AI chip export controls, raising risks for Nvidia](https://seekingalpha.com/news/4684857-senate-passes-tougher-ai-chip-export-controls-raising-risks-for-nvidia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it](https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html)
 
