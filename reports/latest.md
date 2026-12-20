@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 10:03 AM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 10:15 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,203 (−2.24% 24h, −25.3% 30d) · ETH $1,527 (−2.04% 24h, −13.0% 30d).
-Total mkt cap $1.75T (−4.57%) · BTC dominance 53.2% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,212 (−2.29% 24h, −25.3% 30d) · ETH $1,526 (−2.40% 24h, −13.0% 30d).
+Total mkt cap $1.75T (−4.47%) · BTC dominance 53.2% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.75T (−4.57%) · BTC dominance 53.2% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,203.00 | -2.24% | +4.51% | -21.38% |
+| Bitcoin | 46,212.00 | -2.29% | +4.57% | -21.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -143,7 +143,6 @@ _No new open-market insider buys above threshold._
 - [iShares iBonds Oct 2032 Term TIPS ETF declares quarterly distribution of $0.3918](https://seekingalpha.com/news/4684863-ishares-ibonds-oct-2032-term-tips-etf-declares-quarterly-distribution-of-03918?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [iShares iBonds Oct 2031 Term TIPS ETF declares quarterly distribution of $0.4177](https://seekingalpha.com/news/4684862-ishares-ibonds-oct-2031-term-tips-etf-declares-quarterly-distribution-of-04177?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Canadian propane export terminal ends 3-mth strike, easing Asian supply concerns](https://seekingalpha.com/news/4684860-canadian-propane-export-terminal-ends-3-mth-strike-easing-asian-supply-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares iBonds Oct 2030 Term TIPS ETF declares quarterly distribution of $0.395059](https://seekingalpha.com/news/4684861-ishares-ibonds-oct-2030-term-tips-etf-declares-quarterly-distribution-of-0395059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
