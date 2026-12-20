@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:37 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,155 (−0.22% 24h, −24.7% 30d) · ETH $1,567 (+0.41% 24h, −11.0% 30d).
-Total mkt cap $1.74T (−4.61%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $47,263 (+0.25% 24h, −24.7% 30d) · ETH $1,571 (+0.79% 24h, −11.0% 30d).
+Total mkt cap $1.75T (−4.41%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.74T (−4.61%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,155.00 | -0.22% | +6.80% | -19.66% |
+| Bitcoin | 47,263.00 | +0.25% | +6.79% | -19.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,6 +52,7 @@ Total mkt cap $1.74T (−4.61%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
+| BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
 | GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
@@ -134,9 +135,7 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect](https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html)
-- [Running shoes are booming. Wall Street isn't sold](https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html)
-- [Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say](https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html)
+- [Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says](https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
