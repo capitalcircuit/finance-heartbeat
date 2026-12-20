@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 5:21 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 5:33 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Sun 5:21 PM ET)_
+
 **Bottom line**
 SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communication Services led (+2.48%), Real Estate lagged (+0.16%).
 
@@ -31,7 +33,6 @@ Total mkt cap $1.72T (−5.86%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
@@ -40,7 +41,7 @@ Total mkt cap $1.72T (−5.86%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.14% | +0.49% | +2.45% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,391.00 | -1.46% | +4.82% | -21.14% |
+| Bitcoin | 46,154.00 | -2.33% | +3.85% | -21.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -137,7 +138,6 @@ _No new open-market insider buys above threshold._
 ## 📰 Headlines
 - [Trump claims 3-point interest rate cut could generate $20T over a decade](https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?](https://seekingalpha.com/news/4684878-sa-asks-who-would-be-most-impacted-by-nvidias-new-revenue-sharing-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Musk plans to remove engagement metrics from X’s main feed in design overhaul](https://seekingalpha.com/news/4684879-musk-plans-to-remove-engagement-metrics-from-x-s-main-feed-in-design-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
