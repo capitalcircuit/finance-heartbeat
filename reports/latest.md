@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 12:39 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 12:50 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -16,7 +16,7 @@ VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol
 
 **Single names**
 Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (with other communication services stocks); NCLH +6.96% (with other cruise lines); CCL +6.51% (with other cruise lines).
-Laggards: NKE −6.65% (earnings or outlook news); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (an analyst rating change).
+Laggards: NKE −6.65% (with other consumer discretionary stocks); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (an analyst rating change).
 Relative volume (session vs. 20-day avg.): ARE 15.4x, MOS 13.4x, KMB 12.3x.
 
 **Disclosed flows**
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,774 (+0.15% 24h, −21.3% 30d) · ETH $1,548 (+0.55% 24h, −6.6% 30d).
-Total mkt cap $1.73T (−5.17%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,755 (−0.20% 24h, −21.3% 30d) · ETH $1,548 (+0.35% 24h, −6.6% 30d).
+Total mkt cap $1.73T (−5.24%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.73T (−5.17%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,774.00 | +0.15% | +5.72% | -20.47% |
+| Bitcoin | 46,755.00 | -0.20% | +5.58% | -20.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +60,7 @@ Total mkt cap $1.73T (−5.17%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
+**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -133,6 +133,10 @@ _No new open-market insider buys above threshold._
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+
+## 📰 Headlines
+- [Watch these crucial upcoming dates to gauge the market - BofA](https://seekingalpha.com/news/4684871-watch-these-crucial-upcoming-dates-to-gauge-the-market-bofa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Senate approves chip export control bills amid Nvidia scandal, sends to House](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
