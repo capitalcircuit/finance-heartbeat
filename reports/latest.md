@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 9:08 AM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 9:20 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,530 (−1.47% 24h, −23.4% 30d) · ETH $1,540 (−1.40% 24h, −10.0% 30d).
-Total mkt cap $1.74T (−4.49%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,499 (−1.66% 24h, −23.4% 30d) · ETH $1,539 (−1.45% 24h, −10.0% 30d).
+Total mkt cap $1.76T (−4.02%) · BTC dominance 53.2% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.74T (−4.49%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,530.00 | -1.47% | +5.11% | -20.93% |
+| Bitcoin | 46,499.00 | -1.66% | +5.14% | -20.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -135,10 +135,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT](https://seekingalpha.com/news/4684856-openai-faces-tougher-lending-terms-as-creditors-scrutinize-ai-spending-plans-ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus](https://seekingalpha.com/news/4684776-notable-healthcare-headlines-for-the-week-unitedhealth-boston-scientific-and-eli-lilly-in?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert](https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html)
 - [Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?](https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories)
-- [AI-powered cyberattacks surge as Wall Street confronts escalating security threats](https://seekingalpha.com/news/4684855-ai-powered-cyberattacks-surge-as-wall-street-confronts-escalating-security-threats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
