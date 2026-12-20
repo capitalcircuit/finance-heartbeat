@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:02 AM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:14 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,500 (−1.48% 24h, −24.7% 30d) · ETH $1,555 (−0.43% 24h, −11.0% 30d).
-Total mkt cap $1.73T (−5.54%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $47,110 (−0.28% 24h, −24.7% 30d) · ETH $1,568 (+0.40% 24h, −11.0% 30d).
+Total mkt cap $1.73T (−5.41%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.73T (−5.54%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,500.00 | -1.48% | +5.17% | -20.88% |
+| Bitcoin | 47,110.00 | -0.28% | +6.48% | -19.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +52,6 @@ Total mkt cap $1.73T (−5.54%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
-| BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
 | GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
@@ -60,7 +59,7 @@ Total mkt cap $1.73T (−5.54%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
+**Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -135,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect](https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html)
+- [Running shoes are booming. Wall Street isn't sold](https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html)
+- [Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say](https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html)
 - [Stocks just surged out of correction territory — why that’s actually bad news for the bulls](https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories)
 - [Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027](https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html)
 
