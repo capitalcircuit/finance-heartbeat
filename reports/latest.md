@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 7:52 AM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:02 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,467 (−1.51% 24h, −25.0% 30d) · ETH $1,553 (−0.51% 24h, −11.7% 30d).
-Total mkt cap $1.73T (−5.58%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,500 (−1.48% 24h, −24.7% 30d) · ETH $1,555 (−0.43% 24h, −11.0% 30d).
+Total mkt cap $1.73T (−5.54%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.73T (−5.58%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,467.00 | -1.51% | +5.13% | -20.91% |
+| Bitcoin | 46,500.00 | -1.48% | +5.17% | -20.88% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -135,7 +135,8 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
-- [Congress passes sweeping overhaul of college sports](https://seekingalpha.com/news/4684854-congress-passes-sweeping-overhaul-of-college-sports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stocks just surged out of correction territory — why that’s actually bad news for the bulls](https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories)
+- [Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027](https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
