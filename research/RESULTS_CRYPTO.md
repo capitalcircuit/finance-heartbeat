@@ -199,3 +199,13 @@ Market: BTC $45,724 (Dec 18 close), 25% below its 50-day avg (since Oct 21), -44
   only 2 weeks negative (worst -0.08%), 2% of hours negative, 85% of hours at the +10.9%/yr baseline (the average comes from spikes). On capital (spot + 1x margin) ~11-12%/yr.
   Capacity is tiny: visible books (top 20 levels) hold ~$10K (spot) and ~$1.4-2K (perp) within 1% of mid; spreads 0.18-0.26%. PURR -50% in 90 days, biggest rise +59% in a day, +124% in a week
   (a 1x short would need margin added in such a week).
+
+## Crypto + stocks correlation (2026-12-20, research/xasset.py -> xasset.txt)
+Binance perps hourly (40 large coins, 2020-2026) sampled at the US close, Yahoo daily stocks 2019-2026. Train to 2023, test 2024-26; costs 0.10% coins / 0.15% stocks; pass = >0 after costs with t >= 2 in both halves.
+- Correlation with BTC (daily): QQQ +0.21 (2021/2023) to +0.60 (2022), +0.50 in 2026; GLD ~0.1 (0.38 in 2026); VIX -0.2 to -0.5; MSTR +0.73-0.86, COIN +0.5-0.8; ETH/SOL/DOGE vs BTC 0.8-0.93 in 2026 (coins barely diversify each other now).
+- Stocks lead crypto: QQQ's day vs BTC/ETH/SOL next 4h/24h: corr +0.12 at 4h in train, ~0 in test. Short-only after QQQ -1.5%/-2.5% days: 0 of 12 pass (test mostly negative).
+- BTC overnight -> crypto stocks: COIN/MSTR/MARA gap with BTC (corr 0.6-0.85) and then do nothing predictable. Fading a +3% BTC night by shorting MSTR/COIN at the open LOST (MSTR -0.75%/-1.47% per trade, t -1.7/-2.1): the move continues; that is a long idea, untested as a plan (owner shorts only).
+- Crypto stocks ahead of BTC (residual z >= 2), short alone or hedged, 1d/5d, MSTR/COIN/MARA/RIOT/CLSK: 0 of 20 pass; several lose badly in train.
+- Pairs trading, 10 most correlated coin pairs re-picked monthly, |z| >= 2: market-neutral +0.05% / -0.23% per trade (nothing). Short-only rich leg: by year it tracks the market (-5% 2020, -3.9% 2021, +2.4% 2022, -2% 2023, +3.1% 2026) = beta, not an edge.
+- Regime (BTC-QQQ 60d corr >= 0.4 and QQQ under its 50-day): shorting BTC 5 days ~0 in both halves.
+Conclusion: correlations are real and useful for RISK (a QQQ selloff hits crypto the same day; coins don't hedge each other), not for timing trades.
