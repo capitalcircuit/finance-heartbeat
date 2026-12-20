@@ -1164,6 +1164,7 @@
     <li><b>Filing times.</b> Insider trades show when the SEC accepted the report. The House and the Senate publish only the day.</li>
     <li><b>Daily check.</b> A separate program compares a random sample with the official filings every day. <a href="/data-check">See the latest result</a>.</li></ul></div>
   <div class="card" id="about-changes"><h2>Changes</h2><ul class="chg">
+    <li><b>Dec 20, 2026</b> Stock screener: describe a screen in plain words ("profitable small caps with insider buying", "tech with P/E under 20", "Congress bought") and download any result as a CSV file.</li>
     <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
     <li><b>Dec 17, 2026</b> The Scorecard is now Verified Signals: it lists only the signals that held up in our tests, fully or in part. The Failed Signals page is gone.</li>
     <li><b>Dec 17, 2026</b> Market brief in desk shorthand (SPX, UST 10Y, DXY, vol points, implied vs realized), with market internals: advance/decline, share above the 200-day MA, 52-week highs, average constituent vs index. Column and section names use standard terms.</li>
@@ -3853,7 +3854,7 @@ function finDraw() {
 const f1 = (v, d = 1, sfx = "") => v == null ? '<span class="sub">–</span>' : v.toFixed(d) + sfx;
 const sg = (v, d = 1) => v == null ? '<span class="sub">–</span>' : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${v.toFixed(d)}%</span>`;
 let scLoading = null;
-const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=7"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
+const scLoad = () => window.SCN ? Promise.resolve() : scLoading ||= new Promise((ok, no) => { const x = document.createElement("script"); x.src = "/screener.js?v=8"; x.onload = ok; x.onerror = () => { scLoading = null; no(new Error("load")); }; document.head.appendChild(x); });
 async function scanCard(t) {   // stock pages: statistics grid + similar companies, from the market scanner
   const c = $("pg-scan-card"), pc = $("pg-peer-card"); c.hidden = pc.hidden = true; if (!t || !/^[A-Z]/.test(t)) return;
   const j = await getJSON(`/scan/${t[0]}.json`), r = j?.r?.[t]; if (!r || CH.sym !== t) return;

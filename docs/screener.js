@@ -263,24 +263,95 @@ window.SCN = (() => {
   function changed(keep) { if (!keep) S.pre = ""; save(KEY, S); run(); draw(); }
   const cols = () => { const base = S.view === "Custom" ? ls(COLKEY, VIEWS.Overview.split(" ")).filter(k => M[k] || k === "k" || k === "sec") : VIEWS[S.view].split(" "); return [...base, ...Object.keys(S.f).filter(k => !base.includes(k) && k !== "p" && k !== "sp")]; };
 
+  // ---------- plain-English screens: "profitable small caps with insider buying" -> filters. Rules only (no AI): instant, free, predictable.
+  const SECT = { "information technology": /\b(tech|technology|software|semiconductors?|chips?)\b/, "health care": /\b(health ?care|healthcare|biotech|pharma|medical)\b/, financials: /\b(financials?|banks?|insurers?|insurance)\b/,
+    industrials: /\bindustrials?\b|\bdefen[cs]e\b|\baerospace\b/, "consumer discretionary": /\b(consumer discretionary|retail(ers)?|discretionary)\b/, "consumer staples": /\b(consumer staples|staples)\b/, energy: /\b(energy|oil|gas)\b/,
+    materials: /\b(materials|mining|miners|chemicals?)\b/, "real estate": /\b(real estate|reits?)\b/, "communication services": /\b(communication services|media|telecom)\b/, utilities: /\butilit(y|ies)\b/ };
+  const WORDS = [   // [pattern, filters, sort key]; the first matching size/sector word wins, later patterns add to the screen
+    [/\bpenny stocks?\b/, { p: [null, 5] }], [/\bmicro[- ]?caps?\b/, { cap: [5e7, 3e8] }], [/\bsmall[- ]?caps?\b/, { cap: [3e8, 2e9] }], [/\bmid[- ]?caps?\b/, { cap: [2e9, 1e10] }],
+    [/\bmega[- ]?caps?\b/, { cap: [2e11, null] }], [/\b(large|big)[- ]?caps?\b/, { cap: [1e10, null] }],
+    [/\b(unprofitable|losing money|money[- ]losing)\b/, { nm: [null, 0] }], [/\bprofitable\b/, { nm: [0.01, null] }],
+    [/\b(several|multiple|many|2\+?) insiders?\b/, { inb: [2, null] }, "inb"], [/\binsiders? (buy\w*|bought|purchas\w*)|\binsider (buys|purchases)\b/, { ib: [1, null] }, "ib"],
+    [/\b(congress|politicians?|senators?|lawmakers?)\b/, { cg: [1, null] }, "cg"], [/\b(funds|institutions|hedge funds|managers) (are )?(buying|adding)\b/, { mg: [1, null] }, "mg"],
+    [/\b(high|big|large) (dividend|yield)s?\b|\bhigh[- ]yield/, { dy: [4, null] }, "dy"], [/\bdividends?\b|\bpays? a dividend\b|\bincome stocks?\b/, { dy: [0.01, null] }, "dy"],
+    [/\b(cheap|undervalued|value stocks?|low p\/?e)\b/, { pe: [0.01, 15] }, "pe"], [/\bdeep value\b/, { ee: [null, 8], fy: [8, null] }, "fy"],
+    [/\b(fast[- ]growing|high[- ]growth|hyper[- ]?growth)\b/, { rg: [25, null] }, "rg"], [/\b(growing|growth stocks?)\b/, { rg: [10, null] }, "rg"],
+    [/\boversold\b/, { rsi: [null, 30] }, "rsi"], [/\boverbought\b/, { rsi: [70, null] }, "rsi"],
+    [/\b(near|at|close to) (their |its |the )?(52[- ]week |yearly |all[- ]time )?highs?\b|\bnew highs?\b/, { hi: [-5, null] }, "hi"], [/\b(near|at|close to) (their |its |the )?(52[- ]week |yearly )?lows?\b|\bnew lows?\b/, { lo: [null, 10] }, "lo"],
+    [/\b(beaten[- ]down|crashed|down big|fallen)\b/, { hi: [null, -40] }, "hi"],
+    [/\babove (the |their )?200[- ]?(day|d|dma)\b/, { t200: [0, null] }], [/\bbelow (the |their )?200[- ]?(day|d|dma)\b/, { t200: [null, 0] }], [/\babove (the |their )?50[- ]?(day|d|dma)\b/, { t50: [0, null] }], [/\bbelow (the |their )?50[- ]?(day|d|dma)\b/, { t50: [null, 0] }],
+    [/\bdown ?trends?\b|\bdowntrending\b/, { t50: [null, 0], t200: [null, 0] }], [/\b(up ?trends?|uptrending|trending up)\b/, { t50: [0, null], t200: [0, null] }],
+    [/\b(heavily shorted|high short interest|short squeeze|squeeze)\b/, { sf: [15, null] }, "sf"],
+    [/\b(unusual|high|heavy|big) volume\b|\bvolume spike\b/, { rv: [2, null] }, "rv"], [/\bgap(ped|ping)? up\b/, { gap: [3, null] }, "gap"], [/\bgap(ped|ping)? down\b/, { gap: [null, -3] }, "gap"],
+    [/\b(top )?gainers\b|\bup big today\b/, { d1: [3, null] }, "d1"], [/\b(top )?losers\b|\bdown big today\b/, { d1: [null, -3] }, "d1"],
+    [/\b(low|little|no) debt\b|\bdebt[- ]free\b/, { de: [null, 0.5] }, "de"], [/\bbuy ?backs?\b|\bbuying back\b/, { shc: [null, -1] }, "shc"],
+    [/\b(low[- ]volatility|low[- ]vol|defensive|low beta)\b/, { beta: [null, 0.8] }, "beta"], [/\b(high[- ]volatility|volatile|high beta)\b/, { beta: [1.5, null] }, "beta"],
+    [/\bearnings (this|within a) week\b|\breport(ing)? (this|within a) week\b/, { ed: [0, 7] }, "ed"], [/\bearnings (next week|soon|coming up)\b/, { ed: [0, 14] }, "ed"],
+    [/\bbeat (earnings|estimates)\b|\bearnings beat\b/, { su: [0.01, null] }, "su"], [/\b(estimates|analysts) (rising|raising|going up)\b|\bupgrades?\b/, { er: [1, null] }, "er"],
+    [/\b(high[- ]quality|quality)\b/, { roe: [15, null], de: [null, 1] }, "roe"], [/\b(leaders?|momentum|outperform(ing|ers)?)\b/, { rs: [80, null] }, "rs"], [/\b(weak|laggards?|underperform(ing|ers)?)\b/, { rs: [null, 20] }, "rs"],
+  ];
+  const NAMES = [["fpe", /forward p\/?e/], ["pe", /p\/?e( ratio)?/], ["peg", /peg/], ["rsi", /rsi/], ["dy", /(dividend )?yield(ing|s)?|dividend/], ["roe", /roe|return on equity/], ["sf", /short interest|short %|short float/],
+    ["fl", /float/], ["cap", /market cap(italization)?|market value|cap/], ["rg", /revenue growth|sales growth|revenue/], ["eg", /earnings growth|eps growth/], ["beta", /beta/], ["rv", /relative volume|rvol/],
+    ["de", /debt\/?equity|debt to equity|debt/], ["nm", /net margin|profit margin/], ["gm", /gross margin/], ["om", /operating margin/], ["ps", /p\/?s|price to sales/], ["pb", /p\/?b|price to book/], ["p", /price|shares?|stocks?/]];
+  const NUM = String.raw`\$?(-?\d+(?:\.\d+)?)\s*([kmbt]\b|million|billion|trillion)?\s*%?`, MULT = { k: 1e3, m: 1e6, million: 1e6, b: 1e9, billion: 1e9, t: 1e12, trillion: 1e12 };
+  const ON = { over: 0, above: 0, "more than": 0, "greater than": 0, ">": 0, ">=": 0, "at least": 0, under: 1, below: 1, "less than": 1, "<": 1, "<=": 1, "at most": 1 };
+  function ask(text) {
+    let t = " " + text.toLowerCase().replace(/[’']/g, "").replace(/s&p ?500|s&p|sp ?500|spx/g, " sp500 ") + " ";
+    const f = {}, did = [], sorts = [], put = (o, s) => { for (const k in o) f[k] = [...o[k]]; if (s) sorts.push(s); };
+    let uni = "all", sec = [];
+    if (/\bsp500\b/.test(t)) { uni = "sp"; did.push("S&P 500"); t = t.replace(/\bsp500\b/g, " "); }
+    // "pe under 20", "market cap over 10b", "yield above 3%"
+    const ops = Object.keys(ON).sort((a, b) => b.length - a.length).map(o => o.replace(/[<>=]/g, m => "\\" + m)).join("|");
+    for (const [k, re] of NAMES) t = t.replace(new RegExp(`\\b(${re.source})\\s*(?:is |of )?(${ops})\\s*${NUM}`, "g"), (all, _n, ...g) => {
+      const op = ON[g.find(x => x in ON)], i = g.findIndex(x => x in ON), num = +g[i + 1], m = MULT[g[i + 2]] || 1; if (!isFinite(num)) return all;
+      const v = num * m * (k === "cap" && !g[i + 2] && num < 5000 ? 1e9 : 1); (f[k] ||= [null, null])[op] = v; sorts.push(k); did.push(M[k][0]); return " "; });
+    // "up 20% this month", "down 10% today"
+    t = t.replace(/\b(up|down|gained|lost|fell|rose)\s+(?:over |more than )?(\d+(?:\.\d+)?)\s*%?\s*(today|this week|in a week|this month|in a month|in 3 months|this year|ytd|in a year)\b/g, (a, d, n, w) => {
+      const k = { today: "d1", "this week": "w1", "in a week": "w1", "this month": "m1", "in a month": "m1", "in 3 months": "m3", "this year": "ytd", ytd: "ytd", "in a year": "y1" }[w], up = /up|gain|rose/.test(d);
+      f[k] = up ? [+n, null] : [null, -n]; sorts.push(k); did.push(M[k][0]); return " "; });
+    t = t.replace(/\b(under|below|less than)\s+\$(\d+(?:\.\d+)?)\b/g, (a, o, n) => { f.p = [null, +n]; did.push("Price"); return " "; }).replace(/\b(over|above|more than)\s+\$(\d+(?:\.\d+)?)\b(?!\s*[kmbt])/g, (a, o, n) => { f.p = [+n, null]; did.push("Price"); return " "; });
+    for (const [s, re] of Object.entries(SECT)) if (re.test(t)) { const real = ROWS.find(r => (r.sec || "").toLowerCase() === s)?.sec || s.replace(/\b\w/g, c => c.toUpperCase()); sec.push(real); did.push(real); t = t.replace(new RegExp(re.source, "g"), " "); }
+    for (const [re, o, s] of WORDS) { const m = t.match(re); if (!m) continue; if (!Object.keys(o).some(k => f[k])) { put(o, s); did.push(m[0].trim().replace(/^\w/, c => c.toUpperCase())); } t = t.replace(new RegExp(re.source, "g"), " "); }
+    const left = t.replace(/\b(stocks?|companies|company|shares?|names|with|and|that|are|is|which|who|the|a|an|in|of|for|by|on|this|last|past|month|week|year|days?|recent(ly)?|show me|find|me|list|bought|buying|buys|purchases|selling|sold|\d+|all|some|have|has|having|where|plus|or|but|lots|good|best|top|great|nice|us|u\.s\.|american)\b|[^a-z0-9]+/g, " ").trim();
+    return { f, uni, sec, did, sorts, left };
+  }
+
   // ---------- drawing
   const ICON = { x: "M6 6l12 12M18 6L6 18", chev: "M9 6l6 6-6 6", table: "M4 6h16M4 12h16M4 18h16", grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z", find: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4", sl: "M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M8 14v6" };
   const ico = (n, s = 16) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICON[n]}"/></svg>`;
+  let askT = null;
+  function apply(text, typing) {
+    const el = q$("#sc-heard"); if (!text.trim()) { el.textContent = ""; return; }
+    const r = ask(text);
+    if (!r.did.length) { if (!typing) el.innerHTML = `Didn't recognise that. Try words like <i>small caps</i>, <i>profitable</i>, <i>insider buying</i>, <i>Congress</i>, <i>dividend</i>, <i>tech</i>, <i>P/E under 20</i> or <i>up 10% this month</i>.`; return; }
+    const pri = ["cg", "ib", "inb", "mg", "d1", "w1", "m1", "ytd", "y1", "rv", "gap"], sk = r.sorts.find(k => pri.includes(k)) || r.sorts[0] || "cap", up = ["pe", "fpe", "peg", "ps", "pb", "de", "beta", "rsi", "lo", "ed"].includes(sk) || (r.f[sk] && r.f[sk][0] == null && r.f[sk][1] != null && r.f[sk][1] <= 0);
+    Object.assign(S, { f: r.f, uni: r.uni, sec: r.sec, ind: "", sort: [sk, up ? 1 : -1] }); changed();
+    el.innerHTML = `Screening for: <b>${esc([...new Set(r.did)].join(" · "))}</b>${r.left ? ` <span>Ignored: “${esc(r.left.slice(0, 60))}”</span>` : ""} <span>Change any filter below.</span>`;
+  }
+  function csv(b) {
+    if (!hits.length) return say(b, "Nothing to download");
+    const C = ["p", ...cols().filter(k => M[k] && k !== "p")], q = v => /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v;
+    const rows = [["Symbol", "Company", "Sector", ...C.map(k => M[k][0])], ...hits.map(r => [r.s, r.n || "", r.sec || "", ...C.map(k => r[k] == null ? "" : String(Array.isArray(M[k][3]) ? txt(k, r[k]) : r[k]))])];
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([rows.map(x => x.map(v => q(String(v))).join(",")).join("\r\n")], { type: "text/csv" }));
+    a.download = `screen-${new Date().toISOString().slice(0, 10)}.csv`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); say(b, hits.length.toLocaleString("en-US") + " rows");
+  }
   function frame() {
-    root.innerHTML = `<div class="sc-modes" role="tablist" aria-label="Screen type">${[...Object.keys(P), "My screens"].map(m => `<button role="tab" data-mode="${esc(m)}">${esc(m)}</button>`).join("")}</div>
+    root.innerHTML = `<form class="sc-ask" id="sc-ask" role="search"><input id="sc-aq" placeholder="Describe a screen, e.g. profitable small caps with insider buying" autocomplete="off" aria-label="Describe a screen in plain English" enterkeyhint="search"><button class="sc-b" type="submit">Screen</button></form><p class="sc-heard" id="sc-heard" role="status"></p>
+    <div class="sc-modes" role="tablist" aria-label="Screen type">${[...Object.keys(P), "My screens"].map(m => `<button role="tab" data-mode="${esc(m)}">${esc(m)}</button>`).join("")}</div>
     <div class="sc-pre" id="sc-pre"></div>
     <div class="sc-body"><aside class="sc-side" id="sc-side" aria-label="Filters">
       <div class="sc-sh"><b>Filters</b><button class="sc-l" data-a="reset">Clear all</button><button class="sc-ib sc-mob" data-a="close" aria-label="Close filters">${ico("x")}</button></div>
       <label class="sc-find">${ico("find", 15)}<input id="sc-q" placeholder="Find a metric, e.g. float" autocomplete="off" aria-label="Find a metric"></label>
       <div id="sc-uni"></div><div id="sc-cats"></div></aside>
     <div class="sc-main"><div class="sc-bar1"><div class="sc-count" id="sc-count" role="status"></div><button class="sc-b sc-mob" data-a="open">${ico("sl")} Filters</button>
-        <div class="sc-act"><button class="sc-b" data-a="save"><span>Save<span class="sc-wd"> screen</span></span></button><button class="sc-b" data-a="link">Copy link</button>
+        <div class="sc-act"><button class="sc-b" data-a="save"><span>Save<span class="sc-wd"> screen</span></span></button><button class="sc-b" data-a="link">Copy link</button><button class="sc-b" data-a="csv" title="Download the results as a spreadsheet file">CSV</button>
         <div class="sc-seg" role="group" aria-label="Layout"><button data-lay="table" title="Table" aria-label="Table">${ico("table")}</button><button data-lay="grid" title="Charts" aria-label="Charts">${ico("grid")}</button></div></div></div>
       <div class="sc-chips" id="sc-chips"></div>
       <div class="sc-views" id="sc-views"></div><div class="sc-pick" id="sc-pick" hidden></div>
       <div class="sc-out" id="sc-out" tabindex="0" aria-label="Results"></div>
       <p class="note sc-note" id="sc-note"></p></div></div>`;
-    root.onclick = click; root.onchange = input; root.oninput = e => { if (e.target.id === "sc-q") cats(); };
+    root.onclick = click; root.onchange = input; root.oninput = e => { if (e.target.id === "sc-q") cats(); if (e.target.id === "sc-aq") { clearTimeout(askT); askT = setTimeout(() => apply(e.target.value, true), 450); } };
+    q$("#sc-ask").onsubmit = e => { e.preventDefault(); clearTimeout(askT); apply(q$("#sc-aq").value); };
     q$("#sc-out").onscroll = () => { if (S.lay === "table") rowsDraw(); };
     q$("#sc-out").onkeydown = key;
   }
@@ -388,6 +459,7 @@ window.SCN = (() => {
     const A = { reset: () => { Object.assign(S, { f: {}, sec: [], ind: "", uni: "all", sort: ["cap", -1] }); changed(); }, open: () => q$("#sc-side").classList.add("open"), close: () => q$("#sc-side").classList.remove("open"),
       pick: () => { q$("#sc-pick").hidden = !q$("#sc-pick").hidden; chips(); }, retry: () => { err = ""; out(); load(); }, more: () => { shown += 60; const t = q$("#sc-out").scrollTop; out(); q$("#sc-out").scrollTop = t; },
       save: () => { if (!Object.keys(S.f).length && !S.sec.length && !S.ind) return say(b, "Add a filter first"); const n = (prompt("Name this screen:", S.pre || "My screen") || "").trim().slice(0, 40); if (!n) return; save(SKEY, [...ls(SKEY, []).filter(x => x.n !== n), { n, q: pack() }].slice(-30)); S.mode = "My screens"; save(KEY, S); pres(); say(b, "Saved"); },
+      csv: () => csv(b),
       link: async () => { const u = location.origin + "/stock-screener#screener/" + pack(); try { await navigator.clipboard.writeText(u); say(b, "Link copied"); } catch (x) { prompt("Copy this link:", u); } } };
     A[d.a]?.();
   }
@@ -424,6 +496,8 @@ window.SCN = (() => {
     if (document.getElementById("sc-css")) return; const s = document.createElement("style"); s.id = "sc-css";
     s.textContent = `.wrap:has(#view-screener.on){max-width:1720px}
 #sc-root{--rh:${RH}px;font-size:13px} #sc-root button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0} #sc-root :focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:4px}
+.sc-ask{display:flex;gap:8px;margin-bottom:6px} #sc-root .sc-ask input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line2);border-radius:6px;padding:10px 12px;color:var(--text);font:inherit;font-size:15px} #sc-root .sc-ask input:focus{outline:0;border-color:var(--accent)}
+.sc-heard{margin:0 0 14px;min-height:18px;font-size:12.5px;color:var(--muted)} .sc-heard b{color:var(--strong);font-weight:600} .sc-heard span{margin-left:6px}
 .sc-modes{display:flex;gap:22px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none} #sc-root .sc-modes button{padding:0 0 10px;font-size:15px;font-weight:600;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap} #sc-root .sc-modes button.on{color:var(--strong);border-color:var(--accent)}
 .sc-pre{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));border-bottom:1px solid var(--line);margin-bottom:20px;padding:10px 0;gap:2px 12px} .sc-p{display:flex;border-radius:6px} .sc-p:hover{background:var(--hover)} .sc-p.on{background:var(--panel2);box-shadow:inset 2px 0 0 var(--accent)}
 #sc-root .sc-p>button:first-child{flex:1;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;text-align:left;padding:8px 10px} .sc-p b{display:flex;justify-content:space-between;gap:8px;color:var(--strong);font-weight:600} .sc-p em{font-style:normal;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums} .sc-p span{display:block;font-size:12px;line-height:1.4;color:var(--muted);margin-top:2px}
