@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 4:12 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 4:24 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,654 (−1.06% 24h, −20.4% 30d) · ETH $1,548 (−0.46% 24h, −3.9% 30d).
-Total mkt cap $1.73T (−4.94%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,609 (−1.27% 24h, −20.4% 30d) · ETH $1,547 (−0.69% 24h, −3.9% 30d).
+Total mkt cap $1.73T (−5.05%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,12 +39,11 @@ Total mkt cap $1.73T (−4.94%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,654.00 | -1.06% | +5.39% | -20.71% |
+| Bitcoin | 46,609.00 | -1.27% | +5.42% | -20.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
@@ -135,8 +134,6 @@ _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
 - [SpaceX aborts test flight of Starship, largest rocket ever flown](https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html)
-- [SpaceX scrubs Starship Flight 16 after ground system propellant leak](https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AI boom masks rising stock market volatility, with peak expected in late 2027: SocGen](https://seekingalpha.com/news/4684876-ai-boom-masks-rising-stock-market-volatility-with-peak-expected-in-late-2027-socgen?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
