@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 3:38 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 3:49 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $46,784 (−0.48% 24h, −19.8% 30d) · ETH $1,551 (+0.21% 24h, −4.0% 30d).
-Total mkt cap $1.73T (−4.60%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,740 (−0.55% 24h, −19.8% 30d) · ETH $1,549 (+0.04% 24h, −4.0% 30d).
+Total mkt cap $1.73T (−4.67%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.73T (−4.60%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 46,784.00 | -0.48% | +5.75% | -20.44% |
+| Bitcoin | 46,740.00 | -0.55% | +5.60% | -20.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,6 +136,7 @@ _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
 - [SpaceX prepares to launch new test flight of Starship, largest rocket ever flown](https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html)
+- [SA Asks: Which biotechs are most likely to be acquired near term?](https://seekingalpha.com/news/4684875-sa-asks-which-biotechs-are-most-likely-to-be-acquired-near-term?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
