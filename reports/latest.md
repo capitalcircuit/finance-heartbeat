@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:58 AM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 9:08 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $47,208 (−0.16% 24h, −24.7% 30d) · ETH $1,568 (+0.38% 24h, −11.0% 30d).
-Total mkt cap $1.75T (−4.39%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
+BTC $46,530 (−1.47% 24h, −23.4% 30d) · ETH $1,540 (−1.40% 24h, −10.0% 30d).
+Total mkt cap $1.74T (−4.49%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,7 +40,7 @@ Total mkt cap $1.75T (−4.39%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Dollar Index | 106.44 | +0.37% | +0.88% | +2.49% |
 | Gold | 3,677.90 | -1.52% | -1.76% | -1.71% |
 | Oil (WTI) | 80.69 | -1.01% | +4.52% | -3.09% |
-| Bitcoin | 47,208.00 | -0.16% | +6.51% | -19.88% |
+| Bitcoin | 46,530.00 | -1.47% | +5.11% | -20.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +60,7 @@ Total mkt cap $1.75T (−4.39%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** NVDA +2.50% · ANT +12.78% · INTC +0.36% · ROIV -1.47% · SPCX +1.04% · SNDK -4.38% · NFLX +1.74% · T +3.78%
+**Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -135,6 +135,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 
 ## 📰 Headlines
+- [Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus](https://seekingalpha.com/news/4684776-notable-healthcare-headlines-for-the-week-unitedhealth-boston-scientific-and-eli-lilly-in?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert](https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html)
+- [Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?](https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories)
 - [AI-powered cyberattacks surge as Wall Street confronts escalating security threats](https://seekingalpha.com/news/4684855-ai-powered-cyberattacks-surge-as-wall-street-confronts-escalating-security-threats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
