@@ -1,36 +1,37 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:07 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.49% · NQ +0.31% · YM +0.43% · RTY +0.27%. Largest SPX constituent move pre-market: VST +5.84%.
+U.S. equity futures: ES +0.53% · NQ +0.43% · YM +0.41% · RTY +0.30%. Largest SPX constituent move pre-market: VST +5.43%.
 
 **Movers**
-Up: VST +5.84%; GOOGL +3.88%; GOOG +3.84%; ILMN +3.53%; ORCL +3.36%; NOW +2.59%.
-Down: VRSN −2.02%; KLAC −1.85%; AMAT −1.60%; QCOM −1.56%; MCHP −1.55%; ROST −1.50%.
+Up: VST +5.43%; ORCL +4.04%; GOOGL +3.69%; GOOG +3.68%; NOW +2.46%; RMD +2.17%.
+Down: VRSN −2.02%; KLAC −1.85%; LRCX −1.69%; QCOM −1.62%; MCHP −1.55%; ROST −1.50%.
 
 **Macro**
-Oil (WTI) 81.69 (+1.24%); Gold 3,643.70 (−0.93%); 10-year Treasury yield 5.01%; Dollar index 106.15 (−0.14%).
+Oil (WTI) 81.77 (+1.34%); Gold 3,644.00 (−0.92%); 10-year Treasury yield 5.01%; Dollar index 106.08 (−0.20%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.86%; Germany DAX +1.26%; UK FTSE 100 +0.38%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.73%; Germany DAX +1.13%; UK FTSE 100 +0.28%.
 
 **Crypto**
-BTC $45,041 (−4.58% 24h, −22.5% 30d) · ETH $1,483 (−5.44% 24h, −9.8% 30d).
-Total mkt cap $1.68T (−7.26%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,285 (−2.76% 24h, −23.3% 30d) · ETH $1,493 (−3.18% 24h, −10.6% 30d).
+Total mkt cap $1.69T (−7.80%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
+| Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.34 | -0.29% | -29.54% | -51.69% |
-| 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.19 | -0.09% | +0.26% | +2.21% |
-| Gold | 3,645.80 | -0.87% | -1.19% | -1.08% |
-| Oil (WTI) | 81.69 | +0.54% | +5.38% | -1.83% |
-| Bitcoin | 45,041.00 | -4.58% | +2.42% | -25.03% |
+| VIX | 17.45 | +0.35% | -29.09% | -51.38% |
+| 10Y Yield | 5.00 | +0.44% | +2.92% | -1.01% |
+| Dollar Index | 106.12 | -0.16% | +0.19% | +2.13% |
+| Gold | 3,642.60 | -0.96% | -1.27% | -1.16% |
+| Oil (WTI) | 81.72 | +0.58% | +5.42% | -1.79% |
+| Bitcoin | 45,285.00 | -2.76% | +2.76% | -24.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,10 +53,9 @@ Total mkt cap $1.68T (−7.26%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (2 new, 5 filings checked)
+## 🟢 Insider Buys (1 new, 8 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BBT](https://www.sec.gov/Archives/edgar/data/1973576/000162828026080546/0001628280-26-080546-index.htm) | Rosengren Eric S | Director | $27.07K | 5.7 | +12.3% | 2026-12-18 |
 | [TROX](https://www.sec.gov/Archives/edgar/data/1583731/000114036126048942/0001140361-26-048942-index.htm) | Srivisal John | SVP, Chief Financial Officer | $296.74K | 5.5 | +54.4% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -131,16 +131,16 @@ Total mkt cap $1.68T (−7.26%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Bitcoin ETF short interest hits record high as bearish bets rise](https://seekingalpha.com/news/4685084-bitcoin-etf-short-interest-hits-record-high-as-bearish-bets-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Russell 2000 Low Vol ETF declares quarterly distribution of $1.1878](https://seekingalpha.com/news/4685088-spdr-russell-2000-low-vol-etf-declares-quarterly-distribution-of-11878?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P Dividend ETF declares quarterly distribution of $1.1472](https://seekingalpha.com/news/4685087-spdr-sp-dividend-etf-declares-quarterly-distribution-of-11472?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Calidi Biotherapeutics prices $20M private placement](https://seekingalpha.com/news/4685076-calidi-biotherapeutics-prices-20m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [EA Bridgeway Ultra-Small Company Market ETF declares $0.069 dividend](https://seekingalpha.com/news/4685086-ea-bridgeway-ultra-small-company-market-etf-declares-0_069-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [EA Bridgeway Select Small-Cap Value ETF declares $0.4044 dividend](https://seekingalpha.com/news/4685085-ea-bridgeway-select-small-cap-value-etf-declares-0_4044-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [EA Bridgeway Aggressive Investors ETF declares $0.3476 dividend](https://seekingalpha.com/news/4685083-ea-bridgeway-aggressive-investors-etf-declares-0_3476-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Inside Wealth: How wealthy investors use stock-market volatility to save on taxes](https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html)
+- [Treasury yields rise as holiday-shortened week begins](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)
+- [Nova appoints Avi Cohen as chairman](https://seekingalpha.com/news/4685090-nova-appoints-avi-cohen-as-chairman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Figure Technology faps Pagaya to fill CFO role; reaffirms Q4 guidance](https://seekingalpha.com/news/4685082-figure-technology-faps-pagaya-to-fill-cfo-role-reaffirms-q4-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P 500 ESG ETF declares quarterly distribution of $0.2351](https://seekingalpha.com/news/4685094-spdr-sp-500-esg-etf-declares-quarterly-distribution-of-02351?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR SSGA US Large Cap Low Volatility Index ETF declares quarterly distribution of $1.1616](https://seekingalpha.com/news/4685093-spdr-ssga-us-large-cap-low-volatility-index-etf-declares-quarterly-distribution-of-11616?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Castellan Targeted Income ETF declares $0.7727 dividend](https://seekingalpha.com/news/4685092-castellan-targeted-income-etf-declares-0_7727-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cognizant launches agentic finance offering for Oracle customers](https://seekingalpha.com/news/4685080-cognizant-launches-agentic-finance-offering-for-oracle-customers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Castellan Targeted Equity ETF declares $0.0522 dividend](https://seekingalpha.com/news/4685091-castellan-targeted-equity-etf-declares-0_0522-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [OpenAI launches Voyager, bringing advanced models and capabilities to select companies](https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html)
-- [Anthropic is joining the Nasdaq-100. What it means for index fund investors](https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html)
-- [Cathie Wood’s Ark Invest was a big buyer of Anthropic as she tells CNBC she’s ‘quite optimistic’](https://www.cnbc.com/2026/11/20/cathie-woods-ark-invest-was-a-big-buyer-of-anthropic-during-debut.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
