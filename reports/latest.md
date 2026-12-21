@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:59 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:09 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.41% · NQ +0.70% · YM +0.09%. In Asia, 7 of 8 indexes are higher, from India Sensex (+0.00%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.38% · NQ +0.64% · YM +0.08%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.58%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
 Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex +0.00%.
 
 **Europe**
-Euro Stoxx 50 +0.59%; Germany DAX +0.79%; UK FTSE 100 −0.04%; France CAC 40 +0.56%.
+Euro Stoxx 50 +0.58%; Germany DAX +0.79%; UK FTSE 100 +0.00%; France CAC 40 +0.60%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.60 (−0.11%); Dollar-yuan (USD/CNY) 6.704 (+0.03%); Euro (EUR/USD) 1.07 (+0.22%); Oil (WTI) 80.47 (−0.27%); Gold 3,666.70 (−0.30%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.56 (−0.14%); Dollar-yuan (USD/CNY) 6.693 (−0.15%); Euro (EUR/USD) 1.07 (+0.28%); Oil (WTI) 80.42 (−0.33%); Gold 3,663.20 (−0.40%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -21,8 +21,8 @@ Global: Treasury yields hold steady as holiday-shortened week begins
 Europe: Controversial park homes fee could be scrapped
 
 **Crypto**
-BTC $45,339 (−2.47% 24h, −21.5% 30d) · ETH $1,496 (−3.45% 24h, −8.0% 30d).
-Total mkt cap $1.69T (−5.18%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,302 (−2.41% 24h, −21.5% 30d) · ETH $1,496 (−3.43% 24h, −8.0% 30d).
+Total mkt cap $1.69T (−5.05%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−5.18%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.76 | +2.13% | -27.83% | -50.52% |
+| VIX | 17.80 | +2.36% | -27.67% | -50.40% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.23 | -0.06% | +0.29% | +2.24% |
-| Gold | 3,666.20 | -0.32% | -0.63% | -0.52% |
-| Oil (WTI) | 80.53 | -0.89% | +3.88% | -3.22% |
-| Bitcoin | 45,339.00 | -2.47% | +2.94% | -24.65% |
+| Dollar Index | 106.24 | -0.05% | +0.30% | +2.25% |
+| Gold | 3,668.10 | -0.27% | -0.58% | -0.47% |
+| Oil (WTI) | 80.46 | -0.97% | +3.79% | -3.30% |
+| Bitcoin | 45,302.00 | -2.41% | +2.87% | -24.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,6 +51,7 @@ Total mkt cap $1.69T (−5.18%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
+| GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
@@ -130,14 +131,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole](https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories)
+- [SPDR Portfolio Emerging Markets ETF declares semi-annual distribution of $0.627914](https://seekingalpha.com/news/4684942-spdr-portfolio-emerging-markets-etf-declares-semi-annual-distribution-of-0627914?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.](https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories)
 - [Treasury options see record surge as traders position for yield drop](https://seekingalpha.com/news/4684938-treasury-options-see-record-surge-as-traders-position-for-yield-drop?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Is Santa real? Goldman Sachs says market forces could drive a stock-market rally into the end of the year.](https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories)
+- [TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in](https://www.marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories)
 - [SPDR Portfolio Developed World ex-US ETF declares semi-annual distribution of $0.545263](https://seekingalpha.com/news/4684941-spdr-portfolio-developed-world-ex-us-etf-declares-semi-annual-distribution-of-0545263?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SPDR S&P MIDCAP 400 ETF Trust declares $2.3745 dividend](https://seekingalpha.com/news/4684940-spdr-sp-midcap-400-etf-trust-declares-23745-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SPDR S&P 500 ETF Trust declares $2.3365 dividend](https://seekingalpha.com/news/4684939-spdr-sp-500-etf-trust-declares-23365-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Dow Jones Industrial Average ETF declares $1.1385 dividend](https://seekingalpha.com/news/4684937-spdr-dow-jones-industrial-average-etf-declares-11385-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Biggest stock movers Monday: RCAT, GOOG, and more](https://seekingalpha.com/news/4684929-biggest-stock-movers-monday-rcat-goog-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [European markets open Christmas week marginally higher](https://seekingalpha.com/news/4684928-european-markets-open-christmas-week-marginally-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
