@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:31 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.85% at 7,363.06 intraday; 299 of 503 constituents higher. Communication Services leads (+0.89%), Utilities lags (−0.04%).
+SPX +0.50% at 7,338.12 intraday; 290 of 503 constituents higher. Communication Services leads (+1.30%), Consumer Staples lags (−0.75%).
 
 **Equities**
-Nasdaq Comp. +1.01% · INDU +0.50% · RTY +0.72%. Internals: A/D 299/204 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.29% vs. index +0.85% (narrow leadership).
+Nasdaq Comp. +0.47% · INDU +0.42% · RTY +0.72%. Internals: A/D 290/213 · 53% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.18% vs. index +0.50%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+4 bp) · DXY 106.12 (−0.16%) · Gold 3,641.30 (−1.00%).
+UST 10Y 5.03% (+5 bp) · DXY 106.14 (−0.14%) · Gold 3,632.10 (−1.25%) · WTI 81.65 (+0.49%).
 
 **Volatility**
-VIX 17.36 (−0.03 pts); SPX 20-day realized 26.6%, implied discount of 9.2 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 95 (overbought).
+VIX 17.33 (−0.06 pts); SPX 20-day realized 26.6%, implied discount of 9.3 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +4.95%; GOOGL +4.63% (with other communication services stocks); GOOG +4.55% (with other communication services stocks); MRNA +3.42%.
-Laggards: SNDK −2.66%; LRCX −2.09%; STX −1.94%; KLAC −1.93%.
+Leaders: RDDT +4.72% (with other communication services stocks); VST +4.65%; GOOGL +4.07% (with other communication services stocks); GOOG +4.05% (with other communication services stocks).
+Laggards: KLAC −3.52% (with other chipmakers); LRCX −3.31% (with other chipmakers); SNDK −3.29% (with other information technology stocks); TGT −3.26%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,43 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $44,992 (−2.79% 24h, −23.3% 30d) · ETH $1,482 (−3.08% 24h, −10.6% 30d).
-Total mkt cap $1.68T (−7.93%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,840 (−3.01% 24h, −23.3% 30d) · ETH $1,477 (−3.35% 24h, −10.6% 30d).
+Total mkt cap $1.67T (−8.32%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,363.06 | +0.85% | +5.42% | +2.61% |
-| Nasdaq | 25,140.78 | +1.01% | +7.86% | +5.28% |
-| Dow | 49,820.33 | +0.50% | +2.72% | +1.47% |
+| S&P 500 | 7,338.12 | +0.50% | +5.06% | +2.26% |
+| Nasdaq | 25,005.79 | +0.47% | +7.28% | +4.72% |
+| Dow | 49,781.28 | +0.42% | +2.64% | +1.39% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.36 | -0.17% | -29.46% | -51.63% |
-| 10Y Yield | 5.02 | +0.90% | +3.40% | -0.55% |
-| Dollar Index | 106.12 | -0.16% | +0.19% | +2.13% |
-| Gold | 3,641.30 | -1.00% | -1.31% | -1.20% |
-| Bitcoin | 44,992.00 | -2.79% | +2.05% | -25.30% |
+| VIX | 17.33 | -0.35% | -29.58% | -51.71% |
+| 10Y Yield | 5.03 | +0.94% | +3.44% | -0.51% |
+| Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
+| Gold | 3,632.10 | -1.25% | -1.56% | -1.45% |
+| Oil (WTI) | 81.65 | +0.49% | +5.33% | -1.87% |
+| Bitcoin | 44,840.00 | -3.01% | +1.72% | -25.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 295.83 | +4.72% | +10.97% | +8.50% |
-| META | 732.64 | +2.83% | +11.15% | +22.88% |
-| NVDA | 145.06 | +2.72% | +17.34% | -0.63% |
-| MSFT | 463.60 | +2.53% | +8.27% | -6.96% |
-| TSLA | 401.85 | +2.17% | +10.84% | +7.33% |
-| AVGO | 399.32 | +2.11% | +14.71% | +15.19% |
-| AMZN | 268.84 | +1.69% | +6.14% | +4.46% |
-| PLTR | 207.45 | +1.56% | +17.94% | +34.99% |
-| AAPL | 338.68 | +0.27% | +1.81% | -3.02% |
-| BRK-B | 575.30 | -0.15% | +2.48% | +0.57% |
-| XOM | 154.17 | -0.09% | +1.94% | -3.00% |
-| JPM | 304.48 | +0.08% | +3.53% | -4.92% |
+| GOOGL | 293.59 | +3.93% | +10.13% | +7.68% |
+| PLTR | 210.23 | +2.92% | +19.52% | +36.80% |
+| META | 727.28 | +2.08% | +10.34% | +21.98% |
+| MSFT | 461.01 | +1.96% | +7.66% | -7.48% |
+| TSLA | 399.92 | +1.68% | +10.30% | +6.81% |
+| AMZN | 268.45 | +1.54% | +5.99% | +4.31% |
+| AVGO | 395.93 | +1.25% | +13.73% | +14.22% |
+| AAPL | 340.65 | +0.86% | +2.40% | -2.45% |
+| BRK-B | 577.07 | +0.16% | +2.79% | +0.88% |
+| NVDA | 141.35 | +0.09% | +14.34% | -3.17% |
+| XOM | 154.34 | +0.02% | +2.06% | -2.89% |
+| JPM | 304.27 | +0.01% | +3.46% | -4.98% |
 
-**Top gainers:** ASTS +21.88% · ONDS +13.48% · XE +16.93% · KRMN +9.83% · XPEV +8.93% · OKLO +7.99% · TWST +9.57% · PS +6.62%
-**Top losers:** VKTX -19.75% · LKNCY -5.86% · IQMX -6.08% · TECK -4.87% · ALAB -4.66% · NAVN -3.97% · COCO -4.63% · ANT -5.04%
-**Most active:** T +0.30% · BB +3.30% · SOFI +1.26% · NIO +5.64% · GOOG +4.68% · SMCI +1.89% · PCG -0.28% · LUMN +2.65%
+**Top gainers:** ASTS +21.18% · XE +12.83% · ONDS +11.54% · AGLT +10.81% · XPEV +8.28% · PRAX +7.00% · KRMN +8.33% · HSAI +7.44%
+**Top losers:** VKTX -21.56% · IQMX -11.54% · COCO -8.03% · ANT -8.79% · ALAB -9.06% · FIVE -6.70% · LKNCY -5.86% · NBIS -6.24%
+**Most active:** NVDA +0.06% · ANT -8.79% · SNDK -3.95% · IREN -1.94% · SPCX +0.46% · ONDS +11.54% · IRDM +0.00% · ASTS +21.18%
 
-## 🟢 Insider Buys (0 new, 24 filings checked)
+## 🟢 Insider Buys (0 new, 19 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -134,14 +135,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Viking Therapeutics plunges after Abbvie inks obesity pact with Raynovent](https://seekingalpha.com/news/4685089-viking-therapeutics-plunges-after-abbvie-inks-obesity-pact-with-raynovent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco BulletShares 2027 High Yield Corporate Bond ETF declares monthly distribution of $0.1150](https://seekingalpha.com/news/4685114-invesco-bulletshares-2027-high-yield-corporate-bond-etf-declares-monthly-distribution-of-01150?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco BulletShares 2027 Corporate Bond ETF declares monthly distribution of $0.0788](https://seekingalpha.com/news/4685112-invesco-bulletshares-2027-corporate-bond-etf-declares-monthly-distribution-of-00788?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Colony Bankcorp sets new 1.5M share buyback plan](https://seekingalpha.com/news/4685110-colony-bankcorp-sets-new-15m-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco AAA CLO Floating Rate Note ETF declares monthly distribution of $0.2387](https://seekingalpha.com/news/4685111-invesco-aaa-clo-floating-rate-note-etf-declares-monthly-distribution-of-02387?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pacific Biosciences names Ana Schrank as CFO](https://seekingalpha.com/news/4685055-pacific-biosciences-names-ana-schrank-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI, Anthropic explore restricted access to unreleased AI models: report](https://seekingalpha.com/news/4685101-openai-anthropic-explore-restricted-access-to-unreleased-ai-models-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Duke signs jersey patch deal with AI startup Serval](https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html)
+- [Amazon strikes AI shopping deal with Instinct, ending ban on outside agents](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html)
+- [Invesco BulletShares 2031 Corporate Bond ETF  declares monthly distribution of $0.0661](https://seekingalpha.com/news/4685129-invesco-bulletshares-2031-corporate-bond-etf-declares-monthly-distribution-of-00661?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco BulletShares 2030 Municipal Bond ETF declares monthly distribution of $0.0556](https://seekingalpha.com/news/4685128-invesco-bulletshares-2030-municipal-bond-etf-declares-monthly-distribution-of-00556?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco BulletShares 2030 High Yield Corporate Bond ETF declares monthly distribution of $0.1477](https://seekingalpha.com/news/4685127-invesco-bulletshares-2030-high-yield-corporate-bond-etf-declares-monthly-distribution-of-01477?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco BulletShares 2030 Corporate Bond ETF declares monthly distribution of $0.0665](https://seekingalpha.com/news/4685126-invesco-bulletshares-2030-corporate-bond-etf-declares-monthly-distribution-of-00665?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco BulletShares 2029 Municipal Bond ETF declares monthly distribution of $0.0551](https://seekingalpha.com/news/4685125-invesco-bulletshares-2029-municipal-bond-etf-declares-monthly-distribution-of-00551?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic shares fall as stock joins Nasdaq-100 index](https://seekingalpha.com/news/4684949-anthropic-shares-fall-as-stock-joins-nasdaq-100-index?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Almonty jumps as South Korean tungsten plant achieves continuous 24/7 operation](https://seekingalpha.com/news/4685107-almonty-jumps-as-south-korean-tungsten-plant-achieves-continuous-24-7-operation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html)
 - [Nvidia surge: What investors should do with the stock and the AI trade now](https://www.cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html)
 - [The biggest money-making energy trade looks over. What to buy instead](https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html)
