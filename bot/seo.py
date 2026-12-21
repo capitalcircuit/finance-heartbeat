@@ -369,8 +369,7 @@ def sections(P, cong, inst, known, names):
         "Follow up to 100 tickers with live prices, next earnings, insider buys and Congress trades. No account: it is saved in your browser.",
         "<p>Paste your tickers or import a CSV file. The page shows prices, next earnings and dividends, and what is new on your stocks: insider buys, trades by members of Congress and large moves.</p>")
     add("savings", "sofi", "High-Yield Savings Calculator: Compare Savings Account Rates", "High-yield savings",
-        "See how much more a high-yield savings account pays than a regular one. Includes a labeled SoFi referral link.",
-        "<p><b>Sponsored · referral.</b> This page contains a SoFi referral link: Capital Circuit may get a bonus if you open an account. SoFi sets its rates and terms, and Capital Circuit is not affiliated with SoFi.</p>"
+        "See how much more a high-yield savings account pays than a regular one.",
         "<p>The calculator compares what a balance earns in a year at two interest rates that you enter.</p>")
     g = P.get("gov") or {}
     if g.get("co"):
