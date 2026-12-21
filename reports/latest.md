@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:25 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.14% · NQ −0.25% · YM −0.06%. In Asia, 4 of 4 indexes are higher, from Australia ASX 200 (+0.50%) to Taiwan TAIEX (+1.16%).
+U.S. equity futures: ES −0.14% · NQ −0.28% · YM −0.08%. In Asia, 6 of 7 indexes are higher, from China Shenzhen Component (−0.84%) to Taiwan TAIEX (+1.29%).
 
 **Asia**
-Japan Nikkei 225 +0.83%; South Korea KOSPI +0.58%; Taiwan TAIEX +1.16%; Australia ASX 200 +0.50%.
+Japan Nikkei 225 +0.82%; Hong Kong Hang Seng +0.14%; China Shanghai Composite +0.10%; China Shenzhen Component −0.84%; South Korea KOSPI +0.74%; Taiwan TAIEX +1.29%; Australia ASX 200 +0.57%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (−0.09%); Dollar-yuan (USD/CNY) 6.704 (+0.01%); Euro (EUR/USD) 1.069 (+0.18%); Oil (WTI) 81.07 (+0.47%); Gold 3,689.50 (+0.32%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.61 (−0.10%); Dollar-yuan (USD/CNY) 6.704 (+0.02%); Euro (EUR/USD) 1.069 (+0.19%); Oil (WTI) 81.08 (+0.48%); Gold 3,695.40 (+0.48%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: AI chip export controls pass U.S. Senate in measure aimed at China
 China: Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources
-Global: OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding
+Global: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding
 Europe: Iran bans sale of GTA 6 over violence and nudity
 
 **Crypto**
-BTC $45,829 (−2.38% 24h, −21.8% 30d) · ETH $1,514 (−3.12% 24h, −6.0% 30d).
-Total mkt cap $1.71T (−6.44%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,884 (−2.40% 24h, −21.8% 30d) · ETH $1,516 (−3.25% 24h, −6.0% 30d).
+Total mkt cap $1.70T (−6.43%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.71T (−6.44%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.29 | -0.00% | +0.35% | +2.30% |
-| Gold | 3,689.00 | +0.30% | -0.02% | +0.09% |
-| Oil (WTI) | 81.12 | -0.16% | +4.64% | -2.51% |
-| Bitcoin | 45,829.00 | -2.38% | +3.68% | -22.00% |
+| Dollar Index | 106.26 | -0.03% | +0.32% | +2.27% |
+| Gold | 3,689.80 | +0.32% | +0.01% | +0.12% |
+| Oil (WTI) | 81.05 | -0.25% | +4.55% | -2.60% |
+| Bitcoin | 45,884.00 | -2.40% | +3.85% | -21.88% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,7 +128,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)
+- [OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
