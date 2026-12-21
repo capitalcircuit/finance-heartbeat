@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:50 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:00 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.66% at 7,349.16 at the close; 304 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.52% · INDU +0.45% · RTY +0.32%. Internals: A/D 304/199 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.18 (−0.11%) · Gold 3,633.00 (−1.22%) · WTI 81.87 (+0.76%).
+UST 10Y 5.01% (+3 bp) · DXY 106.18 (−0.10%) · Gold 3,634.80 (−1.17%) · WTI 81.83 (+0.71%).
 
 **Volatility**
 VIX 17.00 (−0.39 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KNOP $50.46M; RBCAA $46.35M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,847 (−3.28% 24h, −25.8% 30d) · ETH $1,474 (−4.14% 24h, −12.7% 30d).
-Total mkt cap $1.70T (−4.58%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,876 (−3.25% 24h, −25.6% 30d) · ETH $1,476 (−3.98% 24h, −12.3% 30d).
+Total mkt cap $1.70T (−4.43%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,14 +36,15 @@ Total mkt cap $1.70T (−4.58%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.18 | -0.11% | +0.24% | +2.19% |
-| Gold | 3,633.00 | -1.22% | -1.53% | -1.42% |
-| Oil (WTI) | 81.87 | +0.76% | +5.61% | -1.61% |
-| Bitcoin | 44,847.00 | -3.28% | +1.94% | -25.38% |
+| Dollar Index | 106.18 | -0.10% | +0.25% | +2.20% |
+| Gold | 3,634.80 | -1.17% | -1.49% | -1.38% |
+| Oil (WTI) | 81.83 | +0.71% | +5.56% | -1.66% |
+| Bitcoin | 44,876.00 | -3.25% | +2.01% | -25.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| GOOGL | 290.16 | +2.72% | +8.84% | +6.42% |
 | AVGO | 399.79 | +2.24% | +14.84% | +15.33% |
 | AMZN | 269.62 | +1.98% | +6.45% | +4.76% |
 | MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
@@ -60,12 +61,10 @@ Total mkt cap $1.70T (−4.58%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (5 new, 131 filings checked)
+## 🟢 Insider Buys (3 new, 104 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [KNOP](https://www.sec.gov/Archives/edgar/data/1681573/000110465926139650/0001104659-26-139650-index.htm) | Seglem Trygve | Director | $50.46M | 6.7 | +32.4% | 2026-12-21 |
-| [FSSL](https://www.sec.gov/Archives/edgar/data/2065812/000110465926139656/0001104659-26-139656-index.htm) | Chandler Gregory P | Director | $70.25K | 6.3 | +103.6% | 2026-12-18 |
-| [CRH](https://www.sec.gov/Archives/edgar/data/2040319/000119312526505334/0001193125-26-505334-index.htm) | Buckley Peter J. | See Remarks | $5.34M | 5.2 | +58.8% | 2026-12-17 |
+| [MCHP](https://www.sec.gov/Archives/edgar/data/1181928/000118192826000044/0001181928-26-000044-index.htm) | Sanghi Steve | Director, President, CEO and Chair of Bd | $1.98M | 5.8 | +0.3% | 2026-12-18 |
 | [ANGX](https://www.sec.gov/Archives/edgar/data/1865200/000186520026000123/0001865200-26-000123-index.htm) | Sarowitz Steven I | Director | $840.32K | 3.9 | +6.4% | 2026-12-18 |
 | [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000059/0001666120-26-000059-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.69M | 3.7 | +2.1% | 2026-12-18 |
 
@@ -143,15 +142,14 @@ Total mkt cap $1.70T (−4.58%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Invesco S&P 500 Pure Growth ETF declares quarterly distribution of $0.0050](https://seekingalpha.com/news/4685530-invesco-sp-500-pure-growth-etf-declares-quarterly-distribution-of-00050?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Incoming Senate Commerce chair raises concerns over Union Pacific, Norfolk Southern merger](https://seekingalpha.com/news/4685506-incoming-senate-commerce-chair-raises-concerns-over-union-pacific-norfolk-southern-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco S&P 500 Momentum ETF declares quarterly distribution of $0.2749](https://seekingalpha.com/news/4685529-invesco-sp-500-momentum-etf-declares-quarterly-distribution-of-02749?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Unifi refinances $80M asset-based credit facility](https://seekingalpha.com/news/4685516-unifi-refinances-80m-asset-based-credit-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco S&P 500 High Beta ETF declares quarterly distribution of $0.1256](https://seekingalpha.com/news/4685528-invesco-sp-500-high-beta-etf-declares-quarterly-distribution-of-01256?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco S&P 500 Equal Weight Utilities ETF declares quarterly distribution of $0.5361](https://seekingalpha.com/news/4685526-invesco-sp-500-equal-weight-utilities-etf-declares-quarterly-distribution-of-05361?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco S&P 500 Equal Weight Technology ETF declares quarterly distribution of $0.0354](https://seekingalpha.com/news/4685525-invesco-sp-500-equal-weight-technology-etf-declares-quarterly-distribution-of-00354?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone](https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories)
-- [First Internet Bancorp declares $0.06 dividend](https://seekingalpha.com/news/4685517-first-internet-bancorp-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pathfinder declares $0.10 dividend](https://seekingalpha.com/news/4685514-pathfinder-declares-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Intermediate Duration Preferred & Inc declares $0.1375 dividend](https://seekingalpha.com/news/4685513-first-trust-intermediate-duration-preferred-and-inc-declares-0_1375-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AIB Data Centers appoints Danion Fielding as CFO](https://seekingalpha.com/news/4685511-aib-data-centers-appoints-danion-fielding-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Powerfleet backs off 9% after hours as CEO announces departure](https://seekingalpha.com/news/4685512-powerfleet-backs-off-9-percent-after-hours-as-ceo-announces-departure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tocvan upsizes private placement to $4.2M](https://seekingalpha.com/news/4685510-tocvan-upsizes-private-placement-to-4_2m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html)
-- [Stocks to watch after hours: AIOT, KLXE, SPCX](https://seekingalpha.com/news/4685509-stocks-to-watch-after-hours-aiot-klxe-spcx?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
