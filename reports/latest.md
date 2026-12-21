@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 11:24 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 11:35 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 _(written Mon 11:12 AM ET)_
 
 **Bottom line**
-SPX +0.73% at 7,354.87 intraday; 337 of 503 constituents higher. Communication Services leads (+1.59%), Consumer Staples lags (−0.91%).
+SPX +0.44% at 7,333.55 intraday; 291 of 503 constituents higher. Communication Services leads (+1.45%), Consumer Staples lags (−1.10%).
 
 **Equities**
-Nasdaq Comp. +0.50% · INDU +0.63% · RTY +0.25%. Internals: A/D 337/166 · 55% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.39% vs. index +0.73%.
+Nasdaq Comp. +0.13% · INDU +0.37% · RTY +0.34%. Internals: A/D 291/212 · 54% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.14% vs. index +0.44%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+4 bp) · DXY 106.13 (−0.15%) · Gold 3,645.60 (−0.88%) · WTI 81.47 (+0.27%).
+UST 10Y 5.01% (+3 bp) · DXY 106.15 (−0.13%) · Gold 3,644.80 (−0.90%) · WTI 81.04 (−0.26%).
 
 **Volatility**
-VIX 17.12 (−0.27 pts); SPX 20-day realized 26.6%, implied discount of 9.5 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.51 (+0.12 pts); SPX 20-day realized 26.6%, implied discount of 9.1 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +6.29% (with other utilities stocks); TWLO +5.33% (with other information technology stocks); GM +4.62% (with other consumer discretionary stocks); COIN +4.36%.
-Laggards: KLAC −5.27% (with other chipmakers); HAS −5.01% (with other consumer discretionary stocks); AMAT −4.70% (with other chipmakers); LRCX −4.44% (with other chipmakers).
+Leaders: VST +6.47%; TWLO +5.28%; GM +4.79% (with other consumer discretionary stocks); RDDT +3.97% (with other communication services stocks).
+Laggards: KLAC −5.75% (with other chipmakers); AMAT −5.11% (with other chipmakers); HAS −5.00% (with other consumer discretionary stocks); LRCX −4.95% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -26,43 +26,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,174 (−2.80% 24h, −25.1% 30d) · ETH $1,480 (−3.54% 24h, −12.3% 30d).
-Total mkt cap $1.71T (−3.61%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,119 (−2.90% 24h, −25.1% 30d) · ETH $1,479 (−3.79% 24h, −12.3% 30d).
+Total mkt cap $1.71T (−3.59%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| Nasdaq | 24,930.16 | +0.17% | +6.96% | +4.40% |
-| Dow | 49,791.18 | +0.44% | +2.66% | +1.41% |
-| Russell 2000 | 2,694.38 | +0.27% | +2.82% | +1.48% |
-| VIX | 17.23 | -0.92% | -29.99% | -51.99% |
-| 10Y Yield | 5.02 | +0.90% | +3.40% | -0.55% |
-| Dollar Index | 106.14 | -0.14% | +0.20% | +2.15% |
-| Gold | 3,648.00 | -0.81% | -1.13% | -1.02% |
-| Oil (WTI) | 81.26 | +0.01% | +4.82% | -2.34% |
-| Bitcoin | 45,151.00 | -2.75% | +2.50% | -24.97% |
+| S&P 500 | 7,333.55 | +0.44% | +5.00% | +2.20% |
+| Nasdaq | 24,921.74 | +0.13% | +6.92% | +4.37% |
+| Dow | 49,759.56 | +0.37% | +2.60% | +1.35% |
+| Russell 2000 | 2,696.32 | +0.34% | +2.89% | +1.55% |
+| VIX | 17.51 | +0.69% | -28.85% | -51.21% |
+| 10Y Yield | 5.01 | +0.68% | +3.17% | -0.77% |
+| Dollar Index | 106.15 | -0.13% | +0.21% | +2.16% |
+| Gold | 3,644.80 | -0.90% | -1.21% | -1.10% |
+| Oil (WTI) | 81.04 | -0.26% | +4.54% | -2.61% |
+| Bitcoin | 45,119.00 | -2.90% | +2.50% | -24.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 292.07 | +3.39% | +9.56% | +7.12% |
-| MSFT | 464.60 | +2.75% | +8.50% | -6.76% |
-| META | 729.94 | +2.45% | +10.74% | +22.43% |
-| AMZN | 267.25 | +1.09% | +5.52% | +3.84% |
-| AAPL | 340.98 | +0.95% | +2.50% | -2.36% |
-| XOM | 155.37 | +0.69% | +2.74% | -2.24% |
-| JPM | 305.83 | +0.53% | +3.99% | -4.49% |
-| PLTR | 205.16 | +0.44% | +16.64% | +33.49% |
-| AVGO | 392.05 | +0.26% | +12.62% | +13.10% |
-| TSLA | 394.31 | +0.25% | +8.76% | +5.32% |
-| NVDA | 141.31 | +0.06% | +14.31% | -3.20% |
-| BRK-B | 576.02 | -0.03% | +2.61% | +0.70% |
+| GOOGL | 291.69 | +3.26% | +9.41% | +6.98% |
+| MSFT | 464.49 | +2.73% | +8.48% | -6.79% |
+| META | 730.08 | +2.47% | +10.76% | +22.45% |
+| AMZN | 267.66 | +1.24% | +5.68% | +4.00% |
+| XOM | 155.56 | +0.81% | +2.86% | -2.12% |
+| AAPL | 340.14 | +0.70% | +2.25% | -2.60% |
+| JPM | 305.67 | +0.47% | +3.94% | -4.54% |
+| PLTR | 205.20 | +0.46% | +16.66% | +33.52% |
+| AVGO | 392.39 | +0.34% | +12.72% | +13.19% |
+| TSLA | 394.46 | +0.29% | +8.80% | +5.36% |
+| NVDA | 141.26 | +0.03% | +14.27% | -3.24% |
+| BRK-B | 576.05 | -0.02% | +2.61% | +0.70% |
 
-**Top gainers:** ASTS +19.98% · AGLT +11.87% · ONDS +9.72% · PRAX +9.49% · XE +7.05% · U +8.61% · XPEV +8.50% · HSAI +8.54%
-**Top losers:** VKTX -24.38% · COCO -11.99% · MAAS -10.92% · ANT -10.14% · ALAB -9.05% · BOOT -8.23% · MBX -7.34% · IQMX -6.57%
-**Most active:** ANT -10.14% · NVDA +0.06% · SNDK -4.01% · SPCX -1.61% · IREN -2.61% · ONDS +9.72% · INTC -2.35% · ASTS +19.97%
+**Top gainers:** ASTS +17.09% · AGLT +9.75% · U +9.17% · PRAX +8.92% · RBLX +8.81% · HSAI +8.54% · ONDS +8.44% · XPEV +8.34%
+**Top losers:** VKTX -25.42% · COCO -11.32% · MAAS -11.43% · ANT -9.67% · ALAB -9.40% · BOOT -8.67% · MBX -7.56% · KSS -6.69%
+**Most active:** ANT -9.67% · NVDA +0.03% · SNDK -3.99% · SPCX -1.49% · IREN -3.54% · ONDS +8.44% · INTC -2.38% · ASTS +17.09%
 
-## 🟢 Insider Buys (1 new, 38 filings checked)
+## 🟢 Insider Buys (1 new, 42 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [PCSZX](https://www.sec.gov/Archives/edgar/data/1995940/000119312526504698/0001193125-26-504698-index.htm) | Jain Rakesh | Portfolio Manager | $100.00K | 2.0 | +13.3% | 2026-12-17 |
@@ -140,15 +141,16 @@ Total mkt cap $1.71T (−3.61%) · BTC dominance 53.1% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Unity Software climbs 8% as shares advance strong monthly gains](https://seekingalpha.com/news/4685276-unity-software-climbs-8-as-shares-advance-strong-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Claritev gains 12% as it looks to continue its momentum](https://seekingalpha.com/news/4685278-claritev-gains-12-as-it-looks-to-continue-its-momentum?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rio Tinto buys Stellantis stake in McEwen Copper for $228M](https://seekingalpha.com/news/4685190-rio-tinto-buys-stellantis-stake-in-mcewen-copper-for-228m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [New Era Energy & Digital drops 11%, reversing two-day gains](https://seekingalpha.com/news/4685273-new-era-energy-digital-drops-11-reversing-two-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Viking Therapeutics tumbles 25% as AbbVie inks obesity pact with Raynovent](https://seekingalpha.com/news/4685277-viking-therapeutics-tumbles-25-as-abbvie-inks-obesity-pact-with-raynovent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stripe's stablecoin infrastructure unit bags final federally chartered national trust bank approval](https://seekingalpha.com/news/4685269-stripes-stablecoin-infrastructure-unit-bags-final-federally-chartered-national-trust-bank-approval?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Xtrackers Municipal Infrastructure Revenue Bond ETF declares $0.0808 dividend](https://seekingalpha.com/news/4685271-xtrackers-municipal-infrastructure-revenue-bond-etf-declares-0_0808-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SpaceX shares hit Trump Accounts on Monday, earlier than expected](https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html)
+- [Icahn Enterprises drops 10%, extending its monthly slide](https://seekingalpha.com/news/4685280-icahn-enterprises-drops-10-extending-its-monthly-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10-year Treasury retakes 5%. Here’s why it’s rising before the holidays](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)
+- [Naughty or Nice? The S&P 500’s biggest winners and losers of 2026](https://seekingalpha.com/news/4685287-naughty-or-nice-the-s-and-p-500-s-biggest-winners-and-losers-of-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Zacks Multi-Asset Income ETF declares quarterly distribution of $0.1120](https://seekingalpha.com/news/4685298-invesco-zacks-multi-asset-income-etf-declares-quarterly-distribution-of-01120?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco WilderHill Clean Energy ETF declares quarterly distribution of $0.3502](https://seekingalpha.com/news/4685297-invesco-wilderhill-clean-energy-etf-declares-quarterly-distribution-of-03502?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Water Resources ETF2 declares quarterly distribution of $0.0822](https://seekingalpha.com/news/4685296-invesco-water-resources-etf2-declares-quarterly-distribution-of-00822?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco S&P Ultra Dividend Revenue ETF declares quarterly distribution of $0.8238](https://seekingalpha.com/news/4685295-invesco-sp-ultra-dividend-revenue-etf-declares-quarterly-distribution-of-08238?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco S&P SmallCap Value with Momentum ETF declares quarterly distribution of $0.4142](https://seekingalpha.com/news/4685294-invesco-sp-smallcap-value-with-momentum-etf-declares-quarterly-distribution-of-04142?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories)
-- [Here's why Jim Cramer sees a buying opportunity as Micron shares slide](https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
