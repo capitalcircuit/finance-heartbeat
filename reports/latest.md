@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:48 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:59 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.50% · NQ +0.39% · YM +0.43% · RTY +0.35%. Largest SPX constituent move pre-market: VST +4.57%.
+U.S. equity futures: ES +0.50% · NQ +0.39% · YM +0.42% · RTY +0.35%. Largest SPX constituent move pre-market: VST +4.18%.
 
 **Movers**
-Up: VST +4.57%; ORCL +3.69%; GOOG +3.50%; GOOGL +3.50%; OKTA +2.96%; MET +2.62%.
-Down: HII −2.61%; VRSN −2.02%; MCHP −1.86%; PAYX −1.65%.
+Up: VST +4.18%; GOOGL +3.61%; ORCL +3.60%; GOOG +3.57%; OKTA +2.73%; MET +2.62%.
+Down: HII −2.61%; VRSN −2.02%; MCHP −1.57%.
 
 **Macro**
-Oil (WTI) 81.11 (+0.52%); Gold 3,653.70 (−0.66%); 10-year Treasury yield 4.98%; Dollar index 106.15 (−0.13%).
+Oil (WTI) 81.28 (+0.73%); Gold 3,652.00 (−0.70%); 10-year Treasury yield 4.98%; Dollar index 106.16 (−0.12%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.83%; Germany DAX +1.27%; UK FTSE 100 +0.38%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.87%; Germany DAX +1.31%; UK FTSE 100 +0.38%.
 
 **Crypto**
-BTC $45,106 (−2.95% 24h, −22.0% 30d) · ETH $1,491 (−4.02% 24h, −8.7% 30d).
-Total mkt cap $1.68T (−5.43%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,042 (−3.07% 24h, −22.0% 30d) · ETH $1,488 (−4.23% 24h, −8.7% 30d).
+Total mkt cap $1.68T (−5.54%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,11 +26,12 @@ Total mkt cap $1.68T (−5.43%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
+| VIX | 17.36 | -0.17% | -29.46% | -51.63% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.13 | -0.15% | +0.20% | +2.15% |
-| Gold | 3,653.50 | -0.66% | -0.98% | -0.87% |
-| Oil (WTI) | 81.11 | -0.17% | +4.63% | -2.52% |
-| Bitcoin | 45,106.00 | -2.95% | +2.51% | -24.96% |
+| Dollar Index | 106.15 | -0.13% | +0.22% | +2.17% |
+| Gold | 3,653.40 | -0.67% | -0.98% | -0.87% |
+| Oil (WTI) | 81.16 | -0.11% | +4.70% | -2.46% |
+| Bitcoin | 45,042.00 | -3.07% | +2.36% | -25.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +53,7 @@ Total mkt cap $1.68T (−5.43%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (0 new, 26 filings checked)
+## 🟢 Insider Buys (0 new, 23 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -125,12 +126,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [These 13 materials stocks stand out for dividend growth as 2026 ends](https://seekingalpha.com/news/4685018-these-13-materials-stocks-stand-out-for-dividend-growth-as-2026-ends?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Definitive Healthcare agrees to be acquired by Advent](https://seekingalpha.com/news/4685019-definitive-healthcare-agrees-to-be-acquired-by-advent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Marex to acquire Brazil’s Nova Futura, expanding presence in South America](https://seekingalpha.com/news/4685017-marex-to-acquire-brazils-nova-futura-expanding-presence-in-south-america?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Portfolio Small Cap ETF declares quarterly distribution of $0.2958](https://seekingalpha.com/news/4685016-spdr-portfolio-small-cap-etf-declares-quarterly-distribution-of-02958?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Here are the biggest ETF holders of Anthropic as it joins Nasdaq-100](https://seekingalpha.com/news/4685010-here-are-the-biggest-etf-holders-of-anthropic-as-it-joins-nasdaq-100?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Buffett's best advice for most individual investors](https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html)
+- [Trane Technologies to buy Baltimore Aircoil in $6.75B deal](https://seekingalpha.com/news/4685020-trane-technologies-to-buy-baltimore-aircoil-in-6_75b-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Dow Jones Global Real Estate ETF declares quarterly distribution of $0.4573](https://seekingalpha.com/news/4685033-spdr-dow-jones-global-real-estate-etf-declares-quarterly-distribution-of-04573?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Euro STOXX 50 ETF declares quarterly distribution of $0.2983](https://seekingalpha.com/news/4685032-spdr-euro-stoxx-50-etf-declares-quarterly-distribution-of-02983?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FIS appoints Corpay's Peter Walker CFO; Steve Greene appointed as successor at Corpay](https://seekingalpha.com/news/4685013-fis-appoints-corpays-peter-walker-cfo-steve-greene-appointed-as-successor-at-corpay?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dynacor declares CAD 0.0133 dividend](https://seekingalpha.com/news/4685030-dynacor-declares-cad-0_0133-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ennis declares $0.2625 dividend](https://seekingalpha.com/news/4685029-ennis-declares-0_2625-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Franklin BSP Realty Trust Pfd Ser E declares $0.4688 dividend](https://seekingalpha.com/news/4685028-franklin-bsp-realty-trust-pfd-ser-e-declares-0_4688-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nobel economics prize awarded to three who studied wealth of nations](https://www.marketwatch.com/story/nobel-economics-prize-awarded-to-three-who-studied-wealth-of-nations-b1a391ba?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
