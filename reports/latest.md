@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 10:02 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 10:15 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.35% at 7,327.09 intraday; 255 of 503 constituents higher. Communication Services leads (+1.15%), Consumer Staples lags (−0.82%).
+SPX +0.47% at 7,336.00 intraday; 247 of 503 constituents higher. Energy leads (+1.24%), Consumer Staples lags (−1.23%).
 
 **Equities**
-Nasdaq Comp. +0.16% · INDU +0.31% · RTY +0.39%. Internals: A/D 255/248 · 54% above 200-day MA · 10 within 1% of 52-week high · avg. constituent +0.02% vs. index +0.35%.
+Nasdaq Comp. +0.34% · INDU +0.37% · RTY +0.14%. Internals: A/D 247/256 · 54% above 200-day MA · 10 within 1% of 52-week high · avg. constituent +0.01% vs. index +0.47%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+4 bp) · DXY 106.09 (−0.19%) · Gold 3,648.70 (−0.79%) · WTI 81.63 (+0.47%).
+UST 10Y 5.02% (+4 bp) · DXY 106.11 (−0.17%) · WTI 81.78 (+0.65%).
 
 **Volatility**
-VIX 17.65 (+0.26 pts); SPX 20-day realized 26.6%, implied discount of 9.0 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.72 (+0.33 pts); SPX 20-day realized 26.6%, implied discount of 8.9 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +4.89%; RDDT +4.44% (with other communication services stocks); GOOGL +3.83% (with other communication services stocks); GOOG +3.78% (with other communication services stocks).
-Laggards: KLAC −5.21% (with other chipmakers); AMAT −4.96% (with other chipmakers); SNDK −4.80% (with other information technology stocks); LRCX −4.76% (with other chipmakers).
+Leaders: VST +5.51%; TWLO +4.89%; RDDT +4.78% (with other communication services stocks); GOOGL +4.36% (with other communication services stocks).
+Laggards: KLAC −5.21% (with other chipmakers); AMAT −4.98% (with other chipmakers); LRCX −4.65% (with other chipmakers); TGT −4.60% (with other consumer staples stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,111 (−2.49% 24h, −25.7% 30d) · ETH $1,480 (−3.21% 24h, −13.2% 30d).
-Total mkt cap $1.67T (−8.48%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,176 (−2.25% 24h, −25.7% 30d) · ETH $1,480 (−2.99% 24h, −13.2% 30d).
+Total mkt cap $1.71T (−3.22%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,327.09 | +0.35% | +4.90% | +2.11% |
-| Nasdaq | 24,927.62 | +0.16% | +6.95% | +4.39% |
-| Dow | 49,730.13 | +0.31% | +2.54% | +1.29% |
-| Russell 2000 | 2,697.59 | +0.39% | +2.94% | +1.60% |
-| VIX | 17.65 | +1.50% | -28.28% | -50.82% |
-| 10Y Yield | 5.02 | +0.82% | +3.31% | -0.63% |
-| Dollar Index | 106.09 | -0.19% | +0.16% | +2.10% |
-| Gold | 3,648.70 | -0.79% | -1.11% | -1.00% |
-| Oil (WTI) | 81.63 | +0.47% | +5.30% | -1.90% |
-| Bitcoin | 45,111.00 | -2.49% | +2.53% | -24.95% |
+| S&P 500 | 7,336.00 | +0.47% | +5.03% | +2.23% |
+| Nasdaq | 24,971.94 | +0.34% | +7.14% | +4.58% |
+| Dow | 49,757.36 | +0.37% | +2.59% | +1.34% |
+| Russell 2000 | 2,690.95 | +0.14% | +2.69% | +1.35% |
+| VIX | 17.72 | +1.90% | -28.00% | -50.63% |
+| 10Y Yield | 5.02 | +0.74% | +3.23% | -0.71% |
+| Dollar Index | 106.11 | -0.17% | +0.18% | +2.13% |
+| Oil (WTI) | 81.78 | +0.65% | +5.50% | -1.72% |
+| Bitcoin | 45,176.00 | -2.25% | +2.66% | -24.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 293.32 | +3.83% | +10.03% | +7.58% |
-| META | 732.96 | +2.88% | +11.20% | +22.93% |
-| MSFT | 461.77 | +2.13% | +7.84% | -7.33% |
-| AMZN | 268.88 | +1.70% | +6.16% | +4.47% |
-| PLTR | 207.07 | +1.38% | +17.73% | +34.74% |
-| AAPL | 340.29 | +0.75% | +2.29% | -2.56% |
-| XOM | 155.23 | +0.60% | +2.65% | -2.33% |
-| AVGO | 393.27 | +0.57% | +12.97% | +13.45% |
-| TSLA | 394.07 | +0.19% | +8.69% | +5.25% |
-| BRK-B | 576.52 | +0.06% | +2.70% | +0.78% |
-| NVDA | 141.24 | +0.02% | +14.26% | -3.25% |
-| JPM | 304.22 | -0.00% | +3.44% | -5.00% |
+| GOOGL | 294.51 | +4.26% | +10.47% | +8.01% |
+| META | 731.98 | +2.74% | +11.05% | +22.77% |
+| MSFT | 463.81 | +2.58% | +8.32% | -6.92% |
+| AMZN | 268.43 | +1.53% | +5.98% | +4.30% |
+| TSLA | 399.24 | +1.50% | +10.11% | +6.63% |
+| PLTR | 206.99 | +1.34% | +17.68% | +34.69% |
+| XOM | 156.01 | +1.10% | +3.16% | -1.84% |
+| AAPL | 340.73 | +0.88% | +2.42% | -2.43% |
+| NVDA | 142.41 | +0.85% | +15.20% | -2.44% |
+| AVGO | 392.51 | +0.37% | +12.75% | +13.23% |
+| JPM | 304.77 | +0.18% | +3.63% | -4.82% |
+| BRK-B | 575.29 | -0.15% | +2.48% | +0.57% |
 
-**Top gainers:** ASTS +21.88% · ONDS +9.94% · PRAX +10.00% · HSAI +8.01% · XPEV +7.82% · KRMN +7.71% · XE +8.04% · RBLX +7.03%
-**Top losers:** VKTX -19.58% · MAAS -9.49% · ANT -9.72% · IQMX -8.58% · COCO -7.80% · AXTI -7.01% · ALAB -7.40% · KSS -6.67%
-**Most active:** NVDA +0.03% · ANT -9.72% · SNDK -4.67% · IREN -3.21% · SPCX -0.79% · ONDS +9.94% · ASTS +21.89% · INTC -3.91%
+**Top gainers:** ASTS +25.36% · ONDS +12.11% · XE +10.93% · PRAX +9.57% · KRMN +8.69% · AGLT +9.86% · HSAI +8.54% · XPEV +8.24%
+**Top losers:** VKTX -21.63% · MAAS -10.57% · COCO -9.45% · ANT -9.66% · FIVE -7.61% · IQMX -7.26% · KSS -7.03% · VSXY -6.33%
+**Most active:** NVDA +0.80% · ANT -9.66% · SPCX -0.84% · SNDK -3.88% · IREN -1.62% · ONDS +12.11% · ASTS +25.36% · INTC -2.85%
 
-## 🟢 Insider Buys (0 new, 18 filings checked)
+## 🟢 Insider Buys (0 new, 25 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -135,13 +134,16 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Consumer Discretionary Select Sector SPDR ETF declares quarterly distribution of $0.2722](https://seekingalpha.com/news/4685162-consumer-discretionary-select-sector-spdr-etf-declares-quarterly-distribution-of-02722?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Capital One to acquire Cars.com in $993M deal](https://seekingalpha.com/news/4685024-carscom-shares-soar-on-report-of-993m-capital-one-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Global Dow ETF declares quarterly distribution of $1.0468](https://seekingalpha.com/news/4685175-spdr-global-dow-etf-declares-quarterly-distribution-of-10468?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P 400 Mid Cap Growth ETF declares quarterly distribution of $0.1977](https://seekingalpha.com/news/4685174-spdr-sp-400-mid-cap-growth-etf-declares-quarterly-distribution-of-01977?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR NYSE Technology ETF declares quarterly distribution of $0.1565](https://seekingalpha.com/news/4685171-spdr-nyse-technology-etf-declares-quarterly-distribution-of-01565?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trader who made $300 million timing March low makes new bullish S&P 500 bet](https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html)
+- [SPDR Portfolio Total Stock Market ETF declares quarterly distribution of $0.2870](https://seekingalpha.com/news/4685169-spdr-portfolio-total-stock-market-etf-declares-quarterly-distribution-of-02870?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Portfolio Mid Cap ETF declares quarterly distribution of $0.2626](https://seekingalpha.com/news/4685168-spdr-portfolio-mid-cap-etf-declares-quarterly-distribution-of-02626?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Altria, Japan Tobacco submit fourth takeover bid for Imperial Brands; offer rejected (update)](https://seekingalpha.com/news/4684899-altria-and-japan-tobacco-submit-fourth-takeover-bid-for-imperial-brands-at-3850-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BOS receives €1.2M in orders for military-grade components](https://seekingalpha.com/news/4685108-bos-receives-12m-in-orders-for-military-grade-components?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.](https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories)
 - [The firm behind 2026’s viral AI doomsday report says oral health is a good bet for 2027. Here’s what it’s warning investors about.](https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a?mod=mw_rss_topstories)
-- [Health Care Select Sector SPDR ETF declares quarterly distribution of $0.7144](https://seekingalpha.com/news/4685161-health-care-select-sector-spdr-etf-declares-quarterly-distribution-of-07144?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bank regulators shelve capital rules overhaul - report](https://seekingalpha.com/news/4685122-bank-regulators-shelve-capital-rules-overhaul---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SOL Strategies terminates at-the-market equity program](https://seekingalpha.com/news/4685156-sol-strategies-terminates-at-the-market-equity-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Floating Rate Municipal Income ETF declares monthly distribution of $0.0470](https://seekingalpha.com/news/4685160-invesco-floating-rate-municipal-income-etf-declares-monthly-distribution-of-00470?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Capital One to buy Cars.com for about $993 million](https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html)
 - [Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’](https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html)
 
