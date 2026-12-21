@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:50 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:00 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.60% at 7,345.21 intraday; 318 of 503 constituents higher. Communication Services leads (+1.58%), Consumer Staples lags (−0.94%).
+SPX +0.65% at 7,349.09 at the close; 305 of 503 constituents higher. Communication Services led (+1.49%), Consumer Staples lagged (−1.18%).
 
 **Equities**
-Nasdaq Comp. +0.30% · INDU +0.52% · RTY +0.24%. Internals: A/D 318/185 · 55% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.35% vs. index +0.60%.
+Nasdaq Comp. +0.52% · INDU +0.45% · RTY +0.20%. Internals: A/D 305/198 · 55% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.65%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.19 (−0.09%) · WTI 81.82 (+0.70%).
+UST 10Y 5.01% (+3 bp) · DXY 106.19 (−0.10%) · Gold 3,634.40 (−1.18%) · WTI 81.68 (+0.53%).
 
 **Volatility**
-VIX 17.03 (−0.36 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.02 (−0.37 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.0% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: CSGP +9.32%; GM +7.38% (earnings or outlook news); VST +6.11%; F +5.48% (with other consumer discretionary stocks).
-Laggards: HAS −7.32% (with other consumer discretionary stocks); KLAC −5.25% (with other chipmakers); AMAT −4.79% (with other chipmakers); LRCX −4.69% (with other chipmakers).
+Leaders: CSGP +8.77%; GM +7.44% (earnings or outlook news); VST +6.46%; TWLO +5.54% (with other information technology stocks).
+Laggards: HAS −6.50% (with other consumer discretionary stocks); CHTR −4.89% (giving back part of a +31% month); TGT −4.58% (with other consumer staples stocks); CLX −4.31% (with other consumer staples stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,43 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,628 (−4.45% 24h, −25.4% 30d) · ETH $1,466 (−5.34% 24h, −12.0% 30d).
-Total mkt cap $1.69T (−5.38%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,670 (−4.10% 24h, −25.8% 30d) · ETH $1,470 (−4.88% 24h, −12.7% 30d).
+Total mkt cap $1.69T (−5.25%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,345.21 | +0.60% | +5.16% | +2.36% |
-| Nasdaq | 24,962.35 | +0.30% | +7.09% | +4.54% |
-| Dow | 49,830.83 | +0.52% | +2.74% | +1.49% |
-| Russell 2000 | 2,693.63 | +0.24% | +2.79% | +1.45% |
-| VIX | 17.03 | -2.07% | -30.80% | -52.55% |
+| S&P 500 | 7,349.09 | +0.65% | +5.22% | +2.41% |
+| Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
+| Dow | 49,799.24 | +0.45% | +2.68% | +1.43% |
+| Russell 2000 | 2,692.67 | +0.20% | +2.75% | +1.41% |
+| VIX | 17.02 | -2.13% | -30.84% | -52.58% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.19 | -0.09% | +0.26% | +2.21% |
-| Oil (WTI) | 81.82 | +0.70% | +5.55% | -1.67% |
-| Bitcoin | 44,628.00 | -4.45% | +1.41% | -25.77% |
+| Dollar Index | 106.19 | -0.10% | +0.25% | +2.20% |
+| Gold | 3,634.40 | -1.18% | -1.50% | -1.39% |
+| Oil (WTI) | 81.68 | +0.53% | +5.37% | -1.84% |
+| Bitcoin | 44,670.00 | -4.10% | +1.48% | -25.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 290.04 | +2.67% | +8.80% | +6.37% |
-| AMZN | 269.66 | +2.00% | +6.47% | +4.78% |
-| PLTR | 207.43 | +1.55% | +17.93% | +34.98% |
-| META | 723.36 | +1.53% | +9.74% | +21.32% |
-| MSFT | 458.72 | +1.45% | +7.13% | -7.94% |
-| AAPL | 342.34 | +1.36% | +2.91% | -1.97% |
-| XOM | 156.31 | +1.30% | +3.36% | -1.65% |
-| AVGO | 396.04 | +1.28% | +13.77% | +14.25% |
-| JPM | 306.44 | +0.73% | +4.20% | -4.30% |
-| BRK-B | 578.90 | +0.47% | +3.12% | +1.20% |
-| NVDA | 140.62 | -0.42% | +13.75% | -3.67% |
-| TSLA | 392.15 | -0.30% | +8.16% | +4.74% |
+| GOOGL | 290.16 | +2.72% | +8.84% | +6.42% |
+| AVGO | 399.79 | +2.24% | +14.84% | +15.33% |
+| AMZN | 269.62 | +1.98% | +6.45% | +4.76% |
+| MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
+| META | 722.49 | +1.41% | +9.61% | +21.18% |
+| PLTR | 207.01 | +1.35% | +17.69% | +34.70% |
+| AAPL | 342.01 | +1.26% | +2.81% | -2.06% |
+| XOM | 155.94 | +1.06% | +3.11% | -1.88% |
+| JPM | 305.94 | +0.56% | +4.03% | -4.46% |
+| TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
+| BRK-B | 578.03 | +0.32% | +2.97% | +1.05% |
+| NVDA | 141.44 | +0.16% | +14.42% | -3.11% |
 
-**Top gainers:** AGLT +18.39% · ASTS +15.06% · HAWK +13.13% · RIVN +10.21% · ONDS +10.16% · SDGR +9.68% · PBLS +9.29% · RBLX +9.24%
-**Top losers:** VKTX -27.99% · COCO -12.80% · MBX -10.09% · ELF -9.15% · ALAB -8.69% · BBWI -7.82% · ZGN -7.62% · APLD -7.17%
-**Most active:** ANT -6.30% · NVDA -0.45% · SNDK -1.40% · SPCX -1.36% · ONDS +10.16% · IREN -3.91% · F +5.31% · INTC -1.19%
+**Top gainers:** AGLT +19.78% · ASTS +16.75% · LYNX +15.94% · HAWK +12.64% · ONDS +10.04% · RIVN +10.26% · SDGR +9.37% · PBLS +9.38%
+**Top losers:** VKTX -27.73% · COCO -12.32% · MBX -11.57% · ELF -9.40% · WULF -7.65% · BBWI -7.26% · ZGN -7.15% · APLD -7.25%
+**Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · ONDS +10.04% · IREN -4.80% · F +5.35% · INTC +0.68%
 
-## 🟢 Insider Buys (1 new, 71 filings checked)
+## 🟢 Insider Buys (1 new, 49 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [NOV](https://www.sec.gov/Archives/edgar/data/1284509/000119312526505192/0001193125-26-505192-index.htm) | Melcher Patricia B | Director | $103.86K | 3.0 | +17.2% | 2026-12-18 |
@@ -138,15 +139,15 @@ Total mkt cap $1.69T (−5.38%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Invesco NASDAQ Next Gen 100 ETF declares quarterly distribution of $0.0898](https://seekingalpha.com/news/4685460-invesco-nasdaq-next-gen-100-etf-declares-quarterly-distribution-of-00898?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco NASDAQ Future Gen 200 ETF declares quarterly distribution of $0.3221](https://seekingalpha.com/news/4685459-invesco-nasdaq-future-gen-200-etf-declares-quarterly-distribution-of-03221?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AITI Global stock climbs on report that its ex-CEO is in advanced talks to buy company](https://seekingalpha.com/news/4685449-aiti-global-stock-climbs-on-report-that-its-ex-ceo-is-in-advanced-talks-to-buy-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Nasdaq Free Cash Flow Achievers ETF declares quarterly distribution of $0.0216](https://seekingalpha.com/news/4685458-invesco-nasdaq-free-cash-flow-achievers-etf-declares-quarterly-distribution-of-00216?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Nasdaq Biotechnology ETF declares quarterly distribution of $0.0734](https://seekingalpha.com/news/4685457-invesco-nasdaq-biotechnology-etf-declares-quarterly-distribution-of-00734?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco NASDAQ 100 ETF declares quarterly distribution of $0.4924](https://seekingalpha.com/news/4685456-invesco-nasdaq-100-etf-declares-quarterly-distribution-of-04924?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic and OpenAI announce new models as safety debate intensifies](https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html)
-- [CoStar Group climbs 7% alongside multifamily recovery outlook release](https://seekingalpha.com/news/4685454-costar-group-climbs-7-percent-alongside-multifamily-recovery-outlook-release?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees](https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html)
+- [Invesco RAFI™ Strategic US ETF declares quarterly distribution of $0.2456](https://seekingalpha.com/news/4685474-invesco-rafi-strategic-us-etf-declares-quarterly-distribution-of-02456?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco RAFI US 1500 Small-Mid ETF declares quarterly distribution of $0.1524](https://seekingalpha.com/news/4685473-invesco-rafi-us-1500-small-mid-etf-declares-quarterly-distribution-of-01524?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Baker Hughes inks long-term services deal for NextDecade's Rio Grande LNG project](https://seekingalpha.com/news/4685455-baker-hughes-inks-long-term-services-deal-for-nextdecades-rio-grande-lng-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco RAFI US 1000 ETF declares quarterly distribution of $0.2264](https://seekingalpha.com/news/4685472-invesco-rafi-us-1000-etf-declares-quarterly-distribution-of-02264?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco RAFI Emerging Markets ETF declares quarterly distribution of $0.1609](https://seekingalpha.com/news/4685471-invesco-rafi-emerging-markets-etf-declares-quarterly-distribution-of-01609?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Morgan Stanley sees SpaceX launch surge, robotaxi boom, robot disappointment in 2027](https://seekingalpha.com/news/4685463-morgan-stanley-sees-spacex-launch-surge-robotaxi-boom-robot-disappointment-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco RAFI Developed Markets ex-U.S. Small-Mid ETF declares quarterly distribution of $0.2005](https://seekingalpha.com/news/4685470-invesco-rafi-developed-markets-ex-us-small-mid-etf-declares-quarterly-distribution-of-02005?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amazon says it had best-ever Thanksgiving Holiday week with record sales and number of items sold](https://www.marketwatch.com/story/amazon-says-it-had-best-ever-thanksgiving-holiday-week-with-record-sales-and-number-of-items-sold-786e0143?mod=mw_rss_marketpulse)
+- [Kazatomprom reports 17% increase in production during the third quarter](https://www.marketwatch.com/story/kazatomprom-reports-17-increase-in-production-during-the-third-quarter-68742d5c?mod=mw_rss_marketpulse)
 - [Hibbett shares fall as Q1 sales miss analysts’ estimate](https://www.marketwatch.com/story/hibbett-shares-fall-as-q1-sales-miss-analysts-estimate-801a7cb0?mod=mw_rss_marketpulse)
 
 ---
