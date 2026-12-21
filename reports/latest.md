@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 10:59 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 11:12 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.78% at 7,358.16 intraday; 324 of 503 constituents higher. Communication Services leads (+1.56%), Consumer Staples lags (−1.07%).
+SPX +0.73% at 7,354.87 intraday; 337 of 503 constituents higher. Communication Services leads (+1.59%), Consumer Staples lags (−0.91%).
 
 **Equities**
-Nasdaq Comp. +0.55% · INDU +0.65% · RTY +0.16%. Internals: A/D 324/179 · 55% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.36% vs. index +0.78%.
+Nasdaq Comp. +0.50% · INDU +0.63% · RTY +0.25%. Internals: A/D 337/166 · 55% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.39% vs. index +0.73%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+4 bp) · DXY 106.14 (−0.14%) · Gold 3,641.40 (−0.99%) · WTI 81.21 (−0.05%).
+UST 10Y 5.02% (+4 bp) · DXY 106.13 (−0.15%) · Gold 3,645.60 (−0.88%) · WTI 81.47 (+0.27%).
 
 **Volatility**
-VIX 17.26 (−0.13 pts); SPX 20-day realized 26.6%, implied discount of 9.3 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 95 (overbought).
+VIX 17.12 (−0.27 pts); SPX 20-day realized 26.6%, implied discount of 9.5 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +6.15% (with other utilities stocks); TWLO +5.39%; RDDT +5.21% (with other communication services stocks); GOOGL +4.69% (with other communication services stocks).
-Laggards: KLAC −5.15% (with other chipmakers); HAS −4.69% (with other consumer discretionary stocks); AMAT −4.38% (with other chipmakers); LRCX −3.99% (with other chipmakers).
+Leaders: VST +6.29% (with other utilities stocks); TWLO +5.33% (with other information technology stocks); GM +4.62% (with other consumer discretionary stocks); COIN +4.36%.
+Laggards: KLAC −5.27% (with other chipmakers); HAS −5.01% (with other consumer discretionary stocks); AMAT −4.70% (with other chipmakers); LRCX −4.44% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,122 (−2.64% 24h, −25.7% 30d) · ETH $1,479 (−3.47% 24h, −13.2% 30d).
-Total mkt cap $1.71T (−3.22%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,174 (−2.80% 24h, −25.1% 30d) · ETH $1,480 (−3.54% 24h, −12.3% 30d).
+Total mkt cap $1.71T (−3.61%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,358.16 | +0.78% | +5.35% | +2.54% |
-| Nasdaq | 25,024.10 | +0.55% | +7.36% | +4.79% |
-| Dow | 49,894.85 | +0.65% | +2.88% | +1.62% |
-| Russell 2000 | 2,691.60 | +0.16% | +2.71% | +1.37% |
-| VIX | 17.26 | -0.75% | -29.87% | -51.91% |
-| 10Y Yield | 5.02 | +0.86% | +3.35% | -0.59% |
-| Dollar Index | 106.14 | -0.14% | +0.21% | +2.15% |
-| Gold | 3,641.40 | -0.99% | -1.31% | -1.20% |
-| Oil (WTI) | 81.21 | -0.05% | +4.76% | -2.40% |
-| Bitcoin | 45,122.00 | -2.64% | +2.62% | -24.88% |
+| S&P 500 | 7,354.87 | +0.73% | +5.30% | +2.50% |
+| Nasdaq | 25,011.72 | +0.50% | +7.31% | +4.74% |
+| Dow | 49,885.07 | +0.63% | +2.86% | +1.61% |
+| Russell 2000 | 2,693.80 | +0.25% | +2.79% | +1.46% |
+| VIX | 17.12 | -1.55% | -30.43% | -52.30% |
+| 10Y Yield | 5.02 | +0.90% | +3.40% | -0.55% |
+| Dollar Index | 106.13 | -0.15% | +0.20% | +2.15% |
+| Gold | 3,645.60 | -0.88% | -1.19% | -1.08% |
+| Oil (WTI) | 81.47 | +0.27% | +5.10% | -2.09% |
+| Bitcoin | 45,174.00 | -2.80% | +2.61% | -24.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 296.01 | +4.79% | +11.04% | +8.56% |
-| MSFT | 465.35 | +2.92% | +8.68% | -6.61% |
-| META | 728.60 | +2.27% | +10.54% | +22.20% |
-| AMZN | 268.26 | +1.47% | +5.91% | +4.23% |
-| AAPL | 341.57 | +1.13% | +2.68% | -2.19% |
-| NVDA | 142.73 | +1.07% | +15.46% | -2.23% |
-| PLTR | 206.08 | +0.89% | +17.16% | +34.10% |
-| XOM | 155.31 | +0.65% | +2.70% | -2.27% |
-| JPM | 306.00 | +0.58% | +4.05% | -4.44% |
-| TSLA | 395.61 | +0.58% | +9.11% | +5.66% |
-| AVGO | 392.59 | +0.39% | +12.77% | +13.25% |
-| BRK-B | 577.67 | +0.26% | +2.90% | +0.98% |
+| GOOGL | 294.88 | +4.39% | +10.61% | +8.15% |
+| MSFT | 464.98 | +2.84% | +8.59% | -6.69% |
+| META | 730.70 | +2.56% | +10.86% | +22.56% |
+| AMZN | 268.94 | +1.72% | +6.18% | +4.49% |
+| AAPL | 341.69 | +1.17% | +2.71% | -2.15% |
+| PLTR | 206.12 | +0.91% | +17.19% | +34.12% |
+| TSLA | 396.31 | +0.76% | +9.31% | +5.85% |
+| JPM | 306.34 | +0.69% | +4.17% | -4.33% |
+| NVDA | 142.10 | +0.62% | +14.95% | -2.66% |
+| XOM | 155.23 | +0.60% | +2.64% | -2.33% |
+| AVGO | 393.22 | +0.55% | +12.96% | +13.43% |
+| BRK-B | 576.54 | +0.06% | +2.70% | +0.79% |
 
-**Top gainers:** ASTS +19.59% · AGLT +9.79% · PRAX +9.66% · ONDS +9.08% · HSAI +9.07% · XPEV +8.29% · U +8.35% · RBLX +7.57%
-**Top losers:** VKTX -23.74% · COCO -11.47% · MAAS -11.02% · ANT -9.00% · BOOT -8.13% · ALAB -8.17% · IQMX -7.02% · KSS -6.33%
-**Most active:** ANT -9.00% · NVDA +1.07% · SNDK -3.83% · SPCX -1.69% · IREN -2.08% · ONDS +9.08% · ASTS +19.59% · INTC -2.22%
+**Top gainers:** ASTS +20.38% · AGLT +12.86% · ONDS +9.73% · PRAX +9.59% · HSAI +9.01% · U +8.69% · XPEV +8.70% · XE +8.31%
+**Top losers:** VKTX -24.56% · COCO -11.65% · MAAS -11.22% · ANT -9.20% · ALAB -8.64% · BOOT -8.48% · FIVE -6.75% · MBX -6.09%
+**Most active:** ANT -9.20% · NVDA +0.62% · SNDK -3.90% · SPCX -1.22% · IREN -1.80% · ONDS +9.73% · ASTS +20.48% · INTC -2.33%
 
 ## 🟢 Insider Buys (0 new, 34 filings checked)
 _No new open-market insider buys above threshold._
@@ -135,12 +135,15 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Here's why Jim Cramer sees a buying opportunity as Micron shares slide](https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html)
+- [Who's coming and who's going from the FOMC's voting members in 2027](https://seekingalpha.com/news/4685021-whos-coming-and-whos-going-from-the-fomcs-voting-members-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Roundhill TSLA WeeklyPay ETF declares $0.049 dividend](https://seekingalpha.com/news/4685268-roundhill-tsla-weeklypay-etf-declares-0_049-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Roundhill PLTR WeeklyPay ETF declares $0.2488 dividend](https://seekingalpha.com/news/4685267-roundhill-pltr-weeklypay-etf-declares-0_2488-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Roundhill NVDA WeeklyPay ETF declares $0.1237 dividend](https://seekingalpha.com/news/4685265-roundhill-nvda-weeklypay-etf-declares-0_1237-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Roundhill MSTR WeeklyPay ETF declares $0.0212 dividend](https://seekingalpha.com/news/4685264-roundhill-mstr-weeklypay-etf-declares-0_0212-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Roundhill MSFT WeeklyPay ETF declares $0.1624 dividend](https://seekingalpha.com/news/4685263-roundhill-msft-weeklypay-etf-declares-0_1624-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Roundhill META WeeklyPay ETF declares $0.2942 dividend](https://seekingalpha.com/news/4685262-roundhill-meta-weeklypay-etf-declares-0_2942-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill GOOGL WeeklyPay ETF declares $0.2182 dividend](https://seekingalpha.com/news/4685261-roundhill-googl-weeklypay-etf-declares-0_2182-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill COIN WeeklyPay ETF declares $0.066 dividend](https://seekingalpha.com/news/4685260-roundhill-coin-weeklypay-etf-declares-0_066-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Comeback quandary: Why this market bounce may have trouble keeping momentum](https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
