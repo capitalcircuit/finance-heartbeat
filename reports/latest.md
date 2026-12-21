@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:53 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:03 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.24% · NQ +0.52% · YM +0.01%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.37%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.26% · NQ +0.54% · YM +0.02%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.44%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.68%; China Shanghai Composite +0.11%; China Shenzhen Component +0.90%; South Korea KOSPI +2.56%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.37%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.74%; China Shanghai Composite +0.12%; China Shenzhen Component +1.07%; South Korea KOSPI +2.78%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.44%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.16%); Oil (WTI) 80.84 (+0.19%); Gold 3,674.90 (−0.08%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.86 (+0.05%); Dollar-yuan (USD/CNY) 6.705 (+0.03%); Euro (EUR/USD) 1.069 (+0.15%); Oil (WTI) 81.00 (+0.38%); Gold 3,676.50 (−0.04%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
 China: CATL-backed flying car maker AutoFlight likely eyeing IPO after announcing restructuring
-Global: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue
+Global: Investors are betting on a bond bounce in 2027. Here's why
 Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,718 (−1.34% 24h, −19.4% 30d) · ETH $1,512 (−1.91% 24h, −3.9% 30d).
-Total mkt cap $1.71T (−5.67%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,716 (−1.59% 24h, −18.7% 30d) · ETH $1,512 (−2.21% 24h, −3.0% 30d).
+Total mkt cap $1.70T (−5.82%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.71T (−5.67%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.31 | +0.02% | +0.37% | +2.32% |
-| Gold | 3,673.30 | -0.13% | -0.44% | -0.33% |
-| Oil (WTI) | 81.05 | -0.25% | +4.55% | -2.60% |
-| Bitcoin | 45,718.00 | -1.34% | +3.35% | -22.25% |
+| Dollar Index | 106.30 | +0.00% | +0.35% | +2.31% |
+| Gold | 3,675.90 | -0.05% | -0.37% | -0.26% |
+| Oil (WTI) | 80.94 | -0.38% | +4.41% | -2.73% |
+| Bitcoin | 45,716.00 | -1.59% | +3.32% | -22.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,9 +128,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Investors are betting on a bond bounce in 2027. Here's why](https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html)
+- [Bumble secures $300M private credit loan to fund take-private deal](https://seekingalpha.com/news/4684891-bumble-secures-300m-private-credit-loan-to-fund-take-private-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Corporación América Airports's November passenger traffic declines 1.6% Y/Y to 7.03M; YTD up 2.0%](https://seekingalpha.com/news/4684882-corporacion-america-airportss-november-passenger-traffic-declines-16-yy-to-703m-ytd-up-20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Google loses second AI safety engineer this month as Neel Nanda resigns](https://seekingalpha.com/news/4684883-google-loses-second-ai-safety-engineer-this-month-as-neel-nanda-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nscale’s $45B data centre suffered partial collapse days before work halt, FT reports](https://seekingalpha.com/news/4684889-nscales-45b-data-centre-suffered-partial-collapse-days-before-work-halt-ft-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
