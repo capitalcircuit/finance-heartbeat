@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 9:53 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 10:04 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.23% · YM −0.06%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.06%) to Taiwan TAIEX (+2.29%).
+U.S. equity futures: ES +0.07% · NQ +0.27% · YM −0.07%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.16%) to Taiwan TAIEX (+2.33%).
 
 **Asia**
-Japan Nikkei 225 +1.25%; Hong Kong Hang Seng +0.86%; China Shanghai Composite +0.06%; China Shenzhen Component +0.43%; South Korea KOSPI +1.02%; Taiwan TAIEX +2.29%; Australia ASX 200 +0.89%.
+Japan Nikkei 225 +1.25%; Hong Kong Hang Seng +1.01%; China Shanghai Composite +0.16%; China Shenzhen Component +0.79%; South Korea KOSPI +1.48%; Taiwan TAIEX +2.33%; Australia ASX 200 +0.84%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.80 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.11%); Oil (WTI) 81.29 (+0.74%); Gold 3,665.60 (−0.33%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.11%); Oil (WTI) 81.19 (+0.62%); Gold 3,669.90 (−0.22%); 10-year Treasury yield 4.98%.
 
 **Headlines**
-Japan & Asia: Mizuho considers expanding advisory for collateralized fund deals
-China: Hong Kong’s IPO boom is back. Can HKEX make it last?
+Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
+China: China to replace over 20 airports in next decade to build regional hubs, unlock urban land
 Global: Nvidia customer Megaspeed could face further action in Singapore
 Europe: Iran bans sale of GTA 6 over violence and nudity
 
 **Crypto**
-BTC $45,708 (−2.03% 24h, −21.8% 30d) · ETH $1,503 (−2.96% 24h, −6.3% 30d).
-Total mkt cap $1.70T (−6.72%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,693 (−1.52% 24h, −22.7% 30d) · ETH $1,499 (−2.63% 24h, −7.8% 30d).
+Total mkt cap $1.70T (−6.25%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,10 +29,10 @@ Total mkt cap $1.70T (−6.72%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.33 | +0.04% | +0.39% | +2.34% |
-| Gold | 3,665.40 | -0.34% | -0.66% | -0.55% |
-| Oil (WTI) | 81.23 | -0.02% | +4.79% | -2.38% |
-| Bitcoin | 45,708.00 | -2.03% | +3.31% | -22.28% |
+| Dollar Index | 106.33 | +0.03% | +0.38% | +2.33% |
+| Gold | 3,666.90 | -0.30% | -0.62% | -0.50% |
+| Oil (WTI) | 81.26 | +0.01% | +4.82% | -2.34% |
+| Bitcoin | 45,693.00 | -1.52% | +3.32% | -22.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,6 +44,7 @@ Total mkt cap $1.70T (−6.72%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
+| BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
 | GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
