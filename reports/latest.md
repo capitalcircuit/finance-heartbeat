@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 7:00 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 7:15 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.26% · YM +0.05%. In Asia, 1 of 1 indexes are higher, from Australia ASX 200 (+0.76%) to Australia ASX 200 (+0.76%).
+U.S. equity futures: ES +0.07% · NQ +0.10% · YM +0.06%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.65%) to Japan Nikkei 225 (+1.12%).
 
 **Asia**
-Australia ASX 200 +0.76%.
+Japan Nikkei 225 +1.12%; South Korea KOSPI +0.97%; Australia ASX 200 +0.65%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.68 (−0.06%); Dollar-yuan (USD/CNY) 6.695 (−0.04%); Euro (EUR/USD) 1.068 (+0.12%); Oil (WTI) 81.12 (+0.53%); Gold 3,690.40 (+0.34%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.66 (−0.08%); Dollar-yuan (USD/CNY) 6.695 (−0.11%); Euro (EUR/USD) 1.069 (+0.14%); Oil (WTI) 81.18 (+0.61%); Gold 3,689.40 (+0.31%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 China: Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount
@@ -17,8 +17,8 @@ Global: Ignore death crosses and other nonsense — signs of market resilience a
 Europe: Iran bans sale of GTA 6 over violence and nudity
 
 **Crypto**
-BTC $46,432 (−1.32% 24h, −21.4% 30d) · ETH $1,541 (−1.43% 24h, −4.8% 30d).
-Total mkt cap $1.72T (−5.88%) · BTC dominance 54.2% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $46,259 (−1.36% 24h, −21.4% 30d) · ETH $1,535 (−1.53% 24h, −4.8% 30d).
+Total mkt cap $1.72T (−5.82%) · BTC dominance 54.2% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,10 +29,10 @@ Total mkt cap $1.72T (−5.88%) · BTC dominance 54.2% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.33 | +0.04% | +0.39% | +2.34% |
-| Gold | 3,692.00 | +0.38% | +0.07% | +0.18% |
-| Oil (WTI) | 81.10 | -0.18% | +4.62% | -2.54% |
-| Bitcoin | 46,432.00 | -1.32% | +4.93% | -21.06% |
+| Dollar Index | 106.32 | +0.03% | +0.38% | +2.33% |
+| Gold | 3,688.00 | +0.27% | -0.04% | +0.07% |
+| Oil (WTI) | 81.13 | -0.15% | +4.66% | -2.50% |
+| Bitcoin | 46,259.00 | -1.36% | +4.51% | -21.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -125,12 +125,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Ignore death crosses and other nonsense — signs of market resilience are everywhere](https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html)
-
-## 📰 Headlines
-- [Ignore death crosses and other nonsense — signs of market resilience are everywhere](https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
