@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:44 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:54 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.48% · NQ +0.68% · YM +0.23%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.45%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.46% · NQ +0.65% · YM +0.21%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.58%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.45%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.58%.
 
 **Europe**
-Euro Stoxx 50 +0.66%; Germany DAX +0.96%; UK FTSE 100 +0.15%; France CAC 40 +0.68%.
+Euro Stoxx 50 +0.63%; Germany DAX +0.91%; UK FTSE 100 +0.10%; France CAC 40 +0.64%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.55 (−0.14%); Dollar-yuan (USD/CNY) 6.692 (−0.15%); Euro (EUR/USD) 1.07 (+0.31%); Oil (WTI) 80.72 (+0.04%); Gold 3,661.40 (−0.45%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.50 (−0.17%); Dollar-yuan (USD/CNY) 6.704 (+0.02%); Euro (EUR/USD) 1.071 (+0.35%); Oil (WTI) 80.72 (+0.04%); Gold 3,660.40 (−0.48%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -21,8 +21,8 @@ Global: Higher yields are only half the story. Why bond pros see more upside in 
 Europe: OpenAI shuts down AI model after it created virtual world for 'wedding'
 
 **Crypto**
-BTC $45,182 (−2.62% 24h, −21.5% 30d) · ETH $1,492 (−3.81% 24h, −8.0% 30d).
-Total mkt cap $1.68T (−5.28%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,158 (−2.57% 24h, −21.5% 30d) · ETH $1,493 (−3.56% 24h, −8.0% 30d).
+Total mkt cap $1.68T (−5.31%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.68T (−5.28%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.71 | +1.84% | -28.04% | -50.65% |
+| VIX | 17.69 | +1.73% | -28.12% | -50.71% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.22 | -0.07% | +0.28% | +2.23% |
-| Gold | 3,661.00 | -0.46% | -0.78% | -0.66% |
-| Oil (WTI) | 80.65 | -0.74% | +4.04% | -3.08% |
-| Bitcoin | 45,182.00 | -2.62% | +2.70% | -24.83% |
+| Dollar Index | 106.17 | -0.11% | +0.24% | +2.18% |
+| Gold | 3,662.10 | -0.43% | -0.75% | -0.63% |
+| Oil (WTI) | 80.74 | -0.63% | +4.15% | -2.97% |
+| Bitcoin | 45,158.00 | -2.57% | +2.62% | -24.88% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,9 +133,6 @@ _No new open-market insider buys above threshold._
 ## 📰 Headlines
 - [X-energy, Amazon, Vistra team up on 960 MW nuclear project in Pennsylvania](https://seekingalpha.com/news/4684950-x-energy-amazon-vistra-team-up-on-960-mw-nuclear-project-in-pennsylvania?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Northrop Grumman secures $19.7M Space Force contract modification for infrared satellite upgrades](https://seekingalpha.com/news/4684936-northrop-grumman-secures-197m-space-force-contract-modification-for-infrared-satellite-upgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Higher yields are only half the story. Why bond pros see more upside in 2027](https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html)
-- [S&P 500 headed for a fourth straight year of double-digit earnings growth](https://seekingalpha.com/news/4684945-sp-500-headed-for-a-fourth-straight-year-of-double-digit-earnings-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.](https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
