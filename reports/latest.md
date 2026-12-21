@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:14 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:27 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.66% at 7,349.16 at the close; 304 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.52% · INDU +0.45% · RTY +0.32%. Internals: A/D 304/199 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.15 (−0.13%) · Gold 3,638.10 (−1.08%) · WTI 81.70 (+0.55%).
+UST 10Y 5.01% (+3 bp) · DXY 106.14 (−0.14%) · Gold 3,642.50 (−0.96%) · WTI 81.79 (+0.66%).
 
 **Volatility**
 VIX 17.00 (−0.39 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,984 (−2.71% 24h, −25.3% 30d) · ETH $1,480 (−3.65% 24h, −12.0% 30d).
-Total mkt cap $1.70T (−3.15%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,984 (−2.98% 24h, −25.3% 30d) · ETH $1,483 (−3.58% 24h, −12.0% 30d).
+Total mkt cap $1.70T (−3.09%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.70T (−3.15%) · BTC dominance 53.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.15 | -0.13% | +0.22% | +2.17% |
-| Gold | 3,638.10 | -1.08% | -1.40% | -1.29% |
-| Oil (WTI) | 81.70 | +0.55% | +5.39% | -1.81% |
-| Bitcoin | 44,984.00 | -2.71% | +2.22% | -25.18% |
+| Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
+| Gold | 3,642.50 | -0.96% | -1.28% | -1.17% |
+| Oil (WTI) | 81.79 | +0.66% | +5.51% | -1.71% |
+| Bitcoin | 44,984.00 | -2.98% | +2.07% | -25.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,12 +61,12 @@ Total mkt cap $1.70T (−3.15%) · BTC dominance 53.1% · Fear & Greed 14 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (3 new, 30 filings checked)
+## 🟢 Insider Buys (3 new, 32 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) | Dunlap Michael S | 10% Owner, Director, Executive Chairman of Board | $127.31M | 8.8 | +287.8% | 2026-12-17 |
-| [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000271/0001008886-26-000271-index.htm) | Dunlap Michael S | 10% Owner, Director, Executive Chairman of Board | $43.87M | 6.4 |  | 2026-12-17 |
-| [BPRE](https://www.sec.gov/Archives/edgar/data/1551047/000139834426022121/0001398344-26-022121-index.htm) | Kamfar Ramin | Director | $2.70M | 4.9 | +5.5% | 2026-12-18 |
+| [RZLT](https://www.sec.gov/Archives/edgar/data/1829608/000091228226001712/0000912282-26-001712-index.htm) | Roberts Brian Kenneth | Chief Medical Officer | $34.99K | 1.8 | +3.6% | 2026-12-21 |
+| [BGDE](https://www.sec.gov/Archives/edgar/data/2144081/000091228226001711/0000912282-26-001711-index.htm) | Endeavor Blockchain, Llc & Kilgore Joshua Allen & Smith Cody & Pm Squared Llc &  | 10% Owner, SEE REMARKS | $127.79K | 1.1 | +2.2% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -142,10 +142,13 @@ Total mkt cap $1.70T (−3.15%) · BTC dominance 53.1% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround](https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html)
+- [SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.](https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories)
+- [Pfizer, Enanta settle patent disputes over COVID treatment Paxlovid](https://seekingalpha.com/news/4685541-pfizer-enanta-settle-patent-disputes-over-covid-treatment-paxlovid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TC Energy plans C$5.8B expansion of Western Canadian gas pipelines over five years](https://seekingalpha.com/news/4685540-tc-energy-plans-c58b-expansion-of-western-canadian-gas-pipelines-over-five-years?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Voyager stock rises on NASA's $160M award for Moon Base lunar mission](https://seekingalpha.com/news/4685538-voyager-stock-rises-on-nasas-160m-award-for-moon-base-lunar-mission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Takeda wins FDA approval of Entyvio for ulcerative colitis in children as young as two](https://seekingalpha.com/news/4685537-takeda-wins-fda-approval-entyvio-ulcerative-colitis-children-as-young-as-two?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Eshbal Functional Food names Orna Bakhrakh CFO as Maya Katzman steps down](https://seekingalpha.com/news/4685539-eshbal-functional-food-names-orna-bakhrakh-cfo-as-maya-katzman-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. House approves legislation to restrict AI chip exports - CNBC](https://seekingalpha.com/news/4685536-us-house-approves-legislation-to-restrict-ai-chip-exports---cnbc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
