@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 11:47 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 11:57 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.17% · NQ +0.43% · YM −0.09%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.50%) to Taiwan TAIEX (+2.87%).
+U.S. equity futures: ES +0.16% · NQ +0.46% · YM −0.13%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.57%) to Taiwan TAIEX (+2.76%).
 
 **Asia**
-Japan Nikkei 225 +1.47%; Hong Kong Hang Seng +0.88%; China Shanghai Composite +0.35%; China Shenzhen Component +1.30%; South Korea KOSPI +1.79%; Taiwan TAIEX +2.87%; Australia ASX 200 +0.94%; India Sensex −0.50%.
+Japan Nikkei 225 +1.62%; Hong Kong Hang Seng +0.88%; China Shanghai Composite +0.35%; China Shenzhen Component +1.30%; South Korea KOSPI +1.79%; Taiwan TAIEX +2.76%; Australia ASX 200 +0.95%; India Sensex −0.57%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (−0.01%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.14%); Oil (WTI) 81.29 (+0.74%); Gold 3,680.60 (+0.07%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.81 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 81.34 (+0.81%); Gold 3,686.10 (+0.22%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
-China: China to replace over 20 airports in next decade to build regional hubs, unlock urban land
+China: China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%
 Global: Nvidia customer Megaspeed could face further action in Singapore
 Europe: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 
 **Crypto**
-BTC $45,625 (−1.70% 24h, −22.2% 30d) · ETH $1,507 (−2.59% 24h, −7.0% 30d).
-Total mkt cap $1.70T (−6.13%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,604 (−1.72% 24h, −22.2% 30d) · ETH $1,507 (−2.44% 24h, −7.0% 30d).
+Total mkt cap $1.70T (−5.92%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,9 +30,10 @@ Total mkt cap $1.70T (−6.13%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.31 | +0.02% | +0.37% | +2.32% |
-| Gold | 3,678.20 | +0.01% | -0.31% | -0.20% |
-| Oil (WTI) | 81.28 | +0.04% | +4.85% | -2.32% |
+| Dollar Index | 106.30 | +0.01% | +0.36% | +2.31% |
+| Gold | 3,685.50 | +0.21% | -0.11% | +0.00% |
+| Oil (WTI) | 81.35 | +0.12% | +4.94% | -2.24% |
+| Bitcoin | 45,604.00 | -1.72% | +2.99% | -22.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
