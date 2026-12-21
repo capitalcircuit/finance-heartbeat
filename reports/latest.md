@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:27 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:38 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.35% · NQ +0.62% · YM +0.02%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.61%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.36% · NQ +0.67% · YM +0.01%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.58%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.61%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.58%.
 
 **Europe**
-Euro Stoxx 50 +0.51%; Germany DAX +0.77%; UK FTSE 100 −0.08%; France CAC 40 +0.57%.
+Euro Stoxx 50 +0.55%; Germany DAX +0.81%; UK FTSE 100 −0.06%; France CAC 40 +0.57%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.60 (−0.11%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.19%); Oil (WTI) 80.51 (−0.22%); Gold 3,660.50 (−0.47%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.58 (−0.12%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.07 (+0.25%); Oil (WTI) 80.71 (+0.02%); Gold 3,665.40 (−0.34%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -21,8 +21,8 @@ Global: Treasury yields hold steady as holiday-shortened week begins
 Europe: Controversial park homes fee could be scrapped
 
 **Crypto**
-BTC $45,366 (−2.40% 24h, −21.5% 30d) · ETH $1,497 (−3.44% 24h, −8.0% 30d).
-Total mkt cap $1.69T (−5.12%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,380 (−2.49% 24h, −21.5% 30d) · ETH $1,497 (−3.50% 24h, −8.0% 30d).
+Total mkt cap $1.69T (−5.17%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−5.12%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.67 | +1.61% | -28.20% | -50.77% |
+| VIX | 17.77 | +2.19% | -27.79% | -50.49% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Dollar Index | 106.26 | -0.03% | +0.32% | +2.27% |
-| Gold | 3,660.90 | -0.46% | -0.78% | -0.67% |
-| Oil (WTI) | 80.60 | -0.80% | +3.97% | -3.14% |
-| Bitcoin | 45,366.00 | -2.40% | +3.03% | -24.58% |
+| Gold | 3,661.60 | -0.44% | -0.76% | -0.65% |
+| Oil (WTI) | 80.52 | -0.90% | +3.87% | -3.23% |
+| Bitcoin | 45,380.00 | -2.49% | +3.15% | -24.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,7 +131,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Odds that Jensen Huang departs Nvidia again rise after congressional testimony](https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html)
+- [Copart expands credit capacity with $500M revolver increase and new $1.75B loan](https://seekingalpha.com/news/4684930-copart-expands-credit-capacity-with-500m-revolver-increase-and-new-1_75b-loan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
