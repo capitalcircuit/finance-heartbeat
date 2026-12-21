@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:07 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:20 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.48% · YM −0.17%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.47%) to Taiwan TAIEX (+2.91%).
+U.S. equity futures: ES +0.12% · NQ +0.37% · YM −0.13%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.45%) to Taiwan TAIEX (+2.95%).
 
 **Asia**
-Japan Nikkei 225 +1.87%; Hong Kong Hang Seng +0.87%; China Shanghai Composite +0.35%; China Shenzhen Component +1.42%; South Korea KOSPI +2.24%; Taiwan TAIEX +2.91%; Australia ASX 200 +0.93%; India Sensex −0.47%.
+Japan Nikkei 225 +1.70%; Hong Kong Hang Seng +0.63%; China Shanghai Composite +0.26%; China Shenzhen Component +1.05%; South Korea KOSPI +2.73%; Taiwan TAIEX +2.95%; Australia ASX 200 +0.93%; India Sensex −0.45%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.81 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.13%); Oil (WTI) 81.24 (+0.68%); Gold 3,682.80 (+0.13%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.83 (+0.03%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.12%); Oil (WTI) 81.28 (+0.73%); Gold 3,681.30 (+0.09%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -18,8 +18,8 @@ Global: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hor
 Europe: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 
 **Crypto**
-BTC $45,622 (−1.54% 24h, −19.4% 30d) · ETH $1,507 (−2.34% 24h, −3.9% 30d).
-Total mkt cap $1.70T (−5.80%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,557 (−1.71% 24h, −19.4% 30d) · ETH $1,505 (−2.39% 24h, −3.9% 30d).
+Total mkt cap $1.70T (−5.87%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.70T (−5.80%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.34 | +0.05% | +0.40% | +2.35% |
-| Gold | 3,683.10 | +0.14% | -0.18% | -0.07% |
-| Oil (WTI) | 81.34 | +0.11% | +4.93% | -2.25% |
-| Bitcoin | 45,622.00 | -1.54% | +3.11% | -22.43% |
+| Dollar Index | 106.33 | +0.04% | +0.39% | +2.34% |
+| Gold | 3,679.80 | +0.05% | -0.27% | -0.15% |
+| Oil (WTI) | 81.24 | -0.01% | +4.80% | -2.37% |
+| Bitcoin | 45,557.00 | -1.71% | +2.95% | -22.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,7 +48,6 @@ Total mkt cap $1.70T (−5.80%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
-| GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
@@ -128,6 +127,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [CrowdStrike, OneSpan lead overnight rally in cyber stocks on security fears](https://seekingalpha.com/news/4684888-crowdstrike-onespan-lead-overnight-rally-in-cyber-stocks-on-security-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [China keeps benchmark lending rates unchanged at record lows for 19th straight month](https://seekingalpha.com/news/4684887-china-keeps-benchmark-lending-rates-unchanged-at-record-lows-for-19th-straight-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html)
 
 ---
