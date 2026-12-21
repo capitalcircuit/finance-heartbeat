@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:27 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:39 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 SPX +0.66% at 7,349.16 at the close; 304 of 503 constituents higher. Communication Services led (+1.50%), Consumer Staples lagged (−1.18%).
 
 **Equities**
-INDU +0.45% · RTY +0.32%. Internals: A/D 304/199 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
+Nasdaq Comp. +0.52% · INDU +0.45% · RTY +0.32%. Internals: A/D 304/199 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.20 (−0.09%) · Gold 3,637.70 (−1.09%) · WTI 81.77 (+0.64%).
+UST 10Y 5.01% (+3 bp) · DXY 106.19 (−0.09%) · Gold 3,635.20 (−1.16%) · WTI 81.80 (+0.68%).
 
 **Volatility**
-VIX 16.98 (−0.41 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.00 (−0.39 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
 Leaders: CSGP +8.77%; GM +7.44% (with other consumer discretionary stocks); VST +6.46% (deal news); TWLO +5.58% (with other information technology stocks).
@@ -20,12 +20,12 @@ Laggards: HAS −6.50% (with other consumer discretionary stocks); CHTR −4.89%
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
-Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
+Largest open-market insider purchases (30d): KNOP $50.46M; RBCAA $46.35M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,822 (−3.85% 24h, −25.8% 30d) · ETH $1,473 (−4.79% 24h, −12.7% 30d).
-Total mkt cap $1.70T (−4.45%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,748 (−3.54% 24h, −25.8% 30d) · ETH $1,471 (−4.32% 24h, −12.7% 30d).
+Total mkt cap $1.70T (−4.53%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,17 +33,16 @@ Total mkt cap $1.70T (−4.45%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 16.98 | -2.36% | -31.00% | -52.69% |
+| VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.20 | -0.09% | +0.26% | +2.21% |
-| Gold | 3,637.70 | -1.09% | -1.41% | -1.30% |
-| Oil (WTI) | 81.77 | +0.64% | +5.48% | -1.73% |
-| Bitcoin | 44,822.00 | -3.85% | +1.82% | -25.47% |
+| Dollar Index | 106.19 | -0.09% | +0.25% | +2.20% |
+| Gold | 3,635.20 | -1.16% | -1.47% | -1.36% |
+| Oil (WTI) | 81.80 | +0.68% | +5.52% | -1.69% |
+| Bitcoin | 44,748.00 | -3.54% | +1.68% | -25.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 290.16 | +2.72% | +8.84% | +6.42% |
 | AVGO | 399.79 | +2.24% | +14.84% | +15.33% |
 | AMZN | 269.62 | +1.98% | +6.45% | +4.76% |
 | MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
@@ -60,10 +59,13 @@ Total mkt cap $1.70T (−4.45%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (2 new, 149 filings checked)
+## 🟢 Insider Buys (5 new, 150 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
+| [KNOP](https://www.sec.gov/Archives/edgar/data/1681573/000110465926139650/0001104659-26-139650-index.htm) | Seglem Trygve | Director | $50.46M | 6.7 | +32.4% | 2026-12-21 |
 | [BBT](https://www.sec.gov/Archives/edgar/data/1346679/000162828026080674/0001628280-26-080674-index.htm) | Hill Willard I Jr | Director | $26.98K | 6.7 | +325.7% | 2026-12-18 |
+| [FSSL](https://www.sec.gov/Archives/edgar/data/2065812/000110465926139656/0001104659-26-139656-index.htm) | Chandler Gregory P | Director | $70.25K | 6.3 | +103.6% | 2026-12-18 |
+| [CRH](https://www.sec.gov/Archives/edgar/data/2040319/000119312526505334/0001193125-26-505334-index.htm) | Buckley Peter J. | See Remarks | $5.34M | 5.2 | +58.8% | 2026-12-17 |
 | [DLHC](https://www.sec.gov/Archives/edgar/data/1289453/000110465926139612/0001104659-26-139612-index.htm) | Wynnefield Partners Small Cap Value Lp & Wynnefield Partners Small Cap Value Lp  | 10% Owner | $29.25K | 3.5 | +0.6% | 2026-12-17 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -113,6 +115,7 @@ Total mkt cap $1.70T (−4.45%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **CVGI** (Commercial Vehicle Group, Inc.): 2 insiders, $123.10K
 - **TRBG** (Turbogen Ltd.): 2 insiders, $118.79K
+- **FSSL** (FS Specialty Lending Fund): 2 insiders, $109.80K
 - **BY** (BYLINE BANCORP, INC.): 2 insiders, $100.17K
 - **TCBX** (Third Coast Bancshares, Inc.): 2 insiders, $99.97K
 - **DLHC** (DLH Holdings Corp.): 2 insiders, $98.55K
@@ -139,12 +142,14 @@ Total mkt cap $1.70T (−4.45%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html)
+- [Stocks to watch after hours: AIOT, KLXE, SPCX](https://seekingalpha.com/news/4685509-stocks-to-watch-after-hours-aiot-klxe-spcx?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chiron Real Estate Founder Jeffrey Busch retires from board](https://seekingalpha.com/news/4685496-chiron-real-estate-founder-jeffrey-busch-retires-from-board?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SpaceX catches Starship booster on Flight 16, advancing fully reusable rocket ambitions](https://seekingalpha.com/news/4685507-spacex-catches-starship-booster-on-flight-16-advancing-fully-reusable-rocket-ambitions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AppTech rises after repurchasing warrants covering 5.7M shares and extending public warrants](https://seekingalpha.com/news/4685489-apptech-rises-after-repurchasing-warrants-covering-57m-shares-and-extending-public-warrants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AppTech repurchases warrants covering 5.7M shares, extends public warrants](https://seekingalpha.com/news/4685489-apptech-rises-after-repurchasing-warrants-covering-57m-shares-and-extending-public-warrants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Trump says GDP growth would be double its current rate if the Fed would cut rates](https://seekingalpha.com/news/4685465-trump-says-gdp-growth-would-be-double-its-current-rate-if-fed-would-cut-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [KLX Energy Services authorizes $10M share buyback program](https://seekingalpha.com/news/4685504-klx-energy-services-authorizes-10m-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [John Hancock Preferred Income Fund declares $0.1235 dividend](https://seekingalpha.com/news/4685505-john-hancock-preferred-income-fund-declares-0_1235-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Powerfleet names interim CEO after current chief Steve Towe steps down](https://seekingalpha.com/news/4685491-powerfleet-names-interim-ceo-after-current-chief-steve-towe-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations](https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html)
 - [Nobel Peace Prize awarded to Japanese atomic bomb survivors](https://www.marketwatch.com/story/nobel-peace-prize-awarded-to-japanese-atomic-bomb-survivors-d14639d7?mod=mw_rss_marketpulse)
 
