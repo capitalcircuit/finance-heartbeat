@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:39 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:50 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.66% at 7,349.16 at the close; 304 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.52% · INDU +0.45% · RTY +0.32%. Internals: A/D 304/199 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.19 (−0.09%) · Gold 3,635.20 (−1.16%) · WTI 81.80 (+0.68%).
+UST 10Y 5.01% (+3 bp) · DXY 106.18 (−0.11%) · Gold 3,633.00 (−1.22%) · WTI 81.87 (+0.76%).
 
 **Volatility**
 VIX 17.00 (−0.39 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
@@ -24,21 +24,22 @@ Largest open-market insider purchases (30d): KNOP $50.46M; RBCAA $46.35M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,748 (−3.54% 24h, −25.8% 30d) · ETH $1,471 (−4.32% 24h, −12.7% 30d).
-Total mkt cap $1.70T (−4.53%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,847 (−3.28% 24h, −25.8% 30d) · ETH $1,474 (−4.14% 24h, −12.7% 30d).
+Total mkt cap $1.70T (−4.58%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
+| Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.19 | -0.09% | +0.25% | +2.20% |
-| Gold | 3,635.20 | -1.16% | -1.47% | -1.36% |
-| Oil (WTI) | 81.80 | +0.68% | +5.52% | -1.69% |
-| Bitcoin | 44,748.00 | -3.54% | +1.68% | -25.57% |
+| Dollar Index | 106.18 | -0.11% | +0.24% | +2.19% |
+| Gold | 3,633.00 | -1.22% | -1.53% | -1.42% |
+| Oil (WTI) | 81.87 | +0.76% | +5.61% | -1.61% |
+| Bitcoin | 44,847.00 | -3.28% | +1.94% | -25.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,14 +60,14 @@ Total mkt cap $1.70T (−4.53%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (5 new, 150 filings checked)
+## 🟢 Insider Buys (5 new, 131 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [KNOP](https://www.sec.gov/Archives/edgar/data/1681573/000110465926139650/0001104659-26-139650-index.htm) | Seglem Trygve | Director | $50.46M | 6.7 | +32.4% | 2026-12-21 |
-| [BBT](https://www.sec.gov/Archives/edgar/data/1346679/000162828026080674/0001628280-26-080674-index.htm) | Hill Willard I Jr | Director | $26.98K | 6.7 | +325.7% | 2026-12-18 |
 | [FSSL](https://www.sec.gov/Archives/edgar/data/2065812/000110465926139656/0001104659-26-139656-index.htm) | Chandler Gregory P | Director | $70.25K | 6.3 | +103.6% | 2026-12-18 |
 | [CRH](https://www.sec.gov/Archives/edgar/data/2040319/000119312526505334/0001193125-26-505334-index.htm) | Buckley Peter J. | See Remarks | $5.34M | 5.2 | +58.8% | 2026-12-17 |
-| [DLHC](https://www.sec.gov/Archives/edgar/data/1289453/000110465926139612/0001104659-26-139612-index.htm) | Wynnefield Partners Small Cap Value Lp & Wynnefield Partners Small Cap Value Lp  | 10% Owner | $29.25K | 3.5 | +0.6% | 2026-12-17 |
+| [ANGX](https://www.sec.gov/Archives/edgar/data/1865200/000186520026000123/0001865200-26-000123-index.htm) | Sarowitz Steven I | Director | $840.32K | 3.9 | +6.4% | 2026-12-18 |
+| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000059/0001666120-26-000059-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.69M | 3.7 | +2.1% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -142,16 +143,15 @@ Total mkt cap $1.70T (−4.53%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone](https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories)
+- [First Internet Bancorp declares $0.06 dividend](https://seekingalpha.com/news/4685517-first-internet-bancorp-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pathfinder declares $0.10 dividend](https://seekingalpha.com/news/4685514-pathfinder-declares-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Intermediate Duration Preferred & Inc declares $0.1375 dividend](https://seekingalpha.com/news/4685513-first-trust-intermediate-duration-preferred-and-inc-declares-0_1375-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AIB Data Centers appoints Danion Fielding as CFO](https://seekingalpha.com/news/4685511-aib-data-centers-appoints-danion-fielding-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Powerfleet backs off 9% after hours as CEO announces departure](https://seekingalpha.com/news/4685512-powerfleet-backs-off-9-percent-after-hours-as-ceo-announces-departure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tocvan upsizes private placement to $4.2M](https://seekingalpha.com/news/4685510-tocvan-upsizes-private-placement-to-4_2m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html)
 - [Stocks to watch after hours: AIOT, KLXE, SPCX](https://seekingalpha.com/news/4685509-stocks-to-watch-after-hours-aiot-klxe-spcx?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chiron Real Estate Founder Jeffrey Busch retires from board](https://seekingalpha.com/news/4685496-chiron-real-estate-founder-jeffrey-busch-retires-from-board?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SpaceX catches Starship booster on Flight 16, advancing fully reusable rocket ambitions](https://seekingalpha.com/news/4685507-spacex-catches-starship-booster-on-flight-16-advancing-fully-reusable-rocket-ambitions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AppTech repurchases warrants covering 5.7M shares, extends public warrants](https://seekingalpha.com/news/4685489-apptech-rises-after-repurchasing-warrants-covering-57m-shares-and-extending-public-warrants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump says GDP growth would be double its current rate if the Fed would cut rates](https://seekingalpha.com/news/4685465-trump-says-gdp-growth-would-be-double-its-current-rate-if-fed-would-cut-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [KLX Energy Services authorizes $10M share buyback program](https://seekingalpha.com/news/4685504-klx-energy-services-authorizes-10m-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [John Hancock Preferred Income Fund declares $0.1235 dividend](https://seekingalpha.com/news/4685505-john-hancock-preferred-income-fund-declares-0_1235-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations](https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html)
-- [Nobel Peace Prize awarded to Japanese atomic bomb survivors](https://www.marketwatch.com/story/nobel-peace-prize-awarded-to-japanese-atomic-bomb-survivors-d14639d7?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
