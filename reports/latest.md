@@ -1,39 +1,38 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:57 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.21% · NQ −0.36% · YM −0.15%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.12%) to Taiwan TAIEX (+1.60%).
+U.S. equity futures: ES −0.12% · NQ −0.17% · YM −0.11%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.31%) to Taiwan TAIEX (+1.56%).
 
 **Asia**
-Japan Nikkei 225 +0.89%; Hong Kong Hang Seng +0.92%; China Shanghai Composite +0.12%; China Shenzhen Component +0.64%; South Korea KOSPI +0.61%; Taiwan TAIEX +1.60%; Australia ASX 200 +0.71%.
+Japan Nikkei 225 +0.94%; Hong Kong Hang Seng +0.97%; China Shanghai Composite +0.31%; China Shenzhen Component +0.87%; South Korea KOSPI +0.49%; Taiwan TAIEX +1.56%; Australia ASX 200 +0.73%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.64 (−0.08%); Dollar-yuan (USD/CNY) 6.704 (+0.03%); Euro (EUR/USD) 1.069 (+0.19%); Oil (WTI) 81.19 (+0.62%); Gold 3,689.00 (+0.30%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.71 (−0.04%); Dollar-yuan (USD/CNY) 6.705 (+0.03%); Euro (EUR/USD) 1.069 (+0.17%); Oil (WTI) 81.38 (+0.86%); Gold 3,692.50 (+0.40%); 10-year Treasury yield 4.98%.
 
 **Headlines**
-Japan & Asia: AI chip export controls pass U.S. Senate in measure aimed at China
-China: Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources
+Japan & Asia: India plans drone manufacturing hub to reduce China reliance
+China: Hong Kong’s IPO boom is back. Can HKEX make it last?
 Global: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding
 Europe: Iran bans sale of GTA 6 over violence and nudity
 
 **Crypto**
-BTC $45,961 (−2.05% 24h, −21.8% 30d) · ETH $1,517 (−2.98% 24h, −6.0% 30d).
-Total mkt cap $1.71T (−6.39%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $46,041 (−2.09% 24h, −21.8% 30d) · ETH $1,518 (−2.94% 24h, −6.0% 30d).
+Total mkt cap $1.71T (−6.33%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.25 | -0.04% | +0.31% | +2.26% |
-| Gold | 3,693.90 | +0.44% | +0.12% | +0.23% |
-| Oil (WTI) | 81.11 | -0.17% | +4.63% | -2.52% |
-| Bitcoin | 45,961.00 | -2.05% | +3.82% | -21.90% |
+| Dollar Index | 106.24 | -0.05% | +0.30% | +2.25% |
+| Gold | 3,688.40 | +0.29% | -0.03% | +0.08% |
+| Oil (WTI) | 81.32 | +0.09% | +4.90% | -2.27% |
+| Bitcoin | 46,041.00 | -2.09% | +4.00% | -21.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,9 +125,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
