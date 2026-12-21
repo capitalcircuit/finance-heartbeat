@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 11:12 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 11:24 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Mon 11:12 AM ET)_
+
 **Bottom line**
 SPX +0.73% at 7,354.87 intraday; 337 of 503 constituents higher. Communication Services leads (+1.59%), Consumer Staples lags (−0.91%).
 
@@ -30,39 +32,42 @@ Total mkt cap $1.71T (−3.61%) · BTC dominance 53.1% · Fear & Greed 14 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,354.87 | +0.73% | +5.30% | +2.50% |
-| Nasdaq | 25,011.72 | +0.50% | +7.31% | +4.74% |
-| Dow | 49,885.07 | +0.63% | +2.86% | +1.61% |
-| Russell 2000 | 2,693.80 | +0.25% | +2.79% | +1.46% |
-| VIX | 17.12 | -1.55% | -30.43% | -52.30% |
+| Nasdaq | 24,930.16 | +0.17% | +6.96% | +4.40% |
+| Dow | 49,791.18 | +0.44% | +2.66% | +1.41% |
+| Russell 2000 | 2,694.38 | +0.27% | +2.82% | +1.48% |
+| VIX | 17.23 | -0.92% | -29.99% | -51.99% |
 | 10Y Yield | 5.02 | +0.90% | +3.40% | -0.55% |
-| Dollar Index | 106.13 | -0.15% | +0.20% | +2.15% |
-| Gold | 3,645.60 | -0.88% | -1.19% | -1.08% |
-| Oil (WTI) | 81.47 | +0.27% | +5.10% | -2.09% |
-| Bitcoin | 45,174.00 | -2.80% | +2.61% | -24.89% |
+| Dollar Index | 106.14 | -0.14% | +0.20% | +2.15% |
+| Gold | 3,648.00 | -0.81% | -1.13% | -1.02% |
+| Oil (WTI) | 81.26 | +0.01% | +4.82% | -2.34% |
+| Bitcoin | 45,151.00 | -2.75% | +2.50% | -24.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 294.88 | +4.39% | +10.61% | +8.15% |
-| MSFT | 464.98 | +2.84% | +8.59% | -6.69% |
-| META | 730.70 | +2.56% | +10.86% | +22.56% |
-| AMZN | 268.94 | +1.72% | +6.18% | +4.49% |
-| AAPL | 341.69 | +1.17% | +2.71% | -2.15% |
-| PLTR | 206.12 | +0.91% | +17.19% | +34.12% |
-| TSLA | 396.31 | +0.76% | +9.31% | +5.85% |
-| JPM | 306.34 | +0.69% | +4.17% | -4.33% |
-| NVDA | 142.10 | +0.62% | +14.95% | -2.66% |
-| XOM | 155.23 | +0.60% | +2.64% | -2.33% |
-| AVGO | 393.22 | +0.55% | +12.96% | +13.43% |
-| BRK-B | 576.54 | +0.06% | +2.70% | +0.79% |
+| GOOGL | 292.07 | +3.39% | +9.56% | +7.12% |
+| MSFT | 464.60 | +2.75% | +8.50% | -6.76% |
+| META | 729.94 | +2.45% | +10.74% | +22.43% |
+| AMZN | 267.25 | +1.09% | +5.52% | +3.84% |
+| AAPL | 340.98 | +0.95% | +2.50% | -2.36% |
+| XOM | 155.37 | +0.69% | +2.74% | -2.24% |
+| JPM | 305.83 | +0.53% | +3.99% | -4.49% |
+| PLTR | 205.16 | +0.44% | +16.64% | +33.49% |
+| AVGO | 392.05 | +0.26% | +12.62% | +13.10% |
+| TSLA | 394.31 | +0.25% | +8.76% | +5.32% |
+| NVDA | 141.31 | +0.06% | +14.31% | -3.20% |
+| BRK-B | 576.02 | -0.03% | +2.61% | +0.70% |
 
-**Top gainers:** ASTS +20.38% · AGLT +12.86% · ONDS +9.73% · PRAX +9.59% · HSAI +9.01% · U +8.69% · XPEV +8.70% · XE +8.31%
-**Top losers:** VKTX -24.56% · COCO -11.65% · MAAS -11.22% · ANT -9.20% · ALAB -8.64% · BOOT -8.48% · FIVE -6.75% · MBX -6.09%
-**Most active:** ANT -9.20% · NVDA +0.62% · SNDK -3.90% · SPCX -1.22% · IREN -1.80% · ONDS +9.73% · ASTS +20.48% · INTC -2.33%
+**Top gainers:** ASTS +19.98% · AGLT +11.87% · ONDS +9.72% · PRAX +9.49% · XE +7.05% · U +8.61% · XPEV +8.50% · HSAI +8.54%
+**Top losers:** VKTX -24.38% · COCO -11.99% · MAAS -10.92% · ANT -10.14% · ALAB -9.05% · BOOT -8.23% · MBX -7.34% · IQMX -6.57%
+**Most active:** ANT -10.14% · NVDA +0.06% · SNDK -4.01% · SPCX -1.61% · IREN -2.61% · ONDS +9.72% · INTC -2.35% · ASTS +19.97%
 
-## 🟢 Insider Buys (0 new, 34 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 38 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [PCSZX](https://www.sec.gov/Archives/edgar/data/1995940/000119312526504698/0001193125-26-504698-index.htm) | Jain Rakesh | Portfolio Manager | $100.00K | 2.0 | +13.3% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -135,15 +140,15 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Unity Software climbs 8% as shares advance strong monthly gains](https://seekingalpha.com/news/4685276-unity-software-climbs-8-as-shares-advance-strong-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Claritev gains 12% as it looks to continue its momentum](https://seekingalpha.com/news/4685278-claritev-gains-12-as-it-looks-to-continue-its-momentum?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rio Tinto buys Stellantis stake in McEwen Copper for $228M](https://seekingalpha.com/news/4685190-rio-tinto-buys-stellantis-stake-in-mcewen-copper-for-228m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [New Era Energy & Digital drops 11%, reversing two-day gains](https://seekingalpha.com/news/4685273-new-era-energy-digital-drops-11-reversing-two-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Viking Therapeutics tumbles 25% as AbbVie inks obesity pact with Raynovent](https://seekingalpha.com/news/4685277-viking-therapeutics-tumbles-25-as-abbvie-inks-obesity-pact-with-raynovent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stripe's stablecoin infrastructure unit bags final federally chartered national trust bank approval](https://seekingalpha.com/news/4685269-stripes-stablecoin-infrastructure-unit-bags-final-federally-chartered-national-trust-bank-approval?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtrackers Municipal Infrastructure Revenue Bond ETF declares $0.0808 dividend](https://seekingalpha.com/news/4685271-xtrackers-municipal-infrastructure-revenue-bond-etf-declares-0_0808-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories)
 - [Here's why Jim Cramer sees a buying opportunity as Micron shares slide](https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html)
-- [Who's coming and who's going from the FOMC's voting members in 2027](https://seekingalpha.com/news/4685021-whos-coming-and-whos-going-from-the-fomcs-voting-members-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill TSLA WeeklyPay ETF declares $0.049 dividend](https://seekingalpha.com/news/4685268-roundhill-tsla-weeklypay-etf-declares-0_049-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill PLTR WeeklyPay ETF declares $0.2488 dividend](https://seekingalpha.com/news/4685267-roundhill-pltr-weeklypay-etf-declares-0_2488-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill NVDA WeeklyPay ETF declares $0.1237 dividend](https://seekingalpha.com/news/4685265-roundhill-nvda-weeklypay-etf-declares-0_1237-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill MSTR WeeklyPay ETF declares $0.0212 dividend](https://seekingalpha.com/news/4685264-roundhill-mstr-weeklypay-etf-declares-0_0212-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill MSFT WeeklyPay ETF declares $0.1624 dividend](https://seekingalpha.com/news/4685263-roundhill-msft-weeklypay-etf-declares-0_1624-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill META WeeklyPay ETF declares $0.2942 dividend](https://seekingalpha.com/news/4685262-roundhill-meta-weeklypay-etf-declares-0_2942-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Comeback quandary: Why this market bounce may have trouble keeping momentum](https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
