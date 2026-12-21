@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:13 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:25 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.07% · NQ −0.13% · YM +0.02%. In Asia, 4 of 4 indexes are higher, from South Korea KOSPI (+0.65%) to Taiwan TAIEX (+1.28%).
+U.S. equity futures: ES −0.14% · NQ −0.25% · YM −0.06%. In Asia, 4 of 4 indexes are higher, from Australia ASX 200 (+0.50%) to Taiwan TAIEX (+1.16%).
 
 **Asia**
-Japan Nikkei 225 +0.68%; South Korea KOSPI +0.65%; Taiwan TAIEX +1.28%; Australia ASX 200 +0.69%.
+Japan Nikkei 225 +0.83%; South Korea KOSPI +0.58%; Taiwan TAIEX +1.16%; Australia ASX 200 +0.50%.
 
 **Macro**
-Euro (EUR/USD) 1.069 (+0.17%); Oil (WTI) 80.95 (+0.32%); Gold 3,692.50 (+0.40%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.63 (−0.09%); Dollar-yuan (USD/CNY) 6.704 (+0.01%); Euro (EUR/USD) 1.069 (+0.18%); Oil (WTI) 81.07 (+0.47%); Gold 3,689.50 (+0.32%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: AI chip export controls pass U.S. Senate in measure aimed at China
 China: Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources
-Global: Ignore death crosses and other nonsense — signs of market resilience are everywhere
+Global: OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding
 Europe: Iran bans sale of GTA 6 over violence and nudity
 
 **Crypto**
-BTC $45,929 (−2.22% 24h, −21.8% 30d) · ETH $1,518 (−2.92% 24h, −6.0% 30d).
-Total mkt cap $1.71T (−6.35%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,829 (−2.38% 24h, −21.8% 30d) · ETH $1,514 (−3.12% 24h, −6.0% 30d).
+Total mkt cap $1.71T (−6.44%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.71T (−6.35%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.26 | -0.03% | +0.32% | +2.27% |
-| Gold | 3,696.50 | +0.51% | +0.19% | +0.30% |
-| Oil (WTI) | 80.81 | -0.54% | +4.24% | -2.88% |
-| Bitcoin | 45,929.00 | -2.22% | +3.72% | -21.97% |
+| Dollar Index | 106.29 | -0.00% | +0.35% | +2.30% |
+| Gold | 3,689.00 | +0.30% | -0.02% | +0.09% |
+| Oil (WTI) | 81.12 | -0.16% | +4.64% | -2.51% |
+| Bitcoin | 45,829.00 | -2.38% | +3.68% | -22.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,6 +126,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
