@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:41 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:52 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.50% at 7,338.12 intraday; 290 of 503 constituents higher. Communication Services leads (+1.30%), Consumer Staples lags (−0.75%).
+SPX +0.47% at 7,335.75 intraday; 299 of 503 constituents higher. Communication Services leads (+1.12%), Consumer Staples lags (−0.76%).
 
 **Equities**
-Nasdaq Comp. +0.47% · INDU +0.42% · RTY +0.72%. Internals: A/D 290/213 · 53% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.18% vs. index +0.50%.
+Nasdaq Comp. +0.32% · INDU +0.39% · RTY +0.48%. Internals: A/D 299/204 · 54% above 200-day MA · 10 within 1% of 52-week high · avg. constituent +0.22% vs. index +0.47%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+5 bp) · DXY 106.14 (−0.14%) · Gold 3,632.10 (−1.25%) · WTI 81.65 (+0.49%).
+UST 10Y 5.02% (+4 bp) · DXY 106.12 (−0.16%) · Gold 3,646.10 (−0.86%) · WTI 81.65 (+0.49%).
 
 **Volatility**
-VIX 17.33 (−0.06 pts); SPX 20-day realized 26.6%, implied discount of 9.3 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.35 (−0.04 pts); SPX 20-day realized 26.6%, implied discount of 9.2 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: RDDT +4.72% (with other communication services stocks); VST +4.65%; GOOGL +4.07% (with other communication services stocks); GOOG +4.05% (with other communication services stocks).
-Laggards: KLAC −3.52% (with other chipmakers); LRCX −3.31% (with other chipmakers); SNDK −3.29% (with other information technology stocks); TGT −3.26%.
+Leaders: VST +5.57% (with other utilities stocks); RDDT +4.08% (with other communication services stocks); GOOGL +3.82% (with other communication services stocks); GOOG +3.78% (with other communication services stocks).
+Laggards: KLAC −3.93% (with other chipmakers); TGT −3.91%; AMAT −3.72% (with other chipmakers); LRCX −3.66% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $44,840 (−3.01% 24h, −23.3% 30d) · ETH $1,477 (−3.35% 24h, −10.6% 30d).
-Total mkt cap $1.67T (−8.32%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,750 (−2.82% 24h, −23.3% 30d) · ETH $1,474 (−3.12% 24h, −10.6% 30d).
+Total mkt cap $1.66T (−8.55%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,338.12 | +0.50% | +5.06% | +2.26% |
-| Nasdaq | 25,005.79 | +0.47% | +7.28% | +4.72% |
-| Dow | 49,781.28 | +0.42% | +2.64% | +1.39% |
-| Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.33 | -0.35% | -29.58% | -51.71% |
-| 10Y Yield | 5.03 | +0.94% | +3.44% | -0.51% |
-| Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
-| Gold | 3,632.10 | -1.25% | -1.56% | -1.45% |
+| S&P 500 | 7,335.75 | +0.47% | +5.03% | +2.23% |
+| Nasdaq | 24,969.02 | +0.32% | +7.12% | +4.56% |
+| Dow | 49,768.24 | +0.39% | +2.62% | +1.37% |
+| Russell 2000 | 2,700.06 | +0.48% | +3.03% | +1.69% |
+| VIX | 17.35 | -0.23% | -29.50% | -51.66% |
+| 10Y Yield | 5.02 | +0.90% | +3.40% | -0.55% |
+| Dollar Index | 106.12 | -0.16% | +0.19% | +2.14% |
+| Gold | 3,646.10 | -0.86% | -1.18% | -1.07% |
 | Oil (WTI) | 81.65 | +0.49% | +5.33% | -1.87% |
-| Bitcoin | 44,840.00 | -3.01% | +1.72% | -25.54% |
+| Bitcoin | 44,750.00 | -2.82% | +1.79% | -25.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 293.59 | +3.93% | +10.13% | +7.68% |
-| PLTR | 210.23 | +2.92% | +19.52% | +36.80% |
-| META | 727.28 | +2.08% | +10.34% | +21.98% |
-| MSFT | 461.01 | +1.96% | +7.66% | -7.48% |
-| TSLA | 399.92 | +1.68% | +10.30% | +6.81% |
-| AMZN | 268.45 | +1.54% | +5.99% | +4.31% |
-| AVGO | 395.93 | +1.25% | +13.73% | +14.22% |
-| AAPL | 340.65 | +0.86% | +2.40% | -2.45% |
-| BRK-B | 577.07 | +0.16% | +2.79% | +0.88% |
-| NVDA | 141.35 | +0.09% | +14.34% | -3.17% |
-| XOM | 154.34 | +0.02% | +2.06% | -2.89% |
-| JPM | 304.27 | +0.01% | +3.46% | -4.98% |
+| GOOGL | 293.15 | +3.77% | +9.96% | +7.51% |
+| META | 729.51 | +2.39% | +10.68% | +22.36% |
+| MSFT | 461.30 | +2.02% | +7.73% | -7.43% |
+| PLTR | 208.14 | +1.90% | +18.34% | +35.44% |
+| AMZN | 268.63 | +1.61% | +6.06% | +4.38% |
+| AVGO | 396.29 | +1.34% | +13.84% | +14.32% |
+| AAPL | 340.18 | +0.72% | +2.26% | -2.59% |
+| TSLA | 395.99 | +0.68% | +9.22% | +5.76% |
+| XOM | 154.89 | +0.38% | +2.42% | -2.54% |
+| NVDA | 141.46 | +0.17% | +14.43% | -3.10% |
+| BRK-B | 576.78 | +0.11% | +2.74% | +0.83% |
+| JPM | 304.55 | +0.11% | +3.56% | -4.89% |
 
-**Top gainers:** ASTS +21.18% · XE +12.83% · ONDS +11.54% · AGLT +10.81% · XPEV +8.28% · PRAX +7.00% · KRMN +8.33% · HSAI +7.44%
-**Top losers:** VKTX -21.56% · IQMX -11.54% · COCO -8.03% · ANT -8.79% · ALAB -9.06% · FIVE -6.70% · LKNCY -5.86% · NBIS -6.24%
-**Most active:** NVDA +0.06% · ANT -8.79% · SNDK -3.95% · IREN -1.94% · SPCX +0.46% · ONDS +11.54% · IRDM +0.00% · ASTS +21.18%
+**Top gainers:** ASTS +21.66% · ONDS +12.07% · XE +10.91% · KRMN +9.21% · HAWK +7.06% · PRAX +8.56% · HSAI +8.13% · ALM +7.34%
+**Top losers:** VKTX -21.21% · IQMX -10.49% · ANT -8.47% · COCO -8.24% · FIVE -7.24% · ALAB -7.08% · KSS -6.53% · NBIS -5.41%
+**Most active:** NVDA +0.18% · ANT -8.47% · SNDK -2.96% · IREN -1.80% · SPCX -0.78% · ONDS +12.07% · ASTS +21.66% · INTC -3.27%
 
-## 🟢 Insider Buys (0 new, 19 filings checked)
+## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -135,17 +135,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Invesco BulletShares 2034 Municipal Bond ETF declares monthly distribution of $0.0807](https://seekingalpha.com/news/4685144-invesco-bulletshares-2034-municipal-bond-etf-declares-monthly-distribution-of-00807?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Amazon strikes AI shopping deal with Instinct, ending ban on outside agents](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html)
-- [Invesco BulletShares 2031 Corporate Bond ETF  declares monthly distribution of $0.0661](https://seekingalpha.com/news/4685129-invesco-bulletshares-2031-corporate-bond-etf-declares-monthly-distribution-of-00661?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco BulletShares 2030 Municipal Bond ETF declares monthly distribution of $0.0556](https://seekingalpha.com/news/4685128-invesco-bulletshares-2030-municipal-bond-etf-declares-monthly-distribution-of-00556?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco BulletShares 2030 High Yield Corporate Bond ETF declares monthly distribution of $0.1477](https://seekingalpha.com/news/4685127-invesco-bulletshares-2030-high-yield-corporate-bond-etf-declares-monthly-distribution-of-01477?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco BulletShares 2030 Corporate Bond ETF declares monthly distribution of $0.0665](https://seekingalpha.com/news/4685126-invesco-bulletshares-2030-corporate-bond-etf-declares-monthly-distribution-of-00665?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco BulletShares 2029 Municipal Bond ETF declares monthly distribution of $0.0551](https://seekingalpha.com/news/4685125-invesco-bulletshares-2029-municipal-bond-etf-declares-monthly-distribution-of-00551?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic shares fall as stock joins Nasdaq-100 index](https://seekingalpha.com/news/4684949-anthropic-shares-fall-as-stock-joins-nasdaq-100-index?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Almonty jumps as South Korean tungsten plant achieves continuous 24/7 operation](https://seekingalpha.com/news/4685107-almonty-jumps-as-south-korean-tungsten-plant-achieves-continuous-24-7-operation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html)
-- [Nvidia surge: What investors should do with the stock and the AI trade now](https://www.cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html)
-- [The biggest money-making energy trade looks over. What to buy instead](https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html)
+- [Invesco BulletShares 2034 Corporate Bond ETF declares monthly distribution of $0.0871](https://seekingalpha.com/news/4685143-invesco-bulletshares-2034-corporate-bond-etf-declares-monthly-distribution-of-00871?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amgen, Soufflé Therapeutics strike $7.1B siRNA partnership](https://seekingalpha.com/news/4685113-amgen-souffle-therapeutics-strike-71b-sirna-partnership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. equities pushed higher as the holiday-shortened week begins](https://seekingalpha.com/news/4685116-us-equities-pushed-higher-as-the-holiday-shortened-week-begins?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Financial Select Sector SPDR ETF declares quarterly distribution of $0.2126](https://seekingalpha.com/news/4685142-financial-select-sector-spdr-etf-declares-quarterly-distribution-of-02126?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco BulletShares 2033 Municipal Bond ETF declares monthly distribution of $0.0755](https://seekingalpha.com/news/4685141-invesco-bulletshares-2033-municipal-bond-etf-declares-monthly-distribution-of-00755?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco BulletShares 2033 High Yield Corporate Bond ETF declares monthly distribution of $0.1481](https://seekingalpha.com/news/4685140-invesco-bulletshares-2033-high-yield-corporate-bond-etf-declares-monthly-distribution-of-01481?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
