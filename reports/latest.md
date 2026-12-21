@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:02 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:15 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.36% · NQ +0.64% · YM +0.08%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.58%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.39% · NQ +0.65% · YM +0.10%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.59%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.58%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.59%.
 
 **Europe**
-Euro Stoxx 50 +0.63%; Germany DAX +0.94%; UK FTSE 100 +0.07%; France CAC 40 +0.68%.
+Euro Stoxx 50 +0.62%; Germany DAX +0.93%; UK FTSE 100 +0.07%; France CAC 40 +0.66%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (−0.09%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.19%); Oil (WTI) 80.30 (−0.48%); Gold 3,664.80 (−0.36%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.62 (−0.10%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.07 (+0.24%); Oil (WTI) 80.36 (−0.41%); Gold 3,663.70 (−0.39%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -21,8 +21,8 @@ Global: Treasury yields hold steady as holiday-shortened week begins
 Europe: Controversial park homes fee could be scrapped
 
 **Crypto**
-BTC $45,335 (−2.69% 24h, −21.5% 30d) · ETH $1,493 (−3.86% 24h, −8.0% 30d).
-Total mkt cap $1.69T (−4.81%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,394 (−2.14% 24h, −21.5% 30d) · ETH $1,497 (−3.22% 24h, −8.0% 30d).
+Total mkt cap $1.69T (−5.12%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,11 +31,12 @@ Total mkt cap $1.69T (−4.81%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.72 | +1.90% | -28.00% | -50.63% |
-| Dollar Index | 106.33 | +0.03% | +0.38% | +2.33% |
-| Gold | 3,661.00 | -0.46% | -0.78% | -0.66% |
-| Oil (WTI) | 80.39 | -1.06% | +3.70% | -3.39% |
-| Bitcoin | 45,335.00 | -2.69% | +3.05% | -24.57% |
+| VIX | 17.71 | +1.84% | -28.04% | -50.65% |
+| 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
+| Dollar Index | 106.29 | -0.00% | +0.35% | +2.30% |
+| Gold | 3,664.30 | -0.37% | -0.69% | -0.58% |
+| Oil (WTI) | 80.30 | -1.17% | +3.59% | -3.50% |
+| Bitcoin | 45,394.00 | -2.14% | +3.14% | -24.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,8 +132,7 @@ _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
 - [Stock futures inch higher as holiday-shortened week begins](https://seekingalpha.com/news/4684927-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sibanye-Stillwater to sell two gold assets to DRDGOLD for $46M](https://seekingalpha.com/news/4684895-sibanye-stillwater-to-sell-two-gold-assets-to-drdgold-for-46m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nanobiotix triggers $21M second tranche under HealthCare Royalty agreement; extends runway into 2029](https://seekingalpha.com/news/4684925-nanobiotix-triggers-21m-second-tranche-under-healthcare-royalty-agreement-extends-runway-into?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Odds that Jensen Huang departs Nvidia again rise after congressional testimony](https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
