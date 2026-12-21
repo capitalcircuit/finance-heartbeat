@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:17 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:30 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.66% at 7,349.16 at the close; 304 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.52% · INDU +0.45% · RTY +0.32%. Internals: A/D 304/199 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.14 (−0.14%) · Gold 3,634.60 (−1.18%) · WTI 81.81 (+0.69%).
+UST 10Y 5.01% (+3 bp) · DXY 106.15 (−0.14%) · Gold 3,634.60 (−1.18%) · WTI 81.81 (+0.69%).
 
 **Volatility**
 VIX 17.00 (−0.39 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KNOP $50.46M; RBCAA $46.35M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,953 (−3.06% 24h, −25.6% 30d) · ETH $1,479 (−3.68% 24h, −12.3% 30d).
-Total mkt cap $1.70T (−3.97%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,955 (−2.79% 24h, −25.6% 30d) · ETH $1,483 (−3.16% 24h, −12.3% 30d).
+Total mkt cap $1.70T (−3.93%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.70T (−3.97%) · BTC dominance 53.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
+| Dollar Index | 106.15 | -0.14% | +0.21% | +2.16% |
 | Gold | 3,634.60 | -1.18% | -1.49% | -1.38% |
 | Oil (WTI) | 81.81 | +0.69% | +5.53% | -1.68% |
-| Bitcoin | 44,953.00 | -3.06% | +2.22% | -25.17% |
+| Bitcoin | 44,955.00 | -2.79% | +2.25% | -25.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,10 +61,10 @@ Total mkt cap $1.70T (−3.97%) · BTC dominance 53.1% · Fear & Greed 14 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (4 new, 145 filings checked)
+## 🟢 Insider Buys (4 new, 135 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [MCHP](https://www.sec.gov/Archives/edgar/data/1181928/000118192826000044/0001181928-26-000044-index.htm) | Sanghi Steve | Director, President, CEO and Chair of Bd | $1.98M | 5.8 | +0.3% | 2026-12-18 |
+| [UTI](https://www.sec.gov/Archives/edgar/data/1454123/000119312526505619/0001193125-26-505619-index.htm) | Coliseum Capital Management, Llc & Shackelton Christopher S & Coliseum Capital,  | Director | $1.69M | 3.7 | +2.7% | 2026-12-17 |
 | [SATL](https://www.sec.gov/Archives/edgar/data/2152526/000162828026080714/0001628280-26-080714-index.htm) | Greer Dustin Yoshio | CFO | $43.60K | 3.6 |  | 2026-12-17 |
 | [VRA](https://www.sec.gov/Archives/edgar/data/1812044/000181204426000007/0001812044-26-000007-index.htm) | Meslow Andrew | Director | $79.15K | 3.1 | +2.3% | 2026-12-21 |
 | [GLP](https://www.sec.gov/Archives/edgar/data/1339396/000133939626000104/0001339396-26-000104-index.htm) | Global Gp Llc | General Partner | $292.12K | 1.5 | +3.0% | 2026-12-21 |
@@ -147,11 +147,6 @@ Total mkt cap $1.70T (−3.97%) · BTC dominance 53.1% · Fear & Greed 14 (extre
 - [Nike ends lifetime deal with Kevin Durant](https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html)
 - [Largo Physical Vanadium names Alonso Checa Gomez-Sanchez co-CEO](https://seekingalpha.com/news/4685532-largo-physical-vanadium-names-alonso-checa-gomez-sanchez-co-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories)
-- [Invesco S&P 500 Pure Growth ETF declares quarterly distribution of $0.0050](https://seekingalpha.com/news/4685530-invesco-sp-500-pure-growth-etf-declares-quarterly-distribution-of-00050?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Incoming Senate Commerce chair raises concerns over Union Pacific, Norfolk Southern merger](https://seekingalpha.com/news/4685506-incoming-senate-commerce-chair-raises-concerns-over-union-pacific-norfolk-southern-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 Momentum ETF declares quarterly distribution of $0.2749](https://seekingalpha.com/news/4685529-invesco-sp-500-momentum-etf-declares-quarterly-distribution-of-02749?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Unifi refinances $80M asset-based credit facility](https://seekingalpha.com/news/4685516-unifi-refinances-80m-asset-based-credit-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 High Beta ETF declares quarterly distribution of $0.1256](https://seekingalpha.com/news/4685528-invesco-sp-500-high-beta-etf-declares-quarterly-distribution-of-01256?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
