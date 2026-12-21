@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:52 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:03 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.48% at 7,336.30 intraday; 321 of 503 constituents higher. Energy leads (+1.60%), Consumer Staples lags (−0.66%).
+SPX +0.50% at 7,337.93 intraday; 313 of 503 constituents higher. Energy leads (+1.64%), Consumer Staples lags (−0.77%).
 
 **Equities**
-Nasdaq Comp. +0.22% · INDU +0.37% · RTY +0.34%. Internals: A/D 321/182 · 55% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.36% vs. index +0.48%.
+Nasdaq Comp. +0.27% · INDU +0.40% · RTY +0.38%. Internals: A/D 313/190 · 55% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.32% vs. index +0.50%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.18 (−0.10%) · Gold 3,635.40 (−1.16%) · WTI 81.51 (+0.32%).
+UST 10Y 5.01% (+3 bp) · DXY 106.16 (−0.12%) · Gold 3,636.50 (−1.13%) · WTI 81.55 (+0.37%).
 
 **Volatility**
-VIX 17.12 (−0.27 pts); SPX 20-day realized 26.6%, implied discount of 9.5 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.06 (−0.33 pts); SPX 20-day realized 26.6%, implied discount of 9.5 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +6.52%; GM +6.26% (with other consumer discretionary stocks); CSGP +6.12%; FOX +5.06% (with other communication services stocks).
-Laggards: HAS −6.22% (with other consumer discretionary stocks); KLAC −5.18% (with other chipmakers); AMAT −4.99% (with other chipmakers); LRCX −4.78% (with other chipmakers).
+Leaders: GM +6.43% (with other consumer discretionary stocks); VST +6.41%; CSGP +6.14%; RDDT +5.22% (with other communication services stocks).
+Laggards: HAS −6.52% (with other consumer discretionary stocks); KLAC −5.36% (with other chipmakers); AMAT −5.13% (with other chipmakers); LRCX −4.93% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,848 (−4.36% 24h, −25.3% 30d) · ETH $1,479 (−4.91% 24h, −12.2% 30d).
-Total mkt cap $1.70T (−4.83%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,792 (−4.40% 24h, −25.4% 30d) · ETH $1,477 (−4.99% 24h, −12.0% 30d).
+Total mkt cap $1.70T (−4.83%) · BTC dominance 52.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,336.30 | +0.48% | +5.04% | +2.24% |
-| Nasdaq | 24,943.28 | +0.22% | +7.01% | +4.46% |
-| Dow | 49,758.43 | +0.37% | +2.60% | +1.35% |
-| Russell 2000 | 2,696.30 | +0.34% | +2.89% | +1.55% |
-| VIX | 17.12 | -1.55% | -30.43% | -52.30% |
-| 10Y Yield | 5.01 | +0.64% | +3.13% | -0.81% |
-| Dollar Index | 106.18 | -0.10% | +0.25% | +2.20% |
-| Gold | 3,635.40 | -1.16% | -1.47% | -1.36% |
-| Oil (WTI) | 81.51 | +0.32% | +5.15% | -2.04% |
-| Bitcoin | 44,848.00 | -4.36% | +1.92% | -25.40% |
+| S&P 500 | 7,337.93 | +0.50% | +5.06% | +2.26% |
+| Nasdaq | 24,954.54 | +0.27% | +7.06% | +4.50% |
+| Dow | 49,773.47 | +0.40% | +2.63% | +1.38% |
+| Russell 2000 | 2,697.41 | +0.38% | +2.93% | +1.59% |
+| VIX | 17.06 | -1.90% | -30.68% | -52.47% |
+| 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
+| Dollar Index | 106.16 | -0.12% | +0.23% | +2.18% |
+| Gold | 3,636.50 | -1.13% | -1.44% | -1.33% |
+| Oil (WTI) | 81.55 | +0.37% | +5.20% | -1.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 289.02 | +2.31% | +8.41% | +6.00% |
-| PLTR | 207.68 | +1.67% | +18.07% | +35.14% |
-| AMZN | 268.60 | +1.60% | +6.05% | +4.36% |
-| MSFT | 458.54 | +1.41% | +7.09% | -7.98% |
-| META | 722.33 | +1.38% | +9.59% | +21.15% |
-| XOM | 156.02 | +1.11% | +3.17% | -1.83% |
-| AAPL | 341.22 | +1.02% | +2.57% | -2.29% |
-| AVGO | 393.72 | +0.68% | +13.10% | +13.58% |
-| JPM | 305.69 | +0.48% | +3.94% | -4.54% |
-| NVDA | 140.63 | -0.42% | +13.76% | -3.66% |
-| TSLA | 394.20 | +0.22% | +8.72% | +5.29% |
-| BRK-B | 577.01 | +0.15% | +2.78% | +0.87% |
+| GOOGL | 289.55 | +2.50% | +8.61% | +6.19% |
+| PLTR | 207.88 | +1.77% | +18.19% | +35.27% |
+| AMZN | 268.94 | +1.73% | +6.18% | +4.50% |
+| MSFT | 459.46 | +1.62% | +7.30% | -7.79% |
+| META | 722.12 | +1.36% | +9.55% | +21.12% |
+| XOM | 156.13 | +1.18% | +3.24% | -1.76% |
+| AAPL | 341.43 | +1.09% | +2.63% | -2.23% |
+| AVGO | 393.75 | +0.69% | +13.11% | +13.59% |
+| JPM | 306.00 | +0.58% | +4.05% | -4.44% |
+| NVDA | 140.51 | -0.50% | +13.66% | -3.75% |
+| TSLA | 394.46 | +0.29% | +8.80% | +5.36% |
+| BRK-B | 576.67 | +0.09% | +2.72% | +0.81% |
 
-**Top gainers:** ASTS +17.27% · AGLT +14.12% · HAWK +12.30% · ONDS +11.32% · PS +9.27% · HSAI +9.16% · RIVN +9.03% · U +8.51%
-**Top losers:** VKTX -26.86% · COCO -11.39% · MBX -8.82% · MAAS -8.60% · ALAB -8.50% · ELF -7.72% · IQMX -7.31% · NAVN -7.25%
-**Most active:** ANT -6.37% · NVDA -0.42% · SNDK -0.67% · SPCX -1.11% · ONDS +11.32% · IREN -2.55% · INTC -1.16% · STLA +7.06%
+**Top gainers:** ASTS +17.14% · AGLT +15.83% · HAWK +12.35% · ONDS +11.33% · XE +9.15% · PS +9.39% · RIVN +9.15% · HSAI +8.95%
+**Top losers:** VKTX -27.21% · COCO -11.65% · MBX -8.50% · MAAS -8.80% · ALAB -8.81% · ELF -7.99% · NAVN -7.64% · CELH -7.40%
+**Most active:** ANT -5.80% · NVDA -0.50% · SNDK -1.15% · SPCX -1.06% · ONDS +11.33% · IREN -2.26% · INTC -1.24% · STLA +7.13%
 
-## 🟢 Insider Buys (0 new, 53 filings checked)
+## 🟢 Insider Buys (0 new, 41 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -135,12 +134,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Critical Metals to buy Ukraine titanium producer Velta, signs resale LOI for $31.5M cash plus equity](https://seekingalpha.com/news/4685418-critical-metals-to-buy-ukraine-titanium-producer-velta-signs-resale-loi-for-31_5m-cash-plus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [PetMed Express jumps after SilverCape $1.50/share offer](https://seekingalpha.com/news/4685395-petmed-express-jumps-after-silvercape-1_50-share-offer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘If Santa should fail to call, bears may come to Broad & Wall’ – Oppenheimer](https://seekingalpha.com/news/4685419-if-santa-should-fail-to-call-bears-may-come-to-broad-and-wall-oppenheimer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dollar General a bigger winner as consumers tighten their belts -- Stifel](https://seekingalpha.com/news/4685377-dollar-general-a-bigger-winner-as-consumers-tighten-their-belts---stifel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6](https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html)
-- [AI chip export control bills up for House vote in Nvidia scandal's wake](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html)
+- [I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?](https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories)
+- [Invesco National AMT-Free Municipal Bond ETF declares monthly distribution of $0.0807](https://seekingalpha.com/news/4685431-invesco-national-amt-free-municipal-bond-etf-declares-monthly-distribution-of-00807?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco MSCI EAFE Income Advantage ETF declares monthly distribution of $0.3619](https://seekingalpha.com/news/4685429-invesco-msci-eafe-income-advantage-etf-declares-monthly-distribution-of-03619?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco KBW Premium Yield Equity REIT ETF declares monthly distribution of $0.1197](https://seekingalpha.com/news/4685428-invesco-kbw-premium-yield-equity-reit-etf-declares-monthly-distribution-of-01197?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco KBW High Dividend Yield Financial ETF declares monthly distribution of $0.1347](https://seekingalpha.com/news/4685427-invesco-kbw-high-dividend-yield-financial-etf-declares-monthly-distribution-of-01347?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Investment Grade Defensive ETF declares monthly distribution of $0.0948](https://seekingalpha.com/news/4685426-invesco-investment-grade-defensive-etf-declares-monthly-distribution-of-00948?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco International Corporate Bond ETF declares monthly distribution of $0.0705](https://seekingalpha.com/news/4685425-invesco-international-corporate-bond-etf-declares-monthly-distribution-of-00705?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Intermediate Municipal ETF  declares monthly distribution of $0.1927](https://seekingalpha.com/news/4685424-invesco-intermediate-municipal-etf-declares-monthly-distribution-of-01927?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer](https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html)
 - [Nvidia's billion-dollar board bet: Who's protected as lawsuits mount?](https://www.cnbc.com/2026/11/25/nvidias-billion-dollar-board-bet-whos-protected-as-lawsuits-mount.html)
 - [Charter Communications announces buyout deal for Liberty Broadband at terms above its previous proposal](https://www.marketwatch.com/story/charter-communications-announces-buyout-deal-for-liberty-broadband-at-terms-above-its-previous-proposal-552f7acd?mod=mw_rss_marketpulse)
