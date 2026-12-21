@@ -1,28 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:54 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:04 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.46% · NQ +0.65% · YM +0.21%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.58%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.44% · NQ +0.61% · YM +0.21% · RTY +0.25%. Largest SPX constituent move pre-market: VST +5.67%.
 
-**Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.58%.
-
-**Europe**
-Euro Stoxx 50 +0.63%; Germany DAX +0.91%; UK FTSE 100 +0.10%; France CAC 40 +0.64%.
+**Movers**
+Up: VST +5.67%; ORCL +4.31%; GOOGL +3.89%; GOOG +3.82%; FLEX +3.56%; OKTA +3.22%.
+Down: HII −2.61%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.50 (−0.17%); Dollar-yuan (USD/CNY) 6.704 (+0.02%); Euro (EUR/USD) 1.071 (+0.35%); Oil (WTI) 80.72 (+0.04%); Gold 3,660.40 (−0.48%); 10-year Treasury yield 4.98%.
+Oil (WTI) 80.82 (+0.16%); Gold 3,662.50 (−0.42%); 10-year Treasury yield 4.98%; Dollar index 106.12 (−0.16%).
 
-**Headlines**
-Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
-China: Beijing reaffirms pledge to defuse local government debt risks despite challenges
-Global: Higher yields are only half the story. Why bond pros see more upside in 2027
-Europe: OpenAI shuts down AI model after it created virtual world for 'wedding'
+**Overseas**
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.68%; Germany DAX +0.93%; UK FTSE 100 +0.14%.
 
 **Crypto**
-BTC $45,158 (−2.57% 24h, −21.5% 30d) · ETH $1,493 (−3.56% 24h, −8.0% 30d).
-Total mkt cap $1.68T (−5.31%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,083 (−2.79% 24h, −22.1% 30d) · ETH $1,491 (−3.58% 24h, −8.8% 30d).
+Total mkt cap $1.68T (−5.24%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +26,12 @@ Total mkt cap $1.68T (−5.31%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.69 | +1.73% | -28.12% | -50.71% |
+| VIX | 17.70 | +1.78% | -28.08% | -50.68% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.17 | -0.11% | +0.24% | +2.18% |
-| Gold | 3,662.10 | -0.43% | -0.75% | -0.63% |
-| Oil (WTI) | 80.74 | -0.63% | +4.15% | -2.97% |
-| Bitcoin | 45,158.00 | -2.57% | +2.62% | -24.88% |
+| Dollar Index | 106.11 | -0.17% | +0.18% | +2.13% |
+| Gold | 3,661.10 | -0.46% | -0.77% | -0.66% |
+| Oil (WTI) | 80.90 | -0.43% | +4.36% | -2.78% |
+| Bitcoin | 45,083.00 | -2.79% | +2.34% | -25.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,8 +53,12 @@ Total mkt cap $1.68T (−5.31%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 21 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [XTIA](https://www.sec.gov/Archives/edgar/data/1840143/000121390026131091/0001213900-26-131091-index.htm) | Evans Allan Thomas | Director | $99.00K | 3.5 | +50.0% | 2026-12-18 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -131,8 +130,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [X-energy, Amazon, Vistra team up on 960 MW nuclear project in Pennsylvania](https://seekingalpha.com/news/4684950-x-energy-amazon-vistra-team-up-on-960-mw-nuclear-project-in-pennsylvania?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Northrop Grumman secures $19.7M Space Force contract modification for infrared satellite upgrades](https://seekingalpha.com/news/4684936-northrop-grumman-secures-197m-space-force-contract-modification-for-infrared-satellite-upgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF declares $2.28698 dividend](https://seekingalpha.com/news/4684956-invesco-optimum-yield-diversified-commodity-strategy-no-k-1-etf-declares-228698-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco MSCI Global Timber ETF declares $0.67879 dividend](https://seekingalpha.com/news/4684957-invesco-msci-global-timber-etf-declares-067879-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco International Growth Focus ETF declares 0.24077 dividend](https://seekingalpha.com/news/4684959-invesco-international-growth-focus-etf-declares-024077-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Managed Futures Strategy ETF declares 9.12844 dividend](https://seekingalpha.com/news/4684958-invesco-managed-futures-strategy-etf-declares-912844-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Electric Vhcl Mtls Cmd Str No K-1 ET declares 0.55355 dividend](https://seekingalpha.com/news/4684960-invesco-electric-vhcl-mtls-cmd-str-no-k-1-et-declares-055355-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco DB USD Bullish ETF declares 0.71324 dividend](https://seekingalpha.com/news/4684961-invesco-db-usd-bullish-etf-declares-071324-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic shares fall as stock joins Nasdaq-100 index](https://seekingalpha.com/news/4684949-anthropic-shares-fall-as-stock-joins-nasdaq-100-index?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
