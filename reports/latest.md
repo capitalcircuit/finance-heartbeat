@@ -1,32 +1,24 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 6:50 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 7:00 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +1.46% at 7,301.33 at the close; 404 of 503 constituents higher. Communication Services led (+2.48%), Real Estate lagged (+0.16%).
+U.S. equity futures: ES +0.13% · NQ +0.26% · YM +0.05%. In Asia, 1 of 1 indexes are higher, from Australia ASX 200 (+0.76%) to Australia ASX 200 (+0.76%).
 
-**Equities**
-Nasdaq Comp. +1.92% · INDU +1.23% · RTY +0.72%. Internals: A/D 404/99 · 53% above 200-day MA · 4 within 1% of 52-week high · avg. constituent +1.09% vs. index +1.46%.
+**Asia**
+Australia ASX 200 +0.76%.
 
-**Rates, FX, commodities**
-UST 10Y 4.98% (+1 bp) · DXY 106.36 (+0.07%) · Gold 3,685.80 (+0.21%) · WTI 81.10 (−0.18%).
+**Macro**
+Dollar-yen (USD/JPY) 161.68 (−0.06%); Dollar-yuan (USD/CNY) 6.695 (−0.04%); Euro (EUR/USD) 1.068 (+0.12%); Oil (WTI) 81.12 (+0.53%); Gold 3,690.40 (+0.34%); 10-year Treasury yield 4.98%.
 
-**Volatility**
-VIX 17.39 (−2.99 pts); SPX 20-day realized 30.1%, implied discount of 12.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 92 (overbought).
+**Headlines**
+China: Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount
+Global: Ignore death crosses and other nonsense — signs of market resilience are everywhere
+Europe: Iran bans sale of GTA 6 over violence and nudity
 
-**Single names**
-Leaders: APP +9.25% (with other communication services stocks); RDDT +7.27% (with other communication services stocks); NCLH +6.96% (with other cruise lines); CCL +6.51% (with other cruise lines).
-Laggards: NKE −6.65% (earnings or outlook news); MU −6.22%; TWLO −4.67% (with other information technology stocks); SNDK −4.38% (earnings or outlook news).
-Relative volume (session vs. 20-day avg.): ARE 15.4x, MOS 13.4x, KMB 12.3x.
-
-**Disclosed flows**
-Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
-Largest open-market insider purchases (30d): RBCAA $46.35M; KNOP $34.86M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
-
-**Digital assets**
-BTC $46,328 (−1.46% 24h, −22.0% 30d) · ETH $1,539 (−1.61% 24h, −5.8% 30d).
-Total mkt cap $1.72T (−6.02%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 12).
+**Crypto**
+BTC $46,432 (−1.32% 24h, −21.4% 30d) · ETH $1,541 (−1.43% 24h, −4.8% 30d).
+Total mkt cap $1.72T (−5.88%) · BTC dominance 54.2% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,10 +29,10 @@ Total mkt cap $1.72T (−6.02%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.36 | +0.07% | +0.42% | +2.37% |
-| Gold | 3,685.80 | +0.21% | -0.10% | +0.01% |
+| Dollar Index | 106.33 | +0.04% | +0.39% | +2.34% |
+| Gold | 3,692.00 | +0.38% | +0.07% | +0.18% |
 | Oil (WTI) | 81.10 | -0.18% | +4.62% | -2.54% |
-| Bitcoin | 46,328.00 | -1.46% | +4.76% | -21.19% |
+| Bitcoin | 46,432.00 | -1.32% | +4.93% | -21.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -127,12 +119,15 @@ _No new open-market insider buys above threshold._
 - [CHWY](https://www.sec.gov/Archives/edgar/data/1778195/000119312526496425/0001193125-26-496425-index.htm) Argos Holdings Gp Llc & Argos Holdings L.P. & Cie Management Ix Ltd & Bc Partner (10% Owner): $400.00M @ $24.0
 - [MDLN](https://www.sec.gov/Archives/edgar/data/1790577/000149315226054235/0001493152-26-054235-index.htm) Carlyle Group Inc. & Carlyle Holdings I Gp Inc. & Carlyle Holdings I Gp Sub L.L. (10% Owner): $384.58M @ $35.06
 - [INGM](https://www.sec.gov/Archives/edgar/data/1471783/000110465926135963/0001104659-26-135963-index.htm) Platinum Equity, Llc & Platinum Equity Investment Holdings, Llc & Platinum Equit (10% Owner): $344.56M @ $26.71
-- [ANT](https://www.sec.gov/Archives/edgar/data/2157947/000215794726000004/0002157947-26-000004-index.htm) Amodei Dario (Chief Executive Officer, Director): $280.41M @ $83.0
-- [ANT](https://www.sec.gov/Archives/edgar/data/2158120/000215812026000003/0002158120-26-000003-index.htm) Amodei Daniela (Director, President): $280.41M @ $83.0
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
 - [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
 - [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+- [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+- [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Ignore death crosses and other nonsense — signs of market resilience are everywhere](https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html)
 
 ## 📰 Headlines
 - [Ignore death crosses and other nonsense — signs of market resilience are everywhere](https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html)
