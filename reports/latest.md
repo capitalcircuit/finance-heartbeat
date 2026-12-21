@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:32 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:42 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.26% · NQ +0.51% · YM −0.01%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.50%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.33% · NQ +0.56% · YM +0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.54%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.50%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.54%.
 
 **Europe**
-Euro Stoxx 50 +0.34%; Germany DAX +0.66%; UK FTSE 100 −0.19%; France CAC 40 +0.25%.
+Euro Stoxx 50 +0.40%; Germany DAX +0.70%; UK FTSE 100 −0.15%; France CAC 40 +0.40%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.52 (−0.16%); Dollar-yuan (USD/CNY) 6.709 (+0.09%); Euro (EUR/USD) 1.068 (+0.12%); Oil (WTI) 80.52 (−0.21%); Gold 3,660.40 (−0.48%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.52 (−0.16%); Dollar-yuan (USD/CNY) 6.708 (+0.08%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 80.48 (−0.26%); Gold 3,658.60 (−0.52%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
-China: Shipments of Chinese hybrid vehicles to EU surge ahead of new import quotas
-Global: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding
+China: Genscript shares surge 13% in Hong Kong as AI drug discovery fuels reports of expansion
+Global: Treasury yields hold steady as holiday-shortened week begins
 Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,541 (−2.23% 24h, −20.7% 30d) · ETH $1,504 (−2.93% 24h, −7.0% 30d).
-Total mkt cap $1.69T (−4.72%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,593 (−2.08% 24h, −20.7% 30d) · ETH $1,505 (−2.94% 24h, −7.0% 30d).
+Total mkt cap $1.70T (−4.76%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−4.72%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.74 | +2.01% | -27.92% | -50.57% |
+| VIX | 17.81 | +2.42% | -27.63% | -50.38% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.38 | +0.09% | +0.44% | +2.39% |
-| Gold | 3,660.90 | -0.46% | -0.78% | -0.67% |
-| Oil (WTI) | 80.55 | -0.86% | +3.91% | -3.20% |
-| Bitcoin | 45,541.00 | -2.23% | +3.51% | -24.23% |
+| Dollar Index | 106.37 | +0.08% | +0.43% | +2.38% |
+| Gold | 3,660.50 | -0.47% | -0.79% | -0.68% |
+| Oil (WTI) | 80.41 | -1.03% | +3.73% | -3.36% |
+| Bitcoin | 45,593.00 | -2.08% | +3.68% | -24.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,6 +52,7 @@ Total mkt cap $1.69T (−4.72%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
 | GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
+| AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
@@ -130,6 +131,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Berkshire boosts stake in Delta Air Lines to 10.6%](https://seekingalpha.com/news/4684900-berkshire-boosts-stake-in-delta-air-lines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control](https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories)
 
 ---
