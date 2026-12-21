@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:33 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:44 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.47% · NQ +0.69% · YM +0.18%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.45%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.48% · NQ +0.68% · YM +0.23%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.45%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
 Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.45%.
 
 **Europe**
-Euro Stoxx 50 +0.69%; Germany DAX +0.94%; UK FTSE 100 +0.17%; France CAC 40 +0.70%.
+Euro Stoxx 50 +0.66%; Germany DAX +0.96%; UK FTSE 100 +0.15%; France CAC 40 +0.68%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.57 (−0.13%); Dollar-yuan (USD/CNY) 6.692 (−0.15%); Euro (EUR/USD) 1.07 (+0.31%); Oil (WTI) 80.58 (−0.14%); Gold 3,664.10 (−0.38%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.55 (−0.14%); Dollar-yuan (USD/CNY) 6.692 (−0.15%); Euro (EUR/USD) 1.07 (+0.31%); Oil (WTI) 80.72 (+0.04%); Gold 3,661.40 (−0.45%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
 China: Beijing reaffirms pledge to defuse local government debt risks despite challenges
 Global: Higher yields are only half the story. Why bond pros see more upside in 2027
-Europe: Controversial park homes fee could be scrapped
+Europe: OpenAI shuts down AI model after it created virtual world for 'wedding'
 
 **Crypto**
-BTC $45,143 (−2.62% 24h, −21.5% 30d) · ETH $1,490 (−3.90% 24h, −8.0% 30d).
-Total mkt cap $1.68T (−5.34%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,182 (−2.62% 24h, −21.5% 30d) · ETH $1,492 (−3.81% 24h, −8.0% 30d).
+Total mkt cap $1.68T (−5.28%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.68T (−5.34%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.76 | +2.13% | -27.83% | -50.52% |
+| VIX | 17.71 | +1.84% | -28.04% | -50.65% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.19 | -0.10% | +0.25% | +2.20% |
-| Gold | 3,661.90 | -0.44% | -0.75% | -0.64% |
-| Oil (WTI) | 80.54 | -0.87% | +3.90% | -3.21% |
-| Bitcoin | 45,143.00 | -2.62% | +2.65% | -24.86% |
+| Dollar Index | 106.22 | -0.07% | +0.28% | +2.23% |
+| Gold | 3,661.00 | -0.46% | -0.78% | -0.66% |
+| Oil (WTI) | 80.65 | -0.74% | +4.04% | -3.08% |
+| Bitcoin | 45,182.00 | -2.62% | +2.70% | -24.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,16 +131,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [X-energy, Amazon, Vistra team up on 960 MW nuclear project in Pennsylvania](https://seekingalpha.com/news/4684950-x-energy-amazon-vistra-team-up-on-960-mw-nuclear-project-in-pennsylvania?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Northrop Grumman secures $19.7M Space Force contract modification for infrared satellite upgrades](https://seekingalpha.com/news/4684936-northrop-grumman-secures-197m-space-force-contract-modification-for-infrared-satellite-upgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Higher yields are only half the story. Why bond pros see more upside in 2027](https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html)
 - [S&P 500 headed for a fourth straight year of double-digit earnings growth](https://seekingalpha.com/news/4684945-sp-500-headed-for-a-fourth-straight-year-of-double-digit-earnings-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.](https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories)
-- [Senate confirms CFPB head, SEC and CFTC commissioners](https://seekingalpha.com/news/4684902-senate-confirms-cfpb-director-sec-cftc-commissioners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Boeing secures $255M Army contract modification for six remanufactured Apache helicopters](https://seekingalpha.com/news/4684933-boeing-secures-255m-army-contract-modification-for-six-remanufactured-apache-helicopters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P International Small Cap ETF declares semi-annual distribution of $0.0000](https://seekingalpha.com/news/4684948-spdr-sp-international-small-cap-etf-declares-semi-annual-distribution-of-00000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P Emerging Markets Small Cap ETF declares semi-annual distribution of $1.422174](https://seekingalpha.com/news/4684947-spdr-sp-emerging-markets-small-cap-etf-declares-semi-annual-distribution-of-1422174?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?](https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories)
-- [Lockheed Martin wins $276.3M F-35 modification, and $31.8M GPS IIIF antenna award](https://seekingalpha.com/news/4684932-lockheed-martin-wins-2763m-f-35-modification-and-318m-gps-iiif-antenna-award?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P Emerging Asia Pacific ETF declares semi-annual distribution of $1.227444](https://seekingalpha.com/news/4684946-spdr-sp-emerging-asia-pacific-etf-declares-semi-annual-distribution-of-1227444?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
