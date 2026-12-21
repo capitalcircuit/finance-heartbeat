@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 10:17 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 10:30 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.07% · NQ +0.37% · YM −0.13%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.18%) to Taiwan TAIEX (+2.83%).
+U.S. equity futures: ES +0.10% · NQ +0.46% · YM −0.11%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.25%) to Taiwan TAIEX (+2.90%).
 
 **Asia**
-Japan Nikkei 225 +1.25%; Hong Kong Hang Seng +0.81%; China Shanghai Composite +0.18%; China Shenzhen Component +1.00%; South Korea KOSPI +1.78%; Taiwan TAIEX +2.83%; Australia ASX 200 +0.80%.
+Japan Nikkei 225 +1.25%; Hong Kong Hang Seng +0.79%; China Shanghai Composite +0.25%; China Shenzhen Component +1.10%; South Korea KOSPI +2.02%; Taiwan TAIEX +2.90%; Australia ASX 200 +0.76%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.00%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.11%); Oil (WTI) 80.98 (+0.36%); Gold 3,665.10 (−0.35%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.74 (−0.03%); Dollar-yuan (USD/CNY) 6.706 (+0.05%); Euro (EUR/USD) 1.069 (+0.16%); Oil (WTI) 81.02 (+0.41%); Gold 3,664.90 (−0.35%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -18,8 +18,8 @@ Global: Nvidia customer Megaspeed could face further action in Singapore
 Europe: Iran bans sale of GTA 6 over violence and nudity
 
 **Crypto**
-BTC $45,743 (−1.29% 24h, −22.7% 30d) · ETH $1,507 (−2.20% 24h, −7.8% 30d).
-Total mkt cap $1.70T (−6.17%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,709 (−1.48% 24h, −22.7% 30d) · ETH $1,507 (−2.25% 24h, −7.8% 30d).
+Total mkt cap $1.70T (−6.01%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.70T (−6.17%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.34 | +0.05% | +0.39% | +2.35% |
-| Gold | 3,666.10 | -0.32% | -0.64% | -0.53% |
-| Oil (WTI) | 81.09 | -0.20% | +4.61% | -2.55% |
-| Bitcoin | 45,743.00 | -1.29% | +3.33% | -22.26% |
+| Dollar Index | 106.33 | +0.04% | +0.39% | +2.34% |
+| Gold | 3,662.10 | -0.43% | -0.75% | -0.63% |
+| Oil (WTI) | 80.96 | -0.36% | +4.44% | -2.70% |
+| Bitcoin | 45,709.00 | -1.48% | +3.26% | -22.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
