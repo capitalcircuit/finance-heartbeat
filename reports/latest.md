@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:05 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:18 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.44% at 7,333.78 intraday; 298 of 503 constituents higher. Communication Services leads (+1.58%), Consumer Staples lags (−0.97%).
+SPX +0.48% at 7,336.16 intraday; 296 of 503 constituents higher. Communication Services leads (+1.53%), Consumer Staples lags (−0.89%).
 
 **Equities**
-Nasdaq Comp. +0.24% · INDU +0.30% · RTY +0.33%. Internals: A/D 298/205 · 55% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +0.22% vs. index +0.44%.
+Nasdaq Comp. +0.26% · INDU +0.36% · RTY +0.26%. Internals: A/D 296/207 · 55% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.26% vs. index +0.48%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.18 (−0.11%) · Gold 3,637.40 (−1.10%) · WTI 81.45 (+0.25%).
+UST 10Y 5.02% (+4 bp) · DXY 106.16 (−0.13%) · Gold 3,635.40 (−1.16%) · WTI 81.63 (+0.47%).
 
 **Volatility**
-VIX 17.09 (−0.30 pts); SPX 20-day realized 26.6%, implied discount of 9.5 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.14 (−0.25 pts); SPX 20-day realized 26.6%, implied discount of 9.5 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +6.40% (with other utilities stocks); GM +5.23% (with other consumer discretionary stocks); FOXA +5.09% (with other communication services stocks); FOX +5.07% (with other communication services stocks).
-Laggards: HAS −6.55% (with other consumer discretionary stocks); KLAC −5.19% (with other chipmakers); AMAT −5.05% (with other chipmakers); LRCX −5.00% (with other chipmakers).
+Leaders: VST +6.02%; GM +5.46% (with other consumer discretionary stocks); FOX +4.91% (with other communication services stocks); FOXA +4.88% (with other communication services stocks).
+Laggards: HAS −6.73% (with other consumer discretionary stocks); KLAC −5.20% (with other chipmakers); AMAT −5.01% (with other chipmakers); LRCX −4.89% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,716 (−4.51% 24h, −25.3% 30d) · ETH $1,473 (−5.04% 24h, −12.2% 30d).
-Total mkt cap $1.69T (−4.95%) · BTC dominance 52.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,765 (−4.42% 24h, −25.3% 30d) · ETH $1,477 (−4.73% 24h, −12.2% 30d).
+Total mkt cap $1.70T (−4.80%) · BTC dominance 52.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,333.78 | +0.44% | +5.00% | +2.20% |
-| Nasdaq | 24,946.81 | +0.24% | +7.03% | +4.47% |
-| Dow | 49,723.33 | +0.30% | +2.52% | +1.28% |
-| Russell 2000 | 2,695.95 | +0.33% | +2.88% | +1.54% |
-| VIX | 17.09 | -1.73% | -30.56% | -52.38% |
-| 10Y Yield | 5.01 | +0.68% | +3.17% | -0.77% |
-| Dollar Index | 106.18 | -0.11% | +0.24% | +2.19% |
-| Gold | 3,637.40 | -1.10% | -1.41% | -1.31% |
-| Oil (WTI) | 81.45 | +0.25% | +5.07% | -2.12% |
-| Bitcoin | 44,716.00 | -4.51% | +1.68% | -25.57% |
+| S&P 500 | 7,336.16 | +0.48% | +5.03% | +2.23% |
+| Nasdaq | 24,954.03 | +0.26% | +7.06% | +4.50% |
+| Dow | 49,753.50 | +0.36% | +2.59% | +1.34% |
+| Russell 2000 | 2,694.19 | +0.26% | +2.81% | +1.47% |
+| VIX | 17.14 | -1.44% | -30.35% | -52.24% |
+| 10Y Yield | 5.02 | +0.74% | +3.23% | -0.71% |
+| Dollar Index | 106.16 | -0.13% | +0.22% | +2.17% |
+| Gold | 3,635.40 | -1.16% | -1.47% | -1.36% |
+| Oil (WTI) | 81.63 | +0.47% | +5.30% | -1.90% |
+| Bitcoin | 44,765.00 | -4.42% | +1.79% | -25.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 289.49 | +2.48% | +8.59% | +6.17% |
-| PLTR | 208.35 | +2.00% | +18.46% | +35.58% |
-| MSFT | 459.81 | +1.69% | +7.38% | -7.73% |
-| META | 723.62 | +1.57% | +9.78% | +21.37% |
-| AMZN | 268.44 | +1.54% | +5.99% | +4.30% |
-| XOM | 155.96 | +1.07% | +3.13% | -1.87% |
-| AVGO | 395.20 | +1.06% | +13.53% | +14.01% |
-| AAPL | 341.12 | +1.00% | +2.54% | -2.32% |
-| JPM | 305.45 | +0.40% | +3.86% | -4.61% |
-| TSLA | 393.60 | +0.07% | +8.56% | +5.13% |
-| NVDA | 141.13 | -0.06% | +14.17% | -3.32% |
-| BRK-B | 576.39 | +0.04% | +2.67% | +0.76% |
+| GOOGL | 289.51 | +2.49% | +8.60% | +6.18% |
+| PLTR | 208.63 | +2.14% | +18.62% | +35.76% |
+| AMZN | 269.24 | +1.84% | +6.30% | +4.61% |
+| MSFT | 460.00 | +1.74% | +7.43% | -7.69% |
+| META | 723.31 | +1.52% | +9.74% | +21.32% |
+| AVGO | 395.19 | +1.06% | +13.52% | +14.00% |
+| XOM | 155.89 | +1.02% | +3.08% | -1.91% |
+| AAPL | 340.94 | +0.94% | +2.49% | -2.37% |
+| JPM | 305.82 | +0.52% | +3.99% | -4.50% |
+| NVDA | 141.06 | -0.11% | +14.11% | -3.37% |
+| TSLA | 393.54 | +0.05% | +8.54% | +5.11% |
+| BRK-B | 576.26 | +0.02% | +2.65% | +0.74% |
 
-**Top gainers:** ASTS +16.51% · AGLT +13.19% · ONDS +10.90% · HAWK +9.58% · U +9.45% · HSAI +9.22% · RIVN +9.03% · RBLX +8.62%
-**Top losers:** VKTX -27.50% · COCO -10.57% · MBX -10.15% · ALAB -9.36% · ELF -8.20% · IQMX -7.51% · ANT -7.03% · JMKE -6.83%
-**Most active:** ANT -7.03% · NVDA -0.05% · SNDK -0.99% · SPCX -1.27% · ONDS +10.90% · IREN -2.01% · INTC -1.16% · STLA +5.57%
+**Top gainers:** ASTS +16.54% · AGLT +14.56% · ONDS +11.21% · HAWK +10.39% · U +9.80% · HSAI +9.19% · RIVN +8.95% · RBLX +8.48%
+**Top losers:** VKTX -26.92% · COCO -10.30% · MBX -11.43% · ALAB -9.23% · ELF -7.82% · IQMX -7.71% · MAAS -7.27% · APLD -6.86%
+**Most active:** ANT -6.67% · NVDA -0.11% · SNDK -0.68% · SPCX -1.31% · ONDS +11.21% · IREN -2.58% · INTC -1.16% · STLA +6.64%
 
-## 🟢 Insider Buys (0 new, 27 filings checked)
+## 🟢 Insider Buys (0 new, 32 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -135,18 +135,17 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)
+- [Teladoc Health climbs 6%, extending five-day gains](https://seekingalpha.com/news/4685411-teladoc-health-climbs-6-percent-extending-five-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [How wealthy investors use stock market volatility to save on taxes](https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html)
+- [Lam Research retreats 5% amid proposed AI chip export restrictions](https://seekingalpha.com/news/4685412-lam-research-retreats-5-percent-amid-proposed-ai-chip-export-restrictions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?](https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories)
 - [Flowers Foods climbs 8%; extends four-day gaining streak](https://seekingalpha.com/news/4685409-flowers-foods-climbs-8-extends-four-day-gaining-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Corcept Therapeutics climbs 6% as five-day gains extend](https://seekingalpha.com/news/4685400-corcept-therapeutics-climbs-6-percent-as-five-day-gains-extend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Kohl's retreats 6% as retail peers also trade lower](https://seekingalpha.com/news/4685406-kohls-retreats-6-percent-as-retail-peers-also-trade-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [MARA Holdings retreats 7% as crypto-linked peers also decline](https://seekingalpha.com/news/4685405-mara-holdings-retreats-7-percent-as-crypto-linked-peers-also-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Fox Corporation adds 5%; rebounds from recent losses](https://seekingalpha.com/news/4685404-fox-corporation-adds-5-rebounds-from-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia's Huang tells staff, 'I let you down', vows tighter controls: report](https://seekingalpha.com/news/4685402-nvidias-huang-tells-staff-i-let-you-down-vows-tighter-controls-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bath & Body Works retreats 5%, dropping below its 52-week low](https://seekingalpha.com/news/4685401-bath-and-body-works-retreats-5-percent-dropping-below-its-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Christmas tree indicator points to cautious consumer spending](https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html)
-- [Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails](https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html)
 - [Jim Cramer's list of stocks to buy — and names to trim — right now](https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html)
-- [Jobless claims fall to lowest level since mid-May](https://www.marketwatch.com/story/jobless-claims-fall-to-lowest-level-since-mid-may-bda58e3b?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
