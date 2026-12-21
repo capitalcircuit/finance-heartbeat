@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:32 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:42 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.22% · NQ +0.52% · YM −0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.40%) to Taiwan TAIEX (+2.91%).
+U.S. equity futures: ES +0.22% · NQ +0.46% · YM −0.02%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.35%) to Taiwan TAIEX (+2.92%).
 
 **Asia**
-Japan Nikkei 225 +1.71%; Hong Kong Hang Seng +0.69%; China Shanghai Composite +0.20%; China Shenzhen Component +1.02%; South Korea KOSPI +2.81%; Taiwan TAIEX +2.91%; Australia ASX 200 +0.99%; India Sensex −0.40%.
+Japan Nikkei 225 +1.63%; Hong Kong Hang Seng +0.66%; China Shanghai Composite +0.19%; China Shenzhen Component +1.05%; South Korea KOSPI +2.85%; Taiwan TAIEX +2.92%; Australia ASX 200 +0.99%; India Sensex −0.35%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.84 (+0.04%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.14%); Oil (WTI) 81.24 (+0.68%); Gold 3,678.90 (+0.03%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.82 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.15%); Oil (WTI) 81.10 (+0.51%); Gold 3,673.60 (−0.12%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
-China: China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%
+China: CATL-backed flying car maker AutoFlight likely eyeing IPO after announcing restructuring
 Global: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue
 Europe: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 
 **Crypto**
-BTC $45,580 (−1.67% 24h, −19.4% 30d) · ETH $1,507 (−2.18% 24h, −3.9% 30d).
-Total mkt cap $1.70T (−5.95%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,594 (−1.64% 24h, −19.4% 30d) · ETH $1,508 (−2.24% 24h, −3.9% 30d).
+Total mkt cap $1.70T (−5.92%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.70T (−5.95%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.33 | +0.04% | +0.39% | +2.34% |
-| Gold | 3,679.90 | +0.05% | -0.26% | -0.15% |
-| Oil (WTI) | 81.19 | -0.07% | +4.73% | -2.43% |
-| Bitcoin | 45,580.00 | -1.67% | +2.97% | -22.54% |
+| Dollar Index | 106.31 | +0.02% | +0.37% | +2.32% |
+| Gold | 3,675.60 | -0.06% | -0.38% | -0.27% |
+| Oil (WTI) | 81.26 | +0.01% | +4.82% | -2.34% |
+| Bitcoin | 45,594.00 | -1.64% | +3.01% | -22.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,6 +48,7 @@ Total mkt cap $1.70T (−5.95%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
+| GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
@@ -127,8 +128,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [CrowdStrike, OneSpan lead overnight rally in cyber stocks on security fears](https://seekingalpha.com/news/4684888-crowdstrike-onespan-lead-overnight-rally-in-cyber-stocks-on-security-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [China keeps benchmark lending rates unchanged at record lows for 19th straight month](https://seekingalpha.com/news/4684887-china-keeps-benchmark-lending-rates-unchanged-at-record-lows-for-19th-straight-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Google loses second AI safety engineer this month as Neel Nanda resigns](https://seekingalpha.com/news/4684883-google-loses-second-ai-safety-engineer-this-month-as-neel-nanda-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nscale’s $45B data centre suffered partial collapse days before work halt, FT reports](https://seekingalpha.com/news/4684889-nscales-45b-data-centre-suffered-partial-collapse-days-before-work-halt-ft-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
