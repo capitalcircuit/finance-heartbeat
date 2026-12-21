@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:57 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 9:08 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.12% · NQ −0.17% · YM −0.11%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.31%) to Taiwan TAIEX (+1.56%).
+U.S. equity futures: ES −0.06% · NQ −0.06% · YM −0.08%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.26%) to Taiwan TAIEX (+1.98%).
 
 **Asia**
-Japan Nikkei 225 +0.94%; Hong Kong Hang Seng +0.97%; China Shanghai Composite +0.31%; China Shenzhen Component +0.87%; South Korea KOSPI +0.49%; Taiwan TAIEX +1.56%; Australia ASX 200 +0.73%.
+Japan Nikkei 225 +1.04%; Hong Kong Hang Seng +0.82%; China Shanghai Composite +0.26%; China Shenzhen Component +0.94%; South Korea KOSPI +0.80%; Taiwan TAIEX +1.98%; Australia ASX 200 +0.70%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.71 (−0.04%); Dollar-yuan (USD/CNY) 6.705 (+0.03%); Euro (EUR/USD) 1.069 (+0.17%); Oil (WTI) 81.38 (+0.86%); Gold 3,692.50 (+0.40%); 10-year Treasury yield 4.98%.
+Euro (EUR/USD) 1.069 (+0.16%); Oil (WTI) 81.30 (+0.76%); Gold 3,681.30 (+0.09%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: India plans drone manufacturing hub to reduce China reliance
 China: Hong Kong’s IPO boom is back. Can HKEX make it last?
-Global: OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding
+Global: Nvidia customer Megaspeed could face further action in Singapore
 Europe: Iran bans sale of GTA 6 over violence and nudity
 
 **Crypto**
-BTC $46,041 (−2.09% 24h, −21.8% 30d) · ETH $1,518 (−2.94% 24h, −6.0% 30d).
-Total mkt cap $1.71T (−6.33%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $46,008 (−1.70% 24h, −21.8% 30d) · ETH $1,516 (−2.70% 24h, −6.3% 30d).
+Total mkt cap $1.71T (−6.16%) · BTC dominance 54.2% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,9 +30,9 @@ Total mkt cap $1.71T (−6.33%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Dollar Index | 106.24 | -0.05% | +0.30% | +2.25% |
-| Gold | 3,688.40 | +0.29% | -0.03% | +0.08% |
-| Oil (WTI) | 81.32 | +0.09% | +4.90% | -2.27% |
-| Bitcoin | 46,041.00 | -2.09% | +4.00% | -21.76% |
+| Gold | 3,689.00 | +0.30% | -0.02% | +0.09% |
+| Oil (WTI) | 81.29 | +0.05% | +4.86% | -2.31% |
+| Bitcoin | 46,008.00 | -1.70% | +3.83% | -21.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -125,6 +125,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Nvidia customer Megaspeed could face further action in Singapore](https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
