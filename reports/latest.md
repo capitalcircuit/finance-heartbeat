@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:48 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:59 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.42% · NQ +0.75% · YM +0.05%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.58%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.41% · NQ +0.70% · YM +0.09%. In Asia, 7 of 8 indexes are higher, from India Sensex (+0.00%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.58%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex +0.00%.
 
 **Europe**
-Euro Stoxx 50 +0.56%; Germany DAX +0.78%; UK FTSE 100 −0.06%; France CAC 40 +0.57%.
+Euro Stoxx 50 +0.59%; Germany DAX +0.79%; UK FTSE 100 −0.04%; France CAC 40 +0.56%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.54 (−0.14%); Dollar-yuan (USD/CNY) 6.694 (−0.13%); Euro (EUR/USD) 1.07 (+0.24%); Oil (WTI) 80.69 (+0.00%); Gold 3,667.20 (−0.29%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.60 (−0.11%); Dollar-yuan (USD/CNY) 6.704 (+0.03%); Euro (EUR/USD) 1.07 (+0.22%); Oil (WTI) 80.47 (−0.27%); Gold 3,666.70 (−0.30%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -21,8 +21,8 @@ Global: Treasury yields hold steady as holiday-shortened week begins
 Europe: Controversial park homes fee could be scrapped
 
 **Crypto**
-BTC $45,380 (−2.42% 24h, −21.5% 30d) · ETH $1,498 (−3.40% 24h, −8.0% 30d).
-Total mkt cap $1.69T (−5.10%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,339 (−2.47% 24h, −21.5% 30d) · ETH $1,496 (−3.45% 24h, −8.0% 30d).
+Total mkt cap $1.69T (−5.18%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−5.10%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.78 | +2.24% | -27.75% | -50.46% |
+| VIX | 17.76 | +2.13% | -27.83% | -50.52% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.24 | -0.04% | +0.30% | +2.26% |
-| Gold | 3,664.80 | -0.36% | -0.67% | -0.56% |
-| Oil (WTI) | 80.67 | -0.71% | +4.06% | -3.05% |
-| Bitcoin | 45,380.00 | -2.42% | +3.05% | -24.57% |
+| Dollar Index | 106.23 | -0.06% | +0.29% | +2.24% |
+| Gold | 3,666.20 | -0.32% | -0.63% | -0.52% |
+| Oil (WTI) | 80.53 | -0.89% | +3.88% | -3.22% |
+| Bitcoin | 45,339.00 | -2.47% | +2.94% | -24.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,10 +130,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Treasury options see record surge as traders position for yield drop](https://seekingalpha.com/news/4684938-treasury-options-see-record-surge-as-traders-position-for-yield-drop?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Is Santa real? Goldman Sachs says market forces could drive a stock-market rally into the end of the year.](https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories)
+- [SPDR Portfolio Developed World ex-US ETF declares semi-annual distribution of $0.545263](https://seekingalpha.com/news/4684941-spdr-portfolio-developed-world-ex-us-etf-declares-semi-annual-distribution-of-0545263?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P MIDCAP 400 ETF Trust declares $2.3745 dividend](https://seekingalpha.com/news/4684940-spdr-sp-midcap-400-etf-trust-declares-23745-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P 500 ETF Trust declares $2.3365 dividend](https://seekingalpha.com/news/4684939-spdr-sp-500-etf-trust-declares-23365-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SPDR Dow Jones Industrial Average ETF declares $1.1385 dividend](https://seekingalpha.com/news/4684937-spdr-dow-jones-industrial-average-etf-declares-11385-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Biggest stock movers Monday: RCAT, GOOG, and more](https://seekingalpha.com/news/4684929-biggest-stock-movers-monday-rcat-goog-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [European markets open Christmas week marginally higher](https://seekingalpha.com/news/4684928-european-markets-open-christmas-week-marginally-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Copart expands credit capacity with $500M revolver increase and new $1.75B loan](https://seekingalpha.com/news/4684930-copart-expands-credit-capacity-with-500m-revolver-increase-and-new-1_75b-loan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
