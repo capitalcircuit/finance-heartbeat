@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:07 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:19 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.53% · NQ +0.43% · YM +0.41% · RTY +0.30%. Largest SPX constituent move pre-market: VST +5.43%.
+U.S. equity futures: ES +0.54% · NQ +0.41% · YM +0.38% · RTY +0.25%. Largest SPX constituent move pre-market: VST +5.53%.
 
 **Movers**
-Up: VST +5.43%; ORCL +4.04%; GOOGL +3.69%; GOOG +3.68%; NOW +2.46%; RMD +2.17%.
-Down: VRSN −2.02%; KLAC −1.85%; LRCX −1.69%; QCOM −1.62%; MCHP −1.55%; ROST −1.50%.
+Up: VST +5.53%; ORCL +4.41%; GOOGL +3.92%; GOOG +3.84%; NOW +2.63%; NVDA +2.25%.
+Down: VRSN −2.02%; LRCX −1.67%; MCHP −1.55%; ROST −1.50%.
 
 **Macro**
-Oil (WTI) 81.77 (+1.34%); Gold 3,644.00 (−0.92%); 10-year Treasury yield 5.01%; Dollar index 106.08 (−0.20%).
+Oil (WTI) 81.88 (+1.47%); Gold 3,639.40 (−1.05%); 10-year Treasury yield 5.02%; Dollar index 106.12 (−0.16%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.73%; Germany DAX +1.13%; UK FTSE 100 +0.28%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.80%; Germany DAX +1.19%; UK FTSE 100 +0.29%.
 
 **Crypto**
-BTC $45,285 (−2.76% 24h, −23.3% 30d) · ETH $1,493 (−3.18% 24h, −10.6% 30d).
-Total mkt cap $1.69T (−7.80%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,100 (−2.98% 24h, −23.3% 30d) · ETH $1,487 (−3.37% 24h, −10.6% 30d).
+Total mkt cap $1.67T (−8.28%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.69T (−7.80%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.45 | +0.35% | -29.09% | -51.38% |
-| 10Y Yield | 5.00 | +0.44% | +2.92% | -1.01% |
-| Dollar Index | 106.12 | -0.16% | +0.19% | +2.13% |
-| Gold | 3,642.60 | -0.96% | -1.27% | -1.16% |
-| Oil (WTI) | 81.72 | +0.58% | +5.42% | -1.79% |
-| Bitcoin | 45,285.00 | -2.76% | +2.76% | -24.78% |
+| VIX | 17.41 | +0.12% | -29.26% | -51.49% |
+| 10Y Yield | 5.01 | +0.64% | +3.13% | -0.81% |
+| Dollar Index | 106.10 | -0.17% | +0.17% | +2.12% |
+| Gold | 3,643.90 | -0.92% | -1.24% | -1.13% |
+| Oil (WTI) | 81.75 | +0.62% | +5.46% | -1.75% |
+| Bitcoin | 45,100.00 | -2.98% | +2.57% | -24.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,12 +53,8 @@ Total mkt cap $1.69T (−7.80%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (1 new, 8 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [TROX](https://www.sec.gov/Archives/edgar/data/1583731/000114036126048942/0001140361-26-048942-index.htm) | Srivisal John | SVP, Chief Financial Officer | $296.74K | 5.5 | +54.4% | 2026-12-18 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 17 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -131,16 +127,16 @@ Total mkt cap $1.69T (−7.80%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Flowers Foods amends existing credit facilities](https://seekingalpha.com/news/4685102-flowers-foods-amends-existing-credit-facilities?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OhmySwift prices $8M registered direct offering](https://seekingalpha.com/news/4685096-ohmyswift-prices-8m-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Thor Industries sets long-term incremental EBITDA goal of $350M](https://seekingalpha.com/news/4685056-thor-industries-sets-long-term-incremental-ebitda-goal-of-350m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Riverview Bancorp declares $0.02 dividend](https://seekingalpha.com/news/4685097-riverview-bancorp-declares-0_02-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Inside Wealth: How wealthy investors use stock-market volatility to save on taxes](https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html)
 - [Treasury yields rise as holiday-shortened week begins](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)
 - [Nova appoints Avi Cohen as chairman](https://seekingalpha.com/news/4685090-nova-appoints-avi-cohen-as-chairman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Figure Technology faps Pagaya to fill CFO role; reaffirms Q4 guidance](https://seekingalpha.com/news/4685082-figure-technology-faps-pagaya-to-fill-cfo-role-reaffirms-q4-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Figure Technology taps Pagaya to fill CFO role; reaffirms Q4 guidance](https://seekingalpha.com/news/4685082-figure-technology-taps-pagaya-to-fill-cfo-role-reaffirms-q4-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Duke signs jersey patch deal with AI startup Serval](https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html)
 - [SPDR S&P 500 ESG ETF declares quarterly distribution of $0.2351](https://seekingalpha.com/news/4685094-spdr-sp-500-esg-etf-declares-quarterly-distribution-of-02351?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR SSGA US Large Cap Low Volatility Index ETF declares quarterly distribution of $1.1616](https://seekingalpha.com/news/4685093-spdr-ssga-us-large-cap-low-volatility-index-etf-declares-quarterly-distribution-of-11616?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Castellan Targeted Income ETF declares $0.7727 dividend](https://seekingalpha.com/news/4685092-castellan-targeted-income-etf-declares-0_7727-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cognizant launches agentic finance offering for Oracle customers](https://seekingalpha.com/news/4685080-cognizant-launches-agentic-finance-offering-for-oracle-customers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Castellan Targeted Equity ETF declares $0.0522 dividend](https://seekingalpha.com/news/4685091-castellan-targeted-equity-etf-declares-0_0522-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI launches Voyager, bringing advanced models and capabilities to select companies](https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
