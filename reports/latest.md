@@ -1,15 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:18 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.35% · NQ +0.70% · YM +0.02%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.46%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.33% · NQ +0.68% · YM −0.05%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.49%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.89%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.46%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.49%.
+
+**Europe**
+Euro Stoxx 50 +0.44%; Germany DAX +0.78%; UK FTSE 100 −0.06%; France CAC 40 +0.34%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.65 (−0.08%); Dollar-yuan (USD/CNY) 6.709 (+0.10%); Euro (EUR/USD) 1.067 (+0.03%); Oil (WTI) 80.59 (−0.12%); Gold 3,663.10 (−0.40%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.65 (−0.08%); Dollar-yuan (USD/CNY) 6.709 (+0.09%); Euro (EUR/USD) 1.068 (+0.09%); Oil (WTI) 80.56 (−0.16%); Gold 3,663.70 (−0.39%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -18,8 +21,8 @@ Global: Treasury yields hold steady as holiday-shortened week begins
 Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,911 (−1.29% 24h, −20.7% 30d) · ETH $1,520 (−1.99% 24h, −7.0% 30d).
-Total mkt cap $1.71T (−4.09%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,678 (−1.84% 24h, −20.7% 30d) · ETH $1,509 (−2.54% 24h, −7.0% 30d).
+Total mkt cap $1.70T (−4.22%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +33,10 @@ Total mkt cap $1.71T (−4.09%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.35 | +0.06% | +0.41% | +2.36% |
-| Gold | 3,669.10 | -0.24% | -0.56% | -0.44% |
-| Oil (WTI) | 80.45 | -0.98% | +3.78% | -3.32% |
-| Bitcoin | 45,911.00 | -1.29% | +4.37% | -23.60% |
+| Dollar Index | 106.42 | +0.13% | +0.48% | +2.43% |
+| Gold | 3,662.20 | -0.43% | -0.74% | -0.63% |
+| Oil (WTI) | 80.59 | -0.81% | +3.96% | -3.15% |
+| Bitcoin | 45,678.00 | -1.84% | +3.56% | -24.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,7 +52,6 @@ Total mkt cap $1.71T (−4.09%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
 | GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
-| AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
