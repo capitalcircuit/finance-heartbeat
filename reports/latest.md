@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:09 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:22 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.59% · NQ +0.53% · YM +0.51% · RTY +0.44%. Largest SPX constituent move pre-market: VST +4.41%.
+U.S. equity futures: ES +0.55% · NQ +0.44% · YM +0.45% · RTY +0.34%. Largest SPX constituent move pre-market: VST +5.00%.
 
 **Movers**
-Up: VST +4.41%; GOOGL +3.56%; GOOG +3.48%; ORCL +3.39%; CNP +3.11%; OKTA +2.73%.
-Down: HII −2.61%; VRSN −2.02%; MCHP −1.57%.
+Up: VST +5.00%; GOOGL +3.33%; GOOG +3.32%; ORCL +3.21%; CNP +3.11%; OKTA +2.73%.
+Down: HII −2.61%; VRSN −2.02%; QCOM −1.69%; LRCX −1.59%; MCHP −1.55%.
 
 **Macro**
-Oil (WTI) 81.23 (+0.67%); Gold 3,661.10 (−0.46%); 10-year Treasury yield 4.98%; Dollar index 106.12 (−0.16%).
+Oil (WTI) 81.17 (+0.59%); Gold 3,658.60 (−0.52%); 10-year Treasury yield 4.98%; Dollar index 106.16 (−0.12%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.90%; Germany DAX +1.34%; UK FTSE 100 +0.35%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.86%; Germany DAX +1.26%; UK FTSE 100 +0.31%.
 
 **Crypto**
-BTC $45,092 (−3.33% 24h, −22.5% 30d) · ETH $1,488 (−4.62% 24h, −9.8% 30d).
-Total mkt cap $1.68T (−7.11%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,955 (−4.43% 24h, −22.5% 30d) · ETH $1,483 (−5.12% 24h, −9.8% 30d).
+Total mkt cap $1.68T (−7.09%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.68T (−7.11%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.38 | -0.06% | -29.38% | -51.57% |
+| VIX | 17.29 | -0.58% | -29.74% | -51.83% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.13 | -0.15% | +0.20% | +2.15% |
-| Gold | 3,653.40 | -0.67% | -0.98% | -0.87% |
-| Oil (WTI) | 81.36 | +0.14% | +4.95% | -2.22% |
-| Bitcoin | 45,092.00 | -3.33% | +2.50% | -24.97% |
+| Dollar Index | 106.14 | -0.15% | +0.20% | +2.15% |
+| Gold | 3,663.70 | -0.39% | -0.70% | -0.59% |
+| Oil (WTI) | 81.18 | -0.09% | +4.72% | -2.44% |
+| Bitcoin | 44,955.00 | -4.43% | +2.32% | -25.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +52,7 @@ Total mkt cap $1.68T (−7.11%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (1 new, 48 filings checked)
+## 🟢 Insider Buys (1 new, 51 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [VANI](https://www.sec.gov/Archives/edgar/data/1624919/000175392626002460/0001753926-26-002460-index.htm) | Williams Gregg | 10% Owner, Director | $33.55K | 0.0 | +0.1% | 2026-12-18 |
@@ -129,14 +129,14 @@ Total mkt cap $1.68T (−7.11%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Krispy Kreme completes sale of Canadian franchises](https://seekingalpha.com/news/4685031-krispy-kreme-completes-sale-of-canadian-franchises?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cars.com shares soar on report of $993M capital one bid](https://seekingalpha.com/news/4685024-carscom-shares-soar-on-report-of-993m-capital-one-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Autozi signs $55M investment MOUs with multiple investors](https://seekingalpha.com/news/4685037-autozi-signs-55m-investment-mous-with-multiple-investors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oportun refinances $135M in corporate debt, adds $50M revolving credit facility](https://seekingalpha.com/news/4685034-oportun-refinances-135m-in-corporate-debt-adds-50m-revolving-credit-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Expion Energy changes ticker symbol to “ENGY” from "XPON"](https://seekingalpha.com/news/4685048-expion-energy-changes-ticker-symbol-to-engy-from-xpon?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cambria Gold Mines names Nick Stoneberger chief operating officer](https://seekingalpha.com/news/4685035-cambria-gold-mines-names-nick-stoneberger-chief-operating-officer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [LifeMD, Inc. 8.875% CUM PFD A declares $0.5547 dividend](https://seekingalpha.com/news/4685050-lifemd-inc-8_875-percent-cum-pfd-a-declares-0_5547-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [United Bancorporation of Alabama declares $0.75 dividend](https://seekingalpha.com/news/4685049-united-bancorporation-of-alabama-declares-0_75-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tamboran Resources appoints Dale Kokoski as COO](https://seekingalpha.com/news/4685042-tamboran-resources-appoints-dale-kokoski-as-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Actinium Pharmaceuticals appoints interim CFO](https://seekingalpha.com/news/4685041-actinium-pharmaceuticals-appoints-interim-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SOLV Energy increased its revolving credit facility to $350M from $200M](https://seekingalpha.com/news/4685040-solv-energy-increases-revolving-credit-facility-to-350m-from-200m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [How wealthy investors use stock-market volatility to save on taxes](https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html)
-- [U.S. is said to press Belgium to approve additional Lockheed Martin F-35 purchase](https://seekingalpha.com/news/4685036-u-s-is-said-to-press-belgium-to-approve-additional-lockheed-martin-fminus-35-purchase?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trane Technologies to buy Baltimore Aircoil in $6.75B deal](https://seekingalpha.com/news/4685020-trane-technologies-to-buy-baltimore-aircoil-in-6_75b-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Dow Jones Global Real Estate ETF declares quarterly distribution of $0.4573](https://seekingalpha.com/news/4685033-spdr-dow-jones-global-real-estate-etf-declares-quarterly-distribution-of-04573?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
