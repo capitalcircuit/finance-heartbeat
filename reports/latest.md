@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:55 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:05 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.52% at 7,339.12 intraday; 313 of 503 constituents higher. Energy leads (+1.72%), Consumer Staples lags (−0.95%).
+SPX +0.44% at 7,333.78 intraday; 298 of 503 constituents higher. Communication Services leads (+1.58%), Consumer Staples lags (−0.97%).
 
 **Equities**
-Nasdaq Comp. +0.29% · INDU +0.37% · RTY +0.28%. Internals: A/D 313/190 · 55% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.28% vs. index +0.52%.
+Nasdaq Comp. +0.24% · INDU +0.30% · RTY +0.33%. Internals: A/D 298/205 · 55% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +0.22% vs. index +0.44%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+4 bp) · DXY 106.15 (−0.13%) · Gold 3,642.40 (−0.97%) · WTI 81.50 (+0.31%).
+UST 10Y 5.01% (+3 bp) · DXY 106.18 (−0.11%) · Gold 3,637.40 (−1.10%) · WTI 81.45 (+0.25%).
 
 **Volatility**
-VIX 17.17 (−0.22 pts); SPX 20-day realized 26.6%, implied discount of 9.4 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.09 (−0.30 pts); SPX 20-day realized 26.6%, implied discount of 9.5 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +6.49%; GM +5.21% (with other consumer discretionary stocks); FOXA +4.98% (with other communication services stocks); FOX +4.89% (with other communication services stocks).
-Laggards: HAS −6.67% (with other consumer discretionary stocks); KLAC −5.07% (with other chipmakers); AMAT −4.91% (with other chipmakers); LRCX −4.82% (with other chipmakers).
+Leaders: VST +6.40% (with other utilities stocks); GM +5.23% (with other consumer discretionary stocks); FOXA +5.09% (with other communication services stocks); FOX +5.07% (with other communication services stocks).
+Laggards: HAS −6.55% (with other consumer discretionary stocks); KLAC −5.19% (with other chipmakers); AMAT −5.05% (with other chipmakers); LRCX −5.00% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,847 (−4.33% 24h, −25.2% 30d) · ETH $1,476 (−4.85% 24h, −12.0% 30d).
-Total mkt cap $1.70T (−4.50%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,716 (−4.51% 24h, −25.3% 30d) · ETH $1,473 (−5.04% 24h, −12.2% 30d).
+Total mkt cap $1.69T (−4.95%) · BTC dominance 52.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,339.12 | +0.52% | +5.08% | +2.28% |
-| Nasdaq | 24,961.12 | +0.29% | +7.09% | +4.53% |
-| Dow | 49,755.88 | +0.37% | +2.59% | +1.34% |
-| Russell 2000 | 2,694.81 | +0.28% | +2.83% | +1.50% |
-| VIX | 17.17 | -1.27% | -30.23% | -52.16% |
-| 10Y Yield | 5.02 | +0.74% | +3.23% | -0.71% |
-| Dollar Index | 106.15 | -0.13% | +0.22% | +2.17% |
-| Gold | 3,642.40 | -0.97% | -1.28% | -1.17% |
-| Oil (WTI) | 81.50 | +0.31% | +5.13% | -2.06% |
-| Bitcoin | 44,847.00 | -4.33% | +1.92% | -25.39% |
+| S&P 500 | 7,333.78 | +0.44% | +5.00% | +2.20% |
+| Nasdaq | 24,946.81 | +0.24% | +7.03% | +4.47% |
+| Dow | 49,723.33 | +0.30% | +2.52% | +1.28% |
+| Russell 2000 | 2,695.95 | +0.33% | +2.88% | +1.54% |
+| VIX | 17.09 | -1.73% | -30.56% | -52.38% |
+| 10Y Yield | 5.01 | +0.68% | +3.17% | -0.77% |
+| Dollar Index | 106.18 | -0.11% | +0.24% | +2.19% |
+| Gold | 3,637.40 | -1.10% | -1.41% | -1.31% |
+| Oil (WTI) | 81.45 | +0.25% | +5.07% | -2.12% |
+| Bitcoin | 44,716.00 | -4.51% | +1.68% | -25.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 289.77 | +2.58% | +8.70% | +6.28% |
-| PLTR | 208.57 | +2.11% | +18.58% | +35.72% |
-| MSFT | 459.89 | +1.71% | +7.40% | -7.71% |
-| META | 724.14 | +1.64% | +9.86% | +21.46% |
-| AMZN | 268.32 | +1.49% | +5.94% | +4.25% |
-| AVGO | 395.78 | +1.21% | +13.69% | +14.17% |
-| XOM | 155.92 | +1.04% | +3.10% | -1.89% |
-| AAPL | 341.23 | +1.03% | +2.57% | -2.28% |
-| JPM | 305.87 | +0.54% | +4.01% | -4.48% |
-| NVDA | 141.55 | +0.23% | +14.50% | -3.03% |
-| BRK-B | 576.83 | +0.11% | +2.75% | +0.84% |
-| TSLA | 393.51 | +0.05% | +8.53% | +5.10% |
+| GOOGL | 289.49 | +2.48% | +8.59% | +6.17% |
+| PLTR | 208.35 | +2.00% | +18.46% | +35.58% |
+| MSFT | 459.81 | +1.69% | +7.38% | -7.73% |
+| META | 723.62 | +1.57% | +9.78% | +21.37% |
+| AMZN | 268.44 | +1.54% | +5.99% | +4.30% |
+| XOM | 155.96 | +1.07% | +3.13% | -1.87% |
+| AVGO | 395.20 | +1.06% | +13.53% | +14.01% |
+| AAPL | 341.12 | +1.00% | +2.54% | -2.32% |
+| JPM | 305.45 | +0.40% | +3.86% | -4.61% |
+| TSLA | 393.60 | +0.07% | +8.56% | +5.13% |
+| NVDA | 141.13 | -0.06% | +14.17% | -3.32% |
+| BRK-B | 576.39 | +0.04% | +2.67% | +0.76% |
 
-**Top gainers:** ASTS +17.12% · AGLT +12.90% · ONDS +11.00% · U +9.69% · HAWK +9.46% · HSAI +8.97% · PS +8.99% · RIVN +8.55%
-**Top losers:** VKTX -27.39% · COCO -10.93% · MBX -9.59% · ALAB -9.06% · ELF -7.75% · IQMX -7.54% · ANT -6.97% · MAAS -7.17%
-**Most active:** ANT -6.96% · NVDA +0.23% · SNDK -0.76% · SPCX -1.38% · ONDS +11.00% · IREN -1.98% · INTC -0.87% · ASTS +17.12%
+**Top gainers:** ASTS +16.51% · AGLT +13.19% · ONDS +10.90% · HAWK +9.58% · U +9.45% · HSAI +9.22% · RIVN +9.03% · RBLX +8.62%
+**Top losers:** VKTX -27.50% · COCO -10.57% · MBX -10.15% · ALAB -9.36% · ELF -8.20% · IQMX -7.51% · ANT -7.03% · JMKE -6.83%
+**Most active:** ANT -7.03% · NVDA -0.05% · SNDK -0.99% · SPCX -1.27% · ONDS +10.90% · IREN -2.01% · INTC -1.16% · STLA +5.57%
 
-## 🟢 Insider Buys (0 new, 31 filings checked)
+## 🟢 Insider Buys (0 new, 27 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -134,51 +134,19 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
-## 🏛️ New Congress Trades
-| Member | Ticker | Type | Amount | Traded | Owner |
-|---|---|---|---|---|---|
-| John James (MI10) | [ANT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf) | BUY | $1,001 - $15,000 | 2026-11-19 | Self |
-| Dan Newhouse (WA04) | [ACN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [AEIS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [AMD](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [ALB](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [AEE](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [AXP](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [AAPL](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [AMAT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [ADSK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [BKR](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [BKNG](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [AVGO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [CAT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [CEG](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [DHR](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [DECK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [DELL](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [ETN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [EVRG](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [GEV](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [MPC](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [NKE](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [NVDA](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [PANW](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [QCOM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Spouse |
-| Dan Newhouse (WA04) | [VRT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | BUY | $1,001 - $15,000 | 2026-12-11 | Self |
-| Dan Newhouse (WA04) | [VMRK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Self |
-
 ## 📰 Headlines
+- [How wealthy investors use stock market volatility to save on taxes](https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html)
+- [Flowers Foods climbs 8%; extends four-day gaining streak](https://seekingalpha.com/news/4685409-flowers-foods-climbs-8-extends-four-day-gaining-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corcept Therapeutics climbs 6% as five-day gains extend](https://seekingalpha.com/news/4685400-corcept-therapeutics-climbs-6-percent-as-five-day-gains-extend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kohl's retreats 6% as retail peers also trade lower](https://seekingalpha.com/news/4685406-kohls-retreats-6-percent-as-retail-peers-also-trade-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MARA Holdings retreats 7% as crypto-linked peers also decline](https://seekingalpha.com/news/4685405-mara-holdings-retreats-7-percent-as-crypto-linked-peers-also-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fox Corporation adds 5%; rebounds from recent losses](https://seekingalpha.com/news/4685404-fox-corporation-adds-5-rebounds-from-recent-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia's Huang tells staff, 'I let you down', vows tighter controls: report](https://seekingalpha.com/news/4685402-nvidias-huang-tells-staff-i-let-you-down-vows-tighter-controls-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Bath & Body Works retreats 5%, dropping below its 52-week low](https://seekingalpha.com/news/4685401-bath-and-body-works-retreats-5-percent-dropping-below-its-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Christmas tree indicator points to cautious consumer spending](https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html)
-- [SPX Technologies adds 5% as recent gains continue](https://seekingalpha.com/news/4685385-spx-technologies-adds-5-percent-as-recent-gains-continue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘The path is now clear for a robust rally into 2027,’ says Morgan Stanley's Mike Wilson](https://seekingalpha.com/news/4685403-the-path-is-now-clear-for-a-robust-rally-into-2027-says-morgan-stanleys-mike-wilson?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Avis Budget Group adds 5% amid broader market rise](https://seekingalpha.com/news/4685388-avis-budget-group-adds-5-amid-broader-market-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails](https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html)
-- [Novanta climbs 7% as shares extend five-day gains](https://seekingalpha.com/news/4685394-novanta-climbs-7-percent-as-shares-extend-five-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says](https://seekingalpha.com/news/4685371-saaspocalypse-returns-as-ai-spending-threatens-software-budgets-piper-sandler-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [e.l.f. Beauty retreats 8% amid broader consumer staples pullback](https://seekingalpha.com/news/4685387-e-l-f-beauty-retreats-8-percent-amid-broader-consumer-staples-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles](https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html)
+- [Jim Cramer's list of stocks to buy — and names to trim — right now](https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html)
 - [Jobless claims fall to lowest level since mid-May](https://www.marketwatch.com/story/jobless-claims-fall-to-lowest-level-since-mid-may-bda58e3b?mod=mw_rss_marketpulse)
-- [Alibaba stock climbs on report of vendor service fee increase](https://www.marketwatch.com/story/alibaba-stock-climbs-on-report-of-vendor-service-fee-increase-db9d1854?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
