@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 11:57 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:07 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.46% · YM −0.13%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.57%) to Taiwan TAIEX (+2.76%).
+U.S. equity futures: ES +0.15% · NQ +0.48% · YM −0.17%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.47%) to Taiwan TAIEX (+2.91%).
 
 **Asia**
-Japan Nikkei 225 +1.62%; Hong Kong Hang Seng +0.88%; China Shanghai Composite +0.35%; China Shenzhen Component +1.30%; South Korea KOSPI +1.79%; Taiwan TAIEX +2.76%; Australia ASX 200 +0.95%; India Sensex −0.57%.
+Japan Nikkei 225 +1.87%; Hong Kong Hang Seng +0.87%; China Shanghai Composite +0.35%; China Shenzhen Component +1.42%; South Korea KOSPI +2.24%; Taiwan TAIEX +2.91%; Australia ASX 200 +0.93%; India Sensex −0.47%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.81 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 81.34 (+0.81%); Gold 3,686.10 (+0.22%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.81 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.13%); Oil (WTI) 81.24 (+0.68%); Gold 3,682.80 (+0.13%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
 China: China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%
-Global: Nvidia customer Megaspeed could face further action in Singapore
+Global: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue
 Europe: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 
 **Crypto**
-BTC $45,604 (−1.72% 24h, −22.2% 30d) · ETH $1,507 (−2.44% 24h, −7.0% 30d).
-Total mkt cap $1.70T (−5.92%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,622 (−1.54% 24h, −19.4% 30d) · ETH $1,507 (−2.34% 24h, −3.9% 30d).
+Total mkt cap $1.70T (−5.80%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.70T (−5.92%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.30 | +0.01% | +0.36% | +2.31% |
-| Gold | 3,685.50 | +0.21% | -0.11% | +0.00% |
-| Oil (WTI) | 81.35 | +0.12% | +4.94% | -2.24% |
-| Bitcoin | 45,604.00 | -1.72% | +2.99% | -22.52% |
+| Dollar Index | 106.34 | +0.05% | +0.40% | +2.35% |
+| Gold | 3,683.10 | +0.14% | -0.18% | -0.07% |
+| Oil (WTI) | 81.34 | +0.11% | +4.93% | -2.25% |
+| Bitcoin | 45,622.00 | -1.54% | +3.11% | -22.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,6 +126,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
