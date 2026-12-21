@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:04 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:17 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.44% · NQ +0.61% · YM +0.21% · RTY +0.25%. Largest SPX constituent move pre-market: VST +5.67%.
+U.S. equity futures: ES +0.41% · NQ +0.54% · YM +0.20% · RTY +0.23%. Largest SPX constituent move pre-market: VST +6.29%.
 
 **Movers**
-Up: VST +5.67%; ORCL +4.31%; GOOGL +3.89%; GOOG +3.82%; FLEX +3.56%; OKTA +3.22%.
-Down: HII −2.61%.
+Up: VST +6.29%; ORCL +4.43%; GOOGL +3.88%; GOOG +3.84%; FLEX +3.56%; OKTA +3.22%.
+Down: HII −2.61%; VRSN −2.02%.
 
 **Macro**
-Oil (WTI) 80.82 (+0.16%); Gold 3,662.50 (−0.42%); 10-year Treasury yield 4.98%; Dollar index 106.12 (−0.16%).
+Oil (WTI) 80.75 (+0.07%); Gold 3,663.90 (−0.38%); 10-year Treasury yield 4.98%; Dollar index 106.13 (−0.15%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.68%; Germany DAX +0.93%; UK FTSE 100 +0.14%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.80%; Germany DAX +1.06%; UK FTSE 100 +0.20%.
 
 **Crypto**
-BTC $45,083 (−2.79% 24h, −22.1% 30d) · ETH $1,491 (−3.58% 24h, −8.8% 30d).
-Total mkt cap $1.68T (−5.24%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,088 (−2.83% 24h, −22.1% 30d) · ETH $1,488 (−3.85% 24h, −8.8% 30d).
+Total mkt cap $1.68T (−5.25%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -28,10 +28,10 @@ Total mkt cap $1.68T (−5.24%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.70 | +1.78% | -28.08% | -50.68% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.11 | -0.17% | +0.18% | +2.13% |
-| Gold | 3,661.10 | -0.46% | -0.77% | -0.66% |
-| Oil (WTI) | 80.90 | -0.43% | +4.36% | -2.78% |
-| Bitcoin | 45,083.00 | -2.79% | +2.34% | -25.08% |
+| Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
+| Gold | 3,663.40 | -0.39% | -0.71% | -0.60% |
+| Oil (WTI) | 80.73 | -0.64% | +4.14% | -2.98% |
+| Bitcoin | 45,088.00 | -2.83% | +2.50% | -24.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,10 +53,11 @@ Total mkt cap $1.68T (−5.24%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (1 new, 21 filings checked)
+## 🟢 Insider Buys (2 new, 27 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [XTIA](https://www.sec.gov/Archives/edgar/data/1840143/000121390026131091/0001213900-26-131091-index.htm) | Evans Allan Thomas | Director | $99.00K | 3.5 | +50.0% | 2026-12-18 |
+| [YSG](https://www.sec.gov/Archives/edgar/data/1819580/000119312526503770/0001193125-26-503770-index.htm) | Yang Donghao | Chief Financial Officer, Director | $175.88K | 3.2 | +1.6% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -130,13 +131,15 @@ Total mkt cap $1.68T (−5.24%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF declares $2.28698 dividend](https://seekingalpha.com/news/4684956-invesco-optimum-yield-diversified-commodity-strategy-no-k-1-etf-declares-228698-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco MSCI Global Timber ETF declares $0.67879 dividend](https://seekingalpha.com/news/4684957-invesco-msci-global-timber-etf-declares-067879-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco International Growth Focus ETF declares 0.24077 dividend](https://seekingalpha.com/news/4684959-invesco-international-growth-focus-etf-declares-024077-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Managed Futures Strategy ETF declares 9.12844 dividend](https://seekingalpha.com/news/4684958-invesco-managed-futures-strategy-etf-declares-912844-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Electric Vhcl Mtls Cmd Str No K-1 ET declares 0.55355 dividend](https://seekingalpha.com/news/4684960-invesco-electric-vhcl-mtls-cmd-str-no-k-1-et-declares-055355-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco DB USD Bullish ETF declares 0.71324 dividend](https://seekingalpha.com/news/4684961-invesco-db-usd-bullish-etf-declares-071324-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic shares fall as stock joins Nasdaq-100 index](https://seekingalpha.com/news/4684949-anthropic-shares-fall-as-stock-joins-nasdaq-100-index?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Bloomberg Analyst Rating Improvers ETF declares $1.1612 dividend](https://seekingalpha.com/news/4684967-invesco-bloomberg-analyst-rating-improvers-etf-declares-1_1612-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Agriculture Commodity Strategy No K-1 ETF declares $1.1094 dividend](https://seekingalpha.com/news/4684966-invesco-agriculture-commodity-strategy-no-kminus-1-etf-declares-1_1094-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco DB US Dollar Index Bearish Fund declares $0.6786 dividend](https://seekingalpha.com/news/4684976-invesco-db-us-dollar-index-bearish-fund-declares-0_6786-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AM Markets: Nadella flags AI risks, Paul sells bitcoin, and more](https://seekingalpha.com/news/4684962-am-markets-nadella-flags-ai-risks-paul-sells-bitcoin-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns](https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories)
+- [Invesco Top QQQ ETF declares $1.293 dividend](https://seekingalpha.com/news/4684953-invesco-top-qqq-etf-declares-1293-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.](https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories)
+- [DuPont to acquire Nelipak Healthcare Packaging for $1.63B from Kohlberg](https://seekingalpha.com/news/4684964-dupont-to-acquire-nelipak-healthcare-packaging-for-163b-from-kohlberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco S&P Spin-Off ETF declares $0.0811 dividend](https://seekingalpha.com/news/4684954-invesco-sp-spin-off-etf-declares-00811-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html)
 
 ---
