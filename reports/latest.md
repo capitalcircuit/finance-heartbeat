@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:17 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:29 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.41% · NQ +0.54% · YM +0.20% · RTY +0.23%. Largest SPX constituent move pre-market: VST +6.29%.
+U.S. equity futures: ES +0.44% · NQ +0.58% · YM +0.21% · RTY +0.23%. Largest SPX constituent move pre-market: VST +6.29%.
 
 **Movers**
-Up: VST +6.29%; ORCL +4.43%; GOOGL +3.88%; GOOG +3.84%; FLEX +3.56%; OKTA +3.22%.
-Down: HII −2.61%; VRSN −2.02%.
+Up: VST +6.29%; ORCL +4.10%; GOOGL +3.90%; GOOG +3.85%; FLEX +3.56%; OKTA +2.96%.
+Down: HII −2.61%; VRSN −2.02%; SBUX −1.80%.
 
 **Macro**
-Oil (WTI) 80.75 (+0.07%); Gold 3,663.90 (−0.38%); 10-year Treasury yield 4.98%; Dollar index 106.13 (−0.15%).
+Oil (WTI) 80.90 (+0.26%); Gold 3,662.90 (−0.41%); 10-year Treasury yield 4.98%; Dollar index 106.11 (−0.17%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.80%; Germany DAX +1.06%; UK FTSE 100 +0.20%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.71%; Germany DAX +1.01%; UK FTSE 100 +0.16%.
 
 **Crypto**
-BTC $45,088 (−2.83% 24h, −22.1% 30d) · ETH $1,488 (−3.85% 24h, −8.8% 30d).
-Total mkt cap $1.68T (−5.25%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,104 (−2.95% 24h, −22.1% 30d) · ETH $1,494 (−3.59% 24h, −8.8% 30d).
+Total mkt cap $1.69T (−5.06%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,18 +26,17 @@ Total mkt cap $1.68T (−5.25%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.70 | +1.78% | -28.08% | -50.68% |
+| VIX | 17.75 | +2.07% | -27.87% | -50.54% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
-| Gold | 3,663.40 | -0.39% | -0.71% | -0.60% |
-| Oil (WTI) | 80.73 | -0.64% | +4.14% | -2.98% |
-| Bitcoin | 45,088.00 | -2.83% | +2.50% | -24.97% |
+| Dollar Index | 106.14 | -0.14% | +0.20% | +2.15% |
+| Gold | 3,662.50 | -0.42% | -0.73% | -0.62% |
+| Oil (WTI) | 80.76 | -0.60% | +4.18% | -2.94% |
+| Bitcoin | 45,104.00 | -2.95% | +2.51% | -24.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
-| TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
@@ -53,10 +52,9 @@ Total mkt cap $1.68T (−5.25%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (2 new, 27 filings checked)
+## 🟢 Insider Buys (1 new, 9 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [XTIA](https://www.sec.gov/Archives/edgar/data/1840143/000121390026131091/0001213900-26-131091-index.htm) | Evans Allan Thomas | Director | $99.00K | 3.5 | +50.0% | 2026-12-18 |
 | [YSG](https://www.sec.gov/Archives/edgar/data/1819580/000119312526503770/0001193125-26-503770-index.htm) | Yang Donghao | Chief Financial Officer, Director | $175.88K | 3.2 | +1.6% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -131,16 +129,16 @@ Total mkt cap $1.68T (−5.25%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Invesco Bloomberg Analyst Rating Improvers ETF declares $1.1612 dividend](https://seekingalpha.com/news/4684967-invesco-bloomberg-analyst-rating-improvers-etf-declares-1_1612-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Agriculture Commodity Strategy No K-1 ETF declares $1.1094 dividend](https://seekingalpha.com/news/4684966-invesco-agriculture-commodity-strategy-no-kminus-1-etf-declares-1_1094-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco DB US Dollar Index Bearish Fund declares $0.6786 dividend](https://seekingalpha.com/news/4684976-invesco-db-us-dollar-index-bearish-fund-declares-0_6786-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AM Markets: Nadella flags AI risks, Paul sells bitcoin, and more](https://seekingalpha.com/news/4684962-am-markets-nadella-flags-ai-risks-paul-sells-bitcoin-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hyperscale Data announces expiration of exchange offer](https://seekingalpha.com/news/4684963-hyperscale-data-announces-expiration-of-exchange-offer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns](https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories)
-- [Invesco Top QQQ ETF declares $1.293 dividend](https://seekingalpha.com/news/4684953-invesco-top-qqq-etf-declares-1293-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Zacks Mid-Cap ETF declares $1.88385 dividend](https://seekingalpha.com/news/4684952-invesco-zacks-mid-cap-etf-declares-188385-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Granite Construction secures $13.4M Army Corps contract modification for Sacramento Bypass Weir project](https://seekingalpha.com/news/4684934-granite-construction-secures-134m-army-corps-contract-modification-for-sacramento-bypass-weir-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco DB Precious Metals Fund ETF declares $3.1314 dividend](https://seekingalpha.com/news/4684975-invesco-db-precious-metals-fund-etf-declares-3_1314-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco China Technology ETF declares $0.0032 dividend](https://seekingalpha.com/news/4684969-invesco-china-technology-etf-declares-0_0032-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco DB Agriculture Fund ETF declares $0.816 dividend](https://seekingalpha.com/news/4684970-invesco-db-agriculture-fund-etf-declares-0_816-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco DB Base Metals Fund ETF declares $0.7798 dividend](https://seekingalpha.com/news/4684971-invesco-db-base-metals-fund-etf-declares-0_7798-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.](https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories)
-- [DuPont to acquire Nelipak Healthcare Packaging for $1.63B from Kohlberg](https://seekingalpha.com/news/4684964-dupont-to-acquire-nelipak-healthcare-packaging-for-163b-from-kohlberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P Spin-Off ETF declares $0.0811 dividend](https://seekingalpha.com/news/4684954-invesco-sp-spin-off-etf-declares-00811-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html)
+- [U.S. stock futures and bond yields drop on reports Putin has updated nuclear doctrine](https://www.marketwatch.com/story/u-s-stock-futures-and-bond-yields-drop-on-reports-putin-has-updated-nuclear-doctrine-4b9792c4?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
