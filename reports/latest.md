@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:16 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:28 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.58% at 7,343.83 intraday; 303 of 503 constituents higher. Energy leads (+1.55%), Consumer Staples lags (−0.85%).
+SPX +0.56% at 7,342.17 intraday; 303 of 503 constituents higher. Communication Services leads (+1.48%), Consumer Staples lags (−0.96%).
 
 **Equities**
-Nasdaq Comp. +0.42% · INDU +0.45% · RTY +0.34%. Internals: A/D 303/200 · 54% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.30% vs. index +0.58%.
+Nasdaq Comp. +0.36% · INDU +0.43% · RTY +0.27%. Internals: A/D 303/200 · 55% above 200-day MA · 10 within 1% of 52-week high · avg. constituent +0.28% vs. index +0.56%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.17 (−0.11%) · Gold 3,632.30 (−1.24%) · WTI 81.51 (+0.32%).
+UST 10Y 5.01% (+3 bp) · DXY 106.19 (−0.09%) · Gold 3,630.70 (−1.28%) · WTI 81.61 (+0.44%).
 
 **Volatility**
-VIX 17.04 (−0.35 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 16.86 (−0.53 pts); SPX 20-day realized 26.6%, implied discount of 9.7 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: CSGP +6.93%; GM +6.60% (with other consumer discretionary stocks); VST +6.59%; FOXA +5.18% (with other communication services stocks).
-Laggards: HAS −7.04% (with other consumer discretionary stocks); KLAC −5.22% (with other chipmakers); AMAT −5.01% (with other chipmakers); LRCX −4.70% (with other chipmakers).
+Leaders: CSGP +8.08%; GM +6.96% (earnings or outlook news); VST +6.55%; FOX +5.28% (with other communication services stocks).
+Laggards: HAS −7.24% (with other consumer discretionary stocks); KLAC −5.18% (with other chipmakers); AMAT −5.00% (with other chipmakers); CHTR −4.83% (giving back part of a +31% month).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,769 (−4.55% 24h, −25.4% 30d) · ETH $1,476 (−5.05% 24h, −12.0% 30d).
-Total mkt cap $1.70T (−4.98%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,696 (−4.51% 24h, −25.4% 30d) · ETH $1,472 (−5.13% 24h, −12.0% 30d).
+Total mkt cap $1.70T (−5.04%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,343.83 | +0.58% | +5.14% | +2.34% |
-| Nasdaq | 24,992.30 | +0.42% | +7.22% | +4.66% |
-| Dow | 49,797.17 | +0.45% | +2.68% | +1.43% |
-| Russell 2000 | 2,696.25 | +0.34% | +2.89% | +1.55% |
-| VIX | 17.04 | -2.01% | -30.76% | -52.52% |
+| S&P 500 | 7,342.17 | +0.56% | +5.12% | +2.32% |
+| Nasdaq | 24,977.62 | +0.36% | +7.16% | +4.60% |
+| Dow | 49,788.71 | +0.43% | +2.66% | +1.41% |
+| Russell 2000 | 2,694.46 | +0.27% | +2.82% | +1.48% |
+| VIX | 16.86 | -3.05% | -31.49% | -53.02% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.17 | -0.11% | +0.24% | +2.19% |
-| Gold | 3,632.30 | -1.24% | -1.55% | -1.44% |
-| Oil (WTI) | 81.51 | +0.32% | +5.15% | -2.04% |
-| Bitcoin | 44,769.00 | -4.55% | +1.66% | -25.58% |
+| Dollar Index | 106.19 | -0.09% | +0.26% | +2.21% |
+| Gold | 3,630.70 | -1.28% | -1.60% | -1.49% |
+| Oil (WTI) | 81.61 | +0.44% | +5.28% | -1.92% |
+| Bitcoin | 44,696.00 | -4.51% | +1.27% | -25.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 289.89 | +2.62% | +8.74% | +6.32% |
-| PLTR | 208.41 | +2.03% | +18.49% | +35.61% |
-| AMZN | 269.33 | +1.87% | +6.34% | +4.65% |
-| MSFT | 459.86 | +1.71% | +7.40% | -7.71% |
-| META | 723.46 | +1.54% | +9.76% | +21.34% |
-| XOM | 156.06 | +1.13% | +3.19% | -1.81% |
-| AAPL | 341.54 | +1.12% | +2.67% | -2.20% |
-| AVGO | 394.85 | +0.97% | +13.42% | +13.90% |
-| JPM | 305.73 | +0.49% | +3.96% | -4.53% |
-| TSLA | 395.05 | +0.44% | +8.96% | +5.51% |
-| BRK-B | 576.93 | +0.13% | +2.77% | +0.85% |
-| NVDA | 141.05 | -0.12% | +14.10% | -3.38% |
+| GOOGL | 289.75 | +2.57% | +8.69% | +6.27% |
+| PLTR | 208.64 | +2.14% | +18.62% | +35.76% |
+| AMZN | 269.27 | +1.85% | +6.32% | +4.63% |
+| MSFT | 459.35 | +1.59% | +7.28% | -7.82% |
+| META | 722.65 | +1.43% | +9.64% | +21.21% |
+| XOM | 156.15 | +1.19% | +3.25% | -1.75% |
+| AAPL | 341.61 | +1.14% | +2.69% | -2.18% |
+| AVGO | 394.90 | +0.98% | +13.44% | +13.92% |
+| JPM | 305.92 | +0.56% | +4.02% | -4.47% |
+| TSLA | 394.65 | +0.34% | +8.85% | +5.41% |
+| BRK-B | 577.11 | +0.16% | +2.80% | +0.89% |
+| NVDA | 141.16 | -0.04% | +14.19% | -3.30% |
 
-**Top gainers:** ASTS +16.47% · AGLT +16.60% · LYNX +14.13% · HAWK +12.35% · ONDS +11.95% · SDGR +10.01% · XE +9.73% · RBLX +9.55%
-**Top losers:** VKTX -26.97% · COCO -12.35% · ALAB -8.96% · MBX -8.56% · MAAS -8.70% · ELF -8.50% · JMKE -7.28% · SEZL -6.88%
-**Most active:** ANT -4.70% · NVDA -0.12% · SNDK -1.21% · SPCX -0.97% · ONDS +11.95% · IREN -2.54% · INTC -1.25% · STLA +7.42%
+**Top gainers:** AGLT +18.09% · ASTS +16.41% · HAWK +13.28% · ONDS +11.65% · SDGR +10.48% · RBLX +10.02% · XE +9.87% · HSAI +9.60%
+**Top losers:** VKTX -26.73% · COCO -12.05% · ALAB -9.03% · MBX -9.14% · ELF -8.58% · CELH -7.39% · JMKE -7.21% · BBWI -7.19%
+**Most active:** ANT -5.65% · NVDA -0.04% · SNDK -1.41% · SPCX -1.17% · ONDS +11.65% · IREN -2.68% · INTC -1.39% · F +4.85%
 
-## 🟢 Insider Buys (0 new, 26 filings checked)
+## 🟢 Insider Buys (0 new, 50 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -135,15 +135,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Invesco Short Term Treasury ETF declares monthly distribution of $0.4710](https://seekingalpha.com/news/4685445-invesco-short-term-treasury-etf-declares-monthly-distribution-of-04710?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Senior Loan ETF declares monthly distribution of $0.1199](https://seekingalpha.com/news/4685444-invesco-senior-loan-etf-declares-monthly-distribution-of-01199?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P SmallCap High Dividend Low Volatility ETF declares monthly distribution of $0.0615](https://seekingalpha.com/news/4685443-invesco-sp-smallcap-high-dividend-low-volatility-etf-declares-monthly-distribution-of-00615?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 Low Volatility ETF declares monthly distribution of $0.1618](https://seekingalpha.com/news/4685442-invesco-sp-500-low-volatility-etf-declares-monthly-distribution-of-01618?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 High Dividend Low Volatility ETF declares monthly distribution of $0.1823](https://seekingalpha.com/news/4685441-invesco-sp-500-high-dividend-low-volatility-etf-declares-monthly-distribution-of-01823?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 High Dividend Growers ETF declares monthly distribution of $0.0986](https://seekingalpha.com/news/4685440-invesco-sp-500-high-dividend-growers-etf-declares-monthly-distribution-of-00986?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 Equal Weight Income Advantage ETF declares monthly distribution of $0.4059](https://seekingalpha.com/news/4685438-invesco-sp-500-equal-weight-income-advantage-etf-declares-monthly-distribution-of-04059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Variable Rate Preferred ETF declares monthly distribution of $0.1195](https://seekingalpha.com/news/4685453-invesco-variable-rate-preferred-etf-declares-monthly-distribution-of-01195?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Variable Rate Investment Grade ETF declares monthly distribution of $0.1184](https://seekingalpha.com/news/4685452-invesco-variable-rate-investment-grade-etf-declares-monthly-distribution-of-01184?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Ultra Short Duration ETF9 declares monthly distribution of $0.1798](https://seekingalpha.com/news/4685451-invesco-ultra-short-duration-etf9-declares-monthly-distribution-of-01798?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Total Return Bond ETF8 declares monthly distribution of $0.2334](https://seekingalpha.com/news/4685450-invesco-total-return-bond-etf8-declares-monthly-distribution-of-02334?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [American Express CEO sued over alleged racist, antisemitic, sexist comments - report](https://seekingalpha.com/news/4685430-american-express-ceo-sued-over-alleged-racist-antisemitic-sexist-comments---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Taxable Municipal Bond ETF declares monthly distribution of $0.1011](https://seekingalpha.com/news/4685448-invesco-taxable-municipal-bond-etf-declares-monthly-distribution-of-01011?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco SteelPath MLP & Energy Infrastructure ETF declares monthly distribution of $0.1000](https://seekingalpha.com/news/4685447-invesco-steelpath-mlp-energy-infrastructure-etf-declares-monthly-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [The market looks to make it four in a row — plus, Amazon lets an outside AI agent in](https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html)
-- [I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?](https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories)
 - [Shares of this medical device maker are cheap while earnings are improving. How to trade it](https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html)
 
 ---
