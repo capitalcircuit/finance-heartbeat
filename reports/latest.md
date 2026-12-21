@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:42 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:52 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.33% · NQ +0.56% · YM +0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.54%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.36% · NQ +0.63% · YM +0.12%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.49%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.54%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.49%.
 
 **Europe**
-Euro Stoxx 50 +0.40%; Germany DAX +0.70%; UK FTSE 100 −0.15%; France CAC 40 +0.40%.
+Euro Stoxx 50 +0.62%; Germany DAX +0.91%; UK FTSE 100 +0.09%; France CAC 40 +0.62%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.52 (−0.16%); Dollar-yuan (USD/CNY) 6.708 (+0.08%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 80.48 (−0.26%); Gold 3,658.60 (−0.52%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.51 (−0.17%); Dollar-yuan (USD/CNY) 6.706 (+0.06%); Euro (EUR/USD) 1.069 (+0.18%); Oil (WTI) 80.41 (−0.35%); Gold 3,660.80 (−0.46%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
 China: Genscript shares surge 13% in Hong Kong as AI drug discovery fuels reports of expansion
 Global: Treasury yields hold steady as holiday-shortened week begins
-Europe: Hundreds given free meals at Christmas event
+Europe: Controversial park homes fee could be scrapped
 
 **Crypto**
-BTC $45,593 (−2.08% 24h, −20.7% 30d) · ETH $1,505 (−2.94% 24h, −7.0% 30d).
-Total mkt cap $1.70T (−4.76%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,544 (−2.11% 24h, −20.7% 30d) · ETH $1,500 (−3.26% 24h, −7.0% 30d).
+Total mkt cap $1.70T (−4.67%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,13 +30,12 @@ Total mkt cap $1.70T (−4.76%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
-| Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.81 | +2.42% | -27.63% | -50.38% |
+| VIX | 17.75 | +2.07% | -27.87% | -50.54% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.37 | +0.08% | +0.43% | +2.38% |
-| Gold | 3,660.50 | -0.47% | -0.79% | -0.68% |
-| Oil (WTI) | 80.41 | -1.03% | +3.73% | -3.36% |
-| Bitcoin | 45,593.00 | -2.08% | +3.68% | -24.11% |
+| Dollar Index | 106.35 | +0.06% | +0.41% | +2.36% |
+| Gold | 3,659.60 | -0.50% | -0.81% | -0.70% |
+| Oil (WTI) | 80.44 | -1.00% | +3.77% | -3.33% |
+| Bitcoin | 45,544.00 | -2.11% | +3.42% | -24.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,8 +130,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Sibanye-Stillwater to sell two gold assets to DRDGOLD for $46M](https://seekingalpha.com/news/4684895-sibanye-stillwater-to-sell-two-gold-assets-to-drdgold-for-46m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nanobiotix triggers $21M second tranche under HealthCare Royalty agreement; extends runway into 2029](https://seekingalpha.com/news/4684925-nanobiotix-triggers-21m-second-tranche-under-healthcare-royalty-agreement-extends-runway-into?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Berkshire boosts stake in Delta Air Lines to 10.6%](https://seekingalpha.com/news/4684900-berkshire-boosts-stake-in-delta-air-lines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control](https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
