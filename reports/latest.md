@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:59 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:09 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.50% · NQ +0.39% · YM +0.42% · RTY +0.35%. Largest SPX constituent move pre-market: VST +4.18%.
+U.S. equity futures: ES +0.59% · NQ +0.53% · YM +0.51% · RTY +0.44%. Largest SPX constituent move pre-market: VST +4.41%.
 
 **Movers**
-Up: VST +4.18%; GOOGL +3.61%; ORCL +3.60%; GOOG +3.57%; OKTA +2.73%; MET +2.62%.
+Up: VST +4.41%; GOOGL +3.56%; GOOG +3.48%; ORCL +3.39%; CNP +3.11%; OKTA +2.73%.
 Down: HII −2.61%; VRSN −2.02%; MCHP −1.57%.
 
 **Macro**
-Oil (WTI) 81.28 (+0.73%); Gold 3,652.00 (−0.70%); 10-year Treasury yield 4.98%; Dollar index 106.16 (−0.12%).
+Oil (WTI) 81.23 (+0.67%); Gold 3,661.10 (−0.46%); 10-year Treasury yield 4.98%; Dollar index 106.12 (−0.16%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.87%; Germany DAX +1.31%; UK FTSE 100 +0.38%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.90%; Germany DAX +1.34%; UK FTSE 100 +0.35%.
 
 **Crypto**
-BTC $45,042 (−3.07% 24h, −22.0% 30d) · ETH $1,488 (−4.23% 24h, −8.7% 30d).
-Total mkt cap $1.68T (−5.54%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,092 (−3.33% 24h, −22.5% 30d) · ETH $1,488 (−4.62% 24h, −9.8% 30d).
+Total mkt cap $1.68T (−7.11%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,19 +26,18 @@ Total mkt cap $1.68T (−5.54%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.36 | -0.17% | -29.46% | -51.63% |
+| VIX | 17.38 | -0.06% | -29.38% | -51.57% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.15 | -0.13% | +0.22% | +2.17% |
+| Dollar Index | 106.13 | -0.15% | +0.20% | +2.15% |
 | Gold | 3,653.40 | -0.67% | -0.98% | -0.87% |
-| Oil (WTI) | 81.16 | -0.11% | +4.70% | -2.46% |
-| Bitcoin | 45,042.00 | -3.07% | +2.36% | -25.07% |
+| Oil (WTI) | 81.36 | +0.14% | +4.95% | -2.22% |
+| Bitcoin | 45,092.00 | -3.33% | +2.50% | -24.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
-| MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
@@ -53,8 +52,12 @@ Total mkt cap $1.68T (−5.54%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (0 new, 23 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 48 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [VANI](https://www.sec.gov/Archives/edgar/data/1624919/000175392626002460/0001753926-26-002460-index.htm) | Williams Gregg | 10% Owner, Director | $33.55K | 0.0 | +0.1% | 2026-12-18 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -126,14 +129,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Krispy Kreme completes sale of Canadian franchises](https://seekingalpha.com/news/4685031-krispy-kreme-completes-sale-of-canadian-franchises?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cars.com shares soar on report of $993M capital one bid](https://seekingalpha.com/news/4685024-carscom-shares-soar-on-report-of-993m-capital-one-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Autozi signs $55M investment MOUs with multiple investors](https://seekingalpha.com/news/4685037-autozi-signs-55m-investment-mous-with-multiple-investors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oportun refinances $135M in corporate debt, adds $50M revolving credit facility](https://seekingalpha.com/news/4685034-oportun-refinances-135m-in-corporate-debt-adds-50m-revolving-credit-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [How wealthy investors use stock-market volatility to save on taxes](https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html)
+- [U.S. is said to press Belgium to approve additional Lockheed Martin F-35 purchase](https://seekingalpha.com/news/4685036-u-s-is-said-to-press-belgium-to-approve-additional-lockheed-martin-fminus-35-purchase?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Trane Technologies to buy Baltimore Aircoil in $6.75B deal](https://seekingalpha.com/news/4685020-trane-technologies-to-buy-baltimore-aircoil-in-6_75b-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SPDR Dow Jones Global Real Estate ETF declares quarterly distribution of $0.4573](https://seekingalpha.com/news/4685033-spdr-dow-jones-global-real-estate-etf-declares-quarterly-distribution-of-04573?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Euro STOXX 50 ETF declares quarterly distribution of $0.2983](https://seekingalpha.com/news/4685032-spdr-euro-stoxx-50-etf-declares-quarterly-distribution-of-02983?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FIS appoints Corpay's Peter Walker CFO; Steve Greene appointed as successor at Corpay](https://seekingalpha.com/news/4685013-fis-appoints-corpays-peter-walker-cfo-steve-greene-appointed-as-successor-at-corpay?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dynacor declares CAD 0.0133 dividend](https://seekingalpha.com/news/4685030-dynacor-declares-cad-0_0133-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ennis declares $0.2625 dividend](https://seekingalpha.com/news/4685029-ennis-declares-0_2625-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Franklin BSP Realty Trust Pfd Ser E declares $0.4688 dividend](https://seekingalpha.com/news/4685028-franklin-bsp-realty-trust-pfd-ser-e-declares-0_4688-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nobel economics prize awarded to three who studied wealth of nations](https://www.marketwatch.com/story/nobel-economics-prize-awarded-to-three-who-studied-wealth-of-nations-b1a391ba?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
