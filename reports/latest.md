@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:28 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.24% · NQ +0.48% · YM +0.01%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.47%) to South Korea KOSPI (+3.00%).
+U.S. equity futures: ES +0.27% · NQ +0.53% · YM +0.00%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.47%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.48%; Hong Kong Hang Seng +0.73%; China Shanghai Composite +0.07%; China Shenzhen Component +0.93%; South Korea KOSPI +3.00%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.47%.
+Japan Nikkei 225 +1.51%; Hong Kong Hang Seng +0.82%; China Shanghai Composite +0.14%; China Shenzhen Component +1.01%; South Korea KOSPI +2.76%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.47%.
 
 **Macro**
-Euro (EUR/USD) 1.069 (+0.14%); Oil (WTI) 80.88 (+0.24%); Gold 3,673.60 (−0.12%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.89 (+0.07%); Dollar-yuan (USD/CNY) 6.704 (+0.03%); Euro (EUR/USD) 1.068 (+0.13%); Oil (WTI) 80.75 (+0.07%); Gold 3,674.30 (−0.10%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -18,8 +18,8 @@ Global: Investors are betting on a bond bounce in 2027. Here's why
 Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,692 (−1.91% 24h, −18.7% 30d) · ETH $1,511 (−2.43% 24h, −3.0% 30d).
-Total mkt cap $1.70T (−5.91%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,909 (−1.54% 24h, −18.7% 30d) · ETH $1,520 (−2.02% 24h, −3.0% 30d).
+Total mkt cap $1.71T (−5.67%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.70T (−5.91%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.33 | +0.04% | +0.39% | +2.34% |
-| Gold | 3,671.80 | -0.17% | -0.48% | -0.37% |
-| Oil (WTI) | 80.89 | -0.44% | +4.35% | -2.79% |
-| Bitcoin | 45,692.00 | -1.91% | +3.46% | -22.16% |
+| Dollar Index | 106.32 | +0.03% | +0.38% | +2.33% |
+| Gold | 3,676.40 | -0.04% | -0.36% | -0.25% |
+| Oil (WTI) | 80.81 | -0.54% | +4.24% | -2.88% |
+| Bitcoin | 45,909.00 | -1.54% | +3.72% | -21.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,11 +128,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Tiger Woods-backed sports venture reportedly raises funds at $1.2B value](https://seekingalpha.com/news/4684890-tiger-woods-backed-sports-venture-reportedly-raises-funds-at-12b-value?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears](https://seekingalpha.com/news/4684893-youtuber-turned-boxer-jake-paul-sells-bitcoin-at-82k-amid-crypto-crash-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Perion Network reaffirms $11.70/share Affle 3IL merger after competing proposal withdrawn](https://seekingalpha.com/news/4684885-perion-network-reaffirms-1170share-affle-3il-merger-after-competing-proposal-withdrawn?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Apimeds secures up to $50M financing facility from Monolith](https://seekingalpha.com/news/4684892-apimeds-secures-up-to-50m-financing-facility-from-monolith?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Investors are betting on a bond bounce in 2027. Here's why](https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html)
-- [Bumble secures $300M private credit loan to fund take-private deal](https://seekingalpha.com/news/4684891-bumble-secures-300m-private-credit-loan-to-fund-take-private-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Annual defense bill fails for first time in over six decades](https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
