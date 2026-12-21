@@ -1,59 +1,66 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:19 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.54% · NQ +0.41% · YM +0.38% · RTY +0.25%. Largest SPX constituent move pre-market: VST +5.53%.
+SPX +0.85% at 7,363.06 intraday; 299 of 503 constituents higher. Communication Services leads (+0.89%), Utilities lags (−0.04%).
 
-**Movers**
-Up: VST +5.53%; ORCL +4.41%; GOOGL +3.92%; GOOG +3.84%; NOW +2.63%; NVDA +2.25%.
-Down: VRSN −2.02%; LRCX −1.67%; MCHP −1.55%; ROST −1.50%.
+**Equities**
+Nasdaq Comp. +1.01% · INDU +0.50% · RTY +0.72%. Internals: A/D 299/204 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.29% vs. index +0.85% (narrow leadership).
 
-**Macro**
-Oil (WTI) 81.88 (+1.47%); Gold 3,639.40 (−1.05%); 10-year Treasury yield 5.02%; Dollar index 106.12 (−0.16%).
+**Rates, FX, commodities**
+UST 10Y 5.02% (+4 bp) · DXY 106.12 (−0.16%) · Gold 3,641.30 (−1.00%).
 
-**Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.80%; Germany DAX +1.19%; UK FTSE 100 +0.29%.
+**Volatility**
+VIX 17.36 (−0.03 pts); SPX 20-day realized 26.6%, implied discount of 9.2 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 95 (overbought).
 
-**Crypto**
-BTC $45,100 (−2.98% 24h, −23.3% 30d) · ETH $1,487 (−3.37% 24h, −10.6% 30d).
-Total mkt cap $1.67T (−8.28%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+**Single names**
+Leaders: VST +4.95%; GOOGL +4.63% (with other communication services stocks); GOOG +4.55% (with other communication services stocks); MRNA +3.42%.
+Laggards: SNDK −2.66%; LRCX −2.09%; STX −1.94%; KLAC −1.93%.
+
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
+Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
+
+**Digital assets**
+BTC $44,992 (−2.79% 24h, −23.3% 30d) · ETH $1,482 (−3.08% 24h, −10.6% 30d).
+Total mkt cap $1.68T (−7.93%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
-| Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
-| Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
+| S&P 500 | 7,363.06 | +0.85% | +5.42% | +2.61% |
+| Nasdaq | 25,140.78 | +1.01% | +7.86% | +5.28% |
+| Dow | 49,820.33 | +0.50% | +2.72% | +1.47% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.41 | +0.12% | -29.26% | -51.49% |
-| 10Y Yield | 5.01 | +0.64% | +3.13% | -0.81% |
-| Dollar Index | 106.10 | -0.17% | +0.17% | +2.12% |
-| Gold | 3,643.90 | -0.92% | -1.24% | -1.13% |
-| Oil (WTI) | 81.75 | +0.62% | +5.46% | -1.75% |
-| Bitcoin | 45,100.00 | -2.98% | +2.57% | -24.92% |
+| VIX | 17.36 | -0.17% | -29.46% | -51.63% |
+| 10Y Yield | 5.02 | +0.90% | +3.40% | -0.55% |
+| Dollar Index | 106.12 | -0.16% | +0.19% | +2.13% |
+| Gold | 3,641.30 | -1.00% | -1.31% | -1.20% |
+| Bitcoin | 44,992.00 | -2.79% | +2.05% | -25.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
-| TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
-| MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
-| XOM | 154.31 | +2.78% | +1.16% | -3.90% |
-| AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
-| NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
-| AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
-| BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
-| META | 712.46 | +1.23% | +3.65% | +15.59% |
-| JPM | 304.23 | +1.11% | +0.44% | -6.13% |
-| GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
-| AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
+| GOOGL | 295.83 | +4.72% | +10.97% | +8.50% |
+| META | 732.64 | +2.83% | +11.15% | +22.88% |
+| NVDA | 145.06 | +2.72% | +17.34% | -0.63% |
+| MSFT | 463.60 | +2.53% | +8.27% | -6.96% |
+| TSLA | 401.85 | +2.17% | +10.84% | +7.33% |
+| AVGO | 399.32 | +2.11% | +14.71% | +15.19% |
+| AMZN | 268.84 | +1.69% | +6.14% | +4.46% |
+| PLTR | 207.45 | +1.56% | +17.94% | +34.99% |
+| AAPL | 338.68 | +0.27% | +1.81% | -3.02% |
+| BRK-B | 575.30 | -0.15% | +2.48% | +0.57% |
+| XOM | 154.17 | -0.09% | +1.94% | -3.00% |
+| JPM | 304.48 | +0.08% | +3.53% | -4.92% |
 
-**Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
-**Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
-**Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
+**Top gainers:** ASTS +21.88% · ONDS +13.48% · XE +16.93% · KRMN +9.83% · XPEV +8.93% · OKLO +7.99% · TWST +9.57% · PS +6.62%
+**Top losers:** VKTX -19.75% · LKNCY -5.86% · IQMX -6.08% · TECK -4.87% · ALAB -4.66% · NAVN -3.97% · COCO -4.63% · ANT -5.04%
+**Most active:** T +0.30% · BB +3.30% · SOFI +1.26% · NIO +5.64% · GOOG +4.68% · SMCI +1.89% · PCG -0.28% · LUMN +2.65%
 
-## 🟢 Insider Buys (0 new, 17 filings checked)
+## 🟢 Insider Buys (0 new, 24 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -127,16 +134,17 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Flowers Foods amends existing credit facilities](https://seekingalpha.com/news/4685102-flowers-foods-amends-existing-credit-facilities?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OhmySwift prices $8M registered direct offering](https://seekingalpha.com/news/4685096-ohmyswift-prices-8m-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Thor Industries sets long-term incremental EBITDA goal of $350M](https://seekingalpha.com/news/4685056-thor-industries-sets-long-term-incremental-ebitda-goal-of-350m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Riverview Bancorp declares $0.02 dividend](https://seekingalpha.com/news/4685097-riverview-bancorp-declares-0_02-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Inside Wealth: How wealthy investors use stock-market volatility to save on taxes](https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html)
-- [Treasury yields rise as holiday-shortened week begins](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)
-- [Nova appoints Avi Cohen as chairman](https://seekingalpha.com/news/4685090-nova-appoints-avi-cohen-as-chairman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Figure Technology taps Pagaya to fill CFO role; reaffirms Q4 guidance](https://seekingalpha.com/news/4685082-figure-technology-taps-pagaya-to-fill-cfo-role-reaffirms-q4-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Viking Therapeutics plunges after Abbvie inks obesity pact with Raynovent](https://seekingalpha.com/news/4685089-viking-therapeutics-plunges-after-abbvie-inks-obesity-pact-with-raynovent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco BulletShares 2027 High Yield Corporate Bond ETF declares monthly distribution of $0.1150](https://seekingalpha.com/news/4685114-invesco-bulletshares-2027-high-yield-corporate-bond-etf-declares-monthly-distribution-of-01150?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco BulletShares 2027 Corporate Bond ETF declares monthly distribution of $0.0788](https://seekingalpha.com/news/4685112-invesco-bulletshares-2027-corporate-bond-etf-declares-monthly-distribution-of-00788?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Colony Bankcorp sets new 1.5M share buyback plan](https://seekingalpha.com/news/4685110-colony-bankcorp-sets-new-15m-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco AAA CLO Floating Rate Note ETF declares monthly distribution of $0.2387](https://seekingalpha.com/news/4685111-invesco-aaa-clo-floating-rate-note-etf-declares-monthly-distribution-of-02387?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pacific Biosciences names Ana Schrank as CFO](https://seekingalpha.com/news/4685055-pacific-biosciences-names-ana-schrank-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [OpenAI, Anthropic explore restricted access to unreleased AI models: report](https://seekingalpha.com/news/4685101-openai-anthropic-explore-restricted-access-to-unreleased-ai-models-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Duke signs jersey patch deal with AI startup Serval](https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html)
-- [SPDR S&P 500 ESG ETF declares quarterly distribution of $0.2351](https://seekingalpha.com/news/4685094-spdr-sp-500-esg-etf-declares-quarterly-distribution-of-02351?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Semiconductor chips are the new oil. Here's why](https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html)
+- [Nvidia surge: What investors should do with the stock and the AI trade now](https://www.cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html)
+- [The biggest money-making energy trade looks over. What to buy instead](https://www.cnbc.com/2026/11/23/refinery-stocks-crack-spreads.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
