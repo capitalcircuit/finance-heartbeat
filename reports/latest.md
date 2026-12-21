@@ -1,37 +1,39 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:59 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:12 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.28% · NQ +0.54% · YM +0.01%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.56%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.32% · NQ +0.60% · YM +0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.51%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.90%; China Shanghai Composite +0.16%; China Shenzhen Component +0.99%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.56%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.89%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.51%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.85 (+0.05%); Dollar-yuan (USD/CNY) 6.706 (+0.05%); Euro (EUR/USD) 1.068 (+0.07%); Oil (WTI) 80.68 (−0.01%); Gold 3,671.00 (−0.19%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.85 (+0.04%); Dollar-yuan (USD/CNY) 6.706 (+0.06%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 80.50 (−0.24%); Gold 3,668.00 (−0.27%); 10-year Treasury yield 4.98%.
 
 **Headlines**
+Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
 China: China vows all-out support for stocks amid calls to refine ‘national team’ interventions
 Global: Investors are betting on a bond bounce in 2027. Here's why
 Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,878 (−1.30% 24h, −18.7% 30d) · ETH $1,519 (−1.76% 24h, −3.0% 30d).
-Total mkt cap $1.70T (−5.67%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,819 (−1.32% 24h, −17.7% 30d) · ETH $1,518 (−1.63% 24h, −2.6% 30d).
+Total mkt cap $1.71T (−4.07%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
+| Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.32 | +0.03% | +0.38% | +2.33% |
-| Gold | 3,670.60 | -0.20% | -0.51% | -0.40% |
-| Oil (WTI) | 80.80 | -0.55% | +4.23% | -2.90% |
-| Bitcoin | 45,878.00 | -1.30% | +3.61% | -22.05% |
+| Dollar Index | 106.31 | +0.02% | +0.37% | +2.32% |
+| Gold | 3,672.00 | -0.16% | -0.48% | -0.37% |
+| Oil (WTI) | 80.39 | -1.06% | +3.70% | -3.39% |
+| Bitcoin | 45,819.00 | -1.32% | +4.08% | -23.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -126,6 +128,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Novartis trial for autoimmune blood disorder treatment fails to meet primary goal](https://seekingalpha.com/news/4684897-novartis-trial-for-autoimmune-blood-disorder-treatment-fails-to-meet-primary-goal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Red Cat's €205M Steyr Motors acquisition clears key shareholder hurdle](https://seekingalpha.com/news/4684896-red-cats-205m-steyr-motors-acquisition-clears-key-shareholder-hurdle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Asia markets rise on Wall Street momentum; China keeps LPRs unchanged](https://seekingalpha.com/news/4684886-asia-markets-rise-on-wall-street-momentum-china-keeps-lprs-unchanged?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
