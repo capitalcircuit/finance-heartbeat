@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 10:28 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 10:38 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.53% at 7,339.75 intraday; 261 of 503 constituents higher. Communication Services leads (+1.16%), Consumer Staples lags (−1.39%).
+SPX +0.62% at 7,346.58 intraday; 258 of 503 constituents higher. Communication Services leads (+1.28%), Consumer Staples lags (−1.50%).
 
 **Equities**
-INDU +0.38% · RTY −0.10%. Internals: A/D 261/242 · 53% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.04% vs. index +0.53%.
+Nasdaq Comp. +0.49% · INDU +0.36% · RTY −0.04%. Internals: A/D 258/245 · 54% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.09% vs. index +0.62% (narrow leadership).
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+4 bp) · DXY 106.15 (−0.13%) · Gold 3,639.70 (−1.04%) · WTI 81.92 (+0.82%).
+UST 10Y 5.02% (+4 bp) · DXY 106.16 (−0.12%) · Gold 3,635.40 (−1.16%) · WTI 81.90 (+0.80%).
 
 **Volatility**
-VIX 17.56 (+0.17 pts); SPX 20-day realized 26.6%, implied discount of 9.0 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.34 (−0.05 pts); SPX 20-day realized 26.6%, implied discount of 9.3 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +5.93%; TWLO +5.02%; GOOGL +4.55% (with other communication services stocks); GOOG +4.54% (with other communication services stocks).
-Laggards: KLAC −5.09% (with other chipmakers); TGT −4.71% (with other consumer staples stocks); AMAT −4.56% (with other chipmakers); BBY −4.56% (with other consumer discretionary stocks).
+Leaders: VST +6.75% (with other utilities stocks); RDDT +5.09% (with other communication services stocks); GOOG +4.69% (with other communication services stocks); GOOGL +4.67% (deal news).
+Laggards: KLAC −4.81% (with other chipmakers); HAS −4.79% (with other consumer discretionary stocks); TGT −4.52% (with other consumer staples stocks); LEN −4.22%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,41 +24,42 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,107 (−2.56% 24h, −25.7% 30d) · ETH $1,479 (−3.27% 24h, −13.2% 30d).
-Total mkt cap $1.70T (−3.32%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,039 (−2.78% 24h, −25.7% 30d) · ETH $1,477 (−3.47% 24h, −13.2% 30d).
+Total mkt cap $1.70T (−3.49%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,339.75 | +0.53% | +5.09% | +2.28% |
-| Dow | 49,764.02 | +0.38% | +2.61% | +1.36% |
-| Russell 2000 | 2,684.49 | -0.10% | +2.44% | +1.11% |
-| VIX | 17.56 | +0.98% | -28.65% | -51.07% |
+| S&P 500 | 7,346.58 | +0.62% | +5.18% | +2.38% |
+| Nasdaq | 25,009.52 | +0.49% | +7.30% | +4.73% |
+| Dow | 49,751.72 | +0.36% | +2.58% | +1.33% |
+| Russell 2000 | 2,686.19 | -0.04% | +2.50% | +1.17% |
+| VIX | 17.34 | -0.29% | -29.54% | -51.69% |
 | 10Y Yield | 5.02 | +0.90% | +3.40% | -0.55% |
-| Dollar Index | 106.15 | -0.13% | +0.22% | +2.17% |
-| Gold | 3,639.70 | -1.04% | -1.35% | -1.24% |
-| Oil (WTI) | 81.92 | +0.82% | +5.68% | -1.55% |
-| Bitcoin | 45,107.00 | -2.56% | +2.40% | -25.04% |
+| Dollar Index | 106.16 | -0.12% | +0.23% | +2.18% |
+| Gold | 3,635.40 | -1.16% | -1.47% | -1.36% |
+| Oil (WTI) | 81.90 | +0.80% | +5.65% | -1.57% |
+| Bitcoin | 45,039.00 | -2.78% | +2.30% | -25.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 295.37 | +4.56% | +10.80% | +8.33% |
-| META | 733.69 | +2.98% | +11.31% | +23.06% |
-| MSFT | 464.70 | +2.78% | +8.53% | -6.74% |
-| AMZN | 268.52 | +1.57% | +6.02% | +4.33% |
-| NVDA | 143.09 | +1.32% | +15.75% | -1.98% |
-| TSLA | 397.76 | +1.13% | +9.71% | +6.24% |
-| XOM | 155.74 | +0.93% | +2.98% | -2.01% |
-| AAPL | 340.88 | +0.92% | +2.47% | -2.39% |
-| PLTR | 205.97 | +0.84% | +17.10% | +34.03% |
-| JPM | 305.02 | +0.26% | +3.72% | -4.75% |
-| AVGO | 391.69 | +0.16% | +12.52% | +12.99% |
-| BRK-B | 576.81 | +0.11% | +2.75% | +0.83% |
+| GOOGL | 295.75 | +4.69% | +10.94% | +8.47% |
+| MSFT | 464.94 | +2.83% | +8.58% | -6.69% |
+| META | 731.83 | +2.72% | +11.03% | +22.74% |
+| NVDA | 143.99 | +1.96% | +16.47% | -1.37% |
+| AMZN | 267.98 | +1.36% | +5.80% | +4.12% |
+| AAPL | 341.03 | +0.97% | +2.51% | -2.34% |
+| TSLA | 396.94 | +0.92% | +9.48% | +6.02% |
+| PLTR | 205.71 | +0.71% | +16.95% | +33.85% |
+| XOM | 155.28 | +0.63% | +2.67% | -2.30% |
+| AVGO | 393.25 | +0.56% | +12.96% | +13.44% |
+| JPM | 305.24 | +0.33% | +3.79% | -4.68% |
+| BRK-B | 576.14 | -0.01% | +2.63% | +0.72% |
 
-**Top gainers:** ASTS +22.08% · AGLT +9.34% · ONDS +9.29% · PRAX +8.11% · HSAI +8.51% · XPEV +8.29% · RBLX +7.46% · KRMN +7.23%
-**Top losers:** VKTX -23.21% · ANT -11.14% · COCO -10.71% · MAAS -7.66% · FIVE -7.68% · BOOT -7.80% · ALAB -7.37% · IQMX -6.39%
-**Most active:** NVDA +1.32% · ANT -11.14% · SNDK -3.82% · SPCX -1.24% · IREN -3.00% · ONDS +9.29% · ASTS +22.08% · INTC -2.98%
+**Top gainers:** ASTS +23.12% · PRAX +11.13% · ONDS +10.26% · AGLT +9.83% · HSAI +8.80% · XPEV +8.61% · RBLX +7.82% · TEM +7.49%
+**Top losers:** VKTX -22.80% · ANT -10.74% · COCO -11.30% · MAAS -9.47% · BOOT -8.18% · FIVE -7.50% · ALAB -7.03% · IQMX -6.78%
+**Most active:** NVDA +1.96% · ANT -10.74% · SNDK -3.83% · SPCX -1.21% · IREN -2.22% · ONDS +10.26% · ASTS +23.12% · INTC -2.36%
 
 ## 🟢 Insider Buys (0 new, 35 filings checked)
 _No new open-market insider buys above threshold._
@@ -134,16 +135,16 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Invesco S&P International Developed Low Volatility ETF declares quarterly distribution of $0.1180](https://seekingalpha.com/news/4685221-invesco-sp-international-developed-low-volatility-etf-declares-quarterly-distribution-of-01180?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtrackers USD High Yield BB-B ex Financials ETF declares $0.388 dividend](https://seekingalpha.com/news/4685219-xtrackers-usd-high-yield-bb-b-ex-financials-etf-declares-0_388-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xtrackers US 0-1 Year Treasury ETF declares $0.1102 dividend](https://seekingalpha.com/news/4685218-xtrackers-us-0minus-1-year-treasury-etf-declares-0_1102-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco S&P Emerging Markets Momentum ETF declares quarterly distribution of $0.0947](https://seekingalpha.com/news/4685217-invesco-sp-emerging-markets-momentum-etf-declares-quarterly-distribution-of-00947?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Five Below sheds 8% amid weakness across retail peers](https://seekingalpha.com/news/4685187-five-below-sheds-8-percent-amid-weakness-across-retail-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift](https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories)
+- [Invesco S&P Emerging Markets Low Volatility ETF declares quarterly distribution of $0.1465](https://seekingalpha.com/news/4685214-invesco-sp-emerging-markets-low-volatility-etf-declares-quarterly-distribution-of-01465?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [US Carrier joint venture taps AST SpaceMobile for direct-to-device service](https://seekingalpha.com/news/4685100-us-carrier-joint-venture-taps-ast-spacemobile-for-direct-to-device-service?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Is it fair to ask a family member for a loan right before Christmas?](https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories)
-- [11 consumer staples stocks stand out for dividend growth as 2026 ends](https://seekingalpha.com/news/4685172-11-consumer-staples-stocks-stand-out-for-dividend-growth-as-2026-ends?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [LightPath Technologies gets $9.8M infrared camera order for border surveillance](https://seekingalpha.com/news/4685181-lightpath-technologies-gets-98m-infrared-camera-order-for-border-surveillance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P 600 Small Cap Growth ETF declares quarterly distribution of $0.4247](https://seekingalpha.com/news/4685189-spdr-sp-600-small-cap-growth-etf-declares-quarterly-distribution-of-04247?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Biggest stock movers Monday: ASTS, VKTX, RCAT, GOOG, and more](https://seekingalpha.com/news/4684929-biggest-stock-movers-monday-rcat-goog-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Dow Jones REIT ETF declares quarterly distribution of $1.2782](https://seekingalpha.com/news/4685183-spdr-dow-jones-reit-etf-declares-quarterly-distribution-of-12782?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [KNOT Offshore Partners surges after $12.50/unit buyout proposal](https://seekingalpha.com/news/4685133-knot-offshore-partners-surges-after-12_50-unit-buyout-proposal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P 400 Mid Cap Value ETF declares quarterly distribution of $0.4693](https://seekingalpha.com/news/4685182-spdr-sp-400-mid-cap-value-etf-declares-quarterly-distribution-of-04693?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trader who made $300 million timing March low makes new bullish S&P 500 bet](https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html)
-- [Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.](https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories)
+- [Comeback quandary: Why this market bounce may have trouble keeping momentum](https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
