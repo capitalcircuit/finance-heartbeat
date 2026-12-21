@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:36 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 8:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.14% · NQ −0.28% · YM −0.08%. In Asia, 6 of 7 indexes are higher, from China Shenzhen Component (−0.84%) to Taiwan TAIEX (+1.29%).
+U.S. equity futures: ES −0.21% · NQ −0.36% · YM −0.15%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.12%) to Taiwan TAIEX (+1.60%).
 
 **Asia**
-Japan Nikkei 225 +0.82%; Hong Kong Hang Seng +0.14%; China Shanghai Composite +0.10%; China Shenzhen Component −0.84%; South Korea KOSPI +0.74%; Taiwan TAIEX +1.29%; Australia ASX 200 +0.57%.
+Japan Nikkei 225 +0.89%; Hong Kong Hang Seng +0.92%; China Shanghai Composite +0.12%; China Shenzhen Component +0.64%; South Korea KOSPI +0.61%; Taiwan TAIEX +1.60%; Australia ASX 200 +0.71%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.61 (−0.10%); Dollar-yuan (USD/CNY) 6.704 (+0.02%); Euro (EUR/USD) 1.069 (+0.19%); Oil (WTI) 81.08 (+0.48%); Gold 3,695.40 (+0.48%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.64 (−0.08%); Dollar-yuan (USD/CNY) 6.704 (+0.03%); Euro (EUR/USD) 1.069 (+0.19%); Oil (WTI) 81.19 (+0.62%); Gold 3,689.00 (+0.30%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: AI chip export controls pass U.S. Senate in measure aimed at China
@@ -18,8 +18,8 @@ Global: OpenAI shuts down experimental model after agents create an AI 'daughter
 Europe: Iran bans sale of GTA 6 over violence and nudity
 
 **Crypto**
-BTC $45,884 (−2.40% 24h, −21.8% 30d) · ETH $1,516 (−3.25% 24h, −6.0% 30d).
-Total mkt cap $1.70T (−6.43%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,961 (−2.05% 24h, −21.8% 30d) · ETH $1,517 (−2.98% 24h, −6.0% 30d).
+Total mkt cap $1.71T (−6.39%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.70T (−6.43%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.26 | -0.03% | +0.32% | +2.27% |
-| Gold | 3,689.80 | +0.32% | +0.01% | +0.12% |
-| Oil (WTI) | 81.05 | -0.25% | +4.55% | -2.60% |
-| Bitcoin | 45,884.00 | -2.40% | +3.85% | -21.88% |
+| Dollar Index | 106.25 | -0.04% | +0.31% | +2.26% |
+| Gold | 3,693.90 | +0.44% | +0.12% | +0.23% |
+| Oil (WTI) | 81.11 | -0.17% | +4.63% | -2.52% |
+| Bitcoin | 45,961.00 | -2.05% | +3.82% | -21.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
