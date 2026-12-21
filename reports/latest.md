@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:12 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:24 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.32% · NQ +0.60% · YM +0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.51%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.32% · NQ +0.65% · YM +0.03%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.56%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.89%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.51%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.97%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.56%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.85 (+0.04%); Dollar-yuan (USD/CNY) 6.706 (+0.06%); Euro (EUR/USD) 1.068 (+0.10%); Oil (WTI) 80.50 (−0.24%); Gold 3,668.00 (−0.27%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.81 (+0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.05%); Euro (EUR/USD) 1.068 (+0.12%); Oil (WTI) 80.55 (−0.17%); Gold 3,666.30 (−0.32%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
 China: China vows all-out support for stocks amid calls to refine ‘national team’ interventions
-Global: Investors are betting on a bond bounce in 2027. Here's why
+Global: War, upsets and upheaval: Defining geopolitical moments of 2026
 Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,819 (−1.32% 24h, −17.7% 30d) · ETH $1,518 (−1.63% 24h, −2.6% 30d).
-Total mkt cap $1.71T (−4.07%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,966 (−0.98% 24h, −17.7% 30d) · ETH $1,520 (−1.47% 24h, −2.6% 30d).
+Total mkt cap $1.71T (−3.97%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.71T (−4.07%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.31 | +0.02% | +0.37% | +2.32% |
-| Gold | 3,672.00 | -0.16% | -0.48% | -0.37% |
-| Oil (WTI) | 80.39 | -1.06% | +3.70% | -3.39% |
-| Bitcoin | 45,819.00 | -1.32% | +4.08% | -23.82% |
+| Dollar Index | 106.36 | +0.06% | +0.41% | +2.36% |
+| Gold | 3,666.90 | -0.30% | -0.62% | -0.50% |
+| Oil (WTI) | 80.49 | -0.94% | +3.83% | -3.27% |
+| Bitcoin | 45,966.00 | -0.98% | +4.48% | -23.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,9 +128,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [FullBeauty senior lenders commit to $20M cash tender offer for Destination XL at $0.85/share](https://seekingalpha.com/news/4684884-fullbeauty-senior-lenders-commit-to-20m-cash-tender-offer-for-destination-xl-at-085share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Novartis trial for autoimmune blood disorder treatment fails to meet primary goal](https://seekingalpha.com/news/4684897-novartis-trial-for-autoimmune-blood-disorder-treatment-fails-to-meet-primary-goal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Red Cat's €205M Steyr Motors acquisition clears key shareholder hurdle](https://seekingalpha.com/news/4684896-red-cats-205m-steyr-motors-acquisition-clears-key-shareholder-hurdle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Asia markets rise on Wall Street momentum; China keeps LPRs unchanged](https://seekingalpha.com/news/4684886-asia-markets-rise-on-wall-street-momentum-china-keeps-lprs-unchanged?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
