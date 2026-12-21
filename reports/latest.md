@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:44 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:55 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.53% at 7,340.03 intraday; 297 of 503 constituents higher. Communication Services leads (+1.64%), Consumer Staples lags (−1.01%).
+SPX +0.52% at 7,339.12 intraday; 313 of 503 constituents higher. Energy leads (+1.72%), Consumer Staples lags (−0.95%).
 
 **Equities**
-Nasdaq Comp. +0.35% · INDU +0.35% · RTY +0.21%. Internals: A/D 297/206 · 55% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +0.26% vs. index +0.53%.
+Nasdaq Comp. +0.29% · INDU +0.37% · RTY +0.28%. Internals: A/D 313/190 · 55% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.28% vs. index +0.52%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+4 bp) · DXY 106.17 (−0.12%) · Gold 3,638.30 (−1.08%) · WTI 81.44 (+0.23%).
+UST 10Y 5.02% (+4 bp) · DXY 106.15 (−0.13%) · Gold 3,642.40 (−0.97%) · WTI 81.50 (+0.31%).
 
 **Volatility**
-VIX 17.23 (−0.16 pts); SPX 20-day realized 26.6%, implied discount of 9.4 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.17 (−0.22 pts); SPX 20-day realized 26.6%, implied discount of 9.4 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: VST +6.45%; RDDT +5.25% (with other communication services stocks); GM +5.02% (with other consumer discretionary stocks); FOXA +4.79% (with other communication services stocks).
-Laggards: HAS −6.04% (with other consumer discretionary stocks); KLAC −4.98% (with other chipmakers); AMAT −4.62% (with other chipmakers); LRCX −4.54% (with other chipmakers).
+Leaders: VST +6.49%; GM +5.21% (with other consumer discretionary stocks); FOXA +4.98% (with other communication services stocks); FOX +4.89% (with other communication services stocks).
+Laggards: HAS −6.67% (with other consumer discretionary stocks); KLAC −5.07% (with other chipmakers); AMAT −4.91% (with other chipmakers); LRCX −4.82% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,764 (−4.20% 24h, −25.2% 30d) · ETH $1,478 (−4.32% 24h, −12.0% 30d).
-Total mkt cap $1.70T (−4.58%) · BTC dominance 52.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,847 (−4.33% 24h, −25.2% 30d) · ETH $1,476 (−4.85% 24h, −12.0% 30d).
+Total mkt cap $1.70T (−4.50%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,340.03 | +0.53% | +5.09% | +2.29% |
-| Nasdaq | 24,974.54 | +0.35% | +7.15% | +4.59% |
-| Dow | 49,747.74 | +0.35% | +2.57% | +1.33% |
-| Russell 2000 | 2,692.94 | +0.21% | +2.76% | +1.42% |
-| VIX | 17.23 | -0.92% | -29.99% | -51.99% |
+| S&P 500 | 7,339.12 | +0.52% | +5.08% | +2.28% |
+| Nasdaq | 24,961.12 | +0.29% | +7.09% | +4.53% |
+| Dow | 49,755.88 | +0.37% | +2.59% | +1.34% |
+| Russell 2000 | 2,694.81 | +0.28% | +2.83% | +1.50% |
+| VIX | 17.17 | -1.27% | -30.23% | -52.16% |
 | 10Y Yield | 5.02 | +0.74% | +3.23% | -0.71% |
-| Dollar Index | 106.17 | -0.12% | +0.23% | +2.18% |
-| Gold | 3,638.30 | -1.08% | -1.39% | -1.28% |
-| Oil (WTI) | 81.44 | +0.23% | +5.06% | -2.13% |
-| Bitcoin | 44,764.00 | -4.20% | +1.79% | -25.49% |
+| Dollar Index | 106.15 | -0.13% | +0.22% | +2.17% |
+| Gold | 3,642.40 | -0.97% | -1.28% | -1.17% |
+| Oil (WTI) | 81.50 | +0.31% | +5.13% | -2.06% |
+| Bitcoin | 44,847.00 | -4.33% | +1.92% | -25.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 290.03 | +2.67% | +8.79% | +6.37% |
-| PLTR | 208.65 | +2.15% | +18.63% | +35.77% |
-| META | 725.47 | +1.83% | +10.06% | +21.68% |
-| MSFT | 459.81 | +1.69% | +7.38% | -7.72% |
-| AMZN | 268.28 | +1.48% | +5.92% | +4.24% |
-| AAPL | 341.65 | +1.15% | +2.70% | -2.16% |
-| AVGO | 395.29 | +1.08% | +13.55% | +14.03% |
-| XOM | 155.84 | +0.99% | +3.05% | -1.94% |
-| JPM | 305.79 | +0.51% | +3.98% | -4.51% |
-| NVDA | 141.87 | +0.46% | +14.76% | -2.82% |
-| TSLA | 394.13 | +0.20% | +8.70% | +5.27% |
-| BRK-B | 576.22 | +0.01% | +2.64% | +0.73% |
+| GOOGL | 289.77 | +2.58% | +8.70% | +6.28% |
+| PLTR | 208.57 | +2.11% | +18.58% | +35.72% |
+| MSFT | 459.89 | +1.71% | +7.40% | -7.71% |
+| META | 724.14 | +1.64% | +9.86% | +21.46% |
+| AMZN | 268.32 | +1.49% | +5.94% | +4.25% |
+| AVGO | 395.78 | +1.21% | +13.69% | +14.17% |
+| XOM | 155.92 | +1.04% | +3.10% | -1.89% |
+| AAPL | 341.23 | +1.03% | +2.57% | -2.28% |
+| JPM | 305.87 | +0.54% | +4.01% | -4.48% |
+| NVDA | 141.55 | +0.23% | +14.50% | -3.03% |
+| BRK-B | 576.83 | +0.11% | +2.75% | +0.84% |
+| TSLA | 393.51 | +0.05% | +8.53% | +5.10% |
 
-**Top gainers:** ASTS +17.55% · AGLT +13.27% · ONDS +11.86% · U +10.50% · RBLX +9.90% · HSAI +9.51% · MGRT +8.82% · HAWK +9.11%
-**Top losers:** VKTX -27.00% · COCO -10.65% · MBX -9.86% · ALAB -8.62% · MAAS -7.86% · ELF -7.71% · IQMX -7.71% · FIVE -6.77%
-**Most active:** ANT -6.77% · NVDA +0.46% · SNDK -0.42% · SPCX -1.36% · IREN -1.80% · ONDS +11.86% · INTC -0.70% · ASTS +17.55%
+**Top gainers:** ASTS +17.12% · AGLT +12.90% · ONDS +11.00% · U +9.69% · HAWK +9.46% · HSAI +8.97% · PS +8.99% · RIVN +8.55%
+**Top losers:** VKTX -27.39% · COCO -10.93% · MBX -9.59% · ALAB -9.06% · ELF -7.75% · IQMX -7.54% · ANT -6.97% · MAAS -7.17%
+**Most active:** ANT -6.96% · NVDA +0.23% · SNDK -0.76% · SPCX -1.38% · ONDS +11.00% · IREN -1.98% · INTC -0.87% · ASTS +17.12%
 
-## 🟢 Insider Buys (0 new, 32 filings checked)
+## 🟢 Insider Buys (0 new, 31 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -167,17 +167,17 @@ _No new open-market insider buys above threshold._
 | Dan Newhouse (WA04) | [VMRK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Self |
 
 ## 📰 Headlines
-- [Celsius Holdings retreats 6% as beverage peers and staples stocks decline](https://seekingalpha.com/news/4685396-celsius-holdings-retreats-6-percent-as-beverage-peers-and-staples-stocks-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TFA Therapeutics, Inc. GAAP EPS of $0.00, revenue of $0.5M](https://seekingalpha.com/news/4685399-tfa-therapeutics-inc-gaap-eps-of-0_00-revenue-of-0_5m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AMEN Properties reports Q3 results](https://seekingalpha.com/news/4685398-amen-properties-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MACOM Technology Solutions retreats 6% as shares pull back from recent gains](https://seekingalpha.com/news/4685397-macom-technology-solutions-retreats-6-percent-as-shares-pull-back-from-recent-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [General Motors adds 5% with Nasdaq-100 inclusion as context](https://seekingalpha.com/news/4685374-general-motors-adds-5-percent-with-nasdaqminus-100-inclusion-as-context?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RH sheds 7%; snaps three-day gaining streak](https://seekingalpha.com/news/4685393-rh-sheds-7-snaps-three-day-gaining-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement](https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories)
-- [Goldman and two other banks see a solar rebound in 2027. Here are their stock picks](https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html)
-- [KLA Corporation retreats 5% as semiconductor equipment stocks move lower](https://seekingalpha.com/news/4685372-kla-corporation-retreats-5-percent-as-semiconductor-equipment-stocks-move-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Timothée Chalamet draws praise from Democrats after his SNL call for AI guardrails](https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html)
+- [Bath & Body Works retreats 5%, dropping below its 52-week low](https://seekingalpha.com/news/4685401-bath-and-body-works-retreats-5-percent-dropping-below-its-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Christmas tree indicator points to cautious consumer spending](https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html)
+- [SPX Technologies adds 5% as recent gains continue](https://seekingalpha.com/news/4685385-spx-technologies-adds-5-percent-as-recent-gains-continue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘The path is now clear for a robust rally into 2027,’ says Morgan Stanley's Mike Wilson](https://seekingalpha.com/news/4685403-the-path-is-now-clear-for-a-robust-rally-into-2027-says-morgan-stanleys-mike-wilson?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Avis Budget Group adds 5% amid broader market rise](https://seekingalpha.com/news/4685388-avis-budget-group-adds-5-amid-broader-market-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails](https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html)
+- [Novanta climbs 7% as shares extend five-day gains](https://seekingalpha.com/news/4685394-novanta-climbs-7-percent-as-shares-extend-five-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SaaSpocalypse returns as AI spending threatens software budgets, Piper Sandler says](https://seekingalpha.com/news/4685371-saaspocalypse-returns-as-ai-spending-threatens-software-budgets-piper-sandler-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [e.l.f. Beauty retreats 8% amid broader consumer staples pullback](https://seekingalpha.com/news/4685387-e-l-f-beauty-retreats-8-percent-amid-broader-consumer-staples-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles](https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html)
+- [Jobless claims fall to lowest level since mid-May](https://www.marketwatch.com/story/jobless-claims-fall-to-lowest-level-since-mid-may-bda58e3b?mod=mw_rss_marketpulse)
 - [Alibaba stock climbs on report of vendor service fee increase](https://www.marketwatch.com/story/alibaba-stock-climbs-on-report-of-vendor-service-fee-increase-db9d1854?mod=mw_rss_marketpulse)
 
 ---
