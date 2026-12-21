@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:13 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:27 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.66% at 7,349.16 at the close; 305 of 503 constituents higher. Communication Services led (+1.49%), Consumer Staples lagged (−1.18%).
+SPX +0.66% at 7,349.16 at the close; 304 of 503 constituents higher. Communication Services led (+1.50%), Consumer Staples lagged (−1.18%).
 
 **Equities**
-Nasdaq Comp. +0.52% · INDU +0.45% · RTY +0.32%. Internals: A/D 305/198 · 55% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
+INDU +0.45% · RTY +0.32%. Internals: A/D 304/199 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.20 (−0.08%) · Gold 3,635.80 (−1.14%) · WTI 81.75 (+0.62%).
+UST 10Y 5.01% (+3 bp) · DXY 106.20 (−0.09%) · Gold 3,637.70 (−1.09%) · WTI 81.77 (+0.64%).
 
 **Volatility**
-VIX 16.90 (−0.49 pts); SPX 20-day realized 26.6%, implied discount of 9.7 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 16.98 (−0.41 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: CSGP +8.77%; GM +7.44% (earnings or outlook news); VST +6.46%; TWLO +5.54% (with other information technology stocks).
-Laggards: HAS −6.50% (with other consumer discretionary stocks); CHTR −4.89% (giving back part of a +31% month); TGT −4.58% (with other consumer staples stocks); CLX −4.31% (with other consumer staples stocks).
+Leaders: CSGP +8.77%; GM +7.44% (with other consumer discretionary stocks); VST +6.46% (deal news); TWLO +5.58% (with other information technology stocks).
+Laggards: HAS −6.50% (with other consumer discretionary stocks); CHTR −4.89% (giving back part of a +31% month); TGT −4.58% (with other consumer staples stocks); CLX −4.32% (with other consumer staples stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,22 +24,21 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,896 (−3.76% 24h, −25.8% 30d) · ETH $1,476 (−4.66% 24h, −12.7% 30d).
-Total mkt cap $1.70T (−4.59%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,822 (−3.85% 24h, −25.8% 30d) · ETH $1,473 (−4.79% 24h, −12.7% 30d).
+Total mkt cap $1.70T (−4.45%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
-| Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
-| Russell 2000 | 2,695.89 | +0.32% | +2.87% | +1.54% |
-| VIX | 16.90 | -2.82% | -31.33% | -52.91% |
+| Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
+| VIX | 16.98 | -2.36% | -31.00% | -52.69% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.20 | -0.08% | +0.27% | +2.21% |
-| Gold | 3,635.80 | -1.14% | -1.46% | -1.35% |
-| Oil (WTI) | 81.75 | +0.62% | +5.46% | -1.75% |
-| Bitcoin | 44,896.00 | -3.76% | +2.04% | -25.31% |
+| Dollar Index | 106.20 | -0.09% | +0.26% | +2.21% |
+| Gold | 3,637.70 | -1.09% | -1.41% | -1.30% |
+| Oil (WTI) | 81.77 | +0.64% | +5.48% | -1.73% |
+| Bitcoin | 44,822.00 | -3.85% | +1.82% | -25.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,18 +50,23 @@ Total mkt cap $1.70T (−4.59%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 | META | 722.49 | +1.41% | +9.61% | +21.18% |
 | PLTR | 207.04 | +1.36% | +17.71% | +34.72% |
 | AAPL | 342.01 | +1.26% | +2.81% | -2.06% |
-| XOM | 155.93 | +1.05% | +3.11% | -1.89% |
-| JPM | 305.92 | +0.56% | +4.02% | -4.47% |
+| XOM | 155.90 | +1.03% | +3.09% | -1.91% |
+| JPM | 305.93 | +0.56% | +4.03% | -4.46% |
 | TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
-| BRK-B | 577.63 | +0.25% | +2.89% | +0.98% |
+| BRK-B | 577.74 | +0.27% | +2.91% | +1.00% |
 | NVDA | 141.44 | +0.16% | +14.42% | -3.11% |
 
-**Top gainers:** AGLT +19.87% · ASTS +16.75% · LYNX +15.72% · HAWK +12.68% · ONDS +10.04% · RIVN +10.26% · SDGR +9.37% · PBLS +9.38%
-**Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.36% · WULF -7.65% · ZGN -7.34% · BBWI -7.26% · APLD -7.25%
-**Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · IREN -4.80% · ONDS +10.04% · F +5.35%
+**Top gainers:** AGLT +19.87% · ASTS +16.75% · LYNX +15.67% · HAWK +12.69% · RIVN +10.26% · ONDS +10.04% · PBLS +9.38% · SDGR +9.37%
+**Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
+**Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 97 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 149 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BBT](https://www.sec.gov/Archives/edgar/data/1346679/000162828026080674/0001628280-26-080674-index.htm) | Hill Willard I Jr | Director | $26.98K | 6.7 | +325.7% | 2026-12-18 |
+| [DLHC](https://www.sec.gov/Archives/edgar/data/1289453/000110465926139612/0001104659-26-139612-index.htm) | Wynnefield Partners Small Cap Value Lp & Wynnefield Partners Small Cap Value Lp  | 10% Owner | $29.25K | 3.5 | +0.6% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -79,6 +83,7 @@ _No new open-market insider buys above threshold._
 - **REI** (RING ENERGY, INC.): 3 insiders, $298.12K
 - **EQBK** (EQUITY BANCSHARES INC): 3 insiders, $292.00K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
+- **BBT** (Beacon Financial Corp): 3 insiders, $81.61K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
 - **AVTR** (Avantor, Inc.): 2 insiders, $2.96M
@@ -114,7 +119,6 @@ _No new open-market insider buys above threshold._
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $97.98K
 - **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
 - **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
-- **BBT** (Beacon Financial Corp): 2 insiders, $54.62K
 - **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
 
 ## 🔴 Large Insider Sells
@@ -135,14 +139,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Invesco S&P 500 Equal Weight Consumer Staples ETF declares quarterly distribution of $0.0803](https://seekingalpha.com/news/4685497-invesco-sp-500-equal-weight-consumer-staples-etf-declares-quarterly-distribution-of-00803?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 Equal Weight Consumer Discretionary ETF declares quarterly distribution of $0.0701](https://seekingalpha.com/news/4685494-invesco-sp-500-equal-weight-consumer-discretionary-etf-declares-quarterly-distribution-of-00701?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 Equal Weight Communication Services ETF declares quarterly distribution of $0.1198](https://seekingalpha.com/news/4685493-invesco-sp-500-equal-weight-communication-services-etf-declares-quarterly-distribution-of-01198?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 Downside Hedged ETF declares quarterly distribution of $0.1423](https://seekingalpha.com/news/4685492-invesco-sp-500-downside-hedged-etf-declares-quarterly-distribution-of-01423?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco S&P 500 Enhanced Value ETF5 declares quarterly distribution of $0.2196](https://seekingalpha.com/news/4685490-invesco-sp-500-enhanced-value-etf5-declares-quarterly-distribution-of-02196?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RF Industries Non-GAAP EPS of $0.20 in-line, revenue of $24.9M beats by $0.1M](https://seekingalpha.com/news/4685488-rf-industries-non-gaap-eps-of-0_20-in-line-revenue-of-24_9m-beats-by-0_1m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amazon says it had best-ever Thanksgiving Holiday week with record sales and number of items sold](https://www.marketwatch.com/story/amazon-says-it-had-best-ever-thanksgiving-holiday-week-with-record-sales-and-number-of-items-sold-786e0143?mod=mw_rss_marketpulse)
-- [Kazatomprom reports 17% increase in production during the third quarter](https://www.marketwatch.com/story/kazatomprom-reports-17-increase-in-production-during-the-third-quarter-68742d5c?mod=mw_rss_marketpulse)
+- [SpaceX catches Starship booster on Flight 16, advancing fully reusable rocket ambitions](https://seekingalpha.com/news/4685507-spacex-catches-starship-booster-on-flight-16-advancing-fully-reusable-rocket-ambitions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AppTech rises after repurchasing warrants covering 5.7M shares and extending public warrants](https://seekingalpha.com/news/4685489-apptech-rises-after-repurchasing-warrants-covering-57m-shares-and-extending-public-warrants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump says GDP growth would be double its current rate if the Fed would cut rates](https://seekingalpha.com/news/4685465-trump-says-gdp-growth-would-be-double-its-current-rate-if-fed-would-cut-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [KLX Energy Services authorizes $10M share buyback program](https://seekingalpha.com/news/4685504-klx-energy-services-authorizes-10m-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [John Hancock Preferred Income Fund declares $0.1235 dividend](https://seekingalpha.com/news/4685505-john-hancock-preferred-income-fund-declares-0_1235-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Powerfleet names interim CEO after current chief Steve Towe steps down](https://seekingalpha.com/news/4685491-powerfleet-names-interim-ceo-after-current-chief-steve-towe-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations](https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html)
+- [Nobel Peace Prize awarded to Japanese atomic bomb survivors](https://www.marketwatch.com/story/nobel-peace-prize-awarded-to-japanese-atomic-bomb-survivors-d14639d7?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
