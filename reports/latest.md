@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:39 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 1:49 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.26% · NQ +0.53% · YM +0.00%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.52%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.24% · NQ +0.47% · YM −0.01%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.49%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.53%; Hong Kong Hang Seng +0.91%; China Shanghai Composite +0.15%; China Shenzhen Component +1.02%; South Korea KOSPI +2.76%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.52%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.86%; China Shanghai Composite +0.16%; China Shenzhen Component +0.95%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.49%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.89 (+0.07%); Dollar-yuan (USD/CNY) 6.705 (+0.03%); Euro (EUR/USD) 1.069 (+0.15%); Oil (WTI) 80.73 (+0.05%); Gold 3,673.10 (−0.13%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.87 (+0.05%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.16%); Oil (WTI) 80.78 (+0.11%); Gold 3,673.20 (−0.13%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -18,22 +18,21 @@ Global: Investors are betting on a bond bounce in 2027. Here's why
 Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,943 (−1.42% 24h, −18.7% 30d) · ETH $1,523 (−1.83% 24h, −3.0% 30d).
-Total mkt cap $1.71T (−5.41%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,865 (−1.53% 24h, −18.7% 30d) · ETH $1,519 (−1.96% 24h, −3.0% 30d).
+Total mkt cap $1.70T (−5.55%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
-| Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.32 | +0.03% | +0.38% | +2.33% |
-| Gold | 3,673.90 | -0.11% | -0.43% | -0.31% |
-| Oil (WTI) | 80.85 | -0.49% | +4.30% | -2.84% |
-| Bitcoin | 45,943.00 | -1.42% | +3.75% | -21.95% |
+| Dollar Index | 106.33 | +0.03% | +0.38% | +2.33% |
+| Gold | 3,673.50 | -0.12% | -0.44% | -0.33% |
+| Oil (WTI) | 80.86 | -0.48% | +4.31% | -2.82% |
+| Bitcoin | 45,865.00 | -1.53% | +3.58% | -22.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -129,8 +128,6 @@ _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
 - [Rokmaster raises C$300K through flow-through share offering](https://seekingalpha.com/news/4684894-rokmaster-raises-c-300k-through-flow-through-share-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tiger Woods-backed sports venture reportedly raises funds at $1.2B value](https://seekingalpha.com/news/4684890-tiger-woods-backed-sports-venture-reportedly-raises-funds-at-12b-value?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Annual defense bill fails for first time in over six decades](https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
