@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:38 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 4:48 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.36% · NQ +0.67% · YM +0.01%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.58%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.42% · NQ +0.75% · YM +0.05%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.58%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
 Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.58%.
 
 **Europe**
-Euro Stoxx 50 +0.55%; Germany DAX +0.81%; UK FTSE 100 −0.06%; France CAC 40 +0.57%.
+Euro Stoxx 50 +0.56%; Germany DAX +0.78%; UK FTSE 100 −0.06%; France CAC 40 +0.57%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.58 (−0.12%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.07 (+0.25%); Oil (WTI) 80.71 (+0.02%); Gold 3,665.40 (−0.34%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.54 (−0.14%); Dollar-yuan (USD/CNY) 6.694 (−0.13%); Euro (EUR/USD) 1.07 (+0.24%); Oil (WTI) 80.69 (+0.00%); Gold 3,667.20 (−0.29%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -21,8 +21,8 @@ Global: Treasury yields hold steady as holiday-shortened week begins
 Europe: Controversial park homes fee could be scrapped
 
 **Crypto**
-BTC $45,380 (−2.49% 24h, −21.5% 30d) · ETH $1,497 (−3.50% 24h, −8.0% 30d).
-Total mkt cap $1.69T (−5.17%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,380 (−2.42% 24h, −21.5% 30d) · ETH $1,498 (−3.40% 24h, −8.0% 30d).
+Total mkt cap $1.69T (−5.10%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.69T (−5.17%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.77 | +2.19% | -27.79% | -50.49% |
+| VIX | 17.78 | +2.24% | -27.75% | -50.46% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.26 | -0.03% | +0.32% | +2.27% |
-| Gold | 3,661.60 | -0.44% | -0.76% | -0.65% |
-| Oil (WTI) | 80.52 | -0.90% | +3.87% | -3.23% |
-| Bitcoin | 45,380.00 | -2.49% | +3.15% | -24.50% |
+| Dollar Index | 106.24 | -0.04% | +0.30% | +2.26% |
+| Gold | 3,664.80 | -0.36% | -0.67% | -0.56% |
+| Oil (WTI) | 80.67 | -0.71% | +4.06% | -3.05% |
+| Bitcoin | 45,380.00 | -2.42% | +3.05% | -24.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,7 +51,6 @@ Total mkt cap $1.69T (−5.17%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
-| GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
@@ -131,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [SPDR Dow Jones Industrial Average ETF declares $1.1385 dividend](https://seekingalpha.com/news/4684937-spdr-dow-jones-industrial-average-etf-declares-11385-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Biggest stock movers Monday: RCAT, GOOG, and more](https://seekingalpha.com/news/4684929-biggest-stock-movers-monday-rcat-goog-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [European markets open Christmas week marginally higher](https://seekingalpha.com/news/4684928-european-markets-open-christmas-week-marginally-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Copart expands credit capacity with $500M revolver increase and new $1.75B loan](https://seekingalpha.com/news/4684930-copart-expands-credit-capacity-with-500m-revolver-increase-and-new-1_75b-loan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
