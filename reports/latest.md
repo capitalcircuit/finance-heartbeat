@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:42 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:53 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.22% · NQ +0.46% · YM −0.02%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.35%) to Taiwan TAIEX (+2.92%).
+U.S. equity futures: ES +0.24% · NQ +0.52% · YM +0.01%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.37%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.63%; Hong Kong Hang Seng +0.66%; China Shanghai Composite +0.19%; China Shenzhen Component +1.05%; South Korea KOSPI +2.85%; Taiwan TAIEX +2.92%; Australia ASX 200 +0.99%; India Sensex −0.35%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.68%; China Shanghai Composite +0.11%; China Shenzhen Component +0.90%; South Korea KOSPI +2.56%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.37%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.15%); Oil (WTI) 81.10 (+0.51%); Gold 3,673.60 (−0.12%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.82 (+0.02%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.069 (+0.16%); Oil (WTI) 80.84 (+0.19%); Gold 3,674.90 (−0.08%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
 China: CATL-backed flying car maker AutoFlight likely eyeing IPO after announcing restructuring
 Global: Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue
-Europe: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
+Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,594 (−1.64% 24h, −19.4% 30d) · ETH $1,508 (−2.24% 24h, −3.9% 30d).
-Total mkt cap $1.70T (−5.92%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,718 (−1.34% 24h, −19.4% 30d) · ETH $1,512 (−1.91% 24h, −3.9% 30d).
+Total mkt cap $1.71T (−5.67%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,9 +31,9 @@ Total mkt cap $1.70T (−5.92%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Dollar Index | 106.31 | +0.02% | +0.37% | +2.32% |
-| Gold | 3,675.60 | -0.06% | -0.38% | -0.27% |
-| Oil (WTI) | 81.26 | +0.01% | +4.82% | -2.34% |
-| Bitcoin | 45,594.00 | -1.64% | +3.01% | -22.51% |
+| Gold | 3,673.30 | -0.13% | -0.44% | -0.33% |
+| Oil (WTI) | 81.05 | -0.25% | +4.55% | -2.60% |
+| Bitcoin | 45,718.00 | -1.34% | +3.35% | -22.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,6 +128,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Corporación América Airports's November passenger traffic declines 1.6% Y/Y to 7.03M; YTD up 2.0%](https://seekingalpha.com/news/4684882-corporacion-america-airportss-november-passenger-traffic-declines-16-yy-to-703m-ytd-up-20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Google loses second AI safety engineer this month as Neel Nanda resigns](https://seekingalpha.com/news/4684883-google-loses-second-ai-safety-engineer-this-month-as-neel-nanda-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nscale’s $45B data centre suffered partial collapse days before work halt, FT reports](https://seekingalpha.com/news/4684889-nscales-45b-data-centre-suffered-partial-collapse-days-before-work-halt-ft-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
