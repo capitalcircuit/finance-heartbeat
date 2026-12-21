@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:24 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 2:35 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.32% · NQ +0.65% · YM +0.03%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.56%) to Taiwan TAIEX (+2.82%).
+U.S. equity futures: ES +0.34% · NQ +0.65% · YM +0.06%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.56%) to Taiwan TAIEX (+2.82%).
 
 **Asia**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.97%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.56%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.91%; China Shanghai Composite +0.12%; China Shenzhen Component +1.03%; South Korea KOSPI +2.72%; Taiwan TAIEX +2.82%; Australia ASX 200 +0.99%; India Sensex −0.56%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.81 (+0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.05%); Euro (EUR/USD) 1.068 (+0.12%); Oil (WTI) 80.55 (−0.17%); Gold 3,666.30 (−0.32%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.12%); Oil (WTI) 80.63 (−0.07%); Gold 3,670.70 (−0.20%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -18,8 +18,8 @@ Global: War, upsets and upheaval: Defining geopolitical moments of 2026
 Europe: Hundreds given free meals at Christmas event
 
 **Crypto**
-BTC $45,966 (−0.98% 24h, −17.7% 30d) · ETH $1,520 (−1.47% 24h, −2.6% 30d).
-Total mkt cap $1.71T (−3.97%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,987 (−0.98% 24h, −17.7% 30d) · ETH $1,520 (−1.59% 24h, −2.6% 30d).
+Total mkt cap $1.71T (−3.98%) · BTC dominance 54.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.71T (−3.97%) · BTC dominance 54.1% · Fear & Greed 14 (extre
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.36 | +0.06% | +0.41% | +2.36% |
-| Gold | 3,666.90 | -0.30% | -0.62% | -0.50% |
-| Oil (WTI) | 80.49 | -0.94% | +3.83% | -3.27% |
-| Bitcoin | 45,966.00 | -0.98% | +4.48% | -23.52% |
+| Dollar Index | 106.36 | +0.06% | +0.41% | +2.37% |
+| Gold | 3,667.20 | -0.29% | -0.61% | -0.50% |
+| Oil (WTI) | 80.47 | -0.96% | +3.81% | -3.29% |
+| Bitcoin | 45,987.00 | -0.98% | +4.62% | -23.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,9 +128,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [War, upsets and upheaval: Defining geopolitical moments of 2026](https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html)
 - [FullBeauty senior lenders commit to $20M cash tender offer for Destination XL at $0.85/share](https://seekingalpha.com/news/4684884-fullbeauty-senior-lenders-commit-to-20m-cash-tender-offer-for-destination-xl-at-085share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Novartis trial for autoimmune blood disorder treatment fails to meet primary goal](https://seekingalpha.com/news/4684897-novartis-trial-for-autoimmune-blood-disorder-treatment-fails-to-meet-primary-goal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Red Cat's €205M Steyr Motors acquisition clears key shareholder hurdle](https://seekingalpha.com/news/4684896-red-cats-205m-steyr-motors-acquisition-clears-key-shareholder-hurdle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
