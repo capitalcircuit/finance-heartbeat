@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:29 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.44% · NQ +0.58% · YM +0.21% · RTY +0.23%. Largest SPX constituent move pre-market: VST +6.29%.
+U.S. equity futures: ES +0.48% · NQ +0.60% · YM +0.26% · RTY +0.24%. Largest SPX constituent move pre-market: VST +6.14%.
 
 **Movers**
-Up: VST +6.29%; ORCL +4.10%; GOOGL +3.90%; GOOG +3.85%; FLEX +3.56%; OKTA +2.96%.
+Up: VST +6.14%; BIIB +4.78%; ORCL +4.16%; GOOGL +4.07%; GOOG +4.01%; FLEX +3.56%.
 Down: HII −2.61%; VRSN −2.02%; SBUX −1.80%.
 
 **Macro**
-Oil (WTI) 80.90 (+0.26%); Gold 3,662.90 (−0.41%); 10-year Treasury yield 4.98%; Dollar index 106.11 (−0.17%).
+Oil (WTI) 81.04 (+0.43%); Gold 3,663.60 (−0.39%); 10-year Treasury yield 4.98%; Dollar index 106.14 (−0.15%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.71%; Germany DAX +1.01%; UK FTSE 100 +0.16%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.71%; Germany DAX +1.02%; UK FTSE 100 +0.18%.
 
 **Crypto**
-BTC $45,104 (−2.95% 24h, −22.1% 30d) · ETH $1,494 (−3.59% 24h, −8.8% 30d).
-Total mkt cap $1.69T (−5.06%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,084 (−3.05% 24h, −22.1% 30d) · ETH $1,494 (−3.70% 24h, −8.8% 30d).
+Total mkt cap $1.67T (−5.38%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.69T (−5.06%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.75 | +2.07% | -27.87% | -50.54% |
+| VIX | 17.72 | +1.90% | -28.00% | -50.63% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.14 | -0.14% | +0.20% | +2.15% |
-| Gold | 3,662.50 | -0.42% | -0.73% | -0.62% |
-| Oil (WTI) | 80.76 | -0.60% | +4.18% | -2.94% |
-| Bitcoin | 45,104.00 | -2.95% | +2.51% | -24.96% |
+| Dollar Index | 106.12 | -0.16% | +0.19% | +2.14% |
+| Gold | 3,665.10 | -0.35% | -0.66% | -0.55% |
+| Oil (WTI) | 80.99 | -0.32% | +4.48% | -2.67% |
+| Bitcoin | 45,084.00 | -3.05% | +2.46% | -25.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,10 +52,10 @@ Total mkt cap $1.69T (−5.06%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (1 new, 9 filings checked)
+## 🟢 Insider Buys (1 new, 6 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [YSG](https://www.sec.gov/Archives/edgar/data/1819580/000119312526503770/0001193125-26-503770-index.htm) | Yang Donghao | Chief Financial Officer, Director | $175.88K | 3.2 | +1.6% | 2026-12-18 |
+| [UEC](https://www.sec.gov/Archives/edgar/data/1334933/000143774926040376/0001437749-26-040376-index.htm) | Abraham Spencer | Director | $100.12K | 5.0 | +2.6% | 2026-12-17 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -63,6 +63,7 @@ Total mkt cap $1.69T (−5.06%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
 - **LFMD** (LifeMD, Inc.): 5 insiders, $311.02K
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 4 insiders, $384.86K
+- **UEC** (URANIUM ENERGY CORP): 4 insiders, $352.38K
 - **OPAL** (OPAL Fuels Inc.): 4 insiders, $172.91K
 - **OSTX** (OS Therapies Inc): 4 insiders, $164.47K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 4 insiders, $157.44K
@@ -72,7 +73,6 @@ Total mkt cap $1.69T (−5.06%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 - **CMCL** (Caledonia Mining Corp Plc): 3 insiders, $385.29K
 - **REI** (RING ENERGY, INC.): 3 insiders, $298.12K
 - **EQBK** (EQUITY BANCSHARES INC): 3 insiders, $292.00K
-- **UEC** (URANIUM ENERGY CORP): 3 insiders, $252.25K
 - **ETD** (ETHAN ALLEN INTERIORS INC): 3 insiders, $192.91K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
@@ -129,15 +129,12 @@ Total mkt cap $1.69T (−5.06%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [GE Aerospace secures $44.8M Air Force contract for F-15EX engine production surge](https://seekingalpha.com/news/4684935-ge-aerospace-secures-448m-air-force-contract-for-f-15ex-engine-production-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Euro boost: Bulgaria is this year's best-performing stock market](https://seekingalpha.com/news/4684901-bulgaria-best-performing-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [How will the holidays affect new 23/5 trading hours?](https://seekingalpha.com/news/4684977-how-will-the-holidays-affect-new-235-trading-hours?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Huntington Ingalls secures $54.2M Navy contract modification for LPD 17 ship support](https://seekingalpha.com/news/4684931-huntington-ingalls-secures-542m-navy-contract-modification-for-lpd-17-ship-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Hyperscale Data announces expiration of exchange offer](https://seekingalpha.com/news/4684963-hyperscale-data-announces-expiration-of-exchange-offer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns](https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories)
 - [Invesco Zacks Mid-Cap ETF declares $1.88385 dividend](https://seekingalpha.com/news/4684952-invesco-zacks-mid-cap-etf-declares-188385-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Granite Construction secures $13.4M Army Corps contract modification for Sacramento Bypass Weir project](https://seekingalpha.com/news/4684934-granite-construction-secures-134m-army-corps-contract-modification-for-sacramento-bypass-weir-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco DB Precious Metals Fund ETF declares $3.1314 dividend](https://seekingalpha.com/news/4684975-invesco-db-precious-metals-fund-etf-declares-3_1314-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco China Technology ETF declares $0.0032 dividend](https://seekingalpha.com/news/4684969-invesco-china-technology-etf-declares-0_0032-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco DB Agriculture Fund ETF declares $0.816 dividend](https://seekingalpha.com/news/4684970-invesco-db-agriculture-fund-etf-declares-0_816-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco DB Base Metals Fund ETF declares $0.7798 dividend](https://seekingalpha.com/news/4684971-invesco-db-base-metals-fund-etf-declares-0_7798-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.](https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories)
 - [U.S. stock futures and bond yields drop on reports Putin has updated nuclear doctrine](https://www.marketwatch.com/story/u-s-stock-futures-and-bond-yields-drop-on-reports-putin-has-updated-nuclear-doctrine-4b9792c4?mod=mw_rss_marketpulse)
 
 ---
