@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:28 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:39 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.56% at 7,342.17 intraday; 303 of 503 constituents higher. Communication Services leads (+1.48%), Consumer Staples lags (−0.96%).
+SPX +0.55% at 7,341.76 intraday; 308 of 503 constituents higher. Communication Services leads (+1.52%), Consumer Staples lags (−0.98%).
 
 **Equities**
-Nasdaq Comp. +0.36% · INDU +0.43% · RTY +0.27%. Internals: A/D 303/200 · 55% above 200-day MA · 10 within 1% of 52-week high · avg. constituent +0.28% vs. index +0.56%.
+Nasdaq Comp. +0.30% · INDU +0.46% · RTY +0.23%. Internals: A/D 308/195 · 55% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.55%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.19 (−0.09%) · Gold 3,630.70 (−1.28%) · WTI 81.61 (+0.44%).
+UST 10Y 5.01% (+3 bp) · DXY 106.20 (−0.09%) · Gold 3,632.00 (−1.25%) · WTI 81.68 (+0.53%).
 
 **Volatility**
-VIX 16.86 (−0.53 pts); SPX 20-day realized 26.6%, implied discount of 9.7 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 16.96 (−0.43 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: CSGP +8.08%; GM +6.96% (earnings or outlook news); VST +6.55%; FOX +5.28% (with other communication services stocks).
-Laggards: HAS −7.24% (with other consumer discretionary stocks); KLAC −5.18% (with other chipmakers); AMAT −5.00% (with other chipmakers); CHTR −4.83% (giving back part of a +31% month).
+Leaders: CSGP +8.06%; GM +7.10% (earnings or outlook news); VST +6.54%; TWLO +5.26% (with other information technology stocks).
+Laggards: HAS −7.02% (with other consumer discretionary stocks); KLAC −5.08% (with other chipmakers); AMAT −4.75% (with other chipmakers); LRCX −4.49% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,696 (−4.51% 24h, −25.4% 30d) · ETH $1,472 (−5.13% 24h, −12.0% 30d).
-Total mkt cap $1.70T (−5.04%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,621 (−4.63% 24h, −25.4% 30d) · ETH $1,465 (−5.55% 24h, −12.0% 30d).
+Total mkt cap $1.69T (−5.31%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,342.17 | +0.56% | +5.12% | +2.32% |
-| Nasdaq | 24,977.62 | +0.36% | +7.16% | +4.60% |
-| Dow | 49,788.71 | +0.43% | +2.66% | +1.41% |
-| Russell 2000 | 2,694.46 | +0.27% | +2.82% | +1.48% |
-| VIX | 16.86 | -3.05% | -31.49% | -53.02% |
+| S&P 500 | 7,341.76 | +0.55% | +5.11% | +2.31% |
+| Nasdaq | 24,962.05 | +0.30% | +7.09% | +4.53% |
+| Dow | 49,804.04 | +0.46% | +2.69% | +1.44% |
+| Russell 2000 | 2,693.30 | +0.23% | +2.78% | +1.44% |
+| VIX | 16.96 | -2.47% | -31.08% | -52.74% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.19 | -0.09% | +0.26% | +2.21% |
-| Gold | 3,630.70 | -1.28% | -1.60% | -1.49% |
-| Oil (WTI) | 81.61 | +0.44% | +5.28% | -1.92% |
-| Bitcoin | 44,696.00 | -4.51% | +1.27% | -25.87% |
+| Dollar Index | 106.20 | -0.09% | +0.26% | +2.21% |
+| Gold | 3,632.00 | -1.25% | -1.56% | -1.45% |
+| Oil (WTI) | 81.68 | +0.53% | +5.37% | -1.84% |
+| Bitcoin | 44,621.00 | -4.63% | +1.38% | -25.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 289.75 | +2.57% | +8.69% | +6.27% |
-| PLTR | 208.64 | +2.14% | +18.62% | +35.76% |
-| AMZN | 269.27 | +1.85% | +6.32% | +4.63% |
-| MSFT | 459.35 | +1.59% | +7.28% | -7.82% |
-| META | 722.65 | +1.43% | +9.64% | +21.21% |
-| XOM | 156.15 | +1.19% | +3.25% | -1.75% |
-| AAPL | 341.61 | +1.14% | +2.69% | -2.18% |
-| AVGO | 394.90 | +0.98% | +13.44% | +13.92% |
-| JPM | 305.92 | +0.56% | +4.02% | -4.47% |
-| TSLA | 394.65 | +0.34% | +8.85% | +5.41% |
-| BRK-B | 577.11 | +0.16% | +2.80% | +0.89% |
-| NVDA | 141.16 | -0.04% | +14.19% | -3.30% |
+| GOOGL | 289.83 | +2.60% | +8.72% | +6.30% |
+| AMZN | 269.31 | +1.86% | +6.33% | +4.64% |
+| PLTR | 207.92 | +1.79% | +18.21% | +35.29% |
+| META | 723.68 | +1.58% | +9.79% | +21.38% |
+| MSFT | 458.87 | +1.49% | +7.16% | -7.91% |
+| XOM | 156.21 | +1.23% | +3.30% | -1.71% |
+| AAPL | 341.64 | +1.15% | +2.70% | -2.17% |
+| AVGO | 395.29 | +1.08% | +13.55% | +14.03% |
+| JPM | 306.23 | +0.66% | +4.13% | -4.37% |
+| NVDA | 140.97 | -0.18% | +14.04% | -3.43% |
+| TSLA | 393.31 | -0.00% | +8.48% | +5.05% |
 
-**Top gainers:** AGLT +18.09% · ASTS +16.41% · HAWK +13.28% · ONDS +11.65% · SDGR +10.48% · RBLX +10.02% · XE +9.87% · HSAI +9.60%
-**Top losers:** VKTX -26.73% · COCO -12.05% · ALAB -9.03% · MBX -9.14% · ELF -8.58% · CELH -7.39% · JMKE -7.21% · BBWI -7.19%
-**Most active:** ANT -5.65% · NVDA -0.04% · SNDK -1.41% · SPCX -1.17% · ONDS +11.65% · IREN -2.68% · INTC -1.39% · F +4.85%
+**Top gainers:** AGLT +16.53% · ASTS +15.68% · HAWK +12.40% · ONDS +11.00% · RIVN +10.55% · SDGR +10.07% · PS +9.18% · HSAI +9.22%
+**Top losers:** VKTX -27.63% · COCO -12.29% · MBX -9.45% · ALAB -8.71% · ELF -8.83% · BBWI -7.36% · CELH -7.21% · APLD -7.05%
+**Most active:** ANT -6.13% · NVDA -0.18% · SNDK -1.33% · SPCX -1.40% · ONDS +11.00% · IREN -2.82% · F +5.10% · INTC -1.31%
 
-## 🟢 Insider Buys (0 new, 50 filings checked)
+## 🟢 Insider Buys (0 new, 84 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -135,15 +134,15 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Anthropic and OpenAI announce new models as safety debate intensifies](https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html)
+- [CoStar Group climbs 7% alongside multifamily recovery outlook release](https://seekingalpha.com/news/4685454-costar-group-climbs-7-percent-alongside-multifamily-recovery-outlook-release?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Invesco Variable Rate Preferred ETF declares monthly distribution of $0.1195](https://seekingalpha.com/news/4685453-invesco-variable-rate-preferred-etf-declares-monthly-distribution-of-01195?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Invesco Variable Rate Investment Grade ETF declares monthly distribution of $0.1184](https://seekingalpha.com/news/4685452-invesco-variable-rate-investment-grade-etf-declares-monthly-distribution-of-01184?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Invesco Ultra Short Duration ETF9 declares monthly distribution of $0.1798](https://seekingalpha.com/news/4685451-invesco-ultra-short-duration-etf9-declares-monthly-distribution-of-01798?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Invesco Total Return Bond ETF8 declares monthly distribution of $0.2334](https://seekingalpha.com/news/4685450-invesco-total-return-bond-etf8-declares-monthly-distribution-of-02334?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [American Express CEO sued over alleged racist, antisemitic, sexist comments - report](https://seekingalpha.com/news/4685430-american-express-ceo-sued-over-alleged-racist-antisemitic-sexist-comments---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Invesco Taxable Municipal Bond ETF declares monthly distribution of $0.1011](https://seekingalpha.com/news/4685448-invesco-taxable-municipal-bond-etf-declares-monthly-distribution-of-01011?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco SteelPath MLP & Energy Infrastructure ETF declares monthly distribution of $0.1000](https://seekingalpha.com/news/4685447-invesco-steelpath-mlp-energy-infrastructure-etf-declares-monthly-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The market looks to make it four in a row — plus, Amazon lets an outside AI agent in](https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html)
-- [Shares of this medical device maker are cheap while earnings are improving. How to trade it](https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html)
+- [Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees](https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
