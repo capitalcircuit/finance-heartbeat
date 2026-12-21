@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:41 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 5:52 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.66% at 7,349.16 at the close; 304 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.52% · INDU +0.45% · RTY +0.32%. Internals: A/D 304/199 · 54% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.66%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.15 (−0.14%) · Gold 3,634.60 (−1.18%) · WTI 81.81 (+0.69%).
+UST 10Y 5.01% (+3 bp) · DXY 106.14 (−0.15%) · Gold 3,634.60 (−1.18%) · WTI 81.81 (+0.69%).
 
 **Volatility**
 VIX 17.00 (−0.39 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KNOP $50.46M; RBCAA $46.35M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,095 (−2.10% 24h, −25.6% 30d) · ETH $1,489 (−2.33% 24h, −12.3% 30d).
-Total mkt cap $1.70T (−3.86%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,097 (−1.76% 24h, −25.6% 30d) · ETH $1,487 (−2.38% 24h, −12.3% 30d).
+Total mkt cap $1.71T (−3.70%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.70T (−3.86%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.14 | -0.14% | +0.21% | +2.15% |
+| Dollar Index | 106.14 | -0.15% | +0.20% | +2.15% |
 | Gold | 3,634.60 | -1.18% | -1.49% | -1.38% |
 | Oil (WTI) | 81.81 | +0.69% | +5.53% | -1.68% |
-| Bitcoin | 45,095.00 | -2.10% | +2.43% | -25.02% |
+| Bitcoin | 45,097.00 | -1.76% | +2.44% | -25.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,10 +61,10 @@ Total mkt cap $1.70T (−3.86%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (1 new, 55 filings checked)
+## 🟢 Insider Buys (1 new, 20 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [UTI](https://www.sec.gov/Archives/edgar/data/1454123/000119312526505619/0001193125-26-505619-index.htm) | Coliseum Capital Management, Llc & Shackelton Christopher S & Coliseum Capital,  | Director | $1.69M | 3.7 | +2.7% | 2026-12-17 |
+| [MFM](https://www.sec.gov/Archives/edgar/data/835271/000119312526505817/0001193125-26-505817-index.htm) | Jpmorgan Chase Bank, N.A. | 10% Owner | $60.00M | 3.3 |  | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -140,6 +140,8 @@ Total mkt cap $1.70T (−3.86%) · BTC dominance 53.0% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.](https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories)
+- [Democrats eye reinstating enhanced ACA subsidies](https://seekingalpha.com/news/4685535-democrats-eye-reinstating-enhanced-aca-subsidies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Zentek upsizes equity offering to C$8.1M](https://seekingalpha.com/news/4685533-zentek-upsizes-equity-offering-to-c81m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Gold drops again as U.S. 10-year Treasury yield rises to near two-week high](https://seekingalpha.com/news/4685527-gold-drops-again-as-us-10-year-treasury-yields-rise-to-near-two-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Zealand says FDA accepts dasiglucagon NDA resubmission](https://seekingalpha.com/news/4685534-zealand-says-fda-accepts-dasiglucagon-nda-resubmission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
