@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:52 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:02 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Mon 6:52 AM ET)_
+
 **Bottom line**
 U.S. equity futures: ES +0.52% · NQ +0.64% · YM +0.29% · RTY +0.28%. Largest SPX constituent move pre-market: VST +5.86%.
 
@@ -26,12 +28,12 @@ Total mkt cap $1.68T (−5.23%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.68 | +1.67% | -28.16% | -50.74% |
+| VIX | 17.61 | +1.27% | -28.44% | -50.93% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.16 | -0.13% | +0.22% | +2.17% |
-| Gold | 3,660.30 | -0.48% | -0.79% | -0.68% |
-| Oil (WTI) | 81.07 | -0.22% | +4.58% | -2.57% |
-| Bitcoin | 45,085.00 | -2.94% | +2.65% | -24.86% |
+| Dollar Index | 106.16 | -0.12% | +0.23% | +2.17% |
+| Gold | 3,658.70 | -0.52% | -0.84% | -0.73% |
+| Oil (WTI) | 80.90 | -0.43% | +4.36% | -2.78% |
+| Bitcoin | 45,097.00 | -2.85% | +2.50% | -24.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,12 +54,8 @@ Total mkt cap $1.68T (−5.23%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [UEC](https://www.sec.gov/Archives/edgar/data/1334933/000143774926040376/0001437749-26-040376-index.htm) | Abraham Spencer | Director | $100.12K | 5.0 | +2.6% | 2026-12-17 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 64 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -129,13 +127,14 @@ Total mkt cap $1.68T (−5.23%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [SPDR S&P Pharmaceuticals ETF declares quarterly distribution of $	0.450235](https://seekingalpha.com/news/4684992-spdr-sp-pharmaceuticals-etf-declares-quarterly-distribution-of-0450235?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P Kensho Smart Mobility ETF declares quarterly distribution of $0.1895](https://seekingalpha.com/news/4684991-spdr-sp-kensho-smart-mobility-etf-declares-quarterly-distribution-of-01895?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P Oil & Gas Exploration & Production ETF declares quarterly distribution of $0.9476](https://seekingalpha.com/news/4684990-spdr-sp-oil-gas-exploration-production-etf-declares-quarterly-distribution-of-09476?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ten energy stocks with the best dividend growth grades heading into 2027](https://seekingalpha.com/news/4684979-ten-energy-stocks-with-the-best-dividend-growth-grades-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P Metals & Mining ETF declares quarterly distribution of $0.2080](https://seekingalpha.com/news/4684988-spdr-sp-metals-mining-etf-declares-quarterly-distribution-of-02080?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P Healthcare Services ETF declares quarterly distribution of $0.0381](https://seekingalpha.com/news/4684987-spdr-sp-healthcare-services-etf-declares-quarterly-distribution-of-00381?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P Homebuilders ETF declares quarterly distribution of $0.1944](https://seekingalpha.com/news/4684986-spdr-sp-homebuilders-etf-declares-quarterly-distribution-of-01944?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime](https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories)
+- [Ennis GAAP EPS of $0.39, revenue of $100M misses by $1.3M](https://seekingalpha.com/news/4685007-ennis-gaap-eps-of-039-revenue-of-100m-misses-by-13m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Galaxy Digital Asset Ecosystem ETF declares annual distribution of $0.525345](https://seekingalpha.com/news/4685006-spdr-galaxy-digital-asset-ecosystem-etf-declares-annual-distribution-of-0525345?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Portfolio S&P Sector Neutral Dividend ETF declares quarterly distribution of $0.3378](https://seekingalpha.com/news/4685005-spdr-portfolio-sp-sector-neutral-dividend-etf-declares-quarterly-distribution-of-03378?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Russell 1000 Yield Focus ETF declares quarterly distribution of $1.0215](https://seekingalpha.com/news/4685004-spdr-russell-1000-yield-focus-etf-declares-quarterly-distribution-of-10215?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Russell 1000 Low Volatility Focus ETF declares quarterly distribution of $0.7592](https://seekingalpha.com/news/4685003-spdr-russell-1000-low-volatility-focus-etf-declares-quarterly-distribution-of-07592?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Russell 1000 Momentum Focus ETF declares quarterly distribution of $0.9182](https://seekingalpha.com/news/4685002-spdr-russell-1000-momentum-focus-etf-declares-quarterly-distribution-of-09182?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P 500 Fossil Fuel Free ETF declares quarterly distribution of $0.1554](https://seekingalpha.com/news/4685001-spdr-sp-500-fossil-fuel-free-etf-declares-quarterly-distribution-of-01554?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.](https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories)
 
 ---
