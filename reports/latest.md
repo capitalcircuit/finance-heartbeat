@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:02 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:14 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 _(written Mon 6:52 AM ET)_
 
 **Bottom line**
-U.S. equity futures: ES +0.52% · NQ +0.64% · YM +0.29% · RTY +0.28%. Largest SPX constituent move pre-market: VST +5.86%.
+U.S. equity futures: ES +0.47% · NQ +0.41% · YM +0.36% · RTY +0.29%. Largest SPX constituent move pre-market: VST +5.73%.
 
 **Movers**
-Up: VST +5.86%; BIIB +4.78%; ORCL +4.23%; GOOGL +4.05%; GOOG +3.99%; FLEX +3.56%.
-Down: HII −2.61%; VRSN −2.02%; SBUX −1.80%.
+Up: VST +5.73%; BIIB +4.78%; GOOGL +3.73%; ORCL +3.72%; GOOG +3.72%; OKTA +3.07%.
+Down: HII −2.61%; VRSN −2.02%; MCHP −1.86%; LRCX −1.71%.
 
 **Macro**
-Oil (WTI) 81.00 (+0.38%); Gold 3,658.70 (−0.52%); 10-year Treasury yield 4.98%; Dollar index 106.17 (−0.12%).
+Oil (WTI) 81.08 (+0.48%); Gold 3,657.80 (−0.55%); 10-year Treasury yield 4.98%; Dollar index 106.14 (−0.14%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.80%; Germany DAX +1.10%; UK FTSE 100 +0.24%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.82%; Germany DAX +1.19%; UK FTSE 100 +0.30%.
 
 **Crypto**
-BTC $45,085 (−2.94% 24h, −22.1% 30d) · ETH $1,494 (−3.60% 24h, −8.8% 30d).
-Total mkt cap $1.68T (−5.23%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,993 (−3.07% 24h, −22.0% 30d) · ETH $1,491 (−3.83% 24h, −8.7% 30d).
+Total mkt cap $1.68T (−5.57%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -28,12 +28,12 @@ Total mkt cap $1.68T (−5.23%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.61 | +1.27% | -28.44% | -50.93% |
+| VIX | 17.57 | +1.04% | -28.61% | -51.04% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.16 | -0.12% | +0.23% | +2.17% |
-| Gold | 3,658.70 | -0.52% | -0.84% | -0.73% |
-| Oil (WTI) | 80.90 | -0.43% | +4.36% | -2.78% |
-| Bitcoin | 45,097.00 | -2.85% | +2.50% | -24.97% |
+| Dollar Index | 106.16 | -0.13% | +0.22% | +2.17% |
+| Gold | 3,656.40 | -0.58% | -0.90% | -0.79% |
+| Oil (WTI) | 81.01 | -0.30% | +4.50% | -2.64% |
+| Bitcoin | 44,993.00 | -3.07% | +2.24% | -25.16% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -42,19 +42,19 @@ Total mkt cap $1.68T (−5.23%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
-| AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
+| GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (0 new, 64 filings checked)
+## 🟢 Insider Buys (0 new, 62 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -127,15 +127,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [SPDR S&P Kensho Future Security ETF declares quarterly distribution of $0.1162](https://seekingalpha.com/news/4685011-spdr-sp-kensho-future-security-etf-declares-quarterly-distribution-of-01162?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cathie Wood's Ark Invest weekly update: loads up Absci, cuts Nvidia stake](https://seekingalpha.com/news/4684903-cathie-woods-ark-invest-weekly-update-loads-up-absci-cuts-nvidia-stake?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia activist investors file proposals targeting board accountability: report](https://seekingalpha.com/news/4685008-nvidia-activist-investors-file-proposals-targeting-board-accountability-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Galaxy Transformative Tech Accelerators ETF declares annual distribution of $0.141101](https://seekingalpha.com/news/4685009-spdr-galaxy-transformative-tech-accelerators-etf-declares-annual-distribution-of-0141101?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime](https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories)
 - [Ennis GAAP EPS of $0.39, revenue of $100M misses by $1.3M](https://seekingalpha.com/news/4685007-ennis-gaap-eps-of-039-revenue-of-100m-misses-by-13m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SPDR Galaxy Digital Asset Ecosystem ETF declares annual distribution of $0.525345](https://seekingalpha.com/news/4685006-spdr-galaxy-digital-asset-ecosystem-etf-declares-annual-distribution-of-0525345?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SPDR Portfolio S&P Sector Neutral Dividend ETF declares quarterly distribution of $0.3378](https://seekingalpha.com/news/4685005-spdr-portfolio-sp-sector-neutral-dividend-etf-declares-quarterly-distribution-of-03378?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Russell 1000 Yield Focus ETF declares quarterly distribution of $1.0215](https://seekingalpha.com/news/4685004-spdr-russell-1000-yield-focus-etf-declares-quarterly-distribution-of-10215?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Russell 1000 Low Volatility Focus ETF declares quarterly distribution of $0.7592](https://seekingalpha.com/news/4685003-spdr-russell-1000-low-volatility-focus-etf-declares-quarterly-distribution-of-07592?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Russell 1000 Momentum Focus ETF declares quarterly distribution of $0.9182](https://seekingalpha.com/news/4685002-spdr-russell-1000-momentum-focus-etf-declares-quarterly-distribution-of-09182?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR S&P 500 Fossil Fuel Free ETF declares quarterly distribution of $0.1554](https://seekingalpha.com/news/4685001-spdr-sp-500-fossil-fuel-free-etf-declares-quarterly-distribution-of-01554?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.](https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
