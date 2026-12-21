@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 20, 2026 11:14 PM ET
+# 📈 Finance Heartbeat — Sun Dec 20, 2026 11:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.35% · YM −0.14%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.44%) to Taiwan TAIEX (+2.93%).
+U.S. equity futures: ES +0.12% · NQ +0.43% · YM −0.14%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.40%) to Taiwan TAIEX (+2.95%).
 
 **Asia**
-Japan Nikkei 225 +1.31%; Hong Kong Hang Seng +0.88%; China Shanghai Composite +0.35%; China Shenzhen Component +1.30%; South Korea KOSPI +1.90%; Taiwan TAIEX +2.93%; Australia ASX 200 +0.88%; India Sensex −0.44%.
+Japan Nikkei 225 +1.43%; Hong Kong Hang Seng +0.88%; China Shanghai Composite +0.35%; China Shenzhen Component +1.30%; South Korea KOSPI +1.82%; Taiwan TAIEX +2.95%; Australia ASX 200 +0.90%; India Sensex −0.40%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (−0.01%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.11%); Oil (WTI) 81.32 (+0.78%); Gold 3,670.70 (−0.20%); 10-year Treasury yield 4.98%.
+Dollar-yen (USD/JPY) 161.76 (−0.01%); Dollar-yuan (USD/CNY) 6.705 (+0.04%); Euro (EUR/USD) 1.068 (+0.13%); Oil (WTI) 81.31 (+0.77%); Gold 3,671.10 (−0.18%); 10-year Treasury yield 4.98%.
 
 **Headlines**
 Japan & Asia: Tokyo condo price cuts hit record, surpassing Lehman-era levels
@@ -18,8 +18,8 @@ Global: Nvidia customer Megaspeed could face further action in Singapore
 Europe: Keep the labels and sell it straight away - how to make money from unwanted Christmas presents
 
 **Crypto**
-BTC $45,520 (−1.92% 24h, −22.2% 30d) · ETH $1,504 (−2.67% 24h, −7.0% 30d).
-Total mkt cap $1.69T (−6.16%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,488 (−2.10% 24h, −22.2% 30d) · ETH $1,506 (−2.73% 24h, −7.0% 30d).
+Total mkt cap $1.70T (−6.15%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,9 +31,9 @@ Total mkt cap $1.69T (−6.16%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | VIX | 17.39 | -14.67% | -25.20% | -38.85% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
 | Dollar Index | 106.31 | +0.02% | +0.37% | +2.32% |
-| Gold | 3,674.40 | -0.10% | -0.41% | -0.30% |
-| Oil (WTI) | 81.20 | -0.06% | +4.75% | -2.42% |
-| Bitcoin | 45,520.00 | -1.92% | +2.80% | -22.66% |
+| Gold | 3,672.60 | -0.14% | -0.46% | -0.35% |
+| Oil (WTI) | 81.33 | +0.10% | +4.91% | -2.26% |
+| Bitcoin | 45,488.00 | -2.10% | +2.84% | -22.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -41,7 +41,6 @@ Total mkt cap $1.69T (−6.16%) · BTC dominance 54.0% · Fear & Greed 14 (extre
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
 | TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
-| XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
 | NVDA | 141.22 | +2.50% | +10.73% | -6.45% |
 | AMZN | 264.38 | +1.91% | +4.75% | -1.25% |
