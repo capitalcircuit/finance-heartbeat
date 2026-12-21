@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:41 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:52 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.48% · NQ +0.60% · YM +0.26% · RTY +0.24%. Largest SPX constituent move pre-market: VST +6.14%.
+U.S. equity futures: ES +0.52% · NQ +0.64% · YM +0.29% · RTY +0.28%. Largest SPX constituent move pre-market: VST +5.86%.
 
 **Movers**
-Up: VST +6.14%; BIIB +4.78%; ORCL +4.16%; GOOGL +4.07%; GOOG +4.01%; FLEX +3.56%.
+Up: VST +5.86%; BIIB +4.78%; ORCL +4.23%; GOOGL +4.05%; GOOG +3.99%; FLEX +3.56%.
 Down: HII −2.61%; VRSN −2.02%; SBUX −1.80%.
 
 **Macro**
-Oil (WTI) 81.04 (+0.43%); Gold 3,663.60 (−0.39%); 10-year Treasury yield 4.98%; Dollar index 106.14 (−0.15%).
+Oil (WTI) 81.00 (+0.38%); Gold 3,658.70 (−0.52%); 10-year Treasury yield 4.98%; Dollar index 106.17 (−0.12%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.71%; Germany DAX +1.02%; UK FTSE 100 +0.18%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.80%; Germany DAX +1.10%; UK FTSE 100 +0.24%.
 
 **Crypto**
-BTC $45,084 (−3.05% 24h, −22.1% 30d) · ETH $1,494 (−3.70% 24h, −8.8% 30d).
-Total mkt cap $1.67T (−5.38%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,085 (−2.94% 24h, −22.1% 30d) · ETH $1,494 (−3.60% 24h, −8.8% 30d).
+Total mkt cap $1.68T (−5.23%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,17 +26,18 @@ Total mkt cap $1.67T (−5.38%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.72 | +1.90% | -28.00% | -50.63% |
+| VIX | 17.68 | +1.67% | -28.16% | -50.74% |
 | 10Y Yield | 4.98 | +0.16% | +1.97% | -1.72% |
-| Dollar Index | 106.12 | -0.16% | +0.19% | +2.14% |
-| Gold | 3,665.10 | -0.35% | -0.66% | -0.55% |
-| Oil (WTI) | 80.99 | -0.32% | +4.48% | -2.67% |
-| Bitcoin | 45,084.00 | -3.05% | +2.46% | -25.00% |
+| Dollar Index | 106.16 | -0.13% | +0.22% | +2.17% |
+| Gold | 3,660.30 | -0.48% | -0.79% | -0.68% |
+| Oil (WTI) | 81.07 | -0.22% | +4.58% | -2.57% |
+| Bitcoin | 45,085.00 | -2.94% | +2.65% | -24.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | PLTR | 204.26 | +4.86% | +13.59% | +30.38% |
+| TSLA | 393.33 | +4.60% | +12.65% | +2.50% |
 | MSFT | 452.15 | +2.95% | +2.78% | -11.04% |
 | XOM | 154.31 | +2.78% | +1.16% | -3.90% |
 | AAPL | 337.76 | +2.75% | -0.26% | -4.17% |
@@ -45,7 +46,6 @@ Total mkt cap $1.67T (−5.38%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 | BRK-B | 576.17 | +1.69% | +2.76% | +0.27% |
 | META | 712.46 | +1.23% | +3.65% | +15.59% |
 | JPM | 304.23 | +1.11% | +0.44% | -6.13% |
-| GOOGL | 282.49 | +0.92% | +5.07% | +0.02% |
 | AVGO | 391.05 | +0.51% | +11.47% | +10.45% |
 
 **Top gainers:** LBTYB +22.30% · RGTI +17.42% · QNT +16.24% · ANT +12.78% · FLY +12.24% · QBTS +11.80% · DAN +11.67% · IONQ +11.10%
@@ -129,13 +129,14 @@ Total mkt cap $1.67T (−5.38%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [GE Aerospace secures $44.8M Air Force contract for F-15EX engine production surge](https://seekingalpha.com/news/4684935-ge-aerospace-secures-448m-air-force-contract-for-f-15ex-engine-production-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Euro boost: Bulgaria is this year's best-performing stock market](https://seekingalpha.com/news/4684901-bulgaria-best-performing-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [How will the holidays affect new 23/5 trading hours?](https://seekingalpha.com/news/4684977-how-will-the-holidays-affect-new-235-trading-hours?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Huntington Ingalls secures $54.2M Navy contract modification for LPD 17 ship support](https://seekingalpha.com/news/4684931-huntington-ingalls-secures-542m-navy-contract-modification-for-lpd-17-ship-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hyperscale Data announces expiration of exchange offer](https://seekingalpha.com/news/4684963-hyperscale-data-announces-expiration-of-exchange-offer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Zacks Mid-Cap ETF declares $1.88385 dividend](https://seekingalpha.com/news/4684952-invesco-zacks-mid-cap-etf-declares-188385-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. stock futures and bond yields drop on reports Putin has updated nuclear doctrine](https://www.marketwatch.com/story/u-s-stock-futures-and-bond-yields-drop-on-reports-putin-has-updated-nuclear-doctrine-4b9792c4?mod=mw_rss_marketpulse)
+- [SPDR S&P Pharmaceuticals ETF declares quarterly distribution of $	0.450235](https://seekingalpha.com/news/4684992-spdr-sp-pharmaceuticals-etf-declares-quarterly-distribution-of-0450235?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P Kensho Smart Mobility ETF declares quarterly distribution of $0.1895](https://seekingalpha.com/news/4684991-spdr-sp-kensho-smart-mobility-etf-declares-quarterly-distribution-of-01895?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P Oil & Gas Exploration & Production ETF declares quarterly distribution of $0.9476](https://seekingalpha.com/news/4684990-spdr-sp-oil-gas-exploration-production-etf-declares-quarterly-distribution-of-09476?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ten energy stocks with the best dividend growth grades heading into 2027](https://seekingalpha.com/news/4684979-ten-energy-stocks-with-the-best-dividend-growth-grades-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P Metals & Mining ETF declares quarterly distribution of $0.2080](https://seekingalpha.com/news/4684988-spdr-sp-metals-mining-etf-declares-quarterly-distribution-of-02080?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P Healthcare Services ETF declares quarterly distribution of $0.0381](https://seekingalpha.com/news/4684987-spdr-sp-healthcare-services-etf-declares-quarterly-distribution-of-00381?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR S&P Homebuilders ETF declares quarterly distribution of $0.1944](https://seekingalpha.com/news/4684986-spdr-sp-homebuilders-etf-declares-quarterly-distribution-of-01944?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.](https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
