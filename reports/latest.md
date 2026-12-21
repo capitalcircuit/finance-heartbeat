@@ -1,37 +1,36 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:35 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:45 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.48% · NQ +0.33% · YM +0.42% · RTY +0.34%. Largest SPX constituent move pre-market: VST +5.59%.
+U.S. equity futures: ES +0.55% · NQ +0.42% · YM +0.46% · RTY +0.34%. Largest SPX constituent move pre-market: VST +5.50%.
 
 **Movers**
-Up: VST +5.59%; GOOGL +3.72%; GOOG +3.68%; ORCL +3.49%; CNP +3.09%; OKTA +2.73%.
-Down: VRSN −2.02%; QCOM −1.69%; PAYX −1.65%; MCHP −1.55%.
+Up: VST +5.50%; GOOGL +3.62%; GOOG +3.59%; ILMN +3.53%; ORCL +3.24%; NOW +2.52%.
+Down: QCOM −2.03%; VRSN −2.02%; AMAT −1.77%; LRCX −1.64%; MCHP −1.55%; KLAC −1.52%.
 
 **Macro**
-Oil (WTI) 81.43 (+0.92%); Gold 3,658.40 (−0.53%); 10-year Treasury yield 5.01%; Dollar index 106.18 (−0.11%).
+Oil (WTI) 81.65 (+1.19%); Gold 3,652.90 (−0.68%); 10-year Treasury yield 5.01%; Dollar index 106.20 (−0.09%).
 
 **Overseas**
-Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.88%; Germany DAX +1.26%; UK FTSE 100 +0.35%.
+Japan Nikkei 225 +1.58%; Hong Kong Hang Seng +0.95%; Shanghai Composite +0.12%; Euro Stoxx 50 +0.81%; Germany DAX +1.21%; UK FTSE 100 +0.32%.
 
 **Crypto**
-BTC $44,990 (−4.80% 24h, −22.5% 30d) · ETH $1,482 (−5.63% 24h, −9.8% 30d).
-Total mkt cap $1.68T (−7.29%) · BTC dominance 53.9% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,031 (−4.53% 24h, −22.5% 30d) · ETH $1,482 (−5.38% 24h, −9.8% 30d).
+Total mkt cap $1.68T (−7.21%) · BTC dominance 54.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,301.33 | +1.46% | +3.33% | -0.30% |
-| Nasdaq | 24,888.18 | +1.92% | +5.51% | +1.88% |
 | Dow | 49,574.63 | +1.23% | +1.19% | -1.24% |
 | Russell 2000 | 2,687.17 | +0.72% | +1.55% | -1.00% |
-| VIX | 17.34 | -0.29% | -29.54% | -51.69% |
+| VIX | 17.41 | +0.12% | -29.26% | -51.49% |
 | 10Y Yield | 5.01 | +0.56% | +3.05% | -0.89% |
-| Dollar Index | 106.18 | -0.10% | +0.24% | +2.19% |
-| Gold | 3,661.20 | -0.45% | -0.77% | -0.66% |
-| Oil (WTI) | 81.34 | +0.11% | +4.93% | -2.25% |
-| Bitcoin | 44,990.00 | -4.80% | +2.27% | -25.14% |
+| Dollar Index | 106.18 | -0.10% | +0.25% | +2.20% |
+| Gold | 3,654.00 | -0.65% | -0.96% | -0.85% |
+| Oil (WTI) | 81.39 | +0.17% | +4.99% | -2.19% |
+| Bitcoin | 45,031.00 | -4.53% | +2.31% | -25.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,8 +52,12 @@ Total mkt cap $1.68T (−7.29%) · BTC dominance 53.9% · Fear & Greed 14 (extre
 **Top losers:** PRAX -13.10% · KOD -9.91% · XENE -7.17% · BRVE -7.14% · NKE -6.65% · RCUS -6.58% · MU -6.22% · RHP -6.20%
 **Most active:** ANT +12.78% · SPCX +1.04% · NVDA +2.50% · INTC +0.36% · AAPL +2.75% · SNDK -4.38% · ROIV -1.47% · MOS +3.83%
 
-## 🟢 Insider Buys (0 new, 20 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 21 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BBT](https://www.sec.gov/Archives/edgar/data/1973576/000162828026080546/0001628280-26-080546-index.htm) | Rosengren Eric S | Director | $27.07K | 5.7 | +12.3% | 2026-12-18 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -106,6 +109,7 @@ _No new open-market insider buys above threshold._
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $97.98K
 - **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
 - **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
+- **BBT** (Beacon Financial Corp): 2 insiders, $54.62K
 - **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
 
 ## 🔴 Large Insider Sells
@@ -126,14 +130,15 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Oracle joins White House–Labor Dept. SI workforce hub as founding partner](https://seekingalpha.com/news/4685045-oracle-joins-white-houselabor-dept-si-workforce-hub-as-founding-partner?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Archrock names Jason Ingersoll as COO](https://seekingalpha.com/news/4685052-archrock-names-jason-ingersoll-as-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AXT in spotlight as Wedbush sees risks from Chinese indium phosphide producers](https://seekingalpha.com/news/4685025-axt-in-spotlight-as-wedbush-sees-risks-from-chinese-indium-phosphide-producers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Expion Energy changes ticker symbol to “ENGY” from "XPON"](https://seekingalpha.com/news/4685048-expion-energy-changes-ticker-symbol-to-engy-from-xpon?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cambria Gold Mines names Nick Stoneberger chief operating officer](https://seekingalpha.com/news/4685035-cambria-gold-mines-names-nick-stoneberger-chief-operating-officer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [LifeMD, Inc. 8.875% CUM PFD A declares $0.5547 dividend](https://seekingalpha.com/news/4685050-lifemd-inc-8_875-percent-cum-pfd-a-declares-0_5547-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [United Bancorporation of Alabama declares $0.75 dividend](https://seekingalpha.com/news/4685049-united-bancorporation-of-alabama-declares-0_75-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nobel economics prize awarded to three who studied wealth of nations](https://www.marketwatch.com/story/nobel-economics-prize-awarded-to-three-who-studied-wealth-of-nations-b1a391ba?mod=mw_rss_marketpulse)
+- [Virtus Alphasimplex Managed Futures ETF declares annual distribution of $0.0517](https://seekingalpha.com/news/4685073-virtus-alphasimplex-managed-futures-etf-declares-annual-distribution-of-00517?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Barrick declares force majeure at Pakistan's Reko Diq project after terrorist attack](https://seekingalpha.com/news/4685053-barrick-declares-force-majeure-at-pakistans-reko-diq-project-after-terrorist-attack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Virtus AlphaSimplex Global Macro ETF declares annual distribution of $0.5300](https://seekingalpha.com/news/4685072-virtus-alphasimplex-global-macro-etf-declares-annual-distribution-of-05300?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Virtus Terranova U.S. Quality Momentum ETF declares annual distribution of $0.2748](https://seekingalpha.com/news/4685071-virtus-terranova-us-quality-momentum-etf-declares-annual-distribution-of-02748?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The 2027 forecast looks to set a new global heat record after 2026 high](https://seekingalpha.com/news/4685046-the-2027-forecast-looks-to-set-a-new-global-heat-record-after-2026-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sana Biotechnology prices $100M offering](https://seekingalpha.com/news/4685057-sana-biotechnology-prices-100m-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Virtus Duff & Phelps Clean Energy ETF declares annual distribution of $0.3255](https://seekingalpha.com/news/4685070-virtus-duff-phelps-clean-energy-etf-declares-annual-distribution-of-03255?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic is joining the Nasdaq-100. What it means for index fund investors](https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html)
+- [Cathie Wood’s Ark Invest was a big buyer of Anthropic as she tells CNBC she’s ‘quite optimistic’](https://www.cnbc.com/2026/11/20/cathie-woods-ark-invest-was-a-big-buyer-of-anthropic-during-debut.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
