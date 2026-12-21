@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 11:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 12:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.30% at 7,323.09 intraday; 267 of 503 constituents higher. Communication Services leads (+1.38%), Consumer Staples lags (−1.27%).
+SPX +0.32% at 7,324.98 intraday; 253 of 503 constituents higher. Communication Services leads (+1.44%), Consumer Staples lags (−1.31%).
 
 **Equities**
-Nasdaq Comp. +0.04% · INDU +0.26% · RTY +0.24%. Internals: A/D 267/236 · 53% above 200-day MA · 8 within 1% of 52-week high · avg. constituent +0.05% vs. index +0.30%.
+Nasdaq Comp. +0.11% · INDU +0.25% · RTY +0.23%. Internals: A/D 253/250 · 53% above 200-day MA · 7 within 1% of 52-week high · avg. constituent +0.02% vs. index +0.32%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · Gold 3,645.20 (−0.89%) · WTI 81.37 (+0.15%).
+UST 10Y 5.01% (+3 bp) · DXY 106.22 (−0.07%) · Gold 3,645.80 (−0.87%) · WTI 81.39 (+0.17%).
 
 **Volatility**
-VIX 17.55 (+0.16 pts); SPX 20-day realized 26.6%, implied discount of 9.1 vol pts. SPY 0.4% below its 200-day MA; RSI(2) 93 (overbought).
+VIX 17.71 (+0.32 pts); SPX 20-day realized 26.6%, implied discount of 8.9 vol pts. SPY 0.4% below its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
-Leaders: VST +6.66%; COIN +4.61% (with other financials stocks); GM +4.60% (with other consumer discretionary stocks); TWLO +4.32%.
-Laggards: KLAC −5.77% (with other chipmakers); AMAT −5.24% (with other chipmakers); LRCX −5.04% (with other chipmakers); HAS −4.94% (with other consumer discretionary stocks).
+Leaders: VST +6.88% (with other utilities stocks); GM +4.58% (with other consumer discretionary stocks); COIN +4.37% (with other financials stocks); TWLO +4.02%.
+Laggards: KLAC −5.63% (with other chipmakers); AMAT −4.91% (with other chipmakers); LRCX −4.86% (with other chipmakers); HAS −4.71% (with other consumer discretionary stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,43 +24,43 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (3), AAPL (2), AMZN (2).
 
 **Digital assets**
-BTC $45,044 (−3.53% 24h, −25.1% 30d) · ETH $1,479 (−4.11% 24h, −12.3% 30d).
-Total mkt cap $1.71T (−3.40%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $45,132 (−3.54% 24h, −24.7% 30d) · ETH $1,482 (−4.08% 24h, −12.0% 30d).
+Total mkt cap $1.72T (−3.95%) · BTC dominance 53.1% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,323.09 | +0.30% | +4.85% | +2.05% |
-| Nasdaq | 24,899.11 | +0.04% | +6.82% | +4.27% |
-| Dow | 49,701.61 | +0.26% | +2.48% | +1.23% |
-| Russell 2000 | 2,693.65 | +0.24% | +2.79% | +1.45% |
-| VIX | 17.55 | +0.92% | -28.69% | -51.10% |
-| 10Y Yield | 5.01 | +0.64% | +3.13% | -0.81% |
-| Gold | 3,645.20 | -0.89% | -1.20% | -1.09% |
-| Oil (WTI) | 81.37 | +0.15% | +4.97% | -2.21% |
-| Bitcoin | 45,044.00 | -3.53% | +2.41% | -25.04% |
+| S&P 500 | 7,324.98 | +0.32% | +4.87% | +2.08% |
+| Nasdaq | 24,915.22 | +0.11% | +6.89% | +4.34% |
+| Dow | 49,697.96 | +0.25% | +2.47% | +1.22% |
+| Russell 2000 | 2,693.36 | +0.23% | +2.78% | +1.44% |
+| VIX | 17.71 | +1.84% | -28.04% | -50.65% |
+| 10Y Yield | 5.01 | +0.68% | +3.17% | -0.77% |
+| Dollar Index | 106.22 | -0.07% | +0.28% | +2.23% |
+| Gold | 3,645.80 | -0.87% | -1.19% | -1.08% |
+| Oil (WTI) | 81.39 | +0.17% | +4.99% | -2.19% |
+| Bitcoin | 45,132.00 | -3.54% | +2.56% | -24.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 290.02 | +2.67% | +8.79% | +6.37% |
-| META | 728.01 | +2.18% | +10.45% | +22.11% |
-| MSFT | 461.83 | +2.14% | +7.86% | -7.32% |
-| AMZN | 268.06 | +1.39% | +5.83% | +4.15% |
-| XOM | 155.77 | +0.95% | +3.00% | -1.99% |
-| PLTR | 205.46 | +0.59% | +16.81% | +33.69% |
-| JPM | 305.93 | +0.56% | +4.03% | -4.46% |
-| AAPL | 338.92 | +0.34% | +1.88% | -2.95% |
-| AVGO | 391.88 | +0.21% | +12.57% | +13.05% |
-| BRK-B | 575.51 | -0.11% | +2.52% | +0.61% |
-| NVDA | 141.35 | +0.10% | +14.35% | -3.17% |
-| TSLA | 393.25 | -0.02% | +8.46% | +5.03% |
+| GOOGL | 290.33 | +2.78% | +8.91% | +6.48% |
+| META | 728.88 | +2.30% | +10.58% | +22.25% |
+| MSFT | 461.35 | +2.03% | +7.74% | -7.42% |
+| PLTR | 206.43 | +1.06% | +17.36% | +34.32% |
+| XOM | 155.65 | +0.87% | +2.92% | -2.06% |
+| AAPL | 339.17 | +0.42% | +1.95% | -2.88% |
+| JPM | 305.25 | +0.33% | +3.79% | -4.68% |
+| AVGO | 392.30 | +0.32% | +12.69% | +13.17% |
+| NVDA | 141.62 | +0.28% | +14.56% | -2.99% |
+| BRK-B | 575.55 | -0.11% | +2.52% | +0.61% |
+| TSLA | 393.32 | -0.00% | +8.48% | +5.05% |
 
-**Top gainers:** ASTS +16.15% · AGLT +11.34% · PRAX +9.12% · ONDS +8.55% · U +9.35% · RBLX +8.81% · HSAI +8.38% · PBLS +8.64%
-**Top losers:** VKTX -26.26% · COCO -10.98% · MBX -9.62% · IQMX -8.41% · ALAB -9.28% · MAAS -9.14% · ANT -8.13% · BOOT -7.78%
-**Most active:** ANT -8.13% · NVDA +0.09% · SNDK -3.29% · SPCX -1.23% · IREN -2.82% · ONDS +8.55% · INTC -1.92% · ASTS +16.19%
+**Top gainers:** ASTS +16.37% · AGLT +10.67% · U +9.61% · RBLX +9.38% · ONDS +8.65% · HSAI +8.66% · PRAX +8.57% · PBLS +8.49%
+**Top losers:** VKTX -26.10% · MBX -10.72% · COCO -10.51% · MAAS -9.91% · ALAB -8.52% · BOOT -8.26% · IQMX -8.07% · ANT -7.97%
+**Most active:** ANT -7.95% · NVDA +0.28% · SNDK -3.12% · SPCX -1.29% · IREN -2.48% · ONDS +8.65% · INTC -1.64% · ASTS +16.41%
 
-## 🟢 Insider Buys (0 new, 27 filings checked)
+## 🟢 Insider Buys (0 new, 48 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -134,17 +134,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Russell 2000 Covered Call Growth ETF declares $0.10 dividend](https://seekingalpha.com/news/4685309-russell-2000-covered-call-growth-etf-declares-010-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Global X Dow 30 Covered Call ETF declares $0.15 dividend](https://seekingalpha.com/news/4685305-global-x-dow-30-covered-call-etf-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Upexi extinguishes $16.4M debt for pre-funded warrants](https://seekingalpha.com/news/4685303-upexi-extinguishes-164m-debt-for-pre-funded-warrants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Markets have discounted bad news for bank stocks, creating attractive entry point – KBW’s Tom Michaud](https://seekingalpha.com/news/4685304-markets-have-discounted-bad-news-for-bank-stocks-creating-attractive-entry-point-kbw-s-tom?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [LIS Technologies slumps 16% as post-debut volatility continues](https://seekingalpha.com/news/4685275-lis-technologies-slumps-16-percent-as-post-debut-volatility-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OIO Group drops 10% as recent gains cool](https://seekingalpha.com/news/4685274-oio-group-drops-10-percent-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Global X NASDAQ 100 Covered Call ETF declares $0.17 dividend](https://seekingalpha.com/news/4685301-global-x-nasdaq-100-covered-call-etf-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers](https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories)
-- [We're buying more shares of our other 2 financial stocks](https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html)
-- [Trainline boosts guidance for the second time this year](https://www.marketwatch.com/story/trainline-boosts-guidance-for-the-second-time-this-year-513373f6?mod=mw_rss_marketpulse)
-- [London Stock Exchange Group says income grew, led by Tradeweb](https://www.marketwatch.com/story/london-stock-exchange-group-says-income-grew-led-by-tradeweb-65d00f97?mod=mw_rss_marketpulse)
+- [Global X Nasdaq 100® Covered Call & Growth ETF declares $0.19 dividend](https://seekingalpha.com/news/4685318-global-x-nasdaq-100-covered-call-and-growth-etf-declares-0_19-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oppenheimer stays bullish on economy and stocks heading into 2027](https://seekingalpha.com/news/4685314-oppenheimer-stays-bullish-on-economy-and-stocks-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Faraday Future announces CES 2027 launches](https://seekingalpha.com/news/4685306-faraday-future-announces-ces-2027-launches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [S&P 500® Covered Call & Growth ETF declares $0.14 dividend](https://seekingalpha.com/news/4685316-sp-500-covered-call-growth-etf-declares-014-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [S&P 500® Risk Managed Income ETF declares $0.17 dividend](https://seekingalpha.com/news/4685317-sp-500-risk-managed-income-etf-declares-017-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Broadcom in spotlight as Morgan Stanley sees 'positive indications' for Jalapeño chip](https://seekingalpha.com/news/4685307-broadcom-in-spotlight-as-morgan-stanley-sees-positive-indications-for-jalapeno-chip?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?](https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories)
+- [MLP & Energy Infrastructure Covered Call ETF declares $0.26 dividend](https://seekingalpha.com/news/4685315-mlp-energy-infrastructure-covered-call-etf-declares-026-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
