@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:39 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 3:50 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.55% at 7,341.76 intraday; 308 of 503 constituents higher. Communication Services leads (+1.52%), Consumer Staples lags (−0.98%).
+SPX +0.60% at 7,345.21 intraday; 318 of 503 constituents higher. Communication Services leads (+1.58%), Consumer Staples lags (−0.94%).
 
 **Equities**
-Nasdaq Comp. +0.30% · INDU +0.46% · RTY +0.23%. Internals: A/D 308/195 · 55% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.31% vs. index +0.55%.
+Nasdaq Comp. +0.30% · INDU +0.52% · RTY +0.24%. Internals: A/D 318/185 · 55% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.35% vs. index +0.60%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (+3 bp) · DXY 106.20 (−0.09%) · Gold 3,632.00 (−1.25%) · WTI 81.68 (+0.53%).
+UST 10Y 5.01% (+3 bp) · DXY 106.19 (−0.09%) · WTI 81.82 (+0.70%).
 
 **Volatility**
-VIX 16.96 (−0.43 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 17.03 (−0.36 pts); SPX 20-day realized 26.6%, implied discount of 9.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: CSGP +8.06%; GM +7.10% (earnings or outlook news); VST +6.54%; TWLO +5.26% (with other information technology stocks).
-Laggards: HAS −7.02% (with other consumer discretionary stocks); KLAC −5.08% (with other chipmakers); AMAT −4.75% (with other chipmakers); LRCX −4.49% (with other chipmakers).
+Leaders: CSGP +9.32%; GM +7.38% (earnings or outlook news); VST +6.11%; F +5.48% (with other consumer discretionary stocks).
+Laggards: HAS −7.32% (with other consumer discretionary stocks); KLAC −5.25% (with other chipmakers); AMAT −4.79% (with other chipmakers); LRCX −4.69% (with other chipmakers).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); GAM (4 insiders, $384.86K).
@@ -24,44 +24,48 @@ Largest open-market insider purchases (30d): RBCAA $46.35M; COHR $34.65M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,621 (−4.63% 24h, −25.4% 30d) · ETH $1,465 (−5.55% 24h, −12.0% 30d).
-Total mkt cap $1.69T (−5.31%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
+BTC $44,628 (−4.45% 24h, −25.4% 30d) · ETH $1,466 (−5.34% 24h, −12.0% 30d).
+Total mkt cap $1.69T (−5.38%) · BTC dominance 53.0% · Fear & Greed 14 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,341.76 | +0.55% | +5.11% | +2.31% |
-| Nasdaq | 24,962.05 | +0.30% | +7.09% | +4.53% |
-| Dow | 49,804.04 | +0.46% | +2.69% | +1.44% |
-| Russell 2000 | 2,693.30 | +0.23% | +2.78% | +1.44% |
-| VIX | 16.96 | -2.47% | -31.08% | -52.74% |
+| S&P 500 | 7,345.21 | +0.60% | +5.16% | +2.36% |
+| Nasdaq | 24,962.35 | +0.30% | +7.09% | +4.54% |
+| Dow | 49,830.83 | +0.52% | +2.74% | +1.49% |
+| Russell 2000 | 2,693.63 | +0.24% | +2.79% | +1.45% |
+| VIX | 17.03 | -2.07% | -30.80% | -52.55% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.20 | -0.09% | +0.26% | +2.21% |
-| Gold | 3,632.00 | -1.25% | -1.56% | -1.45% |
-| Oil (WTI) | 81.68 | +0.53% | +5.37% | -1.84% |
-| Bitcoin | 44,621.00 | -4.63% | +1.38% | -25.79% |
+| Dollar Index | 106.19 | -0.09% | +0.26% | +2.21% |
+| Oil (WTI) | 81.82 | +0.70% | +5.55% | -1.67% |
+| Bitcoin | 44,628.00 | -4.45% | +1.41% | -25.77% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 289.83 | +2.60% | +8.72% | +6.30% |
-| AMZN | 269.31 | +1.86% | +6.33% | +4.64% |
-| PLTR | 207.92 | +1.79% | +18.21% | +35.29% |
-| META | 723.68 | +1.58% | +9.79% | +21.38% |
-| MSFT | 458.87 | +1.49% | +7.16% | -7.91% |
-| XOM | 156.21 | +1.23% | +3.30% | -1.71% |
-| AAPL | 341.64 | +1.15% | +2.70% | -2.17% |
-| AVGO | 395.29 | +1.08% | +13.55% | +14.03% |
-| JPM | 306.23 | +0.66% | +4.13% | -4.37% |
-| NVDA | 140.97 | -0.18% | +14.04% | -3.43% |
-| TSLA | 393.31 | -0.00% | +8.48% | +5.05% |
+| GOOGL | 290.04 | +2.67% | +8.80% | +6.37% |
+| AMZN | 269.66 | +2.00% | +6.47% | +4.78% |
+| PLTR | 207.43 | +1.55% | +17.93% | +34.98% |
+| META | 723.36 | +1.53% | +9.74% | +21.32% |
+| MSFT | 458.72 | +1.45% | +7.13% | -7.94% |
+| AAPL | 342.34 | +1.36% | +2.91% | -1.97% |
+| XOM | 156.31 | +1.30% | +3.36% | -1.65% |
+| AVGO | 396.04 | +1.28% | +13.77% | +14.25% |
+| JPM | 306.44 | +0.73% | +4.20% | -4.30% |
+| BRK-B | 578.90 | +0.47% | +3.12% | +1.20% |
+| NVDA | 140.62 | -0.42% | +13.75% | -3.67% |
+| TSLA | 392.15 | -0.30% | +8.16% | +4.74% |
 
-**Top gainers:** AGLT +16.53% · ASTS +15.68% · HAWK +12.40% · ONDS +11.00% · RIVN +10.55% · SDGR +10.07% · PS +9.18% · HSAI +9.22%
-**Top losers:** VKTX -27.63% · COCO -12.29% · MBX -9.45% · ALAB -8.71% · ELF -8.83% · BBWI -7.36% · CELH -7.21% · APLD -7.05%
-**Most active:** ANT -6.13% · NVDA -0.18% · SNDK -1.33% · SPCX -1.40% · ONDS +11.00% · IREN -2.82% · F +5.10% · INTC -1.31%
+**Top gainers:** AGLT +18.39% · ASTS +15.06% · HAWK +13.13% · RIVN +10.21% · ONDS +10.16% · SDGR +9.68% · PBLS +9.29% · RBLX +9.24%
+**Top losers:** VKTX -27.99% · COCO -12.80% · MBX -10.09% · ELF -9.15% · ALAB -8.69% · BBWI -7.82% · ZGN -7.62% · APLD -7.17%
+**Most active:** ANT -6.30% · NVDA -0.45% · SNDK -1.40% · SPCX -1.36% · ONDS +10.16% · IREN -3.91% · F +5.31% · INTC -1.19%
 
-## 🟢 Insider Buys (0 new, 84 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 71 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [NOV](https://www.sec.gov/Archives/edgar/data/1284509/000119312526505192/0001193125-26-505192-index.htm) | Melcher Patricia B | Director | $103.86K | 3.0 | +17.2% | 2026-12-18 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -134,15 +138,16 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Invesco NASDAQ Next Gen 100 ETF declares quarterly distribution of $0.0898](https://seekingalpha.com/news/4685460-invesco-nasdaq-next-gen-100-etf-declares-quarterly-distribution-of-00898?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco NASDAQ Future Gen 200 ETF declares quarterly distribution of $0.3221](https://seekingalpha.com/news/4685459-invesco-nasdaq-future-gen-200-etf-declares-quarterly-distribution-of-03221?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AITI Global stock climbs on report that its ex-CEO is in advanced talks to buy company](https://seekingalpha.com/news/4685449-aiti-global-stock-climbs-on-report-that-its-ex-ceo-is-in-advanced-talks-to-buy-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Nasdaq Free Cash Flow Achievers ETF declares quarterly distribution of $0.0216](https://seekingalpha.com/news/4685458-invesco-nasdaq-free-cash-flow-achievers-etf-declares-quarterly-distribution-of-00216?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco Nasdaq Biotechnology ETF declares quarterly distribution of $0.0734](https://seekingalpha.com/news/4685457-invesco-nasdaq-biotechnology-etf-declares-quarterly-distribution-of-00734?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Invesco NASDAQ 100 ETF declares quarterly distribution of $0.4924](https://seekingalpha.com/news/4685456-invesco-nasdaq-100-etf-declares-quarterly-distribution-of-04924?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Anthropic and OpenAI announce new models as safety debate intensifies](https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html)
 - [CoStar Group climbs 7% alongside multifamily recovery outlook release](https://seekingalpha.com/news/4685454-costar-group-climbs-7-percent-alongside-multifamily-recovery-outlook-release?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Variable Rate Preferred ETF declares monthly distribution of $0.1195](https://seekingalpha.com/news/4685453-invesco-variable-rate-preferred-etf-declares-monthly-distribution-of-01195?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Variable Rate Investment Grade ETF declares monthly distribution of $0.1184](https://seekingalpha.com/news/4685452-invesco-variable-rate-investment-grade-etf-declares-monthly-distribution-of-01184?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Ultra Short Duration ETF9 declares monthly distribution of $0.1798](https://seekingalpha.com/news/4685451-invesco-ultra-short-duration-etf9-declares-monthly-distribution-of-01798?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Total Return Bond ETF8 declares monthly distribution of $0.2334](https://seekingalpha.com/news/4685450-invesco-total-return-bond-etf8-declares-monthly-distribution-of-02334?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [American Express CEO sued over alleged racist, antisemitic, sexist comments - report](https://seekingalpha.com/news/4685430-american-express-ceo-sued-over-alleged-racist-antisemitic-sexist-comments---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Invesco Taxable Municipal Bond ETF declares monthly distribution of $0.1011](https://seekingalpha.com/news/4685448-invesco-taxable-municipal-bond-etf-declares-monthly-distribution-of-01011?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees](https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html)
+- [Hibbett shares fall as Q1 sales miss analysts’ estimate](https://www.marketwatch.com/story/hibbett-shares-fall-as-q1-sales-miss-analysts-estimate-801a7cb0?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
