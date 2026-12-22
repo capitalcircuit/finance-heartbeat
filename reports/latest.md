@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:18 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:30 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.08% · NQ −0.60% · YM +0.24%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.50%) to Hong Kong Hang Seng (+0.21%).
+U.S. equity futures: ES −0.06% · NQ −0.53% · YM +0.22%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.41%) to Hong Kong Hang Seng (+0.22%).
 
 **Asia**
-Japan Nikkei 225 −0.58%; Hong Kong Hang Seng +0.21%; China Shanghai Composite −0.57%; China Shenzhen Component −1.56%; South Korea KOSPI −2.50%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.79%.
+Japan Nikkei 225 −0.65%; Hong Kong Hang Seng +0.22%; China Shanghai Composite −0.48%; China Shenzhen Component −1.51%; South Korea KOSPI −2.41%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.90%.
 
 **Europe**
-Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
+Euro Stoxx 50 +0.65%; Germany DAX +1.26%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.64 (−0.01%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.069 (−0.21%); Oil (WTI) 81.34 (−0.40%); Gold 3,620.60 (−0.42%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.64 (−0.01%); Dollar-yuan (USD/CNY) 6.707 (+0.17%); Euro (EUR/USD) 1.069 (−0.21%); Oil (WTI) 81.33 (−0.42%); Gold 3,617.20 (−0.51%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
@@ -21,8 +21,8 @@ Global: Inside the Nordics’ ‘total defense’ model, as the rest of the worl
 Europe: Families to miss out on free Christmas holiday clubs
 
 **Crypto**
-BTC $44,860 (−1.93% 24h, −24.4% 30d) · ETH $1,463 (−3.28% 24h, −12.2% 30d).
-Total mkt cap $1.70T (−3.30%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,918 (−2.17% 24h, −24.4% 30d) · ETH $1,464 (−3.62% 24h, −12.2% 30d).
+Total mkt cap $1.70T (−3.20%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.70T (−3.30%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.23 | +0.07% | +0.48% | +2.33% |
-| Gold | 3,623.30 | -0.35% | -3.07% | +3.07% |
-| Oil (WTI) | 81.38 | -0.68% | +6.97% | -3.10% |
-| Bitcoin | 44,860.00 | -1.93% | +2.08% | -25.28% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,618.10 | -0.49% | -3.21% | +2.92% |
+| Oil (WTI) | 81.39 | -0.67% | +6.98% | -3.08% |
+| Bitcoin | 44,918.00 | -2.17% | +2.04% | -25.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,10 +133,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Lockheed Martin and its Aeronautics division secure ~$57M in U.S. Navy and Air Force contracts](https://seekingalpha.com/news/4685550-lockheed-martin-and-its-aeronautics-division-secure-57m-in-us-navy-and-air-force-contracts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Phaos Technology reports FY results](https://seekingalpha.com/news/4685563-phaos-technology-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [OpenAI expands New York city presence with major office lease](https://seekingalpha.com/news/4685561-openai-expands-new-york-city-presence-with-major-office-lease?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged](https://seekingalpha.com/news/4685547-world-bank-raises-chinas-2026-gdp-growth-forecast-to-45-keeps-20272028-unchanged?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Telescope Innovations reports FY results](https://seekingalpha.com/news/4685562-telescope-innovations-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice](https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
