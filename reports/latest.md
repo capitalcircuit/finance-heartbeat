@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:13 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.22% · NQ −0.81% · YM +0.09%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.20% · NQ −0.82% · YM +0.13%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.02%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.19%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.11%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.52 (−0.08%); Dollar-yuan (USD/CNY) 6.708 (+0.18%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.68 (+0.01%); Gold 3,615.70 (−0.56%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.59 (−0.04%); Dollar-yuan (USD/CNY) 6.709 (+0.20%); Euro (EUR/USD) 1.069 (−0.20%); Oil (WTI) 81.60 (−0.09%); Gold 3,618.00 (−0.49%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
 China: Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed
 Global: Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice
-Europe: US Congress passes AI chip export restrictions in wake of Nvidia scandal
+Europe: 'I even got into his van': How I spotted the signs of a scam before handing over any cash
 
 **Crypto**
-BTC $44,788 (−2.22% 24h, −23.8% 30d) · ETH $1,450 (−4.46% 24h, −12.1% 30d).
-Total mkt cap $1.69T (−3.76%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,837 (−2.47% 24h, −23.8% 30d) · ETH $1,452 (−4.48% 24h, −12.1% 30d).
+Total mkt cap $1.69T (−3.71%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.69T (−3.76%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
-| Gold | 3,610.30 | -0.70% | -3.42% | +2.70% |
-| Oil (WTI) | 81.78 | -0.20% | +7.49% | -2.62% |
-| Bitcoin | 44,788.00 | -2.22% | -0.05% | -26.83% |
+| Dollar Index | 106.23 | +0.07% | +0.48% | +2.33% |
+| Gold | 3,617.10 | -0.52% | -3.24% | +2.89% |
+| Oil (WTI) | 81.64 | -0.37% | +7.31% | -2.79% |
+| Bitcoin | 44,837.00 | -2.47% | +0.14% | -26.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,8 +130,12 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [UK GDP growth revised lower to 0.6% in Q3](https://seekingalpha.com/news/4685570-uk-gdp-growth-revised-lower-to-06-in-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [L3Harris unit lands ~$39.7M U.S. Navy contract modification for APKWS proximity fuzes](https://seekingalpha.com/news/4685556-l3harris-unit-lands-397m-us-navy-contract-modification-for-apkws-proximity-fuzes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GE Aerospace secures $9.54M Navy engineering order under propulsion component program](https://seekingalpha.com/news/4685554-ge-aerospace-secures-954m-navy-engineering-order-under-propulsion-component-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cognizant expands Palo Alto Networks partnership to address AI security risks](https://seekingalpha.com/news/4685569-cognizant-expands-palo-alto-networks-partnership-to-address-ai-security-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [60 Degrees Pharmaceuticals prices ~$1.2M public offering at $0.75 per share](https://seekingalpha.com/news/4685568-60-degrees-pharmaceuticals-prices-12m-public-offering-at-075-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reuters](https://seekingalpha.com/news/4685566-intel-wins-chip-purchase-commitments-from-bytedance-alibaba-and-tencent-amid-nvidias-china-challenges---reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Elliott takes 'significant' stake in Amrize, signals push for shareholder value creation](https://seekingalpha.com/news/4685565-elliott-takes-significant-stake-in-amrize-signals-push-for-shareholder-value-creation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
