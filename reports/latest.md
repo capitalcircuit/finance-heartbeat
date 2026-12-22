@@ -1,24 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:37 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Tue 2:00 PM ET)_
-
 **Bottom line**
-SPX −0.60% at 7,304.75 intraday; 272 of 503 constituents higher. Energy leads (+1.62%), Information Technology lags (−2.52%).
+SPX −0.55% at 7,308.95 intraday; 273 of 503 constituents higher. Energy leads (+1.63%), Information Technology lags (−2.41%).
 
 **Equities**
-Nasdaq Comp. −1.27% · INDU −0.19% · RTY −0.63%. Internals: A/D 272/231 · 54% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.30% vs. index −0.60%.
+Nasdaq Comp. −1.17% · INDU −0.15% · RTY −0.65%. Internals: A/D 273/230 · 54% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.28% vs. index −0.55%.
 
 **Rates, FX, commodities**
-UST 10Y 5.00% (−1 bp) · DXY 106.13 (−0.03%) · Gold 3,609.20 (−0.73%) · WTI 84.00 (+2.51%).
+UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,611.50 (−0.67%) · WTI 84.24 (+2.81%).
 
 **Volatility**
-VIX 17.32 (+0.32 pts); SPX 20-day realized 21.0%, implied discount of 3.7 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 63.
+VIX 17.41 (+0.41 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 65.
 
 **Single names**
-Leaders: EXE +4.34% (oil +2.51%); EQT +4.22% (oil +2.51%); GILD +3.42%; GDDY +3.15%.
-Laggards: COHR −13.36% (with other information technology stocks); CDNS −12.92% (with other information technology stocks); SNPS −10.00% (with other information technology stocks); LITE −8.66% (with other information technology stocks).
+Leaders: EXE +4.44% (oil +2.81%); EQT +4.40% (oil +2.81%); GILD +3.47%; GDDY +3.09%.
+Laggards: COHR −13.41% (with other information technology stocks); CDNS −12.88% (with other information technology stocks); SNPS −9.83% (with other information technology stocks); LITE −8.47% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -26,44 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,199 (+1.05% 24h, −25.5% 30d) · ETH $1,472 (−0.24% 24h, −14.0% 30d).
-Total mkt cap $1.70T (−2.75%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,293 (+1.15% 24h, −25.5% 30d) · ETH $1,477 (+0.00% 24h, −14.0% 30d).
+Total mkt cap $1.70T (−2.68%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,304.75 | -0.60% | +5.97% | +5.71% |
-| Nasdaq | 24,698.52 | -1.27% | +6.89% | +9.20% |
-| Dow | 49,704.29 | -0.19% | +4.17% | +3.23% |
-| Russell 2000 | 2,678.73 | -0.63% | +3.60% | +3.75% |
-| VIX | 17.32 | +1.88% | -31.81% | -34.94% |
-| 10Y Yield | 5.00 | -0.14% | +3.39% | +1.85% |
-| Dollar Index | 106.13 | -0.03% | +0.39% | +2.23% |
-| Gold | 3,609.20 | -0.73% | -3.45% | +2.67% |
-| Oil (WTI) | 84.00 | +2.51% | +10.41% | +0.02% |
-| Bitcoin | 45,199.00 | +1.05% | +0.93% | -26.12% |
+| S&P 500 | 7,308.95 | -0.55% | +6.03% | +5.77% |
+| Nasdaq | 24,723.58 | -1.17% | +7.00% | +9.31% |
+| Dow | 49,723.41 | -0.15% | +4.21% | +3.27% |
+| Russell 2000 | 2,678.09 | -0.65% | +3.58% | +3.73% |
+| VIX | 17.41 | +2.41% | -31.46% | -34.60% |
+| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
+| Dollar Index | 106.12 | -0.04% | +0.37% | +2.22% |
+| Gold | 3,611.50 | -0.67% | -3.39% | +2.73% |
+| Oil (WTI) | 84.24 | +2.81% | +10.73% | +0.31% |
+| Bitcoin | 45,293.00 | +1.15% | +1.05% | -26.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.38 | -4.29% | +13.55% | +7.84% |
-| AVGO | 387.55 | -3.06% | +10.74% | +27.31% |
-| XOM | 158.77 | +1.84% | +8.28% | -0.76% |
-| META | 733.44 | +1.52% | +11.51% | +30.78% |
-| PLTR | 205.05 | -0.96% | +15.22% | +42.90% |
-| BRK-B | 582.33 | +0.79% | +5.07% | +2.16% |
-| AMZN | 271.58 | +0.73% | +8.26% | +10.03% |
-| JPM | 307.10 | +0.38% | +5.75% | -1.10% |
-| MSFT | 457.47 | -0.28% | +8.33% | -5.58% |
-| GOOGL | 289.49 | -0.23% | +10.25% | +9.12% |
-| AAPL | 341.47 | -0.16% | +4.21% | -0.32% |
-| TSLA | 391.79 | +0.06% | +6.99% | +13.29% |
+| NVDA | 135.49 | -4.21% | +13.65% | +7.93% |
+| AVGO | 388.13 | -2.92% | +10.91% | +27.50% |
+| XOM | 158.84 | +1.89% | +8.33% | -0.72% |
+| META | 733.87 | +1.58% | +11.58% | +30.85% |
+| AMZN | 272.01 | +0.89% | +8.43% | +10.21% |
+| BRK-B | 582.39 | +0.80% | +5.08% | +2.17% |
+| PLTR | 205.54 | -0.72% | +15.50% | +43.24% |
+| JPM | 307.54 | +0.53% | +5.90% | -0.96% |
+| TSLA | 392.77 | +0.31% | +7.26% | +13.58% |
+| MSFT | 457.79 | -0.21% | +8.41% | -5.52% |
+| GOOGL | 289.86 | -0.10% | +10.39% | +9.26% |
+| AAPL | 341.71 | -0.09% | +4.28% | -0.25% |
 
-**Top gainers:** MP +18.08% · USAR +9.77% · DAO +9.44% · IQMX +6.10% · KBR +5.87% · BEKE +5.36% · TREX +4.76% · AMRX +4.37%
-**Top losers:** AXTI -14.37% · LEGN -13.59% · COHR -13.36% · CDNS -12.92% · SNPS -10.02% · CAMT -9.34% · CBRS -9.37% · IREN -9.30%
-**Most active:** NVDA -4.28% · ANT -7.98% · SNDK -6.22% · IREN -9.30% · INTC -4.32% · GRAB +1.18% · SPCX -1.06% · USAR +9.71%
+**Top gainers:** MP +17.16% · USAR +10.16% · DAO +9.87% · KBR +5.79% · IQMX +6.78% · BEKE +5.22% · GPOR +4.85% · TREX +4.94%
+**Top losers:** AXTI -14.42% · LEGN -13.85% · COHR -13.39% · CDNS -12.94% · SNPS -9.83% · CBRS -9.20% · IREN -9.04% · CAMT -8.98%
+**Most active:** NVDA -4.21% · ANT -8.05% · SNDK -6.03% · IREN -9.04% · INTC -4.21% · GRAB +2.42% · SPCX -0.61% · USAR +10.16%
 
-## 🟢 Insider Buys (0 new, 52 filings checked)
+## 🟢 Insider Buys (0 new, 54 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -139,17 +137,12 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Expro cut to Sell equivalent at Barclays as addition of Baker Hughes subsea raises questions](https://seekingalpha.com/news/4685917-expro-cut-to-sell-equivalent-at-barclays-addition-of-baker-hughes-subsea-raises-questions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Broadcom, AT&T face UVA lawsuit over semiconductor patents](https://seekingalpha.com/news/4685920-broadcom-att-face-uva-lawsuit-over-semiconductor-patents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html)
 - [Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.](https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories)
 - [BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold](https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [GM's valuation may get a boost as its defense business grows](https://seekingalpha.com/news/4685899-gms-valuation-may-get-a-boost-as-its-defense-business-grows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna](https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Anthropic's OSS Scanner finds significant amount of vulnerabilities across codebases](https://seekingalpha.com/news/4685895-anthropics-oss-scanner-finds-significant-amount-of-vulnerabilities-across-codebases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Quantum retreats 9% as technology stocks trade lower](https://seekingalpha.com/news/4685915-quantum-retreats-9-percent-as-technology-stocks-trade-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CDC 'Measles Elimination Plan' could take as long as seven years to finish](https://seekingalpha.com/news/4685902-cdc-measles-elimination-plan-could-take-as-long-as-seven-years-to-finish?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oracle set to snap seven straight sessions of gains](https://seekingalpha.com/news/4685913-oracle-set-to-snap-seven-straight-sessions-of-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Novartis hikes sales and profit guidance for the year](https://www.marketwatch.com/story/novartis-hikes-sales-and-profit-guidance-for-the-year-eed24ebf?mod=mw_rss_marketpulse)
-- [Moody’s places all of Boeing’s ratings on review for a downgrade](https://www.marketwatch.com/story/moodys-places-all-of-boeings-ratings-on-review-for-a-downgrade-be242697?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
