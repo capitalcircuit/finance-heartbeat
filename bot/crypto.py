@@ -208,7 +208,7 @@ def hl_leaders(data_dir, n=25):
         old = json.loads(p.read_text())
     except Exception:
         old = {}
-    if old.get("at") and time.time() - old["at"] < 3300:
+    if old.get("at") and time.time() - old["at"] < 3300 and (data_dir / "hl_whales_list.json").exists():
         return old
     try:
         rows = json.loads(http("https://stats-data.hyperliquid.xyz/Mainnet/leaderboard", timeout=90))["leaderboardRows"]
@@ -232,4 +232,7 @@ def hl_leaders(data_dir, n=25):
         out["w"][k] = [[x["ethAddress"].lower(), name(x), round(float(x["accountValue"])), round(float(w[k]["pnl"])), round(float(w[k]["roi"]) * 100, 2),
                         round(float(w[k]["vlm"]))] for x, w in top]
     p.write_text(json.dumps(out, separators=(",", ":")))
+    # accounts whose positions bot/whales.py watches: the 500 largest by account value that traded $1M+ in 30 days
+    act = sorted((r for r in W["_"] if float(r[1]["month"]["vlm"]) >= 1e6), key=lambda r: -float(r[0]["accountValue"]))[:500]
+    (data_dir / "hl_whales_list.json").write_text(json.dumps({"at": out["at"], "w": [[x["ethAddress"].lower(), name(x), round(float(x["accountValue"]))] for x, _ in act]}, separators=(",", ":")))
     return out
