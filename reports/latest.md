@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:24 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:34 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.05% · NQ −0.38% · YM +0.16%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.27%) to Hong Kong Hang Seng (+0.15%).
+U.S. equity futures: ES −0.08% · NQ −0.46% · YM +0.14%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.26%) to Hong Kong Hang Seng (+0.23%).
 
 **Asia**
-Japan Nikkei 225 −0.46%; Hong Kong Hang Seng +0.15%; China Shanghai Composite −0.73%; China Shenzhen Component −1.73%; South Korea KOSPI −2.27%; Taiwan TAIEX −1.90%; Australia ASX 200 +0.04%; India Sensex −0.62%.
+Japan Nikkei 225 −0.56%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.54%; China Shenzhen Component −1.53%; South Korea KOSPI −2.26%; Taiwan TAIEX −1.88%; Australia ASX 200 +0.17%; India Sensex −0.57%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.42 (−0.31%); Gold 3,623.00 (−0.35%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.56 (−0.06%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.38 (−0.36%); Gold 3,621.20 (−0.40%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
@@ -21,21 +21,20 @@ Global: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense
 Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $45,500 (−0.24% 24h, −23.1% 30d) · ETH $1,488 (−1.45% 24h, −10.2% 30d).
-Total mkt cap $1.72T (−1.94%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,893 (−1.40% 24h, −23.1% 30d) · ETH $1,466 (−2.65% 24h, −10.2% 30d).
+Total mkt cap $1.70T (−2.55%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
-| Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.26 | +0.10% | +0.51% | +2.36% |
-| Gold | 3,618.50 | -0.48% | -3.20% | +2.93% |
-| Oil (WTI) | 81.45 | -0.60% | +7.06% | -3.01% |
-| Bitcoin | 45,500.00 | -0.24% | +2.88% | -24.69% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,621.20 | -0.40% | -3.13% | +3.01% |
+| Oil (WTI) | 81.32 | -0.76% | +6.89% | -3.17% |
+| Bitcoin | 44,893.00 | -1.40% | +2.32% | -25.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,6 +47,7 @@ Total mkt cap $1.72T (−1.94%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 | PLTR | 207.04 | +1.36% | +17.71% | +34.72% |
 | AAPL | 342.01 | +1.26% | +2.81% | -2.06% |
 | XOM | 155.90 | +1.03% | +3.09% | -1.91% |
+| JPM | 305.93 | +0.56% | +4.03% | -4.46% |
 | TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
 | BRK-B | 577.74 | +0.27% | +2.91% | +1.00% |
 | NVDA | 141.44 | +0.16% | +14.42% | -3.11% |
@@ -133,8 +133,6 @@ _No new open-market insider buys above threshold._
 ## 📰 Headlines
 - [FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance](https://seekingalpha.com/news/4685559-fmc-shares-fall-as-co-suspends-dividend-to-save-50myear-pulls-fy26-free-cash-flow-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [RBA minutes flag inflation above 3% until late 2027, signal restrictive rates](https://seekingalpha.com/news/4685546-rba-minutes-flag-inflation-above-3-until-late-2027-signal-restrictive-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jefferies cuts 11 jobs across US rates and bond desks: report](https://seekingalpha.com/news/4685552-jefferies-cuts-11-jobs-across-us-rates-and-bond-desks-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tuesday’s Economic Calendar](https://seekingalpha.com/news/4685324-tuesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Vestas Wind Systems stock slumps as company says margins to be at low end of guidance](https://www.marketwatch.com/story/vestas-wind-systems-stock-slumps-as-company-says-margins-to-be-at-low-end-of-guidance-a33bf5c4?mod=mw_rss_marketpulse)
 
 ---
