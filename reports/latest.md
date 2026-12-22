@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:31 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:42 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.44% at 7,316.76 intraday; 296 of 503 constituents higher. Energy leads (+1.98%), Information Technology lags (−2.48%).
+SPX −0.54% at 7,309.36 intraday; 302 of 503 constituents higher. Energy leads (+2.02%), Information Technology lags (−2.68%).
 
 **Equities**
-Nasdaq Comp. −1.01% · INDU +0.04% · RTY −0.42%. Internals: A/D 296/207 · 54% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.15% vs. index −0.44%.
+Nasdaq Comp. −1.18% · INDU −0.02% · RTY −0.39%. Internals: A/D 302/201 · 54% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.54%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.07 (−0.09%) · Gold 3,628.00 (−0.22%) · WTI 84.23 (+2.79%).
+UST 10Y 5.01% (unch.) · DXY 106.09 (−0.06%) · Gold 3,626.90 (−0.25%) · WTI 84.43 (+3.04%).
 
 **Volatility**
-VIX 17.55 (+0.55 pts); SPX 20-day realized 21.0%, implied discount of 3.4 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 70.
+VIX 17.32 (+0.32 pts); SPX 20-day realized 21.0%, implied discount of 3.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 66.
 
 **Single names**
-Leaders: EQT +4.45% (oil +2.79%); EXE +4.35% (oil +2.79%); GDDY +3.14%; GILD +2.97% (regulatory news).
-Laggards: COHR −13.52% (an analyst rating change); LITE −8.86% (with other information technology stocks); MPWR −8.82% (with other information technology stocks); MRVL −8.58% (with other information technology stocks).
+Leaders: EQT +4.37% (oil +3.04%); EXE +4.33% (oil +3.04%); GDDY +3.23%; COP +2.92% (oil +3.04%).
+Laggards: COHR −13.45% (an analyst rating change); LITE −9.50% (with other information technology stocks); CDNS −9.42% (with other information technology stocks); MRVL −9.14% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,43 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,370 (+0.95% 24h, −25.1% 30d) · ETH $1,468 (−0.45% 24h, −13.4% 30d).
-Total mkt cap $1.71T (−2.92%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,571 (+1.07% 24h, −25.1% 30d) · ETH $1,475 (−0.06% 24h, −13.4% 30d).
+Total mkt cap $1.71T (−2.69%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,316.76 | -0.44% | +6.14% | +5.88% |
-| Nasdaq | 24,764.88 | -1.01% | +7.18% | +9.49% |
-| Dow | 49,822.21 | +0.04% | +4.42% | +3.48% |
-| Russell 2000 | 2,684.39 | -0.42% | +3.82% | +3.97% |
-| VIX | 17.55 | +3.24% | -30.91% | -34.07% |
+| S&P 500 | 7,309.36 | -0.54% | +6.03% | +5.77% |
+| Nasdaq | 24,722.80 | -1.18% | +7.00% | +9.31% |
+| Dow | 49,791.97 | -0.02% | +4.36% | +3.42% |
+| Russell 2000 | 2,685.20 | -0.39% | +3.85% | +4.01% |
+| VIX | 17.32 | +1.88% | -31.81% | -34.94% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.07 | -0.09% | +0.33% | +2.18% |
-| Gold | 3,628.00 | -0.22% | -2.95% | +3.20% |
-| Oil (WTI) | 84.23 | +2.79% | +10.71% | +0.30% |
-| Bitcoin | 45,370.00 | +0.95% | +1.32% | -25.83% |
+| Dollar Index | 106.09 | -0.06% | +0.35% | +2.20% |
+| Gold | 3,626.90 | -0.25% | -2.97% | +3.17% |
+| Oil (WTI) | 84.43 | +3.04% | +10.98% | +0.54% |
+| Bitcoin | 45,571.00 | +1.07% | +1.71% | -25.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 382.82 | -4.24% | +9.39% | +25.76% |
-| NVDA | 136.22 | -3.69% | +14.26% | +8.52% |
-| XOM | 159.12 | +2.07% | +8.52% | -0.54% |
-| META | 733.27 | +1.49% | +11.49% | +30.74% |
-| AMZN | 272.11 | +0.92% | +8.47% | +10.25% |
-| MSFT | 461.91 | +0.69% | +9.38% | -4.67% |
-| BRK-B | 581.64 | +0.67% | +4.94% | +2.04% |
-| PLTR | 205.97 | -0.52% | +15.74% | +43.54% |
-| JPM | 306.75 | +0.27% | +5.63% | -1.22% |
-| TSLA | 390.65 | -0.23% | +6.68% | +12.96% |
-| GOOGL | 290.05 | -0.04% | +10.47% | +9.33% |
+| AVGO | 382.80 | -4.25% | +9.39% | +25.75% |
+| NVDA | 135.85 | -3.95% | +13.95% | +8.23% |
+| XOM | 159.24 | +2.14% | +8.60% | -0.47% |
+| META | 733.04 | +1.46% | +11.45% | +30.70% |
+| PLTR | 205.09 | -0.94% | +15.24% | +42.93% |
+| AMZN | 271.68 | +0.76% | +8.30% | +10.07% |
+| BRK-B | 581.72 | +0.69% | +4.96% | +2.06% |
+| AAPL | 343.23 | +0.36% | +4.75% | +0.20% |
+| TSLA | 390.15 | -0.36% | +6.55% | +12.82% |
+| JPM | 306.81 | +0.29% | +5.65% | -1.20% |
+| GOOGL | 289.37 | -0.27% | +10.21% | +9.08% |
+| MSFT | 459.98 | +0.27% | +8.93% | -5.06% |
 
-**Top gainers:** MP +13.65% · USAR +12.02% · IQMX +4.95% · KBR +5.86% · ALM +5.41% · CRK +4.74% · RRC +4.58% · PPTA +4.05%
-**Top losers:** AXTI -15.21% · LEGN -14.29% · COHR -13.73% · MXL -11.11% · MPWR -8.78% · LITE -8.97% · AAOI -9.04% · CDNS -8.67%
-**Most active:** NVDA -3.70% · ANT -4.92% · SNDK -6.92% · INTC -5.61% · USAR +12.02% · IREN -7.37% · SPCX -1.48% · STLA +0.13%
+**Top gainers:** MP +12.43% · USAR +8.73% · KBR +5.36% · IQMX +5.84% · GPOR +4.87% · BEKE +4.69% · RRC +4.54% · CRK +4.46%
+**Top losers:** LEGN -15.26% · AXTI -14.32% · COHR -13.51% · MXL -11.10% · CDNS -9.49% · LITE -9.48% · CBRS -9.49% · AAOI -9.26%
+**Most active:** NVDA -3.95% · ANT -5.55% · SNDK -6.61% · INTC -5.85% · USAR +8.85% · IREN -8.19% · SPCX -1.64% · STLA -0.16%
 
-## 🟢 Insider Buys (1 new, 31 filings checked)
+## 🟢 Insider Buys (1 new, 18 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [ESOA](https://www.sec.gov/Archives/edgar/data/1926445/000110465926139953/0001104659-26-139953-index.htm) | Farrell Patrick J | Director | $28.39K | 4.0 | +27.9% | 2026-12-18 |
@@ -181,14 +182,15 @@ Total mkt cap $1.71T (−2.92%) · BTC dominance 53.4% · Fear & Greed 12 (extre
 | Jared Moskowitz (FL23) | [TRV](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Self |
 
 ## 📰 Headlines
-- [State Street IG Public & Private Credit ETF declares $0.1137 monthly dividend](https://seekingalpha.com/news/4685791-state-street-ig-public-private-credit-etf-declares-01137-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Actinium Pharmaceuticals regains compliance with NYSE American listing standards](https://seekingalpha.com/news/4685789-actinium-pharmaceuticals-regains-compliance-with-nyse-american-listing-standards?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Clene prices underwritten and registered direct offerings for $22M](https://seekingalpha.com/news/4685788-clene-prices-underwritten-and-registered-direct-offerings-for-22m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Legal challenge over Nestle’s Thai coffee business ends in court dismissal](https://seekingalpha.com/news/4685744-legal-challenge-over-nestles-thai-coffee-business-ends-in-court-dismissal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gemini lands clearing deal with sports trading exchange JuiceX](https://seekingalpha.com/news/4685764-gemini-lands-clearing-deal-with-sports-trading-exchange-juicex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Canaan regains compliance with Nasdaq’s minimum bid price requirement](https://seekingalpha.com/news/4685779-canaan-regains-compliance-with-nasdaq-s-minimum-bid-price-requirement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Everspin Technologies drops 13% as recent gains reverse](https://seekingalpha.com/news/4685808-everspin-technologies-drops-13-percent-as-recent-gains-reverse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Credo Technology Group retreats 7% alongside chip-sector weakness](https://seekingalpha.com/news/4685781-credo-technology-group-retreats-7-alongside-chip-sector-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MP Materials rises 13% as recent gains extend](https://seekingalpha.com/news/4685762-mp-materials-rises-13-as-recent-gains-extend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MKS Inc. retreats 7% amid tech and semiconductor selling pressure](https://seekingalpha.com/news/4685751-mks-inc-retreats-7-percent-amid-tech-and-semiconductor-selling-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street IG Public & Private ABS ETF declares $0.106 monthly dividend](https://seekingalpha.com/news/4685805-state-street-ig-public-private-abs-etf-declares-0106-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street My2031 High-Yield Corporate Bond ETF declares $0.1613 dividend](https://seekingalpha.com/news/4685804-state-street-my2031-high-yield-corporate-bond-etf-declares-0_1613-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [RedCloud regains Nasdaq minimum bid price compliance](https://seekingalpha.com/news/4685806-redcloud-regains-nasdaq-minimum-bid-price-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?](https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories)
 - [Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik](https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html)
-- [IGM Financial renews share buyback program for up to 11.37M shares](https://seekingalpha.com/news/4685747-igm-financial-renews-share-buyback-program-for-up-to-11_37m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
