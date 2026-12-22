@@ -830,6 +830,11 @@
   .st span,.st i{font-family:var(--mono);font-style:normal;font-size:11.5px;letter-spacing:-.03em} .st>i{font-weight:500} .st.u{background:var(--up-bg);border-color:var(--up)} .st.u>i{color:var(--up)} .st.d{background:var(--down-bg);border-color:var(--down)} .st.d>i{color:var(--down)} .st.sc>i{grid-column:1/-1}
   @media (max-width:760px){.sb-r{grid-template-columns:minmax(0,1fr)} .sb-n{display:none} .sb-r h2{padding-top:5px} .sb-r h2 small{display:inline;margin-left:6px} .st{flex-basis:118px}}
   .xp h3{font-size:14px;margin:14px 0 8px} .xp-b{display:grid;gap:6px;max-width:560px;margin-bottom:10px} .xp-b>div{display:grid;grid-template-columns:84px 1fr 48px;gap:10px;align-items:center;font-size:13px} .xp-b i{height:14px;background:var(--panel2);display:block} .xp-b em{display:block;height:100%;background:var(--teal)} .xp-b b{font-family:var(--mono);text-align:right}
+  .hw-f{display:flex;gap:10px;flex-wrap:wrap} .hw-f input{flex:1 1 320px;min-width:0;font:inherit;font-family:var(--mono,monospace);font-size:14px;padding:10px 12px;background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:6px}
+  .hw-rec{margin-top:10px;font-size:12.5px;color:var(--muted);display:flex;gap:6px 14px;flex-wrap:wrap} .hw-rec a{font-family:var(--mono,monospace)} .hw-rec button{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0 2px}
+  .hw-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px 24px} .hw-stats div{border-top:1px solid var(--line);padding-top:6px}
+  .hw-stats span{display:block;font-size:11.5px;color:var(--muted)} .hw-stats b{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--strong)} .hw-stats b.up{color:var(--up)} .hw-stats b.down{color:var(--down)}
+  .hw-addr{font-family:var(--mono,monospace);font-size:12.5px;color:var(--muted);word-break:break-all;font-weight:400} #view-wallet td a.hw-a{font-family:var(--mono,monospace)}
 </style>
 </head>
 <body>
@@ -870,12 +875,13 @@
         <a role="menuitem" href="/etf-screener"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg></span><div><b>Funds &amp; ETFs</b><small>Screener: returns, fees, yield</small></div></a>
         <a role="menuitem" href="/index-funds"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M11 20V5M17 20v-7M3 20h18"/></svg></span><div><b>Index Funds</b><small>Same index, lowest fee wins</small></div></a>
         <a role="menuitem" href="/crypto"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5h3.8a2.2 2.2 0 0 1 0 4.5H9.5zm0 4.5h4.3a2.2 2.2 0 0 1 0 4.5H9.5zM9.5 6v12"/></svg></span><div><b>Crypto</b><small>Top 100 coins, sentiment, movers</small></div></a>
+        <a role="menuitem" href="/hyperliquid-wallet-tracker"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14.5h2"/></svg></span><div><b>Hyperliquid Wallet Tracker</b><small>Any wallet's positions, PnL and trades; top traders</small></div></a>
       </div></div>
     <div class="dd"><button class="nv" data-g="money" aria-haspopup="true" aria-expanded="false">My Money <i>▾</i></button>
       <div class="menu" role="menu">
         <a role="menuitem" href="/portfolio"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9h9"/><path d="M21 12a9 9 0 1 1-9-9"/></svg></span><div><b>Portfolio</b><small>Simulated trades, live gains</small></div></a>
         <a role="menuitem" href="/watchlist"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2-5.5-2.9-5.5 2.9 1-6.2L3 9.6l6.2-.9z"/></svg></span><div><b>Watchlist</b><small>Stocks you follow, next earnings &amp; dividends</small></div></a>
-        <a role="menuitem" href="/savings"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span><div><b>High-Yield Savings</b><small>Earn more on your cash with SoFi</small></div></a>
+        <a role="menuitem" href="/savings"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg></span><div><b>High-Yield Savings</b><small>What a higher rate earns on your cash</small></div></a>
       </div></div>
     <a class="nv" href="/crypto" data-g="crypto">Crypto</a>
     <a class="nv" href="/signal-scorecard" data-g="evidence">Verified Signals</a>
@@ -941,7 +947,7 @@
 
 <section class="view" id="view-crypto">
   <div class="cx-picks" id="cx-hero" role="group" aria-label="Coin shown in the chart"></div>
-  <div class="cx-any"><label>Chart another coin <select class="eq-sel" id="cx-more"></select></label> <button type="button" class="cx-jump" onclick="document.querySelector('.cx-mkts').scrollIntoView({block:'start'})">All coins ↓</button></div>
+  <div class="cx-any"><label>Chart another coin <select class="eq-sel" id="cx-more"></select></label> <button type="button" class="cx-jump" onclick="document.querySelector('.cx-mkts').scrollIntoView({block:'start'})">All coins ↓</button> <a class="cx-jump" href="/hyperliquid-wallet-tracker">Track a Hyperliquid wallet →</a></div>
   <div id="cx-live"></div>
   <div class="card cx-mkts">
     <h2>All coins <span class="tag" id="cx-live-at"></span></h2>
@@ -1008,6 +1014,27 @@
       <div id="sf-out"></div>
       <div class="sub">Example numbers only. Assumes the rate stays the same for the whole year.</div></div>
   </div>
+</section>
+
+<section class="view" id="view-wallet">
+  <div class="card" style="margin-bottom:16px">
+    <form class="hw-f" id="hw-f" autocomplete="off"><input id="hw-in" type="text" spellcheck="false" placeholder="Paste a Hyperliquid wallet address (0x…)" aria-label="Hyperliquid wallet address">
+      <button type="submit" class="sofi-cta" style="border:0;cursor:pointer;padding:10px 18px">Track</button></form>
+    <div class="hw-rec" id="hw-rec"></div>
+  </div>
+  <div id="hw-w" hidden>
+    <div class="card" style="margin-bottom:16px"><h2 id="hw-h">Wallet</h2><div class="hw-stats" id="hw-stats"></div>
+      <div class="seg" id="hw-r" style="margin:14px 0 6px"></div><div class="seg" id="hw-m" style="margin:14px 0 6px 8px"></div>
+      <div class="ic-box" id="hw-chart"></div><div class="note" id="hw-cn"></div></div>
+    <div class="card" style="margin-bottom:16px"><h2>Open positions <span class="tag" id="hw-pt"></span></h2><div class="scroll"><table id="hw-pos"></table></div></div>
+    <div class="grid g2" style="margin-bottom:16px">
+      <div class="card"><h2>Trading record <span class="tag" id="hw-rt"></span></h2><div class="hw-stats" id="hw-rec2"></div><div class="note" id="hw-rn"></div></div>
+      <div class="card"><h2>By coin</h2><div class="scroll"><table id="hw-coins"></table></div></div></div>
+    <div class="card" style="margin-bottom:16px"><h2>Completed trades <span class="tag">newest first</span></h2><div class="scroll"><table id="hw-trades"></table></div></div>
+    <div class="card" style="margin-bottom:16px"><h2>Open orders</h2><div class="scroll"><table id="hw-ord"></table></div></div>
+  </div>
+  <div class="card" id="hw-lb"><h2>Top Hyperliquid traders <span class="tag" id="hw-lbt"></span></h2>
+    <div class="seg" id="hw-lw" style="margin:0 0 10px"></div><div class="scroll"><table id="hw-lbx"></table></div><div class="note" id="hw-lbn"></div></div>
 </section>
 
 <section class="view" id="view-index">
@@ -1144,6 +1171,7 @@
     <li><b>Dec 20, 2026</b> Coin pages: Key stats and the technical snapshot now work for coins with less than a year of history (such as USELESS), and kPEPE-style addresses open the right coin.</li>
     <li><b>Dec 20, 2026</b> Stock screener: describe a screen in plain words ("profitable small caps with insider buying", "tech with P/E under 20", "Congress bought") and download any result as a CSV file.</li>
     <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
+    <li><b>Dec 22, 2026</b> New Hyperliquid wallet tracker: paste any address to see its positions, profit and loss, win rate against its break-even win rate, and every completed trade, plus the top traders on Hyperliquid's leaderboard.</li>
     <li><b>Dec 21, 2026</b> The Savings page no longer has a referral link. It explains what to look for in a high-yield savings account and keeps the calculator.</li>
     <li><b>Dec 17, 2026</b> The Scorecard is now Verified Signals: it lists only the signals that held up in our tests, fully or in part. The Failed Signals page is gone.</li>
     <li><b>Dec 17, 2026</b> Market brief in desk shorthand (SPX, UST 10Y, DXY, vol points, implied vs realized), with market internals: advance/decline, share above the 200-day MA, 52-week highs, average constituent vs index. Column and section names use standard terms.</li>
@@ -1188,7 +1216,7 @@
     <li>Your portfolio, watchlist, saved screens and filters, home page layout, alert settings and chart settings are stored only in your browser. Clearing your browser data deletes them.</li>
     <li>Alerts are off until you turn them on. Your browser downloads a list of everyone's newest filings and compares it with your watchlist itself.</li>
     <li>The site is hosted by Cloudflare, which processes technical data such as your IP address to deliver pages and block abuse.</li>
-    <li>Fonts load from Google. For live coin prices your browser connects directly to Hyperliquid, and on crypto pages also to Coinbase, Gate.io and CoinGecko. These companies can see your IP address.</li>
+    <li>Fonts load from Google. For live coin prices, and for wallets you look up in the Hyperliquid wallet tracker (the address is sent to Hyperliquid; recent addresses are kept in this browser only), your browser connects directly to Hyperliquid, and on crypto pages also to Coinbase, Gate.io and CoinGecko. These companies can see your IP address.</li>
     <li>The Crypto page checks which country you are visiting from, using Cloudflare, to decide whether to show the Hyperliquid referral link. We don't store it.</li></ul></div>
   <div class="card" id="about-disclaimer"><h2>Not financial advice</h2><p>Everything here is general information for education. It isn't a recommendation to buy or sell anything and doesn't take your situation into account. Investing can lose money, and past results don't predict future returns.</p>
     <p>The Hyperliquid link is a paid referral: Capital Circuit receives a share of the trading fees of people who join through it. Capital Circuit isn't affiliated with Hyperliquid or any other data provider named here.</p></div>
@@ -1198,7 +1226,7 @@
     <div class="fcols">
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
       <div><b>Markets</b><a href="/">Overview</a><a href="/world-markets">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a><a href="/market-expectations">What Markets Expect</a></div>
-      <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Verified Signals</a><a href="/signals-now">Signals Now</a><a href="/moving-together">Moving Together</a><a href="/earnings-reactions">Earnings Reactions</a><a href="/public-flow">Public Flow</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a></div>
+      <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Verified Signals</a><a href="/signals-now">Signals Now</a><a href="/moving-together">Moving Together</a><a href="/earnings-reactions">Earnings Reactions</a><a href="/public-flow">Public Flow</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a><a href="/crypto">Crypto</a><a href="/hyperliquid-wallet-tracker">Hyperliquid Wallet Tracker</a></div>
       <div><b>My Money</b><a href="/portfolio">Portfolio</a><a href="/watchlist">Watchlist</a><a href="/savings">High-Yield Savings</a></div>
       <div><b>About</b><a href="/about">About &amp; data sources</a><a href="/data-check">Data check</a><a href="/about#about/brief">How the brief works</a><a href="/about#about/changes">Changes</a><a href="/about#about/privacy">Privacy</a><a href="/about#about/disclaimer">Disclaimer</a></div>
     </div>
@@ -3263,6 +3291,7 @@ const VHEAD = {
   funds: ["Funds & ETFs", "Returns, costs and yields for widely held ETFs and mutual funds."],
   index: ["Index funds", "Funds that track the same index, compared on cost."],
   crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
+  wallet: ["Hyperliquid wallet tracker", "Positions, profit and loss, win rate and every completed trade for any Hyperliquid address, plus the top traders."],
   about: ["About this site", "Where the numbers come from, how the brief is written, and what we store."],
   insiders: ["Insider trades", "Stock bought and sold by company officers, directors and large owners, from SEC Form 4 filings. One year of history."],
   options: ["Options activity", "Put/call ratios, implied volatility and unusually busy contracts in the most traded names."],
@@ -3292,6 +3321,7 @@ const LAG = {
   screener: "Yahoo Finance prices, SEC filings",
   react: "Nasdaq earnings dates, Yahoo Finance prices",
   crypto: "Hyperliquid (live), CoinGecko",
+  wallet: "Hyperliquid public API (live) · leaderboard hourly",
 };
 function viewHead(v) { document.documentElement.dataset.view = v; const lg = LAG[v]; $("vlag").hidden = !lg;
   if (lg) $("vlag").textContent = "Source: " + lg;  // views with their own page heading (institutions, Congress, sectors, leaderboards) hide this one
@@ -4024,6 +4054,168 @@ $("wl-add-btn").onclick = wlAdd; $("wl-add").addEventListener("keydown", e => { 
 $("wl-add").addEventListener("input", () => { const q = $("wl-add").value.trim();
   $("pf-syms").innerHTML = q ? qLocal(q).map(r => `<option value="${esc(r.s.startsWith("c:") ? r.s.slice(2) + "-USD" : r.s)}">${esc(r.n)}</option>`).join("") : ""; });
 
+// ---------- Hyperliquid wallet tracker (#wallet, /hyperliquid-wallet-tracker): any address, read by the visitor's browser from Hyperliquid's public API ----------
+// Leaderboard = D.hlb (bot: crypto.hl_leaders, hourly). Recent addresses: localStorage "cc-hlw-v1" (this browser only).
+const HW = { a: null, r: "month", m: "pnl", d: null, tok: 0, timer: 0, lw: "month" };
+const hwOk = a => /^0x[0-9a-f]{40}$/i.test(a || "");
+const hwShort = a => a.slice(0, 6) + "…" + a.slice(-4);
+const hwPx = v => v == null || !isFinite(v) ? "–" : (+v).toLocaleString("en-US", { maximumSignificantDigits: Math.abs(v) >= 1000 ? 7 : 5 });
+const hwUsd = v => v == null || !isFinite(v) ? "–" : (v < 0 ? "−" : "") + (Math.abs(v) >= 1e5 ? usd(Math.abs(v)) : "$" + Math.abs(v).toLocaleString("en-US", { maximumFractionDigits: Math.abs(v) >= 100 ? 0 : 2 }));
+const hwPnl = v => v == null || !isFinite(v) ? "–" : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${hwUsd(v)}</span>`;
+const hwDur = m => m == null ? "–" : m < 60 ? Math.round(m) + " min" : m < 2880 ? (m / 60).toFixed(m < 600 ? 1 : 0) + " h" : Math.round(m / 1440) + " d";
+const hwWhen = t => new Date(t).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+const hwRec = () => { try { return JSON.parse(localStorage.getItem("cc-hlw-v1")) || []; } catch (e) { return []; } };
+function hwRecDraw() {
+  const R = hwRec();
+  $("hw-rec").innerHTML = R.length ? "Recent: " + R.map(a => `<span><a class="hw-a" href="#wallet/${a}">${hwShort(a)}</a><button type="button" data-x="${a}" title="Remove" aria-label="Remove ${a}">×</button></span>`).join("") : "Addresses you look up are kept in this browser only.";
+  $("hw-rec").querySelectorAll("button").forEach(b => b.onclick = () => { localStorage.setItem("cc-hlw-v1", JSON.stringify(hwRec().filter(x => x !== b.dataset.x))); hwRecDraw(); });
+}
+// completed perp trades from fills: a trade runs from a flat position back to flat (a flip closes one and opens the next)
+function hwTrades(fills) {
+  const F = fills.filter(f => f.coin && !f.coin.startsWith("@") && !f.coin.includes("/") && f.dir && !/^(Buy|Sell|Spot)/.test(f.dir)).sort((a, b) => a.time - b.time || a.tid - b.tid);
+  const cur = {}, out = [], skip = {};
+  for (const f of F) {
+    const q = +f.sz, sz = q * (f.side === "B" ? 1 : -1), st = +f.startPosition, en = st + sz, px = +f.px, fee = +f.fee, eps = 1e-9 * Math.max(1, Math.abs(st), Math.abs(en));
+    if (!(f.coin in skip)) skip[f.coin] = Math.abs(st) > eps;   // a position opened before the fills start: left out
+    const cq = Math.abs(st) > eps && Math.sign(sz) !== Math.sign(st) ? Math.min(q, Math.abs(st)) : 0, oq = q - cq, fc = q ? fee * cq / q : 0;
+    const flat = Math.abs(en) <= eps, mk = f.crossed ? 0 : 1;
+    let t = cur[f.coin];
+    if (cq && t) { t.out += cq * px; t.qo += cq; t.pnl += +f.closedPnl; t.fee += fc; t.n++; t.mk += mk; if (/Liquidat/.test(f.dir)) t.liq = true; }
+    if (cq && (flat || oq > eps)) {
+      if (t) { t.t1 = f.time; t.e = t.in / t.q; t.x = t.out / t.qo; t.net = t.pnl - t.fee; out.push(t); }
+      delete cur[f.coin]; t = null; skip[f.coin] = false;
+    }
+    if (oq > eps && !skip[f.coin]) {
+      if (!t) t = cur[f.coin] = { c: f.coin, s: Math.sign(en), t0: f.time, in: 0, q: 0, out: 0, qo: 0, pnl: 0, fee: 0, mk: 0, n: 0 };
+      t.in += oq * px; t.q += oq; t.fee += fee - fc; if (!cq) { t.n++; t.mk += mk; }
+    }
+  }
+  return { done: out.reverse(), open: Object.values(cur) };
+}
+function hwStats(T) {
+  if (!T.length) return null;
+  const W = T.filter(t => t.net > 0), L = T.filter(t => t.net <= 0), sum = a => a.reduce((s, t) => s + t.net, 0);
+  const aw = W.length ? sum(W) / W.length : 0, al = L.length ? -sum(L) / L.length : 0, hold = T.map(t => (t.t1 - t.t0) / 6e4).sort((a, b) => a - b);
+  return { n: T.length, win: W.length / T.length * 100, aw, al, be: aw + al ? al / (aw + al) * 100 : null, pf: al && L.length ? sum(W) / -sum(L) : null, net: sum(T),
+    best: Math.max(...T.map(t => t.net)), worst: Math.min(...T.map(t => t.net)), hold: hold[hold.length >> 1], short: T.filter(t => t.s < 0).length / T.length * 100,
+    fee: T.reduce((s, t) => s + t.fee, 0), maker: T.reduce((s, t) => s + t.mk, 0) / T.reduce((s, t) => s + t.n, 0) * 100, liq: T.filter(t => t.liq).length };
+}
+function hwChart() {
+  const el = $("hw-chart"), P = HW.d?.pf; if (!el || !P) return;
+  const w = P[HW.r] || {}, src = HW.m === "pnl" ? w.pnlHistory : w.accountValueHistory, S = (src || []).map(([t, v]) => [t, +v]).filter(x => isFinite(x[1]));
+  if (S.length < 2) { el.innerHTML = `<div class="empty">No history for this period yet.</div>`; $("hw-cn").textContent = ""; return; }
+  const base = HW.m === "pnl" ? S[0][1] : 0, V = S.map(x => x[1] - base), last = V[V.length - 1], up = HW.m === "pnl" ? last >= 0 : last >= V[0];
+  const draw = () => {
+    const Wd = Math.max(300, el.clientWidth || 700), H = 240, PR = 70, PT = 8, PB = 22, w = Wd - PR, h = H - PT - PB, N = V.length;
+    const lo0 = Math.min(...V, HW.m === "pnl" ? 0 : Infinity), hi0 = Math.max(...V, HW.m === "pnl" ? 0 : -Infinity), pad = (hi0 - lo0 || Math.abs(hi0) || 1) * .08, lo = lo0 - pad, hi = hi0 + pad;
+    const t0 = S[0][0], t1 = S[N - 1][0], X = i => (S[i][0] - t0) / (t1 - t0 || 1) * w, Y = v => PT + (hi - v) / (hi - lo) * h;
+    const path = V.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(""), col = up ? "var(--up)" : "var(--down)";
+    const step = (() => { const raw = (hi - lo) / Math.max(3, Math.round(h / 50)), m = 10 ** Math.floor(Math.log10(raw)); return [1, 2, 2.5, 5, 10].map(k => k * m).find(k => k >= raw); })();
+    let yt = ""; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) yt += `<line x1="0" x2="${w}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" stroke="var(--line)"/><text x="${w + 8}" y="${(Y(v) + 4).toFixed(1)}">${hwUsd(Math.abs(v) < step / 2 ? 0 : v)}</text>`;
+    const tf = t => HW.r === "day" ? new Date(t).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric", ...(HW.r === "allTime" ? { year: "2-digit" } : {}) });
+    let xt = ""; const nx = Math.max(2, Math.min(6, Math.floor(w / 120)));
+    for (let k = 0; k < nx; k++) { const tt = t0 + k / (nx - 1) * (t1 - t0), x = k / (nx - 1) * w; xt += `<text x="${x.toFixed(1)}" y="${H - 5}" text-anchor="${k === 0 ? "start" : k === nx - 1 ? "end" : "middle"}">${tf(tt)}</text>`; }
+    const z = HW.m === "pnl" ? `<line x1="0" x2="${w}" y1="${Y(0).toFixed(1)}" y2="${Y(0).toFixed(1)}" stroke="var(--muted)" stroke-dasharray="3 4"/>` : "";
+    el.innerHTML = `<svg width="${Wd}" height="${H}" role="img" aria-label="Wallet ${HW.m === "pnl" ? "profit and loss" : "account value"}">${yt}${z}<path d="${path}" fill="none" stroke="${col}" stroke-width="2"/>${xt}
+      <g id="hw-x" visibility="hidden"><line id="hw-xl" y1="${PT}" y2="${PT + h}" stroke="var(--muted)"/><circle id="hw-xd" r="4" fill="${col}" stroke="var(--panel)" stroke-width="2"/></g>
+      <rect id="hw-hit" x="0" y="0" width="${w}" height="${H - PB}" fill="transparent"/></svg><div class="ic-tip" id="hw-tip" hidden></div>`;
+    const hit = $("hw-hit"), tip = $("hw-tip"), g = $("hw-x");
+    const move = ev => { const bx = hit.getBoundingClientRect(), tt = t0 + (ev.clientX - bx.left) / bx.width * (t1 - t0);
+      let i = 0; while (i < N - 1 && S[i + 1][0] <= tt) i++; const x = X(i);
+      g.setAttribute("visibility", "visible"); $("hw-xl").setAttribute("x1", x); $("hw-xl").setAttribute("x2", x); $("hw-xd").setAttribute("cx", x); $("hw-xd").setAttribute("cy", Y(V[i]));
+      tip.hidden = false; tip.innerHTML = `<div class="sub">${hwWhen(S[i][0])}</div><div>${HW.m === "pnl" ? "PnL " + hwPnl(V[i]) : "Account value <b>" + hwUsd(V[i]) + "</b>"}</div>`;
+      tip.style.left = Math.min(Math.max(0, x + 12), Wd - tip.offsetWidth - 4) + "px"; };
+    hit.addEventListener("pointermove", move); hit.addEventListener("pointerdown", move); hit.addEventListener("pointerleave", () => { g.setAttribute("visibility", "hidden"); tip.hidden = true; });
+  };
+  draw(); el._ro?.disconnect(); if (typeof ResizeObserver === "function") { let lw = el.clientWidth; el._ro = new ResizeObserver(() => { if (el.isConnected && el.clientWidth !== lw) { lw = el.clientWidth; draw(); } }); el._ro.observe(el); }
+  $("hw-cn").textContent = `${HW.m === "pnl" ? "Profit and loss" : "Account value"}, ${{ day: "last 24 hours", week: "last 7 days", month: "last 30 days", allTime: "since the account started" }[HW.r]}. From Hyperliquid's own account history; includes spot and perps.`;
+}
+function hwDraw() {
+  const d = HW.d; if (!d) return;
+  const cs = d.cs || {}, m = cs.marginSummary || {}, pf = d.pf || {}, pw = k => { const h = pf[k]?.pnlHistory; return h && h.length ? +h[h.length - 1][1] - +h[0][1] : null; };
+  const av = pf.day?.accountValueHistory, total = av && av.length ? +av[av.length - 1][1] : +m.accountValue || 0;
+  const P = (cs.assetPositions || []).map(x => x.position).filter(p => +p.szi), upnl = P.reduce((s, p) => s + +p.unrealizedPnl, 0), ntl = +m.totalNtlPos || 0, eq = +m.accountValue || 0;
+  const spot = (d.sp?.balances || []).filter(b => +b.total && b.coin !== "USDC").length;
+  $("hw-h").innerHTML = `Wallet <span class="hw-addr">${esc(HW.a)}</span>`;
+  const st = (l, v, cls = "") => `<div><span>${l}</span><b class="${cls}">${v}</b></div>`, pc = v => v == null ? "" : v >= 0 ? "up" : "down";
+  $("hw-stats").innerHTML = st("Account value", hwUsd(total)) + st("Perp equity", hwUsd(eq)) + st("PnL 24h", hwPnl(pw("day")).replace(/<[^>]+>/g, ""), pc(pw("day")))
+    + st("PnL 7 days", hwPnl(pw("week")).replace(/<[^>]+>/g, ""), pc(pw("week"))) + st("PnL 30 days", hwPnl(pw("month")).replace(/<[^>]+>/g, ""), pc(pw("month")))
+    + st("PnL all time", hwPnl(pw("allTime")).replace(/<[^>]+>/g, ""), pc(pw("allTime"))) + st("Volume 30 days", usd(+pf.month?.vlm || 0))
+    + st("Open positions", P.length + (P.length ? ` · ${hwUsd(ntl)}` : "")) + st("Unrealized PnL", P.length ? hwPnl(upnl).replace(/<[^>]+>/g, "") : "–", P.length ? pc(upnl) : "")
+    + st("Leverage (notional ÷ equity)", eq > 0 && ntl ? (ntl / eq).toFixed(2) + "x" : "–") + (spot ? st("Spot tokens held", spot) : "");
+  // positions
+  $("hw-pt").textContent = P.length ? `${P.length} · updated ${new Date(d.at).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", second: "2-digit" })}` : "";
+  table($("hw-pos"), [
+    { k: "coin", t: "Coin", f: p => `<a href="#c/${encodeURIComponent(p.coin.replace(/^k(?=[A-Z])/, ""))}">${esc(p.coin)}</a>` },
+    { k: "side", t: "Side", f: p => `<span class="${+p.szi > 0 ? "up" : "down"}">${+p.szi > 0 ? "Long" : "Short"}</span>` },
+    { k: "val", t: "Size", r: 1, f: p => hwUsd(+p.positionValue) }, { k: "lev", t: "Leverage", r: 1, f: p => p.leverage ? `${p.leverage.value}x ${p.leverage.type === "isolated" ? "iso" : "cross"}` : "–" },
+    { k: "entryPx", t: "Entry", r: 1, f: p => hwPx(+p.entryPx) }, { k: "mark", t: "Mark", r: 1, f: p => hwPx(+p.positionValue / Math.abs(+p.szi)) },
+    { k: "liq", t: "Liquidation", r: 1, f: p => p.liquidationPx ? hwPx(+p.liquidationPx) : "–" },
+    { k: "up", t: "Unrealized PnL", r: 1, f: p => hwPnl(+p.unrealizedPnl) + ` <span class="sub">${sgn(+p.returnOnEquity * 100)}</span>` },
+    { k: "fund", t: "Funding since open", r: 1, f: p => p.cumFunding ? hwPnl(-p.cumFunding.sinceOpen) : "–" },
+  ], P.map(p => ({ ...p, side: +p.szi, val: +p.positionValue, lev: p.leverage?.value, entryPx: +p.entryPx, mark: +p.positionValue / Math.abs(+p.szi), liq: +p.liquidationPx || null, up: +p.unrealizedPnl, fund: -(p.cumFunding?.sinceOpen || 0) })), "No open perp positions on Hyperliquid's main exchange.");
+  // record from fills
+  const { done } = hwTrades(d.fills || []), S = hwStats(done), F = d.fills || [];
+  $("hw-rt").textContent = done.length ? `last ${done.length} completed trades` : "";
+  $("hw-rec2").innerHTML = S ? st("Win rate", S.win.toFixed(0) + "%") + st("Average win", hwUsd(S.aw), "up") + st("Average loss", "−" + hwUsd(S.al), "down")
+    + st("Break-even win rate", S.be == null ? "–" : S.be.toFixed(0) + "%") + st("Profit factor", S.pf == null ? "–" : S.pf.toFixed(2)) + st("Net after fees", hwPnl(S.net).replace(/<[^>]+>/g, ""), pc(S.net))
+    + st("Best trade", hwUsd(S.best), "up") + st("Worst trade", hwUsd(S.worst), S.worst < 0 ? "down" : "") + st("Typical hold", hwDur(S.hold))
+    + st("Shorts", S.short.toFixed(0) + "% of trades") + st("Maker fills", S.maker.toFixed(0) + "%") + st("Fees paid", hwUsd(S.fee)) + (S.liq ? st("Liquidations", S.liq, "down") : "")
+    : `<p class="sub">No completed perp trades in the fills Hyperliquid returns for this address.</p>`;
+  $("hw-rn").textContent = F.length ? `Built from the latest ${F.length.toLocaleString()} fills Hyperliquid returns (from ${hwWhen(Math.min(...F.map(f => f.time)))}). A trade runs from a flat position back to flat; positions opened before that are left out. Break-even win rate = the win rate at which these average wins and losses would net zero.` : "";
+  const C = {}; for (const t of done) { const c = C[t.c] ||= { c: t.c, n: 0, w: 0, net: 0, vol: 0 }; c.n++; c.w += t.net > 0; c.net += t.net; c.vol += t.in; }
+  table($("hw-coins"), [{ k: "c", t: "Coin", f: c => esc(c.c) }, { k: "n", t: "Trades", r: 1, f: c => c.n }, { k: "wr", t: "Win rate", r: 1, f: c => (c.wr).toFixed(0) + "%" }, { k: "net", t: "Net PnL", r: 1, f: c => hwPnl(c.net) }],
+    Object.values(C).map(c => ({ ...c, wr: c.w / c.n * 100 })).sort((a, b) => b.net - a.net), "No completed trades.");
+  table($("hw-trades"), [
+    { k: "t1", t: "Closed", f: t => hwWhen(t.t1) }, { k: "c", t: "Coin", f: t => esc(t.c) }, { k: "s", t: "Side", f: t => `<span class="${t.s > 0 ? "up" : "down"}">${t.s > 0 ? "Long" : "Short"}</span>${t.liq ? ' <span class="down">liquidated</span>' : ""}` },
+    { k: "in", t: "Size", r: 1, f: t => hwUsd(t.in) }, { k: "e", t: "Avg entry", r: 1, f: t => hwPx(t.e) }, { k: "x", t: "Avg exit", r: 1, f: t => hwPx(t.x) },
+    { k: "mv", t: "Price move", r: 1, f: t => sgn(t.mv) }, { k: "h", t: "Held", r: 1, f: t => hwDur(t.h) }, { k: "net", t: "PnL after fees", r: 1, f: t => hwPnl(t.net) },
+  ], done.slice(0, 300).map(t => ({ ...t, mv: (t.x / t.e - 1) * 100, h: (t.t1 - t.t0) / 6e4 })), "No completed trades.");
+  table($("hw-ord"), [{ k: "coin", t: "Coin", f: o => esc(o.coin) }, { k: "side", t: "Side", f: o => `<span class="${o.side === "B" ? "up" : "down"}">${o.side === "B" ? "Buy" : "Sell"}</span>` },
+    { k: "orderType", t: "Type", f: o => esc(o.orderType || "Limit") + (o.reduceOnly ? " · reduce only" : "") }, { k: "px", t: "Price", r: 1, f: o => hwPx(+(o.isTrigger ? o.triggerPx : o.limitPx)) },
+    { k: "val", t: "Size", r: 1, f: o => hwUsd(+o.sz * +(o.limitPx || o.triggerPx)) }, { k: "timestamp", t: "Placed", f: o => hwWhen(o.timestamp) }],
+    (d.oo || []).map(o => ({ ...o, px: +(o.isTrigger ? o.triggerPx : o.limitPx), val: +o.sz * +(o.limitPx || o.triggerPx) })), "No open orders.");
+  hwChart();
+}
+async function hwLoad(quiet) {
+  const a = HW.a, tok = ++HW.tok; if (!a) return;
+  if (!quiet) { $("hw-w").hidden = false; $("hw-stats").innerHTML = `<div class="skel" style="height:60px;grid-column:1/-1"></div>`; $("hw-chart").innerHTML = ""; }
+  try {
+    const [cs, sp, pf, fills, oo] = await Promise.all([hlInfo({ type: "clearinghouseState", user: a }), hlInfo({ type: "spotClearinghouseState", user: a }).catch(() => null),
+      hlInfo({ type: "portfolio", user: a }).catch(() => []), hlInfo({ type: "userFills", user: a, aggregateByTime: true }).catch(() => []), hlInfo({ type: "frontendOpenOrders", user: a }).catch(() => [])]);
+    if (tok !== HW.tok) return;
+    HW.d = { cs, sp, pf: Object.fromEntries(pf || []), fills: fills || [], oo: oo || [], at: Date.now() };
+    if (!quiet) { const R = [a, ...hwRec().filter(x => x !== a)].slice(0, 8); localStorage.setItem("cc-hlw-v1", JSON.stringify(R)); hwRecDraw(); }
+    hwDraw();
+  } catch (e) { if (tok === HW.tok && !quiet) $("hw-stats").innerHTML = `<p class="sub" style="grid-column:1/-1">Hyperliquid didn't answer (${esc(String(e))}). Try again in a minute.</p>`; }
+}
+function hwLb() {
+  const L = D.hlb || {}, R = (L.w || {})[HW.lw] || [];
+  $("hw-lbt").textContent = L.at ? `updated ${ago(L.at)}` : "";
+  table($("hw-lbx"), [{ k: "i", t: "#", r: 1, f: r => r.i }, { k: "a", t: "Wallet", f: r => `<a class="hw-a" href="#wallet/${r.a}">${esc(r.nm || hwShort(r.a))}</a>` },
+    { k: "pnl", t: "PnL", r: 1, f: r => hwPnl(r.pnl) }, { k: "roi", t: "Return", r: 1, f: r => r.roi > 9999 ? "–" : sgn(r.roi) },
+    { k: "av", t: "Account value", r: 1, f: r => hwUsd(r.av) }, { k: "v", t: "Volume", r: 1, f: r => r.v ? usd(r.v) : '<span class="sub">none (holdings)</span>' }],
+    R.map((r, i) => ({ i: i + 1, a: r[0], nm: r[1], av: r[2], pnl: r[3], roi: r[4], v: r[5] })), "The leaderboard loads with the next data update.");
+  $("hw-lbn").textContent = L.n ? `Hyperliquid's public leaderboard lists ${L.n.toLocaleString()} accounts above its size floor; ${L.up}% of them are up since they started. PnL includes spot holdings, so accounts with no volume made their gain from tokens they hold, not from trading. Past results say nothing about future ones.` : "";
+}
+function hwShow(arg) {
+  if (!$("hw-r").children.length) {
+    tabs($("hw-r"), [["day", "24H"], ["week", "7D"], ["month", "30D"], ["allTime", "All"]].map(([k, label]) => ({ k, label })), d => { HW.r = d.k; hwChart(); });
+    $("hw-r").querySelectorAll("button").forEach(b => b.classList.toggle("on", +b.dataset.i === 2)); HW.r = "month";
+    tabs($("hw-m"), [{ k: "pnl", label: "PnL" }, { k: "av", label: "Account value" }], d => { HW.m = d.k; hwChart(); });
+    tabs($("hw-lw"), [["month", "30 days"], ["week", "7 days"], ["day", "24 hours"], ["allTime", "All time"]].map(([k, label]) => ({ k, label })), d => { HW.lw = d.k; hwLb(); });
+    $("hw-f").onsubmit = e => { e.preventDefault(); const v = $("hw-in").value.trim(); if (hwOk(v)) location.hash = "wallet/" + v.toLowerCase(); else $("hw-in").setCustomValidity("Enter a 0x address with 40 hex characters"), $("hw-in").reportValidity(); };
+    $("hw-in").oninput = () => $("hw-in").setCustomValidity("");
+  }
+  hwRecDraw(); hwLb();
+  const a = (arg || "").toLowerCase();
+  clearInterval(HW.timer);
+  if (!hwOk(a)) { HW.a = null; HW.d = null; $("hw-w").hidden = true; setTitle("Hyperliquid Wallet Tracker · Capital Circuit"); return; }
+  $("hw-in").value = a; setTitle(`Wallet ${hwShort(a)} · Hyperliquid Wallet Tracker`);
+  if (HW.a !== a) { HW.a = a; HW.d = null; hwLoad(); } else hwDraw();
+  HW.timer = setInterval(() => { if (!document.hidden && lastView === "wallet" && HW.a) hwLoad(true); }, 30e3);
+}
+
 // ---------- Command bar (Bloomberg-style mnemonics in the search box) ----------
 const CMDS = {
   WEI: ["markets/wei", "World equity indexes"], GC: ["markets/gc", "US Treasury yield curve"], CURVE: ["markets/gc", "US Treasury yield curve"],
@@ -4032,7 +4224,7 @@ const CMDS = {
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
   INS: ["insiders", "Insider trades"], CG: ["politicians", "Congress trades"], INST: ["inst", "Institutional investors (13F)"], OVER: ["screener/oversold", "Oversold S&P 500 stocks"], SECT: ["sector", "Sectors"], LEAD: ["leaders", "Leaderboards"], HOME: ["stocks", "Market overview"], ABOUT: ["about", "About, sources and changes"],
   NOW: ["now", "Signals now: which are firing"], REACT: ["react", "Earnings reactions"], TOG: ["together", "Moving together: insiders, Congress and funds on the same side"], CHECK: ["check", "Data check: our numbers against official filings"], FLOW: ["flow", "Public flow: buying vs. similar companies"], LAG: ["flow/lag", "How late insider and Congress reports arrive"], GOV: ["gov", "Government contractors"], OPT: ["options", "Options activity"], FIL: ["filings", "Activist and passive stakes over 5%"], "8K": ["filings/ev", "Company news (8-K filings)"], IPO: ["filings/ipo", "IPO calendar"], BT: ["tester", "Rule tester: backtest on any ticker"], TEST: ["evidence", "Verified signals"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
-  INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "High-yield savings"],
+  INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], WALLET: ["wallet", "Hyperliquid wallet tracker"], HLT: ["wallet", "Hyperliquid wallet tracker"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "High-yield savings"],
 };
 const SFN = { GP: ["", "Chart"], OMON: ["opt", "Options"], OPTIONS: ["opt", "Options"], SEC: ["sec", "SEC filings"], SI: ["short", "Short interest"], INS: ["ins", "Insider trades"], CG: ["cg", "Congress trades"], "13F": ["inst", "Changes by large managers"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
   EE: ["ern", "Earnings estimates"], FA: ["fin", "Financial statements"], HDS: ["own", "Institutional holders"], ANR: ["val", "Analyst ratings"], RV: ["val", "Valuation"], COMP: ["comp", "Compare"] };
@@ -4069,6 +4261,7 @@ function qCmds(q) {
   const t = q.trim().toUpperCase().split(/\s+/).filter(Boolean);
   if (!t.length) return [];
   const it = (code, label, go) => ({ cmd: 1, s: code, n: label, t: "Command", go });
+  if (t.length === 1 && /^0X[0-9A-F]{40}$/.test(t[0])) return [it("WALLET", "Hyperliquid wallet " + t[0].slice(0, 6).toLowerCase() + "…" + t[0].slice(-4).toLowerCase(), "wallet/" + t[0].toLowerCase())];
   if (t[0] === "HELP" || t[0] === "?") return [...Object.entries(CMDS).filter(([k], i, a) => a.findIndex(x => x[1][0] === CMDS[k][0]) === i).map(([k, [g, l]]) => it(k, l, g)),
     it("AAPL DVD", "Any ticker + DVD, ERN, FA, HDS, DES, CN, GP", "s/AAPL/dvd"), it("AAPL COMP MSFT", "Compare tickers", "s/AAPL/comp/MSFT")];
   // plain words: "insiders", "earnings", "nvda insiders"
@@ -4279,7 +4472,7 @@ function evShow(id) {
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", together: "invest", check: "invest", evidence: "evidence", portfolio: "money", sofi: "money" }[v];
+  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", wallet: "crypto", together: "invest", check: "invest", evidence: "evidence", portfolio: "money", sofi: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp || (v === "sofi" && b.dataset.g === "sofi")));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
@@ -4294,15 +4487,16 @@ function show(v) {
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 let lastShown = null;
-const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "now", "react", "flow", "together", "check", "about"];
-const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, now: a => flShow("now", a), react: a => flShow("react", a), flow: a => flShow("flow", a), together: a => tgShow("together", a), check: a => tgShow("check", a), insiders: insShow, evidence: evShow, screener: scrShow };
+const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "sofi", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "now", "react", "flow", "together", "check", "wallet", "about"];
+const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, now: a => flShow("now", a), react: a => flShow("react", a), flow: a => flShow("flow", a), together: a => tgShow("together", a), check: a => tgShow("check", a), wallet: hwShow, insiders: insShow, evidence: evShow, screener: scrShow };
 // Real addresses for the main views (served by functions/_page.js, so they can be shared, bookmarked and found by search engines).
 const PATHS = { sofi: "/savings", portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", now: "/signals-now", react: "/earnings-reactions", "flow/lag": "/disclosure-delays", flow: "/public-flow", together: "/moving-together", check: "/data-check", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar", "calendar/expect": "/market-expectations",
-  crypto: "/crypto", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
+  crypto: "/crypto", wallet: "/hyperliquid-wallet-tracker", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
 const pathRoute = p => { p = p.replace(/\/+$/, "") || "/"; const s = p.match(/^\/stock\/([^/]+)$/); if (s) return "s/" + s[1];
+  const w = p.match(/^\/hyperliquid-wallet-tracker\/(0x[0-9a-fA-F]{40})$/); if (w) return "wallet/" + w[1].toLowerCase();
   const d = p.match(/^\/(congress-trades|institutions)\/([a-z0-9-]+)$/); if (d) return (d[1] === "institutions" ? "inst/" : "politicians/") + d[2];
   return p === "/" ? "" : Object.keys(PATHS).find(k => PATHS[k] === p) ?? null; };
-const routePath = h => { const [v, a] = h.split("/"); return PATHS[h] || (v === "c" && a ? "/stock/" + encodeURIComponent(a.toUpperCase()) + "-USD" : v === "s" && a ? "/stock/" + encodeURIComponent(a.toUpperCase()) : /^(politicians|inst)$/.test(v) && /^[a-z0-9-]+$/.test(a || "") ? PATHS[v] + "/" + a : PATHS[v] || "/"); };
+const routePath = h => { const [v, a] = h.split("/"); return PATHS[h] || (v === "wallet" && /^0x[0-9a-fA-F]{40}$/.test(a || "") ? PATHS.wallet + "/" + a.toLowerCase() : v === "c" && a ? "/stock/" + encodeURIComponent(a.toUpperCase()) + "-USD" : v === "s" && a ? "/stock/" + encodeURIComponent(a.toUpperCase()) : /^(politicians|inst)$/.test(v) && /^[a-z0-9-]+$/.test(a || "") ? PATHS[v] + "/" + a : PATHS[v] || "/"); };
 const PAGE_ROUTE = document.querySelector('meta[name="cc-route"]')?.content;   // the view this address was opened for
 const SEO_ROUTE = PAGE_ROUTE ?? decodeURIComponent(pathRoute(location.pathname) ?? "");
 { const x = $("seo"); if (x) { if (x.hasAttribute("data-home")) x.remove();   // the app shows the same facts on the home page
@@ -4369,7 +4563,7 @@ window.addEventListener("popstate", () => setTimeout(() => { if (curRoute() !== 
   const m = location.pathname.match(/^\/stock\/([^/]+)\/?$/), q = new URLSearchParams(location.search).get("q");
   if (m && !location.hash) history.replaceState(null, "", location.pathname + "#s/" + m[1]);
   else if (PAGE_ROUTE == null && !location.hash && pathRoute(location.pathname)) history.replaceState(null, "", location.pathname + "#" + pathRoute(location.pathname));   // served without its own text for a moment
-  else if (PAGE_ROUTE && !location.hash) history.replaceState(null, "", location.pathname + "#" + PAGE_ROUTE);
+  else if (PAGE_ROUTE && !location.hash) { const pr = pathRoute(location.pathname); history.replaceState(null, "", location.pathname + "#" + (pr && pr.startsWith(PAGE_ROUTE + "/") ? pr : PAGE_ROUTE)); }
   else if (q && !location.hash) { history.replaceState(null, "", "/");
     setTimeout(() => { $("q").value = q.slice(0, 60); $("q").focus(); $("q").dispatchEvent(new Event("input")); }, 50); }
 }

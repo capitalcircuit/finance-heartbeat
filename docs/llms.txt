@@ -25,6 +25,7 @@ Data refreshes about every 10 minutes. Stock prices can be delayed up to 15 minu
 - [Public flow](https://capitalcircuit.org/public-flow): insider and Congress buying next to a similar company without it
 - [Disclosure delays](https://capitalcircuit.org/disclosure-delays): how late insiders and members of Congress report trades
 - [Government contractors](https://capitalcircuit.org/government-contractors): listed companies ranked by U.S. government contract dollars, share of sales, and the latest large awards (USAspending.gov)
+- [Hyperliquid wallet tracker](https://capitalcircuit.org/hyperliquid-wallet-tracker): any Hyperliquid address's open positions, PnL, win rate vs break-even win rate and completed trades (live from Hyperliquid's public API), plus the top traders on its leaderboard, refreshed hourly
 - [Index funds](https://capitalcircuit.org/index-funds) and [ETF screener](https://capitalcircuit.org/etf-screener): fees, size, returns
 - [Sectors](https://capitalcircuit.org/sectors), [leaderboards](https://capitalcircuit.org/leaderboards) and [world markets](https://capitalcircuit.org/world-markets)
 - [About](https://capitalcircuit.org/about): data sources, methods, limits and privacy

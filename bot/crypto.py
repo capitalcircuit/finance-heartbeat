@@ -197,3 +197,39 @@ def more(docs):
             seen.add(x[0]); out.append(x)
     p.write_text(json.dumps({"ts": int(time.time()), "at": {**at, str(page): int(time.time())}, "c": out}, separators=(",", ":"), ensure_ascii=False))
     print(f"  coins: {len(out)}, page {page} refreshed")
+
+
+def hl_leaders(data_dir, n=25):
+    """Hyperliquid's public leaderboard (stats-data.hyperliquid.xyz, ~40 MB, every listed account), boiled down once an hour to the top n
+    accounts by PnL for each window: {"at", "n" (accounts listed), "up" (share profitable all-time, %), "w": {day|week|month|allTime: [[address,
+    name, account value $, PnL $, ROI %, volume $], ...]}}. Keeps the last good copy in data/hl_leaders.json when the download fails."""
+    p = data_dir / "hl_leaders.json"
+    try:
+        old = json.loads(p.read_text())
+    except Exception:
+        old = {}
+    if old.get("at") and time.time() - old["at"] < 3300:
+        return old
+    try:
+        rows = json.loads(http("https://stats-data.hyperliquid.xyz/Mainnet/leaderboard", timeout=90))["leaderboardRows"]
+    except Exception as e:
+        print(f"  hyperliquid leaderboard: {str(e)[:80]}")
+        return old
+    W = {}
+    for x in rows:
+        try:
+            w = {k: v for k, v in x["windowPerformances"]}
+            W.setdefault("_", []).append((x, w))
+        except Exception:
+            continue
+    out = {"at": int(time.time()), "n": len(W.get("_", [])), "w": {}}
+    if not out["n"]:
+        return old
+    out["up"] = round(sum(float(w["allTime"]["pnl"]) > 0 for _, w in W["_"]) / out["n"] * 100, 1)
+    name = lambda x: re.sub(r"[^\w .\-]", "", (x.get("displayName") or ""))[:24] or None
+    for k in ("day", "week", "month", "allTime"):
+        top = sorted(W["_"], key=lambda r: -float(r[1][k]["pnl"]))[:n]
+        out["w"][k] = [[x["ethAddress"].lower(), name(x), round(float(x["accountValue"])), round(float(w[k]["pnl"])), round(float(w[k]["roi"]) * 100, 2),
+                        round(float(w[k]["vlm"]))] for x, w in top]
+    p.write_text(json.dumps(out, separators=(",", ":")))
+    return out

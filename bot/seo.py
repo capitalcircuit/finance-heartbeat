@@ -178,7 +178,7 @@ def _world(P):
 
 _Y = date.today().year
 TITLES = {   # hand-written search titles, 60 characters or less with the brand where it fits; the main search words first
-    "data-check": ("Data Check: Our Numbers vs. Official Filings",), "moving-together": ("Stocks Insiders, Congress & Funds Buy Together",),
+    "data-check": ("Data Check: Our Numbers vs. Official Filings",), "hyperliquid-wallet-tracker": ("Hyperliquid Wallet Tracker: PnL, Positions & Top Traders",), "moving-together": ("Stocks Insiders, Congress & Funds Buy Together",),
     "8-k-filings": ("Latest 8-K Filings: Company News Sent to the SEC",), "about": ("About Capital Circuit: Sources & Methods",),
     "activist-stakes": ("Activist Stakes: Latest 13D & 13G Filings",), "congress-trades": (f"Congress Stock Trades ({_Y}): Latest Buys & Sells",),
     "crypto": ("Live Crypto Prices, Charts & Funding Rates",), "disclosure-delays": ("How Late Are Insider & Congress Trade Reports?",),
@@ -314,6 +314,23 @@ def sections(P, cong, inst, known, names):
         "Live Bitcoin, Ethereum and top-100 crypto prices with candlestick charts, 24-hour moves, funding rates and Fear & Greed. Free, no sign-up.",
         "<p>The largest coins by market value. The chart above streams live prices; this table shows the last update.</p>" + table(["#", "Coin", "Price", "24h", "7d", "Market cap"],
         [[str(c.get("rank") or ""), f"{esc(c['name'])} ({esc(c['symbol'])})", px(c.get("price")), pc(c.get("d1")), pc(c.get("d7")), usd(c.get("mcap"))] for c in coins[:100]]))
+    L = P.get("hlb") or {}
+    if (L.get("w") or {}).get("month"):
+        sp = lambda v: ("−" if v < 0 else "+") + usd(abs(v))
+        who = lambda r: f'<a href="/hyperliquid-wallet-tracker/{r[0]}">{esc(r[1]) if r[1] else r[0][:6] + "…" + r[0][-4:]}</a>'
+        lb = lambda k, n: table(["#", "Wallet", "PnL", "Return", "Account value", "Volume"],
+                                [[str(i + 1), who(r), sp(r[3]), (f"{r[4]:+.1f}%" if abs(r[4]) < 1e4 else "–"), usd(r[2]), usd(r[5]) if r[5] else "none (holdings)"] for i, r in enumerate(L["w"][k][:n])])
+        add("hyperliquid-wallet-tracker", "wallet", "Hyperliquid Wallet Tracker: PnL, Positions & Top Traders", "Hyperliquid wallet tracker",
+            "Track any Hyperliquid wallet: open positions, PnL, win rate vs break-even, every completed trade and open orders. Plus top traders. Free, no sign-up.",
+            "<p>Paste any Hyperliquid address (0x…) to see its open perp positions with entry, mark and liquidation prices, profit and loss over 24 hours, 7 days, 30 days and all time, "
+            "and a trading record rebuilt from its fills: win rate, average win and loss, the break-even win rate, profit factor, typical holding time and results by coin. "
+            "Everything comes live from Hyperliquid's public API; nothing is stored and no wallet connection is needed.</p>"
+            + f"<p>Hyperliquid's public leaderboard lists {L['n']:,} accounts; {L['up']}% of them are up since they started. Profit and loss includes spot holdings, so an account with no trading volume made its gain from tokens it holds.</p>"
+            + "<h3>Top Hyperliquid traders, last 30 days</h3>" + lb("month", 25) + "<h3>Top Hyperliquid traders, all time</h3>" + lb("allTime", 25) + "<h3>Top Hyperliquid traders, last 7 days</h3>" + lb("week", 15),
+            faq=[["How do I track a Hyperliquid wallet?", "Paste the wallet's 0x address into the box on this page. The page reads the address's positions, account history, fills and open orders from Hyperliquid's public API and shows them; it refreshes every 30 seconds while open. No wallet connection or sign-up is needed."],
+                 ["What is the break-even win rate?", "The win rate at which a trader's average win and average loss would net to zero: average loss divided by the sum of average win and average loss. A trader who wins small and loses big needs a high win rate just to break even, so compare the two numbers, not the win rate alone."],
+                 ["Is Hyperliquid wallet data public?", "Yes. Hyperliquid runs on its own blockchain, and positions, trades and balances of every address are public. Addresses are not linked to names unless the owner chooses a display name on the leaderboard."],
+                 ["Who are the top traders on Hyperliquid?", f"The tables on this page list the accounts with the highest profit over 30 days, 7 days and all time from Hyperliquid's public leaderboard, refreshed hourly. Past profit says nothing about future results; many top accounts made most of their gain from a few large bets or from tokens they hold."]])
     secs = (P.get("screener") or {}).get("sectors") or []
     add("heatmap", "markets/heat", "S&P 500 Heatmap: Stocks by Sector, Size and Daily Move", "S&P 500 heatmap",
         "S&P 500 heat map grouped by sector, sized by market value and colored by the day's move, with world indexes and the Treasury yield curve.",
@@ -459,6 +476,7 @@ def home(P):
         ("/public-flow", "Public flow", "insider and Congress buying compared with similar companies"), ("/disclosure-delays", "Disclosure delays", "how late trades are reported"),
         ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what House members and senators disclosed"),
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
+        ("/hyperliquid-wallet-tracker", "Hyperliquid wallet tracker", "any wallet's positions, PnL and trades, and the top traders"),
         ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/activist-stakes", "Activist stakes", "new 13D and 13G filings above 5%"), ("/8-k-filings", "8-K filings", "company news reported to the SEC"), ("/ipo-calendar", "IPO calendar", "expected, priced and newly filed"), ("/options-activity", "Options activity", "put/call ratios and unusual contracts"), ("/strategy-tester", "Rule tester", "backtest a rule on any ticker"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 114 measures"),
         ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),
         ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/sectors", "Sectors", "performance of the 11 S&amp;P 500 sectors"), ("/leaderboards", "Leaderboards", "S&amp;P 500 companies ranked by dividends, margins and more"), ("/world-markets", "World markets", "indexes, rates, commodities"), ("/watchlist", "Watchlist", "saved in your browser"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
