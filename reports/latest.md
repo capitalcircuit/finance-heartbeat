@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,13 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,621.40 (−0.40%) · WTI 84.28 (+2.86%).
-Largest move vs. 60-day vol: Bitcoin +7.21% (2.1σ).
+UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,621.00 (−0.41%) · WTI 84.31 (+2.89%).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
 
 **Single names**
-Leaders: EXE +4.96% (oil +2.86%); EQT +4.42% (oil +2.86%); GILD +3.76%; GDDY +3.64%.
+Leaders: EXE +4.96% (oil +2.89%); EQT +4.42% (oil +2.89%); GILD +3.76%; GDDY +3.64%.
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
@@ -25,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
 
 **Digital assets**
-BTC $48,154 (+7.21% 24h, −19.9% 30d) · ETH $1,549 (+4.53% 24h, −8.9% 30d).
-Total mkt cap $1.79T (+2.03%) · BTC dominance 54.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $48,014 (+6.83% 24h, −19.9% 30d) · ETH $1,545 (+4.14% 24h, −8.9% 30d).
+Total mkt cap $1.79T (+1.73%) · BTC dominance 54.0% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
 - Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
@@ -41,9 +40,9 @@ Total mkt cap $1.79T (+2.03%) · BTC dominance 54.1% · Fear & Greed 12 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.13 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,621.40 | -0.40% | -3.12% | +3.02% |
-| Oil (WTI) | 84.28 | +2.86% | +10.78% | +0.36% |
-| Bitcoin | 48,154.00 | +7.21% | +7.53% | -21.28% |
+| Gold | 3,621.00 | -0.41% | -3.13% | +3.00% |
+| Oil (WTI) | 84.31 | +2.89% | +10.82% | +0.39% |
+| Bitcoin | 48,014.00 | +6.83% | +7.05% | -21.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,12 +64,8 @@ Total mkt cap $1.79T (+2.03%) · BTC dominance 54.1% · Fear & Greed 12 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (1 new, 2 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [PYXS](https://www.sec.gov/Archives/edgar/data/2103811/000091957426008574/0000919574-26-008574-index.htm) | Gordonmd Global Investments Lp & Gordonmd Long Biased Master Fund Lp & Gordonmd  | 10% Owner | $319.61K | 1.5 | +1.0% | 2026-12-22 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 1 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -147,6 +142,9 @@ Total mkt cap $1.79T (+2.03%) · BTC dominance 54.1% · Fear & Greed 12 (extreme
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Chile files criminal complaint against Anglo American execs over copper mine spill](https://seekingalpha.com/news/4685980-chile-files-criminal-complaint-against-anglo-american-execs-over-copper-mine-spill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
