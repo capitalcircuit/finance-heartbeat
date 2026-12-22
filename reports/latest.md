@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:14 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:27 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Tue 1:14 PM ET)_
+
 **Bottom line**
 SPX −0.74% at 7,294.94 intraday; 288 of 503 constituents higher. Energy leads (+1.32%), Information Technology lags (−2.82%).
 
@@ -30,38 +32,37 @@ Total mkt cap $1.70T (−3.14%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,294.94 | -0.74% | +5.82% | +5.56% |
-| Nasdaq | 24,631.22 | -1.54% | +6.60% | +8.90% |
-| Dow | 49,689.44 | -0.22% | +4.14% | +3.20% |
-| Russell 2000 | 2,671.27 | -0.90% | +3.32% | +3.47% |
-| VIX | 17.68 | +4.00% | -30.39% | -33.58% |
-| 10Y Yield | 5.00 | -0.10% | +3.43% | +1.89% |
-| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,605.40 | -0.84% | -3.55% | +2.56% |
-| Oil (WTI) | 84.09 | +2.62% | +10.53% | +0.13% |
-| Bitcoin | 44,973.00 | +0.41% | +0.45% | -26.46% |
+| Nasdaq | 24,662.30 | -1.42% | +6.73% | +9.04% |
+| Dow | 49,707.57 | -0.19% | +4.18% | +3.24% |
+| Russell 2000 | 2,671.50 | -0.90% | +3.32% | +3.47% |
+| VIX | 17.57 | +3.35% | -30.83% | -34.00% |
+| 10Y Yield | 5.01 | -0.06% | +3.47% | +1.93% |
+| Dollar Index | 106.12 | -0.04% | +0.38% | +2.23% |
+| Gold | 3,604.70 | -0.86% | -3.57% | +2.54% |
+| Oil (WTI) | 84.38 | +2.98% | +10.91% | +0.48% |
+| Bitcoin | 45,091.00 | +0.57% | +0.68% | -26.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.64 | -4.81% | +12.94% | +7.26% |
-| AVGO | 385.81 | -3.50% | +10.25% | +26.74% |
-| XOM | 158.48 | +1.65% | +8.08% | -0.94% |
-| META | 733.50 | +1.52% | +11.52% | +30.79% |
-| PLTR | 204.87 | -1.05% | +15.12% | +42.77% |
-| BRK-B | 583.39 | +0.98% | +5.26% | +2.35% |
-| GOOGL | 288.34 | -0.63% | +9.81% | +8.69% |
-| AMZN | 271.18 | +0.58% | +8.10% | +9.87% |
-| TSLA | 390.04 | -0.38% | +6.52% | +12.79% |
-| MSFT | 457.55 | -0.26% | +8.35% | -5.57% |
-| AAPL | 341.35 | -0.19% | +4.17% | -0.35% |
-| JPM | 306.11 | +0.06% | +5.41% | -1.42% |
+| NVDA | 134.93 | -4.61% | +13.17% | +7.48% |
+| AVGO | 386.54 | -3.31% | +10.46% | +26.98% |
+| XOM | 158.59 | +1.73% | +8.16% | -0.88% |
+| META | 733.10 | +1.47% | +11.46% | +30.71% |
+| BRK-B | 582.82 | +0.88% | +5.15% | +2.25% |
+| PLTR | 205.30 | -0.84% | +15.36% | +43.08% |
+| AMZN | 271.49 | +0.69% | +8.22% | +10.00% |
+| GOOGL | 288.58 | -0.54% | +9.91% | +8.78% |
+| TSLA | 390.61 | -0.24% | +6.67% | +12.95% |
+| MSFT | 457.80 | -0.21% | +8.41% | -5.51% |
+| JPM | 306.34 | +0.13% | +5.49% | -1.35% |
+| AAPL | 341.71 | -0.09% | +4.28% | -0.25% |
 
-**Top gainers:** MP +12.73% · DAO +7.23% · IQMX +6.29% · KBR +5.58% · USAR +5.48% · BEKE +5.27% · APPN +4.69% · DHT +4.41%
-**Top losers:** AXTI -16.01% · LEGN -14.44% · COHR -14.71% · GLXY -12.01% · CDNS -11.82% · CIFR -10.95% · CBRS -10.62% · IREN -10.52%
-**Most active:** NVDA -4.81% · ANT -8.85% · SNDK -7.66% · IREN -10.52% · INTC -5.87% · GRAB +0.37% · SPCX -1.78% · USAR +5.48%
+**Top gainers:** MP +13.74% · USAR +6.63% · DAO +7.05% · IQMX +6.61% · KBR +5.48% · BEKE +5.27% · APPN +4.47% · DHT +4.52%
+**Top losers:** AXTI -15.38% · LEGN -14.11% · COHR -13.94% · CDNS -12.03% · GLXY -11.53% · CIFR -10.75% · IREN -10.46% · CBRS -10.28%
+**Most active:** NVDA -4.61% · ANT -8.63% · SNDK -7.29% · IREN -10.46% · INTC -5.43% · SPCX -1.57% · GRAB +0.19% · USAR +6.63%
 
-## 🟢 Insider Buys (0 new, 31 filings checked)
+## 🟢 Insider Buys (0 new, 40 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,12 +138,16 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html)
+- [3 undervalued dividend stocks where mergers or spinoffs could pay off for investors](https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories)
+- [Advanced Energy Industries retreats 5% amid broader semiconductor-equipment weakness](https://seekingalpha.com/news/4685891-advanced-energy-industries-retreats-5-amid-broader-semiconductor-equipment-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [KBR climbs 6% as monthly gains approach 10%](https://seekingalpha.com/news/4685888-kbr-climbs-6-as-monthly-gains-approach-10?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brighthouse Financial retreats 7%, touching a new 52-week low](https://seekingalpha.com/news/4685889-brighthouse-financial-retreats-7-percent-touching-a-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Keysight Technologies retreats 5% amid tech and semiconductor pullback](https://seekingalpha.com/news/4685885-keysight-technologies-retreats-5-percent-amid-tech-and-semiconductor-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AbbVie resubmits anti-wrinkle therapy trenibotulinumtoxinE BLA](https://seekingalpha.com/news/4685880-abbvie-resubmits-anti-wrinkle-therapy-trenibotulinumtoxine-bla?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [MGM Resorts aims for renovated Aria to boost Strip earnings](https://seekingalpha.com/news/4685673-mgm-resorts-aims-for-renovated-aria-to-boost-strip-earnings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html)
 - [What ‘Trump accounts’ can teach children about investing](https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories)
 - [Constellation Energy, Chesapeake utilities among four top-rated utilities dividend stocks](https://seekingalpha.com/news/4685881-constellation-energy-chesapeake-utilities-among-four-top-rated-utilities-dividend-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Waymo ends 2026 in 15 cities and with nearly a million rides per week](https://seekingalpha.com/news/4685877-waymo-ends-2026-in-15-cities-and-with-nearly-a-million-rides-per-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX](https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html)
 - [It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages](https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html)
 
