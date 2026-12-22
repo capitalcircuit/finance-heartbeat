@@ -833,7 +833,7 @@
   .hw-f{display:flex;gap:10px;flex-wrap:wrap} .hw-f input{flex:1 1 320px;min-width:0;font:inherit;font-family:var(--mono,monospace);font-size:14px;padding:10px 12px;background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:6px}
   .hw-rec{margin-top:10px;font-size:12.5px;color:var(--muted);display:flex;gap:6px 14px;flex-wrap:wrap} .hw-rec a{font-family:var(--mono,monospace)} .hw-rec button{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0 2px}
   .hw-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px 24px} .hw-stats div{border-top:1px solid var(--line);padding-top:6px}
-  .hw-stats span{display:block;font-size:11.5px;color:var(--muted)} .hw-stats b{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--strong)} .hw-stats b.up{color:var(--up)} .hw-stats b.down{color:var(--down)}
+  .hw-stats span{display:block;font-size:11.5px;color:var(--muted)} .hw-stats b{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--strong)} .hw-stats b.up{color:var(--up)} .hw-stats b.down{color:var(--down)} .hw-stats b small{font-size:12px;font-weight:500;margin-left:4px} .hw-stats b small.up{color:var(--up)} .hw-stats b small.down{color:var(--down)}
   .hw-addr{font-family:var(--mono,monospace);font-size:12.5px;color:var(--muted);word-break:break-all;font-weight:400} #view-wallet td a.hw-a{font-family:var(--mono,monospace)}
 </style>
 </head>
@@ -1171,7 +1171,7 @@
     <li><b>Dec 20, 2026</b> Coin pages: Key stats and the technical snapshot now work for coins with less than a year of history (such as USELESS), and kPEPE-style addresses open the right coin.</li>
     <li><b>Dec 20, 2026</b> Stock screener: describe a screen in plain words ("profitable small caps with insider buying", "tech with P/E under 20", "Congress bought") and download any result as a CSV file.</li>
     <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
-    <li><b>Dec 22, 2026</b> New Hyperliquid wallet tracker: paste any address to see its positions, profit and loss, win rate against its break-even win rate, and every completed trade, plus the top traders on Hyperliquid's leaderboard.</li>
+    <li><b>Dec 22, 2026</b> New Hyperliquid wallet tracker: paste any address to see its positions, profit and loss, win rate against its break-even win rate, and every completed trade, plus the top traders on Hyperliquid's leaderboard. Later the same day: a Return % chart (time-weighted, so deposits don't count as gains), % next to each PnL figure, and PnL as a % of margin or trade size.</li>
     <li><b>Dec 21, 2026</b> The Savings page no longer has a referral link. It explains what to look for in a high-yield savings account and keeps the calculator.</li>
     <li><b>Dec 17, 2026</b> The Scorecard is now Verified Signals: it lists only the signals that held up in our tests, fully or in part. The Failed Signals page is gone.</li>
     <li><b>Dec 17, 2026</b> Market brief in desk shorthand (SPX, UST 10Y, DXY, vol points, implied vs realized), with market internals: advance/decline, share above the 200-day MA, 52-week highs, average constituent vs index. Column and section names use standard terms.</li>
@@ -4100,35 +4100,45 @@ function hwStats(T) {
     best: Math.max(...T.map(t => t.net)), worst: Math.min(...T.map(t => t.net)), hold: hold[hold.length >> 1], short: T.filter(t => t.s < 0).length / T.length * 100,
     fee: T.reduce((s, t) => s + t.fee, 0), maker: T.reduce((s, t) => s + t.mk, 0) / T.reduce((s, t) => s + t.n, 0) * 100, liq: T.filter(t => t.liq).length };
 }
+// Time-weighted return: each step's PnL change divided by the account value at the start of that step,
+// compounded, so deposits and withdrawals don't count as gains or losses.
+function hwRetS(w) {
+  const A = new Map((w?.accountValueHistory || []).map(([t, v]) => [t, +v])), P = (w?.pnlHistory || []).map(([t, v]) => [t, +v]).filter(x => isFinite(x[1]));
+  if (P.length < 2) return [];
+  let g = 1; const out = [[P[0][0], 0]];
+  for (let i = 1; i < P.length; i++) { const a = A.get(P[i - 1][0]), d = P[i][1] - P[i - 1][1]; if (a > 0 && isFinite(d)) g *= Math.max(0, 1 + d / a); out.push([P[i][0], (g - 1) * 100]); }
+  return out;
+}
+const hwRet = w => { const S = hwRetS(w); return S.length ? S[S.length - 1][1] : null; };
 function hwChart() {
   const el = $("hw-chart"), P = HW.d?.pf; if (!el || !P) return;
-  const w = P[HW.r] || {}, src = HW.m === "pnl" ? w.pnlHistory : w.accountValueHistory, S = (src || []).map(([t, v]) => [t, +v]).filter(x => isFinite(x[1]));
+  const w = P[HW.r] || {}, src = HW.m === "pnl" ? w.pnlHistory : w.accountValueHistory, S = HW.m === "roi" ? hwRetS(w) : (src || []).map(([t, v]) => [t, +v]).filter(x => isFinite(x[1])), R = HW.m === "roi", Z = HW.m !== "av", fy = v => R ? (v > 0 ? "+" : "") + (Math.abs(v) >= 10 ? v.toFixed(0) : v.toFixed(1)) + "%" : hwUsd(v);
   if (S.length < 2) { el.innerHTML = `<div class="empty">No history for this period yet.</div>`; $("hw-cn").textContent = ""; return; }
-  const base = HW.m === "pnl" ? S[0][1] : 0, V = S.map(x => x[1] - base), last = V[V.length - 1], up = HW.m === "pnl" ? last >= 0 : last >= V[0];
+  const base = HW.m === "pnl" ? S[0][1] : 0, V = S.map(x => x[1] - base), last = V[V.length - 1], up = Z ? last >= 0 : last >= V[0];
   const draw = () => {
     const Wd = Math.max(300, el.clientWidth || 700), H = 240, PR = 70, PT = 8, PB = 22, w = Wd - PR, h = H - PT - PB, N = V.length;
-    const lo0 = Math.min(...V, HW.m === "pnl" ? 0 : Infinity), hi0 = Math.max(...V, HW.m === "pnl" ? 0 : -Infinity), pad = (hi0 - lo0 || Math.abs(hi0) || 1) * .08, lo = lo0 - pad, hi = hi0 + pad;
+    const lo0 = Math.min(...V, Z ? 0 : Infinity), hi0 = Math.max(...V, Z ? 0 : -Infinity), pad = (hi0 - lo0 || Math.abs(hi0) || 1) * .08, lo = lo0 - pad, hi = hi0 + pad;
     const t0 = S[0][0], t1 = S[N - 1][0], X = i => (S[i][0] - t0) / (t1 - t0 || 1) * w, Y = v => PT + (hi - v) / (hi - lo) * h;
     const path = V.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(""), col = up ? "var(--up)" : "var(--down)";
     const step = (() => { const raw = (hi - lo) / Math.max(3, Math.round(h / 50)), m = 10 ** Math.floor(Math.log10(raw)); return [1, 2, 2.5, 5, 10].map(k => k * m).find(k => k >= raw); })();
-    let yt = ""; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) yt += `<line x1="0" x2="${w}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" stroke="var(--line)"/><text x="${w + 8}" y="${(Y(v) + 4).toFixed(1)}">${hwUsd(Math.abs(v) < step / 2 ? 0 : v)}</text>`;
+    let yt = ""; for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) yt += `<line x1="0" x2="${w}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" stroke="var(--line)"/><text x="${w + 8}" y="${(Y(v) + 4).toFixed(1)}">${fy(Math.abs(v) < step / 2 ? 0 : v)}</text>`;
     const tf = t => HW.r === "day" ? new Date(t).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric", ...(HW.r === "allTime" ? { year: "2-digit" } : {}) });
     let xt = ""; const nx = Math.max(2, Math.min(6, Math.floor(w / 120)));
     for (let k = 0; k < nx; k++) { const tt = t0 + k / (nx - 1) * (t1 - t0), x = k / (nx - 1) * w; xt += `<text x="${x.toFixed(1)}" y="${H - 5}" text-anchor="${k === 0 ? "start" : k === nx - 1 ? "end" : "middle"}">${tf(tt)}</text>`; }
-    const z = HW.m === "pnl" ? `<line x1="0" x2="${w}" y1="${Y(0).toFixed(1)}" y2="${Y(0).toFixed(1)}" stroke="var(--muted)" stroke-dasharray="3 4"/>` : "";
-    el.innerHTML = `<svg width="${Wd}" height="${H}" role="img" aria-label="Wallet ${HW.m === "pnl" ? "profit and loss" : "account value"}">${yt}${z}<path d="${path}" fill="none" stroke="${col}" stroke-width="2"/>${xt}
+    const z = Z ? `<line x1="0" x2="${w}" y1="${Y(0).toFixed(1)}" y2="${Y(0).toFixed(1)}" stroke="var(--muted)" stroke-dasharray="3 4"/>` : "";
+    el.innerHTML = `<svg width="${Wd}" height="${H}" role="img" aria-label="Wallet ${{ pnl: "profit and loss", roi: "percent return", av: "account value" }[HW.m]}">${yt}${z}<path d="${path}" fill="none" stroke="${col}" stroke-width="2"/>${xt}
       <g id="hw-x" visibility="hidden"><line id="hw-xl" y1="${PT}" y2="${PT + h}" stroke="var(--muted)"/><circle id="hw-xd" r="4" fill="${col}" stroke="var(--panel)" stroke-width="2"/></g>
       <rect id="hw-hit" x="0" y="0" width="${w}" height="${H - PB}" fill="transparent"/></svg><div class="ic-tip" id="hw-tip" hidden></div>`;
     const hit = $("hw-hit"), tip = $("hw-tip"), g = $("hw-x");
     const move = ev => { const bx = hit.getBoundingClientRect(), tt = t0 + (ev.clientX - bx.left) / bx.width * (t1 - t0);
       let i = 0; while (i < N - 1 && S[i + 1][0] <= tt) i++; const x = X(i);
       g.setAttribute("visibility", "visible"); $("hw-xl").setAttribute("x1", x); $("hw-xl").setAttribute("x2", x); $("hw-xd").setAttribute("cx", x); $("hw-xd").setAttribute("cy", Y(V[i]));
-      tip.hidden = false; tip.innerHTML = `<div class="sub">${hwWhen(S[i][0])}</div><div>${HW.m === "pnl" ? "PnL " + hwPnl(V[i]) : "Account value <b>" + hwUsd(V[i]) + "</b>"}</div>`;
+      tip.hidden = false; tip.innerHTML = `<div class="sub">${hwWhen(S[i][0])}</div><div>${R ? `Return <b class="${V[i] >= 0 ? "up" : "down"}">${sgn(V[i])}</b>` : HW.m === "pnl" ? "PnL " + hwPnl(V[i]) : "Account value <b>" + hwUsd(V[i]) + "</b>"}</div>`;
       tip.style.left = Math.min(Math.max(0, x + 12), Wd - tip.offsetWidth - 4) + "px"; };
     hit.addEventListener("pointermove", move); hit.addEventListener("pointerdown", move); hit.addEventListener("pointerleave", () => { g.setAttribute("visibility", "hidden"); tip.hidden = true; });
   };
   draw(); el._ro?.disconnect(); if (typeof ResizeObserver === "function") { let lw = el.clientWidth; el._ro = new ResizeObserver(() => { if (el.isConnected && el.clientWidth !== lw) { lw = el.clientWidth; draw(); } }); el._ro.observe(el); }
-  $("hw-cn").textContent = `${HW.m === "pnl" ? "Profit and loss" : "Account value"}, ${{ day: "last 24 hours", week: "last 7 days", month: "last 30 days", allTime: "since the account started" }[HW.r]}. From Hyperliquid's own account history; includes spot and perps.`;
+  $("hw-cn").textContent = `${{ pnl: "Profit and loss", roi: "Percent return (time-weighted: each stretch's PnL over the account value at its start, compounded, so deposits and withdrawals don't count)", av: "Account value" }[HW.m]}, ${{ day: "last 24 hours", week: "last 7 days", month: "last 30 days", allTime: "since the account started" }[HW.r]}. From Hyperliquid's own account history; includes spot and perps.`;
 }
 function hwDraw() {
   const d = HW.d; if (!d) return;
@@ -4138,9 +4148,8 @@ function hwDraw() {
   const spot = (d.sp?.balances || []).filter(b => +b.total && b.coin !== "USDC").length;
   $("hw-h").innerHTML = `Wallet <span class="hw-addr">${esc(HW.a)}</span>`;
   const st = (l, v, cls = "") => `<div><span>${l}</span><b class="${cls}">${v}</b></div>`, pc = v => v == null ? "" : v >= 0 ? "up" : "down";
-  $("hw-stats").innerHTML = st("Account value", hwUsd(total)) + st("Perp equity", hwUsd(eq)) + st("PnL 24h", hwPnl(pw("day")).replace(/<[^>]+>/g, ""), pc(pw("day")))
-    + st("PnL 7 days", hwPnl(pw("week")).replace(/<[^>]+>/g, ""), pc(pw("week"))) + st("PnL 30 days", hwPnl(pw("month")).replace(/<[^>]+>/g, ""), pc(pw("month")))
-    + st("PnL all time", hwPnl(pw("allTime")).replace(/<[^>]+>/g, ""), pc(pw("allTime"))) + st("Volume 30 days", usd(+pf.month?.vlm || 0))
+  $("hw-stats").innerHTML = st("Account value", hwUsd(total)) + st("Perp equity", hwUsd(eq)) + ["day", "week", "month", "allTime"].map(k => { const v = pw(k), r = hwRet(pf[k]); return st(`PnL ${{ day: "24h", week: "7 days", month: "30 days", allTime: "all time" }[k]}`,
+      hwPnl(v).replace(/<[^>]+>/g, "") + (r == null || v == null ? "" : ` <small class="${pc(r)}">${sgn(r)}</small>`), pc(v)); }).join("") + st("Volume 30 days", usd(+pf.month?.vlm || 0))
     + st("Open positions", P.length + (P.length ? ` · ${hwUsd(ntl)}` : "")) + st("Unrealized PnL", P.length ? hwPnl(upnl).replace(/<[^>]+>/g, "") : "–", P.length ? pc(upnl) : "")
     + st("Leverage (notional ÷ equity)", eq > 0 && ntl ? (ntl / eq).toFixed(2) + "x" : "–") + (spot ? st("Spot tokens held", spot) : "");
   // positions
@@ -4151,9 +4160,9 @@ function hwDraw() {
     { k: "val", t: "Size", r: 1, f: p => hwUsd(+p.positionValue) }, { k: "lev", t: "Leverage", r: 1, f: p => p.leverage ? `${p.leverage.value}x ${p.leverage.type === "isolated" ? "iso" : "cross"}` : "–" },
     { k: "entryPx", t: "Entry", r: 1, f: p => hwPx(+p.entryPx) }, { k: "mark", t: "Mark", r: 1, f: p => hwPx(+p.positionValue / Math.abs(+p.szi)) },
     { k: "liq", t: "Liquidation", r: 1, f: p => p.liquidationPx ? hwPx(+p.liquidationPx) : "–" },
-    { k: "up", t: "Unrealized PnL", r: 1, f: p => hwPnl(+p.unrealizedPnl) + ` <span class="sub">${sgn(+p.returnOnEquity * 100)}</span>` },
+    { k: "up", t: "Unrealized PnL", r: 1, f: p => hwPnl(+p.unrealizedPnl) }, { k: "roe", t: "PnL % of margin", r: 1, f: p => `<span class="${+p.returnOnEquity >= 0 ? "up" : "down"}">${sgn(+p.returnOnEquity * 100)}</span>` },
     { k: "fund", t: "Funding since open", r: 1, f: p => p.cumFunding ? hwPnl(-p.cumFunding.sinceOpen) : "–" },
-  ], P.map(p => ({ ...p, side: +p.szi, val: +p.positionValue, lev: p.leverage?.value, entryPx: +p.entryPx, mark: +p.positionValue / Math.abs(+p.szi), liq: +p.liquidationPx || null, up: +p.unrealizedPnl, fund: -(p.cumFunding?.sinceOpen || 0) })), "No open perp positions on Hyperliquid's main exchange.");
+  ], P.map(p => ({ ...p, side: +p.szi, val: +p.positionValue, lev: p.leverage?.value, entryPx: +p.entryPx, mark: +p.positionValue / Math.abs(+p.szi), liq: +p.liquidationPx || null, up: +p.unrealizedPnl, roe: +p.returnOnEquity, fund: -(p.cumFunding?.sinceOpen || 0) })), "No open perp positions on Hyperliquid's main exchange.");
   // record from fills
   const { done } = hwTrades(d.fills || []), S = hwStats(done), F = d.fills || [];
   $("hw-rt").textContent = done.length ? `last ${done.length} completed trades` : "";
@@ -4164,13 +4173,14 @@ function hwDraw() {
     : `<p class="sub">No completed perp trades in the fills Hyperliquid returns for this address.</p>`;
   $("hw-rn").textContent = F.length ? `Built from the latest ${F.length.toLocaleString()} fills Hyperliquid returns (from ${hwWhen(Math.min(...F.map(f => f.time)))}). A trade runs from a flat position back to flat; positions opened before that are left out. Break-even win rate = the win rate at which these average wins and losses would net zero.` : "";
   const C = {}; for (const t of done) { const c = C[t.c] ||= { c: t.c, n: 0, w: 0, net: 0, vol: 0 }; c.n++; c.w += t.net > 0; c.net += t.net; c.vol += t.in; }
-  table($("hw-coins"), [{ k: "c", t: "Coin", f: c => esc(c.c) }, { k: "n", t: "Trades", r: 1, f: c => c.n }, { k: "wr", t: "Win rate", r: 1, f: c => (c.wr).toFixed(0) + "%" }, { k: "net", t: "Net PnL", r: 1, f: c => hwPnl(c.net) }],
-    Object.values(C).map(c => ({ ...c, wr: c.w / c.n * 100 })).sort((a, b) => b.net - a.net), "No completed trades.");
+  table($("hw-coins"), [{ k: "c", t: "Coin", f: c => esc(c.c) }, { k: "n", t: "Trades", r: 1, f: c => c.n }, { k: "wr", t: "Win rate", r: 1, f: c => (c.wr).toFixed(0) + "%" }, { k: "net", t: "Net PnL", r: 1, f: c => hwPnl(c.net) }, { k: "pc", t: "% of size traded", r: 1, f: c => `<span class="${c.pc >= 0 ? "up" : "down"}">${sgn(c.pc)}</span>` }],
+    Object.values(C).map(c => ({ ...c, wr: c.w / c.n * 100, pc: c.vol ? c.net / c.vol * 100 : 0 })).sort((a, b) => b.net - a.net), "No completed trades.");
   table($("hw-trades"), [
     { k: "t1", t: "Closed", f: t => hwWhen(t.t1) }, { k: "c", t: "Coin", f: t => esc(t.c) }, { k: "s", t: "Side", f: t => `<span class="${t.s > 0 ? "up" : "down"}">${t.s > 0 ? "Long" : "Short"}</span>${t.liq ? ' <span class="down">liquidated</span>' : ""}` },
     { k: "in", t: "Size", r: 1, f: t => hwUsd(t.in) }, { k: "e", t: "Avg entry", r: 1, f: t => hwPx(t.e) }, { k: "x", t: "Avg exit", r: 1, f: t => hwPx(t.x) },
     { k: "mv", t: "Price move", r: 1, f: t => sgn(t.mv) }, { k: "h", t: "Held", r: 1, f: t => hwDur(t.h) }, { k: "net", t: "PnL after fees", r: 1, f: t => hwPnl(t.net) },
-  ], done.slice(0, 300).map(t => ({ ...t, mv: (t.x / t.e - 1) * 100, h: (t.t1 - t.t0) / 6e4 })), "No completed trades.");
+    { k: "pc", t: "% of size", r: 1, f: t => `<span class="${t.pc >= 0 ? "up" : "down"}">${sgn(t.pc)}</span>` },
+  ], done.slice(0, 300).map(t => ({ ...t, pc: t.in ? t.net / t.in * 100 : 0, mv: (t.x / t.e - 1) * 100, h: (t.t1 - t.t0) / 6e4 })), "No completed trades.");
   table($("hw-ord"), [{ k: "coin", t: "Coin", f: o => esc(o.coin) }, { k: "side", t: "Side", f: o => `<span class="${o.side === "B" ? "up" : "down"}">${o.side === "B" ? "Buy" : "Sell"}</span>` },
     { k: "orderType", t: "Type", f: o => esc(o.orderType || "Limit") + (o.reduceOnly ? " · reduce only" : "") }, { k: "px", t: "Price", r: 1, f: o => hwPx(+(o.isTrigger ? o.triggerPx : o.limitPx)) },
     { k: "val", t: "Size", r: 1, f: o => hwUsd(+o.sz * +(o.limitPx || o.triggerPx)) }, { k: "timestamp", t: "Placed", f: o => hwWhen(o.timestamp) }],
@@ -4202,7 +4212,7 @@ function hwShow(arg) {
   if (!$("hw-r").children.length) {
     tabs($("hw-r"), [["day", "24H"], ["week", "7D"], ["month", "30D"], ["allTime", "All"]].map(([k, label]) => ({ k, label })), d => { HW.r = d.k; hwChart(); });
     $("hw-r").querySelectorAll("button").forEach(b => b.classList.toggle("on", +b.dataset.i === 2)); HW.r = "month";
-    tabs($("hw-m"), [{ k: "pnl", label: "PnL" }, { k: "av", label: "Account value" }], d => { HW.m = d.k; hwChart(); });
+    tabs($("hw-m"), [{ k: "pnl", label: "PnL" }, { k: "roi", label: "Return %" }, { k: "av", label: "Account value" }], d => { HW.m = d.k; hwChart(); });
     tabs($("hw-lw"), [["month", "30 days"], ["week", "7 days"], ["day", "24 hours"], ["allTime", "All time"]].map(([k, label]) => ({ k, label })), d => { HW.lw = d.k; hwLb(); });
     $("hw-f").onsubmit = e => { e.preventDefault(); const v = $("hw-in").value.trim(); if (hwOk(v)) location.hash = "wallet/" + v.toLowerCase(); else $("hw-in").setCustomValidity("Enter a 0x address with 40 hex characters"), $("hw-in").reportValidity(); };
     $("hw-in").oninput = () => $("hw-in").setCustomValidity("");
