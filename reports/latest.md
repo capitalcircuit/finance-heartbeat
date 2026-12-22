@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:00 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:12 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.29% · NQ −1.04% · YM +0.15%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.40% · NQ −1.18% · YM +0.01%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex +0.00%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.63%.
 
 **Europe**
-Euro Stoxx 50 +0.46%; Germany DAX +0.84%; UK FTSE 100 +0.38%; France CAC 40 +0.89%.
+Euro Stoxx 50 +0.45%; Germany DAX +0.81%; UK FTSE 100 +0.30%; France CAC 40 +0.83%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.50 (−0.09%); Dollar-yuan (USD/CNY) 6.693 (−0.04%); Euro (EUR/USD) 1.072 (+0.11%); Oil (WTI) 82.46 (+0.97%); Gold 3,604.60 (−0.86%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.49 (−0.10%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.072 (+0.06%); Oil (WTI) 82.62 (+1.16%); Gold 3,601.70 (−0.94%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
@@ -21,8 +21,8 @@ Global: Chip stocks fall after House passes bill tightening AI export controls
 Europe: HMRC denies 'covering up' hack stealing 8.5 million people's data
 
 **Crypto**
-BTC $45,337 (+0.11% 24h, −23.0% 30d) · ETH $1,465 (−2.01% 24h, −11.4% 30d).
-Total mkt cap $1.68T (−3.28%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,343 (+0.34% 24h, −24.1% 30d) · ETH $1,466 (−1.74% 24h, −13.0% 30d).
+Total mkt cap $1.68T (−3.37%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.68T (−3.28%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.62 | +3.65% | -30.63% | -33.81% |
+| VIX | 17.60 | +3.53% | -30.71% | -33.88% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.06 | -0.09% | +0.33% | +2.17% |
-| Gold | 3,604.10 | -0.87% | -3.58% | +2.52% |
-| Oil (WTI) | 82.43 | +0.60% | +8.35% | -1.85% |
-| Bitcoin | 45,337.00 | +0.11% | +1.24% | -25.89% |
+| Dollar Index | 106.04 | -0.11% | +0.30% | +2.15% |
+| Gold | 3,605.10 | -0.85% | -3.56% | +2.55% |
+| Oil (WTI) | 82.49 | +0.67% | +8.43% | -1.77% |
+| Bitcoin | 45,343.00 | +0.34% | +1.35% | -25.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,8 +133,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan](https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories)
+- [Biggest stock movers Tuesday: Chip stocks, AMRZ, VOYG, and more](https://seekingalpha.com/news/4685575-biggest-stock-movers-tuesday-chip-stocks-amrz-voyg-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase](https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories)
-- [Wingstop’s stock slides 12% after profit falls short of estimates](https://www.marketwatch.com/story/wingstops-stock-slides-12-after-profit-falls-short-of-estimates-1146f0ec?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
