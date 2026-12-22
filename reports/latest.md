@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:31 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,616.00 (−0.55%) · WTI 84.53 (+3.16%).
+UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,615.00 (−0.57%) · WTI 84.53 (+3.16%).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
@@ -19,16 +19,16 @@ Leaders: EXE +4.96% (oil +3.16%); EQT +4.42% (oil +3.16%); GILD +3.76% (regulato
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
-Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
+Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
 Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $47,740 (+6.71% 24h, −22.7% 30d) · ETH $1,534 (+4.29% 24h, −11.3% 30d).
+BTC $47,786 (+6.71% 24h, −22.7% 30d) · ETH $1,539 (+4.56% 24h, −11.3% 30d).
 Total mkt cap $1.78T (+1.88%) · BTC dominance 54.0% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,10 +39,10 @@ Total mkt cap $1.78T (+1.88%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.04% | +0.37% | +2.22% |
-| Gold | 3,616.00 | -0.55% | -3.27% | +2.86% |
+| Dollar Index | 106.12 | -0.04% | +0.38% | +2.23% |
+| Gold | 3,615.00 | -0.57% | -3.29% | +2.83% |
 | Oil (WTI) | 84.53 | +3.16% | +11.11% | +0.65% |
-| Bitcoin | 47,740.00 | +6.71% | +6.96% | -21.70% |
+| Bitcoin | 47,786.00 | +6.71% | +6.41% | -22.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,19 +62,17 @@ Total mkt cap $1.78T (+1.88%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
-**Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · GRAB +0.74% · USAR +7.31%
+**Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (3 new, 39 filings checked)
+## 🟢 Insider Buys (1 new, 31 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [DMRA](https://www.sec.gov/Archives/edgar/data/2091559/000110465926140122/0001104659-26-140122-index.htm) | Fairmount Funds Management Llc & Fairmount Healthcare Fund Ii L.P. & Fairmount H | 10% Owner, Director | $10.00M | 4.5 | +5.7% | 2026-12-18 |
-| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526506905/0001193125-26-506905-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $247.25K | 3.9 | +3.2% | 2026-12-21 |
-| [DCM](https://www.sec.gov/Archives/edgar/data/1212502/000121465926015707/0001214659-26-015707-index.htm) | Ault Milton C Iii | 10% Owner, Director | $50.45K | 2.7 | +14.6% | 2026-12-21 |
+| [MTDR](https://www.sec.gov/Archives/edgar/data/1688490/000168849026000009/0001688490-26-000009-index.htm) | Baty Robert Gaines | Director | $30.00K | 5.2 | +0.9% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
-- **MTDR** (Matador Resources Co): 5 insiders, $1.28M
+- **MTDR** (Matador Resources Co): 6 insiders, $1.31M
 - **LFMD** (LifeMD, Inc.): 5 insiders, $311.02K
 - **BORR** (Borr Drilling Ltd): 4 insiders, $3.83M
 - **UEC** (URANIUM ENERGY CORP): 4 insiders, $352.38K
@@ -147,13 +145,9 @@ Total mkt cap $1.78T (+1.88%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Infrastructure Dividend Split Corp. declares CAD 0.15 dividend](https://seekingalpha.com/news/4685960-infrastructure-dividend-split-corp-declares-cad-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Futu fined over supervisory, anti-money laundering violations](https://seekingalpha.com/news/4685949-futu-fined-over-supervisory-anti-money-laundering-violations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Real Estate Split Corp. PFD declares CAD 0.145 dividend](https://seekingalpha.com/news/4685958-real-estate-split-corp-pfd-declares-cad-0_145-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Real Estate Split Corp. declares CAD 0.13 dividend](https://seekingalpha.com/news/4685956-real-estate-split-corp-declares-cad-0_13-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [E Split Corp. PFD declares CAD 0.175 dividend](https://seekingalpha.com/news/4685955-e-split-corp-pfd-declares-cad-0_175-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [E Split Corp. declares CAD 0.14 dividend](https://seekingalpha.com/news/4685954-e-split-corp-declares-cad-0_14-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Beyond to buy rights to Buy Buy Baby brand and reunite it with Bed Bath & Beyond](https://www.marketwatch.com/story/beyond-to-buy-rights-to-buy-buy-baby-brand-and-reunite-it-with-bed-bath-beyond-4383c6be?mod=mw_rss_marketpulse)
+- [Stocks to watch after hours: AMAT, STRL, ANT](https://seekingalpha.com/news/4685961-stocks-to-watch-after-hours-amat-strl-ant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Masco buys Liquid Nails, Homax, Mulco for $725M, sells BrassCraft](https://seekingalpha.com/news/4685951-masco-buys-liquid-nails-homax-mulco-for-725m-sells-brasscraft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [From sports combos to election contracts, here’s where Kalshi’s big block trades happen](https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
