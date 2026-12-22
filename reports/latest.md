@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:41 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:53 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ −0.08% · YM +0.16%. In Asia, 3 of 7 indexes are higher, from South Korea KOSPI (−1.82%) to Hong Kong Hang Seng (+0.51%).
+U.S. equity futures: ES +0.10% · NQ −0.02% · YM +0.15%. In Asia, 3 of 7 indexes are higher, from South Korea KOSPI (−1.69%) to Hong Kong Hang Seng (+0.50%).
 
 **Asia**
-Japan Nikkei 225 +0.08%; Hong Kong Hang Seng +0.51%; China Shanghai Composite −0.24%; China Shenzhen Component −0.43%; South Korea KOSPI −1.82%; Taiwan TAIEX −0.85%; Australia ASX 200 +0.14%.
+Japan Nikkei 225 +0.08%; Hong Kong Hang Seng +0.50%; China Shanghai Composite −0.26%; China Shenzhen Component −0.63%; South Korea KOSPI −1.69%; Taiwan TAIEX −0.58%; Australia ASX 200 +0.07%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (+0.06%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.50 (−0.21%); Gold 3,633.10 (−0.08%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.77 (+0.07%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.62 (−0.06%); Gold 3,631.20 (−0.13%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Takaichi calls for wage hikes at levels similar to recent years
 China: How China’s booming microdramas grab audience attention, challenge listed video platforms
-Global: Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal
+Global: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote
 Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $45,491 (−0.92% 24h, −25.2% 30d) · ETH $1,503 (−0.50% 24h, −11.7% 30d).
-Total mkt cap $1.72T (−2.46%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,449 (−0.55% 24h, −25.2% 30d) · ETH $1,502 (−0.04% 24h, −11.7% 30d).
+Total mkt cap $1.72T (−2.37%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,11 @@ Total mkt cap $1.72T (−2.46%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.23 | -0.05% | +0.30% | +2.25% |
-| Gold | 3,635.00 | -1.17% | -1.48% | -1.37% |
-| Oil (WTI) | 81.57 | +0.39% | +5.22% | -1.97% |
-| Bitcoin | 45,491.00 | -0.92% | +3.37% | -24.34% |
+| Dollar Index | 106.26 | -0.03% | +0.32% | +2.27% |
+| Gold | 3,630.60 | -1.29% | -1.60% | -1.49% |
+| Oil (WTI) | 81.53 | +0.34% | +5.17% | -2.02% |
+| Bitcoin | 45,449.00 | -0.55% | +3.28% | -24.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,8 +57,12 @@ Total mkt cap $1.72T (−2.46%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 21 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [FBLG](https://www.sec.gov/Archives/edgar/data/2010662/000149315226057727/0001493152-26-057727-index.htm) | Khoja Hamid | Chief Scientific Officer, Director | $50.57K | 4.7 | +315.2% | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -131,6 +134,11 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote](https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html)
+- [China's record-low bond yields are stoking worries of a Japan-style stagnation](https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html)
+- [Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal](https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
