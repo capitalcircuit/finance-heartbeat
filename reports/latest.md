@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 3:22 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 3:34 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.16% · NQ −0.86% · YM +0.33%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.21% · NQ −0.92% · YM +0.26%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.04%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.86%.
 
 **Europe**
-Euro Stoxx 50 +0.56%; Germany DAX +0.86%; UK FTSE 100 +0.49%; France CAC 40 +0.97%.
+Euro Stoxx 50 +0.62%; Germany DAX +0.84%; UK FTSE 100 +0.43%; France CAC 40 +1.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.45 (−0.13%); Dollar-yuan (USD/CNY) 6.707 (+0.17%); Euro (EUR/USD) 1.071 (+0.02%); Oil (WTI) 81.69 (+0.02%); Gold 3,611.40 (−0.67%); 10-year Treasury yield 5.01%.
+Dollar-yuan (USD/CNY) 6.707 (+0.17%); Euro (EUR/USD) 1.071 (−0.02%); Oil (WTI) 81.99 (+0.39%); Gold 3,614.10 (−0.60%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
@@ -21,8 +21,8 @@ Global: ASML shares fall around 3% after House passes bill tightening AI export 
 Europe: Government borrows less than expected in November
 
 **Crypto**
-BTC $44,960 (−1.34% 24h, −24.0% 30d) · ETH $1,452 (−3.53% 24h, −12.6% 30d).
-Total mkt cap $1.67T (−5.09%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,278 (−0.52% 24h, −24.0% 30d) · ETH $1,460 (−2.99% 24h, −12.6% 30d).
+Total mkt cap $1.67T (−4.97%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total mkt cap $1.67T (−5.09%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.00 | -2.24% | -30.92% | -52.63% |
+| VIX | 17.51 | +3.00% | -31.06% | -34.22% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.21 | +0.04% | +0.46% | +2.31% |
-| Gold | 3,607.00 | -0.79% | -3.51% | +2.61% |
-| Oil (WTI) | 81.61 | -0.40% | +7.27% | -2.82% |
-| Bitcoin | 44,960.00 | -1.34% | +0.44% | -26.47% |
+| Dollar Index | 106.08 | -0.08% | +0.34% | +2.18% |
+| Gold | 3,615.40 | -0.56% | -3.28% | +2.84% |
+| Oil (WTI) | 81.88 | -0.07% | +7.62% | -2.50% |
+| Bitcoin | 45,278.00 | -0.52% | +1.26% | -25.88% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -46,7 +46,6 @@ Total mkt cap $1.67T (−5.09%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
 | META | 722.49 | +1.41% | +9.61% | +21.18% |
 | PLTR | 207.04 | +1.36% | +17.71% | +34.72% |
-| AAPL | 342.01 | +1.26% | +2.81% | -2.06% |
 | XOM | 155.90 | +1.03% | +3.09% | -1.91% |
 | JPM | 305.93 | +0.56% | +4.03% | -4.46% |
 | TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
@@ -132,8 +131,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Austin Gold to raise up to $2.21M at $0.4903 per share in private placement](https://seekingalpha.com/news/4685567-austin-gold-to-raise-up-to-221m-at-04903-per-share-in-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WPP taps former Dentsu finance chief Nick Priday as CFO](https://seekingalpha.com/news/4685573-wpp-taps-former-dentsu-finance-chief-nick-priday-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [ASML shares fall around 3% after House passes bill tightening AI export controls](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)
-- [SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion](https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
