@@ -1,62 +1,68 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:21 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:34 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.40% · NQ −1.12% · YM +0.05% · RTY −0.32%. Largest SPX constituent move pre-market: COHR −8.32%.
+SPX −0.64% at 7,302.43 intraday; 325 of 503 constituents higher. Consumer Staples leads (+1.01%), Information Technology lags (−2.41%).
 
-**Movers**
-Up: PAYX +4.22%; CSGP +4.11%; GILD +2.92%; ORLY +2.41%; FANG +2.26%; OXY +2.25%.
-Down: COHR −8.32%; SNDK −7.05%; LRCX −6.86%; Q −6.78%; TER −6.73%; AMAT −6.44%.
+**Equities**
+Nasdaq Comp. −1.18% · INDU −0.05% · RTY +0.32%. Internals: A/D 325/178 · 55% above 200-day MA · 17 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.64% (broad participation).
 
-**Macro**
-Oil (WTI) 84.42 (+3.37%); Gold 3,609.70 (−0.72%); 10-year Treasury yield 5.02%; Dollar index 106.11 (−0.04%).
+**Rates, FX, commodities**
+UST 10Y 5.02% (+1 bp) · DXY 106.09 (−0.06%) · WTI 84.37 (+2.97%).
 
-**Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.11%; Germany DAX +1.79%; UK FTSE 100 +0.87%.
+**Volatility**
+VIX 17.56 (+0.56 pts); SPX 20-day realized 21.1%, implied discount of 3.5 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 63.
 
-**Crypto**
-BTC $45,329 (+0.41% 24h, −25.8% 30d) · ETH $1,473 (−1.01% 24h, −14.1% 30d).
-Total mkt cap $1.71T (−1.31%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+**Single names**
+Leaders: GILD +4.31% (regulatory news); PAYX +3.95% (earnings or outlook news); HPQ +3.83%; MRNA +3.26% (with other health care stocks).
+Laggards: COHR −13.01% (with other information technology stocks); LITE −8.17% (with other information technology stocks); SNDK −8.05% (with other information technology stocks); TER −7.92% (with other information technology stocks).
+
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
+Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
+
+**Digital assets**
+BTC $45,365 (+1.01% 24h, −25.8% 30d) · ETH $1,475 (−0.25% 24h, −14.1% 30d).
+Total mkt cap $1.71T (−1.41%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
-| Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
-| Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
+| S&P 500 | 7,302.43 | -0.64% | +5.93% | +5.67% |
+| Nasdaq | 24,720.90 | -1.18% | +6.99% | +9.30% |
+| Dow | 49,772.63 | -0.05% | +4.32% | +3.38% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.66 | +3.88% | -30.47% | -33.66% |
+| VIX | 17.56 | +3.29% | -30.87% | -34.03% |
 | 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
-| Dollar Index | 106.13 | -0.03% | +0.39% | +2.24% |
-| Gold | 3,605.90 | -0.83% | -3.54% | +2.57% |
-| Oil (WTI) | 84.38 | +2.98% | +10.91% | +0.48% |
-| Bitcoin | 45,329.00 | +0.41% | +1.17% | -25.94% |
+| Dollar Index | 106.09 | -0.06% | +0.35% | +2.20% |
+| Oil (WTI) | 84.37 | +2.97% | +10.90% | +0.46% |
+| Bitcoin | 45,365.00 | +1.01% | +1.28% | -25.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 290.16 | +2.72% | +8.84% | +6.42% |
-| AVGO | 399.79 | +2.24% | +14.84% | +15.33% |
-| AMZN | 269.62 | +1.98% | +6.45% | +4.76% |
-| MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
-| META | 722.49 | +1.41% | +9.61% | +21.18% |
-| AAPL | 342.01 | +1.26% | +2.81% | -2.06% |
-| XOM | 155.90 | +1.03% | +3.09% | -1.91% |
-| JPM | 305.93 | +0.56% | +4.03% | -4.46% |
-| TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
-| BRK-B | 577.74 | +0.27% | +2.91% | +1.00% |
-| NVDA | 141.44 | +0.16% | +14.42% | -3.11% |
+| NVDA | 134.85 | -4.66% | +13.11% | +7.43% |
+| AVGO | 383.95 | -3.96% | +9.72% | +26.13% |
+| XOM | 157.99 | +1.34% | +7.75% | -1.25% |
+| TSLA | 386.93 | -1.18% | +5.67% | +11.89% |
+| PLTR | 204.65 | -1.16% | +14.99% | +42.62% |
+| GOOGL | 287.54 | -0.90% | +9.51% | +8.39% |
+| META | 726.99 | +0.62% | +10.53% | +29.63% |
+| BRK-B | 581.14 | +0.59% | +4.85% | +1.96% |
+| AAPL | 344.00 | +0.58% | +4.98% | +0.42% |
+| AMZN | 270.74 | +0.42% | +7.92% | +9.69% |
+| MSFT | 457.52 | -0.27% | +8.35% | -5.57% |
+| JPM | 305.75 | -0.06% | +5.28% | -1.54% |
 
-**Top gainers:** AGLT +19.87% · ASTS +16.75% · LYNX +15.67% · HAWK +12.69% · RIVN +10.26% · ONDS +10.04% · PBLS +9.38% · SDGR +9.37%
-**Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
-**Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
+**Top gainers:** MP +4.95% · IRTC +4.13% · AMRZ +4.23% · WEGZY +4.22% · GILD +4.10% · BJ +2.92% · PAYX +3.77% · DPC +3.66%
+**Top losers:** AXTI -13.37% · COHR -12.61% · ALAB -8.94% · AAOI -8.66% · ACMR -8.65% · LITE -8.17% · CRDO -7.78% · SNDK -8.64%
+**Most active:** NVDA -4.66% · SNDK -8.64% · ANT -1.97% · IRDM +0.00% · INTC -4.81% · IREN -6.11% · SPCX -0.17% · ONDS -3.67%
 
-## 🟢 Insider Buys (3 new, 24 filings checked)
+## 🟢 Insider Buys (1 new, 26 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BORR](https://www.sec.gov/Archives/edgar/data/1715497/000162828026080780/0001628280-26-080780-index.htm) | Troim Tor Olav | Director | $2.50M | 5.9 | +1.0% | 2026-12-21 |
-| [UBCP](https://www.sec.gov/Archives/edgar/data/1355961/000119901226000017/0001199012-26-000017-index.htm) | Glessner Gary W | Director | $58.31K | 4.3 | +3.7% | 2026-12-21 |
 | [UBCP](https://www.sec.gov/Archives/edgar/data/2133795/000119901226000021/0001199012-26-000021-index.htm) | Clark Jonathan Chase | Director | $32.02K | 4.0 | +4.1% | 2026-12-21 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
@@ -134,14 +140,13 @@ Total mkt cap $1.71T (−1.31%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [SPDR Bloomberg Emerging Markets USD Bond ETF declares $0.1229 dividend](https://seekingalpha.com/news/4685708-spdr-bloomberg-emerging-markets-usd-bond-etf-declares-0_1229-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street® SPDR® Portfolio Intermediate Term Corporate Bond Index ETF declares $0.1355 dividend](https://seekingalpha.com/news/4685707-state-street-spdr-portfolio-intermediate-term-corporate-bond-index-etf-declares-0_1355?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street® SPDR® Portfolio Aggregate Bond Index ETF declares $0.1089 dividend](https://seekingalpha.com/news/4685706-state-street-spdr-portfolio-aggregate-bond-index-etf-declares-0_1089-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Citi expects REITs to deliver 10%-15% returns in 2027, names top picks](https://seekingalpha.com/news/4685702-citi-expects-reits-to-deliver-10-15-returns-in-2027-names-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Bloomberg Short Term High Yield Bond ETF declares $0.1679 dividend](https://seekingalpha.com/news/4685705-spdr-bloomberg-short-term-high-yield-bond-etf-declares-0_1679-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Nuveen Bloomberg Short-Term Municipal Bond ETF declares $0.11 dividend](https://seekingalpha.com/news/4685704-spdr-nuveen-bloomberg-short-term-municipal-bond-etf-declares-0_11-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Eos Energy to sell Section 45X tax credits for up to $148.5M](https://seekingalpha.com/news/4685687-eos-energy-to-sell-section-45x-tax-credits-for-up-to-1485m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year](https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories)
+- [Nasdaq, S&P 500 fall as tech rally faces renewed pressure](https://seekingalpha.com/news/4685602-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street My2027 Corporate Bond ETF declares $0.0988 monthly dividend](https://seekingalpha.com/news/4685715-state-street-my2027-corporate-bond-etf-declares-00988-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street Loomis Sayles Opportunistic Bond ETF declares $0.1674 dividend](https://seekingalpha.com/news/4685713-state-street-loomis-sayles-opportunistic-bond-etf-declares-0_1674-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FTC sues Roblox and CEO David Baszucki over platform's safety and COPPA violations](https://seekingalpha.com/news/4685695-ftc-sues-roblox-and-ceo-david-baszucki-over-platforms-safety-and-coppa-violations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Surf Air Mobility stock gains on $51M SurfOS deal with Flexjet](https://seekingalpha.com/news/4685700-surf-air-mobility-stock-gains-on-51m-surfos-deal-with-flexjet?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Citi’s Chronert sets S&P 500 PT at 8,300, with peak Fed hawkishness in Q1](https://seekingalpha.com/news/4685712-citi-s-chronert-sets-s-and-p-500-pt-at-8300-with-peak-fed-hawkishness-in-q1?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SIFCO’s $230M buyout highlights race to secure aerospace factory capacity](https://seekingalpha.com/news/4685710-sifco-s-230m-buyout-highlights-race-to-secure-aerospace-factory-capacity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
