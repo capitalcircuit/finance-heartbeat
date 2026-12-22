@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:48 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:58 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.23% · NQ −0.85% · YM +0.13%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.23% · NQ −0.86% · YM +0.14%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.10%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.21%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.05%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.13%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.57 (−0.05%); Dollar-yuan (USD/CNY) 6.709 (+0.19%); Euro (EUR/USD) 1.068 (−0.24%); Oil (WTI) 81.81 (+0.17%); Gold 3,609.40 (−0.73%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.53 (−0.08%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.14%); Oil (WTI) 81.74 (+0.09%); Gold 3,609.90 (−0.72%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
-China: Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed
+China: China to allow drug companies to set own launch prices for novel therapies
 Global: U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns
 Europe: Government borrows less than expected in November
 
 **Crypto**
-BTC $44,843 (−2.42% 24h, −23.8% 30d) · ETH $1,449 (−4.72% 24h, −12.1% 30d).
-Total mkt cap $1.69T (−3.53%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,886 (−2.31% 24h, −23.8% 30d) · ETH $1,451 (−4.72% 24h, −12.1% 30d).
+Total mkt cap $1.67T (−5.06%) · BTC dominance 54.1% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.69T (−3.53%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.29 | +0.12% | +0.54% | +2.39% |
-| Gold | 3,616.40 | -0.54% | -3.26% | +2.87% |
-| Oil (WTI) | 81.67 | -0.33% | +7.35% | -2.75% |
-| Bitcoin | 44,843.00 | -2.42% | +0.20% | -26.65% |
+| Dollar Index | 106.33 | +0.16% | +0.57% | +2.42% |
+| Gold | 3,613.30 | -0.62% | -3.34% | +2.78% |
+| Oil (WTI) | 81.68 | -0.32% | +7.36% | -2.74% |
+| Bitcoin | 44,886.00 | -2.31% | +0.30% | -26.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,10 +130,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)
 - [Skanska invests SEK730M in central Stockholm office development](https://seekingalpha.com/news/4685572-skanska-invests-sek730m-in-central-stockholm-office-development?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [SAP enters exclusive talks to acquire AI planning software firm Pigment](https://seekingalpha.com/news/4685574-sap-enters-exclusive-talks-to-acquire-ai-planning-software-firm-pigment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AstraZeneca's Saphnelo shows promise in treating skin symptoms of lupus in late-stage trial](https://seekingalpha.com/news/4685571-astrazenecas-saphnelo-shows-promise-in-treating-skin-symptoms-of-lupus-in-late-stage-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Moog’s military aircraft unit wins ~$17.8M U.S. Navy contract for debris-detection network](https://seekingalpha.com/news/4685555-moogs-military-aircraft-unit-wins-178m-us-navy-contract-for-debris-detection-network?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
