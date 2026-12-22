@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:28 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:39 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.35% · NQ −1.24% · YM +0.18% · RTY −0.30%. Largest SPX constituent move pre-market: COHR −7.82%.
+U.S. equity futures: ES −0.37% · NQ −1.28% · YM +0.16% · RTY −0.29%. Largest SPX constituent move pre-market: COHR −7.77%.
 
 **Movers**
-Up: GILD +4.90%; MRK +2.00%; LLY +2.00%; DVN +1.95%; XOM +1.80%; CVX +1.72%.
-Down: COHR −7.82%; LITE −6.79%; LRCX −6.78%; MRVL −6.40%; TER −5.98%; AMAT −5.90%.
+Up: GILD +4.39%; MRK +2.00%; DVN +1.95%; LLY +1.93%; VRSK +1.84%; XOM +1.80%.
+Down: COHR −7.77%; LITE −6.75%; LRCX −6.70%; MRVL −6.24%; KLAC −5.94%; SNDK −5.88%.
 
 **Macro**
-Oil (WTI) 82.93 (+1.54%); Gold 3,606.20 (−0.82%); 10-year Treasury yield 5.01%; Dollar index 106.13 (−0.02%).
+Oil (WTI) 82.87 (+1.47%); Gold 3,604.30 (−0.87%); 10-year Treasury yield 5.01%; Dollar index 106.12 (−0.04%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.19%; Germany DAX +1.85%; UK FTSE 100 +0.88%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.18%; Germany DAX +1.86%; UK FTSE 100 +0.89%.
 
 **Crypto**
-BTC $45,436 (+0.94% 24h, −25.6% 30d) · ETH $1,471 (−1.37% 24h, −14.1% 30d).
-Total mkt cap $1.69T (−2.96%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,418 (+0.79% 24h, −25.6% 30d) · ETH $1,469 (−1.58% 24h, −14.1% 30d).
+Total mkt cap $1.68T (−2.94%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -28,10 +28,10 @@ Total mkt cap $1.69T (−2.96%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.76 | +4.47% | -30.08% | -33.28% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.12 | -0.04% | +0.38% | +2.23% |
-| Gold | 3,605.70 | -0.83% | -3.54% | +2.57% |
-| Oil (WTI) | 82.83 | +1.09% | +8.87% | -1.37% |
-| Bitcoin | 45,436.00 | +0.94% | +1.48% | -25.71% |
+| Dollar Index | 106.13 | -0.03% | +0.38% | +2.23% |
+| Gold | 3,604.70 | -0.86% | -3.57% | +2.54% |
+| Oil (WTI) | 82.92 | +1.20% | +8.99% | -1.26% |
+| Bitcoin | 45,418.00 | +0.79% | +1.34% | -25.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.69T (−2.96%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,10 +128,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Why four trading days could put 8,500 in play for the S&P 500 by mid-2027](https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories)
+- [Alamos Gold announces NCIB for up to 20.8M shares](https://seekingalpha.com/news/4685638-alamos-gold-announces-ncib-for-up-to-20_8m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Medicare Advantage’s biggest winner in 2026? Humana’s stock.](https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories)
 - [Stellantis plans to raise auto prices in the U.S. due to rising memory chip costs](https://seekingalpha.com/news/4685632-stellantis-plans-to-raise-auto-prices-in-the-u-s-due-to-rising-memory-chip-costs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Investors are bullish on AI returns — even as 73% think spending peaks in two years](https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories)
-- [OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027](https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html)
-- [Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
 - [Wholesale inventories in U.S. rise 0.1% in April](https://www.marketwatch.com/story/wholesale-inventories-in-u-s-rise-0-1-in-april-36e6a92d?mod=mw_rss_marketpulse)
 
 ---
