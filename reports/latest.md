@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:39 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:49 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.37% · NQ −1.28% · YM +0.16% · RTY −0.29%. Largest SPX constituent move pre-market: COHR −7.77%.
+U.S. equity futures: ES −0.36% · NQ −1.26% · YM +0.14% · RTY −0.29%. Largest SPX constituent move pre-market: COHR −7.94%.
 
 **Movers**
-Up: GILD +4.39%; MRK +2.00%; DVN +1.95%; LLY +1.93%; VRSK +1.84%; XOM +1.80%.
-Down: COHR −7.77%; LITE −6.75%; LRCX −6.70%; MRVL −6.24%; KLAC −5.94%; SNDK −5.88%.
+Up: GILD +4.40%; LLY +1.95%; VRSK +1.84%; COF +1.78%; XOM +1.71%; ABBV +1.71%.
+Down: COHR −7.94%; LRCX −6.85%; LITE −6.79%; MRVL −6.49%; TER −6.25%; AMAT −6.05%.
 
 **Macro**
-Oil (WTI) 82.87 (+1.47%); Gold 3,604.30 (−0.87%); 10-year Treasury yield 5.01%; Dollar index 106.12 (−0.04%).
+Oil (WTI) 83.04 (+1.68%); Gold 3,598.50 (−1.03%); 10-year Treasury yield 5.01%; Dollar index 106.18 (+0.03%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.18%; Germany DAX +1.86%; UK FTSE 100 +0.89%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.17%; Germany DAX +1.83%; UK FTSE 100 +0.92%.
 
 **Crypto**
-BTC $45,418 (+0.79% 24h, −25.6% 30d) · ETH $1,469 (−1.58% 24h, −14.1% 30d).
-Total mkt cap $1.68T (−2.94%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,263 (+0.31% 24h, −25.6% 30d) · ETH $1,465 (−1.74% 24h, −14.1% 30d).
+Total mkt cap $1.68T (−3.26%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.68T (−2.94%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.76 | +4.47% | -30.08% | -33.28% |
+| VIX | 17.69 | +4.06% | -30.35% | -33.55% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.13 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,604.70 | -0.86% | -3.57% | +2.54% |
-| Oil (WTI) | 82.92 | +1.20% | +8.99% | -1.26% |
-| Bitcoin | 45,418.00 | +0.79% | +1.34% | -25.82% |
+| Dollar Index | 106.15 | -0.01% | +0.41% | +2.26% |
+| Gold | 3,599.00 | -1.01% | -3.72% | +2.38% |
+| Oil (WTI) | 83.07 | +1.38% | +9.19% | -1.08% |
+| Bitcoin | 45,263.00 | +0.31% | +1.00% | -26.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.68T (−2.94%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,12 +128,13 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Fed maintains 2027 GSIB surcharges for JPMorgan, BofA at 2026 levels](https://seekingalpha.com/news/4685634-fed-maintains-2027-gsib-surcharges-for-jpmorgan-bofa-at-2026-levels?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Palmer Square Capital BDC declares $0.02 dividend](https://seekingalpha.com/news/4685642-palmer-square-capital-bdc-declares-0_02-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jefferies expects a breakout for Tractor Supply in 2027](https://seekingalpha.com/news/4685636-jefferies-expects-a-breakout-for-tractor-supply-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Why four trading days could put 8,500 in play for the S&P 500 by mid-2027](https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories)
+- [U.S. holiday spending rises 5% as online sales outpace store purchases](https://seekingalpha.com/news/4685633-us-holiday-spending-rises-5-as-online-sales-outpace-store-purchases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Alamos Gold announces NCIB for up to 20.8M shares](https://seekingalpha.com/news/4685638-alamos-gold-announces-ncib-for-up-to-20_8m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Medicare Advantage’s biggest winner in 2026? Humana’s stock.](https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories)
-- [Stellantis plans to raise auto prices in the U.S. due to rising memory chip costs](https://seekingalpha.com/news/4685632-stellantis-plans-to-raise-auto-prices-in-the-u-s-due-to-rising-memory-chip-costs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Investors are bullish on AI returns — even as 73% think spending peaks in two years](https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories)
-- [Wholesale inventories in U.S. rise 0.1% in April](https://www.marketwatch.com/story/wholesale-inventories-in-u-s-rise-0-1-in-april-36e6a92d?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
