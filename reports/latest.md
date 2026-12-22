@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,13 +9,13 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,613.50 (−0.62%) · WTI 84.52 (+3.15%).
+UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,613.30 (−0.62%) · WTI 84.46 (+3.08%).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
 
 **Single names**
-Leaders: EXE +4.96% (oil +3.15%); EQT +4.42% (oil +3.15%); GILD +3.76% (regulatory news); GDDY +3.64%.
+Leaders: EXE +4.96% (oil +3.08%); EQT +4.42% (oil +3.08%); GILD +3.76% (regulatory news); GDDY +3.64%.
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
@@ -24,11 +24,11 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $47,671 (+6.38% 24h, −22.7% 30d) · ETH $1,540 (+4.53% 24h, −11.3% 30d).
-Total mkt cap $1.77T (+1.77%) · BTC dominance 53.9% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $47,683 (+6.33% 24h, −22.7% 30d) · ETH $1,540 (+4.37% 24h, −11.3% 30d).
+Total mkt cap $1.78T (+1.92%) · BTC dominance 53.9% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Wednesday, 8:30 AM ET: Initial Jobless Claims and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,9 +40,9 @@ Total mkt cap $1.77T (+1.77%) · BTC dominance 53.9% · Fear & Greed 12 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.13 | -0.03% | +0.39% | +2.24% |
-| Gold | 3,613.50 | -0.62% | -3.33% | +2.79% |
-| Oil (WTI) | 84.52 | +3.15% | +11.09% | +0.64% |
-| Bitcoin | 47,671.00 | +6.38% | +6.65% | -21.93% |
+| Gold | 3,613.30 | -0.62% | -3.34% | +2.78% |
+| Oil (WTI) | 84.46 | +3.08% | +11.01% | +0.57% |
+| Bitcoin | 47,683.00 | +6.33% | +7.37% | -21.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -139,12 +139,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [SMX announces a 1-for-3.74 reverse stock split](https://seekingalpha.com/news/4685965-smx-announces-1-forminus-3_74-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Safran to acquire Triumph’s aerospace gearbox business for $570M, U.S. expansion](https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sanofi gains additional indication for Cablivi in acquired thrombotic thrombocytopenic purpura](https://seekingalpha.com/news/4685950-sanofi-gains-additional-indication-cablivi-acquired-thrombotic-thrombocytopenic?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cerence to repurchase $10M of 1.50% convertible senior notes due 2028](https://seekingalpha.com/news/4685962-cerence-to-repurchase-10m-of-150-convertible-senior-notes-due-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
