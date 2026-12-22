@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,8 +9,8 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,615.80 (−0.55%) · WTI 84.52 (+3.15%).
-Largest move vs. 60-day vol: Bitcoin +7.95% (2.3σ).
+UST 10Y 5.01% (unch.) · DXY 106.12 (−0.03%) · Gold 3,615.80 (−0.55%) · WTI 84.52 (+3.15%).
+Largest move vs. 60-day vol: Bitcoin +8.24% (2.4σ).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
 
 **Digital assets**
-BTC $48,707 (+7.95% 24h, −21.2% 30d) · ETH $1,563 (+5.21% 24h, −10.0% 30d).
-Total mkt cap $1.81T (+2.89%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $48,719 (+8.24% 24h, −19.9% 30d) · ETH $1,564 (+5.62% 24h, −8.9% 30d).
+Total mkt cap $1.81T (+3.21%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
 - Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
@@ -40,10 +40,10 @@ Total mkt cap $1.81T (+2.89%) · BTC dominance 54.2% · Fear & Greed 12 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.13 | -0.03% | +0.38% | +2.23% |
+| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
 | Gold | 3,615.80 | -0.55% | -3.27% | +2.86% |
 | Oil (WTI) | 84.52 | +3.15% | +11.09% | +0.64% |
-| Bitcoin | 48,707.00 | +7.95% | +8.85% | -20.32% |
+| Bitcoin | 48,719.00 | +8.24% | +8.58% | -20.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,6 +51,7 @@ Total mkt cap $1.81T (+2.89%) · BTC dominance 54.2% · Fear & Greed 12 (extreme
 | NVDA | 134.93 | -4.60% | +13.18% | +7.49% |
 | AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
 | XOM | 158.67 | +1.78% | +8.21% | -0.83% |
+| META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
@@ -64,7 +65,7 @@ Total mkt cap $1.81T (+2.89%) · BTC dominance 54.2% · Fear & Greed 12 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -141,6 +142,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Zedcor receives C$200M credit to fund 2027 growth plans](https://seekingalpha.com/news/4685982-zedcor-receives-c200m-credit-to-fund-2027-growth-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
