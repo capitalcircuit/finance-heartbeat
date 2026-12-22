@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.12% · NQ +0.12% · YM +0.14%. In Asia, 5 of 7 indexes are higher, from South Korea KOSPI (−1.36%) to Japan Nikkei 225 (+0.26%).
+U.S. equity futures: ES +0.10% · NQ +0.07% · YM +0.15%. In Asia, 6 of 7 indexes are higher, from South Korea KOSPI (−1.37%) to Hong Kong Hang Seng (+0.43%).
 
 **Asia**
-Japan Nikkei 225 +0.26%; Hong Kong Hang Seng +0.12%; China Shanghai Composite +0.03%; China Shenzhen Component +0.25%; South Korea KOSPI −1.36%; Taiwan TAIEX −0.52%; Australia ASX 200 +0.01%.
+Japan Nikkei 225 +0.21%; Hong Kong Hang Seng +0.43%; China Shanghai Composite +0.05%; China Shenzhen Component +0.13%; South Korea KOSPI −1.37%; Taiwan TAIEX +0.03%; Australia ASX 200 +0.09%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.73 (+0.05%); Dollar-yuan (USD/CNY) 6.707 (+0.17%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.37 (−0.37%); Gold 3,633.80 (−0.06%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.75 (+0.06%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.40 (−0.33%); Gold 3,630.30 (−0.15%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: AI chip curbs passed by U.S. Congress in wake of Nvidia scandal
+Japan & Asia: Sumitomo Mitsui boosts trading business to reduce reliance on rate hikes
 China: How China’s booming microdramas grab audience attention, challenge listed video platforms
 Global: The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño
 Europe: US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
 **Crypto**
-BTC $45,028 (−2.19% 24h, −25.1% 30d) · ETH $1,487 (−2.02% 24h, −11.8% 30d).
-Total mkt cap $1.71T (−3.07%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,035 (−1.93% 24h, −25.2% 30d) · ETH $1,486 (−1.75% 24h, −11.7% 30d).
+Total mkt cap $1.71T (−3.16%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.71T (−3.07%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.23 | -0.06% | +0.29% | +2.24% |
-| Gold | 3,632.90 | -1.22% | -1.54% | -1.43% |
-| Oil (WTI) | 81.30 | +0.06% | +4.88% | -2.30% |
-| Bitcoin | 45,028.00 | -2.19% | +2.19% | -25.20% |
+| Dollar Index | 106.27 | -0.02% | +0.33% | +2.28% |
+| Gold | 3,629.50 | -1.32% | -1.63% | -1.52% |
+| Oil (WTI) | 81.31 | +0.07% | +4.89% | -2.28% |
+| Bitcoin | 45,035.00 | -1.93% | +2.33% | -25.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
