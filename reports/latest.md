@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:28 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:39 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ −0.05% · YM +0.05%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−0.90%) to Australia ASX 200 (+0.34%).
+U.S. equity futures: ES +0.01% · NQ −0.06% · YM +0.07%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−0.92%) to Australia ASX 200 (+0.27%).
 
 **Asia**
-Japan Nikkei 225 −0.41%; South Korea KOSPI −0.90%; Australia ASX 200 +0.34%.
+Japan Nikkei 225 −0.21%; South Korea KOSPI −0.92%; Australia ASX 200 +0.27%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (+0.06%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.07%); Oil (WTI) 81.79 (+0.15%); Gold 3,641.00 (+0.14%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.76 (+0.07%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.07%); Oil (WTI) 81.75 (+0.10%); Gold 3,635.80 (+0.00%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan chip-gear stocks fall on worries over U.S. export curbs
@@ -21,8 +21,8 @@ Global: Nike ends lifetime deal with Kevin Durant
 Europe: 'They could end up being your boss': The risks and rewards of workplace romances
 
 **Crypto**
-BTC $44,982 (−2.67% 24h, −25.1% 30d) · ETH $1,484 (−3.17% 24h, −11.5% 30d).
-Total mkt cap $1.70T (−3.92%) · BTC dominance 53.0% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,957 (−2.65% 24h, −25.1% 30d) · ETH $1,486 (−2.86% 24h, −11.5% 30d).
+Total mkt cap $1.71T (−3.81%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,9 +34,9 @@ Total mkt cap $1.70T (−3.92%) · BTC dominance 53.0% · Fear & Greed 12 (extre
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
 | Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
-| Gold | 3,638.70 | -1.07% | -1.38% | -1.27% |
-| Oil (WTI) | 81.74 | +0.60% | +5.44% | -1.77% |
-| Bitcoin | 44,982.00 | -2.67% | +2.24% | -25.16% |
+| Gold | 3,639.90 | -1.03% | -1.35% | -1.24% |
+| Oil (WTI) | 81.79 | +0.66% | +5.51% | -1.71% |
+| Bitcoin | 44,957.00 | -2.65% | +2.20% | -25.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,20 +51,17 @@ Total mkt cap $1.70T (−3.92%) · BTC dominance 53.0% · Fear & Greed 12 (extre
 | XOM | 155.90 | +1.03% | +3.09% | -1.91% |
 | JPM | 305.93 | +0.56% | +4.03% | -4.46% |
 | TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
-| BRK-B | 577.74 | +0.27% | +2.91% | +1.00% |
 | NVDA | 141.44 | +0.16% | +14.42% | -3.11% |
 
 **Top gainers:** AGLT +19.87% · ASTS +16.75% · LYNX +15.67% · HAWK +12.69% · RIVN +10.26% · ONDS +10.04% · PBLS +9.38% · SDGR +9.37%
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (4 new, 20 filings checked)
+## 🟢 Insider Buys (2 new, 9 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [XBP](https://www.sec.gov/Archives/edgar/data/1839530/000090266426004924/0000902664-26-004924-index.htm) | Gates Capital Management, Inc. & Gates Capital Management, L.P. & Gates Capital  | 10% Owner | $1.46M | 3.2 | +13.6% | 2026-12-21 |
-| [DSM](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000561/0001510281-26-000561-index.htm) | Saba Capital Management, L.P. | 10% Owner | $1.33M | 1.6 | +4.3% | 2026-12-18 |
+| [API](https://www.sec.gov/Archives/edgar/data/1843236/000119312526505928/0001193125-26-505928-index.htm) | Zhao Bin ⓟ | Chief Executive Officer, Director | $148.60K | 2.2 | +1.4% | 2026-12-21 |
 | [LEO](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000562/0001510281-26-000562-index.htm) | Saba Capital Management, L.P. | 10% Owner | $805.24K | 1.4 | +1.9% | 2026-12-18 |
-| [CRT](https://www.sec.gov/Archives/edgar/data/2077837/000110465926139757/0001104659-26-139757-index.htm) | Oliver Eric L & Softvest, Lp & Softvest Gp I, Llc | 10% Owner | $221.84K | 0.8 | +1.6% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
