@@ -1,24 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:38 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:49 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Tue 1:14 PM ET)_
-
 **Bottom line**
-SPX −0.59% at 7,306.08 intraday; 294 of 503 constituents higher. Energy leads (+1.55%), Information Technology lags (−2.52%).
+SPX −0.45% at 7,315.92 intraday; 310 of 503 constituents higher. Energy leads (+1.53%), Information Technology lags (−2.38%).
 
 **Equities**
-Nasdaq Comp. −1.31% · INDU −0.11% · RTY −0.84%. Internals: A/D 294/209 · 54% above 200-day MA · 11 within 1% of 52-week high · avg. constituent −0.25% vs. index −0.59%.
+Nasdaq Comp. −1.17% · INDU +0.03% · RTY −0.78%. Internals: A/D 310/193 · 54% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.12% vs. index −0.45%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.11 (−0.05%) · Gold 3,606.40 (−0.81%) · WTI 84.34 (+2.93%).
+UST 10Y 5.01% (unch.) · DXY 106.12 (−0.03%) · Gold 3,607.20 (−0.79%) · WTI 84.32 (+2.90%).
 
 **Volatility**
-VIX 17.52 (+0.52 pts); SPX 20-day realized 21.0%, implied discount of 3.5 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 64.
+VIX 17.37 (+0.37 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 70.
 
 **Single names**
-Leaders: EXE +4.08% (oil +2.93%); GILD +4.06%; EQT +3.76% (oil +2.93%); GDDY +3.18%.
-Laggards: COHR −13.51% (with other information technology stocks); CDNS −12.50% (with other information technology stocks); SNPS −10.52% (with other information technology stocks); LITE −8.92% (with other information technology stocks).
+Leaders: EXE +4.27% (oil +2.90%); GILD +4.00%; EQT +3.95% (oil +2.90%); GDDY +3.29%.
+Laggards: COHR −13.25% (with other information technology stocks); CDNS −12.19% (with other information technology stocks); SNPS −10.17% (with other information technology stocks); LITE −8.45% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -26,44 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,176 (+0.81% 24h, −26.4% 30d) · ETH $1,467 (−0.83% 24h, −15.1% 30d).
-Total mkt cap $1.70T (−2.83%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,236 (+1.04% 24h, −26.4% 30d) · ETH $1,471 (−0.39% 24h, −15.1% 30d).
+Total mkt cap $1.71T (−2.73%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,306.08 | -0.59% | +5.99% | +5.73% |
-| Nasdaq | 24,689.12 | -1.31% | +6.85% | +9.16% |
-| Dow | 49,743.29 | -0.11% | +4.25% | +3.31% |
-| Russell 2000 | 2,672.96 | -0.84% | +3.38% | +3.53% |
-| VIX | 17.52 | +3.06% | -31.02% | -34.18% |
+| S&P 500 | 7,315.92 | -0.45% | +6.13% | +5.87% |
+| Nasdaq | 24,724.09 | -1.17% | +7.00% | +9.31% |
+| Dow | 49,815.75 | +0.03% | +4.41% | +3.47% |
+| Russell 2000 | 2,674.75 | -0.78% | +3.45% | +3.60% |
+| VIX | 17.37 | +2.18% | -31.61% | -34.75% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.11 | -0.05% | +0.37% | +2.21% |
-| Gold | 3,606.40 | -0.81% | -3.52% | +2.59% |
-| Oil (WTI) | 84.34 | +2.93% | +10.86% | +0.43% |
-| Bitcoin | 45,176.00 | +0.81% | +0.89% | -26.14% |
+| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
+| Gold | 3,607.20 | -0.79% | -3.50% | +2.61% |
+| Oil (WTI) | 84.32 | +2.90% | +10.83% | +0.40% |
+| Bitcoin | 45,236.00 | +1.04% | +1.05% | -26.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.25 | -4.38% | +13.44% | +7.74% |
-| AVGO | 387.21 | -3.15% | +10.65% | +27.20% |
-| XOM | 158.77 | +1.84% | +8.28% | -0.76% |
-| META | 732.83 | +1.43% | +11.42% | +30.67% |
-| BRK-B | 583.06 | +0.92% | +5.20% | +2.29% |
-| AMZN | 271.74 | +0.79% | +8.32% | +10.10% |
-| PLTR | 205.56 | -0.72% | +15.51% | +43.25% |
-| GOOGL | 288.90 | -0.43% | +10.03% | +8.90% |
-| MSFT | 458.21 | -0.12% | +8.51% | -5.43% |
-| JPM | 306.26 | +0.11% | +5.46% | -1.38% |
-| AAPL | 341.65 | -0.10% | +4.26% | -0.26% |
-| TSLA | 391.57 | +0.01% | +6.93% | +13.23% |
+| NVDA | 135.60 | -4.13% | +13.74% | +8.02% |
+| AVGO | 387.34 | -3.11% | +10.68% | +27.24% |
+| XOM | 158.62 | +1.74% | +8.18% | -0.86% |
+| META | 734.26 | +1.63% | +11.64% | +30.92% |
+| BRK-B | 583.62 | +1.02% | +5.30% | +2.39% |
+| AMZN | 272.00 | +0.88% | +8.42% | +10.20% |
+| PLTR | 205.63 | -0.68% | +15.55% | +43.31% |
+| JPM | 307.08 | +0.38% | +5.74% | -1.11% |
+| GOOGL | 289.37 | -0.27% | +10.21% | +9.08% |
+| TSLA | 391.18 | -0.09% | +6.83% | +13.12% |
+| MSFT | 459.03 | +0.06% | +8.70% | -5.26% |
+| AAPL | 342.00 | -0.00% | +4.37% | -0.16% |
 
-**Top gainers:** MP +13.93% · DAO +6.77% · USAR +6.19% · IQMX +6.13% · KBR +5.45% · BEKE +5.33% · DHT +4.57% · VIST +4.64%
-**Top losers:** AXTI -14.91% · LEGN -13.93% · COHR -13.56% · CDNS -12.58% · GLXY -10.33% · SNPS -10.38% · CIFR -10.07% · CBRS -9.98%
-**Most active:** NVDA -4.38% · ANT -8.11% · SNDK -6.77% · IREN -10.01% · INTC -5.16% · SPCX -1.53% · USAR +6.19% · GRAB +0.00%
+**Top gainers:** MP +15.55% · DAO +7.91% · USAR +8.41% · IQMX +5.63% · KBR +5.56% · BEKE +5.32% · DHT +4.43% · APPN +4.50%
+**Top losers:** AXTI -14.58% · LEGN -13.39% · COHR -13.37% · CDNS -12.15% · SNPS -10.21% · GLXY -9.46% · IREN -9.55% · CBRS -9.32%
+**Most active:** NVDA -4.13% · ANT -7.87% · SNDK -6.56% · IREN -9.48% · INTC -4.81% · SPCX -1.40% · GRAB +0.27% · USAR +8.41%
 
-## 🟢 Insider Buys (0 new, 40 filings checked)
+## 🟢 Insider Buys (0 new, 49 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -139,14 +137,15 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Amtech Systems drops 10% as chip-equipment peers pull back](https://seekingalpha.com/news/4685908-amtech-systems-drops-10-percent-as-chip-equipment-peers-pull-back?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Op-ed: U.S. chip export bill: Why, when, and how China could choose to retaliate](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html)
+- [Rackspace Technology drops 12% as tech stocks retreat, ending a three-day rally](https://seekingalpha.com/news/4685907-rackspace-technology-drops-12-as-tech-stocks-retreat-ending-a-three-day-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Navitas Semiconductor retreats 9% alongside semiconductor peers’ declines](https://seekingalpha.com/news/4685910-navitas-semiconductor-retreats-9-percent-alongside-semiconductor-peers-declines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Ichor Holdings slides 7% amid weakening semiconductor-sector sentiment](https://seekingalpha.com/news/4685901-ichor-holdings-slides-7-percent-amid-weakening-semiconductor-sector-sentiment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Kulicke and Soffa Industries slides 8% amid chip stock pullback](https://seekingalpha.com/news/4685894-kulicke-and-soffa-industries-slides-8-percent-amid-chip-stock-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [November PCE preview: Services inflation expected to be sticking point](https://seekingalpha.com/news/4685874-november-core-pce-preview-services-inflation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [J&J, Kenvue win Texas appeals court ruling on Tylenol autism claims](https://seekingalpha.com/news/4685892-johnson-and-johnson-kenvue-win-texas-appeals-court-ruling-tylenol-autism-claims?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cohu loses 8% amid a broad pullback in chip-related shares](https://seekingalpha.com/news/4685897-cohu-loses-8-percent-amid-a-broad-pullback-in-chip-related-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Qnity Electronics retreats 5% as technology stocks pull back](https://seekingalpha.com/news/4685896-qnity-electronics-retreats-5-percent-as-technology-stocks-pull-back?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CleanSpark retreats 9% as crypto-linked stocks trade lower](https://seekingalpha.com/news/4685893-cleanspark-retreats-9-percent-as-crypto-linked-stocks-trade-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [3 undervalued dividend stocks where mergers or spinoffs could pay off for investors](https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories)
+- [The Nasdaq is in freefall. Here's one stock to look at](https://www.cnbc.com/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html)
 - [General Motors unveils new all-electric Cadillac called the Vistiq with 300-mile range](https://www.marketwatch.com/story/general-motors-unveils-new-all-electric-cadillac-called-the-vistiq-with-300-mile-range-c16fb8a6?mod=mw_rss_marketpulse)
 
 ---
