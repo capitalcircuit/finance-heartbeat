@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:41 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,613.20 (−0.62%) · WTI 84.52 (+3.15%).
+UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,613.50 (−0.62%) · WTI 84.52 (+3.15%).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
@@ -24,11 +24,11 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $47,651 (+6.41% 24h, −22.7% 30d) · ETH $1,538 (+4.54% 24h, −11.3% 30d).
+BTC $47,671 (+6.38% 24h, −22.7% 30d) · ETH $1,540 (+4.53% 24h, −11.3% 30d).
 Total mkt cap $1.77T (+1.77%) · BTC dominance 53.9% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
+- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,9 +40,9 @@ Total mkt cap $1.77T (+1.77%) · BTC dominance 53.9% · Fear & Greed 12 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.13 | -0.03% | +0.39% | +2.24% |
-| Gold | 3,613.20 | -0.62% | -3.34% | +2.78% |
+| Gold | 3,613.50 | -0.62% | -3.33% | +2.79% |
 | Oil (WTI) | 84.52 | +3.15% | +11.09% | +0.64% |
-| Bitcoin | 47,651.00 | +6.41% | +6.53% | -22.02% |
+| Bitcoin | 47,671.00 | +6.38% | +6.65% | -21.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,12 +64,8 @@ Total mkt cap $1.77T (+1.77%) · BTC dominance 53.9% · Fear & Greed 12 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (1 new, 44 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [GBDC](https://www.sec.gov/Archives/edgar/data/1522002/000147676526000098/0001476765-26-000098-index.htm) | Rival Anita J. | Director | $171.00K | 3.2 | +13.0% | 2026-12-18 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 15 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -145,7 +141,10 @@ Total mkt cap $1.77T (+1.77%) · BTC dominance 53.9% · Fear & Greed 12 (extreme
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Millrose Properties raises dividend by 1.3% to $0.80](https://seekingalpha.com/news/4685964-millrose-properties-raises-dividend-by-13-to-080?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SMX announces a 1-for-3.74 reverse stock split](https://seekingalpha.com/news/4685965-smx-announces-1-forminus-3_74-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Safran to acquire Triumph’s aerospace gearbox business for $570M, U.S. expansion](https://seekingalpha.com/news/4685966-safran-to-acquire-triumph-s-aerospace-gearbox-business-for-570m-u-s-expansion?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sanofi gains additional indication for Cablivi in acquired thrombotic thrombocytopenic purpura](https://seekingalpha.com/news/4685950-sanofi-gains-additional-indication-cablivi-acquired-thrombotic-thrombocytopenic?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cerence to repurchase $10M of 1.50% convertible senior notes due 2028](https://seekingalpha.com/news/4685962-cerence-to-repurchase-10m-of-150-convertible-senior-notes-due-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
