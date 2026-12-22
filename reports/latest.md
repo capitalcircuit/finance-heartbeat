@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:59 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:12 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.44% · NQ −1.40% · YM +0.05% · RTY −0.38%. Largest SPX constituent move pre-market: COHR −8.15%.
+U.S. equity futures: ES −0.60% · NQ −1.57% · YM −0.15% · RTY −0.56%. Largest SPX constituent move pre-market: COHR −8.25%.
 
 **Movers**
-Up: GILD +4.88%; OXY +2.20%; AXON +2.07%; FISV +2.03%; COP +1.96%; XOM +1.95%.
-Down: COHR −8.15%; LRCX −7.34%; LITE −7.01%; MRVL −6.87%; TER −6.77%; KLAC −6.75%.
+Up: GILD +4.07%; COP +2.67%; OXY +2.31%; APA +2.30%; FANG +2.26%; AXON +2.07%.
+Down: COHR −8.25%; LRCX −7.29%; LITE −6.86%; KLAC −6.83%; MRVL −6.78%; SNDK −6.76%.
 
 **Macro**
-Oil (WTI) 83.43 (+2.16%); Gold 3,591.50 (−1.22%); 10-year Treasury yield 5.01%; Dollar index 106.20 (+0.05%).
+Oil (WTI) 84.83 (+3.87%); Gold 3,589.90 (−1.27%); 10-year Treasury yield 5.01%; Dollar index 106.21 (+0.05%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.11%; Germany DAX +1.75%; UK FTSE 100 +0.93%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.02%; Germany DAX +1.61%; UK FTSE 100 +0.86%.
 
 **Crypto**
-BTC $45,213 (+0.39% 24h, −25.6% 30d) · ETH $1,465 (−1.59% 24h, −14.1% 30d).
-Total mkt cap $1.68T (−3.34%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,193 (+0.20% 24h, −25.9% 30d) · ETH $1,463 (−1.72% 24h, −14.2% 30d).
+Total mkt cap $1.68T (−3.17%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.68T (−3.34%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.69 | +4.06% | -30.35% | -33.55% |
+| VIX | 17.81 | +4.76% | -29.88% | -33.10% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.17 | +0.01% | +0.43% | +2.27% |
-| Gold | 3,594.00 | -1.15% | -3.85% | +2.24% |
-| Oil (WTI) | 83.26 | +1.61% | +9.44% | -0.86% |
-| Bitcoin | 45,213.00 | +0.39% | +0.90% | -26.14% |
+| Dollar Index | 106.21 | +0.04% | +0.46% | +2.31% |
+| Gold | 3,585.40 | -1.39% | -4.08% | +1.99% |
+| Oil (WTI) | 83.99 | +2.50% | +10.40% | +0.01% |
+| Bitcoin | 45,193.00 | +0.20% | +0.91% | -26.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.68T (−3.34%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 14 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,12 +128,17 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Defiance Daily Target 2X Long PL ETF declares $0.3108 dividend](https://seekingalpha.com/news/4685645-defiance-daily-target-2x-long-pl-etf-declares-0_3108-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chemours takes iGas refrigerant patent dispute to U.S. trade panel](https://seekingalpha.com/news/4685643-chemours-takes-igas-refrigerant-patent-dispute-to-u-s-trade-panel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fed maintains 2027 GSIB surcharges for JPMorgan, BofA at 2026 levels](https://seekingalpha.com/news/4685634-fed-maintains-2027-gsib-surcharges-for-jpmorgan-bofa-at-2026-levels?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Palmer Square Capital BDC declares $0.02 dividend](https://seekingalpha.com/news/4685642-palmer-square-capital-bdc-declares-0_02-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jefferies expects a breakout for Tractor Supply in 2027](https://seekingalpha.com/news/4685636-jefferies-expects-a-breakout-for-tractor-supply-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. holiday spending rises 5% as online sales outpace store purchases](https://seekingalpha.com/news/4685633-us-holiday-spending-rises-5-as-online-sales-outpace-store-purchases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WPP appoints Nick Priday as new CFO](https://seekingalpha.com/news/4685651-wpp-appoints-nick-priday-as-new-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic tests a two-week ‘speed limit’ on building smarter AI](https://seekingalpha.com/news/4685640-anthropic-tests-a-two-week-speed-limit-on-building-smarter-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan BetaBuilders U.S. Equity ETF declares $0.489 dividend](https://seekingalpha.com/news/4685659-jpmorgan-betabuilders-u-s-equity-etf-declares-0_489-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan BetaBuilders Developed Asia Pacific ex-Japan ETF declares $0.4093 dividend](https://seekingalpha.com/news/4685657-jpmorgan-betabuilders-developed-asia-pacific-ex-japan-etf-declares-0_4093-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.](https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories)
+- [JPMorgan BetaBuilders Canada ETF declares $0.645 dividend](https://seekingalpha.com/news/4685656-jpmorgan-betabuilders-canada-etf-declares-0_645-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Betabuilders Emerging Markets Equity ETF declares $0.6596 dividend](https://seekingalpha.com/news/4685655-jpmorgan-betabuilders-emerging-markets-equity-etf-declares-0_6596-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan BetaBuilders Europe ETF declares $0.3312 dividend](https://seekingalpha.com/news/4685654-jpmorgan-betabuilders-europe-etf-declares-0_3312-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [What 20 years of CNBC polling reveal](https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html)
+- [3 reasons this is a great time to buy stocks — and 3 stocks that insiders love](https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories)
+- [Four investing themes emerging on Wall Street for 2027](https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html)
 - [Jobless claims stay low in latest week](https://www.marketwatch.com/story/jobless-claims-stay-low-in-latest-week-27b4b50b?mod=mw_rss_marketpulse)
 
 ---
