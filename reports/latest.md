@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,13 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,614.40 (−0.59%) · WTI 84.52 (+3.15%).
-Largest move vs. 60-day vol: Bitcoin +7.01% (2.0σ).
+UST 10Y 5.01% (unch.) · DXY 106.12 (−0.03%) · Gold 3,615.40 (−0.56%) · WTI 84.55 (+3.19%).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
 
 **Single names**
-Leaders: EXE +4.96% (oil +3.15%); EQT +4.42% (oil +3.15%); GILD +3.76% (regulatory news); GDDY +3.64%.
+Leaders: EXE +4.96% (oil +3.19%); EQT +4.42% (oil +3.19%); GILD +3.76% (regulatory news); GDDY +3.64%.
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
@@ -25,11 +24,11 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $47,995 (+7.01% 24h, −22.7% 30d) · ETH $1,549 (+4.97% 24h, −11.3% 30d).
-Total mkt cap $1.78T (+1.92%) · BTC dominance 53.9% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $47,954 (+6.83% 24h, −21.2% 30d) · ETH $1,548 (+4.83% 24h, −10.0% 30d).
+Total mkt cap $1.78T (+2.31%) · BTC dominance 53.9% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: Initial Jobless Claims and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,10 +39,10 @@ Total mkt cap $1.78T (+1.92%) · BTC dominance 53.9% · Fear & Greed 12 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.13 | -0.03% | +0.39% | +2.24% |
-| Gold | 3,614.40 | -0.59% | -3.31% | +2.82% |
-| Oil (WTI) | 84.52 | +3.15% | +11.09% | +0.64% |
-| Bitcoin | 47,995.00 | +7.01% | +7.31% | -21.45% |
+| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
+| Gold | 3,615.40 | -0.56% | -3.28% | +2.84% |
+| Oil (WTI) | 84.55 | +3.19% | +11.13% | +0.68% |
+| Bitcoin | 47,954.00 | +6.83% | +7.14% | -21.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,12 +58,13 @@ Total mkt cap $1.78T (+1.92%) · BTC dominance 53.9% · Fear & Greed 12 (extreme
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
+| MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
-**Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · GRAB +0.74% · USAR +7.31%
+**Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 22 filings checked)
+## 🟢 Insider Buys (0 new, 27 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -141,10 +141,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge](https://seekingalpha.com/news/4685968-bitcoins-quantum-worries-ease-anthropics-research-sparks-6-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bombardier cuts delivery and revenue guidance but maintains earnings, cash flow targets](https://seekingalpha.com/news/4685969-bombardier-cuts-delivery-and-revenue-guidance-but-maintains-earnings-cash-flow-targets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SL Science receives Nasdaq non-compliance notice](https://seekingalpha.com/news/4685967-sl-science-receives-nasdaq-non-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Akanda receives delisting notice from Nasdaq](https://seekingalpha.com/news/4685963-akanda-receives-delisting-notice-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report](https://seekingalpha.com/news/4685957-nvidia-chips-found-in-iranian-drones-demonstrating-extent-of-smuggling-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Celanese raises acetyl product prices globally in push to improve profitability](https://seekingalpha.com/news/4685971-celanese-raises-acetyl-product-prices-globally-in-push-to-improve-profitability?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
