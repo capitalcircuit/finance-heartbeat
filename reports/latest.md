@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 10:03 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 10:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.09% · NQ −0.08% · YM +0.17%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−1.74%) to Hong Kong Hang Seng (+0.32%).
+U.S. equity futures: ES +0.13% · NQ −0.05% · YM +0.23%. In Asia, 3 of 7 indexes are higher, from South Korea KOSPI (−1.81%) to Hong Kong Hang Seng (+0.34%).
 
 **Asia**
-Japan Nikkei 225 +0.08%; Hong Kong Hang Seng +0.32%; China Shanghai Composite −0.24%; China Shenzhen Component −0.65%; South Korea KOSPI −1.74%; Taiwan TAIEX −0.48%; Australia ASX 200 +0.00%.
+Japan Nikkei 225 +0.08%; Hong Kong Hang Seng +0.34%; China Shanghai Composite −0.39%; China Shenzhen Component −1.12%; South Korea KOSPI −1.81%; Taiwan TAIEX −0.68%; Australia ASX 200 +0.03%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.72 (+0.04%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.56 (−0.13%); Gold 3,629.10 (−0.19%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.72 (+0.04%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.50 (−0.21%); Gold 3,634.80 (−0.03%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
-China: How China’s booming microdramas grab audience attention, challenge listed video platforms
-Global: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote
+China: Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026
+Global: Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal
 Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $45,427 (−0.56% 24h, −24.3% 30d) · ETH $1,503 (+0.25% 24h, −10.8% 30d).
-Total mkt cap $1.71T (−2.55%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,725 (−0.03% 24h, −24.3% 30d) · ETH $1,512 (+0.32% 24h, −10.8% 30d).
+Total mkt cap $1.72T (−1.38%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,11 +30,12 @@ Total mkt cap $1.71T (−2.55%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
+| VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
 | Dollar Index | 106.28 | -0.01% | +0.34% | +2.29% |
-| Gold | 3,628.10 | -1.35% | -1.67% | -1.56% |
-| Oil (WTI) | 81.58 | +0.41% | +5.24% | -1.96% |
-| Bitcoin | 45,427.00 | -0.56% | +3.24% | -24.43% |
+| Gold | 3,630.60 | -1.29% | -1.60% | -1.49% |
+| Oil (WTI) | 81.51 | +0.32% | +5.15% | -2.04% |
+| Bitcoin | 45,725.00 | -0.03% | +3.76% | -24.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,12 +57,8 @@ Total mkt cap $1.71T (−2.55%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (1 new, 17 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [FBLG](https://www.sec.gov/Archives/edgar/data/2010662/000149315226057727/0001493152-26-057727-index.htm) | Khoja Hamid | Chief Scientific Officer, Director | $50.57K | 4.7 | +315.2% | 2026-12-17 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 5 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -135,9 +132,7 @@ Total mkt cap $1.71T (−2.55%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote](https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html)
-- [China's record-low bond yields are stoking worries of a Japan-style stagnation](https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html)
-- [Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal](https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html)
+- [Vestas Wind Systems stock slumps as company says margins to be at low end of guidance](https://www.marketwatch.com/story/vestas-wind-systems-stock-slumps-as-company-says-margins-to-be-at-low-end-of-guidance-a33bf5c4?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
