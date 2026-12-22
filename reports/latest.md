@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:17 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:29 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.27% · NQ −0.93% · YM +0.19%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.19% · NQ −0.83% · YM +0.21%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.67%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.63%.
 
 **Europe**
-Euro Stoxx 50 +0.58%; Germany DAX +0.91%; UK FTSE 100 +0.47%; France CAC 40 +1.00%.
+Euro Stoxx 50 +0.60%; Germany DAX +0.92%; UK FTSE 100 +0.43%; France CAC 40 +0.99%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.50 (−0.10%); Dollar-yuan (USD/CNY) 6.705 (+0.13%); Euro (EUR/USD) 1.071 (+0.04%); Oil (WTI) 82.30 (+0.77%); Gold 3,611.30 (−0.68%); 10-year Treasury yield 5.01%.
+Euro (EUR/USD) 1.071 (+0.02%); Oil (WTI) 82.34 (+0.82%); Gold 3,609.70 (−0.72%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
 China: SCMP Plus’ year in review 2026
-Global: Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice
+Global: Chip stocks fall after House passes bill tightening AI export controls
 Europe: HMRC denies 'covering up' hack stealing 8.5 million people's data
 
 **Crypto**
-BTC $45,515 (+0.31% 24h, −23.0% 30d) · ETH $1,475 (−1.46% 24h, −11.4% 30d).
-Total mkt cap $1.69T (−2.95%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,592 (+0.62% 24h, −23.0% 30d) · ETH $1,476 (−1.35% 24h, −11.4% 30d).
+Total mkt cap $1.69T (−2.81%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,11 @@ Total mkt cap $1.69T (−2.95%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.65 | +3.82% | -30.51% | -33.70% |
+| VIX | 17.64 | +3.76% | -30.55% | -33.73% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.04 | -0.11% | +0.30% | +2.15% |
-| Gold | 3,614.00 | -0.60% | -3.32% | +2.80% |
-| Oil (WTI) | 82.17 | +0.28% | +8.00% | -2.16% |
-| Bitcoin | 45,515.00 | +0.31% | +1.66% | -25.58% |
+| Dollar Index | 106.05 | -0.11% | +0.31% | +2.15% |
+| Gold | 3,609.90 | -0.72% | -3.43% | +2.69% |
+| Bitcoin | 45,592.00 | +0.62% | +1.77% | -25.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,10 +132,12 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Chip stocks fall after House passes bill tightening AI export controls](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)
+- [Chinese automakers gain market share in Europe ahead of import cap](https://seekingalpha.com/news/4685577-chinese-automakers-gain-market-share-in-europe-ahead-of-import-cap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gold's trap: Less Fed pain, little Fed gain](https://seekingalpha.com/news/4685605-golds-trap-less-fed-pain-little-fed-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ASML warns new U.S. export curbs could deepen chip shortages](https://seekingalpha.com/news/4685603-asml-warns-new-us-export-curbs-could-deepen-chip-shortages?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Hack attack: Cyber incidents go nearly vertical](https://seekingalpha.com/news/4685604-hack-attack-cyber-incidents-go-nearly-vertical?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Europe indexes advance despite technology sector weakness](https://seekingalpha.com/news/4685598-europe-indexes-advance-despite-technology-sector-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nasdaq futures fall 1% as tech rally faces renewed pressure](https://seekingalpha.com/news/4685602-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BAE Systems unit secures spot on $500M U.S. defense microelectronics contract](https://seekingalpha.com/news/4685551-bae-systems-unit-secures-spot-on-500m-us-defense-microelectronics-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
