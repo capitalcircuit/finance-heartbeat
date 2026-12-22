@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:18 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.71% at 7,297.32 intraday; 299 of 503 constituents higher. Energy leads (+1.84%), Information Technology lags (−2.93%).
+SPX −0.75% at 7,294.06 intraday; 291 of 503 constituents higher. Energy leads (+1.71%), Information Technology lags (−2.96%).
 
 **Equities**
-Nasdaq Comp. −1.51% · INDU −0.16% · RTY −0.57%. Internals: A/D 299/204 · 54% above 200-day MA · 15 within 1% of 52-week high · avg. constituent −0.22% vs. index −0.71%.
+Nasdaq Comp. −1.53% · INDU −0.24% · RTY −0.66%. Internals: A/D 291/212 · 54% above 200-day MA · 15 within 1% of 52-week high · avg. constituent −0.27% vs. index −0.75%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.12 (−0.03%) · Gold 3,617.70 (−0.50%) · WTI 84.62 (+3.27%).
+UST 10Y 5.02% (+1 bp) · DXY 106.18 (+0.02%) · Gold 3,610.00 (−0.71%) · WTI 84.53 (+3.16%).
 
 **Volatility**
-VIX 17.60 (+0.60 pts); SPX 20-day realized 21.1%, implied discount of 3.5 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 60.
+VIX 17.69 (+0.69 pts); SPX 20-day realized 21.1%, implied discount of 3.4 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 58.
 
 **Single names**
-Leaders: EXE +4.35% (oil +3.27%); EQT +4.21% (oil +3.27%); GILD +3.62% (regulatory news); PAYX +3.31% (earnings or outlook news).
-Laggards: COHR −13.93% (with other information technology stocks); CDNS −11.10% (with other information technology stocks); LITE −10.00% (with other information technology stocks); MRVL −9.35% (with other information technology stocks).
+Leaders: EXE +4.20% (oil +3.16%); EQT +4.01% (oil +3.16%); PAYX +3.89% (earnings or outlook news); GILD +3.76% (regulatory news).
+Laggards: COHR −13.81% (with other information technology stocks); CDNS −11.74% (with other information technology stocks); LITE −10.17% (with other information technology stocks); MRVL −9.45% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,293 (+0.36% 24h, −25.2% 30d) · ETH $1,468 (−0.67% 24h, −13.8% 30d).
-Total mkt cap $1.71T (−3.11%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,274 (+0.29% 24h, −25.2% 30d) · ETH $1,469 (−0.64% 24h, −13.8% 30d).
+Total mkt cap $1.71T (−3.07%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,297.32 | -0.71% | +5.86% | +5.60% |
-| Nasdaq | 24,640.62 | -1.51% | +6.64% | +8.94% |
-| Dow | 49,719.23 | -0.16% | +4.20% | +3.26% |
-| Russell 2000 | 2,680.29 | -0.57% | +3.66% | +3.82% |
-| VIX | 17.60 | +3.53% | -30.71% | -33.88% |
-| 10Y Yield | 5.02 | +0.20% | +3.74% | +2.20% |
-| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,617.70 | -0.50% | -3.22% | +2.91% |
-| Oil (WTI) | 84.62 | +3.27% | +11.23% | +0.76% |
-| Bitcoin | 45,293.00 | +0.36% | +1.19% | -25.93% |
+| S&P 500 | 7,294.06 | -0.75% | +5.81% | +5.55% |
+| Nasdaq | 24,635.09 | -1.53% | +6.62% | +8.92% |
+| Dow | 49,680.90 | -0.24% | +4.12% | +3.19% |
+| Russell 2000 | 2,677.89 | -0.66% | +3.57% | +3.72% |
+| VIX | 17.69 | +4.06% | -30.35% | -33.55% |
+| 10Y Yield | 5.02 | +0.12% | +3.66% | +2.12% |
+| Dollar Index | 106.18 | +0.02% | +0.43% | +2.28% |
+| Gold | 3,610.00 | -0.71% | -3.43% | +2.69% |
+| Oil (WTI) | 84.53 | +3.16% | +11.11% | +0.65% |
+| Bitcoin | 45,274.00 | +0.29% | +1.13% | -25.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 382.36 | -4.36% | +9.26% | +25.61% |
-| NVDA | 135.38 | -4.29% | +13.55% | +7.84% |
-| XOM | 159.15 | +2.08% | +8.54% | -0.53% |
-| PLTR | 204.38 | -1.28% | +14.85% | +42.44% |
-| META | 731.71 | +1.28% | +11.25% | +30.47% |
-| TSLA | 387.81 | -0.95% | +5.91% | +12.14% |
-| BRK-B | 582.72 | +0.86% | +5.14% | +2.23% |
-| AMZN | 271.36 | +0.65% | +8.17% | +9.94% |
-| GOOGL | 288.39 | -0.61% | +9.83% | +8.71% |
-| MSFT | 457.25 | -0.33% | +8.28% | -5.63% |
-| AAPL | 341.26 | -0.22% | +4.15% | -0.38% |
-| JPM | 306.38 | +0.15% | +5.50% | -1.34% |
+| NVDA | 135.24 | -4.38% | +13.44% | +7.74% |
+| AVGO | 382.88 | -4.23% | +9.41% | +25.78% |
+| XOM | 158.95 | +1.96% | +8.40% | -0.65% |
+| PLTR | 204.10 | -1.42% | +14.69% | +42.24% |
+| BRK-B | 582.04 | +0.75% | +5.01% | +2.11% |
+| GOOGL | 288.33 | -0.63% | +9.81% | +8.69% |
+| AMZN | 271.24 | +0.60% | +8.12% | +9.89% |
+| TSLA | 389.51 | -0.52% | +6.37% | +12.63% |
+| MSFT | 456.84 | -0.42% | +8.18% | -5.71% |
+| AAPL | 341.20 | -0.24% | +4.13% | -0.40% |
+| JPM | 306.61 | +0.22% | +5.58% | -1.26% |
 
-**Top gainers:** MP +10.75% · USAR +6.44% · DAO +5.27% · BEKE +4.50% · RRC +4.40% · EXE +4.35% · CRK +4.31% · EQT +4.22%
-**Top losers:** AXTI -14.80% · LEGN -13.82% · COHR -13.82% · CDNS -11.00% · MXL -10.54% · AAOI -10.53% · LITE -9.86% · IREN -9.70%
-**Most active:** NVDA -4.29% · ANT -6.93% · SNDK -6.95% · INTC -6.06% · IREN -9.70% · USAR +6.44% · SPCX -2.83% · STLA +0.00%
+**Top gainers:** MP +12.01% · USAR +5.97% · DAO +5.76% · IQMX +5.03% · KBR +4.86% · BEKE +4.55% · VIST +4.57% · EXE +4.25%
+**Top losers:** AXTI -15.16% · COHR -13.82% · LEGN -13.62% · CDNS -11.63% · AAOI -10.48% · MXL -10.31% · LITE -10.20% · CIFR -9.86%
+**Most active:** NVDA -4.39% · ANT -6.65% · SNDK -7.04% · INTC -6.06% · IREN -9.48% · USAR +5.97% · SPCX -2.68% · GRAB +0.00%
 
-## 🟢 Insider Buys (0 new, 33 filings checked)
+## 🟢 Insider Buys (0 new, 40 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,16 +136,20 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Six Flags Entertainment retreats 8% amid report on X2 coaster injuries](https://seekingalpha.com/news/4685839-six-flags-entertainment-retreats-8-amid-report-on-x2-coaster-injuries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Barclays High Yield Bond ETF declares monthly distribution of $0.5808](https://seekingalpha.com/news/4685848-spdr-barclays-high-yield-bond-etf-declares-monthly-distribution-of-05808?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [PDF Solutions drops 10% amid broad peer pullback](https://seekingalpha.com/news/4685837-pdf-solutions-drops-10-percent-amid-broad-peer-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Bloomberg Barclays International Corporate Bond ETF declares monthly distribution of $0.0705](https://seekingalpha.com/news/4685847-spdr-bloomberg-barclays-international-corporate-bond-etf-declares-monthly-distribution-of-00705?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [IonQ retreats about 8% amid prospectus supplement filing](https://seekingalpha.com/news/4685841-ionq-retreats-about-8-amid-prospectus-supplement-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rocket Lab slides 7% amid weakness in space stocks](https://seekingalpha.com/news/4685844-rocket-lab-slides-7-amid-weakness-in-space-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Nuveen S&P High Yield Municipal Bond ETF declares monthly distribution of $0.0980](https://seekingalpha.com/news/4685845-spdr-nuveen-sp-high-yield-municipal-bond-etf-declares-monthly-distribution-of-00980?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Barclays 1-10 Year TIPS ETF declares monthly distribution of $0.0563](https://seekingalpha.com/news/4685860-spdr-barclays-1-10-year-tips-etf-declares-monthly-distribution-of-00563?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bullish raised to Buy equivalent at KBW, Coinbase cut to Hold equivalent](https://seekingalpha.com/news/4685831-bullish-raised-to-buy-equivalent-at-kbw-coinbase-cut-to-hold-equivalent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Nuveen Barclays Municipal Bond ETF declares monthly distribution of $0.1388](https://seekingalpha.com/news/4685859-spdr-nuveen-barclays-municipal-bond-etf-declares-monthly-distribution-of-01388?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR DoubleLine Short Duration Total Return Tactical ETF declares monthly distribution of $0.2101](https://seekingalpha.com/news/4685858-spdr-doubleline-short-duration-total-return-tactical-etf-declares-monthly-distribution-of-02101?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sector retreat sends WhiteFiber lower by 11%](https://seekingalpha.com/news/4685854-sector-retreat-sends-whitefiber-lower-by-11?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Blackstone / GSO Senior Loan ETF declares monthly distribution of $0.2495](https://seekingalpha.com/news/4685857-spdr-blackstone-gso-senior-loan-etf-declares-monthly-distribution-of-02495?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market](https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html)
+- [Vertiv Holdings retreats 7% amid heavy selling in technology shares](https://seekingalpha.com/news/4685855-vertiv-holdings-retreats-7-amid-heavy-selling-in-technology-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.](https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories)
+- [Senate Democrat calls Hegseth to testify before Congress on Iran war](https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html)
 - [Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts](https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html)
 - [I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?](https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories)
 - [Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.](https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories)
+- [Kalshi daily volume of ‘perps’ trading begins to top its prediction markets](https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
