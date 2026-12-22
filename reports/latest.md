@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,27 +9,27 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,615.60 (−0.56%) · WTI 84.55 (+3.19%).
-Largest move vs. 60-day vol: Bitcoin +7.45% (2.2σ).
+UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,615.80 (−0.55%) · WTI 84.52 (+3.15%).
+Largest move vs. 60-day vol: Bitcoin +7.57% (2.2σ).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
 
 **Single names**
-Leaders: EXE +4.96% (oil +3.19%); EQT +4.42% (oil +3.19%); GILD +3.76% (regulatory news); GDDY +3.64%.
+Leaders: EXE +4.96% (oil +3.15%); EQT +4.42% (oil +3.15%); GILD +3.76% (regulatory news); GDDY +3.64%.
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
 Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
+Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
 
 **Digital assets**
-BTC $48,308 (+7.45% 24h, −21.2% 30d) · ETH $1,564 (+5.83% 24h, −10.0% 30d).
-Total mkt cap $1.78T (+2.31%) · BTC dominance 53.9% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $48,326 (+7.57% 24h, −21.2% 30d) · ETH $1,561 (+5.65% 24h, −10.0% 30d).
+Total mkt cap $1.80T (+2.49%) · BTC dominance 54.0% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: PCE Price Index (YoY) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,10 +40,10 @@ Total mkt cap $1.78T (+2.31%) · BTC dominance 53.9% · Fear & Greed 12 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.13 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,615.60 | -0.56% | -3.28% | +2.85% |
-| Oil (WTI) | 84.55 | +3.19% | +11.13% | +0.68% |
-| Bitcoin | 48,308.00 | +7.45% | +7.70% | -21.16% |
+| Dollar Index | 106.13 | -0.03% | +0.39% | +2.23% |
+| Gold | 3,615.80 | -0.55% | -3.27% | +2.86% |
+| Oil (WTI) | 84.52 | +3.15% | +11.09% | +0.64% |
+| Bitcoin | 48,326.00 | +7.57% | +7.96% | -20.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,7 +65,7 @@ Total mkt cap $1.78T (+2.31%) · BTC dominance 53.9% · Fear & Greed 12 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 50 filings checked)
+## 🟢 Insider Buys (0 new, 16 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -141,10 +141,53 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
+## 🏛️ New Congress Trades
+| Member | Ticker | Type | Amount | Traded | Owner |
+|---|---|---|---|---|---|
+| John Boozman (AR) | [COST](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [ABBV](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [MA](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [ECL](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [COF](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [GNRC](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [BABA](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [GOOGL](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [COF](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [GNRC](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [BABA](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [GOOGL](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-05 | Joint |
+| John Boozman (AR) | [IVV](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-06 | Joint |
+| John Boozman (AR) | [CVS](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-06 | Joint |
+| John Boozman (AR) | [SYY](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-06 | Joint |
+| John Boozman (AR) | [CVS](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-06 | Joint |
+| John Boozman (AR) | [SYY](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-06 | Joint |
+| John Boozman (AR) | [VEA](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [SPYM](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [IVV](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [DALCX](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [MSFT](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [MDY](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [EFA](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [IWM](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [AAPL](https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/) | SELL | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [TPYP](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [CMBS](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [RNWGX](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [GIGB](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [JMBS](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [GEM](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [HYBB](https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [TPYP](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [CMBS](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [RNWGX](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [GIGB](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [JMBS](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [GEM](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+| John Boozman (AR) | [HYBB](https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/) | BUY | $1,001 - $15,000 | 2026-11-10 | Joint |
+
 ## 📰 Headlines
-- [Ecolab reaches Texas settlement over produce treatment, agrees to nationwide marketing changes](https://seekingalpha.com/news/4685973-ecolab-reaches-texas-settlement-over-produce-treatment-agrees-to-nationwide-marketing-changes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report](https://seekingalpha.com/news/4685957-nvidia-chips-found-in-iranian-drones-demonstrating-extent-of-smuggling-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Celanese raises acetyl product prices globally in push to improve profitability](https://seekingalpha.com/news/4685971-celanese-raises-acetyl-product-prices-globally-in-push-to-improve-profitability?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trident announces massive 100-for-1 share consolidation](https://seekingalpha.com/news/4685974-trident-announces-massive-100-for-1-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bridgewater Bancshares sets new $30M stock buyback plan](https://seekingalpha.com/news/4685972-bridgewater-bancshares-sets-new-30m-stock-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
