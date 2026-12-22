@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:18 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.60% at 7,304.95 intraday; 303 of 503 constituents higher. Energy leads (+2.01%), Information Technology lags (−2.77%).
+SPX −0.71% at 7,297.32 intraday; 299 of 503 constituents higher. Energy leads (+1.84%), Information Technology lags (−2.93%).
 
 **Equities**
-Nasdaq Comp. −1.31% · INDU −0.09% · RTY −0.46%. Internals: A/D 303/200 · 54% above 200-day MA · 14 within 1% of 52-week high · avg. constituent −0.19% vs. index −0.60%.
+Nasdaq Comp. −1.51% · INDU −0.16% · RTY −0.57%. Internals: A/D 299/204 · 54% above 200-day MA · 15 within 1% of 52-week high · avg. constituent −0.22% vs. index −0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.11 (−0.05%) · Gold 3,617.80 (−0.50%) · WTI 84.35 (+2.94%).
+UST 10Y 5.02% (+1 bp) · DXY 106.12 (−0.03%) · Gold 3,617.70 (−0.50%) · WTI 84.62 (+3.27%).
 
 **Volatility**
-VIX 17.50 (+0.50 pts); SPX 20-day realized 21.0%, implied discount of 3.5 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 63.
+VIX 17.60 (+0.60 pts); SPX 20-day realized 21.1%, implied discount of 3.5 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 60.
 
 **Single names**
-Leaders: EXE +4.42% (oil +2.94%); EQT +4.14% (oil +2.94%); GILD +3.80% (regulatory news); COP +3.38% (oil +2.94%).
-Laggards: COHR −14.42% (with other information technology stocks); CDNS −10.94% (with other information technology stocks); LITE −9.87% (with other information technology stocks); MRVL −9.15% (an analyst rating change).
+Leaders: EXE +4.35% (oil +3.27%); EQT +4.21% (oil +3.27%); GILD +3.62% (regulatory news); PAYX +3.31% (earnings or outlook news).
+Laggards: COHR −13.93% (with other information technology stocks); CDNS −11.10% (with other information technology stocks); LITE −10.00% (with other information technology stocks); MRVL −9.35% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,564 (+1.00% 24h, −25.2% 30d) · ETH $1,476 (−0.12% 24h, −13.8% 30d).
-Total mkt cap $1.71T (−2.72%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,293 (+0.36% 24h, −25.2% 30d) · ETH $1,468 (−0.67% 24h, −13.8% 30d).
+Total mkt cap $1.71T (−3.11%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,304.95 | -0.60% | +5.97% | +5.71% |
-| Nasdaq | 24,689.67 | -1.31% | +6.85% | +9.16% |
-| Dow | 49,756.52 | -0.09% | +4.28% | +3.34% |
-| Russell 2000 | 2,683.39 | -0.46% | +3.78% | +3.94% |
-| VIX | 17.50 | +2.94% | -31.10% | -34.26% |
-| 10Y Yield | 5.02 | +0.24% | +3.78% | +2.24% |
-| Dollar Index | 106.11 | -0.05% | +0.37% | +2.22% |
-| Gold | 3,617.80 | -0.50% | -3.22% | +2.91% |
-| Oil (WTI) | 84.35 | +2.94% | +10.87% | +0.44% |
-| Bitcoin | 45,564.00 | +1.00% | +1.57% | -25.65% |
+| S&P 500 | 7,297.32 | -0.71% | +5.86% | +5.60% |
+| Nasdaq | 24,640.62 | -1.51% | +6.64% | +8.94% |
+| Dow | 49,719.23 | -0.16% | +4.20% | +3.26% |
+| Russell 2000 | 2,680.29 | -0.57% | +3.66% | +3.82% |
+| VIX | 17.60 | +3.53% | -30.71% | -33.88% |
+| 10Y Yield | 5.02 | +0.20% | +3.74% | +2.20% |
+| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
+| Gold | 3,617.70 | -0.50% | -3.22% | +2.91% |
+| Oil (WTI) | 84.62 | +3.27% | +11.23% | +0.76% |
+| Bitcoin | 45,293.00 | +0.36% | +1.19% | -25.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.57 | -4.15% | +13.72% | +8.00% |
-| AVGO | 383.92 | -3.97% | +9.71% | +26.12% |
-| XOM | 159.40 | +2.25% | +8.71% | -0.37% |
-| META | 732.11 | +1.33% | +11.31% | +30.54% |
-| PLTR | 204.81 | -1.08% | +15.09% | +42.73% |
-| BRK-B | 582.23 | +0.78% | +5.05% | +2.15% |
-| AMZN | 271.65 | +0.75% | +8.28% | +10.06% |
-| TSLA | 389.33 | -0.56% | +6.32% | +12.58% |
-| GOOGL | 289.09 | -0.37% | +10.10% | +8.97% |
-| JPM | 306.47 | +0.18% | +5.53% | -1.31% |
-| MSFT | 458.31 | -0.10% | +8.53% | -5.41% |
-| AAPL | 341.84 | -0.05% | +4.32% | -0.21% |
+| AVGO | 382.36 | -4.36% | +9.26% | +25.61% |
+| NVDA | 135.38 | -4.29% | +13.55% | +7.84% |
+| XOM | 159.15 | +2.08% | +8.54% | -0.53% |
+| PLTR | 204.38 | -1.28% | +14.85% | +42.44% |
+| META | 731.71 | +1.28% | +11.25% | +30.47% |
+| TSLA | 387.81 | -0.95% | +5.91% | +12.14% |
+| BRK-B | 582.72 | +0.86% | +5.14% | +2.23% |
+| AMZN | 271.36 | +0.65% | +8.17% | +9.94% |
+| GOOGL | 288.39 | -0.61% | +9.83% | +8.71% |
+| MSFT | 457.25 | -0.33% | +8.28% | -5.63% |
+| AAPL | 341.26 | -0.22% | +4.15% | -0.38% |
+| JPM | 306.38 | +0.15% | +5.50% | -1.34% |
 
-**Top gainers:** MP +11.74% · USAR +9.13% · DAO +4.97% · KBR +4.40% · IQMX +4.51% · GPOR +4.45% · BEKE +4.63% · EXE +4.37%
-**Top losers:** LEGN -14.54% · AXTI -14.52% · COHR -14.24% · CDNS -11.18% · MXL -10.81% · AAOI -10.71% · LITE -9.74% · IREN -9.83%
-**Most active:** NVDA -4.15% · ANT -6.44% · SNDK -6.41% · INTC -5.90% · IREN -9.83% · USAR +9.13% · SPCX -2.48% · STLA -0.16%
+**Top gainers:** MP +10.75% · USAR +6.44% · DAO +5.27% · BEKE +4.50% · RRC +4.40% · EXE +4.35% · CRK +4.31% · EQT +4.22%
+**Top losers:** AXTI -14.80% · LEGN -13.82% · COHR -13.82% · CDNS -11.00% · MXL -10.54% · AAOI -10.53% · LITE -9.86% · IREN -9.70%
+**Most active:** NVDA -4.29% · ANT -6.93% · SNDK -6.95% · INTC -6.06% · IREN -9.70% · USAR +6.44% · SPCX -2.83% · STLA +0.00%
 
-## 🟢 Insider Buys (0 new, 39 filings checked)
+## 🟢 Insider Buys (0 new, 33 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,13 +137,16 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Coherent slides 14% amid sector retreat](https://seekingalpha.com/news/4685825-coherent-slides-14-amid-sector-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Bloomberg Barclays Short Term International Treasury Bond ETF declares monthly distribution of $0.0526](https://seekingalpha.com/news/4685830-spdr-bloomberg-barclays-short-term-international-treasury-bond-etf-declares-monthly-distribution-of-00526?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Bloomberg Barclays International Treasury Bond ETF declares monthly distribution of $0.0418](https://seekingalpha.com/news/4685824-spdr-bloomberg-barclays-international-treasury-bond-etf-declares-monthly-distribution-of-00418?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cuprina Holdings (Cayman) 6M GAAP EPS of -$0.91, revenue of $0.02M](https://seekingalpha.com/news/4685823-cuprina-holdings-cayman-6m-gaap-eps-of--091-revenue-of-002m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roma Green Finance Limited GAAP EPS of -$0.01](https://seekingalpha.com/news/4685822-roma-green-finance-limited-gaap-eps-of-0_01?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Kosmos Energy advances nearly 10% as rebound attempt extends alongside energy-sector gains](https://seekingalpha.com/news/4685812-kosmos-energy-advances-nearly-10-as-rebound-attempt-extends-alongside-energy-sector-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The tariff payback: Costco plans to selectively lower prices](https://seekingalpha.com/news/4685819-the-tariff-payback-costco-plans-to-selectively-lower-prices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Six Flags Entertainment retreats 8% amid report on X2 coaster injuries](https://seekingalpha.com/news/4685839-six-flags-entertainment-retreats-8-amid-report-on-x2-coaster-injuries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Barclays High Yield Bond ETF declares monthly distribution of $0.5808](https://seekingalpha.com/news/4685848-spdr-barclays-high-yield-bond-etf-declares-monthly-distribution-of-05808?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PDF Solutions drops 10% amid broad peer pullback](https://seekingalpha.com/news/4685837-pdf-solutions-drops-10-percent-amid-broad-peer-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Bloomberg Barclays International Corporate Bond ETF declares monthly distribution of $0.0705](https://seekingalpha.com/news/4685847-spdr-bloomberg-barclays-international-corporate-bond-etf-declares-monthly-distribution-of-00705?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IonQ retreats about 8% amid prospectus supplement filing](https://seekingalpha.com/news/4685841-ionq-retreats-about-8-amid-prospectus-supplement-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rocket Lab slides 7% amid weakness in space stocks](https://seekingalpha.com/news/4685844-rocket-lab-slides-7-amid-weakness-in-space-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Nuveen S&P High Yield Municipal Bond ETF declares monthly distribution of $0.0980](https://seekingalpha.com/news/4685845-spdr-nuveen-sp-high-yield-municipal-bond-etf-declares-monthly-distribution-of-00980?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts](https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html)
+- [I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?](https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories)
+- [Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.](https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
