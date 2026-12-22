@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.12 (−0.03%) · Gold 3,615.80 (−0.55%) · WTI 84.52 (+3.15%).
-Largest move vs. 60-day vol: Bitcoin +7.88% (2.3σ).
+UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,617.50 (−0.51%) · WTI 84.42 (+3.03%).
+Largest move vs. 60-day vol: Bitcoin +8.00% (2.3σ).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
 
 **Single names**
-Leaders: EXE +4.96% (oil +3.15%); EQT +4.42% (oil +3.15%); GILD +3.76% (regulatory news); GDDY +3.64%.
+Leaders: EXE +4.96% (oil +3.03%); EQT +4.42% (oil +3.03%); GILD +3.76% (regulatory news); GDDY +3.64%.
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
@@ -25,11 +25,11 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
 
 **Digital assets**
-BTC $48,525 (+7.88% 24h, −19.9% 30d) · ETH $1,559 (+5.33% 24h, −8.9% 30d).
-Total mkt cap $1.81T (+3.21%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $48,571 (+8.00% 24h, −19.9% 30d) · ETH $1,563 (+5.65% 24h, −8.9% 30d).
+Total mkt cap $1.81T (+2.64%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,10 +40,10 @@ Total mkt cap $1.81T (+3.21%) · BTC dominance 54.2% · Fear & Greed 12 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,615.80 | -0.55% | -3.27% | +2.86% |
-| Oil (WTI) | 84.52 | +3.15% | +11.09% | +0.64% |
-| Bitcoin | 48,525.00 | +7.88% | +8.55% | -20.54% |
+| Dollar Index | 106.12 | -0.04% | +0.38% | +2.22% |
+| Gold | 3,617.50 | -0.51% | -3.23% | +2.90% |
+| Oil (WTI) | 84.42 | +3.03% | +10.96% | +0.52% |
+| Bitcoin | 48,571.00 | +8.00% | +8.00% | -20.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,6 +57,7 @@ Total mkt cap $1.81T (+3.21%) · BTC dominance 54.2% · Fear & Greed 12 (extreme
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
+| AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
@@ -141,9 +142,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Dynamic Aerospace plans reverse split to pursue Nasdaq listing](https://seekingalpha.com/news/4685983-dynamic-aerospace-plans-reverse-split-to-pursue-nasdaq-listing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
