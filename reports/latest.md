@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:45 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:55 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.49% at 7,312.90 intraday; 311 of 503 constituents higher. Energy leads (+1.45%), Information Technology lags (−2.47%).
+SPX −0.69% at 7,298.74 intraday; 292 of 503 constituents higher. Energy leads (+1.43%), Information Technology lags (−2.74%).
 
 **Equities**
-INDU +0.12% · RTY +0.32%. Internals: A/D 311/192 · 54% above 200-day MA · 16 within 1% of 52-week high · avg. constituent −0.09% vs. index −0.49%.
+Nasdaq Comp. −1.36% · INDU −0.06% · RTY −0.40%. Internals: A/D 292/211 · 54% above 200-day MA · 17 within 1% of 52-week high · avg. constituent −0.19% vs. index −0.69%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.06 (−0.10%) · Gold 3,611.00 (−0.68%) · WTI 83.90 (+2.39%).
+UST 10Y 5.01% (unch.) · DXY 106.06 (−0.09%) · Gold 3,626.40 (−0.26%) · WTI 83.80 (+2.27%).
 
 **Volatility**
-VIX 17.54 (+0.54 pts); SPX 20-day realized 21.0%, implied discount of 3.5 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 67.
+VIX 17.59 (+0.59 pts); SPX 20-day realized 21.1%, implied discount of 3.5 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 60.
 
 **Single names**
-Leaders: GILD +4.23% (regulatory news); HPQ +3.28%; EQT +2.61% (oil +2.39%); PAYX +2.57% (earnings or outlook news).
-Laggards: COHR −11.80% (with other information technology stocks); LITE −7.85% (with other information technology stocks); TER −7.67% (with other information technology stocks); MRVL −7.61% (with other information technology stocks).
+Leaders: GILD +3.78% (regulatory news); EQT +2.97% (oil +2.27%); OXY +2.59% (oil +2.27%); COP +2.52% (oil +2.27%).
+Laggards: COHR −12.08% (with other information technology stocks); LITE −8.53% (with other information technology stocks); TER −8.28% (with other information technology stocks); MRVL −8.23% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,41 +24,42 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,324 (+1.43% 24h, −25.8% 30d) · ETH $1,473 (+0.07% 24h, −14.1% 30d).
-Total mkt cap $1.71T (−1.27%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,357 (+1.02% 24h, −25.8% 30d) · ETH $1,472 (−0.32% 24h, −14.1% 30d).
+Total mkt cap $1.71T (−1.35%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,312.90 | -0.49% | +6.08% | +5.82% |
-| Dow | 49,860.72 | +0.12% | +4.50% | +3.56% |
-| Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.54 | +3.18% | -30.94% | -34.11% |
-| 10Y Yield | 5.02 | +0.12% | +3.66% | +2.12% |
-| Dollar Index | 106.06 | -0.10% | +0.32% | +2.16% |
-| Gold | 3,611.00 | -0.68% | -3.40% | +2.72% |
-| Oil (WTI) | 83.90 | +2.39% | +10.28% | -0.10% |
-| Bitcoin | 45,324.00 | +1.43% | +1.26% | -25.88% |
+| S&P 500 | 7,298.74 | -0.69% | +5.88% | +5.62% |
+| Nasdaq | 24,676.39 | -1.36% | +6.79% | +9.10% |
+| Dow | 49,768.84 | -0.06% | +4.31% | +3.37% |
+| Russell 2000 | 2,684.80 | -0.40% | +3.84% | +3.99% |
+| VIX | 17.59 | +3.47% | -30.75% | -33.92% |
+| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
+| Dollar Index | 106.06 | -0.09% | +0.32% | +2.17% |
+| Gold | 3,626.40 | -0.26% | -2.99% | +3.16% |
+| Oil (WTI) | 83.80 | +2.27% | +10.15% | -0.21% |
+| Bitcoin | 45,357.00 | +1.02% | +1.21% | -25.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.43 | -4.25% | +13.60% | +7.89% |
-| AVGO | 384.56 | -3.81% | +9.89% | +26.33% |
-| XOM | 158.76 | +1.83% | +8.27% | -0.77% |
-| PLTR | 204.72 | -1.12% | +15.03% | +42.67% |
-| BRK-B | 582.92 | +0.90% | +5.17% | +2.27% |
-| GOOGL | 287.76 | -0.83% | +9.59% | +8.47% |
-| META | 727.56 | +0.70% | +10.62% | +29.73% |
-| AAPL | 343.54 | +0.45% | +4.84% | +0.29% |
-| AMZN | 270.78 | +0.43% | +7.94% | +9.71% |
-| MSFT | 460.32 | +0.34% | +9.01% | -4.99% |
-| TSLA | 390.30 | -0.32% | +6.59% | +12.86% |
-| JPM | 305.76 | -0.06% | +5.29% | -1.54% |
+| AVGO | 382.68 | -4.28% | +9.35% | +25.71% |
+| NVDA | 135.48 | -4.21% | +13.64% | +7.93% |
+| XOM | 158.74 | +1.82% | +8.26% | -0.78% |
+| PLTR | 204.33 | -1.31% | +14.82% | +42.40% |
+| TSLA | 387.40 | -1.06% | +5.79% | +12.02% |
+| BRK-B | 582.62 | +0.85% | +5.12% | +2.21% |
+| META | 728.10 | +0.78% | +10.70% | +29.82% |
+| GOOGL | 288.31 | -0.64% | +9.80% | +8.68% |
+| JPM | 304.96 | -0.32% | +5.01% | -1.79% |
+| AMZN | 270.43 | +0.30% | +7.80% | +9.57% |
+| AAPL | 343.03 | +0.30% | +4.68% | +0.14% |
+| MSFT | 459.59 | +0.18% | +8.84% | -5.15% |
 
-**Top gainers:** MP +9.67% · AMRZ +5.15% · WEGZY +4.22% · GILD +4.18% · IRTC +3.04% · VSNT +3.39% · VG +3.40% · BJ +3.41%
-**Top losers:** LEGN -14.95% · AXTI -14.19% · COHR -11.52% · MXL -9.20% · ALAB -8.38% · ACMR -8.10% · AAOI -7.97% · CAMT -8.22%
-**Most active:** NVDA -4.26% · ANT -4.05% · SNDK -7.40% · INTC -5.45% · IREN -6.00% · IRDM +0.00% · SPCX -1.38% · ONDS -4.85%
+**Top gainers:** MP +8.82% · AMRZ +4.23% · GILD +3.73% · KBR +3.65% · CHRD +3.59% · IRTC +3.41% · BEKE +3.11% · TREX +2.73%
+**Top losers:** AXTI -15.72% · LEGN -14.75% · COHR -12.28% · MXL -10.94% · ALAB -9.72% · AAOI -9.22% · TSEM -9.08% · LITE -8.60%
+**Most active:** NVDA -4.22% · ANT -4.60% · SNDK -7.31% · INTC -6.07% · IREN -7.78% · SPCX -1.71% · IRDM +0.00% · ONDS -5.44%
 
 ## 🟢 Insider Buys (0 new, 20 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,13 +137,15 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [State Street My2034 Corporate Bond ETF declares $0.105 dividend](https://seekingalpha.com/news/4685722-state-street-my2034-corporate-bond-etf-declares-0_105-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2033 Corporate Bond ETF declares $0.1028 dividend](https://seekingalpha.com/news/4685721-state-street-my2033-corporate-bond-etf-declares-0_1028-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2032 Corporate Bond ETF declares a $0.1142 dividend](https://seekingalpha.com/news/4685720-state-street-my2032-corporate-bond-etf-declares-0_1142-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2031 Corporate Bond ETF declares $0.1037 dividend](https://seekingalpha.com/news/4685719-state-street-my2031-corporate-bond-etf-declares-0_1037-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2030 Corporate Bond ETF declares $0.1027 monthly dividend](https://seekingalpha.com/news/4685718-state-street-my2030-corporate-bond-etf-declares-01027-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2029 Corporate Bond ETF declares $0.1067 monthly dividend](https://seekingalpha.com/news/4685717-state-street-my2029-corporate-bond-etf-declares-01067-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2028 Corporate Bond ETF declares $0.0995 dividend](https://seekingalpha.com/news/4685716-state-street-my2028-corporate-bond-etf-declares-0_0995-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These five communication services stocks stand out for dividend growth as 2026 ends](https://seekingalpha.com/news/4685731-these-five-communication-services-stocks-stand-out-for-dividend-growth-as-2026-ends?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rubico stock rally after pausing new equity offerings for 3 months](https://seekingalpha.com/news/4685730-rubico-stock-rally-after-pausing-new-equity-offerings-for-3-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Flowers Foods gains after activist Hestia takes stake, pushes for board changes](https://seekingalpha.com/news/4685690-flowers-foods-gains-after-activist-hestia-takes-stake-pushes-for-board-changes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [You could have over $400 in unused perks hiding in your subscriptions](https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories)
+- [My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)
+- [State Street My2029 Municipal Bond ETF declares $0.057796 dividend](https://seekingalpha.com/news/4685725-state-street-my2029-municipal-bond-etf-declares-0_0578-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street My2028 Municipal Bond ETF declares $0.056099 monthly dividend](https://seekingalpha.com/news/4685724-state-street-my2028-municipal-bond-etf-declares-00561-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street My2027 Municipal Bond ETF declares $0.0545 dividend](https://seekingalpha.com/news/4685723-state-street-my2027-municipal-bond-etf-declares-0_0545-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [US export controls act places rare earth minerals at risk: Ives](https://seekingalpha.com/news/4685696-us-export-controls-act-places-rare-earth-minerals-at-risk-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
