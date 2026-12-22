@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:21 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,13 +9,13 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.12 (−0.03%) · Gold 3,615.40 (−0.56%) · WTI 84.56 (+3.20%).
+UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,615.60 (−0.56%) · WTI 84.50 (+3.12%).
 
 **Volatility**
-VIX 17.31 (+0.31 pts); SPX 20-day realized 21.0%, implied discount of 3.7 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 70.
+VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 70.
 
 **Single names**
-Leaders: EXE +4.96% (oil +3.20%); EQT +4.42% (oil +3.20%); GILD +3.76% (regulatory news); GDDY +3.64%.
+Leaders: EXE +4.96% (oil +3.12%); EQT +4.42% (oil +3.12%); GILD +3.76% (regulatory news); GDDY +3.64%.
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
@@ -24,11 +24,11 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $47,208 (+5.16% 24h, −22.7% 30d) · ETH $1,524 (+3.28% 24h, −11.3% 30d).
+BTC $47,553 (+6.03% 24h, −22.7% 30d) · ETH $1,530 (+3.76% 24h, −11.3% 30d).
 Total mkt cap $1.76T (+1.06%) · BTC dominance 53.8% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,12 +37,12 @@ Total mkt cap $1.76T (+1.06%) · BTC dominance 53.8% · Fear & Greed 12 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.31 | +1.82% | -31.85% | -34.97% |
+| VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,615.40 | -0.56% | -3.28% | +2.84% |
-| Oil (WTI) | 84.56 | +3.20% | +11.15% | +0.69% |
-| Bitcoin | 47,208.00 | +5.16% | +5.85% | -22.51% |
+| Dollar Index | 106.12 | -0.04% | +0.38% | +2.23% |
+| Gold | 3,615.60 | -0.56% | -3.28% | +2.85% |
+| Oil (WTI) | 84.50 | +3.12% | +11.07% | +0.62% |
+| Bitcoin | 47,553.00 | +6.03% | +6.48% | -22.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,6 @@ Total mkt cap $1.76T (+1.06%) · BTC dominance 53.8% · Fear & Greed 12 (extreme
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
-| PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
@@ -64,12 +63,10 @@ Total mkt cap $1.76T (+1.06%) · BTC dominance 53.8% · Fear & Greed 12 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (3 new, 30 filings checked)
+## 🟢 Insider Buys (1 new, 38 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [XZO](https://www.sec.gov/Archives/edgar/data/2093975/000119312526506877/0001193125-26-506877-index.htm) | Bulku Suela | Chief Financial Officer | $139.68K | 6.6 | +3.3% | 2026-12-18 |
-| [XZO](https://www.sec.gov/Archives/edgar/data/2094896/000119312526506871/0001193125-26-506871-index.htm) | Mitchell Kevin Andrew | Director, President | $174.39K | 6.2 | +1.8% | 2026-12-18 |
-| [XZO](https://www.sec.gov/Archives/edgar/data/2094018/000119312526506881/0001193125-26-506881-index.htm) | Baker Brook Armstrong | General Counsel | $139.68K | 4.1 | +4.2% | 2026-12-18 |
+| [PYYX](https://www.sec.gov/Archives/edgar/data/1313756/000090266426004943/0000902664-26-004943-index.htm) | Owl Creek Asset Management, L.P. & Altman Jeffrey A | 10% Owner | $1.74M | 3.7 | +8.7% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -147,9 +144,13 @@ Total mkt cap $1.76T (+1.06%) · BTC dominance 53.8% · Fear & Greed 12 (extreme
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [KB Home Q4 GAAP EPS of $1.07 misses by $0.13, revenue of $1.54B misses by $20M](https://seekingalpha.com/news/4685946-kb-home-q4-gaap-eps-of-107-misses-by-013-revenue-of-154b-misses-by-20m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns](https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html)
-- [Consumer credit growth soars in December](https://www.marketwatch.com/story/consumer-credit-growth-soars-in-december-d405d18e?mod=mw_rss_marketpulse)
+- [Financial Institutions launches new share buyback program](https://seekingalpha.com/news/4685943-financial-institutions-launches-new-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [United Steelworkers ratify new labor deals with Cleveland-Cliffs](https://seekingalpha.com/news/4685947-united-steelworkers-ratify-new-labor-deals-with-cleveland-cliffs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ryerson names Andrew Greiff EVP and COO in leadership reshuffle](https://seekingalpha.com/news/4685953-ryerson-names-andrew-greiff-evp-and-coo-in-leadership-reshuffle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SL Science Holding receives Nasdaq notification](https://seekingalpha.com/news/4685952-sl-science-holding-receives-nasdaq-notification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cloudflare slides over 2%, snapping six-day rally as tech stocks retreat](https://seekingalpha.com/news/4685898-cloudflare-slides-over-2-snapping-six-day-rally-as-tech-stocks-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [American Tower continues gains for eight straight sessions](https://seekingalpha.com/news/4685918-american-tower-continues-gains-for-eight-straight-sessions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BWX Technologies authorizes new $375M share repurchase program](https://seekingalpha.com/news/4685948-bwx-technologies-authorizes-new-375m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
