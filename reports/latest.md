@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,16 +6,16 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 SPX −0.42% at 7,318.07 at the close; 309 of 503 constituents higher. Energy led (+1.54%), Information Technology lagged (−2.14%).
 
 **Equities**
-Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.81%. Internals: A/D 309/194 · 56% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
+Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.68%. Internals: A/D 309/194 · 56% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,615.70 (−0.56%) · WTI 84.49 (+3.11%).
+UST 10Y 5.01% (unch.) · DXY 106.11 (−0.05%) · Gold 3,616.10 (−0.54%) · WTI 84.46 (+3.08%).
 
 **Volatility**
-VIX 17.30 (+0.30 pts); SPX 20-day realized 21.0%, implied discount of 3.7 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 70.
+VIX 17.19 (+0.19 pts); SPX 20-day realized 21.0%, implied discount of 3.8 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 70.
 
 **Single names**
-Leaders: EXE +4.96% (oil +3.11%); EQT +4.42% (oil +3.11%); GILD +3.76% (regulatory news); GDDY +3.66%.
+Leaders: EXE +4.96% (oil +3.08%); EQT +4.42% (oil +3.08%); GILD +3.76% (regulatory news); GDDY +3.66%.
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.67% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
@@ -24,11 +24,11 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $47,211 (+5.32% 24h, −22.7% 30d) · ETH $1,527 (+3.59% 24h, −11.3% 30d).
-Total mkt cap $1.75T (+0.22%) · BTC dominance 53.7% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $47,262 (+5.28% 24h, −22.7% 30d) · ETH $1,529 (+3.63% 24h, −11.3% 30d).
+Total mkt cap $1.78T (+1.14%) · BTC dominance 53.8% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,13 +36,13 @@ Total mkt cap $1.75T (+0.22%) · BTC dominance 53.7% · Fear & Greed 12 (extreme
 | S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
-| Russell 2000 | 2,673.87 | -0.81% | +3.42% | +3.57% |
-| VIX | 17.30 | +1.76% | -31.89% | -35.01% |
+| Russell 2000 | 2,677.21 | -0.68% | +3.55% | +3.70% |
+| VIX | 17.19 | +1.12% | -32.32% | -35.42% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.04% | +0.38% | +2.22% |
-| Gold | 3,615.70 | -0.56% | -3.27% | +2.85% |
-| Oil (WTI) | 84.49 | +3.11% | +11.05% | +0.61% |
-| Bitcoin | 47,211.00 | +5.32% | +5.67% | -22.64% |
+| Dollar Index | 106.11 | -0.05% | +0.37% | +2.22% |
+| Gold | 3,616.10 | -0.54% | -3.26% | +2.86% |
+| Oil (WTI) | 84.46 | +3.08% | +11.01% | +0.57% |
+| Bitcoin | 47,262.00 | +5.28% | +5.67% | -22.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,14 +60,14 @@ Total mkt cap $1.75T (+0.22%) · BTC dominance 53.7% · Fear & Greed 12 (extreme
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
-**Top gainers:** MP +14.01% · DAO +9.53% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
+**Top gainers:** MP +14.01% · DAO +9.53% · USAR +7.31% · MSTR +6.09% · TREX +6.18% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.67% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
-**Most active:** NVDA -4.60% · ANT -7.17% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · INTC -3.94% · SPCX -0.94% · USAR +7.31%
+**Most active:** NVDA -4.60% · ANT -7.17% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · INTC -3.94% · GRAB +0.74% · USAR +7.31%
 
-## 🟢 Insider Buys (1 new, 43 filings checked)
+## 🟢 Insider Buys (1 new, 31 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BNC](https://www.sec.gov/Archives/edgar/data/1555327/000148254126000105/0001482541-26-000105-index.htm) | Scaramucci Anthony | Director | $99.97K | 2.5 |  | 2026-12-22 |
+| [AOUT](https://www.sec.gov/Archives/edgar/data/1808997/000164559326000004/0001645593-26-000004-index.htm) | Gluchowski Gregory J. Jr. | Director | $167.40K | 3.2 | +10.7% | 2026-12-21 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -142,14 +142,6 @@ Total mkt cap $1.75T (+0.22%) · BTC dominance 53.7% · Fear & Greed 12 (extreme
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Track Group FY GAAP EPS of $0.90, revenue of $36.93M](https://seekingalpha.com/news/4685942-track-group-fy-gaap-eps-of-090-revenue-of-3693m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Congress' focus on banks expected to intensify in 2027 - report](https://seekingalpha.com/news/4685939-congress-focus-on-banks-expected-to-intensify-in-2027---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. equities finish in the red as tech stocks come under pressure](https://seekingalpha.com/news/4685923-us-equities-finish-in-the-red-as-tech-stocks-came-under-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SA analyst: Semiconductor selloff sparks broad market rotation](https://seekingalpha.com/news/4685940-sa-analyst-semiconductor-selloff-sparks-broad-market-rotation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)
-- [SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention](https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
