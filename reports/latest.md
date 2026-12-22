@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:39 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:50 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.87% at 7,285.24 intraday; 277 of 503 constituents higher. Energy leads (+1.39%), Information Technology lags (−2.98%).
+SPX −0.80% at 7,290.63 intraday; 282 of 503 constituents higher. Energy leads (+1.43%), Information Technology lags (−2.82%).
 
 **Equities**
-Nasdaq Comp. −1.70% · INDU −0.34% · RTY −0.93%. Internals: A/D 277/226 · 54% above 200-day MA · 15 within 1% of 52-week high · avg. constituent −0.37% vs. index −0.87%.
+Nasdaq Comp. −1.59% · INDU −0.30% · RTY −0.98%. Internals: A/D 282/221 · 53% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.33% vs. index −0.80%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.16 (+0.00%) · Gold 3,602.40 (−0.92%) · WTI 84.26 (+2.83%).
+UST 10Y 5.01% (unch.) · DXY 106.16 (+0.00%) · Gold 3,604.20 (−0.87%) · WTI 84.40 (+3.00%).
 
 **Volatility**
-VIX 18.02 (+1.02 pts); SPX 20-day realized 21.2%, implied discount of 3.2 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 55.
+VIX 18.07 (+1.07 pts); SPX 20-day realized 21.1%, implied discount of 3.0 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 57.
 
 **Single names**
-Leaders: EXE +4.08% (oil +2.83%); GILD +3.91% (regulatory news); EQT +3.51% (oil +2.83%); GDDY +3.51%.
-Laggards: COHR −14.70% (with other information technology stocks); CDNS −12.59% (with other information technology stocks); SNPS −10.55% (with other information technology stocks); LITE −10.27% (with other information technology stocks).
+Leaders: EXE +4.24% (oil +3.00%); GILD +3.92% (regulatory news); GDDY +3.66%; EQT +3.59% (oil +3.00%).
+Laggards: COHR −14.28% (with other information technology stocks); CDNS −12.52% (with other information technology stocks); SNPS −10.53% (with other information technology stocks); LITE −10.07% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $44,975 (−0.12% 24h, −25.5% 30d) · ETH $1,458 (−1.56% 24h, −14.4% 30d).
-Total mkt cap $1.70T (−3.69%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,078 (+0.29% 24h, −25.5% 30d) · ETH $1,462 (−1.28% 24h, −14.4% 30d).
+Total mkt cap $1.70T (−3.48%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,285.24 | -0.87% | +5.68% | +5.42% |
-| Nasdaq | 24,592.65 | -1.70% | +6.43% | +8.73% |
-| Dow | 49,628.09 | -0.34% | +4.01% | +3.08% |
-| Russell 2000 | 2,670.64 | -0.93% | +3.29% | +3.44% |
-| VIX | 18.02 | +6.00% | -29.06% | -32.31% |
-| 10Y Yield | 5.01 | -0.02% | +3.51% | +1.97% |
-| Dollar Index | 106.16 | +0.00% | +0.42% | +2.27% |
-| Gold | 3,602.40 | -0.92% | -3.63% | +2.47% |
-| Oil (WTI) | 84.26 | +2.83% | +10.75% | +0.33% |
-| Bitcoin | 44,975.00 | -0.12% | +0.48% | -26.44% |
+| S&P 500 | 7,290.63 | -0.80% | +5.76% | +5.50% |
+| Nasdaq | 24,619.23 | -1.59% | +6.55% | +8.85% |
+| Dow | 49,652.44 | -0.30% | +4.06% | +3.13% |
+| Russell 2000 | 2,669.20 | -0.98% | +3.24% | +3.39% |
+| VIX | 18.07 | +6.29% | -28.86% | -32.12% |
+| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
+| Dollar Index | 106.16 | +0.00% | +0.42% | +2.26% |
+| Gold | 3,604.20 | -0.87% | -3.58% | +2.53% |
+| Oil (WTI) | 84.40 | +3.00% | +10.94% | +0.50% |
+| Bitcoin | 45,078.00 | +0.29% | +0.68% | -26.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.31 | -5.04% | +12.66% | +6.99% |
-| AVGO | 384.43 | -3.84% | +9.85% | +26.29% |
-| XOM | 158.70 | +1.80% | +8.23% | -0.81% |
-| META | 733.09 | +1.47% | +11.46% | +30.71% |
-| PLTR | 204.63 | -1.16% | +14.99% | +42.61% |
-| GOOGL | 287.32 | -0.98% | +9.43% | +8.30% |
-| BRK-B | 582.28 | +0.79% | +5.06% | +2.15% |
-| TSLA | 389.16 | -0.61% | +6.28% | +12.53% |
-| MSFT | 456.08 | -0.58% | +8.00% | -5.87% |
-| AMZN | 270.58 | +0.36% | +7.86% | +9.63% |
-| AAPL | 341.11 | -0.26% | +4.10% | -0.42% |
-| JPM | 305.83 | -0.03% | +5.31% | -1.51% |
+| NVDA | 134.61 | -4.83% | +12.91% | +7.23% |
+| AVGO | 386.07 | -3.43% | +10.32% | +26.83% |
+| XOM | 158.60 | +1.73% | +8.16% | -0.87% |
+| META | 733.97 | +1.59% | +11.59% | +30.87% |
+| PLTR | 204.73 | -1.12% | +15.04% | +42.68% |
+| BRK-B | 582.42 | +0.81% | +5.08% | +2.18% |
+| GOOGL | 287.82 | -0.81% | +9.62% | +8.49% |
+| TSLA | 389.26 | -0.58% | +6.30% | +12.56% |
+| AMZN | 271.07 | +0.54% | +8.05% | +9.82% |
+| MSFT | 456.52 | -0.49% | +8.11% | -5.78% |
+| AAPL | 341.19 | -0.24% | +4.12% | -0.40% |
+| JPM | 305.93 | +0.00% | +5.34% | -1.48% |
 
-**Top gainers:** MP +11.97% · DAO +6.99% · USAR +5.55% · BEKE +5.19% · IQMX +5.25% · KBR +4.92% · APPN +4.36% · DHT +4.23%
-**Top losers:** LEGN -15.98% · AXTI -15.86% · COHR -14.71% · CDNS -12.57% · GLXY -10.96% · IREN -10.81% · CIFR -10.68% · AAOI -10.78%
-**Most active:** NVDA -5.04% · ANT -8.24% · SNDK -7.41% · IREN -10.81% · INTC -6.00% · GRAB +0.39% · USAR +5.55% · SPCX -2.49%
+**Top gainers:** MP +12.62% · DAO +6.99% · USAR +6.44% · IQMX +6.41% · BEKE +5.16% · KBR +4.95% · DHT +4.57% · APPN +4.47%
+**Top losers:** LEGN -15.67% · AXTI -15.41% · COHR -14.36% · CDNS -12.51% · GLXY -11.10% · CBRS -10.43% · SNPS -10.44% · CIFR -10.34%
+**Most active:** NVDA -4.85% · ANT -7.74% · SNDK -7.13% · IREN -10.15% · INTC -5.86% · GRAB +0.19% · USAR +6.39% · SPCX -2.28%
 
-## 🟢 Insider Buys (0 new, 18 filings checked)
+## 🟢 Insider Buys (0 new, 20 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -138,12 +138,13 @@ _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
 - [Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html)
+- [ADW Capital looking to replace Compass Diversified's board - report](https://seekingalpha.com/news/4685876-adw-capital-looking-to-replace-compass-diversifieds-board---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html)
+- [Everus Construction initiated at Overweight by KeyBanc as AI selloff creates opportunity](https://seekingalpha.com/news/4685879-everus-construction-initiated-at-overweight-by-keybanc-as-ai-selloff-creates-opportunity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Gilead gains approval of CAR T therapy anito-cel for multiple myeloma](https://seekingalpha.com/news/4685866-gilead-gains-approval-car-t-therapy-anito-cel-multiple-myeloma?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nvidia rating lowered to 'AA-' due to management and governance risk: S&P](https://seekingalpha.com/news/4685875-nvidia-rating-lowered-to-aa-due-to-management-and-governance-risk-s-and-p?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Midday Need to Know: Consumer confidence drops, Nike ends partnership with Durant & more](https://seekingalpha.com/news/4685878-midday-need-to-know-consumer-confidence-drops-nike-ends-partnership-with-durant-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
-- [Sable Offshore surges on plan to raise $265M in private placement, debt relief](https://seekingalpha.com/news/4685872-sable-offshore-surges-on-plan-to-raise-265m-in-private-placement-debt-relief?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gaming and Leisure Properties is called undervalued by Texas Capital](https://seekingalpha.com/news/4685873-gaming-and-leisure-properties-is-called-undervalued-by-texas-capital?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
