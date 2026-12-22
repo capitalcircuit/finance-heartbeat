@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:05 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:18 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.07% · NQ −0.51% · YM +0.21%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.43%) to Hong Kong Hang Seng (+0.36%).
+U.S. equity futures: ES −0.08% · NQ −0.60% · YM +0.24%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.50%) to Hong Kong Hang Seng (+0.21%).
 
 **Asia**
-Japan Nikkei 225 −0.59%; Hong Kong Hang Seng +0.36%; China Shanghai Composite −0.52%; China Shenzhen Component −1.49%; South Korea KOSPI −2.43%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.71%.
+Japan Nikkei 225 −0.58%; Hong Kong Hang Seng +0.21%; China Shanghai Composite −0.57%; China Shenzhen Component −1.56%; South Korea KOSPI −2.50%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.79%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.58 (−0.05%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.20%); Oil (WTI) 81.40 (−0.33%); Gold 3,625.20 (−0.29%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.64 (−0.01%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.069 (−0.21%); Oil (WTI) 81.34 (−0.40%); Gold 3,620.60 (−0.42%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
 China: Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say
 Global: Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice
-Europe: US passes bill to ban prediction market bets on death and war
+Europe: Families to miss out on free Christmas holiday clubs
 
 **Crypto**
-BTC $44,672 (−2.27% 24h, −24.4% 30d) · ETH $1,457 (−3.60% 24h, −12.2% 30d).
-Total mkt cap $1.69T (−3.41%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,860 (−1.93% 24h, −24.4% 30d) · ETH $1,463 (−3.28% 24h, −12.2% 30d).
+Total mkt cap $1.70T (−3.30%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−3.41%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.24 | +0.08% | +0.50% | +2.34% |
-| Gold | 3,618.90 | -0.47% | -3.19% | +2.94% |
-| Oil (WTI) | 81.33 | -0.74% | +6.90% | -3.16% |
-| Bitcoin | 44,672.00 | -2.27% | +1.61% | -25.62% |
+| Dollar Index | 106.23 | +0.07% | +0.48% | +2.33% |
+| Gold | 3,623.30 | -0.35% | -3.07% | +3.07% |
+| Oil (WTI) | 81.38 | -0.68% | +6.97% | -3.10% |
+| Bitcoin | 44,860.00 | -1.93% | +2.08% | -25.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,6 +133,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [OpenAI expands New York city presence with major office lease](https://seekingalpha.com/news/4685561-openai-expands-new-york-city-presence-with-major-office-lease?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged](https://seekingalpha.com/news/4685547-world-bank-raises-chinas-2026-gdp-growth-forecast-to-45-keeps-20272028-unchanged?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Telescope Innovations reports FY results](https://seekingalpha.com/news/4685562-telescope-innovations-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice](https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html)
 
 ---
