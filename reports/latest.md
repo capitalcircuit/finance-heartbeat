@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 11:48 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 11:59 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.08% · NQ −0.45% · YM +0.12%. In Asia, 1 of 8 indexes are higher, from Taiwan TAIEX (−2.43%) to Hong Kong Hang Seng (+0.22%).
+U.S. equity futures: ES −0.05% · NQ −0.36% · YM +0.12%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.15%) to Hong Kong Hang Seng (+0.22%).
 
 **Asia**
-Japan Nikkei 225 −0.64%; Hong Kong Hang Seng +0.22%; China Shanghai Composite −0.47%; China Shenzhen Component −1.20%; South Korea KOSPI −2.40%; Taiwan TAIEX −2.43%; Australia ASX 200 −0.02%; India Sensex −0.62%.
+Japan Nikkei 225 −0.40%; Hong Kong Hang Seng +0.22%; China Shanghai Composite −0.47%; China Shenzhen Component −1.20%; South Korea KOSPI −2.15%; Taiwan TAIEX −2.15%; Australia ASX 200 +0.04%; India Sensex −0.57%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.62 (−0.02%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.20%); Oil (WTI) 81.51 (−0.20%); Gold 3,616.50 (−0.53%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.63 (−0.01%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.21%); Oil (WTI) 81.51 (−0.20%); Gold 3,613.30 (−0.62%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
-China: Japanese business delegation visits China in bid for improved economic relations
+China: Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back
 Global: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote
 Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $45,670 (−0.00% 24h, −22.9% 30d) · ETH $1,495 (−0.90% 24h, −9.7% 30d).
-Total mkt cap $1.72T (−1.63%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,570 (−0.20% 24h, −22.9% 30d) · ETH $1,490 (−1.28% 24h, −9.7% 30d).
+Total mkt cap $1.72T (−1.69%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,9 @@ Total mkt cap $1.72T (−1.63%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.23 | -0.06% | +0.29% | +2.24% |
-| Gold | 3,612.10 | -1.79% | -2.10% | -1.99% |
+| Dollar Index | 106.27 | -0.02% | +0.33% | +2.28% |
 | Oil (WTI) | 81.46 | +0.26% | +5.08% | -2.10% |
-| Bitcoin | 45,670.00 | -0.00% | +3.77% | -24.04% |
+| Bitcoin | 45,570.00 | -0.20% | +3.58% | -24.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,6 +130,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Saba Capital Income & Opportunities Fund declares $0.1603 special dividend](https://seekingalpha.com/news/4685558-saba-capital-income-opportunities-fund-declares-01603-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Saba Capital Income & Opportunities Fund II declares $1.1163 special dividend](https://seekingalpha.com/news/4685557-saba-capital-income-opportunities-fund-ii-declares-11163-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
