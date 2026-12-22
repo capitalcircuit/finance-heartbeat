@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:55 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.69% at 7,298.74 intraday; 292 of 503 constituents higher. Energy leads (+1.43%), Information Technology lags (−2.74%).
+SPX −0.73% at 7,295.84 intraday; 274 of 503 constituents higher. Energy leads (+1.50%), Information Technology lags (−3.00%).
 
 **Equities**
-Nasdaq Comp. −1.36% · INDU −0.06% · RTY −0.40%. Internals: A/D 292/211 · 54% above 200-day MA · 17 within 1% of 52-week high · avg. constituent −0.19% vs. index −0.69%.
+Nasdaq Comp. −1.32% · INDU −0.16% · RTY −0.49%. Internals: A/D 274/229 · 54% above 200-day MA · 11 within 1% of 52-week high · avg. constituent −0.33% vs. index −0.73%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.06 (−0.09%) · Gold 3,626.40 (−0.26%) · WTI 83.80 (+2.27%).
+UST 10Y 5.01% (unch.) · DXY 106.08 (−0.08%) · Gold 3,623.30 (−0.35%) · WTI 84.02 (+2.54%).
 
 **Volatility**
-VIX 17.59 (+0.59 pts); SPX 20-day realized 21.1%, implied discount of 3.5 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 60.
+VIX 17.56 (+0.56 pts); SPX 20-day realized 21.1%, implied discount of 3.5 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 59.
 
 **Single names**
-Leaders: GILD +3.78% (regulatory news); EQT +2.97% (oil +2.27%); OXY +2.59% (oil +2.27%); COP +2.52% (oil +2.27%).
-Laggards: COHR −12.08% (with other information technology stocks); LITE −8.53% (with other information technology stocks); TER −8.28% (with other information technology stocks); MRVL −8.23% (with other information technology stocks).
+Leaders: EQT +3.82% (oil +2.54%); GILD +3.81% (regulatory news); EXE +3.23% (oil +2.54%); COP +2.49% (oil +2.54%).
+Laggards: COHR −13.46% (with other information technology stocks); MPWR −9.28% (with other information technology stocks); LITE −9.26% (with other information technology stocks); MRVL −8.79% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,357 (+1.02% 24h, −25.8% 30d) · ETH $1,472 (−0.32% 24h, −14.1% 30d).
-Total mkt cap $1.71T (−1.35%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,418 (+0.83% 24h, −25.1% 30d) · ETH $1,469 (−0.57% 24h, −13.4% 30d).
+Total mkt cap $1.71T (−1.32%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,298.74 | -0.69% | +5.88% | +5.62% |
-| Nasdaq | 24,676.39 | -1.36% | +6.79% | +9.10% |
-| Dow | 49,768.84 | -0.06% | +4.31% | +3.37% |
-| Russell 2000 | 2,684.80 | -0.40% | +3.84% | +3.99% |
-| VIX | 17.59 | +3.47% | -30.75% | -33.92% |
-| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.06 | -0.09% | +0.32% | +2.17% |
-| Gold | 3,626.40 | -0.26% | -2.99% | +3.16% |
-| Oil (WTI) | 83.80 | +2.27% | +10.15% | -0.21% |
-| Bitcoin | 45,357.00 | +1.02% | +1.21% | -25.91% |
+| S&P 500 | 7,295.84 | -0.73% | +5.84% | +5.58% |
+| Nasdaq | 24,688.23 | -1.32% | +6.85% | +9.15% |
+| Dow | 49,720.07 | -0.16% | +4.21% | +3.27% |
+| Russell 2000 | 2,682.54 | -0.49% | +3.75% | +3.90% |
+| VIX | 17.56 | +3.29% | -30.87% | -34.03% |
+| 10Y Yield | 5.01 | -0.06% | +3.47% | +1.93% |
+| Dollar Index | 106.08 | -0.08% | +0.34% | +2.18% |
+| Gold | 3,623.30 | -0.35% | -3.07% | +3.07% |
+| Oil (WTI) | 84.02 | +2.54% | +10.44% | +0.05% |
+| Bitcoin | 45,418.00 | +0.83% | +1.49% | -25.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 382.68 | -4.28% | +9.35% | +25.71% |
-| NVDA | 135.48 | -4.21% | +13.64% | +7.93% |
-| XOM | 158.74 | +1.82% | +8.26% | -0.78% |
-| PLTR | 204.33 | -1.31% | +14.82% | +42.40% |
-| TSLA | 387.40 | -1.06% | +5.79% | +12.02% |
-| BRK-B | 582.62 | +0.85% | +5.12% | +2.21% |
-| META | 728.10 | +0.78% | +10.70% | +29.82% |
-| GOOGL | 288.31 | -0.64% | +9.80% | +8.68% |
-| JPM | 304.96 | -0.32% | +5.01% | -1.79% |
-| AMZN | 270.43 | +0.30% | +7.80% | +9.57% |
-| AAPL | 343.03 | +0.30% | +4.68% | +0.14% |
-| MSFT | 459.59 | +0.18% | +8.84% | -5.15% |
+| AVGO | 381.08 | -4.68% | +8.90% | +25.19% |
+| NVDA | 136.02 | -3.83% | +14.09% | +8.36% |
+| XOM | 158.66 | +1.77% | +8.20% | -0.83% |
+| PLTR | 204.22 | -1.36% | +14.76% | +42.33% |
+| META | 727.19 | +0.65% | +10.56% | +29.66% |
+| BRK-B | 581.47 | +0.65% | +4.91% | +2.01% |
+| TSLA | 389.11 | -0.62% | +6.26% | +12.52% |
+| GOOGL | 288.50 | -0.57% | +9.88% | +8.75% |
+| AMZN | 270.73 | +0.41% | +7.92% | +9.69% |
+| AAPL | 342.95 | +0.27% | +4.66% | +0.11% |
+| MSFT | 459.39 | +0.14% | +8.79% | -5.19% |
 
-**Top gainers:** MP +8.82% · AMRZ +4.23% · GILD +3.73% · KBR +3.65% · CHRD +3.59% · IRTC +3.41% · BEKE +3.11% · TREX +2.73%
-**Top losers:** AXTI -15.72% · LEGN -14.75% · COHR -12.28% · MXL -10.94% · ALAB -9.72% · AAOI -9.22% · TSEM -9.08% · LITE -8.60%
-**Most active:** NVDA -4.22% · ANT -4.60% · SNDK -7.31% · INTC -6.07% · IREN -7.78% · SPCX -1.71% · IRDM +0.00% · ONDS -5.44%
+**Top gainers:** MP +12.92% · USAR +7.60% · AMRZ +4.28% · KBR +4.78% · GILD +3.81% · CHA +3.72% · CHRD +3.32% · RRC +3.85%
+**Top losers:** AXTI -15.65% · LEGN -14.44% · COHR -13.18% · MXL -11.87% · TSEM -10.09% · ALAB -9.08% · MPWR -9.07% · SMTC -8.96%
+**Most active:** NVDA -3.82% · ANT -3.80% · SNDK -6.54% · INTC -5.93% · IREN -7.00% · SPCX -1.54% · IRDM +0.00% · USAR +7.60%
 
-## 🟢 Insider Buys (0 new, 20 filings checked)
+## 🟢 Insider Buys (0 new, 24 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,15 +136,15 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [These five communication services stocks stand out for dividend growth as 2026 ends](https://seekingalpha.com/news/4685731-these-five-communication-services-stocks-stand-out-for-dividend-growth-as-2026-ends?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rubico stock rally after pausing new equity offerings for 3 months](https://seekingalpha.com/news/4685730-rubico-stock-rally-after-pausing-new-equity-offerings-for-3-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Flowers Foods gains after activist Hestia takes stake, pushes for board changes](https://seekingalpha.com/news/4685690-flowers-foods-gains-after-activist-hestia-takes-stake-pushes-for-board-changes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TON Strategy CFO and COO Sarah Olsen to depart in January](https://seekingalpha.com/news/4685732-ton-strategy-cfo-and-coo-sarah-olsen-to-depart-in-january?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Consumer confidence drops more than expected in December](https://seekingalpha.com/news/4685711-consumer-confidence-drops-more-than-expected-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Richmond Fed Manufacturing Index stays mostly flat in December](https://seekingalpha.com/news/4685639-richmond-fed-manufacturing-index-stays-mostly-flat-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Here are the major earnings after the close Tuesday](https://seekingalpha.com/news/4685039-here-are-the-major-earnings-after-the-close-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Traders should expect more bad news than good news within the AI industry – Palisade Research](https://seekingalpha.com/news/4685734-traders-should-expect-more-bad-news-than-good-news-within-the-ai-industry-palisade-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [KLX Energy Services gains after receiving $132.1M offer from Steel Partners (update)](https://seekingalpha.com/news/4685641-klx-energy-services-gains-after-receiving-1321m-offer-from-steelpartners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wendy's wins bid for 163 Meritage restaurants](https://seekingalpha.com/news/4685726-wendys-wins-bid-for-163-meritage-restaurants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [You could have over $400 in unused perks hiding in your subscriptions](https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories)
 - [My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)
-- [State Street My2029 Municipal Bond ETF declares $0.057796 dividend](https://seekingalpha.com/news/4685725-state-street-my2029-municipal-bond-etf-declares-0_0578-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2028 Municipal Bond ETF declares $0.056099 monthly dividend](https://seekingalpha.com/news/4685724-state-street-my2028-municipal-bond-etf-declares-00561-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2027 Municipal Bond ETF declares $0.0545 dividend](https://seekingalpha.com/news/4685723-state-street-my2027-municipal-bond-etf-declares-0_0545-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [US export controls act places rare earth minerals at risk: Ives](https://seekingalpha.com/news/4685696-us-export-controls-act-places-rare-earth-minerals-at-risk-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
