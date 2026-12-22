@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.33% · NQ −1.11% · YM +0.13% · RTY −0.23%. Largest SPX constituent move pre-market: COHR −6.50%.
+U.S. equity futures: ES −0.26% · NQ −1.02% · YM +0.17% · RTY −0.18%. Largest SPX constituent move pre-market: COHR −7.11%.
 
 **Movers**
-Up: LLY +1.93%; JNJ +1.63%; WMT +1.62%; XOM +1.62%; CMCSA +1.60%; MDT +1.53%.
-Down: COHR −6.50%; MRVL −6.06%; LITE −5.95%; BE −5.31%; TER −5.30%; HWM −5.26%.
+Up: LLY +1.73%; JNJ +1.66%; WMT +1.62%; CMCSA +1.60%; MDT +1.53%; XOM +1.50%.
+Down: COHR −7.11%; LITE −6.55%; MRVL −6.23%; BE −5.37%; LRCX −5.30%; TER −5.30%.
 
 **Macro**
-Oil (WTI) 82.61 (+1.15%); Gold 3,603.60 (−0.89%); 10-year Treasury yield 5.01%; Dollar index 106.14 (−0.01%).
+Oil (WTI) 82.53 (+1.05%); Gold 3,606.10 (−0.82%); 10-year Treasury yield 5.01%; Dollar index 106.14 (−0.01%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; Shanghai Composite −0.59%; Euro Stoxx 50 +0.43%; Germany DAX +0.82%; UK FTSE 100 +0.39%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; Shanghai Composite −0.59%; Euro Stoxx 50 +0.39%; Germany DAX +0.80%; UK FTSE 100 +0.34%.
 
 **Crypto**
-BTC $45,581 (+0.94% 24h, −24.1% 30d) · ETH $1,477 (−1.04% 24h, −13.0% 30d).
-Total mkt cap $1.69T (−2.98%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,558 (+0.97% 24h, −25.4% 30d) · ETH $1,477 (−0.80% 24h, −13.9% 30d).
+Total mkt cap $1.69T (−2.97%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -25,12 +25,11 @@ Total mkt cap $1.69T (−2.98%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.63 | +3.71% | -30.59% | -33.77% |
+| VIX | 17.70 | +4.12% | -30.31% | -33.51% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.11 | -0.05% | +0.37% | +2.22% |
-| Gold | 3,605.30 | -0.84% | -3.55% | +2.56% |
-| Oil (WTI) | 82.63 | +0.84% | +8.61% | -1.61% |
-| Bitcoin | 45,581.00 | +0.94% | +1.76% | -25.51% |
+| Dollar Index | 106.14 | -0.02% | +0.40% | +2.25% |
+| Gold | 3,605.10 | -0.85% | -3.56% | +2.55% |
+| Bitcoin | 45,558.00 | +0.97% | +1.72% | -25.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +51,7 @@ Total mkt cap $1.69T (−2.98%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 38 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -127,11 +126,12 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee](https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories)
+- [Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
 - [Santa's sweet spot: S&P 500 averages 1.5% into year-end](https://seekingalpha.com/news/4685612-santas-sweet-spot-sp-500-averages-15-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AM Markets Need to Know: Chip curbs, SpaceX milestone, and more](https://seekingalpha.com/news/4685611-am-markets-need-to-know-chip-curbs-spacex-milestone-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chip, AI stocks slide as Congress advances bill to tighten China export curb](https://seekingalpha.com/news/4685606-chip-ai-stocks-slide-as-congress-advances-bill-to-tighten-china-export-curb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chip, AI stocks slide as Congress advances bill to tighten China export curbs](https://seekingalpha.com/news/4685606-chip-ai-stocks-slide-as-congress-advances-bill-to-tighten-china-export-curb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings](https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html)
-- [Top Wall Street analysts favor these 3 dividend stocks for strong returns](https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
