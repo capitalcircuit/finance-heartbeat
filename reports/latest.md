@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:05 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:17 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.28% · NQ −1.04% · YM +0.23%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.27% · NQ −0.93% · YM +0.19%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.84%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.67%.
 
 **Europe**
-Euro Stoxx 50 +0.61%; Germany DAX +0.91%; UK FTSE 100 +0.48%; France CAC 40 +1.05%.
+Euro Stoxx 50 +0.58%; Germany DAX +0.91%; UK FTSE 100 +0.47%; France CAC 40 +1.00%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.45 (−0.13%); Euro (EUR/USD) 1.071 (+0.05%); Oil (WTI) 82.20 (+0.65%); Gold 3,618.20 (−0.49%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.50 (−0.10%); Dollar-yuan (USD/CNY) 6.705 (+0.13%); Euro (EUR/USD) 1.071 (+0.04%); Oil (WTI) 82.30 (+0.77%); Gold 3,611.30 (−0.68%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
 China: SCMP Plus’ year in review 2026
-Global: 10-year yield remains above 5% as investors look ahead to a key inflation gauge
-Europe: UK government borrows less than expected in November
+Global: Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice
+Europe: HMRC denies 'covering up' hack stealing 8.5 million people's data
 
 **Crypto**
-BTC $45,509 (+0.37% 24h, −23.0% 30d) · ETH $1,473 (−1.43% 24h, −11.4% 30d).
-Total mkt cap $1.69T (−4.09%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,515 (+0.31% 24h, −23.0% 30d) · ETH $1,475 (−1.46% 24h, −11.4% 30d).
+Total mkt cap $1.69T (−2.95%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,16 +31,18 @@ Total mkt cap $1.69T (−4.09%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.60 | +3.53% | -30.71% | -33.88% |
+| VIX | 17.65 | +3.82% | -30.51% | -33.70% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.08 | -0.08% | +0.34% | +2.18% |
+| Dollar Index | 106.04 | -0.11% | +0.30% | +2.15% |
+| Gold | 3,614.00 | -0.60% | -3.32% | +2.80% |
 | Oil (WTI) | 82.17 | +0.28% | +8.00% | -2.16% |
-| Bitcoin | 45,509.00 | +0.37% | +1.67% | -25.57% |
+| Bitcoin | 45,515.00 | +0.31% | +1.66% | -25.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | GOOGL | 290.16 | +2.72% | +8.84% | +6.42% |
+| AVGO | 399.79 | +2.24% | +14.84% | +15.33% |
 | AMZN | 269.62 | +1.98% | +6.45% | +4.76% |
 | MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
 | META | 722.49 | +1.41% | +9.61% | +21.18% |
@@ -131,10 +133,10 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Hack attack: Cyber incidents go nearly vertical](https://seekingalpha.com/news/4685604-hack-attack-cyber-incidents-go-nearly-vertical?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Europe indexes advance despite technology sector weakness](https://seekingalpha.com/news/4685598-europe-indexes-advance-despite-technology-sector-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Nasdaq futures fall 1% as tech rally faces renewed pressure](https://seekingalpha.com/news/4685602-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [BAE Systems unit secures spot on $500M U.S. defense microelectronics contract](https://seekingalpha.com/news/4685551-bae-systems-unit-secures-spot-on-500m-us-defense-microelectronics-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Michael Burry exits Nvidia position, reopens Palantir short](https://seekingalpha.com/news/4685585-michael-burry-exits-nvidia-position-reopens-palantir-short?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [10-year yield remains above 5% as investors look ahead to a key inflation gauge](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
