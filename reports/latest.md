@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:00 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:12 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ −0.15% · YM +0.06%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−1.47%) to Australia ASX 200 (+0.22%).
+U.S. equity futures: ES −0.06% · NQ −0.26% · YM +0.10%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−1.53%) to Australia ASX 200 (+0.12%).
 
 **Asia**
-Japan Nikkei 225 −0.30%; South Korea KOSPI −1.47%; Australia ASX 200 +0.22%.
+Japan Nikkei 225 −0.26%; South Korea KOSPI −1.53%; Australia ASX 200 +0.12%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.70 (+0.03%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.10%); Oil (WTI) 81.73 (+0.07%); Gold 3,631.80 (−0.11%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.70 (+0.03%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.11%); Oil (WTI) 81.71 (+0.05%); Gold 3,625.60 (−0.28%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Japan chip-gear stocks fall on worries over U.S. export curbs
+Japan & Asia: AI chip curbs passed by U.S. Congress in wake of Nvidia scandal
 China: Hong Kong luxury home prices set to rise 8% next year: Ricacorp
-Global: Nike ends lifetime deal with Kevin Durant
+Global: The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño
 Europe: 'They could end up being your boss': The risks and rewards of workplace romances
 
 **Crypto**
-BTC $45,009 (−2.09% 24h, −25.1% 30d) · ETH $1,484 (−2.53% 24h, −11.8% 30d).
-Total mkt cap $1.71T (−3.83%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,822 (−2.49% 24h, −25.1% 30d) · ETH $1,478 (−2.69% 24h, −11.8% 30d).
+Total mkt cap $1.69T (−3.43%) · BTC dominance 53.0% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.71T (−3.83%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.17 | -0.11% | +0.24% | +2.19% |
-| Gold | 3,631.50 | -1.26% | -1.57% | -1.47% |
-| Oil (WTI) | 81.77 | +0.64% | +5.48% | -1.73% |
-| Bitcoin | 45,009.00 | -2.09% | +2.12% | -25.25% |
+| Dollar Index | 106.19 | -0.10% | +0.25% | +2.20% |
+| Gold | 3,626.80 | -1.39% | -1.70% | -1.59% |
+| Oil (WTI) | 81.64 | +0.48% | +5.31% | -1.89% |
+| Bitcoin | 44,822.00 | -2.49% | +1.98% | -25.35% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.71T (−3.83%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
+## 🟢 Insider Buys (0 new, 16 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
