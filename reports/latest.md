@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:37 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:48 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.55% at 7,308.95 intraday; 273 of 503 constituents higher. Energy leads (+1.63%), Information Technology lags (−2.41%).
+SPX −0.58% at 7,306.23 intraday; 278 of 503 constituents higher. Energy leads (+1.61%), Information Technology lags (−2.47%).
 
 **Equities**
-Nasdaq Comp. −1.17% · INDU −0.15% · RTY −0.65%. Internals: A/D 273/230 · 54% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.28% vs. index −0.55%.
+Nasdaq Comp. −1.24% · INDU −0.16% · RTY −0.67%. Internals: A/D 278/225 · 54% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.29% vs. index −0.58%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,611.50 (−0.67%) · WTI 84.24 (+2.81%).
+UST 10Y 5.02% (+1 bp) · DXY 106.12 (−0.03%) · Gold 3,613.10 (−0.63%) · WTI 84.46 (+3.08%).
 
 **Volatility**
-VIX 17.41 (+0.41 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 65.
+VIX 17.46 (+0.46 pts); SPX 20-day realized 21.0%, implied discount of 3.5 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 64.
 
 **Single names**
-Leaders: EXE +4.44% (oil +2.81%); EQT +4.40% (oil +2.81%); GILD +3.47%; GDDY +3.09%.
-Laggards: COHR −13.41% (with other information technology stocks); CDNS −12.88% (with other information technology stocks); SNPS −9.83% (with other information technology stocks); LITE −8.47% (with other information technology stocks).
+Leaders: EXE +4.41% (oil +3.08%); EQT +4.38% (oil +3.08%); GILD +3.81%; GDDY +3.34%.
+Laggards: COHR −13.52% (with other information technology stocks); CDNS −12.56% (with other information technology stocks); SNPS −9.58% (with other information technology stocks); SN −9.03%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,293 (+1.15% 24h, −25.5% 30d) · ETH $1,477 (+0.00% 24h, −14.0% 30d).
-Total mkt cap $1.70T (−2.68%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,284 (+1.03% 24h, −25.5% 30d) · ETH $1,477 (−0.12% 24h, −14.0% 30d).
+Total mkt cap $1.71T (−2.54%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,308.95 | -0.55% | +6.03% | +5.77% |
-| Nasdaq | 24,723.58 | -1.17% | +7.00% | +9.31% |
-| Dow | 49,723.41 | -0.15% | +4.21% | +3.27% |
-| Russell 2000 | 2,678.09 | -0.65% | +3.58% | +3.73% |
-| VIX | 17.41 | +2.41% | -31.46% | -34.60% |
-| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.04% | +0.37% | +2.22% |
-| Gold | 3,611.50 | -0.67% | -3.39% | +2.73% |
-| Oil (WTI) | 84.24 | +2.81% | +10.73% | +0.31% |
-| Bitcoin | 45,293.00 | +1.15% | +1.05% | -26.03% |
+| S&P 500 | 7,306.23 | -0.58% | +5.99% | +5.73% |
+| Nasdaq | 24,707.35 | -1.24% | +6.93% | +9.24% |
+| Dow | 49,720.23 | -0.16% | +4.21% | +3.27% |
+| Russell 2000 | 2,677.64 | -0.67% | +3.56% | +3.71% |
+| VIX | 17.46 | +2.71% | -31.26% | -34.41% |
+| 10Y Yield | 5.02 | +0.12% | +3.66% | +2.12% |
+| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
+| Gold | 3,613.10 | -0.63% | -3.34% | +2.78% |
+| Oil (WTI) | 84.46 | +3.08% | +11.01% | +0.57% |
+| Bitcoin | 45,284.00 | +1.03% | +1.10% | -25.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.49 | -4.21% | +13.65% | +7.93% |
-| AVGO | 388.13 | -2.92% | +10.91% | +27.50% |
-| XOM | 158.84 | +1.89% | +8.33% | -0.72% |
-| META | 733.87 | +1.58% | +11.58% | +30.85% |
-| AMZN | 272.01 | +0.89% | +8.43% | +10.21% |
-| BRK-B | 582.39 | +0.80% | +5.08% | +2.17% |
-| PLTR | 205.54 | -0.72% | +15.50% | +43.24% |
-| JPM | 307.54 | +0.53% | +5.90% | -0.96% |
-| TSLA | 392.77 | +0.31% | +7.26% | +13.58% |
-| MSFT | 457.79 | -0.21% | +8.41% | -5.52% |
-| GOOGL | 289.86 | -0.10% | +10.39% | +9.26% |
-| AAPL | 341.71 | -0.09% | +4.28% | -0.25% |
+| NVDA | 135.32 | -4.32% | +13.51% | +7.80% |
+| AVGO | 388.34 | -2.86% | +10.97% | +27.57% |
+| XOM | 158.88 | +1.91% | +8.35% | -0.69% |
+| META | 733.23 | +1.49% | +11.48% | +30.74% |
+| PLTR | 204.82 | -1.07% | +15.10% | +42.75% |
+| AMZN | 272.17 | +0.95% | +8.49% | +10.27% |
+| BRK-B | 582.47 | +0.82% | +5.09% | +2.19% |
+| JPM | 307.43 | +0.49% | +5.86% | -1.00% |
+| MSFT | 457.48 | -0.28% | +8.34% | -5.58% |
+| GOOGL | 289.44 | -0.25% | +10.23% | +9.10% |
+| TSLA | 392.00 | +0.12% | +7.05% | +13.35% |
+| AAPL | 341.75 | -0.08% | +4.29% | -0.24% |
 
-**Top gainers:** MP +17.16% · USAR +10.16% · DAO +9.87% · KBR +5.79% · IQMX +6.78% · BEKE +5.22% · GPOR +4.85% · TREX +4.94%
-**Top losers:** AXTI -14.42% · LEGN -13.85% · COHR -13.39% · CDNS -12.94% · SNPS -9.83% · CBRS -9.20% · IREN -9.04% · CAMT -8.98%
-**Most active:** NVDA -4.21% · ANT -8.05% · SNDK -6.03% · IREN -9.04% · INTC -4.21% · GRAB +2.42% · SPCX -0.61% · USAR +10.16%
+**Top gainers:** MP +16.10% · DAO +10.07% · USAR +8.45% · IQMX +5.89% · KBR +5.92% · BEKE +5.19% · GPOR +4.68% · TREX +4.66%
+**Top losers:** AXTI -14.88% · LEGN -13.80% · COHR -13.58% · CDNS -12.58% · CBRS -9.70% · SNPS -9.58% · GLXY -9.27% · INFQ -9.23%
+**Most active:** NVDA -4.32% · ANT -7.76% · SNDK -6.47% · IREN -9.19% · SPCX -1.21% · INTC -4.28% · GRAB +2.60% · USAR +8.45%
 
-## 🟢 Insider Buys (0 new, 54 filings checked)
+## 🟢 Insider Buys (0 new, 47 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,12 +137,12 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Cboe reproposes rule adoption to codify 'disruptive' activity](https://seekingalpha.com/news/4685921-cboe-reproposes-rule-adoption-to-codify-disruptive-activity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Another setback for Nvidia — plus, what to make of Meta's latest move in AI](https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html)
+- [SharkNinja shares buckle as FDA opens inquiry into CryoGlow masks](https://seekingalpha.com/news/4685919-sharkninja-shares-buckle-as-fda-opens-inquiry-into-cryoglow-masks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Expro cut to Sell equivalent at Barclays as addition of Baker Hughes subsea raises questions](https://seekingalpha.com/news/4685917-expro-cut-to-sell-equivalent-at-barclays-addition-of-baker-hughes-subsea-raises-questions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Broadcom, AT&T face UVA lawsuit over semiconductor patents](https://seekingalpha.com/news/4685920-broadcom-att-face-uva-lawsuit-over-semiconductor-patents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html)
-- [Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.](https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories)
-- [BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold](https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Novartis hikes sales and profit guidance for the year](https://www.marketwatch.com/story/novartis-hikes-sales-and-profit-guidance-for-the-year-eed24ebf?mod=mw_rss_marketpulse)
+- [Gen Z is more likely to bet on sports than invest, poll finds](https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
