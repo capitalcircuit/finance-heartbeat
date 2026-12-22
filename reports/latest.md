@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:00 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:13 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Tue 2:00 PM ET)_
+
 **Bottom line**
 SPX −0.49% at 7,313.06 intraday; 299 of 503 constituents higher. Energy leads (+1.52%), Information Technology lags (−2.40%).
 
@@ -30,38 +32,37 @@ Total mkt cap $1.71T (−2.73%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,313.06 | -0.49% | +6.09% | +5.83% |
-| Nasdaq | 24,722.22 | -1.18% | +6.99% | +9.30% |
-| Dow | 49,763.12 | -0.07% | +4.30% | +3.36% |
+| Nasdaq | 24,713.90 | -1.21% | +6.96% | +9.27% |
+| Dow | 49,721.09 | -0.16% | +4.21% | +3.27% |
 | Russell 2000 | 2,679.73 | -0.59% | +3.64% | +3.79% |
-| VIX | 17.09 | +0.53% | -32.72% | -35.80% |
-| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,608.10 | -0.76% | -3.48% | +2.64% |
-| Oil (WTI) | 83.94 | +2.44% | +10.33% | -0.05% |
-| Bitcoin | 45,243.00 | +0.96% | +1.12% | -25.97% |
+| VIX | 17.16 | +0.94% | -32.44% | -35.54% |
+| 10Y Yield | 5.02 | +0.12% | +3.66% | +2.12% |
+| Dollar Index | 106.11 | -0.04% | +0.37% | +2.22% |
+| Gold | 3,607.80 | -0.77% | -3.49% | +2.63% |
+| Oil (WTI) | 83.95 | +2.45% | +10.34% | -0.04% |
+| Bitcoin | 45,159.00 | +0.76% | +0.86% | -26.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.50 | -4.20% | +13.65% | +7.94% |
-| AVGO | 387.41 | -3.10% | +10.70% | +27.27% |
-| XOM | 158.68 | +1.78% | +8.22% | -0.82% |
-| META | 734.51 | +1.66% | +11.68% | +30.97% |
-| BRK-B | 583.33 | +0.97% | +5.25% | +2.34% |
-| AMZN | 271.90 | +0.85% | +8.38% | +10.16% |
-| PLTR | 205.80 | -0.60% | +15.64% | +43.42% |
-| JPM | 306.75 | +0.27% | +5.62% | -1.22% |
-| MSFT | 458.00 | -0.17% | +8.46% | -5.47% |
-| GOOGL | 289.73 | -0.15% | +10.34% | +9.21% |
-| TSLA | 392.09 | +0.14% | +7.08% | +13.38% |
-| AAPL | 341.91 | -0.03% | +4.34% | -0.19% |
+| NVDA | 135.55 | -4.16% | +13.70% | +7.98% |
+| AVGO | 387.49 | -3.08% | +10.73% | +27.29% |
+| XOM | 158.73 | +1.82% | +8.25% | -0.79% |
+| META | 733.78 | +1.56% | +11.56% | +30.84% |
+| PLTR | 205.18 | -0.90% | +15.30% | +42.99% |
+| AMZN | 271.92 | +0.85% | +8.39% | +10.17% |
+| BRK-B | 582.53 | +0.83% | +5.10% | +2.20% |
+| JPM | 306.82 | +0.29% | +5.65% | -1.19% |
+| TSLA | 392.49 | +0.24% | +7.18% | +13.50% |
+| MSFT | 457.78 | -0.21% | +8.41% | -5.52% |
+| GOOGL | 289.63 | -0.18% | +10.31% | +9.17% |
+| AAPL | 341.75 | -0.08% | +4.29% | -0.24% |
 
-**Top gainers:** MP +16.13% · USAR +8.75% · DAO +8.52% · KBR +5.34% · IQMX +5.17% · BEKE +5.27% · VSNT +4.40% · APPN +4.32%
-**Top losers:** AXTI -14.12% · LEGN -13.13% · COHR -12.91% · CDNS -11.85% · SNPS -9.67% · CAMT -9.08% · IREN -8.93% · CBRS -8.96%
-**Most active:** NVDA -4.20% · ANT -7.93% · SNDK -6.35% · IREN -8.93% · INTC -4.52% · SPCX -1.25% · GRAB +0.74% · USAR +8.75%
+**Top gainers:** MP +16.86% · USAR +9.33% · DAO +9.12% · KBR +5.90% · IQMX +5.65% · BEKE +5.36% · AMRX +4.44% · EXE +4.33%
+**Top losers:** AXTI -14.35% · LEGN -13.47% · COHR -13.30% · CDNS -12.59% · SNPS -9.64% · CBRS -9.29% · CAMT -9.20% · LITE -8.56%
+**Most active:** NVDA -4.16% · ANT -8.24% · SNDK -6.13% · IREN -8.67% · INTC -4.38% · SPCX -1.32% · GRAB +1.38% · USAR +9.23%
 
-## 🟢 Insider Buys (0 new, 49 filings checked)
+## 🟢 Insider Buys (0 new, 50 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,16 +138,16 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Clean Energy Fuels slides 8% as recent five-day gains cool](https://seekingalpha.com/news/4685911-clean-energy-fuels-slides-8-percent-as-recent-five-day-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [If AI falters, the broader economy faces slowdown – Bespoke’s Paul Hickey](https://seekingalpha.com/news/4685912-if-ai-falters-the-broader-economy-faces-slowdown-bespoke-s-paul-hickey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump Media & Technology Group retreats 9%, extending decline](https://seekingalpha.com/news/4685909-trump-media-technology-group-retreats-9-extending-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html)
-- [Ambarella declines 6% in tandem with other chip stocks](https://seekingalpha.com/news/4685904-ambarella-declines-6-in-tandem-with-other-chip-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GM's valuation may get a boost as its defense business grows](https://seekingalpha.com/news/4685899-gms-valuation-may-get-a-boost-as-its-defense-business-grows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna](https://seekingalpha.com/news/4685916-stock-market-is-pricing-4-5-interest-rate-hikes-totaling-100-125-bps-smbcs-joe-lavorgna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic's OSS Scanner finds significant amount of vulnerabilities across codebases](https://seekingalpha.com/news/4685895-anthropics-oss-scanner-finds-significant-amount-of-vulnerabilities-across-codebases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Quantum retreats 9% as technology stocks trade lower](https://seekingalpha.com/news/4685915-quantum-retreats-9-percent-as-technology-stocks-trade-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CDC 'Measles Elimination Plan' could take as long as seven years to finish](https://seekingalpha.com/news/4685902-cdc-measles-elimination-plan-could-take-as-long-as-seven-years-to-finish?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oracle set to snap seven straight sessions of gains](https://seekingalpha.com/news/4685913-oracle-set-to-snap-seven-straight-sessions-of-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lawmakers take aim at Netflix's FIFA World Cup deal](https://seekingalpha.com/news/4685886-lawmakers-take-aim-at-netflixs-fifa-world-cup-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Israel's Eisenkot lands in Florida for first meeting with Trump](https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html)
-- [United States Antimony jumps 23%, extending three-day rally](https://seekingalpha.com/news/4685906-united-states-antimony-jumps-23-extending-three-day-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [QuantumScape retreats 6% as broader market and peers decline](https://seekingalpha.com/news/4685903-quantumscape-retreats-6-percent-as-broader-market-and-peers-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amtech Systems drops 10% as chip-equipment peers pull back](https://seekingalpha.com/news/4685908-amtech-systems-drops-10-percent-as-chip-equipment-peers-pull-back?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The Nasdaq is in freefall. Here's one stock to look at](https://www.cnbc.com/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html)
+- [Moody’s places all of Boeing’s ratings on review for a downgrade](https://www.marketwatch.com/story/moodys-places-all-of-boeings-ratings-on-review-for-a-downgrade-be242697?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
