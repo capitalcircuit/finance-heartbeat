@@ -1,51 +1,52 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 3:44 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 3:54 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.23% · NQ −1.00% · YM +0.28%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.25% · NQ −1.02% · YM +0.26%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.88%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.84%.
 
 **Europe**
-Euro Stoxx 50 +0.50%; Germany DAX +0.83%; UK FTSE 100 +0.42%; France CAC 40 +0.94%.
+Euro Stoxx 50 +0.52%; Germany DAX +0.86%; UK FTSE 100 +0.47%; France CAC 40 +0.95%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.46 (−0.12%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.071 (+0.01%); Oil (WTI) 82.45 (+0.96%); Gold 3,611.70 (−0.67%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.42 (−0.14%); Dollar-yuan (USD/CNY) 6.705 (+0.13%); Euro (EUR/USD) 1.071 (+0.04%); Oil (WTI) 82.18 (+0.62%); Gold 3,609.50 (−0.73%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
-China: China to allow drug companies to set own launch prices for novel therapies
+China: World’s Christmas made in China
 Global: 10-year yield remains above 5% as investors look ahead to a key inflation gauge
-Europe: Government borrows less than expected in November
+Europe: UK government borrows less than expected in November
 
 **Crypto**
-BTC $45,437 (−0.54% 24h, −24.0% 30d) · ETH $1,465 (−2.73% 24h, −12.6% 30d).
-Total mkt cap $1.68T (−4.51%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,470 (−0.10% 24h, −24.0% 30d) · ETH $1,469 (−1.97% 24h, −12.6% 30d).
+Total mkt cap $1.68T (−4.35%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
+| Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.57 | +3.35% | -30.83% | -34.00% |
+| VIX | 17.56 | +3.29% | -30.87% | -34.03% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.10 | -0.05% | +0.36% | +2.21% |
-| Gold | 3,612.50 | -0.64% | -3.36% | +2.76% |
-| Oil (WTI) | 82.49 | +0.67% | +8.43% | -1.77% |
-| Bitcoin | 45,437.00 | -0.54% | +1.46% | -25.73% |
+| Dollar Index | 106.12 | -0.04% | +0.38% | +2.23% |
+| Gold | 3,611.30 | -0.68% | -3.39% | +2.73% |
+| Oil (WTI) | 82.27 | +0.40% | +8.14% | -2.04% |
+| Bitcoin | 45,470.00 | -0.10% | +1.63% | -25.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | GOOGL | 290.16 | +2.72% | +8.84% | +6.42% |
-| AVGO | 399.79 | +2.24% | +14.84% | +15.33% |
 | AMZN | 269.62 | +1.98% | +6.45% | +4.76% |
 | MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
 | META | 722.49 | +1.41% | +9.61% | +21.18% |
 | PLTR | 207.04 | +1.36% | +17.71% | +34.72% |
+| AAPL | 342.01 | +1.26% | +2.81% | -2.06% |
 | XOM | 155.90 | +1.03% | +3.09% | -1.91% |
 | JPM | 305.93 | +0.56% | +4.03% | -4.46% |
 | TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
@@ -131,10 +132,10 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Michael Burry exits Nvidia position, reopens Palantir short](https://seekingalpha.com/news/4685585-michael-burry-exits-nvidia-position-reopens-palantir-short?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10-year yield remains above 5% as investors look ahead to a key inflation gauge](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html)
 - [ASML shares fall 3% after House passes bill tightening AI export controls](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)
 - [HIVE Digital Technologies joins Russell 2000 and Russell 3000 indexes](https://seekingalpha.com/news/4685600-hive-digital-technologies-joins-russell-2000-and-russell-3000-indexes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Austin Gold to raise up to $2.21M at $0.4903 per share in private placement](https://seekingalpha.com/news/4685567-austin-gold-to-raise-up-to-221m-at-04903-per-share-in-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WPP taps former Dentsu finance chief Nick Priday as CFO](https://seekingalpha.com/news/4685573-wpp-taps-former-dentsu-finance-chief-nick-priday-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
