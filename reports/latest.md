@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:19 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:32 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.30% · NQ −1.08% · YM +0.15% · RTY −0.22%. Largest SPX constituent move pre-market: COHR −7.55%.
+U.S. equity futures: ES −0.34% · NQ −1.17% · YM +0.13% · RTY −0.24%. Largest SPX constituent move pre-market: COHR −7.73%.
 
 **Movers**
-Up: LLY +1.81%; JNJ +1.66%; WMT +1.62%; CMCSA +1.60%; MDT +1.53%.
-Down: COHR −7.55%; LITE −7.15%; MRVL −6.98%; BE −5.89%; LRCX −5.82%; TER −5.63%.
+Up: LLY +1.67%; WMT +1.64%; JNJ +1.64%; XOM +1.60%; CMCSA +1.60%; CVX +1.57%.
+Down: COHR −7.73%; LITE −7.27%; MRVL −6.80%; BE −5.91%; LRCX −5.82%; TER −5.63%.
 
 **Macro**
-Oil (WTI) 82.46 (+0.97%); Gold 3,607.90 (−0.77%); 10-year Treasury yield 5.01%; Dollar index 106.17 (+0.02%).
+Oil (WTI) 82.63 (+1.18%); Gold 3,607.20 (−0.79%); 10-year Treasury yield 5.01%; Dollar index 106.17 (+0.02%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; Shanghai Composite −0.59%; Euro Stoxx 50 +0.35%; Germany DAX +0.77%; UK FTSE 100 +0.27%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; Shanghai Composite −0.59%; Euro Stoxx 50 +0.27%; Germany DAX +0.73%; UK FTSE 100 +0.23%.
 
 **Crypto**
-BTC $45,528 (+0.85% 24h, −25.4% 30d) · ETH $1,476 (−0.88% 24h, −13.9% 30d).
-Total mkt cap $1.69T (−2.65%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,483 (+1.04% 24h, −25.4% 30d) · ETH $1,474 (−1.26% 24h, −13.9% 30d).
+Total mkt cap $1.68T (−2.78%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.69T (−2.65%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.61 | +3.59% | -30.67% | -33.85% |
+| VIX | 17.69 | +4.06% | -30.35% | -33.55% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.15 | -0.01% | +0.41% | +2.26% |
-| Gold | 3,606.40 | -0.81% | -3.52% | +2.59% |
-| Oil (WTI) | 82.43 | +0.60% | +8.35% | -1.85% |
-| Bitcoin | 45,528.00 | +0.85% | +1.69% | -25.56% |
+| Dollar Index | 106.16 | +0.00% | +0.42% | +2.27% |
+| Gold | 3,606.80 | -0.80% | -3.51% | +2.60% |
+| Oil (WTI) | 82.55 | +0.74% | +8.50% | -1.70% |
+| Bitcoin | 45,483.00 | +1.04% | +1.64% | -25.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.69T (−2.65%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 45 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,13 +128,13 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Oatly agrees to sell Greater China business to local management-led consortium](https://seekingalpha.com/news/4685620-oatly-agrees-to-sell-greater-china-business-to-local-management-led-consortium?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [RLX Technology declares $0.10 annual dividend](https://seekingalpha.com/news/4685622-rlx-technology-declares-010-annual-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Meta faces competition scrutiny in India over WhatsApp AI policy](https://seekingalpha.com/news/4685616-meta-faces-competition-scrutiny-in-india-over-whatsapp-ai-policy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [OpenAI to open Toronto office, plans hiring push: report](https://seekingalpha.com/news/4685619-openai-to-open-toronto-office-plans-hiring-push-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Intel wins China purchase commitments for AI chips worth up to $22B: report](https://seekingalpha.com/news/4685615-intel-wins-china-purchase-commitments-for-ai-chips-worth-up-to-22b-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Oracle Corporation Japan GAAP EPS of ¥276.00, revenue of ¥150.34B; reaffirms FY 2027 outlook](https://seekingalpha.com/news/4685617-oracle-corporation-japan-gaap-eps-of-27600-revenue-of-15034b-reaffirms-fy-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [These healthcare stocks earn top A+ dividend growth grades heading into 2027](https://seekingalpha.com/news/4685613-these-healthcare-stocks-earn-top-a-dividend-growth-grades-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lithia & Driveway buys three Charleston import stores](https://seekingalpha.com/news/4685614-lithia-and-driveway-buys-three-charleston-import-stores?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee](https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories)
-- [Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
 - [Plus500 says it will meet expectations after quarterly revenue climbs 11%](https://www.marketwatch.com/story/plus500-says-it-will-meet-expectations-after-quarterly-revenue-climbs-11-b68b5ef1?mod=mw_rss_marketpulse)
 
 ---
