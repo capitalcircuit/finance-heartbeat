@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:36 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:48 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.21% · NQ −0.80% · YM +0.11%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.23% · NQ −0.85% · YM +0.13%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.03%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.19%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.10%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.21%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.54 (−0.07%); Dollar-yuan (USD/CNY) 6.709 (+0.19%); Euro (EUR/USD) 1.069 (−0.19%); Oil (WTI) 81.66 (−0.01%); Gold 3,613.90 (−0.61%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.57 (−0.05%); Dollar-yuan (USD/CNY) 6.709 (+0.19%); Euro (EUR/USD) 1.068 (−0.24%); Oil (WTI) 81.81 (+0.17%); Gold 3,609.40 (−0.73%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
 China: Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed
-Global: Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice
+Global: U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns
 Europe: Government borrows less than expected in November
 
 **Crypto**
-BTC $44,907 (−2.40% 24h, −23.8% 30d) · ETH $1,453 (−4.44% 24h, −12.1% 30d).
-Total mkt cap $1.69T (−3.54%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,843 (−2.42% 24h, −23.8% 30d) · ETH $1,449 (−4.72% 24h, −12.1% 30d).
+Total mkt cap $1.69T (−3.53%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.69T (−3.54%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.28 | +0.12% | +0.53% | +2.38% |
-| Gold | 3,614.50 | -0.59% | -3.31% | +2.82% |
-| Oil (WTI) | 81.64 | -0.37% | +7.31% | -2.79% |
-| Bitcoin | 44,907.00 | -2.40% | +0.26% | -26.61% |
+| Dollar Index | 106.29 | +0.12% | +0.54% | +2.39% |
+| Gold | 3,616.40 | -0.54% | -3.26% | +2.87% |
+| Oil (WTI) | 81.67 | -0.33% | +7.35% | -2.75% |
+| Bitcoin | 44,843.00 | -2.42% | +0.20% | -26.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,13 +130,10 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Skanska invests SEK730M in central Stockholm office development](https://seekingalpha.com/news/4685572-skanska-invests-sek730m-in-central-stockholm-office-development?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SAP enters exclusive talks to acquire AI planning software firm Pigment](https://seekingalpha.com/news/4685574-sap-enters-exclusive-talks-to-acquire-ai-planning-software-firm-pigment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AstraZeneca's Saphnelo shows promise in treating skin symptoms of lupus in late-stage trial](https://seekingalpha.com/news/4685571-astrazenecas-saphnelo-shows-promise-in-treating-skin-symptoms-of-lupus-in-late-stage-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Moog’s military aircraft unit wins ~$17.8M U.S. Navy contract for debris-detection network](https://seekingalpha.com/news/4685555-moogs-military-aircraft-unit-wins-178m-us-navy-contract-for-debris-detection-network?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [UK GDP growth revised lower to 0.6% in Q3](https://seekingalpha.com/news/4685570-uk-gdp-growth-revised-lower-to-06-in-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [L3Harris unit lands ~$39.7M U.S. Navy contract modification for APKWS proximity fuzes](https://seekingalpha.com/news/4685556-l3harris-unit-lands-397m-us-navy-contract-modification-for-apkws-proximity-fuzes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [GE Aerospace secures $9.54M Navy engineering order under propulsion component program](https://seekingalpha.com/news/4685554-ge-aerospace-secures-954m-navy-engineering-order-under-propulsion-component-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cognizant expands Palo Alto Networks partnership to address AI security risks](https://seekingalpha.com/news/4685569-cognizant-expands-palo-alto-networks-partnership-to-address-ai-security-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [60 Degrees Pharmaceuticals prices ~$1.2M public offering at $0.75 per share](https://seekingalpha.com/news/4685568-60-degrees-pharmaceuticals-prices-12m-public-offering-at-075-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
