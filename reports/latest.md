@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:46 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.46% · NQ −1.35% · YM +0.05% · RTY −0.40%. Largest SPX constituent move pre-market: COHR −8.70%.
+U.S. equity futures: ES −0.55% · NQ −1.47% · YM −0.05% · RTY −0.47%. Largest SPX constituent move pre-market: COHR −8.61%.
 
 **Movers**
-Up: GILD +3.44%; OXY +2.31%; FANG +2.26%; APA +2.16%; COP +2.15%; DVN +2.13%.
-Down: COHR −8.70%; SNDK −7.62%; LRCX −7.50%; LITE −7.01%; AMAT −6.87%; TER −6.84%.
+Up: GILD +3.53%; FANG +2.26%; KR +2.24%; APA +2.16%; OXY +2.14%; COP +2.05%.
+Down: COHR −8.61%; LRCX −7.24%; LITE −6.94%; KLAC −6.90%; SNDK −6.80%; Q −6.78%.
 
 **Macro**
-Oil (WTI) 84.60 (+3.59%); Gold 3,594.70 (−1.13%); 10-year Treasury yield 5.02%; Dollar index 106.11 (−0.05%).
+Oil (WTI) 84.90 (+3.95%); Gold 3,595.50 (−1.11%); 10-year Treasury yield 5.02%; Dollar index 106.13 (−0.02%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.14%; Germany DAX +1.77%; UK FTSE 100 +0.93%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.12%; Germany DAX +1.74%; UK FTSE 100 +0.87%.
 
 **Crypto**
-BTC $45,155 (+0.32% 24h, −25.9% 30d) · ETH $1,465 (−1.11% 24h, −14.2% 30d).
-Total mkt cap $1.68T (−3.06%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,111 (+0.09% 24h, −25.9% 30d) · ETH $1,465 (−1.28% 24h, −14.2% 30d).
+Total mkt cap $1.67T (−3.23%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,11 +26,12 @@ Total mkt cap $1.68T (−3.06%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 18.04 | +6.12% | -28.98% | -32.23% |
-| 10Y Yield | 5.02 | +0.16% | +3.70% | +2.16% |
-| Gold | 3,594.00 | -1.15% | -3.85% | +2.24% |
-| Oil (WTI) | 84.49 | +3.11% | +11.05% | +0.61% |
-| Bitcoin | 45,155.00 | +0.32% | +0.74% | -26.25% |
+| VIX | 17.71 | +4.18% | -30.28% | -33.47% |
+| 10Y Yield | 5.02 | +0.24% | +3.78% | +2.24% |
+| Dollar Index | 106.09 | -0.07% | +0.35% | +2.20% |
+| Gold | 3,598.10 | -1.04% | -3.75% | +2.35% |
+| Oil (WTI) | 84.72 | +3.39% | +11.36% | +0.88% |
+| Bitcoin | 45,111.00 | +0.09% | +0.70% | -26.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +53,7 @@ Total mkt cap $1.68T (−3.06%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -127,15 +128,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Commerzbank CEO offers to step down amid board shake-up push by UniCredit](https://seekingalpha.com/news/4685675-commerzbank-ceo-offers-to-step-down-amid-board-shake-up-push-by-unicredit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WidePoint stock rises on $3.1B DHS wireless services contract](https://seekingalpha.com/news/4685676-widepoint-stock-rises-on-31b-dhs-wireless-services-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [YieldMax NVDA Performance & Distribution Target 25 ETF declares $0.1505 dividend](https://seekingalpha.com/news/4685686-yieldmax-nvda-performance-and-distribution-target-25-etf-declares-0_1505-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [YieldMax TSLA Performance & Distribution Target 25 ETF declares $0.1842 dividend](https://seekingalpha.com/news/4685685-yieldmax-tsla-performance-and-distribution-target-25-etf-declares-0_1842-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [German drone maker Quantum Systems reaches $11B valuation in latest funding round](https://seekingalpha.com/news/4685684-german-drone-maker-quantum-systems-reaches-11b-valuation-in-latest-funding-round?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Roundhill Weekly T-Bill ETF declares $0.077 dividend](https://seekingalpha.com/news/4685683-roundhill-weekly-t-bill-etf-declares-0_077-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [4 stocks to watch on Tuesday: INTC, META, PFE, and AZN](https://seekingalpha.com/news/4685674-4-stocks-to-watch-on-tuesday-intc-meta-pfe-and-azn?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill Top WeeklyPay ETF declares $0.2025 dividend](https://seekingalpha.com/news/4685682-roundhill-top-weeklypay-etf-declares-0_2025-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Infleqtion plans to acquire Rydberg to advance quantum RF sensing commercialization](https://seekingalpha.com/news/4685672-infleqtion-plans-to-acquire-rydberg-to-advance-quantum-rf-sensing-commercialization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Carl Icahn's stock tumbles nearly 20% on report creditors seeking action](https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html)
-- [Barclays reports 18% profit rise as it lifts income guidance](https://www.marketwatch.com/story/barclays-reports-18-profit-rise-as-it-lifts-income-guidance-ceef3caf?mod=mw_rss_marketpulse)
+- [Nvidia's credit rating could be next casualty of Jensen Huang scandal](https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
