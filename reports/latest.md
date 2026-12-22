@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:29 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.84% at 7,287.42 intraday; 286 of 503 constituents higher. Energy leads (+1.33%), Information Technology lags (−3.00%).
+SPX −0.91% at 7,281.94 intraday; 275 of 503 constituents higher. Energy leads (+1.28%), Information Technology lags (−3.19%).
 
 **Equities**
-Nasdaq Comp. −1.63% · INDU −0.36% · RTY −0.84%. Internals: A/D 286/217 · 54% above 200-day MA · 15 within 1% of 52-week high · avg. constituent −0.36% vs. index −0.84%.
+Nasdaq Comp. −1.76% · INDU −0.37% · RTY −0.93%. Internals: A/D 275/228 · 53% above 200-day MA · 16 within 1% of 52-week high · avg. constituent −0.42% vs. index −0.91%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.14 (−0.02%) · Gold 3,612.50 (−0.64%) · WTI 84.06 (+2.59%).
+UST 10Y 5.01% (unch.) · DXY 106.17 (+0.00%) · Gold 3,606.70 (−0.80%) · WTI 84.03 (+2.55%).
 
 **Volatility**
-VIX 17.59 (+0.59 pts); SPX 20-day realized 21.2%, implied discount of 3.6 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 56.
+VIX 17.93 (+0.93 pts); SPX 20-day realized 21.2%, implied discount of 3.3 vol pts. SPY 1.0% below its 200-day MA; RSI(2) 54.
 
 **Single names**
-Leaders: GILD +3.97% (regulatory news); EXE +3.79% (oil +2.59%); EQT +3.47% (oil +2.59%); SKYD +3.03% (insider bought $4.16M on 2026-12-10).
-Laggards: COHR −14.65% (with other information technology stocks); CDNS −12.25% (with other information technology stocks); LITE −10.37% (with other information technology stocks); SNPS −9.77% (with other information technology stocks).
+Leaders: EXE +3.98% (oil +2.55%); GILD +3.90% (regulatory news); EQT +3.53% (oil +2.55%); GDDY +3.51%.
+Laggards: COHR −14.74% (with other information technology stocks); CDNS −12.38% (with other information technology stocks); LITE −10.54% (with other information technology stocks); SNPS −10.13% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,144 (+0.18% 24h, −25.5% 30d) · ETH $1,466 (−0.85% 24h, −14.4% 30d).
-Total mkt cap $1.70T (−3.30%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,000 (−0.01% 24h, −25.5% 30d) · ETH $1,460 (−1.32% 24h, −14.4% 30d).
+Total mkt cap $1.70T (−3.59%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,287.42 | -0.84% | +5.71% | +5.46% |
-| Nasdaq | 24,610.25 | -1.63% | +6.51% | +8.81% |
-| Dow | 49,619.02 | -0.36% | +3.99% | +3.06% |
-| Russell 2000 | 2,672.93 | -0.84% | +3.38% | +3.53% |
-| VIX | 17.59 | +3.47% | -30.75% | -33.92% |
-| 10Y Yield | 5.02 | +0.12% | +3.66% | +2.12% |
-| Dollar Index | 106.14 | -0.02% | +0.39% | +2.24% |
-| Gold | 3,612.50 | -0.64% | -3.36% | +2.76% |
-| Oil (WTI) | 84.06 | +2.59% | +10.49% | +0.10% |
-| Bitcoin | 45,144.00 | +0.18% | +0.77% | -26.24% |
+| S&P 500 | 7,281.94 | -0.91% | +5.64% | +5.38% |
+| Nasdaq | 24,576.67 | -1.76% | +6.36% | +8.66% |
+| Dow | 49,613.47 | -0.37% | +3.98% | +3.05% |
+| Russell 2000 | 2,670.47 | -0.93% | +3.28% | +3.43% |
+| VIX | 17.93 | +5.47% | -29.41% | -32.64% |
+| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
+| Dollar Index | 106.17 | +0.00% | +0.42% | +2.27% |
+| Gold | 3,606.70 | -0.80% | -3.52% | +2.60% |
+| Oil (WTI) | 84.03 | +2.55% | +10.45% | +0.06% |
+| Bitcoin | 45,000.00 | -0.01% | +0.36% | -26.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.75 | -4.73% | +13.03% | +7.34% |
-| AVGO | 384.05 | -3.94% | +9.74% | +26.16% |
-| XOM | 158.49 | +1.66% | +8.09% | -0.94% |
-| META | 732.14 | +1.34% | +11.31% | +30.54% |
-| PLTR | 204.35 | -1.30% | +14.83% | +42.41% |
-| GOOGL | 287.23 | -1.01% | +9.39% | +8.27% |
-| BRK-B | 582.45 | +0.82% | +5.09% | +2.18% |
-| MSFT | 455.81 | -0.64% | +7.94% | -5.93% |
-| TSLA | 389.38 | -0.55% | +6.34% | +12.60% |
-| AMZN | 270.78 | +0.43% | +7.94% | +9.71% |
-| AAPL | 341.48 | -0.16% | +4.21% | -0.32% |
-| JPM | 306.00 | +0.02% | +5.37% | -1.46% |
+| NVDA | 134.24 | -5.09% | +12.60% | +6.94% |
+| AVGO | 383.37 | -4.11% | +9.55% | +25.94% |
+| XOM | 158.46 | +1.64% | +8.06% | -0.96% |
+| PLTR | 203.75 | -1.59% | +14.49% | +42.00% |
+| META | 731.72 | +1.28% | +11.25% | +30.47% |
+| GOOGL | 287.25 | -1.00% | +9.40% | +8.28% |
+| BRK-B | 582.34 | +0.80% | +5.07% | +2.16% |
+| TSLA | 388.55 | -0.76% | +6.11% | +12.35% |
+| MSFT | 456.37 | -0.52% | +8.07% | -5.81% |
+| AMZN | 270.57 | +0.35% | +7.85% | +9.62% |
+| AAPL | 341.11 | -0.26% | +4.10% | -0.42% |
+| JPM | 305.77 | -0.05% | +5.29% | -1.53% |
 
-**Top gainers:** MP +11.43% · DAO +6.93% · IQMX +6.21% · BEKE +5.02% · KBR +4.89% · GILD +3.96% · DHT +3.99% · APPN +3.68%
-**Top losers:** AXTI -15.54% · LEGN -14.95% · COHR -14.67% · CDNS -12.29% · CIFR -10.82% · GLXY -10.39% · LITE -10.50% · AAOI -10.49%
-**Most active:** NVDA -4.73% · ANT -7.51% · SNDK -6.88% · IREN -10.07% · INTC -5.85% · USAR +3.75% · GRAB +0.56% · SPCX -2.44%
+**Top gainers:** MP +11.25% · DAO +6.94% · IQMX +5.39% · BEKE +4.99% · KBR +4.84% · DHT +4.28% · EXE +4.01% · GILD +3.93%
+**Top losers:** AXTI -15.87% · LEGN -15.39% · COHR -14.61% · CDNS -12.33% · CBRS -10.81% · AAOI -10.79% · IREN -10.80% · CIFR -10.67%
+**Most active:** NVDA -5.08% · ANT -8.22% · SNDK -7.62% · IREN -10.80% · INTC -6.25% · GRAB +0.38% · USAR +3.56% · SPCX -2.64%
 
-## 🟢 Insider Buys (0 new, 30 filings checked)
+## 🟢 Insider Buys (0 new, 27 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -138,11 +138,11 @@ _No new open-market insider buys above threshold._
 
 ## 📰 Headlines
 - [Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html)
+- [Sable Offshore surges on plan to raise $265M in private placement, debt relief](https://seekingalpha.com/news/4685872-sable-offshore-surges-on-plan-to-raise-265m-in-private-placement-debt-relief?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gaming and Leisure Properties is called undervalued by Texas Capital](https://seekingalpha.com/news/4685873-gaming-and-leisure-properties-is-called-undervalued-by-texas-capital?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.](https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories)
+- [Wall Street slides as tech and semiconductors come under pressure](https://seekingalpha.com/news/4685728-wall-street-slides-as-tech-and-semiconductors-comes-under-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [GM introduces OnStar AI assistant in 2027 Cadillac LYRIQ](https://seekingalpha.com/news/4685862-gm-introduces-onstar-ai-assistant-in-2027-cadillac-lyriq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected](https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html)
-- [Scams are still big business: How to prevent fraud and put a wall around your assets](https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories)
-- [30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business](https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html)
 - [European stocks open lower after weak Wall Street finish, computer outages](https://www.marketwatch.com/story/european-stocks-open-lower-after-weak-wall-street-finish-computer-outages-a57c53a7?mod=mw_rss_marketpulse)
 
 ---
