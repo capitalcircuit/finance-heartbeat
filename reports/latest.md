@@ -1,42 +1,41 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 3:10 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 3:22 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.25% · NQ −0.96% · YM +0.23%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.16% · NQ −0.86% · YM +0.33%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.03%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.06%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.04%.
 
 **Europe**
-Euro Stoxx 50 +0.36%; UK FTSE 100 +0.38%; France CAC 40 +0.84%.
+Euro Stoxx 50 +0.56%; Germany DAX +0.86%; UK FTSE 100 +0.49%; France CAC 40 +0.97%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.54 (−0.07%); Dollar-yuan (USD/CNY) 6.707 (+0.17%); Euro (EUR/USD) 1.07 (−0.04%); Oil (WTI) 81.47 (−0.24%); Gold 3,608.40 (−0.76%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.45 (−0.13%); Dollar-yuan (USD/CNY) 6.707 (+0.17%); Euro (EUR/USD) 1.071 (+0.02%); Oil (WTI) 81.69 (+0.02%); Gold 3,611.40 (−0.67%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
+Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
 China: China to allow drug companies to set own launch prices for novel therapies
 Global: ASML shares fall around 3% after House passes bill tightening AI export controls
 Europe: Government borrows less than expected in November
 
 **Crypto**
-BTC $44,821 (−2.25% 24h, −24.0% 30d) · ETH $1,448 (−4.61% 24h, −12.6% 30d).
-Total mkt cap $1.66T (−5.29%) · BTC dominance 54.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,960 (−1.34% 24h, −24.0% 30d) · ETH $1,452 (−3.53% 24h, −12.6% 30d).
+Total mkt cap $1.67T (−5.09%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.27 | +0.11% | +0.52% | +2.37% |
-| Gold | 3,612.40 | -0.65% | -3.36% | +2.76% |
+| Dollar Index | 106.21 | +0.04% | +0.46% | +2.31% |
+| Gold | 3,607.00 | -0.79% | -3.51% | +2.61% |
 | Oil (WTI) | 81.61 | -0.40% | +7.27% | -2.82% |
-| Bitcoin | 44,821.00 | -2.25% | +0.10% | -26.72% |
+| Bitcoin | 44,960.00 | -1.34% | +0.44% | -26.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,8 +132,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [ASML shares fall around 3% after House passes bill tightening AI export controls](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)
 - [SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion](https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html)
-- [U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
