@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:06 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:18 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ +0.07% · YM +0.15%. In Asia, 6 of 7 indexes are higher, from South Korea KOSPI (−1.37%) to Hong Kong Hang Seng (+0.43%).
+U.S. equity futures: ES +0.11% · NQ +0.00% · YM +0.19%. In Asia, 3 of 7 indexes are higher, from South Korea KOSPI (−1.46%) to Hong Kong Hang Seng (+0.36%).
 
 **Asia**
-Japan Nikkei 225 +0.21%; Hong Kong Hang Seng +0.43%; China Shanghai Composite +0.05%; China Shenzhen Component +0.13%; South Korea KOSPI −1.37%; Taiwan TAIEX +0.03%; Australia ASX 200 +0.09%.
+Japan Nikkei 225 +0.20%; Hong Kong Hang Seng +0.36%; China Shanghai Composite −0.08%; China Shenzhen Component −0.25%; South Korea KOSPI −1.46%; Taiwan TAIEX −0.24%; Australia ASX 200 +0.13%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (+0.06%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.40 (−0.33%); Gold 3,630.30 (−0.15%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.72 (+0.04%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.50 (−0.21%); Gold 3,631.50 (−0.12%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Sumitomo Mitsui boosts trading business to reduce reliance on rate hikes
 China: How China’s booming microdramas grab audience attention, challenge listed video platforms
 Global: The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño
-Europe: US Congress passes AI chip export restrictions in wake of Nvidia scandal
+Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $45,035 (−1.93% 24h, −25.2% 30d) · ETH $1,486 (−1.75% 24h, −11.7% 30d).
-Total mkt cap $1.71T (−3.16%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,054 (−2.35% 24h, −25.2% 30d) · ETH $1,487 (−2.10% 24h, −11.7% 30d).
+Total mkt cap $1.70T (−3.23%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.71T (−3.16%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.27 | -0.02% | +0.33% | +2.28% |
-| Gold | 3,629.50 | -1.32% | -1.63% | -1.52% |
-| Oil (WTI) | 81.31 | +0.07% | +4.89% | -2.28% |
-| Bitcoin | 45,035.00 | -1.93% | +2.33% | -25.10% |
+| Dollar Index | 106.26 | -0.03% | +0.32% | +2.27% |
+| Gold | 3,631.00 | -1.28% | -1.59% | -1.48% |
+| Oil (WTI) | 81.42 | +0.21% | +5.03% | -2.15% |
+| Bitcoin | 45,054.00 | -2.35% | +2.51% | -24.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.71T (−3.16%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
