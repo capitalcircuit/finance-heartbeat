@@ -1,37 +1,37 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:03 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.34% · NQ −1.20% · YM +0.14% · RTY −0.26%. Largest SPX constituent move pre-market: COHR −7.71%.
+U.S. equity futures: ES −0.38% · NQ −1.24% · YM +0.12% · RTY −0.32%. Largest SPX constituent move pre-market: COHR −7.55%.
 
 **Movers**
-Up: GILD +3.10%; SLB +1.73%; LLY +1.70%; JNJ +1.66%; OXY +1.65%; HSY +1.64%.
-Down: COHR −7.71%; LITE −6.54%; MRVL −6.29%; LRCX −6.23%; TER −5.65%; VRT −5.62%.
+Up: GILD +4.53%; FISV +2.63%; MRK +2.06%; LLY +1.93%; OXY +1.82%; XOM +1.80%.
+Down: COHR −7.55%; LITE −6.65%; LRCX −6.57%; MRVL −6.43%; SNDK −5.68%; BE −5.60%.
 
 **Macro**
-Oil (WTI) 82.74 (+1.31%); Gold 3,607.40 (−0.78%); 10-year Treasury yield 5.01%; Dollar index 106.13 (−0.15%).
+Oil (WTI) 82.75 (+1.32%); Gold 3,606.30 (−0.81%); 10-year Treasury yield 5.01%; Dollar index 106.13 (−0.03%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Euro Stoxx 50 +0.19%; Germany DAX +1.89%; UK FTSE 100 +0.87%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Euro Stoxx 50 +0.17%; Germany DAX +1.86%; UK FTSE 100 +0.87%.
 
 **Crypto**
-BTC $45,283 (+0.41% 24h, −25.6% 30d) · ETH $1,469 (−1.73% 24h, −14.1% 30d).
-Total mkt cap $1.68T (−3.01%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,355 (+0.81% 24h, −25.6% 30d) · ETH $1,471 (−1.31% 24h, −14.1% 30d).
+Total mkt cap $1.68T (−3.25%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
-| Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
+| Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.74 | +4.35% | -30.16% | -33.36% |
+| VIX | 17.72 | +4.24% | -30.24% | -33.43% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.16 | +0.00% | +0.42% | +2.26% |
-| Gold | 3,603.80 | -0.88% | -3.59% | +2.51% |
-| Oil (WTI) | 82.72 | +0.95% | +8.73% | -1.50% |
-| Bitcoin | 45,283.00 | +0.41% | +1.01% | -26.06% |
+| Dollar Index | 106.13 | -0.03% | +0.39% | +2.24% |
+| Gold | 3,608.00 | -0.77% | -3.48% | +2.63% |
+| Oil (WTI) | 82.74 | +0.98% | +8.75% | -1.48% |
+| Bitcoin | 45,355.00 | +0.81% | +1.28% | -25.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.68T (−3.01%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -128,6 +128,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Investors are bullish on artificial-intelligence returns — even as 73% think spending peaks in two years](https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories)
+- [OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027](https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html)
 - [Hyperscale Data reaffirms 2027 guidance, expects $21M in cost cuts](https://seekingalpha.com/news/4685631-hyperscale-data-reaffirms-2027-guidance-expects-21m-in-cost-cuts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Einride secures $20M+ non-dilutive financing; shares rally](https://seekingalpha.com/news/4685629-einride-secures-20m-non-dilutive-financing-shares-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [From malls to marathons: How Skechers' Aero is chasing down running's old guard](https://seekingalpha.com/news/4685630-from-malls-to-marathons-how-skechers-aero-is-chasing-down-runnings-old-guard?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
@@ -135,6 +137,7 @@ _No new open-market insider buys above threshold._
 - [HORNBACH Holding AG & Co. KGaA GAAP EPS of €0.48, revenue of €1.66B; reaffirms FY2027 outlook](https://seekingalpha.com/news/4685628-hornbach-holding-ag-co-kgaa-gaap-eps-of-048-revenue-of-166b-reaffirms-fy2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Babcock & Wilcox wins $138M in U.S. utility project awards, with potential to reach $300M](https://seekingalpha.com/news/4685627-babcock-wilcox-wins-138m-in-us-utility-project-awards-with-potential-to-reach-300m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [From Apple to Nvidia: 16 technology stocks earn A+ dividend growth grades](https://seekingalpha.com/news/4685626-from-apple-to-nvidia-16-technology-stocks-earn-a-dividend-growth-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
 - [Prediction markets outlook for stocks in 2026 dims amid AI sell-off](https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html)
 
 ---
