@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:01 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:14 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.79% at 7,290.81 intraday; 283 of 503 constituents higher. Energy leads (+1.31%), Information Technology lags (−2.82%).
+SPX −0.74% at 7,294.94 intraday; 288 of 503 constituents higher. Energy leads (+1.32%), Information Technology lags (−2.82%).
 
 **Equities**
-Nasdaq Comp. −1.58% · INDU −0.32% · RTY −0.89%. Internals: A/D 283/220 · 54% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.34% vs. index −0.79%.
+Nasdaq Comp. −1.54% · INDU −0.22% · RTY −0.90%. Internals: A/D 288/215 · 54% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.32% vs. index −0.74%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.15 (−0.01%) · Gold 3,604.00 (−0.88%) · WTI 84.28 (+2.86%).
+UST 10Y 5.00% (−1 bp) · DXY 106.12 (−0.03%) · Gold 3,605.40 (−0.84%) · WTI 84.09 (+2.62%).
 
 **Volatility**
-VIX 17.67 (+0.67 pts); SPX 20-day realized 21.1%, implied discount of 3.4 vol pts. SPY 0.9% below its 200-day MA; RSI(2) 57.
+VIX 17.68 (+0.68 pts); SPX 20-day realized 21.1%, implied discount of 3.4 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 59.
 
 **Single names**
-Leaders: EXE +4.15% (oil +2.86%); GILD +4.10% (regulatory news); GDDY +3.76%; EQT +3.35% (oil +2.86%).
-Laggards: COHR −14.50% (with other information technology stocks); CDNS −12.47% (with other information technology stocks); LITE −10.12% (with other information technology stocks); SNPS −10.09% (with other information technology stocks).
+Leaders: GILD +4.28% (regulatory news); EXE +4.03% (oil +2.62%); GDDY +3.65%; EQT +3.47% (oil +2.62%).
+Laggards: COHR −14.75% (with other information technology stocks); CDNS −11.89% (with other information technology stocks); LITE −10.04% (with other information technology stocks); SNPS −9.71% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,49 +24,45 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,027 (+0.41% 24h, −26.4% 30d) · ETH $1,461 (−1.22% 24h, −15.1% 30d).
-Total mkt cap $1.69T (−3.62%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,973 (+0.41% 24h, −26.4% 30d) · ETH $1,459 (−1.35% 24h, −15.1% 30d).
+Total mkt cap $1.70T (−3.14%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,290.81 | -0.79% | +5.76% | +5.51% |
-| Nasdaq | 24,621.95 | -1.58% | +6.56% | +8.86% |
-| Dow | 49,642.37 | -0.32% | +4.04% | +3.11% |
-| Russell 2000 | 2,671.57 | -0.89% | +3.33% | +3.48% |
-| VIX | 17.67 | +3.94% | -30.43% | -33.62% |
-| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.15 | -0.01% | +0.41% | +2.25% |
-| Gold | 3,604.00 | -0.88% | -3.59% | +2.52% |
-| Oil (WTI) | 84.28 | +2.86% | +10.78% | +0.36% |
-| Bitcoin | 45,027.00 | +0.41% | +0.54% | -26.40% |
+| S&P 500 | 7,294.94 | -0.74% | +5.82% | +5.56% |
+| Nasdaq | 24,631.22 | -1.54% | +6.60% | +8.90% |
+| Dow | 49,689.44 | -0.22% | +4.14% | +3.20% |
+| Russell 2000 | 2,671.27 | -0.90% | +3.32% | +3.47% |
+| VIX | 17.68 | +4.00% | -30.39% | -33.58% |
+| 10Y Yield | 5.00 | -0.10% | +3.43% | +1.89% |
+| Dollar Index | 106.12 | -0.03% | +0.38% | +2.23% |
+| Gold | 3,605.40 | -0.84% | -3.55% | +2.56% |
+| Oil (WTI) | 84.09 | +2.62% | +10.53% | +0.13% |
+| Bitcoin | 44,973.00 | +0.41% | +0.45% | -26.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.54 | -4.88% | +12.85% | +7.18% |
-| AVGO | 385.75 | -3.51% | +10.23% | +26.72% |
-| META | 735.05 | +1.74% | +11.76% | +31.06% |
-| XOM | 158.54 | +1.70% | +8.13% | -0.90% |
-| PLTR | 204.78 | -1.09% | +15.07% | +42.71% |
-| BRK-B | 582.72 | +0.86% | +5.14% | +2.23% |
-| GOOGL | 287.86 | -0.79% | +9.63% | +8.51% |
-| TSLA | 389.34 | -0.56% | +6.32% | +12.58% |
-| AMZN | 271.00 | +0.51% | +8.03% | +9.80% |
-| MSFT | 456.70 | -0.45% | +8.15% | -5.74% |
-| AAPL | 341.23 | -0.23% | +4.13% | -0.39% |
-| JPM | 305.83 | -0.03% | +5.31% | -1.51% |
+| NVDA | 134.64 | -4.81% | +12.94% | +7.26% |
+| AVGO | 385.81 | -3.50% | +10.25% | +26.74% |
+| XOM | 158.48 | +1.65% | +8.08% | -0.94% |
+| META | 733.50 | +1.52% | +11.52% | +30.79% |
+| PLTR | 204.87 | -1.05% | +15.12% | +42.77% |
+| BRK-B | 583.39 | +0.98% | +5.26% | +2.35% |
+| GOOGL | 288.34 | -0.63% | +9.81% | +8.69% |
+| AMZN | 271.18 | +0.58% | +8.10% | +9.87% |
+| TSLA | 390.04 | -0.38% | +6.52% | +12.79% |
+| MSFT | 457.55 | -0.26% | +8.35% | -5.57% |
+| AAPL | 341.35 | -0.19% | +4.17% | -0.35% |
+| JPM | 306.11 | +0.06% | +5.41% | -1.42% |
 
-**Top gainers:** MP +12.34% · DAO +6.96% · IQMX +5.62% · USAR +5.02% · BEKE +5.19% · KBR +5.31% · APPN +4.74% · DHT +4.59%
-**Top losers:** AXTI -15.60% · LEGN -15.16% · COHR -14.61% · CDNS -12.52% · GLXY -11.19% · CIFR -10.59% · CBRS -10.54% · SNPS -10.23%
-**Most active:** NVDA -4.88% · ANT -8.28% · SNDK -7.36% · IREN -10.30% · INTC -5.98% · GRAB +0.19% · USAR +5.02% · SPCX -2.20%
+**Top gainers:** MP +12.73% · DAO +7.23% · IQMX +6.29% · KBR +5.58% · USAR +5.48% · BEKE +5.27% · APPN +4.69% · DHT +4.41%
+**Top losers:** AXTI -16.01% · LEGN -14.44% · COHR -14.71% · GLXY -12.01% · CDNS -11.82% · CIFR -10.95% · CBRS -10.62% · IREN -10.52%
+**Most active:** NVDA -4.81% · ANT -8.85% · SNDK -7.66% · IREN -10.52% · INTC -5.87% · GRAB +0.37% · SPCX -1.78% · USAR +5.48%
 
-## 🟢 Insider Buys (1 new, 18 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [KTTA](https://www.sec.gov/Archives/edgar/data/2068530/000110465926140009/0001104659-26-140009-index.htm) | Coastlands Capital Lp | 10% Owner | $670.50K | 4.3 | +32.1% | 2026-12-21 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 31 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -141,10 +137,14 @@ Total mkt cap $1.69T (−3.62%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [AbbVie resubmits anti-wrinkle therapy trenibotulinumtoxinE BLA](https://seekingalpha.com/news/4685880-abbvie-resubmits-anti-wrinkle-therapy-trenibotulinumtoxine-bla?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MGM Resorts aims for renovated Aria to boost Strip earnings](https://seekingalpha.com/news/4685673-mgm-resorts-aims-for-renovated-aria-to-boost-strip-earnings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html)
+- [What ‘Trump accounts’ can teach children about investing](https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories)
+- [Constellation Energy, Chesapeake utilities among four top-rated utilities dividend stocks](https://seekingalpha.com/news/4685881-constellation-energy-chesapeake-utilities-among-four-top-rated-utilities-dividend-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Waymo ends 2026 in 15 cities and with nearly a million rides per week](https://seekingalpha.com/news/4685877-waymo-ends-2026-in-15-cities-and-with-nearly-a-million-rides-per-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ADW Capital looking to replace Compass Diversified's board - report](https://seekingalpha.com/news/4685876-adw-capital-looking-to-replace-compass-diversifieds-board---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html)
-- [Everus Construction initiated at Overweight by KeyBanc as AI selloff creates opportunity](https://seekingalpha.com/news/4685879-everus-construction-initiated-at-overweight-by-keybanc-as-ai-selloff-creates-opportunity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX](https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html)
+- [It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages](https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
