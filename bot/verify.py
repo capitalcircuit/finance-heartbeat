@@ -150,7 +150,7 @@ def managers(docs, rnd):
 def prices(docs):
     J = json.loads((docs / "scan.json").read_text())
     ours = {r["s"]: r["p"] for r in (dict(zip(J["cols"], r)) for r in J["rows"]) if r.get("p")}
-    rows = json.loads(http("https://api.nasdaq.com/api/screener/stocks?tableonly=false&limit=25&download=true", {"User-Agent": BROWSER_UA, "Accept": "application/json", "Accept-Language": "en-US,en"}, timeout=60))["data"]["rows"]
+    rows = json.loads(http("https://api.nasdaq.com/api/screener/stocks?tableonly=false&limit=25&download=true", {"User-Agent": BROWSER_UA, "Accept": "application/json", "Accept-Language": "en-US,en"}, timeout=15, retries=1))["data"]["rows"]
     theirs = {r["symbol"].strip().replace("/", "-"): float(r["lastsale"].strip("$").replace(",", "") or 0) for r in rows}
     # Nasdaq's list has no date: late in the evening it can still show the day before. It belongs to the session it agrees with on most stocks.
     def compare(o):

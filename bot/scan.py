@@ -26,14 +26,14 @@ from . import fundamentals, quotes
 from .util import http
 
 ET = ZoneInfo("America/New_York")
-NASDAQ = "https://api.nasdaq.com/api/screener/stocks?tableonly=false&limit=25&download=true"
+FUNDS = re.compile(r"\bfunds?\b|\bSPAC\b|\bacquisitions? |acquisition$|opportunity vehicle|^sprott physical|^(blackrock|nuveen|eaton vance|invesco|abrdn|aberdeen|virtus|pimco|john hancock|gabelli|calamos|western asset|allspring|flaherty|franklin|putnam|mfs|dws|blackstone|kkr|tortoise|guggenheim|first trust)\b.*\btrust\b", re.I)
 NOT_COMMON = re.compile(r"\b(warrants?|rights?|units?|preferred|preference|debentures?|notes? due|subordinated|% |blank check|acquisition (corp|co|inc|company)|"
                         r"(municipal|income|bond|credit|opportunit\w+|equity|dividend|high yield|term) (fund|trust)|closed.end|etf|etn)\b", re.I)
 GICS = {"Technology": "Information Technology", "Financial Services": "Financials", "Finance": "Financials", "Consumer Cyclical": "Consumer Discretionary",
         "Consumer Defensive": "Consumer Staples", "Healthcare": "Health Care", "Basic Materials": "Materials", "Telecommunications": "Communication Services"}
 SUFFIX = re.compile(r"\s+(New York Registry|NY Registry|(Un)?spon?s\w+|Sponos\w+|ADRs?\b|Common Stock|Class [A-Z]|Ordinary Shares?|Common Shares?|American Depositary|ADS|Depositary|\(|Subordinate|Series [A-Z]).*$", re.I)
 PER_RUN = 600             # company lookups per run: Yahoo blocks an address that asks for thousands in a row (seen 2026-12-12)
-BASE_V, STATS_V = 1, 1     # bump when base() / one_stats() gain fields
+BASE_V, STATS_V = 1, 2     # bump when base() / one_stats() gain fields
 num = lambda v: float(re.sub(r"[$,%]", "", str(v or "")) or 0)
 
 
@@ -41,19 +41,38 @@ def _finite(v):
     return v is not None and not isinstance(v, str) and math.isfinite(v)
 
 
-def universe(sp):
-    """{symbol: [name, sector, industry, country]}: S&P 500 (always) + listed common stocks with enough trading to matter."""
-    rows = json.loads(http(NASDAQ, {"User-Agent": quotes.UA, "Accept": "application/json", "Accept-Language": "en-US,en"}, timeout=60))["data"]["rows"]
-    out = {}
-    for r in rows:
-        s, n = r["symbol"].strip(), r["name"] or ""
-        if not re.fullmatch(r"[A-Z]{1,5}(/[A-Z])?", s) or NOT_COMMON.search(n) or r.get("industry") == "Blank Checks":
+def universe(sp, old=None):
+    """{symbol: [name, sector, industry, country]}: S&P 500 (always) + listed common stocks with enough trading to matter.
+    From Yahoo's screener (Nasdaq's stock list stopped answering GitHub on 2026-12-17). A stock already on the list stays
+    until Yahoo shows it below the limits: the screener leaves a few out (no market value on file that day)."""
+    import yfinance as yf
+    Q = yf.EquityQuery
+    want = Q("and", [Q("eq", ["region", "us"]), Q("is-in", ["exchange", "NMS", "NYQ", "NGM", "NCM", "ASE"]), Q("gte", ["intradayprice", 0.01])])
+    page = lambda at: yf.screen(want, size=250, offset=at, sortField="ticker", sortAsc=True)
+    first = page(0)
+    rows = {x["symbol"]: x for x in first["quotes"]}
+    with ThreadPoolExecutor(4) as ex:
+        for p in ex.map(page, range(250, min(first["total"], 12000), 250)):
+            rows.update((x["symbol"], x) for x in p["quotes"])
+    if len(rows) < 3000:
+        raise RuntimeError(f"stock list looks wrong: {len(rows)} stocks")
+    old, out = old or {}, {}
+    for s in {*rows, *old}:
+        x = rows.get(s)
+        cap, px = num((x or {}).get("marketCap")), num((x or {}).get("regularMarketPrice"))
+        if not x or not cap or not px:
+            if s in old:
+                out[s] = old[s]
             continue
-        cap, px = num(r["marketCap"]), num(r["lastsale"])
-        dv = px * num(r["volume"])
-        s = s.replace("/", "-")
-        if s in sp or (px >= 1 and ((cap >= 3e8 and dv >= 5e5) or (cap >= 2e7 and dv >= 3e6))):
-            out[s] = [SUFFIX.sub("", n).strip(" ,-")[:90] or s, GICS.get(r["sector"], r["sector"] or ""), r["industry"] or "", r["country"] or ""]
+        dv, n = px * max(num(x.get("averageDailyVolume3Month")), num(x.get("regularMarketVolume"))), x.get("longName") or x.get("shortName") or ""
+        k = .5 if s in old else 1     # stocks near a limit don't come and go every day
+        if s not in sp and not (px >= k and ((cap >= 3e8 * k and dv >= 5e5 * k) or (cap >= 2e7 * k and dv >= 3e6 * k))):
+            continue
+        if s in old:
+            out[s] = old[s]
+        elif s in sp or re.fullmatch(r"[A-Z]{1,5}", s) and n and not NOT_COMMON.search(n) and not FUNDS.search(n) \
+                and not (num(x.get("fiftyTwoWeekLow")) >= 9 and num(x.get("fiftyTwoWeekHigh")) <= 12.5 and not num(x.get("trailingAnnualDividendRate"))):   # a shell still at its $10 trust value
+            out[s] = [SUFFIX.sub("", n).strip(" ,-")[:90] or s, "", "", ""]   # sector, industry and country come with the company stats
     if len(out) < 1500:
         raise RuntimeError(f"universe looks wrong: {len(out)} stocks")
     for s, (n, sec) in sp.items():
@@ -212,7 +231,7 @@ def _ratio(prev, b):
 
 # ---------------------------------------------------------------- company stats (rolling refresh)
 def one_stats(s, op, crumb, profile):
-    mods = "financialData,defaultKeyStatistics,earningsTrend,earningsHistory" + (",assetProfile" if profile else "")
+    mods = "financialData,defaultKeyStatistics,earningsTrend,earningsHistory,summaryDetail,calendarEvents" + (",assetProfile" if profile else "")
     j = json.loads(op.open(f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{urllib.parse.quote(s)}?modules={mods}"
                            f"&crumb={urllib.parse.quote(crumb)}", timeout=15).read())["quoteSummary"]["result"][0]
     raw = lambda m, k: (lambda x: x.get("raw") if isinstance(x, dict) else x)((j.get(m) or {}).get(k))
@@ -221,12 +240,17 @@ def one_stats(s, op, crumb, profile):
          de="debtToEquity", cr="currentRatio", qr="quickRatio", roa="returnOnAssets", roe="returnOnEquity", gm="grossMargins", om="operatingMargins", nm="profitMargins",
          em="ebitdaMargins", rg="revenueGrowth", eg="earningsGrowth", tgt="targetMeanPrice", rec="recommendationMean", na="numberOfAnalystOpinions", cur="financialCurrency").items()}
     r.update({k: K(y) for k, y in dict(fl="floatShares", so="sharesOutstanding", ss="sharesShort", ssp="sharesShortPriorMonth", sr="shortRatio", sf="shortPercentOfFloat",
-              ih="heldPercentInsiders", nh="heldPercentInstitutions", peg="pegRatio", sd="dateShortInterest").items()})
+              ih="heldPercentInsiders", nh="heldPercentInstitutions", peg="pegRatio", sd="dateShortInterest", ld="lastDividendValue", ldd="lastDividendDate").items()})
+    r.update(xd=raw("calendarEvents", "exDividendDate") or raw("summaryDetail", "exDividendDate"), pd=raw("calendarEvents", "dividendDate"), dr=raw("summaryDetail", "dividendRate"))   # for the calendar
     for t in (j.get("earningsTrend") or {}).get("trend") or []:
         e = t.get("epsTrend") or {}
         g = lambda k: (e.get(k) or {}).get("raw") if isinstance(e.get(k), dict) else e.get(k)
         if t.get("period") == "0y" and g("current") is not None and g("30daysAgo") and abs(g("30daysAgo")) >= 0.1:
             r["rv"] = (g("current") - g("30daysAgo")) / abs(g("30daysAgo")) * 100
+    old = min(((x["quarter"]["raw"], x["epsActual"]["raw"]) for x in (j.get("earningsHistory") or {}).get("history") or []
+               if (x.get("quarter") or {}).get("raw") and (x.get("epsActual") or {}).get("raw") is not None), default=None)
+    if old:   # EPS of the oldest quarter on file: last year's figure for the next report (the calendar checks the date)
+        r["yq"], r["ye"] = old
     h = [x for x in (j.get("earningsHistory") or {}).get("history") or [] if (x.get("surprisePercent") or {}).get("raw") is not None]
     if h:
         r["su"] = h[-1]["surprisePercent"]["raw"] * 100
@@ -495,7 +519,7 @@ def run(docs, sp, buys=(), congress=(), budget=(100, 40)):
     S = json.loads(sf.read_text()) if sf.exists() else {}
     if S.get("ud") != now.strftime("%Y-%m-%d") or not S.get("u"):
         try:
-            S["u"], S["ud"] = universe(sp), now.strftime("%Y-%m-%d")
+            S["u"], S["ud"] = universe(sp, S.get("u")), now.strftime("%Y-%m-%d")
         except Exception as e:
             print(f"  scan: universe kept from before ({e})")
             if not S.get("u"):

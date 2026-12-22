@@ -63,7 +63,7 @@ def _ipos():
     iso = lambda s: datetime.strptime(s, "%m/%d/%Y").date().isoformat() if re.fullmatch(r"\d+/\d+/\d{4}", s or "") else None
     num = lambda s: float(re.sub(r"[$,]", "", s)) if re.fullmatch(r"\$?[\d,.]+", s or "") else None
     for m in months:
-        d = json.loads(http(f"https://api.nasdaq.com/api/ipo/calendar?date={m}", HDR, timeout=25, retries=2)).get("data") or {}
+        d = json.loads(http(f"https://api.nasdaq.com/api/ipo/calendar?date={m}", HDR, timeout=8, retries=1)).get("data") or {}
         for k in out:
             b = d.get(k) or {}; b = b.get("upcomingTable") or {} if k == "upcoming" else b
             for r in b.get("rows") or []:
@@ -120,7 +120,8 @@ def run(docs, budget=60, tickers=None):
             done = False; print(f"  {form}:", e)
     if done:
         J["through"]["own"] = today.isoformat()
-    if time.time() - J.get("ipo_at", 0) > 6 * 3600:
+    if time.time() - max(J.get("ipo_at", 0), J.get("ipo_try", 0)) > 6 * 3600:   # Nasdaq hangs on GitHub's servers since 2026-12-17: one short try every 6 h
+        J["ipo_try"] = int(time.time())
         try:
             J["ipo"] = {**_ipos(), "pend": J["ipo"].get("pend") or []}; J["ipo_at"] = int(time.time())
         except Exception as e:

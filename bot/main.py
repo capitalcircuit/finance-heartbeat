@@ -81,7 +81,7 @@ def main():
         if r.get("name") == "Bitcoin" and btc and btc.get("price") and btc.get("d1") is not None:
             r["last"], r["d1"] = float(btc["price"]), float(btc["d1"])
     known = [x["symbol"] for x in scr.get("all", [])] + [r["symbol"] for r in (fd or {}).get("all", [])]
-    cal = step("calendars (earnings, dividends, economy)", lambda: calendar_data.calendars(known), {})
+    cal = step("calendars (earnings, dividends, economy)", lambda: calendar_data.calendars(known, docs=ROOT / "docs", state=state), {})
     curve = step("Treasury yield curve", calendar_data.yield_curve, {})
     step("why movers moved (rules, no AI)", lambda: signals.explain_movers(scr, mkt, cal, [e for e in state.get("buy_log", []) if (e.get("date") or "") >= (now_et - timedelta(days=14)).date().isoformat()], f"{now_et:%Y-%m-%d}"), 0)
     # The brief follows the clock (ET): 6 PM-6 AM before a trading day = overnight sum-up (Asia, Europe, futures, overseas news);
