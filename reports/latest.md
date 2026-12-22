@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:08 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.41% · NQ −1.19% · YM +0.05% · RTY −0.35%. Largest SPX constituent move pre-market: COHR −8.32%.
+U.S. equity futures: ES −0.40% · NQ −1.12% · YM +0.05% · RTY −0.32%. Largest SPX constituent move pre-market: COHR −8.32%.
 
 **Movers**
-Up: CSGP +4.11%; GILD +3.59%; FANG +2.26%; APA +2.23%; OXY +2.20%; REGN +2.14%.
-Down: COHR −8.32%; TER −7.02%; LRCX −6.87%; Q −6.78%; SNDK −6.60%; KLAC −6.27%.
+Up: PAYX +4.22%; CSGP +4.11%; GILD +2.92%; ORLY +2.41%; FANG +2.26%; OXY +2.25%.
+Down: COHR −8.32%; SNDK −7.05%; LRCX −6.86%; Q −6.78%; TER −6.73%; AMAT −6.44%.
 
 **Macro**
-Oil (WTI) 84.49 (+3.45%); Gold 3,602.70 (−0.91%); 10-year Treasury yield 5.03%; Dollar index 106.13 (−0.02%).
+Oil (WTI) 84.42 (+3.37%); Gold 3,609.70 (−0.72%); 10-year Treasury yield 5.02%; Dollar index 106.11 (−0.04%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.13%; Germany DAX +1.80%; UK FTSE 100 +0.89%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +1.02%; Shanghai Composite −0.46%; Euro Stoxx 50 +0.11%; Germany DAX +1.79%; UK FTSE 100 +0.87%.
 
 **Crypto**
-BTC $45,332 (+0.50% 24h, −25.8% 30d) · ETH $1,473 (−0.83% 24h, −14.1% 30d).
-Total mkt cap $1.71T (−1.39%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,329 (+0.41% 24h, −25.8% 30d) · ETH $1,473 (−1.01% 24h, −14.1% 30d).
+Total mkt cap $1.71T (−1.31%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.71T (−1.39%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.83 | +4.88% | -29.80% | -33.02% |
-| 10Y Yield | 5.03 | +0.32% | +3.86% | +2.32% |
-| Dollar Index | 106.12 | -0.04% | +0.38% | +2.22% |
-| Gold | 3,601.10 | -0.96% | -3.66% | +2.44% |
-| Oil (WTI) | 84.94 | +3.66% | +11.65% | +1.14% |
-| Bitcoin | 45,332.00 | +0.50% | +1.21% | -25.91% |
+| VIX | 17.66 | +3.88% | -30.47% | -33.66% |
+| 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
+| Dollar Index | 106.13 | -0.03% | +0.39% | +2.24% |
+| Gold | 3,605.90 | -0.83% | -3.54% | +2.57% |
+| Oil (WTI) | 84.38 | +2.98% | +10.91% | +0.48% |
+| Bitcoin | 45,329.00 | +0.41% | +1.17% | -25.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,11 +52,12 @@ Total mkt cap $1.71T (−1.39%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (2 new, 16 filings checked)
+## 🟢 Insider Buys (3 new, 24 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [BORR](https://www.sec.gov/Archives/edgar/data/1715497/000162828026080780/0001628280-26-080780-index.htm) | Troim Tor Olav | Director | $2.50M | 5.9 | +1.0% | 2026-12-21 |
-| [UBCP](https://www.sec.gov/Archives/edgar/data/1355961/000119901226000017/0001199012-26-000017-index.htm) | Glessner Gary W | Director | $58.31K | 1.8 | +3.7% | 2026-12-21 |
+| [UBCP](https://www.sec.gov/Archives/edgar/data/1355961/000119901226000017/0001199012-26-000017-index.htm) | Glessner Gary W | Director | $58.31K | 4.3 | +3.7% | 2026-12-21 |
+| [UBCP](https://www.sec.gov/Archives/edgar/data/2133795/000119901226000021/0001199012-26-000021-index.htm) | Clark Jonathan Chase | Director | $32.02K | 4.0 | +4.1% | 2026-12-21 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -110,6 +111,7 @@ Total mkt cap $1.71T (−1.39%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 - **TCBX** (Third Coast Bancshares, Inc.): 2 insiders, $99.97K
 - **DLHC** (DLH Holdings Corp.): 2 insiders, $98.55K
 - **MPB** (MID PENN BANCORP INC): 2 insiders, $97.98K
+- **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
 - **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
 - **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
 - **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
@@ -132,15 +134,14 @@ Total mkt cap $1.71T (−1.39%) · BTC dominance 53.3% · Fear & Greed 12 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [SIFCO stock surges on $230M acquisition offer from Arcline](https://seekingalpha.com/news/4685688-sifco-stock-surges-on-230m-acquisition-offer-from-arcline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Portfolio Intermediate Term Treasury ETF declares $0.0995 dividend](https://seekingalpha.com/news/4685698-spdr-portfolio-intermediate-term-treasury-etf-declares-0_0995-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Versant Media shares rise as Access affiliate agrees to buy BRCC stake](https://seekingalpha.com/news/4685680-versant-media-shares-rise-as-access-affiliate-agrees-to-buy-brcc-stake?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tuttle Capital Thematic ETF declares $0.0149 dividend](https://seekingalpha.com/news/4685697-tuttle-capital-thematic-etf-declares-0_0149-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Bloomberg Emerging Markets USD Bond ETF declares $0.1229 dividend](https://seekingalpha.com/news/4685708-spdr-bloomberg-emerging-markets-usd-bond-etf-declares-0_1229-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street® SPDR® Portfolio Intermediate Term Corporate Bond Index ETF declares $0.1355 dividend](https://seekingalpha.com/news/4685707-state-street-spdr-portfolio-intermediate-term-corporate-bond-index-etf-declares-0_1355?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street® SPDR® Portfolio Aggregate Bond Index ETF declares $0.1089 dividend](https://seekingalpha.com/news/4685706-state-street-spdr-portfolio-aggregate-bond-index-etf-declares-0_1089-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Citi expects REITs to deliver 10%-15% returns in 2027, names top picks](https://seekingalpha.com/news/4685702-citi-expects-reits-to-deliver-10-15-returns-in-2027-names-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Bloomberg Short Term High Yield Bond ETF declares $0.1679 dividend](https://seekingalpha.com/news/4685705-spdr-bloomberg-short-term-high-yield-bond-etf-declares-0_1679-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Nuveen Bloomberg Short-Term Municipal Bond ETF declares $0.11 dividend](https://seekingalpha.com/news/4685704-spdr-nuveen-bloomberg-short-term-municipal-bond-etf-declares-0_11-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Eos Energy to sell Section 45X tax credits for up to $148.5M](https://seekingalpha.com/news/4685687-eos-energy-to-sell-section-45x-tax-credits-for-up-to-1485m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year](https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories)
-- [State Street Blackstone High Income ETF declares $0.1731 dividend](https://seekingalpha.com/news/4685694-state-street-blackstone-high-income-etf-declares-0_1731-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street Loomis Sayles Opportunistic Bond ETF declares $0.1673 dividend](https://seekingalpha.com/news/4685693-state-street-loomis-sayles-opportunistic-bond-etf-declares-0_1673-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street DoubleLine Short Duration Total Return Tactical ETF declares $0.21 dividend](https://seekingalpha.com/news/4685692-state-street-doubleline-short-duration-total-return-tactical-etf-declares-0_21-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia's credit rating could be next casualty of Jensen Huang scandal](https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
