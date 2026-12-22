@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,13 +9,13 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,615.00 (−0.57%) · WTI 84.53 (+3.16%).
+UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,613.20 (−0.62%) · WTI 84.52 (+3.15%).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
 
 **Single names**
-Leaders: EXE +4.96% (oil +3.16%); EQT +4.42% (oil +3.16%); GILD +3.76% (regulatory news); GDDY +3.64%.
+Leaders: EXE +4.96% (oil +3.15%); EQT +4.42% (oil +3.15%); GILD +3.76% (regulatory news); GDDY +3.64%.
 Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
 **Disclosed flows**
@@ -24,11 +24,11 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $47,786 (+6.71% 24h, −22.7% 30d) · ETH $1,539 (+4.56% 24h, −11.3% 30d).
-Total mkt cap $1.78T (+1.88%) · BTC dominance 54.0% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $47,651 (+6.41% 24h, −22.7% 30d) · ETH $1,538 (+4.54% 24h, −11.3% 30d).
+Total mkt cap $1.77T (+1.77%) · BTC dominance 53.9% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,10 +39,10 @@ Total mkt cap $1.78T (+1.88%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.04% | +0.38% | +2.23% |
-| Gold | 3,615.00 | -0.57% | -3.29% | +2.83% |
-| Oil (WTI) | 84.53 | +3.16% | +11.11% | +0.65% |
-| Bitcoin | 47,786.00 | +6.71% | +6.41% | -22.11% |
+| Dollar Index | 106.13 | -0.03% | +0.39% | +2.24% |
+| Gold | 3,613.20 | -0.62% | -3.34% | +2.78% |
+| Oil (WTI) | 84.52 | +3.15% | +11.09% | +0.64% |
+| Bitcoin | 47,651.00 | +6.41% | +6.53% | -22.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,10 +64,10 @@ Total mkt cap $1.78T (+1.88%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (1 new, 31 filings checked)
+## 🟢 Insider Buys (1 new, 44 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [MTDR](https://www.sec.gov/Archives/edgar/data/1688490/000168849026000009/0001688490-26-000009-index.htm) | Baty Robert Gaines | Director | $30.00K | 5.2 | +0.9% | 2026-12-18 |
+| [GBDC](https://www.sec.gov/Archives/edgar/data/1522002/000147676526000098/0001476765-26-000098-index.htm) | Rival Anita J. | Director | $171.00K | 3.2 | +13.0% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -145,9 +145,7 @@ Total mkt cap $1.78T (+1.88%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Stocks to watch after hours: AMAT, STRL, ANT](https://seekingalpha.com/news/4685961-stocks-to-watch-after-hours-amat-strl-ant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Masco buys Liquid Nails, Homax, Mulco for $725M, sells BrassCraft](https://seekingalpha.com/news/4685951-masco-buys-liquid-nails-homax-mulco-for-725m-sells-brasscraft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [From sports combos to election contracts, here’s where Kalshi’s big block trades happen](https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html)
+- [Millrose Properties raises dividend by 1.3% to $0.80](https://seekingalpha.com/news/4685964-millrose-properties-raises-dividend-by-13-to-080?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
