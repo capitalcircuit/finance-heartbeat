@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:42 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:53 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.54% at 7,309.36 intraday; 302 of 503 constituents higher. Energy leads (+2.02%), Information Technology lags (−2.68%).
+SPX −0.54% at 7,309.31 intraday; 313 of 503 constituents higher. Energy leads (+1.95%), Information Technology lags (−2.71%).
 
 **Equities**
-Nasdaq Comp. −1.18% · INDU −0.02% · RTY −0.39%. Internals: A/D 302/201 · 54% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.54%.
+Nasdaq Comp. −1.21% · INDU −0.04% · RTY −0.44%. Internals: A/D 313/190 · 54% above 200-day MA · 14 within 1% of 52-week high · avg. constituent −0.17% vs. index −0.54%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.09 (−0.06%) · Gold 3,626.90 (−0.25%) · WTI 84.43 (+3.04%).
+UST 10Y 5.02% (+1 bp) · DXY 106.07 (−0.09%) · Gold 3,622.10 (−0.38%) · WTI 84.65 (+3.31%).
 
 **Volatility**
-VIX 17.32 (+0.32 pts); SPX 20-day realized 21.0%, implied discount of 3.7 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 66.
+VIX 17.55 (+0.55 pts); SPX 20-day realized 21.0%, implied discount of 3.4 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 66.
 
 **Single names**
-Leaders: EQT +4.37% (oil +3.04%); EXE +4.33% (oil +3.04%); GDDY +3.23%; COP +2.92% (oil +3.04%).
-Laggards: COHR −13.45% (an analyst rating change); LITE −9.50% (with other information technology stocks); CDNS −9.42% (with other information technology stocks); MRVL −9.14% (with other information technology stocks).
+Leaders: EQT +4.33% (oil +3.31%); EXE +4.20% (oil +3.31%); GILD +3.38% (regulatory news); COP +3.26% (oil +3.31%).
+Laggards: COHR −13.37% (an analyst rating change); CDNS −10.19% (with other information technology stocks); LITE −9.57% (with other information technology stocks); MRVL −8.93% (an analyst rating change).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,49 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,571 (+1.07% 24h, −25.1% 30d) · ETH $1,475 (−0.06% 24h, −13.4% 30d).
-Total mkt cap $1.71T (−2.69%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,558 (+0.81% 24h, −25.1% 30d) · ETH $1,477 (−0.17% 24h, −13.4% 30d).
+Total mkt cap $1.71T (−2.59%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,309.36 | -0.54% | +6.03% | +5.77% |
-| Nasdaq | 24,722.80 | -1.18% | +7.00% | +9.31% |
-| Dow | 49,791.97 | -0.02% | +4.36% | +3.42% |
-| Russell 2000 | 2,685.20 | -0.39% | +3.85% | +4.01% |
-| VIX | 17.32 | +1.88% | -31.81% | -34.94% |
-| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.09 | -0.06% | +0.35% | +2.20% |
-| Gold | 3,626.90 | -0.25% | -2.97% | +3.17% |
-| Oil (WTI) | 84.43 | +3.04% | +10.98% | +0.54% |
-| Bitcoin | 45,571.00 | +1.07% | +1.71% | -25.54% |
+| S&P 500 | 7,309.31 | -0.54% | +6.03% | +5.77% |
+| Nasdaq | 24,715.03 | -1.21% | +6.96% | +9.27% |
+| Dow | 49,780.48 | -0.04% | +4.33% | +3.39% |
+| Russell 2000 | 2,683.71 | -0.44% | +3.80% | +3.95% |
+| VIX | 17.55 | +3.24% | -30.91% | -34.07% |
+| 10Y Yield | 5.02 | +0.12% | +3.66% | +2.12% |
+| Dollar Index | 106.07 | -0.09% | +0.33% | +2.18% |
+| Gold | 3,622.10 | -0.38% | -3.10% | +3.04% |
+| Oil (WTI) | 84.65 | +3.31% | +11.26% | +0.80% |
+| Bitcoin | 45,558.00 | +0.81% | +1.63% | -25.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 382.80 | -4.25% | +9.39% | +25.75% |
-| NVDA | 135.85 | -3.95% | +13.95% | +8.23% |
-| XOM | 159.24 | +2.14% | +8.60% | -0.47% |
-| META | 733.04 | +1.46% | +11.45% | +30.70% |
-| PLTR | 205.09 | -0.94% | +15.24% | +42.93% |
-| AMZN | 271.68 | +0.76% | +8.30% | +10.07% |
-| BRK-B | 581.72 | +0.69% | +4.96% | +2.06% |
-| AAPL | 343.23 | +0.36% | +4.75% | +0.20% |
-| TSLA | 390.15 | -0.36% | +6.55% | +12.82% |
-| JPM | 306.81 | +0.29% | +5.65% | -1.20% |
-| GOOGL | 289.37 | -0.27% | +10.21% | +9.08% |
-| MSFT | 459.98 | +0.27% | +8.93% | -5.06% |
+| NVDA | 135.77 | -4.01% | +13.88% | +8.16% |
+| AVGO | 383.86 | -3.98% | +9.69% | +26.10% |
+| XOM | 159.22 | +2.13% | +8.59% | -0.48% |
+| META | 732.34 | +1.36% | +11.34% | +30.58% |
+| BRK-B | 582.30 | +0.79% | +5.06% | +2.16% |
+| AMZN | 271.52 | +0.70% | +8.23% | +10.01% |
+| TSLA | 389.56 | -0.50% | +6.39% | +12.65% |
+| JPM | 307.12 | +0.39% | +5.75% | -1.10% |
+| GOOGL | 289.27 | -0.31% | +10.17% | +9.04% |
+| AAPL | 342.62 | +0.18% | +4.56% | +0.02% |
+| MSFT | 459.47 | +0.15% | +8.81% | -5.17% |
 
-**Top gainers:** MP +12.43% · USAR +8.73% · KBR +5.36% · IQMX +5.84% · GPOR +4.87% · BEKE +4.69% · RRC +4.54% · CRK +4.46%
-**Top losers:** LEGN -15.26% · AXTI -14.32% · COHR -13.51% · MXL -11.10% · CDNS -9.49% · LITE -9.48% · CBRS -9.49% · AAOI -9.26%
-**Most active:** NVDA -3.95% · ANT -5.55% · SNDK -6.61% · INTC -5.85% · USAR +8.85% · IREN -8.19% · SPCX -1.64% · STLA -0.16%
+**Top gainers:** MP +12.71% · USAR +7.92% · KBR +5.16% · DAO +5.16% · BEKE +4.58% · GPOR +4.53% · AMRZ +4.36% · RRC +4.37%
+**Top losers:** AXTI -14.37% · LEGN -13.53% · COHR -13.47% · MXL -10.56% · AAOI -9.65% · CBRS -9.68% · CDNS -9.58% · LITE -9.32%
+**Most active:** NVDA -4.03% · ANT -6.16% · SNDK -6.49% · INTC -5.75% · USAR +7.98% · IREN -9.00% · SPCX -2.16% · STLA -0.61%
 
-## 🟢 Insider Buys (1 new, 18 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [ESOA](https://www.sec.gov/Archives/edgar/data/1926445/000110465926139953/0001104659-26-139953-index.htm) | Farrell Patrick J | Director | $28.39K | 4.0 | +27.9% | 2026-12-18 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 36 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -140,57 +135,15 @@ Total mkt cap $1.71T (−2.69%) · BTC dominance 53.4% · Fear & Greed 12 (extre
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
-## 🏛️ New Congress Trades
-| Member | Ticker | Type | Amount | Traded | Owner |
-|---|---|---|---|---|---|
-| Jared Moskowitz (FL23) | [AMZN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $100,001 - $250,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [AVGO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $15,001 - $50,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [GOOG](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [AMZN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [AXP](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [AMAT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [BRK.B](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [HCA](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [HONA](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [LUMN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [MNST](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [CRM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [UNH](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-06 | Self |
-| Jared Moskowitz (FL23) | [AMAT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-20 | Self |
-| Jared Moskowitz (FL23) | [CASY](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-20 | Self |
-| Jared Moskowitz (FL23) | [KO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-20 | Child |
-| Jared Moskowitz (FL23) | [HONA](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-20 | Self |
-| Jared Moskowitz (FL23) | [HONA](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | SELL | $1,001 - $15,000 | 2026-11-20 | Self |
-| Jared Moskowitz (FL23) | [SEIC](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-20 | Self |
-| Jared Moskowitz (FL23) | [TRV](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-20 | Self |
-| Jared Moskowitz (FL23) | [TRV](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-20 | Self |
-| Jared Moskowitz (FL23) | [ANT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-25 | Self |
-| Jared Moskowitz (FL23) | [CASY](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-25 | Self |
-| Jared Moskowitz (FL23) | [CTAS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-25 | Self |
-| Jared Moskowitz (FL23) | [SEIC](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-25 | Self |
-| Jared Moskowitz (FL23) | [SPCX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-25 | Self |
-| Jared Moskowitz (FL23) | [SPCX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-25 | Self |
-| Jared Moskowitz (FL23) | [TRV](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-25 | Self |
-| Jared Moskowitz (FL23) | [ANT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Self |
-| Jared Moskowitz (FL23) | [ANT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Self |
-| Jared Moskowitz (FL23) | [CASY](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Self |
-| Jared Moskowitz (FL23) | [KO](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Child |
-| Jared Moskowitz (FL23) | [PANW](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Child |
-| Jared Moskowitz (FL23) | [PANW](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Child |
-| Jared Moskowitz (FL23) | [SEIC](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Self |
-| Jared Moskowitz (FL23) | [SPCX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Self |
-| Jared Moskowitz (FL23) | [TRV](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf) | BUY | $1,001 - $15,000 | 2026-11-27 | Self |
-
 ## 📰 Headlines
-- [Everspin Technologies drops 13% as recent gains reverse](https://seekingalpha.com/news/4685808-everspin-technologies-drops-13-percent-as-recent-gains-reverse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Credo Technology Group retreats 7% alongside chip-sector weakness](https://seekingalpha.com/news/4685781-credo-technology-group-retreats-7-alongside-chip-sector-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MP Materials rises 13% as recent gains extend](https://seekingalpha.com/news/4685762-mp-materials-rises-13-as-recent-gains-extend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MKS Inc. retreats 7% amid tech and semiconductor selling pressure](https://seekingalpha.com/news/4685751-mks-inc-retreats-7-percent-amid-tech-and-semiconductor-selling-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street IG Public & Private ABS ETF declares $0.106 monthly dividend](https://seekingalpha.com/news/4685805-state-street-ig-public-private-abs-etf-declares-0106-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [State Street My2031 High-Yield Corporate Bond ETF declares $0.1613 dividend](https://seekingalpha.com/news/4685804-state-street-my2031-high-yield-corporate-bond-etf-declares-0_1613-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RedCloud regains Nasdaq minimum bid price compliance](https://seekingalpha.com/news/4685806-redcloud-regains-nasdaq-minimum-bid-price-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aehr Test Systems drops 10% as semiconductor stocks face pressure](https://seekingalpha.com/news/4685780-aehr-test-systems-drops-10-percent-as-semiconductor-stocks-face-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Allegro MicroSystems retreats 7% amid tech and semiconductor pullback](https://seekingalpha.com/news/4685767-allegro-microsystems-retreats-7-percent-amid-tech-and-semiconductor-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AXT plunges 16% amid broad technology and semiconductor selling pressure](https://seekingalpha.com/news/4685763-axt-plunges-16-percent-amid-broad-technology-and-semiconductor-selling-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Bloomberg Barclays 1-3 Month T-Bill ETF declares quarterly distribution of $0.3188](https://seekingalpha.com/news/4685817-spdr-bloomberg-barclays-1-3-month-t-bill-etf-declares-quarterly-distribution-of-03188?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vicor retreats 6% amid a weak session for technology shares](https://seekingalpha.com/news/4685769-vicor-retreats-6-percent-amid-a-weak-session-for-technology-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Alpha and Omega Semiconductor sinks almost 11% amid chip-stock weakness](https://seekingalpha.com/news/4685768-alpha-and-omega-semiconductor-sinks-almost-11-amid-chip-stock-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fabrinet declines 8% amid broad weakness in technology stocks](https://seekingalpha.com/news/4685756-fabrinet-declines-8-percent-amid-broad-weakness-in-technology-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?](https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories)
-- [Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik](https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
