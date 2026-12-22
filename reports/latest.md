@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:39 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:49 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.01% · NQ −0.06% · YM +0.07%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−0.92%) to Australia ASX 200 (+0.27%).
+U.S. equity futures: ES −0.03% · NQ −0.12% · YM +0.04%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−1.12%) to Australia ASX 200 (+0.23%).
 
 **Asia**
-Japan Nikkei 225 −0.21%; South Korea KOSPI −0.92%; Australia ASX 200 +0.27%.
+Japan Nikkei 225 −0.30%; South Korea KOSPI −1.12%; Australia ASX 200 +0.23%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (+0.07%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.07%); Oil (WTI) 81.75 (+0.10%); Gold 3,635.80 (+0.00%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.69 (+0.02%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.04%); Oil (WTI) 81.80 (+0.16%); Gold 3,633.70 (−0.06%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan chip-gear stocks fall on worries over U.S. export curbs
@@ -21,8 +21,8 @@ Global: Nike ends lifetime deal with Kevin Durant
 Europe: 'They could end up being your boss': The risks and rewards of workplace romances
 
 **Crypto**
-BTC $44,957 (−2.65% 24h, −25.1% 30d) · ETH $1,486 (−2.86% 24h, −11.5% 30d).
-Total mkt cap $1.71T (−3.81%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,005 (−2.37% 24h, −25.1% 30d) · ETH $1,486 (−2.77% 24h, −11.5% 30d).
+Total mkt cap $1.71T (−3.83%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,9 +34,9 @@ Total mkt cap $1.71T (−3.81%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
 | Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
-| Gold | 3,639.90 | -1.03% | -1.35% | -1.24% |
+| Gold | 3,634.40 | -1.18% | -1.50% | -1.39% |
 | Oil (WTI) | 81.79 | +0.66% | +5.51% | -1.71% |
-| Bitcoin | 44,957.00 | -2.65% | +2.20% | -25.19% |
+| Bitcoin | 45,005.00 | -2.37% | +2.35% | -25.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,11 +57,10 @@ Total mkt cap $1.71T (−3.81%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (2 new, 9 filings checked)
+## 🟢 Insider Buys (1 new, 6 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [API](https://www.sec.gov/Archives/edgar/data/1843236/000119312526505928/0001193125-26-505928-index.htm) | Zhao Bin ⓟ | Chief Executive Officer, Director | $148.60K | 2.2 | +1.4% | 2026-12-21 |
-| [LEO](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000562/0001510281-26-000562-index.htm) | Saba Capital Management, L.P. | 10% Owner | $805.24K | 1.4 | +1.9% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -135,10 +134,6 @@ Total mkt cap $1.71T (−3.81%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [RFI targets DAC sales near $20M in fiscal 2027 as integrated systems leads growth](https://seekingalpha.com/news/4685543-rfi-targets-dac-sales-near-20m-in-fiscal-2027-as-integrated-systems-leads-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Global oil market may not be as oversupplied as thought, Goldman Sachs says](https://seekingalpha.com/news/4685542-global-oil-market-may-not-be-as-oversupplied-as-thought-goldman-sachs-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
