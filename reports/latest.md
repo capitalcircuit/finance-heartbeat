@@ -1,42 +1,36 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:45 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.30% · NQ −1.06% · YM +0.11%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.33% · NQ −1.11% · YM +0.13% · RTY −0.23%. Largest SPX constituent move pre-market: COHR −6.50%.
 
-**Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.54%.
-
-**Europe**
-Euro Stoxx 50 +0.46%; Germany DAX +0.85%; UK FTSE 100 +0.36%; France CAC 40 +0.83%.
+**Movers**
+Up: LLY +1.93%; JNJ +1.63%; WMT +1.62%; XOM +1.62%; CMCSA +1.60%; MDT +1.53%.
+Down: COHR −6.50%; MRVL −6.06%; LITE −5.95%; BE −5.31%; TER −5.30%; HWM −5.26%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.54 (−0.07%); Dollar-yuan (USD/CNY) 6.694 (−0.03%); Euro (EUR/USD) 1.07 (−0.05%); Oil (WTI) 82.64 (+1.19%); Gold 3,605.90 (−0.83%); 10-year Treasury yield 5.01%.
+Oil (WTI) 82.61 (+1.15%); Gold 3,603.60 (−0.89%); 10-year Treasury yield 5.01%; Dollar index 106.14 (−0.01%).
 
-**Headlines**
-Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
-China: Hong Kong’s infrastructure bond issuance rises 18% amid Northern Metropolis boom
-Global: Chip stocks fall after House passes bill tightening AI export controls
-Europe: UK government borrows less than expected in November
+**Overseas**
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; Shanghai Composite −0.59%; Euro Stoxx 50 +0.43%; Germany DAX +0.82%; UK FTSE 100 +0.39%.
 
 **Crypto**
-BTC $45,554 (+0.81% 24h, −24.1% 30d) · ETH $1,476 (−1.08% 24h, −13.0% 30d).
-Total mkt cap $1.69T (−3.05%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,581 (+0.94% 24h, −24.1% 30d) · ETH $1,477 (−1.04% 24h, −13.0% 30d).
+Total mkt cap $1.69T (−2.98%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
-| Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.72 | +4.24% | -30.24% | -33.43% |
+| VIX | 17.63 | +3.71% | -30.59% | -33.77% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.11 | -0.04% | +0.37% | +2.22% |
-| Gold | 3,605.20 | -0.84% | -3.56% | +2.55% |
-| Oil (WTI) | 82.62 | +0.83% | +8.60% | -1.62% |
-| Bitcoin | 45,554.00 | +0.81% | +1.70% | -25.56% |
+| Dollar Index | 106.11 | -0.05% | +0.37% | +2.22% |
+| Gold | 3,605.30 | -0.84% | -3.55% | +2.56% |
+| Oil (WTI) | 82.63 | +0.84% | +8.61% | -1.61% |
+| Bitcoin | 45,581.00 | +0.94% | +1.76% | -25.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,9 +127,10 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Santa's sweet spot: S&P 500 averages 1.5% into year-end](https://seekingalpha.com/news/4685612-santas-sweet-spot-sp-500-averages-15-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AM Markets Need to Know: Chip curbs, SpaceX milestone, and more](https://seekingalpha.com/news/4685611-am-markets-need-to-know-chip-curbs-spacex-milestone-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Chip, AI stocks slide as Congress advances bill to tighten China export curb](https://seekingalpha.com/news/4685606-chip-ai-stocks-slide-as-congress-advances-bill-to-tighten-china-export-curb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Huachen AI Parking secures additional $23.25M procurement agreement with Indonesian buyer; shares down](https://seekingalpha.com/news/4685609-huachen-ai-parking-secures-additional-2325m-procurement-agreement-with-indonesian-buyer-shares-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Congress clears bill to ban prediction market bets on terrorism, death or war](https://seekingalpha.com/news/4685578-congress-clears-bill-to-ban-prediction-market-bets-on-terrorism-death-or-war?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings](https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html)
 - [Top Wall Street analysts favor these 3 dividend stocks for strong returns](https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html)
 
 ---
