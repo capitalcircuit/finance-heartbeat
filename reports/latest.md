@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 4:50 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:00 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.31% · NQ −1.03% · YM +0.14%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.29% · NQ −1.04% · YM +0.15%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.66%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex +0.00%.
 
 **Europe**
-Euro Stoxx 50 +0.62%; Germany DAX +1.02%; UK FTSE 100 +0.43%; France CAC 40 +1.02%.
+Euro Stoxx 50 +0.46%; Germany DAX +0.84%; UK FTSE 100 +0.38%; France CAC 40 +0.89%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.54 (−0.07%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.071 (+0.04%); Oil (WTI) 82.42 (+0.92%); Gold 3,609.20 (−0.73%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.50 (−0.09%); Dollar-yuan (USD/CNY) 6.693 (−0.04%); Euro (EUR/USD) 1.072 (+0.11%); Oil (WTI) 82.46 (+0.97%); Gold 3,604.60 (−0.86%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
-China: SCMP Plus’ year in review 2026
+China: New World’s HK$24.9 billion debt rescue wins key backing – but shareholders face a dilemma
 Global: Chip stocks fall after House passes bill tightening AI export controls
 Europe: HMRC denies 'covering up' hack stealing 8.5 million people's data
 
 **Crypto**
-BTC $45,380 (+0.04% 24h, −23.0% 30d) · ETH $1,465 (−2.14% 24h, −11.4% 30d).
-Total mkt cap $1.68T (−3.26%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,337 (+0.11% 24h, −23.0% 30d) · ETH $1,465 (−2.01% 24h, −11.4% 30d).
+Total mkt cap $1.68T (−3.28%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,11 +31,12 @@ Total mkt cap $1.68T (−3.26%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
+| VIX | 17.62 | +3.65% | -30.63% | -33.81% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.11 | -0.05% | +0.36% | +2.21% |
-| Gold | 3,603.90 | -0.88% | -3.59% | +2.52% |
+| Dollar Index | 106.06 | -0.09% | +0.33% | +2.17% |
+| Gold | 3,604.10 | -0.87% | -3.58% | +2.52% |
 | Oil (WTI) | 82.43 | +0.60% | +8.35% | -1.85% |
-| Bitcoin | 45,380.00 | +0.04% | +1.25% | -25.88% |
+| Bitcoin | 45,337.00 | +0.11% | +1.24% | -25.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,6 +133,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase](https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories)
 - [Wingstop’s stock slides 12% after profit falls short of estimates](https://www.marketwatch.com/story/wingstops-stock-slides-12-after-profit-falls-short-of-estimates-1146f0ec?mod=mw_rss_marketpulse)
 
 ---
