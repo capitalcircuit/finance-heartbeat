@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:53 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:03 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.36% · NQ −1.18% · YM +0.09% · RTY −0.29%. Largest SPX constituent move pre-market: COHR −7.70%.
+U.S. equity futures: ES −0.34% · NQ −1.20% · YM +0.14% · RTY −0.26%. Largest SPX constituent move pre-market: COHR −7.71%.
 
 **Movers**
-Up: LLY +1.78%; OXY +1.69%; XOM +1.64%; WMT +1.60%; JNJ +1.60%; CVX +1.57%.
-Down: COHR −7.70%; LITE −6.71%; MRVL −6.69%; BE −6.03%; LRCX −5.93%; CIEN −5.64%.
+Up: GILD +3.10%; SLB +1.73%; LLY +1.70%; JNJ +1.66%; OXY +1.65%; HSY +1.64%.
+Down: COHR −7.71%; LITE −6.54%; MRVL −6.29%; LRCX −6.23%; TER −5.65%; VRT −5.62%.
 
 **Macro**
-Oil (WTI) 82.83 (+1.42%); Gold 3,602.20 (−0.93%); 10-year Treasury yield 5.01%; Dollar index 106.15 (+0.00%).
+Oil (WTI) 82.74 (+1.31%); Gold 3,607.40 (−0.78%); 10-year Treasury yield 5.01%; Dollar index 106.13 (−0.15%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; Shanghai Composite −0.59%; Euro Stoxx 50 +0.20%; Germany DAX +0.62%; UK FTSE 100 +0.21%.
+Japan Nikkei 225 −0.69%; Euro Stoxx 50 +0.19%; Germany DAX +1.89%; UK FTSE 100 +0.87%.
 
 **Crypto**
-BTC $45,411 (+0.61% 24h, −25.4% 30d) · ETH $1,473 (−1.54% 24h, −13.9% 30d).
-Total mkt cap $1.68T (−2.86%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,283 (+0.41% 24h, −25.6% 30d) · ETH $1,469 (−1.73% 24h, −14.1% 30d).
+Total mkt cap $1.68T (−3.01%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.68T (−2.86%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.77 | +4.53% | -30.04% | -33.25% |
+| VIX | 17.74 | +4.35% | -30.16% | -33.36% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.17 | +0.01% | +0.43% | +2.28% |
-| Gold | 3,601.50 | -0.95% | -3.65% | +2.45% |
-| Oil (WTI) | 82.77 | +1.01% | +8.79% | -1.44% |
-| Bitcoin | 45,411.00 | +0.61% | +1.30% | -25.84% |
+| Dollar Index | 106.16 | +0.00% | +0.42% | +2.26% |
+| Gold | 3,603.80 | -0.88% | -3.59% | +2.51% |
+| Oil (WTI) | 82.72 | +0.95% | +8.73% | -1.50% |
+| Bitcoin | 45,283.00 | +0.41% | +1.01% | -26.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,12 +53,8 @@ Total mkt cap $1.68T (−2.86%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (1 new, 2 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000067/0002119764-26-000067-index.htm) | Elsztain Alejandro Gustavo | Director | $26.15K | 1.9 | +1.1% | 2026-12-21 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 2 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $1.28M
@@ -132,13 +128,14 @@ Total mkt cap $1.68T (−2.86%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Sysco's deal for Jetro Restaurant Depot is seen boosting profitability](https://seekingalpha.com/news/4685625-syscos-deal-for-jetro-restaurant-depot-is-seen-boosting-profitability?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [There is intrigue around Tilman Fertitta's stake in Wynn Resorts](https://seekingalpha.com/news/4685623-there-is-intrigue-around-tilman-fertittas-stake-in-wynn-resorts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [HHS pitches childcare subsidies for married stay-at-home parents](https://seekingalpha.com/news/4685576-hhs-pitches-childcare-subsidies-for-married-stay-at-home-parents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [China warns of retaliation as Congress chips away at semiconductor access](https://seekingalpha.com/news/4685601-china-responds-after-congress-chips-away-at-semiconductor-access?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Mastercard, Visa lead financial stocks with highest dividend growth grades](https://seekingalpha.com/news/4685621-mastercard-visa-lead-financial-stocks-with-highest-dividend-growth-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oatly agrees to sell Greater China business to local management-led consortium, shares rise](https://seekingalpha.com/news/4685620-oatly-agrees-to-sell-greater-china-business-to-local-management-led-consortium?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Microsoft to lay off 650 people from videogame business: WSJ](https://www.marketwatch.com/story/microsoft-to-lay-off-650-people-from-videogame-business-wsj-72135ba9?mod=mw_rss_marketpulse)
+- [Hyperscale Data reaffirms 2027 guidance, expects $21M in cost cuts](https://seekingalpha.com/news/4685631-hyperscale-data-reaffirms-2027-guidance-expects-21m-in-cost-cuts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Einride secures $20M+ non-dilutive financing; shares rally](https://seekingalpha.com/news/4685629-einride-secures-20m-non-dilutive-financing-shares-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [From malls to marathons: How Skechers' Aero is chasing down running's old guard](https://seekingalpha.com/news/4685630-from-malls-to-marathons-how-skechers-aero-is-chasing-down-runnings-old-guard?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Greenwich LifeSciences launches $1M private placement with chairman](https://seekingalpha.com/news/4685618-greenwich-lifesciences-launches-1m-private-placement-with-chairman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [HORNBACH Holding AG & Co. KGaA GAAP EPS of €0.48, revenue of €1.66B; reaffirms FY2027 outlook](https://seekingalpha.com/news/4685628-hornbach-holding-ag-co-kgaa-gaap-eps-of-048-revenue-of-166b-reaffirms-fy2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Babcock & Wilcox wins $138M in U.S. utility project awards, with potential to reach $300M](https://seekingalpha.com/news/4685627-babcock-wilcox-wins-138m-in-us-utility-project-awards-with-potential-to-reach-300m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [From Apple to Nvidia: 16 technology stocks earn A+ dividend growth grades](https://seekingalpha.com/news/4685626-from-apple-to-nvidia-16-technology-stocks-earn-a-dividend-growth-grades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Prediction markets outlook for stocks in 2026 dims amid AI sell-off](https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
