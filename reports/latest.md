@@ -1,35 +1,37 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:19 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.26% · NQ −1.02% · YM +0.17% · RTY −0.18%. Largest SPX constituent move pre-market: COHR −7.11%.
+U.S. equity futures: ES −0.30% · NQ −1.08% · YM +0.15% · RTY −0.22%. Largest SPX constituent move pre-market: COHR −7.55%.
 
 **Movers**
-Up: LLY +1.73%; JNJ +1.66%; WMT +1.62%; CMCSA +1.60%; MDT +1.53%; XOM +1.50%.
-Down: COHR −7.11%; LITE −6.55%; MRVL −6.23%; BE −5.37%; LRCX −5.30%; TER −5.30%.
+Up: LLY +1.81%; JNJ +1.66%; WMT +1.62%; CMCSA +1.60%; MDT +1.53%.
+Down: COHR −7.55%; LITE −7.15%; MRVL −6.98%; BE −5.89%; LRCX −5.82%; TER −5.63%.
 
 **Macro**
-Oil (WTI) 82.53 (+1.05%); Gold 3,606.10 (−0.82%); 10-year Treasury yield 5.01%; Dollar index 106.14 (−0.01%).
+Oil (WTI) 82.46 (+0.97%); Gold 3,607.90 (−0.77%); 10-year Treasury yield 5.01%; Dollar index 106.17 (+0.02%).
 
 **Overseas**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; Shanghai Composite −0.59%; Euro Stoxx 50 +0.39%; Germany DAX +0.80%; UK FTSE 100 +0.34%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; Shanghai Composite −0.59%; Euro Stoxx 50 +0.35%; Germany DAX +0.77%; UK FTSE 100 +0.27%.
 
 **Crypto**
-BTC $45,558 (+0.97% 24h, −25.4% 30d) · ETH $1,477 (−0.80% 24h, −13.9% 30d).
-Total mkt cap $1.69T (−2.97%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,528 (+0.85% 24h, −25.4% 30d) · ETH $1,476 (−0.88% 24h, −13.9% 30d).
+Total mkt cap $1.69T (−2.65%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
+| Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.70 | +4.12% | -30.31% | -33.51% |
+| VIX | 17.61 | +3.59% | -30.67% | -33.85% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.14 | -0.02% | +0.40% | +2.25% |
-| Gold | 3,605.10 | -0.85% | -3.56% | +2.55% |
-| Bitcoin | 45,558.00 | +0.97% | +1.72% | -25.54% |
+| Dollar Index | 106.15 | -0.01% | +0.41% | +2.26% |
+| Gold | 3,606.40 | -0.81% | -3.52% | +2.59% |
+| Oil (WTI) | 82.43 | +0.60% | +8.35% | -1.85% |
+| Bitcoin | 45,528.00 | +0.85% | +1.69% | -25.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,7 +53,7 @@ Total mkt cap $1.69T (−2.97%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 38 filings checked)
+## 🟢 Insider Buys (0 new, 45 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -126,12 +128,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [OpenAI to open Toronto office, plans hiring push: report](https://seekingalpha.com/news/4685619-openai-to-open-toronto-office-plans-hiring-push-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Intel wins China purchase commitments for AI chips worth up to $22B: report](https://seekingalpha.com/news/4685615-intel-wins-china-purchase-commitments-for-ai-chips-worth-up-to-22b-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oracle Corporation Japan GAAP EPS of ¥276.00, revenue of ¥150.34B; reaffirms FY 2027 outlook](https://seekingalpha.com/news/4685617-oracle-corporation-japan-gaap-eps-of-27600-revenue-of-15034b-reaffirms-fy-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These healthcare stocks earn top A+ dividend growth grades heading into 2027](https://seekingalpha.com/news/4685613-these-healthcare-stocks-earn-top-a-dividend-growth-grades-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lithia & Driveway buys three Charleston import stores](https://seekingalpha.com/news/4685614-lithia-and-driveway-buys-three-charleston-import-stores?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee](https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories)
 - [Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
-- [Santa's sweet spot: S&P 500 averages 1.5% into year-end](https://seekingalpha.com/news/4685612-santas-sweet-spot-sp-500-averages-15-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AM Markets Need to Know: Chip curbs, SpaceX milestone, and more](https://seekingalpha.com/news/4685611-am-markets-need-to-know-chip-curbs-spacex-milestone-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Chip, AI stocks slide as Congress advances bill to tighten China export curbs](https://seekingalpha.com/news/4685606-chip-ai-stocks-slide-as-congress-advances-bill-to-tighten-china-export-curb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings](https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html)
+- [Plus500 says it will meet expectations after quarterly revenue climbs 11%](https://www.marketwatch.com/story/plus500-says-it-will-meet-expectations-after-quarterly-revenue-climbs-11-b68b5ef1?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
