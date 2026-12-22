@@ -1,41 +1,42 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:44 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:55 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.08% · NQ −0.51% · YM +0.18%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.43%) to Hong Kong Hang Seng (+0.36%).
+U.S. equity futures: ES −0.15% · NQ −0.61% · YM +0.14%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.45%) to Hong Kong Hang Seng (+0.39%).
 
 **Asia**
-Japan Nikkei 225 −0.64%; Hong Kong Hang Seng +0.36%; China Shanghai Composite −0.42%; China Shenzhen Component −1.24%; South Korea KOSPI −2.43%; Taiwan TAIEX −2.15%; Australia ASX 200 +0.17%; India Sensex −0.59%.
+Japan Nikkei 225 −0.64%; Hong Kong Hang Seng +0.39%; China Shanghai Composite −0.48%; China Shenzhen Component −1.46%; South Korea KOSPI −2.45%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.67%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.54 (−0.07%); Dollar-yuan (USD/CNY) 6.706 (+0.16%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.29 (−0.47%); Gold 3,615.60 (−0.56%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.55 (−0.06%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.33 (−0.42%); Gold 3,619.70 (−0.45%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
 China: Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back
-Global: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote
+Global: The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño
 Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $44,925 (−1.42% 24h, −23.1% 30d) · ETH $1,466 (−2.78% 24h, −10.2% 30d).
-Total mkt cap $1.70T (−3.08%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,724 (−2.23% 24h, −23.1% 30d) · ETH $1,458 (−3.67% 24h, −10.2% 30d).
+Total mkt cap $1.69T (−3.09%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
+| Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.23 | +0.07% | +0.49% | +2.34% |
-| Gold | 3,616.30 | -0.54% | -3.26% | +2.87% |
-| Oil (WTI) | 81.34 | -0.73% | +6.91% | -3.14% |
-| Bitcoin | 44,925.00 | -1.42% | +2.03% | -25.31% |
+| Dollar Index | 106.24 | +0.07% | +0.49% | +2.34% |
+| Gold | 3,618.70 | -0.47% | -3.19% | +2.94% |
+| Oil (WTI) | 81.37 | -0.70% | +6.95% | -3.11% |
+| Bitcoin | 44,724.00 | -2.23% | +1.69% | -25.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
