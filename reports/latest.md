@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:25 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:35 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.39% · NQ −1.16% · YM +0.01%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.37% · NQ −1.12% · YM +0.03%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
 Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.54%.
 
 **Europe**
-Euro Stoxx 50 +0.36%; Germany DAX +0.73%; UK FTSE 100 +0.24%; France CAC 40 +0.74%.
+Euro Stoxx 50 +0.32%; Germany DAX +0.73%; UK FTSE 100 +0.27%; France CAC 40 +0.74%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.49 (−0.10%); Dollar-yuan (USD/CNY) 6.693 (−0.04%); Euro (EUR/USD) 1.07 (−0.04%); Oil (WTI) 82.73 (+1.30%); Gold 3,598.90 (−1.02%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.53 (−0.08%); Dollar-yuan (USD/CNY) 6.693 (−0.04%); Euro (EUR/USD) 1.07 (−0.05%); Oil (WTI) 82.71 (+1.27%); Gold 3,601.50 (−0.95%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
 China: New World’s HK$24.9 billion debt rescue wins key backing – but shareholders face a dilemma
 Global: Chip stocks fall after House passes bill tightening AI export controls
-Europe: HMRC denies 'covering up' hack stealing 8.5 million people's data
+Europe: UK government borrows less than expected in November
 
 **Crypto**
-BTC $45,304 (+0.29% 24h, −24.1% 30d) · ETH $1,465 (−1.79% 24h, −13.0% 30d).
-Total mkt cap $1.68T (−3.41%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,413 (+0.56% 24h, −24.1% 30d) · ETH $1,470 (−1.36% 24h, −13.0% 30d).
+Total mkt cap $1.68T (−3.39%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.68T (−3.41%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
-| VIX | 17.74 | +4.35% | -30.16% | -33.36% |
+| VIX | 17.75 | +4.41% | -30.12% | -33.32% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.03 | -0.12% | +0.30% | +2.14% |
-| Gold | 3,601.80 | -0.94% | -3.65% | +2.46% |
-| Oil (WTI) | 82.74 | +0.98% | +8.75% | -1.48% |
-| Bitcoin | 45,304.00 | +0.29% | +1.19% | -25.93% |
+| Dollar Index | 106.10 | -0.06% | +0.36% | +2.20% |
+| Gold | 3,602.50 | -0.92% | -3.63% | +2.48% |
+| Oil (WTI) | 82.72 | +0.95% | +8.73% | -1.50% |
+| Bitcoin | 45,413.00 | +0.56% | +1.55% | -25.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,14 +133,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Huachen AI Parking secures additional $23.25M procurement agreement with Indonesian buyer; shares down](https://seekingalpha.com/news/4685609-huachen-ai-parking-secures-additional-2325m-procurement-agreement-with-indonesian-buyer-shares-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Congress clears bill to ban prediction market bets on terrorism, death or war](https://seekingalpha.com/news/4685578-congress-clears-bill-to-ban-prediction-market-bets-on-terrorism-death-or-war?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [AstraZeneca pulls plug on volrustomig cancer drug program](https://seekingalpha.com/news/4685607-astrazeneca-pulls-plug-on-volrustomig-cancer-drug-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet](https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories)
 - [Concorde International regains compliance with Nasdaq minimum bid price rule](https://seekingalpha.com/news/4685608-concorde-international-regains-compliance-with-nasdaq-minimum-bid-price-rule?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?](https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories)
 - [Why Citi says stocks have room to breathe right now, yet are missing a crucial spark](https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories)
 - [Volaris says Mexico approves merger with Viva Aerobus, subject to conditions](https://seekingalpha.com/news/4685549-volaris-says-mexico-approves-merger-with-viva-aerobus-subject-to-conditions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan](https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories)
-- [Biggest stock movers Tuesday: Chip stocks, AMRZ, VOYG, and more](https://seekingalpha.com/news/4685575-biggest-stock-movers-tuesday-chip-stocks-amrz-voyg-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
