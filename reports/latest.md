@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:30 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:40 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.06% · NQ −0.53% · YM +0.22%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.41%) to Hong Kong Hang Seng (+0.22%).
+U.S. equity futures: ES −0.07% · NQ −0.57% · YM +0.22%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.50%) to Hong Kong Hang Seng (+0.20%).
 
 **Asia**
-Japan Nikkei 225 −0.65%; Hong Kong Hang Seng +0.22%; China Shanghai Composite −0.48%; China Shenzhen Component −1.51%; South Korea KOSPI −2.41%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.90%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.20%; China Shanghai Composite −0.58%; China Shenzhen Component −1.68%; South Korea KOSPI −2.50%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.88%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.64 (−0.01%); Dollar-yuan (USD/CNY) 6.707 (+0.17%); Euro (EUR/USD) 1.069 (−0.21%); Oil (WTI) 81.33 (−0.42%); Gold 3,617.20 (−0.51%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.63 (−0.01%); Dollar-yuan (USD/CNY) 6.708 (+0.17%); Euro (EUR/USD) 1.068 (−0.26%); Oil (WTI) 81.42 (−0.31%); Gold 3,617.70 (−0.50%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
 China: Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say
 Global: Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice
-Europe: Families to miss out on free Christmas holiday clubs
+Europe: US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
 **Crypto**
-BTC $44,918 (−2.17% 24h, −24.4% 30d) · ETH $1,464 (−3.62% 24h, −12.2% 30d).
-Total mkt cap $1.70T (−3.20%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,784 (−2.45% 24h, −24.4% 30d) · ETH $1,456 (−4.22% 24h, −12.2% 30d).
+Total mkt cap $1.70T (−3.33%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,9 +34,9 @@ Total mkt cap $1.70T (−3.20%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
 | Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
-| Gold | 3,618.10 | -0.49% | -3.21% | +2.92% |
+| Gold | 3,614.90 | -0.58% | -3.30% | +2.83% |
 | Oil (WTI) | 81.39 | -0.67% | +6.98% | -3.08% |
-| Bitcoin | 44,918.00 | -2.17% | +2.04% | -25.31% |
+| Bitcoin | 44,784.00 | -2.45% | +1.76% | -25.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,11 +133,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Gatekeeper Systems reports Q4 results](https://seekingalpha.com/news/4685564-gatekeeper-systems-reports-q4-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Lockheed Martin and its Aeronautics division secure ~$57M in U.S. Navy and Air Force contracts](https://seekingalpha.com/news/4685550-lockheed-martin-and-its-aeronautics-division-secure-57m-in-us-navy-and-air-force-contracts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Phaos Technology reports FY results](https://seekingalpha.com/news/4685563-phaos-technology-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI expands New York city presence with major office lease](https://seekingalpha.com/news/4685561-openai-expands-new-york-city-presence-with-major-office-lease?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [World Bank raises China’s 2026 GDP growth forecast to 4.5%, keeps 2027–2028 unchanged](https://seekingalpha.com/news/4685547-world-bank-raises-chinas-2026-gdp-growth-forecast-to-45-keeps-20272028-unchanged?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Telescope Innovations reports FY results](https://seekingalpha.com/news/4685562-telescope-innovations-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
