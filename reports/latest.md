@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 5:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,8 +9,8 @@ SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy le
 Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.14 (−0.02%) · Gold 3,615.80 (−0.55%) · WTI 84.52 (+3.15%).
-Largest move vs. 60-day vol: Bitcoin +8.03% (2.3σ).
+UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,615.80 (−0.55%) · WTI 84.52 (+3.15%).
+Largest move vs. 60-day vol: Bitcoin +8.80% (2.5σ).
 
 **Volatility**
 VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
@@ -25,11 +25,11 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
 
 **Digital assets**
-BTC $48,578 (+8.03% 24h, −21.2% 30d) · ETH $1,564 (+5.64% 24h, −10.0% 30d).
-Total mkt cap $1.80T (+2.49%) · BTC dominance 54.0% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $48,864 (+8.80% 24h, −21.2% 30d) · ETH $1,567 (+5.92% 24h, −10.0% 30d).
+Total mkt cap $1.81T (+3.19%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: PCE Price Index (YoY) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -40,10 +40,10 @@ Total mkt cap $1.80T (+2.49%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.14 | -0.02% | +0.39% | +2.24% |
+| Dollar Index | 106.13 | -0.03% | +0.39% | +2.23% |
 | Gold | 3,615.80 | -0.55% | -3.27% | +2.86% |
 | Oil (WTI) | 84.52 | +3.15% | +11.09% | +0.64% |
-| Bitcoin | 48,578.00 | +8.03% | +8.36% | -20.68% |
+| Bitcoin | 48,864.00 | +8.80% | +9.13% | -20.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,10 +65,10 @@ Total mkt cap $1.80T (+2.49%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (1 new, 16 filings checked)
+## 🟢 Insider Buys (1 new, 28 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [NAT](https://www.sec.gov/Archives/edgar/data/2127731/000091957426008572/0000919574-26-008572-index.htm) | Hansson Alexander | Director | $3.49M | 4.5 | +7.7% | 2026-12-21 |
+| [VRA](https://www.sec.gov/Archives/edgar/data/1853943/000185394326000010/0001853943-26-000010-index.htm) | Brockman Ivan | Director | $52.17K | 6.7 | +80.0% | 2026-12-22 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -114,6 +114,7 @@ Total mkt cap $1.80T (+2.49%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 - **TRIN** (Trinity Capital Inc.): 2 insiders, $155.09K
 - **BUSE** (FIRST BUSEY CORP /NV/): 2 insiders, $146.30K
 - **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
+- **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
 - **CVGI** (Commercial Vehicle Group, Inc.): 2 insiders, $123.10K
 - **OPAL** (OPAL Fuels Inc.): 2 insiders, $120.75K
 - **TRBG** (Turbogen Ltd.): 2 insiders, $118.79K
@@ -146,8 +147,7 @@ Total mkt cap $1.80T (+2.49%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Enlivex stock sheds on 1-for-5 reverse share split](https://seekingalpha.com/news/4685975-enlivex-stock-sheds-on-1-for-5-reverse-share-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Boeing's Sikorsky unit wins $913M U.S. special operations logistics contract](https://seekingalpha.com/news/4685976-boeings-sikorsky-unit-wins-913m-us-special-operations-logistics-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lockheed Martin wins $193M contract modification for F-35 upgrades](https://seekingalpha.com/news/4685978-lockheed-martin-wins-193m-contract-modification-for-f-35-upgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
