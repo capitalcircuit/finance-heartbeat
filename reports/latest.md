@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:34 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:44 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.08% · NQ −0.46% · YM +0.14%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.26%) to Hong Kong Hang Seng (+0.23%).
+U.S. equity futures: ES −0.08% · NQ −0.51% · YM +0.18%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.43%) to Hong Kong Hang Seng (+0.36%).
 
 **Asia**
-Japan Nikkei 225 −0.56%; Hong Kong Hang Seng +0.23%; China Shanghai Composite −0.54%; China Shenzhen Component −1.53%; South Korea KOSPI −2.26%; Taiwan TAIEX −1.88%; Australia ASX 200 +0.17%; India Sensex −0.57%.
+Japan Nikkei 225 −0.64%; Hong Kong Hang Seng +0.36%; China Shanghai Composite −0.42%; China Shenzhen Component −1.24%; South Korea KOSPI −2.43%; Taiwan TAIEX −2.15%; Australia ASX 200 +0.17%; India Sensex −0.59%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.56 (−0.06%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.38 (−0.36%); Gold 3,621.20 (−0.40%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.54 (−0.07%); Dollar-yuan (USD/CNY) 6.706 (+0.16%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.29 (−0.47%); Gold 3,615.60 (−0.56%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
@@ -21,20 +21,21 @@ Global: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense
 Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $44,893 (−1.40% 24h, −23.1% 30d) · ETH $1,466 (−2.65% 24h, −10.2% 30d).
-Total mkt cap $1.70T (−2.55%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,925 (−1.42% 24h, −23.1% 30d) · ETH $1,466 (−2.78% 24h, −10.2% 30d).
+Total mkt cap $1.70T (−3.08%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
-| Gold | 3,621.20 | -0.40% | -3.13% | +3.01% |
-| Oil (WTI) | 81.32 | -0.76% | +6.89% | -3.17% |
-| Bitcoin | 44,893.00 | -1.40% | +2.32% | -25.10% |
+| Dollar Index | 106.23 | +0.07% | +0.49% | +2.34% |
+| Gold | 3,616.30 | -0.54% | -3.26% | +2.87% |
+| Oil (WTI) | 81.34 | -0.73% | +6.91% | -3.14% |
+| Bitcoin | 44,925.00 | -1.42% | +2.03% | -25.31% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,9 +132,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance](https://seekingalpha.com/news/4685559-fmc-shares-fall-as-co-suspends-dividend-to-save-50myear-pulls-fy26-free-cash-flow-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RBA minutes flag inflation above 3% until late 2027, signal restrictive rates](https://seekingalpha.com/news/4685546-rba-minutes-flag-inflation-above-3-until-late-2027-signal-restrictive-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vestas Wind Systems stock slumps as company says margins to be at low end of guidance](https://www.marketwatch.com/story/vestas-wind-systems-stock-slumps-as-company-says-margins-to-be-at-low-end-of-guidance-a33bf5c4?mod=mw_rss_marketpulse)
+- [Trump slaps 100% tariff on anthracite coal imports on national security grounds](https://seekingalpha.com/news/4685560-trump-slaps-100-tariff-on-anthracite-coal-imports-on-national-security-grounds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Asia equities mostly lower as investors weigh RBA minutes, China growth upgrade; US PCE eyed](https://seekingalpha.com/news/4685545-asia-equities-mostly-lower-as-investors-weigh-rba-minutes-china-growth-upgrade-us-pce-eyed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
