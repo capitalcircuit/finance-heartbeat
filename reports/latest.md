@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:12 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 12:24 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.06% · NQ −0.39% · YM +0.13%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.04%) to Hong Kong Hang Seng (+0.16%).
+U.S. equity futures: ES −0.05% · NQ −0.38% · YM +0.16%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.27%) to Hong Kong Hang Seng (+0.15%).
 
 **Asia**
-Japan Nikkei 225 −0.43%; Hong Kong Hang Seng +0.16%; China Shanghai Composite −0.64%; China Shenzhen Component −1.58%; South Korea KOSPI −2.04%; Taiwan TAIEX −1.80%; Australia ASX 200 +0.02%; India Sensex −0.69%.
+Japan Nikkei 225 −0.46%; Hong Kong Hang Seng +0.15%; China Shanghai Composite −0.73%; China Shenzhen Component −1.73%; South Korea KOSPI −2.27%; Taiwan TAIEX −1.90%; Australia ASX 200 +0.04%; India Sensex −0.62%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.66 (+0.00%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.19%); Oil (WTI) 81.44 (−0.28%); Gold 3,612.10 (−0.65%); 10-year Treasury yield 5.01%.
+Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.42 (−0.31%); Gold 3,623.00 (−0.35%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
@@ -21,22 +21,21 @@ Global: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense
 Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $45,544 (−0.14% 24h, −23.1% 30d) · ETH $1,489 (−1.10% 24h, −10.2% 30d).
-Total mkt cap $1.72T (−2.01%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,500 (−0.24% 24h, −23.1% 30d) · ETH $1,488 (−1.45% 24h, −10.2% 30d).
+Total mkt cap $1.72T (−1.94%) · BTC dominance 53.3% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.25 | +0.09% | +0.51% | +2.36% |
-| Gold | 3,613.20 | -0.62% | -3.34% | +2.78% |
-| Oil (WTI) | 81.41 | -0.65% | +7.01% | -3.06% |
-| Bitcoin | 45,544.00 | -0.14% | +3.59% | -24.17% |
+| Dollar Index | 106.26 | +0.10% | +0.51% | +2.36% |
+| Gold | 3,618.50 | -0.48% | -3.20% | +2.93% |
+| Oil (WTI) | 81.45 | -0.60% | +7.06% | -3.01% |
+| Bitcoin | 45,500.00 | -0.24% | +2.88% | -24.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,10 +131,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance](https://seekingalpha.com/news/4685559-fmc-shares-fall-as-co-suspends-dividend-to-save-50myear-pulls-fy26-free-cash-flow-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [RBA minutes flag inflation above 3% until late 2027, signal restrictive rates](https://seekingalpha.com/news/4685546-rba-minutes-flag-inflation-above-3-until-late-2027-signal-restrictive-rates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Jefferies cuts 11 jobs across US rates and bond desks: report](https://seekingalpha.com/news/4685552-jefferies-cuts-11-jobs-across-us-rates-and-bond-desks-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Tuesday’s Economic Calendar](https://seekingalpha.com/news/4685324-tuesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Saba Capital Income & Opportunities Fund declares $0.1603 special dividend](https://seekingalpha.com/news/4685558-saba-capital-income-opportunities-fund-declares-01603-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Saba Capital Income & Opportunities Fund II declares $1.1163 special dividend](https://seekingalpha.com/news/4685557-saba-capital-income-opportunities-fund-ii-declares-11163-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vestas Wind Systems stock slumps as company says margins to be at low end of guidance](https://www.marketwatch.com/story/vestas-wind-systems-stock-slumps-as-company-says-margins-to-be-at-low-end-of-guidance-a33bf5c4?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
