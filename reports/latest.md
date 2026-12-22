@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:01 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:13 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.11% · NQ −0.65% · YM +0.19%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.22% · NQ −0.81% · YM +0.09%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.66%; China Shenzhen Component −1.92%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.07%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.02%; China Shanghai Composite −0.59%; China Shenzhen Component −1.95%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.19%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.53 (−0.08%); Dollar-yuan (USD/CNY) 6.709 (+0.19%); Euro (EUR/USD) 1.069 (−0.21%); Oil (WTI) 81.68 (+0.01%); Gold 3,611.30 (−0.68%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.52 (−0.08%); Dollar-yuan (USD/CNY) 6.708 (+0.18%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.68 (+0.01%); Gold 3,615.70 (−0.56%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
@@ -18,8 +18,8 @@ Global: Inside the Nordics’ ‘total defense’ model, as the rest of the worl
 Europe: US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
 **Crypto**
-BTC $44,808 (−2.27% 24h, −23.8% 30d) · ETH $1,453 (−4.27% 24h, −12.1% 30d).
-Total mkt cap $1.69T (−3.52%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,788 (−2.22% 24h, −23.8% 30d) · ETH $1,450 (−4.46% 24h, −12.1% 30d).
+Total mkt cap $1.69T (−3.76%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,10 +30,10 @@ Total mkt cap $1.69T (−3.52%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.35 | +0.18% | +0.59% | +2.44% |
-| Gold | 3,610.40 | -0.70% | -3.42% | +2.70% |
-| Oil (WTI) | 81.48 | -0.56% | +7.10% | -2.98% |
-| Bitcoin | 44,808.00 | -2.27% | +1.73% | -25.54% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,610.30 | -0.70% | -3.42% | +2.70% |
+| Oil (WTI) | 81.78 | -0.20% | +7.49% | -2.62% |
+| Bitcoin | 44,788.00 | -2.22% | -0.05% | -26.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,6 +44,7 @@ Total mkt cap $1.69T (−3.52%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 | MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
 | META | 722.49 | +1.41% | +9.61% | +21.18% |
 | PLTR | 207.04 | +1.36% | +17.71% | +34.72% |
+| AAPL | 342.01 | +1.26% | +2.81% | -2.06% |
 | XOM | 155.90 | +1.03% | +3.09% | -1.91% |
 | JPM | 305.93 | +0.56% | +4.03% | -4.46% |
 | TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
@@ -129,11 +130,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Intel wins chip purchase commitments from ByteDance, Alibaba and Tencent amid Nvidia's China challenges - Reuters](https://seekingalpha.com/news/4685566-intel-wins-chip-purchase-commitments-from-bytedance-alibaba-and-tencent-amid-nvidias-china-challenges---reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Elliott takes 'significant' stake in Amrize, signals push for shareholder value creation](https://seekingalpha.com/news/4685565-elliott-takes-significant-stake-in-amrize-signals-push-for-shareholder-value-creation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RTX’s Raytheon secures ~$711.8M in combined U.S. Navy and Egypt FMS missile system contracts](https://seekingalpha.com/news/4685553-rtxs-raytheon-secures-7118m-in-combined-us-navy-and-egypt-fms-missile-system-contracts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Boeing lands ~$18.6M U.S. Air Force modification for F-15 training simulation services](https://seekingalpha.com/news/4685548-boeing-lands-186m-us-air-force-modification-for-f-15-training-simulation-services?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Burberry shares rise on report Moncler could bid for it](https://www.marketwatch.com/story/burberry-shares-rise-on-report-moncler-could-bid-for-it-9de42b98?mod=mw_rss_marketpulse)
-- [ArcBest misses profit expectations, as soft rate environment weighed on revenue](https://www.marketwatch.com/story/arcbest-misses-profit-expectations-as-soft-rate-environment-weighed-on-revenue-4461160b?mod=mw_rss_marketpulse)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
