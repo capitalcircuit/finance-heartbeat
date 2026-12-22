@@ -1,28 +1,25 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 1:50 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 2:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.10% · NQ −0.61% · YM +0.19%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
+U.S. equity futures: ES −0.11% · NQ −0.65% · YM +0.19%. In Asia, 2 of 8 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.06%; China Shanghai Composite −0.76%; China Shenzhen Component −1.91%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −0.94%.
-
-**Europe**
-Euro Stoxx 50 +0.65%; Germany DAX +1.26%; France CAC 40 +0.82%.
+Japan Nikkei 225 −0.69%; Hong Kong Hang Seng +0.07%; China Shanghai Composite −0.66%; China Shenzhen Component −1.92%; South Korea KOSPI −2.21%; Taiwan TAIEX −2.16%; Australia ASX 200 +0.17%; India Sensex −1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.58 (−0.04%); Dollar-yuan (USD/CNY) 6.708 (+0.18%); Euro (EUR/USD) 1.068 (−0.26%); Oil (WTI) 81.46 (−0.26%); Gold 3,611.20 (−0.68%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.53 (−0.08%); Dollar-yuan (USD/CNY) 6.709 (+0.19%); Euro (EUR/USD) 1.069 (−0.21%); Oil (WTI) 81.68 (+0.01%); Gold 3,611.30 (−0.68%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
-China: Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say
+China: Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed
 Global: Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice
 Europe: US Congress passes AI chip export restrictions in wake of Nvidia scandal
 
 **Crypto**
-BTC $44,721 (−2.48% 24h, −24.4% 30d) · ETH $1,452 (−4.44% 24h, −12.2% 30d).
-Total mkt cap $1.69T (−3.63%) · BTC dominance 53.1% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,808 (−2.27% 24h, −23.8% 30d) · ETH $1,453 (−4.27% 24h, −12.1% 30d).
+Total mkt cap $1.69T (−3.52%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +30,10 @@ Total mkt cap $1.69T (−3.63%) · BTC dominance 53.1% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.30 | +0.13% | +0.55% | +2.40% |
-| Gold | 3,613.20 | -0.62% | -3.34% | +2.78% |
-| Oil (WTI) | 81.37 | -0.70% | +6.95% | -3.11% |
-| Bitcoin | 44,721.00 | -2.48% | +1.61% | -25.62% |
+| Dollar Index | 106.35 | +0.18% | +0.59% | +2.44% |
+| Gold | 3,610.40 | -0.70% | -3.42% | +2.70% |
+| Oil (WTI) | 81.48 | -0.56% | +7.10% | -2.98% |
+| Bitcoin | 44,808.00 | -2.27% | +1.73% | -25.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -132,9 +129,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
+- [Elliott takes 'significant' stake in Amrize, signals push for shareholder value creation](https://seekingalpha.com/news/4685565-elliott-takes-significant-stake-in-amrize-signals-push-for-shareholder-value-creation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [RTX’s Raytheon secures ~$711.8M in combined U.S. Navy and Egypt FMS missile system contracts](https://seekingalpha.com/news/4685553-rtxs-raytheon-secures-7118m-in-combined-us-navy-and-egypt-fms-missile-system-contracts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Boeing lands ~$18.6M U.S. Air Force modification for F-15 training simulation services](https://seekingalpha.com/news/4685548-boeing-lands-186m-us-air-force-modification-for-f-15-training-simulation-services?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gatekeeper Systems reports Q4 results](https://seekingalpha.com/news/4685564-gatekeeper-systems-reports-q4-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Burberry shares rise on report Moncler could bid for it](https://www.marketwatch.com/story/burberry-shares-rise-on-report-moncler-could-bid-for-it-9de42b98?mod=mw_rss_marketpulse)
 - [ArcBest misses profit expectations, as soft rate environment weighed on revenue](https://www.marketwatch.com/story/arcbest-misses-profit-expectations-as-soft-rate-environment-weighed-on-revenue-4461160b?mod=mw_rss_marketpulse)
 
