@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 3:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 3:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.52% at 7,310.83 intraday; 305 of 503 constituents higher. Energy leads (+1.62%), Information Technology lags (−2.49%).
+SPX −0.51% at 7,311.34 intraday; 307 of 503 constituents higher. Energy leads (+1.53%), Information Technology lags (−2.42%).
 
 **Equities**
-Nasdaq Comp. −1.24% · INDU −0.05% · RTY −0.81%. Internals: A/D 305/198 · 55% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.15% vs. index −0.52%.
+Nasdaq Comp. −1.22% · INDU −0.04% · RTY −0.78%. Internals: A/D 307/196 · 55% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.51%.
 
 **Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,607.70 (−0.78%) · WTI 84.47 (+3.09%).
+UST 10Y 5.01% (unch.) · DXY 106.12 (−0.04%) · Gold 3,608.70 (−0.75%) · WTI 84.45 (+3.06%).
 
 **Volatility**
-VIX 17.58 (+0.58 pts); SPX 20-day realized 21.0%, implied discount of 3.4 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 66.
+VIX 17.53 (+0.53 pts); SPX 20-day realized 21.0%, implied discount of 3.5 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 67.
 
 **Single names**
-Leaders: EXE +5.17% (oil +3.09%); EQT +4.72% (oil +3.09%); GILD +3.87% (regulatory news); GDDY +3.18%.
-Laggards: CDNS −13.28% (with other information technology stocks); COHR −13.24% (with other information technology stocks); SNPS −10.61% (with other information technology stocks); LITE −8.94% (deal news).
+Leaders: EXE +4.89% (oil +3.06%); EQT +4.70% (oil +3.06%); GILD +3.93% (regulatory news); GDDY +3.05%.
+Laggards: COHR −13.24% (with other information technology stocks); CDNS −13.20% (with other information technology stocks); SNPS −10.65% (with other information technology stocks); LITE −8.74% (deal news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,48 +24,48 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $46,369 (+3.94% 24h, −25.2% 30d) · ETH $1,501 (+2.51% 24h, −13.5% 30d).
-Total mkt cap $1.75T (−1.03%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $46,419 (+4.05% 24h, −25.2% 30d) · ETH $1,504 (+2.68% 24h, −13.5% 30d).
+Total mkt cap $1.73T (−0.75%) · BTC dominance 53.5% · Fear & Greed 12 (extreme fear; prior 14).
 
 **Calendar**
 - Today: Paychex, Inc. (PAYX) reports earnings; analysts expect EPS of $1.28.
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,310.83 | -0.52% | +6.05% | +5.79% |
-| Nasdaq | 24,706.46 | -1.24% | +6.92% | +9.23% |
-| Dow | 49,775.34 | -0.05% | +4.32% | +3.38% |
-| Russell 2000 | 2,673.92 | -0.81% | +3.42% | +3.57% |
-| VIX | 17.58 | +3.41% | -30.79% | -33.96% |
+| S&P 500 | 7,311.34 | -0.51% | +6.06% | +5.80% |
+| Nasdaq | 24,711.12 | -1.22% | +6.94% | +9.26% |
+| Dow | 49,778.47 | -0.04% | +4.33% | +3.39% |
+| Russell 2000 | 2,674.67 | -0.78% | +3.45% | +3.60% |
+| VIX | 17.53 | +3.12% | -30.98% | -34.15% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.04% | +0.38% | +2.22% |
-| Gold | 3,607.70 | -0.78% | -3.49% | +2.63% |
-| Oil (WTI) | 84.47 | +3.09% | +11.03% | +0.58% |
-| Bitcoin | 46,369.00 | +3.94% | +3.40% | -24.31% |
+| Dollar Index | 106.12 | -0.04% | +0.38% | +2.23% |
+| Gold | 3,608.70 | -0.75% | -3.46% | +2.65% |
+| Oil (WTI) | 84.45 | +3.06% | +11.00% | +0.56% |
+| Bitcoin | 46,419.00 | +4.05% | +4.10% | -23.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.94 | -4.60% | +13.18% | +7.49% |
-| AVGO | 388.55 | -2.81% | +11.03% | +27.64% |
-| XOM | 158.96 | +1.96% | +8.41% | -0.64% |
-| META | 731.35 | +1.23% | +11.19% | +30.40% |
-| BRK-B | 584.07 | +1.10% | +5.38% | +2.47% |
-| AMZN | 272.20 | +0.96% | +8.50% | +10.28% |
-| PLTR | 205.15 | -0.91% | +15.28% | +42.97% |
-| JPM | 307.26 | +0.44% | +5.80% | -1.05% |
-| MSFT | 457.48 | -0.28% | +8.34% | -5.58% |
-| GOOGL | 289.76 | -0.14% | +10.36% | +9.22% |
-| TSLA | 391.71 | +0.04% | +6.97% | +13.27% |
-| AAPL | 342.00 | -0.00% | +4.37% | -0.16% |
+| NVDA | 134.84 | -4.67% | +13.10% | +7.41% |
+| AVGO | 388.67 | -2.78% | +11.06% | +27.68% |
+| XOM | 158.97 | +1.97% | +8.42% | -0.64% |
+| META | 731.41 | +1.24% | +11.20% | +30.41% |
+| BRK-B | 584.21 | +1.12% | +5.40% | +2.49% |
+| AMZN | 272.36 | +1.01% | +8.56% | +10.35% |
+| PLTR | 205.07 | -0.95% | +15.23% | +42.92% |
+| JPM | 307.38 | +0.48% | +5.85% | -1.01% |
+| MSFT | 457.56 | -0.26% | +8.35% | -5.57% |
+| GOOGL | 289.71 | -0.15% | +10.34% | +9.21% |
+| TSLA | 391.98 | +0.11% | +7.04% | +13.35% |
+| AAPL | 342.17 | +0.05% | +4.42% | -0.12% |
 
-**Top gainers:** MP +13.73% · DAO +12.02% · USAR +6.73% · IQMX +6.91% · KBR +6.32% · TREX +5.73% · BEKE +5.51% · AMRX +5.22%
-**Top losers:** AXTI -15.21% · CDNS -13.30% · LEGN -12.98% · COHR -13.18% · SNPS -10.70% · RGTI -10.68% · QBTS -10.33% · INFQ -10.24%
-**Most active:** NVDA -4.60% · ANT -7.75% · SNDK -6.52% · SPCX -1.07% · GRAB +0.93% · IREN -9.37% · INTC -4.62% · USAR +6.73%
+**Top gainers:** MP +13.89% · DAO +11.77% · USAR +7.01% · IQMX +6.65% · KBR +6.23% · TREX +6.18% · BEKE +5.52% · AMRX +5.31%
+**Top losers:** AXTI -15.37% · COHR -13.35% · CDNS -13.21% · LEGN -12.08% · RGTI -10.76% · SNPS -10.71% · QBTS -10.49% · INFQ -10.38%
+**Most active:** NVDA -4.67% · ANT -7.51% · SNDK -6.31% · SPCX -1.02% · IREN -9.33% · GRAB +0.75% · INTC -4.59% · USAR +7.01%
 
-## 🟢 Insider Buys (0 new, 51 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -141,17 +141,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Applied Materials retreats 6% amid Citi's semiconductor caution and chip-export vote](https://seekingalpha.com/news/4685931-applied-materials-retreats-6-percent-amid-citis-semiconductor-caution-and-chip-export-vote?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Penguin Solutions retreats 7% amid tech sector slide](https://seekingalpha.com/news/4685934-penguin-solutions-retreats-7-amid-tech-sector-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Paychex signals fiscal 2027 adjusted EPS growth of 8%-9% as PEO and insurance revenue growth guide rises to 8.5%-9.5%](https://seekingalpha.com/news/4685937-paychex-signals-fiscal-2027-adjusted-eps-growth-of-8-percentminus-9-percent-as-peo-and?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Veeco Instruments sheds 8% alongside chip stock pullback](https://seekingalpha.com/news/4685933-veeco-instruments-sheds-8-alongside-chip-stock-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SpaceX achieves historic double Starship catch, paving way for lower launch costs](https://seekingalpha.com/news/4685925-spacex-achieves-historic-double-starship-catch-paving-way-for-lower-launch-costs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lam Research sheds 7% amid new U.S. chip-export legislation](https://seekingalpha.com/news/4685932-lam-research-sheds-7-percent-amid-new-u-s-chip-export-legislation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Advanced Micro Devices declines 7% as tech stocks lose ground](https://seekingalpha.com/news/4685927-advanced-micro-devices-declines-7-as-tech-stocks-lose-ground?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.](https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories)
-- [The S&P 500's biggest winner this year isn't an AI name. How to trade it from here](https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html)
-- [Starbucks is once again betting on its social media buzz to draw consumers in](https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html)
-- [SpaceX recovers Starship’s booster and spacecraft for the first time in test flight](https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html)
+- [ADI Global Distribution declines 8% as recent gains cool](https://seekingalpha.com/news/4685929-adi-global-distribution-declines-8-percent-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [New York City Council to consider prediction market bills at Dec. 14 hearing](https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
