@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 6:59 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 7:14 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.22% · YM +0.11%. In Asia, 2 of 3 indexes are higher, from India Sensex (−0.58%) to South Korea KOSPI (+2.72%).
+U.S. equity futures: ES +0.05% · NQ +0.02% · YM +0.07%. In Asia, 1 of 3 indexes are higher, from Japan Nikkei 225 (−0.10%) to Australia ASX 200 (+0.26%).
 
 **Asia**
-South Korea KOSPI +2.72%; Australia ASX 200 +0.36%; India Sensex −0.58%.
+Japan Nikkei 225 −0.10%; South Korea KOSPI −0.08%; Australia ASX 200 +0.26%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.72 (+0.04%); Dollar-yuan (USD/CNY) 6.696 (−0.10%); Euro (EUR/USD) 1.07 (−0.05%); Oil (WTI) 81.78 (+0.13%); Gold 3,641.90 (+0.17%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.76 (+0.07%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.06%); Oil (WTI) 81.82 (+0.18%); Gold 3,642.20 (+0.17%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan chip-gear stocks fall on worries over U.S. export curbs
@@ -21,8 +21,8 @@ Global: Nike ends lifetime deal with Kevin Durant
 Europe: 'They could end up being your boss': The risks and rewards of workplace romances
 
 **Crypto**
-BTC $44,981 (−3.09% 24h, −25.1% 30d) · ETH $1,486 (−3.57% 24h, −11.5% 30d).
-Total mkt cap $1.71T (−3.04%) · BTC dominance 53.0% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,949 (−2.84% 24h, −25.1% 30d) · ETH $1,483 (−3.39% 24h, −11.5% 30d).
+Total mkt cap $1.70T (−3.92%) · BTC dominance 53.0% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,9 +34,9 @@ Total mkt cap $1.71T (−3.04%) · BTC dominance 53.0% · Fear & Greed 12 (extre
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
 | Dollar Index | 106.14 | -0.14% | +0.21% | +2.16% |
-| Gold | 3,642.90 | -0.95% | -1.27% | -1.16% |
-| Oil (WTI) | 81.85 | +0.74% | +5.59% | -1.63% |
-| Bitcoin | 44,981.00 | -3.09% | +2.27% | -25.14% |
+| Gold | 3,641.30 | -1.00% | -1.31% | -1.20% |
+| Oil (WTI) | 81.84 | +0.73% | +5.57% | -1.65% |
+| Bitcoin | 44,949.00 | -2.84% | +2.19% | -25.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,10 +57,13 @@ Total mkt cap $1.71T (−3.04%) · BTC dominance 53.0% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (2 new, 43 filings checked)
+## 🟢 Insider Buys (5 new, 45 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [OPTU](https://www.sec.gov/Archives/edgar/data/2159232/000121390026131509/0001213900-26-131509-index.htm) | Subin Neil S & Milfam Llc & Milfam Gp, Llc & Dark Mirage, Lp | 10% Owner | $2.50M | 3.9 | +22.7% | 2026-12-17 |
+| [XBP](https://www.sec.gov/Archives/edgar/data/1839530/000090266426004924/0000902664-26-004924-index.htm) | Gates Capital Management, Inc. & Gates Capital Management, L.P. & Gates Capital  | 10% Owner | $1.46M | 3.2 | +13.6% | 2026-12-21 |
+| [DSM](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000561/0001510281-26-000561-index.htm) | Saba Capital Management, L.P. | 10% Owner | $1.33M | 1.6 | +4.3% | 2026-12-18 |
+| [CRT](https://www.sec.gov/Archives/edgar/data/2077837/000110465926139757/0001104659-26-139757-index.htm) | Oliver Eric L & Softvest, Lp & Softvest Gp I, Llc | 10% Owner | $221.84K | 0.8 | +1.6% | 2026-12-18 |
 | [MXF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000560/0001510281-26-000560-index.htm) | Saba Capital Management, L.P. | 10% Owner | $93.35K | 0.5 | +0.2% | 2026-12-18 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
