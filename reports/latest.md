@@ -1,41 +1,40 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 9:53 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 10:03 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ −0.02% · YM +0.15%. In Asia, 3 of 7 indexes are higher, from South Korea KOSPI (−1.69%) to Hong Kong Hang Seng (+0.50%).
+U.S. equity futures: ES +0.09% · NQ −0.08% · YM +0.17%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−1.74%) to Hong Kong Hang Seng (+0.32%).
 
 **Asia**
-Japan Nikkei 225 +0.08%; Hong Kong Hang Seng +0.50%; China Shanghai Composite −0.26%; China Shenzhen Component −0.63%; South Korea KOSPI −1.69%; Taiwan TAIEX −0.58%; Australia ASX 200 +0.07%.
+Japan Nikkei 225 +0.08%; Hong Kong Hang Seng +0.32%; China Shanghai Composite −0.24%; China Shenzhen Component −0.65%; South Korea KOSPI −1.74%; Taiwan TAIEX −0.48%; Australia ASX 200 +0.00%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.07%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.62 (−0.06%); Gold 3,631.20 (−0.13%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.72 (+0.04%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.56 (−0.13%); Gold 3,629.10 (−0.19%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Takaichi calls for wage hikes at levels similar to recent years
+Japan & Asia: Imperial Brands rejects latest bid by Altria Group and Japan Tobacco
 China: How China’s booming microdramas grab audience attention, challenge listed video platforms
 Global: Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote
 Europe: US passes bill to ban prediction market bets on death and war
 
 **Crypto**
-BTC $45,449 (−0.55% 24h, −25.2% 30d) · ETH $1,502 (−0.04% 24h, −11.7% 30d).
-Total mkt cap $1.72T (−2.37%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,427 (−0.56% 24h, −24.3% 30d) · ETH $1,503 (+0.25% 24h, −10.8% 30d).
+Total mkt cap $1.71T (−2.55%) · BTC dominance 53.2% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
 | Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.26 | -0.03% | +0.32% | +2.27% |
-| Gold | 3,630.60 | -1.29% | -1.60% | -1.49% |
-| Oil (WTI) | 81.53 | +0.34% | +5.17% | -2.02% |
-| Bitcoin | 45,449.00 | -0.55% | +3.28% | -24.40% |
+| Dollar Index | 106.28 | -0.01% | +0.34% | +2.29% |
+| Gold | 3,628.10 | -1.35% | -1.67% | -1.56% |
+| Oil (WTI) | 81.58 | +0.41% | +5.24% | -1.96% |
+| Bitcoin | 45,427.00 | -0.56% | +3.24% | -24.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +56,7 @@ Total mkt cap $1.72T (−2.37%) · BTC dominance 53.2% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (1 new, 21 filings checked)
+## 🟢 Insider Buys (1 new, 17 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [FBLG](https://www.sec.gov/Archives/edgar/data/2010662/000149315226057727/0001493152-26-057727-index.htm) | Khoja Hamid | Chief Scientific Officer, Director | $50.57K | 4.7 | +315.2% | 2026-12-17 |
