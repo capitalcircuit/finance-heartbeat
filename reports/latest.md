@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:12 PM ET
+# 📈 Finance Heartbeat — Mon Dec 21, 2026 8:24 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.06% · NQ −0.26% · YM +0.10%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−1.53%) to Australia ASX 200 (+0.12%).
+U.S. equity futures: ES −0.03% · NQ −0.15% · YM +0.06%. In Asia, 1 of 4 indexes are higher, from South Korea KOSPI (−2.01%) to Australia ASX 200 (+0.02%).
 
 **Asia**
-Japan Nikkei 225 −0.26%; South Korea KOSPI −1.53%; Australia ASX 200 +0.12%.
+Japan Nikkei 225 −0.23%; South Korea KOSPI −2.01%; Taiwan TAIEX −1.01%; Australia ASX 200 +0.02%.
 
 **Europe**
 Euro Stoxx 50 +0.65%; Germany DAX +1.26%; UK FTSE 100 +0.64%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.70 (+0.03%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.11%); Oil (WTI) 81.71 (+0.05%); Gold 3,625.60 (−0.28%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.71 (+0.04%); Dollar-yuan (USD/CNY) 6.696 (+0.00%); Euro (EUR/USD) 1.07 (−0.13%); Oil (WTI) 81.66 (−0.01%); Gold 3,625.50 (−0.29%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: AI chip curbs passed by U.S. Congress in wake of Nvidia scandal
@@ -21,8 +21,8 @@ Global: The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni
 Europe: 'They could end up being your boss': The risks and rewards of workplace romances
 
 **Crypto**
-BTC $44,822 (−2.49% 24h, −25.1% 30d) · ETH $1,478 (−2.69% 24h, −11.8% 30d).
-Total mkt cap $1.69T (−3.43%) · BTC dominance 53.0% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $44,865 (−2.17% 24h, −25.1% 30d) · ETH $1,478 (−2.43% 24h, −11.8% 30d).
+Total mkt cap $1.70T (−3.38%) · BTC dominance 53.0% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.69T (−3.43%) · BTC dominance 53.0% · Fear & Greed 12 (extre
 | Russell 2000 | 2,695.66 | +0.32% | +2.86% | +1.53% |
 | VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.19 | -0.10% | +0.25% | +2.20% |
-| Gold | 3,626.80 | -1.39% | -1.70% | -1.59% |
-| Oil (WTI) | 81.64 | +0.48% | +5.31% | -1.89% |
-| Bitcoin | 44,822.00 | -2.49% | +1.98% | -25.35% |
+| Dollar Index | 106.20 | -0.09% | +0.26% | +2.21% |
+| Gold | 3,625.10 | -1.44% | -1.75% | -1.64% |
+| Oil (WTI) | 81.73 | +0.59% | +5.43% | -1.78% |
+| Bitcoin | 44,865.00 | -2.17% | +1.93% | -25.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.69T (−3.43%) · BTC dominance 53.0% · Fear & Greed 12 (extre
 **Top losers:** VKTX -27.72% · COCO -12.32% · MBX -11.48% · ELF -9.40% · WULF -7.65% · ZGN -7.38% · BBWI -7.32% · APLD -7.25%
 **Most active:** ANT -4.24% · NVDA +0.16% · SNDK -0.51% · SPCX -1.45% · INTC +0.68% · ONDS +10.04% · F +5.40% · IREN -4.80%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 19 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,6 +131,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Delek, PBF refineries to receive $26M in U.S. government funds to boost output](https://seekingalpha.com/news/4685544-delek-pbf-refineries-to-receive-26m-in-u-s-government-funds-to-boost-output?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño](https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
