@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:53 AM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.54% at 7,309.31 intraday; 313 of 503 constituents higher. Energy leads (+1.95%), Information Technology lags (−2.71%).
+SPX −0.60% at 7,304.95 intraday; 303 of 503 constituents higher. Energy leads (+2.01%), Information Technology lags (−2.77%).
 
 **Equities**
-Nasdaq Comp. −1.21% · INDU −0.04% · RTY −0.44%. Internals: A/D 313/190 · 54% above 200-day MA · 14 within 1% of 52-week high · avg. constituent −0.17% vs. index −0.54%.
+Nasdaq Comp. −1.31% · INDU −0.09% · RTY −0.46%. Internals: A/D 303/200 · 54% above 200-day MA · 14 within 1% of 52-week high · avg. constituent −0.19% vs. index −0.60%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.07 (−0.09%) · Gold 3,622.10 (−0.38%) · WTI 84.65 (+3.31%).
+UST 10Y 5.02% (+1 bp) · DXY 106.11 (−0.05%) · Gold 3,617.80 (−0.50%) · WTI 84.35 (+2.94%).
 
 **Volatility**
-VIX 17.55 (+0.55 pts); SPX 20-day realized 21.0%, implied discount of 3.4 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 66.
+VIX 17.50 (+0.50 pts); SPX 20-day realized 21.0%, implied discount of 3.5 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 63.
 
 **Single names**
-Leaders: EQT +4.33% (oil +3.31%); EXE +4.20% (oil +3.31%); GILD +3.38% (regulatory news); COP +3.26% (oil +3.31%).
-Laggards: COHR −13.37% (an analyst rating change); CDNS −10.19% (with other information technology stocks); LITE −9.57% (with other information technology stocks); MRVL −8.93% (an analyst rating change).
+Leaders: EXE +4.42% (oil +2.94%); EQT +4.14% (oil +2.94%); GILD +3.80% (regulatory news); COP +3.38% (oil +2.94%).
+Laggards: COHR −14.42% (with other information technology stocks); CDNS −10.94% (with other information technology stocks); LITE −9.87% (with other information technology stocks); MRVL −9.15% (an analyst rating change).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $1.28M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,43 +24,44 @@ Largest open-market insider purchases (30d): NNI $127.31M; KNOP $50.46M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (4), AVGO (3), AAPL (2).
 
 **Digital assets**
-BTC $45,558 (+0.81% 24h, −25.1% 30d) · ETH $1,477 (−0.17% 24h, −13.4% 30d).
-Total mkt cap $1.71T (−2.59%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 14).
+BTC $45,564 (+1.00% 24h, −25.2% 30d) · ETH $1,476 (−0.12% 24h, −13.8% 30d).
+Total mkt cap $1.71T (−2.72%) · BTC dominance 53.4% · Fear & Greed 12 (extreme fear; prior 14).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,309.31 | -0.54% | +6.03% | +5.77% |
-| Nasdaq | 24,715.03 | -1.21% | +6.96% | +9.27% |
-| Dow | 49,780.48 | -0.04% | +4.33% | +3.39% |
-| Russell 2000 | 2,683.71 | -0.44% | +3.80% | +3.95% |
-| VIX | 17.55 | +3.24% | -30.91% | -34.07% |
-| 10Y Yield | 5.02 | +0.12% | +3.66% | +2.12% |
-| Dollar Index | 106.07 | -0.09% | +0.33% | +2.18% |
-| Gold | 3,622.10 | -0.38% | -3.10% | +3.04% |
-| Oil (WTI) | 84.65 | +3.31% | +11.26% | +0.80% |
-| Bitcoin | 45,558.00 | +0.81% | +1.63% | -25.60% |
+| S&P 500 | 7,304.95 | -0.60% | +5.97% | +5.71% |
+| Nasdaq | 24,689.67 | -1.31% | +6.85% | +9.16% |
+| Dow | 49,756.52 | -0.09% | +4.28% | +3.34% |
+| Russell 2000 | 2,683.39 | -0.46% | +3.78% | +3.94% |
+| VIX | 17.50 | +2.94% | -31.10% | -34.26% |
+| 10Y Yield | 5.02 | +0.24% | +3.78% | +2.24% |
+| Dollar Index | 106.11 | -0.05% | +0.37% | +2.22% |
+| Gold | 3,617.80 | -0.50% | -3.22% | +2.91% |
+| Oil (WTI) | 84.35 | +2.94% | +10.87% | +0.44% |
+| Bitcoin | 45,564.00 | +1.00% | +1.57% | -25.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.77 | -4.01% | +13.88% | +8.16% |
-| AVGO | 383.86 | -3.98% | +9.69% | +26.10% |
-| XOM | 159.22 | +2.13% | +8.59% | -0.48% |
-| META | 732.34 | +1.36% | +11.34% | +30.58% |
-| BRK-B | 582.30 | +0.79% | +5.06% | +2.16% |
-| AMZN | 271.52 | +0.70% | +8.23% | +10.01% |
-| TSLA | 389.56 | -0.50% | +6.39% | +12.65% |
-| JPM | 307.12 | +0.39% | +5.75% | -1.10% |
-| GOOGL | 289.27 | -0.31% | +10.17% | +9.04% |
-| AAPL | 342.62 | +0.18% | +4.56% | +0.02% |
-| MSFT | 459.47 | +0.15% | +8.81% | -5.17% |
+| NVDA | 135.57 | -4.15% | +13.72% | +8.00% |
+| AVGO | 383.92 | -3.97% | +9.71% | +26.12% |
+| XOM | 159.40 | +2.25% | +8.71% | -0.37% |
+| META | 732.11 | +1.33% | +11.31% | +30.54% |
+| PLTR | 204.81 | -1.08% | +15.09% | +42.73% |
+| BRK-B | 582.23 | +0.78% | +5.05% | +2.15% |
+| AMZN | 271.65 | +0.75% | +8.28% | +10.06% |
+| TSLA | 389.33 | -0.56% | +6.32% | +12.58% |
+| GOOGL | 289.09 | -0.37% | +10.10% | +8.97% |
+| JPM | 306.47 | +0.18% | +5.53% | -1.31% |
+| MSFT | 458.31 | -0.10% | +8.53% | -5.41% |
+| AAPL | 341.84 | -0.05% | +4.32% | -0.21% |
 
-**Top gainers:** MP +12.71% · USAR +7.92% · KBR +5.16% · DAO +5.16% · BEKE +4.58% · GPOR +4.53% · AMRZ +4.36% · RRC +4.37%
-**Top losers:** AXTI -14.37% · LEGN -13.53% · COHR -13.47% · MXL -10.56% · AAOI -9.65% · CBRS -9.68% · CDNS -9.58% · LITE -9.32%
-**Most active:** NVDA -4.03% · ANT -6.16% · SNDK -6.49% · INTC -5.75% · USAR +7.98% · IREN -9.00% · SPCX -2.16% · STLA -0.61%
+**Top gainers:** MP +11.74% · USAR +9.13% · DAO +4.97% · KBR +4.40% · IQMX +4.51% · GPOR +4.45% · BEKE +4.63% · EXE +4.37%
+**Top losers:** LEGN -14.54% · AXTI -14.52% · COHR -14.24% · CDNS -11.18% · MXL -10.81% · AAOI -10.71% · LITE -9.74% · IREN -9.83%
+**Most active:** NVDA -4.15% · ANT -6.44% · SNDK -6.41% · INTC -5.90% · IREN -9.83% · USAR +9.13% · SPCX -2.48% · STLA -0.16%
 
-## 🟢 Insider Buys (0 new, 36 filings checked)
+## 🟢 Insider Buys (0 new, 39 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -136,14 +137,13 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Aehr Test Systems drops 10% as semiconductor stocks face pressure](https://seekingalpha.com/news/4685780-aehr-test-systems-drops-10-percent-as-semiconductor-stocks-face-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Allegro MicroSystems retreats 7% amid tech and semiconductor pullback](https://seekingalpha.com/news/4685767-allegro-microsystems-retreats-7-percent-amid-tech-and-semiconductor-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [AXT plunges 16% amid broad technology and semiconductor selling pressure](https://seekingalpha.com/news/4685763-axt-plunges-16-percent-amid-broad-technology-and-semiconductor-selling-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SPDR Bloomberg Barclays 1-3 Month T-Bill ETF declares quarterly distribution of $0.3188](https://seekingalpha.com/news/4685817-spdr-bloomberg-barclays-1-3-month-t-bill-etf-declares-quarterly-distribution-of-03188?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vicor retreats 6% amid a weak session for technology shares](https://seekingalpha.com/news/4685769-vicor-retreats-6-percent-amid-a-weak-session-for-technology-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Alpha and Omega Semiconductor sinks almost 11% amid chip-stock weakness](https://seekingalpha.com/news/4685768-alpha-and-omega-semiconductor-sinks-almost-11-amid-chip-stock-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fabrinet declines 8% amid broad weakness in technology stocks](https://seekingalpha.com/news/4685756-fabrinet-declines-8-percent-amid-broad-weakness-in-technology-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?](https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories)
+- [Coherent slides 14% amid sector retreat](https://seekingalpha.com/news/4685825-coherent-slides-14-amid-sector-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Bloomberg Barclays Short Term International Treasury Bond ETF declares monthly distribution of $0.0526](https://seekingalpha.com/news/4685830-spdr-bloomberg-barclays-short-term-international-treasury-bond-etf-declares-monthly-distribution-of-00526?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SPDR Bloomberg Barclays International Treasury Bond ETF declares monthly distribution of $0.0418](https://seekingalpha.com/news/4685824-spdr-bloomberg-barclays-international-treasury-bond-etf-declares-monthly-distribution-of-00418?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cuprina Holdings (Cayman) 6M GAAP EPS of -$0.91, revenue of $0.02M](https://seekingalpha.com/news/4685823-cuprina-holdings-cayman-6m-gaap-eps-of--091-revenue-of-002m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Roma Green Finance Limited GAAP EPS of -$0.01](https://seekingalpha.com/news/4685822-roma-green-finance-limited-gaap-eps-of-0_01?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kosmos Energy advances nearly 10% as rebound attempt extends alongside energy-sector gains](https://seekingalpha.com/news/4685812-kosmos-energy-advances-nearly-10-as-rebound-attempt-extends-alongside-energy-sector-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The tariff payback: Costco plans to selectively lower prices](https://seekingalpha.com/news/4685819-the-tariff-payback-costco-plans-to-selectively-lower-prices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
