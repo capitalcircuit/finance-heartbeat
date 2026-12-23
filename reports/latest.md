@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ −0.09% · YM +0.30% · RTY +0.14%. Largest SPX constituent move pre-market: CRL +2.35%.
+U.S. equity futures: ES +0.07% · NQ −0.18% · YM +0.27% · RTY +0.10%. Largest SPX constituent move pre-market: CRL +2.35%.
 
 **Movers**
-Up: CRL +2.35%; UAL +1.78%; MLM +1.74%; GEHC +1.68%; ALB +1.66%; DAL +1.54%.
-Down: MRVL −2.25%; ON −2.16%; EXE −2.13%; LITE −2.08%; WDC −2.08%; LRCX −1.94%.
+Up: CRL +2.35%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; ALB +1.66%; DAL +1.52%.
+Down: MRVL −2.27%; ON −2.16%; DELL −2.13%; EXE −2.13%; LITE −1.95%; COHR −1.88%.
 
 **Macro**
-Oil (WTI) 81.93 (−2.86%); Gold 3,608.90 (+0.04%); 10-year Treasury yield 5.02%; Dollar index 106.36 (+0.24%).
+Oil (WTI) 81.94 (−2.85%); Gold 3,604.00 (−0.09%); 10-year Treasury yield 5.02%; Dollar index 106.34 (+0.22%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.04%; Germany DAX +1.33%; UK FTSE 100 +0.98%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +0.99%; Germany DAX +1.26%; UK FTSE 100 +0.99%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (YoY); 8:30 AM Durable Goods Orders (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
 
 **Crypto**
-BTC $46,852 (+3.84% 24h, −23.1% 30d) · ETH $1,505 (+2.84% 24h, −11.8% 30d).
+BTC $46,807 (+3.69% 24h, −23.1% 30d) · ETH $1,505 (+2.81% 24h, −11.8% 30d).
 Total mkt cap $1.75T (−0.22%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,11 +29,12 @@ Total mkt cap $1.75T (−0.22%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
-| Gold | 3,610.90 | +0.10% | -0.77% | -1.11% |
-| Oil (WTI) | 81.93 | -2.86% | +4.58% | +2.20% |
-| Bitcoin | 46,852.00 | +3.84% | +2.37% | -23.57% |
+| VIX | 17.13 | +0.76% | -32.56% | -35.65% |
+| 10Y Yield | 5.03 | +0.32% | +3.86% | +2.32% |
+| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
+| Gold | 3,605.40 | -0.05% | -0.92% | -1.26% |
+| Oil (WTI) | 81.97 | -2.81% | +4.63% | +2.25% |
+| Bitcoin | 46,807.00 | +3.69% | +2.49% | -23.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,7 +56,7 @@ Total mkt cap $1.75T (−0.22%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,7 +132,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Genius Group targets 40% revenue growth to $20M for FY27](https://seekingalpha.com/news/4686114-genius-group-targets-40-revenue-growth-to-20m-for-fy27?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Initial jobless claims remains unchanged, matches consensus](https://seekingalpha.com/news/4686094-initial-jobless-claims-remains-unchanged-matches-consensus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Core inflation accelerated to a three-year high, Fed’s preferred measure shows](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)
+- [Biggest stock movers Wednesday: Rare earth miners, MDXG, WYY, SMX, EZGO, and more](https://seekingalpha.com/news/4685990-biggest-stock-movers-wednesday-mdxg-wyy-smx-kbh-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Route 109 launches C$1M equity offering](https://seekingalpha.com/news/4686116-route-109-launches-c1m-equity-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TScan Therapeutics announces 1-for-50 reverse stock split](https://seekingalpha.com/news/4686121-tscan-therapeutics-announces-1-forminus-50-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vistagen sets 1-for-30 reverse stock split to regain Nasdaq minimum bid-price requirement](https://seekingalpha.com/news/4686120-vistagen-sets-1-for-30-reverse-stock-split-to-regain-nasdaq-minimum-bid-price-requirement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ondas lands $60M European NATO defense contract, shares rise](https://seekingalpha.com/news/4686119-ondas-lands-60m-european-nato-defense-contract-shares-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Broadcom upgraded to Buy as revenue surges, margins remain stable: Erste](https://seekingalpha.com/news/4686109-broadcom-upgraded-to-buy-as-revenue-surges-margins-remain-stable-erste?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
