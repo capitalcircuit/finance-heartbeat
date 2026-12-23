@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,113 (−2.77% 24h, −23.4% 30d) · ETH $1,526 (−1.80% 24h, −12.1% 30d).
+BTC $47,116 (−2.54% 24h, −23.4% 30d) · ETH $1,525 (−1.65% 24h, −12.1% 30d).
 Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -39,7 +39,7 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Dollar Index | 106.34 | +0.17% | +0.58% | +2.44% |
 | Gold | 3,641.40 | +0.95% | +0.07% | -0.27% |
 | Oil (WTI) | 81.18 | -3.75% | +3.63% | +1.26% |
-| Bitcoin | 47,113.00 | -2.77% | +3.05% | -23.06% |
+| Bitcoin | 47,116.00 | -2.54% | +2.93% | -23.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,12 +59,13 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
+## 🟢 Insider Buys (2 new, 4 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [PRLD](https://www.sec.gov/Archives/edgar/data/1808744/000094787126001130/0000947871-26-001130-index.htm) | Orbimed Advisors Llc & Orbimed Capital Gp Vi Llc & Orbimed Capital Llc & Orbimed | 10% Owner, Director | $8.00M | 5.9 | +531.7% | 2026-12-21 |
+| [PRLD](https://www.sec.gov/Archives/edgar/data/1678660/000094787126001131/0000947871-26-001131-index.htm) | Bonita David P | 10% Owner, Director | $8.00M | 8.4 | +531.7% | 2026-12-21 |
+| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000061/0001666120-26-000061-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.72M | 3.7 | +2.1% | 2026-12-22 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -85,6 +86,7 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $168.36K
 - **BBT** (Beacon Financial Corp): 3 insiders, $81.61K
 - **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
+- **PRLD** (Prelude Therapeutics Inc): 2 insiders, $16.00M
 - **JUSH** (Jushi Holdings Inc.): 2 insiders, $10.20M
 - **GLNG** (GOLAR LNG LTD): 2 insiders, $5.20M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
@@ -143,9 +145,6 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Zevia receives average closing price deficiency notice from NYSE](https://seekingalpha.com/news/4686505-zevia-receives-average-closing-price-deficiency-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
