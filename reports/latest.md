@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.14% · NQ +0.08% · YM +0.33% · RTY +0.24%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.17% · NQ +0.12% · YM +0.36% · RTY +0.25%. Largest SPX constituent move pre-market: GEN −2.31%.
 
 **Movers**
-Up: MLM +1.74%; RCL +1.65%; OKTA +1.62%; HOOD +1.58%.
-Down: GEN −2.31%; EOG −1.62%; OXY −1.60%.
+Up: HOOD +1.92%; MLM +1.74%; RCL +1.65%; OKTA +1.62%.
+Down: GEN −2.31%; EOG −1.62%; OXY −1.57%.
 
 **Macro**
-Oil (WTI) 81.60 (−3.25%); Gold 3,620.70 (+0.37%); 10-year Treasury yield 5.01%; Dollar index 106.29 (+0.17%).
+Oil (WTI) 81.62 (−3.23%); Gold 3,622.50 (+0.42%); 10-year Treasury yield 5.01%; Dollar index 106.27 (+0.15%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.03%; Germany DAX +1.34%; UK FTSE 100 +0.67%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.00%; Germany DAX +1.30%; UK FTSE 100 +0.69%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM Initial Jobless Claims.
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY).
 
 **Crypto**
-BTC $47,174 (+3.53% 24h, −23.2% 30d) · ETH $1,516 (+2.62% 24h, −12.0% 30d).
+BTC $47,183 (+3.57% 24h, −23.2% 30d) · ETH $1,517 (+2.74% 24h, −12.0% 30d).
 Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.22 | +1.29% | -32.20% | -35.31% |
+| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.29 | +0.12% | +0.54% | +2.39% |
-| Gold | 3,620.70 | +0.37% | -0.50% | -0.84% |
-| Oil (WTI) | 81.59 | -3.26% | +4.15% | +1.77% |
-| Bitcoin | 47,174.00 | +3.53% | +3.22% | -22.93% |
+| Dollar Index | 106.26 | +0.10% | +0.51% | +2.36% |
+| Gold | 3,622.60 | +0.42% | -0.45% | -0.79% |
+| Oil (WTI) | 81.64 | -3.20% | +4.21% | +1.83% |
+| Bitcoin | 47,183.00 | +3.57% | +3.27% | -22.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,14 +56,8 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (3 new, 36 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [GLSI](https://www.sec.gov/Archives/edgar/data/1806925/000149315226057972/0001493152-26-057972-index.htm) | Hallock Kenneth | 10% Owner, CEO and CFO, Director | $1000.00K | 8.0 | +15.7% | 2026-12-21 |
-| [TSM](https://www.sec.gov/Archives/edgar/data/2114031/000104617926000882/0001046179-26-000882-index.htm) | Hsu Kuo-Chin | VP | $107.70K | 4.5 | +15.1% | 2026-12-21 |
-| [TSM](https://www.sec.gov/Archives/edgar/data/2114024/000104617926000883/0001046179-26-000883-index.htm) | Yuan Lipen | VP | $62.85K | 4.3 | +12.5% | 2026-12-22 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 1 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -136,10 +130,6 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Pintec Technology Non-GAAP EPS of -$0.07](https://seekingalpha.com/news/4686033-pintec-technology-non-gaap-eps-of--007?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Toyota targets 10M vehicles in 2027, plans major overhaul of Japan plant](https://seekingalpha.com/news/4686031-toyota-targets-10m-vehicles-in-2027-plans-major-overhaul-of-japan-plant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
