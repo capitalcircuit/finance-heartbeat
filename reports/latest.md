@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led 
 Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.26%. Internals: A/D 374/129 · 58% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.61% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,641.40 (+0.95%) · WTI 81.18 (−3.75%).
+UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,639.00 (+0.88%) · WTI 81.20 (−3.72%).
 
 **Volatility**
 VIX 15.68 (−1.32 pts); SPX 20-day realized 20.9%, implied discount of 5.2 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,925 (−3.48% 24h, −23.3% 30d) · ETH $1,515 (−2.96% 24h, −12.0% 30d).
+BTC $46,979 (−3.00% 24h, −23.3% 30d) · ETH $1,518 (−2.62% 24h, −12.0% 30d).
 Total mkt cap $1.75T (−5.68%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -37,9 +37,9 @@ Total mkt cap $1.75T (−5.68%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
-| Gold | 3,641.40 | +0.95% | +0.07% | -0.27% |
-| Oil (WTI) | 81.18 | -3.75% | +3.63% | +1.26% |
-| Bitcoin | 46,925.00 | -3.48% | +2.75% | -23.28% |
+| Gold | 3,639.00 | +0.88% | +0.01% | -0.34% |
+| Oil (WTI) | 81.20 | -3.72% | +3.65% | +1.28% |
+| Bitcoin | 46,979.00 | -3.00% | +2.84% | -23.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -47,6 +47,7 @@ Total mkt cap $1.75T (−5.68%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | XOM | 159.18 | +2.10% | +8.56% | -0.51% |
 | AMZN | 273.24 | +1.34% | +8.92% | +10.70% |
 | BRK-B | 585.42 | +1.33% | +5.62% | +2.71% |
+| META | 730.22 | +1.07% | +11.02% | +30.20% |
 | JPM | 308.99 | +1.00% | +6.40% | -0.50% |
 | TSLA | 394.02 | +0.63% | +7.60% | +13.94% |
 | NVDA | 140.81 | -0.45% | +18.11% | +12.17% |
@@ -60,7 +61,7 @@ Total mkt cap $1.75T (−5.68%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
 **Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -139,9 +140,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Morguard, Morguard North American Residential REIT close $1.1B acquisition of interests in TD Asset Management Residential Portfolio](https://seekingalpha.com/news/4686510-morguard-morguard-north-american-residential-reit-close-11b-acquisition-of-interests-in-td-asset-management-residential-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
