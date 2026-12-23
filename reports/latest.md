@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:11 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.13% · NQ −0.29% · YM +0.00%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−2.33%) to Australia ASX 200 (+1.89%).
+U.S. equity futures: ES −0.17% · NQ −0.36% · YM +0.00%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−2.49%) to Australia ASX 200 (+1.88%).
 
 **Asia**
-Japan Nikkei 225 −0.85%; Hong Kong Hang Seng +1.83%; China Shanghai Composite −0.13%; China Shenzhen Component −0.13%; South Korea KOSPI +0.86%; Taiwan TAIEX −2.33%; Australia ASX 200 +1.89%.
+Japan Nikkei 225 −0.80%; Hong Kong Hang Seng +1.69%; China Shanghai Composite −0.06%; China Shenzhen Component −0.21%; South Korea KOSPI +1.01%; Taiwan TAIEX −2.49%; Australia ASX 200 +1.88%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.65 (+0.04%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.07 (−0.06%); Oil (WTI) 84.21 (−0.15%); Gold 3,614.10 (+0.19%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.65 (+0.04%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.07 (−0.06%); Oil (WTI) 84.16 (−0.21%); Gold 3,616.40 (+0.25%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: China’s scrappy AI industry rewires for a world without Nvidia chips
@@ -21,11 +21,11 @@ Global: Bitcoin rallies after Anthropic research appears to temper quantum jitte
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $46,833 (+4.02% 24h, −22.9% 30d) · ETH $1,509 (+1.58% 24h, −11.4% 30d).
+BTC $46,890 (+4.21% 24h, −22.9% 30d) · ETH $1,511 (+1.76% 24h, −11.4% 30d).
 Total mkt cap $1.74T (−0.30%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
+- Wednesday, 8:30 AM ET: PCE Price Index (YoY) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.74T (−0.30%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.19 | +0.03% | +0.44% | +2.29% |
-| Gold | 3,612.20 | -0.65% | -3.37% | +2.75% |
-| Oil (WTI) | 84.23 | +2.79% | +10.71% | +0.30% |
-| Bitcoin | 46,833.00 | +4.02% | +4.55% | -23.47% |
+| Dollar Index | 106.18 | +0.02% | +0.44% | +2.29% |
+| Gold | 3,613.30 | -0.62% | -3.34% | +2.78% |
+| Oil (WTI) | 84.16 | +2.71% | +10.62% | +0.21% |
+| Bitcoin | 46,890.00 | +4.21% | +4.81% | -23.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
