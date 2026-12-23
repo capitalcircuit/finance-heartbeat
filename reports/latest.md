@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.14% · NQ −0.01% · YM +0.38% · RTY +0.20%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.14% · NQ −0.02% · YM +0.36% · RTY +0.15%. Largest SPX constituent move pre-market: GEN −2.31%.
 
 **Movers**
-Up: CRL +2.25%; HOOD +1.98%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; RCL +1.59%.
-Down: GEN −2.31%; EXE −2.13%; APA −1.98%; EOG −1.60%; FDXF −1.57%; MRVL −1.52%.
+Up: CRL +2.25%; HOOD +2.02%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; RCL +1.59%.
+Down: GEN −2.31%; EXE −2.13%; APA −1.98%; ADI −1.85%; MRVL −1.68%; EOG −1.60%.
 
 **Macro**
-Oil (WTI) 82.01 (−2.76%); Gold 3,617.70 (+0.29%); 10-year Treasury yield 5.01%; Dollar index 106.33 (+0.21%).
+Oil (WTI) 82.09 (−2.67%); Gold 3,610.90 (+0.10%); 10-year Treasury yield 5.01%; Dollar index 106.36 (+0.23%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.13%; Germany DAX +1.55%; UK FTSE 100 +0.90%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.15%; Germany DAX +1.54%; UK FTSE 100 +0.93%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
 
 **Crypto**
-BTC $47,281 (+4.02% 24h, −23.1% 30d) · ETH $1,523 (+3.63% 24h, −11.9% 30d).
+BTC $47,309 (+4.37% 24h, −23.1% 30d) · ETH $1,523 (+3.83% 24h, −11.9% 30d).
 Total mkt cap $1.76T (+1.98%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.98%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.16 | +0.94% | -32.44% | -35.54% |
+| VIX | 17.20 | +1.18% | -32.28% | -35.39% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.33 | +0.16% | +0.57% | +2.42% |
-| Gold | 3,618.00 | +0.30% | -0.57% | -0.91% |
-| Oil (WTI) | 81.92 | -2.87% | +4.57% | +2.18% |
-| Bitcoin | 47,281.00 | +4.02% | +3.47% | -22.74% |
+| Dollar Index | 106.36 | +0.19% | +0.60% | +2.45% |
+| Gold | 3,611.60 | +0.12% | -0.75% | -1.09% |
+| Oil (WTI) | 82.08 | -2.68% | +4.77% | +2.38% |
+| Bitcoin | 47,309.00 | +4.37% | +3.46% | -22.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,12 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Traders buy SPY calls for a Santa rally; QQQ puts tell different story](https://seekingalpha.com/news/4686063-traders-buy-spy-calls-for-a-santa-rally-qqq-puts-tell-different-story?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Disney is a top pick at Needham as live sports and the IP library set it apart](https://seekingalpha.com/news/4686065-disney-is-a-top-pick-at-needham-as-live-sports-and-the-ip-library-set-it-apart?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Woodside ships first LNG cargo from $12.5B Scarborough project](https://seekingalpha.com/news/4686057-woodside-ships-first-lng-cargo-from-12_5b-scarborough-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Apple in focus as Yorkville Ives reiterates Outperform rating on product cycle, Siri AI](https://seekingalpha.com/news/4686060-apple-in-focus-as-yorkville-ives-reiterates-outperform-rating-on-product-cycle-siri-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
