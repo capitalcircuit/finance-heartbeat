@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ −0.12% · YM +0.20% · RTY +0.06%. Largest SPX constituent move pre-market: CSGP +2.67%.
+U.S. equity futures: ES +0.02% · NQ −0.15% · YM +0.21% · RTY +0.09%. Largest SPX constituent move pre-market: CSGP +2.67%.
 
 **Movers**
-Up: CSGP +2.67%; CRL +2.35%; UAL +1.90%; MLM +1.74%; GEHC +1.68%.
-Down: AFL −2.19%; DELL −2.17%; ON −2.16%; MRVL −2.02%; COP −1.88%; LITE −1.84%.
+Up: CSGP +2.67%; CRL +2.52%; UAL +2.04%; MLM +1.74%; GEHC +1.68%.
+Down: AFL −2.19%; ON −2.16%; MRVL −1.97%; DELL −1.92%; COP −1.88%; LITE −1.85%.
 
 **Macro**
-Oil (WTI) 81.69 (−3.14%); Gold 3,595.80 (−0.32%); 10-year Treasury yield 5.03%; Dollar index 106.43 (+0.30%).
+Oil (WTI) 81.73 (−3.09%); Gold 3,601.50 (−0.16%); 10-year Treasury yield 5.03%; Dollar index 106.42 (+0.29%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.01%; Germany DAX +1.33%; UK FTSE 100 +0.95%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.04%; Germany DAX +1.35%; UK FTSE 100 +0.97%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (YoY).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Initial Jobless Claims; 8:30 AM PCE Price Index (YoY).
 
 **Crypto**
-BTC $46,887 (+3.35% 24h, −23.5% 30d) · ETH $1,509 (+2.28% 24h, −12.4% 30d).
+BTC $46,850 (+3.39% 24h, −23.5% 30d) · ETH $1,507 (+2.40% 24h, −12.4% 30d).
 Total mkt cap $1.75T (−0.10%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.75T (−0.10%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
-| 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
-| Dollar Index | 106.42 | +0.25% | +0.67% | +2.52% |
-| Gold | 3,597.50 | -0.27% | -1.13% | -1.48% |
-| Oil (WTI) | 81.68 | -3.15% | +4.26% | +1.88% |
-| Bitcoin | 46,887.00 | +3.35% | +2.59% | -23.40% |
+| VIX | 17.23 | +1.35% | -32.17% | -35.27% |
+| 10Y Yield | 5.03 | +0.32% | +3.86% | +2.32% |
+| Dollar Index | 106.43 | +0.25% | +0.67% | +2.52% |
+| Gold | 3,600.00 | -0.20% | -1.07% | -1.41% |
+| Oil (WTI) | 81.67 | -3.17% | +4.25% | +1.87% |
+| Bitcoin | 46,850.00 | +3.39% | +2.36% | -23.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.75T (−0.10%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -132,11 +132,13 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [iShares Large Cap Max Buffer Mar ETF declares annual distribution of $0.2777](https://seekingalpha.com/news/4686159-ishares-large-cap-max-buffer-mar-etf-declares-annual-distribution-of-02777?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Large Cap Max Buffer Jun ETF declares annual distribution of $0.3560](https://seekingalpha.com/news/4686158-ishares-large-cap-max-buffer-jun-etf-declares-annual-distribution-of-03560?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Formidable ETF declares $0.5257 dividend](https://seekingalpha.com/news/4686157-formidable-etf-declares-0_5257-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Large Cap Moderate Quarterly Laddered ETF declares annual distribution of $0.3166](https://seekingalpha.com/news/4686155-ishares-large-cap-moderate-quarterly-laddered-etf-declares-annual-distribution-of-03166?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Formidable Fortress ETF declares $0.0152 dividend](https://seekingalpha.com/news/4686156-formidable-fortress-etf-declares-0_0152-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nissan reportedly looking to Toyota for a lifeline -- Nikkei](https://seekingalpha.com/news/4686118-nissan-reportedly-looking-to-toyota-for-a-lifeline---nikkei?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Large Cap Accelerated Outcome ETF declares annual distribution of $0.2604](https://seekingalpha.com/news/4686169-ishares-large-cap-accelerated-outcome-etf-declares-annual-distribution-of-02604?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ishares Large Cap 10% Target Buffer Mar ETF declares annual distribution of $0.4369](https://seekingalpha.com/news/4686168-ishares-large-cap-10-target-buffer-mar-etf-declares-annual-distribution-of-04369?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [State Street plans Saudi Arabia expansion - report](https://seekingalpha.com/news/4686062-state-street-plans-saudi-arabia-expansion---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ishares Large Cap 10% Target Buffer Jun ETF declares annual distribution of $0.154468](https://seekingalpha.com/news/4686167-ishares-large-cap-10-target-buffer-jun-etf-declares-annual-distribution-of-0154468?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Goldman Sachs Equal Weight U.S. Large Cap Equity ETF declares $0.425 dividend](https://seekingalpha.com/news/4686166-goldman-sachs-equal-weight-u-s-large-cap-equity-etf-declares-0_425-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Goldman Sachs MarketBeta Emerging Markets Eqty ETF declares $1.461 dividend](https://seekingalpha.com/news/4686165-goldman-sachs-marketbeta-emerging-markets-eqty-etf-declares-1_461-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
