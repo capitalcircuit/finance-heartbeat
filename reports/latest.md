@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.18% · NQ +0.34% · YM +0.10%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+2.23%).
+U.S. equity futures: ES +0.08% · NQ +0.13% · YM +0.06%. In Asia, 2 of 3 indexes are higher, from Japan Nikkei 225 (−0.31%) to Australia ASX 200 (+2.20%).
 
 **Asia**
-Japan Nikkei 225 −0.47%; South Korea KOSPI −2.21%; Australia ASX 200 +2.23%.
+Japan Nikkei 225 −0.31%; South Korea KOSPI +0.80%; Australia ASX 200 +2.20%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Euro (EUR/USD) 1.071 (+0.00%); Oil (WTI) 84.29 (−0.06%); Gold 3,618.30 (+0.30%); 10-year Treasury yield 5.01%.
+Euro (EUR/USD) 1.07 (−0.01%); Oil (WTI) 84.29 (−0.06%); Gold 3,619.10 (+0.33%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
@@ -21,8 +21,8 @@ Global: Bitcoin rallies after Anthropic research appears to temper quantum jitte
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,840 (+6.43% 24h, −21.3% 30d) · ETH $1,540 (+3.86% 24h, −9.9% 30d).
-Total mkt cap $1.77T (+1.38%) · BTC dominance 54.0% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,723 (+6.15% 24h, −21.3% 30d) · ETH $1,537 (+3.68% 24h, −9.9% 30d).
+Total mkt cap $1.78T (+1.26%) · BTC dominance 54.0% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
@@ -37,9 +37,9 @@ Total mkt cap $1.77T (+1.38%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.16 | -0.12% | +0.23% | +2.18% |
-| Gold | 3,618.30 | -0.48% | -3.20% | +2.93% |
-| Oil (WTI) | 84.28 | +2.86% | +10.78% | +0.36% |
-| Bitcoin | 47,840.00 | +6.43% | +6.78% | -21.84% |
+| Gold | 3,619.30 | -0.46% | -3.18% | +2.96% |
+| Oil (WTI) | 84.29 | +2.87% | +10.79% | +0.37% |
+| Bitcoin | 47,723.00 | +6.15% | +6.50% | -22.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,8 +61,12 @@ Total mkt cap $1.77T (+1.38%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 3 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [PSUS](https://www.sec.gov/Archives/edgar/data/2002660/000119312526507099/0001193125-26-507099-index.htm) | Bakst Evan | Director, Trustee | $500.02K | 2.7 |  | 2026-12-22 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -133,6 +137,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Jim Cramer says these 5 stocks would make great Christmas gifts for your kids](https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html)
+- [Cramer's lightning round: Buy IBM](https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
