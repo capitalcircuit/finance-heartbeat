@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:41 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.26% · NQ −0.54% · YM −0.05%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.70%).
+U.S. equity futures: ES −0.27% · NQ −0.54% · YM −0.05%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.69%).
 
 **Asia**
-Japan Nikkei 225 −1.25%; Hong Kong Hang Seng +2.70%; China Shanghai Composite −1.25%; China Shenzhen Component −2.72%; South Korea KOSPI +0.85%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.29%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.69%; China Shanghai Composite −1.22%; China Shenzhen Component −2.70%; South Korea KOSPI +0.85%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.32%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.65 (+0.03%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 83.61 (−0.87%); Gold 3,604.10 (−0.09%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.63 (+0.02%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 83.65 (−0.82%); Gold 3,607.30 (+0.00%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Europe bets on factory know-how in AI robot race against U.S. and China
@@ -21,7 +21,7 @@ Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ 
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,090 (+5.16% 24h, −23.1% 30d) · ETH $1,519 (+4.29% 24h, −11.9% 30d).
+BTC $47,102 (+5.35% 24h, −23.1% 30d) · ETH $1,519 (+4.64% 24h, −11.9% 30d).
 Total mkt cap $1.76T (+0.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -37,9 +37,9 @@ Total mkt cap $1.76T (+0.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
-| Gold | 3,603.70 | -0.10% | -0.96% | -1.31% |
+| Gold | 3,607.40 | +0.00% | -0.86% | -1.21% |
 | Oil (WTI) | 83.65 | -0.82% | +6.78% | +4.34% |
-| Bitcoin | 47,090.00 | +5.16% | +5.18% | -23.00% |
+| Bitcoin | 47,102.00 | +5.35% | +5.15% | -23.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +54,6 @@ Total mkt cap $1.76T (+0.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
-| GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
