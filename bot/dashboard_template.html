@@ -833,7 +833,8 @@
   .hw-f{display:flex;gap:10px;flex-wrap:wrap} .hw-f input{flex:1 1 320px;min-width:0;font:inherit;font-family:var(--mono,monospace);font-size:14px;padding:10px 12px;background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:6px}
   .hw-rec{margin-top:10px;font-size:12.5px;color:var(--muted);display:flex;gap:6px 14px;flex-wrap:wrap} .hw-rec a{font-family:var(--mono,monospace)} .hw-rec button{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0 2px}
   .hw-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px 24px} .hw-stats div{border-top:1px solid var(--line);padding-top:6px}
-  .hw-stats span{display:block;font-size:11.5px;color:var(--muted)} .hw-stats b{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--strong)} .hw-stats b.up{color:var(--up)} .hw-stats b.down{color:var(--down)} .wh-bar{display:flex;height:8px;margin:6px 0 4px;background:var(--line)} .wh-bar i{display:block;height:100%} .wh-ls{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-variant-numeric:tabular-nums} .wh-ls b{font-weight:600}
+  .hw-stats span{display:block;font-size:11.5px;color:var(--muted)} .hw-stats b{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--strong)} .hw-stats b.up{color:var(--up)} .hw-stats b.down{color:var(--down)} .hw-gl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:10px 0 0;font-size:13px;line-height:1.5} .hw-gl dt{font-weight:600;color:var(--strong)} .hw-gl dd{margin:0;color:var(--soft)} @media(max-width:640px){.hw-gl{grid-template-columns:1fr}.hw-gl dd{margin-bottom:6px}}
+  .wh-bar{display:flex;height:8px;margin:6px 0 4px;background:var(--line)} .wh-bar i{display:block;height:100%} .wh-ls{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-variant-numeric:tabular-nums} .wh-ls b{font-weight:600}
   .hw-stats b small{font-size:12px;font-weight:500;margin-left:4px} .hw-stats b small.up{color:var(--up)} .hw-stats b small.down{color:var(--down)}
   .hw-addr{font-family:var(--mono,monospace);font-size:12.5px;color:var(--muted);word-break:break-all;font-weight:400} #view-wallet td a.hw-a{font-family:var(--mono,monospace)}
 </style>
@@ -1026,16 +1027,31 @@
   <div id="hw-w" hidden>
     <div class="card" style="margin-bottom:16px"><h2 id="hw-h">Wallet</h2><div class="hw-stats" id="hw-stats"></div>
       <div class="seg" id="hw-r" style="margin:14px 0 6px"></div><div class="seg" id="hw-m" style="margin:14px 0 6px 8px"></div>
-      <div class="ic-box" id="hw-chart"></div><div class="note" id="hw-cn"></div></div>
+      <div class="ic-box" id="hw-chart"></div><div class="note" id="hw-cn"></div>
+      <details class="gr-bt" style="margin-top:8px"><summary><b>What these numbers mean</b> <span class="sub">Show</span></summary><dl class="hw-gl">
+        <dt>Account value</dt><dd>Everything in the account: perp margin plus open profit or loss, plus spot tokens. Perp equity is the perp side alone.</dd>
+        <dt>PnL and Return %</dt><dd>Hyperliquid's own profit-and-loss history for the account, spot and perps together. Return % chains each stretch's PnL over the balance at its start, so money added or taken out doesn't count as a gain or loss.</dd>
+        <dt>Leverage</dt><dd>Total size of open positions divided by perp equity. 3x means a 1% price move against every position costs about 3% of the account.</dd>
+        <dt>PnL % of margin</dt><dd>A position's open profit or loss divided by the margin set aside for it, which is what Hyperliquid calls return on equity.</dd>
+        <dt>Win rate and break-even win rate</dt><dd>The share of completed trades that made money after fees, next to the win rate at which this account's average win and average loss would cancel out. A win rate only means something next to that second number.</dd>
+        <dt>Profit factor</dt><dd>Money made on winning trades divided by money lost on losing ones. Above 1 means the account made money overall.</dd>
+        <dt>Maker fills</dt><dd>The share of fills that rested on the order book (limit orders) instead of taking liquidity. Makers pay lower fees.</dd>
+        <dt>Funding</dt><dd>Hourly payments between longs and shorts that keep the perp price near the spot price. Plus means the account received funding; minus means it paid.</dd>
+        <dt>Liquidation price</dt><dd>The price at which Hyperliquid closes the position because the margin is used up.</dd></dl></details></div>
     <div class="card" style="margin-bottom:16px"><h2>Open positions <span class="tag" id="hw-pt"></span></h2><div class="scroll"><table id="hw-pos"></table></div></div>
     <div class="grid g2" style="margin-bottom:16px">
       <div class="card"><h2>Trading record <span class="tag" id="hw-rt"></span></h2><div class="hw-stats" id="hw-rec2"></div><div class="note" id="hw-rn"></div></div>
       <div class="card"><h2>By coin</h2><div class="scroll"><table id="hw-coins"></table></div></div></div>
+    <div class="card" style="margin-bottom:16px"><h2>Daily PnL <span class="tag" id="hw-dt"></span></h2><div class="hw-stats" id="hw-ds"></div><div class="ic-box" id="hw-days" style="margin-top:10px"></div><div class="note" id="hw-dn"></div></div>
+    <div class="grid g2" style="margin-bottom:16px">
+      <div class="card"><h2>Money in and out <span class="tag" id="hw-ft"></span></h2><div class="hw-stats" id="hw-flow"></div><div class="note" id="hw-fn"></div></div>
+      <div class="card"><h2>Funding by coin <span class="tag" id="hw-fct"></span></h2><div class="scroll"><table id="hw-fc"></table></div></div></div>
+    <div class="card" style="margin-bottom:16px" id="hw-spc" hidden><h2>Spot balances</h2><div class="scroll"><table id="hw-sp"></table></div></div>
     <div class="card" style="margin-bottom:16px"><h2>Completed trades <span class="tag">newest first</span></h2><div class="scroll"><table id="hw-trades"></table></div></div>
     <div class="card" style="margin-bottom:16px"><h2>Open orders</h2><div class="scroll"><table id="hw-ord"></table></div></div>
   </div>
   <div class="card" id="hw-wh" style="margin-bottom:16px" hidden><h2>Whale positions <span class="tag" id="hw-wht"></span></h2>
-    <div class="seg" id="hw-whk" style="margin:0 0 10px"></div><div class="scroll"><table id="hw-whx"></table></div><div class="note" id="hw-whn"></div></div>
+    <div id="hw-whs" style="margin:0 0 12px"></div><div class="seg" id="hw-whk" style="margin:0 0 10px"></div><div class="scroll"><table id="hw-whx"></table></div><div class="note" id="hw-whn"></div></div>
   <div class="card" id="hw-lb"><h2>Top Hyperliquid traders <span class="tag" id="hw-lbt"></span></h2>
     <div class="seg" id="hw-lw" style="margin:0 0 10px"></div><div class="scroll"><table id="hw-lbx"></table></div><div class="note" id="hw-lbn"></div></div>
 </section>
@@ -1175,6 +1191,7 @@
     <li><b>Dec 20, 2026</b> Stock screener: describe a screen in plain words ("profitable small caps with insider buying", "tech with P/E under 20", "Congress bought") and download any result as a CSV file.</li>
     <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
     <li><b>Dec 22, 2026</b> New Hyperliquid wallet tracker: paste any address to see its positions, profit and loss, win rate against its break-even win rate, and every completed trade, plus the top traders on Hyperliquid's leaderboard. Later the same day: a Return % chart (time-weighted, so deposits don't count as gains), % next to each PnL figure, and PnL as a % of margin or trade size.</li>
+    <li><b>Dec 23, 2026</b> Wallet tracker: daily PnL chart (green and red days, best and worst day, streak), money in and out (deposits, withdrawals, transfers), funding paid and received by coin, spot balances, the record split into longs and shorts, a whale summary across all coins (long/short split, most net long and short, last 24 hours of moves) and a guide to what each number means.</li>
     <li><b>Dec 22, 2026</b> Every Hyperliquid perp's page now shows the largest positions held by the 500 biggest active accounts, the long/short split among them, and their recent $500K+ moves; the wallet tracker lists those moves across all coins.</li>
     <li><b>Dec 21, 2026</b> The Savings page no longer has a referral link. It explains what to look for in a high-yield savings account and keeps the calculator.</li>
     <li><b>Dec 17, 2026</b> The Scorecard is now Verified Signals: it lists only the signals that held up in our tests, fully or in part. The Failed Signals page is gone.</li>
@@ -4174,14 +4191,15 @@ function hwDraw() {
   $("hw-rec2").innerHTML = S ? st("Win rate", S.win.toFixed(0) + "%") + st("Average win", hwUsd(S.aw), "up") + st("Average loss", "−" + hwUsd(S.al), "down")
     + st("Break-even win rate", S.be == null ? "–" : S.be.toFixed(0) + "%") + st("Profit factor", S.pf == null ? "–" : S.pf.toFixed(2)) + st("Net after fees", hwPnl(S.net).replace(/<[^>]+>/g, ""), pc(S.net))
     + st("Best trade", hwUsd(S.best), "up") + st("Worst trade", hwUsd(S.worst), S.worst < 0 ? "down" : "") + st("Typical hold", hwDur(S.hold))
-    + st("Shorts", S.short.toFixed(0) + "% of trades") + st("Maker fills", S.maker.toFixed(0) + "%") + st("Fees paid", hwUsd(S.fee)) + (S.liq ? st("Liquidations", S.liq, "down") : "")
+    + ["Longs", "Shorts"].map((n, i) => { const X = done.filter(t => i ? t.s < 0 : t.s > 0), w = X.filter(t => t.net > 0).length, net = X.reduce((a, t) => a + t.net, 0);
+      return st(n, X.length ? `${X.length} · ${(w / X.length * 100).toFixed(0)}% won · <span class="${net >= 0 ? "up" : "down"}">${hwPnl(net).replace(/<[^>]+>/g, "")}</span>` : "none"); }).join("") + st("Maker fills", S.maker.toFixed(0) + "%") + st("Fees paid", hwUsd(S.fee)) + (S.liq ? st("Liquidations", S.liq, "down") : "")
     : `<p class="sub">No completed perp trades in the fills Hyperliquid returns for this address.</p>`;
   $("hw-rn").textContent = F.length ? `Built from the latest ${F.length.toLocaleString()} fills Hyperliquid returns (from ${hwWhen(Math.min(...F.map(f => f.time)))}). A trade runs from a flat position back to flat; positions opened before that are left out. Break-even win rate = the win rate at which these average wins and losses would net zero.` : "";
   const C = {}; for (const t of done) { const c = C[t.c] ||= { c: t.c, n: 0, w: 0, net: 0, vol: 0 }; c.n++; c.w += t.net > 0; c.net += t.net; c.vol += t.in; }
   table($("hw-coins"), [{ k: "c", t: "Coin", f: c => esc(c.c) }, { k: "n", t: "Trades", r: 1, f: c => c.n }, { k: "wr", t: "Win rate", r: 1, f: c => (c.wr).toFixed(0) + "%" }, { k: "net", t: "Net PnL", r: 1, f: c => hwPnl(c.net) }, { k: "pc", t: "% of size traded", r: 1, f: c => `<span class="${c.pc >= 0 ? "up" : "down"}">${sgn(c.pc)}</span>` }],
     Object.values(C).map(c => ({ ...c, wr: c.w / c.n * 100, pc: c.vol ? c.net / c.vol * 100 : 0 })).sort((a, b) => b.net - a.net), "No completed trades.");
   table($("hw-trades"), [
-    { k: "t1", t: "Closed", f: t => hwWhen(t.t1) }, { k: "c", t: "Coin", f: t => esc(t.c) }, { k: "s", t: "Side", f: t => `<span class="${t.s > 0 ? "up" : "down"}">${t.s > 0 ? "Long" : "Short"}</span>${t.liq ? ' <span class="down">liquidated</span>' : ""}` },
+    { k: "t1", t: "Closed", f: t => `<span style="white-space:nowrap">${hwWhen(t.t1)}</span>` }, { k: "c", t: "Coin", f: t => esc(t.c) }, { k: "s", t: "Side", f: t => `<span class="${t.s > 0 ? "up" : "down"}">${t.s > 0 ? "Long" : "Short"}</span>${t.liq ? ' <span class="down">liquidated</span>' : ""}` },
     { k: "in", t: "Size", r: 1, f: t => hwUsd(t.in) }, { k: "e", t: "Avg entry", r: 1, f: t => hwPx(t.e) }, { k: "x", t: "Avg exit", r: 1, f: t => hwPx(t.x) },
     { k: "mv", t: "Price move", r: 1, f: t => sgn(t.mv) }, { k: "h", t: "Held", r: 1, f: t => hwDur(t.h) }, { k: "net", t: "PnL after fees", r: 1, f: t => hwPnl(t.net) },
     { k: "pc", t: "% of size", r: 1, f: t => `<span class="${t.pc >= 0 ? "up" : "down"}">${sgn(t.pc)}</span>` },
@@ -4190,7 +4208,69 @@ function hwDraw() {
     { k: "orderType", t: "Type", f: o => esc(o.orderType || "Limit") + (o.reduceOnly ? " · reduce only" : "") }, { k: "px", t: "Price", r: 1, f: o => hwPx(+(o.isTrigger ? o.triggerPx : o.limitPx)) },
     { k: "val", t: "Size", r: 1, f: o => hwUsd(+o.sz * +(o.limitPx || o.triggerPx)) }, { k: "timestamp", t: "Placed", f: o => hwWhen(o.timestamp) }],
     (d.oo || []).map(o => ({ ...o, px: +(o.isTrigger ? o.triggerPx : o.limitPx), val: +o.sz * +(o.limitPx || o.triggerPx) })), "No open orders.");
-  hwChart();
+  hwChart(); hwDays(); hwFlow();
+}
+// funding payments and money in/out: oldest-first lists capped per request (500 / 2,000), so read forward a few pages
+async function hwPages(type, a, start, cap, max) {
+  let out = [], t = start;
+  for (let i = 0; i < max; i++) { const r = await hlInfo({ type, user: a, startTime: t }); out = out.concat(r || []); if (!r || r.length < cap) return { rows: out, full: true }; t = r[r.length - 1].time + 1; }
+  return { rows: out, full: false };
+}
+async function hwExtra(a, tok) {
+  const now = Date.now();
+  try {
+    const [fu, le] = await Promise.all([hwPages("userFunding", a, now - 30 * 864e5, 500, 6), hwPages("userNonFundingLedgerUpdates", a, now - 90 * 864e5, 2000, 2)]);
+    if (tok !== HW.tok) return; HW.x = { fu, le, at: now }; hwFlow();
+  } catch (e) {}
+}
+const hwDay = t => new Date(t).toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+function hwDays() {
+  const F = (HW.d?.fills || []).filter(f => f.coin && !f.coin.startsWith("@") && !f.coin.includes("/")), el = $("hw-days");
+  const by = {}; for (const f of F) { const d = hwDay(f.time); by[d] = (by[d] || 0) + +f.closedPnl - +f.fee; }
+  const days = Object.keys(by).sort().slice(-30), V = days.map(d => by[d]);
+  if (!days.length) { el.innerHTML = `<div class="empty">No perp fills to count.</div>`; $("hw-ds").innerHTML = $("hw-dn").textContent = $("hw-dt").textContent = ""; return; }
+  const st = (l, v, cls = "") => `<div><span>${l}</span><b class="${cls}">${v}</b></div>`, g = V.filter(v => v > 0).length, r = V.filter(v => v < 0).length;
+  let run = 0; for (let i = V.length - 1; i >= 0 && Math.sign(V[i]) === Math.sign(V[V.length - 1]); i--) run++;
+  const bi = V.indexOf(Math.max(...V)), wi = V.indexOf(Math.min(...V)), tot = V.reduce((a, v) => a + v, 0), fd = d => new Date(d + "T12:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  $("hw-dt").textContent = `${days.length} trading days`;
+  $("hw-ds").innerHTML = st("Green days", g, "up") + st("Red days", r, r ? "down" : "") + st("Best day", `${hwUsd(V[bi])} <small>${fd(days[bi])}</small>`, V[bi] > 0 ? "up" : "")
+    + st("Worst day", `${hwUsd(V[wi])} <small>${fd(days[wi])}</small>`, V[wi] < 0 ? "down" : "") + st("Average day", hwUsd(tot / days.length), tot >= 0 ? "up" : "down")
+    + st("Current streak", `${run} ${V[V.length - 1] >= 0 ? "green" : "red"} day${run === 1 ? "" : "s"}`);
+  const draw = () => {
+    const Wd = Math.max(300, el.clientWidth || 700), H = 150, PB = 18, PR = 60, w = Wd - PR, h = H - PB - 6, hi = Math.max(0, ...V), lo = Math.min(0, ...V), Y = v => 6 + (hi - v) / ((hi - lo) || 1) * h;
+    const bw = w / days.length, bars = V.map((v, i) => `<rect x="${(i * bw + bw * .15).toFixed(1)}" width="${(bw * .7).toFixed(1)}" y="${Math.min(Y(v), Y(0)).toFixed(1)}" height="${Math.max(1, Math.abs(Y(v) - Y(0))).toFixed(1)}" fill="${v >= 0 ? "var(--up)" : "var(--down)"}"><title>${fd(days[i])}: ${v >= 0 ? "+" : ""}${hwUsd(v)}</title></rect>`).join("");
+    const lab = [0, Math.floor(days.length / 2), days.length - 1].filter((x, i, a) => a.indexOf(x) === i).map((i, k, a) => `<text x="${(i * bw + bw / 2).toFixed(1)}" y="${H - 4}" text-anchor="${a.length > 1 && k === a.length - 1 ? "end" : k ? "middle" : "start"}">${fd(days[i])}</text>`).join("");
+    el.innerHTML = `<svg width="${Wd}" height="${H}" role="img" aria-label="Daily profit and loss">${bars}<line x1="0" x2="${w}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--muted)"/>
+      <text x="${w + 8}" y="${Y(hi) + 8}">${hwUsd(hi)}</text>${lo < 0 ? `<text x="${w + 8}" y="${Y(lo)}">${hwUsd(lo)}</text>` : ""}${lab}</svg>`;
+  };
+  draw(); el._ro?.disconnect(); if (typeof ResizeObserver === "function") { let lw = el.clientWidth; el._ro = new ResizeObserver(() => { if (el.isConnected && el.clientWidth !== lw) { lw = el.clientWidth; draw(); } }); el._ro.observe(el); }
+  $("hw-dn").textContent = `Realized profit or loss after fees from closing fills, per New York calendar day, last ${days.length} days with perp trading in the latest ${F.length.toLocaleString()} fills. Open positions and funding are not included.`;
+}
+function hwFlow() {
+  const X = HW.x, a = HW.a, st = (l, v, cls = "") => `<div><span>${l}</span><b class="${cls}">${v}</b></div>`;
+  // spot balances come with the main load
+  const B = (HW.d?.sp?.balances || []).filter(b => +b.total);
+  $("hw-spc").hidden = !B.length;
+  if (B.length) table($("hw-sp"), [{ k: "coin", t: "Token", f: b => esc(b.coin) }, { k: "tot", t: "Amount", r: 1, f: b => hwPx(b.tot) }, { k: "hold", t: "On hold (orders, margin)", r: 1, f: b => b.hold ? hwPx(b.hold) : "–" },
+    { k: "cost", t: "Cost (entry value)", r: 1, f: b => b.coin === "USDC" ? hwUsd(b.tot) : b.cost ? hwUsd(b.cost) : "–" }],
+    B.map(b => ({ ...b, tot: +b.total, hold: +b.hold, cost: +b.entryNtl })).sort((x, y) => (y.coin === "USDC" ? y.tot : y.cost) - (x.coin === "USDC" ? x.tot : x.cost)), "");
+  if (!X) { $("hw-flow").innerHTML = `<div class="skel" style="height:60px;grid-column:1/-1"></div>`; return; }
+  let dep = 0, wd = 0, tin = 0, tout = 0;
+  for (const r of X.le.rows) { const d = r.delta || {}, v = +(d.usdcValue ?? d.usdc ?? 0) || 0;
+    if (d.type === "deposit") dep += v; else if (d.type === "withdraw") wd += v + (+d.fee || 0);
+    else if (["send", "spotTransfer", "internalTransfer", "subAccountTransfer"].includes(d.type)) { if ((d.destination || "").toLowerCase() === a && (d.user || "").toLowerCase() !== a) tin += v; else if ((d.user || "").toLowerCase() === a && (d.destination || "").toLowerCase() !== a) tout += v; } }
+  const C = {}; let fin = 0, fout = 0;
+  for (const r of X.fu.rows) { const d = r.delta || {}, v = +d.usdc || 0; (C[d.coin] ||= { c: d.coin, v: 0, n: 0 }).v += v; C[d.coin].n++; if (v >= 0) fin += v; else fout -= v; }
+  const fees = (HW.d?.fills || []).reduce((s, f) => s + (+f.fee || 0), 0), net = dep + tin - wd - tout, fcov = X.fu.rows.length ? X.fu.rows[0].time : null;
+  $("hw-ft").textContent = X.le.full ? "last 90 days" : `90 days from ${hwWhen(X.le.rows[0].time)} (first 4,000 entries)`;
+  $("hw-flow").innerHTML = st("Deposited", hwUsd(dep)) + st("Withdrawn", hwUsd(wd)) + st("Received from other wallets", hwUsd(tin)) + st("Sent to other wallets", hwUsd(tout))
+    + st("Net money added", (net >= 0 ? "+" : "−") + hwUsd(Math.abs(net)), net >= 0 ? "up" : "down")
+    + st("Funding, 30 days", hwPnl(fin - fout).replace(/<[^>]+>/g, ""), fin - fout >= 0 ? "up" : "down") + st("Funding received", hwUsd(fin)) + st("Funding paid", hwUsd(fout))
+    + st("Trading fees (latest fills)", hwUsd(fees));
+  $("hw-fn").textContent = `Deposits and withdrawals are to and from Hyperliquid's bridge; transfers are sends between Hyperliquid accounts, valued in dollars when they were made. Moves between this account's own spot and perp balances, and vault deposits, are left out.${X.fu.full ? "" : ` Funding covers the first ${X.fu.rows.length.toLocaleString()} payments from ${hwWhen(fcov)} only.`}`;
+  $("hw-fct").textContent = X.fu.full ? "last 30 days" : "partial";
+  table($("hw-fc"), [{ k: "c", t: "Coin", f: c => esc(c.c) }, { k: "v", t: "Net funding", r: 1, f: c => hwPnl(c.v) }, { k: "n", t: "Hourly payments", r: 1, f: c => c.n.toLocaleString() }],
+    Object.values(C).sort((x, y) => Math.abs(y.v) - Math.abs(x.v)), "No funding payments in the last 30 days.");
 }
 async function hwLoad(quiet) {
   const a = HW.a, tok = ++HW.tok; if (!a) return;
@@ -4202,6 +4282,7 @@ async function hwLoad(quiet) {
     HW.d = { cs, sp, pf: Object.fromEntries(pf || []), fills: fills || [], oo: oo || [], at: Date.now() };
     if (!quiet) { const R = [a, ...hwRec().filter(x => x !== a)].slice(0, 8); localStorage.setItem("cc-hlw-v1", JSON.stringify(R)); hwRecDraw(); }
     hwDraw();
+    if (!quiet || Date.now() - (HW.x?.at || 0) > 6e5) hwExtra(a, tok);
   } catch (e) { if (tok === HW.tok && !quiet) $("hw-stats").innerHTML = `<p class="sub" style="grid-column:1/-1">Hyperliquid didn't answer (${esc(String(e))}). Try again in a minute.</p>`; }
 }
 function hwLb() {
@@ -4240,7 +4321,8 @@ const whNote = J => `Among the ${J.nw} largest active accounts on Hyperliquid's 
 const whKey = (J, t) => J.c[t] ? t : J.c["k" + t] ? "k" + t : null;
 function whSplit(x) {
   const T = x.L + x.S || 1, lp = x.L / T * 100;
-  return `<div class="wh-ls"><span><b class="up">Long ${lp.toFixed(0)}%</b> · ${hwUsd(x.L)} · ${x.nl} account${x.nl === 1 ? "" : "s"}</span><span>${x.ns} account${x.ns === 1 ? "" : "s"} · ${hwUsd(x.S)} · <b class="down">Short ${(100 - lp).toFixed(0)}%</b></span></div>
+  const n = (k, pre) => x[k] == null ? "" : pre ? `${x[k]} account${x[k] === 1 ? "" : "s"} · ` : ` · ${x[k]} account${x[k] === 1 ? "" : "s"}`;
+  return `<div class="wh-ls"><span><b class="up">Long ${lp.toFixed(0)}%</b> · ${hwUsd(x.L)}${n("nl")}</span><span>${n("ns", 1)}${hwUsd(x.S)} · <b class="down">Short ${(100 - lp).toFixed(0)}%</b></span></div>
     <div class="wh-bar" role="img" aria-label="Long ${lp.toFixed(0)} percent, short ${(100 - lp).toFixed(0)} percent"><i style="width:${lp}%;background:var(--up)"></i><i style="width:${100 - lp}%;background:var(--down)"></i></div>`;
 }
 async function pgWhale(t) {
@@ -4255,16 +4337,23 @@ async function pgWhale(t) {
     { k: "v", t: "Size", r: 1, f: r => hwUsd(r.v) }, { k: "e", t: "Entry" + unit, r: 1, f: r => hwPx(r.e) }, { k: "u", t: "Unrealized PnL", r: 1, f: r => hwPnl(r.u) },
     { k: "lev", t: "Leverage", r: 1, f: r => r.lev ? r.lev + "x" : "–" }, { k: "liq", t: "Liquidation" + unit, r: 1, f: r => r.liq ? hwPx(r.liq) : "–" }],
     x.top.map(([a, nm, s, v, e, u, lev, liq]) => ({ a, nm, s, v, e, u, lev, liq })), "No large account holds this perp right now.");
-  table($("pw-ev"), [{ k: "t", t: "Seen", f: r => hwWhen(r.t * 1000) }, { k: "a", t: "Account", f: r => whWho(r.a, r.nm) }, { k: "k", t: "Move", f: r => whAct(r.e) },
+  table($("pw-ev"), [{ k: "t", t: "Seen", f: r => `<span style="white-space:nowrap">${hwWhen(r.t * 1000)}</span>` }, { k: "a", t: "Account", f: r => whWho(r.a, r.nm) }, { k: "k", t: "Move", f: r => whAct(r.e) },
     { k: "d", t: "Change", r: 1, f: r => hwUsd(r.d) }, { k: "n", t: "Position after", r: 1, f: r => r.n ? hwUsd(r.n) : "–" }, { k: "px", t: "Price" + unit, r: 1, f: r => hwPx(r.px) }],
     ev.map(e => ({ e, t: e[0], a: e[1], nm: e[2], d: e[6], n: e[7], px: e[8] })), "No $500K+ moves by large accounts in this perp in the last 7 days.");
 }
 async function hwWh() {
   const J = await whGet(), box = $("hw-wh"); if (!J?.c) return;
   box.hidden = false; $("hw-wht").textContent = `updated ${ago(J.at)}`; $("hw-whn").textContent = whNote(J);
+  { const E = Object.entries(J.c), L = E.reduce((s, [, x]) => s + x.L, 0), S = E.reduce((s, [, x]) => s + x.S, 0), net = E.map(([c, x]) => [c, x.L - x.S]).sort((a, b) => b[1] - a[1]);
+    const cl = c => `<a href="#c/${encodeURIComponent(c.replace(/^k(?=[A-Z])/, ""))}">${esc(c)}</a>`, day = (J.ev || []).filter(e => e[0] > J.at - 86400);
+    const ad = s => day.filter(e => e[5] === s && ["open", "add", "flip"].includes(e[4])).reduce((t, e) => t + e[6], 0);
+    $("hw-whs").innerHTML = `<div class="sub" style="margin-bottom:2px">All coins together</div>` + whSplit({ L, S })
+      + `<div class="hw-stats" style="margin-top:12px"><div><span>Most net long</span><b style="font-size:13px">${net.slice(0, 4).filter(x => x[1] > 0).map(([c, v]) => `${cl(c)} <small class="up">${hwUsd(v)}</small>`).join(", ") || "–"}</b></div>
+        <div><span>Most net short</span><b style="font-size:13px">${net.slice(-4).reverse().filter(x => x[1] < 0).map(([c, v]) => `${cl(c)} <small class="down">${hwUsd(-v)}</small>`).join(", ") || "–"}</b></div>
+        <div><span>Moves, last 24 h</span><b>${day.length}</b></div><div><span>Added to longs, 24 h</span><b class="up">${hwUsd(ad(1))}</b></div><div><span>Added to shorts, 24 h</span><b class="down">${hwUsd(ad(-1))}</b></div></div>`; }
   if (!$("hw-whk").children.length) tabs($("hw-whk"), [{ k: "ev", label: "Recent whale moves" }, { k: "ls", label: "Long vs short by coin" }], d => { HW.wk = d.k; hwWh(); });
   const coin = c => `<a href="#c/${encodeURIComponent(c.replace(/^k(?=[A-Z])/, ""))}">${esc(c)}</a>`;
-  if ((HW.wk || "ev") === "ev") table($("hw-whx"), [{ k: "t", t: "Seen", f: r => hwWhen(r.t * 1000) }, { k: "c", t: "Coin", f: r => coin(r.c) }, { k: "a", t: "Account", f: r => whWho(r.a, r.nm) },
+  if ((HW.wk || "ev") === "ev") table($("hw-whx"), [{ k: "t", t: "Seen", f: r => `<span style="white-space:nowrap">${hwWhen(r.t * 1000)}</span>` }, { k: "c", t: "Coin", f: r => coin(r.c) }, { k: "a", t: "Account", f: r => whWho(r.a, r.nm) },
     { k: "k", t: "Move", f: r => whAct(r.e) }, { k: "d", t: "Change", r: 1, f: r => hwUsd(r.d) }, { k: "n", t: "Position after", r: 1, f: r => r.n ? hwUsd(r.n) : "–" }, { k: "px", t: "Price", r: 1, f: r => hwPx(r.px) }],
     (J.ev || []).slice(0, 150).map(e => ({ e, t: e[0], c: e[3], a: e[1], nm: e[2], d: e[6], n: e[7], px: e[8] })), "No $500K+ moves seen yet. Moves appear once each account has been read twice (about 15 minutes after the first update).");
   else table($("hw-whx"), [{ k: "c", t: "Coin", f: r => coin(r.c) }, { k: "T", t: "Held by large accounts", r: 1, f: r => hwUsd(r.T) }, { k: "lp", t: "Long", r: 1, f: r => `<span class="up">${r.lp.toFixed(0)}%</span>` },
