@@ -1,30 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Wed 2:01 AM ET)_
-
 **Bottom line**
-U.S. equity futures: ES −0.22% · NQ −0.50% · YM +0.01%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.83%).
+U.S. equity futures: ES −0.16% · NQ −0.39% · YM +0.05%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.82%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.83%; China Shanghai Composite −1.07%; China Shenzhen Component −2.51%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.31%.
-
-**Europe**
-France CAC 40 +1.38%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.82%; China Shanghai Composite −1.17%; China Shenzhen Component −2.64%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.16%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.705 (+0.13%); Euro (EUR/USD) 1.068 (−0.20%); Oil (WTI) 83.44 (−1.07%); Gold 3,608.40 (+0.03%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.65 (+0.03%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 83.42 (−1.09%); Gold 3,613.00 (+0.16%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Europe bets on factory know-how in AI robot race against U.S. and China
+Japan & Asia: Toyota sets 2027 global production target at 10 million cars
 China: Beijing encourages private firms to spearhead major tech breakthrough projects
 Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,264 (+5.61% 24h, −23.3% 30d) · ETH $1,524 (+5.02% 24h, −12.1% 30d).
-Total mkt cap $1.76T (+2.63%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,283 (+5.64% 24h, −23.3% 30d) · ETH $1,524 (+5.20% 24h, −12.1% 30d).
+Total mkt cap $1.76T (+2.67%) · BTC dominance 54.0% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
@@ -32,32 +27,32 @@ Total mkt cap $1.76T (+2.63%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
-| Nasdaq | 25,017.28 | +0.52% | +7.33% | +4.77% |
-| Dow | 49,799.83 | +0.45% | +2.68% | +1.43% |
-| Russell 2000 | 2,695.66 | +0.32% | +2.87% | +1.53% |
-| VIX | 17.00 | -2.24% | -30.92% | -52.63% |
-| 10Y Yield | 5.01 | +0.62% | +3.11% | -0.83% |
-| Dollar Index | 106.32 | +0.15% | +0.56% | +2.41% |
-| Gold | 3,607.30 | +0.00% | -0.87% | -1.21% |
-| Oil (WTI) | 83.47 | -1.03% | +6.55% | +4.12% |
-| Bitcoin | 47,269.00 | +5.66% | +5.57% | -22.72% |
+| S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
+| Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
+| Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
+| Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
+| VIX | 17.35 | +2.06% | -31.69% | -34.82% |
+| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
+| Dollar Index | 106.29 | +0.12% | +0.54% | +2.39% |
+| Gold | 3,611.10 | +0.11% | -0.76% | -1.10% |
+| Oil (WTI) | 83.40 | -1.11% | +6.46% | +4.03% |
+| Bitcoin | 47,283.00 | +5.64% | +5.64% | -22.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 290.16 | +2.72% | +8.84% | +6.42% |
-| AVGO | 399.79 | +2.24% | +14.84% | +15.33% |
-| AMZN | 269.62 | +1.98% | +6.45% | +4.76% |
-| MSFT | 458.76 | +1.46% | +7.14% | -7.93% |
-| META | 722.49 | +1.41% | +9.61% | +21.18% |
-| PLTR | 207.04 | +1.36% | +17.71% | +34.72% |
-| AAPL | 342.01 | +1.26% | +2.81% | -2.06% |
-| XOM | 155.90 | +1.03% | +3.09% | -1.91% |
-| JPM | 305.93 | +0.56% | +4.03% | -4.46% |
-| TSLA | 391.54 | -0.46% | +7.99% | +4.58% |
-| BRK-B | 577.74 | +0.27% | +2.91% | +1.00% |
-| NVDA | 141.44 | +0.16% | +14.42% | -3.11% |
+| NVDA | 134.93 | -4.60% | +13.18% | +7.49% |
+| AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
+| XOM | 158.67 | +1.78% | +8.21% | -0.83% |
+| META | 732.04 | +1.32% | +11.30% | +30.53% |
+| AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
+| BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
+| PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
+| JPM | 307.50 | +0.51% | +5.88% | -0.98% |
+| TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
+| AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
+| GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
+| MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
@@ -136,6 +131,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Brookfield Infrastructure to sell Australian rail unit Arc Infrastructure for A$3.1B](https://seekingalpha.com/news/4685998-brookfield-infrastructure-to-sell-australian-rail-unit-arc-infrastructure-for-a31b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
