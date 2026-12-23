@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.12% · NQ +0.00% · YM +0.30%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.13% · NQ +0.05% · YM +0.28%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.75%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.86%.
 
 **Europe**
-Euro Stoxx 50 +0.80%; Germany DAX +1.04%; UK FTSE 100 +0.51%; France CAC 40 +0.65%.
+Euro Stoxx 50 +0.84%; Germany DAX +1.09%; UK FTSE 100 +0.57%; France CAC 40 +0.72%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.72 (+0.08%); Dollar-yuan (USD/CNY) 6.702 (+0.08%); Euro (EUR/USD) 1.07 (−0.06%); Oil (WTI) 82.25 (−2.48%); Gold 3,622.30 (+0.42%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.73 (+0.09%); Dollar-yuan (USD/CNY) 6.701 (+0.06%); Euro (EUR/USD) 1.07 (−0.10%); Oil (WTI) 82.24 (−2.49%); Gold 3,623.40 (+0.45%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,25 +21,24 @@ Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ 
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,342 (+3.98% 24h, −23.0% 30d) · ETH $1,522 (+3.19% 24h, −11.6% 30d).
+BTC $47,280 (+3.77% 24h, −23.0% 30d) · ETH $1,521 (+3.13% 24h, −11.6% 30d).
 Total mkt cap $1.76T (+1.56%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Today, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
+| VIX | 17.24 | +1.41% | -32.13% | -35.24% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.21 | +0.04% | +0.46% | +2.31% |
-| Gold | 3,622.60 | +0.42% | -0.45% | -0.79% |
-| Oil (WTI) | 82.28 | -2.44% | +5.03% | +2.63% |
-| Bitcoin | 47,342.00 | +3.98% | +3.52% | -22.71% |
+| Dollar Index | 106.20 | +0.04% | +0.45% | +2.30% |
+| Gold | 3,622.80 | +0.43% | -0.44% | -0.78% |
+| Oil (WTI) | 82.21 | -2.53% | +4.94% | +2.54% |
+| Bitcoin | 47,280.00 | +3.77% | +3.47% | -22.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
