@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.00% · YM +0.43% · RTY +0.24%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.20% · NQ +0.01% · YM +0.44% · RTY +0.24%. Largest SPX constituent move pre-market: GEN −2.31%.
 
 **Movers**
-Up: CRL +1.97%; UAL +1.94%; RCL +1.85%; HOOD +1.80%; MLM +1.74%; DAL +1.71%.
-Down: GEN −2.31%; EXE −2.13%; APA −1.98%; EOG −1.60%; VLO −1.58%; FDXF −1.57%.
+Up: CRL +2.25%; HOOD +1.94%; UAL +1.90%; DAL +1.77%; MLM +1.74%; GEHC +1.68%.
+Down: GEN −2.31%; EXE −2.13%; APA −1.98%; EOG −1.60%; FDXF −1.57%.
 
 **Macro**
-Oil (WTI) 81.69 (−3.14%); Gold 3,619.50 (+0.34%); 10-year Treasury yield 5.01%; Dollar index 106.29 (+0.17%).
+Oil (WTI) 81.73 (−3.09%); Gold 3,619.00 (+0.32%); 10-year Treasury yield 5.01%; Dollar index 106.30 (+0.18%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.08%; Germany DAX +1.41%; UK FTSE 100 +0.89%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.16%; Germany DAX +1.50%; UK FTSE 100 +0.90%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate).
 
 **Crypto**
-BTC $47,270 (+4.22% 24h, −23.1% 30d) · ETH $1,521 (+3.39% 24h, −11.9% 30d).
+BTC $47,324 (+4.33% 24h, −23.1% 30d) · ETH $1,523 (+3.67% 24h, −11.9% 30d).
 Total mkt cap $1.76T (+1.85%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.85%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.24 | +1.41% | -32.13% | -35.24% |
+| VIX | 17.18 | +1.06% | -32.36% | -35.46% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.30 | +0.14% | +0.55% | +2.40% |
-| Gold | 3,618.30 | +0.30% | -0.56% | -0.91% |
-| Oil (WTI) | 81.78 | -3.04% | +4.39% | +2.01% |
-| Bitcoin | 47,270.00 | +4.22% | +3.48% | -22.74% |
+| Dollar Index | 106.31 | +0.14% | +0.55% | +2.40% |
+| Gold | 3,619.00 | +0.32% | -0.54% | -0.89% |
+| Oil (WTI) | 81.76 | -3.06% | +4.37% | +1.98% |
+| Bitcoin | 47,324.00 | +4.33% | +3.55% | -22.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.76T (+1.85%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.](https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
