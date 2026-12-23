@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.00% · YM +0.34% · RTY +0.22%. Largest SPX constituent move pre-market: CRL +2.79%.
+U.S. equity futures: ES +0.12% · NQ +0.00% · YM +0.33% · RTY +0.22%. Largest SPX constituent move pre-market: CRL +2.79%.
 
 **Movers**
-Up: CRL +2.79%; MLM +1.74%; GEHC +1.68%; RCL +1.65%; HOOD +1.58%.
+Up: CRL +2.79%; MLM +1.74%; HOOD +1.69%; GEHC +1.68%; RCL +1.65%.
 Down: GEN −2.31%; EXE −2.13%; DVN −2.08%; EOG −1.60%.
 
 **Macro**
-Oil (WTI) 81.54 (−3.32%); Gold 3,623.70 (+0.45%); 10-year Treasury yield 5.01%; Dollar index 106.29 (+0.17%).
+Oil (WTI) 81.47 (−3.40%); Gold 3,621.20 (+0.39%); 10-year Treasury yield 5.01%; Dollar index 106.30 (+0.18%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.02%; Germany DAX +1.36%; UK FTSE 100 +0.77%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.03%; Germany DAX +1.37%; UK FTSE 100 +0.77%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
 
 **Crypto**
-BTC $47,116 (+3.50% 24h, −23.2% 30d) · ETH $1,514 (+2.62% 24h, −12.0% 30d).
-Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,119 (+3.61% 24h, −23.2% 30d) · ETH $1,515 (+2.72% 24h, −12.0% 30d).
+Total mkt cap $1.75T (+0.94%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
+| VIX | 17.27 | +1.59% | -32.01% | -35.12% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.29 | +0.13% | +0.54% | +2.39% |
-| Gold | 3,623.40 | +0.45% | -0.42% | -0.77% |
-| Oil (WTI) | 81.52 | -3.34% | +4.06% | +1.68% |
-| Bitcoin | 47,116.00 | +3.50% | +2.99% | -23.10% |
+| Dollar Index | 106.30 | +0.13% | +0.55% | +2.40% |
+| Gold | 3,622.80 | +0.43% | -0.44% | -0.78% |
+| Oil (WTI) | 81.45 | -3.43% | +3.97% | +1.60% |
+| Bitcoin | 47,119.00 | +3.61% | +3.11% | -23.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Cruise line watch: Mixed signals ahead of Wave Season](https://seekingalpha.com/news/4685935-cruise-line-watch-mixed-signals-ahead-of-wave-season?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
