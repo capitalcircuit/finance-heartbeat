@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:30 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:32 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.12% at 7,358.21 intraday; 354 of 503 constituents higher. Energy leads (+1.69%), Information Technology lags (−1.89%).
+SPX +0.14% at 7,359.09 intraday; 356 of 503 constituents higher. Energy leads (+1.67%), Information Technology lags (−1.88%).
 
 **Equities**
-Nasdaq Comp. −0.29% · INDU +0.44% · RTY −0.38%. Internals: A/D 354/149 · 57% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.36% vs. index +0.12%.
+Nasdaq Comp. −0.26% · INDU +0.44% · RTY −0.41%. Internals: A/D 356/147 · 57% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.36% vs. index +0.14%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.34 (+0.17%) · Gold 3,621.20 (+0.39%) · WTI 80.84 (−4.15%).
+UST 10Y 5.03% (+2 bp) · DXY 106.34 (+0.17%) · Gold 3,621.80 (+0.40%) · WTI 80.87 (−4.11%).
 
 **Volatility**
-VIX 15.84 (−1.16 pts); SPX 20-day realized 20.9%, implied discount of 5.1 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 95 (overbought).
+VIX 15.89 (−1.11 pts); SPX 20-day realized 20.9%, implied discount of 5.0 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 95 (overbought).
 
 **Single names**
-Leaders: LULU +4.79% (earnings or outlook news); CASY +4.76% (earnings or outlook news); GILD +4.21% (with other health care stocks); EQT +4.14% (with other energy stocks).
-Laggards: CDNS −14.46% (with other information technology stocks); SNPS −11.52% (with other information technology stocks); COHR −9.70% (with other information technology stocks); TER −8.61% (with other information technology stocks).
+Leaders: LULU +4.93% (earnings or outlook news); CASY +4.71% (earnings or outlook news); EQT +4.14% (with other energy stocks); GILD +4.14% (with other health care stocks).
+Laggards: CDNS −14.44% (with other information technology stocks); SNPS −11.50% (with other information technology stocks); COHR −9.90% (with other information technology stocks); TER −8.63% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,45 +24,50 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,011 (+3.91% 24h, −23.9% 30d) · ETH $1,512 (+2.61% 24h, −13.2% 30d).
+BTC $47,095 (+4.07% 24h, −23.9% 30d) · ETH $1,515 (+2.78% 24h, −13.2% 30d).
 Total mkt cap $1.76T (−0.12%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,358.21 | +0.12% | +6.74% | +6.48% |
-| Nasdaq | 24,944.18 | -0.29% | +7.95% | +10.29% |
-| Dow | 50,017.37 | +0.44% | +4.83% | +3.88% |
-| Russell 2000 | 2,685.36 | -0.38% | +3.86% | +4.01% |
-| VIX | 15.84 | -6.82% | -37.64% | -40.50% |
+| S&P 500 | 7,359.09 | +0.14% | +6.75% | +6.49% |
+| Nasdaq | 24,951.64 | -0.26% | +7.99% | +10.32% |
+| Dow | 50,018.88 | +0.44% | +4.83% | +3.89% |
+| Russell 2000 | 2,684.70 | -0.41% | +3.83% | +3.99% |
+| VIX | 15.89 | -6.53% | -37.44% | -40.31% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
-| Gold | 3,621.20 | +0.39% | -0.48% | -0.83% |
-| Oil (WTI) | 80.84 | -4.15% | +3.19% | +0.84% |
-| Bitcoin | 47,011.00 | +3.91% | +2.94% | -23.14% |
+| Gold | 3,621.80 | +0.40% | -0.47% | -0.81% |
+| Oil (WTI) | 80.87 | -4.11% | +3.23% | +0.87% |
+| Bitcoin | 47,095.00 | +4.07% | +2.98% | -23.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 159.42 | +2.26% | +8.72% | -0.36% |
-| NVDA | 138.72 | -1.93% | +16.35% | +10.50% |
-| BRK-B | 586.29 | +1.48% | +5.78% | +2.86% |
-| JPM | 309.38 | +1.13% | +6.53% | -0.37% |
-| META | 730.62 | +1.13% | +11.08% | +30.27% |
-| AVGO | 395.91 | -0.97% | +13.13% | +30.06% |
-| AMZN | 272.23 | +0.97% | +8.51% | +10.29% |
-| TSLA | 394.26 | +0.69% | +7.67% | +14.01% |
-| GOOGL | 289.24 | -0.32% | +10.16% | +9.03% |
-| AAPL | 342.90 | +0.26% | +4.64% | +0.10% |
-| PLTR | 207.45 | +0.20% | +16.57% | +44.57% |
-| MSFT | 458.95 | +0.04% | +8.68% | -5.28% |
+| XOM | 159.40 | +2.25% | +8.71% | -0.37% |
+| NVDA | 138.82 | -1.85% | +16.44% | +10.59% |
+| BRK-B | 586.20 | +1.46% | +5.76% | +2.84% |
+| META | 730.55 | +1.12% | +11.07% | +30.26% |
+| JPM | 309.26 | +1.09% | +6.49% | -0.41% |
+| AMZN | 272.32 | +1.00% | +8.55% | +10.33% |
+| AVGO | 395.98 | -0.95% | +13.15% | +30.08% |
+| TSLA | 394.75 | +0.82% | +7.80% | +14.15% |
+| GOOGL | 289.26 | -0.31% | +10.16% | +9.04% |
+| AAPL | 342.94 | +0.27% | +4.66% | +0.11% |
+| PLTR | 207.40 | +0.17% | +16.54% | +44.54% |
+| MSFT | 458.86 | +0.02% | +8.66% | -5.30% |
 
-**Top gainers:** USAR +22.77% · ALM +13.83% · SA +12.22% · MP +10.75% · ANT +10.33% · ABVX +9.79% · CRWV +6.85% · APLD +6.55%
-**Top losers:** AGLT -7.08% · BRVE -6.08% · RGTI -5.84% · YOU -5.67% · IQMX -5.72% · ASTS -5.48% · IONQ -5.24% · LYCA -5.23%
-**Most active:** NVDA +2.80% · ANT +10.33% · USAR +22.77% · SPCX +3.66% · SNDK +0.17% · IREN +1.09% · STLA +3.28% · INTC +0.15%
+**Top gainers:** USAR +23.09% · ALM +14.19% · SA +12.33% · MP +11.02% · ANT +10.56% · ABVX +9.55% · CRWV +6.97% · APLD +6.41%
+**Top losers:** AGLT -7.17% · BRVE -6.08% · RGTI -5.84% · YOU -5.65% · IQMX -5.38% · CDNA -5.15% · IONQ -5.29% · ASTS -5.25%
+**Most active:** NVDA +2.87% · ANT +10.55% · USAR +23.16% · SPCX +3.80% · SNDK +0.22% · IREN +1.26% · STLA +3.44% · INTC +0.20%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 19 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [RCT](https://www.sec.gov/Archives/edgar/data/2070908/000149315226058093/0001493152-26-058093-index.htm) | Senn Nikolaus Beat | Director | $398.23K | 9.1 | +96.0% | 2026-12-10 |
+| [RCT](https://www.sec.gov/Archives/edgar/data/2070779/000149315226058094/0001493152-26-058094-index.htm) | Kunz Hans Rudolf | Director | $47.89K | 7.2 | +18.2% | 2026-12-10 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -91,6 +96,7 @@ _No new open-market insider buys above threshold._
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
 - **ABSI** (Absci Corp): 2 insiders, $507.33K
 - **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
+- **RCT** (RedCloud Holdings plc): 2 insiders, $446.12K
 - **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
 - **ELUT** (ELUTIA INC.): 2 insiders, $392.40K
 - **XPRO** (Expro Ltd): 2 insiders, $359.71K
