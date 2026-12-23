@@ -1,62 +1,67 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.05% · NQ −0.21% · YM +0.15% · RTY +0.04%. Largest SPX constituent move pre-market: CSGP +2.67%.
+SPX −0.59% at 7,306.03 intraday; 344 of 503 constituents higher. Communication Services leads (+1.37%), Information Technology lags (−2.83%).
 
-**Movers**
-Up: CSGP +2.67%; CRL +2.52%; UAL +2.07%; MLM +1.74%; DAL +1.71%; GEHC +1.68%.
-Down: LITE −2.03%; LRCX −1.97%; DELL −1.90%; COP −1.86%; MRVL −1.84%; TER −1.79%.
+**Equities**
+Nasdaq Comp. −1.39% · INDU +0.12% · RTY −0.70%. Internals: A/D 344/159 · 57% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.09% vs. index −0.59% (broad participation).
 
-**Macro**
-Oil (WTI) 81.59 (−3.26%); Gold 3,594.60 (−0.35%); 10-year Treasury yield 5.03%; Dollar index 106.43 (+0.30%).
+**Rates, FX, commodities**
+UST 10Y 5.03% (+2 bp) · DXY 106.43 (+0.25%) · Gold 3,594.50 (−0.35%) · WTI 81.39 (−3.50%).
 
-**Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.04%; Germany DAX +1.36%; UK FTSE 100 +1.00%.
+**Volatility**
+VIX 17.26 (+0.26 pts); SPX 20-day realized 21.0%, implied discount of 3.7 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 64.
 
-**Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM Initial Jobless Claims.
+**Single names**
+Leaders: GILD +4.46% (with other health care stocks); EXE +4.36% (with other energy stocks); GDDY +3.88%; EQT +3.71% (with other energy stocks).
+Laggards: COHR −15.19% (deal news); CDNS −14.89% (with other information technology stocks); SNPS −10.82% (with other information technology stocks); LITE −10.26% (deal news).
 
-**Crypto**
-BTC $46,690 (+3.06% 24h, −23.5% 30d) · ETH $1,500 (+1.87% 24h, −12.4% 30d).
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
+
+**Digital assets**
+BTC $46,697 (+2.93% 24h, −23.5% 30d) · ETH $1,501 (+1.74% 24h, −12.4% 30d).
 Total mkt cap $1.74T (−0.35%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
-| Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
-| Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
+| S&P 500 | 7,306.03 | -0.59% | +5.98% | +5.73% |
+| Nasdaq | 24,669.13 | -1.39% | +6.76% | +9.07% |
+| Dow | 49,859.12 | +0.12% | +4.50% | +3.56% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
-| 10Y Yield | 5.03 | +0.44% | +3.99% | +2.44% |
-| Dollar Index | 106.42 | +0.25% | +0.66% | +2.52% |
-| Gold | 3,596.70 | -0.29% | -1.16% | -1.50% |
-| Oil (WTI) | 81.79 | -3.02% | +4.40% | +2.02% |
-| Bitcoin | 46,690.00 | +3.06% | +2.24% | -23.66% |
+| VIX | 17.26 | +1.53% | -32.05% | -35.16% |
+| 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
+| Dollar Index | 106.43 | +0.25% | +0.67% | +2.52% |
+| Gold | 3,594.50 | -0.35% | -1.22% | -1.56% |
+| Oil (WTI) | 81.39 | -3.50% | +3.89% | +1.52% |
+| Bitcoin | 46,697.00 | +2.93% | +1.84% | -23.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.93 | -4.60% | +13.18% | +7.49% |
-| AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
-| XOM | 158.67 | +1.78% | +8.21% | -0.83% |
-| META | 732.04 | +1.32% | +11.30% | +30.53% |
-| AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
-| BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
-| PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
-| JPM | 307.50 | +0.51% | +5.88% | -0.98% |
-| TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
-| AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
-| GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
-| MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
+| NVDA | 134.04 | -5.23% | +12.43% | +6.78% |
+| AVGO | 384.63 | -3.79% | +9.91% | +26.35% |
+| META | 734.02 | +1.60% | +11.60% | +30.88% |
+| BRK-B | 586.42 | +1.50% | +5.80% | +2.88% |
+| XOM | 157.79 | +1.21% | +7.61% | -1.38% |
+| PLTR | 204.74 | -1.11% | +15.05% | +42.69% |
+| AMZN | 271.84 | +0.82% | +8.36% | +10.14% |
+| GOOGL | 287.79 | -0.82% | +9.61% | +8.48% |
+| TSLA | 388.71 | -0.72% | +6.15% | +12.40% |
+| MSFT | 455.52 | -0.71% | +7.87% | -5.99% |
+| JPM | 307.45 | +0.50% | +5.87% | -0.99% |
+| AAPL | 341.20 | -0.24% | +4.13% | -0.40% |
 
-**Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
-**Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
-**Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
+**Top gainers:** USAR +8.60% · TREX +1.21% · MP +6.82% · KBR -0.74% · VSNT +0.55% · AMRX +1.28% · GPOR -1.10% · WIX -0.89%
+**Top losers:** CDNS -1.23% · QBTS -1.87% · MXL -2.83% · PLSE +1.85% · ACLS -1.49% · LITE -2.70% · RKLB -0.41% · CRDO -2.42%
+**Most active:** ANT +3.37% · INTC -2.61% · NU -0.30% · STLA +2.93% · BBD -0.61% · F +0.36% · SOFI -0.54% · ONDS +1.24%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,6 +135,15 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Hartford Alpha Capture SMID Cap ETF declares $0.12 dividend](https://seekingalpha.com/news/4686178-hartford-alpha-capture-smid-cap-etf-declares-0_12-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gas, cars cool off while dining, travel heat up in November PCE inflation report](https://seekingalpha.com/news/4686171-gas-cars-cool-off-while-dining-travel-heat-up-in-november-pce-inflation-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hartford Alpha Capture International Equity ETF declares $0.3451 dividend](https://seekingalpha.com/news/4686176-hartford-alpha-capture-international-equity-etf-declares-0_3451-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hartford Alpha Capture International Growth ETF declares $0.0525 dividend](https://seekingalpha.com/news/4686175-hartford-alpha-capture-international-growth-etf-declares-0_0525-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [January Fed hike odds inch up after hot inflation data](https://seekingalpha.com/news/4686172-january-fed-hike-odds-inch-up-after-hot-inflation-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hartford Alpha Capture Growth ETF declares $0.0311 dividend](https://seekingalpha.com/news/4686174-hartford-alpha-capture-growth-etf-declares-0_0311-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hartford Alpha Capture Value ETF declares $0.2982 dividend](https://seekingalpha.com/news/4686173-hartford-alpha-capture-value-etf-declares-0_2982-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
