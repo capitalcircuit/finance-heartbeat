@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:31 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,162 (−3.17% 24h, −23.4% 30d) · ETH $1,527 (−2.38% 24h, −12.1% 30d).
+BTC $47,113 (−2.77% 24h, −23.4% 30d) · ETH $1,526 (−1.80% 24h, −12.1% 30d).
 Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -36,9 +36,10 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Russell 2000 | 2,688.78 | -0.26% | +3.99% | +4.14% |
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.34 | +0.17% | +0.58% | +2.43% |
+| Dollar Index | 106.34 | +0.17% | +0.58% | +2.44% |
 | Gold | 3,641.40 | +0.95% | +0.07% | -0.27% |
 | Oil (WTI) | 81.18 | -3.75% | +3.63% | +1.26% |
+| Bitcoin | 47,113.00 | -2.77% | +3.05% | -23.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,10 +59,14 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
-## 🟢 Insider Buys (0 new, 15 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 3 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [PRLD](https://www.sec.gov/Archives/edgar/data/1808744/000094787126001130/0000947871-26-001130-index.htm) | Orbimed Advisors Llc & Orbimed Capital Gp Vi Llc & Orbimed Capital Llc & Orbimed | 10% Owner, Director | $8.00M | 5.9 | +531.7% | 2026-12-21 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -140,7 +145,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Canopy Growth CFO Thomas Stewart steps down](https://seekingalpha.com/news/4686504-canopy-growth-cfo-thomas-stewart-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Zevia receives average closing price deficiency notice from NYSE](https://seekingalpha.com/news/4686505-zevia-receives-average-closing-price-deficiency-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
