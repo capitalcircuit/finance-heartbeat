@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led 
 Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.26%. Internals: A/D 374/129 · 58% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.61% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.34 (+0.17%) · Gold 3,639.10 (+0.88%) · WTI 81.21 (−3.71%).
+UST 10Y 5.03% (+2 bp) · DXY 106.34 (+0.17%) · Gold 3,640.70 (+0.93%) · WTI 81.25 (−3.66%).
 
 **Volatility**
 VIX 15.68 (−1.32 pts); SPX 20-day realized 20.9%, implied discount of 5.2 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,900 (−2.38% 24h, −23.0% 30d) · ETH $1,516 (−2.23% 24h, −12.1% 30d).
+BTC $46,906 (−2.19% 24h, −23.4% 30d) · ETH $1,517 (−2.00% 24h, −12.1% 30d).
 Total mkt cap $1.75T (−3.00%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -36,10 +36,10 @@ Total mkt cap $1.75T (−3.00%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Russell 2000 | 2,688.78 | -0.26% | +3.99% | +4.14% |
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
-| Gold | 3,639.10 | +0.88% | +0.01% | -0.34% |
-| Oil (WTI) | 81.21 | -3.71% | +3.66% | +1.30% |
-| Bitcoin | 46,900.00 | -2.38% | +2.60% | -23.40% |
+| Dollar Index | 106.34 | +0.17% | +0.58% | +2.43% |
+| Gold | 3,640.70 | +0.93% | +0.05% | -0.29% |
+| Oil (WTI) | 81.25 | -3.66% | +3.71% | +1.35% |
+| Bitcoin | 46,906.00 | -2.19% | +2.82% | -23.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,13 +59,12 @@ Total mkt cap $1.75T (−3.00%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · SNDK +1.13% · IREN +2.51% · INTC +1.99% · STLA +3.93%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · IREN +2.51% · GRAB -1.11% · SNDK +1.13% · INTC +1.99%
 
-## 🟢 Insider Buys (2 new, 13 filings checked)
+## 🟢 Insider Buys (1 new, 28 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [MPTI](https://www.sec.gov/Archives/edgar/data/1902314/000143774926040682/0001437749-26-040682-index.htm) | Lapenta Robert V Jr | Director | $33.49K | 4.0 | +36.9% | 2026-12-17 |
-| [PMPEX](https://www.sec.gov/Archives/edgar/data/1816972/000121390026132562/0001213900-26-132562-index.htm) | Kearns Sean | Director | $178.21K | 2.3 |  | 2023-12-29 |
+| [DKI](https://www.sec.gov/Archives/edgar/data/2121347/000149315226058198/0001493152-26-058198-index.htm) | Hong Zhifang ⓟ | CEO, Chairman, Director | $504.00K | 5.0 | +23516.2% | 2026-11-25 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -144,6 +143,10 @@ Total mkt cap $1.75T (−3.00%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Bit Digital files on Form S-3 for potential resale of WhiteFiber shares](https://seekingalpha.com/news/4686490-bit-digital-files-on-form-s-3-for-potential-resale-of-whitefiber-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [International Battery Company to go public in $600M SPAC deal](https://seekingalpha.com/news/4686500-international-battery-company-to-go-public-in-600m-spac-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
