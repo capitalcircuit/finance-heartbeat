@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:01 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.40% at 7,378.43 at the close; 374 of 503 constituents higher. Energy led (+1.48%), Information Technology lagged (−1.39%).
+SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led (+1.48%), Information Technology lagged (−1.39%).
 
 **Equities**
-Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.34%. Internals: A/D 374/129 · 58% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.60% vs. index +0.40%.
+Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.35%. Internals: A/D 374/129 · 58% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.60% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,634.30 (+0.75%) · WTI 81.38 (−3.51%).
+UST 10Y 5.03% (+2 bp) · DXY 106.34 (+0.17%) · Gold 3,636.50 (+0.81%) · WTI 81.37 (−3.52%).
 
 **Volatility**
-VIX 15.87 (−1.13 pts); SPX 20-day realized 20.9%, implied discount of 5.0 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
+VIX 15.86 (−1.14 pts); SPX 20-day realized 20.9%, implied discount of 5.0 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
 
 **Single names**
 Leaders: LULU +6.15% (earnings or outlook news); CASY +4.54% (earnings or outlook news); MKC +4.25% (with other consumer staples stocks); EXE +4.12% (with other energy stocks).
@@ -24,22 +24,22 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,153 (+0.58% 24h, −23.0% 30d) · ETH $1,521 (+0.00% 24h, −12.1% 30d).
-Total mkt cap $1.75T (−0.28%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,064 (−0.40% 24h, −23.0% 30d) · ETH $1,520 (−0.55% 24h, −12.1% 30d).
+Total mkt cap $1.76T (−2.65%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,378.43 | +0.40% | +7.04% | +6.77% |
+| S&P 500 | 7,378.44 | +0.40% | +7.04% | +6.77% |
 | Nasdaq | 25,028.96 | +0.05% | +8.32% | +10.66% |
-| Dow | 50,106.16 | +0.62% | +5.01% | +4.07% |
-| Russell 2000 | 2,686.57 | -0.34% | +3.91% | +4.06% |
-| VIX | 15.87 | -6.65% | -37.52% | -40.38% |
+| Dow | 50,106.46 | +0.62% | +5.02% | +4.07% |
+| Russell 2000 | 2,686.14 | -0.35% | +3.89% | +4.04% |
+| VIX | 15.86 | -6.71% | -37.56% | -40.42% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
-| Gold | 3,634.30 | +0.75% | -0.12% | -0.47% |
-| Oil (WTI) | 81.38 | -3.51% | +3.88% | +1.51% |
-| Bitcoin | 47,153.00 | +0.58% | +3.08% | -23.04% |
+| Dollar Index | 106.34 | +0.17% | +0.58% | +2.43% |
+| Gold | 3,636.50 | +0.81% | -0.06% | -0.41% |
+| Oil (WTI) | 81.37 | -3.52% | +3.87% | +1.50% |
+| Bitcoin | 47,064.00 | -0.40% | +2.83% | -23.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,12 +57,16 @@ Total mkt cap $1.75T (−0.28%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | AAPL | 342.43 | +0.12% | +4.50% | -0.04% |
 | AVGO | 399.65 | -0.04% | +14.20% | +31.29% |
 
-**Top gainers:** SA +14.50% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
-**Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.88% · KBR -5.41% · LYCA -5.41% · ASTS -5.18%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · SNDK +1.13% · IREN +2.51% · INTC +1.99% · GRAB -1.11%
+**Top gainers:** SA +14.50% · ALM +10.30% · ANT +10.92% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
+**Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · LYCA -5.41% · YOU -5.88% · KBR -5.41% · DXC -5.24%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · IREN +2.51% · SNDK +1.13% · INTC +1.99% · GRAB -1.11%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 37 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [FBLG](https://www.sec.gov/Archives/edgar/data/2171715/000149315226058134/0001493152-26-058134-index.htm) | Lewis Jon Slade | Director | $157.70K | 5.7 |  | 2026-12-17 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -98,6 +102,7 @@ _No new open-market insider buys above threshold._
 - **OXM** (OXFORD INDUSTRIES INC): 2 insiders, $327.90K
 - **TMCR** (Metals Royalty Co Inc.): 2 insiders, $265.37K
 - **IE** (Ivanhoe Electric Inc.): 2 insiders, $216.44K
+- **FBLG** (FibroBiologics, Inc.): 2 insiders, $208.27K
 - **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
 - **REI** (RING ENERGY, INC.): 2 insiders, $187.88K
 - **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
@@ -139,7 +144,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack](https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories)
+- [I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?](https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
