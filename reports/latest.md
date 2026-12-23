@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:41 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.08% · YM +0.32%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.12% · NQ +0.05% · YM +0.32%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
 Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −1.00%.
 
 **Europe**
-Euro Stoxx 50 +0.97%; Germany DAX +1.32%; UK FTSE 100 +0.64%; France CAC 40 +0.85%.
+Euro Stoxx 50 +0.93%; Germany DAX +1.24%; UK FTSE 100 +0.62%; France CAC 40 +0.82%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.701 (+0.07%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.60 (−3.25%); Gold 3,618.80 (+0.32%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.701 (+0.07%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.67 (−3.17%); Gold 3,620.80 (+0.37%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,11 +21,11 @@ Global: Trump reportedly warns AI chip export curbs risk ‘large-scale trade wa
 Europe: Pet owners given more information on vet costs as reforms kick in
 
 **Crypto**
-BTC $47,219 (+3.42% 24h, −23.3% 30d) · ETH $1,517 (+2.55% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+1.67%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,242 (+3.71% 24h, −23.3% 30d) · ETH $1,517 (+2.84% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+1.63%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: PCE Price Index (YoY) and Core PCE Price Index (MoM).
+- Today, 8:30 AM ET: Initial Jobless Claims and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (+1.67%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.24 | +1.41% | -32.13% | -35.24% |
+| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.23 | +0.06% | +0.48% | +2.33% |
-| Gold | 3,619.00 | +0.32% | -0.54% | -0.89% |
-| Oil (WTI) | 81.59 | -3.26% | +4.15% | +1.77% |
-| Bitcoin | 47,219.00 | +3.42% | +3.30% | -22.87% |
+| Dollar Index | 106.26 | +0.09% | +0.51% | +2.36% |
+| Gold | 3,620.40 | +0.36% | -0.51% | -0.85% |
+| Oil (WTI) | 81.61 | -3.24% | +4.17% | +1.80% |
+| Bitcoin | 47,242.00 | +3.71% | +3.31% | -22.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Genasys extends cooperation pact with Nicoya Capital, plans to expand the board to seven seats](https://seekingalpha.com/news/4686027-genasys-extends-cooperation-pact-with-nicoya-capital-plans-to-expand-the-board-to-seven-seats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
