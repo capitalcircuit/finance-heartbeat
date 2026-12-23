@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.26% · NQ −0.57% · YM −0.02%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.88%).
+U.S. equity futures: ES −0.22% · NQ −0.50% · YM +0.01%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.83%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.88%; China Shanghai Composite −0.98%; China Shenzhen Component −2.28%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.43%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.83%; China Shanghai Composite −1.07%; China Shenzhen Component −2.51%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.31%.
 
 **Europe**
-Euro Stoxx 50 +0.21%; Germany DAX +1.87%; France CAC 40 +1.38%.
+France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (+0.03%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.068 (−0.22%); Oil (WTI) 83.55 (−0.94%); Gold 3,608.10 (+0.02%); 10-year Treasury yield 5.01%.
+Dollar-yuan (USD/CNY) 6.705 (+0.13%); Euro (EUR/USD) 1.068 (−0.20%); Oil (WTI) 83.44 (−1.07%); Gold 3,608.40 (+0.03%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Europe bets on factory know-how in AI robot race against U.S. and China
-China: Xiang Biao on why China needs a rethink to give young people purpose
+China: Beijing encourages private firms to spearhead major tech breakthrough projects
 Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,153 (+5.28% 24h, −23.1% 30d) · ETH $1,521 (+4.61% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+0.77%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,264 (+5.61% 24h, −23.3% 30d) · ETH $1,524 (+5.02% 24h, −12.1% 30d).
+Total mkt cap $1.76T (+2.63%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
@@ -37,8 +37,9 @@ Total mkt cap $1.76T (+0.77%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
-| Gold | 3,607.90 | +0.02% | -0.85% | -1.19% |
-| Oil (WTI) | 83.54 | -0.95% | +6.64% | +4.20% |
+| Gold | 3,610.30 | +0.08% | -0.78% | -1.13% |
+| Oil (WTI) | 83.51 | -0.98% | +6.60% | +4.17% |
+| Bitcoin | 47,264.00 | +5.61% | +5.63% | -22.68% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,9 +134,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [AMTD International declares $0.5362 dividend](https://seekingalpha.com/news/4686002-amtd-international-declares-05362-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
