@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.04% · YM +0.35% · RTY +0.23%. Largest SPX constituent move pre-market: CRL +2.79%.
+U.S. equity futures: ES +0.13% · NQ +0.00% · YM +0.34% · RTY +0.22%. Largest SPX constituent move pre-market: CRL +2.79%.
 
 **Movers**
 Up: CRL +2.79%; MLM +1.74%; GEHC +1.68%; RCL +1.65%; HOOD +1.58%.
-Down: GEN −2.31%; DVN −2.08%; OXY −1.70%; EOG −1.60%.
+Down: GEN −2.31%; EXE −2.13%; DVN −2.08%; EOG −1.60%.
 
 **Macro**
-Oil (WTI) 81.58 (−3.27%); Gold 3,623.50 (+0.45%); 10-year Treasury yield 5.01%; Dollar index 106.27 (+0.15%).
+Oil (WTI) 81.54 (−3.32%); Gold 3,623.70 (+0.45%); 10-year Treasury yield 5.01%; Dollar index 106.29 (+0.17%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.03%; Germany DAX +1.34%; UK FTSE 100 +0.76%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.02%; Germany DAX +1.36%; UK FTSE 100 +0.77%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Personal Income (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate).
 
 **Crypto**
-BTC $47,184 (+3.81% 24h, −23.2% 30d) · ETH $1,516 (+2.92% 24h, −12.0% 30d).
+BTC $47,116 (+3.50% 24h, −23.2% 30d) · ETH $1,514 (+2.62% 24h, −12.0% 30d).
 Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
+| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
-| Gold | 3,623.00 | +0.44% | -0.43% | -0.78% |
-| Oil (WTI) | 81.57 | -3.28% | +4.12% | +1.75% |
-| Bitcoin | 47,184.00 | +3.81% | +3.23% | -22.93% |
+| Dollar Index | 106.29 | +0.13% | +0.54% | +2.39% |
+| Gold | 3,623.40 | +0.45% | -0.42% | -0.77% |
+| Oil (WTI) | 81.52 | -3.34% | +4.06% | +1.68% |
+| Bitcoin | 47,116.00 | +3.50% | +2.99% | -23.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +49,7 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
+| GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
@@ -129,9 +130,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Verne, Pony.ai and Uber plan Berlin robotaxi testing in early 2027](https://seekingalpha.com/news/4686034-verne-pony-ai-and-uber-plan-berlin-robotaxi-testing-in-early-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
