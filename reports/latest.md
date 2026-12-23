@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led 
 Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.26%. Internals: A/D 374/129 · 58% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.61% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,639.40 (+0.89%) · WTI 81.17 (−3.76%).
+UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,641.40 (+0.95%) · WTI 81.18 (−3.75%).
 
 **Volatility**
 VIX 15.68 (−1.32 pts); SPX 20-day realized 20.9%, implied discount of 5.2 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,150 (−2.33% 24h, −23.4% 30d) · ETH $1,531 (−1.95% 24h, −12.1% 30d).
+BTC $47,145 (−2.43% 24h, −23.4% 30d) · ETH $1,532 (−1.84% 24h, −12.1% 30d).
 Total mkt cap $1.76T (−4.40%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -37,9 +37,9 @@ Total mkt cap $1.76T (−4.40%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
-| Gold | 3,639.40 | +0.89% | +0.02% | -0.33% |
-| Oil (WTI) | 81.17 | -3.76% | +3.61% | +1.25% |
-| Bitcoin | 47,150.00 | -2.33% | +2.99% | -23.10% |
+| Gold | 3,641.40 | +0.95% | +0.07% | -0.27% |
+| Oil (WTI) | 81.18 | -3.75% | +3.63% | +1.26% |
+| Bitcoin | 47,145.00 | -2.43% | +3.24% | -22.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,12 +58,13 @@ Total mkt cap $1.76T (−4.40%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
-## 🟢 Insider Buys (1 new, 47 filings checked)
+## 🟢 Insider Buys (2 new, 53 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [DKI](https://www.sec.gov/Archives/edgar/data/2121347/000149315226058198/0001493152-26-058198-index.htm) | Hong Zhifang ⓟ | CEO, Chairman, Director | $504.00K | 5.0 | +23516.2% | 2026-11-25 |
+| [LND](https://www.sec.gov/Archives/edgar/data/2119764/000211976426000073/0002119764-26-000073-index.htm) | Elsztain Alejandro Gustavo | Director | $37.80K | 2.1 | +1.6% | 2026-12-23 |
+| [GLP](https://www.sec.gov/Archives/edgar/data/1339396/000133939626000106/0001339396-26-000106-index.htm) | Global Gp Llc | General Partner | $105.53K | 1.0 | +1.0% | 2026-12-22 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -144,10 +145,8 @@ Total mkt cap $1.76T (−4.40%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [U.S. and China extend trade truce by six months as tensions mount over chip-export bill](https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories)
 - [Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts](https://www.cnbc.com/2026/12/23/trump-farm-bill.html)
-- [Bit Digital files on Form S-3 for potential resale of WhiteFiber shares](https://seekingalpha.com/news/4686490-bit-digital-files-on-form-s-3-for-potential-resale-of-whitefiber-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [International Battery Company to go public in $600M SPAC deal](https://seekingalpha.com/news/4686500-international-battery-company-to-go-public-in-600m-spac-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. and China extend trade truce by six months as tensions mount over chip-export bill](https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
