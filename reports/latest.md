@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.30% · NQ −0.62% · YM −0.09%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−3.26%) to Hong Kong Hang Seng (+2.48%).
+U.S. equity futures: ES −0.27% · NQ −0.56% · YM −0.07%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−3.38%) to Hong Kong Hang Seng (+2.61%).
 
 **Asia**
-Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.48%; China Shanghai Composite −0.01%; China Shenzhen Component −0.30%; South Korea KOSPI +0.27%; Taiwan TAIEX −3.26%; Australia ASX 200 +2.05%.
+Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.61%; China Shanghai Composite −0.01%; China Shenzhen Component −0.15%; South Korea KOSPI +0.33%; Taiwan TAIEX −3.38%; Australia ASX 200 +2.06%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.65 (+0.04%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.069 (−0.12%); Oil (WTI) 84.02 (−0.38%); Gold 3,625.10 (+0.49%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.66 (+0.05%); Dollar-yuan (USD/CNY) 6.694 (−0.03%); Euro (EUR/USD) 1.069 (−0.12%); Oil (WTI) 84.04 (−0.36%); Gold 3,625.50 (+0.50%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: China’s scrappy AI industry rewires for a world without Nvidia chips
@@ -21,11 +21,11 @@ Global: Bitcoin rallies after Anthropic research appears to temper quantum jitte
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $46,973 (+3.21% 24h, −22.9% 30d) · ETH $1,512 (+0.55% 24h, −11.4% 30d).
-Total mkt cap $1.76T (−0.20%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,165 (+3.77% 24h, −22.9% 30d) · ETH $1,521 (+1.23% 24h, −11.4% 30d).
+Total mkt cap $1.76T (+0.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (−0.20%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.18 | +0.02% | +0.44% | +2.29% |
-| Gold | 3,626.30 | -0.26% | -2.99% | +3.15% |
-| Oil (WTI) | 84.01 | +2.53% | +10.42% | +0.04% |
-| Bitcoin | 46,973.00 | +3.21% | +5.22% | -22.97% |
+| Dollar Index | 106.19 | +0.03% | +0.45% | +2.29% |
+| Gold | 3,625.20 | -0.29% | -3.02% | +3.12% |
+| Oil (WTI) | 84.05 | +2.58% | +10.48% | +0.08% |
+| Bitcoin | 47,165.00 | +3.77% | +5.19% | -23.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,6 @@ Total mkt cap $1.76T (−0.20%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
-| AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
@@ -61,8 +60,14 @@ Total mkt cap $1.76T (−0.20%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (3 new, 9 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [CMCT](https://www.sec.gov/Archives/edgar/data/1601806/000160180626000009/0001601806-26-000009-index.htm) | Kuba Shaul ⓟ | Director | $2.55M | 6.4 | +487.9% | 2026-12-18 |
+| [CMCT](https://www.sec.gov/Archives/edgar/data/1601805/000160180526000009/0001601805-26-000009-index.htm) | Shemesh Avraham ⓟ | Director | $2.55M | 6.4 | +487.9% | 2026-12-18 |
+| [CMCT](https://www.sec.gov/Archives/edgar/data/908311/000090429026000013/0000904290-26-000013-index.htm) | Ressler Richard S ⓟ | Director | $2.55M | 6.4 | +487.9% | 2026-12-18 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -72,6 +77,7 @@ _No new open-market insider buys above threshold._
 - **OSTX** (OS Therapies Inc): 4 insiders, $164.47K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 4 insiders, $157.44K
 - **EML** (EASTERN CO): 4 insiders, $119.61K
+- **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
 - **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
 - **CMCL** (Caledonia Mining Corp Plc): 3 insiders, $385.29K
