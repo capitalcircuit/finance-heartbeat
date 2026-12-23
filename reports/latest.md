@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.05% · YM +0.28%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.14% · NQ +0.08% · YM +0.29%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.86%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.87%.
 
 **Europe**
-Euro Stoxx 50 +0.84%; Germany DAX +1.09%; UK FTSE 100 +0.57%; France CAC 40 +0.72%.
+Euro Stoxx 50 +0.82%; Germany DAX +1.07%; UK FTSE 100 +0.57%; France CAC 40 +0.71%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.73 (+0.09%); Dollar-yuan (USD/CNY) 6.701 (+0.06%); Euro (EUR/USD) 1.07 (−0.10%); Oil (WTI) 82.24 (−2.49%); Gold 3,623.40 (+0.45%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.72 (+0.08%); Dollar-yuan (USD/CNY) 6.701 (+0.06%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 82.16 (−2.58%); Gold 3,621.60 (+0.40%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,24 +21,25 @@ Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ 
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,280 (+3.77% 24h, −23.0% 30d) · ETH $1,521 (+3.13% 24h, −11.6% 30d).
-Total mkt cap $1.76T (+1.56%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,239 (+3.62% 24h, −23.0% 30d) · ETH $1,520 (+2.96% 24h, −11.6% 30d).
+Total mkt cap $1.76T (+1.52%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
+- Today, 8:30 AM ET: PCE Price Index (YoY) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.24 | +1.41% | -32.13% | -35.24% |
+| VIX | 17.26 | +1.53% | -32.05% | -35.16% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.20 | +0.04% | +0.45% | +2.30% |
-| Gold | 3,622.80 | +0.43% | -0.44% | -0.78% |
-| Oil (WTI) | 82.21 | -2.53% | +4.94% | +2.54% |
-| Bitcoin | 47,280.00 | +3.77% | +3.47% | -22.74% |
+| Dollar Index | 106.20 | +0.03% | +0.45% | +2.30% |
+| Gold | 3,622.30 | +0.42% | -0.45% | -0.80% |
+| Oil (WTI) | 82.11 | -2.64% | +4.81% | +2.42% |
+| Bitcoin | 47,239.00 | +3.62% | +3.31% | -22.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,7 +51,6 @@ Total mkt cap $1.76T (+1.56%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
-| JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
@@ -133,6 +133,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Citi, HSBC, and JPMorgan commit $900M to India's clean energy financing](https://seekingalpha.com/news/4686000-citi-hsbc-jpmorgan-commit-900m-to-indias-clean-energy-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [European markets extend gains ahead of Christmas break](https://seekingalpha.com/news/4686021-european-markets-extend-gains-ahead-of-christmas-break?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
