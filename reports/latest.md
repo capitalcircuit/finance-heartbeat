@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.05% · YM +0.35% · RTY +0.22%. Largest SPX constituent move pre-market: CRL +2.79%.
+U.S. equity futures: ES +0.18% · NQ +0.06% · YM +0.39% · RTY +0.24%. Largest SPX constituent move pre-market: CRL +2.79%.
 
 **Movers**
-Up: CRL +2.79%; UAL +1.75%; MLM +1.74%; GEHC +1.68%; RCL +1.65%; HOOD +1.65%.
+Up: CRL +2.79%; UAL +1.75%; MLM +1.74%; GEHC +1.68%; RCL +1.65%; DAL +1.63%.
 Down: GEN −2.31%; EXE −2.13%; DVN −1.98%; EOG −1.60%.
 
 **Macro**
-Oil (WTI) 81.58 (−3.27%); Gold 3,617.50 (+0.28%); 10-year Treasury yield 5.01%; Dollar index 106.32 (+0.20%).
+Oil (WTI) 81.66 (−3.18%); Gold 3,618.10 (+0.30%); 10-year Treasury yield 5.01%; Dollar index 106.31 (+0.19%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.02%; Germany DAX +1.35%; UK FTSE 100 +0.82%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.06%; Germany DAX +1.39%; UK FTSE 100 +0.85%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (YoY).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Initial Jobless Claims.
 
 **Crypto**
-BTC $47,173 (+3.87% 24h, −23.2% 30d) · ETH $1,517 (+2.95% 24h, −12.0% 30d).
+BTC $47,205 (+4.06% 24h, −23.2% 30d) · ETH $1,518 (+3.15% 24h, −12.0% 30d).
 Total mkt cap $1.76T (+1.09%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.09%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.27 | +1.59% | -32.01% | -35.12% |
+| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.32 | +0.15% | +0.56% | +2.41% |
 | Gold | 3,617.80 | +0.29% | -0.58% | -0.92% |
-| Oil (WTI) | 81.54 | -3.32% | +4.08% | +1.71% |
-| Bitcoin | 47,173.00 | +3.87% | +3.18% | -22.96% |
+| Oil (WTI) | 81.73 | -3.09% | +4.33% | +1.95% |
+| Bitcoin | 47,205.00 | +4.06% | +3.22% | -22.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,6 +50,7 @@ Total mkt cap $1.76T (+1.09%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
+| MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
@@ -131,10 +132,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Simplify DBi CTA Managed Futures Index ETF declares monthly distribution of $0.3100](https://seekingalpha.com/news/4686048-simplify-dbi-cta-managed-futures-index-etf-declares-monthly-distribution-of-03100?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify Multi-QIS Alternative ETF declares monthly distribution of $0.0500](https://seekingalpha.com/news/4686047-simplify-multi-qis-alternative-etf-declares-monthly-distribution-of-00500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify Health Care ETF declares monthly distribution of $0.3000](https://seekingalpha.com/news/4686046-simplify-health-care-etf-declares-monthly-distribution-of-03000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats](https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories)
+- [Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1](https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories)
+- [Simplify Propel Opportunities ETF declares monthly distribution of $0.6800](https://seekingalpha.com/news/4686052-simplify-propel-opportunities-etf-declares-monthly-distribution-of-06800?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify US Equity PLUS Convexity ETF declares monthly distribution of $0.1000](https://seekingalpha.com/news/4686051-simplify-us-equity-plus-convexity-etf-declares-monthly-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify US Equity PLUS Downside Convexity ETF declares monthly distribution of $0.1000](https://seekingalpha.com/news/4686050-simplify-us-equity-plus-downside-convexity-etf-declares-monthly-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify US Equity PLUS Bitcoin Strategy ETF declares monthly distribution of $0.1000](https://seekingalpha.com/news/4686049-simplify-us-equity-plus-bitcoin-strategy-etf-declares-monthly-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
