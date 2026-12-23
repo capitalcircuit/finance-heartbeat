@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:21 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.03% · NQ +0.09% · YM +0.03%. In Asia, 2 of 4 indexes are higher, from Taiwan TAIEX (−0.57%) to Australia ASX 200 (+2.01%).
+U.S. equity futures: ES +0.05% · NQ +0.12% · YM +0.06%. In Asia, 2 of 4 indexes are higher, from Taiwan TAIEX (−0.98%) to Australia ASX 200 (+2.01%).
 
 **Asia**
-Japan Nikkei 225 −0.55%; South Korea KOSPI +1.95%; Taiwan TAIEX −0.57%; Australia ASX 200 +2.01%.
+Japan Nikkei 225 −0.46%; South Korea KOSPI +1.60%; Taiwan TAIEX −0.98%; Australia ASX 200 +2.01%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.66 (+0.04%); Dollar-yuan (USD/CNY) 6.697 (+0.00%); Euro (EUR/USD) 1.07 (−0.07%); Oil (WTI) 84.23 (−0.13%); Gold 3,612.30 (+0.14%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.65 (+0.03%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.07 (−0.05%); Oil (WTI) 84.12 (−0.26%); Gold 3,613.00 (+0.16%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Trump cornered over chip curbs that risk global blowback
@@ -21,11 +21,11 @@ Global: Bitcoin rallies after Anthropic research appears to temper quantum jitte
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,431 (+5.61% 24h, −22.4% 30d) · ETH $1,525 (+3.06% 24h, −11.2% 30d).
+BTC $47,466 (+5.76% 24h, −22.4% 30d) · ETH $1,526 (+3.15% 24h, −11.2% 30d).
 Total mkt cap $1.77T (+0.75%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (YoY).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.77T (+0.75%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.14 | -0.02% | +0.40% | +2.25% |
-| Gold | 3,613.30 | -0.62% | -3.34% | +2.78% |
-| Oil (WTI) | 84.25 | +2.82% | +10.74% | +0.32% |
-| Bitcoin | 47,431.00 | +5.61% | +5.94% | -22.45% |
+| Dollar Index | 106.16 | +0.00% | +0.42% | +2.26% |
+| Gold | 3,611.30 | -0.68% | -3.39% | +2.73% |
+| Oil (WTI) | 84.12 | +2.66% | +10.57% | +0.17% |
+| Bitcoin | 47,466.00 | +5.76% | +5.95% | -22.44% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.77T (+0.75%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
