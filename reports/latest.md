@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.18% · NQ +0.06% · YM +0.36% · RTY +0.23%. Largest SPX constituent move pre-market: CRL +2.25%.
+U.S. equity futures: ES +0.20% · NQ +0.07% · YM +0.38% · RTY +0.24%. Largest SPX constituent move pre-market: CRL +2.25%.
 
 **Movers**
-Up: CRL +2.25%; UAL +2.09%; HOOD +1.85%; MLM +1.74%; DAL +1.71%; GEHC +1.68%.
+Up: CRL +2.25%; UAL +1.90%; MLM +1.74%; DAL +1.71%; GEHC +1.68%; RCL +1.59%.
 Down: EXE −2.13%; ADI −1.85%; EOG −1.60%; FDXF −1.57%.
 
 **Macro**
-Oil (WTI) 81.99 (−2.79%); Gold 3,614.00 (+0.19%); 10-year Treasury yield 5.01%; Dollar index 106.34 (+0.21%).
+Oil (WTI) 81.98 (−2.80%); Gold 3,615.20 (+0.22%); 10-year Treasury yield 5.01%; Dollar index 106.32 (+0.20%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.07%; Germany DAX +1.42%; UK FTSE 100 +0.85%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.10%; Germany DAX +1.44%; UK FTSE 100 +0.88%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (MoM); 8:30 AM Initial Jobless Claims; 8:30 AM Personal Income (MoM); 8:30 AM Personal Spending (MoM).
 
 **Crypto**
-BTC $47,243 (+4.62% 24h, −23.1% 30d) · ETH $1,522 (+4.00% 24h, −11.8% 30d).
+BTC $47,271 (+4.57% 24h, −23.1% 30d) · ETH $1,523 (+4.03% 24h, −11.8% 30d).
 Total mkt cap $1.76T (+0.26%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+0.26%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.18 | +1.06% | -32.36% | -35.46% |
+| VIX | 17.19 | +1.12% | -32.32% | -35.42% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
-| Gold | 3,612.50 | +0.14% | -0.72% | -1.07% |
-| Oil (WTI) | 82.07 | -2.69% | +4.76% | +2.37% |
-| Bitcoin | 47,243.00 | +4.62% | +3.46% | -22.75% |
+| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
+| Gold | 3,616.40 | +0.25% | -0.62% | -0.96% |
+| Oil (WTI) | 82.02 | -2.75% | +4.70% | +2.31% |
+| Bitcoin | 47,271.00 | +4.57% | +3.27% | -22.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.76T (+0.26%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -132,15 +132,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Simplify Intermediate Term Treasury Futures Strategy ETF declares monthly distribution of $0.0400](https://seekingalpha.com/news/4686100-simplify-intermediate-term-treasury-futures-strategy-etf-declares-monthly-distribution-of-00400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify Short Term Treasury Futures Strategy ETF declares monthly distribution of $0.0800](https://seekingalpha.com/news/4686099-simplify-short-term-treasury-futures-strategy-etf-declares-monthly-distribution-of-00800?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify Volatility Premium ETF declares monthly distribution of $0.2300](https://seekingalpha.com/news/4686098-simplify-volatility-premium-etf-declares-monthly-distribution-of-02300?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify US Equity PLUS Upside Convexity ETF declares monthly distribution of $0.5600](https://seekingalpha.com/news/4686097-simplify-us-equity-plus-upside-convexity-etf-declares-monthly-distribution-of-05600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify Government Money Market ETF declares monthly distribution of $0.3600](https://seekingalpha.com/news/4686096-simplify-government-money-market-etf-declares-monthly-distribution-of-03600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify Barrier Income ETF declares monthly distribution of $0.2400](https://seekingalpha.com/news/4686095-simplify-barrier-income-etf-declares-monthly-distribution-of-02400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify Bond Bull ETF declares monthly distribution of $0.3600](https://seekingalpha.com/news/4686093-simplify-bond-bull-etf-declares-monthly-distribution-of-03600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries](https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories)
-- [Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm](https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories)
+- [Simplify Gold Strategy ETF declares monthly distribution of $0.1800](https://seekingalpha.com/news/4686103-simplify-gold-strategy-etf-declares-monthly-distribution-of-01800?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Ancorato Target 25 Distribution ETF declares monthly distribution of $0.4300](https://seekingalpha.com/news/4686102-simplify-ancorato-target-25-distribution-etf-declares-monthly-distribution-of-04300?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Target 15 Distribution ETF declares monthly distribution of $0.2800](https://seekingalpha.com/news/4686101-simplify-target-15-distribution-etf-declares-monthly-distribution-of-02800?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
