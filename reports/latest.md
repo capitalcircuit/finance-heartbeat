@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:12 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.22% · NQ −0.49% · YM −0.02%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−2.76%) to Hong Kong Hang Seng (+3.20%).
+U.S. equity futures: ES −0.20% · NQ −0.44% · YM −0.03%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−2.79%) to Hong Kong Hang Seng (+3.19%).
 
 **Asia**
-Japan Nikkei 225 −1.17%; Hong Kong Hang Seng +3.20%; China Shenzhen Component −1.64%; South Korea KOSPI +0.48%; Taiwan TAIEX −2.76%; Australia ASX 200 +2.43%; India Sensex −0.14%.
+Japan Nikkei 225 −1.20%; Hong Kong Hang Seng +3.19%; China Shenzhen Component −1.64%; South Korea KOSPI +0.29%; Taiwan TAIEX −2.79%; Australia ASX 200 +2.44%; India Sensex −0.16%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.65 (+0.04%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 83.86 (−0.57%); Gold 3,609.20 (+0.05%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.63 (+0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 83.86 (−0.57%); Gold 3,609.80 (+0.07%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
@@ -21,11 +21,11 @@ Global: Trump says 'no immediate plan' for new military action against Iran
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $47,039 (+2.75% 24h, −22.4% 30d) · ETH $1,518 (+0.96% 24h, −11.0% 30d).
+BTC $46,923 (+2.50% 24h, −22.4% 30d) · ETH $1,515 (+0.70% 24h, −11.0% 30d).
 Total mkt cap $1.75T (−1.20%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: PCE Price Index (MoM) and Core PCE Price Index (YoY).
+- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,12 +33,13 @@ Total mkt cap $1.75T (−1.20%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
-| Russell 2000 | 2,695.66 | +0.32% | +2.87% | +1.53% |
+| Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Gold | 3,608.40 | -0.76% | -3.47% | +2.65% |
-| Oil (WTI) | 83.88 | +2.37% | +10.25% | -0.12% |
-| Bitcoin | 47,039.00 | +2.75% | +4.92% | -23.20% |
+| Dollar Index | 106.25 | +0.08% | +0.50% | +2.35% |
+| Gold | 3,610.10 | -0.71% | -3.42% | +2.69% |
+| Oil (WTI) | 83.87 | +2.36% | +10.24% | -0.13% |
+| Bitcoin | 46,923.00 | +2.50% | +4.87% | -23.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
