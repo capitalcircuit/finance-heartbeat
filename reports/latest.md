@@ -1,31 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.12% · YM +0.32%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.18% · NQ +0.14% · YM +0.34% · RTY +0.25%. Largest SPX constituent move pre-market: GEN −2.31%.
 
-**Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.82%.
-
-**Europe**
-Euro Stoxx 50 +0.97%; Germany DAX +1.31%; UK FTSE 100 +0.66%; France CAC 40 +0.86%.
+**Movers**
+Up: HOOD +1.79%; MLM +1.74%; CRWD +1.68%; RCL +1.65%; OKTA +1.62%.
+Down: GEN −2.31%; EOG −1.62%; OXY −1.60%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.73 (+0.09%); Dollar-yuan (USD/CNY) 6.692 (−0.06%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 81.78 (−3.04%); Gold 3,621.50 (+0.39%); 10-year Treasury yield 5.01%.
+Oil (WTI) 81.63 (−3.21%); Gold 3,620.60 (+0.37%); 10-year Treasury yield 5.01%; Dollar index 106.29 (+0.17%).
 
-**Headlines**
-Japan & Asia: Japan-China joint EV-maker to release first model in spring
-China: Hong Kong, Macau link cross-border data platforms to boost Greater Bay Area lending
-Global: Treasury yields are little changed ahead of PCE inflation data
-Europe: Pet owners given more information on vet costs as reforms kick in
+**Overseas**
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +0.98%; Germany DAX +1.31%; UK FTSE 100 +0.66%.
+
+**Today**
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY).
 
 **Crypto**
-BTC $47,215 (+3.56% 24h, −23.3% 30d) · ETH $1,517 (+2.64% 24h, −11.9% 30d).
+BTC $47,164 (+3.54% 24h, −23.2% 30d) · ETH $1,515 (+2.59% 24h, −12.0% 30d).
 Total mkt cap $1.76T (+1.62%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
-
-**Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,12 +29,12 @@ Total mkt cap $1.76T (+1.62%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.23 | +1.35% | -32.17% | -35.27% |
+| VIX | 17.22 | +1.29% | -32.20% | -35.31% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.27 | +0.10% | +0.52% | +2.37% |
-| Gold | 3,622.10 | +0.41% | -0.46% | -0.80% |
-| Oil (WTI) | 81.82 | -2.99% | +4.44% | +2.06% |
-| Bitcoin | 47,215.00 | +3.56% | +3.18% | -22.96% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,620.80 | +0.37% | -0.49% | -0.84% |
+| Oil (WTI) | 81.68 | -3.15% | +4.26% | +1.88% |
+| Bitcoin | 47,164.00 | +3.54% | +3.23% | -22.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,14 +49,13 @@ Total mkt cap $1.76T (+1.62%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
-| GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -136,7 +130,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.](https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories)
+- [SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat](https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
