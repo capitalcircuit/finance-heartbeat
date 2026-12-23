@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:31 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.11% at 7,357.02 intraday; 363 of 503 constituents higher. Energy leads (+1.51%), Information Technology lags (−1.92%).
+SPX +0.11% at 7,357.10 intraday; 361 of 503 constituents higher. Energy leads (+1.60%), Information Technology lags (−1.93%).
 
 **Equities**
-Nasdaq Comp. −0.32% · INDU +0.44% · RTY −0.67%. Internals: A/D 363/140 · 58% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.42% vs. index +0.11%.
+Nasdaq Comp. −0.34% · INDU +0.46% · RTY −0.64%. Internals: A/D 361/142 · 58% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.45% vs. index +0.11%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,619.40 (+0.34%) · WTI 81.33 (−3.57%).
+UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,619.40 (+0.34%) · WTI 81.29 (−3.62%).
 
 **Volatility**
-VIX 16.07 (−0.93 pts); SPX 20-day realized 20.9%, implied discount of 4.8 vol pts. SPY 0.0% above its 200-day MA; RSI(2) 95 (overbought).
+VIX 16.10 (−0.90 pts); SPX 20-day realized 20.9%, implied discount of 4.8 vol pts. SPY 0.0% above its 200-day MA; RSI(2) 95 (overbought).
 
 **Single names**
-Leaders: CASY +4.67% (earnings or outlook news); LULU +4.57% (earnings or outlook news); GILD +3.97% (with other health care stocks); EQT +3.94% (with other energy stocks).
-Laggards: CDNS −14.48% (with other information technology stocks); SNPS −11.31% (with other information technology stocks); COHR −10.49% (with other information technology stocks); TER −8.64% (with other information technology stocks).
+Leaders: CASY +4.70% (earnings or outlook news); LULU +4.51% (earnings or outlook news); EQT +4.09% (with other energy stocks); GILD +3.99% (with other health care stocks).
+Laggards: CDNS −14.59% (with other information technology stocks); SNPS −11.43% (with other information technology stocks); COHR −10.55% (with other information technology stocks); TER −8.83% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,43 +24,44 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,899 (+3.90% 24h, −24.7% 30d) · ETH $1,510 (+2.97% 24h, −14.6% 30d).
-Total mkt cap $1.75T (+0.20%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,922 (+3.85% 24h, −24.7% 30d) · ETH $1,511 (+3.02% 24h, −14.6% 30d).
+Total mkt cap $1.76T (+0.39%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,357.02 | +0.11% | +6.72% | +6.46% |
-| Nasdaq | 24,936.81 | -0.32% | +7.92% | +10.25% |
-| Dow | 50,016.51 | +0.44% | +4.83% | +3.88% |
-| Russell 2000 | 2,677.64 | -0.67% | +3.56% | +3.71% |
-| VIX | 16.07 | -5.47% | -36.73% | -39.63% |
-| 10Y Yield | 5.03 | +0.44% | +3.99% | +2.44% |
+| S&P 500 | 7,357.10 | +0.11% | +6.73% | +6.46% |
+| Nasdaq | 24,931.40 | -0.34% | +7.90% | +10.23% |
+| Dow | 50,028.20 | +0.46% | +4.85% | +3.91% |
+| Russell 2000 | 2,678.54 | -0.64% | +3.60% | +3.75% |
+| VIX | 16.10 | -5.29% | -36.61% | -39.52% |
+| 10Y Yield | 5.03 | +0.48% | +4.03% | +2.48% |
 | Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
 | Gold | 3,619.40 | +0.34% | -0.53% | -0.88% |
-| Oil (WTI) | 81.33 | -3.57% | +3.82% | +1.45% |
-| Bitcoin | 46,899.00 | +3.90% | +2.71% | -23.32% |
+| Oil (WTI) | 81.29 | -3.62% | +3.77% | +1.40% |
+| Bitcoin | 46,922.00 | +3.85% | +2.62% | -23.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 159.08 | +2.04% | +8.49% | -0.57% |
-| NVDA | 138.80 | -1.87% | +16.42% | +10.57% |
-| BRK-B | 586.68 | +1.55% | +5.85% | +2.93% |
-| JPM | 309.38 | +1.13% | +6.53% | -0.37% |
-| META | 729.84 | +1.02% | +10.97% | +30.13% |
-| AVGO | 395.95 | -0.96% | +13.14% | +30.07% |
-| TSLA | 393.89 | +0.60% | +7.57% | +13.90% |
-| GOOGL | 288.81 | -0.46% | +10.00% | +8.87% |
-| PLTR | 207.74 | +0.34% | +16.73% | +44.78% |
-| AAPL | 342.39 | +0.11% | +4.49% | -0.05% |
-| MSFT | 458.43 | -0.07% | +8.56% | -5.38% |
+| XOM | 159.23 | +2.13% | +8.59% | -0.48% |
+| NVDA | 138.68 | -1.95% | +16.32% | +10.48% |
+| BRK-B | 586.87 | +1.58% | +5.89% | +2.96% |
+| JPM | 309.48 | +1.16% | +6.57% | -0.34% |
+| AVGO | 395.66 | -1.03% | +13.06% | +29.98% |
+| META | 729.70 | +1.00% | +10.94% | +30.11% |
+| AMZN | 271.94 | +0.86% | +8.40% | +10.18% |
+| TSLA | 393.56 | +0.52% | +7.48% | +13.80% |
+| GOOGL | 288.87 | -0.45% | +10.01% | +8.89% |
+| PLTR | 207.64 | +0.29% | +16.68% | +44.71% |
+| MSFT | 458.22 | -0.12% | +8.51% | -5.43% |
+| AAPL | 342.40 | +0.11% | +4.49% | -0.05% |
 
-**Top gainers:** USAR +22.47% · ALM +14.91% · SA +12.76% · ANT +10.15% · MP +9.88% · ABVX +7.39% · FRVO +5.67% · CRWV +5.92%
-**Top losers:** BRVE -7.20% · CDNA -5.54% · RGTI -5.49% · IQMX -5.30% · IONQ -5.09% · AGLT -4.71% · TTD -4.44% · ASTS -4.42%
-**Most active:** NVDA +2.86% · ANT +10.15% · USAR +22.47% · SPCX +4.88% · SNDK -0.15% · IREN +0.86% · INTC -0.34% · GRAB -0.55%
+**Top gainers:** USAR +22.49% · ALM +14.79% · SA +12.92% · MP +9.90% · ANT +9.89% · ABVX +6.94% · FRVO +5.70% · CRWV +5.80%
+**Top losers:** BRVE -7.20% · RGTI -5.79% · CDNA -5.63% · IONQ -5.23% · IQMX -5.06% · AGLT -5.31% · KBR -4.70% · ASTS -4.53%
+**Most active:** NVDA +2.78% · ANT +9.89% · USAR +22.49% · SPCX +4.86% · SNDK -0.38% · IREN +0.69% · INTC -0.57% · GRAB -0.55%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
+## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,8 +138,13 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [ProShares S&P 500 Ex-Energy ETF declares quarterly distribution of $0.275455](https://seekingalpha.com/news/4686408-proshares-sp-500-ex-energy-etf-declares-quarterly-distribution-of-0275455?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares S&P 500 Dividend Aristocrats ETF declares quarterly distribution of $0.4296](https://seekingalpha.com/news/4686407-proshares-sp-500-dividend-aristocrats-etf-declares-quarterly-distribution-of-04296?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares Ultra S&P500 declares quarterly distribution of $0.2186](https://seekingalpha.com/news/4686415-proshares-ultra-sp500-declares-quarterly-distribution-of-02186?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares S&P MidCap 400 Dividend Aristocrats ETF declares quarterly distribution of $0.699491](https://seekingalpha.com/news/4686414-proshares-sp-midcap-400-dividend-aristocrats-etf-declares-quarterly-distribution-of-0699491?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares Ultra Oil & Gas declares quarterly distribution of $0.4149](https://seekingalpha.com/news/4686413-proshares-ultra-oil-gas-declares-quarterly-distribution-of-04149?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares S&P 500 Ex-Technology ETF declares quarterly distribution of $	0.456244](https://seekingalpha.com/news/4686411-proshares-sp-500-ex-technology-etf-declares-quarterly-distribution-of-0456244?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares Ultra MidCap400 declares quarterly distribution of $0.2296](https://seekingalpha.com/news/4686412-proshares-ultra-midcap400-declares-quarterly-distribution-of-02296?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares S&P 500 Ex-Health Care ETF declares quarterly distribution of $	0.261756](https://seekingalpha.com/news/4686410-proshares-sp-500-ex-health-care-etf-declares-quarterly-distribution-of-0261756?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares S&P 500 Ex-Financials ETF declares quarterly distribution of $	0.178884](https://seekingalpha.com/news/4686409-proshares-sp-500-ex-financials-etf-declares-quarterly-distribution-of-0178884?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
