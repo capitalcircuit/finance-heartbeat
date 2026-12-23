@@ -1,45 +1,45 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.14% · NQ +0.03% · YM +0.25%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.15% · NQ +0.05% · YM +0.29%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.80%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.74%.
 
 **Europe**
-Euro Stoxx 50 +0.75%; Germany DAX +0.96%; UK FTSE 100 +0.50%; France CAC 40 +0.62%.
+Euro Stoxx 50 +0.80%; Germany DAX +1.03%; UK FTSE 100 +0.55%; France CAC 40 +0.68%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.74 (+0.09%); Dollar-yuan (USD/CNY) 6.702 (+0.09%); Euro (EUR/USD) 1.07 (−0.06%); Oil (WTI) 82.40 (−2.30%); Gold 3,622.50 (+0.42%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.702 (+0.09%); Euro (EUR/USD) 1.07 (−0.07%); Oil (WTI) 82.30 (−2.42%); Gold 3,627.50 (+0.56%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
-China: SCMP Plus’ year in review 2026: China’s economy
+China: Beijing court rules AI lay-off unlawful, warns firms not to shift tech risks to staff
 Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,279 (+3.81% 24h, −23.0% 30d) · ETH $1,521 (+3.21% 24h, −11.6% 30d).
+BTC $47,341 (+3.89% 24h, −23.0% 30d) · ETH $1,522 (+3.18% 24h, −11.6% 30d).
 Total mkt cap $1.76T (+1.45%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Today, 8:30 AM ET: PCE Price Index (MoM) and Core PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
-| Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
+| Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.24 | +1.41% | -32.13% | -35.24% |
+| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.26 | +0.10% | +0.51% | +2.36% |
-| Gold | 3,622.40 | +0.42% | -0.45% | -0.79% |
-| Oil (WTI) | 82.33 | -2.38% | +5.09% | +2.69% |
-| Bitcoin | 47,279.00 | +3.81% | +3.42% | -22.78% |
+| Dollar Index | 106.23 | +0.06% | +0.48% | +2.33% |
+| Gold | 3,626.60 | +0.54% | -0.34% | -0.68% |
+| Oil (WTI) | 82.25 | -2.48% | +4.99% | +2.59% |
+| Bitcoin | 47,341.00 | +3.89% | +3.48% | -22.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
