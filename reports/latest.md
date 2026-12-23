@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:41 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,10 +9,10 @@ SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led 
 Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.26%. Internals: A/D 374/129 · 58% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.61% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.35 (+0.18%) · Gold 3,641.20 (+0.94%) · WTI 81.26 (−3.65%).
+UST 10Y 5.03% (+2 bp) · DXY 106.35 (+0.18%) · Gold 3,641.10 (+0.94%) · WTI 81.21 (−3.71%).
 
 **Volatility**
-SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
+VIX 15.68 (−1.32 pts); SPX 20-day realized 20.9%, implied discount of 5.2 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
 
 **Single names**
 Leaders: LULU +6.15%; CASY +4.54% (earnings or outlook news); MKC +4.28% (with other consumer staples stocks); EXE +4.12% (with other energy stocks).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,018 (−1.97% 24h, −23.3% 30d) · ETH $1,522 (−1.48% 24h, −12.0% 30d).
-Total mkt cap $1.76T (−5.38%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,984 (−1.98% 24h, −23.3% 30d) · ETH $1,521 (−1.55% 24h, −12.0% 30d).
+Total mkt cap $1.76T (−5.50%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,11 +34,12 @@ Total mkt cap $1.76T (−5.38%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Nasdaq | 25,028.96 | +0.05% | +8.32% | +10.66% |
 | Dow | 50,106.46 | +0.62% | +5.02% | +4.07% |
 | Russell 2000 | 2,688.78 | -0.26% | +3.99% | +4.14% |
+| VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
-| Gold | 3,641.20 | +0.94% | +0.07% | -0.28% |
-| Oil (WTI) | 81.26 | -3.65% | +3.73% | +1.36% |
-| Bitcoin | 47,018.00 | -1.97% | +2.80% | -23.25% |
+| Gold | 3,641.10 | +0.94% | +0.06% | -0.28% |
+| Oil (WTI) | 81.21 | -3.71% | +3.66% | +1.30% |
+| Bitcoin | 46,984.00 | -1.98% | +2.78% | -23.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,7 +64,7 @@ Total mkt cap $1.76T (−5.38%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 ## 🟢 Insider Buys (1 new, 3 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [RAVE](https://www.sec.gov/Archives/edgar/data/2016566/000114036126049487/0001140361-26-049487-index.htm) | Rooney Jay | Interim President and CFO | $112.40K | 4.1 |  | 2026-12-23 |
+| [BPRE](https://www.sec.gov/Archives/edgar/data/1551047/000139834426022224/0001398344-26-022224-index.htm) | Kamfar Ramin | Director | $2.48M | 3.9 | +4.9% | 2026-12-23 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
