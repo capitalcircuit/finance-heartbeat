@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.15% at 7,338.15 intraday; 338 of 503 constituents higher. Energy leads (+1.58%), Information Technology lags (−2.33%).
+SPX −0.07% at 7,344.25 intraday; 343 of 503 constituents higher. Energy leads (+1.61%), Information Technology lags (−2.27%).
 
 **Equities**
-Nasdaq Comp. −0.65% · INDU +0.16% · RTY −0.84%. Internals: A/D 338/165 · 57% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.22% vs. index −0.15%.
+Nasdaq Comp. −0.55% · INDU +0.25% · RTY −0.78%. Internals: A/D 343/160 · 58% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.25% vs. index −0.07%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.38 (+0.21%) · Gold 3,619.10 (+0.33%) · WTI 81.33 (−3.57%).
+UST 10Y 5.02% (+1 bp) · DXY 106.36 (+0.19%) · Gold 3,616.40 (+0.25%) · WTI 81.40 (−3.49%).
 
 **Volatility**
-VIX 16.32 (−0.68 pts); SPX 20-day realized 20.9%, implied discount of 4.6 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 86.
+VIX 16.26 (−0.74 pts); SPX 20-day realized 20.9%, implied discount of 4.6 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 91 (overbought).
 
 **Single names**
-Leaders: CASY +4.60% (earnings or outlook news); LULU +4.50% (earnings or outlook news); GILD +3.98% (with other health care stocks); HCA +3.88% (with other health care stocks).
-Laggards: CDNS −14.61% (with other information technology stocks); SNPS −11.53% (with other information technology stocks); COHR −11.46% (with other information technology stocks); TER −9.66% (with other information technology stocks).
+Leaders: LULU +4.74% (earnings or outlook news); CASY +4.39% (earnings or outlook news); GILD +4.01% (with other health care stocks); EQT +3.93% (with other energy stocks).
+Laggards: CDNS −14.54% (with other information technology stocks); SNPS −11.40% (with other information technology stocks); COHR −11.30% (with other information technology stocks); TER −9.45% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,47 +24,48 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,763 (+3.94% 24h, −25.6% 30d) · ETH $1,505 (+3.11% 24h, −15.2% 30d).
+BTC $46,906 (+4.20% 24h, −25.6% 30d) · ETH $1,509 (+3.41% 24h, −15.2% 30d).
 Total mkt cap $1.75T (−0.49%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,338.15 | -0.15% | +6.45% | +6.19% |
-| Nasdaq | 24,854.83 | -0.65% | +7.57% | +9.89% |
-| Dow | 49,881.33 | +0.16% | +4.54% | +3.60% |
-| Russell 2000 | 2,672.98 | -0.84% | +3.38% | +3.53% |
-| VIX | 16.32 | -4.00% | -35.75% | -38.69% |
-| 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.38 | +0.21% | +0.62% | +2.47% |
-| Gold | 3,619.10 | +0.33% | -0.54% | -0.88% |
-| Oil (WTI) | 81.33 | -3.57% | +3.82% | +1.45% |
-| Bitcoin | 46,763.00 | +3.94% | +2.22% | -23.68% |
+| S&P 500 | 7,344.25 | -0.07% | +6.54% | +6.28% |
+| Nasdaq | 24,880.35 | -0.55% | +7.68% | +10.00% |
+| Dow | 49,923.58 | +0.25% | +4.63% | +3.69% |
+| Russell 2000 | 2,674.58 | -0.78% | +3.44% | +3.59% |
+| VIX | 16.26 | -4.35% | -35.98% | -38.92% |
+| 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
+| Dollar Index | 106.36 | +0.19% | +0.61% | +2.46% |
+| Gold | 3,616.40 | +0.25% | -0.62% | -0.96% |
+| Oil (WTI) | 81.40 | -3.49% | +3.91% | +1.53% |
+| Bitcoin | 46,906.00 | +4.20% | +2.62% | -23.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.68 | -3.37% | +14.65% | +8.88% |
-| XOM | 159.39 | +2.24% | +8.70% | -0.38% |
-| BRK-B | 587.45 | +1.68% | +5.99% | +3.06% |
-| META | 731.56 | +1.26% | +11.23% | +30.44% |
-| AVGO | 395.54 | -1.06% | +13.03% | +29.93% |
-| JPM | 308.26 | +0.76% | +6.15% | -0.73% |
-| GOOGL | 288.08 | -0.72% | +9.72% | +8.59% |
-| AMZN | 271.38 | +0.65% | +8.18% | +9.95% |
-| MSFT | 457.30 | -0.32% | +8.29% | -5.62% |
-| TSLA | 392.70 | +0.30% | +7.24% | +13.56% |
-| PLTR | 207.18 | +0.07% | +16.42% | +44.39% |
-| AAPL | 341.79 | -0.06% | +4.31% | -0.22% |
+| NVDA | 137.33 | -2.91% | +15.19% | +9.40% |
+| XOM | 159.45 | +2.28% | +8.74% | -0.34% |
+| BRK-B | 587.30 | +1.66% | +5.96% | +3.04% |
+| META | 731.73 | +1.28% | +11.25% | +30.47% |
+| AVGO | 395.92 | -0.97% | +13.13% | +30.06% |
+| JPM | 308.83 | +0.95% | +6.34% | -0.55% |
+| AMZN | 271.69 | +0.77% | +8.30% | +10.08% |
+| GOOGL | 288.61 | -0.53% | +9.92% | +8.79% |
+| TSLA | 392.74 | +0.31% | +7.25% | +13.57% |
+| MSFT | 458.09 | -0.15% | +8.48% | -5.45% |
+| PLTR | 207.14 | +0.05% | +16.40% | +44.36% |
+| AAPL | 341.89 | -0.04% | +4.34% | -0.20% |
 
-**Top gainers:** USAR +21.88% · ALM +13.94% · SA +12.19% · MP +9.89% · ANT +9.79% · ABVX +5.82% · BSM +5.56% · POWI +4.85%
-**Top losers:** SEZL -6.93% · BRVE -5.53% · RGTI -5.97% · IONQ -5.66% · CDNA -5.54% · IQMX -5.44% · QBTS -4.85% · ASTS -4.65%
-**Most active:** ANT +9.79% · USAR +21.88% · NVDA +1.29% · SPCX +4.50% · SNDK -1.04% · IREN -0.81% · GRAB -0.74% · INTC -1.17%
+**Top gainers:** USAR +22.72% · ALM +14.91% · SA +12.55% · MP +10.29% · ANT +9.98% · ABVX +5.81% · BSM +5.48% · FRVO +5.02%
+**Top losers:** SEZL -5.96% · BRVE -6.09% · CDNA -6.17% · RGTI -5.49% · IONQ -5.44% · DXC -4.73% · NEO -4.52% · ASTS -4.52%
+**Most active:** ANT +10.00% · USAR +22.72% · NVDA +1.77% · SPCX +4.14% · SNDK -0.79% · IREN -0.53% · GRAB -0.43% · INTC -0.95%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
+## 🟢 Insider Buys (2 new, 10 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [ESOA](https://www.sec.gov/Archives/edgar/data/1357971/000110465926140490/0001104659-26-140490-index.htm) | Reynolds Marshall T | Director | $865.00K | 6.9 | +8.2% | 2026-12-21 |
+| [ESOA](https://www.sec.gov/Archives/edgar/data/1357971/000110465926140492/0001104659-26-140492-index.htm) | Reynolds Douglas V | 10% Owner, Director, President | $101.00K | 6.0 | +2.8% | 2026-12-21 |
+| [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000571/0001510281-26-000571-index.htm) | Saba Capital Management, L.P. | 10% Owner | $101.65K | 0.5 | +0.2% | 2026-12-22 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -78,6 +79,7 @@ Total mkt cap $1.75T (−0.49%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 - **EML** (EASTERN CO): 4 insiders, $119.61K
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
 - **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
+- **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
 - **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
 - **CMCL** (Caledonia Mining Corp Plc): 3 insiders, $385.29K
 - **EQBK** (EQUITY BANCSHARES INC): 3 insiders, $292.00K
@@ -89,7 +91,6 @@ Total mkt cap $1.75T (−0.49%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 - **TFIN** (Triumph Financial, Inc.): 2 insiders, $2.29M
 - **NKLR** (Terra Innovatum Global N.V.): 2 insiders, $1.48M
 - **BKV** (BKV Corp): 2 insiders, $1.08M
-- **ESOA** (Energy Services of America CORP): 2 insiders, $893.39K
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
 - **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
@@ -142,8 +143,13 @@ Total mkt cap $1.75T (−0.49%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Chip stocks fall as export curbs weigh on equipment makers](https://seekingalpha.com/news/4686378-chip-stocks-fall-as-export-curbs-weigh-on-equipment-makers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TrueShares Structured Outcome (May) ETF declares $0.7774 dividend](https://seekingalpha.com/news/4686369-trueshares-structured-outcome-may-etf-declares-0_7774-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YPF, Shell apply for Argentina's RIGI program for $23B of energy projects](https://seekingalpha.com/news/4686384-ypf-shell-apply-for-argentinas-rigi-program-for-23b-of-energy-projects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts](https://www.cnbc.com/2026/12/23/trump-farm-bill.html)
+- [Why history gives the stock market a 74.1% chance of rising again in 2027](https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories)
+- [TrueShares Quarterly Bear Hedge ETF declares $1.7096 dividend](https://seekingalpha.com/news/4686373-trueshares-quarterly-bear-hedge-etf-declares-1_7096-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TrueShares Structured Outcome (October) ETF declares $1.2764 dividend](https://seekingalpha.com/news/4686371-trueshares-structured-outcome-october-etf-declares-1_2764-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [TrueShares Structured Outcome (November) ETF declares $1.0796 dividend](https://seekingalpha.com/news/4686370-trueshares-structured-outcome-november-etf-declares-1_0796-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Chip stocks under pressure as export curbs weigh on equipment makers](https://seekingalpha.com/news/4686378-chip-stocks-fall-as-export-curbs-weigh-on-equipment-makers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
