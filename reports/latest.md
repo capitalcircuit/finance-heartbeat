@@ -1,45 +1,45 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.16% · NQ −0.29% · YM −0.03%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.24%) to Hong Kong Hang Seng (+3.19%).
+U.S. equity futures: ES −0.18% · NQ −0.36% · YM −0.04%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.34%) to Hong Kong Hang Seng (+3.19%).
 
 **Asia**
-Japan Nikkei 225 −1.01%; Hong Kong Hang Seng +3.19%; China Shanghai Composite −0.78%; China Shenzhen Component −1.64%; South Korea KOSPI +0.94%; Taiwan TAIEX −2.24%; Australia ASX 200 +2.14%; India Sensex −0.38%.
+Japan Nikkei 225 −1.04%; Hong Kong Hang Seng +3.19%; China Shanghai Composite −0.78%; China Shenzhen Component −1.64%; South Korea KOSPI +1.02%; Taiwan TAIEX −2.34%; Australia ASX 200 +2.09%; India Sensex −0.54%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 83.83 (−0.60%); Gold 3,597.90 (−0.26%); 10-year Treasury yield 5.01%.
+Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 83.80 (−0.64%); Gold 3,598.00 (−0.26%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Honda says it will end existing joint projects with GM
 China: Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China
-Global: OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say
+Global: Japan’s megabanks are betting billions on India’s credit boom
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $47,191 (+3.60% 24h, −22.9% 30d) · ETH $1,522 (+2.29% 24h, −12.0% 30d).
-Total mkt cap $1.76T (−0.55%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,122 (+3.43% 24h, −22.9% 30d) · ETH $1,521 (+2.05% 24h, −12.0% 30d).
+Total mkt cap $1.75T (−0.71%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Today, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
-| Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
+| Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.31 | +0.14% | +0.56% | +2.41% |
-| Gold | 3,597.70 | -1.05% | -3.76% | +2.34% |
-| Oil (WTI) | 83.86 | +2.34% | +10.23% | -0.14% |
-| Bitcoin | 47,191.00 | +3.60% | +5.40% | -22.84% |
+| Dollar Index | 106.30 | +0.13% | +0.55% | +2.40% |
+| Gold | 3,598.40 | -0.25% | -1.11% | -1.45% |
+| Oil (WTI) | 83.77 | -0.68% | +6.93% | +4.49% |
+| Bitcoin | 47,122.00 | +3.43% | +5.18% | -23.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Japan’s megabanks are betting billions on India’s credit boom](https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
