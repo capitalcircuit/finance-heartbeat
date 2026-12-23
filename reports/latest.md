@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.23% · NQ +0.10% · YM +0.42% · RTY +0.27%. Largest SPX constituent move pre-market: CRL +2.25%.
+U.S. equity futures: ES +0.21% · NQ +0.08% · YM +0.38% · RTY +0.25%. Largest SPX constituent move pre-market: CRL +2.25%.
 
 **Movers**
-Up: CRL +2.25%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; DAL +1.56%; RCL +1.55%.
-Down: EXE −2.13%; ADI −1.85%; EOG −1.60%; FDXF −1.57%; KLAC −1.56%.
+Up: CRL +2.25%; MLM +1.74%; GEHC +1.68%; DAL +1.56%; RCL +1.55%; UAL +1.54%.
+Down: EXE −2.13%; DELL −1.89%; ADI −1.85%; EOG −1.60%; FDXF −1.57%; MRVL −1.56%.
 
 **Macro**
-Oil (WTI) 81.72 (−3.11%); Gold 3,616.20 (+0.25%); 10-year Treasury yield 5.01%; Dollar index 106.31 (+0.19%).
+Oil (WTI) 81.89 (−2.90%); Gold 3,612.70 (+0.15%); 10-year Treasury yield 5.01%; Dollar index 106.33 (+0.21%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.18%; Germany DAX +1.52%; UK FTSE 100 +0.94%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.18%; Germany DAX +1.53%; UK FTSE 100 +0.93%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Initial Jobless Claims; 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY).
 
 **Crypto**
-BTC $47,218 (+4.62% 24h, −23.1% 30d) · ETH $1,520 (+3.94% 24h, −11.8% 30d).
+BTC $47,212 (+4.49% 24h, −23.1% 30d) · ETH $1,520 (+3.72% 24h, −11.8% 30d).
 Total mkt cap $1.76T (+0.28%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+0.28%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.16 | +0.94% | -32.44% | -35.54% |
+| VIX | 17.09 | +0.53% | -32.72% | -35.80% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.32 | +0.15% | +0.56% | +2.41% |
-| Gold | 3,616.20 | +0.25% | -0.62% | -0.96% |
-| Oil (WTI) | 81.77 | -3.05% | +4.38% | +2.00% |
-| Bitcoin | 47,218.00 | +4.62% | +3.25% | -22.91% |
+| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
+| Gold | 3,612.30 | +0.14% | -0.73% | -1.07% |
+| Oil (WTI) | 81.87 | -2.93% | +4.51% | +2.12% |
+| Bitcoin | 47,212.00 | +4.49% | +3.14% | -22.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,12 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Stratum Holdings shares slip as it launches 1-for-20 reverse stock split](https://seekingalpha.com/news/4686105-stratum-holdings-shares-slip-as-it-launches-1-for-20-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [XPeng joins the robotaxi race by launching public service in Guangzhou](https://seekingalpha.com/news/4686072-xpeng-joins-the-robotaxi-race-by-launching-public-service-in-guangzhou?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oxford Square Capital launches 1-for-10 reverse stock split](https://seekingalpha.com/news/4686107-oxford-square-capital-launches-1-for-10-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BofA sees rocket launch shortage reshaping the space industry as consolidation accelerates](https://seekingalpha.com/news/4686104-bofa-sees-rocket-launch-shortage-reshaping-space-industry-as-consolidation-accelerates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
