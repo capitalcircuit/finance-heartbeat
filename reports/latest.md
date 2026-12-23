@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:16 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.11% at 7,357.29 intraday; 360 of 503 constituents higher. Energy leads (+1.71%), Information Technology lags (−1.87%).
+SPX +0.10% at 7,356.43 intraday; 358 of 503 constituents higher. Energy leads (+1.72%), Information Technology lags (−1.87%).
 
 **Equities**
-Nasdaq Comp. −0.33% · INDU +0.44% · RTY −0.42%. Internals: A/D 360/143 · 57% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.40% vs. index +0.11%.
+Nasdaq Comp. −0.35% · INDU +0.42% · RTY −0.42%. Internals: A/D 358/145 · 57% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.39% vs. index +0.10%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.34 (+0.17%) · Gold 3,622.90 (+0.43%) · WTI 80.79 (−4.21%).
+UST 10Y 5.03% (+2 bp) · DXY 106.35 (+0.18%) · Gold 3,621.80 (+0.40%) · WTI 80.89 (−4.09%).
 
 **Volatility**
 VIX 15.84 (−1.16 pts); SPX 20-day realized 20.9%, implied discount of 5.1 vol pts. SPY 0.0% above its 200-day MA; RSI(2) 95 (overbought).
 
 **Single names**
-Leaders: CASY +4.96% (earnings or outlook news); LULU +4.28% (earnings or outlook news); EQT +4.14% (with other energy stocks); GILD +4.08% (with other health care stocks).
-Laggards: CDNS −14.68% (with other information technology stocks); SNPS −11.68% (with other information technology stocks); COHR −10.20% (with other information technology stocks); TER −8.78% (with other information technology stocks).
+Leaders: CASY +4.96% (earnings or outlook news); LULU +4.43% (earnings or outlook news); EQT +4.03% (with other energy stocks); GILD +4.03% (with other health care stocks).
+Laggards: CDNS −14.63% (with other information technology stocks); SNPS −11.67% (with other information technology stocks); COHR −10.21% (with other information technology stocks); TER −8.80% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,980 (+3.99% 24h, −23.9% 30d) · ETH $1,514 (+2.92% 24h, −13.2% 30d).
+BTC $46,964 (+3.92% 24h, −23.9% 30d) · ETH $1,513 (+2.77% 24h, −13.2% 30d).
 Total mkt cap $1.76T (−0.08%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,357.29 | +0.11% | +6.73% | +6.47% |
-| Nasdaq | 24,934.94 | -0.33% | +7.91% | +10.25% |
-| Dow | 50,019.19 | +0.44% | +4.83% | +3.89% |
-| Russell 2000 | 2,684.34 | -0.42% | +3.82% | +3.97% |
+| S&P 500 | 7,356.43 | +0.10% | +6.72% | +6.45% |
+| Nasdaq | 24,930.38 | -0.35% | +7.89% | +10.22% |
+| Dow | 50,008.39 | +0.42% | +4.81% | +3.87% |
+| Russell 2000 | 2,684.35 | -0.42% | +3.82% | +3.97% |
 | VIX | 15.84 | -6.82% | -37.64% | -40.50% |
-| 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
-| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
-| Gold | 3,622.90 | +0.43% | -0.44% | -0.78% |
-| Oil (WTI) | 80.79 | -4.21% | +3.13% | +0.77% |
-| Bitcoin | 46,980.00 | +3.99% | +2.74% | -23.29% |
+| 10Y Yield | 5.03 | +0.32% | +3.86% | +2.32% |
+| Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
+| Gold | 3,621.80 | +0.40% | -0.47% | -0.81% |
+| Oil (WTI) | 80.89 | -4.09% | +3.26% | +0.90% |
+| Bitcoin | 46,964.00 | +3.92% | +2.69% | -23.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 159.41 | +2.25% | +8.71% | -0.37% |
-| NVDA | 138.74 | -1.91% | +16.37% | +10.52% |
-| BRK-B | 586.66 | +1.54% | +5.85% | +2.92% |
-| META | 730.67 | +1.13% | +11.09% | +30.28% |
-| JPM | 309.30 | +1.10% | +6.50% | -0.40% |
-| AVGO | 395.59 | -1.05% | +13.04% | +29.95% |
-| AMZN | 272.00 | +0.88% | +8.42% | +10.20% |
-| GOOGL | 288.62 | -0.53% | +9.92% | +8.79% |
-| TSLA | 393.36 | +0.46% | +7.42% | +13.75% |
-| AAPL | 342.78 | +0.23% | +4.61% | +0.06% |
-| PLTR | 207.42 | +0.18% | +16.55% | +44.55% |
-| MSFT | 458.74 | -0.00% | +8.63% | -5.32% |
+| XOM | 159.42 | +2.26% | +8.72% | -0.36% |
+| NVDA | 138.66 | -1.97% | +16.31% | +10.46% |
+| BRK-B | 586.53 | +1.52% | +5.82% | +2.90% |
+| JPM | 309.27 | +1.09% | +6.49% | -0.41% |
+| META | 730.24 | +1.07% | +11.03% | +30.20% |
+| AVGO | 395.85 | -0.99% | +13.12% | +30.04% |
+| AMZN | 272.04 | +0.90% | +8.44% | +10.22% |
+| GOOGL | 288.64 | -0.52% | +9.93% | +8.80% |
+| PLTR | 207.53 | +0.24% | +16.62% | +44.63% |
+| AAPL | 342.74 | +0.21% | +4.60% | +0.05% |
+| MSFT | 458.69 | -0.02% | +8.62% | -5.33% |
 
-**Top gainers:** USAR +22.40% · ALM +13.40% · SA +12.31% · MP +10.25% · ANT +10.25% · ABVX +8.25% · WING +6.36% · CRWV +6.20%
-**Top losers:** BRVE -6.96% · RGTI -5.93% · IQMX -5.76% · IONQ -5.50% · ASTS -5.29% · AGLT -5.37% · LYCA -5.05% · DXC -4.94%
-**Most active:** NVDA +2.83% · ANT +10.26% · USAR +22.40% · SPCX +3.74% · SNDK +0.15% · IREN +0.69% · INTC -0.05% · STLA +3.26%
+**Top gainers:** USAR +21.71% · ALM +13.47% · SA +12.38% · MP +10.30% · ANT +10.18% · ABVX +9.27% · WING +6.49% · ERAS +6.28%
+**Top losers:** BRVE -6.96% · RGTI -5.93% · IQMX -5.56% · AGLT -5.88% · ASTS -5.38% · IONQ -5.34% · YOU -5.15% · QBTS -4.82%
+**Most active:** NVDA +2.76% · ANT +10.18% · USAR +21.71% · SPCX +3.64% · SNDK +0.09% · IREN +0.61% · STLA +3.28% · INTC -0.09%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 12 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -138,11 +137,10 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [ProShares Ultra Nasdaq Cloud Computing declares quarterly distribution of $0.0219](https://seekingalpha.com/news/4686460-proshares-ultra-nasdaq-cloud-computing-declares-quarterly-distribution-of-00219?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Ultra Nasdaq Biotechnology declares quarterly distribution of $0.4231](https://seekingalpha.com/news/4686459-proshares-ultra-nasdaq-biotechnology-declares-quarterly-distribution-of-04231?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Ultra MSCI Japan declares quarterly distribution of $0.4710](https://seekingalpha.com/news/4686458-proshares-ultra-msci-japan-declares-quarterly-distribution-of-04710?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SA Asks: Is SpaceX a buy, sell, or hold?](https://seekingalpha.com/news/4686429-sa-asks-is-spacex-a-buy-sell-or-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Ultra MSCI Emerging Markets declares quarterly distribution of $0.3239](https://seekingalpha.com/news/4686457-proshares-ultra-msci-emerging-markets-declares-quarterly-distribution-of-03239?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Porter & Company Property & Casualty Index ETF declares $0.1685 dividend](https://seekingalpha.com/news/4686464-porter-and-company-property-and-casualty-index-etf-declares-0_1685-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tuttle Capital Hvy Assts LO ETF declares $0.1381 dividend](https://seekingalpha.com/news/4686463-tuttle-capital-hvy-assts-lo-etf-declares-0_1381-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [T-Strive Digital Credit Preferred Income ETF declares $0.0479 dividend](https://seekingalpha.com/news/4686462-t-strive-digital-credit-preferred-income-etf-declares-0_0479-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brendan Wood TopGun ETF declares $0.7391 dividend](https://seekingalpha.com/news/4686461-brendan-wood-topgun-etf-declares-0_7391-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
