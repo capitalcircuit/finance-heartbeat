@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.09% · NQ +0.19% · YM +0.05%. In Asia, 2 of 3 indexes are higher, from Japan Nikkei 225 (−0.48%) to South Korea KOSPI (+2.31%).
+U.S. equity futures: ES +0.05% · NQ +0.13% · YM +0.04%. In Asia, 2 of 3 indexes are higher, from Japan Nikkei 225 (−0.39%) to South Korea KOSPI (+2.09%).
 
 **Asia**
-Japan Nikkei 225 −0.48%; South Korea KOSPI +2.31%; Australia ASX 200 +2.01%.
+Japan Nikkei 225 −0.39%; South Korea KOSPI +2.09%; Australia ASX 200 +2.07%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.62 (+0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.07 (−0.04%); Oil (WTI) 84.34 (+0.00%); Gold 3,619.30 (+0.33%); 10-year Treasury yield 5.01%.
+Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.07 (−0.04%); Oil (WTI) 84.35 (+0.01%); Gold 3,619.40 (+0.34%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
+Japan & Asia: Trump cornered over chip curbs that risk global blowback
 China: Sunlight Reit receives boost with AA- credit rating from ‘big name’ in Japan
 Global: Bitcoin rallies after Anthropic research appears to temper quantum jitters
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,421 (+5.77% 24h, −22.4% 30d) · ETH $1,526 (+3.20% 24h, −11.2% 30d).
-Total mkt cap $1.77T (+0.85%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,356 (+5.69% 24h, −22.4% 30d) · ETH $1,523 (+3.09% 24h, −11.2% 30d).
+Total mkt cap $1.76T (+0.63%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: Core PCE Price Index (YoY) and GDP, final (annual rate).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.77T (+0.85%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.12 | -0.04% | +0.38% | +2.23% |
-| Gold | 3,619.80 | -0.44% | -3.16% | +2.97% |
-| Oil (WTI) | 84.33 | +2.92% | +10.84% | +0.42% |
-| Bitcoin | 47,421.00 | +5.77% | +5.86% | -22.50% |
+| Dollar Index | 106.14 | -0.02% | +0.40% | +2.24% |
+| Gold | 3,619.40 | -0.45% | -3.18% | +2.96% |
+| Oil (WTI) | 84.40 | +3.00% | +10.94% | +0.50% |
+| Bitcoin | 47,356.00 | +5.69% | +5.49% | -22.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.77T (+0.85%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -133,6 +133,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Brookfield sells 65% stake in hydropower portfolio valued at $3.4B](https://seekingalpha.com/news/4685985-brookfield-sells-65-percent-stake-in-hydropower-portfolio-valued-at-3_4b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
