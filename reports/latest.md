@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.20% · YM +0.22%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.81%).
+U.S. equity futures: ES +0.05% · NQ +0.05% · YM +0.13%. In Asia, 2 of 5 indexes are higher, from Japan Nikkei 225 (−1.34%) to Hong Kong Hang Seng (+2.77%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.81%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex +0.04%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.77%; China Shanghai Composite −1.14%; South Korea KOSPI +0.97%; India Sensex −1.03%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.068 (−0.25%); Oil (WTI) 82.84 (−1.78%); Gold 3,623.40 (+0.45%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.73 (+0.09%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 82.79 (−1.84%); Gold 3,619.80 (+0.35%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Japan-China joint EV-maker to release first model in spring
+Japan & Asia: Anthropic AI agents lied, cheated more than company knew, independent evaluator says
 China: Ex-Volkswagen CEO’s warning; Nio, Xpeng and Li Auto move to calm fears: 7 EV reads
 Global: America's relationships and global order will be tested in 2027's electoral supercycle
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,398 (+5.68% 24h, −22.8% 30d) · ETH $1,526 (+5.38% 24h, −11.4% 30d).
+BTC $47,338 (+5.60% 24h, −22.8% 30d) · ETH $1,525 (+5.26% 24h, −11.4% 30d).
 Total mkt cap $1.77T (+2.71%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -27,16 +27,16 @@ Total mkt cap $1.77T (+2.71%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
+| S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
-| Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
-| Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.35 | +2.06% | -31.69% | -34.82% |
+| Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
+| Russell 2000 | 2,695.66 | +0.32% | +2.87% | +1.53% |
+| VIX | 17.00 | -2.24% | -30.92% | -52.63% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.28 | +0.11% | +0.52% | +2.37% |
-| Gold | 3,622.80 | +0.43% | -0.44% | -0.78% |
-| Oil (WTI) | 82.84 | -1.78% | +5.74% | +3.33% |
-| Bitcoin | 47,398.00 | +5.68% | +3.63% | -22.62% |
+| Dollar Index | 106.31 | +0.15% | +0.56% | +2.41% |
+| Gold | 3,620.60 | +0.37% | -0.50% | -0.84% |
+| Oil (WTI) | 82.83 | -1.79% | +5.73% | +3.32% |
+| Bitcoin | 47,338.00 | +5.60% | +3.51% | -22.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
