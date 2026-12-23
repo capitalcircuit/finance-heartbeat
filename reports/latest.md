@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.43% at 7,317.63 intraday; 318 of 503 constituents higher. Utilities leads (+1.27%), Information Technology lags (−2.52%).
+SPX −0.37% at 7,322.32 intraday; 312 of 503 constituents higher. Utilities leads (+1.20%), Information Technology lags (−2.46%).
 
 **Equities**
-Nasdaq Comp. −1.00% · INDU +0.05% · RTY −0.67%. Internals: A/D 318/185 · 56% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.04% vs. index −0.43%.
+Nasdaq Comp. −0.90% · INDU +0.09% · RTY −0.73%. Internals: A/D 312/191 · 56% above 200-day MA · 10 within 1% of 52-week high · avg. constituent +0.04% vs. index −0.37%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.43 (+0.26%) · Gold 3,589.50 (−0.49%) · WTI 80.92 (−4.06%).
+UST 10Y 5.03% (+2 bp) · DXY 106.45 (+0.27%) · Gold 3,588.90 (−0.51%) · WTI 80.94 (−4.03%).
 
 **Volatility**
-VIX 16.75 (−0.25 pts); SPX 20-day realized 21.0%, implied discount of 4.2 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 70.
+VIX 16.79 (−0.21 pts); SPX 20-day realized 21.0%, implied discount of 4.2 vol pts. SPY 0.4% below its 200-day MA; RSI(2) 73.
 
 **Single names**
-Leaders: GILD +4.20% (with other health care stocks); EQT +4.03% (with other energy stocks); HCA +3.92% (with other health care stocks); COR +3.87% (with other health care stocks).
-Laggards: CDNS −14.63% (with other information technology stocks); COHR −11.13% (deal news); SNPS −10.87% (with other information technology stocks); TER −10.77% (with other information technology stocks).
+Leaders: GILD +4.17% (with other health care stocks); EQT +4.10% (with other energy stocks); HCA +3.97% (with other health care stocks); COR +3.96% (with other health care stocks).
+Laggards: CDNS −14.58% (with other information technology stocks); COHR −11.30% (deal news); SNPS −10.95% (with other information technology stocks); TER −10.45% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,270 (+2.05% 24h, −27.0% 30d) · ETH $1,493 (+1.88% 24h, −17.3% 30d).
-Total mkt cap $1.74T (−1.19%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,235 (+1.96% 24h, −27.0% 30d) · ETH $1,489 (+1.49% 24h, −17.3% 30d).
+Total mkt cap $1.73T (−1.69%) · BTC dominance 53.6% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,317.63 | -0.43% | +6.15% | +5.89% |
-| Nasdaq | 24,767.19 | -1.00% | +7.19% | +9.50% |
-| Dow | 49,823.13 | +0.05% | +4.42% | +3.48% |
-| Russell 2000 | 2,677.67 | -0.67% | +3.56% | +3.71% |
-| VIX | 16.75 | -1.47% | -34.06% | -37.08% |
-| 10Y Yield | 5.03 | +0.40% | +3.95% | +2.40% |
-| Dollar Index | 106.43 | +0.26% | +0.68% | +2.53% |
-| Gold | 3,589.50 | -0.49% | -1.35% | -1.70% |
-| Oil (WTI) | 80.92 | -4.06% | +3.29% | +0.94% |
-| Bitcoin | 46,270.00 | +2.05% | +1.09% | -24.52% |
+| S&P 500 | 7,322.32 | -0.37% | +6.22% | +5.96% |
+| Nasdaq | 24,792.23 | -0.90% | +7.30% | +9.61% |
+| Dow | 49,843.22 | +0.09% | +4.46% | +3.52% |
+| Russell 2000 | 2,675.89 | -0.73% | +3.49% | +3.64% |
+| VIX | 16.79 | -1.24% | -33.90% | -36.93% |
+| 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
+| Dollar Index | 106.45 | +0.27% | +0.69% | +2.54% |
+| Gold | 3,588.90 | -0.51% | -1.37% | -1.71% |
+| Oil (WTI) | 80.94 | -4.03% | +3.32% | +0.96% |
+| Bitcoin | 46,235.00 | +1.96% | +1.33% | -24.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.26 | -4.37% | +13.46% | +7.76% |
-| XOM | 158.82 | +1.87% | +8.31% | -0.73% |
-| BRK-B | 587.60 | +1.71% | +6.02% | +3.09% |
-| TSLA | 386.06 | -1.40% | +5.43% | +11.64% |
-| AVGO | 395.17 | -1.16% | +12.92% | +29.82% |
-| GOOGL | 287.58 | -0.89% | +9.53% | +8.40% |
-| MSFT | 454.90 | -0.84% | +7.72% | -6.11% |
-| META | 727.87 | +0.74% | +10.66% | +29.78% |
-| PLTR | 205.69 | -0.65% | +15.58% | +43.35% |
-| JPM | 307.33 | +0.46% | +5.83% | -1.03% |
-| AMZN | 270.73 | +0.41% | +7.92% | +9.69% |
-| AAPL | 341.16 | -0.25% | +4.11% | -0.41% |
+| NVDA | 135.62 | -4.11% | +13.76% | +8.04% |
+| XOM | 158.86 | +1.90% | +8.34% | -0.71% |
+| BRK-B | 587.41 | +1.67% | +5.98% | +3.06% |
+| TSLA | 386.88 | -1.19% | +5.65% | +11.87% |
+| AVGO | 396.28 | -0.88% | +13.24% | +30.18% |
+| GOOGL | 287.62 | -0.88% | +9.54% | +8.42% |
+| MSFT | 454.83 | -0.86% | +7.71% | -6.13% |
+| META | 727.41 | +0.68% | +10.60% | +29.70% |
+| AMZN | 271.05 | +0.53% | +8.04% | +9.82% |
+| PLTR | 205.97 | -0.52% | +15.74% | +43.54% |
+| JPM | 307.44 | +0.49% | +5.86% | -1.00% |
+| AAPL | 341.29 | -0.21% | +4.15% | -0.37% |
 
-**Top gainers:** USAR +11.74% · ALM +10.54% · SA +10.50% · ANT +9.14% · MP +5.09% · SPCX +4.69% · MOS +4.04% · SMDS +4.22%
-**Top losers:** CDNA -11.79% · IONQ -5.67% · RGTI -5.58% · NEO -4.99% · TEM -4.92% · MSTR -4.67% · DXC -4.47% · TWST -4.21%
-**Most active:** ANT +9.14% · USAR +11.74% · NVDA +0.25% · SPCX +4.69% · SNDK -1.55% · IREN -2.92% · INTC -1.65% · MP +5.09%
+**Top gainers:** USAR +10.93% · SA +10.36% · ANT +10.07% · ALM +10.24% · SMDS +4.94% · SPCX +4.80% · MOS +4.37% · MP +4.43%
+**Top losers:** CDNA -8.68% · IONQ -5.66% · RGTI -5.49% · DXC -4.84% · TEM -4.99% · BRVE -4.78% · NEO -4.73% · KC -4.51%
+**Most active:** ANT +10.07% · USAR +10.93% · NVDA +0.51% · SPCX +4.80% · SNDK -1.24% · IREN -2.23% · INTC -1.35% · MP +4.43%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,9 +137,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way](https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories)
-- [10 overseas industrial stocks to watch as global markets head into 2027](https://seekingalpha.com/news/4686221-10-overseas-industrial-stocks-to-watch-as-global-markets-head-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Jefferies reiterates its 'top pick' status on Anthropic after 5.6 launch](https://seekingalpha.com/news/4686196-jefferies-reiterates-its-top-pick-status-on-anthropic-after-5_6-launch?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Abercrombie & Fitch is reviving the Ruehl brand in an upmarket push](https://seekingalpha.com/news/4686225-abercrombie-fitch-is-reviving-the-ruehl-brand-in-an-upmarket-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [December business inflation expectations hold steady at 2.5%, Atlanta Fed says](https://seekingalpha.com/news/4686224-december-business-inflation-expectations-hold-steady-at-25-atlanta-fed-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [New home sales plunge in November, prior month's estimate revised lower](https://seekingalpha.com/news/4686210-new-home-sales-plunge-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
