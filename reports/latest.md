@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ −0.01% · YM +0.33% · RTY +0.18%. Largest SPX constituent move pre-market: CRL +2.25%.
+U.S. equity futures: ES +0.22% · NQ +0.09% · YM +0.39% · RTY +0.24%. Largest SPX constituent move pre-market: CRL +2.50%.
 
 **Movers**
-Up: CRL +2.25%; DAL +1.79%; MLM +1.74%; GEHC +1.68%; UAL +1.66%.
-Down: EXE −2.13%; MRVL −1.88%; DELL −1.76%; EOG −1.60%; FDXF −1.57%; LITE −1.55%.
+Up: CRL +2.50%; MLM +1.74%; DAL +1.72%; GEHC +1.68%; UAL +1.66%; ALB +1.66%.
+Down: EXE −2.13%; LRCX −1.86%; MRVL −1.79%; LITE −1.72%; AMAT −1.69%; DELL −1.61%.
 
 **Macro**
-Oil (WTI) 82.08 (−2.68%); Gold 3,615.40 (+0.22%); 10-year Treasury yield 5.01%; Dollar index 106.34 (+0.21%).
+Oil (WTI) 82.06 (−2.70%); Gold 3,615.50 (+0.23%); 10-year Treasury yield 5.02%; Dollar index 106.34 (+0.22%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.09%; Germany DAX +1.38%; UK FTSE 100 +0.91%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.04%; Germany DAX +1.35%; UK FTSE 100 +0.91%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (MoM); 8:30 AM Initial Jobless Claims; 8:30 AM GDP, final (annual rate); 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $47,253 (+4.58% 24h, −23.1% 30d) · ETH $1,518 (+3.43% 24h, −11.8% 30d).
-Total mkt cap $1.76T (+0.14%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,956 (+3.97% 24h, −23.1% 30d) · ETH $1,510 (+3.13% 24h, −11.8% 30d).
+Total mkt cap $1.75T (+0.12%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,17 +29,18 @@ Total mkt cap $1.76T (+0.14%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.12 | +0.71% | -32.60% | -35.69% |
-| 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.34 | +0.17% | +0.58% | +2.43% |
-| Gold | 3,615.10 | +0.22% | -0.65% | -0.99% |
-| Oil (WTI) | 82.02 | -2.75% | +4.70% | +2.31% |
-| Bitcoin | 47,253.00 | +4.58% | +3.23% | -22.93% |
+| VIX | 17.18 | +1.06% | -32.36% | -35.46% |
+| 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
+| Dollar Index | 106.34 | +0.17% | +0.58% | +2.44% |
+| Gold | 3,615.70 | +0.23% | -0.63% | -0.98% |
+| Oil (WTI) | 82.01 | -2.76% | +4.68% | +2.30% |
+| Bitcoin | 46,956.00 | +3.97% | +2.59% | -23.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 134.93 | -4.60% | +13.18% | +7.49% |
+| AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
 | XOM | 158.67 | +1.78% | +8.21% | -0.83% |
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
@@ -131,8 +132,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Retailers are patenting tech that could use your data to set in-store prices — and takes it further online](https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories)
-- [Netflix cashing in on lucrative merchandising business -- Bloomberg](https://seekingalpha.com/news/4686068-netflix-cashing-in-on-lucrative-merchandising-business---bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Core PCE Price Index rises 3.4% Y/Y in November, as expected](https://seekingalpha.com/news/4686074-core-pce-price-index-rises-34-yy-in-november-as-expected?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
