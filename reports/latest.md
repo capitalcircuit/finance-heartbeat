@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.07% · NQ −0.18% · YM +0.27% · RTY +0.10%. Largest SPX constituent move pre-market: CRL +2.35%.
+U.S. equity futures: ES −0.02% · NQ −0.27% · YM +0.20% · RTY +0.05%. Largest SPX constituent move pre-market: CSGP +2.67%.
 
 **Movers**
-Up: CRL +2.35%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; ALB +1.66%; DAL +1.52%.
-Down: MRVL −2.27%; ON −2.16%; DELL −2.13%; EXE −2.13%; LITE −1.95%; COHR −1.88%.
+Up: CSGP +2.67%; CRL +2.35%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; DAL +1.52%.
+Down: AFL −2.19%; ON −2.16%; MRVL −2.06%; DELL −2.04%; LITE −1.91%; ADI −1.83%.
 
 **Macro**
-Oil (WTI) 81.94 (−2.85%); Gold 3,604.00 (−0.09%); 10-year Treasury yield 5.02%; Dollar index 106.34 (+0.22%).
+Oil (WTI) 82.04 (−2.73%); Gold 3,597.80 (−0.26%); 10-year Treasury yield 5.02%; Dollar index 106.36 (+0.23%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +0.99%; Germany DAX +1.26%; UK FTSE 100 +0.99%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +0.96%; Germany DAX +1.25%; UK FTSE 100 +1.01%.
 
 **Today**
 U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
 
 **Crypto**
-BTC $46,807 (+3.69% 24h, −23.1% 30d) · ETH $1,505 (+2.81% 24h, −11.8% 30d).
-Total mkt cap $1.75T (−0.22%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,833 (+3.82% 24h, −23.1% 30d) · ETH $1,506 (+2.84% 24h, −11.8% 30d).
+Total mkt cap $1.75T (−0.38%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.75T (−0.22%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.13 | +0.76% | -32.56% | -35.65% |
+| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
 | 10Y Yield | 5.03 | +0.32% | +3.86% | +2.32% |
-| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
-| Gold | 3,605.40 | -0.05% | -0.92% | -1.26% |
-| Oil (WTI) | 81.97 | -2.81% | +4.63% | +2.25% |
-| Bitcoin | 46,807.00 | +3.69% | +2.49% | -23.48% |
+| Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
+| Gold | 3,597.60 | -0.27% | -1.13% | -1.47% |
+| Oil (WTI) | 82.06 | -2.70% | +4.75% | +2.36% |
+| Bitcoin | 46,833.00 | +3.82% | +2.40% | -23.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,16 +130,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Initial jobless claims remains unchanged, matches consensus](https://seekingalpha.com/news/4686094-initial-jobless-claims-remains-unchanged-matches-consensus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Core inflation accelerated to a three-year high, Fed’s preferred measure shows](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)
-- [Biggest stock movers Wednesday: Rare earth miners, MDXG, WYY, SMX, EZGO, and more](https://seekingalpha.com/news/4685990-biggest-stock-movers-wednesday-mdxg-wyy-smx-kbh-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Route 109 launches C$1M equity offering](https://seekingalpha.com/news/4686116-route-109-launches-c1m-equity-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TScan Therapeutics announces 1-for-50 reverse stock split](https://seekingalpha.com/news/4686121-tscan-therapeutics-announces-1-forminus-50-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vistagen sets 1-for-30 reverse stock split to regain Nasdaq minimum bid-price requirement](https://seekingalpha.com/news/4686120-vistagen-sets-1-for-30-reverse-stock-split-to-regain-nasdaq-minimum-bid-price-requirement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ondas lands $60M European NATO defense contract, shares rise](https://seekingalpha.com/news/4686119-ondas-lands-60m-european-nato-defense-contract-shares-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Broadcom upgraded to Buy as revenue surges, margins remain stable: Erste](https://seekingalpha.com/news/4686109-broadcom-upgraded-to-buy-as-revenue-surges-margins-remain-stable-erste?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
