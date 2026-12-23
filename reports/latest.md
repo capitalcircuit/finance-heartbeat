@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:31 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led 
 Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.26%. Internals: A/D 374/129 · 58% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.61% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.35 (+0.18%) · WTI 81.21 (−3.71%).
+UST 10Y 5.03% (+2 bp) · DXY 106.35 (+0.18%) · Gold 3,644.00 (+1.02%) · WTI 81.20 (−3.72%).
 
 **Volatility**
 VIX 15.68 (−1.32 pts); SPX 20-day realized 20.9%, implied discount of 5.2 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,029 (−2.30% 24h, −23.3% 30d) · ETH $1,522 (−1.70% 24h, −12.0% 30d).
-Total mkt cap $1.76T (−5.43%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,084 (−2.29% 24h, −23.3% 30d) · ETH $1,525 (−1.61% 24h, −12.0% 30d).
+Total mkt cap $1.76T (−5.38%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,8 +37,9 @@ Total mkt cap $1.76T (−5.43%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
-| Oil (WTI) | 81.21 | -3.71% | +3.66% | +1.30% |
-| Bitcoin | 47,029.00 | -2.30% | +2.91% | -23.16% |
+| Gold | 3,644.00 | +1.02% | +0.14% | -0.20% |
+| Oil (WTI) | 81.20 | -3.72% | +3.65% | +1.28% |
+| Bitcoin | 47,084.00 | -2.29% | +2.96% | -23.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +61,7 @@ Total mkt cap $1.76T (−5.43%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
 **Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -139,6 +140,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Shareholders approve Organigram's acquisition of Aurora Cannabis](https://seekingalpha.com/news/4686511-shareholders-approve-organigram-acquisition-aurora-cannabis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
