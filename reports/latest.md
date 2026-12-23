@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.12% · NQ +0.00% · YM +0.33% · RTY +0.22%. Largest SPX constituent move pre-market: CRL +2.79%.
+U.S. equity futures: ES +0.12% · NQ −0.01% · YM +0.33% · RTY +0.22%. Largest SPX constituent move pre-market: CRL +2.79%.
 
 **Movers**
 Up: CRL +2.79%; MLM +1.74%; HOOD +1.69%; GEHC +1.68%; RCL +1.65%.
 Down: GEN −2.31%; EXE −2.13%; DVN −2.08%; EOG −1.60%.
 
 **Macro**
-Oil (WTI) 81.47 (−3.40%); Gold 3,621.20 (+0.39%); 10-year Treasury yield 5.01%; Dollar index 106.30 (+0.18%).
+Oil (WTI) 81.44 (−3.44%); Gold 3,620.90 (+0.38%); 10-year Treasury yield 5.01%; Dollar index 106.30 (+0.18%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.03%; Germany DAX +1.37%; UK FTSE 100 +0.77%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.06%; Germany DAX +1.40%; UK FTSE 100 +0.80%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM).
 
 **Crypto**
-BTC $47,119 (+3.61% 24h, −23.2% 30d) · ETH $1,515 (+2.72% 24h, −12.0% 30d).
+BTC $47,185 (+3.73% 24h, −23.2% 30d) · ETH $1,517 (+2.82% 24h, −12.0% 30d).
 Total mkt cap $1.75T (+0.94%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,11 @@ Total mkt cap $1.75T (+0.94%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.27 | +1.59% | -32.01% | -35.12% |
+| VIX | 17.26 | +1.53% | -32.05% | -35.16% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.30 | +0.13% | +0.55% | +2.40% |
-| Gold | 3,622.80 | +0.43% | -0.44% | -0.78% |
-| Oil (WTI) | 81.45 | -3.43% | +3.97% | +1.60% |
-| Bitcoin | 47,119.00 | +3.61% | +3.11% | -23.01% |
+| Gold | 3,620.00 | +0.35% | -0.52% | -0.86% |
+| Bitcoin | 47,185.00 | +3.73% | +3.18% | -22.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -42,7 +41,6 @@ Total mkt cap $1.75T (+0.94%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | NVDA | 134.93 | -4.60% | +13.18% | +7.49% |
 | AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
 | XOM | 158.67 | +1.78% | +8.21% | -0.83% |
-| META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
@@ -132,7 +130,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Cruise line watch: Mixed signals ahead of Wave Season](https://seekingalpha.com/news/4685935-cruise-line-watch-mixed-signals-ahead-of-wave-season?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Tara India Opportunities ETF declares monthly distribution of $0.0500](https://seekingalpha.com/news/4686045-simplify-tara-india-opportunities-etf-declares-monthly-distribution-of-00500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Hedged Equity ETF declares monthly distribution of $0.1000](https://seekingalpha.com/news/4686044-simplify-hedged-equity-etf-declares-monthly-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Commodities Strategy No K-1 ETF declares monthly distribution of $0.3000](https://seekingalpha.com/news/4686043-simplify-commodities-strategy-no-k-1-etf-declares-monthly-distribution-of-03000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify US Equity PLUS Managed Futures Strategy ETF declares monthly distribution of $1.8000](https://seekingalpha.com/news/4686042-simplify-us-equity-plus-managed-futures-strategy-etf-declares-monthly-distribution-of-18000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Chinese Commodities Strategy No K-1 ETF declares monthly distribution of $0.1300](https://seekingalpha.com/news/4686041-simplify-chinese-commodities-strategy-no-k-1-etf-declares-monthly-distribution-of-01300?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
