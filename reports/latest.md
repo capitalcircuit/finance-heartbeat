@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:38 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.12% · NQ +0.04% · YM +0.33%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.10% · NQ +0.03% · YM +0.30%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
 Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.82%.
 
 **Europe**
-Euro Stoxx 50 +1.00%; Germany DAX +1.36%; UK FTSE 100 +0.67%; France CAC 40 +0.89%.
+Euro Stoxx 50 +0.99%; Germany DAX +1.33%; UK FTSE 100 +0.64%; France CAC 40 +0.87%.
 
 **Macro**
-Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.42 (−3.46%); Gold 3,619.50 (+0.34%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.701 (+0.07%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.48 (−3.39%); Gold 3,617.70 (+0.29%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,11 +21,11 @@ Global: Trump reportedly warns AI chip export curbs risk ‘large-scale trade wa
 Europe: Why new US chip controls will be all but impossible to enforce
 
 **Crypto**
-BTC $47,254 (+3.79% 24h, −23.3% 30d) · ETH $1,518 (+2.99% 24h, −11.9% 30d).
+BTC $47,201 (+3.52% 24h, −23.3% 30d) · ETH $1,516 (+2.59% 24h, −11.9% 30d).
 Total mkt cap $1.76T (+1.67%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Initial Jobless Claims and Core PCE Price Index (MoM).
+- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (+1.67%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.23 | +1.35% | -32.17% | -35.27% |
+| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.25 | +0.08% | +0.50% | +2.35% |
-| Gold | 3,620.30 | +0.36% | -0.51% | -0.85% |
-| Oil (WTI) | 81.43 | -3.45% | +3.94% | +1.57% |
-| Bitcoin | 47,254.00 | +3.79% | +3.32% | -22.86% |
+| Gold | 3,618.90 | +0.32% | -0.55% | -0.89% |
+| Oil (WTI) | 81.46 | -3.41% | +3.98% | +1.61% |
+| Bitcoin | 47,201.00 | +3.52% | +3.27% | -22.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
