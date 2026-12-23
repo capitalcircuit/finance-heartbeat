@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.04% · YM +0.34% · RTY +0.17%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.18% · NQ +0.04% · YM +0.36% · RTY +0.21%. Largest SPX constituent move pre-market: GEN −2.31%.
 
 **Movers**
-Up: CRL +2.25%; HOOD +1.89%; MLM +1.74%; GEHC +1.68%; DAL +1.65%; RCL +1.59%.
-Down: GEN −2.31%; EXE −2.13%; APA −1.98%; ADI −1.85%; FANG −1.65%; EOG −1.60%.
+Up: CRL +2.25%; HOOD +1.75%; MLM +1.74%; GEHC +1.68%; RCL +1.59%; DAL +1.51%.
+Down: GEN −2.31%; EXE −2.13%; APA −1.98%; ADI −1.85%; EOG −1.60%; BKR −1.57%.
 
 **Macro**
-Oil (WTI) 81.96 (−2.82%); Gold 3,614.30 (+0.19%); 10-year Treasury yield 5.01%; Dollar index 106.32 (+0.20%).
+Oil (WTI) 82.03 (−2.74%); Gold 3,616.60 (+0.26%); 10-year Treasury yield 5.01%; Dollar index 106.31 (+0.19%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.08%; Germany DAX +1.44%; UK FTSE 100 +0.87%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.12%; Germany DAX +1.50%; UK FTSE 100 +0.88%.
 
 **Today**
 U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (YoY).
 
 **Crypto**
-BTC $47,303 (+4.52% 24h, −23.1% 30d) · ETH $1,522 (+3.85% 24h, −11.9% 30d).
-Total mkt cap $1.73T (+0.22%) · BTC dominance 54.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,231 (+4.48% 24h, −23.1% 30d) · ETH $1,521 (+3.84% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+1.92%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.73T (+0.22%) · BTC dominance 54.8% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.20 | +1.18% | -32.28% | -35.39% |
+| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
-| Gold | 3,612.30 | +0.14% | -0.73% | -1.07% |
-| Oil (WTI) | 82.08 | -2.68% | +4.77% | +2.38% |
-| Bitcoin | 47,303.00 | +4.52% | +3.46% | -22.75% |
+| Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
+| Gold | 3,615.70 | +0.23% | -0.63% | -0.98% |
+| Oil (WTI) | 82.05 | -2.72% | +4.74% | +2.35% |
+| Bitcoin | 47,231.00 | +4.48% | +3.34% | -22.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +49,7 @@ Total mkt cap $1.73T (+0.22%) · BTC dominance 54.8% · Fear & Greed 10 (extreme
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
+| GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
@@ -129,6 +130,12 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Simplify Treasury Option Income ETF declares monthly distribution of $0.1200](https://seekingalpha.com/news/4686078-simplify-treasury-option-income-etf-declares-monthly-distribution-of-01200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pulmatrix launches  8-for-1 reverse stock split ahead of unit's merger](https://seekingalpha.com/news/4686070-pulmatrix-launches-8-for-1-reverse-stock-split-ahead-of-units-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Euro Manganese details 2-for-1 share consolidation](https://seekingalpha.com/news/4686071-euro-manganese-details-2-for-1-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Aggregate Bond ETF declares monthly distribution of $0.1200](https://seekingalpha.com/news/4686073-simplify-aggregate-bond-etf-declares-monthly-distribution-of-01200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
