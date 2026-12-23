@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:51 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.27% · NQ −0.56% · YM −0.07%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−3.38%) to Hong Kong Hang Seng (+2.61%).
+U.S. equity futures: ES −0.23% · NQ −0.48% · YM −0.06%. In Asia, 5 of 7 indexes are higher, from Taiwan TAIEX (−2.83%) to Hong Kong Hang Seng (+2.73%).
 
 **Asia**
-Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.61%; China Shanghai Composite −0.01%; China Shenzhen Component −0.15%; South Korea KOSPI +0.33%; Taiwan TAIEX −3.38%; Australia ASX 200 +2.06%.
+Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.73%; China Shanghai Composite +0.07%; China Shenzhen Component +0.05%; South Korea KOSPI +0.65%; Taiwan TAIEX −2.83%; Australia ASX 200 +2.08%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.66 (+0.05%); Dollar-yuan (USD/CNY) 6.694 (−0.03%); Euro (EUR/USD) 1.069 (−0.12%); Oil (WTI) 84.04 (−0.36%); Gold 3,625.50 (+0.50%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.67 (+0.05%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 84.06 (−0.33%); Gold 3,624.30 (+0.47%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: China’s scrappy AI industry rewires for a world without Nvidia chips
 China: School VPNs? Why some Chinese universities are helping students bypass ‘Great Firewall’
-Global: Bitcoin rallies after Anthropic research appears to temper quantum jitters
+Global: Trump says 'no immediate plan' for new military action against Iran
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,165 (+3.77% 24h, −22.9% 30d) · ETH $1,521 (+1.23% 24h, −11.4% 30d).
+BTC $47,160 (+3.83% 24h, −22.9% 30d) · ETH $1,521 (+1.32% 24h, −11.4% 30d).
 Total mkt cap $1.76T (+0.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (+0.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.19 | +0.03% | +0.45% | +2.29% |
-| Gold | 3,625.20 | -0.29% | -3.02% | +3.12% |
-| Oil (WTI) | 84.05 | +2.58% | +10.48% | +0.08% |
-| Bitcoin | 47,165.00 | +3.77% | +5.19% | -23.00% |
+| Dollar Index | 106.20 | +0.04% | +0.46% | +2.30% |
+| Gold | 3,624.30 | -0.32% | -3.04% | +3.10% |
+| Oil (WTI) | 84.06 | +2.59% | +10.49% | +0.10% |
+| Bitcoin | 47,160.00 | +3.83% | +5.29% | -22.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,6 +53,7 @@ Total mkt cap $1.76T (+0.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
+| AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
@@ -60,14 +61,8 @@ Total mkt cap $1.76T (+0.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (3 new, 9 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [CMCT](https://www.sec.gov/Archives/edgar/data/1601806/000160180626000009/0001601806-26-000009-index.htm) | Kuba Shaul ⓟ | Director | $2.55M | 6.4 | +487.9% | 2026-12-18 |
-| [CMCT](https://www.sec.gov/Archives/edgar/data/1601805/000160180526000009/0001601805-26-000009-index.htm) | Shemesh Avraham ⓟ | Director | $2.55M | 6.4 | +487.9% | 2026-12-18 |
-| [CMCT](https://www.sec.gov/Archives/edgar/data/908311/000090429026000013/0000904290-26-000013-index.htm) | Ressler Richard S ⓟ | Director | $2.55M | 6.4 | +487.9% | 2026-12-18 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 1 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -139,6 +134,9 @@ Total mkt cap $1.76T (+0.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Trump says 'no immediate plan' for new military action against Iran](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
