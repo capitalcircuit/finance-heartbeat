@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:11 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.30% · NQ −0.60% · YM −0.09%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−2.70%) to Hong Kong Hang Seng (+2.50%).
+U.S. equity futures: ES −0.29% · NQ −0.60% · YM −0.10%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−2.82%) to Hong Kong Hang Seng (+2.42%).
 
 **Asia**
-Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.50%; China Shanghai Composite −0.05%; China Shenzhen Component −0.24%; South Korea KOSPI +0.67%; Taiwan TAIEX −2.70%; Australia ASX 200 +2.22%.
+Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.42%; China Shanghai Composite −0.15%; China Shenzhen Component −0.38%; South Korea KOSPI +0.63%; Taiwan TAIEX −2.82%; Australia ASX 200 +2.21%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (+0.03%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 84.07 (−0.32%); Gold 3,618.00 (+0.30%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.65 (+0.04%); Dollar-yuan (USD/CNY) 6.705 (+0.13%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 84.15 (−0.23%); Gold 3,619.10 (+0.33%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Canada diversifies trade in tariff-free sectors while manufacturers struggle
+Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
 China: School VPNs? Why some Chinese universities are helping students bypass ‘Great Firewall’
 Global: Trump says 'no immediate plan' for new military action against Iran
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,300 (+3.84% 24h, −22.3% 30d) · ETH $1,524 (+1.09% 24h, −10.9% 30d).
+BTC $47,227 (+3.33% 24h, −22.3% 30d) · ETH $1,522 (+0.67% 24h, −10.9% 30d).
 Total mkt cap $1.76T (−0.32%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -37,9 +37,9 @@ Total mkt cap $1.76T (−0.32%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.19 | +0.03% | +0.45% | +2.30% |
-| Gold | 3,618.90 | -0.47% | -3.19% | +2.94% |
+| Gold | 3,618.10 | -0.49% | -3.21% | +2.92% |
 | Oil (WTI) | 84.09 | +2.62% | +10.53% | +0.13% |
-| Bitcoin | 47,300.00 | +3.84% | +5.57% | -22.72% |
+| Bitcoin | 47,227.00 | +3.33% | +5.40% | -22.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
