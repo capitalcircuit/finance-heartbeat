@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:51 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.16% at 7,361.03 intraday; 370 of 503 constituents higher. Energy leads (+1.62%), Information Technology lags (−1.87%).
+SPX +0.16% at 7,360.97 intraday; 369 of 503 constituents higher. Energy leads (+1.68%), Information Technology lags (−1.85%).
 
 **Equities**
-Nasdaq Comp. −0.29% · INDU +0.49% · RTY −0.50%. Internals: A/D 370/133 · 58% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.48% vs. index +0.16%.
+Nasdaq Comp. −0.29% · INDU +0.49% · RTY −0.49%. Internals: A/D 369/134 · 58% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.49% vs. index +0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.35 (+0.18%) · Gold 3,619.40 (+0.34%) · WTI 81.19 (−3.73%).
+UST 10Y 5.03% (+2 bp) · DXY 106.36 (+0.19%) · Gold 3,620.50 (+0.37%) · WTI 81.15 (−3.78%).
 
 **Volatility**
-VIX 15.98 (−1.02 pts); SPX 20-day realized 20.9%, implied discount of 4.9 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 95 (overbought).
+VIX 15.92 (−1.08 pts); SPX 20-day realized 20.9%, implied discount of 5.0 vol pts. SPY 0.1% above its 200-day MA; RSI(2) 95 (overbought).
 
 **Single names**
-Leaders: CASY +4.96% (earnings or outlook news); LULU +4.41% (earnings or outlook news); EQT +4.00% (with other energy stocks); GILD +3.97% (with other health care stocks).
-Laggards: CDNS −14.46% (with other information technology stocks); SNPS −11.19% (with other information technology stocks); COHR −10.68% (with other information technology stocks); TER −8.99% (with other information technology stocks).
+Leaders: CASY +5.03% (earnings or outlook news); LULU +4.38% (earnings or outlook news); EQT +4.05% (with other energy stocks); GILD +4.02% (with other health care stocks).
+Laggards: CDNS −14.60% (with other information technology stocks); SNPS −11.44% (with other information technology stocks); COHR −10.42% (with other information technology stocks); TER −8.93% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,910 (+3.74% 24h, −24.7% 30d) · ETH $1,511 (+2.67% 24h, −14.6% 30d).
+BTC $46,904 (+3.72% 24h, −24.7% 30d) · ETH $1,510 (+2.61% 24h, −14.6% 30d).
 Total mkt cap $1.75T (+0.31%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,361.03 | +0.16% | +6.78% | +6.52% |
-| Nasdaq | 24,944.34 | -0.29% | +7.95% | +10.29% |
-| Dow | 50,044.47 | +0.49% | +4.89% | +3.94% |
-| Russell 2000 | 2,682.24 | -0.50% | +3.74% | +3.89% |
-| VIX | 15.98 | -6.00% | -37.09% | -39.97% |
+| S&P 500 | 7,360.97 | +0.16% | +6.78% | +6.52% |
+| Nasdaq | 24,944.69 | -0.29% | +7.96% | +10.29% |
+| Dow | 50,044.56 | +0.49% | +4.89% | +3.94% |
+| Russell 2000 | 2,682.51 | -0.49% | +3.75% | +3.90% |
+| VIX | 15.92 | -6.35% | -37.32% | -40.20% |
 | 10Y Yield | 5.03 | +0.44% | +3.99% | +2.44% |
-| Dollar Index | 106.35 | +0.18% | +0.59% | +2.44% |
-| Gold | 3,619.40 | +0.34% | -0.53% | -0.88% |
-| Oil (WTI) | 81.19 | -3.73% | +3.64% | +1.27% |
-| Bitcoin | 46,910.00 | +3.74% | +2.66% | -23.35% |
+| Dollar Index | 106.36 | +0.19% | +0.60% | +2.45% |
+| Gold | 3,620.50 | +0.37% | -0.50% | -0.85% |
+| Oil (WTI) | 81.15 | -3.78% | +3.59% | +1.22% |
+| Bitcoin | 46,904.00 | +3.72% | +2.59% | -23.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 159.26 | +2.16% | +8.61% | -0.46% |
-| NVDA | 139.03 | -1.70% | +16.62% | +10.76% |
-| BRK-B | 587.51 | +1.69% | +6.00% | +3.07% |
-| JPM | 309.36 | +1.12% | +6.53% | -0.38% |
-| AVGO | 395.40 | -1.10% | +12.99% | +29.89% |
-| META | 730.42 | +1.10% | +11.05% | +30.24% |
-| AMZN | 272.13 | +0.93% | +8.48% | +10.26% |
-| TSLA | 393.35 | +0.46% | +7.42% | +13.74% |
-| GOOGL | 288.92 | -0.43% | +10.04% | +8.91% |
-| PLTR | 207.65 | +0.29% | +16.68% | +44.71% |
+| XOM | 159.40 | +2.25% | +8.71% | -0.37% |
+| NVDA | 138.93 | -1.77% | +16.53% | +10.67% |
+| BRK-B | 587.37 | +1.67% | +5.98% | +3.05% |
+| JPM | 309.46 | +1.15% | +6.56% | -0.34% |
+| META | 730.81 | +1.15% | +11.11% | +30.31% |
+| AVGO | 395.61 | -1.05% | +13.05% | +29.96% |
+| AMZN | 272.28 | +0.99% | +8.53% | +10.32% |
+| TSLA | 393.68 | +0.55% | +7.51% | +13.84% |
+| GOOGL | 288.77 | -0.48% | +9.98% | +8.85% |
 | AAPL | 342.79 | +0.23% | +4.61% | +0.07% |
-| MSFT | 458.82 | +0.01% | +8.65% | -5.30% |
+| PLTR | 207.42 | +0.18% | +16.55% | +44.55% |
+| MSFT | 458.64 | -0.03% | +8.61% | -5.34% |
 
-**Top gainers:** USAR +19.80% · ALM +13.29% · SA +12.87% · ANT +10.24% · MP +8.72% · ABVX +7.58% · CRWV +5.76% · FRVO +5.79%
-**Top losers:** BRVE -7.58% · RGTI -6.01% · AGLT -5.63% · IONQ -5.45% · IQMX -5.16% · LYCA -4.16% · CDNA -4.95% · ASTS -4.81%
-**Most active:** NVDA +3.04% · ANT +10.24% · USAR +19.80% · SPCX +4.53% · SNDK -0.39% · IREN -0.10% · INTC -0.51% · STLA +3.73%
+**Top gainers:** USAR +20.22% · ALM +13.65% · SA +12.13% · ANT +10.09% · MP +8.77% · ABVX +7.80% · FRVO +6.18% · CRWV +5.93%
+**Top losers:** BRVE -7.53% · RGTI -5.89% · IQMX -4.95% · IONQ -5.28% · AGLT -5.37% · CDNA -5.03% · ASTS -4.88% · QBTS -4.74%
+**Most active:** NVDA +2.96% · ANT +10.09% · USAR +20.22% · SPCX +4.54% · SNDK -0.09% · IREN +0.36% · INTC -0.25% · STLA +3.42%
 
 ## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
@@ -138,12 +138,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [ProShares Short MSCI Emerging Markets declares quarterly distribution of $0.2958](https://seekingalpha.com/news/4686439-proshares-short-msci-emerging-markets-declares-quarterly-distribution-of-02958?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Short MSCI EAFE declares quarterly distribution of $0.1743](https://seekingalpha.com/news/4686438-proshares-short-msci-eafe-declares-quarterly-distribution-of-01743?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Short MidCap400 declares quarterly distribution of $0.1003](https://seekingalpha.com/news/4686436-proshares-short-midcap400-declares-quarterly-distribution-of-01003?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Short High Yield declares quarterly distribution of $0.1367](https://seekingalpha.com/news/4686435-proshares-short-high-yield-declares-quarterly-distribution-of-01367?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Semiconductor valuations slide below S&P 500 as Micron tops low P/E list](https://seekingalpha.com/news/4686426-semiconductor-valuations-slide-below-sp-500-as-micron-tops-low-pe-list?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Short FTSE China 50 declares quarterly distribution of $0.1567](https://seekingalpha.com/news/4686433-proshares-short-ftse-china-50-declares-quarterly-distribution-of-01567?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares UltraShort Energy declares quarterly distribution of $0.4485](https://seekingalpha.com/news/4686441-proshares-ultrashort-energy-declares-quarterly-distribution-of-04485?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sports streaming platform DAZN eyes potential sale or IPO](https://seekingalpha.com/news/4686437-sports-streaming-platform-dazn-eyes-potential-sale-or-ipo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’](https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
