@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.19% · NQ −0.43% · YM −0.02%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.89%) to Hong Kong Hang Seng (+2.93%).
+U.S. equity futures: ES −0.22% · NQ −0.50% · YM −0.01%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.93%) to Hong Kong Hang Seng (+3.00%).
 
 **Asia**
-Japan Nikkei 225 −1.19%; Hong Kong Hang Seng +2.93%; China Shanghai Composite −0.93%; China Shenzhen Component −1.87%; South Korea KOSPI +1.22%; Taiwan TAIEX −2.89%; Australia ASX 200 +2.05%; India Sensex −0.43%.
+Japan Nikkei 225 −1.22%; Hong Kong Hang Seng +3.00%; China Shanghai Composite −0.89%; China Shenzhen Component −1.89%; South Korea KOSPI +1.24%; Taiwan TAIEX −2.93%; Australia ASX 200 +2.05%; India Sensex −0.39%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.67 (+0.05%); Dollar-yuan (USD/CNY) 6.707 (+0.15%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 83.70 (−0.76%); Gold 3,601.30 (−0.17%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.68 (+0.06%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 83.74 (−0.71%); Gold 3,599.30 (−0.22%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Honda says it will end existing joint projects with GM
@@ -21,11 +21,11 @@ Global: Japan’s megabanks are betting billions on India’s credit boom
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $46,981 (+4.44% 24h, −22.9% 30d) · ETH $1,517 (+3.38% 24h, −12.0% 30d).
+BTC $46,991 (+4.46% 24h, −22.9% 30d) · ETH $1,517 (+3.32% 24h, −12.0% 30d).
 Total mkt cap $1.75T (−0.90%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
+- Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.75T (−0.90%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.29 | +0.12% | +0.54% | +2.39% |
-| Gold | 3,599.90 | -0.21% | -1.07% | -1.41% |
-| Oil (WTI) | 83.69 | -0.77% | +6.83% | +4.39% |
-| Bitcoin | 46,981.00 | +4.44% | +4.87% | -23.23% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,599.20 | -0.22% | -1.09% | -1.43% |
+| Oil (WTI) | 83.75 | -0.70% | +6.91% | +4.47% |
+| Bitcoin | 46,991.00 | +4.46% | +4.94% | -23.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
