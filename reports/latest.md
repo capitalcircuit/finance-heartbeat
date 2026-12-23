@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.27% at 7,329.33 intraday; 333 of 503 constituents higher. Communication Services leads (+1.49%), Information Technology lags (−2.34%).
+SPX −0.30% at 7,327.29 intraday; 333 of 503 constituents higher. Communication Services leads (+1.39%), Information Technology lags (−2.38%).
 
 **Equities**
-Nasdaq Comp. −0.78% · INDU +0.20% · RTY −0.88%. Internals: A/D 333/170 · 57% above 200-day MA · 10 within 1% of 52-week high · avg. constituent +0.16% vs. index −0.27%.
+Nasdaq Comp. −0.82% · INDU +0.14% · RTY −0.89%. Internals: A/D 333/170 · 57% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.13% vs. index −0.30%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.43 (+0.26%) · Gold 3,591.30 (−0.44%) · WTI 81.05 (−3.90%).
+UST 10Y 5.02% (+1 bp) · DXY 106.42 (+0.25%) · Gold 3,593.20 (−0.39%) · WTI 81.13 (−3.81%).
 
 **Volatility**
-VIX 16.85 (−0.15 pts); SPX 20-day realized 20.9%, implied discount of 4.0 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 79.
+VIX 16.84 (−0.16 pts); SPX 20-day realized 20.9%, implied discount of 4.1 vol pts. SPY 0.4% below its 200-day MA; RSI(2) 76.
 
 **Single names**
-Leaders: HCA +4.16% (with other health care stocks); GDDY +3.83% (with other information technology stocks); EQT +3.81% (with other energy stocks); COR +3.80% (with other health care stocks).
-Laggards: CDNS −14.46% (with other information technology stocks); COHR −10.84% (with other information technology stocks); SNPS −10.64% (with other information technology stocks); TER −10.50% (with other information technology stocks).
+Leaders: HCA +4.12% (with other health care stocks); EQT +3.86% (with other energy stocks); COR +3.81% (with other health care stocks); CASY +3.75% (earnings or outlook news).
+Laggards: CDNS −14.35% (with other information technology stocks); COHR −11.18% (with other information technology stocks); SNPS −10.83% (with other information technology stocks); TER −10.65% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,341 (+1.76% 24h, −27.0% 30d) · ETH $1,490 (+1.07% 24h, −17.3% 30d).
+BTC $46,434 (+1.92% 24h, −27.0% 30d) · ETH $1,493 (+1.06% 24h, −17.3% 30d).
 Total mkt cap $1.73T (−1.59%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,329.33 | -0.27% | +6.32% | +6.06% |
-| Nasdaq | 24,821.19 | -0.78% | +7.42% | +9.74% |
-| Dow | 49,900.71 | +0.20% | +4.58% | +3.64% |
-| Russell 2000 | 2,671.89 | -0.88% | +3.34% | +3.49% |
-| VIX | 16.85 | -0.88% | -33.66% | -36.70% |
-| 10Y Yield | 5.02 | +0.24% | +3.78% | +2.24% |
-| Dollar Index | 106.43 | +0.26% | +0.67% | +2.52% |
-| Gold | 3,591.30 | -0.44% | -1.31% | -1.65% |
-| Oil (WTI) | 81.05 | -3.90% | +3.46% | +1.10% |
-| Bitcoin | 46,341.00 | +1.76% | +1.38% | -24.31% |
+| S&P 500 | 7,327.29 | -0.30% | +6.29% | +6.03% |
+| Nasdaq | 24,812.58 | -0.82% | +7.38% | +9.70% |
+| Dow | 49,870.63 | +0.14% | +4.52% | +3.58% |
+| Russell 2000 | 2,671.59 | -0.89% | +3.33% | +3.48% |
+| VIX | 16.84 | -0.94% | -33.70% | -36.74% |
+| 10Y Yield | 5.02 | +0.20% | +3.74% | +2.20% |
+| Dollar Index | 106.42 | +0.25% | +0.67% | +2.52% |
+| Gold | 3,593.20 | -0.39% | -1.25% | -1.59% |
+| Oil (WTI) | 81.13 | -3.81% | +3.56% | +1.20% |
+| Bitcoin | 46,434.00 | +1.92% | +1.54% | -24.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.67 | -4.08% | +13.80% | +8.08% |
-| XOM | 158.79 | +1.85% | +8.29% | -0.75% |
-| BRK-B | 586.92 | +1.59% | +5.89% | +2.97% |
-| AVGO | 395.25 | -1.13% | +12.95% | +29.84% |
-| META | 727.91 | +0.75% | +10.67% | +29.79% |
-| GOOGL | 288.30 | -0.64% | +9.80% | +8.67% |
-| JPM | 307.85 | +0.63% | +6.00% | -0.86% |
-| MSFT | 456.57 | -0.48% | +8.12% | -5.77% |
-| AMZN | 270.89 | +0.47% | +7.98% | +9.75% |
-| TSLA | 389.87 | -0.43% | +6.47% | +12.74% |
-| AAPL | 341.49 | -0.15% | +4.21% | -0.31% |
-| PLTR | 206.88 | -0.08% | +16.25% | +44.17% |
+| NVDA | 135.78 | -4.00% | +13.89% | +8.17% |
+| XOM | 158.75 | +1.83% | +8.27% | -0.78% |
+| BRK-B | 587.02 | +1.61% | +5.91% | +2.99% |
+| AVGO | 395.29 | -1.13% | +12.96% | +29.85% |
+| GOOGL | 287.98 | -0.75% | +9.68% | +8.55% |
+| JPM | 307.69 | +0.58% | +5.95% | -0.91% |
+| META | 726.55 | +0.56% | +10.47% | +29.55% |
+| MSFT | 456.70 | -0.45% | +8.15% | -5.74% |
+| TSLA | 389.91 | -0.42% | +6.48% | +12.75% |
+| AMZN | 270.71 | +0.40% | +7.91% | +9.68% |
+| AAPL | 341.48 | -0.15% | +4.21% | -0.32% |
+| PLTR | 207.11 | +0.03% | +16.38% | +44.34% |
 
-**Top gainers:** USAR +14.87% · ALM +12.57% · SA +11.50% · ANT +9.68% · MP +6.47% · SPCX +5.93% · SMDS +4.84% · MOS +4.63%
-**Top losers:** CDNA -9.81% · IONQ -5.40% · SEZL -5.01% · NEO -4.81% · RGTI -4.92% · KC -4.79% · BRVE -4.51% · DXC -4.20%
-**Most active:** ANT +9.68% · NVDA +0.54% · USAR +14.87% · SPCX +5.93% · SNDK -1.55% · IREN -1.82% · INTC -1.20% · MP +6.47%
+**Top gainers:** USAR +15.95% · ALM +11.86% · SA +10.85% · ANT +8.66% · MP +7.10% · SPCX +6.00% · MOS +4.73% · SMDS +4.74%
+**Top losers:** CDNA -9.33% · IONQ -5.09% · BRVE -4.78% · NEO -4.73% · SEZL -4.66% · KC -4.51% · RGTI -4.35% · DXC -4.30%
+**Most active:** ANT +8.66% · USAR +15.95% · NVDA +0.62% · SPCX +6.00% · SNDK -1.68% · IREN -2.07% · INTC -1.22% · MP +7.05%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,13 +137,10 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [iShares iBonds 1-5 Year Corporate Ladder ETF declares monthly distribution of $0.1010](https://seekingalpha.com/news/4686244-ishares-ibonds-1-5-year-corporate-ladder-etf-declares-monthly-distribution-of-01010?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [General Fusion Group gains 14%, on track for a three-day soaring streak](https://seekingalpha.com/news/4686232-general-fusion-group-gains-14-on-track-for-a-three-day-soaring-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Three noisy services drove 40% of November’s Core PCE gain](https://seekingalpha.com/news/4686242-three-noisy-services-drove-40-percent-of-november-s-core-pce-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [New Era Energy & Digital advances 11% on $5.2B AI land lease announcement](https://seekingalpha.com/news/4686234-new-era-energy-digital-advances-11-on-52b-ai-land-lease-announcement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Morningstar Multi-Asset Income ETF declares monthly distribution of $0.1856](https://seekingalpha.com/news/4686243-ishares-morningstar-multi-asset-income-etf-declares-monthly-distribution-of-01856?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nasdaq jumped more than 140% since its Dec. ’22 low; here are the stocks that rose the most](https://seekingalpha.com/news/4686241-nasdaq-jumped-more-than-140-percent-since-its-dec-22-low-here-are-the-stocks-that-rose-the?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Selling in Cadence Design and Synopsys may be 'overreaction,' StoneX says](https://seekingalpha.com/news/4686240-selling-in-cadence-design-and-synopsys-may-be-overreaction-stonex-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Inflation Hedged Corporate Bond ETF declares monthly distribution of $0.0998](https://seekingalpha.com/news/4686252-ishares-inflation-hedged-corporate-bond-etf-declares-monthly-distribution-of-00998?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Interest Rate Hedged Corporate Bond ETF declares monthly distribution of $0.4242](https://seekingalpha.com/news/4686250-ishares-interest-rate-hedged-corporate-bond-etf-declares-monthly-distribution-of-04242?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares iBonds 1-5 Year Treasury Ladder ETF declares monthly distribution of $0.0860](https://seekingalpha.com/news/4686247-ishares-ibonds-1-5-year-treasury-ladder-etf-declares-monthly-distribution-of-00860?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares iBonds 1-5 Year High Yield and Income Ladder ETF declares monthly distribution of $0.1146](https://seekingalpha.com/news/4686246-ishares-ibonds-1-5-year-high-yield-and-income-ladder-etf-declares-monthly-distribution-of-01146?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
