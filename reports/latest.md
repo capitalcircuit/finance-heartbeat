@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ +0.01% · YM +0.16%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.92%).
+U.S. equity futures: ES +0.08% · NQ +0.09% · YM +0.17%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.95%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.92%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.01%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.95%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex +0.05%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.74 (+0.09%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.068 (−0.20%); Oil (WTI) 83.08 (−1.49%); Gold 3,616.20 (+0.25%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.71 (+0.08%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.20%); Oil (WTI) 83.14 (−1.42%); Gold 3,617.30 (+0.28%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Toyota sets 2027 global production target at 10 million cars
@@ -18,11 +18,11 @@ Global: America's relationships and global order will be tested in 2027's electo
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,248 (+5.25% 24h, −23.3% 30d) · ETH $1,523 (+4.75% 24h, −12.1% 30d).
-Total mkt cap $1.76T (+2.80%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,203 (+5.12% 24h, −23.3% 30d) · ETH $1,522 (+4.68% 24h, −12.1% 30d).
+Total mkt cap $1.76T (+2.56%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
+- Today, 8:30 AM ET: Core PCE Price Index (YoY) and GDP, final (annual rate).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,9 +33,10 @@ Total mkt cap $1.76T (+2.80%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.28 | +0.11% | +0.52% | +2.37% |
-| Oil (WTI) | 83.07 | -1.51% | +6.04% | +3.62% |
-| Bitcoin | 47,248.00 | +5.25% | +3.33% | -22.85% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,617.20 | +0.27% | -0.59% | -0.94% |
+| Oil (WTI) | 83.11 | -1.46% | +6.09% | +3.67% |
+| Bitcoin | 47,203.00 | +5.12% | +3.32% | -22.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,7 +46,6 @@ Total mkt cap $1.76T (+2.80%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | XOM | 158.67 | +1.78% | +8.21% | -0.83% |
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
-| BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
@@ -130,10 +130,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Keysight Technologies secures $40.25M Air Force contract for diagnostic test station kits](https://seekingalpha.com/news/4685991-keysight-technologies-secures-4025m-air-force-contract-for-diagnostic-test-station-kits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [GE Aerospace secures ~$20.1M Navy contract for T408 propulsion component improvements](https://seekingalpha.com/news/4685994-ge-aerospace-secures-201m-navy-contract-for-t408-propulsion-component-improvements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
