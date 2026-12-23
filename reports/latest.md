@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.22% · NQ −0.46% · YM −0.04%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.68%).
+U.S. equity futures: ES −0.26% · NQ −0.54% · YM −0.05%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.70%).
 
 **Asia**
-Japan Nikkei 225 −1.27%; Hong Kong Hang Seng +2.68%; China Shanghai Composite −1.19%; China Shenzhen Component −2.73%; South Korea KOSPI +0.91%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.30%.
+Japan Nikkei 225 −1.25%; Hong Kong Hang Seng +2.70%; China Shanghai Composite −1.25%; China Shenzhen Component −2.72%; South Korea KOSPI +0.85%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.29%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; France CAC 40 +1.38%.
 
 **Macro**
-Euro (EUR/USD) 1.068 (−0.25%); Oil (WTI) 83.71 (−0.75%); Gold 3,605.20 (−0.06%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.65 (+0.03%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 83.61 (−0.87%); Gold 3,604.10 (−0.09%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Europe bets on factory know-how in AI robot race against U.S. and China
@@ -21,8 +21,8 @@ Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ 
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,040 (+4.87% 24h, −23.1% 30d) · ETH $1,518 (+4.06% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+0.86%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,090 (+5.16% 24h, −23.1% 30d) · ETH $1,519 (+4.29% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+0.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (+0.86%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.32 | +0.15% | +0.56% | +2.41% |
-| Gold | 3,604.90 | -0.07% | -0.93% | -1.27% |
-| Oil (WTI) | 83.68 | -0.78% | +6.82% | +4.38% |
-| Bitcoin | 47,040.00 | +4.87% | +5.07% | -23.08% |
+| Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
+| Gold | 3,603.70 | -0.10% | -0.96% | -1.31% |
+| Oil (WTI) | 83.65 | -0.82% | +6.78% | +4.34% |
+| Bitcoin | 47,090.00 | +5.16% | +5.18% | -23.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
