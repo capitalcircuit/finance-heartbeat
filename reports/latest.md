@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:21 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.28% · NQ −0.55% · YM −0.10%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−3.18%) to Hong Kong Hang Seng (+2.42%).
+U.S. equity futures: ES −0.29% · NQ −0.56% · YM −0.09%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−3.20%) to Hong Kong Hang Seng (+2.37%).
 
 **Asia**
-Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.42%; China Shanghai Composite −0.14%; China Shenzhen Component −0.31%; South Korea KOSPI +0.43%; Taiwan TAIEX −3.18%; Australia ASX 200 +2.24%.
+Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.37%; China Shanghai Composite −0.10%; China Shenzhen Component −0.28%; South Korea KOSPI +0.52%; Taiwan TAIEX −3.20%; Australia ASX 200 +2.23%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.66 (+0.04%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.12%); Oil (WTI) 84.10 (−0.28%); Gold 3,617.90 (+0.29%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.64 (+0.03%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.13%); Oil (WTI) 84.11 (−0.27%); Gold 3,619.10 (+0.33%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
 China: School VPNs? Why some Chinese universities are helping students bypass ‘Great Firewall’
 Global: Trump says 'no immediate plan' for new military action against Iran
-Europe: Why TV prices are beating inflation
+Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $47,135 (+3.46% 24h, −22.3% 30d) · ETH $1,519 (+0.90% 24h, −10.9% 30d).
+BTC $47,068 (+3.21% 24h, −22.3% 30d) · ETH $1,518 (+0.84% 24h, −10.9% 30d).
 Total mkt cap $1.76T (−0.58%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
+- Wednesday, 8:30 AM ET: Core PCE Price Index (YoY) and GDP, final (annual rate).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,21 +36,21 @@ Total mkt cap $1.76T (−0.58%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.20 | +0.03% | +0.45% | +2.30% |
-| Gold | 3,618.20 | -0.49% | -3.21% | +2.92% |
-| Oil (WTI) | 84.13 | +2.67% | +10.58% | +0.18% |
-| Bitcoin | 47,135.00 | +3.46% | +5.09% | -23.07% |
+| Dollar Index | 106.21 | +0.05% | +0.47% | +2.31% |
+| Gold | 3,619.70 | -0.45% | -3.17% | +2.97% |
+| Oil (WTI) | 84.10 | +2.64% | +10.54% | +0.14% |
+| Bitcoin | 47,068.00 | +3.21% | +4.73% | -23.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| NVDA | 134.93 | -4.60% | +13.18% | +7.49% |
 | AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
 | XOM | 158.67 | +1.78% | +8.21% | -0.83% |
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
-| JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
