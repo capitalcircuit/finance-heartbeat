@@ -1,33 +1,30 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 6:59 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy led (+1.53%), Information Technology lagged (−2.13%).
+U.S. equity futures: ES +0.13% · NQ +0.28% · YM +0.05%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+1.05%).
 
-**Equities**
-Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
+**Asia**
+South Korea KOSPI −2.21%; Australia ASX 200 +1.05%; India Sensex −1.07%.
 
-**Rates, FX, commodities**
-UST 10Y 5.01% (unch.) · DXY 106.13 (−0.03%) · Gold 3,616.70 (−0.53%) · WTI 84.31 (+2.89%).
+**Europe**
+Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
-**Volatility**
-VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
+**Macro**
+Dollar-yen (USD/JPY) 161.61 (−0.03%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.071 (−0.03%); Oil (WTI) 84.32 (−0.02%); Gold 3,617.10 (+0.27%); 10-year Treasury yield 5.01%.
 
-**Single names**
-Leaders: EXE +4.96% (oil +2.89%); EQT +4.42% (oil +2.89%); GILD +3.76%; GDDY +3.64%.
-Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
+**Headlines**
+Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
+China: How will Australia’s extension of ban and higher rates affect Chinese demand for homes?
+Global: Why wealthy Asian buyers are spending millions on homes in the Swiss Alps
+Europe: Share Energy set to increase electricity prices by 21%
 
-**Disclosed flows**
-Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
-
-**Digital assets**
-BTC $48,040 (+6.70% 24h, −19.9% 30d) · ETH $1,549 (+4.10% 24h, −8.9% 30d).
+**Crypto**
+BTC $48,020 (+6.79% 24h, −19.9% 30d) · ETH $1,548 (+4.21% 24h, −8.9% 30d).
 Total mkt cap $1.78T (+1.59%) · BTC dominance 54.0% · Fear & Greed 12 (extreme fear; prior 14).
 
-**Calendar**
+**Watch next**
 - Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
@@ -40,9 +37,9 @@ Total mkt cap $1.78T (+1.59%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.13 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,616.70 | -0.53% | -3.25% | +2.88% |
-| Oil (WTI) | 84.31 | +2.89% | +10.82% | +0.39% |
-| Bitcoin | 48,040.00 | +6.70% | +7.33% | -21.43% |
+| Gold | 3,616.80 | -0.53% | -3.24% | +2.88% |
+| Oil (WTI) | 84.32 | +2.90% | +10.83% | +0.40% |
+| Bitcoin | 48,020.00 | +6.79% | +7.22% | -21.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,8 +61,12 @@ Total mkt cap $1.78T (+1.59%) · BTC dominance 54.0% · Fear & Greed 12 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 4 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [AMS](https://www.sec.gov/Archives/edgar/data/1609580/000143774926040617/0001437749-26-040617-index.htm) | Stachowiak Raymond C | 10% Owner, Director, Executive Chairman | $39.88K | 2.1 | +3.9% | 2026-12-22 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
