@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:51 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.28% · NQ −0.55% · YM −0.06%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−3.48%) to Australia ASX 200 (+2.36%).
+U.S. equity futures: ES −0.25% · NQ −0.50% · YM −0.06%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.48%) to Australia ASX 200 (+2.33%).
 
 **Asia**
-Japan Nikkei 225 −1.11%; Hong Kong Hang Seng +2.13%; China Shanghai Composite −0.32%; China Shenzhen Component −0.71%; South Korea KOSPI +0.17%; Taiwan TAIEX −3.48%; Australia ASX 200 +2.36%.
+Japan Nikkei 225 −1.12%; Hong Kong Hang Seng +2.18%; China Shanghai Composite −0.32%; China Shenzhen Component −0.71%; South Korea KOSPI +0.35%; Taiwan TAIEX −3.48%; Australia ASX 200 +2.33%; India Sensex −0.06%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.62 (+0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.12%); Oil (WTI) 83.94 (−0.47%); Gold 3,614.70 (+0.21%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.63 (+0.03%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.13%); Oil (WTI) 83.88 (−0.55%); Gold 3,612.10 (+0.13%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
@@ -21,11 +21,11 @@ Global: Trump says 'no immediate plan' for new military action against Iran
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $47,043 (+2.82% 24h, −22.3% 30d) · ETH $1,519 (+0.92% 24h, −10.9% 30d).
+BTC $47,030 (+2.70% 24h, −22.3% 30d) · ETH $1,517 (+0.70% 24h, −10.9% 30d).
 Total mkt cap $1.76T (−0.68%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: PCE Price Index (YoY) and Core PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,9 +37,9 @@ Total mkt cap $1.76T (−0.68%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.20 | +0.04% | +0.46% | +2.31% |
-| Gold | 3,614.80 | -0.58% | -3.30% | +2.83% |
-| Oil (WTI) | 83.93 | +2.43% | +10.32% | -0.06% |
-| Bitcoin | 47,043.00 | +2.82% | +5.08% | -23.08% |
+| Gold | 3,610.50 | -0.70% | -3.41% | +2.71% |
+| Oil (WTI) | 83.94 | +2.44% | +10.33% | -0.05% |
+| Bitcoin | 47,030.00 | +2.70% | +4.98% | -23.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
