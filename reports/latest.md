@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:16 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led (+1.48%), Information Technology lagged (−1.39%).
 
 **Equities**
-Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.26%. Internals: A/D 374/129 · 58% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.61% vs. index +0.40%.
+Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.26%. Internals: A/D 374/129 · 58% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.61% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.34 (+0.17%) · Gold 3,638.80 (+0.87%) · WTI 81.35 (−3.55%).
+UST 10Y 5.03% (+2 bp) · DXY 106.34 (+0.17%) · Gold 3,638.70 (+0.87%) · WTI 81.28 (−3.63%).
 
 **Volatility**
-VIX 15.78 (−1.22 pts); SPX 20-day realized 20.9%, implied discount of 5.1 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
+VIX 15.72 (−1.28 pts); SPX 20-day realized 20.9%, implied discount of 5.2 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
 
 **Single names**
 Leaders: LULU +6.15% (earnings or outlook news); CASY +4.54% (earnings or outlook news); MKC +4.28% (with other consumer staples stocks); EXE +4.12% (with other energy stocks).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,888 (−0.94% 24h, −23.0% 30d) · ETH $1,514 (−0.95% 24h, −12.1% 30d).
+BTC $46,900 (−0.87% 24h, −23.0% 30d) · ETH $1,514 (−0.79% 24h, −12.1% 30d).
 Total mkt cap $1.75T (−3.04%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -34,12 +34,12 @@ Total mkt cap $1.75T (−3.04%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Nasdaq | 25,028.96 | +0.05% | +8.32% | +10.66% |
 | Dow | 50,106.46 | +0.62% | +5.02% | +4.07% |
 | Russell 2000 | 2,688.78 | -0.26% | +3.99% | +4.14% |
-| VIX | 15.78 | -7.18% | -37.87% | -40.72% |
+| VIX | 15.72 | -7.53% | -38.11% | -40.95% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.34 | +0.17% | +0.58% | +2.43% |
-| Gold | 3,638.80 | +0.87% | -0.00% | -0.35% |
-| Oil (WTI) | 81.35 | -3.55% | +3.84% | +1.47% |
-| Bitcoin | 46,888.00 | -0.94% | +2.56% | -23.43% |
+| Gold | 3,638.70 | +0.87% | -0.00% | -0.35% |
+| Oil (WTI) | 81.28 | -3.63% | +3.75% | +1.38% |
+| Bitcoin | 46,900.00 | -0.87% | +2.65% | -23.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,16 +57,14 @@ Total mkt cap $1.75T (−3.04%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | AAPL | 342.43 | +0.12% | +4.50% | -0.04% |
 | AVGO | 399.65 | -0.04% | +14.20% | +31.29% |
 
-**Top gainers:** SA +14.54% · ALM +10.30% · ANT +10.92% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
-**Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · KBR -5.39% · LYCA -5.41% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · INTC +1.99% · SNDK +1.13% · IREN +2.51% · STLA +3.93%
+**Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
+**Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · SNDK +1.13% · IREN +2.51% · INTC +1.99% · STLA +3.93%
 
-## 🟢 Insider Buys (3 new, 35 filings checked)
+## 🟢 Insider Buys (1 new, 26 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [GLNG](https://www.sec.gov/Archives/edgar/data/2117342/000211734226000004/0002117342-26-000004-index.htm) | Staubo Karl Fredrik | Chief Executive Officer | $675.00K | 9.3 | +46.9% | 2026-12-22 |
-| [NXRT](https://www.sec.gov/Archives/edgar/data/1620393/000143774926040674/0001437749-26-040674-index.htm) | Dondero James D | 10% Owner, Director, President | $270.09K | 3.9 | +2.1% | 2026-12-17 |
-| [CRT](https://www.sec.gov/Archives/edgar/data/2077837/000110465926140613/0001104659-26-140613-index.htm) | Oliver Eric L & Softvest, Lp & Softvest Gp I, Llc | 10% Owner | $129.93K | 0.6 | +0.9% | 2026-12-22 |
+| [SJT](https://www.sec.gov/Archives/edgar/data/2077837/000110465926140616/0001104659-26-140616-index.htm) | Oliver Eric L & Softvest, Lp & Softvest Gp I, Llc | 10% Owner | $231.53K | 0.9 | +0.7% | 2026-12-22 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -147,11 +145,10 @@ Total mkt cap $1.75T (−3.04%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [RGP jumps 22% in after-hours following $74M Countsy sale deal](https://seekingalpha.com/news/4686482-rgp-jumps-22-in-after-hours-following-74m-countsy-sale-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oragenics receives noncompliant notice from NYSE](https://seekingalpha.com/news/4686481-oragenics-receives-noncompliant-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Vista Energy wins approval for $5.8B Vaca Muerta shale project](https://seekingalpha.com/news/4686474-vista-energy-wins-approval-for-5_8b-vaca-muerta-shale-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [CCSC Technology International Holdings GAAP EPS of -$3.07, revenue of $11.58M](https://seekingalpha.com/news/4686485-ccsc-technology-international-holdings-gaap-eps-of-3_07-revenue-of-11_58m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [OpenAI's Altman proposes US agency focused on protecting, helping humanity with AI](https://seekingalpha.com/news/4686478-openais-altman-proposes-us-agency-focused-on-protecting-helping-humanity-with-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cipher Pharmaceuticals acquires Azelex® from  Almirall for $30M](https://seekingalpha.com/news/4686483-cipher-pharmaceuticals-acquires-azelex-from-almirall-for-30m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic finishes higher by 11%, now up 71% over past month](https://seekingalpha.com/news/4686475-anthropic-finishes-higher-by-11-now-up-71-over-past-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S., China agree to extend trade truce by six months](https://seekingalpha.com/news/4686476-us-china-agree-to-extend-trade-truce-by-six-months?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S., China extend trade truce by six months as Trump weighs AI chip export bill](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
