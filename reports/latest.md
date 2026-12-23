@@ -1,31 +1,34 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:16 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:18 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.29% · NQ −0.60% · YM −0.10%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−2.82%) to Hong Kong Hang Seng (+2.42%).
+SPX −0.42% at 7,318.07 at the close; 308 of 503 constituents higher. Energy led (+1.53%), Information Technology lagged (−2.13%).
 
-**Asia**
-Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.42%; China Shanghai Composite −0.15%; China Shenzhen Component −0.38%; South Korea KOSPI +0.63%; Taiwan TAIEX −2.82%; Australia ASX 200 +2.21%.
+**Equities**
+Nasdaq Comp. −1.08% · INDU −0.04% · RTY −0.70%. Internals: A/D 308/195 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.42%.
 
-**Europe**
-Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
+**Rates, FX, commodities**
+UST 10Y 5.01% (unch.) · DXY 106.19 (+0.03%) · Gold 3,618.80 (−0.47%) · WTI 84.16 (+2.71%).
 
-**Macro**
-Dollar-yen (USD/JPY) 161.65 (+0.04%); Dollar-yuan (USD/CNY) 6.705 (+0.13%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 84.15 (−0.23%); Gold 3,619.10 (+0.33%); 10-year Treasury yield 5.01%.
+**Volatility**
+VIX 17.35 (+0.35 pts); SPX 20-day realized 21.0%, implied discount of 3.6 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 71.
 
-**Headlines**
-Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
-China: School VPNs? Why some Chinese universities are helping students bypass ‘Great Firewall’
-Global: Trump says 'no immediate plan' for new military action against Iran
-Europe: Why TV prices are beating inflation
+**Single names**
+Leaders: EXE +4.96% (oil +2.71%); EQT +4.42% (oil +2.71%); GILD +3.76%; GDDY +3.64%.
+Laggards: CDNS −13.86% (with other information technology stocks); COHR −12.62% (with other information technology stocks); SNPS −10.68% (with other information technology stocks); TER −8.35% (with other information technology stocks).
 
-**Crypto**
-BTC $47,227 (+3.33% 24h, −22.3% 30d) · ETH $1,522 (+0.67% 24h, −10.9% 30d).
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
+
+**Digital assets**
+BTC $47,182 (+3.51% 24h, −22.3% 30d) · ETH $1,521 (+0.96% 24h, −10.9% 30d).
 Total mkt cap $1.76T (−0.32%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
-**Watch next**
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+**Calendar**
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,17 +39,16 @@ Total mkt cap $1.76T (−0.32%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.19 | +0.03% | +0.45% | +2.30% |
-| Gold | 3,618.10 | -0.49% | -3.21% | +2.92% |
-| Oil (WTI) | 84.09 | +2.62% | +10.53% | +0.13% |
-| Bitcoin | 47,227.00 | +3.33% | +5.40% | -22.85% |
+| Dollar Index | 106.19 | +0.03% | +0.44% | +2.29% |
+| Gold | 3,618.80 | -0.47% | -3.19% | +2.94% |
+| Oil (WTI) | 84.16 | +2.71% | +10.62% | +0.21% |
+| Bitcoin | 47,182.00 | +3.51% | +5.32% | -22.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 134.93 | -4.60% | +13.18% | +7.49% |
 | AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
-| XOM | 158.67 | +1.78% | +8.21% | -0.83% |
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
