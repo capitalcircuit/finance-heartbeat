@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.22% · NQ −0.50% · YM −0.01%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.93%) to Hong Kong Hang Seng (+3.00%).
+U.S. equity futures: ES −0.23% · NQ −0.53% · YM −0.01%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.95%) to Hong Kong Hang Seng (+2.92%).
 
 **Asia**
-Japan Nikkei 225 −1.22%; Hong Kong Hang Seng +3.00%; China Shanghai Composite −0.89%; China Shenzhen Component −1.89%; South Korea KOSPI +1.24%; Taiwan TAIEX −2.93%; Australia ASX 200 +2.05%; India Sensex −0.39%.
+Japan Nikkei 225 −1.24%; Hong Kong Hang Seng +2.92%; China Shanghai Composite −0.98%; China Shenzhen Component −2.12%; South Korea KOSPI +1.04%; Taiwan TAIEX −2.95%; Australia ASX 200 +2.05%; India Sensex −0.38%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.68 (+0.06%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 83.74 (−0.71%); Gold 3,599.30 (−0.22%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.66 (+0.04%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 83.73 (−0.72%); Gold 3,603.70 (−0.10%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Honda says it will end existing joint projects with GM
+Japan & Asia: Mizuho to form Japan buyout loan fund as deal boom persists
 China: Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China
 Global: Japan’s megabanks are betting billions on India’s credit boom
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $46,991 (+4.46% 24h, −22.9% 30d) · ETH $1,517 (+3.32% 24h, −12.0% 30d).
-Total mkt cap $1.75T (−0.90%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,022 (+4.57% 24h, −22.9% 30d) · ETH $1,519 (+3.61% 24h, −12.0% 30d).
+Total mkt cap $1.75T (−0.82%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Today, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,9 @@ Total mkt cap $1.75T (−0.90%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
-| Gold | 3,599.20 | -0.22% | -1.09% | -1.43% |
-| Oil (WTI) | 83.75 | -0.70% | +6.91% | +4.47% |
-| Bitcoin | 46,991.00 | +4.46% | +4.94% | -23.18% |
+| Gold | 3,601.70 | -0.16% | -1.02% | -1.36% |
+| Oil (WTI) | 83.71 | -0.75% | +6.85% | +4.42% |
+| Bitcoin | 47,022.00 | +4.57% | +5.01% | -23.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
