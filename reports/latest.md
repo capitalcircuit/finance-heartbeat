@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:11 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ −0.18% · YM +0.17% · RTY +0.06%. Largest SPX constituent move pre-market: CSGP +2.67%.
+U.S. equity futures: ES +0.04% · NQ −0.12% · YM +0.20% · RTY +0.06%. Largest SPX constituent move pre-market: CSGP +2.67%.
 
 **Movers**
 Up: CSGP +2.67%; CRL +2.35%; UAL +1.90%; MLM +1.74%; GEHC +1.68%.
-Down: AFL −2.19%; ON −2.16%; MRVL −2.15%; DELL −2.04%; COP −1.88%; LITE −1.88%.
+Down: AFL −2.19%; DELL −2.17%; ON −2.16%; MRVL −2.02%; COP −1.88%; LITE −1.84%.
 
 **Macro**
-Oil (WTI) 81.79 (−3.02%); Gold 3,590.50 (−0.47%); 10-year Treasury yield 5.02%; Dollar index 106.44 (+0.31%).
+Oil (WTI) 81.69 (−3.14%); Gold 3,595.80 (−0.32%); 10-year Treasury yield 5.03%; Dollar index 106.43 (+0.30%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +0.97%; Germany DAX +1.30%; UK FTSE 100 +0.96%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.01%; Germany DAX +1.33%; UK FTSE 100 +0.95%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (MoM); 8:30 AM Initial Jobless Claims; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (YoY).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (YoY).
 
 **Crypto**
-BTC $46,978 (+3.66% 24h, −23.5% 30d) · ETH $1,512 (+2.66% 24h, −12.4% 30d).
-Total mkt cap $1.75T (−0.23%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,887 (+3.35% 24h, −23.5% 30d) · ETH $1,509 (+2.28% 24h, −12.4% 30d).
+Total mkt cap $1.75T (−0.10%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.75T (−0.23%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.22 | +1.29% | -32.20% | -35.31% |
-| 10Y Yield | 5.02 | +0.24% | +3.78% | +2.24% |
-| Dollar Index | 106.43 | +0.26% | +0.67% | +2.53% |
-| Gold | 3,589.90 | -0.48% | -1.34% | -1.68% |
-| Oil (WTI) | 81.74 | -3.08% | +4.34% | +1.96% |
-| Bitcoin | 46,978.00 | +3.66% | +2.59% | -23.40% |
+| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
+| 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
+| Dollar Index | 106.42 | +0.25% | +0.67% | +2.52% |
+| Gold | 3,597.50 | -0.27% | -1.13% | -1.48% |
+| Oil (WTI) | 81.68 | -3.15% | +4.26% | +1.88% |
+| Bitcoin | 46,887.00 | +3.35% | +2.59% | -23.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.75T (−0.23%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -132,13 +132,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [iShares Large Cap Deep Quarterly Laddered ETF declares annual distribution of $0.2255](https://seekingalpha.com/news/4686152-ishares-large-cap-deep-quarterly-laddered-etf-declares-annual-distribution-of-02255?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares LifePath Target Date 2070 ETF declares annual distribution of $0.423604](https://seekingalpha.com/news/4686151-ishares-lifepath-target-date-2070-etf-declares-annual-distribution-of-0423604?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ishares Lifepath Target Date 2065 ETF declares annual distribution of $0.5514](https://seekingalpha.com/news/4686150-ishares-lifepath-target-date-2065-etf-declares-annual-distribution-of-05514?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Defiance Robotics Actuators ETF declares $0.0265 dividend](https://seekingalpha.com/news/4686149-defiance-robotics-actuators-etf-declares-0_0265-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [New Era Energy surges after signing $5.2B powered land lease with AI company](https://seekingalpha.com/news/4686117-new-era-energy-surges-after-signing-5_2b-powered-land-lease-with-ai-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Palo Alto Networks to acquire Terra Security](https://seekingalpha.com/news/4686142-palo-alto-networks-to-acquire-terra-security?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ishares Lifepath Target Date 2060 ETF declares annual distribution of $0.5357](https://seekingalpha.com/news/4686148-ishares-lifepath-target-date-2060-etf-declares-annual-distribution-of-05357?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Large Cap Max Buffer Mar ETF declares annual distribution of $0.2777](https://seekingalpha.com/news/4686159-ishares-large-cap-max-buffer-mar-etf-declares-annual-distribution-of-02777?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Large Cap Max Buffer Jun ETF declares annual distribution of $0.3560](https://seekingalpha.com/news/4686158-ishares-large-cap-max-buffer-jun-etf-declares-annual-distribution-of-03560?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Formidable ETF declares $0.5257 dividend](https://seekingalpha.com/news/4686157-formidable-etf-declares-0_5257-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Large Cap Moderate Quarterly Laddered ETF declares annual distribution of $0.3166](https://seekingalpha.com/news/4686155-ishares-large-cap-moderate-quarterly-laddered-etf-declares-annual-distribution-of-03166?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Formidable Fortress ETF declares $0.0152 dividend](https://seekingalpha.com/news/4686156-formidable-fortress-etf-declares-0_0152-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
