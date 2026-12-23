@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.23% · NQ −0.46% · YM −0.06%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.94%).
+U.S. equity futures: ES −0.20% · NQ −0.42% · YM −0.04%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.89%).
 
 **Asia**
-Japan Nikkei 225 −1.27%; Hong Kong Hang Seng +2.94%; China Shanghai Composite −1.00%; China Shenzhen Component −2.26%; South Korea KOSPI +0.85%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.36%.
+Japan Nikkei 225 −1.20%; Hong Kong Hang Seng +2.89%; China Shanghai Composite −1.01%; China Shenzhen Component −2.25%; South Korea KOSPI +0.96%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.39%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.71 (+0.07%); Dollar-yuan (USD/CNY) 6.708 (+0.18%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 83.79 (−0.65%); Gold 3,604.50 (−0.08%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.71 (+0.07%); Dollar-yuan (USD/CNY) 6.699 (+0.03%); Euro (EUR/USD) 1.068 (−0.25%); Oil (WTI) 83.77 (−0.68%); Gold 3,610.70 (+0.09%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Mizuho to form Japan buyout loan fund as deal boom persists
-China: Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China
-Global: Japan’s megabanks are betting billions on India’s credit boom
+China: FDA’s new clinical trial rules will not blunt China’s biotech edge, analysts say
+Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $47,038 (+5.23% 24h, −22.9% 30d) · ETH $1,519 (+4.25% 24h, −12.0% 30d).
-Total mkt cap $1.76T (−0.72%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,061 (+5.21% 24h, −23.1% 30d) · ETH $1,520 (+4.28% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+0.65%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (−0.72%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.31 | +0.14% | +0.56% | +2.41% |
-| Gold | 3,604.20 | -0.09% | -0.95% | -1.29% |
-| Oil (WTI) | 83.79 | -0.65% | +6.96% | +4.52% |
-| Bitcoin | 47,038.00 | +5.23% | +5.12% | -23.05% |
+| Dollar Index | 106.33 | +0.16% | +0.57% | +2.42% |
+| Gold | 3,606.30 | -0.03% | -0.89% | -1.24% |
+| Oil (WTI) | 83.81 | -0.63% | +6.98% | +4.54% |
+| Bitcoin | 47,061.00 | +5.21% | +5.08% | -23.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Waymo faces $2.5M California penalty over rides booked by minors](https://seekingalpha.com/news/4685997-waymo-faces-25m-california-penalty-over-rides-booked-by-minors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
