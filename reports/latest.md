@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:12 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ +0.17% · YM +0.07%. In Asia, 1 of 2 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+2.17%).
+U.S. equity futures: ES +0.18% · NQ +0.34% · YM +0.10%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−2.21%) to Australia ASX 200 (+2.23%).
 
 **Asia**
-South Korea KOSPI −2.21%; Australia ASX 200 +2.17%.
+Japan Nikkei 225 −0.47%; South Korea KOSPI −2.21%; Australia ASX 200 +2.23%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.53 (−0.04%); Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.07 (−0.01%); Oil (WTI) 84.29 (−0.06%); Gold 3,620.50 (+0.37%); 10-year Treasury yield 5.01%.
+Euro (EUR/USD) 1.071 (+0.00%); Oil (WTI) 84.29 (−0.06%); Gold 3,618.30 (+0.30%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
@@ -21,11 +21,11 @@ Global: Bitcoin rallies after Anthropic research appears to temper quantum jitte
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,788 (+6.31% 24h, −21.3% 30d) · ETH $1,540 (+3.80% 24h, −9.9% 30d).
+BTC $47,840 (+6.43% 24h, −21.3% 30d) · ETH $1,540 (+3.86% 24h, −9.9% 30d).
 Total mkt cap $1.77T (+1.38%) · BTC dominance 54.0% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,9 +37,9 @@ Total mkt cap $1.77T (+1.38%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.16 | -0.12% | +0.23% | +2.18% |
-| Gold | 3,620.00 | -0.44% | -3.16% | +2.98% |
-| Oil (WTI) | 84.32 | +2.90% | +10.83% | +0.40% |
-| Bitcoin | 47,788.00 | +6.31% | +6.70% | -21.89% |
+| Gold | 3,618.30 | -0.48% | -3.20% | +2.93% |
+| Oil (WTI) | 84.28 | +2.86% | +10.78% | +0.36% |
+| Bitcoin | 47,840.00 | +6.43% | +6.78% | -21.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,6 +50,7 @@ Total mkt cap $1.77T (+1.38%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
+| PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
@@ -60,7 +61,7 @@ Total mkt cap $1.77T (+1.38%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
