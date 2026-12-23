@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.25% · NQ −0.52% · YM −0.05%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.83%) to Hong Kong Hang Seng (+2.99%).
+U.S. equity futures: ES −0.23% · NQ −0.46% · YM −0.06%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.94%).
 
 **Asia**
-Japan Nikkei 225 −1.31%; Hong Kong Hang Seng +2.99%; China Shanghai Composite −0.85%; China Shenzhen Component −2.06%; South Korea KOSPI +0.79%; Taiwan TAIEX −2.83%; Australia ASX 200 +2.05%; India Sensex −0.41%.
+Japan Nikkei 225 −1.27%; Hong Kong Hang Seng +2.94%; China Shanghai Composite −1.00%; China Shenzhen Component −2.26%; South Korea KOSPI +0.85%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.36%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.72 (+0.08%); Dollar-yuan (USD/CNY) 6.708 (+0.17%); Euro (EUR/USD) 1.068 (−0.22%); Oil (WTI) 83.76 (−0.69%); Gold 3,607.70 (+0.01%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.71 (+0.07%); Dollar-yuan (USD/CNY) 6.708 (+0.18%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 83.79 (−0.65%); Gold 3,604.50 (−0.08%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Mizuho to form Japan buyout loan fund as deal boom persists
@@ -21,11 +21,11 @@ Global: Japan’s megabanks are betting billions on India’s credit boom
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $47,090 (+5.15% 24h, −22.9% 30d) · ETH $1,522 (+4.13% 24h, −12.0% 30d).
+BTC $47,038 (+5.23% 24h, −22.9% 30d) · ETH $1,519 (+4.25% 24h, −12.0% 30d).
 Total mkt cap $1.76T (−0.72%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (−0.72%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.28 | +0.12% | +0.53% | +2.38% |
-| Gold | 3,606.60 | -0.02% | -0.88% | -1.23% |
-| Oil (WTI) | 83.68 | -0.78% | +6.82% | +4.38% |
-| Bitcoin | 47,090.00 | +5.15% | +5.17% | -23.01% |
+| Dollar Index | 106.31 | +0.14% | +0.56% | +2.41% |
+| Gold | 3,604.20 | -0.09% | -0.95% | -1.29% |
+| Oil (WTI) | 83.79 | -0.65% | +6.96% | +4.52% |
+| Bitcoin | 47,038.00 | +5.23% | +5.12% | -23.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,9 +134,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027](https://seekingalpha.com/news/4685989-boj-minutes-back-gradual-rate-hikes-faster-etf-sales-starting-january-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
