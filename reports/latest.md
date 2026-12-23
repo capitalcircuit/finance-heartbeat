@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:02 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.18% · NQ +0.04% · YM +0.36% · RTY +0.21%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.15% · NQ +0.01% · YM +0.34% · RTY +0.18%. Largest SPX constituent move pre-market: GEN −2.31%.
 
 **Movers**
-Up: CRL +2.25%; HOOD +1.75%; MLM +1.74%; GEHC +1.68%; RCL +1.59%; DAL +1.51%.
-Down: GEN −2.31%; EXE −2.13%; APA −1.98%; ADI −1.85%; EOG −1.60%; BKR −1.57%.
+Up: CRL +2.25%; UAL +2.09%; MLM +1.74%; GEHC +1.68%; HOOD +1.65%; RCL +1.59%.
+Down: GEN −2.31%; EXE −2.13%; APA −1.98%; ADI −1.85%; EOG −1.60%; FDXF −1.57%.
 
 **Macro**
-Oil (WTI) 82.03 (−2.74%); Gold 3,616.60 (+0.26%); 10-year Treasury yield 5.01%; Dollar index 106.31 (+0.19%).
+Oil (WTI) 82.08 (−2.68%); Gold 3,613.00 (+0.16%); 10-year Treasury yield 5.01%; Dollar index 106.34 (+0.22%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.12%; Germany DAX +1.50%; UK FTSE 100 +0.88%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.10%; Germany DAX +1.47%; UK FTSE 100 +0.87%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (YoY).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
 
 **Crypto**
-BTC $47,231 (+4.48% 24h, −23.1% 30d) · ETH $1,521 (+3.84% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+1.92%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,229 (+4.59% 24h, −23.1% 30d) · ETH $1,521 (+3.99% 24h, −11.8% 30d).
+Total mkt cap $1.76T (+0.26%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.92%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
+| VIX | 17.17 | +1.00% | -32.40% | -35.50% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
-| Gold | 3,615.70 | +0.23% | -0.63% | -0.98% |
-| Oil (WTI) | 82.05 | -2.72% | +4.74% | +2.35% |
-| Bitcoin | 47,231.00 | +4.48% | +3.34% | -22.84% |
+| Gold | 3,615.40 | +0.22% | -0.64% | -0.99% |
+| Oil (WTI) | 82.10 | -2.66% | +4.80% | +2.41% |
+| Bitcoin | 47,229.00 | +4.59% | +3.30% | -22.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.76T (+1.92%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -132,10 +132,15 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Simplify Treasury Option Income ETF declares monthly distribution of $0.1200](https://seekingalpha.com/news/4686078-simplify-treasury-option-income-etf-declares-monthly-distribution-of-01200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pulmatrix launches  8-for-1 reverse stock split ahead of unit's merger](https://seekingalpha.com/news/4686070-pulmatrix-launches-8-for-1-reverse-stock-split-ahead-of-units-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Euro Manganese details 2-for-1 share consolidation](https://seekingalpha.com/news/4686071-euro-manganese-details-2-for-1-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Simplify Aggregate Bond ETF declares monthly distribution of $0.1200](https://seekingalpha.com/news/4686073-simplify-aggregate-bond-etf-declares-monthly-distribution-of-01200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify MBS ETF declares monthly distribution of $0.2400](https://seekingalpha.com/news/4686090-simplify-mbs-etf-declares-monthly-distribution-of-02400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Bitcoin Strategy ETF declares monthly distribution of $0.2000](https://seekingalpha.com/news/4686089-simplify-bitcoin-strategy-etf-declares-monthly-distribution-of-02000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Regulus to launch private placement offering to raise $3.59M](https://seekingalpha.com/news/4686076-regulus-to-launch-private-placement-offering-to-raise-359m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [S&P 500 faces risk of another low after sharp rebound](https://seekingalpha.com/news/4686077-sp-500-faces-risk-of-another-low-after-sharp-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fangdd announces 1-for-10 share consolidation](https://seekingalpha.com/news/4686075-fangdd-announces-1-forminus-10-share-consolidation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries](https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories)
+- [Simplify Piper Sandler US Small-Cap PLUS Income ETF declares monthly distribution of $0.1000](https://seekingalpha.com/news/4686088-simplify-piper-sandler-us-small-cap-plus-income-etf-declares-monthly-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Simplify Kayne Anderson Energy and Infrastructure Credit ETF declares monthly distribution of $0.1400](https://seekingalpha.com/news/4686087-simplify-kayne-anderson-energy-and-infrastructure-credit-etf-declares-monthly-distribution-of-01400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm](https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
