@@ -1042,6 +1042,8 @@
     <div class="grid g2" style="margin-bottom:16px">
       <div class="card"><h2>Trading record <span class="tag" id="hw-rt"></span></h2><div class="hw-stats" id="hw-rec2"></div><div class="note" id="hw-rn"></div></div>
       <div class="card"><h2>By coin</h2><div class="scroll"><table id="hw-coins"></table></div></div></div>
+    <div class="card" style="margin-bottom:16px"><h2>Position length <span class="tag" id="hw-ht"></span></h2><div class="hw-stats" id="hw-hs"></div>
+      <div class="scroll" style="margin-top:12px"><table id="hw-hb"></table></div><div class="note" id="hw-hn"></div></div>
     <div class="card" style="margin-bottom:16px"><h2>Daily PnL <span class="tag" id="hw-dt"></span></h2><div class="hw-stats" id="hw-ds"></div><div class="ic-box" id="hw-days" style="margin-top:10px"></div><div class="note" id="hw-dn"></div></div>
     <div class="grid g2" style="margin-bottom:16px">
       <div class="card"><h2>Money in and out <span class="tag" id="hw-ft"></span></h2><div class="hw-stats" id="hw-flow"></div><div class="note" id="hw-fn"></div></div>
@@ -1191,7 +1193,7 @@
     <li><b>Dec 20, 2026</b> Stock screener: describe a screen in plain words ("profitable small caps with insider buying", "tech with P/E under 20", "Congress bought") and download any result as a CSV file.</li>
     <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
     <li><b>Dec 22, 2026</b> New Hyperliquid wallet tracker: paste any address to see its positions, profit and loss, win rate against its break-even win rate, and every completed trade, plus the top traders on Hyperliquid's leaderboard. Later the same day: a Return % chart (time-weighted, so deposits don't count as gains), % next to each PnL figure, and PnL as a % of margin or trade size.</li>
-    <li><b>Dec 23, 2026</b> Wallet tracker: daily PnL chart (green and red days, best and worst day, streak), money in and out (deposits, withdrawals, transfers), funding paid and received by coin, spot balances, the record split into longs and shorts, a whale summary across all coins (long/short split, most net long and short, last 24 hours of moves) and a guide to what each number means.</li>
+    <li><b>Dec 23, 2026</b> Wallet tracker: daily PnL chart (green and red days, best and worst day, streak), money in and out (deposits, withdrawals, transfers), funding paid and received by coin, spot balances, the record split into longs and shorts, a whale summary across all coins (long/short split, most net long and short, last 24 hours of moves) and a guide to what each number means. Also: position length (average, median, winners vs. losers, results by how long trades were held) and how long each open position has been open.</li>
     <li><b>Dec 22, 2026</b> Every Hyperliquid perp's page now shows the largest positions held by the 500 biggest active accounts, the long/short split among them, and their recent $500K+ moves; the wallet tracker lists those moves across all coins.</li>
     <li><b>Dec 21, 2026</b> The Savings page no longer has a referral link. It explains what to look for in a high-yield savings account and keeps the calculator.</li>
     <li><b>Dec 17, 2026</b> The Scorecard is now Verified Signals: it lists only the signals that held up in our tests, fully or in part. The Failed Signals page is gone.</li>
@@ -4084,7 +4086,7 @@ const hwShort = a => a.slice(0, 6) + "…" + a.slice(-4);
 const hwPx = v => v == null || !isFinite(v) ? "–" : (+v).toLocaleString("en-US", { maximumSignificantDigits: Math.abs(v) >= 1000 ? 7 : 5 });
 const hwUsd = v => v == null || !isFinite(v) ? "–" : (v < 0 ? "−" : "") + (Math.abs(v) >= 1e5 ? usd(Math.abs(v)) : "$" + Math.abs(v).toLocaleString("en-US", { maximumFractionDigits: Math.abs(v) >= 100 ? 0 : 2 }));
 const hwPnl = v => v == null || !isFinite(v) ? "–" : `<span class="${v >= 0 ? "up" : "down"}">${v >= 0 ? "+" : ""}${hwUsd(v)}</span>`;
-const hwDur = m => m == null ? "–" : m < 60 ? Math.round(m) + " min" : m < 2880 ? (m / 60).toFixed(m < 600 ? 1 : 0) + " h" : Math.round(m / 1440) + " d";
+const hwDur = m => m == null ? "–" : m < 1 ? "under 1 min" : m < 60 ? Math.round(m) + " min" : m < 2880 ? (m / 60).toFixed(m < 600 ? 1 : 0) + " h" : Math.round(m / 1440) + " d";
 const hwWhen = t => new Date(t).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
 const hwRec = () => { try { return JSON.parse(localStorage.getItem("cc-hlw-v1")) || []; } catch (e) { return []; } };
 function hwRecDraw() {
@@ -4174,7 +4176,8 @@ function hwDraw() {
       hwPnl(v).replace(/<[^>]+>/g, "") + (r == null || v == null ? "" : ` <small class="${pc(r)}">${sgn(r)}</small>`), pc(v)); }).join("") + st("Volume 30 days", usd(+pf.month?.vlm || 0))
     + st("Open positions", P.length + (P.length ? ` · ${hwUsd(ntl)}` : "")) + st("Unrealized PnL", P.length ? hwPnl(upnl).replace(/<[^>]+>/g, "") : "–", P.length ? pc(upnl) : "")
     + st("Leverage (notional ÷ equity)", eq > 0 && ntl ? (ntl / eq).toFixed(2) + "x" : "–") + (spot ? st("Spot tokens held", spot) : "");
-  // positions
+  // positions; "open for" = since the fill that opened it (hwTrades keeps the unfinished ones)
+  const OP = Object.fromEntries(hwTrades(d.fills || []).open.map(t => [t.c, t.t0]));
   $("hw-pt").textContent = P.length ? `${P.length} · updated ${new Date(d.at).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", second: "2-digit" })}` : "";
   table($("hw-pos"), [
     { k: "coin", t: "Coin", f: p => `<a href="#c/${encodeURIComponent(p.coin.replace(/^k(?=[A-Z])/, ""))}">${esc(p.coin)}</a>` },
@@ -4184,7 +4187,8 @@ function hwDraw() {
     { k: "liq", t: "Liquidation", r: 1, f: p => p.liquidationPx ? hwPx(+p.liquidationPx) : "–" },
     { k: "up", t: "Unrealized PnL", r: 1, f: p => hwPnl(+p.unrealizedPnl) }, { k: "roe", t: "PnL % of margin", r: 1, f: p => `<span class="${+p.returnOnEquity >= 0 ? "up" : "down"}">${sgn(+p.returnOnEquity * 100)}</span>` },
     { k: "fund", t: "Funding since open", r: 1, f: p => p.cumFunding ? hwPnl(-p.cumFunding.sinceOpen) : "–" },
-  ], P.map(p => ({ ...p, side: +p.szi, val: +p.positionValue, lev: p.leverage?.value, entryPx: +p.entryPx, mark: +p.positionValue / Math.abs(+p.szi), liq: +p.liquidationPx || null, up: +p.unrealizedPnl, roe: +p.returnOnEquity, fund: -(p.cumFunding?.sinceOpen || 0) })), "No open perp positions on Hyperliquid's main exchange.");
+    { k: "age", t: "Open for", r: 1, f: p => p.age == null ? '<span class="sub">before history</span>' : hwDur(p.age) },
+  ], P.map(p => ({ ...p, age: OP[p.coin] ? (Date.now() - OP[p.coin]) / 6e4 : null, side: +p.szi, val: +p.positionValue, lev: p.leverage?.value, entryPx: +p.entryPx, mark: +p.positionValue / Math.abs(+p.szi), liq: +p.liquidationPx || null, up: +p.unrealizedPnl, roe: +p.returnOnEquity, fund: -(p.cumFunding?.sinceOpen || 0) })), "No open perp positions on Hyperliquid's main exchange.");
   // record from fills
   const { done } = hwTrades(d.fills || []), S = hwStats(done), F = d.fills || [];
   $("hw-rt").textContent = done.length ? `last ${done.length} completed trades` : "";
@@ -4208,7 +4212,24 @@ function hwDraw() {
     { k: "orderType", t: "Type", f: o => esc(o.orderType || "Limit") + (o.reduceOnly ? " · reduce only" : "") }, { k: "px", t: "Price", r: 1, f: o => hwPx(+(o.isTrigger ? o.triggerPx : o.limitPx)) },
     { k: "val", t: "Size", r: 1, f: o => hwUsd(+o.sz * +(o.limitPx || o.triggerPx)) }, { k: "timestamp", t: "Placed", f: o => hwWhen(o.timestamp) }],
     (d.oo || []).map(o => ({ ...o, px: +(o.isTrigger ? o.triggerPx : o.limitPx), val: +o.sz * +(o.limitPx || o.triggerPx) })), "No open orders.");
-  hwChart(); hwDays(); hwFlow();
+  hwChart(); hwDays(); hwFlow(); hwHold(done);
+}
+function hwHold(done) {
+  const H = done.map(t => ({ m: (t.t1 - t.t0) / 6e4, net: t.net, s: t.s })), st = (l, v, cls = "") => `<div><span>${l}</span><b class="${cls}">${v}</b></div>`;
+  if (!H.length) { $("hw-hs").innerHTML = `<p class="sub">No completed trades to measure.</p>`; $("hw-hb").innerHTML = $("hw-hn").textContent = $("hw-ht").textContent = ""; return; }
+  const med = a => { const x = a.slice().sort((p, q) => p - q); return x.length ? x[x.length >> 1] : null; }, avg = a => a.length ? a.reduce((s, v) => s + v, 0) / a.length : null, M = H.map(h => h.m);
+  const W = H.filter(h => h.net > 0).map(h => h.m), L = H.filter(h => h.net <= 0).map(h => h.m), d = v => v == null ? "–" : hwDur(v);
+  const side = k => H.filter(h => k > 0 ? h.s > 0 : h.s < 0).map(h => h.m);
+  $("hw-ht").textContent = `${H.length} completed trades`;
+  $("hw-hs").innerHTML = st("Average", d(avg(M))) + st("Median (typical)", d(med(M))) + st("Shortest", d(Math.min(...M))) + st("Longest", d(Math.max(...M)))
+    + st("Winners, average", d(avg(W)), "up") + st("Winners, median", d(med(W)), "up") + st("Losers, average", d(avg(L)), L.length ? "down" : "") + st("Losers, median", d(med(L)), L.length ? "down" : "")
+    + (side(1).length ? st("Longs, average", d(avg(side(1)))) : "") + (side(-1).length ? st("Shorts, average", d(avg(side(-1)))) : "");
+  const B = [[0, 15, "Under 15 min"], [15, 60, "15 min to 1 h"], [60, 240, "1 to 4 h"], [240, 1440, "4 to 24 h"], [1440, 1e12, "Over 1 day"]].map(([lo, hi, n]) => {
+    const X = H.filter(h => h.m >= lo && h.m < hi), net = X.reduce((s, h) => s + h.net, 0); return { n, k: lo, c: X.length, wr: X.length ? X.filter(h => h.net > 0).length / X.length * 100 : null, net, per: X.length ? net / X.length : null, sh: X.length / H.length * 100 };
+  }).filter(b => b.c);
+  table($("hw-hb"), [{ k: "k", t: "Held", f: b => b.n }, { k: "c", t: "Trades", r: 1, f: b => b.c }, { k: "sh", t: "Share", r: 1, f: b => b.sh.toFixed(0) + "%" }, { k: "wr", t: "Win rate", r: 1, f: b => b.wr.toFixed(0) + "%" },
+    { k: "net", t: "Net PnL", r: 1, f: b => hwPnl(b.net) }, { k: "per", t: "Per trade", r: 1, f: b => hwPnl(b.per) }], B, "");
+  $("hw-hn").textContent = "From the first fill that opens a position to the fill that brings it back to zero. Adding to or trimming a position along the way doesn't restart the clock.";
 }
 // funding payments and money in/out: oldest-first lists capped per request (500 / 2,000), so read forward a few pages
 async function hwPages(type, a, start, cap, max) {
