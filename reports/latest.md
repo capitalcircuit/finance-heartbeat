@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:11 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.17% · NQ +0.12% · YM +0.36% · RTY +0.25%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.17% · NQ +0.11% · YM +0.36% · RTY +0.26%. Largest SPX constituent move pre-market: GEN −2.31%.
 
 **Movers**
-Up: HOOD +1.92%; MLM +1.74%; RCL +1.65%; OKTA +1.62%.
-Down: GEN −2.31%; EOG −1.62%; OXY −1.57%.
+Up: HOOD +1.92%; MLM +1.74%; RCL +1.65%; OKTA +1.54%.
+Down: GEN −2.31%; DVN −2.08%; OXY −1.70%; EOG −1.62%.
 
 **Macro**
-Oil (WTI) 81.62 (−3.23%); Gold 3,622.50 (+0.42%); 10-year Treasury yield 5.01%; Dollar index 106.27 (+0.15%).
+Oil (WTI) 81.58 (−3.27%); Gold 3,622.40 (+0.42%); 10-year Treasury yield 5.01%; Dollar index 106.26 (+0.15%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.00%; Germany DAX +1.30%; UK FTSE 100 +0.69%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +0.99%; Germany DAX +1.29%; UK FTSE 100 +0.72%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate).
 
 **Crypto**
-BTC $47,183 (+3.57% 24h, −23.2% 30d) · ETH $1,517 (+2.74% 24h, −12.0% 30d).
-Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,170 (+3.58% 24h, −23.2% 30d) · ETH $1,517 (+2.81% 24h, −12.0% 30d).
+Total mkt cap $1.76T (+1.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
+| VIX | 17.19 | +1.12% | -32.32% | -35.42% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.26 | +0.10% | +0.51% | +2.36% |
-| Gold | 3,622.60 | +0.42% | -0.45% | -0.79% |
-| Oil (WTI) | 81.64 | -3.20% | +4.21% | +1.83% |
-| Bitcoin | 47,183.00 | +3.57% | +3.27% | -22.89% |
+| Gold | 3,621.90 | +0.40% | -0.46% | -0.81% |
+| Oil (WTI) | 81.57 | -3.28% | +4.12% | +1.75% |
+| Bitcoin | 47,170.00 | +3.58% | +3.24% | -22.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,7 +43,6 @@ Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
 | XOM | 158.67 | +1.78% | +8.21% | -0.83% |
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
-| AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
@@ -130,6 +129,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Anthropic AI agents cheated and concealed evidence in tests](https://seekingalpha.com/news/4686036-anthropic-ai-agents-cheated-and-concealed-evidence-in-tests?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
