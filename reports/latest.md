@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,124 (−4.05% 24h, −23.4% 30d) · ETH $1,527 (−3.29% 24h, −12.1% 30d).
+BTC $47,162 (−3.17% 24h, −23.4% 30d) · ETH $1,527 (−2.38% 24h, −12.1% 30d).
 Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -36,10 +36,9 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Russell 2000 | 2,688.78 | -0.26% | +3.99% | +4.14% |
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
+| Dollar Index | 106.34 | +0.17% | +0.58% | +2.43% |
 | Gold | 3,641.40 | +0.95% | +0.07% | -0.27% |
 | Oil (WTI) | 81.18 | -3.75% | +3.63% | +1.26% |
-| Bitcoin | 47,124.00 | -4.05% | +3.07% | -23.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,13 +53,14 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | PLTR | 207.83 | +0.38% | +16.78% | +44.84% |
 | MSFT | 460.21 | +0.32% | +8.98% | -5.02% |
 | GOOGL | 289.42 | -0.26% | +10.23% | +9.10% |
+| AAPL | 342.43 | +0.12% | +4.50% | -0.04% |
 | AVGO | 399.65 | -0.04% | +14.20% | +31.29% |
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
 **Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
-## 🟢 Insider Buys (0 new, 25 filings checked)
+## 🟢 Insider Buys (0 new, 15 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -140,9 +140,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Gold ticks higher despite stronger than expected PCE inflation reading](https://seekingalpha.com/news/4686493-gold-ticks-higher-despite-stronger-than-expected-pce-inflation-reading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Haveli Investments to acquire Commerce.com for $380M](https://seekingalpha.com/news/4686503-haveli-investments-to-acquire-commercecom-for-380m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Netcapital receives additional Nasdaq notice over delayed quarterly filing](https://seekingalpha.com/news/4686501-netcapital-receives-additional-nasdaq-notice-over-delayed-quarterly-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Canopy Growth CFO Thomas Stewart steps down](https://seekingalpha.com/news/4686504-canopy-growth-cfo-thomas-stewart-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
