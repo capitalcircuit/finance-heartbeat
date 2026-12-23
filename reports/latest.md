@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 8:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ −0.06% · YM +0.05%. In Asia, 3 of 5 indexes are higher, from Japan Nikkei 225 (−0.47%) to Australia ASX 200 (+1.94%).
+U.S. equity futures: ES −0.06% · NQ −0.14% · YM +0.04%. In Asia, 3 of 7 indexes are higher, from China Shenzhen Component (−0.94%) to Australia ASX 200 (+2.01%).
 
 **Asia**
-Japan Nikkei 225 −0.47%; Hong Kong Hang Seng +0.86%; South Korea KOSPI +1.65%; Taiwan TAIEX −0.43%; Australia ASX 200 +1.94%.
+Japan Nikkei 225 −0.65%; Hong Kong Hang Seng +0.86%; China Shanghai Composite −0.46%; China Shenzhen Component −0.94%; South Korea KOSPI +1.51%; Taiwan TAIEX −0.76%; Australia ASX 200 +2.01%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.706 (+0.15%); Euro (EUR/USD) 1.07 (−0.04%); Oil (WTI) 84.17 (−0.20%); Gold 3,614.50 (+0.20%); 10-year Treasury yield 5.01%.
+Euro (EUR/USD) 1.07 (−0.05%); Oil (WTI) 84.16 (−0.21%); Gold 3,612.40 (+0.14%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Trump cornered over chip curbs that risk global blowback
@@ -21,8 +21,8 @@ Global: Bitcoin rallies after Anthropic research appears to temper quantum jitte
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,249 (+5.38% 24h, −22.4% 30d) · ETH $1,521 (+2.86% 24h, −11.2% 30d).
-Total mkt cap $1.76T (+0.56%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,137 (+5.25% 24h, −22.4% 30d) · ETH $1,519 (+2.88% 24h, −11.2% 30d).
+Total mkt cap $1.76T (+0.30%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (+0.56%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.16 | +0.00% | +0.42% | +2.27% |
-| Gold | 3,615.30 | -0.57% | -3.29% | +2.84% |
-| Oil (WTI) | 84.18 | +2.73% | +10.65% | +0.24% |
-| Bitcoin | 47,249.00 | +5.38% | +5.27% | -22.94% |
+| Dollar Index | 106.16 | -0.00% | +0.42% | +2.26% |
+| Gold | 3,612.10 | -0.65% | -3.37% | +2.75% |
+| Oil (WTI) | 84.20 | +2.76% | +10.67% | +0.26% |
+| Bitcoin | 47,137.00 | +5.25% | +5.32% | -22.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,8 +61,12 @@ Total mkt cap $1.76T (+0.56%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 1 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [TCPC](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000569/0001510281-26-000569-index.htm) | Saba Capital Management, L.P. | 10% Owner | $92.74K | 0.5 | +0.2% | 2026-12-21 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
