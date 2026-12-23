@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:11 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.20% at 7,334.14 intraday; 337 of 503 constituents higher. Energy leads (+1.54%), Information Technology lags (−2.37%).
+SPX −0.20% at 7,334.76 intraday; 340 of 503 constituents higher. Energy leads (+1.63%), Information Technology lags (−2.43%).
 
 **Equities**
-Nasdaq Comp. −0.72% · INDU +0.15% · RTY −0.83%. Internals: A/D 337/166 · 57% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.17% vs. index −0.20%.
+Nasdaq Comp. −0.72% · INDU +0.18% · RTY −0.82%. Internals: A/D 340/163 · 57% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.21% vs. index −0.20%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+3 bp) · DXY 106.40 (+0.23%) · Gold 3,608.40 (+0.03%) · WTI 81.63 (−3.21%).
+UST 10Y 5.04% (+3 bp) · DXY 106.39 (+0.22%) · Gold 3,608.80 (+0.04%) · WTI 81.60 (−3.25%).
 
 **Volatility**
-VIX 16.44 (−0.56 pts); SPX 20-day realized 20.9%, implied discount of 4.5 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 82.
+VIX 16.35 (−0.65 pts); SPX 20-day realized 20.9%, implied discount of 4.5 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 83.
 
 **Single names**
-Leaders: LULU +4.36% (earnings or outlook news); CASY +4.27% (earnings or outlook news); HCA +4.11% (with other health care stocks); GILD +3.85% (with other health care stocks).
-Laggards: CDNS −14.79% (with other information technology stocks); SNPS −11.43% (with other information technology stocks); COHR −11.15% (with other information technology stocks); TER −10.07% (with other information technology stocks).
+Leaders: LULU +4.66% (earnings or outlook news); CASY +4.38% (earnings or outlook news); HCA +4.09% (with other health care stocks); EQT +3.95% (with other energy stocks).
+Laggards: CDNS −14.79% (with other information technology stocks); SNPS −11.48% (with other information technology stocks); COHR −11.30% (with other information technology stocks); TER −10.15% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,816 (+3.65% 24h, −25.6% 30d) · ETH $1,505 (+2.67% 24h, −15.2% 30d).
-Total mkt cap $1.74T (−0.68%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,803 (+3.66% 24h, −25.6% 30d) · ETH $1,504 (+2.57% 24h, −15.2% 30d).
+Total mkt cap $1.75T (−0.50%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,334.14 | -0.20% | +6.39% | +6.13% |
-| Nasdaq | 24,838.18 | -0.72% | +7.49% | +9.82% |
-| Dow | 49,876.10 | +0.15% | +4.53% | +3.59% |
-| Russell 2000 | 2,673.33 | -0.83% | +3.40% | +3.55% |
-| VIX | 16.44 | -3.29% | -35.28% | -38.24% |
-| 10Y Yield | 5.04 | +0.60% | +4.15% | +2.61% |
-| Dollar Index | 106.40 | +0.23% | +0.64% | +2.49% |
-| Gold | 3,608.40 | +0.03% | -0.84% | -1.18% |
-| Oil (WTI) | 81.63 | -3.21% | +4.20% | +1.82% |
-| Bitcoin | 46,816.00 | +3.65% | +2.50% | -23.47% |
+| S&P 500 | 7,334.76 | -0.20% | +6.40% | +6.14% |
+| Nasdaq | 24,837.05 | -0.72% | +7.49% | +9.81% |
+| Dow | 49,888.50 | +0.18% | +4.56% | +3.62% |
+| Russell 2000 | 2,673.58 | -0.82% | +3.40% | +3.56% |
+| VIX | 16.35 | -3.82% | -35.63% | -38.58% |
+| 10Y Yield | 5.04 | +0.56% | +4.11% | +2.57% |
+| Dollar Index | 106.39 | +0.22% | +0.64% | +2.49% |
+| Gold | 3,608.80 | +0.04% | -0.82% | -1.17% |
+| Oil (WTI) | 81.60 | -3.25% | +4.16% | +1.78% |
+| Bitcoin | 46,803.00 | +3.66% | +2.39% | -23.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.87 | -3.94% | +13.97% | +8.24% |
-| XOM | 159.41 | +2.25% | +8.72% | -0.36% |
-| BRK-B | 588.29 | +1.83% | +6.14% | +3.21% |
-| AVGO | 395.57 | -1.06% | +13.04% | +29.95% |
-| META | 729.58 | +0.98% | +10.93% | +30.09% |
-| JPM | 308.09 | +0.71% | +6.09% | -0.78% |
-| GOOGL | 288.21 | -0.67% | +9.77% | +8.64% |
-| AMZN | 271.22 | +0.59% | +8.11% | +9.89% |
-| PLTR | 207.77 | +0.35% | +16.75% | +44.80% |
-| MSFT | 457.66 | -0.24% | +8.38% | -5.54% |
-| AAPL | 341.83 | -0.05% | +4.32% | -0.21% |
-| TSLA | 391.56 | +0.01% | +6.93% | +13.23% |
+| NVDA | 135.89 | -3.92% | +13.98% | +8.25% |
+| XOM | 159.43 | +2.26% | +8.73% | -0.35% |
+| BRK-B | 588.01 | +1.78% | +6.09% | +3.16% |
+| AVGO | 395.28 | -1.13% | +12.95% | +29.85% |
+| META | 729.81 | +1.01% | +10.96% | +30.13% |
+| JPM | 308.20 | +0.74% | +6.13% | -0.75% |
+| GOOGL | 288.10 | -0.71% | +9.72% | +8.60% |
+| AMZN | 271.30 | +0.62% | +8.14% | +9.92% |
+| PLTR | 207.72 | +0.33% | +16.72% | +44.76% |
+| MSFT | 457.53 | -0.27% | +8.35% | -5.57% |
+| AAPL | 341.76 | -0.07% | +4.30% | -0.23% |
+| TSLA | 391.30 | -0.06% | +6.86% | +13.15% |
 
-**Top gainers:** USAR +19.18% · ALM +13.77% · SA +11.97% · ANT +9.41% · MP +9.51% · ABVX +6.60% · BSM +4.61% · SPCX +4.62%
-**Top losers:** BRVE -9.03% · CDNA -6.68% · SEZL -6.89% · RGTI -6.37% · IONQ -6.24% · AGLT -5.59% · ASTS -5.35% · NEO -5.18%
-**Most active:** ANT +9.41% · USAR +19.18% · NVDA +0.70% · SPCX +4.62% · SNDK -1.07% · IREN -1.62% · INTC -1.10% · GRAB -0.52%
+**Top gainers:** USAR +19.74% · ALM +13.65% · SA +12.17% · MP +9.34% · ANT +9.48% · ABVX +6.53% · BSM +4.83% · SPCX +4.60%
+**Top losers:** BRVE -8.55% · CDNA -6.74% · RGTI -6.28% · SEZL -6.15% · IONQ -6.10% · IQMX -5.65% · NEO -5.10% · ASTS -5.18%
+**Most active:** ANT +9.48% · USAR +19.74% · NVDA +0.71% · SPCX +4.60% · SNDK -1.12% · IREN -1.86% · INTC -1.20% · GRAB -0.73%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,13 +137,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [10-year Treasury yield rises above 5.03% as inflation remains elevated](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html)
-- [TrueShares Structured Outcome (April) ETF declares a $0.8161 annual dividend](https://seekingalpha.com/news/4686358-trueshares-structured-outcome-april-etf-declares-08161-annual-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TrueShares Quarterly Bull Hedge ETF declares $0.4702 annual dividend](https://seekingalpha.com/news/4686374-trueshares-quarterly-bull-hedge-etf-declares-04702-annual-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nvidia chips in enemy drone report could increase regulatory scrutiny: analysts](https://seekingalpha.com/news/4686272-nvidia-chips-in-enemy-drone-report-could-increase-regulatory-scrutiny-analysts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Shrt Bitcoin ETF declares monthly distribution of $1.5720](https://seekingalpha.com/news/4686377-proshares-shrt-bitcoin-etf-declares-monthly-distribution-of-15720?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TrueShares Structured Outcome (September) ETF declares $1.4827 dividend](https://seekingalpha.com/news/4686375-trueshares-structured-outcome-september-etf-declares-1_4827-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares K-1 Free Crude Oil ETF declares monthly distribution of $4.4333](https://seekingalpha.com/news/4686376-proshares-k-1-free-crude-oil-etf-declares-monthly-distribution-of-44333?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Software engineers are having an identity crisis: ‘No one here is writing code anymore’](https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
