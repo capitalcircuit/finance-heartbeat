@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.22% · NQ −0.49% · YM −0.04%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.80%).
+U.S. equity futures: ES −0.20% · NQ −0.42% · YM −0.05%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.74%).
 
 **Asia**
-Japan Nikkei 225 −1.26%; Hong Kong Hang Seng +2.80%; China Shanghai Composite −1.02%; China Shenzhen Component −2.29%; South Korea KOSPI +1.03%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.39%.
+Japan Nikkei 225 −1.32%; Hong Kong Hang Seng +2.74%; China Shanghai Composite −1.03%; China Shenzhen Component −2.29%; South Korea KOSPI +1.09%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.40%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.708 (+0.18%); Euro (EUR/USD) 1.068 (−0.26%); Oil (WTI) 83.76 (−0.69%); Gold 3,612.00 (+0.13%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.68 (+0.06%); Dollar-yuan (USD/CNY) 6.708 (+0.17%); Euro (EUR/USD) 1.068 (−0.25%); Oil (WTI) 83.78 (−0.66%); Gold 3,607.50 (+0.01%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Mizuho to form Japan buyout loan fund as deal boom persists
 China: FDA’s new clinical trial rules will not blunt China’s biotech edge, analysts say
 Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
-Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
+Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,065 (+5.30% 24h, −23.1% 30d) · ETH $1,520 (+4.25% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+0.65%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,096 (+5.10% 24h, −23.1% 30d) · ETH $1,520 (+4.04% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+0.67%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (YoY).
+- Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (+0.65%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
-| Gold | 3,611.20 | +0.11% | -0.76% | -1.10% |
-| Oil (WTI) | 83.75 | -0.70% | +6.91% | +4.47% |
-| Bitcoin | 47,065.00 | +5.30% | +5.18% | -23.01% |
+| Dollar Index | 106.35 | +0.18% | +0.59% | +2.44% |
+| Gold | 3,608.10 | +0.02% | -0.84% | -1.19% |
+| Oil (WTI) | 83.78 | -0.66% | +6.94% | +4.50% |
+| Bitcoin | 47,096.00 | +5.10% | +5.14% | -23.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,6 +53,7 @@ Total mkt cap $1.76T (+0.65%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
+| AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
@@ -135,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html)
+- [Mitsubishi Electric invests in Starlab Space to target post-ISS commercial resupply](https://seekingalpha.com/news/4685999-mitsubishi-electric-invests-in-starlab-space-to-target-post-iss-commercial-resupply?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
