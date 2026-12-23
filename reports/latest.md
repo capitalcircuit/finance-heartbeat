@@ -1,44 +1,45 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.06% · NQ +0.08% · YM +0.13%. In Asia, 3 of 7 indexes are higher, from China Shenzhen Component (−2.66%) to Hong Kong Hang Seng (+2.76%).
+U.S. equity futures: ES +0.05% · NQ +0.08% · YM +0.12%. In Asia, 3 of 7 indexes are higher, from China Shenzhen Component (−2.66%) to Hong Kong Hang Seng (+2.76%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.76%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Australia ASX 200 +2.05%; India Sensex −1.09%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.76%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Australia ASX 200 +2.05%; India Sensex −1.14%.
 
 **Europe**
-Euro Stoxx 50 +0.67%; UK FTSE 100 +0.47%; France CAC 40 +0.74%.
+Euro Stoxx 50 +0.73%; Germany DAX +0.85%; UK FTSE 100 +0.50%; France CAC 40 +0.70%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (+0.11%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 82.86 (−1.75%); Gold 3,619.60 (+0.34%); 10-year Treasury yield 5.01%.
+Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.27%); Oil (WTI) 82.74 (−1.90%); Gold 3,620.60 (+0.37%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Malaysia’s safe-bet status under threat from political strains, chip curbs
+Japan & Asia: China imposes record fines on Japan firms over mineral exports
 China: SCMP Plus’ year in review 2026: China’s economy
 Global: America's relationships and global order will be tested in 2027's electoral supercycle
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,288 (+5.38% 24h, −22.8% 30d) · ETH $1,524 (+5.13% 24h, −11.4% 30d).
+BTC $47,250 (+5.10% 24h, −22.8% 30d) · ETH $1,521 (+4.78% 24h, −11.4% 30d).
 Total mkt cap $1.76T (+2.60%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Today, 8:30 AM ET: Initial Jobless Claims and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
-| Gold | 3,621.40 | +0.39% | -0.48% | -0.82% |
-| Oil (WTI) | 82.81 | -1.81% | +5.71% | +3.29% |
-| Bitcoin | 47,288.00 | +5.38% | +3.32% | -22.85% |
+| Dollar Index | 106.36 | +0.19% | +0.60% | +2.45% |
+| Gold | 3,619.70 | +0.34% | -0.52% | -0.87% |
+| Oil (WTI) | 82.80 | -1.83% | +5.69% | +3.28% |
+| Bitcoin | 47,250.00 | +5.10% | +3.31% | -22.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
