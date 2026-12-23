@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.22% at 7,333.13 intraday; 334 of 503 constituents higher. Communication Services leads (+1.42%), Information Technology lags (−2.12%).
+SPX −0.19% at 7,335.53 intraday; 330 of 503 constituents higher. Energy leads (+1.34%), Information Technology lags (−2.05%).
 
 **Equities**
-Nasdaq Comp. −0.71% · INDU +0.18% · RTY −0.33%. Internals: A/D 334/169 · 57% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.17% vs. index −0.22%.
+Nasdaq Comp. −0.62% · INDU +0.19% · RTY −0.44%. Internals: A/D 330/173 · 56% above 200-day MA · 9 within 1% of 52-week high · avg. constituent +0.14% vs. index −0.19%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.46 (+0.28%) · Gold 3,596.20 (−0.31%) · WTI 81.13 (−3.81%).
+UST 10Y 5.03% (+2 bp) · DXY 106.47 (+0.29%) · Gold 3,595.40 (−0.33%) · WTI 81.09 (−3.85%).
 
 **Volatility**
-VIX 16.71 (−0.29 pts); SPX 20-day realized 20.9%, implied discount of 4.2 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 81.
+VIX 16.77 (−0.23 pts); SPX 20-day realized 20.9%, implied discount of 4.1 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 83.
 
 **Single names**
-Leaders: EXE +4.18% (with other energy stocks); EQT +4.12% (with other energy stocks); HCA +4.05% (with other health care stocks); GILD +3.79% (with other health care stocks).
-Laggards: CDNS −14.30% (with other information technology stocks); COHR −11.02% (deal news); SNPS −10.23% (with other information technology stocks); TER −10.18% (with other information technology stocks).
+Leaders: EQT +4.06% (with other energy stocks); EXE +4.06% (with other energy stocks); HCA +3.90% (with other health care stocks); GILD +3.86% (with other health care stocks).
+Laggards: CDNS −14.08% (with other information technology stocks); COHR −10.46% (deal news); SNPS −10.27% (with other information technology stocks); TER −9.85% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,42 +24,41 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,704 (+2.88% 24h, −27.0% 30d) · ETH $1,500 (+2.13% 24h, −17.3% 30d).
+BTC $46,624 (+2.50% 24h, −27.0% 30d) · ETH $1,498 (+1.82% 24h, −17.3% 30d).
 Total mkt cap $1.76T (−0.83%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,333.13 | -0.22% | +6.38% | +6.12% |
-| Nasdaq | 24,840.26 | -0.71% | +7.50% | +9.83% |
-| Dow | 49,891.61 | +0.18% | +4.56% | +3.62% |
-| Russell 2000 | 2,686.69 | -0.33% | +3.91% | +4.06% |
-| VIX | 16.71 | -1.71% | -34.21% | -37.23% |
+| S&P 500 | 7,335.53 | -0.19% | +6.41% | +6.15% |
+| Nasdaq | 24,861.12 | -0.62% | +7.59% | +9.92% |
+| Dow | 49,895.87 | +0.19% | +4.57% | +3.63% |
+| Russell 2000 | 2,683.80 | -0.44% | +3.80% | +3.95% |
+| VIX | 16.77 | -1.35% | -33.98% | -37.00% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.46 | +0.28% | +0.70% | +2.55% |
-| Gold | 3,596.20 | -0.31% | -1.17% | -1.51% |
-| Oil (WTI) | 81.13 | -3.81% | +3.56% | +1.20% |
-| Bitcoin | 46,704.00 | +2.88% | +1.98% | -23.86% |
+| Dollar Index | 106.47 | +0.29% | +0.71% | +2.56% |
+| Gold | 3,595.40 | -0.33% | -1.19% | -1.53% |
+| Oil (WTI) | 81.09 | -3.85% | +3.51% | +1.15% |
+| Bitcoin | 46,624.00 | +2.50% | +1.87% | -23.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.96 | -3.87% | +14.04% | +8.31% |
-| BRK-B | 587.87 | +1.75% | +6.07% | +3.14% |
-| XOM | 158.56 | +1.71% | +8.14% | -0.89% |
-| TSLA | 385.58 | -1.52% | +5.30% | +11.50% |
-| META | 731.47 | +1.24% | +11.21% | +30.42% |
-| AMZN | 271.98 | +0.87% | +8.41% | +10.19% |
-| AVGO | 396.90 | -0.72% | +13.42% | +30.38% |
-| JPM | 307.79 | +0.61% | +5.98% | -0.88% |
-| GOOGL | 289.12 | -0.36% | +10.11% | +8.98% |
-| MSFT | 457.90 | -0.19% | +8.44% | -5.49% |
-| PLTR | 206.66 | -0.19% | +16.12% | +44.02% |
-| AAPL | 341.86 | -0.04% | +4.33% | -0.20% |
+| NVDA | 136.19 | -3.71% | +14.23% | +8.49% |
+| XOM | 158.64 | +1.76% | +8.19% | -0.84% |
+| BRK-B | 587.69 | +1.72% | +6.03% | +3.10% |
+| TSLA | 386.36 | -1.32% | +5.51% | +11.72% |
+| AMZN | 272.07 | +0.91% | +8.45% | +10.23% |
+| AVGO | 396.54 | -0.81% | +13.31% | +30.27% |
+| JPM | 307.96 | +0.66% | +6.04% | -0.83% |
+| GOOGL | 289.06 | -0.38% | +10.09% | +8.96% |
+| MSFT | 457.20 | -0.34% | +8.27% | -5.64% |
+| PLTR | 206.81 | -0.11% | +16.21% | +44.13% |
+| AAPL | 342.17 | +0.05% | +4.42% | -0.11% |
 
-**Top gainers:** USAR +16.40% · ALM +13.08% · SA +10.73% · ANT +8.04% · MP +7.10% · SMDS +4.84% · SPCX +5.07% · LBRT +3.91%
-**Top losers:** CDNA -7.69% · IONQ -4.48% · RGTI -4.17% · MRNA -3.66% · NEO -3.54% · KC -3.52% · XPEV -3.48% · ABCL -3.11%
-**Most active:** ANT +8.04% · NVDA +0.76% · USAR +16.31% · SPCX +5.06% · SNDK -1.30% · IREN -0.77% · INTC -1.05% · IRDM +0.00%
+**Top gainers:** USAR +13.11% · ALM +12.34% · SA +10.59% · ANT +9.18% · MP +5.39% · SPCX +5.44% · SMDS +4.12% · DAO +5.26%
+**Top losers:** CDNA -8.22% · IONQ -4.42% · RGTI -4.39% · NEO -4.28% · DXC -4.00% · TEM -3.90% · KC -3.73% · XPEV -3.64%
+**Most active:** ANT +9.19% · NVDA +0.93% · USAR +13.11% · SPCX +5.44% · SNDK -0.81% · IREN -1.03% · INTC -0.77% · MP +5.39%
 
 ## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
@@ -135,15 +134,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [New home sales plunge in November](https://seekingalpha.com/news/4686210-new-home-sales-plunge-in-november?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Rare earth stocks rally as China said to weigh retaliation for U.S. chip bill](https://seekingalpha.com/news/4686189-rare-earth-stocks-rally-as-china-said-to-weigh-retaliation-for-u-s-chip-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares LifePath Retirement ETF20 declares monthly distribution of $0.1504](https://seekingalpha.com/news/4686218-ishares-lifepath-retirement-etf20-declares-monthly-distribution-of-01504?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraShort Health Care ETF declares $0.1665 dividend](https://seekingalpha.com/news/4686215-proshares-ultrashort-health-care-etf-declares-0_1665-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraShort FTSE Europe ETF declares $0.2563 dividend](https://seekingalpha.com/news/4686214-proshares-ultrashort-ftse-europe-etf-declares-0_2563-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Interest Rate Hedged Long-Term Corporate Bond ETF declares monthly distribution of $0.1143](https://seekingalpha.com/news/4686216-ishares-interest-rate-hedged-long-term-corporate-bond-etf-declares-monthly-distribution-of-01143?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraShort Financials ETF declares $0.279 monthly dividend](https://seekingalpha.com/news/4686213-proshares-ultrashort-financials-etf-declares-0279-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
