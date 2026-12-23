@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.00% · YM +0.39% · RTY +0.22%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.14% · NQ −0.01% · YM +0.38% · RTY +0.20%. Largest SPX constituent move pre-market: GEN −2.31%.
 
 **Movers**
-Up: CRL +2.25%; HOOD +2.04%; UAL +1.90%; MLM +1.74%; DAL +1.71%; GEHC +1.68%.
-Down: GEN −2.31%; EXE −2.13%; APA −1.98%; EOG −1.60%; FDXF −1.57%.
+Up: CRL +2.25%; HOOD +1.98%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; RCL +1.59%.
+Down: GEN −2.31%; EXE −2.13%; APA −1.98%; EOG −1.60%; FDXF −1.57%; MRVL −1.52%.
 
 **Macro**
-Oil (WTI) 81.85 (−2.95%); Gold 3,616.70 (+0.26%); 10-year Treasury yield 5.01%; Dollar index 106.32 (+0.20%).
+Oil (WTI) 82.01 (−2.76%); Gold 3,617.70 (+0.29%); 10-year Treasury yield 5.01%; Dollar index 106.33 (+0.21%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.14%; Germany DAX +1.52%; UK FTSE 100 +0.87%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.13%; Germany DAX +1.55%; UK FTSE 100 +0.90%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (YoY).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM GDP, final (annual rate).
 
 **Crypto**
-BTC $47,332 (+4.17% 24h, −23.1% 30d) · ETH $1,524 (+3.73% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+1.95%) · BTC dominance 54.0% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,281 (+4.02% 24h, −23.1% 30d) · ETH $1,523 (+3.63% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+1.98%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.95%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.11 | +0.65% | -32.64% | -35.73% |
+| VIX | 17.16 | +0.94% | -32.44% | -35.54% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
-| Gold | 3,617.00 | +0.27% | -0.60% | -0.94% |
-| Oil (WTI) | 81.81 | -3.00% | +4.43% | +2.05% |
-| Bitcoin | 47,332.00 | +4.17% | +3.57% | -22.67% |
+| Dollar Index | 106.33 | +0.16% | +0.57% | +2.42% |
+| Gold | 3,618.00 | +0.30% | -0.57% | -0.91% |
+| Oil (WTI) | 81.92 | -2.87% | +4.57% | +2.18% |
+| Bitcoin | 47,281.00 | +4.02% | +3.47% | -22.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.76T (+1.95%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
