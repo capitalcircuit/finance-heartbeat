@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.27% · NQ −0.54% · YM −0.05%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.69%).
+U.S. equity futures: ES −0.25% · NQ −0.50% · YM −0.04%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.82%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.69%; China Shanghai Composite −1.22%; China Shenzhen Component −2.70%; South Korea KOSPI +0.85%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.32%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.82%; China Shanghai Composite −1.05%; China Shenzhen Component −2.37%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.38%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (+0.02%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 83.65 (−0.82%); Gold 3,607.30 (+0.00%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.65 (+0.03%); Dollar-yuan (USD/CNY) 6.707 (+0.16%); Euro (EUR/USD) 1.068 (−0.25%); Oil (WTI) 83.61 (−0.87%); Gold 3,607.80 (+0.01%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Europe bets on factory know-how in AI robot race against U.S. and China
@@ -21,11 +21,11 @@ Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ 
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,102 (+5.35% 24h, −23.1% 30d) · ETH $1,519 (+4.64% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+0.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,129 (+5.54% 24h, −23.1% 30d) · ETH $1,520 (+4.84% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+0.77%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Today, 8:30 AM ET: PCE Price Index (MoM) and Core PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,9 +37,9 @@ Total mkt cap $1.76T (+0.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
-| Gold | 3,607.40 | +0.00% | -0.86% | -1.21% |
-| Oil (WTI) | 83.65 | -0.82% | +6.78% | +4.34% |
-| Bitcoin | 47,102.00 | +5.35% | +5.15% | -23.03% |
+| Gold | 3,609.10 | +0.05% | -0.82% | -1.16% |
+| Oil (WTI) | 83.60 | -0.88% | +6.71% | +4.28% |
+| Bitcoin | 47,129.00 | +5.54% | +5.30% | -22.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,6 +54,7 @@ Total mkt cap $1.76T (+0.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
+| GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
@@ -133,6 +134,10 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Sailfish Royalty declares $1.00 special dividend](https://seekingalpha.com/news/4686001-sailfish-royalty-declares-100-special-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news](https://seekingalpha.com/news/4685988-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hang-seng-jumps-on-intel-ai-chip-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
