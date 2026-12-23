@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.13% · YM +0.38% · RTY +0.27%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.15% · NQ +0.04% · YM +0.35% · RTY +0.23%. Largest SPX constituent move pre-market: CRL +2.79%.
 
 **Movers**
-Up: MLM +1.74%; RCL +1.65%; HOOD +1.62%; OKTA +1.54%; UAL +1.51%.
-Down: GEN −2.31%; DVN −2.08%; OXY −1.70%; EOG −1.62%.
+Up: CRL +2.79%; MLM +1.74%; GEHC +1.68%; RCL +1.65%; HOOD +1.58%.
+Down: GEN −2.31%; DVN −2.08%; OXY −1.70%; EOG −1.60%.
 
 **Macro**
-Oil (WTI) 81.53 (−3.33%); Gold 3,624.40 (+0.47%); 10-year Treasury yield 5.01%; Dollar index 106.27 (+0.15%).
+Oil (WTI) 81.58 (−3.27%); Gold 3,623.50 (+0.45%); 10-year Treasury yield 5.01%; Dollar index 106.27 (+0.15%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.01%; Germany DAX +1.31%; UK FTSE 100 +0.75%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.03%; Germany DAX +1.34%; UK FTSE 100 +0.76%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Personal Income (MoM).
 
 **Crypto**
-BTC $47,177 (+3.64% 24h, −23.2% 30d) · ETH $1,516 (+2.68% 24h, −12.0% 30d).
-Total mkt cap $1.76T (+1.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,184 (+3.81% 24h, −23.2% 30d) · ETH $1,516 (+2.92% 24h, −12.0% 30d).
+Total mkt cap $1.76T (+1.11%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.17 | +1.00% | -32.40% | -35.50% |
+| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.27 | +0.11% | +0.52% | +2.37% |
-| Gold | 3,624.00 | +0.46% | -0.41% | -0.75% |
-| Oil (WTI) | 81.55 | -3.31% | +4.10% | +1.72% |
-| Bitcoin | 47,177.00 | +3.64% | +3.22% | -22.93% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,623.00 | +0.44% | -0.43% | -0.78% |
+| Oil (WTI) | 81.57 | -3.28% | +4.12% | +1.75% |
+| Bitcoin | 47,184.00 | +3.81% | +3.23% | -22.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,19 +49,14 @@ Total mkt cap $1.76T (+1.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
-| GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
 **Top gainers:** MP +13.95% · DAO +9.50% · USAR +7.31% · TREX +6.18% · MSTR +6.09% · IQMX +5.91% · KBR +5.87% · VSNT +5.57%
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (1 new, 2 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [YSG](https://www.sec.gov/Archives/edgar/data/1819580/000119312526507330/0001193125-26-507330-index.htm) | Yang Donghao | Chief Financial Officer, Director | $176.87K | 3.2 | +1.5% | 2026-12-22 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 1 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -136,10 +131,7 @@ Total mkt cap $1.76T (+1.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [AM Markets: China weighs chip curbs, Trump reviews bill, and more](https://seekingalpha.com/news/4686030-am-markets-china-weighs-chip-curbs-trump-reviews-bill-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats](https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories)
-- [Edge Total Intelligence amends Austal collaboration pact, removes software reversion rights](https://seekingalpha.com/news/4686029-edge-total-intelligence-amends-austal-collaboration-pact-removes-software-reversion-rights?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Blue Origin draws investment from Paladin Capital as competition with SpaceX intensifies](https://seekingalpha.com/news/4686035-blue-origin-draws-investment-from-paladin-capital-as-competition-with-spacex-intensifies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Verne, Pony.ai and Uber plan Berlin robotaxi testing in early 2027](https://seekingalpha.com/news/4686034-verne-pony-ai-and-uber-plan-berlin-robotaxi-testing-in-early-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
