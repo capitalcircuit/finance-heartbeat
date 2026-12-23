@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.20% · NQ +0.05% · YM +0.41% · RTY +0.22%. Largest SPX constituent move pre-market: GEN −2.31%.
+U.S. equity futures: ES +0.16% · NQ +0.00% · YM +0.39% · RTY +0.22%. Largest SPX constituent move pre-market: GEN −2.31%.
 
 **Movers**
-Up: CRL +2.25%; HOOD +2.12%; UAL +1.90%; DAL +1.77%; MLM +1.74%; GEHC +1.68%.
+Up: CRL +2.25%; HOOD +2.04%; UAL +1.90%; MLM +1.74%; DAL +1.71%; GEHC +1.68%.
 Down: GEN −2.31%; EXE −2.13%; APA −1.98%; EOG −1.60%; FDXF −1.57%.
 
 **Macro**
-Oil (WTI) 81.78 (−3.04%); Gold 3,616.50 (+0.26%); 10-year Treasury yield 5.01%; Dollar index 106.32 (+0.20%).
+Oil (WTI) 81.85 (−2.95%); Gold 3,616.70 (+0.26%); 10-year Treasury yield 5.01%; Dollar index 106.32 (+0.20%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.16%; Germany DAX +1.53%; UK FTSE 100 +0.90%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.14%; Germany DAX +1.52%; UK FTSE 100 +0.87%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM GDP, final (annual rate); 8:30 AM Core PCE Price Index (YoY).
 
 **Crypto**
-BTC $47,332 (+4.15% 24h, −23.1% 30d) · ETH $1,523 (+3.53% 24h, −11.9% 30d).
+BTC $47,332 (+4.17% 24h, −23.1% 30d) · ETH $1,524 (+3.73% 24h, −11.9% 30d).
 Total mkt cap $1.76T (+1.95%) · BTC dominance 54.0% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.76T (+1.95%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.14 | +0.82% | -32.52% | -35.61% |
+| VIX | 17.11 | +0.65% | -32.64% | -35.73% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.31 | +0.15% | +0.56% | +2.41% |
-| Gold | 3,616.50 | +0.26% | -0.61% | -0.96% |
-| Oil (WTI) | 81.73 | -3.09% | +4.33% | +1.95% |
-| Bitcoin | 47,332.00 | +4.15% | +3.54% | -22.70% |
+| Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
+| Gold | 3,617.00 | +0.27% | -0.60% | -0.94% |
+| Oil (WTI) | 81.81 | -3.00% | +4.43% | +2.05% |
+| Bitcoin | 47,332.00 | +4.17% | +3.57% | -22.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,11 +130,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Top 20 underweights in Citi's REIT portfolio](https://seekingalpha.com/news/4686058-top-20-underweights-in-citis-reit-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Compass Pathways gains as psychedelic therapy granted FDA review](https://seekingalpha.com/news/4686059-compass-pathways-psychedelic-therapy-granted-fda-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [10 foreign energy stocks with Strong Buy Quant Ratings heading into 2027](https://seekingalpha.com/news/4686037-10-foreign-energy-stocks-with-strong-buy-quant-ratings-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
