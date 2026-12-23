@@ -1,43 +1,45 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:41 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 7:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.07% · NQ +0.19% · YM +0.01%. In Asia, 2 of 3 indexes are higher, from Japan Nikkei 225 (−0.29%) to Australia ASX 200 (+2.04%).
+U.S. equity futures: ES +0.09% · NQ +0.24% · YM +0.01%. In Asia, 2 of 3 indexes are higher, from Japan Nikkei 225 (−0.29%) to South Korea KOSPI (+2.20%).
 
 **Asia**
-Japan Nikkei 225 −0.29%; South Korea KOSPI +1.84%; Australia ASX 200 +2.04%.
+Japan Nikkei 225 −0.29%; South Korea KOSPI +2.20%; Australia ASX 200 +2.03%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.60 (+0.01%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.07 (−0.02%); Oil (WTI) 84.26 (−0.09%); Gold 3,618.50 (+0.31%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.54 (−0.03%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.07 (−0.01%); Oil (WTI) 84.28 (−0.07%); Gold 3,617.10 (+0.27%); 10-year Treasury yield 5.01%.
 
 **Headlines**
+Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
 China: Sunlight Reit receives boost with AA- credit rating from ‘big name’ in Japan
 Global: Bitcoin rallies after Anthropic research appears to temper quantum jitters
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,371 (+5.26% 24h, −21.3% 30d) · ETH $1,526 (+2.68% 24h, −9.9% 30d).
+BTC $47,572 (+5.80% 24h, −21.3% 30d) · ETH $1,534 (+3.36% 24h, −9.9% 30d).
 Total mkt cap $1.76T (+0.58%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: PCE Price Index (MoM) and Core PCE Price Index (YoY).
+- Wednesday, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,349.16 | +0.66% | +5.22% | +2.42% |
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
+| Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.13 | -0.03% | +0.38% | +2.23% |
-| Gold | 3,619.50 | -0.45% | -3.17% | +2.96% |
-| Oil (WTI) | 84.26 | +2.83% | +10.75% | +0.33% |
-| Bitcoin | 47,371.00 | +5.26% | +6.11% | -22.33% |
+| Gold | 3,616.90 | -0.52% | -3.24% | +2.89% |
+| Oil (WTI) | 84.30 | +2.88% | +10.80% | +0.38% |
+| Bitcoin | 47,572.00 | +5.80% | +6.17% | -22.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,7 +61,7 @@ Total mkt cap $1.76T (+0.58%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -131,9 +133,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Oil prices pop 3%-plus as attacks on shipping, infrastructure spread across Persian Gulf](https://seekingalpha.com/news/4685986-oil-prices-pop-3-plus-as-attacks-on-shipping-infrastructure-spread-across-persian-gulf?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
