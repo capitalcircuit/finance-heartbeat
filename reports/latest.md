@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.59% at 7,306.03 intraday; 344 of 503 constituents higher. Communication Services leads (+1.37%), Information Technology lags (−2.83%).
+SPX −0.44% at 7,316.54 intraday; 341 of 503 constituents higher. Communication Services leads (+1.29%), Information Technology lags (−2.62%).
 
 **Equities**
-Nasdaq Comp. −1.39% · INDU +0.12% · RTY −0.70%. Internals: A/D 344/159 · 57% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.09% vs. index −0.59% (broad participation).
+Nasdaq Comp. −1.11% · INDU +0.15% · RTY −0.70%. Internals: A/D 341/162 · 57% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.16% vs. index −0.44% (broad participation).
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.43 (+0.25%) · Gold 3,594.50 (−0.35%) · WTI 81.39 (−3.50%).
+UST 10Y 5.02% (+1 bp) · DXY 106.40 (+0.23%) · Gold 3,595.10 (−0.34%) · WTI 81.29 (−3.62%).
 
 **Volatility**
-VIX 17.26 (+0.26 pts); SPX 20-day realized 21.0%, implied discount of 3.7 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 64.
+VIX 17.30 (+0.30 pts); SPX 20-day realized 21.0%, implied discount of 3.7 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 70.
 
 **Single names**
-Leaders: GILD +4.46% (with other health care stocks); EXE +4.36% (with other energy stocks); GDDY +3.88%; EQT +3.71% (with other energy stocks).
-Laggards: COHR −15.19% (deal news); CDNS −14.89% (with other information technology stocks); SNPS −10.82% (with other information technology stocks); LITE −10.26% (deal news).
+Leaders: EXE +4.69% (with other energy stocks); GDDY +4.60%; GILD +4.37% (with other health care stocks); HCA +3.90% (with other health care stocks).
+Laggards: CDNS −15.28% (with other information technology stocks); COHR −14.07% (deal news); SNPS −10.87% (with other information technology stocks); LITE −9.84% (deal news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,44 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
 
 **Digital assets**
-BTC $46,697 (+2.93% 24h, −23.5% 30d) · ETH $1,501 (+1.74% 24h, −12.4% 30d).
-Total mkt cap $1.74T (−0.35%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,380 (+2.10% 24h, −23.5% 30d) · ETH $1,493 (+1.13% 24h, −12.4% 30d).
+Total mkt cap $1.73T (−0.69%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,306.03 | -0.59% | +5.98% | +5.73% |
-| Nasdaq | 24,669.13 | -1.39% | +6.76% | +9.07% |
-| Dow | 49,859.12 | +0.12% | +4.50% | +3.56% |
+| S&P 500 | 7,316.54 | -0.44% | +6.14% | +5.88% |
+| Nasdaq | 24,740.70 | -1.11% | +7.07% | +9.39% |
+| Dow | 49,875.34 | +0.15% | +4.53% | +3.59% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.26 | +1.53% | -32.05% | -35.16% |
-| 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.43 | +0.25% | +0.67% | +2.52% |
-| Gold | 3,594.50 | -0.35% | -1.22% | -1.56% |
-| Oil (WTI) | 81.39 | -3.50% | +3.89% | +1.52% |
-| Bitcoin | 46,697.00 | +2.93% | +1.84% | -23.96% |
+| VIX | 17.30 | +1.76% | -31.89% | -35.01% |
+| 10Y Yield | 5.02 | +0.20% | +3.74% | +2.20% |
+| Dollar Index | 106.40 | +0.23% | +0.65% | +2.50% |
+| Gold | 3,595.10 | -0.34% | -1.20% | -1.54% |
+| Oil (WTI) | 81.29 | -3.62% | +3.77% | +1.40% |
+| Bitcoin | 46,380.00 | +2.10% | +1.36% | -24.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.04 | -5.23% | +12.43% | +6.78% |
-| AVGO | 384.63 | -3.79% | +9.91% | +26.35% |
-| META | 734.02 | +1.60% | +11.60% | +30.88% |
-| BRK-B | 586.42 | +1.50% | +5.80% | +2.88% |
-| XOM | 157.79 | +1.21% | +7.61% | -1.38% |
-| PLTR | 204.74 | -1.11% | +15.05% | +42.69% |
-| AMZN | 271.84 | +0.82% | +8.36% | +10.14% |
-| GOOGL | 287.79 | -0.82% | +9.61% | +8.48% |
-| TSLA | 388.71 | -0.72% | +6.15% | +12.40% |
-| MSFT | 455.52 | -0.71% | +7.87% | -5.99% |
-| JPM | 307.45 | +0.50% | +5.87% | -0.99% |
-| AAPL | 341.20 | -0.24% | +4.13% | -0.40% |
+| NVDA | 134.35 | -5.01% | +12.69% | +7.02% |
+| AVGO | 388.36 | -2.86% | +10.98% | +27.58% |
+| BRK-B | 586.55 | +1.52% | +5.83% | +2.90% |
+| XOM | 158.10 | +1.41% | +7.82% | -1.18% |
+| PLTR | 204.62 | -1.17% | +14.98% | +42.60% |
+| TSLA | 387.00 | -1.16% | +5.69% | +11.91% |
+| META | 730.25 | +1.07% | +11.03% | +30.21% |
+| AMZN | 271.74 | +0.79% | +8.32% | +10.10% |
+| GOOGL | 288.13 | -0.70% | +9.73% | +8.61% |
+| JPM | 307.33 | +0.46% | +5.83% | -1.03% |
+| MSFT | 457.15 | -0.35% | +8.26% | -5.65% |
+| AAPL | 342.12 | +0.03% | +4.41% | -0.13% |
 
-**Top gainers:** USAR +8.60% · TREX +1.21% · MP +6.82% · KBR -0.74% · VSNT +0.55% · AMRX +1.28% · GPOR -1.10% · WIX -0.89%
-**Top losers:** CDNS -1.23% · QBTS -1.87% · MXL -2.83% · PLSE +1.85% · ACLS -1.49% · LITE -2.70% · RKLB -0.41% · CRDO -2.42%
-**Most active:** ANT +3.37% · INTC -2.61% · NU -0.30% · STLA +2.93% · BBD -0.61% · F +0.36% · SOFI -0.54% · ONDS +1.24%
+**Top gainers:** USAR +7.89% · ALM +9.10% · SA +7.45% · MP +4.32% · NAMS +5.41% · AGLT +5.44% · ANT +4.72% · WEGZY +4.22%
+**Top losers:** MSTR -4.12% · AXTI -3.33% · KC -3.51% · ASX -3.08% · PURR -3.02% · XPEV -3.23% · CIM-PA -2.92% · IONQ -2.72%
+**Most active:** NVDA -0.43% · USAR +7.79% · ANT +4.72% · IRDM +0.00% · SPCX +2.36% · SNDK -1.23% · IREN -2.19% · MP +4.32%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -137,13 +137,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Hartford Alpha Capture SMID Cap ETF declares $0.12 dividend](https://seekingalpha.com/news/4686178-hartford-alpha-capture-smid-cap-etf-declares-0_12-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gas, cars cool off while dining, travel heat up in November PCE inflation report](https://seekingalpha.com/news/4686171-gas-cars-cool-off-while-dining-travel-heat-up-in-november-pce-inflation-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hartford Alpha Capture International Equity ETF declares $0.3451 dividend](https://seekingalpha.com/news/4686176-hartford-alpha-capture-international-equity-etf-declares-0_3451-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hartford Alpha Capture International Growth ETF declares $0.0525 dividend](https://seekingalpha.com/news/4686175-hartford-alpha-capture-international-growth-etf-declares-0_0525-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [January Fed hike odds inch up after hot inflation data](https://seekingalpha.com/news/4686172-january-fed-hike-odds-inch-up-after-hot-inflation-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hartford Alpha Capture Growth ETF declares $0.0311 dividend](https://seekingalpha.com/news/4686174-hartford-alpha-capture-growth-etf-declares-0_0311-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Hartford Alpha Capture Value ETF declares $0.2982 dividend](https://seekingalpha.com/news/4686173-hartford-alpha-capture-value-etf-declares-0_2982-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ultra Semiconductors declares $0.1663 monthly dividend](https://seekingalpha.com/news/4686185-ultra-semiconductors-declares-01663-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares Ultra Russell2000 ETF declares $0.3105 monthly dividend](https://seekingalpha.com/news/4686184-proshares-ultra-russell2000-etf-declares-03105-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kurv TaxOptimized US Large Cap ETF declares $0.046 dividend](https://seekingalpha.com/news/4686183-kurv-taxoptimized-us-large-cap-etf-declares-0_046-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kurv High Income ETF declares $0.08 dividend](https://seekingalpha.com/news/4686182-kurv-high-income-etf-declares-0_08-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares Ultra QQQ ETF declares $0.1403 monthly dividend](https://seekingalpha.com/news/4686177-proshares-ultra-qqq-etf-declares-01403-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kurv Equity Option Income ETF declares $0.083 dividend](https://seekingalpha.com/news/4686181-kurv-equity-option-income-etf-declares-0_083-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kurv Yield Premium Strategy Netflix NFLX ETF declares $0.20 dividend](https://seekingalpha.com/news/4686180-kurv-yield-premium-strategy-netflix-nflx-etf-declares-0_20-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Our top 10 things to watch in the stock market Wednesday](https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
