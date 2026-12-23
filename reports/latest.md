@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:41 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,116 (−2.54% 24h, −23.4% 30d) · ETH $1,525 (−1.65% 24h, −12.1% 30d).
-Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,047 (−2.84% 24h, −23.4% 30d) · ETH $1,521 (−2.13% 24h, −12.1% 30d).
+Total mkt cap $1.76T (−4.39%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | Russell 2000 | 2,688.78 | -0.26% | +3.99% | +4.14% |
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.34 | +0.17% | +0.58% | +2.44% |
+| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
 | Gold | 3,641.40 | +0.95% | +0.07% | -0.27% |
 | Oil (WTI) | 81.18 | -3.75% | +3.63% | +1.26% |
-| Bitcoin | 47,116.00 | -2.54% | +2.93% | -23.15% |
+| Bitcoin | 47,047.00 | -2.84% | +2.84% | -23.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,15 +59,10 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
-## 🟢 Insider Buys (2 new, 4 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [PRLD](https://www.sec.gov/Archives/edgar/data/1678660/000094787126001131/0000947871-26-001131-index.htm) | Bonita David P | 10% Owner, Director | $8.00M | 8.4 | +531.7% | 2026-12-21 |
-| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000061/0001666120-26-000061-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.72M | 3.7 | +2.1% | 2026-12-22 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 7 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
