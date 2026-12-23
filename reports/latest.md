@@ -1,45 +1,44 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ +0.02% · YM +0.33%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.10% · NQ +0.00% · YM +0.32%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −1.02%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.98%.
 
 **Europe**
-Euro Stoxx 50 +0.95%; Germany DAX +1.22%; UK FTSE 100 +0.62%; France CAC 40 +0.86%.
+Euro Stoxx 50 +0.93%; Germany DAX +1.24%; UK FTSE 100 +0.59%; France CAC 40 +0.85%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.11%); Dollar-yuan (USD/CNY) 6.692 (−0.07%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.60 (−3.25%); Gold 3,619.00 (+0.32%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.76 (+0.11%); Dollar-yuan (USD/CNY) 6.701 (+0.07%); Euro (EUR/USD) 1.069 (−0.13%); Oil (WTI) 81.60 (−3.25%); Gold 3,619.60 (+0.34%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
 China: SFC holds urgent meetings with brokers after losses of US$12.8m in cyberattacks this year
-Global: Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia
+Global: Treasury yields are little changed ahead of PCE inflation data
 Europe: Why new US chip controls will be all but impossible to enforce
 
 **Crypto**
-BTC $47,179 (+4.05% 24h, −23.3% 30d) · ETH $1,518 (+3.50% 24h, −11.9% 30d).
+BTC $47,228 (+4.16% 24h, −23.3% 30d) · ETH $1,518 (+3.55% 24h, −11.9% 30d).
 Total mkt cap $1.75T (+1.41%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Today, 8:30 AM ET: Initial Jobless Claims and PCE Price Index (YoY).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,318.07 | -0.42% | +6.16% | +5.90% |
-| Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
+| VIX | 17.26 | +1.53% | -32.05% | -35.16% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
-| Gold | 3,619.00 | +0.32% | -0.54% | -0.89% |
-| Oil (WTI) | 81.70 | -3.13% | +4.29% | +1.91% |
-| Bitcoin | 47,179.00 | +4.05% | +3.21% | -22.94% |
+| Dollar Index | 106.26 | +0.10% | +0.51% | +2.36% |
+| Gold | 3,618.20 | +0.30% | -0.57% | -0.91% |
+| Oil (WTI) | 81.61 | -3.24% | +4.17% | +1.80% |
+| Bitcoin | 47,228.00 | +4.16% | +3.40% | -22.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,7 +135,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [The S&P 500 would be trading at 3,290 — if you take out all Fed decision days](https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories)
+- [Trump warns China chip export bill could spark trade war - report](https://seekingalpha.com/news/4686025-trump-warns-china-chip-export-bill-could-spark-trade-war---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
