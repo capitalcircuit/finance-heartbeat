@@ -1,67 +1,66 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.08% at 7,343.18 intraday; 351 of 503 constituents higher. Communication Services leads (+1.48%), Information Technology lags (−1.88%).
+SPX −0.17% at 7,336.36 intraday; 343 of 503 constituents higher. Communication Services leads (+1.57%), Information Technology lags (−2.08%).
 
 **Equities**
-Nasdaq Comp. −0.53% · INDU +0.31% · RTY −0.49%. Internals: A/D 351/152 · 57% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.28% vs. index −0.08%.
+Nasdaq Comp. −0.66% · RTY −0.43%. Internals: A/D 343/160 · 57% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.23% vs. index −0.17%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.41 (+0.24%) · Gold 3,600.10 (−0.20%) · WTI 81.37 (−3.52%).
+UST 10Y 5.02% (+1 bp) · DXY 106.43 (+0.25%) · Gold 3,603.80 (−0.10%) · WTI 81.12 (−3.82%).
 
 **Volatility**
-VIX 17.23 (+0.23 pts); SPX 20-day realized 20.9%, implied discount of 3.7 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 90.
+VIX 16.91 (−0.09 pts); SPX 20-day realized 20.9%, implied discount of 4.0 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 84.
 
 **Single names**
-Leaders: GDDY +4.47% (with other information technology stocks); HCA +4.41% (with other health care stocks); EXE +4.34% (with other energy stocks); EQT +4.12% (with other energy stocks).
-Laggards: CDNS −14.26% (with other information technology stocks); COHR −11.58% (deal news); SNPS −9.97% (with other information technology stocks); TER −9.38% (with other information technology stocks).
+Leaders: EXE +4.37% (with other energy stocks); HCA +4.17% (with other health care stocks); GDDY +4.10% (with other information technology stocks); EQT +4.05% (with other energy stocks).
+Laggards: CDNS −14.56% (with other information technology stocks); COHR −11.79% (deal news); SNPS −10.44% (with other information technology stocks); TER −10.03% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
 Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AVGO (3), GOOGL (3).
+Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,628 (+2.55% 24h, −23.5% 30d) · ETH $1,496 (+1.37% 24h, −12.4% 30d).
-Total mkt cap $1.74T (−1.00%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,458 (+2.46% 24h, −23.5% 30d) · ETH $1,493 (+1.50% 24h, −12.4% 30d).
+Total mkt cap $1.74T (−0.80%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,343.18 | -0.08% | +6.52% | +6.26% |
-| Nasdaq | 24,883.86 | -0.53% | +7.69% | +10.02% |
-| Dow | 49,952.85 | +0.31% | +4.69% | +3.75% |
-| Russell 2000 | 2,682.45 | -0.49% | +3.75% | +3.90% |
-| VIX | 17.23 | +1.35% | -32.17% | -35.27% |
-| 10Y Yield | 5.02 | +0.12% | +3.66% | +2.12% |
-| Dollar Index | 106.41 | +0.24% | +0.66% | +2.51% |
-| Gold | 3,600.10 | -0.20% | -1.06% | -1.40% |
-| Oil (WTI) | 81.37 | -3.52% | +3.87% | +1.50% |
-| Bitcoin | 46,628.00 | +2.55% | +1.67% | -24.09% |
+| S&P 500 | 7,336.36 | -0.17% | +6.42% | +6.16% |
+| Nasdaq | 24,851.00 | -0.66% | +7.55% | +9.87% |
+| Russell 2000 | 2,683.95 | -0.43% | +3.81% | +3.96% |
+| VIX | 16.91 | -0.53% | -33.43% | -36.48% |
+| 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
+| Dollar Index | 106.43 | +0.25% | +0.67% | +2.52% |
+| Gold | 3,603.80 | -0.10% | -0.96% | -1.30% |
+| Oil (WTI) | 81.12 | -3.82% | +3.55% | +1.18% |
+| Bitcoin | 46,458.00 | +2.46% | +1.73% | -24.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.29 | -3.64% | +14.32% | +8.57% |
-| XOM | 158.51 | +1.67% | +8.10% | -0.93% |
-| BRK-B | 586.89 | +1.58% | +5.89% | +2.96% |
-| META | 733.30 | +1.50% | +11.49% | +30.75% |
-| AMZN | 272.50 | +1.07% | +8.62% | +10.40% |
-| AVGO | 396.40 | -0.85% | +13.27% | +30.22% |
-| JPM | 308.28 | +0.77% | +6.15% | -0.72% |
-| TSLA | 388.70 | -0.73% | +6.15% | +12.40% |
-| GOOGL | 289.64 | -0.18% | +10.31% | +9.18% |
-| AAPL | 342.52 | +0.15% | +4.53% | -0.01% |
+| NVDA | 135.74 | -4.03% | +13.86% | +8.13% |
+| XOM | 158.57 | +1.71% | +8.14% | -0.89% |
+| BRK-B | 587.39 | +1.67% | +5.98% | +3.05% |
+| META | 731.84 | +1.29% | +11.27% | +30.49% |
+| TSLA | 387.03 | -1.15% | +5.69% | +11.92% |
+| AMZN | 272.70 | +1.14% | +8.70% | +10.49% |
+| AVGO | 395.57 | -1.06% | +13.04% | +29.95% |
+| JPM | 308.07 | +0.70% | +6.08% | -0.79% |
+| GOOGL | 289.69 | -0.16% | +10.33% | +9.20% |
+| MSFT | 459.49 | +0.16% | +8.81% | -5.17% |
 | PLTR | 206.78 | -0.13% | +16.19% | +44.11% |
-| MSFT | 459.23 | +0.10% | +8.75% | -5.22% |
+| AAPL | 342.32 | +0.09% | +4.47% | -0.07% |
 
-**Top gainers:** USAR +18.83% · ALM +13.59% · AGLT +9.42% · SA +9.69% · MP +6.71% · ANT +6.88% · MOS +5.74% · SMDS +5.97%
-**Top losers:** CDNA -2.99% · XPEV -2.98% · MSTR -2.91% · KC -2.61% · DXC -2.15%
-**Most active:** NVDA +0.99% · USAR +18.83% · ANT +6.88% · SPCX +4.31% · IRDM +0.00% · SNDK -0.52% · IREN +0.20% · INTC -0.40%
+**Top gainers:** USAR +18.19% · ALM +13.55% · SA +9.78% · AGLT +6.38% · MP +7.76% · ANT +7.00% · PPTA +4.36% · SPCX +4.74%
+**Top losers:** CDNA -3.88% · MSTR -2.88% · KC -3.13% · XPEV -2.98% · MRNA -3.22% · PURR -2.56% · NEO -3.22% · ZETA -2.63%
+**Most active:** NVDA +0.60% · ANT +7.00% · USAR +18.19% · SPCX +4.74% · SNDK -1.13% · IRDM +0.00% · IREN -0.66% · INTC -0.98%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -136,14 +135,58 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
+## 🏛️ New Congress Trades
+| Member | Ticker | Type | Amount | Traded | Owner |
+|---|---|---|---|---|---|
+| Kevin Hern (OK01) | [ROK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $100,001 - $250,000 | 2026-11-27 | Self |
+| Kevin Hern (OK01) | [ROK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $100,001 - $250,000 | 2026-12-14 | Self |
+| Kevin Hern (OK01) | [ROK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $100,001 - $250,000 | 2026-12-15 | Self |
+| Kevin Hern (OK01) | [CDNS](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-27 | Self |
+| Kevin Hern (OK01) | [HD](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-27 | Joint |
+| Kevin Hern (OK01) | [INTC](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-27 | Joint |
+| Kevin Hern (OK01) | [ROK](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-27 | Joint |
+| Kevin Hern (OK01) | [TXN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-27 | Self |
+| Kevin Hern (OK01) | [TJX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-27 | Joint |
+| Kevin Hern (OK01) | [TJX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-27 | Joint |
+| Kevin Hern (OK01) | [CVX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-30 | Self |
+| Kevin Hern (OK01) | [V](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-30 | Self |
+| Kevin Hern (OK01) | [WMT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-30 | Self |
+| Kevin Hern (OK01) | [WELL](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-11-30 | Self |
+| Kevin Hern (OK01) | [INTC](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-11 | Joint |
+| Kevin Hern (OK01) | [TXN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-11 | Self |
+| Kevin Hern (OK01) | [CMI](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-14 | Joint |
+| Kevin Hern (OK01) | [JPM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-14 | Self |
+| Kevin Hern (OK01) | [LOW](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-14 | Self |
+| Kevin Hern (OK01) | [PWR](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-14 | Joint |
+| Kevin Hern (OK01) | [ASML](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Self |
+| Kevin Hern (OK01) | [CVX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Joint |
+| Kevin Hern (OK01) | [XOM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Self |
+| Kevin Hern (OK01) | [JPM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Self |
+| Kevin Hern (OK01) | [LOW](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Self |
+| Kevin Hern (OK01) | [MSFT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Joint |
+| Kevin Hern (OK01) | [OKE](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Joint |
+| Kevin Hern (OK01) | [PSX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Joint |
+| Kevin Hern (OK01) | [STX](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-15 | Self |
+| Kevin Hern (OK01) | [CMI](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-17 | Joint |
+| Kevin Hern (OK01) | [XOM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-17 | Joint |
+| Kevin Hern (OK01) | [ORLY](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-17 | Self |
+| Kevin Hern (OK01) | [V](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-17 | Self |
+| Kevin Hern (OK01) | [WMT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-17 | Self |
+| Kevin Hern (OK01) | [WELL](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-17 | Self |
+| Kevin Hern (OK01) | [WMB](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf) | SELL | $15,001 - $50,000 | 2026-12-17 | Joint |
+| Lucia Kay Ms McBath (GA07) | [COST](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf) | SELL | $1,001 - $15,000 | 2026-09-30 | Self |
+| Lucia Kay Ms McBath (GA07) | [JPM](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf) | BUY | $1,001 - $15,000 | 2026-09-30 | Self |
+| Lucia Kay Ms McBath (GA07) | [AMZN](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf) | SELL | $1,001 - $15,000 | 2026-10-05 | Spouse |
+| Lucia Kay Ms McBath (GA07) | [AMAT](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf) | SELL | $1,001 - $15,000 | 2026-10-05 | Self |
+
 ## 📰 Headlines
-- [ProShares UltraPro Short Russell2000 ETF declares $0.3867 dividend](https://seekingalpha.com/news/4686200-proshares-ultrapro-short-russell2000-etf-declares-0_3867-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraPro Short QQQ ETF declares $0.7133 monthly dividend](https://seekingalpha.com/news/4686198-proshares-ultrapro-short-qqq-etf-declares-07133-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraPro Short Dow30 ETF declares $0.3612 monthly dividend](https://seekingalpha.com/news/4686194-proshares-ultrapro-short-dow30-etf-declares-03612-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraPro Short MidCap400 ETF declares $0.133 dividend](https://seekingalpha.com/news/4686195-proshares-ultrapro-short-midcap400-etf-declares-0_133-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraPro S&P500 ETF declares $0.4843 monthly dividend](https://seekingalpha.com/news/4686192-proshares-ultrapro-sp500-etf-declares-04843-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraPro Russell2000 ETF declares $0.2979 monthly dividend](https://seekingalpha.com/news/4686191-proshares-ultrapro-russell2000-etf-declares-02979-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares UltraPro Short 20+ Year Treasury ETF declares $0.3207 dividend](https://seekingalpha.com/news/4686193-proshares-ultrapro-short-20-plus-year-treasury-etf-declares-0_3207-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kalshi's pitch on small businesses using platform to manage risk faces pushback - Bloomberg](https://seekingalpha.com/news/4686170-kalshis-pitch-on-small-businesses-using-platform-to-manage-risk-faces-pushback---bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Yield Optimized Bond ETF declares monthly distribution of $0.0923](https://seekingalpha.com/news/4686207-ishares-yield-optimized-bond-etf-declares-monthly-distribution-of-00923?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares UltraShort Consumer Staples ETF declares $0.1301 dividend](https://seekingalpha.com/news/4686205-proshares-ultrashort-consumer-staples-etf-declares-0_1301-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares UltraShort Materials ETF declares $0.7616 monthly dividend](https://seekingalpha.com/news/4686204-proshares-ultrashort-materials-etf-declares-07616-monthly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Core Conservative Allocation ETF declares monthly distribution of $0.2285](https://seekingalpha.com/news/4686206-ishares-core-conservative-allocation-etf-declares-monthly-distribution-of-02285?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares UltraShort 7-10 Year Treasury ETF declares $0.2355 dividend](https://seekingalpha.com/news/4686203-proshares-ultrashort-7minus-10-year-treasury-etf-declares-0_2355-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares UltraShort 20+ Year Treasury ETF declares $0.3945 dividend](https://seekingalpha.com/news/4686202-proshares-ultrashort-20-plus-year-treasury-etf-declares-0_3945-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
