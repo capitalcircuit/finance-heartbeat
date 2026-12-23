@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.14% · NQ +0.11% · YM +0.33%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.15% · NQ +0.12% · YM +0.32%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −1.00%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.82%.
 
 **Europe**
-Euro Stoxx 50 +0.94%; Germany DAX +1.27%; UK FTSE 100 +0.63%; France CAC 40 +0.84%.
+Euro Stoxx 50 +0.97%; Germany DAX +1.31%; UK FTSE 100 +0.66%; France CAC 40 +0.86%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.692 (−0.06%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 81.78 (−3.04%); Gold 3,623.10 (+0.44%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.73 (+0.09%); Dollar-yuan (USD/CNY) 6.692 (−0.06%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 81.78 (−3.04%); Gold 3,621.50 (+0.39%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
 China: Hong Kong, Macau link cross-border data platforms to boost Greater Bay Area lending
-Global: Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’
+Global: Treasury yields are little changed ahead of PCE inflation data
 Europe: Pet owners given more information on vet costs as reforms kick in
 
 **Crypto**
-BTC $47,226 (+3.58% 24h, −23.3% 30d) · ETH $1,517 (+2.72% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+1.63%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,215 (+3.56% 24h, −23.3% 30d) · ETH $1,517 (+2.64% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+1.62%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PCE Price Index (YoY) and GDP, final (annual rate).
+- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (+1.63%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.26 | +1.53% | -32.05% | -35.16% |
+| VIX | 17.23 | +1.35% | -32.17% | -35.27% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.26 | +0.10% | +0.51% | +2.36% |
-| Gold | 3,623.20 | +0.44% | -0.43% | -0.77% |
-| Oil (WTI) | 81.71 | -3.12% | +4.30% | +1.92% |
-| Bitcoin | 47,226.00 | +3.58% | +3.31% | -22.87% |
+| Dollar Index | 106.27 | +0.10% | +0.52% | +2.37% |
+| Gold | 3,622.10 | +0.41% | -0.46% | -0.80% |
+| Oil (WTI) | 81.82 | -2.99% | +4.44% | +2.06% |
+| Bitcoin | 47,215.00 | +3.56% | +3.18% | -22.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [SpaceX on track to buy $250B of Nvidia chips next year: report](https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.](https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
