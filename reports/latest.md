@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 4:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led (+1.48%), Information Technology lagged (−1.39%).
 
 **Equities**
-Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.35%. Internals: A/D 374/129 · 58% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.60% vs. index +0.40%.
+Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.29%. Internals: A/D 374/129 · 58% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.60% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.34 (+0.17%) · Gold 3,636.50 (+0.81%) · WTI 81.37 (−3.52%).
+UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,639.40 (+0.89%) · WTI 81.37 (−3.52%).
 
 **Volatility**
-VIX 15.86 (−1.14 pts); SPX 20-day realized 20.9%, implied discount of 5.0 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
+VIX 15.83 (−1.17 pts); SPX 20-day realized 20.9%, implied discount of 5.1 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
 
 **Single names**
 Leaders: LULU +6.15% (earnings or outlook news); CASY +4.54% (earnings or outlook news); MKC +4.25% (with other consumer staples stocks); EXE +4.12% (with other energy stocks).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,064 (−0.40% 24h, −23.0% 30d) · ETH $1,520 (−0.55% 24h, −12.1% 30d).
+BTC $46,989 (−0.66% 24h, −23.0% 30d) · ETH $1,518 (−0.83% 24h, −12.1% 30d).
 Total mkt cap $1.76T (−2.65%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -33,13 +33,13 @@ Total mkt cap $1.76T (−2.65%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | S&P 500 | 7,378.44 | +0.40% | +7.04% | +6.77% |
 | Nasdaq | 25,028.96 | +0.05% | +8.32% | +10.66% |
 | Dow | 50,106.46 | +0.62% | +5.02% | +4.07% |
-| Russell 2000 | 2,686.14 | -0.35% | +3.89% | +4.04% |
-| VIX | 15.86 | -6.71% | -37.56% | -40.42% |
+| Russell 2000 | 2,687.72 | -0.29% | +3.95% | +4.10% |
+| VIX | 15.83 | -6.88% | -37.68% | -40.53% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.34 | +0.17% | +0.58% | +2.43% |
-| Gold | 3,636.50 | +0.81% | -0.06% | -0.41% |
+| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
+| Gold | 3,639.40 | +0.89% | +0.02% | -0.33% |
 | Oil (WTI) | 81.37 | -3.52% | +3.87% | +1.50% |
-| Bitcoin | 47,064.00 | -0.40% | +2.83% | -23.22% |
+| Bitcoin | 46,989.00 | -0.66% | +2.48% | -23.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,13 +58,13 @@ Total mkt cap $1.76T (−2.65%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | AVGO | 399.65 | -0.04% | +14.20% | +31.29% |
 
 **Top gainers:** SA +14.50% · ALM +10.30% · ANT +10.92% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
-**Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · LYCA -5.41% · YOU -5.88% · KBR -5.41% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · IREN +2.51% · SNDK +1.13% · INTC +1.99% · GRAB -1.11%
+**Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.88% · KBR -5.41% · LYCA -5.41% · ASTS -5.18%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · SNDK +1.13% · IREN +2.51% · INTC +1.99% · GRAB -1.11%
 
-## 🟢 Insider Buys (1 new, 37 filings checked)
+## 🟢 Insider Buys (1 new, 43 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [FBLG](https://www.sec.gov/Archives/edgar/data/2171715/000149315226058134/0001493152-26-058134-index.htm) | Lewis Jon Slade | Director | $157.70K | 5.7 |  | 2026-12-17 |
+| [GLNG](https://www.sec.gov/Archives/edgar/data/1709630/000170963026000007/0001709630-26-000007-index.htm) | Troim Tor Olav | Director | $4.52M | 3.7 | +3.3% | 2026-12-22 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -144,7 +144,12 @@ Total mkt cap $1.76T (−2.65%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?](https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories)
+- [10-year Treasury yield rises to 5.02% as inflation remains elevated](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html)
+- [20/20 Biolabs sets 1-for-20 reverse split to regain Nasdaq compliance](https://seekingalpha.com/news/4686479-2020-biolabs-sets-1-for-20-reverse-split-to-regain-nasdaq-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. equities finish in the green as investors digest numerous economic releases](https://seekingalpha.com/news/4686473-us-equities-finish-in-the-green-as-investors-digest-numerous-economic-releases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bridgeline Digital GAAP EPS of -$0.05, revenue of $3.77M](https://seekingalpha.com/news/4686480-bridgeline-digital-gaap-eps-of-0_05-revenue-of-3_77m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Halliburton extends winning streak to seven days](https://seekingalpha.com/news/4686432-halliburton-extends-winning-streak-to-seven-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street climbs, but SA analyst urges investors to tread cautiously](https://seekingalpha.com/news/4686477-wall-street-climbs-but-sa-analyst-urges-investors-to-tread-cautiously?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
