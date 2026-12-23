@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ −0.03% · YM +0.07%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.07% · NQ +0.00% · YM +0.13%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −1.04%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −1.12%.
 
 **Europe**
-Euro Stoxx 50 +0.64%; Germany DAX +0.73%; UK FTSE 100 +0.41%; France CAC 40 +0.52%.
+Euro Stoxx 50 +0.64%; Germany DAX +0.72%; UK FTSE 100 +0.37%; France CAC 40 +0.46%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.068 (−0.22%); Oil (WTI) 83.05 (−1.53%); Gold 3,618.10 (+0.30%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.77 (+0.11%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 82.93 (−1.67%); Gold 3,619.50 (+0.34%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,7 +21,7 @@ Global: America's relationships and global order will be tested in 2027's electo
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,289 (+4.25% 24h, −22.8% 30d) · ETH $1,521 (+4.00% 24h, −11.4% 30d).
+BTC $47,214 (+3.90% 24h, −22.8% 30d) · ETH $1,518 (+3.69% 24h, −11.4% 30d).
 Total mkt cap $1.76T (+2.44%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (+2.44%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.34 | +2.00% | -31.73% | -34.86% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.36 | +0.18% | +0.60% | +2.45% |
-| Gold | 3,618.00 | +0.30% | -0.57% | -0.91% |
-| Oil (WTI) | 83.09 | -1.48% | +6.06% | +3.64% |
-| Bitcoin | 47,289.00 | +4.25% | +3.38% | -22.81% |
+| Dollar Index | 106.36 | +0.19% | +0.61% | +2.46% |
+| Gold | 3,618.80 | +0.32% | -0.55% | -0.89% |
+| Oil (WTI) | 82.99 | -1.60% | +5.94% | +3.52% |
+| Bitcoin | 47,214.00 | +3.90% | +3.30% | -22.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,9 +134,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Uxin receives Nasdaq notice over minimum bid price deficiency](https://seekingalpha.com/news/4686020-uxin-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
