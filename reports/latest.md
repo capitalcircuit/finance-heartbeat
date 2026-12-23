@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.09% · YM +0.35%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.12% · NQ +0.05% · YM +0.35%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
 Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.82%.
 
 **Europe**
-Euro Stoxx 50 +1.01%; Germany DAX +1.34%; UK FTSE 100 +0.66%; France CAC 40 +0.88%.
+Euro Stoxx 50 +0.99%; Germany DAX +1.34%; UK FTSE 100 +0.64%; France CAC 40 +0.88%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.701 (+0.07%); Euro (EUR/USD) 1.069 (−0.14%); Oil (WTI) 81.43 (−3.45%); Gold 3,623.00 (+0.44%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.74 (+0.09%); Dollar-yuan (USD/CNY) 6.692 (−0.07%); Euro (EUR/USD) 1.069 (−0.12%); Oil (WTI) 81.50 (−3.37%); Gold 3,621.10 (+0.38%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
-China: SFC holds urgent meetings with brokers after losses of US$12.8m in cyberattacks this year
-Global: Treasury yields are little changed ahead of PCE inflation data
+China: Beijing tax authorities publicly name property tycoon Pan Shiyi’s wife over offshore trust
+Global: Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’
 Europe: Why new US chip controls will be all but impossible to enforce
 
 **Crypto**
-BTC $47,231 (+4.21% 24h, −23.3% 30d) · ETH $1,518 (+3.51% 24h, −11.9% 30d).
+BTC $47,232 (+3.96% 24h, −23.3% 30d) · ETH $1,518 (+3.14% 24h, −11.9% 30d).
 Total mkt cap $1.76T (+1.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
+- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (+1.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.26 | +1.53% | -32.05% | -35.16% |
+| VIX | 17.22 | +1.29% | -32.20% | -35.31% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.23 | +0.07% | +0.49% | +2.33% |
-| Gold | 3,622.10 | +0.41% | -0.46% | -0.80% |
+| Dollar Index | 106.26 | +0.09% | +0.51% | +2.36% |
+| Gold | 3,621.30 | +0.39% | -0.48% | -0.82% |
 | Oil (WTI) | 81.47 | -3.40% | +4.00% | +1.62% |
-| Bitcoin | 47,231.00 | +4.21% | +3.26% | -22.90% |
+| Bitcoin | 47,232.00 | +3.96% | +3.31% | -22.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,7 +136,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [China weighs rare earth export ban in retaliation for U.S. chip bill - report](https://seekingalpha.com/news/4686022-china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SpaceX on track to buy $250B Nvidia chips next year](https://seekingalpha.com/news/4686028-spacex-on-track-to-buy-250b-nvidia-chips-next-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bitcoin rallies after Anthropic research appears to temper quantum jitters](https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
