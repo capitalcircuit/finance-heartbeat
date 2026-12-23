@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 12:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.15% · NQ −0.29% · YM −0.03%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.42%) to Hong Kong Hang Seng (+3.19%).
+U.S. equity futures: ES −0.16% · NQ −0.29% · YM −0.03%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.24%) to Hong Kong Hang Seng (+3.19%).
 
 **Asia**
-Japan Nikkei 225 −1.00%; Hong Kong Hang Seng +3.19%; China Shanghai Composite −0.78%; China Shenzhen Component −1.64%; South Korea KOSPI +0.72%; Taiwan TAIEX −2.42%; Australia ASX 200 +2.14%; India Sensex −0.29%.
+Japan Nikkei 225 −1.01%; Hong Kong Hang Seng +3.19%; China Shanghai Composite −0.78%; China Shenzhen Component −1.64%; South Korea KOSPI +0.94%; Taiwan TAIEX −2.24%; Australia ASX 200 +2.14%; India Sensex −0.38%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (+0.03%); Dollar-yuan (USD/CNY) 6.697 (+0.01%); Euro (EUR/USD) 1.068 (−0.20%); Oil (WTI) 83.86 (−0.57%); Gold 3,598.60 (−0.24%); 10-year Treasury yield 5.01%.
+Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 83.83 (−0.60%); Gold 3,597.90 (−0.26%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Honda says it will end existing joint projects with GM
@@ -21,11 +21,11 @@ Global: OpenAI’s ‘wedding’ report shows the risks of humanizing AI, expert
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $47,198 (+3.57% 24h, −22.9% 30d) · ETH $1,522 (+2.19% 24h, −12.0% 30d).
+BTC $47,191 (+3.60% 24h, −22.9% 30d) · ETH $1,522 (+2.29% 24h, −12.0% 30d).
 Total mkt cap $1.76T (−0.55%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Initial Jobless Claims and PCE Price Index (YoY).
+- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (−0.55%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.31 | +0.14% | +0.55% | +2.40% |
-| Gold | 3,600.30 | -0.98% | -3.69% | +2.42% |
-| Oil (WTI) | 83.83 | +2.31% | +10.19% | -0.18% |
-| Bitcoin | 47,198.00 | +3.57% | +5.32% | -22.90% |
+| Dollar Index | 106.31 | +0.14% | +0.56% | +2.41% |
+| Gold | 3,597.70 | -1.05% | -3.76% | +2.34% |
+| Oil (WTI) | 83.86 | +2.34% | +10.23% | -0.14% |
+| Bitcoin | 47,191.00 | +3.60% | +5.40% | -22.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +49,7 @@ Total mkt cap $1.76T (−0.55%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | XOM | 158.67 | +1.78% | +8.21% | -0.83% |
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
+| BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
