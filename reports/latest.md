@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 2:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ −0.15% · YM +0.13%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+3.04%).
+U.S. equity futures: ES +0.02% · NQ −0.03% · YM +0.13%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.97%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +3.04%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.03%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.97%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.02%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.69 (+0.06%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.069 (−0.18%); Oil (WTI) 83.17 (−1.39%); Gold 3,613.00 (+0.16%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.74 (+0.09%); Dollar-yuan (USD/CNY) 6.705 (+0.12%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 83.18 (−1.38%); Gold 3,613.30 (+0.17%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Toyota sets 2027 global production target at 10 million cars
-China: Beijing encourages private firms to spearhead major tech breakthrough projects
+China: Ex-Volkswagen CEO’s warning; Nio, Xpeng and Li Auto move to calm fears: 7 EV reads
 Global: America's relationships and global order will be tested in 2027's electoral supercycle
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,392 (+5.67% 24h, −23.3% 30d) · ETH $1,527 (+5.15% 24h, −12.1% 30d).
-Total mkt cap $1.76T (+2.75%) · BTC dominance 54.0% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,353 (+5.54% 24h, −23.3% 30d) · ETH $1,526 (+5.16% 24h, −12.1% 30d).
+Total mkt cap $1.76T (+2.80%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Today, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (+2.75%) · BTC dominance 54.0% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.25 | +0.09% | +0.51% | +2.35% |
-| Gold | 3,611.10 | +0.11% | -0.76% | -1.10% |
-| Oil (WTI) | 83.18 | -1.38% | +6.18% | +3.75% |
-| Bitcoin | 47,392.00 | +5.67% | +3.54% | -22.70% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,612.20 | +0.14% | -0.73% | -1.07% |
+| Oil (WTI) | 83.20 | -1.35% | +6.20% | +3.78% |
+| Bitcoin | 47,353.00 | +5.54% | +3.52% | -22.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
