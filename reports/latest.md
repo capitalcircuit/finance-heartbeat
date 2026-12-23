@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.12% · NQ +0.04% · YM +0.32%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.10% · NQ +0.02% · YM +0.33%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.98%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −1.02%.
 
 **Europe**
-Euro Stoxx 50 +0.90%; Germany DAX +1.17%; UK FTSE 100 +0.60%; France CAC 40 +0.84%.
+Euro Stoxx 50 +0.95%; Germany DAX +1.22%; UK FTSE 100 +0.62%; France CAC 40 +0.86%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.11%); Dollar-yuan (USD/CNY) 6.702 (+0.08%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.67 (−3.17%); Gold 3,620.20 (+0.36%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.77 (+0.11%); Dollar-yuan (USD/CNY) 6.692 (−0.07%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.60 (−3.25%); Gold 3,619.00 (+0.32%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,8 +21,8 @@ Global: Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefir
 Europe: Why new US chip controls will be all but impossible to enforce
 
 **Crypto**
-BTC $47,122 (+3.93% 24h, −23.3% 30d) · ETH $1,519 (+3.60% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+1.31%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,179 (+4.05% 24h, −23.3% 30d) · ETH $1,518 (+3.50% 24h, −11.9% 30d).
+Total mkt cap $1.75T (+1.41%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (+1.31%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.29 | +1.71% | -31.93% | -35.05% |
+| VIX | 17.25 | +1.47% | -32.09% | -35.20% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.26 | +0.10% | +0.51% | +2.36% |
-| Gold | 3,618.80 | +0.32% | -0.55% | -0.89% |
-| Oil (WTI) | 81.80 | -3.01% | +4.42% | +2.03% |
-| Bitcoin | 47,122.00 | +3.93% | +2.93% | -23.15% |
+| Dollar Index | 106.28 | +0.11% | +0.53% | +2.38% |
+| Gold | 3,619.00 | +0.32% | -0.54% | -0.89% |
+| Oil (WTI) | 81.70 | -3.13% | +4.29% | +1.91% |
+| Bitcoin | 47,179.00 | +4.05% | +3.21% | -22.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million](https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories)
+- [The S&P 500 would be trading at 3,290 — if you take out all Fed decision days](https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
