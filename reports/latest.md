@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 5:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.13% · YM +0.33%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.15% · NQ +0.09% · YM +0.35%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.60%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.82%.
 
 **Europe**
-Euro Stoxx 50 +0.98%; Germany DAX +1.29%; UK FTSE 100 +0.63%; France CAC 40 +0.87%.
+Euro Stoxx 50 +1.01%; Germany DAX +1.34%; UK FTSE 100 +0.66%; France CAC 40 +0.88%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.76 (+0.11%); Dollar-yuan (USD/CNY) 6.701 (+0.07%); Euro (EUR/USD) 1.069 (−0.14%); Oil (WTI) 81.51 (−3.36%); Gold 3,622.30 (+0.42%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.701 (+0.07%); Euro (EUR/USD) 1.069 (−0.14%); Oil (WTI) 81.43 (−3.45%); Gold 3,623.00 (+0.44%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,11 +21,11 @@ Global: Treasury yields are little changed ahead of PCE inflation data
 Europe: Why new US chip controls will be all but impossible to enforce
 
 **Crypto**
-BTC $47,244 (+4.30% 24h, −23.3% 30d) · ETH $1,518 (+3.59% 24h, −11.9% 30d).
+BTC $47,231 (+4.21% 24h, −23.3% 30d) · ETH $1,518 (+3.51% 24h, −11.9% 30d).
 Total mkt cap $1.76T (+1.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Core PCE Price Index (MoM) and PCE Price Index (YoY).
+- Today, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (+1.70%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.26 | +1.53% | -32.05% | -35.16% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.25 | +0.08% | +0.50% | +2.35% |
-| Gold | 3,621.30 | +0.39% | -0.48% | -0.82% |
-| Oil (WTI) | 81.48 | -3.39% | +4.01% | +1.63% |
-| Bitcoin | 47,244.00 | +4.30% | +3.34% | -22.84% |
+| Dollar Index | 106.23 | +0.07% | +0.49% | +2.33% |
+| Gold | 3,622.10 | +0.41% | -0.46% | -0.80% |
+| Oil (WTI) | 81.47 | -3.40% | +4.00% | +1.62% |
+| Bitcoin | 47,231.00 | +4.21% | +3.26% | -22.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,8 +136,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?](https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories)
-- [Treasury yields are little changed ahead of PCE inflation data](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html)
+- [China weighs rare earth export ban in retaliation for U.S. chip bill - report](https://seekingalpha.com/news/4686022-china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
