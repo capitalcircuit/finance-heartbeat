@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.26% at 7,330.25 intraday; 324 of 503 constituents higher. Energy leads (+1.55%), Information Technology lags (−2.25%).
+SPX −0.26% at 7,330.36 intraday; 323 of 503 constituents higher. Energy leads (+1.58%), Information Technology lags (−2.27%).
 
 **Equities**
-Nasdaq Comp. −0.73% · INDU +0.09%. Internals: A/D 324/179 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.11% vs. index −0.26%.
+Nasdaq Comp. −0.72% · INDU +0.12% · RTY −0.86%. Internals: A/D 323/180 · 56% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.11% vs. index −0.26%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.40 (+0.22%) · Gold 3,597.10 (−0.28%) · WTI 81.45 (−3.43%).
+UST 10Y 5.04% (+3 bp) · DXY 106.37 (+0.20%) · Gold 3,602.80 (−0.12%) · WTI 81.33 (−3.57%).
 
 **Volatility**
-VIX 16.53 (−0.47 pts); SPX 20-day realized 20.9%, implied discount of 4.4 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 79.
+VIX 16.51 (−0.49 pts); SPX 20-day realized 20.9%, implied discount of 4.4 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 79.
 
 **Single names**
-Leaders: CASY +4.72% (earnings or outlook news); HCA +4.39% (with other health care stocks); LULU +3.96% (earnings or outlook news); EXE +3.86% (with other energy stocks).
-Laggards: CDNS −14.45% (with other information technology stocks); SNPS −11.00% (with other information technology stocks); COHR −10.69% (with other information technology stocks); TER −9.94% (with other information technology stocks).
+Leaders: CASY +4.56% (earnings or outlook news); HCA +4.16% (with other health care stocks); LULU +4.04% (earnings or outlook news); EXE +3.93% (with other energy stocks).
+Laggards: CDNS −14.48% (with other information technology stocks); COHR −10.92% (with other information technology stocks); SNPS −10.86% (with other information technology stocks); TER −9.94% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,49 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,792 (+2.92% 24h, −25.9% 30d) · ETH $1,501 (+1.94% 24h, −15.7% 30d).
+BTC $46,803 (+3.10% 24h, −25.9% 30d) · ETH $1,504 (+2.22% 24h, −15.7% 30d).
 Total mkt cap $1.75T (−0.95%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,330.25 | -0.26% | +6.34% | +6.08% |
-| Nasdaq | 24,835.52 | -0.73% | +7.48% | +9.81% |
-| Dow | 49,846.10 | +0.09% | +4.47% | +3.53% |
-| VIX | 16.53 | -2.76% | -34.92% | -37.90% |
-| 10Y Yield | 5.03 | +0.44% | +3.99% | +2.44% |
-| Dollar Index | 106.40 | +0.22% | +0.64% | +2.49% |
-| Gold | 3,597.10 | -0.28% | -1.15% | -1.49% |
-| Oil (WTI) | 81.45 | -3.43% | +3.97% | +1.60% |
-| Bitcoin | 46,792.00 | +2.92% | +2.36% | -23.57% |
+| S&P 500 | 7,330.36 | -0.26% | +6.34% | +6.08% |
+| Nasdaq | 24,838.02 | -0.72% | +7.49% | +9.82% |
+| Dow | 49,857.23 | +0.12% | +4.49% | +3.55% |
+| Russell 2000 | 2,672.55 | -0.86% | +3.36% | +3.52% |
+| VIX | 16.51 | -2.88% | -35.00% | -37.98% |
+| 10Y Yield | 5.04 | +0.52% | +4.07% | +2.52% |
+| Dollar Index | 106.37 | +0.20% | +0.61% | +2.47% |
+| Gold | 3,602.80 | -0.12% | -0.99% | -1.33% |
+| Oil (WTI) | 81.33 | -3.57% | +3.82% | +1.45% |
+| Bitcoin | 46,803.00 | +3.10% | +2.26% | -23.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.88 | -3.93% | +13.97% | +8.24% |
-| XOM | 159.56 | +2.35% | +8.82% | -0.27% |
-| BRK-B | 588.18 | +1.81% | +6.12% | +3.19% |
-| AVGO | 395.40 | -1.10% | +12.99% | +29.89% |
-| GOOGL | 287.97 | -0.75% | +9.67% | +8.55% |
-| JPM | 307.83 | +0.62% | +6.00% | -0.87% |
-| PLTR | 208.13 | +0.53% | +16.96% | +45.05% |
-| META | 725.97 | +0.48% | +10.38% | +29.44% |
-| AMZN | 270.72 | +0.41% | +7.91% | +9.69% |
-| MSFT | 457.11 | -0.36% | +8.25% | -5.66% |
-| TSLA | 392.89 | +0.35% | +7.30% | +13.61% |
-| AAPL | 341.15 | -0.25% | +4.11% | -0.41% |
+| NVDA | 135.82 | -3.97% | +13.92% | +8.20% |
+| XOM | 159.54 | +2.34% | +8.81% | -0.28% |
+| BRK-B | 587.93 | +1.76% | +6.08% | +3.15% |
+| AVGO | 394.52 | -1.32% | +12.74% | +29.60% |
+| GOOGL | 288.22 | -0.67% | +9.77% | +8.64% |
+| JPM | 307.91 | +0.65% | +6.03% | -0.84% |
+| META | 726.90 | +0.61% | +10.52% | +29.61% |
+| PLTR | 208.12 | +0.52% | +16.94% | +45.04% |
+| AMZN | 270.93 | +0.49% | +8.00% | +9.77% |
+| TSLA | 392.47 | +0.24% | +7.18% | +13.49% |
+| AAPL | 341.31 | -0.20% | +4.16% | -0.36% |
+| MSFT | 457.98 | -0.17% | +8.45% | -5.48% |
 
-**Top gainers:** USAR +21.30% · ALM +15.09% · SA +10.99% · ANT +9.32% · MP +8.94% · FTAI +5.83% · SPCX +5.72% · SMDS +5.31%
-**Top losers:** CDNA -7.15% · SEZL -6.19% · BRVE -5.90% · NEO -4.97% · DXC -4.43% · ASTS -3.98% · IONQ -4.40% · BLLN -4.27%
-**Most active:** ANT +9.34% · USAR +21.30% · NVDA +0.70% · SPCX +5.72% · SNDK -0.98% · IREN -0.24% · INTC -0.59% · NIO -4.64%
+**Top gainers:** USAR +21.24% · ALM +14.85% · SA +10.92% · MP +9.30% · ANT +9.17% · FTAI +5.81% · SPCX +5.49% · ABVX +4.98%
+**Top losers:** CDNA -7.97% · BRVE -8.07% · SEZL -6.35% · NEO -5.23% · IONQ -4.63% · BLLN -4.54% · DXC -4.43% · RGTI -4.48%
+**Most active:** ANT +9.17% · USAR +21.24% · NVDA +0.66% · SPCX +5.49% · SNDK -0.95% · IREN -0.69% · INTC -0.62% · GRAB +0.00%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 10 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [MXF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000570/0001510281-26-000570-index.htm) | Saba Capital Management, L.P. | 10% Owner | $694.37K | 1.3 | +1.1% | 2026-12-22 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 6 insiders, $1.31M
@@ -136,11 +141,14 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [iShares Inflation Hedged Corporate Bond ETF declares $0.0999 dividend](https://seekingalpha.com/news/4686298-ishares-inflation-hedged-corporate-bond-etf-declares-0_0999-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Large Cap Max Buffer Jun ETF declares $0.0933 dividend](https://seekingalpha.com/news/4686296-ishares-large-cap-max-buffer-jun-etf-declares-0_0933-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares S&P 500 Dynamic Buffer ETF declares $0.1071 dividend](https://seekingalpha.com/news/4686297-proshares-s-and-p-500-dynamic-buffer-etf-declares-0_1071-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Large Cap Max Buffer Jun ETF declares $0.0483 dividend](https://seekingalpha.com/news/4686294-ishares-large-cap-max-buffer-jun-etf-declares-0_0483-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia](https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html)
+- [ProShares K-1 Free Crude Oil ETF declares $4.4332 dividend](https://seekingalpha.com/news/4686325-proshares-kminus-1-free-crude-oil-etf-declares-4_4332-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares UltraShort Energy ETF declares $0.4485 dividend](https://seekingalpha.com/news/4686324-proshares-ultrashort-energy-etf-declares-0_4485-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares UltraShort MSCI Japan ETF declares $0.2817 dividend](https://seekingalpha.com/news/4686322-proshares-ultrashort-msci-japan-etf-declares-0_2817-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares S&P 500 Dividend Aristocrats ETF declares $0.4296 dividend](https://seekingalpha.com/news/4686323-proshares-s-and-p-500-dividend-aristocrats-etf-declares-0_4296-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares UltraShort MSCI Emerging Markets ETF declares $0.1963 dividend](https://seekingalpha.com/news/4686321-proshares-ultrashort-msci-emerging-markets-etf-declares-0_1963-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Slow start for the New York Knicks isn't a problem for MSGK - Susquehanna](https://seekingalpha.com/news/4686316-slow-start-for-the-new-york-knicks-isnt-a-problem-for-msgk---susquehanna?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ProShares Merger ETF declares $0.0603 dividend](https://seekingalpha.com/news/4686320-proshares-merger-etf-declares-0_0603-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The AI investment boom drove the economy in 2026. Is it running out of steam?](https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
