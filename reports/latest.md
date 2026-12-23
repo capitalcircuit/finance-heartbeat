@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:05 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:10 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.01% at 7,348.08 intraday; 341 of 503 constituents higher. Energy leads (+1.59%), Information Technology lags (−2.15%).
+SPX unchanged at 7,349.05 intraday; 347 of 503 constituents higher. Energy leads (+1.59%), Information Technology lags (−2.12%).
 
 **Equities**
-Nasdaq Comp. −0.40% · INDU +0.22% · RTY −0.64%. Internals: A/D 341/162 · 57% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.22% vs. index −0.01%.
+Nasdaq Comp. −0.41% · INDU +0.26% · RTY −0.66%. Internals: A/D 347/156 · 58% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.25% vs. index −0.00%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (+1 bp) · DXY 106.34 (+0.17%) · Gold 3,624.10 (+0.47%) · WTI 81.34 (−3.56%).
+UST 10Y 5.02% (+1 bp) · DXY 106.33 (+0.16%) · Gold 3,624.30 (+0.47%) · WTI 81.49 (−3.38%).
 
 **Volatility**
-VIX 16.15 (−0.85 pts); SPX 20-day realized 20.9%, implied discount of 4.8 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
+VIX 16.21 (−0.79 pts); SPX 20-day realized 20.9%, implied discount of 4.7 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 94 (overbought).
 
 **Single names**
-Leaders: CASY +4.68% (earnings or outlook news); LULU +4.28% (earnings or outlook news); EQT +4.02% (with other energy stocks); EXE +3.90% (with other energy stocks).
-Laggards: CDNS −14.78% (with other information technology stocks); SNPS −11.36% (with other information technology stocks); COHR −10.55% (with other information technology stocks); TER −9.20% (with other information technology stocks).
+Leaders: CASY +4.73% (earnings or outlook news); LULU +4.45% (earnings or outlook news); EQT +3.99% (with other energy stocks); EXE +3.84% (with other energy stocks).
+Laggards: CDNS −14.71% (with other information technology stocks); SNPS −11.40% (with other information technology stocks); COHR −10.58% (with other information technology stocks); TER −9.14% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,44 +24,43 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,845 (+4.02% 24h, −24.7% 30d) · ETH $1,512 (+3.42% 24h, −14.6% 30d).
+BTC $46,845 (+4.15% 24h, −24.7% 30d) · ETH $1,512 (+3.57% 24h, −14.6% 30d).
 Total mkt cap $1.76T (+0.20%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,348.08 | -0.01% | +6.59% | +6.33% |
-| Nasdaq | 24,917.15 | -0.40% | +7.84% | +10.17% |
-| Dow | 49,911.85 | +0.22% | +4.61% | +3.66% |
-| Russell 2000 | 2,678.46 | -0.64% | +3.59% | +3.74% |
-| VIX | 16.15 | -5.00% | -36.42% | -39.33% |
+| S&P 500 | 7,349.05 | -0.00% | +6.61% | +6.35% |
+| Nasdaq | 24,915.28 | -0.41% | +7.83% | +10.16% |
+| Dow | 49,929.36 | +0.26% | +4.64% | +3.70% |
+| Russell 2000 | 2,677.95 | -0.66% | +3.57% | +3.72% |
+| VIX | 16.21 | -4.65% | -36.18% | -39.11% |
 | 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
-| Dollar Index | 106.34 | +0.17% | +0.58% | +2.44% |
-| Gold | 3,624.10 | +0.47% | -0.40% | -0.75% |
-| Oil (WTI) | 81.34 | -3.56% | +3.83% | +1.46% |
-| Bitcoin | 46,845.00 | +4.02% | +2.40% | -23.54% |
+| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
+| Gold | 3,624.30 | +0.47% | -0.40% | -0.74% |
+| Oil (WTI) | 81.49 | -3.38% | +4.02% | +1.65% |
+| Bitcoin | 46,845.00 | +4.15% | +2.40% | -23.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 159.23 | +2.14% | +8.59% | -0.48% |
-| NVDA | 139.26 | -1.54% | +16.81% | +10.94% |
-| BRK-B | 586.27 | +1.48% | +5.78% | +2.86% |
-| META | 731.15 | +1.20% | +11.16% | +30.37% |
-| JPM | 308.79 | +0.93% | +6.33% | -0.56% |
-| AVGO | 396.29 | -0.88% | +13.24% | +30.18% |
-| AMZN | 271.64 | +0.75% | +8.28% | +10.06% |
-| TSLA | 394.31 | +0.71% | +7.68% | +14.02% |
-| GOOGL | 288.63 | -0.53% | +9.92% | +8.80% |
-| MSFT | 458.23 | -0.12% | +8.51% | -5.43% |
-| PLTR | 207.23 | +0.09% | +16.45% | +44.42% |
-| AAPL | 341.95 | -0.02% | +4.35% | -0.18% |
+| XOM | 159.18 | +2.10% | +8.56% | -0.51% |
+| BRK-B | 586.59 | +1.53% | +5.83% | +2.91% |
+| META | 730.90 | +1.16% | +11.13% | +30.32% |
+| AVGO | 395.95 | -0.96% | +13.14% | +30.07% |
+| JPM | 308.85 | +0.95% | +6.35% | -0.54% |
+| AMZN | 271.56 | +0.72% | +8.25% | +10.03% |
+| TSLA | 394.19 | +0.68% | +7.65% | +13.99% |
+| GOOGL | 288.65 | -0.52% | +9.93% | +8.81% |
+| MSFT | 458.34 | -0.09% | +8.54% | -5.40% |
+| PLTR | 207.21 | +0.08% | +16.44% | +44.41% |
+| AAPL | 342.06 | +0.01% | +4.39% | -0.15% |
 
-**Top gainers:** USAR +23.69% · ALM +15.26% · SA +12.45% · MP +10.46% · ANT +10.08% · FRVO +6.87% · ABVX +6.64% · CRWV +5.43%
-**Top losers:** BRVE -7.02% · CDNA -5.99% · RGTI -5.44% · SEZL -5.10% · IONQ -4.80% · DXC -4.80% · NEO -4.55% · ASTS -4.55%
-**Most active:** NVDA +3.21% · ANT +10.08% · USAR +23.69% · SPCX +4.56% · SNDK -0.51% · IREN +0.73% · GRAB -0.63% · INTC -0.59%
+**Top gainers:** USAR +23.91% · ALM +15.21% · SA +12.55% · MP +10.40% · ANT +10.08% · ABVX +6.29% · FRVO +5.94% · CRWV +5.56%
+**Top losers:** BRVE -7.14% · CDNA -5.36% · SEZL -5.13% · RGTI -5.36% · DXC -4.77% · IONQ -4.82% · NEO -4.33% · KBR -4.36%
+**Most active:** NVDA +3.09% · ANT +10.09% · USAR +23.92% · SPCX +4.89% · SNDK -0.39% · IREN +0.69% · INTC -0.54% · GRAB -0.74%
 
-## 🟢 Insider Buys (0 new, 19 filings checked)
+## 🟢 Insider Buys (0 new, 24 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -138,11 +137,11 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits](https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html)
+- [Eos Energy Enterprises climbs 8%; recovers from recent decline](https://seekingalpha.com/news/4686395-eos-energy-enterprises-climbs-8-recovers-from-recent-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [As Trump signs farm bill into law, there’s a boost in it for grocery stocks](https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories)
+- [Chip equipment stocks face biggest risk from tighter China export curbs](https://seekingalpha.com/news/4686267-chip-equipment-stocks-face-biggest-risk-from-tighter-china-export-curbs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IRM extends gains to 7th consecutive session, rising nearly 2%](https://seekingalpha.com/news/4686385-irm-extends-gains-to-7th-consecutive-session-rising-nearly-2?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Magnificent Seven split: Three climb, four sink in volatile 2026](https://seekingalpha.com/news/4686391-magnificent-seven-split-three-climb-four-sink-in-volatile-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Merger ETF declares quarterly distribution of $0.060332](https://seekingalpha.com/news/4686392-proshares-merger-etf-declares-quarterly-distribution-of-0060332?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ProShares Large Cap Core Plus declares quarterly distribution of $0.340196](https://seekingalpha.com/news/4686389-proshares-large-cap-core-plus-declares-quarterly-distribution-of-0340196?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand](https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
