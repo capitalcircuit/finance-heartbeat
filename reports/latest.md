@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:24 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.31% at 7,326.42 intraday; 316 of 503 constituents higher. Energy leads (+1.41%), Information Technology lags (−2.34%).
+SPX −0.31% at 7,326.48 intraday; 321 of 503 constituents higher. Energy leads (+1.48%), Information Technology lags (−2.31%).
 
 **Equities**
-Nasdaq Comp. −0.80% · INDU +0.06% · RTY −0.93%. Internals: A/D 316/187 · 56% above 200-day MA · 10 within 1% of 52-week high · avg. constituent +0.06% vs. index −0.31%.
+Nasdaq Comp. −0.81% · INDU +0.07% · RTY −0.92%. Internals: A/D 321/182 · 56% above 200-day MA · 11 within 1% of 52-week high · avg. constituent +0.09% vs. index −0.31%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.42 (+0.25%) · Gold 3,590.70 (−0.46%) · WTI 81.48 (−3.39%).
+UST 10Y 5.03% (+2 bp) · DXY 106.42 (+0.24%) · Gold 3,591.10 (−0.45%) · WTI 81.46 (−3.41%).
 
 **Volatility**
-VIX 16.64 (−0.36 pts); SPX 20-day realized 20.9%, implied discount of 4.3 vol pts. SPY 0.4% below its 200-day MA; RSI(2) 76.
+VIX 16.69 (−0.31 pts); SPX 20-day realized 20.9%, implied discount of 4.2 vol pts. SPY 0.4% below its 200-day MA; RSI(2) 76.
 
 **Single names**
-Leaders: HCA +4.51% (with other health care stocks); CASY +4.43% (earnings or outlook news); GILD +3.88% (with other health care stocks); GDDY +3.64% (with other information technology stocks).
-Laggards: CDNS −14.48% (with other information technology stocks); COHR −11.05% (with other information technology stocks); SNPS −10.92% (with other information technology stocks); TER −10.01% (with other information technology stocks).
+Leaders: CASY +4.58% (earnings or outlook news); HCA +4.51% (with other health care stocks); GILD +3.85% (with other health care stocks); ACN +3.71% (with other information technology stocks).
+Laggards: CDNS −14.28% (with other information technology stocks); COHR −11.04% (with other information technology stocks); SNPS −10.61% (with other information technology stocks); TER −10.03% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,43 +24,44 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,710 (+3.07% 24h, −25.9% 30d) · ETH $1,499 (+2.10% 24h, −15.7% 30d).
-Total mkt cap $1.74T (−1.18%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,758 (+3.30% 24h, −25.9% 30d) · ETH $1,499 (+2.14% 24h, −15.7% 30d).
+Total mkt cap $1.75T (−1.05%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,326.42 | -0.31% | +6.28% | +6.02% |
-| Nasdaq | 24,816.48 | -0.80% | +7.40% | +9.72% |
-| Dow | 49,831.63 | +0.06% | +4.44% | +3.50% |
-| Russell 2000 | 2,670.59 | -0.93% | +3.29% | +3.44% |
-| VIX | 16.64 | -2.12% | -34.49% | -37.49% |
-| 10Y Yield | 5.03 | +0.40% | +3.95% | +2.40% |
-| Dollar Index | 106.42 | +0.25% | +0.66% | +2.52% |
-| Gold | 3,590.70 | -0.46% | -1.32% | -1.66% |
-| Oil (WTI) | 81.48 | -3.39% | +4.01% | +1.63% |
-| Bitcoin | 46,710.00 | +3.07% | +2.26% | -23.65% |
+| S&P 500 | 7,326.48 | -0.31% | +6.28% | +6.02% |
+| Nasdaq | 24,815.84 | -0.81% | +7.40% | +9.72% |
+| Dow | 49,833.01 | +0.07% | +4.44% | +3.50% |
+| Russell 2000 | 2,670.76 | -0.92% | +3.30% | +3.45% |
+| VIX | 16.69 | -1.82% | -34.29% | -37.30% |
+| 10Y Yield | 5.03 | +0.44% | +3.99% | +2.44% |
+| Dollar Index | 106.42 | +0.24% | +0.66% | +2.51% |
+| Gold | 3,591.10 | -0.45% | -1.31% | -1.65% |
+| Oil (WTI) | 81.46 | -3.41% | +3.98% | +1.61% |
+| Bitcoin | 46,758.00 | +3.30% | +2.28% | -23.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.01 | -3.84% | +14.08% | +8.35% |
-| XOM | 159.33 | +2.20% | +8.66% | -0.41% |
-| BRK-B | 587.37 | +1.67% | +5.98% | +3.05% |
-| AVGO | 394.77 | -1.26% | +12.81% | +29.68% |
-| GOOGL | 287.69 | -0.85% | +9.57% | +8.44% |
+| NVDA | 135.73 | -4.04% | +13.85% | +8.13% |
+| XOM | 159.41 | +2.25% | +8.72% | -0.36% |
+| BRK-B | 587.69 | +1.72% | +6.03% | +3.10% |
+| AVGO | 394.65 | -1.29% | +12.77% | +29.64% |
+| GOOGL | 288.04 | -0.73% | +9.70% | +8.57% |
+| JPM | 307.64 | +0.56% | +5.93% | -0.93% |
 | MSFT | 456.85 | -0.42% | +8.19% | -5.71% |
-| AMZN | 270.61 | +0.37% | +7.87% | +9.64% |
-| AAPL | 341.19 | -0.24% | +4.12% | -0.40% |
-| META | 723.80 | +0.18% | +10.05% | +29.06% |
-| TSLA | 390.94 | -0.15% | +6.76% | +13.05% |
-| PLTR | 206.92 | -0.06% | +16.27% | +44.21% |
+| AMZN | 270.69 | +0.40% | +7.90% | +9.67% |
+| AAPL | 341.08 | -0.27% | +4.09% | -0.43% |
+| META | 724.29 | +0.25% | +10.12% | +29.14% |
+| TSLA | 390.79 | -0.19% | +6.72% | +13.00% |
+| PLTR | 207.41 | +0.18% | +16.55% | +44.55% |
 
-**Top gainers:** USAR +18.01% · ALM +14.31% · SA +10.05% · ANT +9.12% · MP +7.81% · SPCX +5.65% · SMDS +4.95% · BSM +4.37%
-**Top losers:** CDNA -8.77% · BRVE -6.49% · SEZL -5.21% · NEO -5.13% · AGLT -4.82% · BLLN -4.69% · DXC -4.57% · TEM -4.50%
-**Most active:** ANT +9.12% · USAR +18.01% · NVDA +0.80% · SPCX +5.65% · SNDK -1.33% · IREN -0.20% · INTC -0.69% · NIO -4.72%
+**Top gainers:** USAR +17.60% · ALM +14.73% · SA +9.80% · ANT +9.11% · MP +7.74% · SPCX +5.59% · FTAI +6.20% · SMDS +4.99%
+**Top losers:** CDNA -8.38% · BRVE -6.49% · SEZL -5.74% · NEO -4.97% · IONQ -4.83% · AGLT -4.87% · RGTI -4.61% · DXC -4.47%
+**Most active:** ANT +9.11% · USAR +17.65% · NVDA +0.59% · SPCX +5.59% · SNDK -1.50% · IREN -0.28% · INTC -0.87% · NIO -4.55%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -136,12 +137,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Sector Leaderboard: winners and losers heading into 2027](https://seekingalpha.com/news/4686283-sector-leaderboard-winners-and-losers-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares iBonds 1-5 Year TIPS Ladder ETF declares quarterly distribution of $0.3875](https://seekingalpha.com/news/4686286-ishares-ibonds-1-5-year-tips-ladder-etf-declares-quarterly-distribution-of-03875?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Core Growth Allocation ETF declares quarterly distribution of $0.5186](https://seekingalpha.com/news/4686284-ishares-core-growth-allocation-etf-declares-quarterly-distribution-of-05186?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [UP Fintech Holding loses 7% after three sessions of gains](https://seekingalpha.com/news/4686259-up-fintech-holding-loses-7-after-three-sessions-of-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Core Moderate Allocation ETF declares quarterly distribution of $0.4423](https://seekingalpha.com/news/4686282-ishares-core-moderate-allocation-etf-declares-quarterly-distribution-of-04423?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [iShares Core Aggressive Allocation ETF declares quarterly distribution of $0.6702](https://seekingalpha.com/news/4686281-ishares-core-aggressive-allocation-etf-declares-quarterly-distribution-of-06702?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year](https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories)
+- [US new home sales drop to more than four-year low in November](https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
