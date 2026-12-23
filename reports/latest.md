@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 11:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.20% · NQ −0.44% · YM −0.03%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−2.79%) to Hong Kong Hang Seng (+3.19%).
+U.S. equity futures: ES −0.22% · NQ −0.50% · YM −0.02%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−2.92%) to Hong Kong Hang Seng (+3.19%).
 
 **Asia**
-Japan Nikkei 225 −1.20%; Hong Kong Hang Seng +3.19%; China Shenzhen Component −1.64%; South Korea KOSPI +0.29%; Taiwan TAIEX −2.79%; Australia ASX 200 +2.44%; India Sensex −0.16%.
+Japan Nikkei 225 −1.15%; Hong Kong Hang Seng +3.19%; China Shanghai Composite −0.78%; China Shenzhen Component −1.64%; South Korea KOSPI +0.30%; Taiwan TAIEX −2.92%; Australia ASX 200 +2.41%; India Sensex −0.23%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (+0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 83.86 (−0.57%); Gold 3,609.80 (+0.07%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.65 (+0.04%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 83.90 (−0.52%); Gold 3,609.50 (+0.06%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
@@ -21,11 +21,11 @@ Global: Trump says 'no immediate plan' for new military action against Iran
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $46,923 (+2.50% 24h, −22.4% 30d) · ETH $1,515 (+0.70% 24h, −11.0% 30d).
-Total mkt cap $1.75T (−1.20%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $46,987 (+2.59% 24h, −22.4% 30d) · ETH $1,516 (+0.84% 24h, −11.0% 30d).
+Total mkt cap $1.75T (−1.26%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.75T (−1.20%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.25 | +0.08% | +0.50% | +2.35% |
-| Gold | 3,610.10 | -0.71% | -3.42% | +2.69% |
-| Oil (WTI) | 83.87 | +2.36% | +10.24% | -0.13% |
-| Bitcoin | 46,923.00 | +2.50% | +4.87% | -23.23% |
+| Dollar Index | 106.27 | +0.10% | +0.52% | +2.37% |
+| Gold | 3,609.50 | -0.73% | -3.44% | +2.68% |
+| Oil (WTI) | 83.89 | +2.38% | +10.27% | -0.11% |
+| Bitcoin | 46,987.00 | +2.59% | +5.02% | -23.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
