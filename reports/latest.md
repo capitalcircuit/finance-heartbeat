@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 9:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.23% · NQ −0.48% · YM −0.06%. In Asia, 5 of 7 indexes are higher, from Taiwan TAIEX (−2.83%) to Hong Kong Hang Seng (+2.73%).
+U.S. equity futures: ES −0.22% · NQ −0.44% · YM −0.06%. In Asia, 4 of 7 indexes are higher, from Taiwan TAIEX (−2.58%) to Hong Kong Hang Seng (+2.60%).
 
 **Asia**
-Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.73%; China Shanghai Composite +0.07%; China Shenzhen Component +0.05%; South Korea KOSPI +0.65%; Taiwan TAIEX −2.83%; Australia ASX 200 +2.08%.
+Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.60%; China Shanghai Composite +0.01%; China Shenzhen Component −0.14%; South Korea KOSPI +0.70%; Taiwan TAIEX −2.58%; Australia ASX 200 +2.17%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.67 (+0.05%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 84.06 (−0.33%); Gold 3,624.30 (+0.47%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.65 (+0.03%); Dollar-yuan (USD/CNY) 6.695 (−0.02%); Euro (EUR/USD) 1.07 (−0.10%); Oil (WTI) 84.18 (−0.19%); Gold 3,622.10 (+0.41%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: China’s scrappy AI industry rewires for a world without Nvidia chips
+Japan & Asia: Canada diversifies trade in tariff-free sectors while manufacturers struggle
 China: School VPNs? Why some Chinese universities are helping students bypass ‘Great Firewall’
 Global: Trump says 'no immediate plan' for new military action against Iran
 Europe: Why TV prices are beating inflation
 
 **Crypto**
-BTC $47,160 (+3.83% 24h, −22.9% 30d) · ETH $1,521 (+1.32% 24h, −11.4% 30d).
-Total mkt cap $1.76T (+0.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,280 (+4.11% 24h, −22.3% 30d) · ETH $1,525 (+1.53% 24h, −10.9% 30d).
+Total mkt cap $1.77T (−0.32%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Wednesday, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Wednesday, 8:30 AM ET: GDP, final (annual rate) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (+0.16%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.20 | +0.04% | +0.46% | +2.30% |
-| Gold | 3,624.30 | -0.32% | -3.04% | +3.10% |
-| Oil (WTI) | 84.06 | +2.59% | +10.49% | +0.10% |
-| Bitcoin | 47,160.00 | +3.83% | +5.29% | -22.92% |
+| Dollar Index | 106.21 | +0.05% | +0.46% | +2.31% |
+| Gold | 3,621.50 | -0.40% | -3.12% | +3.02% |
+| Oil (WTI) | 84.13 | +2.67% | +10.58% | +0.18% |
+| Bitcoin | 47,280.00 | +4.11% | +5.81% | -22.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,9 +134,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Trump says 'no immediate plan' for new military action against Iran](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
