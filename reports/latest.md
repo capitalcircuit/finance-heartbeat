@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 6:53 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.40% at 7,378.44 at the close; 374 of 503 constituents higher. Energy led 
 Nasdaq Comp. +0.05% · INDU +0.62% · RTY −0.26%. Internals: A/D 374/129 · 58% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.61% vs. index +0.40%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.35 (+0.18%) · Gold 3,641.10 (+0.94%) · WTI 81.21 (−3.71%).
+UST 10Y 5.03% (+2 bp) · DXY 106.35 (+0.18%) · Gold 3,639.30 (+0.89%) · WTI 81.19 (−3.73%).
 
 **Volatility**
 VIX 15.68 (−1.32 pts); SPX 20-day realized 20.9%, implied discount of 5.2 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,984 (−1.98% 24h, −23.3% 30d) · ETH $1,521 (−1.55% 24h, −12.0% 30d).
+BTC $46,996 (−2.07% 24h, −23.3% 30d) · ETH $1,523 (−1.54% 24h, −12.0% 30d).
 Total mkt cap $1.76T (−5.50%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -37,9 +37,9 @@ Total mkt cap $1.76T (−5.50%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
-| Gold | 3,641.10 | +0.94% | +0.06% | -0.28% |
-| Oil (WTI) | 81.21 | -3.71% | +3.66% | +1.30% |
-| Bitcoin | 46,984.00 | -1.98% | +2.78% | -23.26% |
+| Gold | 3,639.30 | +0.89% | +0.01% | -0.33% |
+| Oil (WTI) | 81.19 | -3.73% | +3.64% | +1.27% |
+| Bitcoin | 46,996.00 | -2.07% | +2.80% | -23.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,9 +59,9 @@ Total mkt cap $1.76T (−5.50%) · BTC dominance 53.7% · Fear & Greed 10 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
+## 🟢 Insider Buys (1 new, 4 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [BPRE](https://www.sec.gov/Archives/edgar/data/1551047/000139834426022224/0001398344-26-022224-index.htm) | Kamfar Ramin | Director | $2.48M | 3.9 | +4.9% | 2026-12-23 |
