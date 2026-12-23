@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:51 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.28% at 7,369.94 intraday; 372 of 503 constituents higher. Energy leads (+1.46%), Information Technology lags (−1.67%).
+SPX +0.35% at 7,374.63 intraday; 370 of 503 constituents higher. Energy leads (+1.34%), Information Technology lags (−1.32%).
 
 **Equities**
-Nasdaq Comp. −0.15% · INDU +0.59% · RTY −0.36%. Internals: A/D 372/131 · 59% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.56% vs. index +0.28%.
+Nasdaq Comp. +0.01% · INDU +0.55% · RTY −0.31%. Internals: A/D 370/133 · 58% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.55% vs. index +0.35%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+2 bp) · DXY 106.33 (+0.16%) · Gold 3,632.90 (+0.71%) · WTI 81.47 (−3.40%).
+UST 10Y 5.03% (+2 bp) · DXY 106.32 (+0.15%) · Gold 3,632.60 (+0.70%) · WTI 81.44 (−3.44%).
 
 **Volatility**
-VIX 15.85 (−1.15 pts); SPX 20-day realized 20.9%, implied discount of 5.0 vol pts. SPY 0.2% above its 200-day MA; RSI(2) 96 (overbought).
+VIX 15.85 (−1.15 pts); SPX 20-day realized 20.9%, implied discount of 5.0 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 96 (overbought).
 
 **Single names**
-Leaders: LULU +5.55% (earnings or outlook news); CASY +4.49% (earnings or outlook news); MKC +4.40% (with other consumer staples stocks); EXE +4.23% (with other energy stocks).
-Laggards: CDNS −13.90% (with other information technology stocks); SNPS −11.17% (with other information technology stocks); COHR −8.80% (with other information technology stocks); TER −8.01% (with other information technology stocks).
+Leaders: LULU +6.43% (earnings or outlook news); CASY +4.46% (earnings or outlook news); EXE +4.11% (with other energy stocks); MKC +4.09% (with other consumer staples stocks).
+Laggards: CDNS −13.70% (with other information technology stocks); SNPS −10.61% (with other information technology stocks); COHR −7.98% (with other information technology stocks); TER −7.13% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (6 insiders, $1.31M); LFMD (5 insiders, $311.02K); BORR (4 insiders, $3.83M).
@@ -24,43 +24,43 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,171 (+0.88% 24h, −23.3% 30d) · ETH $1,522 (+0.42% 24h, −13.0% 30d).
-Total mkt cap $1.77T (+0.01%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,071 (+0.23% 24h, −23.3% 30d) · ETH $1,519 (−0.18% 24h, −13.0% 30d).
+Total mkt cap $1.75T (−0.28%) · BTC dominance 53.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,369.94 | +0.28% | +6.91% | +6.65% |
-| Nasdaq | 24,980.57 | -0.15% | +8.11% | +10.45% |
-| Dow | 50,096.03 | +0.59% | +4.99% | +4.05% |
-| Russell 2000 | 2,685.98 | -0.36% | +3.88% | +4.04% |
+| S&P 500 | 7,374.63 | +0.35% | +6.98% | +6.72% |
+| Nasdaq | 25,019.09 | +0.01% | +8.28% | +10.62% |
+| Dow | 50,074.40 | +0.55% | +4.95% | +4.00% |
+| Russell 2000 | 2,687.24 | -0.31% | +3.93% | +4.08% |
 | VIX | 15.85 | -6.76% | -37.60% | -40.46% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
-| Gold | 3,632.90 | +0.71% | -0.16% | -0.51% |
-| Oil (WTI) | 81.47 | -3.40% | +4.00% | +1.62% |
-| Bitcoin | 47,171.00 | +0.88% | +2.96% | -23.13% |
+| Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
+| Gold | 3,632.60 | +0.70% | -0.17% | -0.51% |
+| Oil (WTI) | 81.44 | -3.44% | +3.96% | +1.58% |
+| Bitcoin | 47,071.00 | +0.23% | +3.01% | -23.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 159.22 | +2.13% | +8.59% | -0.48% |
-| BRK-B | 586.89 | +1.58% | +5.89% | +2.96% |
-| NVDA | 139.68 | -1.25% | +17.16% | +11.27% |
-| JPM | 309.39 | +1.13% | +6.54% | -0.37% |
-| AMZN | 272.64 | +1.12% | +8.68% | +10.46% |
-| META | 729.75 | +1.00% | +10.95% | +30.12% |
-| TSLA | 393.51 | +0.50% | +7.46% | +13.79% |
-| MSFT | 459.91 | +0.25% | +8.91% | -5.08% |
-| GOOGL | 289.50 | -0.23% | +10.25% | +9.12% |
-| AVGO | 399.17 | -0.16% | +14.06% | +31.13% |
-| PLTR | 207.22 | +0.09% | +16.44% | +44.41% |
+| XOM | 159.09 | +2.05% | +8.50% | -0.56% |
+| BRK-B | 585.02 | +1.26% | +5.55% | +2.63% |
+| JPM | 308.82 | +0.94% | +6.34% | -0.55% |
+| META | 729.27 | +0.94% | +10.88% | +30.03% |
+| TSLA | 394.40 | +0.73% | +7.71% | +14.05% |
+| GOOGL | 288.86 | -0.45% | +10.01% | +8.88% |
+| NVDA | 140.96 | -0.34% | +18.24% | +12.29% |
+| PLTR | 207.54 | +0.24% | +16.62% | +44.64% |
+| AVGO | 400.21 | +0.11% | +14.36% | +31.47% |
+| MSFT | 459.22 | +0.10% | +8.75% | -5.22% |
+| AAPL | 342.19 | +0.05% | +4.43% | -0.11% |
 
-**Top gainers:** USAR +16.49% · SA +15.28% · ALM +13.17% · ANT +10.44% · ERAS +7.84% · MP +4.36% · WING +7.25% · ABVX +7.27%
-**Top losers:** AGLT -7.65% · BRVE -7.33% · WIX -6.66% · YOU -6.27% · RGTI -6.28% · LYCA -6.45% · IONQ -5.35% · DXC -5.07%
-**Most active:** NVDA +3.52% · ANT +10.44% · USAR +16.69% · SPCX +3.60% · SNDK +0.37% · STLA +3.59% · IREN +0.85% · INTC +1.15%
+**Top gainers:** SA +15.38% · ALM +11.32% · ANT +10.79% · APLD +8.47% · ERAS +7.87% · ABVX +7.45% · VERA +7.35% · WING +7.36%
+**Top losers:** AGLT -8.42% · BRVE -7.12% · WIX -6.67% · YOU -6.73% · RGTI -6.37% · LYCA -6.19% · ASTS -5.43% · IONQ -4.94%
+**Most active:** NVDA +4.45% · USAR +3.32% · ANT +10.80% · SPCX +3.03% · SNDK +1.64% · IREN +2.39% · STLA +3.61% · INTC +2.42%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -136,9 +136,6 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
-
-## 📰 Headlines
-- [Chip stocks index SOX posts most 5% days since dot-com bust](https://seekingalpha.com/news/4686472-chip-stocks-index-sox-posts-most-5-days-since-dot-com-bust?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
