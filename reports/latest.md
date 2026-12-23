@@ -1,31 +1,31 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 1:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.20% · NQ −0.43% · YM −0.04%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.75%).
+U.S. equity futures: ES −0.21% · NQ −0.44% · YM −0.04%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.71%).
 
 **Asia**
-Japan Nikkei 225 −1.26%; Hong Kong Hang Seng +2.75%; China Shanghai Composite −1.04%; China Shenzhen Component −2.30%; South Korea KOSPI +0.94%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.40%.
+Japan Nikkei 225 −1.28%; Hong Kong Hang Seng +2.71%; China Shanghai Composite −1.22%; China Shenzhen Component −2.62%; South Korea KOSPI +1.16%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −0.33%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.67 (+0.05%); Dollar-yuan (USD/CNY) 6.708 (+0.17%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 83.78 (−0.66%); Gold 3,604.00 (−0.09%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.66 (+0.05%); Dollar-yuan (USD/CNY) 6.708 (+0.17%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 83.73 (−0.72%); Gold 3,605.80 (−0.04%); 10-year Treasury yield 5.01%.
 
 **Headlines**
-Japan & Asia: Mizuho to form Japan buyout loan fund as deal boom persists
+Japan & Asia: Europe bets on factory know-how in AI robot race against U.S. and China
 China: FDA’s new clinical trial rules will not blunt China’s biotech edge, analysts say
 Global: Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,107 (+5.04% 24h, −23.1% 30d) · ETH $1,520 (+3.94% 24h, −11.9% 30d).
-Total mkt cap $1.76T (+0.67%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,176 (+5.02% 24h, −23.1% 30d) · ETH $1,523 (+3.98% 24h, −11.9% 30d).
+Total mkt cap $1.76T (+0.81%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
+- Today, 8:30 AM ET: PCE Price Index (YoY) and Core PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,10 +36,10 @@ Total mkt cap $1.76T (+0.67%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
-| Gold | 3,605.00 | -0.06% | -0.93% | -1.27% |
-| Oil (WTI) | 83.80 | -0.64% | +6.97% | +4.53% |
-| Bitcoin | 47,107.00 | +5.04% | +5.19% | -23.00% |
+| Dollar Index | 106.33 | +0.16% | +0.58% | +2.43% |
+| Gold | 3,606.30 | -0.03% | -0.89% | -1.24% |
+| Oil (WTI) | 83.73 | -0.72% | +6.88% | +4.44% |
+| Bitcoin | 47,176.00 | +5.02% | +5.28% | -22.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Boxlight approves 1-for-12 reverse split to regain Nasdaq bid price compliance](https://seekingalpha.com/news/4685995-boxlight-approves-1-for-12-reverse-split-to-regain-nasdaq-bid-price-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
