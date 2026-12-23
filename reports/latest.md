@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.17% · NQ +0.02% · YM +0.36% · RTY +0.21%. Largest SPX constituent move pre-market: CRL +2.25%.
+U.S. equity futures: ES +0.15% · NQ −0.01% · YM +0.33% · RTY +0.18%. Largest SPX constituent move pre-market: CRL +2.25%.
 
 **Movers**
-Up: CRL +2.25%; DAL +1.77%; MLM +1.74%; GEHC +1.68%; RCL +1.55%; UAL +1.54%.
-Down: EXE −2.13%; DELL −1.76%; EOG −1.60%; FDXF −1.57%.
+Up: CRL +2.25%; DAL +1.79%; MLM +1.74%; GEHC +1.68%; UAL +1.66%.
+Down: EXE −2.13%; MRVL −1.88%; DELL −1.76%; EOG −1.60%; FDXF −1.57%; LITE −1.55%.
 
 **Macro**
-Oil (WTI) 81.91 (−2.88%); Gold 3,612.80 (+0.15%); 10-year Treasury yield 5.01%; Dollar index 106.33 (+0.21%).
+Oil (WTI) 82.08 (−2.68%); Gold 3,615.40 (+0.22%); 10-year Treasury yield 5.01%; Dollar index 106.34 (+0.21%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.12%; Germany DAX +1.43%; UK FTSE 100 +0.88%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.09%; Germany DAX +1.38%; UK FTSE 100 +0.91%.
 
 **Today**
 U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
 
 **Crypto**
-BTC $47,192 (+4.49% 24h, −23.1% 30d) · ETH $1,517 (+3.56% 24h, −11.8% 30d).
+BTC $47,253 (+4.58% 24h, −23.1% 30d) · ETH $1,518 (+3.43% 24h, −11.8% 30d).
 Total mkt cap $1.76T (+0.14%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,18 +29,17 @@ Total mkt cap $1.76T (+0.14%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.11 | +0.65% | -32.64% | -35.73% |
+| VIX | 17.12 | +0.71% | -32.60% | -35.69% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.32 | +0.15% | +0.57% | +2.42% |
-| Gold | 3,613.70 | +0.18% | -0.69% | -1.03% |
-| Oil (WTI) | 81.91 | -2.88% | +4.56% | +2.17% |
-| Bitcoin | 47,192.00 | +4.49% | +3.38% | -22.81% |
+| Dollar Index | 106.34 | +0.17% | +0.58% | +2.43% |
+| Gold | 3,615.10 | +0.22% | -0.65% | -0.99% |
+| Oil (WTI) | 82.02 | -2.75% | +4.70% | +2.31% |
+| Bitcoin | 47,253.00 | +4.58% | +3.23% | -22.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 134.93 | -4.60% | +13.18% | +7.49% |
-| AVGO | 388.94 | -2.71% | +11.14% | +27.77% |
 | XOM | 158.67 | +1.78% | +8.21% | -0.83% |
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
@@ -56,7 +55,7 @@ Total mkt cap $1.76T (+0.14%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -132,9 +131,8 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Petrobras extends diesel, gasoline commercial strategy assessment into 2027](https://seekingalpha.com/news/4686106-petrobras-extends-diesel-gasoline-commercial-strategy-assessment-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [States launch home energy rebates after hiatus — some consumers can get $14,000 or more](https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html)
-- [Republicans are losing faith in the economy under Trump, surveys show](https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html)
+- [Retailers are patenting tech that could use your data to set in-store prices — and takes it further online](https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories)
+- [Netflix cashing in on lucrative merchandising business -- Bloomberg](https://seekingalpha.com/news/4686068-netflix-cashing-in-on-lucrative-merchandising-business---bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
