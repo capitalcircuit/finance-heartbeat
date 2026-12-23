@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:41 PM ET
+# 📈 Finance Heartbeat — Tue Dec 22, 2026 10:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.31% · NQ −0.64% · YM −0.05%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−3.14%) to Australia ASX 200 (+2.31%).
+U.S. equity futures: ES −0.27% · NQ −0.56% · YM −0.06%. In Asia, 3 of 7 indexes are higher, from Taiwan TAIEX (−3.32%) to Australia ASX 200 (+2.32%).
 
 **Asia**
-Japan Nikkei 225 −1.10%; Hong Kong Hang Seng +2.25%; China Shanghai Composite −0.23%; China Shenzhen Component −0.54%; South Korea KOSPI +0.56%; Taiwan TAIEX −3.14%; Australia ASX 200 +2.31%.
+Japan Nikkei 225 −1.21%; Hong Kong Hang Seng +2.18%; China Shanghai Composite −0.32%; China Shenzhen Component −0.71%; South Korea KOSPI +0.37%; Taiwan TAIEX −3.32%; Australia ASX 200 +2.32%.
 
 **Europe**
 Euro Stoxx 50 +0.21%; Germany DAX +1.87%; UK FTSE 100 +1.10%; France CAC 40 +1.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.63 (+0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.07 (−0.10%); Oil (WTI) 84.07 (−0.32%); Gold 3,614.00 (+0.19%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.62 (+0.02%); Dollar-yuan (USD/CNY) 6.706 (+0.14%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 83.90 (−0.52%); Gold 3,613.80 (+0.18%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan says U.S. chip curbs could hurt other nations’ sovereignty
@@ -21,7 +21,7 @@ Global: Trump says 'no immediate plan' for new military action against Iran
 Europe: 'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic
 
 **Crypto**
-BTC $46,993 (+2.78% 24h, −22.3% 30d) · ETH $1,516 (+0.64% 24h, −10.9% 30d).
+BTC $46,994 (+2.93% 24h, −22.3% 30d) · ETH $1,515 (+0.75% 24h, −10.9% 30d).
 Total mkt cap $1.75T (−0.81%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -37,9 +37,9 @@ Total mkt cap $1.75T (−0.81%) · BTC dominance 53.9% · Fear & Greed 10 (extre
 | VIX | 17.35 | +2.06% | -31.69% | -34.82% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
 | Dollar Index | 106.20 | +0.04% | +0.46% | +2.31% |
-| Gold | 3,614.80 | -0.58% | -3.30% | +2.83% |
-| Oil (WTI) | 84.10 | +2.64% | +10.54% | +0.14% |
-| Bitcoin | 46,993.00 | +2.78% | +4.88% | -23.23% |
+| Gold | 3,612.50 | -0.64% | -3.36% | +2.76% |
+| Oil (WTI) | 83.89 | +2.38% | +10.27% | -0.11% |
+| Bitcoin | 46,994.00 | +2.93% | +4.96% | -23.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [KB Home expects 2,000-2,100 Q1 2027 deliveries while targeting $20,000 cost reduction per home](https://seekingalpha.com/news/4685987-kb-home-expects-2000minus-2100-q1-2027-deliveries-while-targeting-20000-cost-reduction-per?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
