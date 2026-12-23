@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 3:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.01% · NQ −0.03% · YM +0.06%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
+U.S. equity futures: ES +0.02% · NQ −0.03% · YM +0.07%. In Asia, 3 of 8 indexes are higher, from Taiwan TAIEX (−3.03%) to Hong Kong Hang Seng (+2.67%).
 
 **Asia**
 Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; China Shanghai Composite −1.14%; China Shenzhen Component −2.66%; South Korea KOSPI +0.97%; Taiwan TAIEX −3.03%; Australia ASX 200 +2.05%; India Sensex −1.04%.
 
 **Europe**
-Euro Stoxx 50 +0.68%; Germany DAX +0.75%; UK FTSE 100 +0.43%; France CAC 40 +0.57%.
+Euro Stoxx 50 +0.64%; Germany DAX +0.73%; UK FTSE 100 +0.41%; France CAC 40 +0.52%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.74 (+0.09%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.26%); Oil (WTI) 83.03 (−1.55%); Gold 3,619.40 (+0.34%); 10-year Treasury yield 5.01%.
+Dollar-yen (USD/JPY) 161.75 (+0.10%); Dollar-yuan (USD/CNY) 6.704 (+0.11%); Euro (EUR/USD) 1.068 (−0.22%); Oil (WTI) 83.05 (−1.53%); Gold 3,618.10 (+0.30%); 10-year Treasury yield 5.01%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,11 +21,11 @@ Global: America's relationships and global order will be tested in 2027's electo
 Europe: Cost of living squeeze hitting foodbank donations
 
 **Crypto**
-BTC $47,243 (+4.33% 24h, −22.8% 30d) · ETH $1,521 (+4.09% 24h, −11.4% 30d).
-Total mkt cap $1.76T (+2.47%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,289 (+4.25% 24h, −22.8% 30d) · ETH $1,521 (+4.00% 24h, −11.4% 30d).
+Total mkt cap $1.76T (+2.44%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
-- Today, 8:30 AM ET: Initial Jobless Claims and GDP, final (annual rate).
+- Today, 8:30 AM ET: GDP, final (annual rate) and PCE Price Index (MoM).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (+2.47%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,799.80 | +0.45% | +2.68% | +1.43% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.27 | +1.59% | -32.01% | -35.12% |
+| VIX | 17.34 | +2.00% | -31.73% | -34.86% |
 | 10Y Yield | 5.01 | +0.02% | +3.55% | +2.02% |
-| Dollar Index | 106.37 | +0.20% | +0.61% | +2.47% |
-| Gold | 3,619.90 | +0.35% | -0.52% | -0.86% |
-| Oil (WTI) | 83.01 | -1.58% | +5.96% | +3.54% |
-| Bitcoin | 47,243.00 | +4.33% | +3.30% | -22.87% |
+| Dollar Index | 106.36 | +0.18% | +0.60% | +2.45% |
+| Gold | 3,618.00 | +0.30% | -0.57% | -0.91% |
+| Oil (WTI) | 83.09 | -1.48% | +6.06% | +3.64% |
+| Bitcoin | 47,289.00 | +4.25% | +3.38% | -22.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,6 +53,7 @@ Total mkt cap $1.76T (+2.47%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
+| AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
 | GOOGL | 289.92 | -0.08% | +10.42% | +9.28% |
 | MSFT | 458.91 | +0.03% | +8.67% | -5.29% |
 
@@ -135,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Lockheed Martin secures two Navy AEGIS modifications totaling $78.5M](https://seekingalpha.com/news/4685993-lockheed-martin-secures-two-navy-aegis-modifications-totaling-785m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Uxin receives Nasdaq notice over minimum bid price deficiency](https://seekingalpha.com/news/4686020-uxin-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
