@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.02% · NQ −0.27% · YM +0.20% · RTY +0.05%. Largest SPX constituent move pre-market: CSGP +2.67%.
+U.S. equity futures: ES +0.02% · NQ −0.20% · YM +0.22% · RTY +0.09%. Largest SPX constituent move pre-market: CSGP +2.67%.
 
 **Movers**
-Up: CSGP +2.67%; CRL +2.35%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; DAL +1.52%.
-Down: AFL −2.19%; ON −2.16%; MRVL −2.06%; DELL −2.04%; LITE −1.91%; ADI −1.83%.
+Up: CSGP +2.67%; CRL +2.35%; UAL +1.90%; MLM +1.74%; GEHC +1.68%; DAL +1.51%.
+Down: AFL −2.19%; ON −2.16%; DELL −2.04%; LITE −1.84%; MRVL −1.83%; GLW −1.80%.
 
 **Macro**
-Oil (WTI) 82.04 (−2.73%); Gold 3,597.80 (−0.26%); 10-year Treasury yield 5.02%; Dollar index 106.36 (+0.23%).
+Oil (WTI) 81.94 (−2.85%); Gold 3,596.10 (−0.31%); 10-year Treasury yield 5.02%; Dollar index 106.43 (+0.30%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +0.96%; Germany DAX +1.25%; UK FTSE 100 +1.01%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +0.97%; Germany DAX +1.30%; UK FTSE 100 +0.97%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (MoM).
 
 **Crypto**
-BTC $46,833 (+3.82% 24h, −23.1% 30d) · ETH $1,506 (+2.84% 24h, −11.8% 30d).
+BTC $46,842 (+3.79% 24h, −23.5% 30d) · ETH $1,507 (+2.73% 24h, −12.4% 30d).
 Total mkt cap $1.75T (−0.38%) · BTC dominance 53.8% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.75T (−0.38%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.21 | +1.24% | -32.24% | -35.35% |
-| 10Y Yield | 5.03 | +0.32% | +3.86% | +2.32% |
-| Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
-| Gold | 3,597.60 | -0.27% | -1.13% | -1.47% |
-| Oil (WTI) | 82.06 | -2.70% | +4.75% | +2.36% |
-| Bitcoin | 46,833.00 | +3.82% | +2.40% | -23.54% |
+| VIX | 17.35 | +2.06% | -31.69% | -34.82% |
+| 10Y Yield | 5.02 | +0.20% | +3.74% | +2.20% |
+| Dollar Index | 106.39 | +0.21% | +0.63% | +2.48% |
+| Gold | 3,599.80 | -0.21% | -1.07% | -1.41% |
+| Oil (WTI) | 81.97 | -2.81% | +4.63% | +2.25% |
+| Bitcoin | 46,842.00 | +3.79% | +2.51% | -23.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,7 +45,6 @@ Total mkt cap $1.75T (−0.38%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 | META | 732.04 | +1.32% | +11.30% | +30.53% |
 | AMZN | 272.83 | +1.19% | +8.75% | +10.54% |
 | BRK-B | 584.17 | +1.11% | +5.40% | +2.49% |
-| PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
 | JPM | 307.50 | +0.51% | +5.88% | -0.98% |
 | TSLA | 392.16 | +0.16% | +7.09% | +13.40% |
 | AAPL | 341.54 | -0.14% | +4.23% | -0.30% |
@@ -56,7 +55,7 @@ Total mkt cap $1.75T (−0.38%) · BTC dominance 53.8% · Fear & Greed 10 (extre
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,6 +129,16 @@ _No new open-market insider buys above threshold._
 - [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+
+## 📰 Headlines
+- [Here’s something to talk about around the table this holiday: Your will and final wishes](https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories)
+- [Altria, Japan Tobacco make ‘final’ £40/Share cash offer to buy Imperial](https://seekingalpha.com/news/4686115-altria-japan-tobacco-make-final-40-share-cash-offer-to-buy-imperial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VPG names Benjamin Phillips as CFO; William Clancy retires](https://seekingalpha.com/news/4686124-vpg-names-benjamin-phillips-as-cfo-william-clancy-retires?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ishares Lifepath Target Date 2030 ETF declares annual distribution of $0.886867](https://seekingalpha.com/news/4686131-ishares-lifepath-target-date-2030-etf-declares-annual-distribution-of-0886867?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [iShares Large Cap Max Buffer Dec ETF declares annual distribution of $0.314077](https://seekingalpha.com/news/4686130-ishares-large-cap-max-buffer-dec-etf-declares-annual-distribution-of-0314077?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AXS Esoterica NextG Economy ETF declares $0.06 dividend](https://seekingalpha.com/news/4686128-axs-esoterica-nextg-economy-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Full throttle: The F1 arcade concept is expanding globally](https://seekingalpha.com/news/4686113-full-throttle-the-f1-arcade-concept-is-expanding-globally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Top dividend picks for 2027: 20 stocks leading SA quant ratings](https://seekingalpha.com/news/4686127-top-dividend-picks-for-2027-20-stocks-leading-sa-quant-ratings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
