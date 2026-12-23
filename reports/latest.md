@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.22% · NQ +0.09% · YM +0.39% · RTY +0.24%. Largest SPX constituent move pre-market: CRL +2.50%.
+U.S. equity futures: ES +0.19% · NQ +0.02% · YM +0.41% · RTY +0.23%. Largest SPX constituent move pre-market: CRL +2.35%.
 
 **Movers**
-Up: CRL +2.50%; MLM +1.74%; DAL +1.72%; GEHC +1.68%; UAL +1.66%; ALB +1.66%.
-Down: EXE −2.13%; LRCX −1.86%; MRVL −1.79%; LITE −1.72%; AMAT −1.69%; DELL −1.61%.
+Up: CRL +2.35%; MLM +1.74%; GEHC +1.68%; UAL +1.66%; ALB +1.66%; DAL +1.57%.
+Down: EXE −2.13%; MRVL −1.97%; LITE −1.76%; TER −1.75%; AMD −1.69%; AMAT −1.69%.
 
 **Macro**
-Oil (WTI) 82.06 (−2.70%); Gold 3,615.50 (+0.23%); 10-year Treasury yield 5.02%; Dollar index 106.34 (+0.22%).
+Oil (WTI) 81.92 (−2.87%); Gold 3,616.40 (+0.25%); 10-year Treasury yield 5.02%; Dollar index 106.34 (+0.22%).
 
 **Overseas**
-Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.04%; Germany DAX +1.35%; UK FTSE 100 +0.91%.
+Japan Nikkei 225 −1.34%; Hong Kong Hang Seng +2.67%; Shanghai Composite −1.14%; Euro Stoxx 50 +1.10%; Germany DAX +1.41%; UK FTSE 100 +0.94%.
 
 **Today**
-U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM Core PCE Price Index (MoM); 8:30 AM PCE Price Index (MoM); 8:30 AM Initial Jobless Claims; 8:30 AM GDP, final (annual rate); 8:30 AM Continuing Jobless Claims.
+U.S. data, ET: 7:00 AM MBA 30-Year Mortgage Rate; 8:30 AM GDP, final (annual rate); 8:30 AM PCE Price Index (MoM); 8:30 AM Core PCE Price Index (YoY); 8:30 AM PCE Price Index (YoY); 8:30 AM Core PCE Price Index (MoM).
 
 **Crypto**
-BTC $46,956 (+3.97% 24h, −23.1% 30d) · ETH $1,510 (+3.13% 24h, −11.8% 30d).
+BTC $46,954 (+3.97% 24h, −23.1% 30d) · ETH $1,509 (+2.93% 24h, −11.8% 30d).
 Total mkt cap $1.75T (+0.12%) · BTC dominance 53.9% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.75T (+0.12%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 | Nasdaq | 24,745.98 | -1.08% | +7.10% | +9.41% |
 | Dow | 49,781.23 | -0.04% | +4.33% | +3.39% |
 | Russell 2000 | 2,676.87 | -0.70% | +3.53% | +3.68% |
-| VIX | 17.18 | +1.06% | -32.36% | -35.46% |
-| 10Y Yield | 5.02 | +0.28% | +3.82% | +2.28% |
-| Dollar Index | 106.34 | +0.17% | +0.58% | +2.44% |
-| Gold | 3,615.70 | +0.23% | -0.63% | -0.98% |
-| Oil (WTI) | 82.01 | -2.76% | +4.68% | +2.30% |
-| Bitcoin | 46,956.00 | +3.97% | +2.59% | -23.40% |
+| VIX | 17.11 | +0.65% | -32.64% | -35.73% |
+| 10Y Yield | 5.02 | +0.24% | +3.78% | +2.24% |
+| Dollar Index | 106.34 | +0.17% | +0.59% | +2.44% |
+| Gold | 3,620.90 | +0.38% | -0.49% | -0.84% |
+| Oil (WTI) | 81.86 | -2.94% | +4.49% | +2.11% |
+| Bitcoin | 46,954.00 | +3.97% | +2.72% | -23.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.75T (+0.12%) · BTC dominance 53.9% · Fear & Greed 10 (extreme
 **Top losers:** AXTI -15.04% · CDNS -13.86% · COHR -12.62% · LEGN -12.14% · RGTI -10.88% · SNPS -10.68% · QBTS -10.58% · CAMT -10.19%
 **Most active:** NVDA -4.60% · ANT -7.17% · INTC -3.94% · GRAB +0.74% · SNDK -6.00% · IREN -8.59% · SPCX -0.94% · USAR +7.31%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -132,7 +132,9 @@ _No new open-market insider buys above threshold._
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 
 ## 📰 Headlines
-- [Core PCE Price Index rises 3.4% Y/Y in November, as expected](https://seekingalpha.com/news/4686074-core-pce-price-index-rises-34-yy-in-november-as-expected?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10-year Treasury yield rises above 5.02% as inflation remains elevated](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html)
+- [Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)
+- [Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy](https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
