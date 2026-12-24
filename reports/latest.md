@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 3:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 3:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.11% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.17% · NQ +0.15% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.26%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.32%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.26%; France CAC 40 +0.17%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.26%; France CAC 40 +0.16%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.92 (+0.09%); Dollar-yuan (USD/CNY) 6.68 (−0.23%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 80.79 (−0.62%); Gold 3,671.30 (+1.46%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.90 (+0.08%); Dollar-yuan (USD/CNY) 6.679 (−0.25%); Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 80.70 (−0.73%); Gold 3,669.90 (+1.42%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
-China: Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL
+China: HKMA warns lenders to stay alert over holidays amid wave of cyber incidents
 Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
 Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $48,134 (+1.83% 24h, −21.0% 30d) · ETH $1,566 (+3.03% 24h, −8.7% 30d).
+BTC $48,190 (+2.02% 24h, −21.0% 30d) · ETH $1,569 (+3.30% 24h, −8.7% 30d).
 Total mkt cap $1.80T (−1.37%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -31,12 +31,12 @@ Total mkt cap $1.80T (−1.37%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.50 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.68 | -0.00% | -23.06% | -44.57% |
+| VIX | 15.62 | -0.38% | -23.36% | -44.79% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.28 | -0.08% | +0.22% | +2.38% |
-| Gold | 3,670.90 | +1.45% | -1.71% | +3.06% |
-| Oil (WTI) | 80.82 | -0.58% | -0.85% | -1.50% |
-| Bitcoin | 48,134.00 | +1.83% | +2.36% | -19.40% |
+| Dollar Index | 106.33 | -0.04% | +0.26% | +2.43% |
+| Gold | 3,671.80 | +1.47% | -1.68% | +3.09% |
+| Oil (WTI) | 80.70 | -0.73% | -0.99% | -1.65% |
+| Bitcoin | 48,190.00 | +2.02% | +2.16% | -19.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
