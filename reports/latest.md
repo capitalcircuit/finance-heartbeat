@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:15 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:18 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.18% · NQ +0.16% · YM +0.22%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.57%) to South Korea KOSPI (+0.97%).
+U.S. equity futures: ES +0.17% · NQ +0.17% · YM +0.19%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.61%) to Japan Nikkei 225 (+1.25%).
 
 **Asia**
-Japan Nikkei 225 +0.91%; South Korea KOSPI +0.97%; Australia ASX 200 +0.57%.
+Japan Nikkei 225 +1.25%; South Korea KOSPI +0.97%; Australia ASX 200 +0.61%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 81.24 (−0.06%); Gold 3,635.50 (+0.47%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.77 (+0.00%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.03%); Oil (WTI) 81.25 (−0.05%); Gold 3,635.40 (+0.46%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,7 +21,7 @@ Global: Inside India newsletter: One of the world’s biggest digital markets mo
 Europe: US-China trade truce extended by six months, Bessent says
 
 **Crypto**
-BTC $46,958 (−1.85% 24h, −23.2% 30d) · ETH $1,525 (−0.98% 24h, −10.9% 30d).
+BTC $46,995 (−1.63% 24h, −23.2% 30d) · ETH $1,527 (−0.72% 24h, −10.9% 30d).
 Total mkt cap $1.75T (−4.44%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -34,9 +34,9 @@ Total mkt cap $1.75T (−4.44%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
-| Gold | 3,633.80 | +0.73% | -0.14% | -0.48% |
-| Oil (WTI) | 81.27 | -3.64% | +3.74% | +1.37% |
-| Bitcoin | 46,958.00 | -1.85% | +2.80% | -23.25% |
+| Gold | 3,635.80 | +0.79% | -0.08% | -0.43% |
+| Oil (WTI) | 81.25 | -3.66% | +3.71% | +1.35% |
+| Bitcoin | 46,995.00 | -1.63% | +2.77% | -23.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.75T (−4.44%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
 **Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
-## 🟢 Insider Buys (0 new, 22 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -133,7 +133,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children](https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html)
+- [Oil prices slide after Trump rules out near-term strikes on Iran](https://seekingalpha.com/news/4686512-oil-prices-slide-after-trump-rules-out-near-term-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
