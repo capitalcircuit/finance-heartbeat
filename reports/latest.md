@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.17% · NQ +0.05% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.20% · NQ +0.10% · YM +0.32%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.73%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.36%; China Shenzhen Component −3.41%; South Korea KOSPI +0.79%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.69%.
+Japan Nikkei 225 +0.76%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.37%; China Shenzhen Component −3.45%; South Korea KOSPI +0.70%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.67%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.86 (+0.06%); Dollar-yuan (USD/CNY) 6.681 (−0.23%); Euro (EUR/USD) 1.069 (+0.10%); Oil (WTI) 80.58 (−0.87%); Gold 3,666.00 (+1.31%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.87 (+0.06%); Dollar-yuan (USD/CNY) 6.681 (−0.23%); Euro (EUR/USD) 1.069 (+0.10%); Oil (WTI) 80.62 (−0.82%); Gold 3,668.90 (+1.39%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
 China: Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads
-Global: The controversial Rosebank oil field in Britain highlights a global energy tension
+Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
 Europe: Foodbank welcomes Christmas vouchers to help families
 
 **Crypto**
-BTC $47,767 (+1.42% 24h, −20.8% 30d) · ETH $1,544 (+1.57% 24h, −9.1% 30d).
+BTC $47,828 (+1.42% 24h, −20.8% 30d) · ETH $1,546 (+1.56% 24h, −9.1% 30d).
 Total mkt cap $1.78T (−1.55%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,9 +33,10 @@ Total mkt cap $1.78T (−1.55%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Gold | 3,665.80 | +1.30% | -1.84% | +2.92% |
-| Oil (WTI) | 80.56 | -0.90% | -1.17% | -1.82% |
-| Bitcoin | 47,767.00 | +1.42% | +4.61% | -21.90% |
+| Dollar Index | 106.23 | -0.13% | +0.17% | +2.33% |
+| Gold | 3,668.70 | +1.38% | -1.76% | +3.00% |
+| Oil (WTI) | 80.64 | -0.80% | -1.07% | -1.72% |
+| Bitcoin | 47,828.00 | +1.42% | +4.68% | -21.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,9 +131,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [The controversial Rosebank oil field in Britain highlights a global energy tension](https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
