@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.28% · NQ +0.32% · YM +0.31% · RTY +0.22%. Largest SPX constituent move pre-market: HOOD +4.06%.
+U.S. equity futures: ES +0.28% · NQ +0.30% · YM +0.31% · RTY +0.23%. Largest SPX constituent move pre-market: HOOD +4.65%.
 
 **Movers**
-Up: HOOD +4.06%; COIN +3.59%; ORCL +2.06%; GEN +1.77%; CRL +1.72%; NEM +1.54%.
+Up: HOOD +4.65%; COIN +3.63%; ORCL +1.93%; CRL +1.72%; GEN +1.61%; NEM +1.54%.
 
 **Macro**
-Oil (WTI) 80.64 (−0.80%); Gold 3,654.10 (+0.98%); 10-year Treasury yield 5.03%; Dollar index 106.19 (−0.16%).
+Oil (WTI) 80.70 (−0.73%); Gold 3,661.90 (+1.20%); 10-year Treasury yield 5.03%; Dollar index 106.17 (−0.18%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -18,7 +18,7 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,571 (+3.40% 24h, −19.7% 30d) · ETH $1,569 (+3.93% 24h, −7.8% 30d).
+BTC $48,645 (+3.49% 24h, −19.7% 30d) · ETH $1,570 (+3.98% 24h, −7.8% 30d).
 Total mkt cap $1.80T (−0.59%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -28,11 +28,12 @@ Total mkt cap $1.80T (−0.59%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.59 | -0.57% | -23.50% | -44.89% |
+| VIX | 15.51 | -1.08% | -23.90% | -45.17% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Gold | 3,654.40 | +0.99% | -2.15% | +2.60% |
-| Oil (WTI) | 80.65 | -0.79% | -1.06% | -1.71% |
-| Bitcoin | 48,571.00 | +3.40% | +3.08% | -18.83% |
+| Dollar Index | 106.17 | -0.19% | +0.12% | +2.28% |
+| Gold | 3,658.70 | +1.11% | -2.03% | +2.72% |
+| Oil (WTI) | 80.68 | -0.75% | -1.02% | -1.67% |
+| Bitcoin | 48,645.00 | +3.49% | +3.22% | -18.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +53,7 @@ Total mkt cap $1.80T (−0.59%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -127,6 +128,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Beta Bionics discloses cybersecurity incident](https://seekingalpha.com/news/4686609-beta-bionics-discloses-cybersecurity-incident?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Palo Alto Networks to benefit from strong cybersecurity spending in 2027: Yorkville Ives](https://seekingalpha.com/news/4686604-palo-alto-networks-to-benefit-from-strong-cybersecurity-spending-in-2027-yorkville-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
