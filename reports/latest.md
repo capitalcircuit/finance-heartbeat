@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.39% at 7,406.88 intraday; 389 of 503 constituents higher. Communication Services leads (+0.80%), Real Estate lags (+0.12%).
+SPX +0.53% at 7,417.89 intraday; 456 of 503 constituents higher. Communication Services leads (+0.93%), Utilities lags (+0.21%).
 
 **Equities**
-Nasdaq Comp. +0.47% · INDU +0.39% · RTY +0.44%. Internals: A/D 389/114 · 59% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.33% vs. index +0.39%.
+Nasdaq Comp. +0.63% · INDU +0.56% · RTY +0.44%. Internals: A/D 456/47 · 60% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.55% vs. index +0.53%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (−1 bp) · DXY 106.09 (−0.26%) · Gold 3,651.20 (+0.90%) · WTI 80.30 (−1.22%).
+UST 10Y 5.02% (−1 bp) · DXY 106.10 (−0.26%) · Gold 3,649.50 (+0.85%) · WTI 80.44 (−1.05%).
 
 **Volatility**
-VIX 15.39 (−0.29 pts); SPX 20-day realized 21.0%, implied discount of 5.6 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 91 (overbought).
+VIX 15.40 (−0.28 pts); SPX 20-day realized 21.0%, implied discount of 5.6 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: TPR +3.78%; SNDK +2.58%; GNRC +2.56%; GDDY +2.30%.
-Laggards: COHR −2.38% (giving back part of a +30% month); TER −1.06%; GLW −1.04%; CIEN −0.99%.
+Leaders: SNDK +4.35%; GNRC +4.31%; TPR +4.27%; AXON +2.81% (with other industrials stocks).
+Laggards: COHR −1.30% (giving back part of a +32% month); CIEN −0.91%; MRVL −0.75% (giving back part of a +24% month); GLW −0.62%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,189 (+4.07% 24h, −19.6% 30d) · ETH $1,560 (+4.84% 24h, −7.9% 30d).
+BTC $48,310 (+4.28% 24h, −19.6% 30d) · ETH $1,562 (+5.04% 24h, −7.9% 30d).
 Total mkt cap $1.80T (−0.39%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,406.88 | +0.39% | +2.92% | +2.86% |
-| Nasdaq | 25,146.48 | +0.47% | +2.97% | +5.95% |
-| Dow | 50,304.24 | +0.39% | +2.72% | +0.57% |
+| S&P 500 | 7,417.89 | +0.53% | +3.07% | +3.01% |
+| Nasdaq | 25,186.35 | +0.63% | +3.14% | +6.12% |
+| Dow | 50,385.91 | +0.56% | +2.88% | +0.73% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.39 | -1.85% | -24.48% | -45.60% |
+| VIX | 15.40 | -1.79% | -24.44% | -45.56% |
 | 10Y Yield | 5.02 | -0.18% | +0.97% | +2.35% |
-| Dollar Index | 106.09 | -0.26% | +0.04% | +2.20% |
-| Gold | 3,651.20 | +0.90% | -2.23% | +2.51% |
-| Oil (WTI) | 80.30 | -1.22% | -1.48% | -2.13% |
-| Bitcoin | 48,189.00 | +4.07% | +2.81% | -19.05% |
+| Dollar Index | 106.10 | -0.26% | +0.04% | +2.20% |
+| Gold | 3,649.50 | +0.85% | -2.28% | +2.46% |
+| Oil (WTI) | 80.44 | -1.05% | -1.31% | -1.96% |
+| Bitcoin | 48,310.00 | +4.28% | +2.93% | -18.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 737.64 | +1.02% | +4.81% | +25.06% |
-| MSFT | 464.13 | +0.85% | +5.68% | -6.45% |
-| GOOGL | 291.87 | +0.85% | +4.27% | +4.59% |
-| PLTR | 209.17 | +0.64% | +7.38% | +29.77% |
-| NVDA | 141.65 | +0.60% | +2.82% | -8.83% |
-| AMZN | 274.61 | +0.50% | +5.85% | +8.84% |
-| JPM | 310.45 | +0.47% | +3.18% | -2.10% |
-| BRK-B | 587.68 | +0.39% | +3.72% | +1.81% |
+| META | 741.22 | +1.51% | +5.32% | +25.67% |
+| GOOGL | 292.49 | +1.06% | +4.49% | +4.82% |
+| MSFT | 464.70 | +0.98% | +5.81% | -6.34% |
+| NVDA | 141.67 | +0.61% | +2.83% | -8.82% |
+| JPM | 310.85 | +0.60% | +3.31% | -1.97% |
+| AMZN | 274.49 | +0.46% | +5.81% | +8.80% |
+| PLTR | 208.78 | +0.46% | +7.18% | +29.53% |
+| TSLA | 395.75 | +0.44% | +5.24% | +2.88% |
 | XOM | 159.74 | +0.35% | +6.40% | +0.95% |
-| AVGO | 398.48 | -0.29% | +2.42% | +32.35% |
-| TSLA | 394.94 | +0.23% | +5.03% | +2.67% |
-| AAPL | 342.81 | +0.11% | +4.28% | -3.18% |
+| AVGO | 398.26 | -0.35% | +2.37% | +32.28% |
+| BRK-B | 587.37 | +0.33% | +3.66% | +1.76% |
+| AAPL | 343.36 | +0.27% | +4.45% | -3.02% |
 
-**Top gainers:** AGLT +10.35% · CWEN +7.40% · HSAI +7.08% · ANT +3.36% · GRAL +4.03% · YOU +3.30% · GLNG +3.78% · SKM +2.93%
-**Top losers:** USAR -7.99% · MP -6.49% · ALM -4.89% · VSH -1.53% · HMC -2.91% · VSAT -3.00%
-**Most active:** ANT +3.36% · NVDA +0.60% · IRDM +0.00% · USAR -7.98% · SPCX +0.52% · SNDK +1.99% · ONDS +2.04%
+**Top gainers:** AGLT +14.95% · HSAI +8.02% · CWEN +6.96% · TPR +4.30% · GLNG +3.47% · YOU +3.51% · SNDK +3.61% · GRAL +3.79%
+**Top losers:** USAR -7.22% · MP -6.26% · ALM -5.05% · HMC -2.79%
+**Most active:** ANT +2.86% · NVDA +0.67% · IRDM +0.00% · USAR -7.22% · SNDK +3.59% · SPCX +0.77% · ONDS +0.74% · IREN +2.06%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -134,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [LeBron James sticks with Nike, ends relationship with Futures League](https://seekingalpha.com/news/4686624-lebron-james-sticks-with-nike-ends-relationship-with-futures-league?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
