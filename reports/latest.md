@@ -1,9 +1,7 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:51 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Thu 5:46 PM ET)_
-
 **Bottom line**
 SPX +0.71% at 7,430.93 at the close; 443 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
 
@@ -26,12 +24,13 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,940 (+4.08% 24h, −18.6% 30d) · ETH $1,554 (+2.33% 24h, −7.5% 30d).
-Total mkt cap $1.82T (+0.73%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $49,159 (+4.73% 24h, −18.6% 30d) · ETH $1,560 (+2.96% 24h, −7.5% 30d).
+Total mkt cap $1.81T (+0.07%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
@@ -40,7 +39,7 @@ Total mkt cap $1.82T (+0.73%) · BTC dominance 54.4% · Fear & Greed 13 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 48,863.00 | +4.11% | +4.40% | -17.79% |
+| Bitcoin | 49,159.00 | +4.73% | +4.38% | -17.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -135,12 +134,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Main Sector Rotation ETF declares $0.1395 dividend](https://seekingalpha.com/news/4686696-main-sector-rotation-etf-declares-0_1395-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Main Active Rotation ETF declares $0.0665 dividend](https://seekingalpha.com/news/4686695-main-active-rotation-etf-declares-0_0665-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Main International ETF declares $0.2759 dividend](https://seekingalpha.com/news/4686694-main-international-etf-declares-0_2759-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Main Buywrite ETF declares $0.0736 dividend](https://seekingalpha.com/news/4686693-main-buywrite-etf-declares-0_0736-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
