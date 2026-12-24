@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.20% · NQ +0.23% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.21% · NQ +0.26% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.38%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.36%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.37%; France CAC 40 +0.34%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.38%; France CAC 40 +0.35%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.95 (+0.11%); Dollar-yuan (USD/CNY) 6.669 (−0.39%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 80.82 (−0.58%); Gold 3,669.10 (+1.40%); 10-year Treasury yield 5.03%.
+Dollar-yuan (USD/CNY) 6.669 (−0.40%); Euro (EUR/USD) 1.069 (+0.05%); Oil (WTI) 80.77 (−0.64%); Gold 3,670.10 (+1.42%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
@@ -21,7 +21,7 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: Chris Mason: Why a chart about disposable income helps explain politics now
 
 **Crypto**
-BTC $48,209 (+2.22% 24h, −19.9% 30d) · ETH $1,571 (+3.58% 24h, −7.1% 30d).
+BTC $48,186 (+2.06% 24h, −19.9% 30d) · ETH $1,570 (+3.50% 24h, −7.1% 30d).
 Total mkt cap $1.80T (−0.84%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -31,12 +31,12 @@ Total mkt cap $1.80T (−0.84%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.63 | -0.32% | -23.31% | -44.75% |
+| VIX | 15.59 | -0.57% | -23.50% | -44.89% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.30 | -0.06% | +0.24% | +2.40% |
-| Gold | 3,668.00 | +1.37% | -1.78% | +2.98% |
-| Oil (WTI) | 80.87 | -0.52% | -0.79% | -1.44% |
-| Bitcoin | 48,209.00 | +2.22% | +2.49% | -19.29% |
+| Dollar Index | 106.30 | -0.07% | +0.23% | +2.40% |
+| Gold | 3,669.70 | +1.41% | -1.74% | +3.03% |
+| Oil (WTI) | 80.76 | -0.65% | -0.92% | -1.57% |
+| Bitcoin | 48,186.00 | +2.06% | +2.50% | -19.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.80T (−0.84%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -131,10 +131,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut](https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories)
-- [Six days, 300+ winners: S&P 500 breadth ties a record](https://seekingalpha.com/news/4686561-six-days-300-winners-sp-500-breadth-ties-a-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
