@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.22% · NQ +0.19% · YM +0.25% · RTY +0.20%. Largest SPX constituent move pre-market: HOOD +3.87%.
+U.S. equity futures: ES +0.24% · NQ +0.23% · YM +0.27% · RTY +0.19%. Largest SPX constituent move pre-market: HOOD +3.56%.
 
 **Movers**
-Up: HOOD +3.87%; COIN +3.68%; ORCL +2.32%; SYY +2.17%; CRL +1.72%; EXE +1.53%.
+Up: HOOD +3.56%; COIN +3.35%; ORCL +2.55%; SYY +2.17%; CRL +1.72%; EXE +1.53%.
 Down: ALB −1.50%.
 
 **Macro**
-Oil (WTI) 80.79 (−0.62%); Gold 3,652.60 (+0.94%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.13%).
+Oil (WTI) 80.80 (−0.60%); Gold 3,651.80 (+0.92%); 10-year Treasury yield 5.03%; Dollar index 106.23 (−0.13%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -19,8 +19,8 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,474 (+2.68% 24h, −19.7% 30d) · ETH $1,568 (+3.11% 24h, −7.8% 30d).
-Total mkt cap $1.80T (−0.68%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,687 (+3.05% 24h, −19.7% 30d) · ETH $1,573 (+3.36% 24h, −7.8% 30d).
+Total mkt cap $1.81T (−0.42%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−0.68%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.62 | -0.38% | -23.36% | -44.79% |
+| VIX | 15.61 | -0.45% | -23.41% | -44.82% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.23 | -0.13% | +0.17% | +2.33% |
-| Gold | 3,652.30 | +0.93% | -2.20% | +2.54% |
-| Oil (WTI) | 80.70 | -0.73% | -0.99% | -1.65% |
-| Bitcoin | 48,474.00 | +2.68% | +3.31% | -18.65% |
+| Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
+| Gold | 3,651.80 | +0.92% | -2.22% | +2.52% |
+| Oil (WTI) | 80.80 | -0.60% | -0.87% | -1.52% |
+| Bitcoin | 48,687.00 | +3.05% | +3.21% | -18.73% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,8 +131,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [How Nvidia tumbled from its perch as America’s most valuable company — in one chart](https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories)
-- [Anglo American extends Chile copper mine suspension by 15 days over toxic spills](https://seekingalpha.com/news/4686591-anglo-american-extends-chile-copper-mine-suspension-by-15-days-over-toxic-spills?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dividend Roundup: Altria, Micron, American Tower, and more](https://seekingalpha.com/news/4686560-dividend-roundup-altria-micron-american-tower-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Business is booming in the year-round Christmas town](https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
