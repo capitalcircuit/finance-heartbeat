@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.53% at 7,417.89 intraday; 456 of 503 constituents higher. Communication Services leads (+0.93%), Utilities lags (+0.21%).
+SPX +0.50% at 7,415.68 intraday; 417 of 503 constituents higher. Communication Services leads (+0.81%), Utilities lags (+0.09%).
 
 **Equities**
-Nasdaq Comp. +0.63% · INDU +0.56% · RTY +0.44%. Internals: A/D 456/47 · 60% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.55% vs. index +0.53%.
+Nasdaq Comp. +0.63% · INDU +0.49% · RTY +0.19%. Internals: A/D 417/86 · 59% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.43% vs. index +0.50%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (−1 bp) · DXY 106.10 (−0.26%) · Gold 3,649.50 (+0.85%) · WTI 80.44 (−1.05%).
+UST 10Y 5.02% (−1 bp) · DXY 106.07 (−0.28%) · Gold 3,649.20 (+0.85%) · WTI 80.62 (−0.82%).
 
 **Volatility**
-VIX 15.40 (−0.28 pts); SPX 20-day realized 21.0%, implied discount of 5.6 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 15.39 (−0.29 pts); SPX 20-day realized 21.0%, implied discount of 5.6 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 91 (overbought).
 
 **Single names**
-Leaders: SNDK +4.35%; GNRC +4.31%; TPR +4.27%; AXON +2.81% (with other industrials stocks).
-Laggards: COHR −1.30% (giving back part of a +32% month); CIEN −0.91%; MRVL −0.75% (giving back part of a +24% month); GLW −0.62%.
+Leaders: GNRC +4.29%; SNDK +4.19%; TPR +3.41%; COIN +2.84% (Bitcoin +4.06%).
+Laggards: TEL −2.22%; CIEN −1.05%; COHR −1.04% (giving back part of a +32% month); GLW −0.86%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,310 (+4.28% 24h, −19.6% 30d) · ETH $1,562 (+5.04% 24h, −7.9% 30d).
-Total mkt cap $1.80T (−0.39%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,421 (+4.06% 24h, −19.6% 30d) · ETH $1,562 (+4.70% 24h, −7.9% 30d).
+Total mkt cap $1.80T (−0.10%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,417.89 | +0.53% | +3.07% | +3.01% |
-| Nasdaq | 25,186.35 | +0.63% | +3.14% | +6.12% |
-| Dow | 50,385.91 | +0.56% | +2.88% | +0.73% |
-| Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.40 | -1.79% | -24.44% | -45.56% |
+| S&P 500 | 7,415.68 | +0.50% | +3.04% | +2.98% |
+| Nasdaq | 25,185.58 | +0.63% | +3.13% | +6.12% |
+| Dow | 50,351.81 | +0.49% | +2.81% | +0.67% |
+| Russell 2000 | 2,693.82 | +0.19% | +0.97% | +0.33% |
+| VIX | 15.39 | -1.85% | -24.48% | -45.60% |
 | 10Y Yield | 5.02 | -0.18% | +0.97% | +2.35% |
-| Dollar Index | 106.10 | -0.26% | +0.04% | +2.20% |
-| Gold | 3,649.50 | +0.85% | -2.28% | +2.46% |
-| Oil (WTI) | 80.44 | -1.05% | -1.31% | -1.96% |
-| Bitcoin | 48,310.00 | +4.28% | +2.93% | -18.95% |
+| Dollar Index | 106.07 | -0.28% | +0.02% | +2.18% |
+| Gold | 3,649.20 | +0.85% | -2.29% | +2.45% |
+| Oil (WTI) | 80.62 | -0.82% | -1.09% | -1.74% |
+| Bitcoin | 48,421.00 | +4.06% | +3.30% | -18.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 741.22 | +1.51% | +5.32% | +25.67% |
-| GOOGL | 292.49 | +1.06% | +4.49% | +4.82% |
-| MSFT | 464.70 | +0.98% | +5.81% | -6.34% |
-| NVDA | 141.67 | +0.61% | +2.83% | -8.82% |
-| JPM | 310.85 | +0.60% | +3.31% | -1.97% |
-| AMZN | 274.49 | +0.46% | +5.81% | +8.80% |
-| PLTR | 208.78 | +0.46% | +7.18% | +29.53% |
-| TSLA | 395.75 | +0.44% | +5.24% | +2.88% |
-| XOM | 159.74 | +0.35% | +6.40% | +0.95% |
-| AVGO | 398.26 | -0.35% | +2.37% | +32.28% |
-| BRK-B | 587.37 | +0.33% | +3.66% | +1.76% |
-| AAPL | 343.36 | +0.27% | +4.45% | -3.02% |
+| META | 741.12 | +1.49% | +5.30% | +25.65% |
+| NVDA | 142.52 | +1.21% | +3.45% | -8.28% |
+| GOOGL | 291.95 | +0.87% | +4.30% | +4.62% |
+| MSFT | 463.52 | +0.72% | +5.54% | -6.57% |
+| PLTR | 209.20 | +0.66% | +7.39% | +29.79% |
+| JPM | 310.87 | +0.61% | +3.31% | -1.96% |
+| AVGO | 397.77 | -0.47% | +2.24% | +32.11% |
+| BRK-B | 587.71 | +0.39% | +3.72% | +1.82% |
+| TSLA | 395.39 | +0.35% | +5.15% | +2.78% |
+| XOM | 159.59 | +0.25% | +6.30% | +0.86% |
+| AAPL | 343.20 | +0.22% | +4.40% | -3.07% |
+| AMZN | 273.80 | +0.20% | +5.54% | +8.53% |
 
-**Top gainers:** AGLT +14.95% · HSAI +8.02% · CWEN +6.96% · TPR +4.30% · GLNG +3.47% · YOU +3.51% · SNDK +3.61% · GRAL +3.79%
-**Top losers:** USAR -7.22% · MP -6.26% · ALM -5.05% · HMC -2.79%
-**Most active:** ANT +2.86% · NVDA +0.67% · IRDM +0.00% · USAR -7.22% · SNDK +3.59% · SPCX +0.77% · ONDS +0.74% · IREN +2.06%
+**Top gainers:** AGLT +15.54% · HSAI +7.54% · CWEN +5.74% · MSTR +4.64% · TPR +1.08% · SNDK +3.97% · GNRC +2.60% · GRAL +3.63%
+**Top losers:** USAR -6.00% · MP -5.98% · ALM -3.85% · VSAT -3.22% · HMC -2.80%
+**Most active:** ANT +3.13% · NVDA +1.21% · USAR -6.00% · SNDK +3.97% · IRDM +0.00% · SPCX +0.44% · IREN +2.88% · ONDS +1.49%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [LeBron James sticks with Nike, ends relationship with Futures League](https://seekingalpha.com/news/4686624-lebron-james-sticks-with-nike-ends-relationship-with-futures-league?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street rises on Christmas Eve as the U.S. and China extend trade truce](https://seekingalpha.com/news/4686614-wall-street-rises-on-christmas-eve-as-the-us-and-china-extend-trade-truce?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
