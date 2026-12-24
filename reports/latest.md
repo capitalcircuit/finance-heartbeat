@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.09% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.14% · NQ +0.02% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.16%; China Shenzhen Component −3.27%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.72%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.17%; China Shenzhen Component −3.30%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.76%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; France CAC 40 +1.63%.
 
 **Macro**
-Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.74 (−0.68%); Gold 3,671.60 (+1.46%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.87 (+0.07%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.77 (−0.64%); Gold 3,672.50 (+1.49%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,8 +21,8 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: Almost four out of 10 pints are short measures
 
 **Crypto**
-BTC $47,606 (+0.96% 24h, −20.8% 30d) · ETH $1,540 (+1.33% 24h, −9.1% 30d).
-Total mkt cap $1.78T (−1.53%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,526 (+0.77% 24h, −20.8% 30d) · ETH $1,538 (+1.16% 24h, −9.1% 30d).
+Total mkt cap $1.77T (−1.85%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.78T (−1.53%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
-| Gold | 3,671.00 | +1.45% | -1.70% | +3.06% |
-| Oil (WTI) | 80.72 | -0.70% | -0.97% | -1.62% |
-| Bitcoin | 47,606.00 | +0.96% | +4.14% | -22.25% |
+| Dollar Index | 106.26 | -0.10% | +0.20% | +2.36% |
+| Gold | 3,671.30 | +1.46% | -1.69% | +3.07% |
+| Oil (WTI) | 80.79 | -0.62% | -0.88% | -1.54% |
+| Bitcoin | 47,526.00 | +0.77% | +4.13% | -22.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.78T (−1.53%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -131,9 +131,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Destination XL board reiterates opposition to FullBeauty merger](https://seekingalpha.com/news/4686534-destination-xl-board-reiterates-opposition-to-fullbeauty-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
