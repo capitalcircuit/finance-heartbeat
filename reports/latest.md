@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Thu 10:21 AM ET)_
+
 **Bottom line**
 SPX +0.65% at 7,426.73 intraday; 451 of 503 constituents higher. Energy leads (+1.15%), Utilities lags (+0.39%).
 
@@ -30,36 +32,35 @@ Total mkt cap $1.83T (+2.26%) · BTC dominance 54.5% · Fear & Greed 13 (extreme
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,426.73 | +0.65% | +3.20% | +3.13% |
-| Nasdaq | 25,213.72 | +0.74% | +3.25% | +6.24% |
-| Dow | 50,461.83 | +0.71% | +3.04% | +0.89% |
-| Russell 2000 | 2,703.83 | +0.56% | +1.35% | +0.70% |
-| VIX | 15.22 | -2.93% | -25.32% | -46.20% |
-| 10Y Yield | 5.03 | -0.04% | +1.11% | +2.49% |
-| Dollar Index | 106.00 | -0.35% | -0.05% | +2.11% |
-| Gold | 3,661.90 | +1.20% | -1.95% | +2.81% |
-| Oil (WTI) | 80.70 | -0.73% | -0.99% | -1.65% |
-| Bitcoin | 49,165.00 | +6.48% | +4.83% | -17.46% |
+| Nasdaq | 25,225.47 | +0.79% | +3.30% | +6.29% |
+| Dow | 50,464.04 | +0.71% | +3.04% | +0.89% |
+| Russell 2000 | 2,705.59 | +0.63% | +1.41% | +0.77% |
+| VIX | 15.18 | -3.19% | -25.52% | -46.34% |
+| 10Y Yield | 5.02 | -0.12% | +1.03% | +2.41% |
+| Dollar Index | 105.99 | -0.36% | -0.06% | +2.10% |
+| Gold | 3,663.30 | +1.24% | -1.91% | +2.85% |
+| Oil (WTI) | 80.64 | -0.80% | -1.07% | -1.72% |
+| Bitcoin | 49,383.00 | +6.70% | +5.20% | -17.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.62 | +1.28% | +3.52% | -8.21% |
-| META | 739.40 | +1.26% | +5.06% | +25.36% |
-| GOOGL | 291.95 | +0.87% | +4.30% | +4.62% |
-| JPM | 311.19 | +0.71% | +3.42% | -1.86% |
-| MSFT | 463.32 | +0.68% | +5.49% | -6.61% |
-| AAPL | 344.40 | +0.58% | +4.77% | -2.73% |
-| XOM | 159.97 | +0.49% | +6.55% | +1.10% |
-| TSLA | 395.25 | +0.31% | +5.11% | +2.75% |
-| BRK-B | 587.19 | +0.30% | +3.63% | +1.73% |
-| PLTR | 208.38 | +0.27% | +6.97% | +29.29% |
-| AMZN | 273.64 | +0.15% | +5.48% | +8.46% |
-| AVGO | 399.50 | -0.04% | +2.69% | +32.69% |
+| NVDA | 142.69 | +1.34% | +3.57% | -8.17% |
+| META | 739.50 | +1.27% | +5.07% | +25.38% |
+| GOOGL | 292.06 | +0.91% | +4.34% | +4.66% |
+| MSFT | 463.49 | +0.71% | +5.53% | -6.58% |
+| JPM | 311.01 | +0.65% | +3.36% | -1.92% |
+| AAPL | 344.37 | +0.57% | +4.76% | -2.74% |
+| XOM | 159.98 | +0.50% | +6.56% | +1.11% |
+| TSLA | 395.42 | +0.35% | +5.16% | +2.79% |
+| BRK-B | 586.92 | +0.26% | +3.58% | +1.68% |
+| AMZN | 273.87 | +0.23% | +5.56% | +8.55% |
+| PLTR | 208.10 | +0.13% | +6.83% | +29.11% |
+| AVGO | 399.44 | -0.05% | +2.67% | +32.67% |
 
-**Top gainers:** AGLT +20.32% · XE +8.44% · HSAI +7.44% · GNRC +6.02% · MGNI +5.72% · MSTR +5.83% · TPR +5.34% · IREN +5.57%
-**Top losers:** VSAT -3.00% · TWST -2.99% · MRNA -2.46%
-**Most active:** NVDA +1.28% · ANT +4.11% · SNDK +2.50% · USAR -2.15% · IREN +5.57% · SPCX +0.84% · MSTR +5.83% · IRDM +0.00%
+**Top gainers:** AGLT +19.81% · XE +10.34% · HSAI +7.35% · IREN +7.27% · GNRC +6.34% · MSTR +6.32% · MGNI +6.22% · GLXY +5.44%
+**Top losers:** BEP -3.50% · VSAT -2.98% · TWST -2.40% · KSS -2.91%
+**Most active:** NVDA +1.36% · ANT +4.61% · SNDK +2.83% · USAR -1.89% · IREN +7.27% · SPCX +0.62% · MSTR +6.32% · IRDM +0.00%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,7 +137,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [U.S. diesel prices slip below $5 as supply pressures ease](https://seekingalpha.com/news/4686638-us-diesel-prices-slip-below-5-as-supply-pressures-ease?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline](https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
