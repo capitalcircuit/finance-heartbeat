@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.66% at 7,427.18 intraday; 459 of 503 constituents higher. Communication Services leads (+1.22%), Utilities lags (+0.48%).
+SPX +0.61% at 7,423.61 intraday; 456 of 503 constituents higher. Communication Services leads (+1.17%), Utilities lags (+0.48%).
 
 **Equities**
-Nasdaq Comp. +0.75% · INDU +0.75% · RTY +0.70%. Internals: A/D 459/44 · 60% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.81% vs. index +0.66%.
+Nasdaq Comp. +0.69% · INDU +0.68% · RTY +0.75%. Internals: A/D 456/47 · 60% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.77% vs. index +0.61%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.08 (−0.27%) · Gold 3,651.00 (+0.90%) · WTI 80.82 (−0.58%).
+UST 10Y 5.03% (unch.) · DXY 106.09 (−0.26%) · Gold 3,649.60 (+0.86%) · WTI 80.90 (−0.48%).
 
 **Volatility**
-VIX 14.98 (−0.70 pts); SPX 20-day realized 21.1%, implied discount of 6.1 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 14.96 (−0.72 pts); SPX 20-day realized 21.0%, implied discount of 6.0 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +6.90% (with other industrials stocks); TPR +6.39% (with other consumer discretionary stocks); AXON +6.26% (with other industrials stocks); LVS +4.35% (with other consumer discretionary stocks).
-Laggards: CIEN −1.60%; MRVL −1.51% (giving back part of a +23% month); GLW −1.42%; CASY −1.23% (earnings or outlook news).
+Leaders: GNRC +6.94% (with other industrials stocks); AXON +6.11% (with other industrials stocks); TPR +6.00% (with other consumer discretionary stocks); LVS +4.15% (with other consumer discretionary stocks).
+Laggards: CIEN −1.51%; MRVL −1.49% (giving back part of a +23% month); CASY −1.35% (earnings or outlook news); GLW −1.24%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,786 (+6.38% 24h, −18.2% 30d) · ETH $1,582 (+5.10% 24h, −6.6% 30d).
+BTC $49,718 (+6.37% 24h, −18.2% 30d) · ETH $1,580 (+5.14% 24h, −6.6% 30d).
 Total mkt cap $1.83T (+2.06%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,427.18 | +0.66% | +3.20% | +3.14% |
-| Nasdaq | 25,216.96 | +0.75% | +3.26% | +6.25% |
-| Dow | 50,479.77 | +0.75% | +3.08% | +0.92% |
-| Russell 2000 | 2,707.69 | +0.70% | +1.49% | +0.85% |
-| VIX | 14.98 | -4.46% | -26.50% | -47.05% |
+| S&P 500 | 7,423.61 | +0.61% | +3.15% | +3.09% |
+| Nasdaq | 25,202.35 | +0.69% | +3.20% | +6.19% |
+| Dow | 50,447.50 | +0.68% | +3.01% | +0.86% |
+| Russell 2000 | 2,708.96 | +0.75% | +1.54% | +0.89% |
+| VIX | 14.96 | -4.59% | -26.59% | -47.12% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.08 | -0.27% | +0.03% | +2.19% |
-| Gold | 3,651.00 | +0.90% | -2.24% | +2.50% |
-| Oil (WTI) | 80.82 | -0.58% | -0.85% | -1.50% |
-| Bitcoin | 49,786.00 | +6.38% | +5.87% | -16.64% |
+| Dollar Index | 106.09 | -0.26% | +0.04% | +2.20% |
+| Gold | 3,649.60 | +0.86% | -2.28% | +2.46% |
+| Oil (WTI) | 80.90 | -0.48% | -0.75% | -1.40% |
+| Bitcoin | 49,718.00 | +6.37% | +5.98% | -16.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.43 | +1.15% | +3.38% | -8.34% |
-| GOOGL | 292.30 | +1.00% | +4.42% | +4.75% |
-| META | 737.27 | +0.97% | +4.76% | +25.00% |
-| MSFT | 464.25 | +0.88% | +5.70% | -6.43% |
-| JPM | 311.67 | +0.87% | +3.58% | -1.71% |
-| AAPL | 344.88 | +0.72% | +4.91% | -2.59% |
-| XOM | 159.62 | +0.28% | +6.32% | +0.88% |
-| AMZN | 273.63 | +0.14% | +5.47% | +8.46% |
-| TSLA | 394.55 | +0.13% | +4.93% | +2.57% |
-| BRK-B | 586.13 | +0.12% | +3.44% | +1.55% |
-| AVGO | 399.24 | -0.10% | +2.62% | +32.60% |
-| PLTR | 208.04 | +0.10% | +6.80% | +29.07% |
+| NVDA | 142.13 | +0.94% | +3.17% | -8.52% |
+| GOOGL | 292.03 | +0.90% | +4.33% | +4.65% |
+| MSFT | 464.29 | +0.89% | +5.71% | -6.42% |
+| META | 736.49 | +0.86% | +4.64% | +24.87% |
+| JPM | 311.30 | +0.75% | +3.46% | -1.83% |
+| AAPL | 344.63 | +0.64% | +4.84% | -2.67% |
+| XOM | 159.59 | +0.26% | +6.30% | +0.86% |
+| PLTR | 208.10 | +0.13% | +6.83% | +29.11% |
+| AMZN | 273.49 | +0.09% | +5.42% | +8.40% |
+| AVGO | 399.33 | -0.08% | +2.64% | +32.63% |
+| BRK-B | 585.79 | +0.06% | +3.38% | +1.49% |
+| TSLA | 394.16 | +0.04% | +4.82% | +2.46% |
 
-**Top gainers:** AGLT +21.94% · MAAS +24.56% · XE +10.09% · LYCA +8.90% · GLXY +8.53% · IREN +8.34% · ONDS +8.10% · MSTR +7.52%
-**Top losers:** CXW -3.40% · BEP -2.81% · BOOT -3.42% · VSAT -3.02% · TARS -3.12% · GEO -3.09% · FIVE -2.90% · ATEX -3.58%
-**Most active:** NVDA +1.15% · ANT +4.41% · IREN +8.34% · SNDK +1.41% · USAR -0.60% · SPCX +1.10% · MSTR +7.52% · ONDS +8.10%
+**Top gainers:** MAAS +26.41% · AGLT +22.02% · XE +9.84% · LYCA +8.55% · IREN +8.34% · GLXY +8.49% · MSTR +7.67% · ONDS +6.91%
+**Top losers:** CXW -3.86% · ATEX -3.37% · GEO -3.35% · BOOT -3.30% · FIVE -3.33% · BEP -3.34% · VSAT -3.29% · TARS -2.83%
+**Most active:** NVDA +0.94% · ANT +3.87% · IREN +8.34% · SNDK +1.55% · USAR -0.95% · SPCX +0.88% · MSTR +7.67% · ONDS +6.91%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,7 +136,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush](https://seekingalpha.com/news/4686658-broadcom-validating-samsungs-next-gen-packaging-could-create-leverage-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback](https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html)
+- [S&P 500 approaches historic pre-Christmas streak amid early Christmas Eve close](https://seekingalpha.com/news/4686660-sp-500-approaches-historic-pre-christmas-streak-amid-early-christmas-eve-close?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
