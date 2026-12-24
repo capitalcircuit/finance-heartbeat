@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ −0.01% · YM +0.29%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.78%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.17% · NQ +0.04% · YM +0.31%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.88%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.46%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.42%; China Shenzhen Component −3.63%; South Korea KOSPI +0.36%; Taiwan TAIEX −3.78%; Australia ASX 200 +1.71%; India Sensex −0.76%.
+Japan Nikkei 225 +0.52%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.33%; China Shenzhen Component −3.44%; South Korea KOSPI +0.15%; Taiwan TAIEX −3.88%; Australia ASX 200 +1.71%; India Sensex −0.70%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.82 (+0.03%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 80.89 (−0.49%); Gold 3,658.90 (+1.11%); 10-year Treasury yield 5.03%.
+Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.07%); Oil (WTI) 80.82 (−0.58%); Gold 3,662.30 (+1.21%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,8 +21,8 @@ Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suf
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,241 (+0.39% 24h, −21.7% 30d) · ETH $1,534 (+0.99% 24h, −9.6% 30d).
-Total mkt cap $1.76T (−2.64%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,304 (+0.61% 24h, −21.7% 30d) · ETH $1,536 (+1.25% 24h, −9.6% 30d).
+Total mkt cap $1.77T (−2.46%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,14 +33,15 @@ Total mkt cap $1.76T (−2.64%) · BTC dominance 53.8% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.26 | -0.10% | +0.20% | +2.36% |
-| Gold | 3,658.20 | +1.09% | -2.05% | +2.70% |
-| Oil (WTI) | 80.86 | -0.53% | -0.80% | -1.45% |
-| Bitcoin | 47,241.00 | +0.39% | +3.37% | -22.82% |
+| Dollar Index | 106.27 | -0.10% | +0.20% | +2.36% |
+| Gold | 3,660.80 | +1.17% | -1.98% | +2.78% |
+| Oil (WTI) | 80.83 | -0.57% | -0.83% | -1.49% |
+| Bitcoin | 47,304.00 | +0.61% | +3.53% | -22.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
 | AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
 | PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
@@ -132,9 +133,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Citius Oncology GAAP EPS of -$0.52, revenue of $9.21M](https://seekingalpha.com/news/4686525-citius-oncology-gaap-eps-of--052-revenue-of-921m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Daily Journal GAAP EPS of -$39.55, revenue of $96.2M](https://seekingalpha.com/news/4686524-daily-journal-gaap-eps-of--3955-revenue-of-962m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Citius Pharmaceuticals GAAP EPS of -$1.98 beats by $0.05, revenue of $9.2M misses by $1.02M](https://seekingalpha.com/news/4686522-citius-pharmaceuticals-gaap-eps-of--198-beats-by-005-revenue-of-92m-misses-by-102m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [China SXT Pharmaceuticals reports 1H results](https://seekingalpha.com/news/4686526-china-sxt-pharmaceuticals-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
