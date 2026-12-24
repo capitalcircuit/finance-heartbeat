@@ -1,24 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Thu 10:21 AM ET)_
-
 **Bottom line**
-SPX +0.65% at 7,426.73 intraday; 451 of 503 constituents higher. Energy leads (+1.15%), Utilities lags (+0.39%).
+SPX +0.71% at 7,430.57 intraday; 456 of 503 constituents higher. Energy leads (+1.22%), Utilities lags (+0.36%).
 
 **Equities**
-Nasdaq Comp. +0.74% · INDU +0.71% · RTY +0.56%. Internals: A/D 451/52 · 60% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.68% vs. index +0.65%.
+Nasdaq Comp. +0.79% · INDU +0.76% · RTY +0.64%. Internals: A/D 456/47 · 60% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.73% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.00 (−0.35%) · Gold 3,661.90 (+1.20%) · WTI 80.70 (−0.73%).
+UST 10Y 5.02% (−1 bp) · DXY 106.00 (−0.35%) · Gold 3,661.00 (+1.17%) · WTI 80.69 (−0.74%).
 
 **Volatility**
-VIX 15.22 (−0.46 pts); SPX 20-day realized 21.1%, implied discount of 5.9 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 15.12 (−0.56 pts); SPX 20-day realized 21.1%, implied discount of 6.0 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
-Leaders: GNRC +6.09% (with other industrials stocks); TPR +5.16%; AXON +3.44% (with other industrials stocks); SKYD +3.24% (insider bought $4.16M on 2026-12-10).
-Laggards: MRNA −2.80%; CIEN −1.77%; TER −1.39% (earnings or outlook news); GLW −1.32%.
+Leaders: GNRC +6.50% (with other industrials stocks); AXON +4.87% (with other industrials stocks); TPR +4.57%; COIN +3.45% (Bitcoin +6.87%).
+Laggards: CIEN −2.24%; MRNA −1.98%; GLW −1.45%; MRVL −1.20% (giving back part of a +24% month).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -26,41 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,165 (+6.48% 24h, −18.2% 30d) · ETH $1,576 (+6.14% 24h, −6.7% 30d).
-Total mkt cap $1.83T (+2.26%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $49,499 (+6.87% 24h, −18.2% 30d) · ETH $1,590 (+6.68% 24h, −6.7% 30d).
+Total mkt cap $1.83T (+1.89%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| Nasdaq | 25,225.47 | +0.79% | +3.30% | +6.29% |
-| Dow | 50,464.04 | +0.71% | +3.04% | +0.89% |
-| Russell 2000 | 2,705.59 | +0.63% | +1.41% | +0.77% |
-| VIX | 15.18 | -3.19% | -25.52% | -46.34% |
+| S&P 500 | 7,430.57 | +0.71% | +3.25% | +3.19% |
+| Nasdaq | 25,227.19 | +0.79% | +3.30% | +6.29% |
+| Dow | 50,488.87 | +0.76% | +3.09% | +0.94% |
+| Russell 2000 | 2,705.94 | +0.64% | +1.43% | +0.78% |
+| VIX | 15.12 | -3.57% | -25.81% | -46.55% |
 | 10Y Yield | 5.02 | -0.12% | +1.03% | +2.41% |
-| Dollar Index | 105.99 | -0.36% | -0.06% | +2.10% |
-| Gold | 3,663.30 | +1.24% | -1.91% | +2.85% |
-| Oil (WTI) | 80.64 | -0.80% | -1.07% | -1.72% |
-| Bitcoin | 49,383.00 | +6.70% | +5.20% | -17.17% |
+| Dollar Index | 106.00 | -0.35% | -0.05% | +2.11% |
+| Gold | 3,661.00 | +1.17% | -1.97% | +2.78% |
+| Oil (WTI) | 80.69 | -0.74% | -1.01% | -1.66% |
+| Bitcoin | 49,499.00 | +6.87% | +5.09% | -17.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.69 | +1.34% | +3.57% | -8.17% |
-| META | 739.50 | +1.27% | +5.07% | +25.38% |
-| GOOGL | 292.06 | +0.91% | +4.34% | +4.66% |
-| MSFT | 463.49 | +0.71% | +5.53% | -6.58% |
-| JPM | 311.01 | +0.65% | +3.36% | -1.92% |
-| AAPL | 344.37 | +0.57% | +4.76% | -2.74% |
-| XOM | 159.98 | +0.50% | +6.56% | +1.11% |
-| TSLA | 395.42 | +0.35% | +5.16% | +2.79% |
-| BRK-B | 586.92 | +0.26% | +3.58% | +1.68% |
-| AMZN | 273.87 | +0.23% | +5.56% | +8.55% |
-| PLTR | 208.10 | +0.13% | +6.83% | +29.11% |
-| AVGO | 399.44 | -0.05% | +2.67% | +32.67% |
+| NVDA | 142.66 | +1.32% | +3.55% | -8.18% |
+| META | 738.75 | +1.17% | +4.97% | +25.25% |
+| GOOGL | 292.02 | +0.90% | +4.32% | +4.65% |
+| MSFT | 463.92 | +0.81% | +5.63% | -6.49% |
+| JPM | 311.38 | +0.77% | +3.48% | -1.81% |
+| AAPL | 344.67 | +0.65% | +4.85% | -2.66% |
+| XOM | 160.11 | +0.58% | +6.65% | +1.19% |
+| AMZN | 274.15 | +0.33% | +5.68% | +8.67% |
+| BRK-B | 587.36 | +0.33% | +3.66% | +1.76% |
+| TSLA | 395.22 | +0.30% | +5.10% | +2.74% |
+| PLTR | 208.12 | +0.14% | +6.84% | +29.12% |
+| AVGO | 399.35 | -0.08% | +2.65% | +32.64% |
 
-**Top gainers:** AGLT +19.81% · XE +10.34% · HSAI +7.35% · IREN +7.27% · GNRC +6.34% · MSTR +6.32% · MGNI +6.22% · GLXY +5.44%
-**Top losers:** BEP -3.50% · VSAT -2.98% · TWST -2.40% · KSS -2.91%
-**Most active:** NVDA +1.36% · ANT +4.61% · SNDK +2.83% · USAR -1.89% · IREN +7.27% · SPCX +0.62% · MSTR +6.32% · IRDM +0.00%
+**Top gainers:** AGLT +20.57% · XE +10.84% · HSAI +7.11% · IREN +7.43% · GNRC +6.50% · MSTR +6.01% · MGNI +5.83% · NLST +5.53%
+**Top losers:** BEP -3.82% · VSAT -3.60% · FIVE -3.17% · KSS -3.00% · AVRX -2.72% · TWST -2.39% · TSEM -2.53%
+**Most active:** ANT +4.40% · NVDA +1.33% · IREN +7.44% · SNDK +2.75% · USAR -2.15% · SPCX +0.57% · MSTR +6.01% · IRDM +0.00%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -137,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline](https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories)
+- [Conagra to sell Canadian tomato business to Highbury Canco](https://seekingalpha.com/news/4686630-conagra-to-sell-canadian-tomato-business-to-highbury-canco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
