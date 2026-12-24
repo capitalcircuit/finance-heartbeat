@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.73% at 7,432.55 intraday; 459 of 503 constituents higher. Energy leads (+1.36%), Utilities lags (+0.49%).
+SPX +0.72% at 7,431.32 intraday; 462 of 503 constituents higher. Energy leads (+1.39%), Utilities lags (+0.52%).
 
 **Equities**
-Nasdaq Comp. +0.79% · INDU +0.82% · RTY +0.64%. Internals: A/D 459/44 · 60% above 200-day MA · 16 within 1% of 52-week high · avg. constituent +0.80% vs. index +0.73%.
+Nasdaq Comp. +0.79% · INDU +0.81% · RTY +0.65%. Internals: A/D 462/41 · 60% above 200-day MA · 16 within 1% of 52-week high · avg. constituent +0.79% vs. index +0.72%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.04 (−0.31%) · Gold 3,655.50 (+1.02%) · WTI 80.90 (−0.48%).
+UST 10Y 5.03% (unch.) · DXY 106.05 (−0.30%) · Gold 3,653.00 (+0.95%) · WTI 80.91 (−0.47%).
 
 **Volatility**
-VIX 15.13 (−0.55 pts); SPX 20-day realized 21.1%, implied discount of 6.0 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+VIX 15.07 (−0.61 pts); SPX 20-day realized 21.1%, implied discount of 6.0 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
-Leaders: GNRC +6.52% (with other industrials stocks); TPR +5.12% (with other consumer discretionary stocks); AXON +4.64% (with other industrials stocks); COIN +3.64% (Bitcoin +6.37%).
-Laggards: MRNA −2.19%; CIEN −1.91%; GLW −1.46%; MRVL −1.45% (giving back part of a +23% month).
+Leaders: GNRC +6.67% (with other industrials stocks); TPR +5.22% (with other consumer discretionary stocks); AXON +4.78% (with other industrials stocks); COIN +3.94% (Bitcoin +5.83%).
+Laggards: MRNA −2.48%; CIEN −1.59%; MRVL −1.33% (giving back part of a +23% month); GLW −1.19%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,278 (+6.37% 24h, −18.2% 30d) · ETH $1,577 (+5.87% 24h, −6.7% 30d).
-Total mkt cap $1.83T (+2.04%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $49,130 (+5.83% 24h, −18.2% 30d) · ETH $1,571 (+5.22% 24h, −6.7% 30d).
+Total mkt cap $1.82T (+1.67%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,432.55 | +0.73% | +3.28% | +3.21% |
-| Nasdaq | 25,225.91 | +0.79% | +3.30% | +6.29% |
-| Dow | 50,518.62 | +0.82% | +3.15% | +1.00% |
-| Russell 2000 | 2,706.06 | +0.64% | +1.43% | +0.79% |
-| VIX | 15.13 | -3.51% | -25.76% | -46.52% |
-| 10Y Yield | 5.03 | -0.04% | +1.11% | +2.49% |
-| Dollar Index | 106.04 | -0.31% | -0.01% | +2.15% |
-| Gold | 3,655.50 | +1.02% | -2.12% | +2.63% |
-| Oil (WTI) | 80.90 | -0.48% | -0.75% | -1.40% |
-| Bitcoin | 49,278.00 | +6.37% | +4.63% | -17.61% |
+| S&P 500 | 7,431.32 | +0.72% | +3.26% | +3.20% |
+| Nasdaq | 25,226.81 | +0.79% | +3.30% | +6.29% |
+| Dow | 50,510.14 | +0.81% | +3.14% | +0.98% |
+| Russell 2000 | 2,706.14 | +0.65% | +1.43% | +0.79% |
+| VIX | 15.07 | -3.89% | -26.05% | -46.73% |
+| 10Y Yield | 5.03 | +0.04% | +1.19% | +2.57% |
+| Dollar Index | 106.05 | -0.30% | +0.00% | +2.16% |
+| Gold | 3,653.00 | +0.95% | -2.18% | +2.56% |
+| Oil (WTI) | 80.91 | -0.47% | -0.74% | -1.39% |
+| Bitcoin | 49,130.00 | +5.83% | +4.84% | -17.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 739.88 | +1.32% | +5.13% | +25.44% |
-| NVDA | 142.19 | +0.98% | +3.20% | -8.49% |
-| GOOGL | 292.15 | +0.94% | +4.37% | +4.70% |
-| MSFT | 464.38 | +0.91% | +5.73% | -6.40% |
-| JPM | 311.49 | +0.81% | +3.52% | -1.77% |
-| AAPL | 344.85 | +0.71% | +4.90% | -2.60% |
-| XOM | 159.94 | +0.48% | +6.53% | +1.08% |
-| AMZN | 274.28 | +0.38% | +5.72% | +8.72% |
-| BRK-B | 587.58 | +0.37% | +3.70% | +1.80% |
-| PLTR | 208.29 | +0.22% | +6.93% | +29.23% |
-| TSLA | 394.37 | +0.09% | +4.88% | +2.52% |
-| AVGO | 399.37 | -0.07% | +2.65% | +32.64% |
+| META | 739.69 | +1.30% | +5.10% | +25.41% |
+| NVDA | 142.41 | +1.13% | +3.36% | -8.35% |
+| GOOGL | 291.93 | +0.87% | +4.29% | +4.61% |
+| JPM | 311.56 | +0.83% | +3.54% | -1.75% |
+| MSFT | 463.96 | +0.81% | +5.64% | -6.48% |
+| AAPL | 344.70 | +0.66% | +4.86% | -2.65% |
+| XOM | 159.90 | +0.45% | +6.51% | +1.06% |
+| BRK-B | 587.59 | +0.37% | +3.70% | +1.80% |
+| AMZN | 274.00 | +0.28% | +5.62% | +8.61% |
+| PLTR | 208.05 | +0.11% | +6.80% | +29.08% |
+| TSLA | 394.42 | +0.10% | +4.89% | +2.53% |
+| AVGO | 399.26 | -0.10% | +2.62% | +32.61% |
 
-**Top gainers:** AGLT +18.74% · MAAS +10.13% · XE +9.74% · IREN +7.18% · GLXY +6.79% · HSAI +6.34% · LYCA +6.32% · GNRC +6.36%
-**Top losers:** VSAT -3.90% · FIVE -3.30% · BEP -3.34% · BOOT -3.09% · FLY -3.13% · KSS -3.00% · POWI -2.29% · ASTS -2.78%
-**Most active:** NVDA +0.98% · ANT +4.10% · IREN +7.18% · SNDK +2.36% · USAR -1.98% · SPCX +0.67% · MSTR +5.37% · INTC -0.15%
+**Top gainers:** AGLT +20.94% · MAAS +9.10% · XE +9.54% · IREN +9.21% · GLXY +7.17% · LYCA +6.69% · GNRC +6.61% · HSAI +6.42%
+**Top losers:** VSAT -3.82% · BEP -3.50% · FIVE -3.34% · FLY -3.18% · BOOT -3.17% · KSS -2.73% · MRNA -2.56%
+**Most active:** NVDA +1.13% · ANT +4.51% · IREN +9.21% · SNDK +2.51% · USAR -1.80% · SPCX +0.81% · MSTR +5.79% · INTC -0.04%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -135,17 +135,10 @@ _No new open-market insider buys above threshold._
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
-## 🏛️ New Congress Trades
-| Member | Ticker | Type | Amount | Traded | Owner |
-|---|---|---|---|---|---|
-| Dwight Evans (PA03) | [NVDA](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf) | SELL | $1,001 - $15,000 | 2026-12-11 | Self |
-
 ## 📰 Headlines
-- [Aterian slumps 15% as shares pull back from steep run-up](https://seekingalpha.com/news/4686644-aterian-slumps-15-percent-as-shares-pull-back-from-steep-run-up?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [TOP Financial Group drops 13%, extending its four-day slide](https://seekingalpha.com/news/4686640-top-financial-group-drops-13-extending-its-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Agility Robotics rallies 21%, extending its monthly gain](https://seekingalpha.com/news/4686643-agility-robotics-rallies-21-extending-its-monthly-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [UBS favors On Holdings, Deckers Outdoors' Hoka among athletic footwear names](https://seekingalpha.com/news/4686647-ubs-favors-on-holdings-deckers-outdoors-hoka-among-athletic-footwear-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Iambic Therapeutics advances 16% as it looks to keep up momentum](https://seekingalpha.com/news/4686642-iambic-therapeutics-advances-16-as-it-looks-to-keep-up-momentum?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Atlanta Fed lowers Q4 GDPNow estimate to 0-handle territory](https://seekingalpha.com/news/4686645-atlanta-fed-lowers-q4-gdpnow-estimate-to-0-handle-territory?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IREN Limited climbs 8% as it hopes to extend its gain](https://seekingalpha.com/news/4686650-iren-limited-climbs-8-as-it-hopes-to-extend-its-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [LIS Technologies gains 17% amid NRC exemption for licensing report](https://seekingalpha.com/news/4686641-lis-technologies-gains-17-percent-amid-nrc-exemption-for-licensing-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
