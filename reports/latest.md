@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:07 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.25% · NQ +0.34% · YM +0.24% · RTY +0.23%. Largest SPX constituent move pre-market: GDDY +10.84%.
+U.S. equity futures: ES +0.22% · NQ +0.28% · YM +0.23% · RTY +0.21%. Largest SPX constituent move pre-market: GDDY +10.84%.
 
 **Movers**
-Up: GDDY +10.84%; COIN +2.46%; ORCL +2.40%; HOOD +1.87%.
+Up: GDDY +10.84%; COIN +2.81%; ORCL +2.46%; HOOD +2.36%.
 Down: AXON −1.72%.
 
 **Macro**
-Oil (WTI) 81.08 (−0.26%); Gold 3,658.20 (+1.09%); 10-year Treasury yield 5.03%; Dollar index 106.25 (−0.11%).
+Oil (WTI) 81.13 (−0.20%); Gold 3,658.50 (+1.10%); 10-year Treasury yield 5.03%; Dollar index 106.24 (−0.12%).
 
 **Overseas**
-Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
+Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.37%.
 
 **Today**
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,273 (+2.30% 24h, −19.2% 30d) · ETH $1,562 (+2.88% 24h, −7.1% 30d).
-Total mkt cap $1.79T (−0.89%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,247 (+2.25% 24h, −19.2% 30d) · ETH $1,561 (+2.79% 24h, −7.1% 30d).
+Total mkt cap $1.79T (−0.94%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.79T (−0.89%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.56 | -0.77% | -23.65% | -45.00% |
+| VIX | 15.52 | -1.02% | -23.85% | -45.14% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
 | Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
-| Gold | 3,659.50 | +1.13% | -2.01% | +2.74% |
-| Oil (WTI) | 81.12 | -0.21% | -0.48% | -1.13% |
-| Bitcoin | 48,273.00 | +2.30% | +2.50% | -19.29% |
+| Gold | 3,658.30 | +1.10% | -2.04% | +2.71% |
+| Oil (WTI) | 81.15 | -0.17% | -0.44% | -1.10% |
+| Bitcoin | 48,247.00 | +2.25% | +2.63% | -19.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +54,7 @@ Total mkt cap $1.79T (−0.89%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -129,11 +129,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.](https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories)
-- [Semiconductor and hardware companies dominate foreign technology stock rankings](https://seekingalpha.com/news/4686572-semiconductor-and-hardware-companies-dominate-foreign-technology-stock-rankings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Abivax seeks U.S. nod for bowel disease therapy](https://seekingalpha.com/news/4686568-abivax-seeks-us-nod-for-bowel-disease-therapy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
