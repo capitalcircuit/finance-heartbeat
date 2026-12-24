@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.10% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.17% · NQ +0.13% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.31%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.26%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.41%; France CAC 40 +0.31%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.41%; France CAC 40 +0.33%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.92 (+0.09%); Dollar-yuan (USD/CNY) 6.679 (−0.24%); Euro (EUR/USD) 1.068 (−0.01%); Oil (WTI) 80.93 (−0.44%); Gold 3,674.30 (+1.54%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.91 (+0.09%); Dollar-yuan (USD/CNY) 6.679 (−0.24%); Euro (EUR/USD) 1.068 (−0.03%); Oil (WTI) 81.00 (−0.36%); Gold 3,676.30 (+1.59%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
@@ -21,7 +21,7 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $48,072 (+1.55% 24h, −20.4% 30d) · ETH $1,567 (+2.91% 24h, −7.7% 30d).
+BTC $48,153 (+1.84% 24h, −20.4% 30d) · ETH $1,569 (+3.17% 24h, −7.7% 30d).
 Total mkt cap $1.79T (−1.19%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -31,12 +31,12 @@ Total mkt cap $1.79T (−1.19%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.61 | -0.45% | -23.41% | -44.82% |
+| VIX | 15.62 | -0.38% | -23.36% | -44.79% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.34 | -0.03% | +0.27% | +2.43% |
-| Gold | 3,675.10 | +1.56% | -1.59% | +3.18% |
-| Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 48,072.00 | +1.55% | +2.20% | -19.52% |
+| Dollar Index | 106.34 | -0.03% | +0.27% | +2.44% |
+| Gold | 3,677.30 | +1.62% | -1.53% | +3.24% |
+| Oil (WTI) | 80.96 | -0.41% | -0.67% | -1.33% |
+| Bitcoin | 48,153.00 | +1.84% | +2.22% | -19.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.79T (−1.19%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
