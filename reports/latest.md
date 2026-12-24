@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.27% · NQ +0.31% · YM +0.34% · RTY +0.27%. Largest SPX constituent move pre-market: HOOD +3.18%.
+U.S. equity futures: ES +0.25% · NQ +0.30% · YM +0.30% · RTY +0.24%. Largest SPX constituent move pre-market: COIN +3.13%.
 
 **Movers**
-Up: HOOD +3.18%; COIN +3.00%; ORCL +2.17%; CRL +1.72%; EXE +1.53%.
+Up: COIN +3.13%; HOOD +3.08%; SYY +2.17%; ORCL +2.12%; CRL +1.72%; EXE +1.53%.
 Down: ALB −1.53%.
 
 **Macro**
-Oil (WTI) 80.64 (−0.80%); Gold 3,653.60 (+0.97%); 10-year Treasury yield 5.03%; Dollar index 106.21 (−0.14%).
+Oil (WTI) 80.64 (−0.80%); Gold 3,653.20 (+0.96%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.14%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.39%.
@@ -19,7 +19,7 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,362 (+2.27% 24h, −19.2% 30d) · ETH $1,565 (+2.82% 24h, −7.1% 30d).
+BTC $48,432 (+2.43% 24h, −19.2% 30d) · ETH $1,566 (+2.91% 24h, −7.1% 30d).
 Total mkt cap $1.80T (−0.77%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−0.77%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.56 | -0.77% | -23.65% | -45.00% |
+| VIX | 15.53 | -0.96% | -23.80% | -45.10% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.21 | -0.15% | +0.15% | +2.32% |
-| Gold | 3,653.90 | +0.98% | -2.16% | +2.58% |
-| Oil (WTI) | 80.61 | -0.84% | -1.10% | -1.76% |
-| Bitcoin | 48,362.00 | +2.27% | +2.82% | -19.04% |
+| Dollar Index | 106.22 | -0.14% | +0.16% | +2.33% |
+| Gold | 3,653.00 | +0.95% | -2.18% | +2.56% |
+| Oil (WTI) | 80.67 | -0.76% | -1.03% | -1.68% |
+| Bitcoin | 48,432.00 | +2.43% | +2.91% | -18.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,8 +131,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Nvidia customer Megaspeed to be charged with offenses linked to alleged criminal proceeds](https://seekingalpha.com/news/4686585-nvidia-customer-megaspeed-to-be-charged-with-offences-linked-to-alleged-criminal-proceeds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Bastion Energy ETF declares $0.1491 dividend](https://seekingalpha.com/news/4686596-bastion-energy-etf-declares-0_1491-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Alpha Modus proposes acquisition of 51% controlling stake in CycleX](https://seekingalpha.com/news/4686598-alpha-modus-proposes-acquisition-of-51-controlling-stake-in-cyclex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
