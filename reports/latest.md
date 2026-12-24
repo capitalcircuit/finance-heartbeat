@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.22% · NQ +0.18% · YM +0.26% · RTY +0.23%. Largest SPX constituent move pre-market: HOOD +3.55%.
+U.S. equity futures: ES +0.22% · NQ +0.19% · YM +0.25% · RTY +0.20%. Largest SPX constituent move pre-market: HOOD +3.87%.
 
 **Movers**
-Up: HOOD +3.55%; COIN +3.22%; SYY +2.17%; ORCL +2.08%; CRL +1.72%; EXE +1.53%.
-Down: ALB −1.53%.
+Up: HOOD +3.87%; COIN +3.68%; ORCL +2.32%; SYY +2.17%; CRL +1.72%; EXE +1.53%.
+Down: ALB −1.50%.
 
 **Macro**
-Oil (WTI) 80.74 (−0.68%); Gold 3,653.20 (+0.96%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.14%).
+Oil (WTI) 80.79 (−0.62%); Gold 3,652.60 (+0.94%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.13%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -19,7 +19,7 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,424 (+2.55% 24h, −19.2% 30d) · ETH $1,566 (+2.97% 24h, −7.1% 30d).
+BTC $48,474 (+2.68% 24h, −19.7% 30d) · ETH $1,568 (+3.11% 24h, −7.8% 30d).
 Total mkt cap $1.80T (−0.68%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−0.68%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.57 | -0.70% | -23.60% | -44.96% |
+| VIX | 15.62 | -0.38% | -23.36% | -44.79% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.21 | -0.15% | +0.15% | +2.32% |
-| Gold | 3,653.40 | +0.96% | -2.17% | +2.57% |
-| Oil (WTI) | 80.72 | -0.70% | -0.97% | -1.62% |
-| Bitcoin | 48,424.00 | +2.55% | +2.99% | -18.91% |
+| Dollar Index | 106.23 | -0.13% | +0.17% | +2.33% |
+| Gold | 3,652.30 | +0.93% | -2.20% | +2.54% |
+| Oil (WTI) | 80.70 | -0.73% | -0.99% | -1.65% |
+| Bitcoin | 48,474.00 | +2.68% | +3.31% | -18.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +54,7 @@ Total mkt cap $1.80T (−0.68%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -129,6 +129,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [How Nvidia tumbled from its perch as America’s most valuable company — in one chart](https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories)
+- [Anglo American extends Chile copper mine suspension by 15 days over toxic spills](https://seekingalpha.com/news/4686591-anglo-american-extends-chile-copper-mine-suspension-by-15-days-over-toxic-spills?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
