@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.09% · NQ +0.01% · YM +0.18%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.05%) to Taiwan TAIEX (+2.24%).
+U.S. equity futures: ES +0.08% · NQ −0.03% · YM +0.17%. In Asia, 6 of 7 indexes are higher, from China Shanghai Composite (+0.00%) to Taiwan TAIEX (+1.97%).
 
 **Asia**
-Japan Nikkei 225 +0.53%; Hong Kong Hang Seng +0.16%; China Shanghai Composite +0.05%; China Shenzhen Component +0.42%; South Korea KOSPI +0.64%; Taiwan TAIEX +2.24%; Australia ASX 200 +0.65%.
+Japan Nikkei 225 +0.53%; Hong Kong Hang Seng +0.14%; China Shanghai Composite +0.00%; China Shenzhen Component +0.37%; South Korea KOSPI +0.60%; Taiwan TAIEX +1.97%; Australia ASX 200 +0.65%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.77 (+0.00%); Dollar-yuan (USD/CNY) 6.683 (−0.19%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 81.19 (−0.12%); Gold 3,646.30 (+0.77%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.80 (+0.02%); Dollar-yuan (USD/CNY) 6.683 (−0.19%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 81.18 (−0.14%); Gold 3,646.70 (+0.78%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,7 +21,7 @@ Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suf
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $46,977 (−0.16% 24h, −22.8% 30d) · ETH $1,526 (+0.64% 24h, −10.1% 30d).
+BTC $46,968 (−0.01% 24h, −22.8% 30d) · ETH $1,525 (+0.65% 24h, −10.1% 30d).
 Total mkt cap $1.76T (−3.20%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−3.20%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.23 | +0.11% | -0.37% | +1.83% |
-| Gold | 3,644.00 | +1.02% | +0.14% | -0.20% |
-| Oil (WTI) | 81.17 | -3.76% | +3.61% | +1.25% |
-| Bitcoin | 46,977.00 | -0.16% | +2.79% | -23.25% |
+| Dollar Index | 106.23 | +0.12% | -0.36% | +1.83% |
+| Gold | 3,645.60 | +1.06% | +0.19% | -0.16% |
+| Oil (WTI) | 81.15 | -3.78% | +3.59% | +1.22% |
+| Bitcoin | 46,968.00 | -0.01% | +2.74% | -23.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
