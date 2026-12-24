@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.23% · NQ +0.26% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.23% · NQ +0.26% · YM +0.32%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
 Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.36%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.34%; France CAC 40 +0.31%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.35%; France CAC 40 +0.30%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.95 (+0.12%); Dollar-yuan (USD/CNY) 6.669 (−0.40%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 81.07 (−0.27%); Gold 3,662.10 (+1.20%); 10-year Treasury yield 5.03%.
+Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 81.04 (−0.31%); Gold 3,664.70 (+1.27%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
@@ -21,8 +21,8 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: Chris Mason: How a chart about disposable income helps explain politics now
 
 **Crypto**
-BTC $48,318 (+2.32% 24h, −19.9% 30d) · ETH $1,569 (+3.45% 24h, −7.1% 30d).
-Total mkt cap $1.80T (−0.76%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,217 (+2.20% 24h, −19.9% 30d) · ETH $1,567 (+3.37% 24h, −7.1% 30d).
+Total mkt cap $1.79T (−0.90%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.80T (−0.76%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.61 | -0.45% | -23.41% | -44.82% |
+| VIX | 15.60 | -0.51% | -23.45% | -44.86% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.26 | -0.11% | +0.20% | +2.36% |
-| Gold | 3,661.90 | +1.20% | -1.95% | +2.81% |
-| Oil (WTI) | 81.08 | -0.26% | -0.53% | -1.18% |
-| Bitcoin | 48,318.00 | +2.32% | +2.68% | -19.14% |
+| Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
+| Gold | 3,663.60 | +1.24% | -1.90% | +2.86% |
+| Oil (WTI) | 81.12 | -0.21% | -0.48% | -1.13% |
+| Bitcoin | 48,217.00 | +2.20% | +2.51% | -19.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,6 +131,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [7 things that won't happen in '27 (including a Wall Street consensus) - TS Lombard](https://seekingalpha.com/news/4686565-7-things-that-wont-happen-in-27-including-a-wall-street-consensus-ts-lombard?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
