@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.56% at 7,419.97 intraday; 446 of 503 constituents higher. Communication Services leads (+0.79%), Utilities lags (+0.23%).
+SPX +0.53% at 7,417.31 intraday; 424 of 503 constituents higher. Energy leads (+0.86%), Utilities lags (+0.23%).
 
 **Equities**
-Nasdaq Comp. +0.70% · INDU +0.52% · RTY +0.43%. Internals: A/D 446/57 · 59% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.51% vs. index +0.56%.
+Nasdaq Comp. +0.67% · INDU +0.49% · RTY +0.49%. Internals: A/D 424/79 · 59% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.47% vs. index +0.53%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.09 (−0.26%) · Gold 3,649.00 (+0.84%) · WTI 80.60 (−0.85%).
+UST 10Y 5.03% (unch.) · DXY 106.09 (−0.26%) · Gold 3,650.70 (+0.89%) · WTI 80.60 (−0.85%).
 
 **Volatility**
-VIX 15.26 (−0.42 pts); SPX 20-day realized 21.0%, implied discount of 5.7 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 15.29 (−0.39 pts); SPX 20-day realized 21.0%, implied discount of 5.7 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +5.57% (with other industrials stocks); TPR +4.05%; SNDK +3.77%; AXON +3.23% (with other industrials stocks).
-Laggards: MRNA −2.04%; CIEN −1.04%; GLW −0.79%; MRVL −0.76% (giving back part of a +24% month).
+Leaders: GNRC +5.40% (with other industrials stocks); TPR +4.39%; SNDK +3.76%; AXON +3.23% (with other industrials stocks).
+Laggards: MRNA −2.03%; CIEN −1.48%; GLW −1.20%; MRVL −0.96% (giving back part of a +24% month).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,41 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,877 (+5.17% 24h, −19.6% 30d) · ETH $1,573 (+5.35% 24h, −7.9% 30d).
+BTC $49,046 (+5.40% 24h, −18.2% 30d) · ETH $1,576 (+5.50% 24h, −6.7% 30d).
 Total mkt cap $1.81T (+0.60%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,419.97 | +0.56% | +3.10% | +3.04% |
-| Nasdaq | 25,205.29 | +0.70% | +3.21% | +6.20% |
-| Dow | 50,368.89 | +0.52% | +2.85% | +0.70% |
-| Russell 2000 | 2,700.43 | +0.43% | +1.22% | +0.58% |
-| VIX | 15.26 | -2.68% | -25.12% | -46.06% |
-| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
+| S&P 500 | 7,417.31 | +0.53% | +3.07% | +3.00% |
+| Nasdaq | 25,196.23 | +0.67% | +3.18% | +6.16% |
+| Dow | 50,354.32 | +0.49% | +2.82% | +0.67% |
+| Russell 2000 | 2,702.00 | +0.49% | +1.28% | +0.64% |
+| VIX | 15.29 | -2.49% | -24.98% | -45.95% |
+| 10Y Yield | 5.03 | +0.04% | +1.19% | +2.57% |
 | Dollar Index | 106.09 | -0.26% | +0.04% | +2.20% |
-| Gold | 3,649.00 | +0.84% | -2.29% | +2.45% |
+| Gold | 3,650.70 | +0.89% | -2.25% | +2.49% |
 | Oil (WTI) | 80.60 | -0.85% | -1.12% | -1.77% |
-| Bitcoin | 48,877.00 | +5.17% | +4.22% | -17.93% |
+| Bitcoin | 49,046.00 | +5.40% | +4.33% | -17.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.87 | +1.46% | +3.70% | -8.05% |
-| META | 738.88 | +1.19% | +4.98% | +25.27% |
-| GOOGL | 291.88 | +0.85% | +4.27% | +4.60% |
-| MSFT | 463.33 | +0.68% | +5.49% | -6.61% |
-| PLTR | 209.05 | +0.59% | +7.32% | +29.70% |
-| AAPL | 343.51 | +0.32% | +4.50% | -2.98% |
-| BRK-B | 587.15 | +0.29% | +3.62% | +1.72% |
-| TSLA | 395.07 | +0.27% | +5.06% | +2.70% |
-| AMZN | 273.87 | +0.23% | +5.57% | +8.55% |
-| XOM | 159.35 | +0.11% | +6.14% | +0.71% |
-| AVGO | 399.29 | -0.09% | +2.63% | +32.62% |
+| NVDA | 142.64 | +1.30% | +3.53% | -8.20% |
+| META | 739.05 | +1.21% | +5.01% | +25.30% |
+| GOOGL | 291.85 | +0.84% | +4.26% | +4.59% |
+| JPM | 311.05 | +0.67% | +3.37% | -1.91% |
+| AAPL | 344.29 | +0.54% | +4.73% | -2.76% |
+| MSFT | 462.70 | +0.54% | +5.35% | -6.74% |
+| TSLA | 395.39 | +0.35% | +5.15% | +2.78% |
+| XOM | 159.70 | +0.33% | +6.37% | +0.93% |
+| BRK-B | 587.13 | +0.29% | +3.62% | +1.72% |
+| AMZN | 273.86 | +0.23% | +5.56% | +8.55% |
+| PLTR | 208.10 | +0.13% | +6.83% | +29.11% |
+| AVGO | 399.43 | -0.06% | +2.67% | +32.66% |
 
-**Top gainers:** AGLT +20.01% · HSAI +8.21% · GNRC +5.55% · CWEN +5.26% · MSTR +5.00% · TPR +3.95% · ETON +3.88% · ZLAB +3.82%
-**Top losers:** MP -5.30% · USAR -3.52% · VSAT -3.18% · HMC -2.70%
-**Most active:** NVDA +1.46% · ANT +3.35% · SNDK +3.69% · USAR -3.52% · SPCX +0.72% · IRDM +0.00% · IREN +3.85% · ONDS +1.17%
+**Top gainers:** AGLT +18.49% · HSAI +8.57% · XE +6.89% · GNRC +5.85% · MSTR +5.16% · CWEN +5.11% · IREN +5.53% · GLXY +4.02%
+**Top losers:** VSAT -3.79% · MP -3.80% · KSS -3.59% · USAR -3.26% · HMC -2.36%
+**Most active:** NVDA +1.30% · ANT +3.25% · SNDK +3.70% · USAR -3.26% · SPCX +0.80% · IRDM +0.00% · IREN +5.53% · INTC -0.05%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -135,7 +136,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [US lawmakers prepare tougher chip export restrictions for next year: report](https://seekingalpha.com/news/4686625-us-lawmakers-prepare-tougher-chip-export-restrictions-for-next-year-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Coinbase sees tokenization, stablecoins and onchain trading driving crypto growth in 2027](https://seekingalpha.com/news/4686628-coinbase-sees-tokenization-stablecoins-and-onchain-trading-driving-crypto-growth-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wynn's 2027 outlook draws attention to UAE resort and Las Vegas competition](https://seekingalpha.com/news/4686577-wynns-2027-outlook-draws-attention-to-uae-resort-and-las-vegas-competition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
