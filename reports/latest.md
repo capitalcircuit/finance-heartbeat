@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.17% · NQ +0.17% · YM +0.26%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.21% · NQ +0.25% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.40%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.37%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.40%; France CAC 40 +0.35%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.39%; France CAC 40 +0.35%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.96 (+0.12%); Dollar-yuan (USD/CNY) 6.669 (−0.39%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 80.89 (−0.49%); Gold 3,668.40 (+1.38%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.95 (+0.11%); Dollar-yuan (USD/CNY) 6.678 (−0.26%); Euro (EUR/USD) 1.069 (+0.05%); Oil (WTI) 80.88 (−0.50%); Gold 3,668.00 (+1.37%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
 China: HKMA warns lenders to stay alert over holidays amid wave of cyber incidents
 Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
-Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
+Europe: Chris Mason: Why a chart about disposable income helps explain politics now
 
 **Crypto**
-BTC $48,234 (+2.37% 24h, −20.4% 30d) · ETH $1,572 (+3.52% 24h, −7.7% 30d).
+BTC $48,199 (+2.30% 24h, −19.9% 30d) · ETH $1,572 (+3.49% 24h, −7.1% 30d).
 Total mkt cap $1.80T (−0.94%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -31,16 +31,17 @@ Total mkt cap $1.80T (−0.94%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.60 | -0.51% | -23.45% | -44.86% |
+| VIX | 15.64 | -0.26% | -23.26% | -44.72% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.34 | -0.03% | +0.28% | +2.44% |
-| Gold | 3,668.30 | +1.37% | -1.78% | +2.99% |
-| Oil (WTI) | 80.89 | -0.49% | -0.76% | -1.41% |
-| Bitcoin | 48,234.00 | +2.37% | +2.50% | -19.29% |
+| Dollar Index | 106.31 | -0.06% | +0.25% | +2.41% |
+| Gold | 3,668.50 | +1.38% | -1.77% | +2.99% |
+| Oil (WTI) | 80.90 | -0.48% | -0.75% | -1.40% |
+| Bitcoin | 48,199.00 | +2.30% | +2.45% | -19.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
 | AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
 | PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
@@ -130,6 +131,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Kourtney Kardashian and Travis Barker’s $43 million property portfolio](https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
