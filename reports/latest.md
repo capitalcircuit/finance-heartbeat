@@ -1,23 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.70% at 7,430.31 intraday; 459 of 503 constituents higher. Energy leads (+1.19%), Utilities lags (+0.34%).
+SPX +0.65% at 7,426.73 intraday; 451 of 503 constituents higher. Energy leads (+1.15%), Utilities lags (+0.39%).
 
 **Equities**
-Nasdaq Comp. +0.82% · INDU +0.71% · RTY +0.48%. Internals: A/D 459/44 · 59% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.71% vs. index +0.70%.
+Nasdaq Comp. +0.74% · INDU +0.71% · RTY +0.56%. Internals: A/D 451/52 · 60% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.68% vs. index +0.65%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 105.98 (−0.36%) · Gold 3,661.10 (+1.17%) · WTI 80.67 (−0.76%).
-Largest move vs. 60-day vol: Bitcoin +7.23% (2.0σ).
+UST 10Y 5.03% (unch.) · DXY 106.00 (−0.35%) · Gold 3,661.90 (+1.20%) · WTI 80.70 (−0.73%).
 
 **Volatility**
-VIX 15.25 (−0.43 pts); SPX 20-day realized 21.1%, implied discount of 5.9 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 93 (overbought).
+VIX 15.22 (−0.46 pts); SPX 20-day realized 21.1%, implied discount of 5.9 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +6.31% (with other industrials stocks); TPR +5.51%; AXON +4.30% (with other industrials stocks); COIN +3.20% (Bitcoin +7.23%).
-Laggards: MRNA −2.59%; CIEN −1.55%; GLW −1.22%; TER −1.22% (earnings or outlook news).
+Leaders: GNRC +6.09% (with other industrials stocks); TPR +5.16%; AXON +3.44% (with other industrials stocks); SKYD +3.24% (insider bought $4.16M on 2026-12-10).
+Laggards: MRNA −2.80%; CIEN −1.77%; TER −1.39% (earnings or outlook news); GLW −1.32%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -25,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,788 (+7.23% 24h, −18.2% 30d) · ETH $1,598 (+6.90% 24h, −6.7% 30d).
+BTC $49,165 (+6.48% 24h, −18.2% 30d) · ETH $1,576 (+6.14% 24h, −6.7% 30d).
 Total mkt cap $1.83T (+2.26%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,430.31 | +0.70% | +3.25% | +3.18% |
-| Nasdaq | 25,235.10 | +0.82% | +3.34% | +6.33% |
-| Dow | 50,464.64 | +0.71% | +3.04% | +0.89% |
-| Russell 2000 | 2,701.64 | +0.48% | +1.27% | +0.62% |
-| VIX | 15.25 | -2.74% | -25.17% | -46.09% |
-| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 105.98 | -0.36% | -0.06% | +2.09% |
-| Gold | 3,661.10 | +1.17% | -1.97% | +2.79% |
-| Oil (WTI) | 80.67 | -0.76% | -1.03% | -1.68% |
-| Bitcoin | 49,788.00 | +7.23% | +4.92% | -17.38% |
+| S&P 500 | 7,426.73 | +0.65% | +3.20% | +3.13% |
+| Nasdaq | 25,213.72 | +0.74% | +3.25% | +6.24% |
+| Dow | 50,461.83 | +0.71% | +3.04% | +0.89% |
+| Russell 2000 | 2,703.83 | +0.56% | +1.35% | +0.70% |
+| VIX | 15.22 | -2.93% | -25.32% | -46.20% |
+| 10Y Yield | 5.03 | -0.04% | +1.11% | +2.49% |
+| Dollar Index | 106.00 | -0.35% | -0.05% | +2.11% |
+| Gold | 3,661.90 | +1.20% | -1.95% | +2.81% |
+| Oil (WTI) | 80.70 | -0.73% | -0.99% | -1.65% |
+| Bitcoin | 49,165.00 | +6.48% | +4.83% | -17.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.80 | +1.41% | +3.65% | -8.10% |
-| META | 740.23 | +1.37% | +5.18% | +25.50% |
-| GOOGL | 292.04 | +0.91% | +4.33% | +4.65% |
-| MSFT | 463.68 | +0.75% | +5.57% | -6.54% |
-| JPM | 311.25 | +0.73% | +3.44% | -1.85% |
-| AAPL | 344.71 | +0.67% | +4.86% | -2.64% |
-| XOM | 160.06 | +0.55% | +6.61% | +1.16% |
-| TSLA | 396.18 | +0.55% | +5.36% | +2.99% |
-| PLTR | 208.75 | +0.44% | +7.16% | +29.51% |
-| BRK-B | 587.20 | +0.30% | +3.63% | +1.73% |
-| AMZN | 273.78 | +0.20% | +5.53% | +8.52% |
-| AVGO | 399.88 | +0.06% | +2.78% | +32.82% |
+| NVDA | 142.62 | +1.28% | +3.52% | -8.21% |
+| META | 739.40 | +1.26% | +5.06% | +25.36% |
+| GOOGL | 291.95 | +0.87% | +4.30% | +4.62% |
+| JPM | 311.19 | +0.71% | +3.42% | -1.86% |
+| MSFT | 463.32 | +0.68% | +5.49% | -6.61% |
+| AAPL | 344.40 | +0.58% | +4.77% | -2.73% |
+| XOM | 159.97 | +0.49% | +6.55% | +1.10% |
+| TSLA | 395.25 | +0.31% | +5.11% | +2.75% |
+| BRK-B | 587.19 | +0.30% | +3.63% | +1.73% |
+| PLTR | 208.38 | +0.27% | +6.97% | +29.29% |
+| AMZN | 273.64 | +0.15% | +5.48% | +8.46% |
+| AVGO | 399.50 | -0.04% | +2.69% | +32.69% |
 
-**Top gainers:** AGLT +20.15% · XE +8.11% · HSAI +7.79% · MSTR +5.67% · IREN +6.56% · GNRC +6.38% · GLXY +5.70% · MGNI +5.56%
-**Top losers:** VSAT -3.32% · KSS -1.98% · MRNA -2.40%
-**Most active:** NVDA +1.38% · ANT +4.12% · SNDK +2.91% · USAR -1.80% · IREN +6.56% · SPCX +0.62% · IRDM +0.00% · MSTR +5.67%
+**Top gainers:** AGLT +20.32% · XE +8.44% · HSAI +7.44% · GNRC +6.02% · MGNI +5.72% · MSTR +5.83% · TPR +5.34% · IREN +5.57%
+**Top losers:** VSAT -3.00% · TWST -2.99% · MRNA -2.46%
+**Most active:** NVDA +1.28% · ANT +4.11% · SNDK +2.50% · USAR -2.15% · IREN +5.57% · SPCX +0.84% · MSTR +5.83% · IRDM +0.00%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -135,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [U.S. diesel prices slip below $5 as supply pressures ease](https://seekingalpha.com/news/4686638-us-diesel-prices-slip-below-5-as-supply-pressures-ease?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
