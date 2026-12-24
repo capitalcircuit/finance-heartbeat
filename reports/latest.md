@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.25% · NQ +0.29% · YM +0.30% · RTY +0.27%. Largest SPX constituent move pre-market: COIN +2.82%.
+U.S. equity futures: ES +0.25% · NQ +0.28% · YM +0.30% · RTY +0.25%. Largest SPX constituent move pre-market: COIN +2.89%.
 
 **Movers**
-Up: COIN +2.82%; HOOD +2.46%; ORCL +2.35%; CRL +1.72%; EXE +1.53%.
+Up: COIN +2.89%; HOOD +2.75%; ORCL +2.29%; CRL +1.72%; EXE +1.53%.
 Down: ALB −1.53%.
 
 **Macro**
-Oil (WTI) 80.83 (−0.57%); Gold 3,655.30 (+1.01%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.13%).
+Oil (WTI) 80.75 (−0.66%); Gold 3,653.90 (+0.98%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.14%).
 
 **Overseas**
-Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.37%.
+Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.39%.
 
 **Today**
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,299 (+2.05% 24h, −19.2% 30d) · ETH $1,562 (+2.51% 24h, −7.1% 30d).
+BTC $48,342 (+2.15% 24h, −19.2% 30d) · ETH $1,564 (+2.60% 24h, −7.1% 30d).
 Total mkt cap $1.80T (−0.85%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−0.85%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.60 | -0.51% | -23.45% | -44.86% |
+| VIX | 15.58 | -0.64% | -23.55% | -44.93% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.22 | -0.14% | +0.16% | +2.32% |
-| Gold | 3,655.40 | +1.02% | -2.12% | +2.63% |
-| Oil (WTI) | 80.84 | -0.55% | -0.82% | -1.47% |
-| Bitcoin | 48,299.00 | +2.05% | +2.73% | -19.11% |
+| Dollar Index | 106.21 | -0.15% | +0.15% | +2.32% |
+| Gold | 3,654.70 | +1.00% | -2.14% | +2.61% |
+| Oil (WTI) | 80.78 | -0.63% | -0.90% | -1.55% |
+| Bitcoin | 48,342.00 | +2.15% | +2.71% | -19.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +54,7 @@ Total mkt cap $1.80T (−0.85%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -131,12 +131,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Relmada seeks FDA nod to begin late-stage trial for bladder cancer drug](https://seekingalpha.com/news/4686580-relmada-stock-rises-ind-submission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplius Aggressive Asset Allocation ETF declares $0.1972 dividend](https://seekingalpha.com/news/4686595-amplius-aggressive-asset-allocation-etf-declares-0_1972-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Alpha Architect US Equity 3 ETF declares $0.409 dividend](https://seekingalpha.com/news/4686590-alpha-architect-us-equity-3-etf-declares-0_409-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Traeger to sell MEATER business to Typhur](https://seekingalpha.com/news/4686588-traeger-to-sell-meater-business-to-typhur?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ARK DIET Q2 Buffer ETF declares $0.031 dividend](https://seekingalpha.com/news/4686589-ark-diet-q2-buffer-etf-declares-0_031-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ARK Israel Innovative Technology ETF declares $0.5008 dividend](https://seekingalpha.com/news/4686587-ark-israel-innovative-technology-etf-declares-0_5008-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Algorhythm eliminates about $5.4M in 2027 cash expenses related to SemiCab](https://seekingalpha.com/news/4686592-algorhythm-eliminates-about-54m-in-2027-cash-expenses-related-to-semicab?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brazil's betting ban has gaming companies scrambling](https://seekingalpha.com/news/4686593-brazils-betting-ban-has-gaming-companies-scrambling?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
