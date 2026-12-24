@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.56% at 7,419.46 intraday; 449 of 503 constituents higher. Communication Services leads (+0.83%), Utilities lags (+0.19%).
+SPX +0.56% at 7,419.97 intraday; 446 of 503 constituents higher. Communication Services leads (+0.79%), Utilities lags (+0.23%).
 
 **Equities**
-Nasdaq Comp. +0.69% · INDU +0.55% · RTY +0.25%. Internals: A/D 449/54 · 59% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.52% vs. index +0.56%.
+Nasdaq Comp. +0.70% · INDU +0.52% · RTY +0.43%. Internals: A/D 446/57 · 59% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.51% vs. index +0.56%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.08 (−0.27%) · Gold 3,649.30 (+0.85%) · WTI 80.58 (−0.87%).
+UST 10Y 5.03% (unch.) · DXY 106.09 (−0.26%) · Gold 3,649.00 (+0.84%) · WTI 80.60 (−0.85%).
 
 **Volatility**
-VIX 15.35 (−0.33 pts); SPX 20-day realized 21.0%, implied discount of 5.7 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 15.26 (−0.42 pts); SPX 20-day realized 21.0%, implied discount of 5.7 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +5.37% (with other industrials stocks); TPR +3.88%; SNDK +3.75%; AXON +3.06% (with other industrials stocks).
-Laggards: MRNA −1.71%; CIEN −1.14%; COHR −1.06% (giving back part of a +32% month); MRVL −0.87% (giving back part of a +24% month).
+Leaders: GNRC +5.57% (with other industrials stocks); TPR +4.05%; SNDK +3.77%; AXON +3.23% (with other industrials stocks).
+Laggards: MRNA −2.04%; CIEN −1.04%; GLW −0.79%; MRVL −0.76% (giving back part of a +24% month).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,41 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,634 (+4.47% 24h, −19.6% 30d) · ETH $1,569 (+4.92% 24h, −7.9% 30d).
-Total mkt cap $1.80T (−0.10%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,877 (+5.17% 24h, −19.6% 30d) · ETH $1,573 (+5.35% 24h, −7.9% 30d).
+Total mkt cap $1.81T (+0.60%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,419.46 | +0.56% | +3.10% | +3.03% |
-| Nasdaq | 25,201.73 | +0.69% | +3.20% | +6.19% |
-| Dow | 50,381.68 | +0.55% | +2.87% | +0.73% |
-| Russell 2000 | 2,695.47 | +0.25% | +1.03% | +0.39% |
-| VIX | 15.35 | -2.10% | -24.68% | -45.74% |
-| 10Y Yield | 5.03 | -0.04% | +1.11% | +2.49% |
-| Dollar Index | 106.08 | -0.27% | +0.03% | +2.19% |
-| Gold | 3,649.30 | +0.85% | -2.28% | +2.45% |
-| Oil (WTI) | 80.58 | -0.87% | -1.14% | -1.79% |
-| Bitcoin | 48,634.00 | +4.47% | +3.60% | -18.42% |
+| S&P 500 | 7,419.97 | +0.56% | +3.10% | +3.04% |
+| Nasdaq | 25,205.29 | +0.70% | +3.21% | +6.20% |
+| Dow | 50,368.89 | +0.52% | +2.85% | +0.70% |
+| Russell 2000 | 2,700.43 | +0.43% | +1.22% | +0.58% |
+| VIX | 15.26 | -2.68% | -25.12% | -46.06% |
+| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
+| Dollar Index | 106.09 | -0.26% | +0.04% | +2.20% |
+| Gold | 3,649.00 | +0.84% | -2.29% | +2.45% |
+| Oil (WTI) | 80.60 | -0.85% | -1.12% | -1.77% |
+| Bitcoin | 48,877.00 | +5.17% | +4.22% | -17.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.84 | +1.45% | +3.68% | -8.07% |
-| META | 740.16 | +1.36% | +5.17% | +25.49% |
-| GOOGL | 292.09 | +0.92% | +4.35% | +4.67% |
-| JPM | 311.34 | +0.76% | +3.47% | -1.82% |
-| MSFT | 463.68 | +0.75% | +5.57% | -6.54% |
-| PLTR | 209.09 | +0.61% | +7.34% | +29.72% |
-| AMZN | 274.22 | +0.36% | +5.70% | +8.69% |
-| TSLA | 395.33 | +0.33% | +5.13% | +2.77% |
-| BRK-B | 587.32 | +0.32% | +3.65% | +1.75% |
-| AAPL | 343.50 | +0.31% | +4.49% | -2.99% |
-| AVGO | 398.44 | -0.30% | +2.41% | +32.34% |
-| XOM | 159.58 | +0.25% | +6.29% | +0.85% |
+| NVDA | 142.87 | +1.46% | +3.70% | -8.05% |
+| META | 738.88 | +1.19% | +4.98% | +25.27% |
+| GOOGL | 291.88 | +0.85% | +4.27% | +4.60% |
+| MSFT | 463.33 | +0.68% | +5.49% | -6.61% |
+| PLTR | 209.05 | +0.59% | +7.32% | +29.70% |
+| AAPL | 343.51 | +0.32% | +4.50% | -2.98% |
+| BRK-B | 587.15 | +0.29% | +3.62% | +1.72% |
+| TSLA | 395.07 | +0.27% | +5.06% | +2.70% |
+| AMZN | 273.87 | +0.23% | +5.57% | +8.55% |
+| XOM | 159.35 | +0.11% | +6.14% | +0.71% |
+| AVGO | 399.29 | -0.09% | +2.63% | +32.62% |
 
-**Top gainers:** AGLT +17.07% · HSAI +7.26% · CWEN +5.48% · GNRC +5.31% · MSTR +4.23% · ANT +3.37% · XE +4.05% · SNDK +3.84%
-**Top losers:** USAR -6.79% · MP -6.36% · ALM -2.43% · VSAT -2.97% · HMC -2.73%
-**Most active:** NVDA +1.43% · ANT +3.37% · SNDK +3.79% · USAR -6.87% · IRDM +0.00% · SPCX +0.68% · IREN +2.65% · ONDS +1.38%
+**Top gainers:** AGLT +20.01% · HSAI +8.21% · GNRC +5.55% · CWEN +5.26% · MSTR +5.00% · TPR +3.95% · ETON +3.88% · ZLAB +3.82%
+**Top losers:** MP -5.30% · USAR -3.52% · VSAT -3.18% · HMC -2.70%
+**Most active:** NVDA +1.46% · ANT +3.35% · SNDK +3.69% · USAR -3.52% · SPCX +0.72% · IRDM +0.00% · IREN +3.85% · ONDS +1.17%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,7 +135,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Our top 10 things to watch in the stock market Thursday](https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html)
+- [US lawmakers prepare tougher chip export restrictions for next year: report](https://seekingalpha.com/news/4686625-us-lawmakers-prepare-tougher-chip-export-restrictions-for-next-year-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
