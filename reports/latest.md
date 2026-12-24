@@ -1,18 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 2:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 2:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.14% · NQ −0.01% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.11% · NQ −0.05% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.17%; China Shenzhen Component −3.33%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.78%.
-
-**Europe**
-France CAC 40 +1.63%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.17%; China Shenzhen Component −3.24%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.81%.
 
 **Macro**
-Euro (EUR/USD) 1.069 (+0.10%); Oil (WTI) 80.85 (−0.54%); Gold 3,670.00 (+1.42%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.90 (+0.08%); Dollar-yuan (USD/CNY) 6.68 (−0.23%); Euro (EUR/USD) 1.069 (+0.12%); Oil (WTI) 80.82 (−0.58%); Gold 3,668.90 (+1.39%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,8 +18,8 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: Almost four out of 10 pints are short measures
 
 **Crypto**
-BTC $47,590 (+0.67% 24h, −21.4% 30d) · ETH $1,540 (+1.04% 24h, −9.6% 30d).
-Total mkt cap $1.77T (−1.85%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,641 (+0.79% 24h, −21.4% 30d) · ETH $1,540 (+1.08% 24h, −9.6% 30d).
+Total mkt cap $1.78T (−1.92%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +30,10 @@ Total mkt cap $1.77T (−1.85%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.25 | -0.11% | +0.19% | +2.35% |
-| Gold | 3,673.10 | +1.51% | -1.65% | +3.12% |
-| Oil (WTI) | 80.86 | -0.53% | -0.80% | -1.45% |
-| Bitcoin | 47,590.00 | +0.67% | +4.17% | -22.22% |
+| Dollar Index | 106.26 | -0.11% | +0.20% | +2.36% |
+| Gold | 3,668.60 | +1.38% | -1.77% | +3.00% |
+| Oil (WTI) | 80.78 | -0.63% | -0.90% | -1.55% |
+| Bitcoin | 47,641.00 | +0.79% | +4.27% | -22.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,14 +46,13 @@ Total mkt cap $1.77T (−1.85%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | XOM | 159.18 | +0.32% | +8.36% | +1.45% |
 | MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
 | AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
-| META | 730.22 | -0.25% | +7.72% | +22.19% |
 | BRK-B | 585.42 | +0.21% | +4.88% | +2.28% |
 | GOOGL | 289.42 | -0.17% | +8.80% | +2.59% |
 | AMZN | 273.24 | +0.15% | +9.17% | +6.99% |
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -131,6 +127,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Primary Hydrogen names Jordan Hierath interim CFO and corporate secretary](https://seekingalpha.com/news/4686529-primary-hydrogen-names-jordan-hierath-interim-cfo-and-corporate-secretary?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
