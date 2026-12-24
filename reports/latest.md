@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:41 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ −0.03% · YM +0.17%. In Asia, 6 of 7 indexes are higher, from China Shanghai Composite (+0.00%) to Taiwan TAIEX (+1.97%).
+U.S. equity futures: ES +0.09% · NQ −0.01% · YM +0.20%. In Asia, 6 of 7 indexes are higher, from China Shanghai Composite (−0.10%) to Taiwan TAIEX (+1.99%).
 
 **Asia**
-Japan Nikkei 225 +0.53%; Hong Kong Hang Seng +0.14%; China Shanghai Composite +0.00%; China Shenzhen Component +0.37%; South Korea KOSPI +0.60%; Taiwan TAIEX +1.97%; Australia ASX 200 +0.65%.
+Japan Nikkei 225 +0.65%; Hong Kong Hang Seng +0.06%; China Shanghai Composite −0.10%; China Shenzhen Component +0.21%; South Korea KOSPI +0.67%; Taiwan TAIEX +1.99%; Australia ASX 200 +0.65%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.80 (+0.02%); Dollar-yuan (USD/CNY) 6.683 (−0.19%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 81.18 (−0.14%); Gold 3,646.70 (+0.78%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.76 (+0.00%); Dollar-yuan (USD/CNY) 6.682 (−0.20%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 81.10 (−0.23%); Gold 3,649.60 (+0.86%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
 China: Peet’s Coffee expands burger line in China to make a splash in tough market
 Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
-Europe: US and China agree to extend trade truce by six months
+Europe: South Korea's 'divorce of the century' closes as court confirms $700m settlement
 
 **Crypto**
-BTC $46,968 (−0.01% 24h, −22.8% 30d) · ETH $1,525 (+0.65% 24h, −10.1% 30d).
-Total mkt cap $1.76T (−3.20%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,002 (−0.03% 24h, −22.8% 30d) · ETH $1,526 (+0.66% 24h, −10.1% 30d).
+Total mkt cap $1.76T (−3.19%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−3.20%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.23 | +0.12% | -0.36% | +1.83% |
-| Gold | 3,645.60 | +1.06% | +0.19% | -0.16% |
-| Oil (WTI) | 81.15 | -3.78% | +3.59% | +1.22% |
-| Bitcoin | 46,968.00 | -0.01% | +2.74% | -23.29% |
+| Dollar Index | 106.23 | +0.11% | -0.36% | +1.83% |
+| Gold | 3,648.90 | +1.15% | +0.28% | -0.07% |
+| Oil (WTI) | 81.10 | -3.84% | +3.52% | +1.16% |
+| Bitcoin | 47,002.00 | -0.03% | +2.88% | -23.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,9 +54,7 @@ Total mkt cap $1.76T (−3.20%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | GOOGL | 289.42 | -0.17% | +8.80% | +2.59% |
 | AMZN | 273.24 | +0.15% | +9.17% | +6.99% |
 
-**Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
