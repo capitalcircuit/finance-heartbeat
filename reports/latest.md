@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.17% · NQ +0.04% · YM +0.31%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.88%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.19% · NQ +0.09% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−4.00%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.52%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.33%; China Shenzhen Component −3.44%; South Korea KOSPI +0.15%; Taiwan TAIEX −3.88%; Australia ASX 200 +1.71%; India Sensex −0.70%.
+Japan Nikkei 225 +0.57%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.40%; China Shenzhen Component −3.52%; South Korea KOSPI +0.26%; Taiwan TAIEX −4.00%; Australia ASX 200 +1.71%; India Sensex −0.73%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.07%); Oil (WTI) 80.82 (−0.58%); Gold 3,662.30 (+1.21%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.86 (+0.06%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.10%); Oil (WTI) 80.84 (−0.55%); Gold 3,660.90 (+1.17%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
 China: In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders
-Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
+Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,304 (+0.61% 24h, −21.7% 30d) · ETH $1,536 (+1.25% 24h, −9.6% 30d).
+BTC $47,400 (+0.93% 24h, −21.7% 30d) · ETH $1,539 (+1.51% 24h, −9.6% 30d).
 Total mkt cap $1.77T (−2.46%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,17 +33,16 @@ Total mkt cap $1.77T (−2.46%) · BTC dominance 53.8% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.27 | -0.10% | +0.20% | +2.36% |
-| Gold | 3,660.80 | +1.17% | -1.98% | +2.78% |
-| Oil (WTI) | 80.83 | -0.57% | -0.83% | -1.49% |
-| Bitcoin | 47,304.00 | +0.61% | +3.53% | -22.70% |
+| Dollar Index | 106.25 | -0.11% | +0.19% | +2.35% |
+| Gold | 3,661.80 | +1.19% | -1.95% | +2.80% |
+| Oil (WTI) | 80.82 | -0.58% | -0.85% | -1.50% |
+| Bitcoin | 47,400.00 | +0.93% | +3.95% | -22.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
 | AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
-| PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
 | TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
 | XOM | 159.18 | +0.32% | +8.36% | +1.45% |
@@ -56,7 +55,7 @@ Total mkt cap $1.77T (−2.46%) · BTC dominance 53.8% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -133,7 +132,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [China SXT Pharmaceuticals reports 1H results](https://seekingalpha.com/news/4686526-china-sxt-pharmaceuticals-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
