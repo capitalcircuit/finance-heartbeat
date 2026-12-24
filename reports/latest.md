@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.20% · NQ +0.11% · YM +0.31%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.94%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.22% · NQ +0.17% · YM +0.31%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.65%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.73%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.33%; China Shenzhen Component −3.22%; South Korea KOSPI +0.81%; Taiwan TAIEX −3.94%; Australia ASX 200 +1.71%; India Sensex −0.87%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.36%; China Shenzhen Component −3.38%; South Korea KOSPI +0.98%; Taiwan TAIEX −3.65%; Australia ASX 200 +1.71%; India Sensex −0.84%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.86 (+0.06%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.89 (−0.49%); Gold 3,659.90 (+1.14%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.86 (+0.06%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.87 (−0.52%); Gold 3,663.10 (+1.23%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,8 +21,8 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,391 (+0.79% 24h, −21.7% 30d) · ETH $1,538 (+1.23% 24h, −9.6% 30d).
-Total mkt cap $1.78T (−2.14%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,497 (+1.00% 24h, −21.7% 30d) · ETH $1,539 (+1.23% 24h, −9.6% 30d).
+Total mkt cap $1.78T (−2.18%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,9 @@ Total mkt cap $1.78T (−2.14%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
-| Gold | 3,660.50 | +1.16% | -1.98% | +2.77% |
-| Oil (WTI) | 80.87 | -0.52% | -0.79% | -1.44% |
-| Bitcoin | 47,391.00 | +0.79% | +3.66% | -22.60% |
+| Dollar Index | 106.24 | -0.13% | +0.18% | +2.34% |
+| Gold | 3,662.40 | +1.21% | -1.93% | +2.82% |
+| Oil (WTI) | 80.92 | -0.46% | -0.72% | -1.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,6 +130,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Japan services PPI rises 3.7% Y/Y in November, slowest pace since August](https://seekingalpha.com/news/4686521-japan-services-ppi-rises-37-yy-in-november-slowest-pace-since-august?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
