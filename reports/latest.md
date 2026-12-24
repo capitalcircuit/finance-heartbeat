@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.23% · NQ +0.17% · YM +0.31%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.23% · NQ +0.16% · YM +0.31%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.78%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.27%; China Shenzhen Component −3.28%; South Korea KOSPI +0.89%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.68%.
+Japan Nikkei 225 +0.78%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.28%; China Shenzhen Component −3.20%; South Korea KOSPI +0.86%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.66%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.85 (+0.05%); Dollar-yuan (USD/CNY) 6.681 (−0.22%); Euro (EUR/USD) 1.069 (+0.11%); Oil (WTI) 80.69 (−0.74%); Gold 3,662.00 (+1.20%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.85 (+0.05%); Dollar-yuan (USD/CNY) 6.681 (−0.23%); Euro (EUR/USD) 1.069 (+0.11%); Oil (WTI) 80.68 (−0.75%); Gold 3,662.30 (+1.21%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
 China: Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads
-Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
+Global: AI is accelerating cyberattacks — experts warn of even more damage in 2027
 Europe: Community spirit helps people in need at Christmas
 
 **Crypto**
-BTC $47,742 (+1.41% 24h, −20.8% 30d) · ETH $1,544 (+1.52% 24h, −9.1% 30d).
-Total mkt cap $1.79T (−1.75%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,637 (+1.06% 24h, −20.8% 30d) · ETH $1,542 (+1.34% 24h, −9.1% 30d).
+Total mkt cap $1.77T (−1.76%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.79T (−1.75%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.22 | -0.14% | +0.17% | +2.33% |
-| Gold | 3,663.00 | +1.23% | -1.92% | +2.84% |
-| Oil (WTI) | 80.76 | -0.65% | -0.92% | -1.57% |
-| Bitcoin | 47,742.00 | +1.41% | +4.21% | -22.19% |
+| Dollar Index | 106.25 | -0.12% | +0.19% | +2.35% |
+| Gold | 3,661.50 | +1.19% | -1.96% | +2.80% |
+| Oil (WTI) | 80.71 | -0.71% | -0.98% | -1.63% |
+| Bitcoin | 47,637.00 | +1.06% | +4.27% | -22.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,7 +133,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Asian markets climb on tech rebound, six-month U.S.-China trade truce extension](https://seekingalpha.com/news/4686518-asian-markets-climb-on-tech-rebound-six-month-us-china-trade-truce-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI is accelerating cyberattacks — experts warn of even more damage in 2027](https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
