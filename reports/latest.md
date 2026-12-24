@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.74% at 7,432.85 intraday; 466 of 503 constituents higher. Communication Services leads (+1.25%), Utilities lags (+0.51%).
+SPX +0.66% at 7,427.18 intraday; 459 of 503 constituents higher. Communication Services leads (+1.22%), Utilities lags (+0.48%).
 
 **Equities**
-Nasdaq Comp. +0.83% · INDU +0.82% · RTY +0.65%. Internals: A/D 466/37 · 60% above 200-day MA · 15 within 1% of 52-week high · avg. constituent +0.88% vs. index +0.74%.
+Nasdaq Comp. +0.75% · INDU +0.75% · RTY +0.70%. Internals: A/D 459/44 · 60% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.81% vs. index +0.66%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.09 (−0.26%) · Gold 3,648.20 (+0.82%) · WTI 80.87 (−0.52%).
+UST 10Y 5.03% (unch.) · DXY 106.08 (−0.27%) · Gold 3,651.00 (+0.90%) · WTI 80.82 (−0.58%).
 
 **Volatility**
-VIX 14.97 (−0.71 pts); SPX 20-day realized 21.1%, implied discount of 6.1 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+VIX 14.98 (−0.70 pts); SPX 20-day realized 21.1%, implied discount of 6.1 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +6.43% (with other industrials stocks); TPR +6.32% (with other consumer discretionary stocks); AXON +5.48% (with other industrials stocks); COIN +4.16% (Bitcoin +6.29%).
-Laggards: CIEN −1.51%; MRVL −1.33% (giving back part of a +23% month); CASY −1.29% (earnings or outlook news); GLW −1.23%.
+Leaders: GNRC +6.90% (with other industrials stocks); TPR +6.39% (with other consumer discretionary stocks); AXON +6.26% (with other industrials stocks); LVS +4.35% (with other consumer discretionary stocks).
+Laggards: CIEN −1.60%; MRVL −1.51% (giving back part of a +23% month); GLW −1.42%; CASY −1.23% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,734 (+6.29% 24h, −18.2% 30d) · ETH $1,581 (+5.25% 24h, −6.6% 30d).
-Total mkt cap $1.83T (+2.04%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $49,786 (+6.38% 24h, −18.2% 30d) · ETH $1,582 (+5.10% 24h, −6.6% 30d).
+Total mkt cap $1.83T (+2.06%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,432.85 | +0.74% | +3.28% | +3.22% |
-| Nasdaq | 25,237.77 | +0.83% | +3.35% | +6.34% |
-| Dow | 50,519.78 | +0.82% | +3.16% | +1.00% |
-| Russell 2000 | 2,706.23 | +0.65% | +1.44% | +0.79% |
-| VIX | 14.97 | -4.53% | -26.55% | -47.08% |
+| S&P 500 | 7,427.18 | +0.66% | +3.20% | +3.14% |
+| Nasdaq | 25,216.96 | +0.75% | +3.26% | +6.25% |
+| Dow | 50,479.77 | +0.75% | +3.08% | +0.92% |
+| Russell 2000 | 2,707.69 | +0.70% | +1.49% | +0.85% |
+| VIX | 14.98 | -4.46% | -26.50% | -47.05% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.09 | -0.26% | +0.04% | +2.20% |
-| Gold | 3,648.20 | +0.82% | -2.31% | +2.42% |
-| Oil (WTI) | 80.87 | -0.52% | -0.79% | -1.44% |
-| Bitcoin | 49,734.00 | +6.29% | +5.85% | -16.65% |
+| Dollar Index | 106.08 | -0.27% | +0.03% | +2.19% |
+| Gold | 3,651.00 | +0.90% | -2.24% | +2.50% |
+| Oil (WTI) | 80.82 | -0.58% | -0.85% | -1.50% |
+| Bitcoin | 49,786.00 | +6.38% | +5.87% | -16.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.97 | +1.54% | +3.78% | -7.98% |
-| GOOGL | 292.63 | +1.11% | +4.54% | +4.87% |
-| META | 737.67 | +1.02% | +4.81% | +25.07% |
-| JPM | 311.77 | +0.90% | +3.61% | -1.68% |
-| AAPL | 345.05 | +0.77% | +4.96% | -2.55% |
-| MSFT | 463.63 | +0.74% | +5.56% | -6.55% |
-| XOM | 159.64 | +0.29% | +6.33% | +0.89% |
-| AMZN | 273.75 | +0.18% | +5.52% | +8.50% |
-| BRK-B | 586.26 | +0.14% | +3.47% | +1.57% |
-| AVGO | 399.12 | -0.13% | +2.59% | +32.56% |
-| TSLA | 394.53 | +0.13% | +4.92% | +2.56% |
-| PLTR | 208.03 | +0.10% | +6.79% | +29.07% |
+| NVDA | 142.43 | +1.15% | +3.38% | -8.34% |
+| GOOGL | 292.30 | +1.00% | +4.42% | +4.75% |
+| META | 737.27 | +0.97% | +4.76% | +25.00% |
+| MSFT | 464.25 | +0.88% | +5.70% | -6.43% |
+| JPM | 311.67 | +0.87% | +3.58% | -1.71% |
+| AAPL | 344.88 | +0.72% | +4.91% | -2.59% |
+| XOM | 159.62 | +0.28% | +6.32% | +0.88% |
+| AMZN | 273.63 | +0.14% | +5.47% | +8.46% |
+| TSLA | 394.55 | +0.13% | +4.93% | +2.57% |
+| BRK-B | 586.13 | +0.12% | +3.44% | +1.55% |
+| AVGO | 399.24 | -0.10% | +2.62% | +32.60% |
+| PLTR | 208.04 | +0.10% | +6.80% | +29.07% |
 
-**Top gainers:** AGLT +20.77% · MAAS +20.36% · XE +9.68% · LYCA +8.90% · GLXY +8.79% · IREN +8.26% · ONDS +7.66% · MSTR +7.54%
-**Top losers:** BEP -3.71% · VSAT -3.27% · CXW -3.24% · TARS -2.65% · GEO -3.17% · BOOT -3.07% · FIVE -2.74% · ATEX -2.83%
-**Most active:** NVDA +1.54% · ANT +4.75% · IREN +8.29% · SNDK +1.66% · USAR -0.69% · SPCX +0.85% · MSTR +7.54% · ONDS +7.77%
+**Top gainers:** AGLT +21.94% · MAAS +24.56% · XE +10.09% · LYCA +8.90% · GLXY +8.53% · IREN +8.34% · ONDS +8.10% · MSTR +7.52%
+**Top losers:** CXW -3.40% · BEP -2.81% · BOOT -3.42% · VSAT -3.02% · TARS -3.12% · GEO -3.09% · FIVE -2.90% · ATEX -3.58%
+**Most active:** NVDA +1.15% · ANT +4.41% · IREN +8.34% · SNDK +1.41% · USAR -0.60% · SPCX +1.10% · MSTR +7.52% · ONDS +8.10%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann](https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html)
+- [Broadcom validating Samsung's next-gen packaging could create leverage: Wedbush](https://seekingalpha.com/news/4686658-broadcom-validating-samsungs-next-gen-packaging-could-create-leverage-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
