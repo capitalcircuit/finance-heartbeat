@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:11 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 8:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.01% · NQ −0.23% · YM +0.16%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.56%) to Japan Nikkei 225 (+0.64%).
+U.S. equity futures: ES +0.00% · NQ −0.26% · YM +0.17%. In Asia, 3 of 3 indexes are higher, from South Korea KOSPI (+0.42%) to Australia ASX 200 (+0.58%).
 
 **Asia**
-Japan Nikkei 225 +0.64%; South Korea KOSPI +0.61%; Australia ASX 200 +0.56%.
+Japan Nikkei 225 +0.48%; South Korea KOSPI +0.42%; Australia ASX 200 +0.58%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.84 (+0.05%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (+0.00%); Oil (WTI) 81.18 (−0.14%); Gold 3,624.00 (+0.15%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.83 (+0.04%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.01%); Oil (WTI) 81.20 (−0.11%); Gold 3,628.30 (+0.27%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: SpaceX acknowledges throttling Starlink over Ukrainian drone use
@@ -21,8 +21,8 @@ Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suf
 Europe: US-China trade truce extended by six months
 
 **Crypto**
-BTC $47,057 (−0.43% 24h, −23.3% 30d) · ETH $1,526 (+0.40% 24h, −10.9% 30d).
-Total mkt cap $1.76T (−3.60%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,142 (−0.49% 24h, −23.3% 30d) · ETH $1,529 (+0.37% 24h, −10.9% 30d).
+Total mkt cap $1.76T (−3.28%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−3.60%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.33 | +0.21% | -0.27% | +1.93% |
-| Gold | 3,625.10 | +0.49% | -0.38% | -0.72% |
-| Oil (WTI) | 81.25 | -3.66% | +3.71% | +1.35% |
-| Bitcoin | 47,057.00 | -0.43% | +3.04% | -23.07% |
+| Dollar Index | 106.32 | +0.20% | -0.28% | +1.92% |
+| Gold | 3,627.60 | +0.56% | -0.31% | -0.65% |
+| Oil (WTI) | 81.13 | -3.81% | +3.56% | +1.20% |
+| Bitcoin | 47,142.00 | -0.49% | +3.13% | -23.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,9 +131,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Woodside sells Browse gas stake to Abu Dhabi's XRG for up to $400M](https://seekingalpha.com/news/4686514-woodside-sells-browse-gas-stake-to-abu-dhabis-xrg-for-up-to-400m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
