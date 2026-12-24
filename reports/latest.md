@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 3:31 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 3:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.10% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.16% · NQ +0.11% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.28%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.26%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.27%; France CAC 40 +0.19%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.26%; France CAC 40 +0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.93 (+0.10%); Dollar-yuan (USD/CNY) 6.681 (−0.22%); Euro (EUR/USD) 1.068 (−0.03%); Oil (WTI) 80.90 (−0.48%); Gold 3,667.90 (+1.36%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.92 (+0.09%); Dollar-yuan (USD/CNY) 6.68 (−0.23%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 80.79 (−0.62%); Gold 3,671.30 (+1.46%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
+Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
 China: Xiaomi invests nearly US$100 million in CALB as China’s EV battery makers challenge CATL
 Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
 Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $47,999 (+1.66% 24h, −21.0% 30d) · ETH $1,560 (+2.64% 24h, −8.7% 30d).
-Total mkt cap $1.79T (−1.57%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,134 (+1.83% 24h, −21.0% 30d) · ETH $1,566 (+3.03% 24h, −8.7% 30d).
+Total mkt cap $1.80T (−1.37%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +31,12 @@ Total mkt cap $1.79T (−1.57%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.50 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.67 | -0.06% | -23.11% | -44.61% |
+| VIX | 15.68 | -0.00% | -23.06% | -44.57% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.30 | -0.07% | +0.24% | +2.40% |
-| Gold | 3,667.50 | +1.35% | -1.80% | +2.96% |
-| Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 47,999.00 | +1.66% | +2.27% | -19.47% |
+| Dollar Index | 106.28 | -0.08% | +0.22% | +2.38% |
+| Gold | 3,670.90 | +1.45% | -1.71% | +3.06% |
+| Oil (WTI) | 80.82 | -0.58% | -0.85% | -1.50% |
+| Bitcoin | 48,134.00 | +1.83% | +2.36% | -19.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,9 +131,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [AMTD Digital announces 1-for-200 reverse ADS split effective Jan. 12, 2027](https://seekingalpha.com/news/4686541-amtd-digital-announces-1-for-200-reverse-ads-split-effective-jan-12-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
