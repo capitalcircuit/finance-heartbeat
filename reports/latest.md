@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 6:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 6:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.19% · YM +0.27% · RTY +0.24%. Largest SPX constituent move pre-market: NRG −3.25%.
+U.S. equity futures: ES +0.21% · NQ +0.22% · YM +0.29% · RTY +0.27%. Largest SPX constituent move pre-market: NRG −3.25%.
 
 **Movers**
-Up: COIN +2.41%; ORCL +2.28%; HOOD +2.19%; NEM +1.64%.
+Up: COIN +2.41%; ORCL +2.31%; HOOD +1.95%; NEM +1.64%.
 Down: NRG −3.25%; AXON −1.72%.
 
 **Macro**
-Oil (WTI) 81.13 (−0.20%); Gold 3,662.90 (+1.22%); 10-year Treasury yield 5.03%; Dollar index 106.28 (−0.08%).
+Oil (WTI) 81.00 (−0.36%); Gold 3,663.30 (+1.24%); 10-year Treasury yield 5.03%; Dollar index 106.25 (−0.10%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.38%.
@@ -19,8 +19,8 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,212 (+2.23% 24h, −19.5% 30d) · ETH $1,567 (+3.40% 24h, −6.8% 30d).
-Total mkt cap $1.79T (−0.90%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,090 (+1.92% 24h, −19.5% 30d) · ETH $1,561 (+2.96% 24h, −6.8% 30d).
+Total mkt cap $1.79T (−1.08%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,11 @@ Total mkt cap $1.79T (−0.90%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.59 | -0.57% | -23.50% | -44.89% |
-| 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.28 | -0.09% | +0.21% | +2.38% |
-| Gold | 3,664.00 | +1.25% | -1.89% | +2.87% |
-| Oil (WTI) | 81.03 | -0.32% | -0.59% | -1.24% |
-| Bitcoin | 48,212.00 | +2.23% | +2.28% | -19.46% |
+| VIX | 15.58 | -0.64% | -23.55% | -44.93% |
+| Dollar Index | 106.27 | -0.10% | +0.21% | +2.37% |
+| Gold | 3,662.80 | +1.22% | -1.92% | +2.83% |
+| Oil (WTI) | 81.01 | -0.34% | -0.61% | -1.27% |
+| Bitcoin | 48,090.00 | +1.92% | +2.36% | -19.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -131,7 +130,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [OpenAI resumes internal use of EIM-1 under tighter restrictions after agents organize wedding](https://seekingalpha.com/news/4686563-openai-resumes-internal-use-of-eim-1-under-tighter-restrictions-after-agents-organize-wedding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [2 tax moves that millions of retirees still need to make before the Dec. 31 deadline](https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
