@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.21% · NQ +0.24% · YM +0.23% · RTY +0.20%. Largest SPX constituent move pre-market: GDDY +10.84%.
+U.S. equity futures: ES +0.24% · NQ +0.27% · YM +0.28% · RTY +0.23%. Largest SPX constituent move pre-market: COIN +2.58%.
 
 **Movers**
-Up: GDDY +10.84%; COIN +2.67%; ORCL +2.48%; HOOD +2.36%; EXE +1.53%.
-Down: AXON −1.72%.
+Up: COIN +2.58%; ORCL +2.48%; HOOD +2.23%; CRL +1.72%; EXE +1.53%.
+Down: AXON −1.72%; ALB −1.53%.
 
 **Macro**
-Oil (WTI) 81.14 (−0.18%); Gold 3,658.30 (+1.10%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.13%).
+Oil (WTI) 81.09 (−0.25%); Gold 3,657.00 (+1.06%); 10-year Treasury yield 5.03%; Dollar index 106.24 (−0.12%).
 
 **Overseas**
-Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.38%.
+Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.39%.
 
 **Today**
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,266 (+2.14% 24h, −19.2% 30d) · ETH $1,562 (+2.69% 24h, −7.1% 30d).
-Total mkt cap $1.79T (−0.94%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,248 (+1.99% 24h, −19.2% 30d) · ETH $1,562 (+2.61% 24h, −7.1% 30d).
+Total mkt cap $1.79T (−0.91%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,11 +29,12 @@ Total mkt cap $1.79T (−0.94%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.62 | -0.38% | -23.36% | -44.79% |
+| VIX | 15.64 | -0.26% | -23.26% | -44.72% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Gold | 3,659.00 | +1.12% | -2.02% | +2.73% |
-| Oil (WTI) | 81.16 | -0.16% | -0.43% | -1.08% |
-| Bitcoin | 48,266.00 | +2.14% | +2.60% | -19.21% |
+| Dollar Index | 106.24 | -0.13% | +0.18% | +2.34% |
+| Gold | 3,657.90 | +1.09% | -2.05% | +2.70% |
+| Oil (WTI) | 81.15 | -0.17% | -0.44% | -1.10% |
+| Bitcoin | 48,248.00 | +1.99% | +2.48% | -19.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,12 +131,10 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Tuttle Capital Space Industry Income Blast ETF declares $0.06 dividend](https://seekingalpha.com/news/4686579-tuttle-capital-space-industry-income-blast-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tuttle Capital Innovation 100 Income & Hedge ETF declares $0.08 dividend](https://seekingalpha.com/news/4686578-tuttle-capital-innovation-100-income-and-hedge-etf-declares-0_08-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Tuttle Capital Photonics Income Blast ETF declares $0.07 dividend](https://seekingalpha.com/news/4686576-tuttle-capital-photonics-income-blast-etf-declares-0_07-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?](https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories)
-- [Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?](https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories)
-- [The Santa Claus Rally: Seasonal signal or holiday myth?](https://seekingalpha.com/news/4686571-the-santa-claus-rally-seasonal-signal-or-holiday-myth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ARK DIET Q4 Buffer ETF declares $1.3216 dividend](https://seekingalpha.com/news/4686583-ark-diet-q4-buffer-etf-declares-1_3216-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ARK Active Autocallable Income ETF declares $0.185 dividend](https://seekingalpha.com/news/4686582-ark-active-autocallable-income-etf-declares-0_185-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ARK 21Shares Blockchain and Digital Econ Innov ETF declares $0.2971 dividend](https://seekingalpha.com/news/4686581-ark-21shares-blockchain-and-digital-econ-innov-etf-declares-0_2971-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10 foreign communication services stocks to watch heading into 2027](https://seekingalpha.com/news/4686574-10-foreign-communication-services-stocks-to-watch-heading-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
