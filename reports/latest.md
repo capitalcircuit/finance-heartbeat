@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:26 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.76% at 7,434.65 intraday; 465 of 503 constituents higher. Energy leads (+1.32%), Consumer Staples lags (+0.69%).
+SPX +0.73% at 7,432.08 intraday; 458 of 503 constituents higher. Energy leads (+1.27%), Information Technology lags (+0.70%).
 
 **Equities**
-Nasdaq Comp. +0.74% · INDU +0.87% · RTY +0.69%. Internals: A/D 465/38 · 60% above 200-day MA · 18 within 1% of 52-week high · avg. constituent +0.95% vs. index +0.76%.
+Nasdaq Comp. +0.70% · INDU +0.83% · RTY +0.66%. Internals: A/D 458/45 · 60% above 200-day MA · 17 within 1% of 52-week high · avg. constituent +0.93% vs. index +0.73%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.06 (−0.29%) · Gold 3,648.40 (+0.82%) · WTI 81.09 (−0.25%).
+UST 10Y 5.03% (+1 bp) · DXY 106.06 (−0.29%) · Gold 3,649.70 (+0.86%) · WTI 81.11 (−0.22%).
 
 **Volatility**
 VIX 14.98 (−0.70 pts); SPX 20-day realized 21.1%, implied discount of 6.1 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
-Leaders: GNRC +6.99% (with other industrials stocks); TPR +6.20% (with other consumer discretionary stocks); LVS +4.16% (with other consumer discretionary stocks); AXON +4.08% (with other industrials stocks).
-Laggards: MRVL −1.55% (giving back part of a +23% month); GLW −1.39%; TER −1.31% (earnings or outlook news); CASY −1.30% (earnings or outlook news).
+Leaders: GNRC +7.09% (with other industrials stocks); TPR +6.29% (with other consumer discretionary stocks); LVS +4.22% (with other consumer discretionary stocks); AXON +3.96% (with other industrials stocks).
+Laggards: TER −1.56% (earnings or outlook news); MRVL −1.55% (giving back part of a +23% month); GLW −1.38%; CIEN −1.24%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,773 (+6.00% 24h, −16.6% 30d) · ETH $1,582 (+4.91% 24h, −5.7% 30d).
-Total mkt cap $1.83T (+1.88%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $49,680 (+5.94% 24h, −16.6% 30d) · ETH $1,580 (+4.80% 24h, −5.7% 30d).
+Total mkt cap $1.83T (+1.89%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,434.65 | +0.76% | +3.31% | +3.24% |
-| Nasdaq | 25,213.67 | +0.74% | +3.25% | +6.24% |
-| Dow | 50,543.73 | +0.87% | +3.21% | +1.05% |
-| Russell 2000 | 2,707.42 | +0.69% | +1.48% | +0.84% |
+| S&P 500 | 7,432.08 | +0.73% | +3.27% | +3.21% |
+| Nasdaq | 25,203.04 | +0.70% | +3.21% | +6.19% |
+| Dow | 50,521.82 | +0.83% | +3.16% | +1.01% |
+| Russell 2000 | 2,706.44 | +0.66% | +1.45% | +0.80% |
 | VIX | 14.98 | -4.46% | -26.50% | -47.05% |
-| 10Y Yield | 5.04 | +0.16% | +1.31% | +2.69% |
+| 10Y Yield | 5.03 | +0.12% | +1.27% | +2.65% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
-| Gold | 3,648.40 | +0.82% | -2.31% | +2.43% |
-| Oil (WTI) | 81.09 | -0.25% | -0.52% | -1.17% |
-| Bitcoin | 49,773.00 | +6.00% | +5.72% | -16.76% |
+| Gold | 3,649.70 | +0.86% | -2.27% | +2.46% |
+| Oil (WTI) | 81.11 | -0.22% | -0.49% | -1.15% |
+| Bitcoin | 49,680.00 | +5.94% | +5.66% | -16.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.37 | +1.11% | +3.34% | -8.37% |
-| GOOGL | 292.62 | +1.10% | +4.54% | +4.86% |
-| JPM | 312.00 | +0.97% | +3.69% | -1.61% |
-| MSFT | 464.13 | +0.85% | +5.68% | -6.45% |
-| META | 736.30 | +0.83% | +4.62% | +24.83% |
-| AAPL | 345.02 | +0.76% | +4.96% | -2.56% |
-| XOM | 160.11 | +0.58% | +6.65% | +1.19% |
-| BRK-B | 587.83 | +0.41% | +3.74% | +1.84% |
-| AVGO | 400.80 | +0.29% | +3.02% | +33.12% |
-| TSLA | 394.82 | +0.20% | +5.00% | +2.64% |
-| AMZN | 273.48 | +0.09% | +5.42% | +8.40% |
-| PLTR | 207.91 | +0.04% | +6.73% | +28.99% |
+| GOOGL | 292.52 | +1.07% | +4.50% | +4.83% |
+| NVDA | 142.16 | +0.96% | +3.19% | -8.50% |
+| JPM | 311.92 | +0.95% | +3.66% | -1.64% |
+| META | 736.05 | +0.80% | +4.58% | +24.79% |
+| AAPL | 345.00 | +0.75% | +4.95% | -2.56% |
+| MSFT | 463.66 | +0.75% | +5.57% | -6.54% |
+| XOM | 159.86 | +0.43% | +6.48% | +1.03% |
+| BRK-B | 587.60 | +0.37% | +3.70% | +1.80% |
+| TSLA | 394.89 | +0.22% | +5.02% | +2.65% |
+| AVGO | 400.44 | +0.20% | +2.93% | +33.00% |
+| AMZN | 273.38 | +0.05% | +5.38% | +8.36% |
+| PLTR | 207.90 | +0.03% | +6.72% | +28.99% |
 
-**Top gainers:** MAAS +27.24% · AGLT +23.82% · ONDS +8.83% · XE +9.08% · IREN +8.66% · GLXY +8.65% · LYCA +8.58% · GNRC +6.99%
-**Top losers:** ATEX -4.04% · CXW -3.76% · GEO -3.64% · FIVE -3.49% · BOOT -3.29% · VSAT -3.63% · TARS -3.01% · CSTM -3.08%
-**Most active:** NVDA +1.12% · ANT +3.22% · IREN +8.66% · SNDK +1.61% · USAR -1.46% · SPCX +0.47% · ONDS +8.83% · MSTR +6.64%
+**Top gainers:** MAAS +24.57% · AGLT +23.69% · XE +9.60% · ONDS +9.83% · IREN +9.29% · LYCA +10.00% · GLXY +8.65% · GNRC +7.09%
+**Top losers:** ATEX -4.37% · CXW -3.89% · GEO -3.90% · BOOT -3.79% · FIVE -3.62% · VSAT -3.58% · TARS -3.39% · CSTM -3.19%
+**Most active:** NVDA +0.98% · ANT +3.21% · IREN +9.29% · SNDK +1.40% · USAR -1.01% · SPCX +0.52% · ONDS +9.83% · MSTR +6.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,8 +136,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Maase gains 26%, extending strong monthly gains](https://seekingalpha.com/news/4686652-maase-gains-26-exnteding-strong-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [LME makes another aluminum trading intervention to address market squeeze](https://seekingalpha.com/news/4686664-lme-makes-another-aluminum-trading-intervention-to-address-market-squeeze?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [How far can the Trump Accounts momentum carry?](https://seekingalpha.com/news/4686663-how-far-can-the-trump-accounts-momentum-carry?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
