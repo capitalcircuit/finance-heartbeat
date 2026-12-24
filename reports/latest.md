@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:26 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX +0.71% at 7,430.93 at the close; 449 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 449/54 · 60% above 200-day MA · 18 within 1% of 52-week high · avg. constituent +0.87% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.04 (−0.31%) · Gold 3,648.20 (+0.82%) · WTI 80.48 (−1.00%).
+UST 10Y 5.03% (unch.) · DXY 106.04 (−0.31%) · Gold 3,649.50 (+0.85%) · WTI 80.55 (−0.91%).
 
 **Volatility**
-VIX 14.89 (−0.79 pts); SPX 20-day realized 21.1%, implied discount of 6.2 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
 Leaders: GNRC +6.82% (with other industrials stocks); TPR +5.88% (with other consumer discretionary stocks); LVS +4.50% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
-Laggards: TER −2.67% (earnings or outlook news); MRVL −2.41% (giving back part of a +22% month); CIEN −2.02%; LITE −1.81% (giving back part of a +30% month).
+Laggards: TER −2.67% (earnings or outlook news); MRVL −2.41% (giving back part of a +22% month); CIEN −2.02%; LITE −1.81% (deal news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,793 (+4.19% 24h, −16.6% 30d) · ETH $1,554 (+2.98% 24h, −5.8% 30d).
-Total mkt cap $1.82T (+0.66%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,886 (+4.06% 24h, −16.6% 30d) · ETH $1,556 (+2.88% 24h, −5.8% 30d).
+Total mkt cap $1.81T (+0.15%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,12 +34,12 @@ Total mkt cap $1.82T (+0.66%) · BTC dominance 54.4% · Fear & Greed 13 (extreme
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 14.89 | -5.04% | -26.94% | -47.37% |
-| 10Y Yield | 5.03 | +0.04% | +1.19% | +2.57% |
+| VIX | 14.82 | -5.48% | -27.28% | -47.61% |
+| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.04 | -0.31% | -0.01% | +2.15% |
-| Gold | 3,648.20 | +0.82% | -2.31% | +2.42% |
-| Oil (WTI) | 80.48 | -1.00% | -1.26% | -1.91% |
-| Bitcoin | 48,793.00 | +4.19% | +3.75% | -18.30% |
+| Gold | 3,649.50 | +0.85% | -2.28% | +2.46% |
+| Oil (WTI) | 80.55 | -0.91% | -1.18% | -1.83% |
+| Bitcoin | 48,886.00 | +4.06% | +3.87% | -18.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -136,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Sound smart at your holiday table with these conversation starters around AI, wealth and more](https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories)
+- [Surf Air Mobility shares dive on 1-for-6 reverse stock split](https://seekingalpha.com/news/4686684-surf-air-mobility-stock-dives-on-1-for-6-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
