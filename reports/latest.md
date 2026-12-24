@@ -1,22 +1,23 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.65% at 7,426.43 intraday; 451 of 503 constituents higher. Energy leads (+1.12%), Utilities lags (+0.28%).
+SPX +0.70% at 7,430.31 intraday; 459 of 503 constituents higher. Energy leads (+1.19%), Utilities lags (+0.34%).
 
 **Equities**
-Nasdaq Comp. +0.79% · INDU +0.69% · RTY +0.46%. Internals: A/D 451/52 · 59% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.65% vs. index +0.65%.
+Nasdaq Comp. +0.82% · INDU +0.71% · RTY +0.48%. Internals: A/D 459/44 · 59% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.71% vs. index +0.70%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.02 (−0.33%) · Gold 3,655.80 (+1.03%) · WTI 80.59 (−0.86%).
+UST 10Y 5.03% (unch.) · DXY 105.98 (−0.36%) · Gold 3,661.10 (+1.17%) · WTI 80.67 (−0.76%).
+Largest move vs. 60-day vol: Bitcoin +7.23% (2.0σ).
 
 **Volatility**
-VIX 15.25 (−0.43 pts); SPX 20-day realized 21.1%, implied discount of 5.9 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 15.25 (−0.43 pts); SPX 20-day realized 21.1%, implied discount of 5.9 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
-Leaders: GNRC +6.25% (with other industrials stocks); TPR +4.87%; COIN +4.42% (Bitcoin +5.99%); AXON +3.87% (with other industrials stocks).
-Laggards: MRNA −2.26%; CIEN −1.47%; GLW −1.09%; TER −0.96% (earnings or outlook news).
+Leaders: GNRC +6.31% (with other industrials stocks); TPR +5.51%; AXON +4.30% (with other industrials stocks); COIN +3.20% (Bitcoin +7.23%).
+Laggards: MRNA −2.59%; CIEN −1.55%; GLW −1.22%; TER −1.22% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +25,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,361 (+5.99% 24h, −18.2% 30d) · ETH $1,584 (+5.78% 24h, −6.7% 30d).
-Total mkt cap $1.82T (+1.58%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $49,788 (+7.23% 24h, −18.2% 30d) · ETH $1,598 (+6.90% 24h, −6.7% 30d).
+Total mkt cap $1.83T (+2.26%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,426.43 | +0.65% | +3.19% | +3.13% |
-| Nasdaq | 25,225.77 | +0.79% | +3.30% | +6.29% |
-| Dow | 50,450.54 | +0.69% | +3.02% | +0.86% |
-| Russell 2000 | 2,701.09 | +0.46% | +1.25% | +0.60% |
+| S&P 500 | 7,430.31 | +0.70% | +3.25% | +3.18% |
+| Nasdaq | 25,235.10 | +0.82% | +3.34% | +6.33% |
+| Dow | 50,464.64 | +0.71% | +3.04% | +0.89% |
+| Russell 2000 | 2,701.64 | +0.48% | +1.27% | +0.62% |
 | VIX | 15.25 | -2.74% | -25.17% | -46.09% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.02 | -0.33% | -0.03% | +2.13% |
-| Gold | 3,655.80 | +1.03% | -2.11% | +2.64% |
-| Oil (WTI) | 80.59 | -0.86% | -1.13% | -1.78% |
-| Bitcoin | 49,361.00 | +5.99% | +5.60% | -16.85% |
+| Dollar Index | 105.98 | -0.36% | -0.06% | +2.09% |
+| Gold | 3,661.10 | +1.17% | -1.97% | +2.79% |
+| Oil (WTI) | 80.67 | -0.76% | -1.03% | -1.68% |
+| Bitcoin | 49,788.00 | +7.23% | +4.92% | -17.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 739.84 | +1.32% | +5.12% | +25.43% |
-| NVDA | 142.59 | +1.26% | +3.50% | -8.23% |
-| GOOGL | 292.27 | +0.98% | +4.41% | +4.74% |
-| MSFT | 463.52 | +0.72% | +5.54% | -6.57% |
-| JPM | 311.15 | +0.70% | +3.41% | -1.88% |
-| XOM | 160.18 | +0.63% | +6.69% | +1.23% |
-| AAPL | 344.49 | +0.60% | +4.79% | -2.71% |
-| PLTR | 208.46 | +0.30% | +7.01% | +29.33% |
-| BRK-B | 587.07 | +0.28% | +3.61% | +1.71% |
-| TSLA | 394.95 | +0.24% | +5.03% | +2.67% |
-| AMZN | 273.65 | +0.15% | +5.48% | +8.47% |
-| AVGO | 399.30 | -0.09% | +2.63% | +32.62% |
+| NVDA | 142.80 | +1.41% | +3.65% | -8.10% |
+| META | 740.23 | +1.37% | +5.18% | +25.50% |
+| GOOGL | 292.04 | +0.91% | +4.33% | +4.65% |
+| MSFT | 463.68 | +0.75% | +5.57% | -6.54% |
+| JPM | 311.25 | +0.73% | +3.44% | -1.85% |
+| AAPL | 344.71 | +0.67% | +4.86% | -2.64% |
+| XOM | 160.06 | +0.55% | +6.61% | +1.16% |
+| TSLA | 396.18 | +0.55% | +5.36% | +2.99% |
+| PLTR | 208.75 | +0.44% | +7.16% | +29.51% |
+| BRK-B | 587.20 | +0.30% | +3.63% | +1.73% |
+| AMZN | 273.78 | +0.20% | +5.53% | +8.52% |
+| AVGO | 399.88 | +0.06% | +2.78% | +32.82% |
 
-**Top gainers:** AGLT +22.35% · IREN +7.27% · XE +7.58% · MSTR +7.11% · HSAI +7.07% · GNRC +6.34% · GLXY +5.75% · MGNI +5.14%
-**Top losers:** USAR -2.92% · VSAT -3.35%
-**Most active:** NVDA +1.26% · ANT +4.22% · SNDK +2.93% · USAR -3.01% · IREN +7.31% · SPCX +1.26% · IRDM +0.00% · MSTR +7.11%
+**Top gainers:** AGLT +20.15% · XE +8.11% · HSAI +7.79% · MSTR +5.67% · IREN +6.56% · GNRC +6.38% · GLXY +5.70% · MGNI +5.56%
+**Top losers:** VSAT -3.32% · KSS -1.98% · MRNA -2.40%
+**Most active:** NVDA +1.38% · ANT +4.12% · SNDK +2.91% · USAR -1.80% · IREN +6.56% · SPCX +0.62% · IRDM +0.00% · MSTR +5.67%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -134,9 +135,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Rare earth stocks reverse gains on U.S.-China trade truce extension](https://seekingalpha.com/news/4686626-rare-earth-stocks-reverse-gains-on-us-china-trade-truce-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
