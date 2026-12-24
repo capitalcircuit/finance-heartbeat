@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:07 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.22% · NQ +0.28% · YM +0.23% · RTY +0.21%. Largest SPX constituent move pre-market: GDDY +10.84%.
+U.S. equity futures: ES +0.21% · NQ +0.24% · YM +0.23% · RTY +0.20%. Largest SPX constituent move pre-market: GDDY +10.84%.
 
 **Movers**
-Up: GDDY +10.84%; COIN +2.81%; ORCL +2.46%; HOOD +2.36%.
+Up: GDDY +10.84%; COIN +2.67%; ORCL +2.48%; HOOD +2.36%; EXE +1.53%.
 Down: AXON −1.72%.
 
 **Macro**
-Oil (WTI) 81.13 (−0.20%); Gold 3,658.50 (+1.10%); 10-year Treasury yield 5.03%; Dollar index 106.24 (−0.12%).
+Oil (WTI) 81.14 (−0.18%); Gold 3,658.30 (+1.10%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.13%).
 
 **Overseas**
-Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.37%.
+Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.38%.
 
 **Today**
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,247 (+2.25% 24h, −19.2% 30d) · ETH $1,561 (+2.79% 24h, −7.1% 30d).
+BTC $48,266 (+2.14% 24h, −19.2% 30d) · ETH $1,562 (+2.69% 24h, −7.1% 30d).
 Total mkt cap $1.79T (−0.94%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,11 @@ Total mkt cap $1.79T (−0.94%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.52 | -1.02% | -23.85% | -45.14% |
+| VIX | 15.62 | -0.38% | -23.36% | -44.79% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
-| Gold | 3,658.30 | +1.10% | -2.04% | +2.71% |
-| Oil (WTI) | 81.15 | -0.17% | -0.44% | -1.10% |
-| Bitcoin | 48,247.00 | +2.25% | +2.63% | -19.19% |
+| Gold | 3,659.00 | +1.12% | -2.02% | +2.73% |
+| Oil (WTI) | 81.16 | -0.16% | -0.43% | -1.08% |
+| Bitcoin | 48,266.00 | +2.14% | +2.60% | -19.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +53,7 @@ Total mkt cap $1.79T (−0.94%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -129,6 +128,14 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Tuttle Capital Space Industry Income Blast ETF declares $0.06 dividend](https://seekingalpha.com/news/4686579-tuttle-capital-space-industry-income-blast-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tuttle Capital Innovation 100 Income & Hedge ETF declares $0.08 dividend](https://seekingalpha.com/news/4686578-tuttle-capital-innovation-100-income-and-hedge-etf-declares-0_08-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tuttle Capital Photonics Income Blast ETF declares $0.07 dividend](https://seekingalpha.com/news/4686576-tuttle-capital-photonics-income-blast-etf-declares-0_07-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?](https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories)
+- [Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?](https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories)
+- [The Santa Claus Rally: Seasonal signal or holiday myth?](https://seekingalpha.com/news/4686571-the-santa-claus-rally-seasonal-signal-or-holiday-myth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
