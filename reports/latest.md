@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.28% · NQ +0.26% · YM +0.31% · RTY +0.24%. Largest SPX constituent move pre-market: HOOD +4.44%.
+U.S. equity futures: ES +0.31% · NQ +0.32% · YM +0.34% · RTY +0.27%. Largest SPX constituent move pre-market: HOOD +4.74%.
 
 **Movers**
-Up: HOOD +4.44%; COIN +3.23%; CRL +1.72%; ORCL +1.64%; GEN +1.61%; NEM +1.54%.
+Up: HOOD +4.74%; COIN +3.49%; ORCL +1.79%; CRL +1.72%; MCO +1.66%; GEN +1.61%.
 
 **Macro**
-Oil (WTI) 80.64 (−0.80%); Gold 3,652.40 (+0.93%); 10-year Treasury yield 5.03%; Dollar index 106.14 (−0.21%).
+Oil (WTI) 80.38 (−1.12%); Gold 3,652.20 (+0.93%); 10-year Treasury yield 5.03%; Dollar index 106.15 (−0.20%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -18,8 +18,8 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,418 (+3.02% 24h, −19.6% 30d) · ETH $1,562 (+3.31% 24h, −7.9% 30d).
-Total mkt cap $1.80T (−0.07%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,533 (+3.58% 24h, −19.6% 30d) · ETH $1,570 (+4.11% 24h, −7.9% 30d).
+Total mkt cap $1.81T (+0.07%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -28,12 +28,12 @@ Total mkt cap $1.80T (−0.07%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.45 | -1.47% | -24.19% | -45.39% |
-| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.15 | -0.21% | +0.09% | +2.25% |
-| Gold | 3,652.50 | +0.94% | -2.20% | +2.54% |
-| Oil (WTI) | 80.64 | -0.80% | -1.07% | -1.72% |
-| Bitcoin | 48,418.00 | +3.02% | +3.09% | -18.83% |
+| VIX | 15.49 | -1.21% | -23.99% | -45.25% |
+| 10Y Yield | 5.03 | +0.08% | +1.23% | +2.61% |
+| Dollar Index | 106.16 | -0.20% | +0.10% | +2.26% |
+| Gold | 3,652.00 | +0.92% | -2.21% | +2.53% |
+| Oil (WTI) | 80.54 | -0.92% | -1.19% | -1.84% |
+| Bitcoin | 48,533.00 | +3.58% | +3.27% | -18.68% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,8 +130,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [QNB shares rise after reaffirmation of existing stock buyback program](https://seekingalpha.com/news/4686619-qnb-shares-rise-after-reaffirmation-of-existing-stock-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [EssilorLuxottica acquires Canada's New Look Vision Group](https://seekingalpha.com/news/4686613-essilorluxottica-acquires-canadas-new-look-vision-group?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Defiance US 100 Tech Ex Software ETF declares $0.0494 dividend](https://seekingalpha.com/news/4686623-defiance-us-100-tech-ex-software-etf-declares-0_0494-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Defiance Robotics Actuators ETF declares $0.0148 dividend](https://seekingalpha.com/news/4686622-defiance-robotics-actuators-etf-declares-0_0148-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [CG Flagship Equity ETF declares $0.0547 dividend](https://seekingalpha.com/news/4686621-cg-flagship-equity-etf-declares-0_0547-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
