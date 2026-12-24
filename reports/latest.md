@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:21 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.10% · YM +0.17%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.53%) to Japan Nikkei 225 (+1.29%).
+U.S. equity futures: ES +0.11% · NQ +0.08% · YM +0.15%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.50%) to Japan Nikkei 225 (+1.11%).
 
 **Asia**
-Japan Nikkei 225 +1.29%; South Korea KOSPI +1.02%; Australia ASX 200 +0.53%.
+Japan Nikkei 225 +1.11%; South Korea KOSPI +0.87%; Australia ASX 200 +0.50%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 81.23 (−0.07%); Gold 3,633.60 (+0.41%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.77 (+0.00%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 81.28 (−0.01%); Gold 3,633.00 (+0.40%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,8 +21,8 @@ Global: Inside India newsletter: One of the world’s biggest digital markets mo
 Europe: US-China trade truce extended by six months, Bessent says
 
 **Crypto**
-BTC $46,998 (−1.47% 24h, −23.2% 30d) · ETH $1,527 (−0.70% 24h, −10.9% 30d).
-Total mkt cap $1.75T (−4.44%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,059 (−1.23% 24h, −23.2% 30d) · ETH $1,530 (−0.42% 24h, −10.9% 30d).
+Total mkt cap $1.76T (−4.33%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,9 +34,9 @@ Total mkt cap $1.75T (−4.44%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | VIX | 15.68 | -7.76% | -38.27% | -41.10% |
 | 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
 | Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
-| Gold | 3,634.90 | +0.77% | -0.11% | -0.45% |
+| Gold | 3,632.10 | +0.69% | -0.18% | -0.53% |
 | Oil (WTI) | 81.22 | -3.70% | +3.68% | +1.31% |
-| Bitcoin | 46,998.00 | -1.47% | +2.90% | -23.17% |
+| Bitcoin | 47,059.00 | -1.23% | +3.05% | -23.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,9 +56,9 @@ Total mkt cap $1.75T (−4.44%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
