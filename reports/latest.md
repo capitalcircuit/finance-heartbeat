@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.18% · NQ +0.04% · YM +0.32%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.79%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.16% · NQ −0.01% · YM +0.29%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.78%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.56%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.34%; China Shenzhen Component −3.39%; South Korea KOSPI +0.42%; Taiwan TAIEX −3.79%; Australia ASX 200 +1.71%; India Sensex −0.70%.
+Japan Nikkei 225 +0.46%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.42%; China Shenzhen Component −3.63%; South Korea KOSPI +0.36%; Taiwan TAIEX −3.78%; Australia ASX 200 +1.71%; India Sensex −0.76%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.81 (+0.03%); Dollar-yuan (USD/CNY) 6.681 (−0.21%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 80.81 (−0.59%); Gold 3,659.80 (+1.14%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.82 (+0.03%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 80.89 (−0.49%); Gold 3,658.90 (+1.11%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,7 +21,7 @@ Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suf
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,194 (+0.10% 24h, −21.7% 30d) · ETH $1,532 (+0.70% 24h, −9.6% 30d).
+BTC $47,241 (+0.39% 24h, −21.7% 30d) · ETH $1,534 (+0.99% 24h, −9.6% 30d).
 Total mkt cap $1.76T (−2.64%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,19 +33,19 @@ Total mkt cap $1.76T (−2.64%) · BTC dominance 53.8% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.26 | -0.11% | +0.20% | +2.36% |
-| Gold | 3,660.90 | +1.17% | -1.97% | +2.78% |
-| Oil (WTI) | 80.81 | -0.59% | -0.86% | -1.51% |
-| Bitcoin | 47,194.00 | +0.10% | +3.28% | -22.89% |
+| Dollar Index | 106.26 | -0.10% | +0.20% | +2.36% |
+| Gold | 3,658.20 | +1.09% | -2.05% | +2.70% |
+| Oil (WTI) | 80.86 | -0.53% | -0.80% | -1.45% |
+| Bitcoin | 47,241.00 | +0.39% | +3.37% | -22.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
 | AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
 | PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
 | TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
+| XOM | 159.18 | +0.32% | +8.36% | +1.45% |
 | MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
 | AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
 | META | 730.22 | -0.25% | +7.72% | +22.19% |
@@ -130,6 +130,11 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Citius Oncology GAAP EPS of -$0.52, revenue of $9.21M](https://seekingalpha.com/news/4686525-citius-oncology-gaap-eps-of--052-revenue-of-921m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Daily Journal GAAP EPS of -$39.55, revenue of $96.2M](https://seekingalpha.com/news/4686524-daily-journal-gaap-eps-of--3955-revenue-of-962m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Citius Pharmaceuticals GAAP EPS of -$1.98 beats by $0.05, revenue of $9.2M misses by $1.02M](https://seekingalpha.com/news/4686522-citius-pharmaceuticals-gaap-eps-of--198-beats-by-005-revenue-of-92m-misses-by-102m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
