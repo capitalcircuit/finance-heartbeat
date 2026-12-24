@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:36 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.69% at 7,429.70 intraday; 458 of 503 constituents higher. Communication Services leads (+1.26%), Consumer Staples lags (+0.68%).
+SPX +0.65% at 7,426.47 intraday; 453 of 503 constituents higher. Energy leads (+1.21%), Information Technology lags (+0.52%).
 
 **Equities**
-Nasdaq Comp. +0.65% · INDU +0.83% · RTY +0.67%. Internals: A/D 458/45 · 60% above 200-day MA · 18 within 1% of 52-week high · avg. constituent +0.92% vs. index +0.69%.
+Nasdaq Comp. +0.57% · INDU +0.82% · RTY +0.66%. Internals: A/D 453/50 · 60% above 200-day MA · 20 within 1% of 52-week high · avg. constituent +0.87% vs. index +0.65%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.50 (+0.77%) · WTI 81.16 (−0.16%).
+UST 10Y 5.03% (unch.) · DXY 106.06 (−0.30%) · Gold 3,645.40 (+0.74%) · WTI 81.14 (−0.18%).
 
 **Volatility**
-VIX 14.92 (−0.76 pts); SPX 20-day realized 21.1%, implied discount of 6.2 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 93 (overbought).
+VIX 14.94 (−0.74 pts); SPX 20-day realized 21.1%, implied discount of 6.2 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +6.98% (with other industrials stocks); TPR +6.22% (with other consumer discretionary stocks); LVS +4.13% (with other consumer discretionary stocks); AXON +3.99% (with other industrials stocks).
-Laggards: MRVL −1.58% (giving back part of a +23% month); TER −1.44% (earnings or outlook news); ROST −1.29%; GLW −1.28%.
+Leaders: GNRC +6.75% (with other industrials stocks); TPR +5.95% (with other consumer discretionary stocks); AXON +4.67% (with other industrials stocks); LVS +4.03% (with other consumer discretionary stocks).
+Laggards: MRVL −1.92% (giving back part of a +23% month); TER −1.89% (earnings or outlook news); CIEN −1.78%; GLW −1.51%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,633 (+6.21% 24h, −16.6% 30d) · ETH $1,579 (+4.94% 24h, −5.7% 30d).
+BTC $49,729 (+6.01% 24h, −16.6% 30d) · ETH $1,581 (+4.74% 24h, −5.7% 30d).
 Total mkt cap $1.83T (+1.83%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,429.70 | +0.69% | +3.24% | +3.17% |
-| Nasdaq | 25,190.94 | +0.65% | +3.16% | +6.14% |
-| Dow | 50,521.72 | +0.83% | +3.16% | +1.01% |
-| Russell 2000 | 2,706.80 | +0.67% | +1.46% | +0.81% |
-| VIX | 14.92 | -4.85% | -26.79% | -47.26% |
+| S&P 500 | 7,426.47 | +0.65% | +3.19% | +3.13% |
+| Nasdaq | 25,170.66 | +0.57% | +3.07% | +6.06% |
+| Dow | 50,517.64 | +0.82% | +3.15% | +1.00% |
+| Russell 2000 | 2,706.57 | +0.66% | +1.45% | +0.81% |
+| VIX | 14.94 | -4.72% | -26.69% | -47.19% |
 | 10Y Yield | 5.03 | +0.08% | +1.23% | +2.61% |
-| Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
-| Gold | 3,646.50 | +0.77% | -2.36% | +2.38% |
-| Oil (WTI) | 81.16 | -0.16% | -0.43% | -1.08% |
-| Bitcoin | 49,633.00 | +6.21% | +5.64% | -16.82% |
+| Dollar Index | 106.06 | -0.30% | +0.00% | +2.16% |
+| Gold | 3,645.40 | +0.74% | -2.39% | +2.34% |
+| Oil (WTI) | 81.14 | -0.18% | -0.45% | -1.11% |
+| Bitcoin | 49,729.00 | +6.01% | +5.91% | -16.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 292.67 | +1.12% | +4.55% | +4.88% |
-| NVDA | 142.16 | +0.96% | +3.19% | -8.51% |
-| JPM | 311.88 | +0.93% | +3.65% | -1.65% |
-| META | 736.04 | +0.80% | +4.58% | +24.79% |
-| MSFT | 463.76 | +0.77% | +5.59% | -6.52% |
-| AAPL | 344.70 | +0.66% | +4.86% | -2.65% |
-| XOM | 159.78 | +0.38% | +6.43% | +0.98% |
-| BRK-B | 587.22 | +0.31% | +3.64% | +1.73% |
-| TSLA | 394.54 | +0.13% | +4.92% | +2.56% |
-| AVGO | 399.44 | -0.05% | +2.67% | +32.67% |
-| PLTR | 207.91 | +0.04% | +6.73% | +29.00% |
-| AMZN | 273.34 | +0.04% | +5.36% | +8.34% |
+| GOOGL | 292.44 | +1.04% | +4.47% | +4.80% |
+| JPM | 311.93 | +0.95% | +3.67% | -1.63% |
+| MSFT | 464.08 | +0.84% | +5.67% | -6.46% |
+| META | 735.87 | +0.77% | +4.56% | +24.76% |
+| NVDA | 141.78 | +0.69% | +2.91% | -8.75% |
+| AAPL | 344.61 | +0.64% | +4.83% | -2.67% |
+| XOM | 159.91 | +0.46% | +6.52% | +1.06% |
+| AVGO | 398.19 | -0.37% | +2.35% | +32.25% |
+| BRK-B | 587.40 | +0.34% | +3.67% | +1.77% |
+| AMZN | 273.44 | +0.07% | +5.40% | +8.38% |
+| TSLA | 393.88 | -0.04% | +4.75% | +2.39% |
+| PLTR | 207.81 | -0.01% | +6.68% | +28.93% |
 
-**Top gainers:** MAAS +25.28% · AGLT +23.18% · ONDS +11.11% · IREN +9.92% · XE +9.69% · GLXY +9.05% · LYCA +9.06% · MSTR +7.42%
-**Top losers:** ATEX -4.72% · CXW -3.95% · GEO -3.93% · VSAT -3.65% · BOOT -3.14% · TARS -3.53% · FIVE -3.36% · CSTM -3.05%
-**Most active:** NVDA +0.96% · ANT +2.94% · IREN +9.89% · SNDK +1.25% · USAR -1.87% · SPCX +0.37% · ONDS +11.07% · MSTR +7.43%
+**Top gainers:** MAAS +25.38% · AGLT +22.08% · ONDS +11.17% · LYCA +9.98% · IREN +9.21% · XE +9.29% · GLXY +8.24% · MSTR +7.33%
+**Top losers:** ATEX -5.41% · VSAT -3.96% · GEO -3.61% · CXW -3.59% · TARS -3.53% · FIVE -3.60% · BOOT -3.26% · CSTM -2.94%
+**Most active:** NVDA +0.67% · ANT +2.59% · IREN +9.19% · SNDK +1.07% · USAR -0.60% · SPCX +0.39% · ONDS +11.17% · MSTR +7.33%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,7 +136,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Strategy climbs 7% as Bitcoin rebounds](https://seekingalpha.com/news/4686671-strategy-climbs-7-as-bitcoin-rebounds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SEGG drops 18% after announcing a 1-for-6 reverse stock split](https://seekingalpha.com/news/4686674-segg-drops-18-after-announcing-a-1-for-6-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Generac Holdings climbs 7%, extending monthly gains](https://seekingalpha.com/news/4686670-generac-holdings-climbs-7-extending-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
