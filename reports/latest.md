@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.20% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.18% · NQ +0.17% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.22%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.34%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%; France CAC 40 +0.24%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.38%; France CAC 40 +0.27%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.94 (+0.11%); Dollar-yuan (USD/CNY) 6.678 (−0.26%); Euro (EUR/USD) 1.068 (+0.00%); Oil (WTI) 81.02 (−0.33%); Gold 3,672.00 (+1.48%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.93 (+0.10%); Dollar-yuan (USD/CNY) 6.679 (−0.25%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 80.91 (−0.47%); Gold 3,672.70 (+1.50%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
@@ -21,7 +21,7 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $48,020 (+1.55% 24h, −20.4% 30d) · ETH $1,565 (+2.89% 24h, −7.7% 30d).
+BTC $48,053 (+1.57% 24h, −20.4% 30d) · ETH $1,566 (+2.95% 24h, −7.7% 30d).
 Total mkt cap $1.79T (−1.29%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.79T (−1.29%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.60 | -0.51% | -23.45% | -44.86% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.35 | -0.02% | +0.28% | +2.44% |
-| Gold | 3,670.90 | +1.45% | -1.71% | +3.06% |
-| Oil (WTI) | 81.00 | -0.36% | -0.63% | -1.28% |
-| Bitcoin | 48,020.00 | +1.55% | +2.20% | -19.52% |
+| Dollar Index | 106.33 | -0.03% | +0.27% | +2.43% |
+| Gold | 3,673.00 | +1.50% | -1.65% | +3.12% |
+| Oil (WTI) | 80.88 | -0.50% | -0.77% | -1.43% |
+| Bitcoin | 48,053.00 | +1.57% | +2.12% | -19.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,7 +48,6 @@ Total mkt cap $1.79T (−1.29%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
 | XOM | 159.18 | +0.32% | +8.36% | +1.45% |
 | MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
-| AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
 | META | 730.22 | -0.25% | +7.72% | +22.19% |
 | BRK-B | 585.42 | +0.21% | +4.88% | +2.28% |
 | GOOGL | 289.42 | -0.17% | +8.80% | +2.59% |
@@ -131,9 +130,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Michael Burry calls Broadcom 'natural winner' as Nvidia’s AI dominance fades](https://seekingalpha.com/news/4686535-michael-burry-calls-broadcom-natural-winner-as-nvidias-ai-dominance-fades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
