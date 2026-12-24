@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:21 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,7 +12,7 @@ Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 443/60 · 60% a
 UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 80.93 (−0.44%).
 
 **Volatility**
-VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
 Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,452 (+3.28% 24h, −18.6% 30d) · ETH $1,544 (+1.95% 24h, −7.6% 30d).
+BTC $48,442 (+3.36% 24h, −18.6% 30d) · ETH $1,544 (+2.07% 24h, −7.6% 30d).
 Total mkt cap $1.80T (−0.90%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -34,12 +34,11 @@ Total mkt cap $1.80T (−0.90%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 48,452.00 | +3.28% | +2.90% | -18.97% |
+| Bitcoin | 48,442.00 | +3.36% | +3.04% | -18.87% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
