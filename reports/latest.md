@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.23% · NQ +0.18% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.86%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.20% · NQ +0.11% · YM +0.31%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.94%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.66%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.28%; China Shenzhen Component −3.13%; South Korea KOSPI +0.39%; Taiwan TAIEX −3.86%; Australia ASX 200 +1.71%; India Sensex −0.76%.
+Japan Nikkei 225 +0.73%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.33%; China Shenzhen Component −3.22%; South Korea KOSPI +0.81%; Taiwan TAIEX −3.94%; Australia ASX 200 +1.71%; India Sensex −0.87%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.84 (+0.05%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.10%); Oil (WTI) 80.88 (−0.50%); Gold 3,663.30 (+1.24%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.86 (+0.06%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.89 (−0.49%); Gold 3,659.90 (+1.14%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,7 +21,7 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,488 (+1.07% 24h, −21.7% 30d) · ETH $1,540 (+1.55% 24h, −9.6% 30d).
+BTC $47,391 (+0.79% 24h, −21.7% 30d) · ETH $1,538 (+1.23% 24h, −9.6% 30d).
 Total mkt cap $1.78T (−2.14%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.78T (−2.14%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.25 | -0.11% | +0.19% | +2.35% |
-| Gold | 3,662.80 | +1.22% | -1.92% | +2.83% |
-| Oil (WTI) | 80.86 | -0.53% | -0.80% | -1.45% |
-| Bitcoin | 47,488.00 | +1.07% | +3.80% | -22.50% |
+| Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
+| Gold | 3,660.50 | +1.16% | -1.98% | +2.77% |
+| Oil (WTI) | 80.87 | -0.52% | -0.79% | -1.44% |
+| Bitcoin | 47,391.00 | +0.79% | +3.66% | -22.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,6 +45,7 @@ Total mkt cap $1.78T (−2.14%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
 | PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
+| TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
 | XOM | 159.18 | +0.32% | +8.36% | +1.45% |
 | MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
 | AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
