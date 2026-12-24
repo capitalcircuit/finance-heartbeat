@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:01 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.71% at 7,431.12 at the close; 443 of 503 constituents higher. Communication Services led (+1.28%), Information Technology lagged (+0.43%).
+SPX +0.71% at 7,430.93 at the close; 443 of 503 constituents higher. Communication Services led (+1.28%), Information Technology lagged (+0.43%).
 
 **Equities**
-Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.59%. Internals: A/D 443/60 · 60% above 200-day MA · 22 within 1% of 52-week high · avg. constituent +0.86% vs. index +0.71%.
+Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.56%. Internals: A/D 443/60 · 60% above 200-day MA · 22 within 1% of 52-week high · avg. constituent +0.86% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,643.60 (+0.69%) · WTI 80.68 (−0.75%).
+UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,642.60 (+0.66%) · WTI 80.66 (−0.78%).
 
 **Volatility**
-VIX 15.03 (−0.65 pts); SPX 20-day realized 21.1%, implied discount of 6.1 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+VIX 14.94 (−0.74 pts); SPX 20-day realized 21.1%, implied discount of 6.2 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
 Leaders: GNRC +6.38% (with other industrials stocks); TPR +5.81% (with other consumer discretionary stocks); LVS +4.00% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
@@ -24,22 +24,22 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,510 (+5.64% 24h, −16.6% 30d) · ETH $1,570 (+3.81% 24h, −5.8% 30d).
+BTC $49,275 (+5.24% 24h, −16.6% 30d) · ETH $1,565 (+3.50% 24h, −5.8% 30d).
 Total mkt cap $1.82T (+1.43%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,431.12 | +0.71% | +3.26% | +3.19% |
+| S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
-| Dow | 50,539.27 | +0.86% | +3.20% | +1.04% |
-| Russell 2000 | 2,704.54 | +0.59% | +1.37% | +0.73% |
-| VIX | 15.03 | -4.15% | -26.25% | -46.87% |
-| 10Y Yield | 5.03 | +0.04% | +1.19% | +2.57% |
+| Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
+| Russell 2000 | 2,703.73 | +0.56% | +1.34% | +0.70% |
+| VIX | 14.94 | -4.72% | -26.69% | -47.19% |
+| 10Y Yield | 5.03 | +0.08% | +1.23% | +2.61% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
-| Gold | 3,643.60 | +0.69% | -2.44% | +2.29% |
-| Oil (WTI) | 80.68 | -0.75% | -1.02% | -1.67% |
-| Bitcoin | 49,510.00 | +5.64% | +5.23% | -17.14% |
+| Gold | 3,642.60 | +0.66% | -2.46% | +2.27% |
+| Oil (WTI) | 80.66 | -0.78% | -1.04% | -1.69% |
+| Bitcoin | 49,275.00 | +5.24% | +4.71% | -17.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.82T (+1.43%) · BTC dominance 54.5% · Fear & Greed 13 (extreme
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
 
 **Top gainers:** AGLT +22.83% · MAAS +18.94% · LYCA +10.19% · ONDS +10.00% · GLXY +8.85% · IREN +8.62% · XE +7.39% · MSTR +7.31%
-**Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · GEO -4.11% · CXW -4.19% · AXTI -3.80% · TSEM -3.71% · SMTC -3.75%
+**Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.19% · GEO -4.11% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · SNDK +0.17% · USAR +4.73% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
@@ -136,7 +136,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears](https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories)
+- [SA analyst: Santa rally gains momentum as Wall Street heads into 2027](https://seekingalpha.com/news/4686672-sa-analyst-santa-rally-gains-momentum-as-wall-street-heads-into-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027](https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
