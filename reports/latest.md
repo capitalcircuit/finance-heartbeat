@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.30% · NQ +0.28% · YM +0.34% · RTY +0.27%. Largest SPX constituent move pre-market: HOOD +4.54%.
+U.S. equity futures: ES +0.31% · NQ +0.33% · YM +0.32% · RTY +0.28%. Largest SPX constituent move pre-market: HOOD +4.61%.
 
 **Movers**
-Up: HOOD +4.54%; COIN +3.13%; ORCL +1.72%; CRL +1.72%; MCO +1.66%; GEN +1.61%.
+Up: HOOD +4.61%; COIN +3.32%; ORCL +1.85%; CRL +1.72%; MCO +1.66%; GEN +1.61%.
 
 **Macro**
-Oil (WTI) 80.37 (−1.13%); Gold 3,655.10 (+1.01%); 10-year Treasury yield 5.03%; Dollar index 106.13 (−0.22%).
+Oil (WTI) 80.48 (−1.00%); Gold 3,650.40 (+0.88%); 10-year Treasury yield 5.03%; Dollar index 106.12 (−0.23%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -18,8 +18,8 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,506 (+3.62% 24h, −19.6% 30d) · ETH $1,569 (+4.16% 24h, −7.9% 30d).
-Total mkt cap $1.81T (+0.07%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,422 (+3.64% 24h, −19.6% 30d) · ETH $1,567 (+4.39% 24h, −7.9% 30d).
+Total mkt cap $1.80T (−0.16%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -28,12 +28,12 @@ Total mkt cap $1.81T (+0.07%) · BTC dominance 54.2% · Fear & Greed 13 (extreme
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.42 | -1.66% | -24.34% | -45.49% |
+| VIX | 15.43 | -1.59% | -24.29% | -45.46% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.13 | -0.23% | +0.07% | +2.23% |
-| Gold | 3,654.30 | +0.99% | -2.15% | +2.59% |
-| Oil (WTI) | 80.34 | -1.17% | -1.44% | -2.08% |
-| Bitcoin | 48,506.00 | +3.62% | +3.01% | -18.89% |
+| Dollar Index | 106.11 | -0.24% | +0.06% | +2.22% |
+| Gold | 3,651.60 | +0.91% | -2.22% | +2.52% |
+| Oil (WTI) | 80.48 | -1.00% | -1.26% | -1.91% |
+| Bitcoin | 48,422.00 | +3.64% | +2.94% | -18.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,7 +130,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories)
+- [Tiziana Life Sciences rises after CEO, Executive Chairman and Founder acquire shares](https://seekingalpha.com/news/4686584-tiziana-life-sciences-announces-acquisition-of-shares-by-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Petrobras, EDF to develop $212M wind farm in Brazil](https://seekingalpha.com/news/4686620-petrobras-edf-to-develop-212m-wind-farm-in-brazil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
