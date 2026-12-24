@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:21 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ +0.01% · YM +0.18%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.11%) to Taiwan TAIEX (+2.13%).
+U.S. equity futures: ES +0.10% · NQ +0.05% · YM +0.18%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.03%) to Taiwan TAIEX (+2.06%).
 
 **Asia**
-Japan Nikkei 225 +0.53%; Hong Kong Hang Seng +0.30%; China Shanghai Composite +0.11%; China Shenzhen Component +0.67%; South Korea KOSPI +0.61%; Taiwan TAIEX +2.13%; Australia ASX 200 +0.67%.
+Japan Nikkei 225 +0.53%; Hong Kong Hang Seng +0.28%; China Shanghai Composite +0.03%; China Shenzhen Component +0.51%; South Korea KOSPI +0.60%; Taiwan TAIEX +2.06%; Australia ASX 200 +0.67%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.79 (+0.02%); Dollar-yuan (USD/CNY) 6.683 (−0.19%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 81.09 (−0.25%); Gold 3,643.70 (+0.69%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.79 (+0.01%); Dollar-yuan (USD/CNY) 6.681 (−0.21%); Euro (EUR/USD) 1.069 (+0.10%); Oil (WTI) 81.16 (−0.16%); Gold 3,642.20 (+0.65%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: Seven & I scoping out multiple U.S. acquisition targets, CEO says
+Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
 China: Peet’s Coffee expands burger line in China to make a splash in tough market
 Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,071 (−0.11% 24h, −22.8% 30d) · ETH $1,530 (+0.67% 24h, −10.1% 30d).
-Total mkt cap $1.76T (−3.04%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,051 (+0.10% 24h, −22.8% 30d) · ETH $1,529 (+0.85% 24h, −10.1% 30d).
+Total mkt cap $1.76T (−3.13%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−3.04%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.22 | +0.11% | -0.37% | +1.83% |
-| Gold | 3,644.00 | +1.02% | +0.14% | -0.20% |
-| Oil (WTI) | 81.08 | -3.87% | +3.50% | +1.14% |
-| Bitcoin | 47,071.00 | -0.11% | +2.93% | -23.15% |
+| Dollar Index | 106.25 | +0.13% | -0.35% | +1.85% |
+| Gold | 3,642.20 | +0.97% | +0.09% | -0.25% |
+| Oil (WTI) | 81.11 | -3.83% | +3.54% | +1.17% |
+| Bitcoin | 47,051.00 | +0.10% | +2.85% | -23.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
