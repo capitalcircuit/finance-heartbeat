@@ -1,63 +1,64 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:31 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.11% · YM +0.17%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.57%) to Japan Nikkei 225 (+1.05%).
+U.S. equity futures: ES +0.11% · NQ +0.06% · YM +0.16%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.51%) to Japan Nikkei 225 (+0.99%).
 
 **Asia**
-Japan Nikkei 225 +1.05%; South Korea KOSPI +0.89%; Australia ASX 200 +0.57%.
+Japan Nikkei 225 +0.99%; South Korea KOSPI +0.74%; Australia ASX 200 +0.51%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.72 (−0.03%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 81.24 (−0.06%); Gold 3,633.30 (+0.41%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.73 (−0.02%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 81.24 (−0.06%); Gold 3,633.50 (+0.41%); 10-year Treasury yield 5.03%.
 
 **Headlines**
+Japan & Asia: Japan-China joint EV-maker to release first model in spring
 China: China’s luxury shoppers are pulling back – and European fashion houses are feeling it
-Global: Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children
+Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
 Europe: US-China trade truce extended by six months, Bessent says
 
 **Crypto**
-BTC $47,088 (−0.97% 24h, −23.2% 30d) · ETH $1,531 (+0.05% 24h, −10.9% 30d).
-Total mkt cap $1.76T (−4.33%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,102 (−0.80% 24h, −23.2% 30d) · ETH $1,531 (+0.11% 24h, −10.9% 30d).
+Total mkt cap $1.76T (−4.24%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,378.44 | +0.40% | +7.04% | +6.77% |
-| Nasdaq | 25,028.96 | +0.05% | +8.32% | +10.66% |
-| Dow | 50,106.46 | +0.62% | +5.02% | +4.07% |
-| Russell 2000 | 2,688.78 | -0.26% | +3.99% | +4.14% |
-| VIX | 15.68 | -7.76% | -38.27% | -41.10% |
-| 10Y Yield | 5.03 | +0.36% | +3.91% | +2.36% |
-| Dollar Index | 106.35 | +0.18% | +0.60% | +2.45% |
-| Gold | 3,632.90 | +0.71% | -0.16% | -0.51% |
-| Oil (WTI) | 81.24 | -3.68% | +3.70% | +1.33% |
-| Bitcoin | 47,088.00 | -0.97% | +2.99% | -23.10% |
+| S&P 500 | 7,378.44 | +0.82% | +5.80% | +1.95% |
+| Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
+| Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
+| Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
+| VIX | 15.68 | -9.63% | -34.03% | -40.52% |
+| 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
+| Dollar Index | 106.35 | +0.23% | -0.25% | +1.95% |
+| Gold | 3,634.10 | +0.74% | -0.13% | -0.47% |
+| Oil (WTI) | 81.22 | -3.70% | +3.68% | +1.31% |
+| Bitcoin | 47,102.00 | -0.80% | +2.98% | -23.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 159.18 | +2.10% | +8.56% | -0.51% |
-| AMZN | 273.24 | +1.34% | +8.92% | +10.70% |
-| BRK-B | 585.42 | +1.33% | +5.62% | +2.71% |
-| META | 730.22 | +1.07% | +11.02% | +30.20% |
-| JPM | 308.99 | +1.00% | +6.40% | -0.50% |
-| TSLA | 394.02 | +0.63% | +7.60% | +13.94% |
-| NVDA | 140.81 | -0.45% | +18.11% | +12.17% |
-| PLTR | 207.83 | +0.38% | +16.78% | +44.84% |
-| MSFT | 460.21 | +0.32% | +8.98% | -5.02% |
-| GOOGL | 289.42 | -0.26% | +10.23% | +9.10% |
-| AAPL | 342.43 | +0.12% | +4.50% | -0.04% |
-| AVGO | 399.65 | -0.04% | +14.20% | +31.29% |
+| NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
+| AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
+| PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
+| JPM | 308.99 | +0.48% | +5.81% | -2.42% |
+| TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
+| XOM | 159.18 | +0.32% | +8.36% | +1.45% |
+| MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
+| AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
+| META | 730.22 | -0.25% | +7.72% | +22.19% |
+| BRK-B | 585.42 | +0.21% | +4.88% | +2.28% |
+| GOOGL | 289.42 | -0.17% | +8.80% | +2.59% |
+| AMZN | 273.24 | +0.15% | +9.17% | +6.99% |
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -130,6 +131,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses](https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html)
+- [U.S. drilling rig count up 2 in latest Baker Hughes survey](https://seekingalpha.com/news/4686513-us-drilling-rig-count-up-2-in-latest-baker-hughes-survey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
