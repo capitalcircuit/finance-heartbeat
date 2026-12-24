@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.03% · YM +0.29%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.90%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.17% · NQ +0.05% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.65%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.56%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.36%; China Shenzhen Component −3.45%; South Korea KOSPI +0.63%; Taiwan TAIEX −3.90%; Australia ASX 200 +1.71%; India Sensex −0.49%.
+Japan Nikkei 225 +0.54%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.36%; China Shenzhen Component −3.45%; South Korea KOSPI +0.58%; Taiwan TAIEX −3.65%; Australia ASX 200 +1.71%; India Sensex −0.48%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.78 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.98 (−0.38%); Gold 3,655.20 (+1.01%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.78 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.87 (−0.52%); Gold 3,653.90 (+0.98%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,7 +21,7 @@ Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suf
 Europe: South Korea's 'divorce of the century' closes as court confirms $700m settlement
 
 **Crypto**
-BTC $47,171 (−0.27% 24h, −21.5% 30d) · ETH $1,531 (+0.29% 24h, −9.3% 30d).
+BTC $47,162 (−0.17% 24h, −21.5% 30d) · ETH $1,531 (+0.45% 24h, −9.3% 30d).
 Total mkt cap $1.76T (−2.34%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−2.34%) · BTC dominance 53.8% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.21 | +0.09% | -0.38% | +1.81% |
+| Dollar Index | 106.20 | +0.09% | -0.39% | +1.81% |
 | Gold | 3,654.60 | +1.31% | +0.43% | +0.09% |
-| Oil (WTI) | 80.94 | -4.03% | +3.32% | +0.96% |
-| Bitcoin | 47,171.00 | -0.27% | +3.13% | -23.00% |
+| Oil (WTI) | 80.85 | -4.14% | +3.20% | +0.85% |
+| Bitcoin | 47,162.00 | -0.17% | +3.17% | -22.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
