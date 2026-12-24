@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:56 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 12:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.18% · NQ +0.04% · YM +0.32%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.16% · NQ +0.03% · YM +0.31%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.84%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.62%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.36%; China Shenzhen Component −3.45%; South Korea KOSPI +0.36%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.57%.
+Japan Nikkei 225 +0.60%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.36%; China Shenzhen Component −3.45%; South Korea KOSPI +0.45%; Taiwan TAIEX −3.84%; Australia ASX 200 +1.71%; India Sensex −0.73%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.83 (+0.04%); Dollar-yuan (USD/CNY) 6.681 (−0.21%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 80.87 (−0.52%); Gold 3,654.40 (+0.99%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.84 (+0.05%); Dollar-yuan (USD/CNY) 6.681 (−0.22%); Euro (EUR/USD) 1.069 (+0.07%); Oil (WTI) 80.85 (−0.54%); Gold 3,656.80 (+1.06%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
-China: China confirms 6-month US trade truce extension despite tensions over chip bill
+China: In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders
 Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,214 (+0.03% 24h, −21.5% 30d) · ETH $1,532 (+0.62% 24h, −9.3% 30d).
+BTC $47,183 (−0.02% 24h, −21.7% 30d) · ETH $1,531 (+0.61% 24h, −9.6% 30d).
 Total mkt cap $1.77T (−2.33%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−2.33%) · BTC dominance 53.8% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.25 | +0.13% | -0.35% | +1.85% |
-| Gold | 3,654.00 | +1.29% | +0.42% | +0.07% |
-| Oil (WTI) | 80.83 | -4.16% | +3.18% | +0.82% |
-| Bitcoin | 47,214.00 | +0.03% | +3.26% | -22.90% |
+| Dollar Index | 106.24 | +0.13% | -0.35% | +1.84% |
+| Gold | 3,655.40 | +1.33% | +0.46% | +0.11% |
+| Oil (WTI) | 80.85 | -4.14% | +3.20% | +0.85% |
+| Bitcoin | 47,183.00 | -0.02% | +3.12% | -23.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,7 +133,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Lazard Global Total Return & Income Fund Inc declares $0.1534 dividend](https://seekingalpha.com/news/4686515-lazard-global-total-return--income-fund-inc-declares-01534-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [KKR Income Opportunities Fund declares $0.1215 dividend](https://seekingalpha.com/news/4686516-kkr-income-opportunities-fund-declares-0_1215-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
