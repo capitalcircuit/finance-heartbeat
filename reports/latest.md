@@ -1,27 +1,30 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:11 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:14 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.11% · NQ +0.00% · YM +0.21%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.15%) to Taiwan TAIEX (+2.42%).
+SPX +0.82% at 7,378.44 at the close; 409 of 503 constituents higher. Industrials led (+1.10%), Energy lagged (+0.08%).
 
-**Asia**
-Japan Nikkei 225 +0.53%; Hong Kong Hang Seng +0.22%; China Shanghai Composite +0.15%; China Shenzhen Component +0.89%; South Korea KOSPI +0.83%; Taiwan TAIEX +2.42%; Australia ASX 200 +0.60%.
+**Equities**
+Nasdaq Comp. +1.14% · INDU +0.65% · RTY +0.44%. Internals: A/D 409/94 · 58% above 200-day MA · 15 within 1% of 52-week high · avg. constituent +0.69% vs. index +0.82%.
 
-**Europe**
-Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
+**Rates, FX, commodities**
+UST 10Y 5.03% (+2 bp) · DXY 106.21 (+0.09%) · Gold 3,648.20 (+1.13%) · WTI 81.07 (−3.88%).
 
-**Macro**
-Dollar-yen (USD/JPY) 161.78 (+0.01%); Dollar-yuan (USD/CNY) 6.676 (−0.29%); Euro (EUR/USD) 1.069 (+0.10%); Oil (WTI) 81.08 (−0.26%); Gold 3,648.90 (+0.84%); 10-year Treasury yield 5.03%.
+**Volatility**
+VIX 15.68 (−1.67 pts); SPX 20-day realized 21.0%, implied discount of 5.3 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 86.
 
-**Headlines**
-Japan & Asia: Seven & I scoping out multiple U.S. acquisition targets, CEO says
-China: Peet’s Coffee expands burger line in China to make a splash in tough market
-Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
-Europe: US and China agree to extend trade truce by six months
+**Single names**
+Leaders: SMCI +5.47% (with other information technology stocks); COHR +5.27% (with other information technology stocks); BE +5.07% (with other industrials stocks); NVDA +4.36%.
+Laggards: EBAY −2.80% (an analyst rating change); EXPE −2.55% (deal news); CSGP −2.46%; RKT −2.04%.
 
-**Crypto**
-BTC $47,082 (−0.43% 24h, −22.8% 30d) · ETH $1,531 (+0.49% 24h, −10.1% 30d).
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $47,096 (−0.26% 24h, −22.8% 30d) · ETH $1,530 (+0.57% 24h, −10.1% 30d).
 Total mkt cap $1.76T (−3.03%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -34,9 +37,9 @@ Total mkt cap $1.76T (−3.03%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
 | Dollar Index | 106.21 | +0.09% | -0.39% | +1.81% |
-| Gold | 3,649.80 | +1.18% | +0.30% | -0.04% |
-| Oil (WTI) | 81.12 | -3.82% | +3.55% | +1.18% |
-| Bitcoin | 47,082.00 | -0.43% | +2.97% | -23.12% |
+| Gold | 3,648.20 | +1.13% | +0.26% | -0.09% |
+| Oil (WTI) | 81.07 | -3.88% | +3.48% | +1.12% |
+| Bitcoin | 47,096.00 | -0.26% | +3.04% | -23.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
