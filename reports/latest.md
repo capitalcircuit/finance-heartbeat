@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.26% · NQ +0.26% · YM +0.30% · RTY +0.23%. Largest SPX constituent move pre-market: HOOD +3.58%.
+U.S. equity futures: ES +0.26% · NQ +0.25% · YM +0.31% · RTY +0.21%. Largest SPX constituent move pre-market: HOOD +3.68%.
 
 **Movers**
-Up: HOOD +3.58%; COIN +3.29%; ORCL +2.26%; CRL +1.72%; EXE +1.53%.
+Up: HOOD +3.68%; COIN +3.35%; ORCL +2.27%; CRL +1.72%; EXE +1.53%.
 Down: ALB −1.50%.
 
 **Macro**
-Oil (WTI) 80.65 (−0.79%); Gold 3,654.50 (+0.99%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.13%).
+Oil (WTI) 80.69 (−0.74%); Gold 3,658.20 (+1.09%); 10-year Treasury yield 5.03%; Dollar index 106.21 (−0.14%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -19,8 +19,8 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,556 (+2.83% 24h, −19.7% 30d) · ETH $1,568 (+3.15% 24h, −7.8% 30d).
-Total mkt cap $1.81T (−0.42%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,508 (+2.74% 24h, −19.7% 30d) · ETH $1,567 (+3.12% 24h, −7.8% 30d).
+Total mkt cap $1.80T (−0.63%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.81T (−0.42%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.62 | -0.38% | -23.36% | -44.79% |
+| VIX | 15.57 | -0.70% | -23.60% | -44.96% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.23 | -0.13% | +0.17% | +2.33% |
-| Gold | 3,651.60 | +0.91% | -2.22% | +2.52% |
-| Oil (WTI) | 80.71 | -0.71% | -0.98% | -1.63% |
-| Bitcoin | 48,556.00 | +2.83% | +3.14% | -18.78% |
+| Dollar Index | 106.21 | -0.15% | +0.15% | +2.31% |
+| Gold | 3,657.00 | +1.06% | -2.08% | +2.67% |
+| Oil (WTI) | 80.67 | -0.76% | -1.03% | -1.68% |
+| Bitcoin | 48,508.00 | +2.74% | +3.24% | -18.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,6 +44,7 @@ Total mkt cap $1.81T (−0.42%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
 | TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
+| XOM | 159.18 | +0.32% | +8.36% | +1.45% |
 | MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
 | AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
 | META | 730.22 | -0.25% | +7.72% | +22.19% |
@@ -130,8 +131,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Accor evaluating splitting CEO, chair roles amid investor push - FT](https://seekingalpha.com/news/4686601-accor-evaluating-splitting-ceo-chair-roles-amid-investor-push---ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit](https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Estée Lauder has a lot to win or lose with AI agent recommendations](https://seekingalpha.com/news/4686603-estee-lauder-has-a-lot-to-win-or-lose-with-ai-agent-recommendations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
