@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.17% · NQ +0.16% · YM +0.26%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.19% · NQ +0.20% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.23%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.22%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%; France CAC 40 +0.22%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%; France CAC 40 +0.24%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.94 (+0.11%); Dollar-yuan (USD/CNY) 6.678 (−0.26%); Euro (EUR/USD) 1.068 (+0.00%); Oil (WTI) 81.02 (−0.33%); Gold 3,670.00 (+1.42%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.94 (+0.11%); Dollar-yuan (USD/CNY) 6.678 (−0.26%); Euro (EUR/USD) 1.068 (+0.00%); Oil (WTI) 81.02 (−0.33%); Gold 3,672.00 (+1.48%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
@@ -21,8 +21,8 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $48,044 (+1.70% 24h, −20.4% 30d) · ETH $1,566 (+3.05% 24h, −7.7% 30d).
-Total mkt cap $1.79T (−1.56%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,020 (+1.55% 24h, −20.4% 30d) · ETH $1,565 (+2.89% 24h, −7.7% 30d).
+Total mkt cap $1.79T (−1.29%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,10 +33,10 @@ Total mkt cap $1.79T (−1.56%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.60 | -0.51% | -23.45% | -44.86% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.32 | -0.05% | +0.25% | +2.42% |
-| Gold | 3,670.20 | +1.43% | -1.72% | +3.04% |
-| Oil (WTI) | 81.03 | -0.32% | -0.59% | -1.24% |
-| Bitcoin | 48,044.00 | +1.70% | +2.18% | -19.54% |
+| Dollar Index | 106.35 | -0.02% | +0.28% | +2.44% |
+| Gold | 3,670.90 | +1.45% | -1.71% | +3.06% |
+| Oil (WTI) | 81.00 | -0.36% | -0.63% | -1.28% |
+| Bitcoin | 48,020.00 | +1.55% | +2.20% | -19.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,7 +133,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Maison Solutions receives Nasdaq delinquency notice over delayed Q2 Form 10-Q](https://seekingalpha.com/news/4686550-maison-solutions-receives-nasdaq-delinquency-notice-over-delayed-q2-form-10-q?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Michael Burry calls Broadcom 'natural winner' as Nvidia’s AI dominance fades](https://seekingalpha.com/news/4686535-michael-burry-calls-broadcom-natural-winner-as-nvidias-ai-dominance-fades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
