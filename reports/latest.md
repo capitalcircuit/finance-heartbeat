@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.61% at 7,423.61 intraday; 456 of 503 constituents higher. Communication Services leads (+1.17%), Utilities lags (+0.48%).
+SPX +0.65% at 7,426.46 intraday; 463 of 503 constituents higher. Communication Services leads (+1.23%), Utilities lags (+0.46%).
 
 **Equities**
-Nasdaq Comp. +0.69% · INDU +0.68% · RTY +0.75%. Internals: A/D 456/47 · 60% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.77% vs. index +0.61%.
+Nasdaq Comp. +0.74% · INDU +0.72% · RTY +0.73%. Internals: A/D 463/40 · 60% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.80% vs. index +0.65%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.09 (−0.26%) · Gold 3,649.60 (+0.86%) · WTI 80.90 (−0.48%).
+UST 10Y 5.03% (unch.) · DXY 106.10 (−0.26%) · Gold 3,645.20 (+0.74%) · WTI 80.93 (−0.44%).
 
 **Volatility**
-VIX 14.96 (−0.72 pts); SPX 20-day realized 21.0%, implied discount of 6.0 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 14.94 (−0.74 pts); SPX 20-day realized 21.1%, implied discount of 6.2 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +6.94% (with other industrials stocks); AXON +6.11% (with other industrials stocks); TPR +6.00% (with other consumer discretionary stocks); LVS +4.15% (with other consumer discretionary stocks).
-Laggards: CIEN −1.51%; MRVL −1.49% (giving back part of a +23% month); CASY −1.35% (earnings or outlook news); GLW −1.24%.
+Leaders: GNRC +7.05% (with other industrials stocks); AXON +5.96% (with other industrials stocks); TPR +5.96% (with other consumer discretionary stocks); LVS +3.93% (with other consumer discretionary stocks).
+Laggards: CIEN −1.68%; MRVL −1.51% (giving back part of a +23% month); CASY −1.41% (earnings or outlook news); GLW −1.29%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,718 (+6.37% 24h, −18.2% 30d) · ETH $1,580 (+5.14% 24h, −6.6% 30d).
-Total mkt cap $1.83T (+2.06%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $49,804 (+6.26% 24h, −18.2% 30d) · ETH $1,582 (+4.96% 24h, −6.6% 30d).
+Total mkt cap $1.83T (+2.11%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,423.61 | +0.61% | +3.15% | +3.09% |
-| Nasdaq | 25,202.35 | +0.69% | +3.20% | +6.19% |
-| Dow | 50,447.50 | +0.68% | +3.01% | +0.86% |
-| Russell 2000 | 2,708.96 | +0.75% | +1.54% | +0.89% |
-| VIX | 14.96 | -4.59% | -26.59% | -47.12% |
+| S&P 500 | 7,426.46 | +0.65% | +3.19% | +3.13% |
+| Nasdaq | 25,214.82 | +0.74% | +3.25% | +6.24% |
+| Dow | 50,466.02 | +0.72% | +3.05% | +0.89% |
+| Russell 2000 | 2,708.33 | +0.73% | +1.52% | +0.87% |
+| VIX | 14.94 | -4.72% | -26.69% | -47.19% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.09 | -0.26% | +0.04% | +2.20% |
-| Gold | 3,649.60 | +0.86% | -2.28% | +2.46% |
-| Oil (WTI) | 80.90 | -0.48% | -0.75% | -1.40% |
-| Bitcoin | 49,718.00 | +6.37% | +5.98% | -16.55% |
+| Dollar Index | 106.10 | -0.26% | +0.04% | +2.20% |
+| Gold | 3,645.20 | +0.74% | -2.39% | +2.34% |
+| Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
+| Bitcoin | 49,804.00 | +6.26% | +5.73% | -16.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.13 | +0.94% | +3.17% | -8.52% |
-| GOOGL | 292.03 | +0.90% | +4.33% | +4.65% |
-| MSFT | 464.29 | +0.89% | +5.71% | -6.42% |
-| META | 736.49 | +0.86% | +4.64% | +24.87% |
-| JPM | 311.30 | +0.75% | +3.46% | -1.83% |
+| GOOGL | 292.71 | +1.14% | +4.57% | +4.89% |
+| NVDA | 142.38 | +1.12% | +3.35% | -8.36% |
+| META | 737.36 | +0.98% | +4.77% | +25.01% |
+| MSFT | 464.33 | +0.90% | +5.72% | -6.41% |
+| JPM | 311.34 | +0.76% | +3.47% | -1.82% |
 | AAPL | 344.63 | +0.64% | +4.84% | -2.67% |
-| XOM | 159.59 | +0.26% | +6.30% | +0.86% |
-| PLTR | 208.10 | +0.13% | +6.83% | +29.11% |
-| AMZN | 273.49 | +0.09% | +5.42% | +8.40% |
-| AVGO | 399.33 | -0.08% | +2.64% | +32.63% |
-| BRK-B | 585.79 | +0.06% | +3.38% | +1.49% |
-| TSLA | 394.16 | +0.04% | +4.82% | +2.46% |
+| XOM | 159.61 | +0.27% | +6.31% | +0.87% |
+| TSLA | 394.74 | +0.18% | +4.97% | +2.61% |
+| AMZN | 273.72 | +0.18% | +5.51% | +8.49% |
+| AVGO | 399.13 | -0.13% | +2.59% | +32.57% |
+| PLTR | 208.09 | +0.13% | +6.82% | +29.10% |
+| BRK-B | 586.10 | +0.12% | +3.44% | +1.54% |
 
-**Top gainers:** MAAS +26.41% · AGLT +22.02% · XE +9.84% · LYCA +8.55% · IREN +8.34% · GLXY +8.49% · MSTR +7.67% · ONDS +6.91%
-**Top losers:** CXW -3.86% · ATEX -3.37% · GEO -3.35% · BOOT -3.30% · FIVE -3.33% · BEP -3.34% · VSAT -3.29% · TARS -2.83%
-**Most active:** NVDA +0.94% · ANT +3.87% · IREN +8.34% · SNDK +1.55% · USAR -0.95% · SPCX +0.88% · MSTR +7.67% · ONDS +6.91%
+**Top gainers:** MAAS +25.92% · AGLT +23.89% · XE +9.84% · GLXY +9.51% · LYCA +8.47% · IREN +8.02% · ONDS +7.38% · GNRC +7.33%
+**Top losers:** ATEX -3.62% · FIVE -3.49% · BEP -3.62% · CXW -3.35% · VSAT -3.33% · GEO -2.98% · BOOT -3.03% · TARS -3.07%
+**Most active:** NVDA +1.12% · ANT +4.32% · IREN +8.02% · SNDK +1.74% · USAR -1.71% · SPCX +0.96% · MSTR +7.13% · ONDS +7.38%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,8 +136,10 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback](https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html)
-- [S&P 500 approaches historic pre-Christmas streak amid early Christmas Eve close](https://seekingalpha.com/news/4686660-sp-500-approaches-historic-pre-christmas-streak-amid-early-christmas-eve-close?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Axon Enterprise climbs 6% as shares rebound from recent slide](https://seekingalpha.com/news/4686662-axon-enterprise-climbs-6-as-shares-rebound-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Electra Therapeutics advances 12% as shares rebound from four-day slide](https://seekingalpha.com/news/4686648-electra-therapeutics-advances-12-as-shares-rebound-from-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [California Resources CEO pushes for oil industry revival in his state](https://seekingalpha.com/news/4686656-california-resources-ceo-pushes-for-oil-industry-revival-in-his-state?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cyberattacks are driving the next big AI trade](https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
