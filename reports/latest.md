@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 6:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 6:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.24% · NQ +0.28% · YM +0.28% · RTY +0.26%. Largest SPX constituent move pre-market: NRG −3.25%.
+U.S. equity futures: ES +0.23% · NQ +0.28% · YM +0.27% · RTY +0.24%. Largest SPX constituent move pre-market: NRG −3.25%.
 
 **Movers**
-Up: COIN +2.46%; ORCL +2.31%; HOOD +2.18%; NEM +1.64%.
+Up: COIN +2.42%; ORCL +2.32%; HOOD +2.03%; NEM +1.64%.
 Down: NRG −3.25%; AXON −1.72%.
 
 **Macro**
-Oil (WTI) 81.16 (−0.16%); Gold 3,662.70 (+1.22%); 10-year Treasury yield 5.03%; Dollar index 106.28 (−0.08%).
+Oil (WTI) 81.16 (−0.16%); Gold 3,662.50 (+1.21%); 10-year Treasury yield 5.03%; Dollar index 106.28 (−0.08%).
 
 **Overseas**
-Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.37%.
+Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.35%.
 
 **Today**
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,229 (+2.23% 24h, −19.5% 30d) · ETH $1,563 (+3.07% 24h, −6.8% 30d).
-Total mkt cap $1.79T (−0.93%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,157 (+2.05% 24h, −19.5% 30d) · ETH $1,560 (+2.89% 24h, −6.8% 30d).
+Total mkt cap $1.79T (−0.97%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,9 +31,10 @@ Total mkt cap $1.79T (−0.93%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.58 | -0.64% | -23.55% | -44.93% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.28 | -0.08% | +0.22% | +2.38% |
-| Oil (WTI) | 81.11 | -0.22% | -0.49% | -1.15% |
-| Bitcoin | 48,229.00 | +2.23% | +2.50% | -19.29% |
+| Dollar Index | 106.27 | -0.09% | +0.21% | +2.37% |
+| Gold | 3,662.60 | +1.22% | -1.93% | +2.83% |
+| Oil (WTI) | 81.21 | -0.10% | -0.37% | -1.02% |
+| Bitcoin | 48,157.00 | +2.05% | +2.45% | -19.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -128,9 +129,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart](https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
