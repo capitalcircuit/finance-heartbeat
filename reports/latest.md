@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:46 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.71% at 7,430.93 at the close; 445 of 503 constituents higher. Communication Services led (+1.28%), Information Technology lagged (+0.44%).
+SPX +0.71% at 7,430.93 at the close; 443 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
 
 **Equities**
-Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 445/58 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
+Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 443/60 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
 **Rates, FX, commodities**
 UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 80.93 (−0.44%).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,617 (+3.61% 24h, −16.6% 30d) · ETH $1,544 (+2.16% 24h, −5.8% 30d).
-Total mkt cap $1.80T (−0.22%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,657 (+3.66% 24h, −16.6% 30d) · ETH $1,544 (+2.17% 24h, −5.8% 30d).
+Total mkt cap $1.80T (−0.31%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,7 +39,7 @@ Total mkt cap $1.80T (−0.22%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 48,617.00 | +3.61% | +3.27% | -18.68% |
+| Bitcoin | 48,657.00 | +3.66% | +3.37% | -18.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,9 +134,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Bitdeer Technologies Group climbs 11% as volatile trading continues](https://seekingalpha.com/news/4686679-bitdeer-technologies-group-climbs-11-as-volatile-trading-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
