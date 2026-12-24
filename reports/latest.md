@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.65% at 7,426.46 intraday; 463 of 503 constituents higher. Communication Services leads (+1.23%), Utilities lags (+0.46%).
+SPX +0.69% at 7,429.32 intraday; 460 of 503 constituents higher. Communication Services leads (+1.25%), Consumer Staples lags (+0.56%).
 
 **Equities**
-Nasdaq Comp. +0.74% · INDU +0.72% · RTY +0.73%. Internals: A/D 463/40 · 60% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.80% vs. index +0.65%.
+Nasdaq Comp. +0.77% · INDU +0.77% · RTY +0.68%. Internals: A/D 460/43 · 60% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.83% vs. index +0.69%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.10 (−0.26%) · Gold 3,645.20 (+0.74%) · WTI 80.93 (−0.44%).
+UST 10Y 5.03% (unch.) · DXY 106.10 (−0.25%) · Gold 3,645.00 (+0.73%) · WTI 80.85 (−0.54%).
 
 **Volatility**
-VIX 14.94 (−0.74 pts); SPX 20-day realized 21.1%, implied discount of 6.2 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 15.01 (−0.67 pts); SPX 20-day realized 21.1%, implied discount of 6.1 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
-Leaders: GNRC +7.05% (with other industrials stocks); AXON +5.96% (with other industrials stocks); TPR +5.96% (with other consumer discretionary stocks); LVS +3.93% (with other consumer discretionary stocks).
-Laggards: CIEN −1.68%; MRVL −1.51% (giving back part of a +23% month); CASY −1.41% (earnings or outlook news); GLW −1.29%.
+Leaders: GNRC +6.62% (with other industrials stocks); AXON +6.06% (with other industrials stocks); TPR +5.88% (with other consumer discretionary stocks); LVS +3.92% (with other consumer discretionary stocks).
+Laggards: CIEN −1.42%; CASY −1.40% (earnings or outlook news); MRVL −1.39% (giving back part of a +23% month); GLW −1.22%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,804 (+6.26% 24h, −18.2% 30d) · ETH $1,582 (+4.96% 24h, −6.6% 30d).
+BTC $49,783 (+6.39% 24h, −18.2% 30d) · ETH $1,581 (+5.15% 24h, −6.6% 30d).
 Total mkt cap $1.83T (+2.11%) · BTC dominance 54.6% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,426.46 | +0.65% | +3.19% | +3.13% |
-| Nasdaq | 25,214.82 | +0.74% | +3.25% | +6.24% |
-| Dow | 50,466.02 | +0.72% | +3.05% | +0.89% |
-| Russell 2000 | 2,708.33 | +0.73% | +1.52% | +0.87% |
-| VIX | 14.94 | -4.72% | -26.69% | -47.19% |
+| S&P 500 | 7,429.32 | +0.69% | +3.23% | +3.17% |
+| Nasdaq | 25,220.95 | +0.77% | +3.28% | +6.27% |
+| Dow | 50,493.92 | +0.77% | +3.10% | +0.95% |
+| Russell 2000 | 2,707.05 | +0.68% | +1.47% | +0.82% |
+| VIX | 15.01 | -4.27% | -26.35% | -46.94% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.10 | -0.26% | +0.04% | +2.20% |
-| Gold | 3,645.20 | +0.74% | -2.39% | +2.34% |
-| Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,804.00 | +6.26% | +5.73% | -16.75% |
+| Dollar Index | 106.10 | -0.25% | +0.05% | +2.21% |
+| Gold | 3,645.00 | +0.73% | -2.40% | +2.33% |
+| Oil (WTI) | 80.85 | -0.54% | -0.81% | -1.46% |
+| Bitcoin | 49,783.00 | +6.39% | +5.85% | -16.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 292.71 | +1.14% | +4.57% | +4.89% |
-| NVDA | 142.38 | +1.12% | +3.35% | -8.36% |
-| META | 737.36 | +0.98% | +4.77% | +25.01% |
-| MSFT | 464.33 | +0.90% | +5.72% | -6.41% |
-| JPM | 311.34 | +0.76% | +3.47% | -1.82% |
-| AAPL | 344.63 | +0.64% | +4.84% | -2.67% |
-| XOM | 159.61 | +0.27% | +6.31% | +0.87% |
-| TSLA | 394.74 | +0.18% | +4.97% | +2.61% |
-| AMZN | 273.72 | +0.18% | +5.51% | +8.49% |
-| AVGO | 399.13 | -0.13% | +2.59% | +32.57% |
-| PLTR | 208.09 | +0.13% | +6.82% | +29.10% |
-| BRK-B | 586.10 | +0.12% | +3.44% | +1.54% |
+| NVDA | 142.49 | +1.19% | +3.42% | -8.30% |
+| GOOGL | 292.84 | +1.18% | +4.62% | +4.94% |
+| META | 737.79 | +1.04% | +4.83% | +25.09% |
+| MSFT | 464.37 | +0.90% | +5.73% | -6.40% |
+| JPM | 311.69 | +0.87% | +3.59% | -1.71% |
+| AAPL | 344.70 | +0.66% | +4.86% | -2.65% |
+| AMZN | 273.90 | +0.24% | +5.58% | +8.57% |
+| AVGO | 398.94 | -0.18% | +2.54% | +32.50% |
+| XOM | 159.43 | +0.15% | +6.19% | +0.76% |
+| TSLA | 394.61 | +0.15% | +4.94% | +2.58% |
+| BRK-B | 586.20 | +0.13% | +3.45% | +1.56% |
+| PLTR | 208.10 | +0.13% | +6.83% | +29.11% |
 
-**Top gainers:** MAAS +25.92% · AGLT +23.89% · XE +9.84% · GLXY +9.51% · LYCA +8.47% · IREN +8.02% · ONDS +7.38% · GNRC +7.33%
-**Top losers:** ATEX -3.62% · FIVE -3.49% · BEP -3.62% · CXW -3.35% · VSAT -3.33% · GEO -2.98% · BOOT -3.03% · TARS -3.07%
-**Most active:** NVDA +1.12% · ANT +4.32% · IREN +8.02% · SNDK +1.74% · USAR -1.71% · SPCX +0.96% · MSTR +7.13% · ONDS +7.38%
+**Top gainers:** MAAS +27.56% · AGLT +24.00% · XE +9.96% · GLXY +9.36% · LYCA +9.34% · ONDS +7.85% · IREN +7.91% · MSTR +7.60%
+**Top losers:** ATEX -3.62% · FIVE -3.57% · CXW -3.50% · VSAT -3.24% · TARS -3.42% · BOOT -3.13% · GEO -2.91% · CSTM -2.87%
+**Most active:** NVDA +1.16% · ANT +4.20% · IREN +7.91% · SNDK +1.98% · USAR -1.20% · SPCX +1.02% · MSTR +7.60% · ONDS +7.85%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,10 +136,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Axon Enterprise climbs 6% as shares rebound from recent slide](https://seekingalpha.com/news/4686662-axon-enterprise-climbs-6-as-shares-rebound-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Electra Therapeutics advances 12% as shares rebound from four-day slide](https://seekingalpha.com/news/4686648-electra-therapeutics-advances-12-as-shares-rebound-from-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [California Resources CEO pushes for oil industry revival in his state](https://seekingalpha.com/news/4686656-california-resources-ceo-pushes-for-oil-industry-revival-in-his-state?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cyberattacks are driving the next big AI trade](https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories)
+- [An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’](https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories)
+- [Gyre Therapeutics gains 12%, recovering from two-day slide](https://seekingalpha.com/news/4686651-gyre-therapeutics-gains-12-recovering-from-two-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [X-Energy advances 9%, extending strong monthly gains](https://seekingalpha.com/news/4686649-x-energy-advances-9-extending-strong-monthly-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
