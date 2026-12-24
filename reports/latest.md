@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 2:01 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 2:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,620 (+3.73% 24h, −19.0% 30d) · ETH $1,544 (+2.22% 24h, −8.3% 30d).
+BTC $48,540 (+3.34% 24h, −19.0% 30d) · ETH $1,542 (+1.80% 24h, −8.3% 30d).
 Total mkt cap $1.80T (−0.36%) · BTC dominance 54.3% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -35,11 +35,11 @@ Total mkt cap $1.80T (−0.36%) · BTC dominance 54.3% · Fear & Greed 13 (extre
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
-| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
+| 10Y Yield | 5.03 | +0.04% | +1.19% | +2.57% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 48,620.00 | +3.73% | +3.20% | -18.74% |
+| Bitcoin | 48,540.00 | +3.34% | +3.06% | -18.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -134,6 +134,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Xanadu Quantum Technologies advances 13%, bouncing back from recent slide](https://seekingalpha.com/news/4686682-xanadu-quantum-technologies-advances-13-bouncing-back-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
