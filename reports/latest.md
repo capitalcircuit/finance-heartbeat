@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 4:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.20% · NQ +0.17% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.19% · NQ +0.15% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.23%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.29%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.41%; France CAC 40 +0.32%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.38%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.91 (+0.09%); Dollar-yuan (USD/CNY) 6.679 (−0.24%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 80.75 (−0.66%); Gold 3,675.20 (+1.56%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.91 (+0.09%); Dollar-yuan (USD/CNY) 6.679 (−0.24%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 80.69 (−0.74%); Gold 3,675.50 (+1.57%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
@@ -21,7 +21,7 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $48,077 (+1.75% 24h, −20.4% 30d) · ETH $1,567 (+3.09% 24h, −7.7% 30d).
+BTC $48,137 (+2.11% 24h, −20.4% 30d) · ETH $1,570 (+3.43% 24h, −7.7% 30d).
 Total mkt cap $1.79T (−1.17%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -33,10 +33,10 @@ Total mkt cap $1.79T (−1.17%) · BTC dominance 54.0% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.61 | -0.45% | -23.41% | -44.82% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.34 | -0.02% | +0.28% | +2.44% |
-| Gold | 3,675.70 | +1.58% | -1.58% | +3.19% |
-| Oil (WTI) | 80.85 | -0.54% | -0.81% | -1.46% |
-| Bitcoin | 48,077.00 | +1.75% | +2.33% | -19.42% |
+| Dollar Index | 106.35 | -0.02% | +0.29% | +2.45% |
+| Gold | 3,676.10 | +1.59% | -1.57% | +3.21% |
+| Oil (WTI) | 80.71 | -0.71% | -0.98% | -1.63% |
+| Bitcoin | 48,137.00 | +2.11% | +2.36% | -19.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -133,8 +133,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Anghami GAAP EPS of -$2.07, revenue of $56.8M](https://seekingalpha.com/news/4686555-anghami-gaap-eps-of--207-revenue-of-568m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Biggest stock movers Thursday: RGP, CMRC, WYFI, and rare-earth stocks](https://seekingalpha.com/news/4686519-biggest-stock-movers-thursday-rgp-cmrc-wyfi-and-rare-earth-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tevogen Bio Holdings reports results for the first nine months of 2026](https://seekingalpha.com/news/4686556-tevogen-bio-holdings-reports-results-for-the-first-nine-months-of-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
