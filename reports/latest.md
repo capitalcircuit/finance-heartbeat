@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.18% · NQ +0.05% · YM +0.33%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.76%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.18% · NQ +0.06% · YM +0.33%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.73%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.63%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.36%; China Shenzhen Component −3.45%; South Korea KOSPI +0.47%; Taiwan TAIEX −3.76%; Australia ASX 200 +1.71%; India Sensex −0.54%.
+Japan Nikkei 225 +0.58%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.36%; China Shenzhen Component −3.45%; South Korea KOSPI +0.48%; Taiwan TAIEX −3.73%; Australia ASX 200 +1.71%; India Sensex −0.50%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +2.01%; UK FTSE 100 +1.43%; France CAC 40 +1.63%.
 
 **Macro**
-Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.82 (−0.58%); Gold 3,653.70 (+0.97%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.83 (+0.04%); Dollar-yuan (USD/CNY) 6.672 (−0.35%); Euro (EUR/USD) 1.069 (+0.07%); Oil (WTI) 80.77 (−0.64%); Gold 3,654.70 (+1.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
 China: China confirms 6-month US trade truce extension despite tensions over chip bill
 Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
-Europe: South Korea's 'divorce of the century' closes as court confirms $700m settlement
+Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,147 (−0.33% 24h, −21.5% 30d) · ETH $1,531 (+0.29% 24h, −9.3% 30d).
+BTC $47,131 (−0.36% 24h, −21.5% 30d) · ETH $1,530 (+0.19% 24h, −9.3% 30d).
 Total mkt cap $1.76T (−2.37%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -32,10 +32,11 @@ Total mkt cap $1.76T (−2.37%) · BTC dominance 53.8% · Fear & Greed 13 (extre
 | Dow | 50,106.50 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
-| Dollar Index | 106.22 | +0.11% | -0.37% | +1.82% |
-| Gold | 3,653.60 | +1.28% | +0.41% | +0.06% |
-| Oil (WTI) | 80.81 | -4.19% | +3.15% | +0.80% |
-| Bitcoin | 47,147.00 | -0.33% | +3.12% | -23.01% |
+| 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
+| Dollar Index | 106.23 | +0.11% | -0.37% | +1.83% |
+| Gold | 3,655.30 | +1.33% | +0.45% | +0.11% |
+| Oil (WTI) | 80.75 | -4.26% | +3.08% | +0.72% |
+| Bitcoin | 47,131.00 | -0.36% | +3.17% | -22.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
