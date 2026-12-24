@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 7:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ +0.04% · YM +0.15%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.51%) to South Korea KOSPI (+1.14%).
+U.S. equity futures: ES +0.07% · NQ −0.04% · YM +0.15%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.55%) to South Korea KOSPI (+1.18%).
 
 **Asia**
-Japan Nikkei 225 +0.74%; South Korea KOSPI +1.14%; Australia ASX 200 +0.51%.
+Japan Nikkei 225 +0.75%; South Korea KOSPI +1.18%; Australia ASX 200 +0.55%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.74 (−0.02%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 81.19 (−0.12%); Gold 3,630.00 (+0.32%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.76 (−0.01%); Dollar-yuan (USD/CNY) 6.704 (+0.12%); Euro (EUR/USD) 1.068 (−0.02%); Oil (WTI) 81.19 (−0.12%); Gold 3,633.10 (+0.40%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan-China joint EV-maker to release first model in spring
@@ -21,7 +21,7 @@ Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suf
 Europe: US-China trade truce extended by six months
 
 **Crypto**
-BTC $47,003 (−1.11% 24h, −23.2% 30d) · ETH $1,527 (−0.30% 24h, −10.9% 30d).
+BTC $46,984 (−1.06% 24h, −23.2% 30d) · ETH $1,526 (−0.19% 24h, −10.9% 30d).
 Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -34,9 +34,9 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
 | Dollar Index | 106.35 | +0.23% | -0.25% | +1.95% |
-| Gold | 3,630.80 | +0.65% | -0.22% | -0.56% |
-| Oil (WTI) | 81.20 | -3.72% | +3.65% | +1.28% |
-| Bitcoin | 47,003.00 | -1.11% | +2.75% | -23.28% |
+| Gold | 3,632.80 | +0.71% | -0.16% | -0.51% |
+| Oil (WTI) | 81.19 | -3.73% | +3.64% | +1.27% |
+| Bitcoin | 46,984.00 | -1.06% | +2.70% | -23.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,12 +58,8 @@ Total mkt cap $1.76T (−4.26%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
 **Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [API](https://www.sec.gov/Archives/edgar/data/1843236/000119312526508951/0001193125-26-508951-index.htm) | Zhao Bin ⓟ | Chief Executive Officer, Director | $95.18K | 2.0 | +0.8% | 2026-12-23 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **MTDR** (Matador Resources Co): 5 insiders, $977.85K
