@@ -1,15 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 3:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 3:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.07% · YM +0.27%. In Asia, 2 of 5 indexes are higher, from China Shenzhen Component (−3.28%) to Japan Nikkei 225 (+0.70%).
+U.S. equity futures: ES +0.15% · NQ +0.05% · YM +0.29%. In Asia, 4 of 7 indexes are higher, from China Shenzhen Component (−3.28%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; India Sensex −1.07%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Australia ASX 200 +1.71%; India Sensex −1.33%.
+
+**Europe**
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.30%; France CAC 40 +0.20%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.93 (+0.10%); Dollar-yuan (USD/CNY) 6.68 (−0.23%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 80.84 (−0.55%); Gold 3,669.70 (+1.41%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.92 (+0.09%); Dollar-yuan (USD/CNY) 6.68 (−0.23%); Euro (EUR/USD) 1.069 (+0.05%); Oil (WTI) 80.79 (−0.62%); Gold 3,668.10 (+1.37%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -18,21 +21,22 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $47,907 (+1.25% 24h, −21.0% 30d) · ETH $1,559 (+2.27% 24h, −8.7% 30d).
-Total mkt cap $1.79T (−1.79%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,915 (+1.38% 24h, −21.0% 30d) · ETH $1,561 (+2.50% 24h, −8.7% 30d).
+Total mkt cap $1.79T (−1.72%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,378.44 | +0.82% | +5.80% | +1.95% |
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
+| Dow | 50,106.50 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
-| Gold | 3,671.90 | +1.47% | -1.68% | +3.09% |
-| Oil (WTI) | 80.83 | -0.57% | -0.83% | -1.49% |
-| Bitcoin | 47,907.00 | +1.25% | +1.80% | -19.84% |
+| Dollar Index | 106.26 | -0.11% | +0.20% | +2.36% |
+| Gold | 3,668.40 | +1.38% | -1.77% | +2.99% |
+| Oil (WTI) | 80.87 | -0.52% | -0.79% | -1.44% |
+| Bitcoin | 47,915.00 | +1.38% | +1.85% | -19.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +56,7 @@ Total mkt cap $1.79T (−1.79%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -127,6 +131,11 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Microchip Technology awarded up to $95.2M U.S. Naval Observatory contract](https://seekingalpha.com/news/4686531-microchip-technology-awarded-up-to-952m-us-naval-observatory-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Honda eyes capital tie-up with Nissan after Toyota's hybrid technology offer - report](https://seekingalpha.com/news/4686537-honda-eyes-capital-tie-up-with-nissan-after-toyotas-hybrid-technology-offer---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [China simplifies cross-border trade forex settlement starting Feb. 1, 2027](https://seekingalpha.com/news/4686539-china-simplifies-cross-border-trade-forex-settlement-starting-feb-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
