@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:16 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 1:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.71% at 7,430.93 at the close; 449 of 503 constituents higher. Communication Services led (+1.28%), Information Technology lagged (+0.43%).
+SPX +0.71% at 7,430.93 at the close; 449 of 503 constituents higher. Communication Services led (+1.29%), Information Technology lagged (+0.44%).
 
 **Equities**
-Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 449/54 · 60% above 200-day MA · 18 within 1% of 52-week high · avg. constituent +0.86% vs. index +0.71%.
+Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 449/54 · 60% above 200-day MA · 18 within 1% of 52-week high · avg. constituent +0.87% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.04 (−0.31%) · Gold 3,648.20 (+0.82%) · WTI 80.54 (−0.92%).
+UST 10Y 5.03% (unch.) · DXY 106.05 (−0.30%) · Gold 3,647.20 (+0.79%) · WTI 80.59 (−0.86%).
 
 **Volatility**
-VIX 14.77 (−0.91 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+VIX 14.85 (−0.83 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
 Leaders: GNRC +6.82% (with other industrials stocks); TPR +5.88% (with other consumer discretionary stocks); LVS +4.50% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,151 (+5.01% 24h, −16.6% 30d) · ETH $1,566 (+3.65% 24h, −5.8% 30d).
-Total mkt cap $1.82T (+0.85%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,944 (+4.39% 24h, −16.6% 30d) · ETH $1,560 (+3.16% 24h, −5.8% 30d).
+Total mkt cap $1.82T (+0.66%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,13 +33,13 @@ Total mkt cap $1.82T (+0.85%) · BTC dominance 54.5% · Fear & Greed 13 (extreme
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
-| Russell 2000 | 2,701.39 | +0.47% | +1.26% | +0.61% |
-| VIX | 14.77 | -5.80% | -27.53% | -47.79% |
-| 10Y Yield | 5.03 | +0.08% | +1.23% | +2.61% |
-| Dollar Index | 106.04 | -0.31% | -0.01% | +2.15% |
-| Gold | 3,648.20 | +0.82% | -2.31% | +2.42% |
-| Oil (WTI) | 80.54 | -0.92% | -1.19% | -1.84% |
-| Bitcoin | 49,151.00 | +5.01% | +4.48% | -17.73% |
+| Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
+| VIX | 14.85 | -5.29% | -27.13% | -47.51% |
+| 10Y Yield | 5.03 | +0.04% | +1.19% | +2.57% |
+| Dollar Index | 106.05 | -0.30% | +0.00% | +2.16% |
+| Gold | 3,647.20 | +0.79% | -2.34% | +2.39% |
+| Oil (WTI) | 80.59 | -0.86% | -1.13% | -1.78% |
+| Bitcoin | 48,944.00 | +4.39% | +4.18% | -17.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,7 +50,7 @@ Total mkt cap $1.82T (+0.85%) · BTC dominance 54.5% · Fear & Greed 13 (extreme
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.70 | +0.88% | +3.59% | -1.70% |
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
-| XOM | 160.16 | +0.62% | +6.68% | +1.22% |
+| XOM | 160.04 | +0.54% | +6.60% | +1.14% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | BRK-B | 587.46 | +0.35% | +3.68% | +1.78% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
@@ -136,8 +136,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [S&P 500 logs weekly gains as trade truce extension boosts investor sentiment](https://seekingalpha.com/news/4686683-sp-500-logs-weekly-gains-as-trade-truce-extension-boosts-investor-sentiment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Eos Energy jumps as Jefferies says 45X sales 'positive' and liquidity remains](https://seekingalpha.com/news/4686676-eos-energy-jumps-as-jefferies-says-45x-sales-positive-and-liquidity-remains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rapid7 advances 14%, setting new 52-week high](https://seekingalpha.com/news/4686678-rapid7-advances-14-setting-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump plans to sign bipartisan export controls bill: report](https://seekingalpha.com/news/4686677-trump-plans-to-sign-bipartisan-export-controls-bill-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
