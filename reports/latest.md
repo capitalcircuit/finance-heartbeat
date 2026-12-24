@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.28% · NQ +0.30% · YM +0.30% · RTY +0.23%. Largest SPX constituent move pre-market: HOOD +3.85%.
+U.S. equity futures: ES +0.26% · NQ +0.27% · YM +0.30% · RTY +0.22%. Largest SPX constituent move pre-market: HOOD +4.08%.
 
 **Movers**
-Up: HOOD +3.85%; COIN +3.13%; ORCL +2.10%; GEN +1.77%; CRL +1.72%; NEM +1.71%.
+Up: HOOD +4.08%; COIN +3.38%; ORCL +1.92%; GEN +1.77%; CRL +1.72%; NEM +1.71%.
 
 **Macro**
-Oil (WTI) 80.70 (−0.73%); Gold 3,656.70 (+1.05%); 10-year Treasury yield 5.03%; Dollar index 106.21 (−0.15%).
+Oil (WTI) 80.59 (−0.86%); Gold 3,654.40 (+0.99%); 10-year Treasury yield 5.03%; Dollar index 106.20 (−0.16%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -18,7 +18,7 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,449 (+2.70% 24h, −19.7% 30d) · ETH $1,565 (+3.32% 24h, −7.8% 30d).
+BTC $48,587 (+2.92% 24h, −19.7% 30d) · ETH $1,568 (+3.36% 24h, −7.8% 30d).
 Total mkt cap $1.80T (−0.66%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -28,17 +28,18 @@ Total mkt cap $1.80T (−0.66%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.59 | -0.57% | -23.50% | -44.89% |
+| VIX | 15.55 | -0.83% | -23.70% | -45.03% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
 | Dollar Index | 106.21 | -0.15% | +0.15% | +2.31% |
-| Gold | 3,656.90 | +1.06% | -2.08% | +2.67% |
-| Oil (WTI) | 80.68 | -0.75% | -1.02% | -1.67% |
-| Bitcoin | 48,449.00 | +2.70% | +3.11% | -18.81% |
+| Gold | 3,653.80 | +0.97% | -2.16% | +2.58% |
+| Oil (WTI) | 80.64 | -0.80% | -1.07% | -1.72% |
+| Bitcoin | 48,587.00 | +2.92% | +3.23% | -18.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
+| AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
 | PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
 | TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
@@ -52,7 +53,7 @@ Total mkt cap $1.80T (−0.66%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -129,7 +130,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Dutch court orders Meta to halt smart glasses in the Netherlands over privacy concerns](https://seekingalpha.com/news/4686602-dutch-court-orders-meta-to-halt-smart-glasses-in-netherlands-over-privacy-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Biggest stock movers Thursday: RGP, CMRC, WYFI, XIFR, and rare-earth stocks](https://seekingalpha.com/news/4686519-biggest-stock-movers-thursday-rgp-cmrc-wyfi-and-rare-earth-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [How Nvidia tumbled from its perch as the world’s most valuable company — in one chart](https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
