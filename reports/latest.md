@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:01 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 9:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.09% · NQ −0.02% · YM +0.17%. In Asia, 5 of 7 indexes are higher, from China Shanghai Composite (−0.15%) to Taiwan TAIEX (+1.83%).
+U.S. equity futures: ES +0.10% · NQ +0.01% · YM +0.17%. In Asia, 5 of 7 indexes are higher, from China Shanghai Composite (−0.21%) to Taiwan TAIEX (+1.96%).
 
 **Asia**
-Japan Nikkei 225 +0.65%; Hong Kong Hang Seng −0.08%; China Shanghai Composite −0.15%; China Shenzhen Component +0.33%; South Korea KOSPI +1.06%; Taiwan TAIEX +1.83%; Australia ASX 200 +0.60%.
+Japan Nikkei 225 +0.66%; Hong Kong Hang Seng −0.13%; China Shanghai Composite −0.21%; China Shenzhen Component +0.26%; South Korea KOSPI +1.19%; Taiwan TAIEX +1.96%; Australia ASX 200 +0.61%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (−0.01%); Dollar-yuan (USD/CNY) 6.68 (−0.23%); Euro (EUR/USD) 1.069 (+0.12%); Oil (WTI) 81.25 (−0.05%); Gold 3,636.30 (+0.49%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.73 (−0.02%); Dollar-yuan (USD/CNY) 6.688 (−0.12%); Euro (EUR/USD) 1.069 (+0.12%); Oil (WTI) 81.26 (−0.04%); Gold 3,637.60 (+0.53%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Toyota and Nissan set to begin hybrid system supply talks
@@ -21,8 +21,8 @@ Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suf
 Europe: US and China agree to extend trade truce by six months
 
 **Crypto**
-BTC $47,068 (−0.29% 24h, −23.1% 30d) · ETH $1,530 (+0.39% 24h, −10.5% 30d).
-Total mkt cap $1.76T (−3.30%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,178 (+0.92% 24h, −23.1% 30d) · ETH $1,533 (+1.64% 24h, −10.5% 30d).
+Total mkt cap $1.77T (−2.79%) · BTC dominance 53.8% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -34,9 +34,9 @@ Total mkt cap $1.76T (−3.30%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
 | Dollar Index | 106.23 | +0.11% | -0.37% | +1.83% |
-| Gold | 3,637.40 | +0.83% | -0.04% | -0.38% |
-| Oil (WTI) | 81.27 | -3.64% | +3.74% | +1.37% |
-| Bitcoin | 47,068.00 | -0.29% | +3.02% | -23.08% |
+| Gold | 3,637.60 | +0.84% | -0.03% | -0.38% |
+| Oil (WTI) | 81.25 | -3.66% | +3.71% | +1.35% |
+| Bitcoin | 47,178.00 | +0.92% | +3.12% | -23.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.76T (−3.30%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
