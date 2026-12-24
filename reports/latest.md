@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 3:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 3:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.06% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.16% · NQ +0.10% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.30%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.28%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.30%; France CAC 40 +0.20%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.27%; France CAC 40 +0.19%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.68 (−0.23%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 80.78 (−0.63%); Gold 3,667.10 (+1.34%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.93 (+0.10%); Dollar-yuan (USD/CNY) 6.681 (−0.22%); Euro (EUR/USD) 1.068 (−0.03%); Oil (WTI) 80.90 (−0.48%); Gold 3,667.90 (+1.36%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
@@ -21,7 +21,7 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $48,006 (+1.58% 24h, −21.0% 30d) · ETH $1,562 (+2.68% 24h, −8.7% 30d).
+BTC $47,999 (+1.66% 24h, −21.0% 30d) · ETH $1,560 (+2.64% 24h, −8.7% 30d).
 Total mkt cap $1.79T (−1.57%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -31,12 +31,12 @@ Total mkt cap $1.79T (−1.57%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.50 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.68 | -9.63% | -34.03% | -40.52% |
+| VIX | 15.67 | -0.06% | -23.11% | -44.61% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.29 | -0.08% | +0.22% | +2.39% |
-| Gold | 3,668.30 | +1.37% | -1.78% | +2.99% |
-| Oil (WTI) | 80.82 | -0.58% | -0.85% | -1.50% |
-| Bitcoin | 48,006.00 | +1.58% | +2.12% | -19.59% |
+| Dollar Index | 106.30 | -0.07% | +0.24% | +2.40% |
+| Gold | 3,667.50 | +1.35% | -1.80% | +2.96% |
+| Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
+| Bitcoin | 47,999.00 | +1.66% | +2.27% | -19.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.79T (−1.57%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -133,8 +133,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Lockheed Martin’s Sikorsky wins $43.1M Navy order for CH-53K helicopter support](https://seekingalpha.com/news/4686540-lockheed-martin-s-sikorsky-wins-43_1m-navy-order-for-chminus-53k-helicopter-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RTX’s Pratt & Whitney wins $13.8M Air Force order for F-15, F-16 turbine blades](https://seekingalpha.com/news/4686533-rtxs-pratt-whitney-wins-138m-air-force-order-for-f-15-f-16-turbine-blades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AMTD Digital announces 1-for-200 reverse ADS split effective Jan. 12, 2027](https://seekingalpha.com/news/4686541-amtd-digital-announces-1-for-200-reverse-ads-split-effective-jan-12-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
