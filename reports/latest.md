@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:48 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.20% · NQ +0.20% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.23% · NQ +0.26% · YM +0.30%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.32%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.36%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.35%; France CAC 40 +0.30%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.34%; France CAC 40 +0.31%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.94 (+0.11%); Dollar-yuan (USD/CNY) 6.669 (−0.40%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 81.03 (−0.32%); Gold 3,662.30 (+1.21%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.95 (+0.12%); Dollar-yuan (USD/CNY) 6.669 (−0.40%); Euro (EUR/USD) 1.069 (+0.06%); Oil (WTI) 81.07 (−0.27%); Gold 3,662.10 (+1.20%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
@@ -21,21 +21,22 @@ Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea i
 Europe: Chris Mason: How a chart about disposable income helps explain politics now
 
 **Crypto**
-BTC $48,294 (+2.30% 24h, −19.9% 30d) · ETH $1,569 (+3.52% 24h, −7.1% 30d).
+BTC $48,318 (+2.32% 24h, −19.9% 30d) · ETH $1,569 (+3.45% 24h, −7.1% 30d).
 Total mkt cap $1.80T (−0.76%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,378.44 | +0.82% | +5.80% | +1.95% |
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.58 | -0.64% | -23.55% | -44.93% |
+| VIX | 15.61 | -0.45% | -23.41% | -44.82% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.26 | -0.10% | +0.20% | +2.36% |
+| Dollar Index | 106.26 | -0.11% | +0.20% | +2.36% |
 | Gold | 3,661.90 | +1.20% | -1.95% | +2.81% |
-| Oil (WTI) | 81.11 | -0.22% | -0.49% | -1.15% |
-| Bitcoin | 48,294.00 | +2.30% | +2.64% | -19.18% |
+| Oil (WTI) | 81.08 | -0.26% | -0.53% | -1.18% |
+| Bitcoin | 48,318.00 | +2.32% | +2.68% | -19.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,10 +131,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Are U.S. markets open on Christmas Eve and Christmas?](https://seekingalpha.com/news/4686564-are-us-markets-open-on-christmas-eve-and-christmas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Goldman Sachs to buy 81.5% stake in South Korea's TMAP Mobility in $449M deal](https://seekingalpha.com/news/4686562-goldman-sachs-to-buy-815-stake-in-south-koreas-tmap-mobility-in-449m-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
