@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.64% at 7,425.96 intraday; 456 of 503 constituents higher. Energy leads (+1.05%), Utilities lags (+0.24%).
+SPX +0.65% at 7,426.43 intraday; 451 of 503 constituents higher. Energy leads (+1.12%), Utilities lags (+0.28%).
 
 **Equities**
-Nasdaq Comp. +0.78% · INDU +0.65% · RTY +0.43%. Internals: A/D 456/47 · 59% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.65% vs. index +0.64%.
+Nasdaq Comp. +0.79% · INDU +0.69% · RTY +0.46%. Internals: A/D 451/52 · 59% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.65% vs. index +0.65%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,652.00 (+0.92%) · WTI 80.60 (−0.85%).
+UST 10Y 5.03% (unch.) · DXY 106.02 (−0.33%) · Gold 3,655.80 (+1.03%) · WTI 80.59 (−0.86%).
 
 **Volatility**
-VIX 15.26 (−0.42 pts); SPX 20-day realized 21.1%, implied discount of 5.8 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
+VIX 15.25 (−0.43 pts); SPX 20-day realized 21.1%, implied discount of 5.9 vol pts. SPY 0.9% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +6.30% (with other industrials stocks); TPR +4.96%; COIN +3.96% (Bitcoin +5.47%); AXON +3.61% (with other industrials stocks).
-Laggards: MRNA −2.30%; CIEN −1.31%; GLW −0.92%; TER −0.88% (earnings or outlook news).
+Leaders: GNRC +6.25% (with other industrials stocks); TPR +4.87%; COIN +4.42% (Bitcoin +5.99%); AXON +3.87% (with other industrials stocks).
+Laggards: MRNA −2.26%; CIEN −1.47%; GLW −1.09%; TER −0.96% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,188 (+5.47% 24h, −18.2% 30d) · ETH $1,579 (+5.46% 24h, −6.7% 30d).
+BTC $49,361 (+5.99% 24h, −18.2% 30d) · ETH $1,584 (+5.78% 24h, −6.7% 30d).
 Total mkt cap $1.82T (+1.58%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,425.96 | +0.64% | +3.19% | +3.12% |
-| Nasdaq | 25,225.39 | +0.78% | +3.30% | +6.29% |
-| Dow | 50,432.63 | +0.65% | +2.98% | +0.83% |
-| Russell 2000 | 2,700.40 | +0.43% | +1.22% | +0.58% |
-| VIX | 15.26 | -2.68% | -25.12% | -46.06% |
-| 10Y Yield | 5.03 | +0.04% | +1.19% | +2.57% |
-| Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
-| Gold | 3,652.00 | +0.92% | -2.21% | +2.53% |
-| Oil (WTI) | 80.60 | -0.85% | -1.12% | -1.77% |
-| Bitcoin | 49,188.00 | +5.47% | +4.75% | -17.52% |
+| S&P 500 | 7,426.43 | +0.65% | +3.19% | +3.13% |
+| Nasdaq | 25,225.77 | +0.79% | +3.30% | +6.29% |
+| Dow | 50,450.54 | +0.69% | +3.02% | +0.86% |
+| Russell 2000 | 2,701.09 | +0.46% | +1.25% | +0.60% |
+| VIX | 15.25 | -2.74% | -25.17% | -46.09% |
+| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
+| Dollar Index | 106.02 | -0.33% | -0.03% | +2.13% |
+| Gold | 3,655.80 | +1.03% | -2.11% | +2.64% |
+| Oil (WTI) | 80.59 | -0.86% | -1.13% | -1.78% |
+| Bitcoin | 49,361.00 | +5.99% | +5.60% | -16.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 142.79 | +1.41% | +3.64% | -8.10% |
-| META | 740.15 | +1.36% | +5.16% | +25.49% |
-| GOOGL | 292.38 | +1.02% | +4.45% | +4.78% |
-| JPM | 311.38 | +0.77% | +3.48% | -1.80% |
-| MSFT | 463.39 | +0.69% | +5.51% | -6.60% |
-| AAPL | 344.53 | +0.61% | +4.81% | -2.69% |
-| TSLA | 396.08 | +0.52% | +5.33% | +2.96% |
-| XOM | 159.88 | +0.44% | +6.49% | +1.04% |
-| PLTR | 208.65 | +0.39% | +7.11% | +29.45% |
-| BRK-B | 587.22 | +0.31% | +3.64% | +1.73% |
-| AMZN | 273.81 | +0.21% | +5.54% | +8.53% |
-| AVGO | 399.39 | -0.06% | +2.66% | +32.65% |
+| META | 739.84 | +1.32% | +5.12% | +25.43% |
+| NVDA | 142.59 | +1.26% | +3.50% | -8.23% |
+| GOOGL | 292.27 | +0.98% | +4.41% | +4.74% |
+| MSFT | 463.52 | +0.72% | +5.54% | -6.57% |
+| JPM | 311.15 | +0.70% | +3.41% | -1.88% |
+| XOM | 160.18 | +0.63% | +6.69% | +1.23% |
+| AAPL | 344.49 | +0.60% | +4.79% | -2.71% |
+| PLTR | 208.46 | +0.30% | +7.01% | +29.33% |
+| BRK-B | 587.07 | +0.28% | +3.61% | +1.71% |
+| TSLA | 394.95 | +0.24% | +5.03% | +2.67% |
+| AMZN | 273.65 | +0.15% | +5.48% | +8.47% |
+| AVGO | 399.30 | -0.09% | +2.63% | +32.62% |
 
-**Top gainers:** AGLT +23.38% · HSAI +7.20% · XE +6.59% · GNRC +6.26% · IREN +5.73% · MSTR +6.12% · GLXY +4.88% · INFQ +4.72%
-**Top losers:** MP -3.32% · KSS -2.67% · VSAT -2.76% · MRNA -2.29%
-**Most active:** NVDA +1.38% · ANT +3.86% · SNDK +3.40% · USAR -2.66% · SPCX +1.07% · IREN +5.77% · IRDM +0.00% · INTC +0.09%
+**Top gainers:** AGLT +22.35% · IREN +7.27% · XE +7.58% · MSTR +7.11% · HSAI +7.07% · GNRC +6.34% · GLXY +5.75% · MGNI +5.14%
+**Top losers:** USAR -2.92% · VSAT -3.35%
+**Most active:** NVDA +1.26% · ANT +4.22% · SNDK +2.93% · USAR -3.01% · IREN +7.31% · SPCX +1.26% · IRDM +0.00% · MSTR +7.11%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,12 +136,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [American Customer Satisfaction ETF declares $0.699 dividend](https://seekingalpha.com/news/4686636-american-customer-satisfaction-etf-declares-0_699-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4%](https://seekingalpha.com/news/4686629-long-shot-trade-eyes-700m-if-10-year-u-s-treasury-yield-falls-below-4-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end](https://seekingalpha.com/news/4686631-national-grid-endesa-lead-10-top-rated-foreign-utilities-stocks-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Roundhill Magnificent Seven Covered Call ETF declares $0.2074 dividend](https://seekingalpha.com/news/4686634-roundhill-magnificent-seven-covered-call-etf-declares-0_2074-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Morgan Dempsey Large Cap Value ETF declares $0.18 dividend](https://seekingalpha.com/news/4686633-morgan-dempsey-large-cap-value-etf-declares-0_18-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Freedom 100 Emerging Markets ETF declares $0.7922 dividend](https://seekingalpha.com/news/4686632-freedom-100-emerging-markets-etf-declares-0_7922-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rare earth stocks reverse gains on U.S.-China trade truce extension](https://seekingalpha.com/news/4686626-rare-earth-stocks-reverse-gains-on-us-china-trade-truce-extension?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
