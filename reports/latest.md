@@ -1,30 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 23, 2026 10:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 23, 2026 11:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Wed 10:51 PM ET)_
-
 **Bottom line**
-U.S. equity futures: ES +0.11% · NQ +0.00% · YM +0.22%. In Asia, 6 of 7 indexes are higher, from China Shanghai Composite (−0.10%) to Taiwan TAIEX (+1.90%).
+U.S. equity futures: ES +0.10% · NQ −0.04% · YM +0.24%. In Asia, 6 of 8 indexes are higher, from India Sensex (−0.16%) to Taiwan TAIEX (+1.92%).
 
 **Asia**
-Japan Nikkei 225 +0.63%; Hong Kong Hang Seng +0.15%; China Shanghai Composite −0.10%; China Shenzhen Component +0.21%; South Korea KOSPI +0.52%; Taiwan TAIEX +1.90%; Australia ASX 200 +0.65%.
+Japan Nikkei 225 +0.67%; Hong Kong Hang Seng +0.22%; China Shanghai Composite −0.10%; China Shenzhen Component +0.21%; South Korea KOSPI +0.48%; Taiwan TAIEX +1.92%; Australia ASX 200 +0.65%; India Sensex −0.16%.
 
 **Europe**
 Euro Stoxx 50 +1.11%; Germany DAX +1.41%; UK FTSE 100 +0.97%; France CAC 40 +1.07%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.78 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 81.18 (−0.14%); Gold 3,650.20 (+0.87%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.78 (+0.01%); Dollar-yuan (USD/CNY) 6.682 (−0.21%); Euro (EUR/USD) 1.069 (+0.07%); Oil (WTI) 81.09 (−0.25%); Gold 3,648.20 (+0.82%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
-China: Peet’s Coffee expands burger line in China to make a splash in tough market
+China: Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump
 Global: Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
 Europe: South Korea's 'divorce of the century' closes as court confirms $700m settlement
 
 **Crypto**
-BTC $47,037 (−0.02% 24h, −22.8% 30d) · ETH $1,526 (+0.53% 24h, −10.1% 30d).
-Total mkt cap $1.76T (−3.19%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $47,116 (+0.31% 24h, −21.5% 30d) · ETH $1,528 (+0.83% 24h, −9.3% 30d).
+Total mkt cap $1.76T (−3.10%) · BTC dominance 53.7% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -35,30 +33,30 @@ Total mkt cap $1.76T (−3.19%) · BTC dominance 53.7% · Fear & Greed 13 (extre
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.23 | +0.11% | -0.36% | +1.83% |
-| Gold | 3,647.50 | +1.11% | +0.24% | -0.11% |
-| Oil (WTI) | 81.08 | -3.87% | +3.50% | +1.14% |
-| Bitcoin | 47,061.00 | +0.11% | +2.97% | -23.12% |
+| Dollar Index | 106.23 | +0.11% | -0.37% | +1.83% |
+| Gold | 3,647.00 | +1.10% | +0.23% | -0.12% |
+| Oil (WTI) | 81.04 | -3.91% | +3.45% | +1.09% |
+| Bitcoin | 47,116.00 | +0.31% | +3.08% | -23.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
 | AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
-| META | 732.04 | +1.32% | +11.30% | +30.53% |
-| PLTR | 205.75 | -0.62% | +15.62% | +43.39% |
+| PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
 | TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
 | XOM | 159.18 | +0.32% | +8.36% | +1.45% |
 | MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
 | AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
+| META | 730.22 | -0.25% | +7.72% | +22.19% |
 | BRK-B | 585.42 | +0.21% | +4.88% | +2.28% |
 | GOOGL | 289.42 | -0.17% | +8.80% | +2.59% |
 | AMZN | 273.24 | +0.15% | +9.17% | +6.99% |
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
