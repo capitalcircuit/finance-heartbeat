@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 2:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 2:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.04% · YM +0.29%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.15% · NQ +0.04% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.81%.
+Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −0.79%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.91 (+0.09%); Dollar-yuan (USD/CNY) 6.681 (−0.22%); Euro (EUR/USD) 1.069 (+0.07%); Oil (WTI) 80.87 (−0.52%); Gold 3,667.70 (+1.36%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.92 (+0.09%); Dollar-yuan (USD/CNY) 6.681 (−0.22%); Euro (EUR/USD) 1.069 (+0.09%); Oil (WTI) 80.91 (−0.47%); Gold 3,667.60 (+1.35%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan moves to curb shareholder rights amid activist concerns
 China: Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads
 Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
-Europe: Almost four out of 10 pints are short measures
+Europe: 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 **Crypto**
-BTC $47,769 (+0.94% 24h, −21.4% 30d) · ETH $1,551 (+1.69% 24h, −9.6% 30d).
+BTC $47,808 (+1.09% 24h, −21.4% 30d) · ETH $1,551 (+1.74% 24h, −9.6% 30d).
 Total mkt cap $1.78T (−1.68%) · BTC dominance 53.9% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -29,11 +29,10 @@ Total mkt cap $1.78T (−1.68%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.68 | -9.63% | -34.03% | -40.52% |
-| 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
 | Dollar Index | 106.25 | -0.11% | +0.19% | +2.35% |
-| Gold | 3,666.80 | +1.33% | -1.82% | +2.95% |
-| Oil (WTI) | 80.82 | -0.58% | -0.85% | -1.50% |
-| Bitcoin | 47,769.00 | +0.94% | +1.50% | -20.07% |
+| Gold | 3,667.80 | +1.36% | -1.79% | +2.97% |
+| Oil (WTI) | 80.92 | -0.46% | -0.72% | -1.38% |
+| Bitcoin | 47,808.00 | +1.09% | +1.56% | -20.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +52,7 @@ Total mkt cap $1.78T (−1.68%) · BTC dominance 53.9% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
