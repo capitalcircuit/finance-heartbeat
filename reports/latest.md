@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.50% at 7,415.68 intraday; 417 of 503 constituents higher. Communication Services leads (+0.81%), Utilities lags (+0.09%).
+SPX +0.56% at 7,419.46 intraday; 449 of 503 constituents higher. Communication Services leads (+0.83%), Utilities lags (+0.19%).
 
 **Equities**
-Nasdaq Comp. +0.63% · INDU +0.49% · RTY +0.19%. Internals: A/D 417/86 · 59% above 200-day MA · 13 within 1% of 52-week high · avg. constituent +0.43% vs. index +0.50%.
+Nasdaq Comp. +0.69% · INDU +0.55% · RTY +0.25%. Internals: A/D 449/54 · 59% above 200-day MA · 12 within 1% of 52-week high · avg. constituent +0.52% vs. index +0.56%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (−1 bp) · DXY 106.07 (−0.28%) · Gold 3,649.20 (+0.85%) · WTI 80.62 (−0.82%).
+UST 10Y 5.03% (unch.) · DXY 106.08 (−0.27%) · Gold 3,649.30 (+0.85%) · WTI 80.58 (−0.87%).
 
 **Volatility**
-VIX 15.39 (−0.29 pts); SPX 20-day realized 21.0%, implied discount of 5.6 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 91 (overbought).
+VIX 15.35 (−0.33 pts); SPX 20-day realized 21.0%, implied discount of 5.7 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 92 (overbought).
 
 **Single names**
-Leaders: GNRC +4.29%; SNDK +4.19%; TPR +3.41%; COIN +2.84% (Bitcoin +4.06%).
-Laggards: TEL −2.22%; CIEN −1.05%; COHR −1.04% (giving back part of a +32% month); GLW −0.86%.
+Leaders: GNRC +5.37% (with other industrials stocks); TPR +3.88%; SNDK +3.75%; AXON +3.06% (with other industrials stocks).
+Laggards: MRNA −1.71%; CIEN −1.14%; COHR −1.06% (giving back part of a +32% month); MRVL −0.87% (giving back part of a +24% month).
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,421 (+4.06% 24h, −19.6% 30d) · ETH $1,562 (+4.70% 24h, −7.9% 30d).
+BTC $48,634 (+4.47% 24h, −19.6% 30d) · ETH $1,569 (+4.92% 24h, −7.9% 30d).
 Total mkt cap $1.80T (−0.10%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,415.68 | +0.50% | +3.04% | +2.98% |
-| Nasdaq | 25,185.58 | +0.63% | +3.13% | +6.12% |
-| Dow | 50,351.81 | +0.49% | +2.81% | +0.67% |
-| Russell 2000 | 2,693.82 | +0.19% | +0.97% | +0.33% |
-| VIX | 15.39 | -1.85% | -24.48% | -45.60% |
-| 10Y Yield | 5.02 | -0.18% | +0.97% | +2.35% |
-| Dollar Index | 106.07 | -0.28% | +0.02% | +2.18% |
-| Gold | 3,649.20 | +0.85% | -2.29% | +2.45% |
-| Oil (WTI) | 80.62 | -0.82% | -1.09% | -1.74% |
-| Bitcoin | 48,421.00 | +4.06% | +3.30% | -18.66% |
+| S&P 500 | 7,419.46 | +0.56% | +3.10% | +3.03% |
+| Nasdaq | 25,201.73 | +0.69% | +3.20% | +6.19% |
+| Dow | 50,381.68 | +0.55% | +2.87% | +0.73% |
+| Russell 2000 | 2,695.47 | +0.25% | +1.03% | +0.39% |
+| VIX | 15.35 | -2.10% | -24.68% | -45.74% |
+| 10Y Yield | 5.03 | -0.04% | +1.11% | +2.49% |
+| Dollar Index | 106.08 | -0.27% | +0.03% | +2.19% |
+| Gold | 3,649.30 | +0.85% | -2.28% | +2.45% |
+| Oil (WTI) | 80.58 | -0.87% | -1.14% | -1.79% |
+| Bitcoin | 48,634.00 | +4.47% | +3.60% | -18.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 741.12 | +1.49% | +5.30% | +25.65% |
-| NVDA | 142.52 | +1.21% | +3.45% | -8.28% |
-| GOOGL | 291.95 | +0.87% | +4.30% | +4.62% |
-| MSFT | 463.52 | +0.72% | +5.54% | -6.57% |
-| PLTR | 209.20 | +0.66% | +7.39% | +29.79% |
-| JPM | 310.87 | +0.61% | +3.31% | -1.96% |
-| AVGO | 397.77 | -0.47% | +2.24% | +32.11% |
-| BRK-B | 587.71 | +0.39% | +3.72% | +1.82% |
-| TSLA | 395.39 | +0.35% | +5.15% | +2.78% |
-| XOM | 159.59 | +0.25% | +6.30% | +0.86% |
-| AAPL | 343.20 | +0.22% | +4.40% | -3.07% |
-| AMZN | 273.80 | +0.20% | +5.54% | +8.53% |
+| NVDA | 142.84 | +1.45% | +3.68% | -8.07% |
+| META | 740.16 | +1.36% | +5.17% | +25.49% |
+| GOOGL | 292.09 | +0.92% | +4.35% | +4.67% |
+| JPM | 311.34 | +0.76% | +3.47% | -1.82% |
+| MSFT | 463.68 | +0.75% | +5.57% | -6.54% |
+| PLTR | 209.09 | +0.61% | +7.34% | +29.72% |
+| AMZN | 274.22 | +0.36% | +5.70% | +8.69% |
+| TSLA | 395.33 | +0.33% | +5.13% | +2.77% |
+| BRK-B | 587.32 | +0.32% | +3.65% | +1.75% |
+| AAPL | 343.50 | +0.31% | +4.49% | -2.99% |
+| AVGO | 398.44 | -0.30% | +2.41% | +32.34% |
+| XOM | 159.58 | +0.25% | +6.29% | +0.85% |
 
-**Top gainers:** AGLT +15.54% · HSAI +7.54% · CWEN +5.74% · MSTR +4.64% · TPR +1.08% · SNDK +3.97% · GNRC +2.60% · GRAL +3.63%
-**Top losers:** USAR -6.00% · MP -5.98% · ALM -3.85% · VSAT -3.22% · HMC -2.80%
-**Most active:** ANT +3.13% · NVDA +1.21% · USAR -6.00% · SNDK +3.97% · IRDM +0.00% · SPCX +0.44% · IREN +2.88% · ONDS +1.49%
+**Top gainers:** AGLT +17.07% · HSAI +7.26% · CWEN +5.48% · GNRC +5.31% · MSTR +4.23% · ANT +3.37% · XE +4.05% · SNDK +3.84%
+**Top losers:** USAR -6.79% · MP -6.36% · ALM -2.43% · VSAT -2.97% · HMC -2.73%
+**Most active:** NVDA +1.43% · ANT +3.37% · SNDK +3.79% · USAR -6.87% · IRDM +0.00% · SPCX +0.68% · IREN +2.65% · ONDS +1.38%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -136,7 +136,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Wall Street rises on Christmas Eve as the U.S. and China extend trade truce](https://seekingalpha.com/news/4686614-wall-street-rises-on-christmas-eve-as-the-us-and-china-extend-trade-truce?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Our top 10 things to watch in the stock market Thursday](https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
