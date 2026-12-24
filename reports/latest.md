@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.26% · NQ +0.26% · YM +0.30% · RTY +0.24%. Largest SPX constituent move pre-market: HOOD +3.48%.
+U.S. equity futures: ES +0.28% · NQ +0.30% · YM +0.30% · RTY +0.23%. Largest SPX constituent move pre-market: HOOD +3.85%.
 
 **Movers**
-Up: HOOD +3.48%; COIN +3.14%; ORCL +1.88%; GEN +1.77%; CRL +1.72%; NEM +1.71%.
+Up: HOOD +3.85%; COIN +3.13%; ORCL +2.10%; GEN +1.77%; CRL +1.72%; NEM +1.71%.
 
 **Macro**
-Oil (WTI) 80.68 (−0.75%); Gold 3,658.00 (+1.09%); 10-year Treasury yield 5.03%; Dollar index 106.21 (−0.15%).
+Oil (WTI) 80.70 (−0.73%); Gold 3,656.70 (+1.05%); 10-year Treasury yield 5.03%; Dollar index 106.21 (−0.15%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -18,8 +18,8 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,568 (+3.07% 24h, −19.7% 30d) · ETH $1,569 (+3.56% 24h, −7.8% 30d).
-Total mkt cap $1.80T (−0.63%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,449 (+2.70% 24h, −19.7% 30d) · ETH $1,565 (+3.32% 24h, −7.8% 30d).
+Total mkt cap $1.80T (−0.66%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -28,17 +28,17 @@ Total mkt cap $1.80T (−0.63%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.56 | -0.77% | -23.65% | -45.00% |
+| VIX | 15.59 | -0.57% | -23.50% | -44.89% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.22 | -0.14% | +0.16% | +2.32% |
-| Gold | 3,657.20 | +1.07% | -2.07% | +2.68% |
-| Oil (WTI) | 80.70 | -0.73% | -0.99% | -1.65% |
+| Dollar Index | 106.21 | -0.15% | +0.15% | +2.31% |
+| Gold | 3,656.90 | +1.06% | -2.08% | +2.67% |
+| Oil (WTI) | 80.68 | -0.75% | -1.02% | -1.67% |
+| Bitcoin | 48,449.00 | +2.70% | +3.11% | -18.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
-| AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
 | PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
 | TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
@@ -129,9 +129,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap](https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html)
-- [The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.](https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories)
-- [I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories)
+- [Dutch court orders Meta to halt smart glasses in the Netherlands over privacy concerns](https://seekingalpha.com/news/4686602-dutch-court-orders-meta-to-halt-smart-glasses-in-netherlands-over-privacy-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
