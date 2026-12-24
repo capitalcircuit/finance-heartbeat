@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.24% · NQ +0.27% · YM +0.28% · RTY +0.25%. Largest SPX constituent move pre-market: HOOD +3.29%.
+U.S. equity futures: ES +0.25% · NQ +0.23% · YM +0.31% · RTY +0.28%. Largest SPX constituent move pre-market: HOOD +3.20%.
 
 **Movers**
-Up: HOOD +3.29%; COIN +2.85%; SYY +2.17%; ORCL +2.05%; CRL +1.72%; EXE +1.53%.
+Up: HOOD +3.20%; COIN +2.87%; SYY +2.17%; ORCL +2.15%; CRL +1.72%; EXE +1.53%.
 Down: ALB −1.53%.
 
 **Macro**
-Oil (WTI) 80.63 (−0.81%); Gold 3,653.00 (+0.95%); 10-year Treasury yield 5.03%; Dollar index 106.21 (−0.15%).
+Oil (WTI) 80.64 (−0.80%); Gold 3,654.00 (+0.98%); 10-year Treasury yield 5.03%; Dollar index 106.21 (−0.14%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -19,7 +19,7 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,446 (+2.35% 24h, −19.2% 30d) · ETH $1,566 (+2.83% 24h, −7.1% 30d).
+BTC $48,412 (+2.34% 24h, −19.2% 30d) · ETH $1,565 (+2.81% 24h, −7.1% 30d).
 Total mkt cap $1.80T (−0.70%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−0.70%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.57 | -0.70% | -23.60% | -44.96% |
+| VIX | 15.58 | -0.64% | -23.55% | -44.93% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
 | Dollar Index | 106.21 | -0.15% | +0.15% | +2.31% |
-| Gold | 3,654.40 | +0.99% | -2.15% | +2.60% |
-| Oil (WTI) | 80.59 | -0.86% | -1.13% | -1.78% |
-| Bitcoin | 48,446.00 | +2.35% | +2.84% | -19.02% |
+| Gold | 3,653.80 | +0.97% | -2.16% | +2.58% |
+| Oil (WTI) | 80.65 | -0.79% | -1.06% | -1.71% |
+| Bitcoin | 48,412.00 | +2.34% | +2.86% | -19.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -129,6 +129,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Google likely to be carried by cloud and chips in 2027, Yorkville Ives says](https://seekingalpha.com/news/4686594-google-likely-to-be-carried-by-cloud-and-chips-in-2027-yorkville-ives-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oatly is 'easier' to own after China exit - Jefferies](https://seekingalpha.com/news/4686600-oatly-is-easier-to-own-after-china-exit---jefferies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
