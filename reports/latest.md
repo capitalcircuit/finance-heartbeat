@@ -1,59 +1,65 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.31% · NQ +0.33% · YM +0.32% · RTY +0.28%. Largest SPX constituent move pre-market: HOOD +4.61%.
+SPX +0.34% at 7,403.57 intraday; 356 of 503 constituents higher. Communication Services leads (+0.62%), Industrials lags (+0.05%).
 
-**Movers**
-Up: HOOD +4.61%; COIN +3.32%; ORCL +1.85%; CRL +1.72%; MCO +1.66%; GEN +1.61%.
+**Equities**
+Nasdaq Comp. +0.49% · INDU +0.31% · RTY +0.44%. Internals: A/D 356/147 · 59% above 200-day MA · 14 within 1% of 52-week high · avg. constituent +0.23% vs. index +0.34%.
 
-**Macro**
-Oil (WTI) 80.48 (−1.00%); Gold 3,650.40 (+0.88%); 10-year Treasury yield 5.03%; Dollar index 106.12 (−0.23%).
+**Rates, FX, commodities**
+UST 10Y 5.02% (unch.) · DXY 106.09 (−0.26%) · Gold 3,652.30 (+0.93%) · WTI 80.30 (−1.22%).
 
-**Overseas**
-Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
+**Volatility**
+VIX 15.43 (−0.25 pts); SPX 20-day realized 21.0%, implied discount of 5.6 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 90 (overbought).
 
-**Today**
-Earnings after the close: DRVN.
+**Single names**
+Leaders: FDXF +3.15%; GNRC +2.23% (with other industrials stocks); ADBE +1.87%; COIN +1.64% (Bitcoin +3.64%).
+Laggards: COHR −1.69% (giving back part of a +31% month); ALB −1.41%; TDY −1.36%; TER −1.25%.
 
-**Crypto**
-BTC $48,422 (+3.64% 24h, −19.6% 30d) · ETH $1,567 (+4.39% 24h, −7.9% 30d).
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $48,356 (+3.64% 24h, −19.6% 30d) · ETH $1,565 (+4.33% 24h, −7.9% 30d).
 Total mkt cap $1.80T (−0.16%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,378.44 | +0.82% | +5.80% | +1.95% |
-| Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
-| Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
+| S&P 500 | 7,403.57 | +0.34% | +2.88% | +2.81% |
+| Nasdaq | 25,152.67 | +0.49% | +3.00% | +5.98% |
+| Dow | 50,263.49 | +0.31% | +2.63% | +0.49% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.43 | -1.59% | -24.29% | -45.46% |
-| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.11 | -0.24% | +0.06% | +2.22% |
-| Gold | 3,651.60 | +0.91% | -2.22% | +2.52% |
-| Oil (WTI) | 80.48 | -1.00% | -1.26% | -1.91% |
-| Bitcoin | 48,422.00 | +3.64% | +2.94% | -18.94% |
+| 10Y Yield | 5.02 | -0.08% | +1.07% | +2.45% |
+| Dollar Index | 106.09 | -0.26% | +0.04% | +2.20% |
+| Gold | 3,652.30 | +0.93% | -2.20% | +2.54% |
+| Oil (WTI) | 80.30 | -1.22% | -1.48% | -2.13% |
+| Bitcoin | 48,356.00 | +3.64% | +2.59% | -19.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 140.81 | +4.36% | +14.22% | -14.69% |
-| AVGO | 399.65 | +2.75% | +10.80% | +27.46% |
-| PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
-| JPM | 308.99 | +0.48% | +5.81% | -2.42% |
-| TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
-| XOM | 159.18 | +0.32% | +8.36% | +1.45% |
-| MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
-| AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
-| META | 730.22 | -0.25% | +7.72% | +22.19% |
-| BRK-B | 585.42 | +0.21% | +4.88% | +2.28% |
-| GOOGL | 289.42 | -0.17% | +8.80% | +2.59% |
-| AMZN | 273.24 | +0.15% | +9.17% | +6.99% |
+| MSFT | 465.37 | +1.12% | +5.96% | -6.20% |
+| TSLA | 398.31 | +1.09% | +5.93% | +3.54% |
+| GOOGL | 292.10 | +0.93% | +4.35% | +4.68% |
+| AMZN | 275.35 | +0.77% | +6.14% | +9.14% |
+| META | 735.16 | +0.68% | +4.46% | +24.64% |
+| XOM | 160.00 | +0.52% | +6.57% | +1.12% |
+| JPM | 310.27 | +0.42% | +3.12% | -2.15% |
+| PLTR | 208.67 | +0.40% | +7.12% | +29.46% |
+| NVDA | 141.27 | +0.33% | +2.54% | -9.08% |
+| BRK-B | 587.33 | +0.33% | +3.66% | +1.75% |
+| AAPL | 343.41 | +0.29% | +4.47% | -3.01% |
+| AVGO | 399.14 | -0.13% | +2.59% | +32.57% |
 
-**Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
-**Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Top gainers:** SA +1.54% · ABVX +0.00% · VERA -2.10% · AGLT +8.67% · POWI +0.00% · AXTI -1.35% · ACAD -0.47% · BKD +0.28%
+**Top losers:** BRVE +0.49% · RGTI -1.41% · YOU +1.97% · LYCA -0.71% · KBR -0.18% · DXC +0.43% · ASTS -0.60% · IQMX +0.81%
+**Most active:** USAR -9.03% · ANT +3.41% · WULF -0.89% · BMNR +2.57% · PFE +0.47% · AMC +2.33% · NOK -0.30% · MU -0.03%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -128,10 +134,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Tiziana Life Sciences rises after CEO, Executive Chairman and Founder acquire shares](https://seekingalpha.com/news/4686584-tiziana-life-sciences-announces-acquisition-of-shares-by-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Petrobras, EDF to develop $212M wind farm in Brazil](https://seekingalpha.com/news/4686620-petrobras-edf-to-develop-212m-wind-farm-in-brazil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
