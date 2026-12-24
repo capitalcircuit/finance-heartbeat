@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 6:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 6:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.24% · NQ +0.33% · YM +0.24% · RTY +0.24%. Largest SPX constituent move pre-market: COIN +2.81%.
+U.S. equity futures: ES +0.26% · NQ +0.36% · YM +0.26% · RTY +0.26%. Largest SPX constituent move pre-market: ORCL +2.69%.
 
 **Movers**
-Up: COIN +2.81%; ORCL +2.65%; HOOD +2.22%; NEM +1.64%.
+Up: ORCL +2.69%; COIN +2.46%; HOOD +2.30%; NEM +1.64%.
 Down: AXON −1.72%.
 
 **Macro**
-Oil (WTI) 81.05 (−0.30%); Gold 3,660.40 (+1.16%); 10-year Treasury yield 5.03%; Dollar index 106.27 (−0.09%).
+Oil (WTI) 81.13 (−0.20%); Gold 3,661.10 (+1.17%); 10-year Treasury yield 5.03%; Dollar index 106.23 (−0.13%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.33%.
@@ -19,7 +19,7 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,292 (+2.44% 24h, −19.5% 30d) · ETH $1,561 (+3.00% 24h, −6.8% 30d).
+BTC $48,211 (+2.15% 24h, −19.5% 30d) · ETH $1,558 (+2.70% 24h, −6.8% 30d).
 Total mkt cap $1.79T (−0.84%) · BTC dominance 54.1% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.79T (−0.84%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.59 | -0.57% | -23.50% | -44.89% |
+| VIX | 15.56 | -0.77% | -23.65% | -45.00% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.28 | -0.08% | +0.22% | +2.38% |
-| Gold | 3,660.20 | +1.15% | -1.99% | +2.76% |
-| Oil (WTI) | 81.03 | -0.32% | -0.59% | -1.24% |
-| Bitcoin | 48,292.00 | +2.44% | +2.48% | -19.30% |
+| Dollar Index | 106.23 | -0.13% | +0.17% | +2.34% |
+| Gold | 3,660.40 | +1.16% | -1.99% | +2.77% |
+| Oil (WTI) | 81.14 | -0.18% | -0.45% | -1.11% |
+| Bitcoin | 48,211.00 | +2.15% | +2.56% | -19.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,12 +48,12 @@ Total mkt cap $1.79T (−0.84%) · BTC dominance 54.1% · Fear & Greed 13 (extre
 | MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
 | AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
 | META | 730.22 | -0.25% | +7.72% | +22.19% |
-| BRK-B | 585.42 | +0.21% | +4.88% | +2.28% |
+| GOOGL | 289.42 | -0.17% | +8.80% | +2.59% |
 | AMZN | 273.24 | +0.15% | +9.17% | +6.99% |
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
+**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -130,8 +130,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.](https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories)
-- [Hamilton Insurance, Shinhan lead 10 top-rated foreign financial stocks at year-end](https://seekingalpha.com/news/4686569-hamilton-insurance-shinhan-lead-10-top-rated-foreign-financial-stocks-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Altria and Japan Tobacco provide more details on the Imperial Brands offer](https://seekingalpha.com/news/4686570-altria-and-japan-tobacco-provide-more-details-on-the-imperial-brands-offer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
