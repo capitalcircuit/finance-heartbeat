@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 9:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.30% · NQ +0.30% · YM +0.34% · RTY +0.27%. Largest SPX constituent move pre-market: HOOD +4.40%.
+U.S. equity futures: ES +0.30% · NQ +0.29% · YM +0.36% · RTY +0.26%. Largest SPX constituent move pre-market: HOOD +4.40%.
 
 **Movers**
-Up: HOOD +4.40%; COIN +3.44%; ORCL +1.77%; CRL +1.72%; GEN +1.61%; NEM +1.54%.
+Up: HOOD +4.40%; COIN +3.27%; ORCL +1.81%; CRL +1.72%; GEN +1.61%; NEM +1.54%.
 
 **Macro**
-Oil (WTI) 80.54 (−0.92%); Gold 3,656.40 (+1.04%); 10-year Treasury yield 5.03%; Dollar index 106.16 (−0.19%).
+Oil (WTI) 80.54 (−0.92%); Gold 3,658.00 (+1.09%); 10-year Treasury yield 5.03%; Dollar index 106.16 (−0.19%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -18,8 +18,8 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,549 (+3.62% 24h, −19.6% 30d) · ETH $1,567 (+3.95% 24h, −7.9% 30d).
-Total mkt cap $1.80T (−0.55%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
+BTC $48,459 (+3.36% 24h, −19.6% 30d) · ETH $1,563 (+3.65% 24h, −7.9% 30d).
+Total mkt cap $1.80T (−0.07%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -28,12 +28,12 @@ Total mkt cap $1.80T (−0.55%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.41 | -1.72% | -24.39% | -45.53% |
-| 10Y Yield | 5.02 | -0.08% | +1.07% | +2.45% |
-| Dollar Index | 106.16 | -0.20% | +0.10% | +2.26% |
-| Gold | 3,658.40 | +1.10% | -2.04% | +2.71% |
+| VIX | 15.44 | -1.53% | -24.24% | -45.42% |
+| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
+| Dollar Index | 106.16 | -0.19% | +0.11% | +2.27% |
+| Gold | 3,659.60 | +1.13% | -2.01% | +2.74% |
 | Oil (WTI) | 80.52 | -0.95% | -1.21% | -1.86% |
-| Bitcoin | 48,549.00 | +3.62% | +3.10% | -18.81% |
+| Bitcoin | 48,459.00 | +3.36% | +2.98% | -18.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.80T (−0.55%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -130,11 +130,7 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Subversive S&P 500 Redacted ETF declares $0.1123 dividend](https://seekingalpha.com/news/4686618-subversive-s-and-p-500-redacted-etf-declares-0_1123-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fortescue ends pricing dispute with China, reaffirms 2027 guidance](https://seekingalpha.com/news/4686605-fortescue-ends-pricing-dispute-with-china-reaffirms-2027-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Subversive Growth 100 Redacted ETF declares $0.0346 dividend](https://seekingalpha.com/news/4686617-subversive-growth-100-redacted-etf-declares-0_0346-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Subversive Congressional Democrats Trading ETF declares $0.0914 dividend](https://seekingalpha.com/news/4686616-subversive-congressional-democrats-trading-etf-declares-0_0914-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Subversive Congressional Republicans Trading ETF declares $0.1781 dividend](https://seekingalpha.com/news/4686615-subversive-congressional-republicans-trading-etf-declares-0_1781-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [4 stocks to watch on Thursday: GOOG, NVDA, AVGO, and SKHY](https://seekingalpha.com/news/4686606-4-stocks-to-watch-on-thursday-goog-nvda-avgo-and-skhy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
