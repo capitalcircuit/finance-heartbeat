@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.24% · NQ +0.23% · YM +0.27% · RTY +0.19%. Largest SPX constituent move pre-market: HOOD +3.56%.
+U.S. equity futures: ES +0.26% · NQ +0.26% · YM +0.30% · RTY +0.23%. Largest SPX constituent move pre-market: HOOD +3.58%.
 
 **Movers**
-Up: HOOD +3.56%; COIN +3.35%; ORCL +2.55%; SYY +2.17%; CRL +1.72%; EXE +1.53%.
+Up: HOOD +3.58%; COIN +3.29%; ORCL +2.26%; CRL +1.72%; EXE +1.53%.
 Down: ALB −1.50%.
 
 **Macro**
-Oil (WTI) 80.80 (−0.60%); Gold 3,651.80 (+0.92%); 10-year Treasury yield 5.03%; Dollar index 106.23 (−0.13%).
+Oil (WTI) 80.65 (−0.79%); Gold 3,654.50 (+0.99%); 10-year Treasury yield 5.03%; Dollar index 106.22 (−0.13%).
 
 **Overseas**
 Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK FTSE 100 +0.36%.
@@ -19,7 +19,7 @@ Japan Nikkei 225 +0.70%; Shanghai Composite −1.12%; Euro Stoxx 50 +1.11%; UK F
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,687 (+3.05% 24h, −19.7% 30d) · ETH $1,573 (+3.36% 24h, −7.8% 30d).
+BTC $48,556 (+2.83% 24h, −19.7% 30d) · ETH $1,568 (+3.15% 24h, −7.8% 30d).
 Total mkt cap $1.81T (−0.42%) · BTC dominance 54.2% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.81T (−0.42%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
-| VIX | 15.61 | -0.45% | -23.41% | -44.82% |
+| VIX | 15.62 | -0.38% | -23.36% | -44.79% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.24 | -0.12% | +0.18% | +2.34% |
-| Gold | 3,651.80 | +0.92% | -2.22% | +2.52% |
-| Oil (WTI) | 80.80 | -0.60% | -0.87% | -1.52% |
-| Bitcoin | 48,687.00 | +3.05% | +3.21% | -18.73% |
+| Dollar Index | 106.23 | -0.13% | +0.17% | +2.33% |
+| Gold | 3,651.60 | +0.91% | -2.22% | +2.52% |
+| Oil (WTI) | 80.71 | -0.71% | -0.98% | -1.63% |
+| Bitcoin | 48,556.00 | +2.83% | +3.14% | -18.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,7 +44,6 @@ Total mkt cap $1.81T (−0.42%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 | PLTR | 207.83 | +1.01% | +13.59% | +30.42% |
 | JPM | 308.99 | +0.48% | +5.81% | -2.42% |
 | TSLA | 394.02 | +0.47% | +8.38% | +2.22% |
-| XOM | 159.18 | +0.32% | +8.36% | +1.45% |
 | MSFT | 460.21 | +0.28% | +8.98% | -6.56% |
 | AAPL | 342.43 | +0.26% | +4.86% | -1.91% |
 | META | 730.22 | -0.25% | +7.72% | +22.19% |
@@ -54,7 +53,7 @@ Total mkt cap $1.81T (−0.42%) · BTC dominance 54.2% · Fear & Greed 13 (extre
 
 **Top gainers:** SA +14.54% · ANT +10.92% · ALM +10.30% · APLD +8.43% · ABVX +7.75% · ERAS +7.73% · VERA +7.63% · WING +7.15%
 **Top losers:** AGLT -8.09% · BRVE -7.05% · WIX -6.74% · RGTI -6.41% · YOU -5.92% · LYCA -5.41% · KBR -5.39% · DXC -5.24%
-**Most active:** NVDA +4.36% · ANT +10.92% · USAR +4.30% · SPCX +3.03% · INTC +1.99% · GRAB -1.11% · SNDK +1.13% · IREN +2.51%
+**Most active:** NVDA +4.36% · USAR +4.30% · ANT +10.92% · SPCX +3.03% · GRAB -1.11% · SNDK +1.13% · IREN +2.51% · INTC +1.99%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -131,8 +130,8 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 
 ## 📰 Headlines
-- [Dividend Roundup: Altria, Micron, American Tower, and more](https://seekingalpha.com/news/4686560-dividend-roundup-altria-micron-american-tower-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Business is booming in the year-round Christmas town](https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html)
+- [Accor evaluating splitting CEO, chair roles amid investor push - FT](https://seekingalpha.com/news/4686601-accor-evaluating-splitting-ceo-chair-roles-amid-investor-push---ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit](https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
