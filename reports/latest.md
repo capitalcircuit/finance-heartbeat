@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.72% at 7,431.32 intraday; 462 of 503 constituents higher. Energy leads (+1.39%), Utilities lags (+0.52%).
+SPX +0.72% at 7,431.50 intraday; 459 of 503 constituents higher. Energy leads (+1.35%), Utilities lags (+0.43%).
 
 **Equities**
-Nasdaq Comp. +0.79% · INDU +0.81% · RTY +0.65%. Internals: A/D 462/41 · 60% above 200-day MA · 16 within 1% of 52-week high · avg. constituent +0.79% vs. index +0.72%.
+Nasdaq Comp. +0.79% · INDU +0.82% · RTY +0.64%. Internals: A/D 459/44 · 60% above 200-day MA · 17 within 1% of 52-week high · avg. constituent +0.80% vs. index +0.72%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.05 (−0.30%) · Gold 3,653.00 (+0.95%) · WTI 80.91 (−0.47%).
+UST 10Y 5.03% (unch.) · DXY 106.05 (−0.30%) · Gold 3,654.90 (+1.00%) · WTI 80.79 (−0.62%).
 
 **Volatility**
-VIX 15.07 (−0.61 pts); SPX 20-day realized 21.1%, implied discount of 6.0 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+VIX 15.11 (−0.57 pts); SPX 20-day realized 21.1%, implied discount of 6.0 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
-Leaders: GNRC +6.67% (with other industrials stocks); TPR +5.22% (with other consumer discretionary stocks); AXON +4.78% (with other industrials stocks); COIN +3.94% (Bitcoin +5.83%).
-Laggards: MRNA −2.48%; CIEN −1.59%; MRVL −1.33% (giving back part of a +23% month); GLW −1.19%.
+Leaders: GNRC +6.42% (with other industrials stocks); TPR +5.43% (with other consumer discretionary stocks); AXON +4.82% (with other industrials stocks); COIN +3.97% (Bitcoin +6.17%).
+Laggards: CIEN −1.95%; MRVL −1.59% (giving back part of a +23% month); MRNA −1.49%; GLW −1.31%.
 
 **Disclosed flows**
 Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
@@ -24,42 +24,42 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,130 (+5.83% 24h, −18.2% 30d) · ETH $1,571 (+5.22% 24h, −6.7% 30d).
+BTC $49,425 (+6.17% 24h, −18.2% 30d) · ETH $1,579 (+5.46% 24h, −6.7% 30d).
 Total mkt cap $1.82T (+1.67%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,431.32 | +0.72% | +3.26% | +3.20% |
-| Nasdaq | 25,226.81 | +0.79% | +3.30% | +6.29% |
-| Dow | 50,510.14 | +0.81% | +3.14% | +0.98% |
-| Russell 2000 | 2,706.14 | +0.65% | +1.43% | +0.79% |
-| VIX | 15.07 | -3.89% | -26.05% | -46.73% |
-| 10Y Yield | 5.03 | +0.04% | +1.19% | +2.57% |
-| Dollar Index | 106.05 | -0.30% | +0.00% | +2.16% |
-| Gold | 3,653.00 | +0.95% | -2.18% | +2.56% |
-| Oil (WTI) | 80.91 | -0.47% | -0.74% | -1.39% |
-| Bitcoin | 49,130.00 | +5.83% | +4.84% | -17.45% |
+| S&P 500 | 7,431.50 | +0.72% | +3.26% | +3.20% |
+| Nasdaq | 25,226.93 | +0.79% | +3.30% | +6.29% |
+| Dow | 50,517.77 | +0.82% | +3.15% | +1.00% |
+| Russell 2000 | 2,705.95 | +0.64% | +1.43% | +0.78% |
+| VIX | 15.11 | -3.64% | -25.86% | -46.59% |
+| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
+| Dollar Index | 106.05 | -0.30% | -0.00% | +2.15% |
+| Gold | 3,654.90 | +1.00% | -2.13% | +2.61% |
+| Oil (WTI) | 80.79 | -0.62% | -0.88% | -1.54% |
+| Bitcoin | 49,425.00 | +6.17% | +4.97% | -17.35% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 739.69 | +1.30% | +5.10% | +25.41% |
-| NVDA | 142.41 | +1.13% | +3.36% | -8.35% |
-| GOOGL | 291.93 | +0.87% | +4.29% | +4.61% |
-| JPM | 311.56 | +0.83% | +3.54% | -1.75% |
-| MSFT | 463.96 | +0.81% | +5.64% | -6.48% |
-| AAPL | 344.70 | +0.66% | +4.86% | -2.65% |
-| XOM | 159.90 | +0.45% | +6.51% | +1.06% |
+| NVDA | 142.52 | +1.21% | +3.45% | -8.28% |
+| META | 738.24 | +1.10% | +4.89% | +25.16% |
+| JPM | 311.80 | +0.91% | +3.62% | -1.67% |
+| GOOGL | 291.98 | +0.88% | +4.31% | +4.63% |
+| MSFT | 463.94 | +0.81% | +5.63% | -6.49% |
+| AAPL | 345.03 | +0.76% | +4.96% | -2.55% |
+| XOM | 159.88 | +0.44% | +6.50% | +1.05% |
 | BRK-B | 587.59 | +0.37% | +3.70% | +1.80% |
-| AMZN | 274.00 | +0.28% | +5.62% | +8.61% |
-| PLTR | 208.05 | +0.11% | +6.80% | +29.08% |
-| TSLA | 394.42 | +0.10% | +4.89% | +2.53% |
-| AVGO | 399.26 | -0.10% | +2.62% | +32.61% |
+| AMZN | 273.86 | +0.23% | +5.56% | +8.55% |
+| PLTR | 208.07 | +0.12% | +6.81% | +29.09% |
+| AVGO | 399.23 | -0.11% | +2.62% | +32.60% |
+| TSLA | 394.12 | +0.02% | +4.81% | +2.45% |
 
-**Top gainers:** AGLT +20.94% · MAAS +9.10% · XE +9.54% · IREN +9.21% · GLXY +7.17% · LYCA +6.69% · GNRC +6.61% · HSAI +6.42%
-**Top losers:** VSAT -3.82% · BEP -3.50% · FIVE -3.34% · FLY -3.18% · BOOT -3.17% · KSS -2.73% · MRNA -2.56%
-**Most active:** NVDA +1.13% · ANT +4.51% · IREN +9.21% · SNDK +2.51% · USAR -1.80% · SPCX +0.81% · MSTR +5.79% · INTC -0.04%
+**Top gainers:** AGLT +20.22% · MAAS +10.62% · XE +9.54% · IREN +9.10% · GLXY +6.76% · LYCA +6.69% · GNRC +6.59% · HSAI +6.45%
+**Top losers:** VSAT -3.95% · BEP -3.58% · FIVE -3.68% · FLY -3.23% · TWST -2.92% · KSS -2.64% · ATEX -2.55% · LUMN -2.71%
+**Most active:** NVDA +1.21% · ANT +4.73% · IREN +9.10% · SNDK +2.62% · USAR -1.93% · SPCX +0.80% · MSTR +5.83% · INTC -0.15%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -134,11 +134,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Atlanta Fed lowers Q4 GDPNow estimate to 0-handle territory](https://seekingalpha.com/news/4686645-atlanta-fed-lowers-q4-gdpnow-estimate-to-0-handle-territory?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [IREN Limited climbs 8% as it hopes to extend its gain](https://seekingalpha.com/news/4686650-iren-limited-climbs-8-as-it-hopes-to-extend-its-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [LIS Technologies gains 17% amid NRC exemption for licensing report](https://seekingalpha.com/news/4686641-lis-technologies-gains-17-percent-amid-nrc-exemption-for-licensing-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
