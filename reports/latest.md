@@ -1,41 +1,42 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 5:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.22% · NQ +0.27% · YM +0.28%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
+U.S. equity futures: ES +0.22% · NQ +0.27% · YM +0.27%. In Asia, 4 of 8 indexes are higher, from Taiwan TAIEX (−3.75%) to Hong Kong Hang Seng (+2.17%).
 
 **Asia**
 Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +2.17%; China Shanghai Composite −1.12%; China Shenzhen Component −3.28%; South Korea KOSPI +0.44%; Taiwan TAIEX −3.75%; Australia ASX 200 +1.71%; India Sensex −1.36%.
 
 **Europe**
-Euro Stoxx 50 +1.11%; UK FTSE 100 +0.34%; France CAC 40 +0.31%.
+Euro Stoxx 50 +1.11%; UK FTSE 100 +0.34%; France CAC 40 +0.30%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.97 (+0.13%); Dollar-yuan (USD/CNY) 6.678 (−0.26%); Euro (EUR/USD) 1.069 (+0.07%); Oil (WTI) 80.99 (−0.37%); Gold 3,665.50 (+1.30%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.94 (+0.11%); Dollar-yuan (USD/CNY) 6.669 (−0.40%); Euro (EUR/USD) 1.069 (+0.10%); Oil (WTI) 81.10 (−0.23%); Gold 3,659.60 (+1.13%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s labor productivity ranked at record low, below South Korea and Poland
 China: Hong Kong student housing investment boom set to continue in 2027 amid sustained demand
 Global: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026
-Europe: Chris Mason: Why a chart about disposable income helps explain politics now
+Europe: Chris Mason: How a chart about disposable income helps explain politics now
 
 **Crypto**
-BTC $48,262 (+2.12% 24h, −19.9% 30d) · ETH $1,568 (+3.29% 24h, −7.1% 30d).
+BTC $48,326 (+2.34% 24h, −19.9% 30d) · ETH $1,568 (+3.40% 24h, −7.1% 30d).
 Total mkt cap $1.79T (−0.82%) · BTC dominance 54.0% · Fear & Greed 13 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,378.44 | +0.82% | +5.80% | +1.95% |
 | Nasdaq | 25,028.96 | +1.14% | +6.74% | +3.90% |
 | Dow | 50,106.46 | +0.65% | +4.57% | +1.03% |
 | Russell 2000 | 2,688.78 | +0.44% | +3.15% | +0.72% |
 | VIX | 15.59 | -0.57% | -23.50% | -44.89% |
 | 10Y Yield | 5.03 | +0.34% | +2.72% | +2.24% |
-| Dollar Index | 106.29 | -0.08% | +0.23% | +2.39% |
-| Gold | 3,665.40 | +1.29% | -1.85% | +2.91% |
-| Oil (WTI) | 81.02 | -0.33% | -0.60% | -1.26% |
-| Bitcoin | 48,262.00 | +2.12% | +2.53% | -19.26% |
+| Dollar Index | 106.28 | -0.08% | +0.22% | +2.38% |
+| Gold | 3,661.00 | +1.17% | -1.97% | +2.78% |
+| Oil (WTI) | 81.11 | -0.22% | -0.49% | -1.15% |
+| Bitcoin | 48,326.00 | +2.34% | +2.72% | -19.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +131,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.](https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
