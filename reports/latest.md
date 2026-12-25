@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 12:11 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 12:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−0.75%) to China Shanghai Composite (−0.28%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−0.64%) to China Shanghai Composite (−0.29%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; China Shanghai Composite −0.28%; China Shenzhen Component −0.75%.
+Japan Nikkei 225 −0.54%; China Shanghai Composite −0.29%; China Shenzhen Component −0.64%.
 
 **Europe**
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.91 (−0.02%); Dollar-yuan (USD/CNY) 6.683 (+0.20%); Euro (EUR/USD) 1.071 (+0.07%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.88 (−0.05%); Dollar-yuan (USD/CNY) 6.683 (+0.20%); Euro (EUR/USD) 1.071 (+0.05%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Cabinet approves record ¥151.7 trillion budget
@@ -21,7 +21,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,478 (+4.91% 24h, −16.8% 30d) · ETH $1,567 (+2.43% 24h, −5.9% 30d).
+BTC $49,517 (+4.95% 24h, −16.8% 30d) · ETH $1,568 (+2.31% 24h, −5.9% 30d).
 Total mkt cap $1.83T (+0.58%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -36,7 +36,7 @@ Total mkt cap $1.83T (+0.58%) · BTC dominance 54.5% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,478.00 | +4.91% | +5.22% | -17.15% |
+| Bitcoin | 49,517.00 | +4.95% | +5.39% | -17.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
