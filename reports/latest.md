@@ -1,27 +1,30 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:01 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:05 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−0.88%) to China Shanghai Composite (−0.18%).
+SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
 
-**Asia**
-Japan Nikkei 225 −0.49%; China Shanghai Composite −0.18%; China Shenzhen Component −0.88%.
+**Equities**
+Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
-**Europe**
-Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
+**Rates, FX, commodities**
+UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 80.93 (−0.44%).
 
-**Macro**
-Dollar-yen (USD/JPY) 161.86 (−0.06%); Dollar-yuan (USD/CNY) 6.681 (+0.18%); Euro (EUR/USD) 1.07 (+0.04%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+**Volatility**
+VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
-**Headlines**
-Japan & Asia: From hot spring mist to yoga, Tokyo offices are mixing wellness with work
-China: Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters
-Global: Copper faces a $332 billion mining investment gap even as prices slide
-Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
+**Single names**
+Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
+Laggards: TER −2.67% (earnings or outlook news); CIEN −2.56%; MRVL −2.41% (giving back part of a +22% month); BE −2.34% (giving back part of a +36% month).
 
-**Crypto**
-BTC $49,344 (+4.75% 24h, −16.7% 30d) · ETH $1,563 (+1.96% 24h, −5.7% 30d).
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $49,265 (+4.60% 24h, −16.7% 30d) · ETH $1,560 (+1.80% 24h, −5.7% 30d).
 Total mkt cap $1.82T (+0.49%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -36,7 +39,7 @@ Total mkt cap $1.82T (+0.49%) · BTC dominance 54.5% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,344.00 | +4.75% | +4.66% | -17.59% |
+| Bitcoin | 49,265.00 | +4.60% | +4.78% | -17.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
