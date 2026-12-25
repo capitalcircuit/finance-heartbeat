@@ -1,25 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:09 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:12 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.08%) to China Shanghai Composite (−0.31%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.09%) to China Shanghai Composite (−0.36%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; China Shanghai Composite −0.31%; China Shenzhen Component −1.08%.
+Japan Nikkei 225 −0.49%; China Shanghai Composite −0.36%; China Shenzhen Component −1.09%.
 
-**Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 80.93 (−0.44%).
+**Europe**
+Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.86 (−0.06%); Dollar-yuan (USD/CNY) 6.681 (+0.17%); Euro (EUR/USD) 1.071 (+0.05%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.87 (−0.05%); Dollar-yuan (USD/CNY) 6.681 (+0.17%); Euro (EUR/USD) 1.07 (+0.02%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
-**Single names**
-Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
-Laggards: TER −2.67% (earnings or outlook news); CIEN −2.56%; MRVL −2.41% (giving back part of a +22% month); BE −2.34% (giving back part of a +36% month).
+**Headlines**
+Japan & Asia: From hot spring mist to yoga, Tokyo offices are mixing wellness with work
+China: Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters
+Global: Copper faces a $332 billion mining investment gap even as prices slide
+Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,286 (+4.69% 24h, −16.7% 30d) · ETH $1,561 (+1.95% 24h, −5.7% 30d).
+BTC $49,234 (+4.58% 24h, −16.7% 30d) · ETH $1,559 (+1.91% 24h, −5.7% 30d).
 Total mkt cap $1.82T (+0.30%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -34,7 +36,7 @@ Total mkt cap $1.82T (+0.30%) · BTC dominance 54.4% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,286.00 | +4.69% | +4.64% | -17.60% |
+| Bitcoin | 49,234.00 | +4.58% | +4.58% | -17.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
