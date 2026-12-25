@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 4:56 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 5:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,14 +12,13 @@ Japan Nikkei 225 −0.61%; China Shanghai Composite −0.58%; China Shenzhen Com
 Dollar-yen (USD/JPY) 161.80 (−0.10%); Dollar-yuan (USD/CNY) 6.671 (+0.02%); Euro (EUR/USD) 1.072 (+0.15%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: GMO abandons hacked Onamae.com desktop cloud service
-China: Repair and insurance obstacles challenge Chinese EV makers overseas
+China: China rebuts ‘economic winter’ narrative, defends full-year growth performance
 Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $50,270 (+4.09% 24h, −14.7% 30d) · ETH $1,595 (+1.41% 24h, −2.8% 30d).
-Total mkt cap $1.85T (+0.29%) · BTC dominance 54.7% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $50,336 (+4.39% 24h, −15.2% 30d) · ETH $1,596 (+1.54% 24h, −3.4% 30d).
+Total mkt cap $1.86T (+0.36%) · BTC dominance 54.7% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -33,7 +32,7 @@ Total mkt cap $1.85T (+0.29%) · BTC dominance 54.7% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 50,270.00 | +4.09% | +8.18% | -16.85% |
+| Bitcoin | 50,336.00 | +4.39% | +8.55% | -16.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,6 +47,7 @@ Total mkt cap $1.85T (+0.29%) · BTC dominance 54.7% · Fear & Greed 15 (extreme
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
+| PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
 
 **Top gainers:** AGLT +22.83% · MAAS +18.94% · LYCA +10.19% · ONDS +10.00% · GLXY +8.85% · IREN +8.62% · XE +7.39% · MSTR +7.31%
