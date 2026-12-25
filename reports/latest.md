@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 12:01 PM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 12:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,519 (−0.39% 24h, −15.0% 30d) · ETH $1,578 (−0.12% 24h, −4.2% 30d).
+BTC $49,517 (−0.43% 24h, −15.0% 30d) · ETH $1,577 (−0.24% 24h, −4.2% 30d).
 Total mkt cap $1.83T (−3.09%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 **Calendar**
@@ -42,7 +42,7 @@ Total mkt cap $1.83T (−3.09%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,519.00 | -0.39% | +6.64% | -18.04% |
+| Bitcoin | 49,517.00 | -0.43% | +6.63% | -18.05% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,15 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Corgi FTSE U.S. Aggregate Bond ETF declares $0.1352 dividend](https://seekingalpha.com/news/4686728-corgi-ftse-u-s-aggregate-bond-etf-declares-0_1352-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi US Equities 10% Strctrd Bffr ETF - Aug S declares $0.0363 dividend](https://seekingalpha.com/news/4686727-corgi-us-equities-10-percent-strctrd-bffr-etf-aug-s-declares-0_0363-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi Aerospace & Commercial Aviation ETF declares $0.2386 dividend](https://seekingalpha.com/news/4686726-corgi-aerospace-and-commercial-aviation-etf-declares-0_2386-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi FTSE BBB Rated Corporate Bond ETF declares $0.15 dividend](https://seekingalpha.com/news/4686725-corgi-ftse-bbb-rated-corporate-bond-etf-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi Coffee & Energy Drinks ETF declares $0.3848 dividend](https://seekingalpha.com/news/4686724-corgi-coffee-and-energy-drinks-etf-declares-0_3848-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes](https://seekingalpha.com/news/4686607-catalyst-watch-santa-claus-rally-hopes-tesla-deliveries-and-ma-votes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi Drones & Urban Air Mobility ETF declares $0.1801 dividend](https://seekingalpha.com/news/4686723-corgi-drones-and-urban-air-mobility-etf-declares-0_1801-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
