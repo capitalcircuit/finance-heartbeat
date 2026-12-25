@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 12:01 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 12:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−0.75%) to China Shanghai Composite (−0.28%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; China Shanghai Composite −0.28%; China Shenzhen Component −0.75%.
+Japan Nikkei 225 −0.52%; China Shanghai Composite −0.28%; China Shenzhen Component −0.75%.
 
 **Europe**
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.88 (−0.04%); Dollar-yuan (USD/CNY) 6.683 (+0.20%); Euro (EUR/USD) 1.07 (+0.04%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.89 (−0.04%); Dollar-yuan (USD/CNY) 6.683 (+0.20%); Euro (EUR/USD) 1.071 (+0.05%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Cabinet approves record ¥151.7 trillion budget
@@ -21,7 +21,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,335 (+4.64% 24h, −16.8% 30d) · ETH $1,564 (+2.22% 24h, −5.9% 30d).
+BTC $49,331 (+4.58% 24h, −16.8% 30d) · ETH $1,563 (+2.09% 24h, −5.9% 30d).
 Total mkt cap $1.82T (+0.45%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -36,7 +36,7 @@ Total mkt cap $1.82T (+0.45%) · BTC dominance 54.4% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,335.00 | +4.64% | +4.78% | -17.49% |
+| Bitcoin | 49,331.00 | +4.58% | +5.13% | -17.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -124,6 +124,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Friday's Economic Calendar](https://seekingalpha.com/news/4686599-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
