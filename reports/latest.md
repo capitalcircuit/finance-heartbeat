@@ -1,31 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 7:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.71% at 7,430.93 at the close; 443 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 1 of 2 indexes are higher, from India Sensex (−1.36%) to South Korea KOSPI (+0.44%).
 
-**Equities**
-Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 443/60 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
+**Asia**
+South Korea KOSPI +0.44%; India Sensex −1.36%.
 
-**Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 80.93 (−0.44%).
+**Europe**
+Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
-**Volatility**
-VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+**Macro**
+Dollar-yen (USD/JPY) 161.93 (−0.01%); Dollar-yuan (USD/CNY) 6.669 (−0.39%); Euro (EUR/USD) 1.071 (+0.06%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
-**Single names**
-Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
-Laggards: TER −2.67% (earnings or outlook news); CIEN −2.56%; MRVL −2.41% (giving back part of a +22% month); BE −2.34% (giving back part of a +36% month).
+**Headlines**
+Japan & Asia: Toyota car sales fall for tenth month as China slump worsens
+China: Evergrande’s downfall to HSBC expansion: our most read business stories in 2026
+Global: UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says
+Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
-**Disclosed flows**
-Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
-
-**Digital assets**
-BTC $49,287 (+4.92% 24h, −18.0% 30d) · ETH $1,563 (+2.55% 24h, −7.2% 30d).
-Total mkt cap $1.82T (+0.59%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 10).
+**Crypto**
+BTC $49,250 (+4.75% 24h, −17.8% 30d) · ETH $1,562 (+2.42% 24h, −7.2% 30d).
+Total mkt cap $1.82T (+0.60%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -39,7 +36,6 @@ Total mkt cap $1.82T (+0.59%) · BTC dominance 54.4% · Fear & Greed 13 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,287.00 | +4.92% | +4.71% | -17.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -71,10 +67,8 @@ _No new open-market insider buys above threshold._
 - **EML** (EASTERN CO): 4 insiders, $119.61K
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
 - **BORR** (Borr Drilling Ltd): 3 insiders, $2.91M
-- **CLF** (CLEVELAND-CLIFFS INC.): 3 insiders, $2.83M
 - **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
 - **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
-- **CMCL** (Caledonia Mining Corp Plc): 3 insiders, $385.29K
 - **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $168.36K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 3 insiders, $120.59K
 - **BBT** (Beacon Financial Corp): 3 insiders, $81.61K
@@ -84,17 +78,14 @@ _No new open-market insider buys above threshold._
 - **GLNG** (GOLAR LNG LTD): 2 insiders, $5.20M
 - **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
 - **TFIN** (Triumph Financial, Inc.): 2 insiders, $2.29M
-- **NKLR** (Terra Innovatum Global N.V.): 2 insiders, $1.48M
 - **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
-- **CECO** (CECO ENVIRONMENTAL CORP): 2 insiders, $600.38K
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
 - **ABSI** (Absci Corp): 2 insiders, $507.33K
 - **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
-- **RCT** (RedCloud Holdings plc): 2 insiders, $446.12K
-- **CWGL** (Crimson Wine Group, Ltd): 2 insiders, $395.66K
 - **ELUT** (ELUTIA INC.): 2 insiders, $392.40K
 - **XPRO** (Expro Ltd): 2 insiders, $359.71K
 - **OXM** (OXFORD INDUSTRIES INC): 2 insiders, $327.90K
+- **CMCL** (Caledonia Mining Corp Plc): 2 insiders, $281.28K
 - **TMCR** (Metals Royalty Co Inc.): 2 insiders, $265.37K
 - **EQBK** (EQUITY BANCSHARES INC): 2 insiders, $262.31K
 - **IE** (Ivanhoe Electric Inc.): 2 insiders, $216.44K
@@ -105,14 +96,12 @@ _No new open-market insider buys above threshold._
 - **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $170.55K
 - **NWFL** (NORWOOD FINANCIAL CORP): 2 insiders, $157.94K
 - **TRIN** (Trinity Capital Inc.): 2 insiders, $155.09K
-- **BHRB** (Burke & Herbert Financial Services Corp.): 2 insiders, $134.75K
 - **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
 - **CVGI** (Commercial Vehicle Group, Inc.): 2 insiders, $123.10K
 - **HTLM** (HomesToLife Ltd): 2 insiders, $118.36K
 - **FSSL** (FS Specialty Lending Fund): 2 insiders, $109.80K
 - **TCBX** (Third Coast Bancshares, Inc.): 2 insiders, $99.97K
 - **DLHC** (DLH Holdings Corp.): 2 insiders, $98.55K
-- **OSTX** (OS Therapies Inc): 2 insiders, $93.57K
 - **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
 - **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
 - **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
