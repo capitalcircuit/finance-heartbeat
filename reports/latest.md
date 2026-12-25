@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 3:56 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 4:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexe
 Japan Nikkei 225 −0.61%; China Shanghai Composite −0.58%; China Shenzhen Component −1.22%.
 
 **Macro**
-Euro (EUR/USD) 1.072 (+0.15%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.80 (−0.10%); Dollar-yuan (USD/CNY) 6.681 (+0.17%); Euro (EUR/USD) 1.072 (+0.15%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: GMO abandons hacked Onamae.com desktop cloud service
@@ -18,8 +18,8 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $50,004 (+4.13% 24h, −15.5% 30d) · ETH $1,592 (+1.67% 24h, −4.7% 30d).
-Total mkt cap $1.84T (+0.24%) · BTC dominance 54.6% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $50,050 (+4.17% 24h, −14.7% 30d) · ETH $1,593 (+1.74% 24h, −2.8% 30d).
+Total mkt cap $1.85T (+0.49%) · BTC dominance 54.6% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,9 +30,10 @@ Total mkt cap $1.84T (+0.24%) · BTC dominance 54.6% · Fear & Greed 15 (extreme
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
+| Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 50,004.00 | +4.13% | +7.86% | -17.10% |
+| Bitcoin | 50,050.00 | +4.17% | +7.75% | -17.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
