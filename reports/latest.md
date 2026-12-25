@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 3:21 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 3:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,12 +12,13 @@ Japan Nikkei 225 −0.61%; China Shanghai Composite −0.58%; China Shenzhen Com
 Dollar-yen (USD/JPY) 161.80 (−0.10%); Euro (EUR/USD) 1.072 (+0.15%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
+Japan & Asia: GMO abandons hacked Onamae.com desktop cloud service
 China: Repair and insurance obstacles challenge Chinese EV makers overseas
 Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,656 (+3.49% 24h, −15.5% 30d) · ETH $1,577 (+0.95% 24h, −4.7% 30d).
+BTC $49,652 (+3.36% 24h, −15.5% 30d) · ETH $1,578 (+0.98% 24h, −4.7% 30d).
 Total mkt cap $1.83T (−0.01%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -32,7 +33,7 @@ Total mkt cap $1.83T (−0.01%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,656.00 | +3.49% | +6.94% | -17.81% |
+| Bitcoin | 49,652.00 | +3.36% | +7.18% | -17.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
