@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 12:11 PM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 12:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,493 (−0.57% 24h, −15.0% 30d) · ETH $1,576 (−0.42% 24h, −4.2% 30d).
+BTC $49,484 (−0.47% 24h, −15.0% 30d) · ETH $1,572 (−0.47% 24h, −4.2% 30d).
 Total mkt cap $1.83T (−3.12%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 **Calendar**
@@ -42,12 +42,13 @@ Total mkt cap $1.83T (−3.12%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,493.00 | -0.57% | +6.66% | -18.03% |
+| Bitcoin | 49,484.00 | -0.47% | +6.46% | -18.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
+| GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
@@ -129,10 +130,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Corgi FTSE Fallen Angels Bond ETF declares $0.1855 dividend](https://seekingalpha.com/news/4686730-corgi-ftse-fallen-angels-bond-etf-declares-0_1855-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi Bay Area Based ETF declares $0.1865 dividend](https://seekingalpha.com/news/4686729-corgi-bay-area-based-etf-declares-0_1865-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
