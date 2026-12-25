@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 6:41 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 6:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,7 +12,7 @@ Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%; 
 Japan Nikkei 225 −0.61%; Shanghai Composite −0.58%.
 
 **Crypto**
-BTC $50,222 (+3.96% 24h, −14.5% 30d) · ETH $1,607 (+2.87% 24h, −1.8% 30d).
+BTC $50,306 (+4.23% 24h, −14.5% 30d) · ETH $1,608 (+3.01% 24h, −1.8% 30d).
 Total mkt cap $1.82T (−1.42%) · BTC dominance 55.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -27,7 +27,7 @@ Total mkt cap $1.82T (−1.42%) · BTC dominance 55.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 50,222.00 | +3.96% | +8.27% | -16.78% |
+| Bitcoin | 50,306.00 | +4.23% | +8.36% | -16.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -39,6 +39,7 @@ Total mkt cap $1.82T (−1.42%) · BTC dominance 55.5% · Fear & Greed 15 (extre
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
+| BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
