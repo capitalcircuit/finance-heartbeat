@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:51 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,7 +12,7 @@ Japan Nikkei 225 −0.56%; China Shanghai Composite −0.28%; China Shenzhen Com
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.86 (−0.06%); Dollar-yuan (USD/CNY) 6.683 (+0.20%); Euro (EUR/USD) 1.07 (+0.04%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.88 (−0.04%); Dollar-yuan (USD/CNY) 6.683 (+0.20%); Euro (EUR/USD) 1.07 (+0.04%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Cabinet approves record ¥151.7 trillion budget
@@ -21,7 +21,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,343 (+4.66% 24h, −16.6% 30d) · ETH $1,564 (+2.24% 24h, −5.4% 30d).
+BTC $49,313 (+4.44% 24h, −16.6% 30d) · ETH $1,563 (+2.03% 24h, −5.4% 30d).
 Total mkt cap $1.82T (+0.28%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -29,14 +29,14 @@ Total mkt cap $1.82T (+0.28%) · BTC dominance 54.4% · Fear & Greed 15 (extreme
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
-| Dow | 50,539.10 | +0.86% | +3.20% | +1.04% |
+| Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,343.00 | +4.66% | +4.78% | -17.49% |
+| Bitcoin | 49,313.00 | +4.44% | +4.89% | -17.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
