@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 11:26 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 11:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,401 (−0.55% 24h, −15.0% 30d) · ETH $1,575 (−0.35% 24h, −4.4% 30d).
-Total mkt cap $1.83T (−2.70%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $49,396 (−0.67% 24h, −15.0% 30d) · ETH $1,575 (−0.38% 24h, −4.4% 30d).
+Total mkt cap $1.82T (−2.78%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -42,7 +42,7 @@ Total mkt cap $1.83T (−2.70%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,401.00 | -0.55% | +6.43% | -18.20% |
+| Bitcoin | 49,396.00 | -0.67% | +6.50% | -18.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -130,6 +130,15 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [Brookstone Intermediate Bond ETF declares $0.1514 dividend](https://seekingalpha.com/news/4686718-brookstone-intermediate-bond-etf-declares-0_1514-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brookstone Dividend Stock ETF declares $0.0809 dividend](https://seekingalpha.com/news/4686717-brookstone-dividend-stock-etf-declares-0_0809-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brookstone Opportunities ETF declares $0.1143 dividend](https://seekingalpha.com/news/4686716-brookstone-opportunities-etf-declares-0_1143-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brookstone Ultra-Short Bond ETF declares $0.1183 dividend](https://seekingalpha.com/news/4686715-brookstone-ultra-short-bond-etf-declares-0_1183-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brookstone Value Stock ETF declares $0.042 dividend](https://seekingalpha.com/news/4686714-brookstone-value-stock-etf-declares-0_042-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brookstone Yield ETF declares $0.0634 dividend](https://seekingalpha.com/news/4686713-brookstone-yield-etf-declares-0_0634-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brookstone Active ETF declares $0.207 dividend](https://seekingalpha.com/news/4686712-brookstone-active-etf-declares-0_207-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
