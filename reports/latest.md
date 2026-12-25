@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 1:01 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 1:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.11%) to Japan Nikkei 225 (−0.62%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.15%) to China Shanghai Composite (−0.61%).
 
 **Asia**
-Japan Nikkei 225 −0.62%; China Shanghai Composite −0.62%; China Shenzhen Component −1.11%.
+Japan Nikkei 225 −0.65%; China Shanghai Composite −0.61%; China Shenzhen Component −1.15%.
 
 **Europe**
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
@@ -21,7 +21,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,647 (+4.18% 24h, −16.1% 30d) · ETH $1,573 (+1.97% 24h, −5.2% 30d).
+BTC $49,777 (+4.36% 24h, −16.1% 30d) · ETH $1,576 (+2.19% 24h, −5.2% 30d).
 Total mkt cap $1.83T (+0.83%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -36,7 +36,7 @@ Total mkt cap $1.83T (+0.83%) · BTC dominance 54.5% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,647.00 | +4.18% | +5.77% | -16.71% |
+| Bitcoin | 49,777.00 | +4.36% | +5.78% | -16.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
