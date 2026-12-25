@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 1 of 3 indexes are higher, from Japan Nikkei 225 (−0.23%) to China Shanghai Composite (+0.08%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 2 of 3 indexes are higher, from Japan Nikkei 225 (−0.23%) to China Shanghai Composite (+0.27%).
 
 **Asia**
-Japan Nikkei 225 −0.23%; China Shanghai Composite +0.08%; China Shenzhen Component −0.10%.
+Japan Nikkei 225 −0.23%; China Shanghai Composite +0.27%; China Shenzhen Component +0.02%.
 
 **Europe**
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.87 (−0.05%); Dollar-yuan (USD/CNY) 6.68 (+0.16%); Euro (EUR/USD) 1.071 (+0.05%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.87 (−0.05%); Dollar-yuan (USD/CNY) 6.68 (+0.16%); Euro (EUR/USD) 1.07 (+0.04%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation
@@ -21,8 +21,8 @@ Global: UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed cry
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,414 (+4.93% 24h, −17.5% 30d) · ETH $1,564 (+2.33% 24h, −7.0% 30d).
-Total mkt cap $1.82T (+0.69%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $49,456 (+5.04% 24h, −17.5% 30d) · ETH $1,566 (+2.45% 24h, −7.0% 30d).
+Total mkt cap $1.83T (+0.83%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -36,12 +36,11 @@ Total mkt cap $1.82T (+0.69%) · BTC dominance 54.5% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,414.00 | +4.93% | +5.13% | -17.22% |
+| Bitcoin | 49,456.00 | +5.04% | +5.21% | -17.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
 | GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
@@ -49,6 +48,7 @@ Total mkt cap $1.82T (+0.69%) · BTC dominance 54.5% · Fear & Greed 15 (extreme
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
+| AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
