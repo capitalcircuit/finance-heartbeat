@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:01 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.14%) to China Shanghai Composite (−0.42%).
 
 **Asia**
-Japan Nikkei 225 −0.63%; China Shanghai Composite −0.42%; China Shenzhen Component −1.14%.
+Japan Nikkei 225 −0.70%; China Shanghai Composite −0.42%; China Shenzhen Component −1.14%.
 
 **Europe**
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.86 (−0.06%); Dollar-yuan (USD/CNY) 6.681 (+0.18%); Euro (EUR/USD) 1.071 (+0.07%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.88 (−0.05%); Dollar-yuan (USD/CNY) 6.681 (+0.18%); Euro (EUR/USD) 1.071 (+0.07%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Masayoshi Son’s $500 billion data center bet tested by unit IPO pause
@@ -21,7 +21,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,366 (+4.76% 24h, −16.6% 30d) · ETH $1,565 (+2.38% 24h, −5.4% 30d).
+BTC $49,355 (+4.72% 24h, −16.6% 30d) · ETH $1,566 (+2.47% 24h, −5.4% 30d).
 Total mkt cap $1.82T (+0.43%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -36,7 +36,7 @@ Total mkt cap $1.82T (+0.43%) · BTC dominance 54.4% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,366.00 | +4.76% | +4.91% | -17.39% |
+| Bitcoin | 49,355.00 | +4.72% | +4.90% | -17.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
