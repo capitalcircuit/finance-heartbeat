@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 10:31 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 10:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -23,6 +23,10 @@ Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.
 Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
+**Digital assets**
+BTC $49,308 (−0.36% 24h, −14.7% 30d) · ETH $1,569 (−1.21% 24h, −3.3% 30d).
+Total mkt cap $1.82T (−2.50%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
+
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 
@@ -38,7 +42,7 @@ Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), 
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,250.67 | +0.13% | +6.13% | -18.43% |
+| Bitcoin | 49,308.00 | -0.36% | +6.23% | -18.35% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
