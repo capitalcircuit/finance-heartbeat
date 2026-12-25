@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:06 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 11:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.14%) to China Shanghai Composite (−0.42%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 2 indexes are higher, from China Shenzhen Component (−0.75%) to Japan Nikkei 225 (−0.60%).
 
 **Asia**
-Japan Nikkei 225 −0.70%; China Shanghai Composite −0.42%; China Shenzhen Component −1.14%.
+Japan Nikkei 225 −0.60%; China Shenzhen Component −0.75%.
 
 **Europe**
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.88 (−0.05%); Dollar-yuan (USD/CNY) 6.681 (+0.18%); Euro (EUR/USD) 1.071 (+0.07%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.86 (−0.06%); Dollar-yuan (USD/CNY) 6.672 (+0.04%); Euro (EUR/USD) 1.071 (+0.05%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Masayoshi Son’s $500 billion data center bet tested by unit IPO pause
@@ -21,22 +21,22 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,355 (+4.72% 24h, −16.6% 30d) · ETH $1,566 (+2.47% 24h, −5.4% 30d).
-Total mkt cap $1.82T (+0.43%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $49,307 (+4.69% 24h, −16.6% 30d) · ETH $1,566 (+2.51% 24h, −5.4% 30d).
+Total mkt cap $1.82T (+0.44%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
-| Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
+| Dow | 50,539.10 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,355.00 | +4.72% | +4.90% | -17.40% |
+| Bitcoin | 49,307.00 | +4.69% | +4.75% | -17.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
