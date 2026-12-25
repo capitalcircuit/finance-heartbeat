@@ -1,18 +1,15 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 2:01 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 2:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−0.99%) to China Shanghai Composite (−0.27%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.06%) to China Shanghai Composite (−0.33%).
 
 **Asia**
-Japan Nikkei 225 −0.61%; China Shanghai Composite −0.27%; China Shenzhen Component −0.99%.
-
-**Europe**
-France CAC 40 +0.32%.
+Japan Nikkei 225 −0.61%; China Shanghai Composite −0.33%; China Shenzhen Component −1.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.81 (−0.09%); Dollar-yuan (USD/CNY) 6.683 (+0.21%); Euro (EUR/USD) 1.071 (+0.11%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yuan (USD/CNY) 6.683 (+0.21%); Euro (EUR/USD) 1.071 (+0.11%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation
@@ -21,14 +18,13 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,712 (+4.40% 24h, −15.8% 30d) · ETH $1,573 (+2.13% 24h, −5.0% 30d).
+BTC $49,700 (+4.30% 24h, −15.8% 30d) · ETH $1,573 (+2.07% 24h, −5.0% 30d).
 Total mkt cap $1.83T (+0.07%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
-| Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
@@ -36,7 +32,7 @@ Total mkt cap $1.83T (+0.07%) · BTC dominance 54.5% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,712.00 | +4.40% | +5.64% | -16.81% |
+| Bitcoin | 49,700.00 | +4.30% | +5.74% | -16.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -124,9 +120,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
-
-## 📰 Headlines
-- [Japan, China slip as most Asian and European markets remain closed for Christmas](https://seekingalpha.com/news/4686702-japan-china-slip-as-most-asian-and-european-markets-remain-close-for-christmas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
