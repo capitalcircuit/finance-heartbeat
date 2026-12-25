@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:31 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 8:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 1 indexes are higher, from Japan Nikkei 225 (−0.27%) to Japan Nikkei 225 (−0.27%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 1 indexes are higher, from Japan Nikkei 225 (−0.23%) to Japan Nikkei 225 (−0.23%).
 
 **Asia**
-Japan Nikkei 225 −0.27%.
+Japan Nikkei 225 −0.23%.
 
 **Europe**
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Euro (EUR/USD) 1.07 (+0.03%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.90 (−0.03%); Dollar-yuan (USD/CNY) 6.68 (+0.16%); Euro (EUR/USD) 1.071 (+0.05%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation
@@ -21,7 +21,7 @@ Global: UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed cry
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,308 (+4.85% 24h, −17.5% 30d) · ETH $1,562 (+2.32% 24h, −7.0% 30d).
+BTC $49,343 (+4.80% 24h, −17.5% 30d) · ETH $1,563 (+2.23% 24h, −7.0% 30d).
 Total mkt cap $1.82T (+0.72%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -36,7 +36,7 @@ Total mkt cap $1.82T (+0.72%) · BTC dominance 54.5% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,308.00 | +4.85% | +4.81% | -17.47% |
+| Bitcoin | 49,343.00 | +4.80% | +4.88% | -17.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
