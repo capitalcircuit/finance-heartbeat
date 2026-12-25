@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 3:06 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 3:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexe
 Japan Nikkei 225 −0.61%; China Shanghai Composite −0.58%; China Shenzhen Component −1.22%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.682 (+0.19%); Euro (EUR/USD) 1.072 (+0.15%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.75 (−0.13%); Dollar-yuan (USD/CNY) 6.683 (+0.20%); Euro (EUR/USD) 1.072 (+0.15%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: GMO abandons hacked Onamae.com desktop cloud service
@@ -18,22 +18,22 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: Christmas shows 'our fears can be met with hope beyond measure'
 
 **Crypto**
-BTC $49,897 (+4.19% 24h, −15.5% 30d) · ETH $1,578 (+1.48% 24h, −4.7% 30d).
-Total mkt cap $1.84T (+0.71%) · BTC dominance 54.6% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $49,898 (+4.24% 24h, −15.5% 30d) · ETH $1,579 (+1.30% 24h, −4.7% 30d).
+Total mkt cap $1.84T (+0.21%) · BTC dominance 54.6% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
-| Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
+| Dow | 50,539.10 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,897.00 | +4.19% | +7.59% | -17.31% |
+| Bitcoin | 49,898.00 | +4.24% | +7.41% | -17.44% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
