@@ -1,19 +1,34 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 9:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00% · RTY +0.00%.
+SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
 
-**Macro**
-Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%; Dollar index 106.06 (+0.00%).
+**Equities**
+Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
-**Overseas**
-Japan Nikkei 225 −0.61%; Shanghai Composite −0.58%.
+**Rates, FX, commodities**
+UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 80.93 (−0.44%).
 
-**Crypto**
-BTC $49,628 (+2.47% 24h, −15.2% 30d) · ETH $1,586 (+1.29% 24h, −3.5% 30d).
-Total mkt cap $1.84T (−0.93%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
+**Volatility**
+VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+
+**Single names**
+Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
+Laggards: TER −2.67%; CIEN −2.56%; MRVL −2.41% (giving back part of a +22% month); BE −2.34% (giving back part of a +36% month).
+
+**Disclosed flows**
+Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $49,613 (+2.70% 24h, −15.2% 30d) · ETH $1,586 (+1.44% 24h, −3.5% 30d).
+Total mkt cap $1.83T (−1.23%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
+
+**Calendar**
+- Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -27,7 +42,7 @@ Total mkt cap $1.84T (−0.93%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,628.00 | +2.47% | +6.95% | -17.80% |
+| Bitcoin | 49,613.00 | +2.70% | +7.00% | -17.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
