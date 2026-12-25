@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 2:11 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 2:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.16%) to China Shanghai Composite (−0.48%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.22%) to China Shanghai Composite (−0.58%).
 
 **Asia**
-Japan Nikkei 225 −0.61%; China Shanghai Composite −0.48%; China Shenzhen Component −1.16%.
+Japan Nikkei 225 −0.61%; China Shanghai Composite −0.58%; China Shenzhen Component −1.22%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.85 (−0.06%); Dollar-yuan (USD/CNY) 6.684 (+0.21%); Euro (EUR/USD) 1.071 (+0.11%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.83 (−0.08%); Dollar-yuan (USD/CNY) 6.683 (+0.21%); Euro (EUR/USD) 1.071 (+0.11%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation
@@ -18,7 +18,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,781 (+4.39% 24h, −15.8% 30d) · ETH $1,575 (+2.12% 24h, −5.0% 30d).
+BTC $49,760 (+4.31% 24h, −15.8% 30d) · ETH $1,575 (+2.10% 24h, −5.0% 30d).
 Total mkt cap $1.84T (+0.35%) · BTC dominance 54.6% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -33,12 +33,13 @@ Total mkt cap $1.84T (+0.35%) · BTC dominance 54.6% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,781.00 | +4.39% | +5.78% | -16.71% |
+| Bitcoin | 49,760.00 | +4.31% | +7.24% | -17.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
+| GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
