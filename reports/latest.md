@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 9:01 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 9:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,7 +12,7 @@ Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%; 
 Japan Nikkei 225 −0.61%; Shanghai Composite −0.58%.
 
 **Crypto**
-BTC $49,737 (+2.47% 24h, −15.2% 30d) · ETH $1,588 (+1.39% 24h, −3.5% 30d).
+BTC $49,717 (+2.56% 24h, −15.2% 30d) · ETH $1,588 (+1.54% 24h, −3.5% 30d).
 Total mkt cap $1.83T (−1.11%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -27,7 +27,7 @@ Total mkt cap $1.83T (−1.11%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,737.00 | +2.47% | +7.16% | -17.64% |
+| Bitcoin | 49,717.00 | +2.56% | +7.27% | -17.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -42,6 +42,7 @@ Total mkt cap $1.83T (−1.11%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
+| PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
 
 **Top gainers:** AGLT +22.83% · MAAS +18.94% · LYCA +10.19% · ONDS +10.00% · GLXY +8.85% · IREN +8.62% · XE +7.39% · MSTR +7.31%
