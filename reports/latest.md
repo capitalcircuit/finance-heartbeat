@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:12 PM ET
+# 📈 Finance Heartbeat — Thu Dec 24, 2026 10:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−1.09%) to China Shanghai Composite (−0.36%).
+U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexes are higher, from China Shenzhen Component (−0.94%) to China Shanghai Composite (−0.29%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; China Shanghai Composite −0.36%; China Shenzhen Component −1.09%.
+Japan Nikkei 225 −0.49%; China Shanghai Composite −0.29%; China Shenzhen Component −0.94%.
 
 **Europe**
 Euro Stoxx 50 +1.36%; UK FTSE 100 +0.28%; France CAC 40 +0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.87 (−0.05%); Dollar-yuan (USD/CNY) 6.681 (+0.17%); Euro (EUR/USD) 1.07 (+0.02%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.88 (−0.04%); Dollar-yuan (USD/CNY) 6.681 (+0.17%); Euro (EUR/USD) 1.07 (+0.02%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: From hot spring mist to yoga, Tokyo offices are mixing wellness with work
@@ -21,7 +21,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,234 (+4.58% 24h, −16.7% 30d) · ETH $1,559 (+1.91% 24h, −5.7% 30d).
+BTC $49,238 (+4.59% 24h, −16.7% 30d) · ETH $1,560 (+1.94% 24h, −5.7% 30d).
 Total mkt cap $1.82T (+0.30%) · BTC dominance 54.4% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -36,12 +36,13 @@ Total mkt cap $1.82T (+0.30%) · BTC dominance 54.4% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,234.00 | +4.58% | +4.58% | -17.65% |
+| Bitcoin | 49,238.00 | +4.59% | +4.75% | -17.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
+| GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
