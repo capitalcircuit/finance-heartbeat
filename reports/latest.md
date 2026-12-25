@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 9:06 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 9:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,8 +12,8 @@ Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%; 
 Japan Nikkei 225 −0.61%; Shanghai Composite −0.58%.
 
 **Crypto**
-BTC $49,717 (+2.56% 24h, −15.2% 30d) · ETH $1,588 (+1.54% 24h, −3.5% 30d).
-Total mkt cap $1.83T (−1.11%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $49,790 (+2.80% 24h, −15.2% 30d) · ETH $1,592 (+1.88% 24h, −3.5% 30d).
+Total mkt cap $1.84T (−0.98%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -27,7 +27,7 @@ Total mkt cap $1.83T (−1.11%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,717.00 | +2.56% | +7.27% | -17.55% |
+| Bitcoin | 49,790.00 | +2.80% | +7.32% | -17.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
