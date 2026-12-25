@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 8:01 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 8:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,7 +12,7 @@ Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%; 
 Japan Nikkei 225 −0.61%; Shanghai Composite −0.58%.
 
 **Crypto**
-BTC $50,257 (+3.66% 24h, −14.2% 30d) · ETH $1,608 (+2.53% 24h, −1.8% 30d).
+BTC $49,892 (+2.55% 24h, −14.2% 30d) · ETH $1,597 (+1.62% 24h, −1.8% 30d).
 Total mkt cap $1.85T (−0.15%) · BTC dominance 54.6% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -27,7 +27,7 @@ Total mkt cap $1.85T (−0.15%) · BTC dominance 54.6% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 50,257.00 | +3.66% | +7.30% | -17.53% |
+| Bitcoin | 49,892.00 | +2.55% | +7.55% | -17.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -115,6 +115,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+
+## 📰 Headlines
+- [From Soldier Field to Brazil: Netflix's big sports push](https://seekingalpha.com/news/4686654-from-soldier-field-to-brazil-netflixs-big-sports-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AI is accelerating cyberattacks. The playbook looks familiar](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
