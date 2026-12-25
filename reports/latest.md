@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 3:11 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 3:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ U.S. equity futures: ES +0.00% · NQ +0.00% · YM +0.00%. In Asia, 0 of 3 indexe
 Japan Nikkei 225 −0.61%; China Shanghai Composite −0.58%; China Shenzhen Component −1.22%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.75 (−0.13%); Dollar-yuan (USD/CNY) 6.683 (+0.20%); Euro (EUR/USD) 1.072 (+0.15%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.75 (−0.13%); Dollar-yuan (USD/CNY) 6.683 (+0.21%); Euro (EUR/USD) 1.072 (+0.15%); Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: GMO abandons hacked Onamae.com desktop cloud service
@@ -18,7 +18,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: Christmas shows 'our fears can be met with hope beyond measure'
 
 **Crypto**
-BTC $49,898 (+4.24% 24h, −15.5% 30d) · ETH $1,579 (+1.30% 24h, −4.7% 30d).
+BTC $49,768 (+3.87% 24h, −15.5% 30d) · ETH $1,578 (+1.13% 24h, −4.7% 30d).
 Total mkt cap $1.84T (+0.21%) · BTC dominance 54.6% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -33,7 +33,7 @@ Total mkt cap $1.84T (+0.21%) · BTC dominance 54.6% · Fear & Greed 15 (extreme
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,898.00 | +4.24% | +7.41% | -17.44% |
+| Bitcoin | 49,768.00 | +3.87% | +7.15% | -17.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -43,7 +43,6 @@ Total mkt cap $1.84T (+0.21%) · BTC dominance 54.6% · Fear & Greed 15 (extreme
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
-| NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
