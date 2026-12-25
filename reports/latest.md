@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 7:46 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 7:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,8 +12,8 @@ Oil (WTI) 80.93 (+0.00%); Gold 3,646.70 (+0.00%); 10-year Treasury yield 5.03%; 
 Japan Nikkei 225 −0.61%; Shanghai Composite −0.58%.
 
 **Crypto**
-BTC $50,309 (+3.93% 24h, −14.4% 30d) · ETH $1,609 (+2.84% 24h, −2.2% 30d).
-Total mkt cap $1.82T (−1.33%) · BTC dominance 55.5% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $50,238 (+3.80% 24h, −14.4% 30d) · ETH $1,608 (+2.71% 24h, −2.2% 30d).
+Total mkt cap $1.82T (−1.49%) · BTC dominance 55.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -27,13 +27,12 @@ Total mkt cap $1.82T (−1.33%) · BTC dominance 55.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 50,309.00 | +3.93% | +8.30% | -16.76% |
+| Bitcoin | 50,238.00 | +3.80% | +8.31% | -16.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
-| GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
