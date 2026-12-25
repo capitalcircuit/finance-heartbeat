@@ -1,5 +1,5 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 6:16 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 6:21 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $50,001 (+1.76% 24h, −17.2% 30d) · ETH $1,593 (+2.15% 24h, −5.8% 30d).
+BTC $49,928 (+1.67% 24h, −17.2% 30d) · ETH $1,591 (+2.05% 24h, −5.8% 30d).
 Total mkt cap $1.84T (−1.27%) · BTC dominance 54.6% · Fear & Greed 15 (extreme fear; prior 13).
 
 **Calendar**
@@ -42,12 +42,11 @@ Total mkt cap $1.84T (−1.27%) · BTC dominance 54.6% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 50,001.00 | +1.76% | +7.67% | -17.24% |
+| Bitcoin | 49,928.00 | +1.67% | +7.49% | -17.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
 | GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
