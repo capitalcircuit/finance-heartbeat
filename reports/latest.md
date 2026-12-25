@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 2:46 AM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 2:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -18,7 +18,7 @@ Global: Copper faces a $332 billion mining investment gap even as prices slide
 Europe: No turkey and a dip in the hot tub - living off-grid over the festive season
 
 **Crypto**
-BTC $49,510 (+3.64% 24h, −15.8% 30d) · ETH $1,567 (+1.04% 24h, −5.0% 30d).
+BTC $49,614 (+3.83% 24h, −15.8% 30d) · ETH $1,570 (+1.25% 24h, −5.0% 30d).
 Total mkt cap $1.83T (+0.08%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
 
 ## Market
@@ -27,13 +27,12 @@ Total mkt cap $1.83T (+0.08%) · BTC dominance 54.5% · Fear & Greed 15 (extreme
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
-| Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,510.00 | +3.64% | +6.81% | -17.91% |
+| Bitcoin | 49,614.00 | +3.83% | +7.91% | -17.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
