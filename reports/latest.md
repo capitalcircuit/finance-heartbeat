@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Sat Dec 26, 2026 12:41 PM ET
+# 📈 Finance Heartbeat — Sat Dec 26, 2026 12:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Sat 12:41 PM ET)_
+
 **Bottom line**
 SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
 
@@ -42,7 +44,7 @@ Total mkt cap $1.79T (−4.59%) · BTC dominance 55.4% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,375.00 | +0.05% | +9.70% | -18.43% |
+| Bitcoin | 49,362.00 | +0.07% | +9.76% | -18.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
