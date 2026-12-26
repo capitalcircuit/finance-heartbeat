@@ -1053,7 +1053,7 @@
     <div class="card" style="margin-bottom:16px"><h2>Open orders</h2><div class="scroll"><table id="hw-ord"></table></div></div>
   </div>
   <div class="card" id="hw-wh" style="margin-bottom:16px" hidden><h2>Whale positions <span class="tag" id="hw-wht"></span></h2>
-    <div id="hw-whs" style="margin:0 0 12px"></div><div class="seg" id="hw-whk" style="margin:0 0 10px"></div><div class="scroll"><table id="hw-whx"></table></div><div class="note" id="hw-whn"></div></div>
+    <div id="hw-whs" style="margin:0 0 12px"></div><div class="seg" id="hw-whk" style="margin:0 0 10px"></div><div id="hw-whw" hidden></div><div class="scroll"><table id="hw-whx"></table></div><div class="note" id="hw-whn"></div></div>
   <div class="card" id="hw-lb"><h2>Top Hyperliquid traders <span class="tag" id="hw-lbt"></span></h2>
     <div class="seg" id="hw-lw" style="margin:0 0 10px"></div><div class="scroll"><table id="hw-lbx"></table></div><div class="note" id="hw-lbn"></div></div>
 </section>
@@ -4372,8 +4372,9 @@ async function hwWh() {
       + `<div class="hw-stats" style="margin-top:12px"><div><span>Most net long</span><b style="font-size:13px">${net.slice(0, 4).filter(x => x[1] > 0).map(([c, v]) => `${cl(c)} <small class="up">${hwUsd(v)}</small>`).join(", ") || "–"}</b></div>
         <div><span>Most net short</span><b style="font-size:13px">${net.slice(-4).reverse().filter(x => x[1] < 0).map(([c, v]) => `${cl(c)} <small class="down">${hwUsd(-v)}</small>`).join(", ") || "–"}</b></div>
         <div><span>Moves, last 24 h</span><b>${day.length}</b></div><div><span>Added to longs, 24 h</span><b class="up">${hwUsd(ad(1))}</b></div><div><span>Added to shorts, 24 h</span><b class="down">${hwUsd(ad(-1))}</b></div></div>`; }
-  if (!$("hw-whk").children.length) tabs($("hw-whk"), [{ k: "ev", label: "Recent whale moves" }, { k: "ls", label: "Long vs short by coin" }], d => { HW.wk = d.k; hwWh(); });
+  if (!$("hw-whk").children.length) tabs($("hw-whk"), [{ k: "ev", label: "Recent whale moves" }, { k: "ls", label: "Long vs short by coin" }, { k: "win", label: "Wallets up $1M+: last 24h" }], d => { HW.wk = d.k; hwWh(); });
   const coin = c => `<a href="#c/${encodeURIComponent(c.replace(/^k(?=[A-Z])/, ""))}">${esc(c)}</a>`;
+  $("hw-whw").hidden = HW.wk !== "win"; $("hw-whs").hidden = HW.wk === "win"; if (HW.wk === "win") return hwWin(coin);
   if ((HW.wk || "ev") === "ev") table($("hw-whx"), [{ k: "t", t: "Seen", f: r => `<span style="white-space:nowrap">${hwWhen(r.t * 1000)}</span>` }, { k: "c", t: "Coin", f: r => coin(r.c) }, { k: "a", t: "Account", f: r => whWho(r.a, r.nm) },
     { k: "k", t: "Move", f: r => whAct(r.e) }, { k: "d", t: "Change", r: 1, f: r => hwUsd(r.d) }, { k: "n", t: "Position after", r: 1, f: r => r.n ? hwUsd(r.n) : "–" }, { k: "px", t: "Price", r: 1, f: r => hwPx(r.px) }],
     (J.ev || []).slice(0, 150).map(e => ({ e, t: e[0], c: e[3], a: e[1], nm: e[2], d: e[6], n: e[7], px: e[8] })), "No $500K+ moves seen yet. Moves appear once each account has been read twice (about 15 minutes after the first update).");
@@ -4381,6 +4382,24 @@ async function hwWh() {
     { k: "L", t: "Longs", r: 1, f: r => hwUsd(r.L) }, { k: "S", t: "Shorts", r: 1, f: r => hwUsd(r.S) }, { k: "nl", t: "Accounts long", r: 1, f: r => r.nl }, { k: "ns", t: "Accounts short", r: 1, f: r => r.ns },
     { k: "top", t: "Biggest", f: r => `<span class="${r.b[2] > 0 ? "up" : "down"}">${r.b[2] > 0 ? "Long" : "Short"}</span> ${hwUsd(r.b[3])}` }],
     Object.entries(J.c).map(([c, x]) => ({ c, ...x, T: x.L + x.S, lp: x.L / ((x.L + x.S) || 1) * 100, b: x.top[0] })).sort((a, b) => b.T - a.T), "No positions read yet.");
+}
+// Wallets up $1M+ on perps (docs/smart/winners.json, bot/winners.py): what they added or cut in 24 h + the record of what the price did next
+const WN_F = { "-1": '<span class="down">Mostly selling</span>', 1: '<span class="up">Mostly buying</span>', 0: "Split" };
+async function hwWin(coin) {
+  const J = await getJSON(`/smart/winners.json?t=${Math.floor(Date.now() / 3e5)}`); if (HW.wk !== "win") return;
+  if (!J?.rows) { $("hw-whw").innerHTML = ""; $("hw-whn").textContent = ""; $("hw-wht").textContent = ""; return table($("hw-whx"), [{ k: "c", t: "Coin" }], [], "The first reading of these wallets arrives with the next data update."); }
+  $("hw-wht").textContent = `updated ${ago(J.at)}`;
+  const r = J.rec || {}, line = (x, t) => x?.n ? `<tr><td>${t}</td><td class="r">${x.n}</td><td class="r">${x.down}%</td><td class="r">${sgn(x.avg)}</td></tr>` : `<tr><td>${t}</td><td class="r">0</td><td class="r">–</td><td class="r">–</td></tr>`;
+  const log = (J.log || []).slice(0, 12);
+  $("hw-whw").innerHTML = `<p class="sub" style="margin:0 0 10px">${J.since ? `Position changes of $25K+ since ${hwWhen(J.since * 1000)} in ${J.n} wallets that are up $1M+ trading perps.` : `Positions of ${J.n} wallets that are up $1M+ trading perps. Changes need two readings a day apart: the first comparison is due about ${hwWhen((J.first + 86400) * 1000)}.`}</p>
+    <h3 style="margin:0 0 6px">What the price did 24 hours later <span class="sub">live record</span></h3><div class="scroll"><table><thead><tr><th>Once a day, per coin</th><th class="r">Cases</th><th class="r">Price fell</th><th class="r">Average change</th></tr></thead><tbody>${line(r.s, "Mostly selling")}${line(r.b, "Mostly buying")}${line(r.all, "All coins with 3+ wallets moving")}</tbody></table></div>
+    <p class="sub" style="margin:8px 0 0">Our test before this record began (Aug 30 to Dec 25, 2026): the price fell 63% of the time after mostly selling, against 54% normally. That is only 46 cases in a mostly falling market, so it could be luck.</p>
+    ${log.length ? `<details style="margin:8px 0 0"><summary class="sub">Latest logged cases</summary><div class="scroll"><table><tbody>${log.map(e => `<tr><td>${hwWhen(e[0] * 1000)}</td><td>${coin(e[1])}</td><td>${WN_F[e[2]]}</td><td class="r">${hwPx(e[6])}</td><td class="r">${e[7] == null ? "not scored" : sgn(e[7])}</td></tr>`).join("")}</tbody></table></div></details>` : ""}<h3 style="margin:14px 0 6px">By coin</h3>`;
+  table($("hw-whx"), [{ k: "c", t: "Coin", f: r => coin(r.c) }, { k: "fl", t: "Last 24h", f: r => WN_F[r.fl] ? `<span style="white-space:nowrap">${WN_F[r.fl]}</span>` : "–" }, { k: "s", t: "Sold", r: 1, f: r => J.since ? r.s : "–" }, { k: "b", t: "Bought", r: 1, f: r => J.since ? r.b : "–" },
+    { k: "net", t: "Net change", r: 1, f: r => r.s + r.b ? hwPnl(r.net) : "–" }, { k: "nl", t: "Now long", r: 1, f: r => r.nl }, { k: "ns", t: "Now short", r: 1, f: r => r.ns }, { k: "L", t: "Longs", r: 1, f: r => hwUsd(r.L) }, { k: "S", t: "Shorts", r: 1, f: r => hwUsd(r.S) },
+    { k: "d", t: "Price 24h", r: 1, f: r => sgn(r.d) }, { k: "fu", t: "Funding / yr", r: 1, f: r => sgn(r.fu) }],
+    J.rows.map(([c, s, b, net, nl, ns, L, S, fl, px, d, fu]) => ({ c, s, b, net, nl, ns, L, S, fl, px, d, fu })), "No positions read yet.");
+  $("hw-whn").textContent = `"Sold" means a wallet cut a long or added to a short; "bought" is the reverse. "Mostly" needs 3+ wallets, more on that side, and net dollars the same way. Our test rebuilt the trades of 144 wallets in 7 coins; trading costs are not included. Wallets that were short without adding told nothing: prices fell 52% of the time, the same as on any day. Wallets come from Hyperliquid's public leaderboard (${J.vet[0]} of ${J.vet[1]} candidates checked so far; very fast trading bots left out). Information, not advice.`;
 }
 // ---------- Command bar (Bloomberg-style mnemonics in the search box) ----------
 const CMDS = {

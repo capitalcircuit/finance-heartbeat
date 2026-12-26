@@ -231,3 +231,12 @@ monthly (344 coins over time, delisted included). Discovery Dec 2023-2024, valid
   negative in every version, short-only included (t -0.3 to -10). Maker execution would be needed AND would be adversely selected.
 Conclusion of the deep dive: the lead-lag/reversal structure exists, but nothing in it pays after costs in a form the owner can trade
 (short only). Biggest honest finding: crypto now moves as one asset (alts 0.8-0.93 with BTC), so several alt shorts = one big BTC bet.
+
+## Following wallets up $1M+ on Hyperliquid (2026-12-25, research/hl_sharp_fetch.py, hl_sharp_24h.py; current scan hl_sharp_now.py)
+170 random leaderboard wallets (all-time $1M+, $50K+ account, $1M-300M traded in 30 days), 144 rebuildable from fills (26 too fast). Aug 30 - Dec 25 2026, BTC ETH HYPE SOL ZEC PUMP XRP,
+positions at 00:00 UTC, a wallet counts only from the day its perp profit had passed the threshold. No costs or funding. p = random date shifts.
+- More wallets short than long: price fell in 24 h on 52% of 472 coin-days = any day (52%). Nothing.
+- More wallets selling than buying in 24 h (3+ moves of $25K+, net selling): $1M+ group 63% fell vs 54% on any day, short +1.17% vs +0.53%, 46 cases, p 0.07. $250K+ group 57% vs 55%, 98 cases.
+  HYPE 73% of 15, ETH 46% of 26 ($250K+). Gone by 7 days. Mostly buying: rose 50% vs 46%. Weak lead, several versions tried, falling market: not proven. Live record: bot/winners.py.
+- Leaderboard of Dec 19 -> Dec 25: 60% of 3,552 active accounts up; top 50 by month PnL 28% up (-$31M), top 50 all-time 46%. One week only.
+- Binance long/short ratios 2023-26: the majority side was right 43-50% of the time after 3 days (all accounts and "top traders"): no signal either way.
