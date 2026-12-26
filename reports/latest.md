@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 26, 2026 9:06 AM ET
+# 📈 Finance Heartbeat — Sat Dec 26, 2026 9:12 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,435 (−0.53% 24h, −18.7% 30d) · ETH $1,577 (−0.60% 24h, −7.5% 30d).
+BTC $49,402 (−0.85% 24h, −18.7% 30d) · ETH $1,577 (−0.97% 24h, −7.5% 30d).
 Total mkt cap $1.83T (−3.24%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 15).
 
 **Calendar**
@@ -42,7 +42,7 @@ Total mkt cap $1.83T (−3.24%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,435.00 | -0.53% | +9.99% | -18.21% |
+| Bitcoin | 49,402.00 | -0.85% | +9.78% | -18.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +52,6 @@ Total mkt cap $1.83T (−3.24%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
-| NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
@@ -122,7 +121,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Trump: Ukraine will soon receive U.S. air defense interceptors](https://seekingalpha.com/news/4686744-trump-ukraine-will-soon-get-us-air-defense-interceptors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?](https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html)
+- [Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus](https://seekingalpha.com/news/4686686-notable-healthcare-headlines-for-the-week-unitedhealth-amgen-and-novartis-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
