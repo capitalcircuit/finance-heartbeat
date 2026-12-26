@@ -240,3 +240,8 @@ positions at 00:00 UTC, a wallet counts only from the day its perp profit had pa
   HYPE 73% of 15, ETH 46% of 26 ($250K+). Gone by 7 days. Mostly buying: rose 50% vs 46%. Weak lead, several versions tried, falling market: not proven. Live record: bot/winners.py.
 - Leaderboard of Dec 19 -> Dec 25: 60% of 3,552 active accounts up; top 50 by month PnL 28% up (-$31M), top 50 all-time 46%. One week only.
 - Binance long/short ratios 2023-26: the majority side was right 43-50% of the time after 3 days (all accounts and "top traders"): no signal either way.
+
+## Ten long-holding profitable wallets: their own past shorts (2026-12-25, research/hl_longterm.py)
+Picked by looking back (12 of 191 wallets up $1M+ passed: 9+ months, 65%+ of months up, worst drop under half of peak profit, median hold 7+ days in 7 coins; ten largest kept), so win rates are partly built in.
+146 closed shorts of $25K+ in 9 coins: 72% won, +$12.7M after fees (no funding), median hold 2 days. By coin: SOL 15 of 16 won, ETH 21 of 31 (+$2.9M), ZEC 15 of 21 (+$2.4M), TRUMP 4 of 7 (+$2.5M, one wallet), STRK and ADA lost money.
+Fairer look, 30 days after they opened a short: price lower 59% of 108 vs 54% on any day; after 7 days 47% of 115 vs 54%. Few independent cases, fills capped at ~10,000 per wallet: no proof that copying them pays.

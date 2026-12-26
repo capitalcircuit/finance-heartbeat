@@ -1193,6 +1193,7 @@
     <li><b>Dec 20, 2026</b> Stock screener: describe a screen in plain words ("profitable small caps with insider buying", "tech with P/E under 20", "Congress bought") and download any result as a CSV file.</li>
     <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
     <li><b>Dec 22, 2026</b> New Hyperliquid wallet tracker: paste any address to see its positions, profit and loss, win rate against its break-even win rate, and every completed trade, plus the top traders on Hyperliquid's leaderboard. Later the same day: a Return % chart (time-weighted, so deposits don't count as gains), % next to each PnL figure, and PnL as a % of margin or trade size.</li>
+    <li><b>Dec 25, 2026</b> Wallet tracker: new "Long-term traders" tab with ten profitable wallets that hold for days to months, what they hold now by coin, and how their past shorts did.</li>
     <li><b>Dec 23, 2026</b> Wallet tracker: daily PnL chart (green and red days, best and worst day, streak), money in and out (deposits, withdrawals, transfers), funding paid and received by coin, spot balances, the record split into longs and shorts, a whale summary across all coins (long/short split, most net long and short, last 24 hours of moves) and a guide to what each number means. Also: position length (average, median, winners vs. losers, results by how long trades were held) and how long each open position has been open.</li>
     <li><b>Dec 22, 2026</b> Every Hyperliquid perp's page now shows the largest positions held by the 500 biggest active accounts, the long/short split among them, and their recent $500K+ moves; the wallet tracker lists those moves across all coins.</li>
     <li><b>Dec 21, 2026</b> The Savings page no longer has a referral link. It explains what to look for in a high-yield savings account and keeps the calculator.</li>
@@ -4372,9 +4373,9 @@ async function hwWh() {
       + `<div class="hw-stats" style="margin-top:12px"><div><span>Most net long</span><b style="font-size:13px">${net.slice(0, 4).filter(x => x[1] > 0).map(([c, v]) => `${cl(c)} <small class="up">${hwUsd(v)}</small>`).join(", ") || "–"}</b></div>
         <div><span>Most net short</span><b style="font-size:13px">${net.slice(-4).reverse().filter(x => x[1] < 0).map(([c, v]) => `${cl(c)} <small class="down">${hwUsd(-v)}</small>`).join(", ") || "–"}</b></div>
         <div><span>Moves, last 24 h</span><b>${day.length}</b></div><div><span>Added to longs, 24 h</span><b class="up">${hwUsd(ad(1))}</b></div><div><span>Added to shorts, 24 h</span><b class="down">${hwUsd(ad(-1))}</b></div></div>`; }
-  if (!$("hw-whk").children.length) tabs($("hw-whk"), [{ k: "ev", label: "Recent whale moves" }, { k: "ls", label: "Long vs short by coin" }, { k: "win", label: "Wallets up $1M+: last 24h" }], d => { HW.wk = d.k; hwWh(); });
+  if (!$("hw-whk").children.length) tabs($("hw-whk"), [{ k: "ev", label: "Recent whale moves" }, { k: "ls", label: "Long vs short by coin" }, { k: "win", label: "Wallets up $1M+: last 24h" }, { k: "lt", label: "Long-term traders" }], d => { HW.wk = d.k; hwWh(); });
   const coin = c => `<a href="#c/${encodeURIComponent(c.replace(/^k(?=[A-Z])/, ""))}">${esc(c)}</a>`;
-  $("hw-whw").hidden = HW.wk !== "win"; $("hw-whs").hidden = HW.wk === "win"; if (HW.wk === "win") return hwWin(coin);
+  const own = HW.wk === "win" || HW.wk === "lt"; $("hw-whw").hidden = !own; $("hw-whs").hidden = own; if (own) return HW.wk === "win" ? hwWin(coin) : hwLong(coin);
   if ((HW.wk || "ev") === "ev") table($("hw-whx"), [{ k: "t", t: "Seen", f: r => `<span style="white-space:nowrap">${hwWhen(r.t * 1000)}</span>` }, { k: "c", t: "Coin", f: r => coin(r.c) }, { k: "a", t: "Account", f: r => whWho(r.a, r.nm) },
     { k: "k", t: "Move", f: r => whAct(r.e) }, { k: "d", t: "Change", r: 1, f: r => hwUsd(r.d) }, { k: "n", t: "Position after", r: 1, f: r => r.n ? hwUsd(r.n) : "–" }, { k: "px", t: "Price", r: 1, f: r => hwPx(r.px) }],
     (J.ev || []).slice(0, 150).map(e => ({ e, t: e[0], c: e[3], a: e[1], nm: e[2], d: e[6], n: e[7], px: e[8] })), "No $500K+ moves seen yet. Moves appear once each account has been read twice (about 15 minutes after the first update).");
@@ -4400,6 +4401,27 @@ async function hwWin(coin) {
     { k: "d", t: "Price 24h", r: 1, f: r => sgn(r.d) }, { k: "fu", t: "Funding / yr", r: 1, f: r => sgn(r.fu) }],
     J.rows.map(([c, s, b, net, nl, ns, L, S, fl, px, d, fu]) => ({ c, s, b, net, nl, ns, L, S, fl, px, d, fu })), "No positions read yet.");
   $("hw-whn").textContent = `"Sold" means a wallet cut a long or added to a short; "bought" is the reverse. "Mostly" needs 3+ wallets, more on that side, and net dollars the same way. Our test rebuilt the trades of 144 wallets in 7 coins; trading costs are not included. Wallets that were short without adding told nothing: prices fell 52% of the time, the same as on any day. Wallets come from Hyperliquid's public leaderboard (${J.vet[0]} of ${J.vet[1]} candidates checked so far; very fast trading bots left out). Information, not advice.`;
+}
+// Ten long-holding wallets (docs/smart/longterm.json, bot/longterm.py): what they hold now + how their own past shorts did (research/hl_longterm.py)
+async function hwLong(coin) {
+  const J = await getJSON(`/smart/longterm.json?t=${Math.floor(Date.now() / 3e5)}`); if (HW.wk !== "lt") return;
+  if (!J?.coins) { $("hw-whw").innerHTML = ""; $("hw-whn").textContent = ""; $("hw-wht").textContent = ""; return table($("hw-whx"), [{ k: "c", t: "Coin" }], [], "The first reading of these wallets arrives with the next data update."); }
+  $("hw-wht").textContent = `updated ${ago(J.at)}`;
+  const side = p => `<span style="white-space:nowrap"><span class="${p[1] > 0 ? "up" : "down"}">${p[1] > 0 ? "Long" : "Short"}</span> ${coin(p[0])} ${hwUsd(p[2])}</span>`, held = h => h == null ? "–" : h < 1 ? `${Math.max(1, Math.round(h * 24))} h` : `${Math.round(h)} d`;
+  $("hw-whw").innerHTML = `<p class="sub" style="margin:0 0 10px">Ten wallets that made $1M+ on perps, were up in at least 65% of their months, and typically held a position for a week or more from September to December 2026. Many of their BTC, ETH, HYPE and ZEC shorts were much quicker. ${J.n} of ${J.of} read.</p>
+    <h3 style="margin:0 0 6px">The traders</h3><div class="scroll"><table id="hw-ltw"></table></div>
+    <h3 style="margin:14px 0 6px">How their past shorts did <span class="sub">closed shorts, checked ${esc(J.hat)}</span></h3><div class="scroll"><table id="hw-lth"></table></div>
+    <p class="sub" style="margin:8px 0 0">These wallets were picked because they made money, so a high win rate is partly built in. The last two columns are the fairer look: how often the price was lower 30 days after they opened a short, against any day. There are few cases per coin, so differences can be luck.</p>
+    <h3 style="margin:14px 0 6px">What they hold now, by coin</h3>`;
+  table($("hw-ltw"), [{ k: "a", t: "Wallet", f: r => whWho(r.a) }, { k: "p", t: "Perp profit", r: 1, f: r => hwPnl(r.p) }, { k: "m", t: "Months up", r: 1, f: r => `${r.m}% of ${r.mn}` }, { k: "L", t: "Longs", r: 1, f: r => hwUsd(r.L) }, { k: "S", t: "Shorts", r: 1, f: r => hwUsd(r.S) },
+    { k: "u", t: "Open PnL", r: 1, f: r => hwPnl(r.u) }, { k: "np", t: "Biggest positions", f: r => r.top.length ? r.top.map(side).join(", ") : "None" }],
+    J.w.map(([a, m, mn, hd, p, L, S, u, np, top]) => ({ a, m, mn, hd, p, L, S, u, np, top })), "No wallets read yet.");
+  table($("hw-lth"), [{ k: "c", t: "Coin", f: r => coin(r.c) }, { k: "n", t: "Closed shorts", r: 1, f: r => r.n }, { k: "w", t: "Traders", r: 1, f: r => r.w }, { k: "wr", t: "Won", r: 1, f: r => r.n ? `${r.wr.toFixed(0)}%` : "–" }, { k: "net", t: "Net result", r: 1, f: r => r.n ? hwPnl(r.net) : "–" },
+    { k: "worst", t: "Worst one", r: 1, f: r => r.n ? hwPnl(r.worst) : "–" }, { k: "hold", t: "Typical hold", r: 1, f: r => held(r.hold) }, { k: "fr", t: "Lower after 30 days", r: 1, f: r => r.n30 ? `${r.fr.toFixed(0)}% of ${r.n30}` : "–" }, { k: "any30", t: "Any day", r: 1, f: r => r.any30 == null ? "–" : `${r.any30}%` }],
+    Object.entries(J.h).map(([c, x]) => ({ c, ...x, wr: x.won / (x.n || 1) * 100, fr: x.f30 / (x.n30 || 1) * 100 })), "No history yet.");
+  table($("hw-whx"), [{ k: "c", t: "Coin", f: r => coin(r.c) }, { k: "nl", t: "Traders long", r: 1, f: r => r.nl }, { k: "ns", t: "Traders short", r: 1, f: r => r.ns }, { k: "L", t: "Longs", r: 1, f: r => hwUsd(r.L) }, { k: "S", t: "Shorts", r: 1, f: r => hwUsd(r.S) }, { k: "u", t: "Open PnL", r: 1, f: r => hwPnl(r.u) }],
+    J.coins.map(([c, nl, ns, L, S, u]) => ({ c, nl, ns, L, S, u })), "No open positions.");
+  $("hw-whn").textContent = `${J.more ? `${J.more} smaller coins are not shown. ` : ""}Picked on Dec 25, 2026 from 495 wallets on Hyperliquid's public leaderboard, by looking back; the list does not change by itself. Months are 30-day periods with real activity, as of that day. A short counts if it reached $25K+; net result is after trading fees, without funding. Hyperliquid only serves about the latest 10,000 trades per wallet, so the history of busy wallets is incomplete. Large positions may be old or hedge coins held elsewhere. We have not tested whether copying these wallets makes money. Information, not advice.`;
 }
 // ---------- Command bar (Bloomberg-style mnemonics in the search box) ----------
 const CMDS = {
