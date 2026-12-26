@@ -248,3 +248,9 @@ Fairer look, 30 days after they opened a short: price lower 62% of 100 (any day:
 - Majority test (2026-12-26, 30 most profitable wallets with a median hold of 7+ days, 5+ in a coin, 60%+ on one side, next 30 days, stretches with missing TWAP fills skipped): right 68% of 2,265 coin-days vs 63% for the same side on any day,
   8 of 16 thirty-day periods positive, luck p 0.15; counting wallets only once up $1M: 68% vs 62%, p 0.30. 94% of cases are short majorities in a falling market. No proven edge.
 - The TWAP gap also touches the earlier wallet tests built from fills (hl_sharp_*.py). bot/winners.py reads positions, so its live record is not affected.
+
+## Do long-term winners keep winning? Picked with only what was known then (2026-12-26, research/hl_fair_fetch.py, hl_fair_test.py): FAILED
+800 accounts, stratified random sample of the 26,313 on the leaderboard with $20M+ all-time volume, emptied accounts included. Rules fixed before the download (~/research-data/hl_fair/PRESET_RULES.txt).
+- Cutoff 2025-12-26: 85 were up $1M+. Picked = steady (65%+ of months up, worst drop under half of peak) and slow (below-median turnover): 21. Next 12 months: 38% up (weighted 34%) vs 38% (33%) of the other 64, p 0.47. Median result $0: 10 of 21 stopped trading perps.
+  Of those that kept trading, 59% vs 43% were up (11 vs 45 accounts, known only afterwards). Cutoff 2026-06-27, next 6 months: 33% of 27 vs 37% of 97, p 0.72.
+- Pass mark was 60%+ up, median above 0 and p <= 0.05: none met. The ten wallets on the site look good because they were picked looking back.
