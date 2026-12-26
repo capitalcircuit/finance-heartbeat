@@ -16,6 +16,7 @@ Main exchange only (HIP-3 / xyz markets need a dex parameter)."""
 import json
 import time
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 from .util import http
 
@@ -125,7 +126,11 @@ def run(docs, data):
             x["top"].append([a, names[a][0], 1 if sz > 0 else -1, v, e, u, lev, liq])
     for x in C.values():
         x["top"] = sorted(x["top"], key=lambda r: -r[3])[:10]
-    out = {"at": now, "nw": nw, "min": round(min(av for _, av in names.values())), "c": C, "ev": ev[:250], "sh": sharp(ev, W, good, now), "ns": len(good)}
+    try:
+        st_ = json.loads((Path(__file__).parent / "hl_sharp_test.json").read_text())     # what prices did after past trades like these (research/hl_sharp_after.py)
+    except Exception:
+        st_ = None
+    out = {"at": now, "nw": nw, "min": round(min(av for _, av in names.values())), "c": C, "ev": ev[:250], "sh": sharp(ev, W, good, now), "ns": len(good), "st": st_}
     (docs / "smart" / "whales.json").write_text(json.dumps(out, separators=(",", ":")))
     print(f"  whales: read {done}/{len(todo)} wallets, {nw} current, {len(C)} coins, {len(ev)} moves")
     return out

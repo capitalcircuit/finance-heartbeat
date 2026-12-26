@@ -258,3 +258,8 @@ Fairer look, 30 days after they opened a short: price lower 62% of 100 (any day:
 ## New positions of 32 profitable long-term holders (2026-12-26, research/hl_openings.py): no edge
 Opened from flat to $100K+ within 7 days, priced at that day's close, against the same coin and side on any day. 7 days: right 50% of 519 vs 51%, +0.44% vs +0.38%, luck p 0.48. 30 days: 50% of 483 vs 52%, +3.82% vs +1.91%, p 0.23.
 Earlier cut (30 wallets, 484 cases): shorts 54% vs 57% at 7 days, 57% vs 59% at 30; only shorts still open 3 days later looked better at 7 days (60% of 196 vs 57%, p 0.18) and that was gone at 30. Wallets were picked looking back, which should have helped them. No costs or funding.
+
+## After $500K+ trades by profitable accounts (2026-12-26, research/hl_sharp_after.py): nothing to follow
+Net $500K+ in a coin in a day by wallets already up $1M+ and up over the prior 30 days (known that day), 7 coins, Aug 28 - Dec 25 2026: 1,268 trades, 137 traders. Average change vs the same coins on any day:
+- Bought: 1d -0.48% vs -0.20% (p 0.24), 3d -0.48 vs -0.72, 7d -2.40 vs -1.97, 30d -13.9 vs -12.4 (p 0.23).
+- Sold: 1d -0.60% vs -0.20% (p 0.03), 3d -0.69 vs -0.70, 7d -1.96 vs -1.93, 30d -13.2 vs -12.4 (p 0.52). One of eight looks at p 0.03, gone by day 3, and buying was followed by a dip too: about the size expected by luck.
