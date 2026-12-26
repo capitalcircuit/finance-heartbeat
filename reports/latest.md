@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 11:11 PM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 11:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,887 (−0.84% 24h, −19.2% 30d) · ETH $1,559 (−0.40% 24h, −7.9% 30d).
-Total mkt cap $1.81T (−3.40%) · BTC dominance 54.3% · Fear & Greed 15 (extreme fear; prior 15).
+BTC $48,914 (−0.77% 24h, −19.2% 30d) · ETH $1,560 (−0.36% 24h, −7.9% 30d).
+Total mkt cap $1.81T (−3.51%) · BTC dominance 54.3% · Fear & Greed 15 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -42,7 +42,7 @@ Total mkt cap $1.81T (−3.40%) · BTC dominance 54.3% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 48,887.00 | -0.84% | +5.41% | -18.98% |
+| Bitcoin | 48,914.00 | -0.77% | +5.25% | -19.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +54,6 @@ Total mkt cap $1.81T (−3.40%) · BTC dominance 54.3% · Fear & Greed 15 (extre
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
-| BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
