@@ -1,12 +1,16 @@
 """Ten Hyperliquid wallets that hold for days to months and were profitable in most months: what they hold now, per coin and per wallet.
 List + the history of their closed shorts: bot/hl_longterm.json (made by research/hl_longterm.py, 2026-12-25; wallets were picked by looking back).
 Read on every data run (10 small requests). Writes docs/smart/longterm.json; if too few wallets answer, the last file stays. Main exchange only.
+Recent moves: each wallet/coin has a saved size (docs/smart/_longterm_state.json, the bot's memory: don't delete on `live`). When the position differs from it by $100K+ and
+10%+ (or opens/closes at $25K+), that is one move and the saved size becomes the new one, so slow TWAP orders add up instead of slipping under the limit. Moves started 2026-12-26.
 Page wording: what they hold and what happened; no advice."""
 import json
 import time
 from concurrent.futures import ThreadPoolExecutor
 
 from .winners import _post
+
+MOVE, EDGE, KEEP = 100_000, 25_000, 60 * 86400
 
 
 def summarize(read):
@@ -29,6 +33,34 @@ def summarize(read):
     return sorted(C.values(), key=lambda r: -(r[3] + r[4])), W
 
 
+def moves(base, new, px, now):
+    """base {coin: size} is updated in place; returns [[time, coin, action, side, $ change, $ after, price]]"""
+    out = []
+    for c in sorted(set(base) | set(new)):
+        o, n, p = base.get(c, 0.0), new.get(c, 0.0), px.get(c)
+        if not p or o == n:
+            continue
+        d, a, b = abs(n - o) * p, abs(o) * p, abs(n) * p
+        if o * n < 0 and max(a, b) >= EDGE:
+            act, side = "flip", n
+        elif not o:
+            act, side = "open", n
+        elif not n:
+            act, side = "close", o
+        else:
+            act, side = ("add" if abs(n) > abs(o) else "cut"), n
+        if act in ("add", "cut") and (d < MOVE or d < .1 * max(a, b)) or act in ("open", "close") and d < EDGE:
+            if act == "close":
+                base.pop(c)
+            continue                                     # too small so far: the saved size stays, so slow changes add up
+        out.append([now, c, act, 1 if side > 0 else -1, round(d), round(b), p])
+        if n:
+            base[c] = n
+        else:
+            base.pop(c, None)
+    return out
+
+
 def run(docs, here):
     J = json.loads((here / "hl_longterm.json").read_text())
 
@@ -42,11 +74,29 @@ def run(docs, here):
     if len(R) < 0.8 * len(J["w"]):
         return None
     coins, W = summarize({a: d for a, d, _ in R})
+    now = int(time.time())
+    sp = docs / "smart" / "_longterm_state.json"
+    sp.parent.mkdir(exist_ok=True)
+    try:
+        st = json.loads(sp.read_text())
+    except Exception:
+        st = {"since": now, "b": {}, "ev": []}
+    try:
+        px = {k: float(v) for k, v in _post({"type": "allMids"}).items()}
+    except Exception:
+        px = {}
+    if px:
+        for a, d, _ in R:
+            new = {p["position"]["coin"]: float(p["position"]["szi"]) for p in d["assetPositions"] if float(p["position"]["szi"])}
+            if a in st["b"]:
+                st["ev"] += [[e[0], a, *e[1:]] for e in moves(st["b"][a], new, px, now)]
+            else:
+                st["b"][a] = new
+        st["ev"] = sorted((e for e in st["ev"] if now - e[0] <= KEEP), key=lambda e: -e[0])[:300]
+        sp.write_text(json.dumps(st, separators=(",", ":")))
     pnl = {a: round(float(h[-1][1])) for a, _, h in R}
     rows = [[*w, pnl[w[0]], *W[w[0]]] for w in J["w"] if w[0] in W]
     keep = [r for i, r in enumerate(coins) if i < 15 or r[0] in J["h"]]
-    out = {"at": int(time.time()), "n": len(R), "of": len(J["w"]), "coins": keep, "more": len(coins) - len(keep), "w": rows, "h": J["h"], "hat": J["at"]}
-    p = docs / "smart" / "longterm.json"
-    p.parent.mkdir(exist_ok=True)
-    p.write_text(json.dumps(out, separators=(",", ":")))
+    out = {"at": now, "since": st["since"], "ev": st["ev"][:100], "n": len(R), "of": len(J["w"]), "coins": keep, "more": len(coins) - len(keep), "w": rows, "h": J["h"], "hat": J["at"]}
+    (docs / "smart" / "longterm.json").write_text(json.dumps(out, separators=(",", ":")))
     return len(R)

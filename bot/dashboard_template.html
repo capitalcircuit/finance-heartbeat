@@ -831,6 +831,9 @@
   @media (max-width:760px){.sb-r{grid-template-columns:minmax(0,1fr)} .sb-n{display:none} .sb-r h2{padding-top:5px} .sb-r h2 small{display:inline;margin-left:6px} .st{flex-basis:118px}}
   .xp h3{font-size:14px;margin:14px 0 8px} .xp-b{display:grid;gap:6px;max-width:560px;margin-bottom:10px} .xp-b>div{display:grid;grid-template-columns:84px 1fr 48px;gap:10px;align-items:center;font-size:13px} .xp-b i{height:14px;background:var(--panel2);display:block} .xp-b em{display:block;height:100%;background:var(--teal)} .xp-b b{font-family:var(--mono);text-align:right}
   .hw-f{display:flex;gap:10px;flex-wrap:wrap} .hw-f input{flex:1 1 320px;min-width:0;font:inherit;font-family:var(--mono,monospace);font-size:14px;padding:10px 12px;background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:6px}
+  .hw-go{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:14px} .hw-go a{border:1px solid var(--line2);border-radius:6px;padding:9px 11px;color:var(--text);text-decoration:none} .hw-go a:hover{background:var(--panel2)} .hw-go a.on{background:var(--panel2);border-color:var(--strong)}
+  .hw-go b{display:block;font-size:13px;color:var(--strong)} .hw-go small{display:block;font-size:11.5px;line-height:1.35;color:var(--muted);margin-top:2px} .hw-back{display:inline-block;margin:0 0 10px;font-size:13px} #hw-wh,#hw-lb{scroll-margin-top:70px}
+  @media(max-width:640px){.hw-go{grid-template-columns:1fr 1fr} .hw-go small{display:none}}
   .hw-rec{margin-top:10px;font-size:12.5px;color:var(--muted);display:flex;gap:6px 14px;flex-wrap:wrap} .hw-rec a{font-family:var(--mono,monospace)} .hw-rec button{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;padding:0 2px}
   .hw-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px 24px} .hw-stats div{border-top:1px solid var(--line);padding-top:6px}
   .hw-stats span{display:block;font-size:11.5px;color:var(--muted)} .hw-stats b{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--strong)} .hw-stats b.up{color:var(--up)} .hw-stats b.down{color:var(--down)} .hw-gl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:10px 0 0;font-size:13px;line-height:1.5} .hw-gl dt{font-weight:600;color:var(--strong)} .hw-gl dd{margin:0;color:var(--soft)} @media(max-width:640px){.hw-gl{grid-template-columns:1fr}.hw-gl dd{margin-bottom:6px}}
@@ -1023,8 +1026,12 @@
     <form class="hw-f" id="hw-f" autocomplete="off"><input id="hw-in" type="text" spellcheck="false" placeholder="Paste a Hyperliquid wallet address (0x…)" aria-label="Hyperliquid wallet address">
       <button type="submit" class="sofi-cta" style="border:0;cursor:pointer;padding:10px 18px">Track</button></form>
     <div class="hw-rec" id="hw-rec"></div>
+    <nav class="hw-go" id="hw-go" aria-label="Wallet tracker sections"><a href="#wallet/long-term"><b>Long-term traders</b><small>Ten profitable wallets: holdings, moves, past shorts</small></a>
+      <a href="#wallet/winners"><b>Winners, last 24h</b><small>What wallets up $1M+ bought and sold</small></a><a href="#wallet/whales"><b>Whale moves</b><small>$500K+ changes by the 500 largest accounts</small></a>
+      <a href="#wallet/coins"><b>Long vs short</b><small>Which side large accounts are on, by coin</small></a><a href="#wallet/top"><b>Top traders</b><small>Most profit by day, week, month or ever</small></a></nav>
   </div>
   <div id="hw-w" hidden>
+    <a class="hw-back" id="hw-back" href="#wallet/long-term">← Back</a>
     <div class="card" style="margin-bottom:16px"><h2 id="hw-h">Wallet</h2><div class="hw-stats" id="hw-stats"></div>
       <div class="seg" id="hw-r" style="margin:14px 0 6px"></div><div class="seg" id="hw-m" style="margin:14px 0 6px 8px"></div>
       <div class="ic-box" id="hw-chart"></div><div class="note" id="hw-cn"></div>
@@ -1052,7 +1059,7 @@
     <div class="card" style="margin-bottom:16px"><h2>Completed trades <span class="tag">newest first</span></h2><div class="scroll"><table id="hw-trades"></table></div></div>
     <div class="card" style="margin-bottom:16px"><h2>Open orders</h2><div class="scroll"><table id="hw-ord"></table></div></div>
   </div>
-  <div class="card" id="hw-wh" style="margin-bottom:16px" hidden><h2>Whale positions <span class="tag" id="hw-wht"></span></h2>
+  <div class="card" id="hw-wh" style="margin-bottom:16px" hidden><h2><span id="hw-whh">Whale positions</span> <span class="tag" id="hw-wht"></span></h2>
     <div id="hw-whs" style="margin:0 0 12px"></div><div class="seg" id="hw-whk" style="margin:0 0 10px"></div><div id="hw-whw" hidden></div><div class="scroll"><table id="hw-whx"></table></div><div class="note" id="hw-whn"></div></div>
   <div class="card" id="hw-lb"><h2>Top Hyperliquid traders <span class="tag" id="hw-lbt"></span></h2>
     <div class="seg" id="hw-lw" style="margin:0 0 10px"></div><div class="scroll"><table id="hw-lbx"></table></div><div class="note" id="hw-lbn"></div></div>
@@ -1194,6 +1201,7 @@
     <li><b>Dec 19, 2026</b> Crypto page: new Funding tab with every Hyperliquid perp's funding rate, Binance and Bybit predicted rates, 7-day averages for the largest perps, which perps have a spot market on Hyperliquid, and how long past funding levels lasted.</li>
     <li><b>Dec 22, 2026</b> New Hyperliquid wallet tracker: paste any address to see its positions, profit and loss, win rate against its break-even win rate, and every completed trade, plus the top traders on Hyperliquid's leaderboard. Later the same day: a Return % chart (time-weighted, so deposits don't count as gains), % next to each PnL figure, and PnL as a % of margin or trade size.</li>
     <li><b>Dec 25, 2026</b> Wallet tracker: new "Long-term traders" tab with ten profitable wallets that hold for days to months, what they hold now by coin, and how their past shorts did.</li>
+    <li><b>Dec 26, 2026</b> Wallet tracker is easier to get around: shortcuts at the top, every section has its own link you can share or bookmark, and a Back link when you open a trader. "Long-term traders" now has four short tabs, including Recent moves, a running list of what the ten open, add to, cut or close. Its past-shorts numbers were corrected: shorts with missing trades are no longer counted.</li>
     <li><b>Dec 23, 2026</b> Wallet tracker: daily PnL chart (green and red days, best and worst day, streak), money in and out (deposits, withdrawals, transfers), funding paid and received by coin, spot balances, the record split into longs and shorts, a whale summary across all coins (long/short split, most net long and short, last 24 hours of moves) and a guide to what each number means. Also: position length (average, median, winners vs. losers, results by how long trades were held) and how long each open position has been open.</li>
     <li><b>Dec 22, 2026</b> Every Hyperliquid perp's page now shows the largest positions held by the 500 biggest active accounts, the long/short split among them, and their recent $500K+ moves; the wallet tracker lists those moves across all coins.</li>
     <li><b>Dec 21, 2026</b> The Savings page no longer has a referral link. It explains what to look for in a high-yield savings account and keeps the calculator.</li>
@@ -4325,8 +4333,15 @@ function hwShow(arg) {
     $("hw-f").onsubmit = e => { e.preventDefault(); const v = $("hw-in").value.trim(); if (hwOk(v)) location.hash = "wallet/" + v.toLowerCase(); else $("hw-in").setCustomValidity("Enter a 0x address with 40 hex characters"), $("hw-in").reportValidity(); };
     $("hw-in").oninput = () => $("hw-in").setCustomValidity("");
   }
-  hwRecDraw(); hwLb(); hwWh();
-  const a = (arg || "").toLowerCase();
+  const a = (arg || "").toLowerCase(), [sec, sub] = a.split("/"), k = HW_SEC[sec];
+  if (k && k !== "top") { HW.wk = k; if (k === "lt") HW.lt = HW_LT[sub] ? sub : "traders"; }
+  if (!hwOk(a)) HW.from = k ? a : "";
+  $("hw-go").querySelectorAll("a").forEach(x => x.classList.toggle("on", !!k && x.getAttribute("href") === "#wallet/" + sec));
+  $("hw-back").hidden = !HW.from; if (HW.from) { $("hw-back").href = "#wallet/" + HW.from; $("hw-back").textContent = "← Back to " + HW_NAME[HW_SEC[HW.from.split("/")[0]]]; }
+  hwRecDraw(); hwLb(); const drawn = hwWh();
+  if (k && !HW.stay) drawn.then(() => { if (HW.a == null) $(k === "top" ? "hw-lb" : "hw-wh").scrollIntoView({ block: "start" }); });
+  if (hwOk(a) && HW.a !== a) window.scrollTo({ top: 0 });
+  HW.stay = 0;
   clearInterval(HW.timer);
   if (!hwOk(a)) { HW.a = null; HW.d = null; $("hw-w").hidden = true; setTitle("Hyperliquid Wallet Tracker · Capital Circuit"); return; }
   $("hw-in").value = a; setTitle(`Wallet ${hwShort(a)} · Hyperliquid Wallet Tracker`);
@@ -4363,6 +4378,10 @@ async function pgWhale(t) {
     { k: "d", t: "Change", r: 1, f: r => hwUsd(r.d) }, { k: "n", t: "Position after", r: 1, f: r => r.n ? hwUsd(r.n) : "–" }, { k: "px", t: "Price" + unit, r: 1, f: r => hwPx(r.px) }],
     ev.map(e => ({ e, t: e[0], a: e[1], nm: e[2], d: e[6], n: e[7], px: e[8] })), "No $500K+ moves by large accounts in this perp in the last 7 days.");
 }
+// every section of the tracker has its own address (#wallet/long-term/moves), so it can be shared, reloaded and reached with Back
+const HW_SEC = { whales: "ev", coins: "ls", winners: "win", "long-term": "lt", top: "top" }, HW_LT = { traders: "Traders", moves: "Recent moves", coins: "By coin", shorts: "Past shorts" };
+const HW_NAME = { ev: "whale moves", ls: "long vs short", win: "winners", lt: "long-term traders", top: "top traders" };
+const hwGo = (k, sub) => { const h = "wallet/" + Object.keys(HW_SEC).find(x => HW_SEC[x] === k) + (sub ? "/" + sub : ""); if (location.hash.slice(1) === h) hwShow(h.slice(7)); else location.hash = h; };
 async function hwWh() {
   const J = await whGet(), box = $("hw-wh"); if (!J?.c) return;
   box.hidden = false; $("hw-wht").textContent = `updated ${ago(J.at)}`; $("hw-whn").textContent = whNote(J);
@@ -4373,9 +4392,10 @@ async function hwWh() {
       + `<div class="hw-stats" style="margin-top:12px"><div><span>Most net long</span><b style="font-size:13px">${net.slice(0, 4).filter(x => x[1] > 0).map(([c, v]) => `${cl(c)} <small class="up">${hwUsd(v)}</small>`).join(", ") || "–"}</b></div>
         <div><span>Most net short</span><b style="font-size:13px">${net.slice(-4).reverse().filter(x => x[1] < 0).map(([c, v]) => `${cl(c)} <small class="down">${hwUsd(-v)}</small>`).join(", ") || "–"}</b></div>
         <div><span>Moves, last 24 h</span><b>${day.length}</b></div><div><span>Added to longs, 24 h</span><b class="up">${hwUsd(ad(1))}</b></div><div><span>Added to shorts, 24 h</span><b class="down">${hwUsd(ad(-1))}</b></div></div>`; }
-  if (!$("hw-whk").children.length) tabs($("hw-whk"), [{ k: "ev", label: "Recent whale moves" }, { k: "ls", label: "Long vs short by coin" }, { k: "win", label: "Wallets up $1M+: last 24h" }, { k: "lt", label: "Long-term traders" }], d => { HW.wk = d.k; hwWh(); });
+  if (!$("hw-whk").children.length) tabs($("hw-whk"), [{ k: "ev", label: "Recent whale moves" }, { k: "ls", label: "Long vs short by coin" }, { k: "win", label: "Wallets up $1M+: last 24h" }, { k: "lt", label: "Long-term traders" }], () => {});
+  $("hw-whk").querySelectorAll("button").forEach((b, i) => { const k = ["ev", "ls", "win", "lt"][i]; b.classList.toggle("on", k === (HW.wk || "ev")); b.onclick = () => { HW.stay = 1; hwGo(k); }; });
   const coin = c => `<a href="#c/${encodeURIComponent(c.replace(/^k(?=[A-Z])/, ""))}">${esc(c)}</a>`;
-  const own = HW.wk === "win" || HW.wk === "lt"; $("hw-whw").hidden = !own; $("hw-whs").hidden = own; if (own) return HW.wk === "win" ? hwWin(coin) : hwLong(coin);
+  const own = HW.wk === "win" || HW.wk === "lt"; $("hw-whh").textContent = HW.wk === "win" ? "Wallets up $1M+" : HW.wk === "lt" ? "Long-term traders" : "Whale positions"; $("hw-whw").hidden = !own; $("hw-whs").hidden = own; if (own) return HW.wk === "win" ? hwWin(coin) : hwLong(coin);
   if ((HW.wk || "ev") === "ev") table($("hw-whx"), [{ k: "t", t: "Seen", f: r => `<span style="white-space:nowrap">${hwWhen(r.t * 1000)}</span>` }, { k: "c", t: "Coin", f: r => coin(r.c) }, { k: "a", t: "Account", f: r => whWho(r.a, r.nm) },
     { k: "k", t: "Move", f: r => whAct(r.e) }, { k: "d", t: "Change", r: 1, f: r => hwUsd(r.d) }, { k: "n", t: "Position after", r: 1, f: r => r.n ? hwUsd(r.n) : "–" }, { k: "px", t: "Price", r: 1, f: r => hwPx(r.px) }],
     (J.ev || []).slice(0, 150).map(e => ({ e, t: e[0], c: e[3], a: e[1], nm: e[2], d: e[6], n: e[7], px: e[8] })), "No $500K+ moves seen yet. Moves appear once each account has been read twice (about 15 minutes after the first update).");
@@ -4408,20 +4428,35 @@ async function hwLong(coin) {
   if (!J?.coins) { $("hw-whw").innerHTML = ""; $("hw-whn").textContent = ""; $("hw-wht").textContent = ""; return table($("hw-whx"), [{ k: "c", t: "Coin" }], [], "The first reading of these wallets arrives with the next data update."); }
   $("hw-wht").textContent = `updated ${ago(J.at)}`;
   const side = p => `<span style="white-space:nowrap"><span class="${p[1] > 0 ? "up" : "down"}">${p[1] > 0 ? "Long" : "Short"}</span> ${coin(p[0])} ${hwUsd(p[2])}</span>`, held = h => h == null ? "–" : h < 1 ? `${Math.max(1, Math.round(h * 24))} h` : `${Math.round(h)} d`;
-  $("hw-whw").innerHTML = `<p class="sub" style="margin:0 0 10px">Ten wallets that made $1M+ on perps, were up in at least 65% of their months, and typically held a position for a week or more from September to December 2026. Many of their BTC, ETH, HYPE and ZEC shorts were much quicker. ${J.n} of ${J.of} read.</p>
-    <h3 style="margin:0 0 6px">The traders</h3><div class="scroll"><table id="hw-ltw"></table></div>
-    <h3 style="margin:14px 0 6px">How their past shorts did <span class="sub">closed shorts, checked ${esc(J.hat)}</span></h3><div class="scroll"><table id="hw-lth"></table></div>
-    <p class="sub" style="margin:8px 0 0">These wallets were picked because they made money, so a high win rate is partly built in. The last two columns are the fairer look: how often the price was lower 30 days after they opened a short, against any day. There are few cases per coin, so differences can be luck.</p>
-    <h3 style="margin:14px 0 6px">What they hold now, by coin</h3>`;
-  table($("hw-ltw"), [{ k: "a", t: "Wallet", f: r => whWho(r.a) }, { k: "p", t: "Perp profit", r: 1, f: r => hwPnl(r.p) }, { k: "m", t: "Months up", r: 1, f: r => `${r.m}% of ${r.mn}` }, { k: "L", t: "Longs", r: 1, f: r => hwUsd(r.L) }, { k: "S", t: "Shorts", r: 1, f: r => hwUsd(r.S) },
-    { k: "u", t: "Open PnL", r: 1, f: r => hwPnl(r.u) }, { k: "np", t: "Biggest positions", f: r => r.top.length ? r.top.map(side).join(", ") : "None" }],
-    J.w.map(([a, m, mn, hd, p, L, S, u, np, top]) => ({ a, m, mn, hd, p, L, S, u, np, top })), "No wallets read yet.");
-  table($("hw-lth"), [{ k: "c", t: "Coin", f: r => coin(r.c) }, { k: "n", t: "Closed shorts", r: 1, f: r => r.n }, { k: "w", t: "Traders", r: 1, f: r => r.w }, { k: "wr", t: "Won", r: 1, f: r => r.n ? `${r.wr.toFixed(0)}%` : "–" }, { k: "net", t: "Net result", r: 1, f: r => r.n ? hwPnl(r.net) : "–" },
-    { k: "worst", t: "Worst one", r: 1, f: r => r.n ? hwPnl(r.worst) : "–" }, { k: "hold", t: "Typical hold", r: 1, f: r => held(r.hold) }, { k: "fr", t: "Lower after 30 days", r: 1, f: r => r.n30 ? `${r.fr.toFixed(0)}% of ${r.n30}` : "–" }, { k: "any30", t: "Any day", r: 1, f: r => r.any30 == null ? "–" : `${r.any30}%` }],
-    Object.entries(J.h).map(([c, x]) => ({ c, ...x, wr: x.won / (x.n || 1) * 100, fr: x.f30 / (x.n30 || 1) * 100 })), "No history yet.");
-  table($("hw-whx"), [{ k: "c", t: "Coin", f: r => coin(r.c) }, { k: "nl", t: "Traders long", r: 1, f: r => r.nl }, { k: "ns", t: "Traders short", r: 1, f: r => r.ns }, { k: "L", t: "Longs", r: 1, f: r => hwUsd(r.L) }, { k: "S", t: "Shorts", r: 1, f: r => hwUsd(r.S) }, { k: "u", t: "Open PnL", r: 1, f: r => hwPnl(r.u) }],
-    J.coins.map(([c, nl, ns, L, S, u]) => ({ c, nl, ns, L, S, u })), "No open positions.");
-  $("hw-whn").textContent = `${J.more ? `${J.more} smaller coins are not shown. ` : ""}Picked on Dec 25, 2026 from 495 wallets on Hyperliquid's public leaderboard, by looking back; the list does not change by itself. Months are 30-day periods with real activity, as of that day. A short counts if it reached $25K+; net result is after trading fees, without funding. Hyperliquid only serves about the latest 10,000 trades per wallet, so the history of busy wallets is incomplete, and it leaves out trades made with TWAP orders: 42 of 175 shorts with such gaps are not counted. Large positions may be old or hedge coins held elsewhere. We have not tested whether copying these wallets makes money. Information, not advice.`;
+  const at = HW.lt || "traders", X = $("hw-whx"), note = t => $("hw-whn").textContent = t + " Information, not advice.";
+  $("hw-whw").innerHTML = `<div class="seg" id="hw-ltk" style="margin:0 0 10px"></div><p class="sub" style="margin:0 0 10px" id="hw-ltp"></p>`;
+  tabs($("hw-ltk"), Object.entries(HW_LT).map(([k, label]) => ({ k, label })), () => {});
+  $("hw-ltk").querySelectorAll("button").forEach((b, i) => { const k = Object.keys(HW_LT)[i]; b.classList.toggle("on", k === at); b.onclick = () => { HW.stay = 1; hwGo("lt", k); }; });
+  const intro = t => $("hw-ltp").textContent = t, picked = "The ten were picked on Dec 25, 2026 from 495 wallets on Hyperliquid's public leaderboard, by looking back, so some may have been lucky; the list does not change by itself.";
+  if (at === "moves") {
+    intro(`Positions opened, closed or flipped ($25K+), or changed by $100K+ and at least 10%, by the ten traders. Recorded since ${hwWhen(J.since * 1000)}.`);
+    table(X, [{ k: "t", t: "Seen", f: r => `<span style="white-space:nowrap">${hwWhen(r.t * 1000)}</span>` }, { k: "c", t: "Coin", f: r => coin(r.c) }, { k: "a", t: "Trader", f: r => whWho(r.a) }, { k: "k", t: "Move", f: r => whAct(r.e) },
+      { k: "d", t: "Change", r: 1, f: r => hwUsd(r.d) }, { k: "n", t: "Position after", r: 1, f: r => r.n ? hwUsd(r.n) : "–" }, { k: "px", t: "Price", r: 1, f: r => hwPx(r.px) }],
+      (J.ev || []).map(([t, a, c, act, sd, d, n, px]) => ({ e: [0, 0, 0, 0, act, sd], t, a, c, k: act, d, n, px })), "No moves of this size yet. These traders often go days without one.");
+    note("Moves are found by comparing positions between site updates (every 10 to 60 minutes), so the time is when we saw it and the price is from that moment, not the trader's own. A move that is undone between two updates is missed. Slow orders are counted once they add up to the limit.");
+  } else if (at === "coins") {
+    intro("What the ten traders hold now, added up by coin.");
+    table(X, [{ k: "c", t: "Coin", f: r => coin(r.c) }, { k: "nl", t: "Traders long", r: 1, f: r => r.nl }, { k: "ns", t: "Traders short", r: 1, f: r => r.ns }, { k: "L", t: "Longs", r: 1, f: r => hwUsd(r.L) }, { k: "S", t: "Shorts", r: 1, f: r => hwUsd(r.S) }, { k: "u", t: "Open PnL", r: 1, f: r => hwPnl(r.u) }],
+      J.coins.map(([c, nl, ns, L, S, u]) => ({ c, nl, ns, L, S, u })), "No open positions.");
+    note(`${J.more ? `${J.more} smaller coins are not shown. ` : ""}Large positions may be old, or hedge coins held elsewhere.`);
+  } else if (at === "shorts") {
+    intro(`How their closed shorts did, checked ${J.hat}. These wallets were picked because they made money, so a high win rate is partly built in. The last two columns are the fairer look: how often the price was lower 30 days after they opened a short, against any day. There are few cases per coin, so differences can be luck.`);
+    table(X, [{ k: "c", t: "Coin", f: r => coin(r.c) }, { k: "n", t: "Closed shorts", r: 1, f: r => r.n }, { k: "w", t: "Traders", r: 1, f: r => r.w }, { k: "wr", t: "Won", r: 1, f: r => r.n ? `${r.wr.toFixed(0)}%` : "–" }, { k: "net", t: "Net result", r: 1, f: r => r.n ? hwPnl(r.net) : "–" },
+      { k: "worst", t: "Worst one", r: 1, f: r => r.n ? hwPnl(r.worst) : "–" }, { k: "hold", t: "Typical hold", r: 1, f: r => held(r.hold) }, { k: "fr", t: "Lower after 30 days", r: 1, f: r => r.n30 ? `${r.fr.toFixed(0)}% of ${r.n30}` : "–" }, { k: "any30", t: "Any day", r: 1, f: r => r.any30 == null ? "–" : `${r.any30}%` }],
+      Object.entries(J.h).map(([c, x]) => ({ c, ...x, wr: x.won / (x.n || 1) * 100, fr: x.f30 / (x.n30 || 1) * 100 })), "No history yet.");
+    note("A short counts if it reached $25K+; net result is after trading fees, without funding. Hyperliquid only serves about the latest 10,000 trades per wallet, so the history of busy wallets is incomplete, and it leaves out trades made with TWAP orders: 42 of 175 shorts with such gaps are not counted.");
+  } else {
+    intro(`Ten wallets that made $1M+ on perps, were up in at least 65% of their months, and typically held a position for a week or more from September to December 2026. Click a wallet for its positions and trades. ${J.n} of ${J.of} read.`);
+    table(X, [{ k: "a", t: "Trader", f: r => whWho(r.a) }, { k: "p", t: "Perp profit", r: 1, f: r => hwPnl(r.p) }, { k: "m", t: "Months up", r: 1, f: r => `${r.m}% of ${r.mn}` }, { k: "L", t: "Longs", r: 1, f: r => hwUsd(r.L) }, { k: "S", t: "Shorts", r: 1, f: r => hwUsd(r.S) },
+      { k: "u", t: "Open PnL", r: 1, f: r => hwPnl(r.u) }, { k: "np", t: "Biggest positions", f: r => r.top.length ? r.top.map(side).join(", ") : "None" }],
+      J.w.map(([a, m, mn, hd, p, L, S, u, np, top]) => ({ a, m, mn, hd, p, L, S, u, np, top })), "No wallets read yet.");
+    note(picked + " Months are 30-day periods with real activity, as of that day.");
+  }
 }
 // ---------- Command bar (Bloomberg-style mnemonics in the search box) ----------
 const CMDS = {
@@ -4431,7 +4466,7 @@ const CMDS = {
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
   INS: ["insiders", "Insider trades"], CG: ["politicians", "Congress trades"], INST: ["inst", "Institutional investors (13F)"], OVER: ["screener/oversold", "Oversold S&P 500 stocks"], SECT: ["sector", "Sectors"], LEAD: ["leaders", "Leaderboards"], HOME: ["stocks", "Market overview"], ABOUT: ["about", "About, sources and changes"],
   NOW: ["now", "Signals now: which are firing"], REACT: ["react", "Earnings reactions"], TOG: ["together", "Moving together: insiders, Congress and funds on the same side"], CHECK: ["check", "Data check: our numbers against official filings"], FLOW: ["flow", "Public flow: buying vs. similar companies"], LAG: ["flow/lag", "How late insider and Congress reports arrive"], GOV: ["gov", "Government contractors"], OPT: ["options", "Options activity"], FIL: ["filings", "Activist and passive stakes over 5%"], "8K": ["filings/ev", "Company news (8-K filings)"], IPO: ["filings/ipo", "IPO calendar"], BT: ["tester", "Rule tester: backtest on any ticker"], TEST: ["evidence", "Verified signals"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
-  INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], WALLET: ["wallet", "Hyperliquid wallet tracker"], HLT: ["wallet", "Hyperliquid wallet tracker"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "High-yield savings"],
+  INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], WALLET: ["wallet", "Hyperliquid wallet tracker"], LONG: ["wallet/long-term", "Hyperliquid long-term traders"], WHALE: ["wallet/whales", "Hyperliquid whale moves"], HLT: ["wallet", "Hyperliquid wallet tracker"], CAL: ["calendar", "Market calendar"], SOFI: ["sofi", "High-yield savings"],
 };
 const SFN = { GP: ["", "Chart"], OMON: ["opt", "Options"], OPTIONS: ["opt", "Options"], SEC: ["sec", "SEC filings"], SI: ["short", "Short interest"], INS: ["ins", "Insider trades"], CG: ["cg", "Congress trades"], "13F": ["inst", "Changes by large managers"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
   EE: ["ern", "Earnings estimates"], FA: ["fin", "Financial statements"], HDS: ["own", "Institutional holders"], ANR: ["val", "Analyst ratings"], RV: ["val", "Valuation"], COMP: ["comp", "Compare"] };
