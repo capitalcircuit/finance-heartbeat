@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 26, 2026 10:41 AM ET
+# 📈 Finance Heartbeat — Sat Dec 26, 2026 10:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -15,7 +15,7 @@ UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 
 VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
-Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
+Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (earnings or outlook news).
 Laggards: TER −2.67%; CIEN −2.56%; MRVL −2.41% (giving back part of a +22% month); BE −2.34% (giving back part of a +36% month).
 
 **Disclosed flows**
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,323 (+0.08% 24h, −19.0% 30d) · ETH $1,573 (+0.27% 24h, −7.5% 30d).
-Total mkt cap $1.79T (−4.50%) · BTC dominance 55.4% · Fear & Greed 15 (extreme fear; prior 15).
+BTC $49,328 (+0.25% 24h, −19.0% 30d) · ETH $1,573 (+0.47% 24h, −7.5% 30d).
+Total mkt cap $1.79T (−4.62%) · BTC dominance 55.4% · Fear & Greed 15 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -42,7 +42,7 @@ Total mkt cap $1.79T (−4.50%) · BTC dominance 55.4% · Fear & Greed 15 (extre
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,323.00 | +0.08% | +9.66% | -18.46% |
+| Bitcoin | 49,328.00 | +0.25% | +9.62% | -18.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
