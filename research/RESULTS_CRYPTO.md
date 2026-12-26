@@ -254,3 +254,7 @@ Fairer look, 30 days after they opened a short: price lower 62% of 100 (any day:
 - Cutoff 2025-12-26: 85 were up $1M+. Picked = steady (65%+ of months up, worst drop under half of peak) and slow (below-median turnover): 21. Next 12 months: 38% up (weighted 34%) vs 38% (33%) of the other 64, p 0.47. Median result $0: 10 of 21 stopped trading perps.
   Of those that kept trading, 59% vs 43% were up (11 vs 45 accounts, known only afterwards). Cutoff 2026-06-27, next 6 months: 33% of 27 vs 37% of 97, p 0.72.
 - Pass mark was 60%+ up, median above 0 and p <= 0.05: none met. The ten wallets on the site look good because they were picked looking back.
+
+## New positions of 32 profitable long-term holders (2026-12-26, research/hl_openings.py): no edge
+Opened from flat to $100K+ within 7 days, priced at that day's close, against the same coin and side on any day. 7 days: right 50% of 519 vs 51%, +0.44% vs +0.38%, luck p 0.48. 30 days: 50% of 483 vs 52%, +3.82% vs +1.91%, p 0.23.
+Earlier cut (30 wallets, 484 cases): shorts 54% vs 57% at 7 days, 57% vs 59% at 30; only shorts still open 3 days later looked better at 7 days (60% of 196 vs 57%, p 0.18) and that was gone at 30. Wallets were picked looking back, which should have helped them. No costs or funding.

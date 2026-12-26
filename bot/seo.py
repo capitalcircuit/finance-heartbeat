@@ -319,13 +319,13 @@ def sections(P, cong, inst, known, names):
         sp = lambda v: ("−" if v < 0 else "+") + usd(abs(v))
         who = lambda r: f'<a href="/hyperliquid-wallet-tracker/{r[0]}">{esc(r[1]) if r[1] else r[0][:6] + "…" + r[0][-4:]}</a>'
         lb = lambda k, n: table(["#", "Wallet", "PnL", "Return", "Account value", "Volume"],
-                                [[str(i + 1), who(r), sp(r[3]), (f"{r[4]:+.1f}%" if abs(r[4]) < 1e4 else "–"), usd(r[2]), usd(r[5]) if r[5] else "none (holdings)"] for i, r in enumerate(L["w"][k][:n])])
+                                [[str(i + 1), who(r), sp(r[3]), (f"{r[4]:+.1f}%" if abs(r[4]) < 1e4 else "–"), usd(r[2]), usd(r[5])] for i, r in enumerate(L["w"][k][:n])])
         add("hyperliquid-wallet-tracker", "wallet", "Hyperliquid Wallet Tracker: PnL, Positions & Top Traders", "Hyperliquid wallet tracker",
             "Track any Hyperliquid wallet: open positions, PnL, win rate vs break-even, every completed trade and open orders. Plus top traders. Free, no sign-up.",
             "<p>Paste any Hyperliquid address (0x…) to see its open perp positions with entry, mark and liquidation prices, profit and loss over 24 hours, 7 days, 30 days and all time, "
             "and a trading record rebuilt from its fills: win rate, average win and loss, the break-even win rate, profit factor, typical holding time and results by coin. "
             "Everything comes live from Hyperliquid's public API; nothing is stored and no wallet connection is needed.</p>"
-            + f"<p>Hyperliquid's public leaderboard lists {L['n']:,} accounts; {L['up']}% of them are up since they started. Profit and loss includes spot holdings, so an account with no trading volume made its gain from tokens it holds.</p>"
+            + f"<p>Hyperliquid's public leaderboard lists {L['n']:,} accounts; {L['up']}% of them are up since they started. The tables rank only accounts that traded at least three times their profit; the others are token vaults and holders, not traders.</p>"
             + "<h3>Top Hyperliquid traders, last 30 days</h3>" + lb("month", 25) + "<h3>Top Hyperliquid traders, all time</h3>" + lb("allTime", 25) + "<h3>Top Hyperliquid traders, last 7 days</h3>" + lb("week", 15),
             faq=[["How do I track a Hyperliquid wallet?", "Paste the wallet's 0x address into the box on this page. The page reads the address's positions, account history, fills and open orders from Hyperliquid's public API and shows them; it refreshes every 30 seconds while open. No wallet connection or sign-up is needed."],
                  ["What is the break-even win rate?", "The win rate at which a trader's average win and average loss would net to zero: average loss divided by the sum of average win and average loss. A trader who wins small and loses big needs a high win rate just to break even, so compare the two numbers, not the win rate alone."],
