@@ -1,5 +1,5 @@
 """Fills since May 30 2026 of the 800 randomly sampled accounts (~/research-data/hl_fair) -> ~/research-data/hl_whale_shorts/<address>.json. Resumable, paced, read-only. Rules: RULES_WHALES.md.
-Row: [coin, time ms, position before, signed size, price, closed PnL, fee, 1 if liquidation]"""
+Row: [coin, time ms, position before, signed size, price, closed PnL, fee, 1 if liquidation, 1 if it paid the spread (taker)]"""
 import json, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -16,7 +16,7 @@ def one(f):
         if len(b) < 2000: state = "full"; break
         if b[-1]["time"] - b[0]["time"] < 3 * DAY: state = "fast"; break
         t = b[-1]["time"] + 1
-    o.write_text(json.dumps({**meta, "state": state, "f": [] if state == "fast" else [[x["coin"], x["time"], float(x["startPosition"]), float(x["sz"]) * (1 if x["side"] == "B" else -1), float(x["px"]), float(x["closedPnl"]), float(x["fee"]), int("liquidation" in x)]
+    o.write_text(json.dumps({**meta, "state": state, "f": [] if state == "fast" else [[x["coin"], x["time"], float(x["startPosition"]), float(x["sz"]) * (1 if x["side"] == "B" else -1), float(x["px"]), float(x["closedPnl"]), float(x["fee"]), int("liquidation" in x), int(x["crossed"])]
         for x in A if not any(c in x["coin"] for c in "@/:")]}, separators=(",", ":")))
 F = sorted(I.glob("0x*.json"))
 with ThreadPoolExecutor(5) as ex:
