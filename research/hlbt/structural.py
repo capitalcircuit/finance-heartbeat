@@ -1,12 +1,22 @@
 """Structural edges of RULES_STRUCT.md on Hyperliquid's stock / index / commodity perps, plus the house vault.   PYTHONPATH=~/research-data/pylib python3 -W ignore research/hlbt/structural.py"""
 import sys, multiprocessing; from engine import *
-import engine
+import time as time_
 SD = R / "hl_data_stocks"; META = json.loads((SD / "_meta.json").read_text()); fn = lambda c: c.replace(":", "_")
+SPLIT = []
+def unsplit(d, name=""):
+    """these perps trade round the clock, so an open 40%+ away from the last close is a share split: earlier prices are rescaled (volume in $ unchanged)"""
+    for i in range(1, len(d)):
+        q = d[i][1] / d[i - 1][4]
+        if q < .6 or q > 1.67:
+            if name: SPLIT.append((name, time_.strftime("%F", time_.gmtime(d[i][0] / 1000)), round(q, 3)))
+            for r in d[:i]: r[1:5] = [x * q for x in r[1:5]]; r[5] /= q
+    return d
 def loads():
     F = {k: {} for k in "ohlcv"}; FU = {}; PR = {}
     for m in META:
         p = SD / f"{fn(m['name'])}.daily.json"; d = json.loads(p.read_text()) if p.exists() else []
         if len(d) < 25: continue
+        d = unsplit(d, m["name"])
         i = pd.to_datetime([r[0] for r in d], unit="ms")
         for j, k in enumerate("ohlc", 1): F[k][m["name"]] = pd.Series([r[j] for r in d], index=i)
         F["v"][m["name"]] = pd.Series([r[5] * r[4] for r in d], index=i); q = SD / f"{fn(m['name'])}.fund.json"
@@ -89,7 +99,7 @@ def session(a, n):
         if not p.exists() or m["name"] not in C.columns: continue
         d = json.loads(p.read_text())
         if len(d) < 300: continue
-        z0 = d[0][0] // H; z = np.full((d[-1][0] // H - z0 + 1, 5), np.nan)
+        d = unsplit(d); z0 = d[0][0] // H; z = np.full((d[-1][0] // H - z0 + 1, 5), np.nan)
         for r in d: z[r[0] // H - z0] = r[1:6]
         B[m["name"]] = (z0, z); u = U[m["name"]].to_dict()
         for t in range(z0 + 24, z0 + len(z)):
@@ -105,6 +115,6 @@ def vault():
     for y, g in r.groupby(r.index.year): b = g.sort_values(ascending=False); out.append(f"  {y}: {(1+g).prod()-1:+.1%}, without its best two steps {(1+b.iloc[2:]).prod()-1:+.1%}, best {b.index[0]:%b %d} {b.iloc[0]:+.1%}, worst {b.iloc[-1]:+.1%}, steps {len(g)}")
     return "House vault (HLP), from its published profit over balance\n" + "\n".join(out)
 if __name__ == "__main__":
-    print(vault()); f = lambda x: "  n/a" if x is None else f"{x*100:+6.1f}%"; print(f"stock perps: {C.shape[1]} markets, {S0:%F} to {E0:%F}, split {MID:%F}, liquid a day median {int(nU[S0:].median())}, with funding history {len(X['FU'])}")
+    print(vault()); f = lambda x: "  n/a" if x is None else f"{x*100:+6.1f}%"; print("splits adjusted:", SPLIT); print(f"stock perps: {C.shape[1]} markets, {S0:%F} to {E0:%F}, split {MID:%F}, liquid a day median {int(nU[S0:].median())}, with funding history {len(X['FU'])}")
     with multiprocessing.get_context("fork").Pool(10) as p: Z = p.map(work, list(Q), 1)
     for k, o, s in Z: print(f"{k[0]:40s} {k[1]:12s} " + " | ".join(f"{p[:6]} {f(o[p] and o[p]['ret'])} S {o[p]['sharpe']:+.2f}" if o[p] else p[:6] + " n/a" for p in ("first half", "second half", "all")) + (f" dd {f(o['all']['mdd'])} price {f(o['all']['price'])} fund {f(o['all']['fund'])} cost {f(o['all']['cost'])} n {o['all']['n']}" if o["all"] else "") + f" boot {f(o['boot'][0])}..{f(o['boot'][1])} {o['top'] or ''}")
