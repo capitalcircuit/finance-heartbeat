@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 7:41 PM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 7:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,7 +12,7 @@ Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% a
 UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 80.93 (−0.44%).
 
 **Volatility**
-VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
 **Single names**
 Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (with other industrials stocks).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,896 (+1.46% 24h, −17.0% 30d) · ETH $1,588 (+1.83% 24h, −5.7% 30d).
-Total mkt cap $1.84T (−1.83%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 15).
+BTC $49,890 (+1.27% 24h, −17.0% 30d) · ETH $1,587 (+1.83% 24h, −5.7% 30d).
+Total mkt cap $1.84T (−1.76%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,12 +37,11 @@ Total mkt cap $1.84T (−1.83%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,896.00 | +1.46% | +7.45% | -17.42% |
+| Bitcoin | 49,890.00 | +1.27% | +7.44% | -17.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
