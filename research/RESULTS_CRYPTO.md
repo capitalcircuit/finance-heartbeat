@@ -243,5 +243,8 @@ positions at 00:00 UTC, a wallet counts only from the day its perp profit had pa
 
 ## Ten long-holding profitable wallets: their own past shorts (2026-12-25, research/hl_longterm.py)
 Picked by looking back (12 of 191 wallets up $1M+ passed: 9+ months, 65%+ of months up, worst drop under half of peak profit, median hold 7+ days in 7 coins; ten largest kept), so win rates are partly built in.
-146 closed shorts of $25K+ in 9 coins: 72% won, +$12.7M after fees (no funding), median hold 2 days. By coin: SOL 15 of 16 won, ETH 21 of 31 (+$2.9M), ZEC 15 of 21 (+$2.4M), TRUMP 4 of 7 (+$2.5M, one wallet), STRK and ADA lost money.
-Fairer look, 30 days after they opened a short: price lower 59% of 108 vs 54% on any day; after 7 days 47% of 115 vs 54%. Few independent cases, fills capped at ~10,000 per wallet: no proof that copying them pays.
+CORRECTED 2026-12-26: userFills leaves out TWAP order slices, so 42 of 175 shorts whose fills don't connect are dropped (the first version counted them). 111 closed shorts of $25K+ in 9 coins: 68% won, +$9.0M after fees (no funding). By coin: SOL 13 of 14 won (+$3.0M), ETH 14 of 24 (+$2.3M), ZEC 10 of 15 (+$0.9M), BTC 16 of 26 (+$0.03M), TRUMP 4 of 7 (+$2.5M, one wallet), STRK and ADA lost money.
+Fairer look, 30 days after they opened a short: price lower 62% of 100 (any day: 38-81% by coin). Few independent cases, fills capped at ~10,000 per wallet: no proof that copying them pays.
+- Majority test (2026-12-26, 30 most profitable wallets with a median hold of 7+ days, 5+ in a coin, 60%+ on one side, next 30 days, stretches with missing TWAP fills skipped): right 68% of 2,265 coin-days vs 63% for the same side on any day,
+  8 of 16 thirty-day periods positive, luck p 0.15; counting wallets only once up $1M: 68% vs 62%, p 0.30. 94% of cases are short majorities in a falling market. No proven edge.
+- The TWAP gap also touches the earlier wallet tests built from fills (hl_sharp_*.py). bot/winners.py reads positions, so its live record is not affected.
