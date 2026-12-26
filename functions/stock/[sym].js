@@ -128,3 +128,4 @@ export async function onRequestGet(ctx) {
   if (known && d.detailed) ctx.waitUntil(cache.put(key, new Response(res.clone().body, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=600" } })));
   return res;
 }
+export const onRequestHead = onRequestGet;   // link checkers and previews ask with HEAD

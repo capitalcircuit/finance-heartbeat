@@ -7,3 +7,4 @@ export const onRequestGet = (ctx) => {
   if (a.length && a[0] !== a[0].toLowerCase()) return Response.redirect(new URL("/hyperliquid-wallet-tracker/" + a[0].toLowerCase(), ctx.request.url).href, 301);
   return servePage(ctx, "hyperliquid-wallet-tracker", true);
 };
+export const onRequestHead = onRequestGet;   // link checkers and previews ask with HEAD

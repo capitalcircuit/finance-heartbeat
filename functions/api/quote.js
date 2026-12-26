@@ -40,7 +40,7 @@ export async function onRequestGet({ request, waitUntil }) {
   const ttl = url.searchParams.get("f") === "1" && syms.length === 1 ? 5 : 15;   // f=1: the one stock a visitor has open, refreshed every 5 s
 
   const cache = caches.default;
-  const key = new Request(`https://capitalcircuit.org/__quote3/${[...syms].sort().join(",")}${ttl === 5 ? "~f" : ""}`);
+  const key = new Request(`https://capitalcircuit.org/__quote4/${[...syms].sort().join(",")}${ttl === 5 ? "~f" : ""}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -50,6 +50,8 @@ export async function onRequestGet({ request, waitUntil }) {
 
   const q = {};
   for (const x of rows || []) {
+    // Yahoo clears an index's change overnight (change 0, open 0, previous close = price): that is not a flat day, so send none and the page keeps the bot's figure
+    if (x.quoteType === "INDEX" && x.regularMarketChange === 0 && !x.regularMarketOpen) x.regularMarketChange = x.regularMarketChangePercent = x.regularMarketPreviousClose = null;
     const side = (p, c, pc, t) => (p != null ? { price: n(p), chg: n(c), pct: n(pc), time: t ?? null } : null);
     q[x.symbol] = {
       price: n(x.regularMarketPrice), chg: n(x.regularMarketChange), pct: n(x.regularMarketChangePercent), prev: n(x.regularMarketPreviousClose),
