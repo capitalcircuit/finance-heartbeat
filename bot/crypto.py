@@ -208,7 +208,7 @@ def hl_leaders(data_dir, n=25):
         old = json.loads(p.read_text())
     except Exception:
         old = {}
-    if old.get("v") == 2 and old.get("at") and time.time() - old["at"] < 3300 and (data_dir / "hl_whales_list.json").exists() and (data_dir / "hl_winners_list.json").exists():
+    if old.get("v") == 3 and old.get("at") and time.time() - old["at"] < 3300 and (data_dir / "hl_whales_list.json").exists() and (data_dir / "hl_winners_list.json").exists():
         return old
     try:
         rows = json.loads(http("https://stats-data.hyperliquid.xyz/Mainnet/leaderboard", timeout=90))["leaderboardRows"]
@@ -222,7 +222,7 @@ def hl_leaders(data_dir, n=25):
             W.setdefault("_", []).append((x, w))
         except Exception:
             continue
-    out = {"v": 2, "at": int(time.time()), "n": len(W.get("_", [])), "w": {}}
+    out = {"v": 3, "at": int(time.time()), "n": len(W.get("_", [])), "w": {}}
     if not out["n"]:
         return old
     out["up"] = round(sum(float(w["allTime"]["pnl"]) > 0 for _, w in W["_"]) / out["n"] * 100, 1)
@@ -232,9 +232,13 @@ def hl_leaders(data_dir, n=25):
         out["w"][k] = [[x["ethAddress"].lower(), name(x), round(float(x["accountValue"])), round(float(w[k]["pnl"])), round(float(w[k]["roi"]) * 100, 2),
                         round(float(w[k]["vlm"]))] for x, w in top]
     p.write_text(json.dumps(out, separators=(",", ":")))
+    # "sharp" = up $1M+ all-time and up over 30 days, from trading (volume 3x+ the profit): its [all-time, 30-day] profit, else None
+    def sharp(w):
+        a, m = float(w["allTime"]["pnl"]), float(w["month"]["pnl"])
+        return [round(a), round(m)] if a >= 1e6 and m > 0 and float(w["allTime"]["vlm"]) >= 3 * a else None
     # accounts whose positions bot/whales.py watches: the 500 largest by account value that traded $1M+ in 30 days
     act = sorted((r for r in W["_"] if float(r[1]["month"]["vlm"]) >= 1e6), key=lambda r: -float(r[0]["accountValue"]))[:500]
-    (data_dir / "hl_whales_list.json").write_text(json.dumps({"at": out["at"], "w": [[x["ethAddress"].lower(), name(x), round(float(x["accountValue"]))] for x, _ in act]}, separators=(",", ":")))
+    (data_dir / "hl_whales_list.json").write_text(json.dumps({"at": out["at"], "w": [[x["ethAddress"].lower(), name(x), round(float(x["accountValue"])), sharp(w)] for x, w in act]}, separators=(",", ":")))
     # candidates for bot/winners.py: up $1M+ all-time, $50K+ in the account, $1M-300M traded in 30 days (more = mostly market-making bots)
     win = sorted((r for r in W["_"] if float(r[1]["allTime"]["pnl"]) >= 1e6 and float(r[0]["accountValue"]) >= 5e4 and 1e6 <= float(r[1]["month"]["vlm"]) <= 3e8),
                  key=lambda r: -float(r[1]["allTime"]["pnl"]))[:600]
