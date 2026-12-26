@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Dec 25, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Fri Dec 25, 2026 7:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · WTI 80.93 (−0.44%).
+UST 10Y 5.03% (unch.) · DXY 106.06 (−0.29%) · Gold 3,646.70 (+0.78%) · WTI 80.93 (−0.44%).
 
 **Volatility**
 VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
@@ -19,13 +19,13 @@ Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other con
 Laggards: TER −2.67%; CIEN −2.56%; MRVL −2.41% (giving back part of a +22% month); BE −2.34% (giving back part of a +36% month).
 
 **Disclosed flows**
-Insider cluster buys (14d): MTDR (5 insiders, $977.85K); LFMD (5 insiders, $311.02K); UEC (4 insiders, $352.38K).
+Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
 Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,913 (+1.27% 24h, −17.2% 30d) · ETH $1,590 (+1.74% 24h, −5.8% 30d).
-Total mkt cap $1.84T (−1.36%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 13).
+BTC $49,871 (+1.41% 24h, −17.0% 30d) · ETH $1,589 (+1.86% 24h, −5.7% 30d).
+Total mkt cap $1.84T (−1.36%) · BTC dominance 54.5% · Fear & Greed 15 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -40,8 +40,9 @@ Total mkt cap $1.84T (−1.36%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.06 | -0.29% | +0.01% | +2.17% |
+| Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.93 | -0.44% | -0.71% | -1.37% |
-| Bitcoin | 49,913.00 | +1.27% | +7.48% | -17.39% |
+| Bitcoin | 49,871.00 | +1.41% | +7.44% | -17.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -67,50 +68,40 @@ Total mkt cap $1.84T (−1.36%) · BTC dominance 54.5% · Fear & Greed 15 (extre
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
-- **MTDR** (Matador Resources Co): 5 insiders, $977.85K
-- **LFMD** (LifeMD, Inc.): 5 insiders, $311.02K
-- **UEC** (URANIUM ENERGY CORP): 4 insiders, $352.38K
 - **EML** (EASTERN CO): 4 insiders, $119.61K
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
 - **BORR** (Borr Drilling Ltd): 3 insiders, $2.91M
 - **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
 - **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
-- **GAM** (GENERAL AMERICAN INVESTORS CO INC): 3 insiders, $168.36K
+- **MTDR** (Matador Resources Co): 3 insiders, $264.37K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 3 insiders, $120.59K
-- **BBT** (Beacon Financial Corp): 3 insiders, $81.61K
-- **PROK** (PROKIDNEY CORP.): 2 insiders, $38.75M
 - **PRLD** (Prelude Therapeutics Inc): 2 insiders, $16.00M
 - **JUSH** (Jushi Holdings Inc.): 2 insiders, $10.20M
 - **GLNG** (GOLAR LNG LTD): 2 insiders, $5.20M
-- **LOGC** (ContextLogic Holdings Inc.): 2 insiders, $3.26M
-- **TFIN** (Triumph Financial, Inc.): 2 insiders, $2.29M
-- **GRNT** (Granite Ridge Resources, Inc.): 2 insiders, $692.79K
+- **TFIN** (Triumph Financial, Inc.): 2 insiders, $797.04K
 - **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
 - **ABSI** (Absci Corp): 2 insiders, $507.33K
 - **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
 - **ELUT** (ELUTIA INC.): 2 insiders, $392.40K
 - **XPRO** (Expro Ltd): 2 insiders, $359.71K
-- **OXM** (OXFORD INDUSTRIES INC): 2 insiders, $327.90K
 - **CMCL** (Caledonia Mining Corp Plc): 2 insiders, $281.28K
 - **TMCR** (Metals Royalty Co Inc.): 2 insiders, $265.37K
 - **EQBK** (EQUITY BANCSHARES INC): 2 insiders, $262.31K
 - **IE** (Ivanhoe Electric Inc.): 2 insiders, $216.44K
 - **FBLG** (FibroBiologics, Inc.): 2 insiders, $208.27K
-- **COFS** (CHOICEONE FINANCIAL SERVICES INC): 2 insiders, $192.85K
 - **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
 - **CE** (Celanese Corp): 2 insiders, $174.37K
 - **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $170.55K
-- **NWFL** (NORWOOD FINANCIAL CORP): 2 insiders, $157.94K
 - **TRIN** (Trinity Capital Inc.): 2 insiders, $155.09K
+- **LFMD** (LifeMD, Inc.): 2 insiders, $138.55K
 - **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
-- **CVGI** (Commercial Vehicle Group, Inc.): 2 insiders, $123.10K
 - **HTLM** (HomesToLife Ltd): 2 insiders, $118.36K
 - **FSSL** (FS Specialty Lending Fund): 2 insiders, $109.80K
-- **TCBX** (Third Coast Bancshares, Inc.): 2 insiders, $99.97K
 - **DLHC** (DLH Holdings Corp.): 2 insiders, $98.55K
 - **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
 - **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
 - **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
+- **BBT** (Beacon Financial Corp): 2 insiders, $54.05K
 - **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
 
 ## 🔴 Large Insider Sells
@@ -127,8 +118,8 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
-- [KYMR](https://www.sec.gov/Archives/edgar/data/1451612/000145161226000024/0001451612-26-000024-index.htm) Booth Bruce (Director): $132.38M @ $167.11
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+- [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
