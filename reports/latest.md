@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:11 AM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.12 (−0.23%) · Gold 3,651.50 (+0.91%) · WTI 80.63 (−0.81%).
+UST 10Y 5.03% (unch.) · DXY 106.12 (−0.23%) · WTI 80.63 (−0.81%).
 
 **Volatility**
 VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,926 (+1.14% 24h, −15.7% 30d) · ETH $1,598 (+1.40% 24h, −3.4% 30d).
+BTC $49,977 (+1.37% 24h, −15.7% 30d) · ETH $1,599 (+1.61% 24h, −3.4% 30d).
 Total mkt cap $1.81T (−1.87%) · BTC dominance 55.5% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
@@ -40,9 +40,8 @@ Total mkt cap $1.81T (−1.87%) · BTC dominance 55.5% · Fear & Greed 16 (extre
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.12 | -0.23% | +0.07% | +2.23% |
-| Gold | 3,651.50 | +0.91% | -2.23% | +2.52% |
 | Oil (WTI) | 80.63 | -0.81% | -1.08% | -1.73% |
-| Bitcoin | 49,926.00 | +1.14% | +4.10% | -16.56% |
+| Bitcoin | 49,977.00 | +1.37% | +4.06% | -16.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
