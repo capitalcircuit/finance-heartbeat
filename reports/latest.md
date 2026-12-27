@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 6:51 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 6:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Sun 6:51 PM ET)_
+
 **Bottom line**
 SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
 
@@ -33,16 +35,15 @@ Total mkt cap $1.79T (−2.99%) · BTC dominance 55.4% · Fear & Greed 16 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.14 | +0.08% | -0.14% | +2.39% |
-| Gold | 3,638.90 | -0.21% | -1.06% | +2.92% |
-| Oil (WTI) | 80.44 | -0.61% | -1.00% | -3.87% |
-| Bitcoin | 49,205.00 | -0.08% | +2.70% | -17.68% |
+| Dollar Index | 106.13 | +0.07% | -0.15% | +2.37% |
+| Gold | 3,638.10 | -0.24% | -1.08% | +2.89% |
+| Oil (WTI) | 80.37 | -0.69% | -1.08% | -3.96% |
+| Bitcoin | 49,255.00 | +0.00% | +2.58% | -17.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -120,9 +121,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Asia’s year in review: Who had it best — and who had it worst — in 2026](https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
