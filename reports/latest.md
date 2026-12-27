@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 1:26 AM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 1:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,227 (+0.62% 24h, −19.8% 30d) · ETH $1,577 (+1.17% 24h, −8.8% 30d).
+BTC $49,224 (+0.64% 24h, −19.8% 30d) · ETH $1,577 (+1.30% 24h, −8.8% 30d).
 Total mkt cap $1.79T (−2.43%) · BTC dominance 55.3% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
@@ -42,7 +42,7 @@ Total mkt cap $1.79T (−2.43%) · BTC dominance 55.3% · Fear & Greed 16 (extre
 | Dollar Index | 106.12 | -0.23% | +0.07% | +2.23% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.63 | -0.81% | -1.08% | -1.73% |
-| Bitcoin | 49,227.00 | +0.62% | +9.48% | -18.59% |
+| Bitcoin | 49,224.00 | +0.64% | +9.45% | -18.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
