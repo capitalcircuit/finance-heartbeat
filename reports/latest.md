@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 5:46 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 5:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,442 (+0.52% 24h, −16.9% 30d) · ETH $1,581 (+0.52% 24h, −4.9% 30d).
-Total mkt cap $1.79T (−2.54%) · BTC dominance 55.4% · Fear & Greed 16 (extreme fear; prior 15).
+BTC $49,495 (+0.65% 24h, −16.9% 30d) · ETH $1,584 (+0.66% 24h, −4.9% 30d).
+Total mkt cap $1.80T (−2.47%) · BTC dominance 55.4% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -42,7 +42,7 @@ Total mkt cap $1.79T (−2.54%) · BTC dominance 55.4% · Fear & Greed 16 (extre
 | Dollar Index | 106.12 | -0.23% | +0.07% | +2.23% |
 | Gold | 3,651.50 | +0.91% | -2.23% | +2.52% |
 | Oil (WTI) | 80.63 | -0.81% | -1.08% | -1.73% |
-| Bitcoin | 49,442.00 | +0.52% | +3.12% | -17.35% |
+| Bitcoin | 49,495.00 | +0.65% | +3.14% | -17.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -122,7 +122,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [SA Asks: What's the best-positioned AI developer stock right now?](https://seekingalpha.com/news/4686757-sa-asks-whats-the-best-positioned-ai-developer-stock-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lawmakers recoil from potential war with Cuba, as Trump intensifies threats](https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
