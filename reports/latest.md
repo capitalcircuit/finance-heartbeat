@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Sat Dec 26, 2026 10:01 PM ET
+# 📈 Finance Heartbeat — Sat Dec 26, 2026 10:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
+SPX +0.71% at 7,430.93 at the close; 443 of 502 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
 
 **Equities**
-Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
+Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 443/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
 **Rates, FX, commodities**
 UST 10Y 5.03% (unch.) · DXY 106.12 (−0.23%) · Gold 3,646.70 (+0.78%) · WTI 80.63 (−0.81%).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,187 (−0.65% 24h, −18.9% 30d) · ETH $1,576 (+0.25% 24h, −7.3% 30d).
-Total mkt cap $1.79T (−5.62%) · BTC dominance 55.3% · Fear & Greed 16 (extreme fear; prior 15).
+BTC $49,193 (−0.74% 24h, −18.9% 30d) · ETH $1,575 (+0.15% 24h, −7.3% 30d).
+Total mkt cap $1.79T (−4.88%) · BTC dominance 55.3% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -42,7 +42,7 @@ Total mkt cap $1.79T (−5.62%) · BTC dominance 55.3% · Fear & Greed 16 (extre
 | Dollar Index | 106.12 | -0.23% | +0.07% | +2.23% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.63 | -0.81% | -1.08% | -1.73% |
-| Bitcoin | 49,187.00 | -0.65% | +9.21% | -18.79% |
+| Bitcoin | 49,193.00 | -0.74% | +9.38% | -18.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,6 +53,7 @@ Total mkt cap $1.79T (−5.62%) · BTC dominance 55.3% · Fear & Greed 16 (extre
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
+| XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
