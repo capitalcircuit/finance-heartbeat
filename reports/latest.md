@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 6:41 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 6:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.17 (+0.10%) · Gold 3,644.10 (−0.07%) · WTI 80.46 (−0.58%).
+UST 10Y 5.03% (unch.) · DXY 106.15 (+0.09%) · Gold 3,637.60 (−0.25%) · WTI 80.45 (−0.59%).
 
 **Volatility**
 VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,160 (−0.25% 24h, −17.1% 30d) · ETH $1,574 (−0.22% 24h, −4.6% 30d).
+BTC $49,148 (−0.28% 24h, −17.1% 30d) · ETH $1,574 (−0.29% 24h, −4.6% 30d).
 Total mkt cap $1.79T (−3.07%) · BTC dominance 55.4% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
@@ -39,10 +39,10 @@ Total mkt cap $1.79T (−3.07%) · BTC dominance 55.4% · Fear & Greed 16 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.17 | +0.10% | -0.12% | +2.41% |
-| Gold | 3,644.10 | -0.07% | -0.92% | +3.06% |
-| Oil (WTI) | 80.46 | -0.58% | -0.97% | -3.85% |
-| Bitcoin | 49,160.00 | -0.25% | +2.47% | -17.87% |
+| Dollar Index | 106.15 | +0.09% | -0.13% | +2.39% |
+| Gold | 3,637.60 | -0.25% | -1.10% | +2.88% |
+| Oil (WTI) | 80.45 | -0.59% | -0.98% | -3.86% |
+| Bitcoin | 49,148.00 | -0.28% | +2.29% | -18.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -120,9 +120,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Trump calls the Fed America's 'biggest and most dangerous enemy'](https://seekingalpha.com/news/4686758-trump-calls-the-fed-americas-biggest-and-most-dangerous-enemy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
