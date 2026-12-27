@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 2:06 AM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 2:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,375 (+0.93% 24h, −20.1% 30d) · ETH $1,584 (+1.66% 24h, −9.1% 30d).
-Total mkt cap $1.79T (−2.32%) · BTC dominance 55.3% · Fear & Greed 16 (extreme fear; prior 15).
+BTC $49,372 (+0.93% 24h, −20.1% 30d) · ETH $1,584 (+1.66% 24h, −9.1% 30d).
+Total mkt cap $1.80T (−2.08%) · BTC dominance 55.3% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -42,7 +42,7 @@ Total mkt cap $1.79T (−2.32%) · BTC dominance 55.3% · Fear & Greed 16 (extre
 | Dollar Index | 106.12 | -0.23% | +0.07% | +2.23% |
 | Gold | 3,651.50 | +0.91% | -2.23% | +2.52% |
 | Oil (WTI) | 80.63 | -0.81% | -1.08% | -1.73% |
-| Bitcoin | 49,375.00 | +0.93% | +9.76% | -18.38% |
+| Bitcoin | 49,372.00 | +0.93% | +9.79% | -18.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,6 +57,7 @@ Total mkt cap $1.79T (−2.32%) · BTC dominance 55.3% · Fear & Greed 16 (extre
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
+| PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
 
 **Top gainers:** AGLT +22.83% · MAAS +18.94% · LYCA +10.19% · ONDS +10.00% · GLXY +8.85% · IREN +8.62% · XE +7.39% · MSTR +7.31%
