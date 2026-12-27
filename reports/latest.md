@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 2:16 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 2:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $50,116 (+1.38% 24h, −16.1% 30d) · ETH $1,608 (+1.93% 24h, −3.7% 30d).
-Total mkt cap $1.82T (−1.87%) · BTC dominance 55.5% · Fear & Greed 16 (extreme fear; prior 15).
+BTC $50,137 (+1.33% 24h, −16.1% 30d) · ETH $1,608 (+1.75% 24h, −3.7% 30d).
+Total mkt cap $1.82T (−1.94%) · BTC dominance 55.5% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -42,7 +42,7 @@ Total mkt cap $1.82T (−1.87%) · BTC dominance 55.5% · Fear & Greed 16 (extre
 | Dollar Index | 106.12 | -0.23% | +0.07% | +2.23% |
 | Gold | 3,651.50 | +0.91% | -2.23% | +2.52% |
 | Oil (WTI) | 80.63 | -0.81% | -1.08% | -1.73% |
-| Bitcoin | 50,116.00 | +1.38% | +4.46% | -16.28% |
+| Bitcoin | 50,137.00 | +1.33% | +4.46% | -16.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -120,9 +120,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Disney's 'Avengers' dominates Christmas weekend box office](https://seekingalpha.com/news/4686753-disneys-avengers-dominates-christmas-weekend-box-office?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
