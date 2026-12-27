@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Dec 26, 2026 8:41 PM ET
+# 📈 Finance Heartbeat — Sat Dec 26, 2026 8:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · Gold 3,646.70 (+0.78%) · WTI 80.63 (−0.81%).
+UST 10Y 5.03% (unch.) · DXY 106.12 (−0.23%) · Gold 3,646.70 (+0.78%) · WTI 80.63 (−0.81%).
 
 **Volatility**
 VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,250 (−1.58% 24h, −18.6% 30d) · ETH $1,579 (−0.83% 24h, −6.5% 30d).
-Total mkt cap $1.79T (−5.37%) · BTC dominance 55.3% · Fear & Greed 16 (extreme fear; prior 15).
+BTC $49,264 (−1.43% 24h, −18.6% 30d) · ETH $1,580 (−0.71% 24h, −6.5% 30d).
+Total mkt cap $1.79T (−5.36%) · BTC dominance 55.3% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -39,9 +39,10 @@ Total mkt cap $1.79T (−5.37%) · BTC dominance 55.3% · Fear & Greed 16 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
+| Dollar Index | 106.12 | -0.23% | +0.07% | +2.23% |
 | Gold | 3,646.70 | +0.78% | -2.35% | +2.38% |
 | Oil (WTI) | 80.63 | -0.81% | -1.08% | -1.73% |
-| Bitcoin | 49,250.00 | -1.58% | +9.48% | -18.59% |
+| Bitcoin | 49,264.00 | -1.43% | +9.44% | -18.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
