@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 6:31 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 6:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communicati
 Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.16 (+0.10%) · Gold 3,644.00 (−0.07%) · WTI 80.37 (−0.69%).
+UST 10Y 5.03% (unch.) · DXY 106.17 (+0.10%) · Gold 3,644.70 (−0.05%) · WTI 80.44 (−0.61%).
 
 **Volatility**
 VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,086 (−0.34% 24h, −17.1% 30d) · ETH $1,573 (−0.24% 24h, −4.6% 30d).
+BTC $48,982 (−0.67% 24h, −17.1% 30d) · ETH $1,569 (−0.59% 24h, −4.6% 30d).
 Total mkt cap $1.79T (−3.07%) · BTC dominance 55.3% · Fear & Greed 16 (extreme fear; prior 15).
 
 **Calendar**
@@ -39,10 +39,10 @@ Total mkt cap $1.79T (−3.07%) · BTC dominance 55.3% · Fear & Greed 16 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.16 | +0.10% | -0.12% | +2.41% |
-| Gold | 3,644.00 | -0.07% | -0.92% | +3.06% |
-| Oil (WTI) | 80.37 | -0.69% | -1.08% | -3.96% |
-| Bitcoin | 49,086.00 | -0.34% | +2.13% | -18.14% |
+| Dollar Index | 106.17 | +0.10% | -0.11% | +2.41% |
+| Gold | 3,644.70 | -0.05% | -0.90% | +3.08% |
+| Oil (WTI) | 80.44 | -0.61% | -1.00% | -3.87% |
+| Bitcoin | 48,982.00 | -0.67% | +2.15% | -18.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
