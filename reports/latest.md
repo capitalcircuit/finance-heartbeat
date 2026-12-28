@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:16 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.34% at 7,405.52 intraday; 236 of 503 constituents higher. Consumer Staples leads (+0.41%), Information Technology lags (−0.82%).
+SPX −0.34% at 7,405.37 intraday; 229 of 503 constituents higher. Consumer Staples leads (+0.41%), Information Technology lags (−0.84%).
 
 **Equities**
-Nasdaq Comp. −0.69% · INDU −0.09% · RTY −0.45%. Internals: A/D 236/267 · 61% above 200-day MA · 29 within 1% of 52-week high · avg. constituent −0.17% vs. index −0.34%.
+Nasdaq Comp. −0.68% · RTY −0.46%. Internals: A/D 229/274 · 61% above 200-day MA · 30 within 1% of 52-week high · avg. constituent −0.19% vs. index −0.34%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.46 (+0.38%) · Gold 3,599.70 (−1.29%) · WTI 79.99 (−1.16%).
+UST 10Y 5.05% (+2 bp) · DXY 106.46 (+0.38%) · Gold 3,600.70 (−1.26%) · WTI 79.98 (−1.17%).
 
 **Volatility**
-VIX 15.84 (+1.02 pts); SPX 20-day realized 20.5%, implied discount of 4.7 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 62.
+VIX 15.87 (+1.05 pts); SPX 20-day realized 20.5%, implied discount of 4.6 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 62.
 
 **Single names**
-Leaders: DLTR +3.62% (with other consumer staples stocks); HSY +3.43% (with other consumer staples stocks); DG +2.54% (with other consumer staples stocks); TGT +2.23% (with other consumer staples stocks).
-Laggards: MRNA −8.87%; DELL −4.46% (with other information technology stocks); COIN −4.07% (Bitcoin −3.32%); SMCI −3.81% (with other information technology stocks).
+Leaders: DLTR +3.57% (with other consumer staples stocks); HSY +3.39% (with other consumer staples stocks); DG +2.52% (with other consumer staples stocks); TGT +2.36% (with other consumer staples stocks).
+Laggards: MRNA −8.25%; DELL −4.44% (with other information technology stocks); COIN −4.18% (Bitcoin −3.41%); SMCI −3.97% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,517 (−3.32% 24h, −18.4% 30d) · ETH $1,541 (−4.16% 24h, −6.6% 30d).
+BTC $48,545 (−3.41% 24h, −18.4% 30d) · ETH $1,542 (−4.09% 24h, −6.6% 30d).
 Total mkt cap $1.79T (−4.10%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,36 +33,35 @@ Total mkt cap $1.79T (−4.10%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,405.52 | -0.34% | +1.43% | +3.10% |
-| Nasdaq | 25,012.98 | -0.69% | +0.50% | +6.05% |
-| Dow | 50,494.65 | -0.09% | +1.86% | +0.62% |
-| Russell 2000 | 2,689.26 | -0.45% | +0.08% | -0.55% |
-| VIX | 15.84 | +6.88% | -8.91% | -40.90% |
-| 10Y Yield | 5.04 | +0.24% | +1.23% | +3.96% |
+| S&P 500 | 7,405.37 | -0.34% | +1.42% | +3.10% |
+| Nasdaq | 25,015.22 | -0.68% | +0.51% | +6.06% |
+| Russell 2000 | 2,688.85 | -0.46% | +0.06% | -0.56% |
+| VIX | 15.87 | +7.09% | -8.74% | -40.78% |
+| 10Y Yield | 5.05 | +0.36% | +1.35% | +4.08% |
 | Dollar Index | 106.46 | +0.38% | +0.16% | +2.69% |
-| Gold | 3,599.70 | -1.29% | -2.13% | +1.81% |
-| Oil (WTI) | 79.99 | -1.16% | -1.55% | -4.41% |
-| Bitcoin | 48,517.00 | -3.32% | +3.18% | -18.25% |
+| Gold | 3,600.70 | -1.26% | -2.10% | +1.84% |
+| Oil (WTI) | 79.98 | -1.17% | -1.56% | -4.42% |
+| Bitcoin | 48,545.00 | -3.41% | +3.20% | -18.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 383.68 | -2.50% | -2.45% | +0.93% |
+| TSLA | 383.44 | -2.56% | -2.52% | +0.87% |
 | NVDA | 140.29 | -1.08% | -0.66% | -6.03% |
-| GOOGL | 289.96 | -1.01% | +2.64% | +6.17% |
-| META | 730.01 | -0.93% | +2.46% | +19.70% |
-| PLTR | 206.39 | -0.85% | +1.04% | +26.16% |
-| XOM | 161.12 | +0.60% | +4.42% | +1.93% |
-| BRK-B | 590.82 | +0.51% | +2.54% | +1.98% |
-| AAPL | 344.12 | -0.45% | +1.88% | -3.22% |
-| MSFT | 465.21 | -0.30% | +2.89% | -5.05% |
-| AVGO | 399.17 | +0.20% | +2.08% | +32.68% |
-| AMZN | 273.83 | -0.14% | +3.57% | +12.03% |
-| JPM | 311.38 | -0.04% | +2.35% | -1.69% |
+| GOOGL | 290.01 | -0.99% | +2.66% | +6.19% |
+| PLTR | 206.40 | -0.85% | +1.05% | +26.17% |
+| META | 730.75 | -0.83% | +2.57% | +19.82% |
+| XOM | 161.06 | +0.57% | +4.38% | +1.89% |
+| BRK-B | 590.77 | +0.50% | +2.53% | +1.98% |
+| AAPL | 344.02 | -0.48% | +1.85% | -3.25% |
+| MSFT | 465.17 | -0.31% | +2.88% | -5.05% |
+| AVGO | 399.54 | +0.29% | +2.17% | +32.80% |
+| JPM | 311.18 | -0.10% | +2.28% | -1.76% |
+| AMZN | 273.95 | -0.09% | +3.62% | +12.08% |
 
-**Top gainers:** NLST +13.94% · USAR +11.88% · BOOT +6.37% · PLBL +4.55% · ANF +4.26% · CDLR +4.05% · AB +3.96% · YOU +3.79%
-**Top losers:** AGLT -11.14% · MAAS -11.58% · MRNA -8.62% · WRBY -8.32% · BILI -7.62% · CBRS -7.46% · QNT -7.33% · IQMX -6.39%
-**Most active:** USAR +11.88% · NVDA -1.08% · STLA -6.37% · ANT -1.69% · SNDK -0.76% · IREN -1.82% · ONDS -4.32% · SPCX -0.55%
+**Top gainers:** NLST +13.39% · USAR +11.40% · BOOT +6.31% · PLBL +4.68% · ANF +4.40% · CDLR +4.05% · YOU +3.89% · AB +3.81%
+**Top losers:** AGLT -11.34% · MAAS -11.28% · MRNA -8.34% · WRBY -8.21% · CBRS -7.69% · BILI -7.51% · QNT -7.51% · SLS -6.37%
+**Most active:** USAR +11.40% · NVDA -1.08% · STLA -6.23% · ANT -1.57% · SNDK -0.75% · IREN -2.07% · ONDS -4.64% · SPCX -0.49%
 
 ## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
@@ -122,7 +121,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [It’s not just chips — how new controls on exports to China could hit the broader AI trade](https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories)
+- [WisdomTree Emerging Currency Strategy Fund declares annual distribution of $0.5942](https://seekingalpha.com/news/4687007-wisdomtree-emerging-currency-strategy-fund-declares-annual-distribution-of-05942?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree U.S Quality Growth Fund declares annual distribution of $0.0716](https://seekingalpha.com/news/4687006-wisdomtree-us-quality-growth-fund-declares-annual-distribution-of-00716?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Disney's hot streak may continue with the Super Bowl on tap](https://seekingalpha.com/news/4687003-disneys-hot-streak-may-continue-with-the-super-bowl-on-tap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
