@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:01 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.51% · NQ −1.01% · YM −0.29% · RTY −0.36%. Largest SPX constituent move pre-market: SMCI −5.56%.
+U.S. equity futures: ES −0.48% · NQ −0.94% · YM −0.26% · RTY −0.32%. Largest SPX constituent move pre-market: SMCI −5.64%.
 
 **Movers**
 Up: VRSN +3.60%; MNST +1.87%; NOC +1.51%.
-Down: SMCI −5.56%; COIN −4.30%; COHR −4.04%; SNDK −3.96%; LITE −3.51%; HOOD −3.43%.
+Down: SMCI −5.64%; COIN −4.30%; COHR −4.17%; SNDK −4.14%; LITE −3.51%; MU −3.32%.
 
 **Macro**
-Oil (WTI) 81.16 (+0.28%); Gold 3,611.60 (−0.96%); 10-year Treasury yield 5.03%; Dollar index 106.34 (+0.26%).
+Oil (WTI) 80.96 (+0.04%); Gold 3,614.20 (−0.89%); 10-year Treasury yield 5.03%; Dollar index 106.34 (+0.26%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.07%; Germany DAX +0.07%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.07%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,169 (−3.17% 24h, −19.1% 30d) · ETH $1,534 (−3.64% 24h, −7.1% 30d).
+BTC $48,191 (−3.09% 24h, −19.1% 30d) · ETH $1,534 (−3.59% 24h, −7.1% 30d).
 Total mkt cap $1.75T (−5.47%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
@@ -30,12 +30,12 @@ Total mkt cap $1.75T (−5.47%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.12 | +15.52% | -1.55% | -36.12% |
+| VIX | 17.13 | +15.59% | -1.50% | -36.08% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.31 | +0.24% | +0.02% | +2.55% |
-| Gold | 3,611.70 | -0.96% | -1.80% | +2.15% |
-| Oil (WTI) | 81.23 | +0.37% | -0.02% | -2.93% |
-| Bitcoin | 48,169.00 | -3.17% | +2.43% | -18.85% |
+| Dollar Index | 106.34 | +0.26% | +0.05% | +2.57% |
+| Gold | 3,612.70 | -0.93% | -1.77% | +2.17% |
+| Oil (WTI) | 80.97 | +0.05% | -0.34% | -3.24% |
+| Bitcoin | 48,191.00 | -3.09% | +2.64% | -18.68% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,8 +57,13 @@ Total mkt cap $1.75T (−5.47%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 54 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [TSM](https://www.sec.gov/Archives/edgar/data/2114024/000104617926000886/0001046179-26-000886-index.htm) | Yuan Lipen | VP | $64.46K | 4.3 | +11.1% | 2026-12-23 |
+| [YSG](https://www.sec.gov/Archives/edgar/data/1819580/000119312526509106/0001193125-26-509106-index.htm) | Yang Donghao | Chief Financial Officer, Director | $132.99K | 3.1 | +1.1% | 2026-12-24 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -80,11 +85,11 @@ _No new open-market insider buys above threshold._
 - **CMCL** (Caledonia Mining Corp Plc): 2 insiders, $281.28K
 - **TMCR** (Metals Royalty Co Inc.): 2 insiders, $265.37K
 - **EQBK** (EQUITY BANCSHARES INC): 2 insiders, $262.31K
+- **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $235.01K
 - **IE** (Ivanhoe Electric Inc.): 2 insiders, $216.44K
 - **FBLG** (FibroBiologics, Inc.): 2 insiders, $208.27K
 - **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
 - **CE** (Celanese Corp): 2 insiders, $174.37K
-- **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $170.55K
 - **TRIN** (Trinity Capital Inc.): 2 insiders, $155.09K
 - **LFMD** (LifeMD, Inc.): 2 insiders, $138.55K
 - **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
@@ -115,7 +120,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [China’s top state banks to boost 2027 cybersecurity budgets by up to 15% as AI hacking fears mount](https://seekingalpha.com/news/4686803-chinas-top-state-banks-to-boost-2027-cybersecurity-budgets-by-up-to-15-as-ai-hacking-fears-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cadeler signs €200M–€300M European offshore wind foundation contract](https://seekingalpha.com/news/4686806-cadeler-signs-200m300m-european-offshore-wind-foundation-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
