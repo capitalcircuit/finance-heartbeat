@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 7:21 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 7:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.34% · NQ −0.57% · YM −0.21%. In Asia, 0 of 2 indexes are higher, from South Korea KOSPI (−1.36%) to Japan Nikkei 225 (−0.01%).
+U.S. equity futures: ES −0.33% · NQ −0.53% · YM −0.22%. In Asia, 0 of 2 indexes are higher, from South Korea KOSPI (−0.96%) to Japan Nikkei 225 (−0.09%).
 
 **Asia**
-Japan Nikkei 225 −0.01%; South Korea KOSPI −1.36%.
+Japan Nikkei 225 −0.09%; South Korea KOSPI −0.96%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.89 (+0.05%); Dollar-yuan (USD/CNY) 6.68 (+0.13%); Euro (EUR/USD) 1.071 (+0.07%); Oil (WTI) 80.15 (−0.96%); Gold 3,632.80 (−0.38%); 10-year Treasury yield 5.03%.
+Euro (EUR/USD) 1.071 (+0.04%); Oil (WTI) 80.14 (−0.98%); Gold 3,639.10 (−0.21%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump says he won’t sign chip export control bill, but will allow it to become law
@@ -18,7 +18,7 @@ Global: Asia’s year in review: Who had it best — and who had it worst — in
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $49,176 (−0.47% 24h, −17.5% 30d) · ETH $1,577 (−0.27% 24h, −4.7% 30d).
+BTC $49,219 (−0.32% 24h, −17.5% 30d) · ETH $1,578 (−0.15% 24h, −4.7% 30d).
 Total mkt cap $1.79T (−3.13%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.79T (−3.13%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.12 | +0.06% | -0.16% | +2.36% |
-| Gold | 3,632.90 | -0.38% | -1.22% | +2.75% |
-| Oil (WTI) | 80.18 | -0.93% | -1.32% | -4.18% |
-| Bitcoin | 49,176.00 | -0.47% | +2.63% | -17.74% |
+| Dollar Index | 106.09 | +0.03% | -0.18% | +2.34% |
+| Gold | 3,637.10 | -0.26% | -1.11% | +2.86% |
+| Oil (WTI) | 80.15 | -0.96% | -1.35% | -4.22% |
+| Bitcoin | 49,219.00 | -0.32% | +2.57% | -17.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -114,9 +114,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?](https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
