@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:11 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.45% · NQ −0.67% · YM −0.32% · RTY −0.37%. Largest SPX constituent move pre-market: SMCI −4.44%.
+U.S. equity futures: ES −0.45% · NQ −0.67% · YM −0.31% · RTY −0.36%. Largest SPX constituent move pre-market: SMCI −4.62%.
 
 **Movers**
 Up: VRSN +3.60%; INCY +1.66%; DG +1.66%.
-Down: SMCI −4.44%; MU −4.21%; SNDK −3.99%; BF-B −3.79%; CCL −3.79%; RCL −3.78%.
+Down: SMCI −4.62%; MU −4.31%; SNDK −4.09%; CCL −3.94%; RCL −3.91%; BF-B −3.79%.
 
 **Macro**
-Oil (WTI) 80.91 (−0.02%); Gold 3,606.30 (−1.11%); 10-year Treasury yield 5.02%; Dollar index 106.42 (+0.34%).
+Oil (WTI) 80.94 (+0.01%); Gold 3,606.30 (−1.11%); 10-year Treasury yield 5.02%; Dollar index 106.38 (+0.30%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.07%; Germany DAX +0.28%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.04%; Germany DAX +0.25%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,570 (−2.36% 24h, −17.9% 30d) · ETH $1,542 (−3.03% 24h, −6.3% 30d).
-Total mkt cap $1.79T (−2.95%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,582 (−2.37% 24h, −17.9% 30d) · ETH $1,542 (−3.08% 24h, −6.3% 30d).
+Total mkt cap $1.80T (−2.93%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total mkt cap $1.79T (−2.95%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 16.99 | +14.64% | -2.30% | -36.60% |
-| 10Y Yield | 5.02 | -0.14% | +0.84% | +3.57% |
-| Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,606.40 | -1.11% | -1.94% | +2.00% |
-| Oil (WTI) | 80.88 | -0.06% | -0.46% | -3.35% |
-| Bitcoin | 48,570.00 | -2.36% | +3.35% | -18.12% |
+| VIX | 16.91 | +14.10% | -2.76% | -36.90% |
+| 10Y Yield | 5.02 | -0.18% | +0.80% | +3.53% |
+| Dollar Index | 106.39 | +0.31% | +0.09% | +2.62% |
+| Gold | 3,608.00 | -1.06% | -1.90% | +2.04% |
+| Oil (WTI) | 80.89 | -0.05% | -0.44% | -3.33% |
+| Bitcoin | 48,582.00 | -2.37% | +3.23% | -18.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.79T (−2.95%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 18 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -115,7 +115,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Corgi 1-3 Year Treasury Bond ETF declares $0.1192 dividend](https://seekingalpha.com/news/4686860-corgi-1-3-year-treasury-bond-etf-declares-01192-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi Bloomberg 500 Value ETF declares $0.0129 dividend](https://seekingalpha.com/news/4686868-corgi-bloomberg-500-value-etf-declares-0_0129-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Weight Watchers now offers Novo Nordisk Glemway weight loss medication](https://seekingalpha.com/news/4686849-weight-watchers-now-offers-novo-nordisk-glemway-weight-loss-medication?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IMAX's 'Dune: Part Three' box office reaches $116M, sets Christmas weekend record](https://seekingalpha.com/news/4686836-imaxs-dune-part-three-box-office-reaches-116m-sets-christmas-weekend-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi U.S. Equities 30% Structured Buffer ETF - June Series announces $0.0553 cash dividend, $0.1384 short-term capital gain](https://seekingalpha.com/news/4686867-corgi-us-equities-30-structured-buffer-etf-june-series-announces-00553-cash-dividend-01384-short-term-capital-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Westrock Coffee is tipped by Texas Capital for a share price breakout](https://seekingalpha.com/news/4686856-westrock-coffee-is-tipped-by-texas-capital-for-a-share-price-breakout?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These consumer discretionary stocks are approaching overbought territory at year-end](https://seekingalpha.com/news/4686862-these-consumer-discretionary-stocks-are-approaching-overbought-territory-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi Bloomberg 500 Growth ETF declares $0.0033 dividend](https://seekingalpha.com/news/4686866-corgi-bloomberg-500-growth-etf-declares-0_0033-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
