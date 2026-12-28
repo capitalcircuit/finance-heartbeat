@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials
 Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,607.20 (−1.08%) · WTI 80.22 (−0.88%).
+UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,607.00 (−1.09%) · WTI 80.16 (−0.95%).
 
 **Volatility**
 VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,760 (−1.66% 24h, −18.1% 30d) · ETH $1,561 (−1.48% 24h, −5.7% 30d).
+BTC $48,717 (−1.64% 24h, −18.1% 30d) · ETH $1,561 (−1.42% 24h, −5.7% 30d).
 Total mkt cap $1.80T (−2.92%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -40,9 +40,9 @@ Total mkt cap $1.80T (−2.92%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,607.20 | -1.08% | -1.92% | +2.02% |
-| Oil (WTI) | 80.22 | -0.88% | -1.27% | -4.13% |
-| Bitcoin | 48,760.00 | -1.66% | +3.67% | -17.86% |
+| Gold | 3,607.00 | -1.09% | -1.93% | +2.01% |
+| Oil (WTI) | 80.16 | -0.95% | -1.34% | -4.21% |
+| Bitcoin | 48,717.00 | -1.64% | +3.67% | -17.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,6 @@ Total mkt cap $1.80T (−2.92%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
-| MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
 | AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
 | BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
 | AMZN | 274.04 | -0.06% | +3.65% | +12.11% |
@@ -64,7 +63,7 @@ Total mkt cap $1.80T (−2.92%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · INTC +2.40%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 41 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -120,6 +119,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Azitra receives NYSE American noncompliance notice over stockholders' equity shortfall](https://seekingalpha.com/news/4687057-azitra-receives-nyse-american-noncompliance-notice-over-stockholders-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
