@@ -1,49 +1,38 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 7:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Sun 6:51 PM ET)_
-
 **Bottom line**
-SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
+U.S. equity futures: ES −0.32% · NQ −0.54% · YM −0.19%.
 
-**Equities**
-Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
+**Macro**
+Dollar-yen (USD/JPY) 161.93 (+0.08%); Dollar-yuan (USD/CNY) 6.68 (+0.13%); Euro (EUR/USD) 1.07 (−0.02%); Oil (WTI) 80.24 (−0.85%); Gold 3,640.00 (−0.18%); 10-year Treasury yield 5.03%.
 
-**Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.14 (+0.08%) · Gold 3,638.90 (−0.21%) · WTI 80.44 (−0.61%).
+**Headlines**
+China: Mainland Chinese firms fundraising in US sinks to multi-year low amid bilateral uncertainty
+Global: Asia’s year in review: Who had it best — and who had it worst — in 2026
+Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
-**Volatility**
-VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
+**Crypto**
+BTC $49,242 (−0.09% 24h, −17.5% 30d) · ETH $1,578 (+0.00% 24h, −4.7% 30d).
+Total mkt cap $1.79T (−2.88%) · BTC dominance 55.4% · Fear & Greed 13 (extreme fear; prior 16).
 
-**Single names**
-Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (earnings or outlook news).
-Laggards: TER −2.67%; CIEN −2.56%; MRVL −2.41% (giving back part of a +22% month); BE −2.34% (giving back part of a +36% month).
-
-**Disclosed flows**
-Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
-
-**Digital assets**
-BTC $49,205 (−0.08% 24h, −17.1% 30d) · ETH $1,575 (−0.10% 24h, −4.6% 30d).
-Total mkt cap $1.79T (−2.99%) · BTC dominance 55.4% · Fear & Greed 16 (extreme fear; prior 15).
-
-**Calendar**
+**Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.13 | +0.07% | -0.15% | +2.37% |
-| Gold | 3,638.10 | -0.24% | -1.08% | +2.89% |
-| Oil (WTI) | 80.37 | -0.69% | -1.08% | -3.96% |
-| Bitcoin | 49,255.00 | +0.00% | +2.58% | -17.78% |
+| Dollar Index | 106.15 | +0.08% | -0.13% | +2.39% |
+| Gold | 3,640.30 | -0.18% | -1.02% | +2.96% |
+| Oil (WTI) | 80.36 | -0.70% | -1.10% | -3.97% |
+| Bitcoin | 49,242.00 | -0.09% | +2.44% | -17.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -121,6 +110,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Trump blasts chip export bill but lets it become law](https://seekingalpha.com/news/4686759-trump-blasts-chip-export-bill-but-lets-it-become-law?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
