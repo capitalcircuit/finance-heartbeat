@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,10 +6,10 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials led (+0.38%), Communication Services lagged (−0.66%).
 
 **Equities**
-Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
+Nasdaq Comp. −0.38% · INDU −0.11%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,606.10 (−1.11%) · WTI 80.16 (−0.95%).
+UST 10Y 5.04% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,606.60 (−1.10%) · WTI 80.08 (−1.05%).
 
 **Volatility**
 VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,723 (−1.61% 24h, −18.1% 30d) · ETH $1,560 (−1.42% 24h, −5.7% 30d).
+BTC $48,644 (−1.93% 24h, −18.1% 30d) · ETH $1,557 (−1.75% 24h, −5.7% 30d).
 Total mkt cap $1.80T (−2.94%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -36,13 +36,12 @@ Total mkt cap $1.80T (−2.94%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
-| Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.42 | +0.34% | +0.13% | +2.66% |
-| Gold | 3,606.10 | -1.11% | -1.95% | +1.99% |
-| Oil (WTI) | 80.16 | -0.95% | -1.34% | -4.21% |
-| Bitcoin | 48,723.00 | -1.61% | +3.48% | -18.02% |
+| Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
+| Gold | 3,606.60 | -1.10% | -1.94% | +2.00% |
+| Oil (WTI) | 80.08 | -1.05% | -1.44% | -4.30% |
+| Bitcoin | 48,644.00 | -1.93% | +3.50% | -18.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,7 +63,7 @@ Total mkt cap $1.80T (−2.94%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · INTC +2.40%
 
-## 🟢 Insider Buys (0 new, 19 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,7 +121,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Ocean Power Technologies receives NYSE notice over delayed quarterly filing](https://seekingalpha.com/news/4687054-ocean-power-technologies-receives-nyse-notice-over-delayed-quarterly-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Medical Properties Trust closes on $866M credit facility refinancing](https://seekingalpha.com/news/4687055-medical-properties-trust-closes-on-866m-credit-facility-refinancing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
