@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 9:36 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 9:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.32% · NQ −0.62% · YM −0.11%. In Asia, 0 of 6 indexes are higher, from South Korea KOSPI (−1.19%) to China Shanghai Composite (−0.10%).
+U.S. equity futures: ES −0.27% · NQ −0.51% · YM −0.09%. In Asia, 2 of 6 indexes are higher, from South Korea KOSPI (−1.29%) to China Shenzhen Component (+0.31%).
 
 **Asia**
-Japan Nikkei 225 −0.48%; Hong Kong Hang Seng −0.86%; China Shanghai Composite −0.10%; China Shenzhen Component −0.16%; South Korea KOSPI −1.19%; Taiwan TAIEX −0.75%.
+Japan Nikkei 225 −0.35%; Hong Kong Hang Seng −0.88%; China Shanghai Composite +0.10%; China Shenzhen Component +0.31%; South Korea KOSPI −1.29%; Taiwan TAIEX −0.85%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.15 (+0.22%); Dollar-yuan (USD/CNY) 6.684 (+0.19%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 80.65 (−0.35%); Gold 3,625.00 (−0.60%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.14 (+0.21%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.069 (−0.12%); Oil (WTI) 80.93 (+0.00%); Gold 3,615.90 (−0.84%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: Trump says he won’t sign chip export control bill, but will allow it to become law
+Japan & Asia: Japan life insurers revamp products in battle for savings
 China: AIFC to host AIFC Connect: Hong Kong 2027 in partnership with HKEX
 Global: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
 Europe: You don't need a receipt - your rights to return Christmas presents
 
 **Crypto**
-BTC $48,652 (−1.02% 24h, −18.5% 30d) · ETH $1,561 (−0.85% 24h, −5.8% 30d).
-Total mkt cap $1.78T (−3.68%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,649 (−0.98% 24h, −18.5% 30d) · ETH $1,561 (−0.90% 24h, −5.8% 30d).
+Total mkt cap $1.77T (−3.76%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.78T (−3.68%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.22 | +0.16% | -0.06% | +2.46% |
-| Gold | 3,621.30 | -0.70% | -1.54% | +2.42% |
-| Oil (WTI) | 80.65 | -0.35% | -0.74% | -3.62% |
-| Bitcoin | 48,652.00 | -1.02% | +1.27% | -18.83% |
+| Dollar Index | 106.25 | +0.18% | -0.04% | +2.49% |
+| Gold | 3,616.90 | -0.82% | -1.66% | +2.29% |
+| Oil (WTI) | 80.93 | -0.00% | -0.39% | -3.29% |
+| Bitcoin | 48,649.00 | -0.98% | +1.43% | -18.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -114,9 +114,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
