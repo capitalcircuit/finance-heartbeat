@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:01 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.57% at 7,388.52 intraday; 194 of 503 constituents higher. Energy leads (+0.35%), Information Technology lags (−0.69%).
+SPX −0.54% at 7,391.14 intraday; 209 of 503 constituents higher. Energy leads (+0.35%), Communication Services lags (−0.62%).
 
 **Equities**
-Nasdaq Comp. −0.90% · INDU −0.42% · RTY −0.20%. Internals: A/D 194/309 · 60% above 200-day MA · 33 within 1% of 52-week high · avg. constituent −0.24% vs. index −0.57%.
+Nasdaq Comp. −0.87% · INDU −0.38% · RTY −0.20%. Internals: A/D 209/294 · 60% above 200-day MA · 33 within 1% of 52-week high · avg. constituent −0.17% vs. index −0.54%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (−1 bp) · DXY 106.41 (+0.33%) · Gold 3,596.70 (−1.37%) · WTI 80.18 (−0.93%).
+UST 10Y 5.02% (unch.) · DXY 106.42 (+0.34%) · Gold 3,598.50 (−1.32%) · WTI 80.31 (−0.77%).
 
 **Volatility**
-VIX 16.95 (+2.13 pts); SPX 20-day realized 20.5%, implied discount of 3.6 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 51.
+VIX 16.80 (+1.98 pts); SPX 20-day realized 20.5%, implied discount of 3.7 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 52.
 
 **Single names**
-Leaders: DLTR +4.57% (at a 52-week high); TER +2.63%; TSCO +2.46%; TGT +2.43% (with other consumer staples stocks).
-Laggards: MRNA −7.63%; NCLH −4.42% (with other cruise lines); COIN −3.99%; AXON −3.53% (earnings or outlook news).
+Leaders: DLTR +5.00% (at a 52-week high); TER +3.55%; TSCO +2.57%; TGT +2.35% (with other consumer staples stocks).
+Laggards: MRNA −7.80%; NCLH −4.68% (with other cruise lines); COIN −4.35%; AXON −3.39% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,490 (−2.65% 24h, −17.9% 30d) · ETH $1,538 (−3.46% 24h, −6.2% 30d).
-Total mkt cap $1.79T (−3.12%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,593 (−2.44% 24h, −17.9% 30d) · ETH $1,541 (−3.31% 24h, −6.2% 30d).
+Total mkt cap $1.79T (−3.47%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,38 +33,38 @@ Total mkt cap $1.79T (−3.12%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,388.52 | -0.57% | +1.19% | +2.86% |
-| Nasdaq | 24,960.90 | -0.90% | +0.29% | +5.83% |
-| Dow | 50,327.60 | -0.42% | +1.52% | +0.29% |
-| Russell 2000 | 2,696.02 | -0.20% | +0.33% | -0.30% |
-| VIX | 16.95 | +14.37% | -2.53% | -36.75% |
-| 10Y Yield | 5.02 | -0.18% | +0.80% | +3.53% |
-| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
-| Gold | 3,596.70 | -1.37% | -2.21% | +1.72% |
-| Oil (WTI) | 80.18 | -0.93% | -1.32% | -4.18% |
-| Bitcoin | 48,490.00 | -2.65% | +3.20% | -18.23% |
+| S&P 500 | 7,391.14 | -0.54% | +1.23% | +2.90% |
+| Nasdaq | 24,968.31 | -0.87% | +0.32% | +5.86% |
+| Dow | 50,348.82 | -0.38% | +1.56% | +0.33% |
+| Russell 2000 | 2,696.04 | -0.20% | +0.33% | -0.30% |
+| VIX | 16.80 | +13.36% | -3.39% | -37.31% |
+| 10Y Yield | 5.02 | -0.08% | +0.90% | +3.63% |
+| Dollar Index | 106.42 | +0.34% | +0.13% | +2.66% |
+| Gold | 3,598.50 | -1.32% | -2.16% | +1.77% |
+| Oil (WTI) | 80.31 | -0.77% | -1.16% | -4.03% |
+| Bitcoin | 48,593.00 | -2.44% | +3.16% | -18.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 380.27 | -3.37% | -3.32% | +0.04% |
-| NVDA | 139.43 | -1.69% | -1.27% | -6.61% |
-| GOOGL | 288.22 | -1.60% | +2.03% | +5.54% |
-| META | 729.50 | -1.00% | +2.39% | +19.61% |
-| PLTR | 206.21 | -0.94% | +0.95% | +26.05% |
-| MSFT | 462.94 | -0.79% | +2.39% | -5.51% |
-| AAPL | 343.31 | -0.68% | +1.64% | -3.45% |
-| XOM | 161.10 | +0.59% | +4.40% | +1.91% |
-| AVGO | 396.46 | -0.48% | +1.38% | +31.78% |
-| AMZN | 273.02 | -0.43% | +3.27% | +11.70% |
-| BRK-B | 589.87 | +0.35% | +2.38% | +1.82% |
-| JPM | 310.48 | -0.33% | +2.05% | -1.98% |
+| TSLA | 381.39 | -3.08% | -3.04% | +0.33% |
+| NVDA | 139.47 | -1.66% | -1.24% | -6.58% |
+| GOOGL | 288.17 | -1.62% | +2.01% | +5.52% |
+| META | 728.02 | -1.20% | +2.18% | +19.37% |
+| PLTR | 206.55 | -0.77% | +1.12% | +26.26% |
+| AAPL | 343.29 | -0.69% | +1.64% | -3.46% |
+| MSFT | 463.55 | -0.66% | +2.52% | -5.38% |
+| XOM | 161.13 | +0.61% | +4.42% | +1.93% |
+| AMZN | 273.19 | -0.37% | +3.33% | +11.76% |
+| JPM | 310.50 | -0.32% | +2.06% | -1.97% |
+| AVGO | 397.14 | -0.31% | +1.56% | +32.00% |
+| BRK-B | 589.32 | +0.25% | +2.28% | +1.73% |
 
-**Top gainers:** USAR +5.50% · KSS +6.05% · CDLR +4.49% · ANF +4.64% · BOOT +4.81% · DLTR +4.51% · OLLI +3.67% · CXW +3.04%
-**Top losers:** CBRS -7.94% · MRNA -7.62% · MAAS -6.54% · RGTI -6.12% · AGLT -6.49% · IONQ -5.82% · WRBY -6.44% · RIVN -5.44%
-**Most active:** USAR +5.50% · NVDA -1.73% · ANT -0.30% · SNDK -2.28% · IREN -1.09% · SPCX -1.26% · ONDS -1.06% · STLA -3.73%
+**Top gainers:** USAR +7.88% · KSS +6.92% · BOOT +5.81% · CDLR +5.16% · DLTR +5.01% · ANF +4.64% · OLLI +3.73% · ASO +3.94%
+**Top losers:** CBRS -8.04% · MRNA -8.24% · MAAS -7.65% · WRBY -5.58% · RGTI -6.03% · IONQ -5.69% · BILI -5.41% · XPEV -5.35%
+**Most active:** USAR +7.88% · NVDA -1.69% · ANT -0.48% · SNDK -1.67% · IREN -0.22% · SPCX -1.52% · ONDS -2.61% · STLA -3.42%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 20 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,12 +122,15 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [WisdomTree Emerging Markets ex-China Fund declares quarterly distribution of $0.2302](https://seekingalpha.com/news/4686914-wisdomtree-emerging-markets-ex-china-fund-declares-quarterly-distribution-of-02302?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree Alternative Income Fund declares monthly distribution of $0.1007](https://seekingalpha.com/news/4686913-wisdomtree-alternative-income-fund-declares-monthly-distribution-of-01007?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree U.S. Short-Term Corporate Bond Fund QSIG declares monthly distribution of $0.2076](https://seekingalpha.com/news/4686911-wisdomtree-us-short-term-corporate-bond-fund-qsig-declares-monthly-distribution-of-02076?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree Emerging Markets Efficient Core Fund declares quarterly distribution of $0.1455](https://seekingalpha.com/news/4686909-wisdomtree-emerging-markets-efficient-core-fund-declares-quarterly-distribution-of-01455?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi FTSE 10-20 Year U.S. Treasury Bond ETF declares $0.1349 dividend](https://seekingalpha.com/news/4686910-corgi-ftse-10minus-20-year-u-s-treasury-bond-etf-declares-0_1349-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree U.S. High Yield Corporate Bond Fund declares monthly distribution of $0.2592](https://seekingalpha.com/news/4686908-wisdomtree-us-high-yield-corporate-bond-fund-declares-monthly-distribution-of-02592?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.](https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories)
+- [Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it](https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories)
+- [WisdomTree Interest Rate Hedged High Yield Bond Fund declares monthly distribution of $0.1193](https://seekingalpha.com/news/4686922-wisdomtree-interest-rate-hedged-high-yield-bond-fund-declares-monthly-distribution-of-01193?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Emerging Markets High Dividend Fund declares quarterly distribution of $0.5206](https://seekingalpha.com/news/4686921-wisdomtree-emerging-markets-high-dividend-fund-declares-quarterly-distribution-of-05206?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi U.S. Equities 10% Structrd Buffr ETF-June S declares $0.0658 dividend](https://seekingalpha.com/news/4686920-corgi-u-s-equities-10-percent-structrd-buffr-etf-june-s-declares-0_0658-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Floating Rate Treasury Fund declares monthly distribution of $0.1751](https://seekingalpha.com/news/4686919-wisdomtree-floating-rate-treasury-fund-declares-monthly-distribution-of-01751?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Emerging Markets ex-State-Owned Enterprises Fund declares quarterly distribution of $0.3717](https://seekingalpha.com/news/4686918-wisdomtree-emerging-markets-ex-state-owned-enterprises-fund-declares-quarterly-distribution-of-03717?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Emerging Markets Local Debt Fund declares monthly distribution of $0.1400](https://seekingalpha.com/news/4686917-wisdomtree-emerging-markets-local-debt-fund-declares-monthly-distribution-of-01400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Emerging Markets Corporate Bond Fund declares monthly distribution of $0.3200](https://seekingalpha.com/news/4686916-wisdomtree-emerging-markets-corporate-bond-fund-declares-monthly-distribution-of-03200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
