@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.50% · NQ −1.01% · YM −0.31%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.41%).
+U.S. equity futures: ES −0.50% · NQ −1.03% · YM −0.29%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.41%).
 
 **Asia**
 Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.41%.
 
 **Europe**
-Euro Stoxx 50 −0.04%; Germany DAX +0.12%; France CAC 40 +0.08%.
+Euro Stoxx 50 −0.05%; Germany DAX +0.12%; France CAC 40 +0.08%.
 
 **Macro**
-Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.26 (+0.41%); Gold 3,613.70 (−0.90%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.71 (+0.56%); Dollar-yuan (USD/CNY) 6.672 (+0.01%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.23 (+0.37%); Gold 3,614.50 (−0.88%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
@@ -21,8 +21,8 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,210 (−3.10% 24h, −18.9% 30d) · ETH $1,534 (−3.72% 24h, −7.0% 30d).
-Total mkt cap $1.76T (−5.28%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,155 (−3.24% 24h, −18.9% 30d) · ETH $1,532 (−3.88% 24h, −7.0% 30d).
+Total mkt cap $1.75T (−5.42%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,12 +33,13 @@ Total mkt cap $1.76T (−5.28%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
-| VIX | 17.08 | +15.25% | -1.78% | -36.27% |
+| Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
+| VIX | 17.12 | +15.52% | -1.55% | -36.12% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.31 | +0.24% | +0.02% | +2.55% |
+| Dollar Index | 106.32 | +0.24% | +0.03% | +2.55% |
 | Gold | 3,613.70 | -0.90% | -1.75% | +2.20% |
-| Oil (WTI) | 81.25 | +0.40% | +0.00% | -2.90% |
-| Bitcoin | 48,210.00 | -3.10% | +2.48% | -18.81% |
+| Oil (WTI) | 81.23 | +0.37% | -0.02% | -2.93% |
+| Bitcoin | 48,155.00 | -3.24% | +2.41% | -18.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -116,9 +117,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Aker Solutions wins FEED contract for Equinor tie-back project to Åsgard B](https://seekingalpha.com/news/4686804-aker-solutions-wins-feed-contract-for-equinor-tie-back-project-to-asgard-b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
