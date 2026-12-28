@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:01 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.36% · NQ −0.77% · YM −0.13%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.08%).
+U.S. equity futures: ES −0.35% · NQ −0.75% · YM −0.13%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.04%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.17%; China Shanghai Composite −0.17%; China Shenzhen Component −0.21%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.08%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.16%; China Shanghai Composite −0.14%; China Shenzhen Component −0.28%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.04%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.51 (+0.44%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 81.08 (+0.19%); Gold 3,618.60 (−0.77%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.51 (+0.44%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.069 (−0.10%); Oil (WTI) 81.20 (+0.33%); Gold 3,619.70 (−0.74%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump will not sign China AI chip bill but will let it become law
@@ -18,7 +18,7 @@ Global: How the world’s super rich are investing in 2027 — and what they’r
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,346 (−1.96% 24h, −19.0% 30d) · ETH $1,548 (−2.14% 24h, −6.5% 30d).
+BTC $48,421 (−1.96% 24h, −19.0% 30d) · ETH $1,548 (−2.32% 24h, −6.5% 30d).
 Total mkt cap $1.76T (−4.45%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−4.45%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.24 | +0.17% | -0.05% | +2.48% |
-| Gold | 3,620.70 | -0.71% | -1.56% | +2.40% |
-| Oil (WTI) | 81.10 | +0.21% | -0.18% | -3.08% |
-| Bitcoin | 48,346.00 | -1.96% | +0.90% | -19.13% |
+| Dollar Index | 106.27 | +0.20% | -0.02% | +2.51% |
+| Gold | 3,618.50 | -0.77% | -1.62% | +2.34% |
+| Oil (WTI) | 81.17 | +0.30% | -0.10% | -3.00% |
+| Bitcoin | 48,421.00 | -1.96% | +0.82% | -19.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,7 +48,6 @@ Total mkt cap $1.76T (−4.45%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
-| BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
@@ -114,9 +113,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Elon Musk says SpaceX will transfer two shares to more children 'as soon as possible'](https://seekingalpha.com/news/4686769-elon-musk-says-spacex-will-transfer-two-shares-to-more-children-as-soon-as-possible?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
