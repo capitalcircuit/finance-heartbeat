@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 10:21 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 10:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Sun 10:21 PM ET)_
+
 **Bottom line**
 U.S. equity futures: ES −0.31% · NQ −0.58% · YM −0.16%. In Asia, 0 of 6 indexes are higher, from Hong Kong Hang Seng (−1.08%) to China Shanghai Composite (−0.06%).
 
@@ -33,10 +35,10 @@ Total mkt cap $1.77T (−3.87%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.28 | +0.21% | -0.01% | +2.52% |
-| Gold | 3,607.60 | -1.07% | -1.91% | +2.03% |
-| Oil (WTI) | 80.84 | -0.11% | -0.50% | -3.39% |
-| Bitcoin | 48,485.00 | -1.52% | +0.97% | -19.07% |
+| Dollar Index | 106.25 | +0.18% | -0.03% | +2.49% |
+| Gold | 3,605.60 | -1.13% | -1.97% | +1.97% |
+| Oil (WTI) | 80.76 | -0.21% | -0.60% | -3.49% |
+| Bitcoin | 48,564.00 | -1.32% | +1.10% | -18.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,11 +46,12 @@ Total mkt cap $1.77T (−3.87%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
 | GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
+| META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
-| AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
+| AMZN | 274.21 | +0.35% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
