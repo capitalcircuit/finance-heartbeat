@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 12:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.37% · NQ −0.76% · YM −0.17%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.18%) to India Sensex (+0.37%).
+U.S. equity futures: ES −0.41% · NQ −0.82% · YM −0.18%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.92%) to India Sensex (+0.38%).
 
 **Asia**
-Japan Nikkei 225 −0.55%; Hong Kong Hang Seng −1.15%; China Shanghai Composite −0.20%; China Shenzhen Component −0.39%; South Korea KOSPI −2.18%; Taiwan TAIEX −0.45%; India Sensex +0.37%.
+Japan Nikkei 225 −0.55%; Hong Kong Hang Seng −1.24%; China Shanghai Composite −0.19%; China Shenzhen Component −0.35%; South Korea KOSPI −1.92%; Taiwan TAIEX −0.45%; India Sensex +0.38%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.46 (+0.40%); Dollar-yuan (USD/CNY) 6.684 (+0.19%); Euro (EUR/USD) 1.068 (−0.21%); Oil (WTI) 81.10 (+0.21%); Gold 3,621.10 (−0.70%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.45 (+0.40%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.18%); Oil (WTI) 81.08 (+0.19%); Gold 3,617.90 (−0.79%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore charges Megaspeed with financial crimes
 China: US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound
-Global: Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds
+Global: How the world’s super rich are investing in 2027 — and what they’re avoiding
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,348 (−1.80% 24h, −19.5% 30d) · ETH $1,555 (−1.45% 24h, −6.5% 30d).
-Total mkt cap $1.77T (−4.16%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,352 (−1.79% 24h, −19.4% 30d) · ETH $1,555 (−1.44% 24h, −6.4% 30d).
+Total mkt cap $1.76T (−4.22%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−4.16%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.33 | +0.25% | +0.03% | +2.56% |
-| Gold | 3,621.00 | -0.70% | -1.55% | +2.41% |
-| Oil (WTI) | 81.06 | +0.16% | -0.23% | -3.13% |
-| Bitcoin | 48,348.00 | -1.80% | +0.73% | -19.27% |
+| Dollar Index | 106.34 | +0.26% | +0.05% | +2.58% |
+| Gold | 3,618.30 | -0.78% | -1.62% | +2.33% |
+| Oil (WTI) | 81.05 | +0.15% | -0.25% | -3.14% |
+| Bitcoin | 48,352.00 | -1.79% | +0.88% | -19.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
