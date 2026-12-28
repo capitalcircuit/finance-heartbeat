@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:01 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,10 +9,10 @@ U.S. equity futures: ES −0.51% · NQ −1.02% · YM −0.30%. In Asia, 0 of 7 
 Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.00%.
 
 **Europe**
-Euro Stoxx 50 −0.02%; Germany DAX +0.18%; France CAC 40 +0.11%.
+Euro Stoxx 50 −0.02%; Germany DAX +0.16%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.87 (+0.66%); Dollar-yuan (USD/CNY) 6.672 (+0.01%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.18 (+0.31%); Gold 3,617.50 (−0.80%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.87 (+0.66%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.23 (+0.37%); Gold 3,617.80 (−0.79%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
@@ -21,7 +21,7 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,300 (−2.77% 24h, −18.9% 30d) · ETH $1,536 (−3.62% 24h, −7.0% 30d).
+BTC $48,263 (−2.72% 24h, −18.9% 30d) · ETH $1,535 (−3.44% 24h, −7.0% 30d).
 Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.20 | +16.06% | -1.09% | -35.82% |
+| VIX | 17.17 | +15.86% | -1.27% | -35.93% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.37 | +0.30% | +0.08% | +2.61% |
-| Gold | 3,616.10 | -0.84% | -1.68% | +2.27% |
-| Oil (WTI) | 81.15 | +0.27% | -0.12% | -3.02% |
-| Bitcoin | 48,300.00 | -2.77% | +2.73% | -18.61% |
+| Dollar Index | 106.36 | +0.28% | +0.07% | +2.59% |
+| Gold | 3,617.80 | -0.79% | -1.63% | +2.32% |
+| Oil (WTI) | 81.19 | +0.32% | -0.07% | -2.98% |
+| Bitcoin | 48,263.00 | -2.72% | +2.67% | -18.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -119,7 +119,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home](https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories)
+- [Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home](https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
