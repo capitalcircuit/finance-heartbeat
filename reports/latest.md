@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:41 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.64% · NQ −1.10% · YM −0.41% · RTY −0.50%. Largest SPX constituent move pre-market: SMCI −6.25%.
+U.S. equity futures: ES −0.64% · NQ −1.10% · YM −0.41% · RTY −0.49%. Largest SPX constituent move pre-market: SMCI −6.39%.
 
 **Movers**
-Up: VRSN +3.60%; DG +1.75%; MNST +1.73%; LMT +1.51%.
-Down: SMCI −6.25%; COHR −4.94%; SNDK −4.62%; LITE −4.37%; COIN −4.33%; P −4.24%.
+Up: VRSN +3.60%; DG +1.75%; MNST +1.73%; LMT +1.55%.
+Down: SMCI −6.39%; COHR −4.87%; SNDK −4.58%; LITE −4.37%; COIN −4.32%; DELL −4.16%.
 
 **Macro**
-Oil (WTI) 80.99 (+0.07%); Gold 3,606.50 (−1.10%); 10-year Treasury yield 5.03%; Dollar index 106.42 (+0.33%).
+Oil (WTI) 80.87 (−0.07%); Gold 3,606.40 (−1.11%); 10-year Treasury yield 5.03%; Dollar index 106.42 (+0.33%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.04%; Germany DAX +0.13%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.01%; Germany DAX +0.18%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,312 (−2.92% 24h, −18.7% 30d) · ETH $1,535 (−3.60% 24h, −7.1% 30d).
+BTC $48,304 (−3.01% 24h, −18.7% 30d) · ETH $1,534 (−3.68% 24h, −7.1% 30d).
 Total mkt cap $1.76T (−5.64%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
@@ -30,12 +30,12 @@ Total mkt cap $1.76T (−5.64%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.20 | +16.06% | -1.09% | -35.82% |
+| VIX | 17.27 | +16.53% | -0.69% | -35.56% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
-| Gold | 3,605.50 | -1.13% | -1.97% | +1.97% |
-| Oil (WTI) | 81.00 | +0.09% | -0.31% | -3.20% |
-| Bitcoin | 48,312.00 | -2.92% | +2.79% | -18.56% |
+| Dollar Index | 106.42 | +0.34% | +0.13% | +2.66% |
+| Gold | 3,605.90 | -1.12% | -1.96% | +1.98% |
+| Oil (WTI) | 80.85 | -0.10% | -0.49% | -3.38% |
+| Bitcoin | 48,304.00 | -3.01% | +2.69% | -18.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -113,6 +113,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Ares, XPLR deal includes termination fee up to $100M; CFO resigns](https://seekingalpha.com/news/4686818-ares-xplr-deal-includes-termination-fee-up-to-100m-cfo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Redwire to supply onboard computer for ESA's first in-orbit servicing mission](https://seekingalpha.com/news/4686820-redwire-to-supply-onboard-computer-for-esas-first-in-orbit-servicing-mission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
