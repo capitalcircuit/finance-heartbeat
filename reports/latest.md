@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:51 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.50% · NQ −0.72% · YM −0.38% · RTY −0.38%. Largest SPX constituent move pre-market: SMCI −5.56%.
+U.S. equity futures: ES −0.54% · NQ −0.79% · YM −0.39% · RTY −0.40%. Largest SPX constituent move pre-market: SMCI −5.03%.
 
 **Movers**
 Up: VRSN +3.60%; INCY +1.66%; DG +1.66%.
-Down: SMCI −5.56%; SNDK −5.19%; MU −5.00%; RCL −4.49%; CCL −4.31%; STX −4.10%.
+Down: SMCI −5.03%; MU −4.96%; SNDK −4.87%; CCL −4.25%; RCL −4.23%; NCLH −4.12%.
 
 **Macro**
-Oil (WTI) 81.02 (+0.11%); Gold 3,604.40 (−1.16%); 10-year Treasury yield 5.02%; Dollar index 106.38 (+0.30%).
+Oil (WTI) 81.25 (+0.40%); Gold 3,599.20 (−1.30%); 10-year Treasury yield 5.02%; Dollar index 106.42 (+0.34%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.07%; Germany DAX +0.30%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.01%; Germany DAX +0.25%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,557 (−1.77% 24h, −18.4% 30d) · ETH $1,541 (−2.34% 24h, −6.8% 30d).
+BTC $48,624 (−1.86% 24h, −18.4% 30d) · ETH $1,543 (−2.58% 24h, −6.8% 30d).
 Total mkt cap $1.76T (−4.94%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
@@ -30,12 +30,12 @@ Total mkt cap $1.76T (−4.94%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.01 | +14.78% | -2.19% | -36.53% |
+| VIX | 17.03 | +14.91% | -2.07% | -36.46% |
 | 10Y Yield | 5.02 | -0.14% | +0.84% | +3.57% |
-| Dollar Index | 106.36 | +0.28% | +0.06% | +2.59% |
-| Gold | 3,604.10 | -1.17% | -2.01% | +1.93% |
-| Oil (WTI) | 81.06 | +0.16% | -0.23% | -3.13% |
-| Bitcoin | 48,557.00 | -1.77% | +3.35% | -18.12% |
+| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
+| Gold | 3,600.30 | -1.27% | -2.11% | +1.82% |
+| Oil (WTI) | 81.11 | +0.22% | -0.17% | -3.07% |
+| Bitcoin | 48,624.00 | -1.86% | +3.37% | -18.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -113,6 +113,11 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [U.S. AI compute projected to more than quintuple by 2028, Apollo says](https://seekingalpha.com/news/4686838-us-ai-compute-projected-to-more-than-quintuple-by-2028-apollo-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Biggest stock movers Monday: UAMY, USAR, UUUU, CRML, AGLT, and others](https://seekingalpha.com/news/4686766-biggest-stock-movers-monday-alm-usar-uuuu-crml-rcat-aglt-and-others?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree International High Dividend Fund declares quarterly distribution of $0.4901](https://seekingalpha.com/news/4686839-wisdomtree-international-high-dividend-fund-declares-quarterly-distribution-of-04901?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
