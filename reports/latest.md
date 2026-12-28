@@ -1,40 +1,41 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.56% · NQ −0.88% · YM −0.39% · RTY −0.43%. Largest SPX constituent move pre-market: SMCI −5.92%.
+U.S. equity futures: ES −0.55% · NQ −0.81% · YM −0.39% · RTY −0.42%. Largest SPX constituent move pre-market: SMCI −5.64%.
 
 **Movers**
 Up: VRSN +3.60%; INCY +1.66%.
-Down: SMCI −5.92%; CCL −4.33%; RCL −4.25%; NCLH −3.85%; COHR −3.84%; BF-B −3.79%.
+Down: SMCI −5.64%; RCL −4.45%; CCL −4.31%; NCLH −3.90%; BF-B −3.79%; COHR −3.72%.
 
 **Macro**
-Oil (WTI) 81.01 (+0.10%); Gold 3,599.10 (−1.31%); 10-year Treasury yield 5.03%; Dollar index 106.35 (+0.27%).
+Oil (WTI) 81.00 (+0.09%); Gold 3,599.20 (−1.30%); 10-year Treasury yield 5.03%; Dollar index 106.36 (+0.28%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.01%; Germany DAX +0.20%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.02%; Germany DAX +0.25%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,613 (−1.79% 24h, −18.4% 30d) · ETH $1,540 (−2.35% 24h, −6.8% 30d).
+BTC $48,845 (−1.16% 24h, −18.4% 30d) · ETH $1,549 (−1.81% 24h, −6.8% 30d).
 Total mkt cap $1.76T (−5.04%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.07 | +15.18% | -1.84% | -36.31% |
-| 10Y Yield | 5.03 | +0.00% | +0.98% | +3.71% |
-| Dollar Index | 106.34 | +0.26% | +0.05% | +2.58% |
-| Gold | 3,600.60 | -1.26% | -2.10% | +1.83% |
-| Oil (WTI) | 80.98 | +0.06% | -0.33% | -3.23% |
-| Bitcoin | 48,613.00 | -1.79% | +3.58% | -17.94% |
+| VIX | 17.06 | +15.11% | -1.90% | -36.34% |
+| 10Y Yield | 5.03 | -0.04% | +0.94% | +3.67% |
+| Dollar Index | 106.36 | +0.29% | +0.07% | +2.60% |
+| Gold | 3,599.40 | -1.30% | -2.13% | +1.80% |
+| Oil (WTI) | 81.00 | +0.09% | -0.31% | -3.20% |
+| Bitcoin | 48,845.00 | -1.16% | +3.85% | -17.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +57,7 @@ Total mkt cap $1.76T (−5.04%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -112,10 +113,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Wholesale inventories rise less than expected in November; retail inventories dip](https://seekingalpha.com/news/4686835-wholesale-inventories-rise-less-than-expected-in-november-retail-inventories-dip?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. international trade in goods deficit widens to $162.7B](https://seekingalpha.com/news/4686830-us-international-trade-in-goods-deficit-widens-to-1627b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
