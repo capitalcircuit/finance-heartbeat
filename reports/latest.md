@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.61% · NQ −1.30% · YM −0.26%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.16%).
+U.S. equity futures: ES −0.56% · NQ −1.18% · YM −0.25%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.14%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.55%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.16%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.53%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.14%.
 
 **Macro**
-Euro (EUR/USD) 1.068 (−0.21%); Oil (WTI) 81.77 (+1.04%); Gold 3,608.10 (−1.06%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.80 (+0.62%); Dollar-yuan (USD/CNY) 6.684 (+0.19%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 81.15 (+0.27%); Gold 3,611.60 (−0.96%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
-China: Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: Minister
+China: Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister
 Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $47,925 (−3.26% 24h, −19.7% 30d) · ETH $1,528 (−3.84% 24h, −7.6% 30d).
-Total mkt cap $1.75T (−5.52%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $47,949 (−3.28% 24h, −19.7% 30d) · ETH $1,530 (−3.80% 24h, −7.6% 30d).
+Total mkt cap $1.75T (−5.56%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.75T (−5.52%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.40 | +0.32% | +0.10% | +2.63% |
-| Gold | 3,608.20 | -1.06% | -1.90% | +2.05% |
-| Oil (WTI) | 81.77 | +1.04% | +0.64% | -2.28% |
-| Bitcoin | 47,925.00 | -3.26% | +2.01% | -19.18% |
+| Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
+| Gold | 3,609.90 | -1.01% | -1.85% | +2.10% |
+| Oil (WTI) | 81.20 | +0.33% | -0.06% | -2.96% |
+| Bitcoin | 47,949.00 | -3.28% | +2.05% | -19.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,6 +52,7 @@ Total mkt cap $1.75T (−5.52%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
+| TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
 
 **Top gainers:** AGLT +22.83% · MAAS +18.94% · LYCA +10.19% · ONDS +10.00% · GLXY +8.85% · IREN +8.62% · XE +7.39% · MSTR +7.31%
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
@@ -115,7 +116,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO](https://seekingalpha.com/news/4686770-claude-ais-viral-2027-forecast-puts-odds-on-fed-rate-hikes-amazon-layoffs-and-openai-ipo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Singapore charges Megaspeed in Nvidia chip smuggling probe](https://seekingalpha.com/news/4686775-singapore-charges-megaspeed-in-nvidia-chip-smuggling-probe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
