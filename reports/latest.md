@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.52% at 7,392.38 intraday; 258 of 503 constituents higher. Consumer Staples leads (+0.64%), Information Technology lags (−1.08%).
+SPX −0.49% at 7,394.80 intraday; 240 of 503 constituents higher. Consumer Staples leads (+0.58%), Information Technology lags (−0.96%).
 
 **Equities**
-Nasdaq Comp. −0.94% · INDU −0.16% · RTY −0.39%. Internals: A/D 258/245 · 61% above 200-day MA · 29 within 1% of 52-week high · avg. constituent −0.14% vs. index −0.52%.
+Nasdaq Comp. −0.87% · INDU −0.16% · RTY −0.37%. Internals: A/D 240/263 · 61% above 200-day MA · 31 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.49%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (−1 bp) · DXY 106.39 (+0.31%) · Gold 3,607.80 (−1.07%) · WTI 79.76 (−1.45%).
+UST 10Y 5.02% (unch.) · DXY 106.39 (+0.31%) · Gold 3,606.30 (−1.11%) · WTI 79.68 (−1.54%).
 
 **Volatility**
-VIX 16.30 (+1.48 pts); SPX 20-day realized 20.5%, implied discount of 4.2 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 54.
+VIX 16.24 (+1.42 pts); SPX 20-day realized 20.5%, implied discount of 4.3 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 55.
 
 **Single names**
-Leaders: DLTR +4.86% (with other consumer staples stocks); HSY +3.29% (with other consumer staples stocks); TGT +3.12% (with other consumer staples stocks); BBY +2.93%.
-Laggards: MRNA −7.88%; DELL −4.86% (with other information technology stocks); COIN −4.48% (Bitcoin −3.14%); SMCI −4.07% (with other information technology stocks).
+Leaders: DLTR +4.52% (with other consumer staples stocks); HSY +3.29% (with other consumer staples stocks); TGT +3.05% (with other consumer staples stocks); BBY +2.70%.
+Laggards: MRNA −8.82%; DELL −4.70% (with other information technology stocks); COIN −4.35% (Bitcoin −3.19%); RDDT −3.96% (giving back part of a +21% month).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,324 (−3.14% 24h, −18.2% 30d) · ETH $1,535 (−3.84% 24h, −6.5% 30d).
+BTC $48,266 (−3.19% 24h, −18.2% 30d) · ETH $1,534 (−3.81% 24h, −6.5% 30d).
 Total mkt cap $1.78T (−3.96%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,43 +33,39 @@ Total mkt cap $1.78T (−3.96%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,392.38 | -0.52% | +1.25% | +2.92% |
-| Nasdaq | 24,950.87 | -0.94% | +0.25% | +5.79% |
-| Dow | 50,459.58 | -0.16% | +1.79% | +0.55% |
-| Russell 2000 | 2,690.93 | -0.39% | +0.14% | -0.49% |
-| VIX | 16.30 | +9.99% | -6.27% | -39.18% |
-| 10Y Yield | 5.02 | -0.14% | +0.84% | +3.57% |
+| S&P 500 | 7,394.80 | -0.49% | +1.28% | +2.95% |
+| Nasdaq | 24,968.18 | -0.87% | +0.32% | +5.86% |
+| Dow | 50,456.03 | -0.16% | +1.78% | +0.54% |
+| Russell 2000 | 2,691.27 | -0.37% | +0.15% | -0.47% |
+| VIX | 16.24 | +9.58% | -6.61% | -39.40% |
+| 10Y Yield | 5.02 | -0.08% | +0.90% | +3.63% |
 | Dollar Index | 106.39 | +0.31% | +0.10% | +2.63% |
-| Gold | 3,607.80 | -1.07% | -1.91% | +2.04% |
-| Oil (WTI) | 79.76 | -1.45% | -1.83% | -4.68% |
-| Bitcoin | 48,324.00 | -3.14% | +2.73% | -18.61% |
+| Gold | 3,606.30 | -1.11% | -1.95% | +1.99% |
+| Oil (WTI) | 79.68 | -1.54% | -1.93% | -4.78% |
+| Bitcoin | 48,266.00 | -3.19% | +2.69% | -18.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 382.00 | -2.93% | -2.88% | +0.49% |
-| GOOGL | 288.29 | -1.58% | +2.05% | +5.56% |
-| NVDA | 139.68 | -1.52% | -1.09% | -6.44% |
-| META | 725.73 | -1.51% | +1.86% | +18.99% |
-| PLTR | 205.43 | -1.31% | +0.57% | +25.58% |
-| XOM | 161.27 | +0.69% | +4.51% | +2.02% |
-| AAPL | 343.57 | -0.61% | +1.72% | -3.38% |
-| AVGO | 396.09 | -0.57% | +1.29% | +31.65% |
-| MSFT | 464.03 | -0.56% | +2.63% | -5.29% |
-| BRK-B | 590.70 | +0.49% | +2.52% | +1.96% |
-| AMZN | 273.10 | -0.40% | +3.30% | +11.73% |
-| JPM | 311.29 | -0.07% | +2.32% | -1.72% |
+| TSLA | 382.17 | -2.89% | -2.84% | +0.53% |
+| GOOGL | 288.52 | -1.50% | +2.14% | +5.65% |
+| META | 726.00 | -1.48% | +1.90% | +19.04% |
+| PLTR | 205.59 | -1.23% | +0.65% | +25.68% |
+| NVDA | 140.15 | -1.18% | -0.76% | -6.13% |
+| XOM | 161.09 | +0.58% | +4.39% | +1.90% |
+| AAPL | 343.86 | -0.52% | +1.80% | -3.30% |
+| MSFT | 464.23 | -0.51% | +2.67% | -5.25% |
+| BRK-B | 590.65 | +0.48% | +2.51% | +1.96% |
+| AVGO | 396.62 | -0.44% | +1.43% | +31.83% |
+| AMZN | 273.18 | -0.38% | +3.33% | +11.76% |
+| JPM | 311.18 | -0.10% | +2.28% | -1.76% |
 
-**Top gainers:** NLST +8.61% · USAR +8.63% · BOOT +6.35% · KSS +5.46% · DLTR +4.86% · ANF +4.29% · CDLR +4.51% · CPB +4.22%
-**Top losers:** MAAS -11.44% · CBRS -8.94% · WRBY -8.13% · MRNA -7.90% · QNT -8.55% · RGTI -7.47% · SLS -7.30% · AGLT -7.22%
-**Most active:** USAR +8.63% · NVDA -1.52% · SNDK -1.98% · ANT -1.15% · IREN -2.44% · STLA -3.88% · ONDS -4.45% · SPCX -0.68%
+**Top gainers:** NLST +9.46% · USAR +8.76% · BOOT +6.24% · KSS +5.00% · DLTR +4.56% · TEO +4.26% · OLLI +4.10% · CPB +4.29%
+**Top losers:** MAAS -11.44% · CBRS -8.89% · MRNA -8.47% · QNT -7.79% · WRBY -7.93% · RGTI -7.14% · AGLT -7.05% · SLS -6.96%
+**Most active:** USAR +8.76% · NVDA -1.18% · SNDK -1.78% · ANT -1.21% · IREN -2.37% · STLA -4.04% · ONDS -4.16% · SPCX -0.70%
 
-## 🟢 Insider Buys (1 new, 9 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [DMAC](https://www.sec.gov/Archives/edgar/data/1983161/000188743626000007/0001887436-26-000007-index.htm) | Trill Ab & Stahlberg Jan | 10% Owner | $12.46M | 4.3 | +17.7% | 2026-11-25 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 7 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
