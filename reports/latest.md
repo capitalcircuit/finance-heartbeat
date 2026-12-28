@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.41% · NQ −0.84% · YM −0.19%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.02%) to India Sensex (+0.47%).
+U.S. equity futures: ES −0.36% · NQ −0.73% · YM −0.14%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.99%) to India Sensex (+0.40%).
 
 **Asia**
-Japan Nikkei 225 −0.55%; Hong Kong Hang Seng −1.24%; China Shanghai Composite −0.21%; China Shenzhen Component −0.33%; South Korea KOSPI −2.02%; Taiwan TAIEX −0.45%; India Sensex +0.47%.
+Japan Nikkei 225 −0.59%; Hong Kong Hang Seng −1.24%; China Shanghai Composite −0.24%; China Shenzhen Component −0.48%; South Korea KOSPI −1.99%; Taiwan TAIEX −0.45%; India Sensex +0.40%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.41 (+0.38%); Dollar-yuan (USD/CNY) 6.684 (+0.19%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.11 (+0.22%); Gold 3,617.10 (−0.81%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.47 (+0.41%); Dollar-yuan (USD/CNY) 6.684 (+0.18%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 81.14 (+0.26%); Gold 3,620.00 (−0.73%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: Singapore charges Megaspeed with financial crimes
+Japan & Asia: Sumitomo Mitsui set to acquire controlling stake in Yes Bank
 China: US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound
 Global: How the world’s super rich are investing in 2027 — and what they’re avoiding
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,391 (−1.69% 24h, −19.4% 30d) · ETH $1,557 (−1.33% 24h, −6.4% 30d).
-Total mkt cap $1.76T (−4.22%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,416 (−1.65% 24h, −19.4% 30d) · ETH $1,557 (−1.30% 24h, −6.4% 30d).
+Total mkt cap $1.76T (−4.15%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−4.22%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.37 | +0.29% | +0.08% | +2.60% |
-| Gold | 3,616.20 | -0.84% | -1.68% | +2.27% |
-| Oil (WTI) | 81.11 | +0.22% | -0.17% | -3.07% |
-| Bitcoin | 48,391.00 | -1.69% | +0.76% | -19.24% |
+| Dollar Index | 106.35 | +0.27% | +0.05% | +2.58% |
+| Gold | 3,619.90 | -0.73% | -1.58% | +2.38% |
+| Oil (WTI) | 81.14 | +0.26% | -0.14% | -3.04% |
+| Bitcoin | 48,416.00 | -1.65% | +0.76% | -19.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -114,10 +114,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [How the world’s super rich are investing in 2027 — and what they’re avoiding](https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html)
-- [K hynix begins mass production of 8-High HBM4E with over 16Gbps speeds](https://seekingalpha.com/news/4686764-k-hynix-begins-mass-production-of-8-high-hbm4e-with-over-16gbps-speeds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
