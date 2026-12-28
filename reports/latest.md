@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.35% · NQ −0.73% · YM −0.11%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.93%) to India Sensex (+0.31%).
+U.S. equity futures: ES −0.34% · NQ −0.74% · YM −0.09%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.00%) to India Sensex (+0.28%).
 
 **Asia**
-Japan Nikkei 225 −0.38%; Hong Kong Hang Seng −1.18%; China Shanghai Composite −0.17%; China Shenzhen Component −0.22%; South Korea KOSPI −1.93%; Taiwan TAIEX −0.45%; India Sensex +0.31%.
+Japan Nikkei 225 −0.39%; Hong Kong Hang Seng −1.18%; China Shanghai Composite −0.19%; China Shenzhen Component −0.24%; South Korea KOSPI −2.00%; Taiwan TAIEX −0.45%; India Sensex +0.28%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.44 (+0.39%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.07 (−0.05%); Oil (WTI) 81.14 (+0.26%); Gold 3,619.60 (−0.74%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.44 (+0.39%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.07 (+0.00%); Oil (WTI) 81.15 (+0.27%); Gold 3,617.70 (−0.80%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: Sumitomo Mitsui set to acquire controlling stake in Yes Bank
+Japan & Asia: Trump will not sign China AI chip bill but will let it become law
 China: US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound
 Global: How the world’s super rich are investing in 2027 — and what they’re avoiding
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,356 (−1.92% 24h, −19.4% 30d) · ETH $1,554 (−1.64% 24h, −6.4% 30d).
-Total mkt cap $1.76T (−4.18%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,290 (−2.04% 24h, −19.4% 30d) · ETH $1,552 (−1.78% 24h, −6.4% 30d).
+Total mkt cap $1.76T (−4.32%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−4.18%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.29 | +0.22% | -0.00% | +2.53% |
-| Gold | 3,619.70 | -0.74% | -1.58% | +2.37% |
-| Oil (WTI) | 81.13 | +0.25% | -0.15% | -3.05% |
-| Bitcoin | 48,356.00 | -1.92% | +0.60% | -19.36% |
+| Dollar Index | 106.25 | +0.18% | -0.03% | +2.49% |
+| Gold | 3,616.90 | -0.82% | -1.66% | +2.29% |
+| Oil (WTI) | 81.19 | +0.32% | -0.07% | -2.98% |
+| Bitcoin | 48,290.00 | -2.04% | +0.60% | -19.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
