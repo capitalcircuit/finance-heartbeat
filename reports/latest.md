@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 9:52 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 9:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.26% · NQ −0.50% · YM −0.06%. In Asia, 1 of 6 indexes are higher, from South Korea KOSPI (−0.96%) to China Shanghai Composite (+0.01%).
+U.S. equity futures: ES −0.28% · NQ −0.54% · YM −0.08%. In Asia, 0 of 6 indexes are higher, from Hong Kong Hang Seng (−0.97%) to China Shanghai Composite (−0.04%).
 
 **Asia**
-Japan Nikkei 225 −0.39%; Hong Kong Hang Seng −0.91%; China Shanghai Composite +0.01%; China Shenzhen Component −0.03%; South Korea KOSPI −0.96%; Taiwan TAIEX −0.23%.
+Japan Nikkei 225 −0.39%; Hong Kong Hang Seng −0.97%; China Shanghai Composite −0.04%; China Shenzhen Component −0.13%; South Korea KOSPI −0.96%; Taiwan TAIEX −0.25%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.09 (+0.18%); Dollar-yuan (USD/CNY) 6.684 (+0.19%); Euro (EUR/USD) 1.069 (−0.14%); Oil (WTI) 81.18 (+0.31%); Gold 3,619.60 (−0.74%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.10 (+0.19%); Dollar-yuan (USD/CNY) 6.684 (+0.20%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.32 (+0.48%); Gold 3,614.80 (−0.87%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan life insurers revamp products in battle for savings
@@ -18,33 +18,25 @@ Global: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump say
 Europe: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
 
 **Crypto**
-BTC $48,438 (−1.59% 24h, −18.5% 30d) · ETH $1,556 (−1.32% 24h, −5.8% 30d).
+BTC $48,503 (−1.37% 24h, −18.5% 30d) · ETH $1,559 (−1.08% 24h, −5.8% 30d).
 Total mkt cap $1.76T (−4.00%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
-**Disclosed flows**
-Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
-
-**Digital assets**
-BTC $48,458 (−1.56% 24h, −18.5% 30d) · ETH $1,557 (−1.28% 24h, −5.8% 30d).
-Total mkt cap $1.76T (−4.00%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
-
-**Calendar**
+**Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
+| Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.26 | +0.19% | -0.03% | +2.50% |
-| Gold | 3,617.40 | -0.80% | -1.64% | +2.31% |
-| Oil (WTI) | 81.18 | +0.31% | -0.09% | -2.99% |
-| Bitcoin | 48,438.00 | -1.59% | +0.96% | -19.08% |
+| Gold | 3,614.40 | -0.89% | -1.73% | +2.22% |
+| Oil (WTI) | 81.21 | +0.35% | -0.05% | -2.95% |
+| Bitcoin | 48,503.00 | -1.37% | +1.10% | -18.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
