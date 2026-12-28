@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:01 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:12 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.29% · NQ −0.58% · YM −0.17%. In Asia, 0 of 7 indexes are higher, from Hong Kong Hang Seng (−1.08%) to Taiwan TAIEX (−0.02%).
+U.S. equity futures: ES −0.28% · NQ −0.53% · YM −0.17%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−1.05%) to Taiwan TAIEX (−0.08%).
 
 **Asia**
-Japan Nikkei 225 −0.23%; Hong Kong Hang Seng −1.08%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.04%; Taiwan TAIEX −0.02%; India Sensex −0.26%.
+Japan Nikkei 225 −0.17%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.05%; Taiwan TAIEX −0.08%; India Sensex −0.34%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.22%); Oil (WTI) 81.06 (+0.16%); Gold 3,599.10 (−1.31%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.22 (+0.26%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.22%); Oil (WTI) 81.03 (+0.12%); Gold 3,600.10 (−1.28%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: Japan’s factory output shows gains despite uncertainty over AI boom outlook
+Japan & Asia: Singapore charges Megaspeed with financial crimes
 China: How Hong Kong’s watchdog aims to tighten IPO oversight without killing market momentum
-Global: From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026
+Global: Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds
 Europe: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
 
 **Crypto**
-BTC $48,566 (−1.47% 24h, −18.9% 30d) · ETH $1,564 (−0.96% 24h, −6.0% 30d).
-Total mkt cap $1.77T (−3.87%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,423 (−1.90% 24h, −18.9% 30d) · ETH $1,560 (−1.35% 24h, −6.0% 30d).
+Total mkt cap $1.77T (−4.04%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−3.87%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.30 | +0.23% | +0.01% | +2.54% |
-| Gold | 3,602.90 | -1.20% | -2.04% | +1.90% |
-| Oil (WTI) | 80.96 | +0.04% | -0.36% | -3.25% |
-| Bitcoin | 48,566.00 | -1.47% | +1.11% | -18.96% |
+| Dollar Index | 106.36 | +0.28% | +0.06% | +2.59% |
+| Gold | 3,599.50 | -1.29% | -2.13% | +1.80% |
+| Oil (WTI) | 80.98 | +0.06% | -0.33% | -3.23% |
+| Bitcoin | 48,423.00 | -1.90% | +0.74% | -19.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -114,6 +114,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds](https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
