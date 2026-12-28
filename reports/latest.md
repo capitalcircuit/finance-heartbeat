@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.50% at 7,394.02 intraday; 263 of 503 constituents higher. Consumer Staples leads (+0.65%), Information Technology lags (−0.99%).
+SPX −0.49% at 7,394.75 intraday; 273 of 503 constituents higher. Consumer Staples leads (+0.70%), Information Technology lags (−0.98%).
 
 **Equities**
-Nasdaq Comp. −0.92% · INDU −0.16% · RTY −0.26%. Internals: A/D 263/240 · 61% above 200-day MA · 30 within 1% of 52-week high · avg. constituent −0.12% vs. index −0.50%.
+Nasdaq Comp. −0.91% · INDU −0.13% · RTY −0.35%. Internals: A/D 273/230 · 61% above 200-day MA · 30 within 1% of 52-week high · avg. constituent −0.09% vs. index −0.49%.
 
 **Rates, FX, commodities**
-UST 10Y 5.02% (−1 bp) · DXY 106.38 (+0.30%) · Gold 3,611.00 (−0.98%) · WTI 79.61 (−1.63%).
+UST 10Y 5.02% (−1 bp) · DXY 106.42 (+0.34%) · WTI 79.60 (−1.64%).
 
 **Volatility**
-VIX 16.32 (+1.50 pts); SPX 20-day realized 20.5%, implied discount of 4.2 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 55.
+VIX 16.36 (+1.54 pts); SPX 20-day realized 20.5%, implied discount of 4.1 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 55.
 
 **Single names**
-Leaders: DLTR +4.73% (with other consumer staples stocks); HSY +3.13% (with other consumer staples stocks); TGT +3.03% (with other consumer staples stocks); BBY +2.71%.
-Laggards: MRNA −7.38%; DELL −4.88% (with other information technology stocks); COIN −4.26% (Bitcoin −3.01%); SMCI −4.01% (with other information technology stocks).
+Leaders: DLTR +4.74% (with other consumer staples stocks); HSY +3.27% (with other consumer staples stocks); TGT +3.14% (with other consumer staples stocks); BBY +2.97%.
+Laggards: MRNA −7.51%; DELL −4.74% (with other information technology stocks); COIN −4.31% (Bitcoin −3.23%); SMCI −4.05% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,444 (−3.01% 24h, −18.2% 30d) · ETH $1,538 (−3.75% 24h, −6.5% 30d).
+BTC $48,349 (−3.23% 24h, −18.2% 30d) · ETH $1,536 (−3.96% 24h, −6.5% 30d).
 Total mkt cap $1.79T (−3.64%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,37 +33,37 @@ Total mkt cap $1.79T (−3.64%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,394.02 | -0.50% | +1.27% | +2.94% |
-| Nasdaq | 24,955.13 | -0.92% | +0.27% | +5.81% |
-| Dow | 50,456.47 | -0.16% | +1.78% | +0.55% |
-| Russell 2000 | 2,694.45 | -0.26% | +0.27% | -0.36% |
-| VIX | 16.32 | +10.12% | -6.15% | -39.10% |
-| 10Y Yield | 5.02 | -0.18% | +0.80% | +3.53% |
-| Dollar Index | 106.38 | +0.30% | +0.09% | +2.62% |
-| Gold | 3,611.00 | -0.98% | -1.82% | +2.13% |
-| Oil (WTI) | 79.61 | -1.63% | -2.02% | -4.86% |
-| Bitcoin | 48,444.00 | -3.01% | +3.10% | -18.31% |
+| S&P 500 | 7,394.75 | -0.49% | +1.28% | +2.95% |
+| Nasdaq | 24,957.94 | -0.91% | +0.28% | +5.82% |
+| Dow | 50,471.44 | -0.13% | +1.81% | +0.57% |
+| Russell 2000 | 2,691.98 | -0.35% | +0.18% | -0.45% |
+| VIX | 16.36 | +10.39% | -5.92% | -38.96% |
+| 10Y Yield | 5.02 | -0.24% | +0.74% | +3.47% |
+| Dollar Index | 106.42 | +0.34% | +0.13% | +2.66% |
+| Oil (WTI) | 79.60 | -1.64% | -2.03% | -4.88% |
+| Bitcoin | 48,349.00 | -3.23% | +2.71% | -18.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 382.19 | -2.88% | -2.83% | +0.54% |
-| META | 723.99 | -1.75% | +1.62% | +18.71% |
+| TSLA | 382.44 | -2.82% | -2.77% | +0.61% |
+| META | 723.82 | -1.77% | +1.59% | +18.68% |
 | GOOGL | 288.24 | -1.59% | +2.04% | +5.54% |
-| NVDA | 139.96 | -1.32% | -0.90% | -6.26% |
-| PLTR | 205.53 | -1.27% | +0.62% | +25.63% |
-| XOM | 161.41 | +0.78% | +4.60% | +2.11% |
-| MSFT | 463.88 | -0.59% | +2.59% | -5.32% |
-| AVGO | 396.51 | -0.47% | +1.40% | +31.79% |
-| BRK-B | 590.49 | +0.45% | +2.49% | +1.93% |
-| AMZN | 273.08 | -0.41% | +3.29% | +11.72% |
-| JPM | 311.13 | -0.12% | +2.27% | -1.77% |
+| NVDA | 139.81 | -1.42% | -1.00% | -6.36% |
+| PLTR | 205.64 | -1.21% | +0.68% | +25.71% |
+| XOM | 161.38 | +0.76% | +4.58% | +2.09% |
+| AAPL | 343.48 | -0.63% | +1.69% | -3.40% |
+| MSFT | 464.00 | -0.56% | +2.62% | -5.29% |
+| BRK-B | 590.85 | +0.51% | +2.55% | +1.99% |
+| AVGO | 396.39 | -0.50% | +1.37% | +31.75% |
+| AMZN | 273.04 | -0.43% | +3.28% | +11.70% |
+| JPM | 311.20 | -0.09% | +2.29% | -1.75% |
 
-**Top gainers:** USAR +8.37% · NLST +8.43% · BOOT +6.03% · KSS +5.19% · CDLR +4.51% · DLTR +4.73% · ANF +4.35% · OLLI +4.21%
-**Top losers:** MAAS -13.94% · CBRS -9.44% · QNT -8.15% · WRBY -7.46% · MRNA -7.41% · RGTI -7.43% · QBTS -6.97% · SLS -7.07%
-**Most active:** USAR +8.37% · NVDA -1.32% · ANT -1.44% · SNDK -1.88% · IREN -2.58% · STLA -3.73% · SPCX -0.85% · ONDS -3.38%
+**Top gainers:** NLST +8.79% · USAR +8.20% · BOOT +6.51% · KSS +5.46% · ANF +5.10% · DLTR +4.75% · OLLI +4.63% · CDLR +4.51%
+**Top losers:** MAAS -12.39% · CBRS -9.31% · QNT -7.95% · WRBY -7.95% · RGTI -7.53% · MRNA -7.47% · SLS -7.20% · QBTS -6.86%
+**Most active:** USAR +8.20% · NVDA -1.42% · SNDK -1.84% · ANT -1.31% · IREN -2.63% · STLA -3.73% · SPCX -0.73% · ONDS -3.68%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -121,7 +121,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Ingles Markets declares $0.165 dividend](https://seekingalpha.com/news/4686965-ingles-markets-declares-0_165-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted](https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html)
+- [FX weekly: Greenback holds firm amid global policy divergence](https://seekingalpha.com/news/4686956-fx-weekly-greenback-holds-firm-amid-global-policy-divergence?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global X Ethereum Covered Call ETF declares $0.1082 dividend](https://seekingalpha.com/news/4686968-global-x-ethereum-covered-call-etf-declares-0_1082-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Global X Bitcoin Covered Call ETF declares $0.0565 dividend](https://seekingalpha.com/news/4686967-global-x-bitcoin-covered-call-etf-declares-0_0565-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
