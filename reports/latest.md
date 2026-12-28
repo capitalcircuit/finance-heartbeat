@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 12:31 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 12:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.36% · NQ −0.77% · YM −0.17%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.71%) to India Sensex (+0.30%).
+U.S. equity futures: ES −0.37% · NQ −0.76% · YM −0.16%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.04%) to India Sensex (+0.43%).
 
 **Asia**
-Japan Nikkei 225 −0.68%; Hong Kong Hang Seng −1.03%; China Shanghai Composite −0.10%; China Shenzhen Component −0.27%; South Korea KOSPI −1.71%; Taiwan TAIEX −0.15%; India Sensex +0.30%.
+Japan Nikkei 225 −0.70%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.17%; China Shenzhen Component −0.31%; South Korea KOSPI −2.04%; Taiwan TAIEX −0.40%; India Sensex +0.43%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.28 (+0.30%); Dollar-yuan (USD/CNY) 6.684 (+0.19%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.01 (+0.10%); Gold 3,621.30 (−0.70%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.34 (+0.33%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 80.98 (+0.06%); Gold 3,618.00 (−0.79%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore charges Megaspeed with financial crimes
@@ -18,7 +18,7 @@ Global: Singapore charges former Nvidia customer Megaspeed over $162 million in 
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,310 (−1.82% 24h, −19.5% 30d) · ETH $1,555 (−1.42% 24h, −6.5% 30d).
+BTC $48,226 (−2.01% 24h, −19.5% 30d) · ETH $1,552 (−1.67% 24h, −6.5% 30d).
 Total mkt cap $1.76T (−4.16%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,15 +33,16 @@ Total mkt cap $1.76T (−4.16%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.30 | +0.22% | +0.01% | +2.53% |
-| Gold | 3,621.10 | -0.70% | -1.54% | +2.41% |
-| Oil (WTI) | 81.02 | +0.11% | -0.28% | -3.18% |
-| Bitcoin | 48,310.00 | -1.82% | +0.65% | -19.33% |
+| Dollar Index | 106.31 | +0.23% | +0.01% | +2.54% |
+| Gold | 3,618.50 | -0.77% | -1.62% | +2.34% |
+| Oil (WTI) | 80.94 | +0.01% | -0.38% | -3.27% |
+| Bitcoin | 48,226.00 | -2.01% | +0.47% | -19.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
+| GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
 | JPM | 311.50 | +0.81% | +3.52% | -1.77% |
@@ -113,6 +114,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M](https://seekingalpha.com/news/4686761-japan-retail-sales-slow-to-22-yy-in-november-industrial-production-ticks-up-02-mm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
