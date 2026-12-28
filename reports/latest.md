@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:21 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.64% · NQ −1.15% · YM −0.45% · RTY −0.57%. Largest SPX constituent move pre-market: SMCI −6.43%.
+U.S. equity futures: ES −0.64% · NQ −1.13% · YM −0.43% · RTY −0.56%. Largest SPX constituent move pre-market: SMCI −6.32%.
 
 **Movers**
-Up: VRSN +3.60%; MNST +1.87%; DG +1.75%; LMT +1.56%.
-Down: SMCI −6.43%; COHR −5.17%; SNDK −4.84%; COIN −4.49%; LITE −4.48%; P −4.24%.
+Up: VRSN +3.60%; DG +1.75%; MNST +1.73%; LMT +1.56%.
+Down: SMCI −6.32%; COHR −5.18%; SNDK −4.78%; COIN −4.54%; LITE −4.45%; P −4.24%.
 
 **Macro**
-Oil (WTI) 80.89 (−0.05%); Gold 3,608.30 (−1.05%); 10-year Treasury yield 5.03%; Dollar index 106.42 (+0.34%).
+Oil (WTI) 80.98 (+0.06%); Gold 3,606.00 (−1.12%); 10-year Treasury yield 5.03%; Dollar index 106.45 (+0.37%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.07%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.09%; Germany DAX +0.07%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,109 (−3.44% 24h, −18.7% 30d) · ETH $1,530 (−3.99% 24h, −7.1% 30d).
-Total mkt cap $1.75T (−5.84%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,126 (−3.34% 24h, −18.7% 30d) · ETH $1,531 (−3.81% 24h, −7.1% 30d).
+Total mkt cap $1.75T (−5.91%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total mkt cap $1.75T (−5.84%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.20 | +16.06% | -1.09% | -35.82% |
+| VIX | 17.26 | +16.46% | -0.75% | -35.60% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
-| Gold | 3,608.10 | -1.06% | -1.90% | +2.04% |
-| Oil (WTI) | 80.99 | +0.07% | -0.32% | -3.21% |
-| Bitcoin | 48,109.00 | -3.44% | +2.31% | -18.94% |
+| Dollar Index | 106.46 | +0.38% | +0.16% | +2.69% |
+| Gold | 3,604.90 | -1.15% | -1.98% | +1.95% |
+| Oil (WTI) | 80.91 | -0.02% | -0.42% | -3.31% |
+| Bitcoin | 48,126.00 | -3.34% | +2.39% | -18.88% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.75T (−5.84%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -115,7 +115,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [U.S. strikes Cuba. Why tech stocks were already falling.](https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories)
+- [U.S. closes Cuba airspace to commercial flights after attack](https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html)
+- [Tesla deliveries preview: Europe strength puts the annual record in sight](https://seekingalpha.com/news/4685941-tesla-deliveries-preview-europe-strength-puts-the-annual-record-in-sight?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ironwood Pharmaceuticals appoints Ted Myles as COO and CFO](https://seekingalpha.com/news/4686817-ironwood-pharmaceuticals-appoints-ted-myles-as-coo-and-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
