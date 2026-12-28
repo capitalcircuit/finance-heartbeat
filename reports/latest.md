@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.16% at 7,418.76 intraday; 267 of 503 constituents higher. Consumer Staples leads (+0.55%), Communication Services lags (−0.56%).
+SPX −0.17% at 7,418.35 intraday; 255 of 503 constituents higher. Consumer Staples leads (+0.55%), Communication Services lags (−0.62%).
 
 **Equities**
-Nasdaq Comp. −0.45% · INDU −0.03% · RTY −0.32%. Internals: A/D 267/236 · 61% above 200-day MA · 29 within 1% of 52-week high · avg. constituent −0.01% vs. index −0.16%.
+Nasdaq Comp. −0.46% · INDU −0.04% · RTY −0.29%. Internals: A/D 255/248 · 61% above 200-day MA · 28 within 1% of 52-week high · avg. constituent −0.03% vs. index −0.17%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.40 (+0.32%) · Gold 3,601.20 (−1.25%) · WTI 79.98 (−1.17%).
+UST 10Y 5.04% (+1 bp) · DXY 106.40 (+0.32%) · Gold 3,602.90 (−1.20%) · WTI 79.88 (−1.30%).
 
 **Volatility**
-VIX 15.61 (+0.79 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 74.
+VIX 15.61 (+0.79 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 73.
 
 **Single names**
-Leaders: DLTR +4.39% (with other consumer staples stocks); HSY +3.75% (with other consumer staples stocks); DG +3.07% (with other consumer staples stocks); LRCX +3.05%.
-Laggards: MRNA −7.72%; DELL −3.87% (with other information technology stocks); NCLH −3.75%; EXE −3.71% (with other energy stocks).
+Leaders: DLTR +4.44% (with other consumer staples stocks); HSY +3.73% (with other consumer staples stocks); DG +3.14% (with other consumer staples stocks); LRCX +3.11%.
+Laggards: MRNA −7.66%; EXE −3.74% (with other energy stocks); COIN −3.68% (Bitcoin −3.37%); NCLH −3.66%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,508 (−3.32% 24h, −18.5% 30d) · ETH $1,547 (−3.78% 24h, −6.4% 30d).
+BTC $48,512 (−3.37% 24h, −18.5% 30d) · ETH $1,547 (−3.81% 24h, −6.4% 30d).
 Total mkt cap $1.79T (−4.06%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,38 +33,38 @@ Total mkt cap $1.79T (−4.06%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,418.76 | -0.16% | +1.61% | +3.29% |
-| Nasdaq | 25,073.62 | -0.45% | +0.75% | +6.31% |
-| Dow | 50,522.91 | -0.03% | +1.91% | +0.68% |
-| Russell 2000 | 2,692.75 | -0.32% | +0.21% | -0.42% |
+| S&P 500 | 7,418.35 | -0.17% | +1.60% | +3.28% |
+| Nasdaq | 25,071.77 | -0.46% | +0.74% | +6.30% |
+| Dow | 50,516.81 | -0.04% | +1.90% | +0.67% |
+| Russell 2000 | 2,693.48 | -0.29% | +0.23% | -0.39% |
 | VIX | 15.61 | +5.33% | -10.24% | -41.75% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.40 | +0.32% | +0.10% | +2.63% |
-| Gold | 3,601.20 | -1.25% | -2.09% | +1.85% |
-| Oil (WTI) | 79.98 | -1.17% | -1.56% | -4.42% |
-| Bitcoin | 48,508.00 | -3.32% | +3.16% | -18.27% |
+| Gold | 3,602.90 | -1.20% | -2.04% | +1.90% |
+| Oil (WTI) | 79.88 | -1.30% | -1.69% | -4.54% |
+| Bitcoin | 48,512.00 | -3.37% | +3.23% | -18.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 383.98 | -2.42% | -2.38% | +1.01% |
-| META | 729.05 | -1.06% | +2.33% | +19.54% |
-| GOOGL | 290.60 | -0.79% | +2.87% | +6.41% |
-| AVGO | 401.12 | +0.69% | +2.57% | +33.32% |
+| TSLA | 384.12 | -2.39% | -2.34% | +1.05% |
+| META | 728.55 | -1.13% | +2.26% | +19.46% |
+| GOOGL | 290.56 | -0.80% | +2.86% | +6.39% |
+| AVGO | 401.11 | +0.69% | +2.57% | +33.32% |
 | XOM | 161.22 | +0.66% | +4.48% | +1.99% |
-| MSFT | 464.68 | -0.42% | +2.77% | -5.15% |
-| BRK-B | 590.13 | +0.39% | +2.42% | +1.87% |
-| PLTR | 207.36 | -0.38% | +1.52% | +26.76% |
-| AAPL | 344.44 | -0.35% | +1.98% | -3.13% |
-| NVDA | 141.41 | -0.29% | +0.14% | -5.28% |
-| AMZN | 274.08 | -0.05% | +3.67% | +12.13% |
-| JPM | 311.42 | -0.03% | +2.36% | -1.68% |
+| PLTR | 207.23 | -0.45% | +1.45% | +26.68% |
+| MSFT | 464.57 | -0.44% | +2.75% | -5.18% |
+| BRK-B | 589.85 | +0.34% | +2.37% | +1.82% |
+| AAPL | 344.50 | -0.34% | +2.00% | -3.12% |
+| NVDA | 141.56 | -0.19% | +0.24% | -5.18% |
+| AMZN | 273.98 | -0.09% | +3.63% | +12.09% |
+| JPM | 311.49 | -0.00% | +2.39% | -1.66% |
 
-**Top gainers:** USAR +14.85% · NLST +13.11% · PLBL +7.45% · BOOT +6.00% · YOU +5.00% · CDLR +4.49% · DLTR +4.34% · ANF +4.29%
-**Top losers:** MAAS -15.43% · AGLT -10.30% · BILI -8.07% · MRNA -7.68% · WRBY -6.87% · QNT -7.10% · CBRS -7.06% · DAVE -6.79%
-**Most active:** USAR +14.87% · NVDA -0.29% · STLA -4.35% · ANT -1.83% · SNDK -0.10% · IREN +0.40% · ONDS -4.16% · INTC +1.42%
+**Top gainers:** USAR +14.19% · NLST +13.48% · PLBL +10.46% · BOOT +6.37% · YOU +4.98% · DLTR +4.51% · CDLR +4.42% · ANF +4.15%
+**Top losers:** MAAS -15.47% · AGLT -10.47% · BILI -8.07% · MRNA -7.62% · CBRS -7.02% · QNT -7.08% · WRBY -6.13% · DAVE -6.27%
+**Most active:** USAR +14.19% · NVDA -0.19% · STLA -4.33% · ANT -1.89% · SNDK +0.09% · IREN +0.66% · ONDS -4.55% · INTC +1.48%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,7 +122,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Some well-placed early Polymarket bets on Cuba attack raise suspicions of insider trading](https://seekingalpha.com/news/4687015-some-well-placed-early-polymarket-bets-on-cuba-attack-raise-suspicions-of-insider-trading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. strikes on Cuba disrupted flights. What travel insurance may cover](https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
