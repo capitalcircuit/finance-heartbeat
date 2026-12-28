@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:41 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.34% · NQ −0.74% · YM −0.09%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.00%) to India Sensex (+0.28%).
+U.S. equity futures: ES −0.35% · NQ −0.75% · YM −0.10%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.00%) to India Sensex (+0.19%).
 
 **Asia**
-Japan Nikkei 225 −0.39%; Hong Kong Hang Seng −1.18%; China Shanghai Composite −0.19%; China Shenzhen Component −0.24%; South Korea KOSPI −2.00%; Taiwan TAIEX −0.45%; India Sensex +0.28%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.19%; China Shanghai Composite −0.25%; China Shenzhen Component −0.39%; South Korea KOSPI −2.00%; Taiwan TAIEX −0.45%; India Sensex +0.19%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.44 (+0.39%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.07 (+0.00%); Oil (WTI) 81.15 (+0.27%); Gold 3,617.70 (−0.80%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.46 (+0.41%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.07 (−0.05%); Oil (WTI) 81.13 (+0.25%); Gold 3,618.20 (−0.78%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump will not sign China AI chip bill but will let it become law
@@ -18,7 +18,7 @@ Global: How the world’s super rich are investing in 2027 — and what they’r
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,290 (−2.04% 24h, −19.4% 30d) · ETH $1,552 (−1.78% 24h, −6.4% 30d).
+BTC $48,225 (−2.20% 24h, −19.4% 30d) · ETH $1,546 (−2.18% 24h, −6.4% 30d).
 Total mkt cap $1.76T (−4.32%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -34,9 +34,9 @@ Total mkt cap $1.76T (−4.32%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.25 | +0.18% | -0.03% | +2.49% |
-| Gold | 3,616.90 | -0.82% | -1.66% | +2.29% |
-| Oil (WTI) | 81.19 | +0.32% | -0.07% | -2.98% |
-| Bitcoin | 48,290.00 | -2.04% | +0.60% | -19.37% |
+| Gold | 3,618.70 | -0.77% | -1.61% | +2.34% |
+| Oil (WTI) | 81.14 | +0.26% | -0.14% | -3.04% |
+| Bitcoin | 48,225.00 | -2.20% | +0.57% | -19.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
