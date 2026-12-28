@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 8:06 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 8:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.29% · NQ −0.56% · YM −0.09%. In Asia, 0 of 2 indexes are higher, from South Korea KOSPI (−0.99%) to Japan Nikkei 225 (−0.30%).
+U.S. equity futures: ES −0.20% · NQ −0.32% · YM −0.12%. In Asia, 0 of 2 indexes are higher, from South Korea KOSPI (−0.93%) to Japan Nikkei 225 (−0.32%).
 
 **Asia**
-Japan Nikkei 225 −0.30%; South Korea KOSPI −0.99%.
+Japan Nikkei 225 −0.32%; South Korea KOSPI −0.93%.
 
 **Macro**
-Euro (EUR/USD) 1.071 (+0.01%); Oil (WTI) 80.05 (−1.09%); Gold 3,642.70 (−0.11%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.03 (+0.14%); Dollar-yuan (USD/CNY) 6.67 (−0.01%); Euro (EUR/USD) 1.07 (−0.03%); Oil (WTI) 80.07 (−1.06%); Gold 3,650.00 (+0.09%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump says he won’t sign chip export control bill, but will allow it to become law
@@ -18,8 +18,8 @@ Global: Asia’s year in review: Who had it best — and who had it worst — in
 Europe: You don't need a receipt - your rights to return Christmas presents
 
 **Crypto**
-BTC $49,254 (+0.15% 24h, −17.8% 30d) · ETH $1,578 (+0.11% 24h, −5.1% 30d).
-Total mkt cap $1.79T (−3.10%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $49,347 (+0.36% 24h, −17.8% 30d) · ETH $1,580 (+0.30% 24h, −5.1% 30d).
+Total mkt cap $1.80T (−2.70%) · BTC dominance 55.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.79T (−3.10%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.11 | +0.04% | -0.17% | +2.35% |
-| Gold | 3,641.70 | -0.14% | -0.98% | +3.00% |
-| Oil (WTI) | 80.02 | -1.12% | -1.51% | -4.37% |
-| Bitcoin | 49,254.00 | +0.15% | +2.86% | -17.56% |
+| Dollar Index | 106.09 | +0.03% | -0.19% | +2.33% |
+| Gold | 3,647.00 | +0.01% | -0.84% | +3.14% |
+| Oil (WTI) | 80.10 | -1.03% | -1.42% | -4.28% |
+| Bitcoin | 49,347.00 | +0.36% | +2.77% | -17.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
