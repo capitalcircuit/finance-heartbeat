@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:31 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,576 (−2.00% 24h, −17.9% 30d) · ETH $1,555 (−1.80% 24h, −5.4% 30d).
-Total mkt cap $1.79T (−3.00%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,496 (−1.98% 24h, −17.9% 30d) · ETH $1,553 (−1.72% 24h, −5.4% 30d).
+Total mkt cap $1.79T (−3.14%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -39,10 +39,10 @@ Total mkt cap $1.79T (−3.00%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
+| Dollar Index | 106.41 | +0.33% | +0.12% | +2.65% |
 | Gold | 3,607.00 | -1.09% | -1.93% | +2.01% |
 | Oil (WTI) | 80.12 | -1.00% | -1.39% | -4.25% |
-| Bitcoin | 48,576.00 | -2.00% | +3.16% | -18.27% |
+| Bitcoin | 48,496.00 | -1.98% | +3.18% | -18.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,9 +62,9 @@ Total mkt cap $1.79T (−3.00%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
