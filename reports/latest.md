@@ -1,27 +1,33 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 9:46 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 9:50 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.30% · NQ −0.54% · YM −0.11%. In Asia, 2 of 6 indexes are higher, from South Korea KOSPI (−1.02%) to China Shenzhen Component (+0.19%).
+SPX +0.71% at 7,430.93 at the close; 444 of 503 constituents higher. Communication Services led (+1.27%), Information Technology lagged (+0.43%).
 
-**Asia**
-Japan Nikkei 225 −0.39%; Hong Kong Hang Seng −0.87%; China Shanghai Composite +0.08%; China Shenzhen Component +0.19%; South Korea KOSPI −1.02%; Taiwan TAIEX −0.51%.
+**Equities**
+Nasdaq Comp. +0.63% · INDU +0.86% · RTY +0.47%. Internals: A/D 444/59 · 60% above 200-day MA · 21 within 1% of 52-week high · avg. constituent +0.85% vs. index +0.71%.
 
-**Macro**
-Dollar-yen (USD/JPY) 162.12 (+0.19%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.13%); Oil (WTI) 81.20 (+0.33%); Gold 3,613.70 (−0.90%); 10-year Treasury yield 5.03%.
+**Rates, FX, commodities**
+UST 10Y 5.03% (unch.) · DXY 106.25 (+0.17%) · Gold 3,618.40 (−0.78%) · WTI 81.16 (+0.28%).
 
-**Headlines**
-Japan & Asia: Japan life insurers revamp products in battle for savings
-China: AIFC to host AIFC Connect: Hong Kong 2027 in partnership with HKEX
-Global: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
-Europe: You don't need a receipt - your rights to return Christmas presents
+**Volatility**
+VIX 14.82 (−0.86 pts); SPX 20-day realized 21.1%, implied discount of 6.3 vol pts. SPY 1.0% above its 200-day MA; RSI(2) 93 (overbought).
 
-**Crypto**
-BTC $48,664 (−1.10% 24h, −18.5% 30d) · ETH $1,561 (−0.98% 24h, −5.8% 30d).
-Total mkt cap $1.77T (−3.76%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+**Single names**
+Leaders: GNRC +6.41% (with other industrials stocks); TPR +5.79% (with other consumer discretionary stocks); LVS +3.98% (with other consumer discretionary stocks); AXON +3.92% (earnings or outlook news).
+Laggards: TER −2.67%; CIEN −2.56%; MRVL −2.41% (giving back part of a +22% month); BE −2.34% (giving back part of a +36% month).
 
-**Watch next**
+**Disclosed flows**
+Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $48,458 (−1.56% 24h, −18.5% 30d) · ETH $1,557 (−1.28% 24h, −5.8% 30d).
+Total mkt cap $1.76T (−4.00%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+
+**Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
@@ -33,10 +39,10 @@ Total mkt cap $1.77T (−3.76%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.28 | +0.21% | -0.01% | +2.52% |
-| Gold | 3,614.70 | -0.88% | -1.72% | +2.23% |
-| Oil (WTI) | 81.01 | +0.10% | -0.30% | -3.19% |
-| Bitcoin | 48,664.00 | -1.10% | +1.00% | -19.05% |
+| Dollar Index | 106.25 | +0.17% | -0.04% | +2.48% |
+| Gold | 3,618.40 | -0.78% | -1.62% | +2.34% |
+| Oil (WTI) | 81.16 | +0.28% | -0.11% | -3.01% |
+| Bitcoin | 48,458.00 | -1.56% | +0.97% | -19.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
