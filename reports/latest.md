@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:31 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.61% · NQ −1.12% · YM −0.38% · RTY −0.54%. Largest SPX constituent move pre-market: SMCI −6.54%.
+U.S. equity futures: ES −0.62% · NQ −1.12% · YM −0.39% · RTY −0.50%. Largest SPX constituent move pre-market: SMCI −6.43%.
 
 **Movers**
-Up: VRSN +3.60%; DG +1.75%; MNST +1.73%; LMT +1.56%.
-Down: SMCI −6.54%; COHR −5.01%; SNDK −4.79%; COIN −4.58%; LITE −4.48%; DELL −4.29%.
+Up: VRSN +3.60%; DG +1.75%; MNST +1.73%; LMT +1.51%.
+Down: SMCI −6.43%; COHR −5.11%; SNDK −4.65%; COIN −4.41%; P −4.24%; LITE −4.20%.
 
 **Macro**
-Oil (WTI) 81.04 (+0.14%); Gold 3,607.20 (−1.08%); 10-year Treasury yield 5.03%; Dollar index 106.43 (+0.34%).
+Oil (WTI) 81.13 (+0.25%); Gold 3,608.60 (−1.04%); 10-year Treasury yield 5.03%; Dollar index 106.41 (+0.33%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.07%; Germany DAX +0.07%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.11%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,150 (−3.18% 24h, −18.7% 30d) · ETH $1,531 (−3.84% 24h, −7.1% 30d).
+BTC $48,224 (−3.00% 24h, −18.7% 30d) · ETH $1,533 (−3.67% 24h, −7.1% 30d).
 Total mkt cap $1.75T (−5.87%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
@@ -30,12 +30,12 @@ Total mkt cap $1.75T (−5.87%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.26 | +16.46% | -0.75% | -35.60% |
+| VIX | 17.22 | +16.19% | -0.98% | -35.75% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.44 | +0.36% | +0.14% | +2.67% |
-| Gold | 3,606.20 | -1.11% | -1.95% | +1.99% |
+| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
+| Gold | 3,608.60 | -1.04% | -1.88% | +2.06% |
 | Oil (WTI) | 81.08 | +0.19% | -0.21% | -3.11% |
-| Bitcoin | 48,150.00 | -3.18% | +2.47% | -18.81% |
+| Bitcoin | 48,224.00 | -3.00% | +2.62% | -18.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.75T (−5.87%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -113,9 +113,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [GEO Group names Meehan president and COO](https://seekingalpha.com/news/4686819-geo-group-names-meehan-president-and-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
