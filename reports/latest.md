@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.47% · NQ −0.93% · YM −0.28%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.47%).
+U.S. equity futures: ES −0.49% · NQ −0.96% · YM −0.30%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.55%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.47%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.55%.
 
 **Europe**
-Euro Stoxx 50 +0.02%; Germany DAX +0.22%; France CAC 40 +0.14%.
+Euro Stoxx 50 +0.04%; Germany DAX +0.23%; France CAC 40 +0.14%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.88 (+0.66%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.15 (+0.27%); Gold 3,615.90 (−0.84%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.87 (+0.66%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.14%); Oil (WTI) 81.29 (+0.44%); Gold 3,612.90 (−0.93%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
@@ -21,8 +21,8 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,278 (−2.94% 24h, −18.9% 30d) · ETH $1,534 (−3.67% 24h, −7.0% 30d).
-Total mkt cap $1.76T (−5.27%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,313 (−2.95% 24h, −18.9% 30d) · ETH $1,535 (−3.63% 24h, −7.0% 30d).
+Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (−5.27%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.10 | +15.38% | -1.67% | -36.19% |
+| VIX | 17.09 | +15.32% | -1.73% | -36.23% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.36 | +0.29% | +0.07% | +2.60% |
-| Gold | 3,616.20 | -0.84% | -1.68% | +2.27% |
-| Oil (WTI) | 81.18 | +0.31% | -0.09% | -2.99% |
-| Bitcoin | 48,278.00 | -2.94% | +2.66% | -18.66% |
+| Dollar Index | 106.38 | +0.30% | +0.08% | +2.61% |
+| Gold | 3,613.50 | -0.91% | -1.75% | +2.20% |
+| Oil (WTI) | 81.24 | +0.38% | -0.01% | -2.92% |
+| Bitcoin | 48,313.00 | -2.95% | +2.73% | -18.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
