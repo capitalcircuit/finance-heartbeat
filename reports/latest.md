@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:11 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.48% · NQ −0.92% · YM −0.26% · RTY −0.31%. Largest SPX constituent move pre-market: SMCI −5.67%.
+U.S. equity futures: ES −0.48% · NQ −0.89% · YM −0.28% · RTY −0.32%. Largest SPX constituent move pre-market: SMCI −5.67%.
 
 **Movers**
 Up: VRSN +3.60%; MNST +1.87%; NOC +1.51%.
-Down: SMCI −5.67%; COIN −4.30%; SNDK −4.04%; COHR −3.98%; P −3.62%; MU −3.34%.
+Down: SMCI −5.67%; COHR −4.28%; SNDK −4.05%; COIN −4.02%; P −3.62%; LITE −3.33%.
 
 **Macro**
-Oil (WTI) 80.85 (−0.10%); Gold 3,614.60 (−0.88%); 10-year Treasury yield 5.03%; Dollar index 106.35 (+0.27%).
+Oil (WTI) 80.95 (+0.02%); Gold 3,612.40 (−0.94%); 10-year Treasury yield 5.03%; Dollar index 106.34 (+0.26%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.00%; Germany DAX +0.12%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.01%; Germany DAX +0.11%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,252 (−3.05% 24h, −19.1% 30d) · ETH $1,536 (−3.53% 24h, −7.1% 30d).
+BTC $48,358 (−2.81% 24h, −19.1% 30d) · ETH $1,540 (−3.31% 24h, −7.1% 30d).
 Total mkt cap $1.76T (−5.36%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
@@ -30,12 +30,12 @@ Total mkt cap $1.76T (−5.36%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.12 | +15.52% | -1.55% | -36.12% |
+| VIX | 17.11 | +15.45% | -1.61% | -36.16% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.36 | +0.28% | +0.06% | +2.59% |
-| Gold | 3,614.10 | -0.89% | -1.73% | +2.21% |
-| Oil (WTI) | 80.90 | -0.04% | -0.43% | -3.32% |
-| Bitcoin | 48,252.00 | -3.05% | +2.63% | -18.69% |
+| Dollar Index | 106.34 | +0.26% | +0.05% | +2.58% |
+| Gold | 3,612.90 | -0.93% | -1.77% | +2.18% |
+| Oil (WTI) | 80.96 | +0.04% | -0.36% | -3.25% |
+| Bitcoin | 48,358.00 | -2.81% | +2.78% | -18.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.76T (−5.36%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 53 filings checked)
+## 🟢 Insider Buys (0 new, 17 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -115,7 +115,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Op-ed: The hidden economic cost of the U.S. measles resurgence](https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html)
+- [Bonds out-yield stocks by the most in over 20 years](https://seekingalpha.com/news/4686808-bonds-out-yield-stocks-by-the-most-in-over-20-years?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
