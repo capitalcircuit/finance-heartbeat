@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:01 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.55% · NQ −1.03% · YM −0.35% · RTY −0.46%. Largest SPX constituent move pre-market: SMCI −6.61%.
+U.S. equity futures: ES −0.56% · NQ −1.05% · YM −0.35% · RTY −0.47%. Largest SPX constituent move pre-market: SMCI −6.33%.
 
 **Movers**
 Up: VRSN +3.60%; MNST +1.87%.
-Down: SMCI −6.61%; COHR −5.07%; SNDK −4.77%; COIN −4.53%; DELL −4.10%; MU −4.01%.
+Down: SMCI −6.33%; COHR −5.18%; SNDK −4.80%; COIN −4.64%; LITE −4.23%; DELL −4.16%.
 
 **Macro**
-Oil (WTI) 81.28 (+0.43%); Gold 3,610.10 (−1.00%); 10-year Treasury yield 5.03%; Dollar index 106.40 (+0.32%).
+Oil (WTI) 81.15 (+0.27%); Gold 3,610.60 (−0.99%); 10-year Treasury yield 5.03%; Dollar index 106.38 (+0.30%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.05%; Germany DAX +0.06%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.07%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,113 (−3.76% 24h, −18.7% 30d) · ETH $1,528 (−4.41% 24h, −7.1% 30d).
+BTC $48,125 (−3.55% 24h, −18.7% 30d) · ETH $1,529 (−4.21% 24h, −7.1% 30d).
 Total mkt cap $1.75T (−5.94%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
@@ -33,9 +33,9 @@ Total mkt cap $1.75T (−5.94%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | VIX | 17.18 | +15.92% | -1.21% | -35.90% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.39 | +0.31% | +0.09% | +2.62% |
-| Gold | 3,612.70 | -0.93% | -1.77% | +2.17% |
-| Oil (WTI) | 81.22 | +0.36% | -0.04% | -2.94% |
-| Bitcoin | 48,113.00 | -3.76% | +2.37% | -18.89% |
+| Gold | 3,609.60 | -1.02% | -1.86% | +2.09% |
+| Oil (WTI) | 81.17 | +0.30% | -0.10% | -3.00% |
+| Bitcoin | 48,125.00 | -3.55% | +2.33% | -18.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.75T (−5.94%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -115,9 +115,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Google just pulled off a surprising AI comeback. Here’s how.](https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories)
-- [Hyatt Hotels is a top pick at Goldman Sachs for 2027](https://seekingalpha.com/news/4686815-hyatt-hotels-is-a-top-pick-at-goldman-sachs-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Materials stocks with the highest relative strength index readings in 2026](https://seekingalpha.com/news/4686813-materials-stocks-with-the-highest-relative-strength-index-readings-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ECARX gets Nasdaq non-compliance notice](https://seekingalpha.com/news/4686807-ecarx-gets-nasdaq-non-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [China's biggest state banks to boost cybersecurity spending in 2027: report](https://seekingalpha.com/news/4686816-chinas-biggest-state-banks-to-boost-cybersecurity-spending-in-2027-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
