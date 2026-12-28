@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 10:46 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 10:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.30% · NQ −0.59% · YM −0.16%. In Asia, 0 of 6 indexes are higher, from Hong Kong Hang Seng (−1.08%) to China Shanghai Composite (−0.09%).
+U.S. equity futures: ES −0.27% · NQ −0.54% · YM −0.14%. In Asia, 0 of 6 indexes are higher, from South Korea KOSPI (−1.06%) to China Shanghai Composite (−0.09%).
 
 **Asia**
-Japan Nikkei 225 −0.41%; Hong Kong Hang Seng −1.08%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.03%; Taiwan TAIEX −0.39%.
+Japan Nikkei 225 −0.42%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.06%; Taiwan TAIEX −0.33%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.18 (+0.23%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 80.57 (−0.44%); Gold 3,605.50 (−1.13%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.21 (+0.25%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 80.86 (−0.09%); Gold 3,605.60 (−1.13%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s factory output shows gains despite uncertainty over AI boom outlook
 China: How Hong Kong’s watchdog aims to tighten IPO oversight without killing market momentum
-Global: The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
+Global: From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026
 Europe: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
 
 **Crypto**
-BTC $48,500 (−1.57% 24h, −19.4% 30d) · ETH $1,561 (−1.11% 24h, −6.6% 30d).
-Total mkt cap $1.77T (−3.85%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,597 (−1.38% 24h, −19.4% 30d) · ETH $1,564 (−0.92% 24h, −6.6% 30d).
+Total mkt cap $1.77T (−3.69%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−3.85%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.25 | +0.18% | -0.04% | +2.49% |
-| Gold | 3,606.60 | -1.10% | -1.94% | +2.00% |
-| Oil (WTI) | 80.54 | -0.48% | -0.87% | -3.75% |
-| Bitcoin | 48,500.00 | -1.57% | +1.10% | -18.97% |
+| Dollar Index | 106.28 | +0.20% | -0.01% | +2.51% |
+| Gold | 3,605.90 | -1.12% | -1.96% | +1.98% |
+| Oil (WTI) | 80.86 | -0.09% | -0.48% | -3.37% |
+| Bitcoin | 48,597.00 | -1.38% | +1.15% | -18.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
