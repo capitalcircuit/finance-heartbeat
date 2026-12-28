@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:31 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials
 Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,608.40 (−1.05%) · WTI 80.20 (−0.90%).
+UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,607.20 (−1.08%) · WTI 80.22 (−0.88%).
 
 **Volatility**
 VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,778 (−1.80% 24h, −18.1% 30d) · ETH $1,562 (−1.66% 24h, −5.7% 30d).
-Total mkt cap $1.81T (−2.78%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,760 (−1.66% 24h, −18.1% 30d) · ETH $1,561 (−1.48% 24h, −5.7% 30d).
+Total mkt cap $1.80T (−2.92%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -39,10 +39,10 @@ Total mkt cap $1.81T (−2.78%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
-| Gold | 3,608.40 | -1.05% | -1.89% | +2.05% |
-| Oil (WTI) | 80.20 | -0.90% | -1.29% | -4.16% |
-| Bitcoin | 48,778.00 | -1.80% | +3.70% | -17.84% |
+| Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
+| Gold | 3,607.20 | -1.08% | -1.92% | +2.02% |
+| Oil (WTI) | 80.22 | -0.88% | -1.27% | -4.13% |
+| Bitcoin | 48,760.00 | -1.66% | +3.67% | -17.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,13 +64,8 @@ Total mkt cap $1.81T (−2.78%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · INTC +2.40%
 
-## 🟢 Insider Buys (2 new, 26 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [MITT](https://www.sec.gov/Archives/edgar/data/1858499/000162828026081305/0001628280-26-081305-index.htm) | Smith Nicholas P | Chief Investment Officer, Director | $792.76K | 5.4 | +109.8% | 2026-12-24 |
-| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526510786/0001193125-26-510786-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $176.13K | 3.7 | +2.1% | 2026-12-23 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 16 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
