@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 12:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 12:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.33% · NQ −0.67% · YM −0.19%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.50%) to India Sensex (+0.23%).
+U.S. equity futures: ES −0.33% · NQ −0.69% · YM −0.17%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−1.58%) to India Sensex (+0.25%).
 
 **Asia**
-Japan Nikkei 225 −0.41%; Hong Kong Hang Seng −1.01%; China Shanghai Composite −0.15%; China Shenzhen Component −0.36%; South Korea KOSPI −1.50%; Taiwan TAIEX −0.08%; India Sensex +0.23%.
+Japan Nikkei 225 −0.42%; Hong Kong Hang Seng −1.03%; China Shanghai Composite −0.09%; China Shenzhen Component −0.22%; South Korea KOSPI −1.58%; Taiwan TAIEX +0.04%; India Sensex +0.25%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.26 (+0.29%); Dollar-yuan (USD/CNY) 6.684 (+0.18%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.02 (+0.11%); Gold 3,625.80 (−0.57%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.26 (+0.28%); Dollar-yuan (USD/CNY) 6.684 (+0.18%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.05 (+0.15%); Gold 3,626.10 (−0.56%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore charges Megaspeed with financial crimes
@@ -18,8 +18,8 @@ Global: Singapore charges former Nvidia customer Megaspeed over $162 million in 
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,289 (−1.78% 24h, −19.5% 30d) · ETH $1,555 (−1.36% 24h, −6.5% 30d).
-Total mkt cap $1.76T (−4.18%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,284 (−1.79% 24h, −19.5% 30d) · ETH $1,555 (−1.35% 24h, −6.5% 30d).
+Total mkt cap $1.76T (−4.21%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,9 +33,10 @@ Total mkt cap $1.76T (−4.18%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.29 | +0.21% | -0.00% | +2.53% |
-| Gold | 3,624.00 | -0.62% | -1.47% | +2.49% |
-| Bitcoin | 48,289.00 | -1.78% | +0.59% | -19.38% |
+| Dollar Index | 106.30 | +0.23% | +0.01% | +2.54% |
+| Gold | 3,625.70 | -0.58% | -1.42% | +2.54% |
+| Oil (WTI) | 81.04 | +0.14% | -0.26% | -3.15% |
+| Bitcoin | 48,284.00 | -1.79% | +0.61% | -19.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
