@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.33% · NQ −0.73% · YM −0.10%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.07%).
+U.S. equity futures: ES −0.36% · NQ −0.77% · YM −0.13%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.08%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.16%; China Shanghai Composite −0.22%; China Shenzhen Component −0.32%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.07%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.17%; China Shanghai Composite −0.17%; China Shenzhen Component −0.21%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.08%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.57 (+0.48%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.07 (−0.09%); Oil (WTI) 81.10 (+0.21%); Gold 3,621.10 (−0.70%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.51 (+0.44%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 81.08 (+0.19%); Gold 3,618.60 (−0.77%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump will not sign China AI chip bill but will let it become law
-China: China’s central bank warns investors over ‘irrational’ bond trading as yields hit new low
+China: China confirms large-scale 27.4-tonne gold discovery in Xinjiang amid exploration push
 Global: How the world’s super rich are investing in 2027 — and what they’re avoiding
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,312 (−1.98% 24h, −19.4% 30d) · ETH $1,547 (−2.14% 24h, −6.4% 30d).
-Total mkt cap $1.76T (−4.36%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,346 (−1.96% 24h, −19.0% 30d) · ETH $1,548 (−2.14% 24h, −6.5% 30d).
+Total mkt cap $1.76T (−4.45%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,9 +34,9 @@ Total mkt cap $1.76T (−4.36%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.24 | +0.17% | -0.05% | +2.48% |
-| Gold | 3,622.00 | -0.68% | -1.52% | +2.44% |
-| Oil (WTI) | 81.06 | +0.16% | -0.23% | -3.13% |
-| Bitcoin | 48,312.00 | -1.98% | +0.76% | -19.24% |
+| Gold | 3,620.70 | -0.71% | -1.56% | +2.40% |
+| Oil (WTI) | 81.10 | +0.21% | -0.18% | -3.08% |
+| Bitcoin | 48,346.00 | -1.96% | +0.90% | -19.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -114,6 +114,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Elon Musk says SpaceX will transfer two shares to more children 'as soon as possible'](https://seekingalpha.com/news/4686769-elon-musk-says-spacex-will-transfer-two-shares-to-more-children-as-soon-as-possible?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
