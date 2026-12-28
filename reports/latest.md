@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.52% · NQ −0.95% · YM −0.33% · RTY −0.40%. Largest SPX constituent move pre-market: SMCI −5.99%.
+U.S. equity futures: ES −0.53% · NQ −0.95% · YM −0.37% · RTY −0.42%. Largest SPX constituent move pre-market: SMCI −5.78%.
 
 **Movers**
 Up: VRSN +3.60%; MNST +1.87%.
-Down: SMCI −5.99%; COHR −4.31%; SNDK −4.04%; COIN −4.01%; LITE −3.46%; MRVL −3.39%.
+Down: SMCI −5.78%; COHR −4.40%; COIN −4.01%; SNDK −3.93%; LITE −3.46%; P −3.34%.
 
 **Macro**
-Oil (WTI) 81.06 (+0.16%); Gold 3,611.50 (−0.97%); 10-year Treasury yield 5.03%; Dollar index 106.36 (+0.28%).
+Oil (WTI) 81.26 (+0.41%); Gold 3,612.40 (−0.94%); 10-year Treasury yield 5.03%; Dollar index 106.38 (+0.30%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.01%; Germany DAX +0.15%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.08%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,296 (−2.87% 24h, −19.1% 30d) · ETH $1,538 (−3.41% 24h, −7.1% 30d).
-Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,294 (−2.89% 24h, −19.1% 30d) · ETH $1,536 (−3.42% 24h, −7.1% 30d).
+Total mkt cap $1.76T (−5.28%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.13 | +15.59% | -1.50% | -36.08% |
+| VIX | 17.14 | +15.65% | -1.44% | -36.04% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.35 | +0.28% | +0.06% | +2.59% |
+| Dollar Index | 106.38 | +0.30% | +0.08% | +2.61% |
 | Gold | 3,611.90 | -0.95% | -1.79% | +2.15% |
-| Oil (WTI) | 81.06 | +0.16% | -0.23% | -3.13% |
-| Bitcoin | 48,296.00 | -2.87% | +2.70% | -18.63% |
+| Oil (WTI) | 81.15 | +0.27% | -0.12% | -3.02% |
+| Bitcoin | 48,294.00 | -2.89% | +2.84% | -18.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
