@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:31 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.24% at 7,413.28 intraday; 255 of 503 constituents higher. Consumer Staples leads (+0.49%), Information Technology lags (−0.64%).
+SPX −0.23% at 7,413.69 intraday; 257 of 503 constituents higher. Consumer Staples leads (+0.50%), Information Technology lags (−0.60%).
 
 **Equities**
-Nasdaq Comp. −0.56% · INDU −0.02% · RTY −0.48%. Internals: A/D 255/248 · 61% above 200-day MA · 30 within 1% of 52-week high · avg. constituent −0.11% vs. index −0.24%.
+Nasdaq Comp. −0.54% · INDU −0.04% · RTY −0.50%. Internals: A/D 257/246 · 61% above 200-day MA · 29 within 1% of 52-week high · avg. constituent −0.11% vs. index −0.23%.
 
 **Rates, FX, commodities**
-UST 10Y 5.05% (+2 bp) · DXY 106.47 (+0.39%) · Gold 3,603.60 (−1.18%) · WTI 79.95 (−1.21%).
+UST 10Y 5.04% (+1 bp) · DXY 106.46 (+0.38%) · Gold 3,604.30 (−1.16%) · WTI 79.90 (−1.27%).
 
 **Volatility**
-VIX 15.82 (+1.00 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 69.
+VIX 15.82 (+1.00 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 68.
 
 **Single names**
-Leaders: DLTR +3.73% (with other consumer staples stocks); HSY +3.43% (with other consumer staples stocks); DG +2.76% (with other consumer staples stocks); TGT +2.49% (with other consumer staples stocks).
-Laggards: MRNA −8.23%; DELL −4.15% (with other information technology stocks); COIN −3.84% (Bitcoin −3.09%); SMCI −3.67% (with other information technology stocks).
+Leaders: DLTR +3.72% (with other consumer staples stocks); HSY +3.52% (with other consumer staples stocks); DG +2.67% (with other consumer staples stocks); TGT +2.44% (with other consumer staples stocks).
+Laggards: MRNA −8.48%; DELL −4.07% (with other information technology stocks); COIN −3.98% (Bitcoin −3.14%); SMCI −3.61% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,556 (−3.09% 24h, −18.4% 30d) · ETH $1,544 (−3.77% 24h, −6.6% 30d).
-Total mkt cap $1.79T (−4.09%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,559 (−3.14% 24h, −18.4% 30d) · ETH $1,543 (−3.90% 24h, −6.6% 30d).
+Total mkt cap $1.79T (−4.02%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,38 +33,38 @@ Total mkt cap $1.79T (−4.09%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,413.28 | -0.24% | +1.53% | +3.21% |
-| Nasdaq | 25,046.68 | -0.56% | +0.64% | +6.19% |
-| Dow | 50,528.42 | -0.02% | +1.92% | +0.69% |
-| Russell 2000 | 2,688.42 | -0.48% | +0.05% | -0.58% |
+| S&P 500 | 7,413.69 | -0.23% | +1.54% | +3.21% |
+| Nasdaq | 25,052.38 | -0.54% | +0.66% | +6.22% |
+| Dow | 50,517.55 | -0.04% | +1.90% | +0.67% |
+| Russell 2000 | 2,687.98 | -0.50% | +0.03% | -0.59% |
 | VIX | 15.82 | +6.75% | -9.03% | -40.97% |
-| 10Y Yield | 5.05 | +0.36% | +1.35% | +4.08% |
-| Dollar Index | 106.47 | +0.39% | +0.17% | +2.70% |
-| Gold | 3,603.60 | -1.18% | -2.02% | +1.92% |
-| Oil (WTI) | 79.95 | -1.21% | -1.60% | -4.46% |
-| Bitcoin | 48,556.00 | -3.09% | +3.27% | -18.18% |
+| 10Y Yield | 5.04 | +0.28% | +1.27% | +4.00% |
+| Dollar Index | 106.46 | +0.38% | +0.16% | +2.69% |
+| Gold | 3,604.30 | -1.16% | -2.00% | +1.94% |
+| Oil (WTI) | 79.90 | -1.27% | -1.66% | -4.52% |
+| Bitcoin | 48,559.00 | -3.14% | +3.16% | -18.27% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 384.21 | -2.37% | -2.32% | +1.07% |
-| NVDA | 140.44 | -0.98% | -0.55% | -5.93% |
-| GOOGL | 290.66 | -0.77% | +2.89% | +6.43% |
-| XOM | 161.14 | +0.61% | +4.43% | +1.94% |
-| PLTR | 206.92 | -0.59% | +1.30% | +26.49% |
-| AVGO | 400.74 | +0.59% | +2.48% | +33.20% |
-| META | 732.89 | -0.54% | +2.87% | +20.17% |
-| BRK-B | 590.93 | +0.53% | +2.56% | +2.00% |
-| AAPL | 344.50 | -0.34% | +2.00% | -3.12% |
-| MSFT | 465.70 | -0.20% | +3.00% | -4.95% |
-| AMZN | 274.31 | +0.04% | +3.76% | +12.23% |
-| JPM | 311.56 | +0.02% | +2.41% | -1.64% |
+| TSLA | 384.58 | -2.27% | -2.22% | +1.17% |
+| NVDA | 140.41 | -1.00% | -0.57% | -5.95% |
+| GOOGL | 290.68 | -0.76% | +2.90% | +6.44% |
+| AVGO | 400.97 | +0.65% | +2.54% | +33.27% |
+| META | 732.11 | -0.65% | +2.76% | +20.04% |
+| XOM | 161.18 | +0.64% | +4.45% | +1.96% |
+| BRK-B | 591.03 | +0.54% | +2.58% | +2.02% |
+| PLTR | 207.10 | -0.51% | +1.39% | +26.60% |
+| MSFT | 465.14 | -0.32% | +2.87% | -5.06% |
+| AAPL | 344.60 | -0.31% | +2.03% | -3.09% |
+| AMZN | 274.30 | +0.03% | +3.75% | +12.22% |
+| JPM | 311.42 | -0.03% | +2.36% | -1.68% |
 
-**Top gainers:** NLST +12.55% · USAR +13.39% · BOOT +7.03% · PLBL +4.68% · ANF +4.33% · CDLR +4.05% · AB +4.07% · DLTR +3.71%
-**Top losers:** AGLT -11.59% · MAAS -11.15% · MRNA -8.32% · WRBY -7.38% · CBRS -7.39% · BILI -7.54% · QNT -6.64% · IQMX -6.50%
-**Most active:** USAR +13.39% · NVDA -0.96% · STLA -5.90% · ANT -1.62% · SNDK -0.81% · IREN -1.75% · ONDS -4.45% · SPCX -0.58%
+**Top gainers:** USAR +12.76% · NLST +12.64% · BOOT +6.92% · PLBL +4.68% · ANF +4.31% · CDLR +4.24% · AB +4.12% · DLTR +3.73%
+**Top losers:** MAAS -10.53% · AGLT -11.42% · MRNA -8.45% · WRBY -7.93% · BILI -7.88% · CBRS -7.76% · QNT -6.67% · SLS -6.18%
+**Most active:** USAR +12.88% · NVDA -1.00% · STLA -6.06% · ANT -1.62% · SNDK -0.54% · IREN -1.60% · ONDS -4.64% · SPCX -0.52%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 14 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
