@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.54% · NQ −1.11% · YM −0.21%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.20%).
+U.S. equity futures: ES −0.54% · NQ −1.12% · YM −0.20%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.25%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.20%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.25%.
 
 **Europe**
-Euro Stoxx 50 −0.04%; Germany DAX +0.31%; France CAC 40 +0.14%.
+Euro Stoxx 50 +0.01%; Germany DAX +0.39%; France CAC 40 +0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.79 (+0.61%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.21%); Oil (WTI) 81.16 (+0.28%); Gold 3,610.00 (−1.01%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.86 (+0.65%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.03 (+0.12%); Gold 3,611.80 (−0.96%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump will not sign China AI chip bill but will let it become law
@@ -21,8 +21,8 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $47,930 (−3.50% 24h, −19.7% 30d) · ETH $1,529 (−4.12% 24h, −7.6% 30d).
-Total mkt cap $1.75T (−5.60%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,046 (−3.44% 24h, −19.7% 30d) · ETH $1,532 (−4.08% 24h, −7.6% 30d).
+Total mkt cap $1.75T (−5.44%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,12 +34,12 @@ Total mkt cap $1.75T (−5.60%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.12 | +15.52% | -1.55% | -36.12% |
+| VIX | 17.14 | +15.65% | -1.44% | -36.04% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.39 | +0.31% | +0.10% | +2.63% |
-| Gold | 3,612.10 | -0.95% | -1.79% | +2.16% |
-| Oil (WTI) | 81.19 | +0.32% | -0.07% | -2.98% |
-| Bitcoin | 47,930.00 | -3.50% | +1.99% | -19.20% |
+| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
+| Gold | 3,611.80 | -0.96% | -1.80% | +2.15% |
+| Oil (WTI) | 80.95 | +0.02% | -0.37% | -3.26% |
+| Bitcoin | 48,046.00 | -3.44% | +2.20% | -19.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -117,6 +117,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Nomura agrees to sell crypto arm Laser Digital to Marex Group](https://seekingalpha.com/news/4686776-nomura-agrees-to-sell-crypto-arm-laser-digital-to-marex-group?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
