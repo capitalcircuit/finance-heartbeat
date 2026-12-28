@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:31 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.34% · NQ −0.66% · YM −0.22%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.18%) to Taiwan TAIEX (+0.17%).
+U.S. equity futures: ES −0.34% · NQ −0.70% · YM −0.20%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.21%) to Taiwan TAIEX (+0.02%).
 
 **Asia**
-Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.18%; Taiwan TAIEX +0.17%; India Sensex −0.16%.
+Japan Nikkei 225 −0.37%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.21%; Taiwan TAIEX +0.02%; India Sensex −0.14%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.23 (+0.27%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.068 (−0.18%); Oil (WTI) 81.07 (+0.17%); Gold 3,604.30 (−1.16%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.22 (+0.26%); Dollar-yuan (USD/CNY) 6.684 (+0.18%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.03 (+0.12%); Gold 3,605.70 (−1.12%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore charges Megaspeed with financial crimes
@@ -18,7 +18,7 @@ Global: Singapore charges former Nvidia customer Megaspeed over $162 million in 
 Europe: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
 
 **Crypto**
-BTC $48,292 (−1.87% 24h, −18.9% 30d) · ETH $1,556 (−1.33% 24h, −6.0% 30d).
+BTC $48,310 (−1.79% 24h, −18.9% 30d) · ETH $1,557 (−1.22% 24h, −6.0% 30d).
 Total mkt cap $1.76T (−4.33%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -28,14 +28,14 @@ Total mkt cap $1.76T (−4.33%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
-| Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
+| Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.36 | +0.28% | +0.07% | +2.60% |
-| Gold | 3,603.40 | -1.19% | -2.03% | +1.91% |
-| Oil (WTI) | 81.04 | +0.14% | -0.26% | -3.15% |
-| Bitcoin | 48,292.00 | -1.87% | +0.65% | -19.32% |
+| Dollar Index | 106.36 | +0.28% | +0.06% | +2.59% |
+| Gold | 3,606.10 | -1.11% | -1.95% | +1.99% |
+| Oil (WTI) | 81.02 | +0.11% | -0.28% | -3.18% |
+| Bitcoin | 48,310.00 | -1.79% | +0.64% | -19.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
