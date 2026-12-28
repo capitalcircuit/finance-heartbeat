@@ -1,15 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:11 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.56% · NQ −1.18% · YM −0.25%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.14%).
+U.S. equity futures: ES −0.55% · NQ −1.19% · YM −0.23%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.20%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.53%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.14%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.55%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.20%.
+
+**Europe**
+Euro Stoxx 50 −0.18%; Germany DAX +0.22%; France CAC 40 +0.00%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.80 (+0.62%); Dollar-yuan (USD/CNY) 6.684 (+0.19%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 81.15 (+0.27%); Gold 3,611.60 (−0.96%); 10-year Treasury yield 5.03%.
+Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.19%); Oil (WTI) 81.01 (+0.10%); Gold 3,609.60 (−1.02%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
@@ -18,7 +21,7 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $47,949 (−3.28% 24h, −19.7% 30d) · ETH $1,530 (−3.80% 24h, −7.6% 30d).
+BTC $47,964 (−3.35% 24h, −19.7% 30d) · ETH $1,529 (−3.95% 24h, −7.6% 30d).
 Total mkt cap $1.75T (−5.56%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,10 +36,10 @@ Total mkt cap $1.75T (−5.56%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
+| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
 | Gold | 3,609.90 | -1.01% | -1.85% | +2.10% |
-| Oil (WTI) | 81.20 | +0.33% | -0.06% | -2.96% |
-| Bitcoin | 47,949.00 | -3.28% | +2.05% | -19.15% |
+| Oil (WTI) | 81.05 | +0.15% | -0.25% | -3.14% |
+| Bitcoin | 47,964.00 | -3.35% | +1.99% | -19.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -114,9 +117,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Singapore charges Megaspeed in Nvidia chip smuggling probe](https://seekingalpha.com/news/4686775-singapore-charges-megaspeed-in-nvidia-chip-smuggling-probe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
