@@ -1,63 +1,70 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.43% · NQ −0.63% · YM −0.28% · RTY −0.32%. Largest SPX constituent move pre-market: MU −4.55%.
+SPX −0.38% at 7,402.69 intraday; 245 of 503 constituents higher. Consumer Staples leads (+0.30%), Information Technology lags (−0.87%).
 
-**Movers**
-Up: VRSN +3.60%; INCY +1.66%; DG +1.66%.
-Down: MU −4.55%; SMCI −4.48%; SNDK −4.08%; RCL −3.86%; BF-B −3.79%; COIN −3.66%.
+**Equities**
+Nasdaq Comp. −0.63% · INDU −0.18% · RTY +0.47%. Internals: A/D 245/258 · 61% above 200-day MA · 28 within 1% of 52-week high · avg. constituent −0.14% vs. index −0.38%.
 
-**Macro**
-Oil (WTI) 80.84 (−0.11%); Gold 3,610.50 (−0.99%); 10-year Treasury yield 5.02%; Dollar index 106.40 (+0.31%).
+**Rates, FX, commodities**
+UST 10Y 5.02% (unch.) · DXY 106.38 (+0.30%) · Gold 3,608.40 (−1.05%) · WTI 80.68 (−0.31%).
 
-**Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.06%; Germany DAX +0.27%.
+**Volatility**
+VIX 16.87 (+2.05 pts); SPX 20-day realized 20.5%, implied discount of 3.6 vol pts. SPY 0.5% above its 200-day MA; RSI(2) 60.
 
-**Today**
-U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
-Earnings after the close: DRVN.
+**Single names**
+Leaders: TGT +3.15%; DLTR +2.33% (with other consumer staples stocks); IT +2.33%; MAA +1.78%.
+Laggards: SNDK −4.05% (with other information technology stocks); MU −3.70% (earnings or outlook news); MRNA −3.70%; COHR −3.18% (with other information technology stocks).
 
-**Crypto**
-BTC $48,410 (−2.67% 24h, −17.9% 30d) · ETH $1,537 (−3.46% 24h, −6.3% 30d).
+**Disclosed flows**
+Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $48,393 (−2.77% 24h, −17.9% 30d) · ETH $1,536 (−3.75% 24h, −6.3% 30d).
 Total mkt cap $1.79T (−3.12%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+
+**Calendar**
+- Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
-| Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
-| Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
+| S&P 500 | 7,402.69 | -0.38% | +1.39% | +3.06% |
+| Nasdaq | 25,027.43 | -0.63% | +0.56% | +6.11% |
+| Dow | 50,449.09 | -0.18% | +1.76% | +0.53% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 16.89 | +13.97% | -2.88% | -36.98% |
+| VIX | 16.87 | +13.83% | -2.99% | -37.05% |
 | 10Y Yield | 5.02 | -0.08% | +0.90% | +3.63% |
-| Dollar Index | 106.39 | +0.31% | +0.09% | +2.62% |
-| Gold | 3,611.90 | -0.95% | -1.79% | +2.15% |
-| Oil (WTI) | 80.85 | -0.10% | -0.49% | -3.38% |
-| Bitcoin | 48,410.00 | -2.67% | +2.96% | -18.43% |
+| Dollar Index | 106.38 | +0.30% | +0.09% | +2.62% |
+| Gold | 3,608.40 | -1.05% | -1.89% | +2.05% |
+| Oil (WTI) | 80.68 | -0.31% | -0.70% | -3.59% |
+| Bitcoin | 48,393.00 | -2.77% | +3.22% | -18.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| MSFT | 466.63 | +1.40% | +6.25% | -5.95% |
-| GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
-| AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
-| META | 736.89 | +0.91% | +4.70% | +24.93% |
-| JPM | 311.50 | +0.81% | +3.52% | -1.77% |
-| NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
-| XOM | 160.16 | +0.62% | +6.68% | +1.22% |
-| BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
-| AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
-| AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
-| PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
-| TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
+| NVDA | 138.88 | -2.08% | -1.66% | -6.98% |
+| GOOGL | 289.01 | -1.33% | +2.31% | +5.83% |
+| TSLA | 388.51 | -1.27% | -1.23% | +2.20% |
+| PLTR | 205.64 | -1.21% | +0.68% | +25.70% |
+| META | 728.48 | -1.14% | +2.25% | +19.44% |
+| AMZN | 272.76 | -0.53% | +3.17% | +11.59% |
+| XOM | 160.99 | +0.52% | +4.33% | +1.84% |
+| AAPL | 347.28 | +0.47% | +2.82% | -2.33% |
+| AVGO | 397.15 | -0.31% | +1.56% | +32.00% |
+| BRK-B | 589.10 | +0.21% | +2.24% | +1.69% |
+| JPM | 311.14 | -0.11% | +2.27% | -1.77% |
+| MSFT | 466.50 | -0.03% | +3.17% | -4.78% |
 
-**Top gainers:** AGLT +22.83% · MAAS +18.94% · LYCA +10.19% · ONDS +10.00% · GLXY +8.85% · IREN +8.62% · XE +7.39% · MSTR +7.31%
-**Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
-**Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
+**Top gainers:** USAR +12.88% · LYCA +0.40% · GLXY -2.76% · IREN -4.37% · TPR -0.23% · LYFT -1.32% · COIN -3.21% · SKYD +0.00%
+**Top losers:** SLS -5.41% · CBRS -5.55% · KC -6.37% · XPEV -4.68% · SNDK -4.50% · HSAI -4.38% · MU -3.85% · MXL -3.41%
+**Most active:** NVDA -2.04% · ANT -0.75% · IREN -4.37% · CRWV -3.37% · AMC -2.12% · NU -0.94% · USAR +12.79% · SKYD +0.00%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -115,8 +122,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Virax Biolabs to implement 1-for-4 reverse stock split amid Nasdaq delisting appeal](https://seekingalpha.com/news/4686881-virax-biolabs-to-implement-1-forminus-4-reverse-stock-split-amid-nasdaq-delisting-appeal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi U.S. Equities 15% Structured Buffer ETF - September Series announces $0.0319 cash dividend, $0.2257 short-term capital gain](https://seekingalpha.com/news/4686882-corgi-us-equities-15-structured-buffer-etf-september-series-announces-00319-cash-dividend-02257-short-term-capital-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Photronics authorizes additional $50M share repurchase program](https://seekingalpha.com/news/4686884-photronics-authorizes-additional-50m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These five consumer staples stocks have the highest RSI readings at year-end](https://seekingalpha.com/news/4686880-these-five-consumer-staples-stocks-have-the-highest-rsi-readings-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Travelzoo authorizes new share repurchase program for up to 1M shares](https://seekingalpha.com/news/4686883-travelzoo-authorizes-new-share-repurchase-program-for-up-to-1m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
