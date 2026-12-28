@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 7:07 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 7:12 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.37% · NQ −0.62% · YM −0.24%.
+U.S. equity futures: ES −0.35% · NQ −0.61% · YM −0.21%.
 
 **Macro**
-Dollar-yen (USD/JPY) 161.94 (+0.09%); Dollar-yuan (USD/CNY) 6.68 (+0.13%); Euro (EUR/USD) 1.071 (+0.03%); Oil (WTI) 80.20 (−0.90%); Gold 3,630.30 (−0.45%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 161.94 (+0.09%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.071 (+0.03%); Oil (WTI) 80.26 (−0.83%); Gold 3,631.20 (−0.43%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump says he won’t sign chip export control bill, but will allow it to become law
@@ -15,8 +15,8 @@ Global: Asia’s year in review: Who had it best — and who had it worst — in
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $49,102 (−0.38% 24h, −17.5% 30d) · ETH $1,575 (−0.14% 24h, −4.7% 30d).
-Total mkt cap $1.79T (−2.88%) · BTC dominance 55.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $49,104 (−0.50% 24h, −17.5% 30d) · ETH $1,574 (−0.26% 24h, −4.7% 30d).
+Total mkt cap $1.78T (−3.23%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -30,10 +30,10 @@ Total mkt cap $1.79T (−2.88%) · BTC dominance 55.4% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.15 | +0.09% | -0.13% | +2.40% |
-| Gold | 3,639.30 | -0.20% | -1.05% | +2.93% |
-| Oil (WTI) | 80.23 | -0.86% | -1.26% | -4.12% |
-| Bitcoin | 49,102.00 | -0.38% | +2.28% | -18.02% |
+| Dollar Index | 106.16 | +0.09% | -0.13% | +2.40% |
+| Gold | 3,631.50 | -0.42% | -1.26% | +2.71% |
+| Oil (WTI) | 80.22 | -0.88% | -1.27% | -4.13% |
+| Bitcoin | 49,104.00 | -0.50% | +2.28% | -18.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -111,9 +111,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Trump blasts chip export bill but lets it become law](https://seekingalpha.com/news/4686759-trump-blasts-chip-export-bill-but-lets-it-become-law?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
