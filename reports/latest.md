@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Mon 4:16 AM ET)_
+
 **Bottom line**
 U.S. equity futures: ES −0.52% · NQ −1.06% · YM −0.28%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.21%).
 
@@ -33,12 +35,13 @@ Total mkt cap $1.75T (−5.58%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
-| VIX | 17.09 | +15.32% | -1.73% | -36.23% |
+| Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
+| VIX | 17.14 | +15.65% | -1.44% | -36.04% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,615.20 | -0.86% | -1.70% | +2.25% |
-| Oil (WTI) | 81.23 | +0.37% | -0.02% | -2.93% |
-| Bitcoin | 48,148.00 | -3.32% | +2.48% | -18.81% |
+| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
+| Gold | 3,613.90 | -0.90% | -1.74% | +2.21% |
+| Oil (WTI) | 81.25 | +0.40% | +0.00% | -2.90% |
+| Bitcoin | 48,218.00 | -3.17% | +2.67% | -18.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,7 +54,7 @@ Total mkt cap $1.75T (−5.58%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
-| AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
+| AMZN | 274.21 | +0.35% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
@@ -116,10 +119,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [BYD pushes back against Ford's Chinese EV warning, urges U.S. to open its market](https://seekingalpha.com/news/4686771-byd-pushes-back-against-fords-chinese-ev-warning-urges-us-to-open-its-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Stock futures fall after U.S. strikes Cuba](https://seekingalpha.com/news/4686800-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
