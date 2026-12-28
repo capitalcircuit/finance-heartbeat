@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.39% at 7,401.62 intraday; 288 of 503 constituents higher. Consumer Staples leads (+0.54%), Communication Services lags (−0.57%).
+SPX −0.42% at 7,399.36 intraday; 291 of 503 constituents higher. Consumer Staples leads (+0.60%), Information Technology lags (−0.73%).
 
 **Equities**
-Nasdaq Comp. −0.73% · INDU −0.16% · RTY −0.04%. Internals: A/D 288/215 · 61% above 200-day MA · 27 within 1% of 52-week high · avg. constituent −0.01% vs. index −0.39%.
+Nasdaq Comp. −0.80% · INDU −0.14% · RTY −0.10%. Internals: A/D 291/212 · 61% above 200-day MA · 30 within 1% of 52-week high · avg. constituent −0.02% vs. index −0.42%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.39 (+0.31%) · Gold 3,605.60 (−1.13%) · WTI 79.59 (−1.66%).
+UST 10Y 5.03% (unch.) · DXY 106.39 (+0.31%) · Gold 3,607.20 (−1.08%) · WTI 79.41 (−1.88%).
 
 **Volatility**
-VIX 16.08 (+1.26 pts); SPX 20-day realized 20.5%, implied discount of 4.4 vol pts. SPY 0.5% above its 200-day MA; RSI(2) 59.
+VIX 16.19 (+1.37 pts); SPX 20-day realized 20.5%, implied discount of 4.3 vol pts. SPY 0.5% above its 200-day MA; RSI(2) 58.
 
 **Single names**
-Leaders: DLTR +5.36% (with other consumer staples stocks); TGT +3.03% (with other consumer staples stocks); TSCO +2.98%; DG +2.74% (with other consumer staples stocks).
-Laggards: MRNA −7.22%; RDDT −3.71% (giving back part of a +21% month); NCLH −3.58%; DELL −3.53% (giving back part of a +20% month).
+Leaders: DLTR +5.22% (with other consumer staples stocks); TGT +3.14% (with other consumer staples stocks); TSCO +3.01%; DG +2.84% (with other consumer staples stocks).
+Laggards: MRNA −7.18%; DELL −4.45% (with other information technology stocks); RDDT −4.02% (giving back part of a +21% month); NCLH −3.50%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,793 (−2.39% 24h, −17.9% 30d) · ETH $1,546 (−3.21% 24h, −6.2% 30d).
+BTC $48,722 (−2.34% 24h, −17.9% 30d) · ETH $1,544 (−3.23% 24h, −6.2% 30d).
 Total mkt cap $1.81T (−2.98%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,38 +33,38 @@ Total mkt cap $1.81T (−2.98%) · BTC dominance 54.5% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,401.62 | -0.39% | +1.37% | +3.05% |
-| Nasdaq | 25,003.88 | -0.73% | +0.46% | +6.01% |
-| Dow | 50,459.87 | -0.16% | +1.79% | +0.55% |
-| Russell 2000 | 2,700.33 | -0.04% | +0.49% | -0.14% |
-| VIX | 16.08 | +8.50% | -7.53% | -40.00% |
-| 10Y Yield | 5.03 | +0.00% | +0.98% | +3.71% |
+| S&P 500 | 7,399.36 | -0.42% | +1.34% | +3.02% |
+| Nasdaq | 24,985.10 | -0.80% | +0.39% | +5.93% |
+| Dow | 50,466.81 | -0.14% | +1.80% | +0.57% |
+| Russell 2000 | 2,698.71 | -0.10% | +0.43% | -0.20% |
+| VIX | 16.19 | +9.24% | -6.90% | -39.59% |
+| 10Y Yield | 5.03 | -0.04% | +0.94% | +3.67% |
 | Dollar Index | 106.39 | +0.31% | +0.10% | +2.63% |
-| Gold | 3,605.60 | -1.13% | -1.97% | +1.97% |
-| Oil (WTI) | 79.59 | -1.66% | -2.04% | -4.89% |
-| Bitcoin | 48,793.00 | -2.39% | +3.60% | -17.92% |
+| Gold | 3,607.20 | -1.08% | -1.92% | +2.02% |
+| Oil (WTI) | 79.41 | -1.88% | -2.26% | -5.10% |
+| Bitcoin | 48,722.00 | -2.34% | +3.53% | -17.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 382.32 | -2.85% | -2.80% | +0.57% |
-| GOOGL | 288.15 | -1.62% | +2.00% | +5.51% |
-| NVDA | 139.88 | -1.37% | -0.95% | -6.31% |
-| META | 727.70 | -1.25% | +2.14% | +19.32% |
-| PLTR | 206.41 | -0.84% | +1.05% | +26.18% |
-| MSFT | 464.11 | -0.54% | +2.64% | -5.27% |
-| AAPL | 343.91 | -0.51% | +1.82% | -3.28% |
-| AVGO | 396.40 | -0.50% | +1.37% | +31.76% |
-| BRK-B | 590.12 | +0.39% | +2.42% | +1.86% |
-| XOM | 160.51 | +0.22% | +4.02% | +1.54% |
-| JPM | 311.19 | -0.10% | +2.29% | -1.75% |
-| AMZN | 274.06 | -0.05% | +3.66% | +12.12% |
+| TSLA | 382.30 | -2.85% | -2.81% | +0.57% |
+| GOOGL | 287.89 | -1.71% | +1.91% | +5.42% |
+| NVDA | 139.62 | -1.56% | -1.13% | -6.48% |
+| META | 727.58 | -1.26% | +2.12% | +19.30% |
+| PLTR | 206.18 | -0.95% | +0.94% | +26.03% |
+| MSFT | 463.99 | -0.57% | +2.62% | -5.30% |
+| AAPL | 343.79 | -0.54% | +1.79% | -3.32% |
+| AVGO | 396.54 | -0.46% | +1.40% | +31.80% |
+| BRK-B | 590.36 | +0.43% | +2.46% | +1.91% |
+| XOM | 160.70 | +0.34% | +4.14% | +1.66% |
+| JPM | 311.15 | -0.11% | +2.28% | -1.76% |
+| AMZN | 273.95 | -0.09% | +3.62% | +12.08% |
 
-**Top gainers:** USAR +8.37% · BOOT +7.22% · KSS +5.85% · ANF +5.57% · DLTR +5.42% · CDLR +5.34% · NLST +4.68% · OLLI +4.62%
-**Top losers:** MAAS -13.87% · CBRS -8.72% · MRNA -7.49% · WRBY -5.90% · BILI -5.71% · RGTI -5.61% · IONQ -5.58% · XPEV -5.35%
-**Most active:** USAR +8.37% · NVDA -1.37% · ANT -0.78% · SNDK +0.10% · IREN +0.07% · STLA -3.96% · SPCX -1.22% · ONDS -2.80%
+**Top gainers:** USAR +8.37% · BOOT +6.70% · ANF +5.88% · KSS +5.87% · DLTR +5.31% · CDLR +4.97% · NLST +4.49% · ASO +4.74%
+**Top losers:** MAAS -15.64% · CBRS -9.30% · MRNA -7.30% · WRBY -6.52% · ASTS -5.98% · AGLT -5.94% · RGTI -5.80% · SLS -6.42%
+**Most active:** USAR +8.29% · NVDA -1.54% · ANT -1.10% · SNDK -0.36% · IREN -0.87% · STLA -3.73% · SPCX -1.39% · ONDS -3.09%
 
-## 🟢 Insider Buys (0 new, 17 filings checked)
+## 🟢 Insider Buys (0 new, 33 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,10 +122,11 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Corgi EM Mkts Eqtys 15% Strctrd Bffr ETF - Aug S declares $0.047 dividend](https://seekingalpha.com/news/4686955-corgi-em-mkts-eqtys-15-percent-strctrd-bffr-etf-aug-s-declares-0_047-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi Ports, Rail & Freight ETF declares $0.5346 dividend](https://seekingalpha.com/news/4686953-corgi-ports-rail-and-freight-etf-declares-0_5346-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ASP Isotopes sheds 11%, extending recent slide](https://seekingalpha.com/news/4686945-asp-isotopes-sheds-11-extending-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gold X2 Mining climbs 14% as it looks to keep its momentum](https://seekingalpha.com/news/4686948-gold-x2-mining-climbs-14-as-it-looks-to-keep-its-momentum?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi EM Equities 15% Structured Bffrd ETF-May S declares $0.0204 dividend](https://seekingalpha.com/news/4686959-corgi-em-equities-15-percent-structured-bffrd-etf-may-s-declares-0_0204-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi EM Mkts Eqtys 15% Strctrd Bffr ETF - Sep S declares $0.2414 dividend](https://seekingalpha.com/news/4686958-corgi-em-mkts-eqtys-15-percent-strctrd-bffr-etf-sep-s-declares-0_2414-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi Bloomberg 500 Equal Weight ETF declares $0.017 dividend](https://seekingalpha.com/news/4686957-corgi-bloomberg-500-equal-weight-etf-declares-0_017-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bally's Corporation gains 12% as it looks to extend its two day gains](https://seekingalpha.com/news/4686954-ballys-corporation-gains-12-as-it-looks-to-extend-its-two-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Dallas Fed manufacturing index slips in December after autumn gains](https://seekingalpha.com/news/4686942-dallas-fed-manufacturing-index-slips-in-december-after-autumn-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
