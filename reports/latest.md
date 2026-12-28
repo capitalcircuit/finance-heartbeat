@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 12:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.36% at 7,404.46 intraday; 255 of 503 constituents higher. Consumer Staples leads (+0.44%), Information Technology lags (−0.65%).
+SPX −0.33% at 7,406.26 intraday; 261 of 503 constituents higher. Consumer Staples leads (+0.43%), Information Technology lags (−0.63%).
 
 **Equities**
-Nasdaq Comp. −0.70% · INDU −0.10% · RTY −0.46%. Internals: A/D 255/248 · 61% above 200-day MA · 31 within 1% of 52-week high · avg. constituent −0.10% vs. index −0.36%.
+Nasdaq Comp. −0.66% · INDU −0.07% · RTY −0.49%. Internals: A/D 261/242 · 61% above 200-day MA · 31 within 1% of 52-week high · avg. constituent −0.10% vs. index −0.33%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.42 (+0.34%) · Gold 3,600.50 (−1.27%) · WTI 79.63 (−1.61%).
+UST 10Y 5.03% (unch.) · DXY 106.42 (+0.34%) · Gold 3,604.00 (−1.17%).
 
 **Volatility**
-VIX 16.15 (+1.33 pts); SPX 20-day realized 20.5%, implied discount of 4.4 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 61.
+VIX 16.14 (+1.32 pts); SPX 20-day realized 20.5%, implied discount of 4.4 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 62.
 
 **Single names**
-Leaders: DLTR +4.03% (with other consumer staples stocks); HSY +3.32% (with other consumer staples stocks); TGT +2.41% (with other consumer staples stocks); DG +2.15% (with other consumer staples stocks).
-Laggards: MRNA −8.32%; DELL −4.25% (with other information technology stocks); COIN −4.08% (with other financials stocks); SMCI −3.78% (with other information technology stocks).
+Leaders: DLTR +3.84% (with other consumer staples stocks); HSY +3.39% (with other consumer staples stocks); TGT +2.45% (with other consumer staples stocks); DG +2.10% (with other consumer staples stocks).
+Laggards: MRNA −8.18%; DELL −4.22% (with other information technology stocks); COIN −4.12% (with other financials stocks); SMCI −3.59% (with other information technology stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,493 (−2.80% 24h, −18.2% 30d) · ETH $1,542 (−3.32% 24h, −6.5% 30d).
+BTC $48,572 (−2.64% 24h, −18.3% 30d) · ETH $1,544 (−3.18% 24h, −6.4% 30d).
 Total mkt cap $1.79T (−3.64%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,38 +33,37 @@ Total mkt cap $1.79T (−3.64%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,404.46 | -0.36% | +1.41% | +3.09% |
-| Nasdaq | 25,011.84 | -0.70% | +0.50% | +6.05% |
-| Dow | 50,490.12 | -0.10% | +1.85% | +0.61% |
-| Russell 2000 | 2,688.96 | -0.46% | +0.07% | -0.56% |
-| VIX | 16.15 | +8.97% | -7.13% | -39.74% |
-| 10Y Yield | 5.03 | +0.04% | +1.02% | +3.75% |
+| S&P 500 | 7,406.26 | -0.33% | +1.44% | +3.11% |
+| Nasdaq | 25,020.42 | -0.66% | +0.53% | +6.08% |
+| Dow | 50,504.77 | -0.07% | +1.88% | +0.64% |
+| Russell 2000 | 2,688.25 | -0.49% | +0.04% | -0.58% |
+| VIX | 16.14 | +8.91% | -7.19% | -39.78% |
+| 10Y Yield | 5.03 | +0.08% | +1.06% | +3.80% |
 | Dollar Index | 106.42 | +0.34% | +0.13% | +2.66% |
-| Gold | 3,600.50 | -1.27% | -2.10% | +1.83% |
-| Oil (WTI) | 79.63 | -1.61% | -1.99% | -4.84% |
-| Bitcoin | 48,493.00 | -2.80% | +3.16% | -18.27% |
+| Gold | 3,604.00 | -1.17% | -2.01% | +1.93% |
+| Bitcoin | 48,572.00 | -2.64% | +3.36% | -18.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 382.37 | -2.83% | -2.79% | +0.59% |
-| GOOGL | 288.80 | -1.40% | +2.23% | +5.75% |
-| META | 727.91 | -1.22% | +2.17% | +19.35% |
-| PLTR | 206.00 | -1.04% | +0.85% | +25.92% |
-| NVDA | 140.72 | -0.78% | -0.35% | -5.75% |
-| XOM | 161.03 | +0.55% | +4.36% | +1.87% |
-| AAPL | 344.18 | -0.43% | +1.90% | -3.21% |
-| BRK-B | 590.12 | +0.39% | +2.42% | +1.87% |
-| AMZN | 273.27 | -0.34% | +3.36% | +11.80% |
-| MSFT | 465.87 | -0.16% | +3.04% | -4.91% |
-| AVGO | 397.85 | -0.13% | +1.74% | +32.24% |
-| JPM | 311.41 | -0.03% | +2.36% | -1.68% |
+| TSLA | 382.54 | -2.79% | -2.74% | +0.63% |
+| GOOGL | 288.96 | -1.35% | +2.29% | +5.81% |
+| META | 728.17 | -1.18% | +2.21% | +19.39% |
+| PLTR | 206.07 | -1.00% | +0.89% | +25.97% |
+| NVDA | 140.68 | -0.81% | -0.38% | -5.78% |
+| XOM | 161.12 | +0.60% | +4.41% | +1.92% |
+| AAPL | 344.24 | -0.41% | +1.92% | -3.19% |
+| BRK-B | 590.14 | +0.39% | +2.42% | +1.87% |
+| AMZN | 273.45 | -0.28% | +3.43% | +11.87% |
+| MSFT | 465.98 | -0.14% | +3.06% | -4.89% |
+| AVGO | 398.02 | -0.09% | +1.78% | +32.29% |
+| JPM | 311.31 | -0.06% | +2.33% | -1.71% |
 
-**Top gainers:** NLST +16.04% · USAR +7.49% · BOOT +5.64% · KSS +4.30% · CDLR +4.24% · ANF +4.50% · DLTR +4.02% · VERA +3.73%
-**Top losers:** MAAS -14.07% · QNT -8.15% · MRNA -8.30% · CBRS -7.59% · WRBY -7.33% · RGTI -6.91% · BILI -6.61% · QBTS -6.37%
-**Most active:** USAR +7.49% · NVDA -0.78% · SNDK -0.97% · ANT -1.26% · STLA -4.87% · IREN -1.82% · ONDS -4.16% · SPCX -0.69%
+**Top gainers:** NLST +14.70% · USAR +8.89% · BOOT +5.57% · ANF +4.61% · KSS +3.94% · VERA +3.96% · DLTR +3.95% · CDLR +4.24%
+**Top losers:** MAAS -15.76% · MRNA -8.18% · QNT -7.54% · WRBY -7.56% · CBRS -7.23% · RGTI -6.63% · AGLT -6.61% · BILI -6.46%
+**Most active:** USAR +8.89% · NVDA -0.81% · SNDK -0.70% · ANT -1.14% · STLA -4.63% · IREN -1.46% · ONDS -4.06% · SPCX -0.75%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,8 +121,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Corgi Growth&Technology 15% Struct Buffr ETF-May S declares $0.1086 dividend](https://seekingalpha.com/news/4686976-corgi-growth-and-technology-15-percent-struct-buffr-etf-may-s-declares-0_1086-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [10 most overbought financial stocks heading into year-end 2026](https://seekingalpha.com/news/4686975-10-most-overbought-financial-stocks-heading-into-year-end-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Nvidia may be a coiled spring. Here's how Mike Khouw is trading it](https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html)
+- [Corgi Growth & Tech 10% Strctrd Bffr ETF-Sep S declares $0.0164 dividend](https://seekingalpha.com/news/4686980-corgi-growth-and-tech-10-percent-strctrd-bffr-etf-sep-s-declares-0_0164-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ares limits private credit fund redemptions to 5% of shares outstanding](https://seekingalpha.com/news/4686964-ares-limits-private-credit-fund-redemptions-to-5-of-shares-outstanding?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF declares $0.019 dividend](https://seekingalpha.com/news/4686979-incomestkd-1x-us-stocks-and-1x-bitcoin-premium-etf-declares-0_019-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF declares $0.011 dividend](https://seekingalpha.com/news/4686978-incomestkd-1x-bitcoin-and-1x-gold-premium-etf-declares-0_011-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi Growth & Tech 15% Strctrd Bffr ETF-Sep S declares $0.0134 dividend](https://seekingalpha.com/news/4686977-corgi-growth-and-tech-15-percent-strctrd-bffr-etf-sep-s-declares-0_0134-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The retirement cost families aren’t talking about](https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
