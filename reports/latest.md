@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:41 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.52% · NQ −1.03% · YM −0.27%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.40%).
+U.S. equity futures: ES −0.54% · NQ −1.07% · YM −0.30%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.35%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.40%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.35%.
 
 **Europe**
-Euro Stoxx 50 +0.10%; Germany DAX +0.30%; France CAC 40 +0.18%.
+Euro Stoxx 50 +0.04%; Germany DAX +0.24%; France CAC 40 +0.15%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.89 (+0.67%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.068 (−0.18%); Oil (WTI) 81.02 (+0.11%); Gold 3,615.20 (−0.86%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.88 (+0.67%); Dollar-yuan (USD/CNY) 6.672 (+0.01%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.12 (+0.23%); Gold 3,615.50 (−0.86%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
@@ -21,7 +21,7 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,300 (−2.90% 24h, −19.5% 30d) · ETH $1,535 (−3.76% 24h, −7.6% 30d).
+BTC $48,276 (−2.97% 24h, −19.5% 30d) · ETH $1,535 (−3.80% 24h, −7.6% 30d).
 Total mkt cap $1.76T (−5.37%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (−5.37%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.12 | +15.52% | -1.55% | -36.12% |
+| VIX | 17.15 | +15.72% | -1.38% | -36.01% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.36 | +0.28% | +0.06% | +2.59% |
-| Gold | 3,615.70 | -0.85% | -1.69% | +2.26% |
-| Oil (WTI) | 81.12 | +0.23% | -0.16% | -3.06% |
-| Bitcoin | 48,300.00 | -2.90% | +2.74% | -18.60% |
+| Gold | 3,615.20 | -0.86% | -1.70% | +2.25% |
+| Oil (WTI) | 81.21 | +0.35% | -0.05% | -2.95% |
+| Bitcoin | 48,276.00 | -2.97% | +2.79% | -18.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
