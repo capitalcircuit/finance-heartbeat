@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:11 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.33% · NQ −0.72% · YM −0.10%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.07%).
+U.S. equity futures: ES −0.35% · NQ −0.75% · YM −0.14%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.09%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.19%; China Shanghai Composite −0.18%; China Shenzhen Component −0.28%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.07%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.19%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.09%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.43 (+0.39%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.12 (+0.23%); Gold 3,617.50 (−0.80%); 10-year Treasury yield 5.03%.
+Euro (EUR/USD) 1.068 (−0.20%); Oil (WTI) 81.25 (+0.40%); Gold 3,616.70 (−0.82%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump will not sign China AI chip bill but will let it become law
@@ -18,7 +18,7 @@ Global: How the world’s super rich are investing in 2027 — and what they’r
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,217 (−2.22% 24h, −19.0% 30d) · ETH $1,542 (−2.48% 24h, −6.5% 30d).
+BTC $47,981 (−3.11% 24h, −19.0% 30d) · ETH $1,536 (−3.20% 24h, −6.5% 30d).
 Total mkt cap $1.75T (−4.70%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -34,9 +34,9 @@ Total mkt cap $1.75T (−4.70%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.27 | +0.20% | -0.02% | +2.51% |
-| Gold | 3,616.90 | -0.82% | -1.66% | +2.29% |
-| Oil (WTI) | 81.12 | +0.23% | -0.16% | -3.06% |
-| Bitcoin | 48,217.00 | -2.22% | +0.13% | -19.74% |
+| Gold | 3,616.70 | -0.82% | -1.66% | +2.29% |
+| Oil (WTI) | 81.27 | +0.42% | +0.02% | -2.88% |
+| Bitcoin | 47,981.00 | -3.11% | +1.95% | -19.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,13 +45,13 @@ Total mkt cap $1.75T (−4.70%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | GOOGL | 292.91 | +1.21% | +4.64% | +4.97% |
 | AAPL | 345.67 | +0.95% | +5.15% | -2.37% |
 | META | 736.89 | +0.91% | +4.70% | +24.93% |
+| JPM | 311.50 | +0.81% | +3.52% | -1.77% |
 | NVDA | 141.83 | +0.72% | +2.95% | -8.72% |
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
 | AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
-| TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
 
 **Top gainers:** AGLT +22.83% · MAAS +18.94% · LYCA +10.19% · ONDS +10.00% · GLXY +8.85% · IREN +8.62% · XE +7.39% · MSTR +7.31%
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
