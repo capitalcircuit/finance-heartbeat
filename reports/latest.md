@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:01 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials
 Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,607.10 (−1.09%) · WTI 80.06 (−1.08%).
+UST 10Y 5.04% (+1 bp) · DXY 106.44 (+0.36%) · Gold 3,607.40 (−1.08%) · WTI 80.10 (−1.03%).
 
 **Volatility**
 VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,617 (−2.04% 24h, −17.9% 30d) · ETH $1,554 (−1.92% 24h, −5.4% 30d).
-Total mkt cap $1.79T (−3.14%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,625 (−2.08% 24h, −17.9% 30d) · ETH $1,556 (−1.91% 24h, −5.4% 30d).
+Total mkt cap $1.79T (−2.99%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -39,10 +39,10 @@ Total mkt cap $1.79T (−3.14%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
-| Gold | 3,607.10 | -1.09% | -1.93% | +2.02% |
-| Oil (WTI) | 80.06 | -1.08% | -1.46% | -4.33% |
-| Bitcoin | 48,617.00 | -2.04% | +3.40% | -18.08% |
+| Dollar Index | 106.44 | +0.36% | +0.14% | +2.67% |
+| Gold | 3,607.40 | -1.08% | -1.92% | +2.03% |
+| Oil (WTI) | 80.10 | -1.03% | -1.42% | -4.28% |
+| Bitcoin | 48,625.00 | -2.08% | +3.52% | -17.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,10 +64,12 @@ Total mkt cap $1.79T (−3.14%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (1 new, 12 filings checked)
+## 🟢 Insider Buys (3 new, 27 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
+| [XIVYX](https://www.sec.gov/Archives/edgar/data/2014737/000201473726000007/0002014737-26-000007-index.htm) | O'Neil Brian Stephen | Director | $170.67K | 4.2 | +135.7% | 2026-12-16 |
 | [XRN](https://www.sec.gov/Archives/edgar/data/1533615/000162828026081327/0001628280-26-081327-index.htm) | Hawkins Philip L | Director | $113.96K | 4.1 | +98.0% | 2026-12-28 |
+| [XBP](https://www.sec.gov/Archives/edgar/data/1839530/000090266426004993/0000902664-26-004993-index.htm) | Gates Capital Management, Inc. & Gates Capital Management, L.P. & Gates Capital  | 10% Owner | $68.68K | 0.8 | +0.6% | 2026-12-23 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
