@@ -1,40 +1,40 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:32 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.55% · NQ −0.85% · YM −0.40% · RTY −0.43%. Largest SPX constituent move pre-market: SMCI −5.78%.
+U.S. equity futures: ES −0.56% · NQ −0.88% · YM −0.39% · RTY −0.43%. Largest SPX constituent move pre-market: SMCI −5.92%.
 
 **Movers**
-Up: VRSN +3.60%; INCY +1.66%; NOC +1.56%.
-Down: SMCI −5.78%; RCL −4.36%; CCL −4.28%; COHR −4.11%; SNDK −3.91%; NCLH −3.85%.
+Up: VRSN +3.60%; INCY +1.66%.
+Down: SMCI −5.92%; CCL −4.33%; RCL −4.25%; NCLH −3.85%; COHR −3.84%; BF-B −3.79%.
 
 **Macro**
-Oil (WTI) 80.99 (+0.07%); Gold 3,598.90 (−1.31%); 10-year Treasury yield 5.03%; Dollar index 106.34 (+0.26%).
+Oil (WTI) 81.01 (+0.10%); Gold 3,599.10 (−1.31%); 10-year Treasury yield 5.03%; Dollar index 106.35 (+0.27%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.00%; Germany DAX +0.21%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.01%; Germany DAX +0.20%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,522 (−2.56% 24h, −18.4% 30d) · ETH $1,539 (−3.43% 24h, −6.8% 30d).
+BTC $48,613 (−1.79% 24h, −18.4% 30d) · ETH $1,540 (−2.35% 24h, −6.8% 30d).
 Total mkt cap $1.76T (−5.04%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.08 | +15.25% | -1.78% | -36.27% |
-| 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.33 | +0.26% | +0.04% | +2.57% |
-| Gold | 3,599.20 | -1.30% | -2.14% | +1.79% |
-| Oil (WTI) | 81.06 | +0.16% | -0.23% | -3.13% |
+| VIX | 17.07 | +15.18% | -1.84% | -36.31% |
+| 10Y Yield | 5.03 | +0.00% | +0.98% | +3.71% |
+| Dollar Index | 106.34 | +0.26% | +0.05% | +2.58% |
+| Gold | 3,600.60 | -1.26% | -2.10% | +1.83% |
+| Oil (WTI) | 80.98 | +0.06% | -0.33% | -3.23% |
+| Bitcoin | 48,613.00 | -1.79% | +3.58% | -17.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.76T (−5.04%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -114,8 +114,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [What student loan borrowers should be watching in 2027](https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories)
-- [Cruise, airline stocks turn defensive as U.S. military action in Cuba disrupts Caribbean travel](https://seekingalpha.com/news/4686825-cruise-airline-stocks-turn-defensive-as-us-military-action-in-cuba-disrupts-caribbean-travel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wholesale inventories rise less than expected in November; retail inventories dip](https://seekingalpha.com/news/4686835-wholesale-inventories-rise-less-than-expected-in-november-retail-inventories-dip?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. international trade in goods deficit widens to $162.7B](https://seekingalpha.com/news/4686830-us-international-trade-in-goods-deficit-widens-to-1627b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
