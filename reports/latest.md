@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:11 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,672 (−2.21% 24h, −17.9% 30d) · ETH $1,558 (−1.98% 24h, −5.4% 30d).
-Total mkt cap $1.79T (−2.99%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,658 (−2.30% 24h, −17.9% 30d) · ETH $1,558 (−2.06% 24h, −5.4% 30d).
+Total mkt cap $1.80T (−2.85%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -42,7 +42,7 @@ Total mkt cap $1.79T (−2.99%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
 | Gold | 3,607.00 | -1.09% | -1.93% | +2.01% |
 | Oil (WTI) | 80.12 | -1.00% | -1.39% | -4.25% |
-| Bitcoin | 48,672.00 | -2.21% | +3.52% | -17.99% |
+| Bitcoin | 48,658.00 | -2.30% | +3.37% | -18.10% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,11 +64,10 @@ Total mkt cap $1.79T (−2.99%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (2 new, 18 filings checked)
+## 🟢 Insider Buys (1 new, 18 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000062/0001666120-26-000062-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.68M | 4.5 | +2.0% | 2026-12-23 |
-| [BPRE](https://www.sec.gov/Archives/edgar/data/1551047/000139834426022295/0001398344-26-022295-index.htm) | Kamfar Ramin | Director | $345.25K | 2.5 | +0.6% | 2026-12-24 |
+| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000063/0001666120-26-000063-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.72M | 4.5 | +2.0% | 2026-12-24 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
