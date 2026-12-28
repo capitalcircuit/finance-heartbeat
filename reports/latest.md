@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 8:56 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 9:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.37% · NQ −0.91% · YM −0.11%. In Asia, 0 of 6 indexes are higher, from Taiwan TAIEX (−2.18%) to China Shenzhen Component (−0.08%).
+U.S. equity futures: ES −0.36% · NQ −0.85% · YM −0.12%. In Asia, 0 of 6 indexes are higher, from Taiwan TAIEX (−1.32%) to China Shanghai Composite (−0.24%).
 
 **Asia**
-Japan Nikkei 225 −0.47%; Hong Kong Hang Seng −0.62%; China Shanghai Composite −0.09%; China Shenzhen Component −0.08%; South Korea KOSPI −1.60%; Taiwan TAIEX −2.18%.
+Japan Nikkei 225 −0.50%; Hong Kong Hang Seng −0.78%; China Shanghai Composite −0.24%; China Shenzhen Component −0.43%; South Korea KOSPI −1.15%; Taiwan TAIEX −1.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.24 (+0.27%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 80.55 (−0.47%); Gold 3,626.90 (−0.54%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.19 (+0.24%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 80.69 (−0.30%); Gold 3,621.90 (−0.68%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump says he won’t sign chip export control bill, but will allow it to become law
 China: Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers
-Global: Asia’s year in review: Who had it best — and who had it worst — in 2026
+Global: Japan’s megabanks are betting billions on India’s credit boom
 Europe: You don't need a receipt - your rights to return Christmas presents
 
 **Crypto**
-BTC $48,767 (−0.92% 24h, −17.8% 30d) · ETH $1,563 (−1.02% 24h, −5.1% 30d).
-Total mkt cap $1.77T (−3.51%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,783 (−1.07% 24h, −18.5% 30d) · ETH $1,564 (−1.06% 24h, −5.8% 30d).
+Total mkt cap $1.78T (−3.55%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−3.51%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.23 | +0.17% | -0.05% | +2.47% |
-| Gold | 3,629.10 | -0.48% | -1.33% | +2.64% |
-| Oil (WTI) | 80.57 | -0.44% | -0.84% | -3.72% |
-| Bitcoin | 48,767.00 | -0.92% | +1.70% | -18.49% |
+| Dollar Index | 106.28 | +0.20% | -0.01% | +2.51% |
+| Gold | 3,623.40 | -0.64% | -1.48% | +2.48% |
+| Oil (WTI) | 80.75 | -0.22% | -0.62% | -3.50% |
+| Bitcoin | 48,783.00 | -1.07% | +1.61% | -18.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
