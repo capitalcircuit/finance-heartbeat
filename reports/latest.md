@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:11 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.50% · NQ −1.06% · YM −0.25%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.21%).
+U.S. equity futures: ES −0.52% · NQ −1.06% · YM −0.28%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.21%).
 
 **Asia**
 Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.21%.
 
 **Europe**
-Euro Stoxx 50 +0.02%; Germany DAX +0.29%; France CAC 40 +0.11%.
+Euro Stoxx 50 +0.04%; Germany DAX +0.29%; France CAC 40 +0.14%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.81 (+0.62%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.068 (−0.21%); Oil (WTI) 81.21 (+0.35%); Gold 3,612.70 (−0.93%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.84 (+0.64%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.21 (+0.35%); Gold 3,615.00 (−0.87%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump will not sign China AI chip bill but will let it become law
@@ -21,7 +21,7 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,161 (−3.14% 24h, −19.5% 30d) · ETH $1,533 (−4.04% 24h, −7.6% 30d).
+BTC $48,148 (−3.32% 24h, −19.5% 30d) · ETH $1,532 (−4.07% 24h, −7.6% 30d).
 Total mkt cap $1.75T (−5.58%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,12 +33,12 @@ Total mkt cap $1.75T (−5.58%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
-| VIX | 17.03 | +14.91% | -2.07% | -36.46% |
+| VIX | 17.09 | +15.32% | -1.73% | -36.23% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.44 | +0.36% | +0.14% | +2.67% |
-| Gold | 3,612.70 | -0.93% | -1.77% | +2.17% |
-| Oil (WTI) | 81.37 | +0.54% | +0.15% | -2.76% |
-| Bitcoin | 48,161.00 | -3.14% | +2.45% | -18.83% |
+| Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
+| Gold | 3,615.20 | -0.86% | -1.70% | +2.25% |
+| Oil (WTI) | 81.23 | +0.37% | -0.02% | -2.93% |
+| Bitcoin | 48,148.00 | -3.32% | +2.48% | -18.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -116,6 +116,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [BYD pushes back against Ford's Chinese EV warning, urges U.S. to open its market](https://seekingalpha.com/news/4686771-byd-pushes-back-against-fords-chinese-ev-warning-urges-us-to-open-its-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stock futures fall after U.S. strikes Cuba](https://seekingalpha.com/news/4686800-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
