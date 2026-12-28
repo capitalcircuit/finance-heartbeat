@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.46% · NQ −0.92% · YM −0.28%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.37%).
+U.S. equity futures: ES −0.46% · NQ −0.92% · YM −0.28%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.41%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.37%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.41%.
 
 **Europe**
-Euro Stoxx 50 −0.01%; Germany DAX +0.17%; France CAC 40 +0.10%.
+Euro Stoxx 50 −0.02%; Germany DAX +0.16%; France CAC 40 +0.09%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.84 (+0.64%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 81.19 (+0.32%); Gold 3,614.00 (−0.90%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.82 (+0.63%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 81.29 (+0.44%); Gold 3,613.80 (−0.90%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
@@ -21,8 +21,8 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,287 (−2.92% 24h, −18.9% 30d) · ETH $1,536 (−3.57% 24h, −7.0% 30d).
-Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,246 (−3.10% 24h, −18.9% 30d) · ETH $1,535 (−3.67% 24h, −7.0% 30d).
+Total mkt cap $1.76T (−5.28%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.11 | +15.45% | -1.61% | -36.16% |
+| VIX | 17.10 | +15.38% | -1.67% | -36.19% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.37 | +0.29% | +0.08% | +2.60% |
-| Gold | 3,614.20 | -0.89% | -1.73% | +2.22% |
-| Oil (WTI) | 81.16 | +0.28% | -0.11% | -3.01% |
-| Bitcoin | 48,287.00 | -2.92% | +2.65% | -18.67% |
+| Dollar Index | 106.34 | +0.27% | +0.05% | +2.58% |
+| Gold | 3,614.00 | -0.90% | -1.74% | +2.21% |
+| Oil (WTI) | 81.29 | +0.44% | +0.05% | -2.86% |
+| Bitcoin | 48,246.00 | -3.10% | +2.60% | -18.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -119,7 +119,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Chip stocks under pressure as Trump allows export control bill to advance](https://seekingalpha.com/news/4686802-chip-stocks-under-pressure-as-trump-allows-export-control-bill-to-advance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [My brother took in our father — now he’s evicting my sisters from our family home. What can I do?](https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
