@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.56% · NQ −1.05% · YM −0.35% · RTY −0.47%. Largest SPX constituent move pre-market: SMCI −6.33%.
+U.S. equity futures: ES −0.59% · NQ −1.11% · YM −0.37% · RTY −0.50%. Largest SPX constituent move pre-market: SMCI −6.18%.
 
 **Movers**
-Up: VRSN +3.60%; MNST +1.87%.
-Down: SMCI −6.33%; COHR −5.18%; SNDK −4.80%; COIN −4.64%; LITE −4.23%; DELL −4.16%.
+Up: VRSN +3.60%; MNST +1.87%; DG +1.75%; LMT +1.54%.
+Down: SMCI −6.18%; COHR −5.18%; SNDK −4.80%; COIN −4.40%; LITE −4.24%; DELL −4.16%.
 
 **Macro**
-Oil (WTI) 81.15 (+0.27%); Gold 3,610.60 (−0.99%); 10-year Treasury yield 5.03%; Dollar index 106.38 (+0.30%).
+Oil (WTI) 81.11 (+0.22%); Gold 3,612.30 (−0.94%); 10-year Treasury yield 5.03%; Dollar index 106.37 (+0.29%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.07%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.06%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,125 (−3.55% 24h, −18.7% 30d) · ETH $1,529 (−4.21% 24h, −7.1% 30d).
-Total mkt cap $1.75T (−5.94%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,158 (−3.55% 24h, −18.7% 30d) · ETH $1,532 (−4.12% 24h, −7.1% 30d).
+Total mkt cap $1.75T (−5.84%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total mkt cap $1.75T (−5.94%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.18 | +15.92% | -1.21% | -35.90% |
+| VIX | 17.20 | +16.06% | -1.09% | -35.82% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.39 | +0.31% | +0.09% | +2.62% |
-| Gold | 3,609.60 | -1.02% | -1.86% | +2.09% |
-| Oil (WTI) | 81.17 | +0.30% | -0.10% | -3.00% |
-| Bitcoin | 48,125.00 | -3.55% | +2.33% | -18.93% |
+| Dollar Index | 106.37 | +0.30% | +0.08% | +2.61% |
+| Gold | 3,612.60 | -0.94% | -1.78% | +2.17% |
+| Oil (WTI) | 81.11 | +0.22% | -0.17% | -3.07% |
+| Bitcoin | 48,158.00 | -3.55% | +2.36% | -18.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.75T (−5.94%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -113,10 +113,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [ECARX gets Nasdaq non-compliance notice](https://seekingalpha.com/news/4686807-ecarx-gets-nasdaq-non-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [China's biggest state banks to boost cybersecurity spending in 2027: report](https://seekingalpha.com/news/4686816-chinas-biggest-state-banks-to-boost-cybersecurity-spending-in-2027-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
