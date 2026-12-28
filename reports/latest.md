@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.60% · NQ −1.11% · YM −0.40% · RTY −0.52%. Largest SPX constituent move pre-market: SMCI −6.39%.
+U.S. equity futures: ES −0.64% · NQ −1.15% · YM −0.45% · RTY −0.57%. Largest SPX constituent move pre-market: SMCI −6.43%.
 
 **Movers**
-Up: VRSN +3.60%; MNST +1.87%; DG +1.75%; LMT +1.55%.
-Down: SMCI −6.39%; COHR −5.13%; SNDK −4.83%; COIN −4.40%; LITE −4.39%; P −4.24%.
+Up: VRSN +3.60%; MNST +1.87%; DG +1.75%; LMT +1.56%.
+Down: SMCI −6.43%; COHR −5.17%; SNDK −4.84%; COIN −4.49%; LITE −4.48%; P −4.24%.
 
 **Macro**
-Oil (WTI) 80.99 (+0.07%); Gold 3,612.30 (−0.94%); 10-year Treasury yield 5.03%; Dollar index 106.41 (+0.33%).
+Oil (WTI) 80.89 (−0.05%); Gold 3,608.30 (−1.05%); 10-year Treasury yield 5.03%; Dollar index 106.42 (+0.34%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.08%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.06%; Germany DAX +0.07%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,173 (−3.47% 24h, −18.7% 30d) · ETH $1,532 (−4.06% 24h, −7.1% 30d).
+BTC $48,109 (−3.44% 24h, −18.7% 30d) · ETH $1,530 (−3.99% 24h, −7.1% 30d).
 Total mkt cap $1.75T (−5.84%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
@@ -32,10 +32,10 @@ Total mkt cap $1.75T (−5.84%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 17.20 | +16.06% | -1.09% | -35.82% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.40 | +0.32% | +0.11% | +2.64% |
-| Gold | 3,613.00 | -0.92% | -1.76% | +2.18% |
-| Oil (WTI) | 81.03 | +0.12% | -0.27% | -3.17% |
-| Bitcoin | 48,173.00 | -3.47% | +2.39% | -18.88% |
+| Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
+| Gold | 3,608.10 | -1.06% | -1.90% | +2.04% |
+| Oil (WTI) | 80.99 | +0.07% | -0.32% | -3.21% |
+| Bitcoin | 48,109.00 | -3.44% | +2.31% | -18.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.75T (−5.84%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -115,7 +115,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla](https://seekingalpha.com/news/4686801-cathie-woods-weekly-trades-buys-9m-in-taiwan-semiconductor-trims-shopify-tesla?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. strikes Cuba. Why tech stocks were already falling.](https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
