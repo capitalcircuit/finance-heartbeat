@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:21 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,10 +9,10 @@ SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials
 Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.44 (+0.36%) · Gold 3,607.50 (−1.07%) · WTI 80.21 (−0.89%).
+UST 10Y 5.04% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,608.80 (−1.04%) · WTI 80.20 (−0.90%).
 
 **Volatility**
-VIX 15.47 (+0.65 pts); SPX 20-day realized 20.4%, implied discount of 4.9 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 73.
+VIX 15.44 (+0.62 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 73.
 
 **Single names**
 Leaders: DLTR +4.26% (with other consumer staples stocks); LRCX +3.84%; DG +3.52% (with other consumer staples stocks); TER +3.50% (with other information technology stocks).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,730 (−2.11% 24h, −18.1% 30d) · ETH $1,559 (−1.84% 24h, −5.7% 30d).
-Total mkt cap $1.79T (−3.06%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,794 (−1.38% 24h, −18.1% 30d) · ETH $1,563 (−1.26% 24h, −5.7% 30d).
+Total mkt cap $1.81T (−2.78%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,12 +37,12 @@ Total mkt cap $1.79T (−3.06%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.47 | +4.39% | -11.04% | -42.28% |
+| VIX | 15.44 | +4.18% | -11.21% | -42.39% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.44 | +0.36% | +0.14% | +2.67% |
-| Gold | 3,607.50 | -1.07% | -1.91% | +2.03% |
-| Oil (WTI) | 80.21 | -0.89% | -1.28% | -4.15% |
-| Bitcoin | 48,730.00 | -2.11% | +3.86% | -17.72% |
+| Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
+| Gold | 3,608.80 | -1.04% | -1.88% | +2.06% |
+| Oil (WTI) | 80.20 | -0.90% | -1.29% | -4.16% |
+| Bitcoin | 48,794.00 | -1.38% | +3.83% | -17.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,12 +64,8 @@ Total mkt cap $1.79T (−3.06%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · INTC +2.40%
 
-## 🟢 Insider Buys (1 new, 31 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BNC](https://www.sec.gov/Archives/edgar/data/2098271/000092189526003402/0000921895-26-003402-index.htm) | Yzilabs Management Ltd. & Zhao Changpeng | 10% Owner | $1.39M | 3.1 | +5.0% | 2026-12-23 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 24 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -126,8 +122,10 @@ Total mkt cap $1.79T (−3.06%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [FT Vest Laddered Autocallable Barrier & Income ETF declares $0.1716 dividend](https://seekingalpha.com/news/4687048-ft-vest-laddered-autocallable-barrier-and-income-etf-declares-0_1716-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FT Vest Laddered Autocallable Bffr & Rslnt Inc ETF declares $0.1229 dividend](https://seekingalpha.com/news/4687047-ft-vest-laddered-autocallable-bffr-and-rslnt-inc-etf-declares-0_1229-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [ARMOUR Residential REIT declares $0.24 dividend](https://seekingalpha.com/news/4687052-armour-residential-reit-declares-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [First Trust Enhanced Short Maturity ETF declares $0.215 dividend](https://seekingalpha.com/news/4687051-first-trust-enhanced-short-maturity-etf-declares-0_215-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FT Vest Laddered Autocallable Barrr & Res Inc ETF declares $0.1324 dividend](https://seekingalpha.com/news/4687050-ft-vest-laddered-autocallable-barrr-and-res-inc-etf-declares-0_1324-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FT Vest Autocallable Barrier & High Income ETF declares $0.2186 dividend](https://seekingalpha.com/news/4687049-ft-vest-autocallable-barrier-and-high-income-etf-declares-0_2186-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
