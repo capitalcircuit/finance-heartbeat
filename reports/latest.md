@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,10 +9,10 @@ SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials
 Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,608.80 (−1.04%) · WTI 80.20 (−0.90%).
+UST 10Y 5.04% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,608.40 (−1.05%) · WTI 80.20 (−0.90%).
 
 **Volatility**
-VIX 15.44 (+0.62 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 73.
+VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
 
 **Single names**
 Leaders: DLTR +4.26% (with other consumer staples stocks); LRCX +3.84%; DG +3.52% (with other consumer staples stocks); TER +3.50% (with other information technology stocks).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,794 (−1.38% 24h, −18.1% 30d) · ETH $1,563 (−1.26% 24h, −5.7% 30d).
+BTC $48,778 (−1.80% 24h, −18.1% 30d) · ETH $1,562 (−1.66% 24h, −5.7% 30d).
 Total mkt cap $1.81T (−2.78%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -37,12 +37,12 @@ Total mkt cap $1.81T (−2.78%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.44 | +4.18% | -11.21% | -42.39% |
+| VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
-| Gold | 3,608.80 | -1.04% | -1.88% | +2.06% |
+| Gold | 3,608.40 | -1.05% | -1.89% | +2.05% |
 | Oil (WTI) | 80.20 | -0.90% | -1.29% | -4.16% |
-| Bitcoin | 48,794.00 | -1.38% | +3.83% | -17.74% |
+| Bitcoin | 48,778.00 | -1.80% | +3.70% | -17.84% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,8 +64,13 @@ Total mkt cap $1.81T (−2.78%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · INTC +2.40%
 
-## 🟢 Insider Buys (0 new, 24 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (2 new, 26 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [MITT](https://www.sec.gov/Archives/edgar/data/1858499/000162828026081305/0001628280-26-081305-index.htm) | Smith Nicholas P | Chief Investment Officer, Director | $792.76K | 5.4 | +109.8% | 2026-12-24 |
+| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526510786/0001193125-26-510786-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $176.13K | 3.7 | +2.1% | 2026-12-23 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -120,12 +125,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [ARMOUR Residential REIT declares $0.24 dividend](https://seekingalpha.com/news/4687052-armour-residential-reit-declares-0_24-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [First Trust Enhanced Short Maturity ETF declares $0.215 dividend](https://seekingalpha.com/news/4687051-first-trust-enhanced-short-maturity-etf-declares-0_215-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FT Vest Laddered Autocallable Barrr & Res Inc ETF declares $0.1324 dividend](https://seekingalpha.com/news/4687050-ft-vest-laddered-autocallable-barrr-and-res-inc-etf-declares-0_1324-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [FT Vest Autocallable Barrier & High Income ETF declares $0.2186 dividend](https://seekingalpha.com/news/4687049-ft-vest-autocallable-barrier-and-high-income-etf-declares-0_2186-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
