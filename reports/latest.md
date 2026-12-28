@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 10:51 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 10:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.27% · NQ −0.54% · YM −0.14%. In Asia, 0 of 6 indexes are higher, from South Korea KOSPI (−1.06%) to China Shanghai Composite (−0.09%).
+U.S. equity futures: ES −0.25% · NQ −0.50% · YM −0.13%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.12%) to India Sensex (+0.02%).
 
 **Asia**
-Japan Nikkei 225 −0.42%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.06%; Taiwan TAIEX −0.33%.
+Japan Nikkei 225 −0.32%; Hong Kong Hang Seng −1.09%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.12%; Taiwan TAIEX −0.23%; India Sensex +0.02%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.21 (+0.25%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 80.86 (−0.09%); Gold 3,605.60 (−1.13%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.24 (+0.27%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 80.93 (+0.00%); Gold 3,605.80 (−1.12%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Japan’s factory output shows gains despite uncertainty over AI boom outlook
@@ -18,7 +18,7 @@ Global: From a Kospi boom to K-pop AI: How the technology reshaped South Korea i
 Europe: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
 
 **Crypto**
-BTC $48,597 (−1.38% 24h, −19.4% 30d) · ETH $1,564 (−0.92% 24h, −6.6% 30d).
+BTC $48,554 (−1.43% 24h, −19.4% 30d) · ETH $1,564 (−0.93% 24h, −6.6% 30d).
 Total mkt cap $1.77T (−3.69%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−3.69%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.28 | +0.20% | -0.01% | +2.51% |
-| Gold | 3,605.90 | -1.12% | -1.96% | +1.98% |
-| Oil (WTI) | 80.86 | -0.09% | -0.48% | -3.37% |
-| Bitcoin | 48,597.00 | -1.38% | +1.15% | -18.93% |
+| Dollar Index | 106.30 | +0.22% | +0.01% | +2.53% |
+| Gold | 3,603.80 | -1.18% | -2.01% | +1.92% |
+| Oil (WTI) | 80.93 | -0.00% | -0.39% | -3.29% |
+| Bitcoin | 48,554.00 | -1.43% | +1.15% | -18.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
