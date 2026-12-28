@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:31 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.54% · NQ −1.13% · YM −0.21%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.22%).
+U.S. equity futures: ES −0.54% · NQ −1.11% · YM −0.21%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.20%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.22%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.20%.
 
 **Europe**
-Euro Stoxx 50 −0.01%; Germany DAX +0.31%; France CAC 40 +0.13%.
+Euro Stoxx 50 −0.04%; Germany DAX +0.31%; France CAC 40 +0.14%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.83 (+0.63%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.20%); Oil (WTI) 81.15 (+0.27%); Gold 3,614.00 (−0.90%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.79 (+0.61%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.21%); Oil (WTI) 81.16 (+0.28%); Gold 3,610.00 (−1.01%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
+Japan & Asia: Trump will not sign China AI chip bill but will let it become law
 China: Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister
 Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $47,949 (−3.47% 24h, −19.7% 30d) · ETH $1,530 (−4.07% 24h, −7.6% 30d).
+BTC $47,930 (−3.50% 24h, −19.7% 30d) · ETH $1,529 (−4.12% 24h, −7.6% 30d).
 Total mkt cap $1.75T (−5.60%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -34,12 +34,12 @@ Total mkt cap $1.75T (−5.60%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.13 | +15.59% | -1.50% | -36.08% |
+| VIX | 17.12 | +15.52% | -1.55% | -36.12% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.37 | +0.30% | +0.08% | +2.61% |
-| Gold | 3,615.50 | -0.86% | -1.70% | +2.25% |
-| Oil (WTI) | 81.07 | +0.17% | -0.22% | -3.12% |
-| Bitcoin | 47,949.00 | -3.47% | +1.91% | -19.26% |
+| Dollar Index | 106.39 | +0.31% | +0.10% | +2.63% |
+| Gold | 3,612.10 | -0.95% | -1.79% | +2.16% |
+| Oil (WTI) | 81.19 | +0.32% | -0.07% | -2.98% |
+| Bitcoin | 47,930.00 | -3.50% | +1.99% | -19.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
