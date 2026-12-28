@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:01 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.45% · NQ −0.94% · YM −0.22%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.17%).
+U.S. equity futures: ES −0.46% · NQ −0.95% · YM −0.23%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.14%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.17%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.14%.
 
 **Europe**
-Euro Stoxx 50 +0.07%; Germany DAX +0.35%; France CAC 40 +0.17%.
+Euro Stoxx 50 +0.04%; Germany DAX +0.30%; France CAC 40 +0.13%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.82 (+0.63%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 81.01 (+0.10%); Gold 3,617.20 (−0.81%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.81 (+0.62%); Dollar-yuan (USD/CNY) 6.682 (+0.17%); Euro (EUR/USD) 1.068 (−0.23%); Oil (WTI) 81.08 (+0.19%); Gold 3,614.30 (−0.89%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump will not sign China AI chip bill but will let it become law
@@ -21,7 +21,7 @@ Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,184 (−3.11% 24h, −19.5% 30d) · ETH $1,533 (−4.05% 24h, −7.6% 30d).
+BTC $48,172 (−3.06% 24h, −19.5% 30d) · ETH $1,533 (−3.99% 24h, −7.6% 30d).
 Total mkt cap $1.75T (−5.52%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -31,15 +31,14 @@ Total mkt cap $1.75T (−5.52%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
-| Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.00 | +14.71% | -2.24% | -36.57% |
+| VIX | 17.04 | +14.98% | -2.01% | -36.42% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.45 | +0.37% | +0.15% | +2.68% |
-| Gold | 3,613.10 | -0.92% | -1.76% | +2.19% |
-| Oil (WTI) | 81.12 | +0.23% | -0.16% | -3.06% |
-| Bitcoin | 48,184.00 | -3.11% | +2.57% | -18.73% |
+| Dollar Index | 106.44 | +0.36% | +0.14% | +2.67% |
+| Gold | 3,615.20 | -0.86% | -1.70% | +2.25% |
+| Oil (WTI) | 81.11 | +0.22% | -0.17% | -3.07% |
+| Bitcoin | 48,172.00 | -3.06% | +2.48% | -18.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
