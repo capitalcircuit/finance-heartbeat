@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:16 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.62% · NQ −1.02% · YM −0.43% · RTY −0.48%. Largest SPX constituent move pre-market: SMCI −5.85%.
+U.S. equity futures: ES −0.57% · NQ −0.92% · YM −0.41% · RTY −0.45%. Largest SPX constituent move pre-market: SMCI −5.64%.
 
 **Movers**
 Up: VRSN +3.60%; MNST +1.73%; INCY +1.66%; NOC +1.56%.
-Down: SMCI −5.85%; RCL −4.76%; COHR −4.34%; CCL −4.21%; SNDK −4.12%; COIN −3.95%.
+Down: SMCI −5.64%; RCL −4.34%; COHR −4.20%; CCL −4.06%; SNDK −4.02%; LITE −3.81%.
 
 **Macro**
-Oil (WTI) 80.94 (+0.01%); Gold 3,600.70 (−1.26%); 10-year Treasury yield 5.03%; Dollar index 106.37 (+0.28%).
+Oil (WTI) 81.08 (+0.19%); Gold 3,605.30 (−1.14%); 10-year Treasury yield 5.03%; Dollar index 106.34 (+0.26%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.03%; Germany DAX +0.17%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.00%; Germany DAX +0.21%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,309 (−3.05% 24h, −18.4% 30d) · ETH $1,536 (−3.57% 24h, −6.8% 30d).
-Total mkt cap $1.76T (−5.29%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,366 (−2.94% 24h, −18.4% 30d) · ETH $1,537 (−3.47% 24h, −6.8% 30d).
+Total mkt cap $1.76T (−5.23%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,11 @@ Total mkt cap $1.76T (−5.29%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.11 | +15.45% | -1.61% | -36.16% |
+| VIX | 17.16 | +15.79% | -1.32% | -35.97% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.35 | +0.27% | +0.06% | +2.58% |
-| Gold | 3,604.90 | -1.15% | -1.98% | +1.95% |
-| Oil (WTI) | 80.99 | +0.07% | -0.32% | -3.21% |
-| Bitcoin | 48,309.00 | -3.05% | +2.66% | -18.66% |
+| Dollar Index | 106.36 | +0.28% | +0.06% | +2.59% |
+| Oil (WTI) | 80.97 | +0.05% | -0.34% | -3.24% |
+| Bitcoin | 48,366.00 | -2.94% | +3.40% | -18.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +56,7 @@ Total mkt cap $1.76T (−5.29%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -115,8 +114,12 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [From volcano to guitar tower: A Las Vegas casino landmark is coming](https://seekingalpha.com/news/4686824-from-volcano-to-guitar-tower-a-las-vegas-casino-landmark-is-coming?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [One Stop Systems receives $2.8M order](https://seekingalpha.com/news/4686827-one-stop-systems-receives-28m-order?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump warns chip bill could make Chinese attack on Taiwan inevitable](https://seekingalpha.com/news/4686834-trump-warns-chip-bill-could-make-chinese-attack-on-taiwan-inevitable?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax NVDA Performance & Distribution Target 25 ETF declares $0.1499 dividend](https://seekingalpha.com/news/4686833-yieldmax-nvda-performance-and-distribution-target-25-etf-declares-0_1499-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax MSTR Performance & Distribution Tg 25 ETF declares $0.065 dividend](https://seekingalpha.com/news/4686832-yieldmax-mstr-performance-and-distribution-tg-25-etf-declares-0_065-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax TSLA Performance & Distribution Target 25 ETF declares $0.184 dividend](https://seekingalpha.com/news/4686831-yieldmax-tsla-performance-and-distribution-target-25-etf-declares-0_184-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Algorhythm secures $48M engineering contract](https://seekingalpha.com/news/4686829-algorhythm-secures-48m-engineering-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1](https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
