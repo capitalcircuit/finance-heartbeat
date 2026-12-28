@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:21 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 1:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.37% · NQ −0.74% · YM −0.14%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.14%) to India Sensex (+0.41%).
+U.S. equity futures: ES −0.34% · NQ −0.68% · YM −0.13%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.10%) to India Sensex (+0.33%).
 
 **Asia**
-Japan Nikkei 225 −0.47%; Hong Kong Hang Seng −1.19%; China Shanghai Composite −0.28%; China Shenzhen Component −0.38%; South Korea KOSPI −2.14%; Taiwan TAIEX −0.45%; India Sensex +0.41%.
+Japan Nikkei 225 −0.52%; Hong Kong Hang Seng −1.25%; China Shanghai Composite −0.24%; China Shenzhen Component −0.16%; South Korea KOSPI −2.10%; Taiwan TAIEX −0.45%; India Sensex +0.33%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.43 (+0.39%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.20 (+0.33%); Gold 3,618.90 (−0.76%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.46 (+0.41%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.13%); Oil (WTI) 81.19 (+0.32%); Gold 3,620.50 (−0.72%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Sumitomo Mitsui set to acquire controlling stake in Yes Bank
@@ -18,7 +18,7 @@ Global: How the world’s super rich are investing in 2027 — and what they’r
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,387 (−1.68% 24h, −19.4% 30d) · ETH $1,555 (−1.36% 24h, −6.4% 30d).
+BTC $48,427 (−1.65% 24h, −19.4% 30d) · ETH $1,557 (−1.31% 24h, −6.4% 30d).
 Total mkt cap $1.77T (−4.18%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−4.18%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.34 | +0.27% | +0.05% | +2.58% |
-| Gold | 3,620.40 | -0.72% | -1.56% | +2.39% |
+| Dollar Index | 106.33 | +0.26% | +0.04% | +2.57% |
+| Gold | 3,619.80 | -0.74% | -1.58% | +2.38% |
 | Oil (WTI) | 81.17 | +0.30% | -0.10% | -3.00% |
-| Bitcoin | 48,387.00 | -1.68% | +0.83% | -19.19% |
+| Bitcoin | 48,427.00 | -1.65% | +0.86% | -19.16% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -114,9 +114,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Amazon struggles to catch Musk's Starlink as launch setbacks mount - report](https://seekingalpha.com/news/4686768-amazon-struggles-to-catch-musks-starlink-as-launch-setbacks-mount---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
