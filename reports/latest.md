@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:16 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.23% at 7,413.55 intraday; 252 of 503 constituents higher. Consumer Staples leads (+0.48%), Communication Services lags (−0.56%).
+SPX −0.20% at 7,416.08 intraday; 250 of 503 constituents higher. Consumer Staples leads (+0.51%), Communication Services lags (−0.54%).
 
 **Equities**
-Nasdaq Comp. −0.52% · INDU −0.06% · RTY −0.40%. Internals: A/D 252/251 · 61% above 200-day MA · 28 within 1% of 52-week high · avg. constituent −0.08% vs. index −0.23%.
+Nasdaq Comp. −0.47% · INDU −0.05% · RTY −0.43%. Internals: A/D 250/253 · 61% above 200-day MA · 29 within 1% of 52-week high · avg. constituent −0.07% vs. index −0.20%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,602.80 (−1.20%) · WTI 79.95 (−1.21%).
+UST 10Y 5.03% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,603.20 (−1.19%) · WTI 79.91 (−1.26%).
 
 **Volatility**
-VIX 15.77 (+0.95 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 69.
+VIX 15.80 (+0.98 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 71.
 
 **Single names**
-Leaders: DLTR +4.10% (with other consumer staples stocks); HSY +3.47% (with other consumer staples stocks); DG +3.00% (with other consumer staples stocks); TGT +2.64% (with other consumer staples stocks).
-Laggards: MRNA −7.76%; DELL −4.11% (with other information technology stocks); COIN −3.84% (Bitcoin −3.42%); SMCI −3.58% (with other information technology stocks).
+Leaders: DLTR +4.15% (with other consumer staples stocks); HSY +3.52% (with other consumer staples stocks); DG +3.04% (with other consumer staples stocks); TGT +2.62% (with other consumer staples stocks).
+Laggards: MRNA −7.81%; DELL −4.05% (with other information technology stocks); COIN −3.69% (Bitcoin −3.23%); NCLH −3.60%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,399 (−3.42% 24h, −18.5% 30d) · ETH $1,540 (−4.19% 24h, −6.4% 30d).
+BTC $48,512 (−3.23% 24h, −18.5% 30d) · ETH $1,544 (−3.92% 24h, −6.4% 30d).
 Total mkt cap $1.79T (−4.23%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,38 +33,38 @@ Total mkt cap $1.79T (−4.23%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,413.55 | -0.23% | +1.54% | +3.21% |
-| Nasdaq | 25,055.35 | -0.52% | +0.67% | +6.23% |
-| Dow | 50,508.30 | -0.06% | +1.88% | +0.65% |
-| Russell 2000 | 2,690.46 | -0.40% | +0.12% | -0.50% |
-| VIX | 15.77 | +6.41% | -9.32% | -41.16% |
+| S&P 500 | 7,416.08 | -0.20% | +1.57% | +3.25% |
+| Nasdaq | 25,067.53 | -0.47% | +0.72% | +6.28% |
+| Dow | 50,511.72 | -0.05% | +1.89% | +0.66% |
+| Russell 2000 | 2,689.79 | -0.43% | +0.10% | -0.53% |
+| VIX | 15.80 | +6.61% | -9.14% | -41.04% |
 | 10Y Yield | 5.03 | +0.12% | +1.10% | +3.84% |
-| Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
-| Gold | 3,602.80 | -1.20% | -2.04% | +1.89% |
-| Oil (WTI) | 79.95 | -1.21% | -1.60% | -4.46% |
-| Bitcoin | 48,399.00 | -3.42% | +3.12% | -18.30% |
+| Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
+| Gold | 3,603.20 | -1.19% | -2.03% | +1.91% |
+| Oil (WTI) | 79.91 | -1.26% | -1.65% | -4.51% |
+| Bitcoin | 48,512.00 | -3.23% | +3.18% | -18.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 383.78 | -2.48% | -2.43% | +0.96% |
-| META | 730.62 | -0.85% | +2.55% | +19.80% |
-| GOOGL | 290.60 | -0.79% | +2.87% | +6.41% |
-| NVDA | 140.82 | -0.71% | -0.28% | -5.68% |
-| XOM | 161.05 | +0.56% | +4.37% | +1.88% |
-| AVGO | 400.26 | +0.47% | +2.35% | +33.04% |
-| PLTR | 207.21 | -0.46% | +1.44% | +26.66% |
-| BRK-B | 590.51 | +0.46% | +2.49% | +1.93% |
-| AAPL | 344.39 | -0.37% | +1.96% | -3.15% |
-| MSFT | 465.00 | -0.35% | +2.84% | -5.09% |
-| JPM | 311.27 | -0.07% | +2.31% | -1.73% |
-| AMZN | 274.01 | -0.07% | +3.64% | +12.10% |
+| TSLA | 384.02 | -2.41% | -2.37% | +1.02% |
+| META | 730.42 | -0.88% | +2.52% | +19.76% |
+| GOOGL | 290.68 | -0.76% | +2.90% | +6.44% |
+| AVGO | 400.87 | +0.63% | +2.51% | +33.24% |
+| XOM | 161.15 | +0.62% | +4.43% | +1.94% |
+| NVDA | 141.00 | -0.59% | -0.16% | -5.56% |
+| BRK-B | 590.58 | +0.47% | +2.50% | +1.94% |
+| PLTR | 207.30 | -0.41% | +1.49% | +26.72% |
+| MSFT | 464.86 | -0.38% | +2.81% | -5.12% |
+| AAPL | 344.54 | -0.33% | +2.01% | -3.10% |
+| JPM | 311.31 | -0.06% | +2.33% | -1.71% |
+| AMZN | 274.08 | -0.05% | +3.67% | +12.13% |
 
-**Top gainers:** USAR +14.83% · NLST +13.11% · BOOT +7.41% · ANF +5.13% · PLBL +4.74% · CDLR +4.24% · AB +4.15% · DLTR +4.10%
-**Top losers:** MAAS -11.09% · AGLT -10.95% · BILI -8.03% · MRNA -7.82% · QNT -7.06% · CBRS -6.95% · WRBY -6.81% · DAVE -6.37%
-**Most active:** USAR +14.83% · NVDA -0.71% · STLA -6.06% · ANT -1.66% · SNDK -0.35% · IREN -0.91% · ONDS -3.78% · SPCX -0.28%
+**Top gainers:** USAR +14.19% · NLST +13.39% · BOOT +7.03% · ANF +4.81% · PLBL +4.74% · CDLR +4.51% · AB +4.12% · YOU +4.11%
+**Top losers:** MAAS -12.94% · AGLT -11.04% · BILI -8.03% · MRNA -7.90% · QNT -7.20% · WRBY -7.33% · CBRS -6.90% · DAVE -6.59%
+**Most active:** USAR +14.19% · NVDA -0.59% · STLA -6.20% · ANT -1.65% · SNDK -0.06% · IREN -0.94% · ONDS -3.77% · SPCX -0.31%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
+## 🟢 Insider Buys (0 new, 16 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,8 +122,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [WisdomTree GeoAlpha Opportunities Fund declares annual distribution of $0.0733](https://seekingalpha.com/news/4687020-wisdomtree-geoalpha-opportunities-fund-declares-annual-distribution-of-00733?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [This map shows why the strike on Cuba is rattling the natural-gas market](https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories)
+- [U.S. investors double down on domestic prediction markets after regulatory losses in India](https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
