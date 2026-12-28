@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 8:51 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 8:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.34% · NQ −0.80% · YM −0.12%. In Asia, 0 of 6 indexes are higher, from Taiwan TAIEX (−2.13%) to China Shenzhen Component (−0.02%).
+U.S. equity futures: ES −0.37% · NQ −0.91% · YM −0.11%. In Asia, 0 of 6 indexes are higher, from Taiwan TAIEX (−2.18%) to China Shenzhen Component (−0.08%).
 
 **Asia**
-Japan Nikkei 225 −0.67%; Hong Kong Hang Seng −0.34%; China Shanghai Composite −0.13%; China Shenzhen Component −0.02%; South Korea KOSPI −1.52%; Taiwan TAIEX −2.13%.
+Japan Nikkei 225 −0.47%; Hong Kong Hang Seng −0.62%; China Shanghai Composite −0.09%; China Shenzhen Component −0.08%; South Korea KOSPI −1.60%; Taiwan TAIEX −2.18%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.23 (+0.27%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.069 (−0.12%); Oil (WTI) 80.56 (−0.46%); Gold 3,635.10 (−0.32%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.24 (+0.27%); Dollar-yuan (USD/CNY) 6.682 (+0.16%); Euro (EUR/USD) 1.069 (−0.11%); Oil (WTI) 80.55 (−0.47%); Gold 3,626.90 (−0.54%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Trump says he won’t sign chip export control bill, but will allow it to become law
 China: Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers
-Global: Japan’s megabanks are betting billions on India’s credit boom
+Global: Asia’s year in review: Who had it best — and who had it worst — in 2026
 Europe: You don't need a receipt - your rights to return Christmas presents
 
 **Crypto**
-BTC $48,819 (−0.92% 24h, −17.8% 30d) · ETH $1,565 (−1.00% 24h, −5.1% 30d).
+BTC $48,767 (−0.92% 24h, −17.8% 30d) · ETH $1,563 (−1.02% 24h, −5.1% 30d).
 Total mkt cap $1.77T (−3.51%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−3.51%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.18 | +0.11% | -0.10% | +2.42% |
-| Gold | 3,634.20 | -0.34% | -1.19% | +2.78% |
-| Oil (WTI) | 80.49 | -0.54% | -0.94% | -3.81% |
-| Bitcoin | 48,819.00 | -0.92% | +1.62% | -18.55% |
+| Dollar Index | 106.23 | +0.17% | -0.05% | +2.47% |
+| Gold | 3,629.10 | -0.48% | -1.33% | +2.64% |
+| Oil (WTI) | 80.57 | -0.44% | -0.84% | -3.72% |
+| Bitcoin | 48,767.00 | -0.92% | +1.70% | -18.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,6 +50,7 @@ Total mkt cap $1.77T (−3.51%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
+| AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
 
