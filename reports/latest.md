@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:21 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.57% · NQ −1.18% · YM −0.27%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.18%).
+U.S. equity futures: ES −0.55% · NQ −1.12% · YM −0.23%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.13%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.55%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.18%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.13%.
 
 **Europe**
-Euro Stoxx 50 −0.02%; Germany DAX +0.31%; France CAC 40 +0.11%.
+Euro Stoxx 50 −0.07%; Germany DAX +0.28%; France CAC 40 +0.01%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.77 (+0.60%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.03 (+0.12%); Gold 3,612.90 (−0.93%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.83 (+0.64%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.068 (−0.21%); Oil (WTI) 81.05 (+0.15%); Gold 3,613.20 (−0.92%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
-China: Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister
+China: China confirms large-scale 27.4-tonne gold discovery in Xinjiang amid exploration push
 Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $47,970 (−3.31% 24h, −19.7% 30d) · ETH $1,530 (−3.87% 24h, −7.6% 30d).
+BTC $48,017 (−3.48% 24h, −19.7% 30d) · ETH $1,532 (−4.08% 24h, −7.6% 30d).
 Total mkt cap $1.75T (−5.53%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -37,8 +37,9 @@ Total mkt cap $1.75T (−5.53%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
 | Dollar Index | 106.39 | +0.31% | +0.09% | +2.62% |
-| Gold | 3,613.50 | -0.91% | -1.75% | +2.20% |
-| Oil (WTI) | 80.99 | +0.07% | -0.32% | -3.21% |
+| Gold | 3,612.80 | -0.93% | -1.77% | +2.18% |
+| Oil (WTI) | 81.10 | +0.21% | -0.18% | -3.08% |
+| Bitcoin | 48,017.00 | -3.48% | +2.07% | -19.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -116,6 +117,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Rocket Lab wraps record-breaking 2026, eyes Neutron debut in 2027](https://seekingalpha.com/news/4686778-rocket-lab-wraps-record-breaking-2026-eyes-neutron-debut-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
