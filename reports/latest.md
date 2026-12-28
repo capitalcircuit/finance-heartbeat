@@ -1,5 +1,5 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:15 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:17 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
@@ -9,7 +9,7 @@ SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials
 Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,606.90 (−1.09%) · WTI 80.10 (−1.03%).
+UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,606.10 (−1.11%) · WTI 80.14 (−0.98%).
 
 **Volatility**
 VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,706 (−0.89% 24h, −17.8% 30d) · ETH $1,560 (−0.76% 24h, −5.1% 30d).
+BTC $48,680 (−0.85% 24h, −17.8% 30d) · ETH $1,560 (−0.79% 24h, −5.1% 30d).
 Total mkt cap $1.80T (−2.65%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -40,9 +40,9 @@ Total mkt cap $1.80T (−2.65%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,606.90 | -1.09% | -1.93% | +2.01% |
-| Oil (WTI) | 80.10 | -1.03% | -1.42% | -4.28% |
-| Bitcoin | 48,706.00 | -0.89% | +3.52% | -17.98% |
+| Gold | 3,606.10 | -1.11% | -1.95% | +1.99% |
+| Oil (WTI) | 80.14 | -0.98% | -1.37% | -4.23% |
+| Bitcoin | 48,680.00 | -0.85% | +3.56% | -17.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,10 +62,14 @@ Total mkt cap $1.80T (−2.65%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 11 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [UTI](https://www.sec.gov/Archives/edgar/data/1454123/000119312526510972/0001193125-26-510972-index.htm) | Coliseum Capital Management, Llc & Shackelton Christopher S & Coliseum Capital,  | Director | $25.24M | 6.9 | +36.8% | 2026-12-28 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -120,6 +124,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Jensen Huang gifts Nvidia shares to foundation started by him and his wife](https://seekingalpha.com/news/4687061-jensen-huang-gifts-nvidia-shares-foundation-started-by-him-and-his-wife?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
