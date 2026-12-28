@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.14% at 7,420.53 intraday; 274 of 503 constituents higher. Consumer Staples leads (+0.58%), Communication Services lags (−0.53%).
+SPX −0.13% at 7,421.43 intraday; 276 of 503 constituents higher. Consumer Staples leads (+0.57%), Communication Services lags (−0.51%).
 
 **Equities**
-Nasdaq Comp. −0.42% · INDU +0.01% · RTY −0.37%. Internals: A/D 274/229 · 61% above 200-day MA · 28 within 1% of 52-week high · avg. constituent +0.01% vs. index −0.14%.
+Nasdaq Comp. −0.41% · INDU +0.01% · RTY −0.34%. Internals: A/D 276/227 · 61% above 200-day MA · 29 within 1% of 52-week high · avg. constituent +0.02% vs. index −0.13%.
 
 **Rates, FX, commodities**
-UST 10Y 5.03% (unch.) · DXY 106.40 (+0.32%) · Gold 3,603.80 (−1.18%) · WTI 79.86 (−1.32%).
+UST 10Y 5.03% (unch.) · DXY 106.41 (+0.33%) · WTI 80.00 (−1.15%).
 
 **Volatility**
-VIX 15.71 (+0.89 pts); SPX 20-day realized 20.4%, implied discount of 4.7 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 75.
+VIX 15.65 (+0.83 pts); SPX 20-day realized 20.4%, implied discount of 4.7 vol pts. SPY 0.8% above its 200-day MA; RSI(2) 76.
 
 **Single names**
-Leaders: DLTR +4.45% (with other consumer staples stocks); HSY +3.67% (with other consumer staples stocks); DG +3.17% (with other consumer staples stocks); LRCX +2.81%.
-Laggards: MRNA −7.95%; DELL −3.90% (with other information technology stocks); COIN −3.81% (Bitcoin −3.23%); NCLH −3.79%.
+Leaders: DLTR +4.46% (with other consumer staples stocks); HSY +3.74% (with other consumer staples stocks); DG +3.13% (with other consumer staples stocks); LRCX +2.99%.
+Laggards: MRNA −7.53%; DELL −3.80% (with other information technology stocks); COIN −3.79% (Bitcoin −3.26%); NCLH −3.77%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,506 (−3.23% 24h, −18.5% 30d) · ETH $1,546 (−3.84% 24h, −6.4% 30d).
+BTC $48,507 (−3.26% 24h, −18.5% 30d) · ETH $1,546 (−3.77% 24h, −6.4% 30d).
 Total mkt cap $1.79T (−4.06%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,38 +33,36 @@ Total mkt cap $1.79T (−4.06%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,420.53 | -0.14% | +1.63% | +3.31% |
-| Nasdaq | 25,080.11 | -0.42% | +0.77% | +6.34% |
-| Dow | 50,544.09 | +0.01% | +1.96% | +0.72% |
-| Russell 2000 | 2,691.54 | -0.37% | +0.16% | -0.46% |
-| VIX | 15.71 | +6.01% | -9.66% | -41.38% |
-| 10Y Yield | 5.03 | +0.04% | +1.02% | +3.75% |
-| Dollar Index | 106.40 | +0.32% | +0.10% | +2.63% |
-| Gold | 3,603.80 | -1.18% | -2.01% | +1.92% |
-| Oil (WTI) | 79.86 | -1.32% | -1.71% | -4.57% |
-| Bitcoin | 48,506.00 | -3.23% | +3.17% | -18.26% |
+| S&P 500 | 7,421.43 | -0.13% | +1.64% | +3.32% |
+| Nasdaq | 25,085.12 | -0.41% | +0.79% | +6.36% |
+| Dow | 50,543.32 | +0.01% | +1.95% | +0.72% |
+| Russell 2000 | 2,692.27 | -0.34% | +0.19% | -0.44% |
+| VIX | 15.65 | +5.60% | -10.01% | -41.60% |
+| 10Y Yield | 5.03 | +0.08% | +1.06% | +3.80% |
+| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
+| Oil (WTI) | 80.00 | -1.15% | -1.54% | -4.40% |
+| Bitcoin | 48,507.00 | -3.26% | +3.20% | -18.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 384.31 | -2.34% | -2.29% | +1.10% |
-| META | 729.99 | -0.94% | +2.46% | +19.69% |
-| GOOGL | 290.79 | -0.72% | +2.94% | +6.48% |
-| AVGO | 401.26 | +0.72% | +2.61% | +33.37% |
-| XOM | 161.31 | +0.71% | +4.53% | +2.04% |
-| NVDA | 141.12 | -0.50% | -0.07% | -5.48% |
-| BRK-B | 590.62 | +0.47% | +2.51% | +1.95% |
-| MSFT | 464.89 | -0.37% | +2.82% | -5.11% |
-| AAPL | 344.50 | -0.34% | +2.00% | -3.12% |
-| PLTR | 207.59 | -0.27% | +1.63% | +26.90% |
-| JPM | 311.54 | +0.01% | +2.40% | -1.64% |
-| AMZN | 274.19 | -0.01% | +3.71% | +12.18% |
+| TSLA | 384.11 | -2.39% | -2.34% | +1.04% |
+| META | 729.13 | -1.05% | +2.34% | +19.55% |
+| AVGO | 401.51 | +0.79% | +2.68% | +33.46% |
+| GOOGL | 290.74 | -0.74% | +2.92% | +6.46% |
+| XOM | 161.20 | +0.65% | +4.47% | +1.97% |
+| MSFT | 464.61 | -0.43% | +2.76% | -5.17% |
+| PLTR | 207.39 | -0.37% | +1.53% | +26.77% |
+| NVDA | 141.31 | -0.37% | +0.06% | -5.35% |
+| AAPL | 344.51 | -0.34% | +2.00% | -3.11% |
+| JPM | 311.59 | +0.03% | +2.42% | -1.63% |
+| AMZN | 274.17 | -0.01% | +3.70% | +12.17% |
 
-**Top gainers:** USAR +15.04% · NLST +12.54% · PLBL +8.25% · BOOT +6.18% · YOU +4.81% · DLTR +4.49% · CDLR +4.49% · ANF +4.48%
-**Top losers:** MAAS -15.51% · AGLT -10.53% · BILI -8.03% · MRNA -7.90% · WRBY -7.38% · CBRS -7.01% · DAVE -6.97% · QNT -6.78%
-**Most active:** USAR +15.04% · NVDA -0.51% · STLA -4.97% · ANT -1.34% · SNDK -0.06% · IREN -0.56% · ONDS -3.97% · INTC +1.43%
+**Top gainers:** USAR +15.09% · NLST +13.07% · PLBL +10.19% · BOOT +6.13% · YOU +4.76% · DLTR +4.47% · CDLR +4.49% · ANF +4.16%
+**Top losers:** MAAS -13.74% · AGLT -9.86% · BILI -8.03% · MRNA -7.40% · WRBY -7.35% · QNT -6.82% · CBRS -6.94% · DAVE -6.56%
+**Most active:** USAR +15.09% · NVDA -0.37% · STLA -4.81% · ANT -1.39% · SNDK +0.08% · IREN -0.29% · ONDS -3.87% · INTC +1.57%
 
-## 🟢 Insider Buys (0 new, 13 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,8 +120,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [WisdomTree Europe Defense Fund  declares annual distribution of $0.4963](https://seekingalpha.com/news/4687022-wisdomtree-europe-defense-fund-declares-annual-distribution-of-04963?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.](https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories)
+- [WisdomTree Asia Defense Fund declares annual distribution of $0.1209](https://seekingalpha.com/news/4687023-wisdomtree-asia-defense-fund-declares-annual-distribution-of-01209?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [J&J enhances opthalmology portfolio as it completes $2.2B Ollin acquisition](https://seekingalpha.com/news/4687017-johnson-johnson-enhances-opthalmology-portfolio-completes-22b-ollin-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
