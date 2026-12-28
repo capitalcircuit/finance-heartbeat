@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.52% · NQ −0.95% · YM −0.35% · RTY −0.42%. Largest SPX constituent move pre-market: SMCI −5.82%.
+U.S. equity futures: ES −0.51% · NQ −0.92% · YM −0.35% · RTY −0.42%. Largest SPX constituent move pre-market: SMCI −6.00%.
 
 **Movers**
 Up: VRSN +3.60%; MNST +1.87%.
-Down: SMCI −5.82%; COHR −4.42%; SNDK −4.04%; COIN −3.94%; WDC −3.49%; MRVL −3.39%.
+Down: SMCI −6.00%; COHR −4.36%; COIN −4.15%; SNDK −4.15%; MRVL −3.59%; WDC −3.49%.
 
 **Macro**
-Oil (WTI) 81.28 (+0.43%); Gold 3,611.70 (−0.96%); 10-year Treasury yield 5.03%; Dollar index 106.40 (+0.31%).
+Oil (WTI) 81.08 (+0.19%); Gold 3,613.60 (−0.91%); 10-year Treasury yield 5.03%; Dollar index 106.40 (+0.32%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.08%; Germany DAX +0.04%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.09%; Germany DAX +0.02%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,316 (−2.81% 24h, −19.1% 30d) · ETH $1,537 (−3.29% 24h, −7.1% 30d).
-Total mkt cap $1.76T (−5.28%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,268 (−3.02% 24h, −19.1% 30d) · ETH $1,536 (−3.45% 24h, −7.1% 30d).
+Total mkt cap $1.76T (−5.31%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total mkt cap $1.76T (−5.28%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.16 | +15.79% | -1.32% | -35.97% |
+| VIX | 17.15 | +15.72% | -1.38% | -36.01% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.39 | +0.32% | +0.10% | +2.63% |
-| Gold | 3,611.60 | -0.96% | -1.80% | +2.14% |
-| Oil (WTI) | 81.28 | +0.43% | +0.04% | -2.87% |
-| Bitcoin | 48,316.00 | -2.81% | +2.74% | -18.60% |
+| Dollar Index | 106.40 | +0.32% | +0.10% | +2.63% |
+| Gold | 3,612.50 | -0.94% | -1.78% | +2.17% |
+| Oil (WTI) | 81.11 | +0.22% | -0.17% | -3.07% |
+| Bitcoin | 48,268.00 | -3.02% | +2.66% | -18.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.76T (−5.28%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -113,6 +113,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [SocGen games out three scenarios for Chip War 2.0](https://seekingalpha.com/news/4686810-socgen-games-out-three-scenarios-for-chip-war-2_0?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
