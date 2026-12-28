@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:06 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 SPX −0.16% at 7,418.97 at the close; 245 of 503 constituents higher. Materials led (+0.37%), Communication Services lagged (−0.66%).
 
 **Equities**
-Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.52%. Internals: A/D 245/258 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.05% vs. index −0.16%.
+Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.37%. Internals: A/D 245/258 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.05% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.45 (+0.37%) · Gold 3,606.80 (−1.09%) · WTI 80.21 (−0.89%).
+UST 10Y 5.04% (+1 bp) · DXY 106.45 (+0.37%) · Gold 3,607.70 (−1.07%) · WTI 80.20 (−0.90%).
 
 **Volatility**
-VIX 15.63 (+0.81 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 73.
+VIX 15.45 (+0.63 pts); SPX 20-day realized 20.4%, implied discount of 4.9 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 73.
 
 **Single names**
 Leaders: DLTR +4.26% (with other consumer staples stocks); LRCX +3.84%; DG +3.53% (with other consumer staples stocks); TER +3.50% (with other information technology stocks).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,639 (−2.25% 24h, −18.1% 30d) · ETH $1,555 (−2.19% 24h, −5.7% 30d).
+BTC $48,667 (−2.18% 24h, −18.1% 30d) · ETH $1,557 (−2.01% 24h, −5.7% 30d).
 Total mkt cap $1.80T (−3.10%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -36,13 +36,13 @@ Total mkt cap $1.80T (−3.10%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
-| Russell 2000 | 2,687.27 | -0.52% | +0.00% | -0.62% |
-| VIX | 15.63 | +5.47% | -10.12% | -41.68% |
+| Russell 2000 | 2,691.27 | -0.37% | +0.15% | -0.47% |
+| VIX | 15.45 | +4.25% | -11.16% | -42.35% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.45 | +0.37% | +0.15% | +2.68% |
-| Gold | 3,606.80 | -1.09% | -1.93% | +2.01% |
-| Oil (WTI) | 80.21 | -0.89% | -1.28% | -4.15% |
-| Bitcoin | 48,639.00 | -2.25% | +3.57% | -17.95% |
+| Gold | 3,607.70 | -1.07% | -1.91% | +2.03% |
+| Oil (WTI) | 80.20 | -0.90% | -1.29% | -4.16% |
+| Bitcoin | 48,667.00 | -2.18% | +3.49% | -18.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,7 +64,7 @@ Total mkt cap $1.80T (−3.10%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.87% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.88% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · INTC +2.40% · ONDS -4.45%
 
-## 🟢 Insider Buys (0 new, 26 filings checked)
+## 🟢 Insider Buys (0 new, 23 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,8 +122,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [WisdomTree Efficient Gold Plus Equity Strategy Fund declares annual distribution of $0.1696](https://seekingalpha.com/news/4687042-wisdomtree-efficient-gold-plus-equity-strategy-fund-declares-annual-distribution-of-01696?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.](https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories)
+- [AllianceBernstein National Municipal Income declares $0.067 dividend](https://seekingalpha.com/news/4687045-alliancebernstein-national-municipal-income-declares-0_067-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street ends modestly lower as the U.S. strikes Cuba](https://seekingalpha.com/news/4687025-wall-street-ends-modestly-lower-as-the-us-strikes-cuba?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [HBO's Harry Potter series draws 46.8M viewers in first three days](https://seekingalpha.com/news/4687026-hbos-harry-potter-series-draws-468m-viewers-in-first-three-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Managed Futures Strategy Fund declares annual distribution of $0.3169](https://seekingalpha.com/news/4687044-wisdomtree-managed-futures-strategy-fund-declares-annual-distribution-of-03169?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [3 things investors will look out for on Tuesday](https://seekingalpha.com/news/4687024-3-things-investors-will-look-out-for-on-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SA analyst: U.S.-China tensions raise fresh inflation and Fed concerns](https://seekingalpha.com/news/4687038-sa-analyst-us-china-tensions-raise-fresh-inflation-and-fed-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Efficient Gold Plus Gold Miners Strategy Fund declares annual distribution of $0.4160](https://seekingalpha.com/news/4687043-wisdomtree-efficient-gold-plus-gold-miners-strategy-fund-declares-annual-distribution-of-04160?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
