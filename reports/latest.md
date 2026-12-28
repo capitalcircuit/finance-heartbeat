@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 3:58 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.17% at 7,418.61 intraday; 226 of 503 constituents higher. Consumer Staples leads (+0.35%), Communication Services lags (−0.76%).
+SPX −0.16% at 7,419.14 intraday; 249 of 503 constituents higher. Consumer Staples leads (+0.40%), Communication Services lags (−0.64%).
 
 **Equities**
-Nasdaq Comp. −0.33% · INDU −0.16% · RTY −0.41%. Internals: A/D 226/277 · 60% above 200-day MA · 28 within 1% of 52-week high · avg. constituent −0.10% vs. index −0.17%.
+Nasdaq Comp. −0.36% · INDU −0.12% · RTY −0.46%. Internals: A/D 249/254 · 61% above 200-day MA · 27 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,605.70 (−1.12%) · WTI 80.17 (−0.94%).
+UST 10Y 5.04% (+1 bp) · DXY 106.43 (+0.35%) · Gold 3,606.30 (−1.11%) · WTI 80.12 (−1.00%).
 
 **Volatility**
-VIX 15.55 (+0.73 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 73.
+VIX 15.60 (+0.78 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 73.
 
 **Single names**
-Leaders: DLTR +4.34% (with other consumer staples stocks); LRCX +4.06%; TER +3.67% (with other information technology stocks); DG +3.57% (with other consumer staples stocks).
-Laggards: MRNA −6.10%; EXE −4.47% (with other energy stocks); EQT −3.76% (with other energy stocks); HOOD −3.68% (with other financials stocks).
+Leaders: DLTR +4.30% (with other consumer staples stocks); LRCX +3.80%; DG +3.58% (with other consumer staples stocks); TER +3.45% (with other information technology stocks).
+Laggards: MRNA −6.28%; EXE −4.36% (with other energy stocks); EQT −3.64% (with other energy stocks); HOOD −3.61% (with other financials stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,531 (−2.56% 24h, −18.4% 30d) · ETH $1,550 (−2.72% 24h, −6.1% 30d).
+BTC $48,546 (−2.32% 24h, −18.4% 30d) · ETH $1,551 (−2.36% 24h, −6.1% 30d).
 Total mkt cap $1.79T (−4.00%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -33,38 +33,38 @@ Total mkt cap $1.79T (−4.00%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,418.61 | -0.17% | +1.61% | +3.28% |
-| Nasdaq | 25,102.84 | -0.33% | +0.86% | +6.43% |
-| Dow | 50,456.84 | -0.16% | +1.78% | +0.55% |
-| Russell 2000 | 2,690.27 | -0.41% | +0.12% | -0.51% |
-| VIX | 15.55 | +4.93% | -10.58% | -41.98% |
+| S&P 500 | 7,419.14 | -0.16% | +1.61% | +3.29% |
+| Nasdaq | 25,096.22 | -0.36% | +0.84% | +6.40% |
+| Dow | 50,480.10 | -0.12% | +1.83% | +0.59% |
+| Russell 2000 | 2,688.93 | -0.46% | +0.07% | -0.56% |
+| VIX | 15.60 | +5.26% | -10.29% | -41.79% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
-| Gold | 3,605.70 | -1.12% | -1.96% | +1.98% |
-| Oil (WTI) | 80.17 | -0.94% | -1.33% | -4.19% |
-| Bitcoin | 48,531.00 | -2.56% | +3.29% | -18.17% |
+| Gold | 3,606.30 | -1.11% | -1.95% | +1.99% |
+| Oil (WTI) | 80.12 | -1.00% | -1.39% | -4.25% |
+| Bitcoin | 48,546.00 | -2.32% | +3.36% | -18.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 385.48 | -2.04% | -2.00% | +1.40% |
-| AVGO | 404.55 | +1.55% | +3.45% | +34.46% |
-| META | 728.09 | -1.19% | +2.19% | +19.38% |
-| GOOGL | 289.93 | -1.02% | +2.63% | +6.16% |
-| PLTR | 206.62 | -0.74% | +1.16% | +26.30% |
-| MSFT | 463.60 | -0.65% | +2.53% | -5.37% |
-| AAPL | 343.72 | -0.56% | +1.76% | -3.34% |
-| XOM | 161.05 | +0.56% | +4.37% | +1.88% |
-| NVDA | 142.22 | +0.27% | +0.71% | -4.74% |
-| BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
-| JPM | 311.03 | -0.15% | +2.24% | -1.80% |
-| AMZN | 273.97 | -0.09% | +3.63% | +12.09% |
+| TSLA | 385.75 | -1.97% | -1.93% | +1.48% |
+| AVGO | 403.93 | +1.39% | +3.29% | +34.26% |
+| META | 728.91 | -1.08% | +2.31% | +19.51% |
+| GOOGL | 290.17 | -0.94% | +2.72% | +6.25% |
+| XOM | 161.30 | +0.71% | +4.53% | +2.04% |
+| MSFT | 463.77 | -0.61% | +2.57% | -5.34% |
+| PLTR | 206.98 | -0.57% | +1.33% | +26.52% |
+| AAPL | 343.88 | -0.52% | +1.81% | -3.29% |
+| BRK-B | 589.42 | +0.27% | +2.30% | +1.74% |
+| JPM | 311.32 | -0.06% | +2.33% | -1.71% |
+| AMZN | 274.12 | -0.03% | +3.69% | +12.15% |
+| NVDA | 141.87 | +0.03% | +0.46% | -4.98% |
 
-**Top gainers:** NLST +16.56% · USAR +12.63% · PLBL +9.27% · YOU +5.66% · BOOT +5.57% · CIFR +5.22% · ASML +4.56% · DLTR +4.34%
-**Top losers:** MAAS -16.79% · AGLT -11.43% · BILI -8.48% · QNT -7.36% · DAVE -6.33% · XPEV -5.97% · MRNA -6.15% · RGTI -5.19%
-**Most active:** USAR +12.63% · NVDA +0.27% · STLA -3.88% · ANT -1.75% · SNDK +0.82% · IREN +1.49% · INTC +2.85% · ONDS -4.45%
+**Top gainers:** NLST +16.39% · USAR +13.05% · PLBL +8.54% · YOU +6.12% · CIFR +5.44% · BOOT +5.59% · ASML +4.33% · BSP +4.43%
+**Top losers:** MAAS -16.83% · AGLT -11.56% · BILI -8.25% · QNT -7.25% · DAVE -6.33% · MRNA -6.31% · XPEV -6.07% · WRBY -5.35%
+**Most active:** USAR +13.05% · NVDA +0.03% · STLA -3.88% · ANT -1.67% · SNDK +0.34% · IREN +1.89% · INTC +2.51% · ONDS -4.44%
 
-## 🟢 Insider Buys (0 new, 12 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -122,14 +122,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears](https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories)
-- [WisdomTree U.S. SmallCap Dividend Fund declares monthly distribution of $0.1974](https://seekingalpha.com/news/4687034-wisdomtree-us-smallcap-dividend-fund-declares-monthly-distribution-of-01974?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree U.S. Short-Term Corporate Bond Fund declares monthly distribution of $0.2076](https://seekingalpha.com/news/4687033-wisdomtree-us-short-term-corporate-bond-fund-declares-monthly-distribution-of-02076?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree U.S. Quality Dividend Growth Fund declares monthly distribution of $0.2228](https://seekingalpha.com/news/4687032-wisdomtree-us-quality-dividend-growth-fund-declares-monthly-distribution-of-02228?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree U.S. MidCap Dividend Fund declares monthly distribution of $0.2322](https://seekingalpha.com/news/4687031-wisdomtree-us-midcap-dividend-fund-declares-monthly-distribution-of-02322?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree U.S. LargeCap Dividend Fund declares monthly distribution of $0.2634](https://seekingalpha.com/news/4687030-wisdomtree-us-largecap-dividend-fund-declares-monthly-distribution-of-02634?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree U.S. High Dividend Fund declares monthly distribution of $0.5128](https://seekingalpha.com/news/4687029-wisdomtree-us-high-dividend-fund-declares-monthly-distribution-of-05128?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [WisdomTree U.S. Corporate Bond Fund declares monthly distribution of $0.1894](https://seekingalpha.com/news/4687028-wisdomtree-us-corporate-bond-fund-declares-monthly-distribution-of-01894?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Yield Enhanced U.S. Aggregate Bond Fund declares monthly distribution of $0.1847](https://seekingalpha.com/news/4687039-wisdomtree-yield-enhanced-us-aggregate-bond-fund-declares-monthly-distribution-of-01847?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree Managed Futures Strategy Fund declares monthly distribution of $0.2348](https://seekingalpha.com/news/4687037-wisdomtree-managed-futures-strategy-fund-declares-monthly-distribution-of-02348?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree U.S. Total Dividend Fund declares monthly distribution of $0.2717](https://seekingalpha.com/news/4687036-wisdomtree-us-total-dividend-fund-declares-monthly-distribution-of-02717?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [WisdomTree U.S. SmallCap Quality Dividend Growth Fund declares monthly distribution of $0.2134](https://seekingalpha.com/news/4687035-wisdomtree-us-smallcap-quality-dividend-growth-fund-declares-monthly-distribution-of-02134?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
