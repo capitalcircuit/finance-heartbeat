@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:46 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.53% · NQ −0.96% · YM −0.37% · RTY −0.45%. Largest SPX constituent move pre-market: SMCI −6.07%.
+U.S. equity futures: ES −0.55% · NQ −1.01% · YM −0.37% · RTY −0.46%. Largest SPX constituent move pre-market: SMCI −6.18%.
 
 **Movers**
 Up: VRSN +3.60%; MNST +1.87%.
-Down: SMCI −6.07%; COHR −4.43%; SNDK −4.28%; COIN −4.15%; LITE −3.91%; MRVL −3.59%.
+Down: SMCI −6.18%; COHR −4.43%; SNDK −4.32%; COIN −4.14%; LITE −3.91%; MRVL −3.74%.
 
 **Macro**
-Oil (WTI) 81.20 (+0.33%); Gold 3,612.60 (−0.94%); 10-year Treasury yield 5.03%; Dollar index 106.40 (+0.32%).
+Oil (WTI) 81.28 (+0.43%); Gold 3,609.80 (−1.01%); 10-year Treasury yield 5.03%; Dollar index 106.40 (+0.31%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.05%; Germany DAX +0.07%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 −0.09%; Germany DAX +0.05%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,259 (−3.16% 24h, −19.1% 30d) · ETH $1,535 (−3.59% 24h, −7.1% 30d).
-Total mkt cap $1.76T (−5.31%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,219 (−3.44% 24h, −19.1% 30d) · ETH $1,533 (−3.87% 24h, −7.1% 30d).
+Total mkt cap $1.75T (−5.44%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,12 @@ Total mkt cap $1.76T (−5.31%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.15 | +15.72% | -1.38% | -36.01% |
+| VIX | 17.17 | +15.86% | -1.27% | -35.93% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.41 | +0.33% | +0.11% | +2.64% |
-| Gold | 3,611.40 | -0.97% | -1.81% | +2.14% |
-| Oil (WTI) | 81.20 | +0.33% | -0.06% | -2.96% |
-| Bitcoin | 48,259.00 | -3.16% | +2.58% | -18.72% |
+| Dollar Index | 106.39 | +0.31% | +0.09% | +2.62% |
+| Gold | 3,610.90 | -0.98% | -1.82% | +2.12% |
+| Oil (WTI) | 81.29 | +0.44% | +0.05% | -2.86% |
+| Bitcoin | 48,219.00 | -3.44% | +2.49% | -18.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -115,8 +115,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Experian Health joins MEDITECH Alliance to integrate revenue cycle tools](https://seekingalpha.com/news/4686809-experian-health-joins-meditech-alliance-to-integrate-revenue-cycle-tools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ten most overbought energy stocks heading into year-end 2026](https://seekingalpha.com/news/4686811-ten-most-overbought-energy-stocks-heading-into-year-end-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amazon's deal with Instinct is seen as giving it more e-commerce leverage](https://seekingalpha.com/news/4686814-amazons-deal-with-instinct-is-seen-giving-it-more-e-commerce-leverage?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cuba responds to U.S. strikes on Port of Havana](https://seekingalpha.com/news/4686812-cuba-responds-to-u-s-strikes-on-port-of-havana?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
