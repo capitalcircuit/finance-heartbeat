@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:26 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials
 Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-DXY 106.42 (+0.34%) · Gold 3,609.90 (−1.01%) · WTI 80.13 (−0.99%).
+UST 10Y 5.04% (+1 bp) · Gold 3,610.20 (−1.00%) · WTI 80.13 (−0.99%).
 
 **Volatility**
 VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,810 (−0.54% 24h, −17.8% 30d) · ETH $1,564 (−0.37% 24h, −5.1% 30d).
+BTC $48,808 (−0.55% 24h, −17.8% 30d) · ETH $1,564 (−0.53% 24h, −5.1% 30d).
 Total mkt cap $1.81T (−2.51%) · BTC dominance 54.4% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
@@ -38,10 +38,10 @@ Total mkt cap $1.81T (−2.51%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
-| Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,609.90 | -1.01% | -1.85% | +2.10% |
+| 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
+| Gold | 3,610.20 | -1.00% | -1.84% | +2.10% |
 | Oil (WTI) | 80.13 | -0.99% | -1.38% | -4.24% |
-| Bitcoin | 48,810.00 | -0.54% | +3.85% | -17.73% |
+| Bitcoin | 48,808.00 | -0.55% | +4.24% | -17.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,9 +61,9 @@ Total mkt cap $1.81T (−2.51%) · BTC dominance 54.4% · Fear & Greed 13 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
