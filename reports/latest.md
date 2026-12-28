@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:51 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials
 Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
 
 **Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,615.90 (−0.84%) · WTI 80.11 (−1.01%).
+UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,618.00 (−0.79%) · WTI 80.15 (−0.96%).
 
 **Volatility**
 VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,102 (−0.28% 24h, −17.8% 30d) · ETH $1,576 (+0.00% 24h, −5.1% 30d).
-Total mkt cap $1.81T (−2.11%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $49,044 (−0.38% 24h, −17.8% 30d) · ETH $1,575 (−0.15% 24h, −5.1% 30d).
+Total mkt cap $1.81T (−2.05%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -40,9 +40,9 @@ Total mkt cap $1.81T (−2.11%) · BTC dominance 54.5% · Fear & Greed 13 (extre
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,615.90 | -0.84% | -1.69% | +2.27% |
-| Oil (WTI) | 80.11 | -1.01% | -1.40% | -4.27% |
-| Bitcoin | 49,102.00 | -0.28% | +4.48% | -17.22% |
+| Gold | 3,618.00 | -0.79% | -1.63% | +2.32% |
+| Oil (WTI) | 80.15 | -0.96% | -1.35% | -4.22% |
+| Bitcoin | 49,044.00 | -0.38% | +4.12% | -17.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,7 +64,7 @@ Total mkt cap $1.81T (−2.11%) · BTC dominance 54.5% · Fear & Greed 13 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
