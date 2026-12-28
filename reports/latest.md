@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:51 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.34% · NQ −0.73% · YM −0.20%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−1.44%) to China Shanghai Composite (−0.09%).
+U.S. equity futures: ES −0.35% · NQ −0.75% · YM −0.20%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−1.52%) to China Shanghai Composite (−0.09%).
 
 **Asia**
-Japan Nikkei 225 −0.33%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.44%; Taiwan TAIEX −0.14%; India Sensex −0.31%.
+Japan Nikkei 225 −0.36%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.52%; Taiwan TAIEX −0.12%; India Sensex −0.28%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.22 (+0.26%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 81.05 (+0.15%); Gold 3,623.90 (−0.63%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.20 (+0.25%); Dollar-yuan (USD/CNY) 6.684 (+0.19%); Euro (EUR/USD) 1.069 (−0.14%); Oil (WTI) 81.03 (+0.12%); Gold 3,624.10 (−0.62%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore charges Megaspeed with financial crimes
 China: How Hong Kong’s watchdog aims to tighten IPO oversight without killing market momentum
 Global: Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds
-Europe: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
+Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,305 (−1.82% 24h, −18.9% 30d) · ETH $1,555 (−1.39% 24h, −6.0% 30d).
+BTC $48,316 (−1.74% 24h, −18.9% 30d) · ETH $1,555 (−1.31% 24h, −6.0% 30d).
 Total mkt cap $1.76T (−4.31%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−4.31%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.29 | +0.21% | -0.00% | +2.52% |
-| Gold | 3,622.90 | -0.65% | -1.50% | +2.46% |
-| Oil (WTI) | 81.00 | +0.09% | -0.31% | -3.20% |
-| Bitcoin | 48,305.00 | -1.82% | +0.63% | -19.34% |
+| Dollar Index | 106.30 | +0.22% | +0.01% | +2.53% |
+| Gold | 3,624.70 | -0.60% | -1.45% | +2.51% |
+| Oil (WTI) | 81.04 | +0.14% | -0.26% | -3.15% |
+| Bitcoin | 48,316.00 | -1.74% | +0.70% | -19.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
