@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:32 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.57% · NQ −0.91% · YM −0.40% · RTY −0.45%. Largest SPX constituent move pre-market: SMCI −5.71%.
+U.S. equity futures: ES −0.55% · NQ −0.85% · YM −0.40% · RTY −0.43%. Largest SPX constituent move pre-market: SMCI −5.78%.
 
 **Movers**
-Up: VRSN +3.60%; MNST +1.73%; INCY +1.66%; NOC +1.56%.
-Down: SMCI −5.71%; RCL −4.39%; CCL −4.25%; SNDK −4.14%; COHR −4.11%; LITE −3.81%.
+Up: VRSN +3.60%; INCY +1.66%; NOC +1.56%.
+Down: SMCI −5.78%; RCL −4.36%; CCL −4.28%; COHR −4.11%; SNDK −3.91%; NCLH −3.85%.
 
 **Macro**
-Oil (WTI) 80.99 (+0.07%); Gold 3,603.30 (−1.19%); 10-year Treasury yield 5.03%; Dollar index 106.33 (+0.25%).
+Oil (WTI) 80.99 (+0.07%); Gold 3,598.90 (−1.31%); 10-year Treasury yield 5.03%; Dollar index 106.34 (+0.26%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.04%; Germany DAX +0.24%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.00%; Germany DAX +0.21%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,591 (−2.63% 24h, −18.4% 30d) · ETH $1,541 (−3.45% 24h, −6.8% 30d).
-Total mkt cap $1.76T (−5.23%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,522 (−2.56% 24h, −18.4% 30d) · ETH $1,539 (−3.43% 24h, −6.8% 30d).
+Total mkt cap $1.76T (−5.04%) · BTC dominance 55.3% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,12 +30,11 @@ Total mkt cap $1.76T (−5.23%) · BTC dominance 55.3% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.10 | +15.38% | -1.67% | -36.19% |
+| VIX | 17.08 | +15.25% | -1.78% | -36.27% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.35 | +0.27% | +0.05% | +2.58% |
-| Gold | 3,602.20 | -1.22% | -2.06% | +1.88% |
-| Oil (WTI) | 80.95 | +0.02% | -0.37% | -3.26% |
-| Bitcoin | 48,591.00 | -2.63% | +3.17% | -18.26% |
+| Dollar Index | 106.33 | +0.26% | +0.04% | +2.57% |
+| Gold | 3,599.20 | -1.30% | -2.14% | +1.79% |
+| Oil (WTI) | 81.06 | +0.16% | -0.23% | -3.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -115,7 +114,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Here's when it may make sense to reduce your 401(k) contributions](https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html)
+- [What student loan borrowers should be watching in 2027](https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c?mod=mw_rss_topstories)
+- [Cruise, airline stocks turn defensive as U.S. military action in Cuba disrupts Caribbean travel](https://seekingalpha.com/news/4686825-cruise-airline-stocks-turn-defensive-as-us-military-action-in-cuba-disrupts-caribbean-travel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
