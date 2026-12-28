@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 4:56 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 5:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.53% · NQ −1.06% · YM −0.29%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.38%).
+U.S. equity futures: ES −0.51% · NQ −1.02% · YM −0.30%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.00%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.38%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.00%.
 
 **Europe**
-Euro Stoxx 50 −0.04%; Germany DAX +0.15%; France CAC 40 +0.09%.
+Euro Stoxx 50 −0.02%; Germany DAX +0.18%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.87 (+0.66%); Dollar-yuan (USD/CNY) 6.683 (+0.17%); Euro (EUR/USD) 1.069 (−0.14%); Oil (WTI) 81.30 (+0.46%); Gold 3,616.00 (−0.84%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.87 (+0.66%); Dollar-yuan (USD/CNY) 6.672 (+0.01%); Euro (EUR/USD) 1.069 (−0.16%); Oil (WTI) 81.18 (+0.31%); Gold 3,617.50 (−0.80%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
-China: ‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links
+China: Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise
 Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,350 (−2.66% 24h, −19.5% 30d) · ETH $1,537 (−3.58% 24h, −7.6% 30d).
-Total mkt cap $1.76T (−5.32%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,300 (−2.77% 24h, −18.9% 30d) · ETH $1,536 (−3.62% 24h, −7.0% 30d).
+Total mkt cap $1.76T (−5.23%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,12 +34,12 @@ Total mkt cap $1.76T (−5.32%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.21 | +16.13% | -1.04% | -35.78% |
+| VIX | 17.20 | +16.06% | -1.09% | -35.82% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.38 | +0.30% | +0.08% | +2.61% |
-| Gold | 3,615.10 | -0.87% | -1.71% | +2.24% |
-| Oil (WTI) | 81.28 | +0.43% | +0.04% | -2.87% |
-| Bitcoin | 48,350.00 | -2.66% | +2.81% | -18.54% |
+| Dollar Index | 106.37 | +0.30% | +0.08% | +2.61% |
+| Gold | 3,616.10 | -0.84% | -1.68% | +2.27% |
+| Oil (WTI) | 81.15 | +0.27% | -0.12% | -3.02% |
+| Bitcoin | 48,300.00 | -2.77% | +2.73% | -18.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -117,6 +117,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home](https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
