@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:06 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.54% · NQ −0.95% · YM −0.33% · RTY −0.40%. Largest SPX constituent move pre-market: SMCI −5.89%.
+U.S. equity futures: ES −0.56% · NQ −0.95% · YM −0.39% · RTY −0.44%. Largest SPX constituent move pre-market: SMCI −6.00%.
 
 **Movers**
 Up: VRSN +3.60%; DG +1.75%; MNST +1.73%; NOC +1.56%.
-Down: SMCI −5.89%; COHR −4.66%; SNDK −4.34%; P −4.25%; LITE −4.19%; COIN −4.17%.
+Down: SMCI −6.00%; RCL −4.71%; COHR −4.50%; CCL −4.25%; P −4.25%; LITE −4.19%.
 
 **Macro**
-Oil (WTI) 80.93 (+0.00%); Gold 3,611.10 (−0.98%); 10-year Treasury yield 5.03%; Dollar index 106.37 (+0.29%).
+Oil (WTI) 80.90 (−0.04%); Gold 3,606.40 (−1.11%); 10-year Treasury yield 5.03%; Dollar index 106.36 (+0.28%).
 
 **Overseas**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.00%; Germany DAX +0.19%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.38%; Shanghai Composite −0.11%; Euro Stoxx 50 +0.01%; Germany DAX +0.20%.
 
 **Today**
 U.S. data, ET: 10:30 AM Dallas Fed Manufacturing Index.
 Earnings after the close: DRVN.
 
 **Crypto**
-BTC $48,295 (−2.97% 24h, −18.4% 30d) · ETH $1,535 (−3.61% 24h, −6.8% 30d).
+BTC $48,300 (−3.10% 24h, −18.4% 30d) · ETH $1,536 (−3.69% 24h, −6.8% 30d).
 Total mkt cap $1.76T (−5.36%) · BTC dominance 55.2% · Fear & Greed 13 (extreme fear; prior 16).
 
 ## Market
@@ -30,12 +30,12 @@ Total mkt cap $1.76T (−5.36%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 | Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
-| VIX | 17.16 | +15.79% | -1.32% | -35.97% |
+| VIX | 17.10 | +15.38% | -1.67% | -36.19% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.38 | +0.30% | +0.08% | +2.61% |
-| Gold | 3,611.30 | -0.97% | -1.81% | +2.14% |
-| Oil (WTI) | 80.91 | -0.02% | -0.42% | -3.31% |
-| Bitcoin | 48,295.00 | -2.97% | +2.73% | -18.61% |
+| Dollar Index | 106.36 | +0.28% | +0.07% | +2.60% |
+| Gold | 3,608.40 | -1.05% | -1.89% | +2.05% |
+| Oil (WTI) | 80.95 | +0.02% | -0.37% | -3.26% |
+| Bitcoin | 48,300.00 | -3.10% | +2.78% | -18.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.76T (−5.36%) · BTC dominance 55.2% · Fear & Greed 13 (extre
 **Top losers:** ATEX -5.45% · VSAT -4.63% · MXL -4.39% · CXW -4.22% · GEO -4.14% · AXTI -3.80% · SMTC -3.75% · TSEM -3.71%
 **Most active:** NVDA +0.72% · ANT +2.71% · IREN +8.62% · USAR +4.73% · SNDK +0.17% · SPCX +0.15% · ONDS +10.00% · INTC -1.60%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -113,6 +113,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Pomdoctor announces regaining compliance with Nasdaq continued listing requirements](https://seekingalpha.com/news/4686826-pomdoctor-announces-regaining-compliance-with-nasdaq-continued-listing-requirements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
