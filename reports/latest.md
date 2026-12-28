@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:26 PM ET
+# 📈 Finance Heartbeat — Sun Dec 27, 2026 11:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.31% · NQ −0.59% · YM −0.21%. In Asia, 0 of 7 indexes are higher, from South Korea KOSPI (−1.14%) to China Shanghai Composite (−0.09%).
+U.S. equity futures: ES −0.34% · NQ −0.66% · YM −0.22%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−1.18%) to Taiwan TAIEX (+0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.25%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.14%; Taiwan TAIEX −0.13%; India Sensex −0.18%.
+Japan Nikkei 225 −0.28%; Hong Kong Hang Seng −1.04%; China Shanghai Composite −0.09%; China Shenzhen Component −0.17%; South Korea KOSPI −1.18%; Taiwan TAIEX +0.17%; India Sensex −0.16%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.23 (+0.27%); Dollar-yuan (USD/CNY) 6.684 (+0.18%); Euro (EUR/USD) 1.068 (−0.22%); Oil (WTI) 81.10 (+0.21%); Gold 3,604.20 (−1.17%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.23 (+0.27%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.068 (−0.18%); Oil (WTI) 81.07 (+0.17%); Gold 3,604.30 (−1.16%); 10-year Treasury yield 5.03%.
 
 **Headlines**
 Japan & Asia: Singapore charges Megaspeed with financial crimes
@@ -18,8 +18,8 @@ Global: Singapore charges former Nvidia customer Megaspeed over $162 million in 
 Europe: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
 
 **Crypto**
-BTC $48,271 (−2.01% 24h, −18.9% 30d) · ETH $1,555 (−1.46% 24h, −6.0% 30d).
-Total mkt cap $1.76T (−4.31%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $48,292 (−1.87% 24h, −18.9% 30d) · ETH $1,556 (−1.33% 24h, −6.0% 30d).
+Total mkt cap $1.76T (−4.33%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -28,14 +28,14 @@ Total mkt cap $1.76T (−4.31%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,430.93 | +0.71% | +3.26% | +3.19% |
-| Nasdaq | 25,187.15 | +0.63% | +3.14% | +6.12% |
 | Dow | 50,539.15 | +0.86% | +3.20% | +1.04% |
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.35 | +0.28% | +0.06% | +2.59% |
-| Gold | 3,604.20 | -1.17% | -2.00% | +1.93% |
-| Oil (WTI) | 81.05 | +0.15% | -0.25% | -3.14% |
+| Dollar Index | 106.36 | +0.28% | +0.07% | +2.60% |
+| Gold | 3,603.40 | -1.19% | -2.03% | +1.91% |
+| Oil (WTI) | 81.04 | +0.14% | -0.26% | -3.15% |
+| Bitcoin | 48,292.00 | -1.87% | +0.65% | -19.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
