@@ -1,25 +1,24 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:36 AM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 2:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.58% · NQ −1.23% · YM −0.23%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.19%).
+U.S. equity futures: ES −0.55% · NQ −1.20% · YM −0.19%. In Asia, 1 of 7 indexes are higher, from South Korea KOSPI (−2.05%) to India Sensex (+0.18%).
 
 **Asia**
-Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.58%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.19%.
+Japan Nikkei 225 −0.49%; Hong Kong Hang Seng −1.51%; China Shanghai Composite −0.11%; China Shenzhen Component −0.34%; South Korea KOSPI −2.05%; Taiwan TAIEX −0.45%; India Sensex +0.18%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.15%); Oil (WTI) 80.95 (+0.02%); Gold 3,613.00 (−0.92%); 10-year Treasury yield 5.03%.
+Dollar-yen (USD/JPY) 162.69 (+0.55%); Dollar-yuan (USD/CNY) 6.683 (+0.18%); Euro (EUR/USD) 1.069 (−0.17%); Oil (WTI) 81.08 (+0.19%); Gold 3,611.20 (−0.97%); 10-year Treasury yield 5.03%.
 
 **Headlines**
-Japan & Asia: Trump will not sign China AI chip bill but will let it become law
 China: BYD software update gives 3 million cars independent navigation on Chinese streets
 Global: Trump says U.S. launched a ‘precision strike’ against Cuba
 Europe: Trump says he will not sign bill that puts tight limits on AI chip exports
 
 **Crypto**
-BTC $48,073 (−2.94% 24h, −19.0% 30d) · ETH $1,538 (−3.16% 24h, −6.5% 30d).
-Total mkt cap $1.75T (−5.23%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
+BTC $47,925 (−3.24% 24h, −19.0% 30d) · ETH $1,533 (−3.55% 24h, −6.5% 30d).
+Total mkt cap $1.74T (−5.17%) · BTC dominance 55.1% · Fear & Greed 13 (extreme fear; prior 16).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +32,10 @@ Total mkt cap $1.75T (−5.23%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | Russell 2000 | 2,701.40 | +0.47% | +1.26% | +0.61% |
 | VIX | 14.82 | -5.48% | -27.28% | -47.61% |
 | 10Y Yield | 5.03 | +0.00% | +1.15% | +2.53% |
-| Dollar Index | 106.33 | +0.25% | +0.03% | +2.56% |
-| Gold | 3,612.10 | -0.95% | -1.79% | +2.16% |
-| Oil (WTI) | 80.94 | +0.01% | -0.38% | -3.27% |
-| Bitcoin | 48,073.00 | -2.94% | +2.17% | -19.05% |
+| Dollar Index | 106.30 | +0.23% | +0.01% | +2.54% |
+| Gold | 3,611.00 | -0.98% | -1.82% | +2.13% |
+| Oil (WTI) | 81.07 | +0.17% | -0.22% | -3.12% |
+| Bitcoin | 47,925.00 | -3.24% | +1.91% | -19.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,6 +49,7 @@ Total mkt cap $1.75T (−5.23%) · BTC dominance 55.1% · Fear & Greed 13 (extre
 | XOM | 160.16 | +0.62% | +6.68% | +1.22% |
 | BRK-B | 587.84 | +0.41% | +3.75% | +1.84% |
 | AMZN | 274.21 | +0.36% | +5.70% | +8.69% |
+| AVGO | 398.38 | -0.32% | +2.40% | +32.32% |
 | PLTR | 208.16 | +0.16% | +6.86% | +29.15% |
 | TSLA | 393.52 | -0.13% | +4.65% | +2.30% |
 
@@ -113,9 +113,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Vodafone discloses cyberattack on digital systems; network unaffected](https://seekingalpha.com/news/4686773-vodafone-discloses-cyberattack-on-digital-systems-network-unaffected?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
