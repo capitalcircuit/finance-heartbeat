@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:01 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ +0.03% · YM −0.05%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.02%) to Taiwan TAIEX (+2.16%).
+U.S. equity futures: ES −0.03% · NQ +0.01% · YM −0.05%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.05%) to Taiwan TAIEX (+2.24%).
 
 **Asia**
-Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +0.99%; China Shanghai Composite +0.02%; China Shenzhen Component +0.37%; South Korea KOSPI +1.64%; Taiwan TAIEX +2.16%; Australia ASX 200 +0.64%.
+Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +0.96%; China Shanghai Composite +0.05%; China Shenzhen Component +0.41%; South Korea KOSPI +1.68%; Taiwan TAIEX +2.24%; Australia ASX 200 +0.69%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.68 (+0.00%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.03%); Oil (WTI) 80.76 (+1.09%); Gold 3,621.80 (+0.52%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.71 (+0.02%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.84 (+1.19%); Gold 3,623.10 (+0.56%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -21,8 +21,8 @@ Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. att
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,829 (+0.64% 24h, −17.6% 30d) · ETH $1,572 (+0.88% 24h, −4.3% 30d).
-Total mkt cap $1.80T (−1.20%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,885 (+0.76% 24h, −17.6% 30d) · ETH $1,574 (+1.05% 24h, −4.3% 30d).
+Total mkt cap $1.81T (−0.67%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.80T (−1.20%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.39 | +0.32% | +0.10% | +2.63% |
-| Gold | 3,620.20 | -0.73% | -1.57% | +2.39% |
-| Oil (WTI) | 80.79 | -0.17% | -0.57% | -3.45% |
-| Bitcoin | 48,829.00 | +0.64% | +4.03% | -17.58% |
+| Dollar Index | 106.41 | +0.33% | +0.12% | +2.65% |
+| Gold | 3,623.00 | -0.65% | -1.49% | +2.47% |
+| Oil (WTI) | 80.80 | -0.16% | -0.55% | -3.44% |
+| Bitcoin | 48,885.00 | +0.76% | +3.94% | -17.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
