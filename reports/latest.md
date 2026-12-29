@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:41 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.02% · NQ +0.08% · YM −0.06%. In Asia, 5 of 7 indexes are higher, from China Shanghai Composite (−0.09%) to Taiwan TAIEX (+1.88%).
+U.S. equity futures: ES −0.02% · NQ +0.08% · YM −0.04%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.02%) to Taiwan TAIEX (+1.91%).
 
 **Asia**
-Japan Nikkei 225 +1.02%; Hong Kong Hang Seng +1.03%; China Shanghai Composite −0.09%; China Shenzhen Component −0.08%; South Korea KOSPI +1.33%; Taiwan TAIEX +1.88%; Australia ASX 200 +0.63%.
+Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +1.10%; China Shanghai Composite +0.02%; China Shenzhen Component +0.19%; South Korea KOSPI +1.47%; Taiwan TAIEX +1.91%; Australia ASX 200 +0.62%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Euro (EUR/USD) 1.067 (+0.00%); Oil (WTI) 80.74 (+1.06%); Gold 3,617.60 (+0.40%); 10-year Treasury yield 5.04%.
+Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 80.81 (+1.15%); Gold 3,619.40 (+0.45%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -21,8 +21,8 @@ Global: American Airlines pauses Cuba flights until at least Jan. 2, following p
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,956 (+0.57% 24h, −17.2% 30d) · ETH $1,574 (+0.79% 24h, −4.1% 30d).
-Total mkt cap $1.81T (−1.01%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,957 (+0.70% 24h, −17.2% 30d) · ETH $1,574 (+0.85% 24h, −4.1% 30d).
+Total mkt cap $1.81T (−1.03%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -35,11 +35,10 @@ Total mkt cap $1.81T (−1.01%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
-| 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.38 | +0.30% | +0.09% | +2.62% |
-| Gold | 3,617.20 | -0.81% | -1.65% | +2.30% |
-| Oil (WTI) | 80.74 | -0.23% | -0.63% | -3.51% |
-| Bitcoin | 48,956.00 | +0.57% | +4.14% | -17.50% |
+| Dollar Index | 106.40 | +0.32% | +0.10% | +2.63% |
+| Gold | 3,619.90 | -0.73% | -1.58% | +2.38% |
+| Oil (WTI) | 80.81 | -0.15% | -0.54% | -3.43% |
+| Bitcoin | 48,957.00 | +0.70% | +3.99% | -17.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +60,7 @@ Total mkt cap $1.81T (−1.01%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -113,6 +112,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [We fear our 401(k) will run out — so why do we treat our paychecks as infinite?](https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
