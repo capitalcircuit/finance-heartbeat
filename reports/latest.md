@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 12:51 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 12:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.02% · NQ +0.08% · YM −0.11%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.17%) to Taiwan TAIEX (+2.43%).
+U.S. equity futures: ES +0.00% · NQ +0.10% · YM −0.09%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.19%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +0.96%; Hong Kong Hang Seng +0.89%; China Shanghai Composite +0.28%; China Shenzhen Component +0.42%; South Korea KOSPI +1.91%; Taiwan TAIEX +2.43%; Australia ASX 200 +0.57%; India Sensex −0.17%.
+Japan Nikkei 225 +0.95%; Hong Kong Hang Seng +0.85%; China Shanghai Composite +0.21%; China Shenzhen Component +0.24%; South Korea KOSPI +1.87%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.19%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.73 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.02%); Oil (WTI) 80.94 (+1.31%); Gold 3,617.90 (+0.41%); 10-year Treasury yield 5.04%.
+Euro (EUR/USD) 1.067 (+0.00%); Oil (WTI) 80.94 (+1.31%); Gold 3,620.50 (+0.48%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Big deals dominated 2026. Can 2027 repeat that success?
@@ -20,8 +20,8 @@ China: Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index 
 Global: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
 
 **Crypto**
-BTC $49,127 (+1.53% 24h, −17.0% 30d) · ETH $1,582 (+1.62% 24h, −3.7% 30d).
-Total mkt cap $1.81T (−0.04%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $49,012 (+1.38% 24h, −17.0% 30d) · ETH $1,577 (+1.45% 24h, −3.7% 30d).
+Total mkt cap $1.81T (−0.18%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,9 +36,9 @@ Total mkt cap $1.81T (−0.04%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.45 | +0.05% | +0.28% | +2.35% |
-| Gold | 3,618.70 | +0.43% | -0.47% | -0.57% |
-| Oil (WTI) | 80.94 | +1.31% | -1.22% | -2.58% |
-| Bitcoin | 49,127.00 | +1.53% | +4.46% | -17.24% |
+| Gold | 3,619.70 | +0.46% | -0.45% | -0.55% |
+| Oil (WTI) | 80.91 | +1.28% | -1.26% | -2.61% |
+| Bitcoin | 49,012.00 | +1.38% | +4.14% | -17.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -112,9 +112,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [China to cut import tariffs on 936 goods starting Jan. 1, 2027](https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
