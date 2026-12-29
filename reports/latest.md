@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.02% · NQ −0.16% · YM −0.08% · RTY −0.19%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.02% · NQ −0.14% · YM −0.08% · RTY −0.18%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.65%.
-Down: KLAC −1.95%; LRCX −1.80%; TER −1.78%; INTC −1.57%; SNDK −1.52%; AMAT −1.51%.
+Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.70%.
+Down: KLAC −1.95%; LRCX −1.82%; AMAT −1.65%; TER −1.59%; INTC −1.56%.
 
 **Macro**
-Oil (WTI) 80.04 (+0.19%); Gold 3,600.80 (−0.06%); 10-year Treasury yield 5.06%; Dollar index 106.39 (−0.01%).
+Oil (WTI) 80.01 (+0.15%); Gold 3,601.40 (−0.05%); 10-year Treasury yield 5.06%; Dollar index 106.39 (−0.01%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.04%; UK FTSE 100 −0.01%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.02%; UK FTSE 100 −0.02%.
 
 **Crypto**
-BTC $48,261 (−0.56% 24h, −18.1% 30d) · ETH $1,547 (+0.40% 24h, −5.2% 30d).
+BTC $48,231 (−0.51% 24h, −18.1% 30d) · ETH $1,546 (+0.52% 24h, −5.2% 30d).
 Total mkt cap $1.79T (−3.16%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
@@ -26,12 +26,12 @@ Total mkt cap $1.79T (−3.16%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.74 | +2.01% | -7.41% | -33.89% |
-| 10Y Yield | 5.06 | +0.52% | +1.04% | +2.55% |
-| Dollar Index | 106.39 | -0.01% | +0.21% | +2.29% |
-| Gold | 3,603.40 | +0.01% | -0.89% | -0.99% |
-| Oil (WTI) | 80.10 | +0.26% | -2.25% | -3.59% |
-| Bitcoin | 48,261.00 | -0.56% | -1.96% | -19.58% |
+| VIX | 15.70 | +1.75% | -7.65% | -34.06% |
+| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
+| Dollar Index | 106.39 | -0.01% | +0.22% | +2.29% |
+| Gold | 3,599.90 | -0.09% | -0.99% | -1.09% |
+| Oil (WTI) | 79.99 | +0.13% | -2.38% | -3.72% |
+| Bitcoin | 48,231.00 | -0.51% | -2.00% | -19.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,9 +51,9 @@ Total mkt cap $1.79T (−3.16%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -105,11 +105,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [BOS intends to acquire Dangot Computers for ~$3M](https://seekingalpha.com/news/4687212-bos-intends-to-acquire-dangot-computers-for-3m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds](https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html)
-- [Our top 10 things to watch in the stock market Tuesday](https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
