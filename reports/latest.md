@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:11 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:15 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.12% · YM −0.09%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.30%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.02% · NQ +0.14% · YM −0.10%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.31%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.09%; Hong Kong Hang Seng +0.92%; China Shanghai Composite +0.20%; China Shenzhen Component +0.19%; South Korea KOSPI +1.70%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.30%.
+Japan Nikkei 225 +1.04%; Hong Kong Hang Seng +0.94%; China Shanghai Composite +0.19%; China Shenzhen Component +0.10%; South Korea KOSPI +1.65%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.31%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Euro (EUR/USD) 1.067 (−0.03%); Oil (WTI) 80.92 (+1.29%); Gold 3,625.50 (+0.62%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.77 (+0.06%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.93 (+1.30%); Gold 3,626.70 (+0.65%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Big deals dominated 2026. Can 2027 repeat that success?
@@ -20,7 +20,7 @@ China: Chinese tennis star Zheng Qinwen hits an ace with investment in US$1b AI 
 Global: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
 
 **Crypto**
-BTC $48,981 (+1.23% 24h, −17.4% 30d) · ETH $1,575 (+1.20% 24h, −4.1% 30d).
+BTC $48,994 (+1.33% 24h, −17.4% 30d) · ETH $1,574 (+1.30% 24h, −4.1% 30d).
 Total mkt cap $1.81T (−0.31%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,10 +35,10 @@ Total mkt cap $1.81T (−0.31%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.44 | +0.03% | +0.26% | +2.33% |
-| Gold | 3,625.90 | +0.63% | -0.28% | -0.38% |
-| Oil (WTI) | 80.80 | +1.14% | -1.39% | -2.74% |
-| Bitcoin | 48,981.00 | +1.23% | +4.21% | -17.44% |
+| Dollar Index | 106.45 | +0.04% | +0.27% | +2.34% |
+| Gold | 3,627.00 | +0.66% | -0.24% | -0.35% |
+| Oil (WTI) | 80.91 | +1.28% | -1.26% | -2.61% |
+| Bitcoin | 48,994.00 | +1.33% | +4.16% | -17.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
