@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.01% · NQ +0.06% · YM −0.06%. In Asia, 8 of 8 indexes are higher, from India Sensex (+0.12%) to Taiwan TAIEX (+2.05%).
+U.S. equity futures: ES +0.02% · NQ +0.13% · YM −0.05%. In Asia, 8 of 8 indexes are higher, from India Sensex (+0.15%) to Taiwan TAIEX (+2.04%).
 
 **Asia**
-Japan Nikkei 225 +0.89%; Hong Kong Hang Seng +0.98%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.06%; Taiwan TAIEX +2.05%; Australia ASX 200 +0.63%; India Sensex +0.12%.
+Japan Nikkei 225 +0.86%; Hong Kong Hang Seng +0.98%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.34%; Taiwan TAIEX +2.04%; Australia ASX 200 +0.62%; India Sensex +0.15%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.64 (−0.02%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.94 (+1.31%); Gold 3,620.50 (+0.48%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.63 (−0.03%); Dollar-yuan (USD/CNY) 6.662 (−0.13%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.95 (+1.33%); Gold 3,621.10 (+0.50%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -20,7 +20,7 @@ China: Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy 
 Global: Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test
 
 **Crypto**
-BTC $49,168 (+1.79% 24h, −17.2% 30d) · ETH $1,581 (+1.63% 24h, −3.9% 30d).
+BTC $49,181 (+1.82% 24h, −17.2% 30d) · ETH $1,582 (+1.73% 24h, −3.9% 30d).
 Total mkt cap $1.82T (−0.40%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,14 +35,15 @@ Total mkt cap $1.82T (−0.40%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.44 | +0.35% | +0.14% | +2.67% |
-| Gold | 3,622.80 | -0.66% | -1.50% | +2.46% |
+| Dollar Index | 106.43 | +0.35% | +0.14% | +2.67% |
+| Gold | 3,621.10 | -0.70% | -1.54% | +2.41% |
 | Oil (WTI) | 80.94 | +0.01% | -0.38% | -3.27% |
-| Bitcoin | 49,168.00 | +1.79% | +4.69% | -17.06% |
+| Bitcoin | 49,181.00 | +1.82% | +4.66% | -17.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| TSLA | 385.83 | -1.95% | -1.91% | +1.50% |
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
 | META | 729.11 | -1.06% | +2.34% | +19.55% |
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
@@ -53,7 +54,6 @@ Total mkt cap $1.82T (−0.40%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
 | AMZN | 274.04 | -0.06% | +3.65% | +12.11% |
 | JPM | 311.42 | -0.03% | +2.36% | -1.68% |
-| NVDA | 141.85 | +0.01% | +0.45% | -4.99% |
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
@@ -111,9 +111,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test](https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
