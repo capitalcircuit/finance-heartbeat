@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:41 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.07% · NQ −0.25% · YM −0.06% · RTY −0.29%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.09% · NQ −0.27% · YM −0.07% · RTY −0.29%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
 Up: MRSH +4.78%; AXON +2.67%; OKTA +1.50%.
-Down: TER −1.58%; MCHP −1.53%; KLAC −1.52%.
+Down: KLAC −1.59%; MCHP −1.53%; TER −1.52%.
 
 **Macro**
-Oil (WTI) 79.92 (+0.04%); Gold 3,603.00 (+0.00%); 10-year Treasury yield 5.04%; Dollar index 106.42 (+0.02%).
+Oil (WTI) 79.94 (+0.06%); Gold 3,603.00 (+0.00%); 10-year Treasury yield 5.04%; Dollar index 106.44 (+0.04%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.03%; Germany DAX +0.01%; UK FTSE 100 +0.03%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.10%; Germany DAX +0.09%; UK FTSE 100 +0.08%.
 
 **Crypto**
-BTC $48,360 (+0.03% 24h, −17.5% 30d) · ETH $1,550 (+0.88% 24h, −4.1% 30d).
-Total mkt cap $1.77T (−2.22%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,270 (−0.06% 24h, −17.5% 30d) · ETH $1,546 (+0.79% 24h, −4.1% 30d).
+Total mkt cap $1.76T (−2.42%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.77T (−2.22%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.97 | +3.50% | -6.06% | -32.93% |
+| VIX | 15.90 | +3.05% | -6.47% | -33.22% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.42 | +0.02% | +0.24% | +2.31% |
-| Gold | 3,603.40 | +0.01% | -0.89% | -0.99% |
+| Dollar Index | 106.44 | +0.04% | +0.27% | +2.34% |
+| Gold | 3,603.00 | -0.00% | -0.90% | -1.01% |
 | Oil (WTI) | 79.90 | +0.01% | -2.49% | -3.83% |
-| Bitcoin | 48,360.00 | +0.03% | -1.84% | -19.47% |
+| Bitcoin | 48,270.00 | -0.06% | -1.80% | -19.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,9 +51,9 @@ Total mkt cap $1.77T (−2.22%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -105,9 +105,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [How weak U.S. Treasury auctions are leading global bond markets lower](https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
