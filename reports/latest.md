@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:21 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.28% at 7,398.37 intraday; 135 of 503 constituents higher. Energy leads (+0.56%), Communication Services lags (−0.73%).
+SPX −0.27% at 7,398.88 intraday; 139 of 503 constituents higher. Energy leads (+0.57%), Communication Services lags (−0.69%).
 
 **Equities**
-INDU −0.11% · RTY −0.19%. Internals: A/D 135/368 · 59% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.38% vs. index −0.28%.
+Nasdaq Comp. −0.25% · INDU −0.11% · RTY −0.19%. Internals: A/D 139/364 · 59% above 200-day MA · 20 within 1% of 52-week high · avg. constituent −0.34% vs. index −0.27%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+2 bp) · DXY 106.53 (+0.12%) · Gold 3,576.30 (−0.74%) · WTI 79.72 (−0.21%).
+UST 10Y 5.06% (+2 bp) · DXY 106.56 (+0.15%) · Gold 3,575.00 (−0.78%) · WTI 79.82 (−0.09%).
 
 **Volatility**
-VIX 15.78 (+0.35 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 48.
+VIX 15.72 (+0.29 pts); SPX 20-day realized 20.3%, implied discount of 4.6 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 48.
 
 **Single names**
-Leaders: MRNA +5.92%; OKTA +4.48% (earnings or outlook news); AKAM +3.04% (with other information technology stocks); FTNT +2.98% (with other information technology stocks).
-Laggards: TER −3.41% (earnings or outlook news); RDDT −3.21%; SKYD −2.68% (with other communication services stocks); NCLH −2.63%.
+Leaders: MRNA +6.17%; OKTA +4.50% (earnings or outlook news); AKAM +3.07% (with other information technology stocks); FTNT +2.91% (with other information technology stocks).
+Laggards: TER −3.23% (earnings or outlook news); RDDT −3.05%; PODD −2.49%; NCLH −2.49%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,067 (−0.51% 24h, −19.4% 30d) · ETH $1,540 (+0.26% 24h, −6.8% 30d).
-Total mkt cap $1.78T (−3.31%) · BTC dominance 54.1% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,104 (−0.40% 24h, −19.4% 30d) · ETH $1,540 (+0.36% 24h, −6.8% 30d).
+Total mkt cap $1.79T (−3.10%) · BTC dominance 54.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,37 +33,37 @@ Total mkt cap $1.78T (−3.31%) · BTC dominance 54.1% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,398.37 | -0.28% | +0.67% | +1.38% |
-| Dow | 50,425.01 | -0.11% | +1.26% | -0.69% |
-| Russell 2000 | 2,687.06 | -0.19% | -0.32% | -2.30% |
-| VIX | 15.78 | +2.27% | -7.18% | -33.73% |
+| S&P 500 | 7,398.88 | -0.27% | +0.68% | +1.39% |
+| Nasdaq | 25,028.11 | -0.25% | +0.04% | +3.72% |
+| Dow | 50,426.34 | -0.11% | +1.26% | -0.69% |
+| Russell 2000 | 2,687.04 | -0.19% | -0.32% | -2.30% |
+| VIX | 15.72 | +1.88% | -7.53% | -33.98% |
 | 10Y Yield | 5.06 | +0.40% | +0.92% | +2.43% |
-| Dollar Index | 106.53 | +0.12% | +0.35% | +2.42% |
-| Gold | 3,576.30 | -0.74% | -1.64% | -1.74% |
-| Oil (WTI) | 79.72 | -0.21% | -2.71% | -4.04% |
-| Bitcoin | 48,067.00 | -0.51% | -2.23% | -19.80% |
+| Dollar Index | 106.56 | +0.15% | +0.38% | +2.45% |
+| Gold | 3,575.00 | -0.78% | -1.67% | -1.77% |
+| Oil (WTI) | 79.82 | -0.09% | -2.59% | -3.92% |
+| Bitcoin | 48,104.00 | -0.40% | -2.19% | -19.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 286.26 | -1.34% | -1.34% | +4.11% |
-| PLTR | 209.07 | +1.09% | +0.98% | +21.43% |
-| XOM | 162.87 | +0.91% | +4.47% | +1.68% |
+| GOOGL | 286.22 | -1.36% | -1.36% | +4.10% |
+| PLTR | 209.04 | +1.07% | +0.97% | +21.41% |
+| XOM | 162.83 | +0.89% | +4.45% | +1.65% |
+| MSFT | 461.56 | -0.47% | +0.61% | -6.35% |
 | NVDA | 141.21 | -0.45% | -0.16% | -6.17% |
-| META | 726.26 | -0.39% | +0.52% | +15.47% |
-| MSFT | 461.93 | -0.39% | +0.69% | -6.27% |
-| AMZN | 273.08 | -0.35% | +1.29% | +7.46% |
-| AVGO | 403.52 | -0.15% | +0.93% | +29.19% |
-| JPM | 311.00 | -0.13% | +1.66% | -3.70% |
-| TSLA | 385.37 | -0.12% | -1.58% | -3.66% |
-| BRK-B | 588.62 | -0.10% | +1.88% | +1.35% |
-| AAPL | 343.90 | +0.04% | +0.55% | -4.08% |
+| META | 725.90 | -0.44% | +0.47% | +15.41% |
+| AMZN | 273.10 | -0.34% | +1.29% | +7.47% |
+| AVGO | 403.38 | -0.18% | +0.90% | +29.15% |
+| TSLA | 385.46 | -0.09% | -1.55% | -3.63% |
+| JPM | 311.17 | -0.08% | +1.71% | -3.65% |
+| AAPL | 343.93 | +0.05% | +0.56% | -4.07% |
 
-**Top gainers:** IONQ +9.71% · NGL +9.13% · MRNA +5.87% · TXG +5.10% · PBF +4.67% · OKTA +4.53% · RBRK +4.58% · USAR +5.08%
-**Top losers:** MAAS -35.60% · AGLT -6.49% · ALAB -5.12% · SITM -5.25% · CIFR -4.33% · MTSI -4.01% · CRDO -3.94% · FIGR -3.98%
-**Most active:** USAR +5.08% · NVDA -0.45% · ANT +1.42% · IONQ +9.71% · IREN +0.57% · NIO -0.04% · SPCX +1.90% · ONDS +1.11%
+**Top gainers:** IONQ +9.96% · NGL +9.13% · MRNA +6.14% · TXG +4.96% · PBF +4.54% · OKTA +4.50% · USAR +4.35% · NLST +4.24%
+**Top losers:** MAAS -36.27% · AGLT -5.72% · SITM -5.06% · ALAB -5.04% · AVRX -4.81% · CIFR -3.86% · FIGR -4.06% · MTSI -3.91%
+**Most active:** USAR +4.35% · NVDA -0.46% · ANT +1.30% · IONQ +9.96% · IREN +0.97% · NIO -0.02% · SPCX +2.01% · ONDS +1.41%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -117,16 +117,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Corgi MNST 2x Daily ETF declares $1.0149 dividend](https://seekingalpha.com/news/4687285-corgi-mnst-2x-daily-etf-declares-10149-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi MARA 2x Daily ETF declares $0.342 dividend](https://seekingalpha.com/news/4687284-corgi-mara-2x-daily-etf-declares-0342-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi U.S. Mega-Cap Growth 2x Daily ETF declares $2.6423 dividend](https://seekingalpha.com/news/4687283-corgi-us-mega-cap-growth-2x-daily-etf-declares-26423-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump impeachment odds jump after U.S. strikes on Cuba](https://seekingalpha.com/news/4687273-trump-impeachment-odds-jump-after-us-strikes-on-cuba?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi LITE 2x Daily ETF declares $1.3729 dividend](https://seekingalpha.com/news/4687281-corgi-lite-2x-daily-etf-declares-13729-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX](https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html)
-- [Corgi KEYS 2x Daily ETF declares $2.4277 dividend](https://seekingalpha.com/news/4687280-corgi-keys-2x-daily-etf-declares-24277-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi AAPL 2x Daily ETF declares $5.1116 dividend](https://seekingalpha.com/news/4687279-corgi-aapl-2x-daily-etf-declares-51116-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February](https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html)
-- [Google says attacker stole code of Gemini AI models in cyber breach](https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html)
+- [The 'Santa Claus' rally looks in doubt. Here's how to hedge](https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
