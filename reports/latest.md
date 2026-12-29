@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:33 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:37 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.07% · NQ +0.18% · YM −0.04%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.32%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.06% · NQ +0.17% · YM −0.04%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.32%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.23%; Hong Kong Hang Seng +1.01%; China Shanghai Composite +0.27%; China Shenzhen Component +0.32%; South Korea KOSPI +1.84%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.32%.
+Japan Nikkei 225 +1.28%; Hong Kong Hang Seng +0.99%; China Shanghai Composite +0.28%; China Shenzhen Component +0.34%; South Korea KOSPI +1.84%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.32%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.74 (+0.04%); Dollar-yuan (USD/CNY) 6.662 (−0.14%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.53 (+0.80%); Gold 3,626.60 (+0.65%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.56 (+0.84%); Gold 3,626.60 (+0.65%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Japan M&A deals hit record high for third consecutive year
@@ -21,8 +21,8 @@ Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in
 Europe: Cost of living increases raise debt concerns
 
 **Crypto**
-BTC $48,979 (+1.29% 24h, −17.4% 30d) · ETH $1,574 (+1.28% 24h, −4.1% 30d).
-Total mkt cap $1.81T (−0.33%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,967 (+1.41% 24h, −17.4% 30d) · ETH $1,573 (+1.37% 24h, −4.1% 30d).
+Total mkt cap $1.78T (−1.93%) · BTC dominance 55.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.81T (−0.33%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.46 | +0.06% | +0.28% | +2.36% |
-| Gold | 3,630.10 | +0.75% | -0.16% | -0.26% |
-| Oil (WTI) | 80.64 | +0.94% | -1.59% | -2.94% |
-| Bitcoin | 48,979.00 | +1.29% | +4.17% | -17.47% |
+| Dollar Index | 106.47 | +0.06% | +0.29% | +2.36% |
+| Gold | 3,626.10 | +0.64% | -0.27% | -0.37% |
+| Oil (WTI) | 80.53 | +0.80% | -1.72% | -3.07% |
+| Bitcoin | 48,967.00 | +1.41% | +4.18% | -17.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -113,11 +113,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI](https://seekingalpha.com/news/4687063-asia-markets-advance-on-chipmaker-rebound-eased-cuba-tensions-ahead-of-china-pmi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets](https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html)
-- [China to cut import tariffs on 936 goods starting Jan. 1, 2027](https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
