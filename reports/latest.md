@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.46% at 7,384.52 intraday; 130 of 503 constituents higher. Energy leads (+1.07%), Communication Services lags (−0.87%).
+SPX −0.41% at 7,388.30 intraday; 139 of 503 constituents higher. Energy leads (+1.09%), Communication Services lags (−0.81%).
 
 **Equities**
-Nasdaq Comp. −0.64% · INDU −0.19% · RTY −0.45%. Internals: A/D 130/373 · 59% above 200-day MA · 20 within 1% of 52-week high · avg. constituent −0.39% vs. index −0.46%.
+Nasdaq Comp. −0.59% · INDU −0.14% · RTY −0.50%. Internals: A/D 139/364 · 59% above 200-day MA · 20 within 1% of 52-week high · avg. constituent −0.34% vs. index −0.41%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+2 bp) · DXY 106.77 (+0.35%) · Gold 3,559.60 (−1.21%) · WTI 79.03 (−1.08%).
+UST 10Y 5.06% (+3 bp) · DXY 106.77 (+0.35%) · Gold 3,558.00 (−1.25%) · WTI 78.94 (−1.19%).
 
 **Volatility**
-VIX 16.01 (+0.58 pts); SPX 20-day realized 20.4%, implied discount of 4.4 vol pts. SPY 0.2% above its 200-day MA; RSI(2) 38.
+VIX 16.00 (+0.57 pts); SPX 20-day realized 20.4%, implied discount of 4.4 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 41.
 
 **Single names**
-Leaders: MRNA +6.77%; OKTA +5.08% (with other information technology stocks); AKAM +3.89% (with other information technology stocks); FFIV +2.99% (with other information technology stocks).
-Laggards: MU −4.28%; RDDT −3.98%; TER −3.45% (earnings or outlook news); NCLH −2.99%.
+Leaders: MRNA +6.84%; OKTA +4.72% (with other information technology stocks); AKAM +3.67% (with other information technology stocks); FLEX +3.01% (with other information technology stocks).
+Laggards: MU −4.37%; RDDT −4.30%; TER −3.33% (earnings or outlook news); NCLH −2.81%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,898 (−1.02% 24h, −20.1% 30d) · ETH $1,532 (−0.43% 24h, −7.8% 30d).
-Total mkt cap $1.77T (−3.84%) · BTC dominance 54.1% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $47,929 (−1.09% 24h, −20.2% 30d) · ETH $1,533 (−0.55% 24h, −7.5% 30d).
+Total mkt cap $1.78T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,37 +33,38 @@ Total mkt cap $1.77T (−3.84%) · BTC dominance 54.1% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,384.52 | -0.46% | +0.48% | +1.19% |
-| Nasdaq | 24,930.33 | -0.64% | -0.35% | +3.32% |
-| Dow | 50,386.50 | -0.19% | +1.18% | -0.77% |
-| Russell 2000 | 2,680.11 | -0.45% | -0.58% | -2.55% |
-| VIX | 16.01 | +3.76% | -5.82% | -32.76% |
-| 10Y Yield | 5.06 | +0.48% | +1.00% | +2.51% |
-| Dollar Index | 106.77 | +0.35% | +0.57% | +2.65% |
-| Gold | 3,559.60 | -1.21% | -2.10% | -2.20% |
-| Oil (WTI) | 79.03 | -1.08% | -3.55% | -4.87% |
-| Bitcoin | 47,898.00 | -1.02% | -2.58% | -20.08% |
+| S&P 500 | 7,388.30 | -0.41% | +0.53% | +1.24% |
+| Nasdaq | 24,942.59 | -0.59% | -0.30% | +3.37% |
+| Dow | 50,413.22 | -0.14% | +1.23% | -0.71% |
+| Russell 2000 | 2,678.61 | -0.50% | -0.63% | -2.61% |
+| VIX | 16.00 | +3.69% | -5.88% | -32.80% |
+| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
+| Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
+| Gold | 3,558.00 | -1.25% | -2.14% | -2.24% |
+| Oil (WTI) | 78.94 | -1.19% | -3.66% | -4.98% |
+| Bitcoin | 47,929.00 | -1.09% | -2.62% | -20.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 285.25 | -1.69% | -1.69% | +3.74% |
-| AVGO | 399.56 | -1.13% | -0.06% | +27.92% |
-| XOM | 163.07 | +1.03% | +4.60% | +1.80% |
-| META | 722.12 | -0.96% | -0.05% | +14.81% |
+| GOOGL | 285.51 | -1.60% | -1.60% | +3.84% |
+| NVDA | 139.88 | -1.39% | -1.10% | -7.05% |
+| AVGO | 399.76 | -1.08% | -0.01% | +27.99% |
+| XOM | 163.06 | +1.03% | +4.59% | +1.79% |
+| META | 722.56 | -0.90% | +0.01% | +14.88% |
 | PLTR | 208.20 | +0.67% | +0.56% | +20.93% |
-| MSFT | 460.66 | -0.66% | +0.41% | -6.53% |
-| TSLA | 384.04 | -0.46% | -1.92% | -3.99% |
-| AMZN | 273.15 | -0.32% | +1.31% | +7.49% |
-| AAPL | 343.26 | -0.15% | +0.37% | -4.26% |
-| JPM | 310.97 | -0.14% | +1.65% | -3.71% |
-| BRK-B | 589.05 | -0.02% | +1.96% | +1.42% |
+| MSFT | 460.94 | -0.60% | +0.48% | -6.47% |
+| TSLA | 384.40 | -0.37% | -1.82% | -3.90% |
+| AMZN | 273.35 | -0.25% | +1.38% | +7.57% |
+| JPM | 311.14 | -0.09% | +1.70% | -3.66% |
+| AAPL | 343.55 | -0.06% | +0.45% | -4.18% |
+| BRK-B | 589.06 | -0.02% | +1.96% | +1.42% |
 
-**Top gainers:** NGL +8.71% · IONQ +8.22% · MRNA +6.76% · NLST +5.92% · PBF +5.44% · NMM +5.37% · INSW +5.43% · BEP +5.05%
-**Top losers:** MAAS -45.18% · PLBL -10.31% · PURR -7.05% · AGLT -6.18% · SITM -5.76% · CIFR -5.07% · GLXY -5.07% · CDE -4.84%
-**Most active:** USAR +1.74% · NVDA -1.47% · ANT -0.54% · SPCX +1.03% · IONQ +8.22% · IREN +0.54% · NIO -0.39% · SNDK -1.73%
+**Top gainers:** NGL +8.71% · IONQ +8.45% · MRNA +6.96% · NLST +5.84% · NMM +5.52% · INSW +5.53% · PBF +5.52% · BEP +5.22%
+**Top losers:** MAAS -45.15% · PLBL -10.31% · PURR -7.27% · AGLT -6.31% · SITM -5.59% · GLXY -4.84% · ALAB -4.78% · CIFR -4.74%
+**Most active:** USAR +2.00% · NVDA -1.39% · ANT -0.74% · SPCX +1.13% · IONQ +8.45% · IREN +0.82% · NIO -0.39% · SNDK -1.59%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
