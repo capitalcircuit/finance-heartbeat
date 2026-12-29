@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:01 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.09% · YM −0.08%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.20%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.02% · NQ +0.11% · YM −0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.26%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.05%; Hong Kong Hang Seng +0.96%; China Shanghai Composite +0.24%; China Shenzhen Component +0.29%; South Korea KOSPI +1.67%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.20%.
+Japan Nikkei 225 +1.06%; Hong Kong Hang Seng +0.97%; China Shanghai Composite +0.23%; China Shenzhen Component +0.27%; South Korea KOSPI +1.70%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.26%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.77 (+1.10%); Gold 3,622.30 (+0.53%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.74 (+0.04%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.03%); Oil (WTI) 80.81 (+1.15%); Gold 3,623.10 (+0.56%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Big deals dominated 2026. Can 2027 repeat that success?
@@ -20,8 +20,8 @@ China: Chinese tennis star Zheng Qinwen hits an ace with investment in US$1b AI 
 Global: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
 
 **Crypto**
-BTC $48,977 (+1.31% 24h, −17.4% 30d) · ETH $1,575 (+1.32% 24h, −4.1% 30d).
-Total mkt cap $1.81T (−0.18%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,989 (+1.26% 24h, −17.4% 30d) · ETH $1,575 (+1.24% 24h, −4.1% 30d).
+Total mkt cap $1.81T (−0.31%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -35,10 +35,10 @@ Total mkt cap $1.81T (−0.18%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.43 | +0.03% | +0.25% | +2.32% |
-| Gold | 3,625.90 | +0.63% | -0.28% | -0.38% |
-| Oil (WTI) | 80.96 | +1.34% | -1.20% | -2.55% |
-| Bitcoin | 48,977.00 | +1.31% | +4.23% | -17.42% |
+| Dollar Index | 106.42 | +0.02% | +0.25% | +2.32% |
+| Gold | 3,622.40 | +0.54% | -0.37% | -0.47% |
+| Oil (WTI) | 80.78 | +1.11% | -1.42% | -2.77% |
+| Bitcoin | 48,989.00 | +1.26% | +4.23% | -17.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
