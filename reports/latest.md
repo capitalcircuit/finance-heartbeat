@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:31 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.08% at 7,412.99 intraday; 159 of 503 constituents higher. Energy leads (+0.49%), Utilities lags (−0.41%).
+SPX −0.03% at 7,416.83 intraday; 170 of 503 constituents higher. Energy leads (+0.50%), Consumer Staples lags (−0.45%).
 
 **Equities**
-Nasdaq Comp. −0.07% · INDU +0.00% · RTY −0.34%. Internals: A/D 159/344 · 60% above 200-day MA · 31 within 1% of 52-week high · avg. constituent −0.12% vs. index −0.08%.
+Nasdaq Comp. +0.04% · INDU +0.03% · RTY −0.34%. Internals: A/D 170/333 · 60% above 200-day MA · 29 within 1% of 52-week high · avg. constituent −0.12% vs. index −0.03%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.36 (−0.04%) · Gold 3,601.50 (−0.04%) · WTI 79.87 (−0.03%).
+UST 10Y 5.06% (+3 bp) · DXY 106.37 (−0.03%) · Gold 3,600.50 (−0.07%) · WTI 79.96 (+0.09%).
 
 **Volatility**
-VIX 15.68 (+0.25 pts); SPX 20-day realized 20.3%, implied discount of 4.6 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 64.
+SPY 0.7% above its 200-day MA; RSI(2) 70.
 
 **Single names**
-Leaders: AKAM +2.68%; CRWD +2.66%; OKTA +2.39% (earnings or outlook news); DDOG +2.00%.
-Laggards: JKHY −2.99%; TER −1.56%; INVH −1.46%; ON −1.27%.
+Leaders: MRNA +2.81%; AKAM +2.61%; OKTA +2.37% (earnings or outlook news); LYB +1.50% (rebound after a −16% month).
+Laggards: RDDT −1.69%; MKC −1.49%; INVH −1.37%; APP −1.34% (giving back part of a +23% month).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,324 (−0.40% 24h, −18.1% 30d) · ETH $1,551 (+0.71% 24h, −5.2% 30d).
-Total mkt cap $1.79T (−3.13%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,473 (+0.01% 24h, −18.1% 30d) · ETH $1,557 (+1.17% 24h, −5.2% 30d).
+Total mkt cap $1.79T (−2.78%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,35 +33,35 @@ Total mkt cap $1.79T (−3.13%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,412.99 | -0.08% | +0.87% | +1.58% |
-| Nasdaq | 25,073.57 | -0.07% | +0.23% | +3.91% |
-| Dow | 50,483.90 | +0.00% | +1.37% | -0.57% |
+| S&P 500 | 7,416.83 | -0.03% | +0.92% | +1.64% |
+| Nasdaq | 25,100.56 | +0.04% | +0.33% | +4.02% |
+| Dow | 50,499.55 | +0.03% | +1.41% | -0.54% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.68 | +1.62% | -7.76% | -34.15% |
-| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.36 | -0.04% | +0.19% | +2.26% |
-| Gold | 3,601.50 | -0.04% | -0.95% | -1.05% |
-| Oil (WTI) | 79.87 | -0.03% | -2.53% | -3.86% |
-| Bitcoin | 48,324.00 | -0.40% | -1.43% | -19.13% |
+| 10Y Yield | 5.06 | +0.52% | +1.04% | +2.55% |
+| Dollar Index | 106.37 | -0.03% | +0.20% | +2.27% |
+| Gold | 3,600.50 | -0.07% | -0.97% | -1.07% |
+| Oil (WTI) | 79.96 | +0.09% | -2.42% | -3.76% |
+| Bitcoin | 48,473.00 | +0.01% | -1.47% | -19.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 208.38 | +0.75% | +0.64% | +21.03% |
-| META | 724.31 | -0.66% | +0.25% | +15.16% |
-| XOM | 162.14 | +0.46% | +4.00% | +1.22% |
-| TSLA | 387.34 | +0.39% | -1.07% | -3.17% |
-| NVDA | 142.34 | +0.35% | +0.64% | -5.41% |
-| AAPL | 344.61 | +0.25% | +0.76% | -3.89% |
-| AVGO | 403.38 | -0.18% | +0.90% | +29.15% |
-| AMZN | 273.60 | -0.16% | +1.48% | +7.67% |
-| MSFT | 464.45 | +0.16% | +1.24% | -5.76% |
-| BRK-B | 589.62 | +0.07% | +2.06% | +1.52% |
-| JPM | 311.31 | -0.04% | +1.76% | -3.61% |
+| META | 724.11 | -0.69% | +0.22% | +15.13% |
+| NVDA | 142.75 | +0.64% | +0.93% | -5.14% |
+| XOM | 162.31 | +0.56% | +4.11% | +1.33% |
+| GOOGL | 288.76 | -0.48% | -0.48% | +5.02% |
+| AAPL | 344.87 | +0.32% | +0.84% | -3.81% |
+| MSFT | 462.44 | -0.28% | +0.80% | -6.17% |
+| TSLA | 386.50 | +0.17% | -1.29% | -3.37% |
+| PLTR | 206.99 | +0.08% | -0.02% | +20.22% |
+| JPM | 311.59 | +0.06% | +1.85% | -3.52% |
+| AMZN | 273.91 | -0.05% | +1.59% | +7.79% |
+| AVGO | 403.96 | -0.04% | +1.04% | +29.33% |
+| BRK-B | 589.40 | +0.04% | +2.02% | +1.48% |
 
-**Top gainers:** NLST +1.23% · USAR +9.32% · YOU +6.63% · XPEV +7.28% · QNT +6.38% · QBTS +6.30% · BSP +1.65% · CDLR +0.53%
-**Top losers:** MAAS -11.81% · AGLT -3.34% · MRNA +0.33% · ASTS +3.47% · WRBY -0.70% · WEGZY -4.13% · COIN -0.24% · ENLT +0.77%
-**Most active:** PATH +0.79% · CPRT -0.18% · USAR +9.32% · XPEV +7.32% · LYFT -0.19% · MCHP -1.15% · TSM -0.29% · VRNS +0.00%
+**Top gainers:** IONQ +15.56% · RGTI +10.25% · USAR +6.82% · QNT +8.77% · IREN +8.23% · QBTS +8.26% · ONDS +6.38% · XPEV +6.04%
+**Top losers:** WEGZY -4.13% · MTSI -3.80% · AGLT -3.46% · PEB-PF -2.93% · SMTC -2.68% · SITM -2.93% · ALAB -2.22%
+**Most active:** USAR +6.82% · NVDA +0.65% · IREN +8.23% · IONQ +15.56% · SNDK +0.76% · VRNS +0.00% · NIO +4.99% · ANT +1.57%
 
 ## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
@@ -117,10 +117,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Return Stacked US Stocks & Futures Yield ETF declares $0.0903 dividend](https://seekingalpha.com/news/4687238-return-stacked-us-stocks-and-futures-yield-etf-declares-0_0903-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Return Stacked US Stocks & Managed Futures ETF declares $1.9387 dividend](https://seekingalpha.com/news/4687236-return-stacked-us-stocks-and-managed-futures-etf-declares-1_9387-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Return Stacked Global Stocks & Bonds ETF declares $0.4322 dividend](https://seekingalpha.com/news/4687235-return-stacked-global-stocks-and-bonds-etf-declares-0_4322-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Return Stacked International Stock & Mngd Ftrs ETF declares $0.2538 dividend](https://seekingalpha.com/news/4687234-return-stacked-international-stock-and-mngd-ftrs-etf-declares-0_2538-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street inches lower in holiday-shortened week](https://seekingalpha.com/news/4687128-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lunar Outpost taps Firefly’s high-resolution camera system for Artemis mission](https://seekingalpha.com/news/4687230-lunar-outpost-taps-fireflys-high-resolution-camera-system-for-artemis-mission?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Moneymaxxing in the new year](https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories)
+- [Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?](https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories)
+- [Q4 U.S. GDP growth expectations slide as forecast falls to 1.2%](https://seekingalpha.com/news/4687237-q4-us-gdp-growth-expectations-slide-as-forecast-falls-to-12?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Universal Technical Institute gains on insider buying](https://seekingalpha.com/news/4687229-universal-technical-institute-gains-on-insider-buying?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cybersecurity stocks gain after Wyoming declares emergency over cyberattacks](https://seekingalpha.com/news/4687173-cybersecurity-stocks-gain-after-wyoming-declares-emergency-over-cyberattacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
