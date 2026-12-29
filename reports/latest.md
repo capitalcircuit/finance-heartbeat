@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:31 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.09% · NQ −0.07% · YM −0.09%. In Asia, 5 of 7 indexes are higher, from China Shenzhen Component (−0.26%) to Taiwan TAIEX (+1.87%).
+U.S. equity futures: ES −0.06% · NQ −0.02% · YM −0.06%. In Asia, 5 of 7 indexes are higher, from China Shenzhen Component (−0.20%) to Taiwan TAIEX (+1.79%).
 
 **Asia**
-Japan Nikkei 225 +0.87%; Hong Kong Hang Seng +1.06%; China Shanghai Composite −0.11%; China Shenzhen Component −0.26%; South Korea KOSPI +1.15%; Taiwan TAIEX +1.87%; Australia ASX 200 +0.59%.
+Japan Nikkei 225 +0.91%; Hong Kong Hang Seng +1.06%; China Shanghai Composite −0.12%; China Shenzhen Component −0.20%; South Korea KOSPI +1.40%; Taiwan TAIEX +1.79%; Australia ASX 200 +0.58%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.672 (+0.01%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 80.61 (+0.90%); Gold 3,612.50 (+0.26%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.672 (+0.02%); Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 80.72 (+1.04%); Gold 3,619.40 (+0.45%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -21,8 +21,8 @@ Global: American Airlines pauses Cuba flights until at least Jan. 2, following p
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,952 (+0.58% 24h, −17.2% 30d) · ETH $1,573 (+0.69% 24h, −4.1% 30d).
-Total mkt cap $1.80T (−1.35%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $49,019 (+0.80% 24h, −17.2% 30d) · ETH $1,577 (+1.00% 24h, −4.1% 30d).
+Total mkt cap $1.81T (−1.01%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.80T (−1.35%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.40 | +0.32% | +0.11% | +2.64% |
-| Gold | 3,611.00 | -0.98% | -1.82% | +2.13% |
-| Oil (WTI) | 80.51 | -0.52% | -0.91% | -3.79% |
-| Bitcoin | 48,952.00 | +0.58% | +4.07% | -17.55% |
+| Dollar Index | 106.40 | +0.32% | +0.10% | +2.63% |
+| Gold | 3,617.80 | -0.79% | -1.63% | +2.32% |
+| Oil (WTI) | 80.67 | -0.32% | -0.71% | -3.60% |
+| Bitcoin | 49,019.00 | +0.80% | +4.31% | -17.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.80T (−1.35%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
