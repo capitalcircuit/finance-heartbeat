@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:46 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.21% · YM −0.05%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.69%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.08% · NQ +0.18% · YM −0.03%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.69%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.69%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.69%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.71%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.69%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.03%); Oil (WTI) 80.44 (+0.69%); Gold 3,629.00 (+0.72%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.68 (+0.00%); Dollar-yuan (USD/CNY) 6.662 (−0.15%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.32 (+0.54%); Gold 3,628.60 (+0.71%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Japan M&A deals hit record high for third consecutive year
@@ -18,7 +18,7 @@ Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,594 (+1.75% 24h, −17.8% 30d) · ETH $1,560 (+2.32% 24h, −4.8% 30d).
+BTC $48,640 (+1.70% 24h, −17.8% 30d) · ETH $1,560 (+2.22% 24h, −4.8% 30d).
 Total mkt cap $1.76T (−2.47%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.76T (−2.47%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.43 | +0.03% | +0.26% | +2.33% |
-| Gold | 3,628.30 | +0.70% | -0.21% | -0.31% |
-| Oil (WTI) | 80.50 | +0.76% | -1.76% | -3.11% |
-| Bitcoin | 48,594.00 | +1.75% | -1.13% | -18.89% |
+| Dollar Index | 106.44 | +0.04% | +0.26% | +2.34% |
+| Gold | 3,628.00 | +0.69% | -0.22% | -0.32% |
+| Oil (WTI) | 80.36 | +0.59% | -1.93% | -3.27% |
+| Bitcoin | 48,640.00 | +1.70% | -1.16% | -18.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,13 +50,12 @@ Total mkt cap $1.76T (−2.47%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
 | AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
 | BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
-| AMZN | 274.04 | -0.06% | +3.65% | +12.11% |
 | JPM | 311.42 | -0.03% | +2.36% | -1.68% |
 | NVDA | 141.85 | +0.01% | +0.45% | -4.99% |
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -110,6 +109,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Kratos Defense wins $84.6M Air Force contract modification for BQM-167A aerial targets](https://seekingalpha.com/news/4687078-kratos-defense-wins-846m-air-force-contract-modification-for-bqm-167a-aerial-targets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
