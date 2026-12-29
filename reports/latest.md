@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:31 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ −0.16% · YM −0.05% · RTY −0.18%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.03% · NQ −0.17% · YM −0.03% · RTY −0.16%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; CSGP +3.02%; CRWD +1.82%; SNPS +1.51%.
-Down: KMI −1.95%; KLAC −1.52%.
+Up: MRSH +4.78%; CSGP +3.02%; YUM +2.31%; CRWD +1.63%; SNPS +1.51%.
+Down: KMI −1.95%; TER −1.78%; KLAC −1.52%.
 
 **Macro**
-Oil (WTI) 79.79 (−0.13%); Gold 3,603.40 (+0.01%); 10-year Treasury yield 5.04%; Dollar index 106.48 (+0.07%).
+Oil (WTI) 79.75 (−0.18%); Gold 3,604.40 (+0.04%); 10-year Treasury yield 5.06%; Dollar index 106.47 (+0.07%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.06%; Germany DAX +0.04%; UK FTSE 100 −0.02%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.08%; Germany DAX +0.07%; UK FTSE 100 +0.00%.
 
 **Crypto**
-BTC $48,201 (−0.66% 24h, −18.2% 30d) · ETH $1,547 (+0.55% 24h, −5.4% 30d).
-Total mkt cap $1.79T (−2.77%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,219 (−0.97% 24h, −18.2% 30d) · ETH $1,547 (+0.35% 24h, −5.4% 30d).
+Total mkt cap $1.79T (−2.79%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.79T (−2.77%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.82 | +2.53% | -6.94% | -33.56% |
-| 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.48 | +0.08% | +0.30% | +2.38% |
-| Gold | 3,601.50 | -0.04% | -0.95% | -1.05% |
-| Oil (WTI) | 79.85 | -0.05% | -2.55% | -3.89% |
-| Bitcoin | 48,201.00 | -0.66% | -2.02% | -19.62% |
+| VIX | 15.79 | +2.33% | -7.12% | -33.68% |
+| 10Y Yield | 5.07 | +0.60% | +1.12% | +2.63% |
+| Dollar Index | 106.46 | +0.06% | +0.29% | +2.36% |
+| Gold | 3,603.70 | +0.02% | -0.89% | -0.99% |
+| Oil (WTI) | 79.77 | -0.15% | -2.65% | -3.98% |
+| Bitcoin | 48,219.00 | -0.97% | -1.99% | -19.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,14 +51,10 @@ Total mkt cap $1.79T (−2.77%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [SAGT](https://www.sec.gov/Archives/edgar/data/2070001/000121390026133349/0001213900-26-133349-index.htm) | Ng Chen Lok | 10% Owner, Chief Executive Officer, Director | $5.78M | 8.0 | +42.7% | 2026-12-24 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -111,9 +107,11 @@ Total mkt cap $1.79T (−2.77%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Hang Feng Technology Innovation surges after suspending equity offering](https://seekingalpha.com/news/4687178-hang-feng-technology-innovation-surges-after-suspending-equity-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SES AI signs letter of intent for up to 250,000 NDAA-compliant drone cells](https://seekingalpha.com/news/4687179-ses-ai-signs-letter-of-intent-for-up-to-250000-ndaa-compliant-drone-cells?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BNY Mellon Multi-Sector Income ETF declares $0.1636 dividend](https://seekingalpha.com/news/4687187-bny-mellon-multi-sector-income-etf-declares-0_1636-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Locafy receives Nasdaq non-compliance notice](https://seekingalpha.com/news/4687188-locafy-receives-nasdaq-non-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The five most anticipated car launches of 2027](https://seekingalpha.com/news/4687167-the-five-most-anticipated-car-launches-of-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Davis Select Financial ETF declares $0.72 dividend](https://seekingalpha.com/news/4687191-davis-select-financial-etf-declares-0_72-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Davis Select International ETF declares $0.465 dividend](https://seekingalpha.com/news/4687190-davis-select-international-etf-declares-0_465-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Davis Select Worldwide ETF declares $0.48 dividend](https://seekingalpha.com/news/4687189-davis-select-worldwide-etf-declares-0_48-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
