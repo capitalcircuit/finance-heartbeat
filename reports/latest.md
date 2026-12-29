@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:01 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.13% · NQ −0.26% · YM −0.20%. In Asia, 7 of 8 indexes are higher, from India Sensex (+0.00%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES −0.12% · NQ −0.24% · YM −0.18%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.76%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex +0.00%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.76%.
 
 **Europe**
-Euro Stoxx 50 +0.08%; Germany DAX +0.07%; UK FTSE 100 +0.08%; France CAC 40 −0.02%.
+Euro Stoxx 50 +0.05%; Germany DAX +0.06%; UK FTSE 100 +0.06%; France CAC 40 −0.05%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.74 (+0.04%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.92 (+1.29%); Gold 3,619.70 (+0.46%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.74 (+0.04%); Dollar-yuan (USD/CNY) 6.66 (−0.16%); Euro (EUR/USD) 1.067 (−0.03%); Oil (WTI) 80.94 (+1.31%); Gold 3,622.40 (+0.54%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
@@ -21,8 +21,8 @@ Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. att
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,621 (+0.69% 24h, −17.1% 30d) · ETH $1,557 (+1.40% 24h, −4.1% 30d).
-Total mkt cap $1.77T (−1.93%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,627 (+0.72% 24h, −17.1% 30d) · ETH $1,557 (+1.41% 24h, −4.1% 30d).
+Total mkt cap $1.77T (−2.13%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -30,15 +30,16 @@ Total mkt cap $1.77T (−1.93%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.84 | +2.66% | -6.82% | -33.47% |
+| VIX | 15.89 | +2.98% | -6.53% | -33.26% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.41 | +0.01% | +0.24% | +2.31% |
-| Gold | 3,619.20 | +0.45% | -0.46% | -0.56% |
-| Oil (WTI) | 80.96 | +1.34% | -1.20% | -2.55% |
-| Bitcoin | 48,621.00 | +0.69% | -1.22% | -18.97% |
+| Gold | 3,621.70 | +0.52% | -0.39% | -0.49% |
+| Oil (WTI) | 80.94 | +1.31% | -1.22% | -2.58% |
+| Bitcoin | 48,627.00 | +0.72% | -1.14% | -18.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -112,6 +113,11 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million](https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories)
+- [Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it](https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories)
+- [Saudi Prince Alwaleed's firm sells $2B of global stocks](https://seekingalpha.com/news/4687131-saudi-prince-alwaleeds-firm-sells-2b-of-global-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
