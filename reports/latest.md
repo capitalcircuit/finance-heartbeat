@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:21 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.13% · NQ −0.35% · YM −0.14% · RTY −0.44%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.14% · NQ −0.35% · YM −0.14% · RTY −0.42%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; AXON +2.67%; JBL +1.80%; FITB +1.66%.
-Down: TER −1.76%; INTC −1.73%; KLAC −1.70%; SNDK −1.64%; MCHP −1.53%; P −1.50%.
+Up: MRSH +4.78%; AXON +2.67%; FITB +1.66%.
+Down: TER −1.89%; INTC −1.73%; KLAC −1.71%; SNDK −1.59%; MCHP −1.53%; LRCX −1.51%.
 
 **Macro**
-Oil (WTI) 80.02 (+0.16%); Gold 3,603.60 (+0.01%); 10-year Treasury yield 5.04%; Dollar index 106.38 (−0.02%).
+Oil (WTI) 80.11 (+0.28%); Gold 3,603.00 (+0.00%); 10-year Treasury yield 5.04%; Dollar index 106.40 (+0.00%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.05%; UK FTSE 100 +0.01%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.03%; Germany DAX +0.04%; UK FTSE 100 +0.02%.
 
 **Crypto**
-BTC $48,318 (+0.42% 24h, −17.5% 30d) · ETH $1,548 (+1.12% 24h, −4.1% 30d).
-Total mkt cap $1.76T (−2.39%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,317 (+0.40% 24h, −17.5% 30d) · ETH $1,548 (+1.17% 24h, −4.1% 30d).
+Total mkt cap $1.76T (−2.33%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.76T (−2.39%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.98 | +3.56% | -6.00% | -32.89% |
+| VIX | 15.99 | +3.63% | -5.94% | -32.84% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.37 | -0.03% | +0.20% | +2.27% |
-| Gold | 3,604.30 | +0.03% | -0.87% | -0.97% |
-| Oil (WTI) | 80.05 | +0.20% | -2.31% | -3.65% |
-| Bitcoin | 48,318.00 | +0.42% | -1.84% | -19.48% |
+| Dollar Index | 106.40 | +0.00% | +0.23% | +2.30% |
+| Gold | 3,601.70 | -0.04% | -0.94% | -1.04% |
+| Oil (WTI) | 80.04 | +0.19% | -2.32% | -3.66% |
+| Bitcoin | 48,317.00 | +0.40% | -1.82% | -19.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -39,7 +39,6 @@ Total mkt cap $1.76T (−2.39%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 | TSLA | 385.83 | -1.95% | -1.91% | +1.50% |
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
 | META | 729.11 | -1.06% | +2.34% | +19.55% |
-| GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
 | MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
@@ -107,13 +106,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [YieldMax® Crypto Industry & Tech Portfolio Option Income ETF declares $0.0944 dividend](https://seekingalpha.com/news/4687153-yieldmax-crypto-industry-and-tech-portfolio-option-income-etf-declares-0_0944-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax AI & Tech Portfolio Option Income ETF declares $0.2364 dividend](https://seekingalpha.com/news/4687152-yieldmax-ai-and-tech-portfolio-option-income-etf-declares-0_2364-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Brookfield Renewable announces renewal of share buyback plans](https://seekingalpha.com/news/4687147-brookfield-renewable-announces-renewal-of-share-buyback-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax® Semiconductor Portfolio Option Income ETF declares $0.3848 dividend](https://seekingalpha.com/news/4687151-yieldmax-semiconductor-portfolio-option-income-etf-declares-0_3848-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Volkswagen brings back the Up nameplate for its electric city car with Rivian software](https://seekingalpha.com/news/4687150-volkswagen-brings-back-the-up-nameplate-for-its-electric-city-car-with-rivian-software?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lesaka launches $15M share repurchase program](https://seekingalpha.com/news/4687149-lesaka-launches-15m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Seeking Alpha readers called the 2026 S&P 500 to the decimal](https://seekingalpha.com/news/4687141-seeking-alpha-readers-called-the-2026-s-and-p-500-to-the-decimal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax® Magnificent 7 Fund of Option Income ETFs declares $0.0601 dividend](https://seekingalpha.com/news/4687160-yieldmax-magnificent-7-fund-of-option-income-etfs-declares-0_0601-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Liberty Global agrees to sell majority stake in Wyre to Ardian](https://seekingalpha.com/news/4687143-liberty-global-agrees-to-sell-majority-stake-in-wyre-to-ardian?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax Ultra Option Income Strategy ETF declares $0.2195 dividend](https://seekingalpha.com/news/4687159-yieldmax-ultra-option-income-strategy-etf-declares-0_2195-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax Ultra Short Option Income Strategy ETF declares $0.1864 dividend](https://seekingalpha.com/news/4687158-yieldmax-ultra-short-option-income-strategy-etf-declares-0_1864-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax® S&P 500 0DTE Covered Call ETF declares $0.1493 dividend](https://seekingalpha.com/news/4687157-yieldmax-s-and-p-500-0dte-covered-call-etf-declares-0_1493-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax® R2000 0DTE Covered Call ETF declares $0.1347 dividend](https://seekingalpha.com/news/4687156-yieldmax-r2000-0dte-covered-call-etf-declares-0_1347-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax® Nasdaq 100 0DTE Covered Call ETF declares $0.1662 dividend](https://seekingalpha.com/news/4687155-yieldmax-nasdaq-100-0dte-covered-call-etf-declares-0_1662-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
