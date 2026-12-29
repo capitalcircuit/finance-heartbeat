@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:36 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.18% · YM −0.05%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.31%) to Taiwan TAIEX (+2.77%).
+U.S. equity futures: ES +0.03% · NQ +0.22% · YM −0.05%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.24%) to Taiwan TAIEX (+2.67%).
 
 **Asia**
-Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +1.05%; China Shanghai Composite +0.31%; China Shenzhen Component +0.85%; South Korea KOSPI +1.72%; Taiwan TAIEX +2.77%; Australia ASX 200 +0.64%.
+Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +1.09%; China Shanghai Composite +0.24%; China Shenzhen Component +0.72%; South Korea KOSPI +1.57%; Taiwan TAIEX +2.67%; Australia ASX 200 +0.64%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.74 (+0.04%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.73 (+1.05%); Gold 3,619.20 (+0.45%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.73 (+0.04%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.76 (+1.09%); Gold 3,616.90 (+0.38%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -20,7 +20,7 @@ China: Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy 
 Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
 
 **Crypto**
-BTC $48,974 (+1.03% 24h, −17.6% 30d) · ETH $1,579 (+1.30% 24h, −4.3% 30d).
+BTC $49,031 (+1.07% 24h, −17.6% 30d) · ETH $1,580 (+1.24% 24h, −4.3% 30d).
 Total mkt cap $1.81T (−0.50%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,10 +35,10 @@ Total mkt cap $1.81T (−0.50%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.46 | +0.37% | +0.16% | +2.69% |
-| Gold | 3,619.80 | -0.74% | -1.58% | +2.38% |
-| Oil (WTI) | 80.73 | -0.25% | -0.64% | -3.53% |
-| Bitcoin | 48,974.00 | +1.03% | +4.22% | -17.43% |
+| Dollar Index | 106.47 | +0.38% | +0.17% | +2.70% |
+| Gold | 3,617.50 | -0.80% | -1.64% | +2.31% |
+| Oil (WTI) | 80.77 | -0.20% | -0.59% | -3.48% |
+| Bitcoin | 49,031.00 | +1.07% | +4.40% | -17.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
