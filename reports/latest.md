@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 12:01 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 12:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.12% · YM −0.05%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.03%) to Taiwan TAIEX (+2.03%).
+U.S. equity futures: ES +0.02% · NQ +0.11% · YM −0.04%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.06%) to Taiwan TAIEX (+2.05%).
 
 **Asia**
-Japan Nikkei 225 +0.92%; Hong Kong Hang Seng +0.98%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.37%; Taiwan TAIEX +2.03%; Australia ASX 200 +0.60%; India Sensex −0.03%.
+Japan Nikkei 225 +0.90%; Hong Kong Hang Seng +0.98%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.39%; Taiwan TAIEX +2.05%; Australia ASX 200 +0.62%; India Sensex −0.06%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.86 (+1.21%); Gold 3,618.00 (+0.41%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.66 (+0.00%); Dollar-yuan (USD/CNY) 6.674 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.87 (+1.23%); Gold 3,618.70 (+0.43%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -20,8 +20,8 @@ China: Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy 
 Global: Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test
 
 **Crypto**
-BTC $49,151 (+1.75% 24h, −17.0% 30d) · ETH $1,580 (+1.48% 24h, −3.7% 30d).
-Total mkt cap $1.82T (−0.37%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $49,071 (+1.71% 24h, −17.0% 30d) · ETH $1,578 (+1.47% 24h, −3.7% 30d).
+Total mkt cap $1.81T (−0.19%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,11 +33,12 @@ Total mkt cap $1.82T (−0.37%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
+| VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.43 | +0.35% | +0.13% | +2.66% |
-| Gold | 3,616.90 | -0.82% | -1.66% | +2.29% |
+| Gold | 3,618.90 | -0.76% | -1.60% | +2.35% |
 | Oil (WTI) | 80.87 | -0.07% | -0.47% | -3.36% |
-| Bitcoin | 49,151.00 | +1.75% | +4.38% | -17.30% |
+| Bitcoin | 49,071.00 | +1.71% | +4.52% | -17.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -50,6 +51,7 @@ Total mkt cap $1.82T (−0.37%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
 | MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
 | AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
+| BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
 | AMZN | 274.04 | -0.06% | +3.65% | +12.11% |
 | JPM | 311.42 | -0.03% | +2.36% | -1.68% |
 | NVDA | 141.85 | +0.01% | +0.45% | -4.99% |
@@ -110,11 +112,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [21Shares Polkadot Staking ETF declares $0.0268 dividend](https://seekingalpha.com/news/4687068-21shares-polkadot-staking-etf-declares-00268-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [21Shares Sui Staking ETF declares $0.0279 dividend](https://seekingalpha.com/news/4687067-21shares-sui-staking-etf-declares-00279-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [21Shares Hyperliquid Staking ETF declares $0.1403 dividend](https://seekingalpha.com/news/4687066-21shares-hyperliquid-staking-etf-declares-01403-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
