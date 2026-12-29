@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:31 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.49% at 7,382.84 intraday; 144 of 503 constituents higher. Energy leads (+1.08%), Communication Services lags (−0.89%).
+SPX −0.49% at 7,382.87 intraday; 153 of 503 constituents higher. Energy leads (+1.15%), Communication Services lags (−0.91%).
 
 **Equities**
-Nasdaq Comp. −0.78% · INDU −0.15% · RTY −0.49%. Internals: A/D 144/359 · 59% above 200-day MA · 21 within 1% of 52-week high · avg. constituent −0.38% vs. index −0.49%.
+Nasdaq Comp. −0.79% · INDU −0.15% · RTY −0.47%. Internals: A/D 153/350 · 59% above 200-day MA · 21 within 1% of 52-week high · avg. constituent −0.36% vs. index −0.49%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.78 (+0.36%) · Gold 3,555.40 (−1.32%).
+UST 10Y 5.06% (+3 bp) · DXY 106.79 (+0.36%) · Gold 3,553.70 (−1.37%) · WTI 78.90 (−1.24%).
 
 **Volatility**
-VIX 15.80 (+0.37 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.2% above its 200-day MA; RSI(2) 38.
+VIX 15.76 (+0.33 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.2% above its 200-day MA; RSI(2) 38.
 
 **Single names**
-Leaders: MRNA +6.24%; OKTA +4.13% (with other information technology stocks); AKAM +3.29% (with other information technology stocks); PSX +2.73% (Energy sector +1.08%).
-Laggards: RDDT −4.52%; MU −4.32%; TER −3.50% (earnings or outlook news); PODD −2.92%.
+Leaders: MRNA +6.10%; OKTA +4.23% (with other information technology stocks); AKAM +3.39% (with other information technology stocks); PSX +2.80% (Energy sector +1.15%).
+Laggards: RDDT −4.67%; MU −4.22%; TER −3.59% (earnings or outlook news); PODD −3.19%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,762 (−1.53% 24h, −20.2% 30d) · ETH $1,527 (−1.17% 24h, −7.5% 30d).
-Total mkt cap $1.77T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $47,774 (−1.45% 24h, −20.2% 30d) · ETH $1,526 (−1.26% 24h, −7.5% 30d).
+Total mkt cap $1.77T (−3.64%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,35 +33,35 @@ Total mkt cap $1.77T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,382.84 | -0.49% | +0.46% | +1.17% |
-| Nasdaq | 24,895.60 | -0.78% | -0.49% | +3.17% |
-| Dow | 50,407.41 | -0.15% | +1.22% | -0.72% |
-| Russell 2000 | 2,679.12 | -0.49% | -0.61% | -2.59% |
-| VIX | 15.80 | +2.40% | -7.06% | -33.64% |
-| 10Y Yield | 5.06 | +0.52% | +1.04% | +2.55% |
-| Dollar Index | 106.78 | +0.36% | +0.58% | +2.66% |
-| Gold | 3,555.40 | -1.32% | -2.21% | -2.31% |
-| Bitcoin | 47,762.00 | -1.53% | -2.90% | -20.34% |
+| S&P 500 | 7,382.87 | -0.49% | +0.46% | +1.17% |
+| Nasdaq | 24,892.81 | -0.79% | -0.50% | +3.16% |
+| Dow | 50,405.18 | -0.15% | +1.22% | -0.73% |
+| Russell 2000 | 2,679.43 | -0.47% | -0.60% | -2.58% |
+| VIX | 15.76 | +2.14% | -7.29% | -33.81% |
+| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
+| Dollar Index | 106.79 | +0.36% | +0.59% | +2.67% |
+| Gold | 3,553.70 | -1.37% | -2.26% | -2.36% |
+| Oil (WTI) | 78.90 | -1.24% | -3.71% | -5.03% |
+| Bitcoin | 47,774.00 | -1.45% | -2.87% | -20.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 285.18 | -1.72% | -1.72% | +3.72% |
-| NVDA | 139.62 | -1.57% | -1.29% | -7.22% |
-| AVGO | 398.36 | -1.43% | -0.36% | +27.54% |
-| META | 721.78 | -1.01% | -0.10% | +14.76% |
-| XOM | 163.01 | +1.00% | +4.56% | +1.77% |
-| MSFT | 460.74 | -0.64% | +0.43% | -6.52% |
-| TSLA | 383.43 | -0.62% | -2.07% | -4.14% |
-| AMZN | 273.52 | -0.19% | +1.45% | +7.64% |
-| JPM | 310.93 | -0.16% | +1.63% | -3.72% |
-| PLTR | 207.13 | +0.15% | +0.05% | +20.31% |
-| AAPL | 343.30 | -0.14% | +0.38% | -4.25% |
-| BRK-B | 589.88 | +0.12% | +2.10% | +1.57% |
+| GOOGL | 285.56 | -1.59% | -1.59% | +3.85% |
+| NVDA | 139.63 | -1.57% | -1.28% | -7.22% |
+| AVGO | 398.40 | -1.42% | -0.35% | +27.55% |
+| META | 721.44 | -1.05% | -0.15% | +14.70% |
+| XOM | 163.06 | +1.03% | +4.59% | +1.80% |
+| MSFT | 460.61 | -0.67% | +0.40% | -6.54% |
+| TSLA | 383.32 | -0.65% | -2.10% | -4.17% |
+| AMZN | 273.41 | -0.23% | +1.41% | +7.59% |
+| JPM | 310.88 | -0.17% | +1.62% | -3.74% |
+| BRK-B | 590.07 | +0.15% | +2.13% | +1.60% |
+| PLTR | 207.06 | +0.12% | +0.01% | +20.27% |
 
-**Top gainers:** NGL +8.64% · IONQ +6.76% · MRNA +6.36% · NMM +5.70% · INSW +5.38% · BEP +5.22% · PBF +5.00% · SMDS +4.65%
-**Top losers:** MAAS -40.43% · PLBL -12.98% · PURR -8.09% · AGLT -7.00% · CIFR -6.78% · SITM -6.32% · GLXY -6.29% · ALAB -5.22%
-**Most active:** USAR +2.20% · NVDA -1.57% · ANT -2.18% · SPCX +0.15% · IONQ +6.76% · NIO -1.18% · IREN -0.47% · SNDK -1.17%
+**Top gainers:** NGL +8.54% · IONQ +6.83% · MRNA +6.03% · NMM +5.68% · INSW +5.49% · BEP +5.46% · PBF +5.08% · SMDS +4.55%
+**Top losers:** MAAS -39.09% · PLBL -12.85% · PURR -8.24% · AGLT -7.09% · CIFR -6.94% · SITM -6.30% · GLXY -6.35% · ALAB -5.19%
+**Most active:** USAR +2.42% · NVDA -1.57% · ANT -2.49% · SPCX +0.14% · IONQ +6.83% · NIO -1.18% · IREN -0.64% · SNDK -1.38%
 
 ## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
@@ -117,7 +117,12 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [What new memory price forecasts mean for Micron — plus, Starbucks experiments](https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html)
+- [Real estate fund XLRE triggers bearish signal after breadth surge](https://seekingalpha.com/news/4687333-real-estate-fund-xlre-triggers-bearish-signal-after-breadth-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi MSTR 2x Daily ETF declares $1.2231 dividend](https://seekingalpha.com/news/4687339-corgi-mstr-2x-daily-etf-declares-1_2231-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi MSI 2x Daily ETF declares $7.274 dividend](https://seekingalpha.com/news/4687338-corgi-msi-2x-daily-etf-declares-7_274-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi MSFT 2x Daily ETF declares $2.075 dividend](https://seekingalpha.com/news/4687337-corgi-msft-2x-daily-etf-declares-2_075-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi MRVL 2x Daily ETF declares $1.3561 dividend](https://seekingalpha.com/news/4687336-corgi-mrvl-2x-daily-etf-declares-1_3561-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi MPWR 2x Daily ETF declares $0.3454 dividend](https://seekingalpha.com/news/4687335-corgi-mpwr-2x-daily-etf-declares-0_3454-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
