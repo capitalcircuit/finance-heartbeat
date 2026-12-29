@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.03% · NQ +0.20% · YM −0.04%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.24%) to Taiwan TAIEX (+2.43%).
+U.S. equity futures: ES +0.03% · NQ +0.21% · YM −0.05%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.24%) to Taiwan TAIEX (+2.54%).
 
 **Asia**
-Japan Nikkei 225 +0.96%; Hong Kong Hang Seng +1.12%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.66%; Taiwan TAIEX +2.43%; Australia ASX 200 +0.62%.
+Japan Nikkei 225 +0.98%; Hong Kong Hang Seng +1.13%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.65%; Taiwan TAIEX +2.54%; Australia ASX 200 +0.55%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.73 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.77 (+1.10%); Gold 3,614.60 (+0.32%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.73 (+0.04%); Dollar-yuan (USD/CNY) 6.662 (−0.13%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.77 (+1.10%); Gold 3,620.60 (+0.49%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -20,7 +20,7 @@ China: Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy 
 Global: The Iran war tested crypto. Here's how Dubai and bitcoin fared
 
 **Crypto**
-BTC $49,146 (+1.32% 24h, −17.6% 30d) · ETH $1,584 (+1.45% 24h, −4.3% 30d).
+BTC $49,064 (+1.04% 24h, −17.6% 30d) · ETH $1,582 (+1.17% 24h, −4.3% 30d).
 Total mkt cap $1.82T (−0.28%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -36,9 +36,9 @@ Total mkt cap $1.82T (−0.28%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.47 | +0.39% | +0.17% | +2.70% |
-| Gold | 3,614.60 | -0.88% | -1.72% | +2.23% |
-| Oil (WTI) | 80.78 | -0.19% | -0.58% | -3.47% |
-| Bitcoin | 49,146.00 | +1.32% | +4.42% | -17.27% |
+| Gold | 3,619.70 | -0.74% | -1.58% | +2.37% |
+| Oil (WTI) | 80.77 | -0.20% | -0.59% | -3.48% |
+| Bitcoin | 49,064.00 | +1.04% | +4.47% | -17.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.82T (−0.28%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
