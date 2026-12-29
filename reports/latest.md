@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:46 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.05% at 7,415.58 intraday; 193 of 503 constituents higher. Energy leads (+0.56%), Utilities lags (−0.49%).
+SPX −0.15% at 7,407.91 intraday; 171 of 503 constituents higher. Energy leads (+0.62%), Consumer Staples lags (−0.55%).
 
 **Equities**
-Nasdaq Comp. −0.02% · INDU +0.11% · RTY +0.02%. Internals: A/D 193/310 · 60% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.12% vs. index −0.05%.
+Nasdaq Comp. −0.15% · INDU +0.05% · RTY +0.19%. Internals: A/D 171/332 · 60% above 200-day MA · 28 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.15%.
 
 **Rates, FX, commodities**
-UST 10Y 5.07% (+3 bp) · DXY 106.33 (−0.06%) · Gold 3,599.10 (−0.11%) · WTI 80.07 (+0.23%).
+UST 10Y 5.06% (+3 bp) · DXY 106.38 (−0.02%) · Gold 3,589.60 (−0.37%) · WTI 79.95 (+0.08%).
 
 **Volatility**
-VIX 15.65 (+0.22 pts); SPX 20-day realized 20.3%, implied discount of 4.7 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 69.
+VIX 15.51 (+0.08 pts); SPX 20-day realized 20.3%, implied discount of 4.8 vol pts. SPY 0.5% above its 200-day MA; RSI(2) 57.
 
 **Single names**
-Leaders: MRNA +3.82%; OKTA +3.29% (earnings or outlook news); AKAM +2.90% (with other information technology stocks); CRWD +2.27% (with other information technology stocks).
-Laggards: TER −3.10%; SNDK −2.20% (with other information technology stocks); RDDT −1.99%; NCLH −1.82%.
+Leaders: MRNA +4.13%; OKTA +2.67% (earnings or outlook news); LYB +2.04% (rebound after a −15% month); CRWD +2.01%.
+Laggards: TER −2.62%; RDDT −2.45%; MU −2.04%; NCLH −1.90%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,266 (−0.44% 24h, −18.1% 30d) · ETH $1,549 (+0.75% 24h, −5.2% 30d).
+BTC $48,239 (−0.51% 24h, −18.1% 30d) · ETH $1,548 (+0.75% 24h, −5.2% 30d).
 Total mkt cap $1.79T (−3.07%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -33,38 +33,38 @@ Total mkt cap $1.79T (−3.07%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,415.58 | -0.05% | +0.90% | +1.62% |
-| Nasdaq | 25,086.19 | -0.02% | +0.28% | +3.96% |
-| Dow | 50,534.97 | +0.11% | +1.48% | -0.47% |
-| Russell 2000 | 2,692.66 | +0.02% | -0.11% | -2.10% |
-| VIX | 15.65 | +1.43% | -7.94% | -34.27% |
-| 10Y Yield | 5.07 | +0.64% | +1.16% | +2.67% |
-| Dollar Index | 106.33 | -0.06% | +0.16% | +2.23% |
-| Gold | 3,599.10 | -0.11% | -1.01% | -1.11% |
-| Oil (WTI) | 80.07 | +0.23% | -2.28% | -3.62% |
-| Bitcoin | 48,266.00 | -0.44% | -1.82% | -19.46% |
+| S&P 500 | 7,407.91 | -0.15% | +0.80% | +1.51% |
+| Nasdaq | 25,051.94 | -0.15% | +0.14% | +3.82% |
+| Dow | 50,509.29 | +0.05% | +1.42% | -0.52% |
+| Russell 2000 | 2,697.21 | +0.19% | +0.06% | -1.93% |
+| VIX | 15.51 | +0.52% | -8.76% | -34.86% |
+| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
+| Dollar Index | 106.38 | -0.02% | +0.21% | +2.28% |
+| Gold | 3,589.60 | -0.37% | -1.27% | -1.37% |
+| Oil (WTI) | 79.95 | +0.08% | -2.43% | -3.77% |
+| Bitcoin | 48,239.00 | -0.51% | -1.75% | -19.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 162.52 | +0.69% | +4.25% | +1.46% |
-| PLTR | 208.23 | +0.68% | +0.57% | +20.94% |
-| META | 726.10 | -0.41% | +0.50% | +15.44% |
-| TSLA | 387.39 | +0.41% | -1.06% | -3.15% |
-| GOOGL | 289.20 | -0.33% | -0.33% | +5.18% |
-| BRK-B | 590.22 | +0.17% | +2.16% | +1.62% |
-| MSFT | 463.05 | -0.15% | +0.93% | -6.05% |
-| AVGO | 403.57 | -0.14% | +0.95% | +29.21% |
-| AAPL | 344.19 | +0.13% | +0.64% | -4.00% |
-| JPM | 311.74 | +0.10% | +1.90% | -3.47% |
-| NVDA | 141.72 | -0.09% | +0.20% | -5.83% |
-| AMZN | 274.21 | +0.06% | +1.70% | +7.91% |
+| XOM | 162.63 | +0.76% | +4.32% | +1.53% |
+| GOOGL | 288.23 | -0.67% | -0.67% | +4.82% |
+| TSLA | 388.11 | +0.59% | -0.88% | -2.97% |
+| META | 724.90 | -0.58% | +0.33% | +15.25% |
+| MSFT | 461.80 | -0.42% | +0.66% | -6.30% |
+| PLTR | 207.57 | +0.36% | +0.26% | +20.56% |
+| AVGO | 402.73 | -0.35% | +0.73% | +28.94% |
+| NVDA | 141.42 | -0.30% | -0.01% | -6.02% |
+| BRK-B | 589.66 | +0.08% | +2.06% | +1.53% |
+| AAPL | 343.63 | -0.04% | +0.47% | -4.16% |
+| JPM | 311.53 | +0.04% | +1.83% | -3.54% |
+| AMZN | 274.08 | +0.02% | +1.66% | +7.86% |
 
-**Top gainers:** IONQ +13.09% · USAR +9.72% · RGTI +8.65% · IREN +5.55% · YOU +6.31% · QBTS +6.36% · XE +5.28% · APLD +4.87%
-**Top losers:** MAAS -27.18% · MTSI -5.00% · SITM -4.52% · WEGZY +1.60% · SMTC -3.64% · AGLT -4.06% · ALAB -3.33% · LBTYA -3.96%
-**Most active:** USAR +9.72% · NVDA -0.09% · IREN +5.55% · IONQ +13.09% · NIO +5.13% · SNDK -1.22% · ANT +2.10% · ONDS +4.69%
+**Top gainers:** IONQ +13.97% · RGTI +8.90% · USAR +10.37% · QBTS +6.71% · QNT +7.17% · TWST +5.97% · NGL +6.50% · XE +5.37%
+**Top losers:** MAAS -29.17% · LBTYA -4.77% · SITM -4.70% · MTSI -4.70% · LBTYK -4.50% · SMTC -3.88% · AGLT -2.96% · ALAB -3.77%
+**Most active:** USAR +10.37% · NVDA -0.30% · IREN +5.14% · IONQ +13.97% · NIO +4.33% · SNDK -2.02% · ANT +2.02% · ONDS +4.96%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -118,8 +118,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [My brother left 70% of his estate to his favorite charities. Can I challenge these beneficiary designations?](https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories)
-- [Gold could bottom well before the Fed stops raising rates — if it hasn’t already](https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories)
+- [U.S. equities are muted on the holiday-shortened week](https://seekingalpha.com/news/4687239-us-equities-are-muted-on-the-holiday-shortened-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
