@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 10:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 10:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.17% at 7,406.60 intraday; 127 of 503 constituents higher. Energy leads (+0.77%), Consumer Staples lags (−0.72%).
+SPX −0.24% at 7,401.48 intraday; 103 of 503 constituents higher. Energy leads (+0.72%), Consumer Staples lags (−0.80%).
 
 **Equities**
-Nasdaq Comp. −0.07% · INDU −0.04% · RTY +0.08%. Internals: A/D 127/376 · 59% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.31% vs. index −0.17%.
+Nasdaq Comp. −0.17% · INDU −0.11% · RTY +0.10%. Internals: A/D 103/400 · 58% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.38% vs. index −0.24%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.45 (+0.05%) · Gold 3,588.80 (−0.40%) · WTI 80.28 (+0.49%).
+UST 10Y 5.07% (+3 bp) · DXY 106.42 (+0.02%) · Gold 3,589.80 (−0.37%) · WTI 80.29 (+0.50%).
 
 **Volatility**
-VIX 15.56 (+0.13 pts); SPX 20-day realized 20.3%, implied discount of 4.7 vol pts. SPY 0.5% above its 200-day MA; RSI(2) 56.
+VIX 15.54 (+0.11 pts); SPX 20-day realized 20.3%, implied discount of 4.8 vol pts. SPY 0.5% above its 200-day MA; RSI(2) 51.
 
 **Single names**
-Leaders: MRNA +3.62%; LYB +2.95%; OKTA +2.83% (earnings or outlook news); AKAM +2.46%.
-Laggards: TER −2.94%; RDDT −2.75%; NCLH −2.68%; VTRS −2.50%.
+Leaders: MRNA +3.42%; LYB +3.33%; OKTA +3.00% (earnings or outlook news); AKAM +2.65% (with other information technology stocks).
+Laggards: TER −3.46%; RDDT −2.81%; VTRS −2.71%; NCLH −2.70%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,173 (−0.66% 24h, −18.9% 30d) · ETH $1,544 (+0.33% 24h, −6.1% 30d).
+BTC $48,257 (−0.67% 24h, −18.9% 30d) · ETH $1,547 (+0.42% 24h, −6.1% 30d).
 Total mkt cap $1.79T (−3.13%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -33,37 +33,38 @@ Total mkt cap $1.79T (−3.13%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,406.60 | -0.17% | +0.78% | +1.50% |
-| Nasdaq | 25,073.07 | -0.07% | +0.22% | +3.91% |
-| Dow | 50,463.83 | -0.04% | +1.33% | -0.61% |
-| Russell 2000 | 2,694.35 | +0.08% | -0.05% | -2.03% |
-| VIX | 15.56 | +0.84% | -8.47% | -34.65% |
-| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.45 | +0.05% | +0.28% | +2.35% |
-| Gold | 3,588.80 | -0.40% | -1.30% | -1.40% |
-| Oil (WTI) | 80.28 | +0.49% | -2.03% | -3.37% |
-| Bitcoin | 48,173.00 | -0.66% | -1.92% | -19.54% |
+| S&P 500 | 7,401.48 | -0.24% | +0.71% | +1.43% |
+| Nasdaq | 25,047.85 | -0.17% | +0.12% | +3.81% |
+| Dow | 50,427.65 | -0.11% | +1.26% | -0.68% |
+| Russell 2000 | 2,694.98 | +0.10% | -0.03% | -2.01% |
+| VIX | 15.54 | +0.71% | -8.59% | -34.73% |
+| 10Y Yield | 5.07 | +0.60% | +1.12% | +2.63% |
+| Dollar Index | 106.42 | +0.02% | +0.25% | +2.32% |
+| Gold | 3,589.80 | -0.37% | -1.27% | -1.37% |
+| Oil (WTI) | 80.29 | +0.50% | -2.01% | -3.36% |
+| Bitcoin | 48,257.00 | -0.67% | -2.04% | -19.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 163.31 | +1.18% | +4.75% | +1.95% |
-| GOOGL | 287.69 | -0.85% | -0.85% | +4.63% |
-| PLTR | 208.37 | +0.75% | +0.64% | +21.03% |
-| MSFT | 461.75 | -0.43% | +0.65% | -6.31% |
-| META | 727.09 | -0.28% | +0.64% | +15.60% |
-| AVGO | 405.09 | +0.24% | +1.33% | +29.70% |
-| AMZN | 273.51 | -0.19% | +1.44% | +7.63% |
-| BRK-B | 588.28 | -0.15% | +1.82% | +1.29% |
-| NVDA | 142.04 | +0.13% | +0.42% | -5.61% |
-| JPM | 311.36 | -0.02% | +1.77% | -3.59% |
-| AAPL | 343.81 | +0.02% | +0.53% | -4.11% |
+| XOM | 163.28 | +1.16% | +4.73% | +1.94% |
+| PLTR | 208.65 | +0.88% | +0.78% | +21.19% |
+| GOOGL | 287.66 | -0.86% | -0.86% | +4.62% |
+| MSFT | 462.08 | -0.36% | +0.72% | -6.24% |
+| AMZN | 273.23 | -0.30% | +1.34% | +7.52% |
+| META | 727.08 | -0.28% | +0.64% | +15.60% |
+| AVGO | 405.13 | +0.25% | +1.34% | +29.71% |
+| TSLA | 386.75 | +0.24% | -1.22% | -3.31% |
+| BRK-B | 588.25 | -0.16% | +1.82% | +1.28% |
+| JPM | 311.18 | -0.08% | +1.71% | -3.65% |
+| AAPL | 343.63 | -0.04% | +0.47% | -4.16% |
+| NVDA | 141.87 | +0.01% | +0.30% | -5.73% |
 
-**Top gainers:** IONQ +14.85% · RGTI +9.58% · USAR +9.50% · QBTS +6.99% · BEP +6.24% · ONDS +6.98% · NGL +5.58% · NLST +5.04%
-**Top losers:** MAAS -36.01% · SITM -4.86% · MTSI -3.93% · ALAB -3.61% · SMTC -3.37% · LBTYA -3.80% · BILI -3.82% · CRDO -2.90%
-**Most active:** USAR +9.50% · NVDA +0.13% · IONQ +14.85% · IREN +3.33% · ANT +2.03% · NIO +0.98% · SNDK -1.14% · ONDS +6.98%
+**Top gainers:** IONQ +14.37% · USAR +10.59% · RGTI +9.39% · ONDS +7.39% · QBTS +6.76% · BEP +5.67% · NGL +7.54% · INFQ +5.31%
+**Top losers:** MAAS -35.37% · SITM -4.63% · MTSI -4.36% · BILI -3.87% · ALAB -3.92% · LBTYA -3.52% · FPS -3.37% · SMTC -3.39%
+**Most active:** USAR +10.59% · NVDA +0.01% · IONQ +14.39% · IREN +3.29% · ANT +1.73% · NIO +0.40% · SNDK -1.61% · ONDS +7.39%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -117,8 +118,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Corgi U.S. Real Estate 2x Daily ETF declares $0.0293 dividend](https://seekingalpha.com/news/4687255-corgi-u-s-real-estate-2x-daily-etf-declares-0_0293-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi All Commodities 2x Daily ETF declares $3.1777 dividend](https://seekingalpha.com/news/4687254-corgi-all-commodities-2x-daily-etf-declares-3_1777-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi U.S. Materials 2x Daily ETF declares $1.0603 dividend](https://seekingalpha.com/news/4687258-corgi-u-s-materials-2x-daily-etf-declares-1_0603-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi U.S. Regional Banks 2x Daily ETF declares $1.7754 dividend](https://seekingalpha.com/news/4687256-corgi-u-s-regional-banks-2x-daily-etf-declares-1_7754-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
