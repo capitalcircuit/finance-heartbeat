@@ -1,33 +1,29 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:38 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:41 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.16% at 7,418.97 at the close; 248 of 503 constituents higher. Consumer Staples led (+0.43%), Communication Services lagged (−0.64%).
+U.S. equity futures: ES +0.01% · NQ +0.10% · YM −0.05%. In Asia, 8 of 8 indexes are higher, from India Sensex (+0.17%) to Taiwan TAIEX (+2.00%).
 
-**Equities**
-Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 248/255 · 61% above 200-day MA · 27 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
+**Asia**
+Japan Nikkei 225 +0.85%; Hong Kong Hang Seng +0.98%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.12%; Taiwan TAIEX +2.00%; Australia ASX 200 +0.63%; India Sensex +0.17%.
 
-**Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.45 (+0.36%) · Gold 3,622.00 (−0.68%) · WTI 80.95 (+0.02%).
+**Europe**
+Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
-**Volatility**
-VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
+**Macro**
+Dollar-yen (USD/JPY) 162.65 (−0.02%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.92 (+1.29%); Gold 3,623.40 (+0.56%); 10-year Treasury yield 5.04%.
 
-**Single names**
-Leaders: DLTR +4.26% (with other consumer staples stocks); LRCX +3.84%; DG +3.52% (with other consumer staples stocks); TER +3.50% (with other information technology stocks).
-Laggards: MRNA −6.39%; EXE −4.39% (with other energy stocks); HOOD −3.67% (with other financials stocks); EQT −3.61% (with other energy stocks).
+**Headlines**
+Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
+China: Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains
+Global: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
 
-**Disclosed flows**
-Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
-
-**Digital assets**
-BTC $49,125 (+1.70% 24h, −17.2% 30d) · ETH $1,580 (+1.55% 24h, −3.9% 30d).
+**Crypto**
+BTC $49,120 (+1.68% 24h, −17.2% 30d) · ETH $1,580 (+1.52% 24h, −3.9% 30d).
 Total mkt cap $1.81T (−0.38%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
 
-**Calendar**
+**Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
@@ -39,10 +35,10 @@ Total mkt cap $1.81T (−0.38%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.45 | +0.36% | +0.15% | +2.68% |
-| Gold | 3,622.00 | -0.68% | -1.52% | +2.44% |
-| Oil (WTI) | 80.95 | +0.02% | -0.37% | -3.26% |
-| Bitcoin | 49,125.00 | +1.70% | +4.51% | -17.20% |
+| Dollar Index | 106.45 | +0.37% | +0.15% | +2.68% |
+| Gold | 3,622.60 | -0.66% | -1.50% | +2.45% |
+| Oil (WTI) | 80.90 | -0.04% | -0.43% | -3.32% |
+| Bitcoin | 49,120.00 | +1.68% | +4.60% | -17.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
