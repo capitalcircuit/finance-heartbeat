@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:01 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.04% · NQ +0.06% · YM −0.05%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.67%) to South Korea KOSPI (+1.54%).
+U.S. equity futures: ES −0.04% · NQ +0.07% · YM −0.05%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.64%) to South Korea KOSPI (+1.46%).
 
 **Asia**
-Japan Nikkei 225 +0.83%; South Korea KOSPI +1.54%; Australia ASX 200 +0.67%.
+Japan Nikkei 225 +0.76%; South Korea KOSPI +1.46%; Australia ASX 200 +0.64%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.59 (−0.05%); Dollar-yuan (USD/CNY) 6.681 (+0.15%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 80.15 (+0.33%); Gold 3,616.70 (+0.38%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.62 (−0.03%); Dollar-yuan (USD/CNY) 6.681 (+0.15%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 80.13 (+0.30%); Gold 3,616.50 (+0.37%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
@@ -21,8 +21,8 @@ Global: American Airlines pauses Cuba flights until at least Jan. 2, following p
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,909 (−0.59% 24h, −17.6% 30d) · ETH $1,569 (−0.45% 24h, −4.7% 30d).
-Total mkt cap $1.81T (−1.73%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,849 (−0.87% 24h, −17.6% 30d) · ETH $1,568 (−0.70% 24h, −4.7% 30d).
+Total mkt cap $1.80T (−1.87%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,16 +36,17 @@ Total mkt cap $1.81T (−1.73%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.36 | +0.29% | +0.07% | +2.60% |
-| Gold | 3,617.70 | -0.80% | -1.64% | +2.32% |
+| Dollar Index | 106.37 | +0.29% | +0.08% | +2.60% |
+| Gold | 3,616.40 | -0.83% | -1.67% | +2.28% |
 | Oil (WTI) | 80.14 | -0.98% | -1.37% | -4.23% |
-| Bitcoin | 48,909.00 | -0.59% | +4.04% | -17.57% |
+| Bitcoin | 48,849.00 | -0.87% | +3.95% | -17.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | TSLA | 385.83 | -1.95% | -1.91% | +1.50% |
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
+| META | 729.11 | -1.06% | +2.34% | +19.55% |
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
@@ -58,12 +59,14 @@ Total mkt cap $1.81T (−1.73%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (1 new, 6 filings checked)
+## 🟢 Insider Buys (3 new, 5 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [DCM](https://www.sec.gov/Archives/edgar/data/1212502/000121465926015849/0001214659-26-015849-index.htm) | Ault Milton C Iii | 10% Owner, Director | $28.94K | 2.5 | +7.3% | 2026-12-28 |
+| [CLDI](https://www.sec.gov/Archives/edgar/data/1855485/000149315226058528/0001493152-26-058528-index.htm) | Poma Eric E | Chief Executive Officer | $150.00K | 8.2 | +10102.0% | 2026-12-23 |
+| [CLDI](https://www.sec.gov/Archives/edgar/data/1991668/000149315226058526/0001493152-26-058526-index.htm) | Leftwich Scott | Director | $500.00K | 6.7 | +6445.2% | 2026-12-23 |
+| [CLDI](https://www.sec.gov/Archives/edgar/data/1855485/000149315226058530/0001493152-26-058530-index.htm) | Schoeneck James A | Director | $300.00K | 4.5 |  | 2026-12-23 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -72,6 +75,7 @@ Total mkt cap $1.81T (−1.73%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
 - **BORR** (Borr Drilling Ltd): 3 insiders, $2.91M
 - **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
+- **CLDI** (Calidi Biotherapeutics, Inc.): 3 insiders, $950.00K
 - **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
 - **MTDR** (Matador Resources Co): 3 insiders, $264.37K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 3 insiders, $120.59K
