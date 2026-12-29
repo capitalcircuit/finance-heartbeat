@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:51 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.15% at 7,407.91 intraday; 171 of 503 constituents higher. Energy leads (+0.62%), Consumer Staples lags (−0.55%).
+SPX −0.11% at 7,411.10 intraday; 191 of 503 constituents higher. Energy leads (+0.79%), Consumer Staples lags (−0.49%).
 
 **Equities**
-Nasdaq Comp. −0.15% · INDU +0.05% · RTY +0.19%. Internals: A/D 171/332 · 60% above 200-day MA · 28 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.15%.
+Nasdaq Comp. −0.13% · INDU +0.11% · RTY +0.12%. Internals: A/D 191/312 · 59% above 200-day MA · 25 within 1% of 52-week high · avg. constituent −0.12% vs. index −0.11%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.38 (−0.02%) · Gold 3,589.60 (−0.37%) · WTI 79.95 (+0.08%).
+UST 10Y 5.06% (+2 bp) · DXY 106.39 (−0.01%) · Gold 3,591.90 (−0.31%) · WTI 80.15 (+0.33%).
 
 **Volatility**
-VIX 15.51 (+0.08 pts); SPX 20-day realized 20.3%, implied discount of 4.8 vol pts. SPY 0.5% above its 200-day MA; RSI(2) 57.
+VIX 15.45 (+0.02 pts); SPX 20-day realized 20.3%, implied discount of 4.9 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 62.
 
 **Single names**
-Leaders: MRNA +4.13%; OKTA +2.67% (earnings or outlook news); LYB +2.04% (rebound after a −15% month); CRWD +2.01%.
-Laggards: TER −2.62%; RDDT −2.45%; MU −2.04%; NCLH −1.90%.
+Leaders: MRNA +3.26%; LYB +2.35%; OKTA +2.13% (earnings or outlook news); DVN +2.05%.
+Laggards: TER −2.28%; NCLH −2.26%; RDDT −2.23%; MU −2.14%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,239 (−0.51% 24h, −18.1% 30d) · ETH $1,548 (+0.75% 24h, −5.2% 30d).
-Total mkt cap $1.79T (−3.07%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,388 (−0.07% 24h, −18.1% 30d) · ETH $1,552 (+1.01% 24h, −5.2% 30d).
+Total mkt cap $1.79T (−2.91%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,38 +33,38 @@ Total mkt cap $1.79T (−3.07%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,407.91 | -0.15% | +0.80% | +1.51% |
-| Nasdaq | 25,051.94 | -0.15% | +0.14% | +3.82% |
-| Dow | 50,509.29 | +0.05% | +1.42% | -0.52% |
-| Russell 2000 | 2,697.21 | +0.19% | +0.06% | -1.93% |
-| VIX | 15.51 | +0.52% | -8.76% | -34.86% |
-| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.38 | -0.02% | +0.21% | +2.28% |
-| Gold | 3,589.60 | -0.37% | -1.27% | -1.37% |
-| Oil (WTI) | 79.95 | +0.08% | -2.43% | -3.77% |
-| Bitcoin | 48,239.00 | -0.51% | -1.75% | -19.40% |
+| S&P 500 | 7,411.10 | -0.11% | +0.84% | +1.56% |
+| Nasdaq | 25,058.89 | -0.13% | +0.17% | +3.85% |
+| Dow | 50,539.14 | +0.11% | +1.48% | -0.46% |
+| Russell 2000 | 2,695.52 | +0.12% | -0.01% | -1.99% |
+| VIX | 15.45 | +0.13% | -9.12% | -35.11% |
+| 10Y Yield | 5.06 | +0.48% | +1.00% | +2.51% |
+| Dollar Index | 106.39 | -0.01% | +0.22% | +2.29% |
+| Gold | 3,591.90 | -0.31% | -1.21% | -1.31% |
+| Oil (WTI) | 80.15 | +0.33% | -2.18% | -3.53% |
+| Bitcoin | 48,388.00 | -0.07% | -1.65% | -19.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| XOM | 162.63 | +0.76% | +4.32% | +1.53% |
-| GOOGL | 288.23 | -0.67% | -0.67% | +4.82% |
-| TSLA | 388.11 | +0.59% | -0.88% | -2.97% |
-| META | 724.90 | -0.58% | +0.33% | +15.25% |
-| MSFT | 461.80 | -0.42% | +0.66% | -6.30% |
-| PLTR | 207.57 | +0.36% | +0.26% | +20.56% |
-| AVGO | 402.73 | -0.35% | +0.73% | +28.94% |
-| NVDA | 141.42 | -0.30% | -0.01% | -6.02% |
-| BRK-B | 589.66 | +0.08% | +2.06% | +1.53% |
-| AAPL | 343.63 | -0.04% | +0.47% | -4.16% |
-| JPM | 311.53 | +0.04% | +1.83% | -3.54% |
-| AMZN | 274.08 | +0.02% | +1.66% | +7.86% |
+| XOM | 163.10 | +1.05% | +4.62% | +1.82% |
+| GOOGL | 288.27 | -0.65% | -0.65% | +4.84% |
+| TSLA | 388.01 | +0.57% | -0.90% | -3.00% |
+| META | 725.97 | -0.43% | +0.48% | +15.42% |
+| MSFT | 462.01 | -0.37% | +0.71% | -6.26% |
+| NVDA | 141.42 | -0.30% | -0.01% | -6.03% |
+| PLTR | 207.25 | +0.21% | +0.10% | +20.38% |
+| AVGO | 403.49 | -0.16% | +0.93% | +29.18% |
+| JPM | 311.73 | +0.10% | +1.90% | -3.48% |
+| AMZN | 274.17 | +0.05% | +1.69% | +7.89% |
+| AAPL | 343.88 | +0.03% | +0.55% | -4.09% |
+| BRK-B | 589.28 | +0.01% | +2.00% | +1.46% |
 
-**Top gainers:** IONQ +13.97% · RGTI +8.90% · USAR +10.37% · QBTS +6.71% · QNT +7.17% · TWST +5.97% · NGL +6.50% · XE +5.37%
-**Top losers:** MAAS -29.17% · LBTYA -4.77% · SITM -4.70% · MTSI -4.70% · LBTYK -4.50% · SMTC -3.88% · AGLT -2.96% · ALAB -3.77%
-**Most active:** USAR +10.37% · NVDA -0.30% · IREN +5.14% · IONQ +13.97% · NIO +4.33% · SNDK -2.02% · ANT +2.02% · ONDS +4.96%
+**Top gainers:** IONQ +14.22% · USAR +13.12% · RGTI +9.13% · QBTS +7.29% · QNT +6.50% · NGL +6.50% · ASTS +6.11% · XPEV +5.52%
+**Top losers:** MAAS -32.53% · SITM -4.90% · LBTYA -4.69% · MTSI -4.34% · LBTYK -4.52% · AGLT -3.56% · SMTC -3.88% · ALAB -3.71%
+**Most active:** USAR +13.12% · NVDA -0.31% · IONQ +14.23% · IREN +4.76% · NIO +2.76% · SNDK -1.67% · ANT +1.87% · ONDS +4.57%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -118,7 +118,11 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [U.S. equities are muted on the holiday-shortened week](https://seekingalpha.com/news/4687239-us-equities-are-muted-on-the-holiday-shortened-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi GOOGL 2x Daily ETF declares $0.2053 dividend](https://seekingalpha.com/news/4687243-corgi-googl-2x-daily-etf-declares-02053-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi GME 2x Daily ETF declares $2.9385 dividend](https://seekingalpha.com/news/4687242-corgi-gme-2x-daily-etf-declares-29385-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi GLXY 2x Daily ETF declares $0.2459 dividend](https://seekingalpha.com/news/4687241-corgi-glxy-2x-daily-etf-declares-02459-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [2026 was a pivotal year for prediction markets. What awaits them in 2027](https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html)
+- [My late brother left 70% of his estate to his favorite charities. How can I undo this?](https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
