@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:06 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.04% · NQ +0.07% · YM −0.05%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.64%) to South Korea KOSPI (+1.46%).
+U.S. equity futures: ES −0.11% · NQ −0.07% · YM −0.08%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.63%) to South Korea KOSPI (+0.98%).
 
 **Asia**
-Japan Nikkei 225 +0.76%; South Korea KOSPI +1.46%; Australia ASX 200 +0.64%.
+Japan Nikkei 225 +0.71%; South Korea KOSPI +0.98%; Australia ASX 200 +0.63%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.62 (−0.03%); Dollar-yuan (USD/CNY) 6.681 (+0.15%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 80.13 (+0.30%); Gold 3,616.50 (+0.37%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.66 (−0.01%); Dollar-yuan (USD/CNY) 6.681 (+0.15%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.65 (+0.95%); Gold 3,625.40 (+0.62%); 10-year Treasury yield 5.04%.
 
 **Headlines**
-Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
+Japan & Asia: Japan’s AI trade shifts toward small-cap software, cyber firms
 China: China’s pension-themed FOFs face a wave of liquidations amid record fund closures
 Global: American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,849 (−0.87% 24h, −17.6% 30d) · ETH $1,568 (−0.70% 24h, −4.7% 30d).
-Total mkt cap $1.80T (−1.87%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $49,065 (−0.23% 24h, −17.6% 30d) · ETH $1,577 (+0.07% 24h, −4.7% 30d).
+Total mkt cap $1.82T (−1.46%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.80T (−1.87%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.37 | +0.29% | +0.08% | +2.60% |
-| Gold | 3,616.40 | -0.83% | -1.67% | +2.28% |
-| Oil (WTI) | 80.14 | -0.98% | -1.37% | -4.23% |
-| Bitcoin | 48,849.00 | -0.87% | +3.95% | -17.65% |
+| Dollar Index | 106.34 | +0.27% | +0.05% | +2.58% |
+| Gold | 3,624.80 | -0.60% | -1.44% | +2.52% |
+| Oil (WTI) | 80.58 | -0.43% | -0.82% | -3.70% |
+| Bitcoin | 49,065.00 | -0.23% | +4.50% | -17.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,16 +59,10 @@ Total mkt cap $1.80T (−1.87%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (3 new, 5 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [CLDI](https://www.sec.gov/Archives/edgar/data/1855485/000149315226058528/0001493152-26-058528-index.htm) | Poma Eric E | Chief Executive Officer | $150.00K | 8.2 | +10102.0% | 2026-12-23 |
-| [CLDI](https://www.sec.gov/Archives/edgar/data/1991668/000149315226058526/0001493152-26-058526-index.htm) | Leftwich Scott | Director | $500.00K | 6.7 | +6445.2% | 2026-12-23 |
-| [CLDI](https://www.sec.gov/Archives/edgar/data/1855485/000149315226058530/0001493152-26-058530-index.htm) | Schoeneck James A | Director | $300.00K | 4.5 |  | 2026-12-23 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 4 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
