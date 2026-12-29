@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.34% at 7,393.40 at the close; 207 of 503 constituents higher. Energy le
 Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 207/296 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.79 (+0.36%) · Gold 3,554.20 (−1.36%) · WTI 78.74 (−1.44%).
+UST 10Y 5.06% (+3 bp) · DXY 106.79 (+0.37%) · Gold 3,555.30 (−1.33%) · WTI 78.69 (−1.50%).
 
 **Volatility**
 VIX 15.55 (+0.12 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 44.
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,982 (−1.66% 24h, −20.7% 30d) · ETH $1,536 (−1.69% 24h, −8.0% 30d).
-Total mkt cap $1.78T (−3.77%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $47,968 (−1.54% 24h, −20.7% 30d) · ETH $1,535 (−1.62% 24h, −8.0% 30d).
+Total mkt cap $1.78T (−3.81%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -39,10 +39,10 @@ Total mkt cap $1.78T (−3.77%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.79 | +0.36% | +0.59% | +2.67% |
-| Gold | 3,554.20 | -1.36% | -2.25% | -2.35% |
-| Oil (WTI) | 78.74 | -1.44% | -3.91% | -5.22% |
-| Bitcoin | 47,982.00 | -1.66% | -2.50% | -20.02% |
+| Dollar Index | 106.79 | +0.37% | +0.60% | +2.68% |
+| Gold | 3,555.30 | -1.33% | -2.22% | -2.32% |
+| Oil (WTI) | 78.69 | -1.50% | -3.97% | -5.28% |
+| Bitcoin | 47,968.00 | -1.54% | -2.48% | -20.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,12 +64,8 @@ Total mkt cap $1.78T (−3.77%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (1 new, 27 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [MITT](https://www.sec.gov/Archives/edgar/data/1722685/000162828026081421/0001628280-26-081421-index.htm) | Durkin Thomas | CEO and President, Director | $448.00K | 9.7 | +26.8% | 2026-12-29 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 29 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -123,8 +119,8 @@ Total mkt cap $1.78T (−3.77%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [What Trump’s Cuba strike could mean for China’s Taiwan plans](https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html)
-- [Concord Medical sells Ascendium Group for $4.48M](https://seekingalpha.com/news/4687349-concord-medical-sells-ascendium-group-for-448m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kayne Energy Equity ETF declares $0.105 dividend](https://seekingalpha.com/news/4687353-kayne-energy-equity-etf-declares-0_105-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anavex Life Sciences GAAP EPS of -$0.20](https://seekingalpha.com/news/4687352-anavex-life-sciences-gaap-eps-of-0_20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
