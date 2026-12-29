@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.02% · NQ +0.08% · YM −0.04%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.02%) to Taiwan TAIEX (+1.91%).
+U.S. equity futures: ES −0.03% · NQ +0.06% · YM −0.06%. In Asia, 6 of 7 indexes are higher, from China Shanghai Composite (−0.06%) to Taiwan TAIEX (+2.20%).
 
 **Asia**
-Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +1.10%; China Shanghai Composite +0.02%; China Shenzhen Component +0.19%; South Korea KOSPI +1.47%; Taiwan TAIEX +1.91%; Australia ASX 200 +0.62%.
+Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +1.12%; China Shanghai Composite −0.06%; China Shenzhen Component +0.30%; South Korea KOSPI +1.58%; Taiwan TAIEX +2.20%; Australia ASX 200 +0.57%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 80.81 (+1.15%); Gold 3,619.40 (+0.45%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.68 (+0.00%); Dollar-yuan (USD/CNY) 6.662 (−0.15%); Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 80.71 (+1.03%); Gold 3,617.70 (+0.41%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
 China: Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains
-Global: American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
+Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,957 (+0.70% 24h, −17.2% 30d) · ETH $1,574 (+0.85% 24h, −4.1% 30d).
+BTC $48,887 (+0.90% 24h, −17.2% 30d) · ETH $1,572 (+1.03% 24h, −4.1% 30d).
 Total mkt cap $1.81T (−1.03%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,10 +35,11 @@ Total mkt cap $1.81T (−1.03%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
+| 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.40 | +0.32% | +0.10% | +2.63% |
-| Gold | 3,619.90 | -0.73% | -1.58% | +2.38% |
-| Oil (WTI) | 80.81 | -0.15% | -0.54% | -3.43% |
-| Bitcoin | 48,957.00 | +0.70% | +3.99% | -17.61% |
+| Gold | 3,617.60 | -0.80% | -1.64% | +2.31% |
+| Oil (WTI) | 80.70 | -0.28% | -0.68% | -3.56% |
+| Bitcoin | 48,887.00 | +0.90% | +3.89% | -17.69% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +59,7 @@ Total mkt cap $1.81T (−1.03%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -112,9 +113,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [We fear our 401(k) will run out — so why do we treat our paychecks as infinite?](https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
