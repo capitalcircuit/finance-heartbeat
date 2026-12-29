@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:21 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ +0.02% · YM −0.02%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.62%) to South Korea KOSPI (+0.90%).
+U.S. equity futures: ES −0.04% · NQ +0.00% · YM −0.02%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.56%) to South Korea KOSPI (+1.29%).
 
 **Asia**
-Japan Nikkei 225 +0.75%; South Korea KOSPI +0.90%; Australia ASX 200 +0.62%.
+Japan Nikkei 225 +0.69%; South Korea KOSPI +1.29%; Australia ASX 200 +0.56%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.61 (−0.04%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 80.08 (+0.24%); Gold 3,616.10 (+0.36%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.59 (−0.05%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 80.04 (+0.19%); Gold 3,616.30 (+0.37%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
 China: Hong Kong jewellery tycoon’s wife unloads Regalia Bay property at 15% loss
-Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
+Global: The Iran war tested crypto. Here's how Dubai and bitcoin fared
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,924 (−0.59% 24h, −17.5% 30d) · ETH $1,572 (−0.40% 24h, −4.4% 30d).
-Total mkt cap $1.80T (−1.76%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,968 (−0.50% 24h, −17.5% 30d) · ETH $1,572 (−0.33% 24h, −4.4% 30d).
+Total mkt cap $1.81T (−1.77%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -30,16 +30,15 @@ Total mkt cap $1.80T (−1.76%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,615.70 | -0.85% | -1.69% | +2.26% |
-| Oil (WTI) | 80.09 | -1.04% | -1.43% | -4.29% |
-| Bitcoin | 48,924.00 | -0.59% | +4.04% | -17.57% |
+| Gold | 3,614.80 | -0.87% | -1.72% | +2.23% |
+| Oil (WTI) | 80.06 | -1.08% | -1.46% | -4.33% |
+| Bitcoin | 48,968.00 | -0.50% | +4.05% | -17.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -112,6 +111,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [The Iran war tested crypto. Here's how Dubai and bitcoin fared](https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
