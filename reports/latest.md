@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:01 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 11:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.17% · YM −0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.13%) to Taiwan TAIEX (+2.19%).
+U.S. equity futures: ES +0.01% · NQ +0.16% · YM −0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.12%) to Taiwan TAIEX (+2.11%).
 
 **Asia**
-Japan Nikkei 225 +0.85%; Hong Kong Hang Seng +1.06%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.77%; Taiwan TAIEX +2.19%; Australia ASX 200 +0.51%; India Sensex −0.13%.
+Japan Nikkei 225 +0.87%; Hong Kong Hang Seng +1.05%; China Shanghai Composite +0.24%; China Shenzhen Component +0.69%; South Korea KOSPI +1.57%; Taiwan TAIEX +2.11%; Australia ASX 200 +0.52%; India Sensex −0.12%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.69 (+0.01%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.83 (+1.18%); Gold 3,626.70 (+0.65%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.67 (+0.00%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.87 (+1.23%); Gold 3,623.30 (+0.56%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -20,8 +20,8 @@ China: Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy 
 Global: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
 
 **Crypto**
-BTC $49,097 (+1.14% 24h, −17.2% 30d) · ETH $1,582 (+1.23% 24h, −3.9% 30d).
-Total mkt cap $1.81T (−0.33%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $49,136 (+1.33% 24h, −17.2% 30d) · ETH $1,581 (+1.25% 24h, −3.9% 30d).
+Total mkt cap $1.81T (−0.52%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -35,10 +35,10 @@ Total mkt cap $1.81T (−0.33%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.46 | +0.37% | +0.16% | +2.69% |
-| Gold | 3,625.60 | -0.58% | -1.42% | +2.54% |
-| Oil (WTI) | 80.81 | -0.15% | -0.54% | -3.43% |
-| Bitcoin | 49,097.00 | +1.14% | +4.38% | -17.30% |
+| Dollar Index | 106.46 | +0.38% | +0.16% | +2.69% |
+| Gold | 3,626.00 | -0.57% | -1.41% | +2.55% |
+| Oil (WTI) | 80.87 | -0.07% | -0.47% | -3.36% |
+| Bitcoin | 49,136.00 | +1.33% | +4.55% | -17.16% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -47,6 +47,7 @@ Total mkt cap $1.81T (−0.33%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
 | META | 729.11 | -1.06% | +2.34% | +19.55% |
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
+| XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
 | MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
 | AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
@@ -57,7 +58,7 @@ Total mkt cap $1.81T (−0.33%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -111,6 +112,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
