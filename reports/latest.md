@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 3:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 3:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.01% · NQ +0.11% · YM −0.12%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.65%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.03% · NQ +0.14% · YM −0.13%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.69%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.65%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.69%.
 
 **Europe**
-Euro Stoxx 50 +0.35%; Germany DAX +0.29%; UK FTSE 100 +0.29%; France CAC 40 +0.09%.
+Euro Stoxx 50 +0.38%; Germany DAX +0.28%; UK FTSE 100 +0.33%; France CAC 40 +0.17%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.63 (−0.03%); Dollar-yuan (USD/CNY) 6.672 (+0.00%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.43 (+0.68%); Gold 3,626.70 (+0.65%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.57 (−0.07%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 80.49 (+0.75%); Gold 3,630.10 (+0.75%); 10-year Treasury yield 5.04%.
 
 **Headlines**
-Japan & Asia: Prices of 4,445 food and drink products set to rise in first quarter of 2027
+Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
 China: SCMP Plus’ year in review 2026: artificial intelligence
 Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,490 (+1.09% 24h, −18.4% 30d) · ETH $1,553 (+1.51% 24h, −5.7% 30d).
+BTC $48,508 (+0.98% 24h, −18.4% 30d) · ETH $1,553 (+1.42% 24h, −5.7% 30d).
 Total mkt cap $1.77T (−1.88%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.77T (−1.88%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.48 | +0.08% | +0.30% | +2.38% |
-| Gold | 3,626.80 | +0.66% | -0.25% | -0.35% |
-| Oil (WTI) | 80.46 | +0.71% | -1.81% | -3.15% |
-| Bitcoin | 48,490.00 | +1.09% | -1.51% | -19.21% |
+| Dollar Index | 106.42 | +0.01% | +0.24% | +2.31% |
+| Gold | 3,630.30 | +0.75% | -0.15% | -0.26% |
+| Oil (WTI) | 80.45 | +0.70% | -1.82% | -3.17% |
+| Bitcoin | 48,508.00 | +0.98% | -1.33% | -19.06% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,7 +48,6 @@ Total mkt cap $1.77T (−1.88%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
 | META | 729.11 | -1.06% | +2.34% | +19.55% |
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
-| XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
 | MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
 | AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
@@ -59,7 +58,7 @@ Total mkt cap $1.77T (−1.88%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -115,13 +114,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [VanEck Vectors High-Yield Municipal Index ETF declares monthly distribution of $0.1829](https://seekingalpha.com/news/4687092-vaneck-vectors-high-yield-municipal-index-etf-declares-monthly-distribution-of-01829?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [VanEck Vectors Green Bond ETF declares monthly distribution of $0.0927](https://seekingalpha.com/news/4687091-vaneck-vectors-green-bond-etf-declares-monthly-distribution-of-00927?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [VanEck Vectors Investment Grade Floating Rate ETF declares monthly distribution of $0.1005](https://seekingalpha.com/news/4687090-vaneck-vectors-investment-grade-floating-rate-etf-declares-monthly-distribution-of-01005?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [VanEck Vectors Emerging Markets Local Currency Bond ETF declares monthly distribution of $0.1409](https://seekingalpha.com/news/4687089-vaneck-vectors-emerging-markets-local-currency-bond-etf-declares-monthly-distribution-of-01409?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [VanEck Emerging Markets Bond ETF declares monthly distribution of $0.2761](https://seekingalpha.com/news/4687088-vaneck-emerging-markets-bond-etf-declares-monthly-distribution-of-02761?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [VanEck CLO ETF declares monthly distribution of $0.2327](https://seekingalpha.com/news/4687087-vaneck-clo-etf-declares-monthly-distribution-of-02327?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [VanEck AA-BB CLO ETF declares monthly distribution of $0.2642](https://seekingalpha.com/news/4687086-vaneck-aa-bb-clo-etf-declares-monthly-distribution-of-02642?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Preferred Securities Ex Financials ETF declares monthly distribution of $0.0837](https://seekingalpha.com/news/4687099-vaneck-vectors-preferred-securities-ex-financials-etf-declares-monthly-distribution-of-00837?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Long Municipal Index ETF declares monthly distribution of $0.0562](https://seekingalpha.com/news/4687098-vaneck-vectors-long-municipal-index-etf-declares-monthly-distribution-of-00562?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Moody’s Analytics IG Corporate Bond ETF declares monthly distribution of $0.0919](https://seekingalpha.com/news/4687097-vaneck-vectors-moodys-analytics-ig-corporate-bond-etf-declares-monthly-distribution-of-00919?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Moody’s Analytics BBB Corporate Bond ETF declares monthly distribution of $0.0973](https://seekingalpha.com/news/4687096-vaneck-vectors-moodys-analytics-bbb-corporate-bond-etf-declares-monthly-distribution-of-00973?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Intermediate Municipal Index ETF declares monthly distribution of $0.1172](https://seekingalpha.com/news/4687095-vaneck-vectors-intermediate-municipal-index-etf-declares-monthly-distribution-of-01172?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors International High Yield Bond ETF declares monthly distribution of $0.1660](https://seekingalpha.com/news/4687094-vaneck-vectors-international-high-yield-bond-etf-declares-monthly-distribution-of-01660?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Emerging Markets High Yield Bond ETF declares monthly distribution of $0.1369](https://seekingalpha.com/news/4687093-vaneck-vectors-emerging-markets-high-yield-bond-etf-declares-monthly-distribution-of-01369?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
