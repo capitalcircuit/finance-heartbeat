@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:31 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.08% · NQ −0.09% · YM −0.22%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.79%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES −0.06% · NQ −0.10% · YM −0.19%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.75%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.79%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.75%.
 
 **Europe**
-Euro Stoxx 50 +0.14%; Germany DAX +0.12%; UK FTSE 100 +0.17%; France CAC 40 +0.05%.
+Euro Stoxx 50 +0.13%; Germany DAX +0.11%; UK FTSE 100 +0.13%; France CAC 40 +0.03%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 81.00 (+1.39%); Gold 3,626.00 (+0.64%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.73 (+0.03%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 80.91 (+1.28%); Gold 3,627.70 (+0.68%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
@@ -21,8 +21,8 @@ Global: Treasury yields rise as investors await Fed Minutes
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,741 (+0.86% 24h, −18.0% 30d) · ETH $1,561 (+1.61% 24h, −5.4% 30d).
-Total mkt cap $1.77T (−1.83%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,731 (+0.86% 24h, −18.0% 30d) · ETH $1,561 (+1.66% 24h, −5.4% 30d).
+Total mkt cap $1.77T (−1.81%) · BTC dominance 55.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,12 +34,12 @@ Total mkt cap $1.77T (−1.83%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.81 | +2.46% | -7.00% | -33.60% |
+| VIX | 15.80 | +2.40% | -7.06% | -33.64% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.37 | -0.03% | +0.20% | +2.27% |
-| Gold | 3,626.80 | +0.66% | -0.25% | -0.35% |
-| Oil (WTI) | 80.94 | +1.31% | -1.22% | -2.58% |
-| Bitcoin | 48,741.00 | +0.86% | -0.90% | -18.70% |
+| Dollar Index | 106.33 | -0.06% | +0.16% | +2.24% |
+| Gold | 3,627.50 | +0.68% | -0.23% | -0.33% |
+| Oil (WTI) | 80.97 | +1.35% | -1.18% | -2.54% |
+| Bitcoin | 48,731.00 | +0.86% | -1.03% | -18.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,7 +59,7 @@ Total mkt cap $1.77T (−1.83%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -113,6 +113,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Stock futures edge lower in holiday-shortened week](https://seekingalpha.com/news/4687128-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
