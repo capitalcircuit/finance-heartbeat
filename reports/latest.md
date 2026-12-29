@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:07 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.34% at 7,393.40 at the close; 207 of 503 constituents higher. Energy le
 Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 207/296 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.80 (+0.38%) · Gold 3,556.10 (−1.30%) · WTI 78.78 (−1.39%).
+UST 10Y 5.06% (+3 bp) · DXY 106.79 (+0.37%) · Gold 3,556.20 (−1.30%) · WTI 78.75 (−1.43%).
 
 **Volatility**
 VIX 15.55 (+0.12 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 44.
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,053 (−1.27% 24h, −20.1% 30d) · ETH $1,538 (−1.25% 24h, −7.5% 30d).
+BTC $48,073 (−1.27% 24h, −20.1% 30d) · ETH $1,538 (−1.31% 24h, −7.5% 30d).
 Total mkt cap $1.78T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -39,10 +39,10 @@ Total mkt cap $1.78T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.80 | +0.38% | +0.60% | +2.68% |
-| Gold | 3,556.10 | -1.30% | -2.19% | -2.29% |
-| Oil (WTI) | 78.78 | -1.39% | -3.86% | -5.18% |
-| Bitcoin | 48,053.00 | -1.27% | -2.36% | -19.90% |
+| Dollar Index | 106.79 | +0.37% | +0.60% | +2.68% |
+| Gold | 3,556.20 | -1.30% | -2.19% | -2.29% |
+| Oil (WTI) | 78.75 | -1.43% | -3.89% | -5.21% |
+| Bitcoin | 48,073.00 | -1.27% | -2.25% | -19.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,11 +60,11 @@ Total mkt cap $1.78T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 18 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
