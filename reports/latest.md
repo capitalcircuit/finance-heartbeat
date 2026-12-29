@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,14 +9,14 @@ SPX −0.34% at 7,393.40 at the close; 207 of 503 constituents higher. Energy le
 Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 207/296 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.78 (+0.36%) · Gold 3,556.20 (−1.30%) · WTI 78.75 (−1.43%).
+UST 10Y 5.06% (+3 bp) · DXY 106.78 (+0.36%) · Gold 3,557.60 (−1.26%) · WTI 78.79 (−1.38%).
 
 **Volatility**
 VIX 15.55 (+0.12 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 44.
 
 **Single names**
 Leaders: MRNA +6.89%; OKTA +4.99% (with other information technology stocks); AKAM +4.02% (with other information technology stocks); VLO +3.18% (with other energy stocks).
-Laggards: MU −4.54%; RDDT −3.93%; TER −3.40% (earnings or outlook news); UBER −3.29%.
+Laggards: MU −4.54%; RDDT −3.93%; TER −3.40% (with other information technology stocks); UBER −3.29%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,156 (−0.90% 24h, −19.2% 30d) · ETH $1,539 (−1.18% 24h, −6.4% 30d).
-Total mkt cap $1.78T (−3.63%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,119 (−1.17% 24h, −19.2% 30d) · ETH $1,537 (−1.45% 24h, −6.4% 30d).
+Total mkt cap $1.78T (−3.58%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -40,9 +40,9 @@ Total mkt cap $1.78T (−3.63%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.78 | +0.36% | +0.59% | +2.67% |
-| Gold | 3,556.20 | -1.30% | -2.19% | -2.29% |
-| Oil (WTI) | 78.75 | -1.43% | -3.89% | -5.21% |
-| Bitcoin | 48,156.00 | -0.90% | -2.11% | -19.70% |
+| Gold | 3,557.60 | -1.26% | -2.15% | -2.25% |
+| Oil (WTI) | 78.79 | -1.38% | -3.84% | -5.16% |
+| Bitcoin | 48,119.00 | -1.17% | -2.12% | -19.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,7 +51,6 @@ Total mkt cap $1.78T (−3.63%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | AVGO | 397.98 | -1.52% | -0.45% | +27.42% |
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
 | META | 722.07 | -0.97% | -0.06% | +14.80% |
-| XOM | 162.84 | +0.89% | +4.45% | +1.66% |
 | PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
@@ -64,7 +63,7 @@ Total mkt cap $1.78T (−3.63%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
