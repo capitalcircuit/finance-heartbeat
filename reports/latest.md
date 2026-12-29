@@ -1,33 +1,30 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.16% at 7,418.97 at the close; 246 of 503 constituents higher. Materials led (+0.38%), Communication Services lagged (−0.66%).
+U.S. equity futures: ES −0.02% · NQ +0.03% · YM +0.01%. In Asia, 2 of 3 indexes are higher, from South Korea KOSPI (−2.05%) to Australia ASX 200 (+0.81%).
 
-**Equities**
-Nasdaq Comp. −0.38% · INDU −0.11% · RTY −0.34%. Internals: A/D 246/257 · 61% above 200-day MA · 26 within 1% of 52-week high · avg. constituent −0.04% vs. index −0.16%.
+**Asia**
+South Korea KOSPI −2.05%; Australia ASX 200 +0.81%; India Sensex +0.37%.
 
-**Rates, FX, commodities**
-UST 10Y 5.04% (+1 bp) · DXY 106.42 (+0.34%) · Gold 3,618.00 (−0.79%) · WTI 80.15 (−0.96%).
+**Europe**
+Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
-**Volatility**
-VIX 15.43 (+0.61 pts); SPX 20-day realized 20.4%, implied discount of 5.0 vol pts. SPY 0.7% above its 200-day MA; RSI(2) 72.
+**Macro**
+Dollar-yen (USD/JPY) 162.59 (+0.49%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (−0.25%); Oil (WTI) 80.12 (+0.29%); Gold 3,615.20 (+0.34%); 10-year Treasury yield 5.04%.
 
-**Single names**
-Leaders: DLTR +4.26% (with other consumer staples stocks); LRCX +3.84%; DG +3.52% (with other consumer staples stocks); TER +3.50% (with other information technology stocks).
-Laggards: MRNA −6.39%; EXE −4.39% (with other energy stocks); HOOD −3.67% (with other financials stocks); EQT −3.61% (with other energy stocks).
+**Headlines**
+Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
+China: Hong Kong jewellery tycoon’s wife unloads Regalia Bay property at 15% loss
+Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
+Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
-**Disclosed flows**
-Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+**Crypto**
+BTC $48,990 (−0.39% 24h, −17.5% 30d) · ETH $1,574 (−0.21% 24h, −4.4% 30d).
+Total mkt cap $1.81T (−2.05%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
 
-**Digital assets**
-BTC $49,044 (−0.38% 24h, −17.8% 30d) · ETH $1,575 (−0.15% 24h, −5.1% 30d).
-Total mkt cap $1.81T (−2.05%) · BTC dominance 54.5% · Fear & Greed 13 (extreme fear; prior 16).
-
-**Calendar**
+**Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
@@ -40,9 +37,9 @@ Total mkt cap $1.81T (−2.05%) · BTC dominance 54.5% · Fear & Greed 13 (extre
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,618.00 | -0.79% | -1.63% | +2.32% |
-| Oil (WTI) | 80.15 | -0.96% | -1.35% | -4.22% |
-| Bitcoin | 49,044.00 | -0.38% | +4.12% | -17.51% |
+| Gold | 3,616.30 | -0.83% | -1.67% | +2.28% |
+| Oil (WTI) | 80.14 | -0.98% | -1.37% | -4.23% |
+| Bitcoin | 48,990.00 | -0.39% | +4.24% | -17.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,9 +59,9 @@ Total mkt cap $1.81T (−2.05%) · BTC dominance 54.5% · Fear & Greed 13 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -78,11 +75,10 @@ _No new open-market insider buys above threshold._
 - **PRLD** (Prelude Therapeutics Inc): 2 insiders, $16.00M
 - **JUSH** (Jushi Holdings Inc.): 2 insiders, $10.20M
 - **GLNG** (GOLAR LNG LTD): 2 insiders, $5.20M
-- **TFIN** (Triumph Financial, Inc.): 2 insiders, $797.04K
-- **CAPL** (CrossAmerica Partners LP): 2 insiders, $575.62K
 - **ABSI** (Absci Corp): 2 insiders, $507.33K
 - **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
 - **ELUT** (ELUTIA INC.): 2 insiders, $392.40K
+- **CAPL** (CrossAmerica Partners LP): 2 insiders, $385.55K
 - **XPRO** (Expro Ltd): 2 insiders, $359.71K
 - **CMCL** (Caledonia Mining Corp Plc): 2 insiders, $281.28K
 - **TMCR** (Metals Royalty Co Inc.): 2 insiders, $265.37K
@@ -91,13 +87,9 @@ _No new open-market insider buys above threshold._
 - **IE** (Ivanhoe Electric Inc.): 2 insiders, $216.44K
 - **FBLG** (FibroBiologics, Inc.): 2 insiders, $208.27K
 - **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
-- **CE** (Celanese Corp): 2 insiders, $174.37K
-- **TRIN** (Trinity Capital Inc.): 2 insiders, $155.09K
-- **LFMD** (LifeMD, Inc.): 2 insiders, $138.55K
 - **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
 - **HTLM** (HomesToLife Ltd): 2 insiders, $118.36K
 - **FSSL** (FS Specialty Lending Fund): 2 insiders, $109.80K
-- **DLHC** (DLH Holdings Corp.): 2 insiders, $98.55K
 - **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
 - **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
 - **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
