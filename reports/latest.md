@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 12:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.10% · YM −0.09%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.19%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.00% · NQ +0.09% · YM −0.08%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.20%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +0.95%; Hong Kong Hang Seng +0.85%; China Shanghai Composite +0.21%; China Shenzhen Component +0.24%; South Korea KOSPI +1.87%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.19%.
+Japan Nikkei 225 +1.05%; Hong Kong Hang Seng +0.96%; China Shanghai Composite +0.24%; China Shenzhen Component +0.29%; South Korea KOSPI +1.67%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.20%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Euro (EUR/USD) 1.067 (+0.00%); Oil (WTI) 80.94 (+1.31%); Gold 3,620.50 (+0.48%); 10-year Treasury yield 5.04%.
+Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.77 (+1.10%); Gold 3,622.30 (+0.53%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Big deals dominated 2026. Can 2027 repeat that success?
-China: Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled
+China: Chinese tennis star Zheng Qinwen hits an ace with investment in US$1b AI start-up
 Global: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
 
 **Crypto**
-BTC $49,012 (+1.38% 24h, −17.0% 30d) · ETH $1,577 (+1.45% 24h, −3.7% 30d).
+BTC $48,977 (+1.31% 24h, −17.4% 30d) · ETH $1,575 (+1.32% 24h, −4.1% 30d).
 Total mkt cap $1.81T (−0.18%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,10 +35,10 @@ Total mkt cap $1.81T (−0.18%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.45 | +0.05% | +0.28% | +2.35% |
-| Gold | 3,619.70 | +0.46% | -0.45% | -0.55% |
-| Oil (WTI) | 80.91 | +1.28% | -1.26% | -2.61% |
-| Bitcoin | 49,012.00 | +1.38% | +4.14% | -17.49% |
+| Dollar Index | 106.43 | +0.03% | +0.25% | +2.32% |
+| Gold | 3,625.90 | +0.63% | -0.28% | -0.38% |
+| Oil (WTI) | 80.96 | +1.34% | -1.20% | -2.55% |
+| Bitcoin | 48,977.00 | +1.31% | +4.23% | -17.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
