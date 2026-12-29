@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 10:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.33% at 7,394.52 intraday; 129 of 503 constituents higher. Energy leads (+0.37%), Utilities lags (−0.76%).
+SPX −0.30% at 7,396.38 at the close; 125 of 503 constituents higher. Energy led (+0.38%), Utilities lagged (−0.80%).
 
 **Equities**
-Nasdaq Comp. −0.25% · INDU −0.18% · RTY −0.13%. Internals: A/D 129/374 · 59% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.36% vs. index −0.33%.
+Nasdaq Comp. −0.22% · INDU −0.17% · RTY −0.13%. Internals: A/D 125/378 · 59% above 200-day MA · 21 within 1% of 52-week high · avg. constituent −0.37% vs. index −0.30%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.42 (+0.02%) · Gold 3,574.80 (−0.79%) · WTI 80.15 (+0.33%).
+UST 10Y 5.07% (+3 bp) · DXY 106.46 (+0.05%) · Gold 3,574.00 (−0.81%) · WTI 80.04 (+0.19%).
 
 **Volatility**
-VIX 15.53 (+0.10 pts); SPX 20-day realized 20.4%, implied discount of 4.9 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 45.
+VIX 15.59 (+0.16 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 46.
 
 **Single names**
-Leaders: MRNA +4.96%; OKTA +4.41% (earnings or outlook news); AKAM +2.78% (with other information technology stocks); FTNT +2.51% (with other information technology stocks).
-Laggards: TER −3.17% (earnings or outlook news); RDDT −2.60%; NCLH −2.43%; RL −2.25%.
+Leaders: MRNA +5.88%; OKTA +4.70% (earnings or outlook news); AKAM +3.15% (with other information technology stocks); FTNT +2.86% (with other information technology stocks).
+Laggards: RDDT −3.25%; TER −2.99% (earnings or outlook news); NCLH −2.59%; PODD −2.31%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,247 (−0.65% 24h, −18.9% 30d) · ETH $1,545 (+0.26% 24h, −6.1% 30d).
+BTC $48,248 (−0.47% 24h, −19.4% 30d) · ETH $1,544 (+0.31% 24h, −6.8% 30d).
 Total mkt cap $1.79T (−3.01%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -33,43 +33,39 @@ Total mkt cap $1.79T (−3.01%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,394.52 | -0.33% | +0.62% | +1.33% |
-| Nasdaq | 25,028.40 | -0.25% | +0.04% | +3.73% |
-| Dow | 50,389.86 | -0.18% | +1.18% | -0.76% |
-| Russell 2000 | 2,688.80 | -0.13% | -0.25% | -2.24% |
-| VIX | 15.53 | +0.65% | -8.65% | -34.78% |
-| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.42 | +0.02% | +0.25% | +2.32% |
-| Gold | 3,574.80 | -0.79% | -1.68% | -1.78% |
-| Oil (WTI) | 80.15 | +0.33% | -2.18% | -3.53% |
-| Bitcoin | 48,247.00 | -0.65% | -1.89% | -19.52% |
+| S&P 500 | 7,396.38 | -0.30% | +0.64% | +1.36% |
+| Nasdaq | 25,034.77 | -0.22% | +0.07% | +3.75% |
+| Dow | 50,396.69 | -0.17% | +1.20% | -0.74% |
+| Russell 2000 | 2,688.62 | -0.13% | -0.26% | -2.24% |
+| VIX | 15.59 | +1.04% | -8.29% | -34.52% |
+| 10Y Yield | 5.07 | +0.60% | +1.12% | +2.63% |
+| Dollar Index | 106.46 | +0.05% | +0.28% | +2.35% |
+| Gold | 3,574.00 | -0.81% | -1.70% | -1.80% |
+| Oil (WTI) | 80.04 | +0.19% | -2.32% | -3.66% |
+| Bitcoin | 48,248.00 | -0.47% | -2.00% | -19.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 285.92 | -1.46% | -1.46% | +3.98% |
-| PLTR | 209.38 | +1.24% | +1.13% | +21.62% |
-| XOM | 162.74 | +0.83% | +4.39% | +1.60% |
-| MSFT | 460.88 | -0.61% | +0.46% | -6.49% |
-| AMZN | 272.60 | -0.53% | +1.11% | +7.27% |
-| META | 725.77 | -0.46% | +0.45% | +15.39% |
-| NVDA | 141.22 | -0.45% | -0.16% | -6.16% |
-| AVGO | 403.41 | -0.18% | +0.91% | +29.16% |
-| BRK-B | 588.35 | -0.14% | +1.84% | +1.30% |
-| TSLA | 386.35 | +0.13% | -1.33% | -3.41% |
-| JPM | 311.06 | -0.12% | +1.68% | -3.68% |
-| AAPL | 343.44 | -0.09% | +0.42% | -4.21% |
+| GOOGL | 285.46 | -1.62% | -1.62% | +3.82% |
+| PLTR | 209.34 | +1.22% | +1.11% | +21.59% |
+| XOM | 162.70 | +0.81% | +4.36% | +1.58% |
+| MSFT | 461.07 | -0.57% | +0.50% | -6.45% |
+| AMZN | 272.61 | -0.52% | +1.11% | +7.28% |
+| META | 725.60 | -0.48% | +0.43% | +15.37% |
+| NVDA | 141.26 | -0.42% | -0.13% | -6.13% |
+| BRK-B | 588.07 | -0.19% | +1.79% | +1.25% |
+| TSLA | 386.48 | +0.17% | -1.29% | -3.38% |
+| JPM | 310.97 | -0.15% | +1.65% | -3.71% |
+| AVGO | 403.61 | -0.12% | +0.96% | +29.22% |
+| AAPL | 343.68 | -0.02% | +0.49% | -4.14% |
 
-**Top gainers:** IONQ +12.08% · NGL +9.39% · USAR +7.32% · TXG +7.13% · RGTI +6.54% · NLST +5.60% · BEP +5.06% · QBTS +5.28%
-**Top losers:** MAAS -35.46% · SITM -4.98% · ALAB -4.45% · FIGR -4.38% · AGLT -5.29% · MTSI -3.83% · BILI -3.78% · FPS -3.50%
-**Most active:** USAR +7.32% · NVDA -0.45% · IONQ +12.08% · ANT +2.17% · IREN +2.01% · NIO -0.29% · SPCX +1.92% · ONDS +2.53%
+**Top gainers:** IONQ +11.64% · NGL +8.03% · TXG +7.64% · USAR +6.16% · RGTI +6.63% · MRNA +5.89% · QBTS +5.07% · BEP +5.13%
+**Top losers:** MAAS -34.68% · AGLT -5.96% · SITM -4.97% · ALAB -4.30% · BILI -4.27% · FIGR -4.19% · MTSI -3.80% · DFTX -3.48%
+**Most active:** USAR +6.09% · NVDA -0.44% · IONQ +11.64% · ANT +2.16% · IREN +2.15% · NIO -0.70% · SPCX +1.90% · ONDS +2.61%
 
-## 🟢 Insider Buys (1 new, 23 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [NTB](https://www.sec.gov/Archives/edgar/data/1829065/000165324226000191/0001653242-26-000191-index.htm) | Lynch Mark T | Director | $92.99K | 2.0 | +0.7% | 2026-12-17 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 4 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -122,7 +118,7 @@ Total mkt cap $1.79T (−3.01%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Restaurant franchisee bankruptcies in 2026 top pandemic levels, with more expected in 2027](https://seekingalpha.com/news/4687210-restaurant-franchisee-bankruptcies-in-2026-top-pandemic-levels-with-more-expected-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [IonQ shares surge as quantum computing company set to join S&P MidCap 400](https://seekingalpha.com/news/4687177-ionq-shares-surge-as-quantum-computing-company-set-to-join-sp-midcap-400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
