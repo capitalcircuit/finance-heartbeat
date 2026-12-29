@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:36 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.12% · NQ −0.35% · YM −0.09% · RTY −0.33%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.07% · NQ −0.25% · YM −0.06% · RTY −0.29%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; AXON +2.67%.
-Down: TER −1.58%; MCHP −1.53%; P −1.50%.
+Up: MRSH +4.78%; AXON +2.67%; OKTA +1.50%.
+Down: TER −1.58%; MCHP −1.53%; KLAC −1.52%.
 
 **Macro**
-Oil (WTI) 79.98 (+0.11%); Gold 3,604.00 (+0.02%); 10-year Treasury yield 5.04%; Dollar index 106.41 (+0.01%).
+Oil (WTI) 79.92 (+0.04%); Gold 3,603.00 (+0.00%); 10-year Treasury yield 5.04%; Dollar index 106.42 (+0.02%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.02%; Germany DAX +0.00%; UK FTSE 100 +0.02%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.03%; Germany DAX +0.01%; UK FTSE 100 +0.03%.
 
 **Crypto**
-BTC $48,371 (+0.27% 24h, −17.5% 30d) · ETH $1,550 (+1.12% 24h, −4.1% 30d).
+BTC $48,360 (+0.03% 24h, −17.5% 30d) · ETH $1,550 (+0.88% 24h, −4.1% 30d).
 Total mkt cap $1.77T (−2.22%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
@@ -26,12 +26,12 @@ Total mkt cap $1.77T (−2.22%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.99 | +3.63% | -5.94% | -32.84% |
+| VIX | 15.97 | +3.50% | -6.06% | -32.93% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.42 | +0.02% | +0.24% | +2.32% |
-| Gold | 3,603.90 | +0.02% | -0.88% | -0.98% |
-| Oil (WTI) | 79.95 | +0.08% | -2.43% | -3.77% |
-| Bitcoin | 48,371.00 | +0.27% | -1.76% | -19.41% |
+| Dollar Index | 106.42 | +0.02% | +0.24% | +2.31% |
+| Gold | 3,603.40 | +0.01% | -0.89% | -0.99% |
+| Oil (WTI) | 79.90 | +0.01% | -2.49% | -3.83% |
+| Bitcoin | 48,360.00 | +0.03% | -1.84% | -19.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,7 +107,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [YETI expands its product collaboration with John Deere](https://seekingalpha.com/news/4687166-yeti-expands-its-product-collaboration-with-john-deere?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [How weak U.S. Treasury auctions are leading global bond markets lower](https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
