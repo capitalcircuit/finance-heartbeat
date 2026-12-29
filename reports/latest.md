@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.07% · NQ −0.19% · YM −0.17% · RTY −0.31%. Largest SPX constituent move pre-market: AXON +2.67%.
+U.S. equity futures: ES −0.11% · NQ −0.26% · YM −0.18% · RTY −0.35%. Largest SPX constituent move pre-market: AXON +2.67%.
 
 **Movers**
 Up: AXON +2.67%; FITB +1.66%.
 Down: HCA −1.91%; XYZ −1.87%.
 
 **Macro**
-Oil (WTI) 80.43 (+0.68%); Gold 3,607.20 (+0.11%); 10-year Treasury yield 5.04%; Dollar index 106.39 (−0.01%).
+Oil (WTI) 80.31 (+0.53%); Gold 3,608.10 (+0.14%); 10-year Treasury yield 5.04%; Dollar index 106.38 (−0.02%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.10%; Germany DAX +0.03%; UK FTSE 100 +0.06%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.09%; Germany DAX +0.03%; UK FTSE 100 +0.04%.
 
 **Crypto**
-BTC $48,251 (−0.05% 24h, −17.6% 30d) · ETH $1,547 (+0.66% 24h, −4.4% 30d).
+BTC $48,235 (−0.06% 24h, −17.6% 30d) · ETH $1,546 (+0.62% 24h, −4.4% 30d).
 Total mkt cap $1.76T (−2.56%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
@@ -28,10 +28,10 @@ Total mkt cap $1.76T (−2.56%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.86 | +2.79% | -6.71% | -33.39% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.38 | -0.02% | +0.21% | +2.28% |
-| Gold | 3,606.80 | +0.10% | -0.80% | -0.90% |
-| Oil (WTI) | 80.44 | +0.69% | -1.83% | -3.18% |
-| Bitcoin | 48,251.00 | -0.05% | -1.97% | -19.58% |
+| Dollar Index | 106.39 | -0.01% | +0.22% | +2.29% |
+| Gold | 3,607.10 | +0.11% | -0.79% | -0.89% |
+| Oil (WTI) | 80.26 | +0.46% | -2.05% | -3.39% |
+| Bitcoin | 48,235.00 | -0.06% | -1.99% | -19.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.76T (−2.56%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 24 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -105,9 +105,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [DRAM price gains to slow in Q1, NAND flash prices set to decline: TrendForce](https://seekingalpha.com/news/4687134-dram-price-gains-to-slow-in-q1-nand-flash-prices-set-to-decline-trendforce?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
