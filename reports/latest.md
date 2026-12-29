@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:36 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.33% at 7,394.84 intraday; 126 of 503 constituents higher. Energy leads (+0.71%), Communication Services lags (−0.70%).
+SPX −0.32% at 7,395.48 intraday; 134 of 503 constituents higher. Energy leads (+0.70%), Real Estate lags (−0.72%).
 
 **Equities**
-Nasdaq Comp. −0.31% · INDU −0.14% · RTY −0.24%. Internals: A/D 126/377 · 59% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.39% vs. index −0.33%.
+Nasdaq Comp. −0.30% · INDU −0.14%. Internals: A/D 134/369 · 59% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.38% vs. index −0.32%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.56 (+0.15%) · Gold 3,575.80 (−0.76%) · WTI 79.42 (−0.59%).
+UST 10Y 5.06% (+2 bp) · DXY 106.68 (+0.26%) · Gold 3,568.30 (−0.97%) · WTI 79.50 (−0.49%).
 
 **Volatility**
-VIX 15.62 (+0.19 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 45.
+VIX 15.61 (+0.18 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 45.
 
 **Single names**
-Leaders: MRNA +6.71%; OKTA +4.43% (earnings or outlook news); AKAM +3.05% (with other information technology stocks); FTNT +2.72% (with other information technology stocks).
-Laggards: TER −3.47% (earnings or outlook news); RDDT −2.93%; NCLH −2.77%; PODD −2.56%.
+Leaders: MRNA +6.61%; OKTA +4.70% (earnings or outlook news); AKAM +3.18% (with other information technology stocks); FTNT +2.97% (with other information technology stocks).
+Laggards: TER −3.54% (earnings or outlook news); RDDT −3.02%; NCLH −2.81%; SKYD −2.47% (with other communication services stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,116 (−0.46% 24h, −19.4% 30d) · ETH $1,543 (+0.39% 24h, −6.8% 30d).
+BTC $48,050 (−0.66% 24h, −19.4% 30d) · ETH $1,540 (+0.12% 24h, −6.8% 30d).
 Total mkt cap $1.79T (−3.06%) · BTC dominance 54.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -33,37 +33,37 @@ Total mkt cap $1.79T (−3.06%) · BTC dominance 54.1% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,394.84 | -0.33% | +0.62% | +1.33% |
-| Nasdaq | 25,012.66 | -0.31% | -0.02% | +3.66% |
-| Dow | 50,409.28 | -0.14% | +1.22% | -0.72% |
-| Russell 2000 | 2,685.64 | -0.24% | -0.37% | -2.35% |
-| VIX | 15.62 | +1.23% | -8.12% | -34.40% |
-| 10Y Yield | 5.06 | +0.52% | +1.04% | +2.55% |
-| Dollar Index | 106.56 | +0.15% | +0.37% | +2.45% |
-| Gold | 3,575.80 | -0.76% | -1.65% | -1.75% |
-| Oil (WTI) | 79.42 | -0.59% | -3.08% | -4.41% |
-| Bitcoin | 48,116.00 | -0.46% | -2.15% | -19.73% |
+| S&P 500 | 7,395.48 | -0.32% | +0.63% | +1.34% |
+| Nasdaq | 25,014.65 | -0.30% | -0.01% | +3.67% |
+| Dow | 50,410.87 | -0.14% | +1.23% | -0.72% |
+| VIX | 15.61 | +1.17% | -8.18% | -34.44% |
+| 10Y Yield | 5.06 | +0.48% | +1.00% | +2.51% |
+| Dollar Index | 106.68 | +0.26% | +0.49% | +2.57% |
+| Gold | 3,568.30 | -0.97% | -1.86% | -1.96% |
+| Oil (WTI) | 79.50 | -0.49% | -2.98% | -4.31% |
+| Bitcoin | 48,050.00 | -0.66% | -2.39% | -19.93% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 286.21 | -1.36% | -1.36% | +4.09% |
-| PLTR | 209.02 | +1.06% | +0.96% | +21.40% |
-| XOM | 162.88 | +0.92% | +4.48% | +1.69% |
-| NVDA | 140.96 | -0.63% | -0.34% | -6.33% |
-| MSFT | 461.90 | -0.39% | +0.68% | -6.28% |
-| META | 726.26 | -0.39% | +0.52% | +15.47% |
-| AVGO | 402.65 | -0.36% | +0.72% | +28.91% |
-| AMZN | 273.08 | -0.35% | +1.28% | +7.46% |
-| TSLA | 385.05 | -0.20% | -1.66% | -3.74% |
-| JPM | 310.98 | -0.14% | +1.65% | -3.71% |
-| BRK-B | 588.94 | -0.04% | +1.94% | +1.40% |
+| GOOGL | 286.10 | -1.40% | -1.40% | +4.05% |
+| PLTR | 209.13 | +1.12% | +1.01% | +21.47% |
+| XOM | 162.83 | +0.89% | +4.45% | +1.65% |
+| NVDA | 140.89 | -0.68% | -0.39% | -6.38% |
+| META | 725.68 | -0.47% | +0.44% | +15.38% |
+| MSFT | 461.65 | -0.45% | +0.63% | -6.33% |
+| AMZN | 273.06 | -0.36% | +1.28% | +7.45% |
+| AVGO | 403.26 | -0.21% | +0.87% | +29.11% |
+| TSLA | 385.15 | -0.17% | -1.63% | -3.71% |
+| JPM | 310.99 | -0.14% | +1.65% | -3.71% |
+| AAPL | 343.55 | -0.06% | +0.45% | -4.18% |
+| BRK-B | 588.84 | -0.06% | +1.92% | +1.39% |
 
-**Top gainers:** IONQ +9.99% · MRNA +6.73% · TXG +5.15% · USAR +4.28% · REPL +5.16% · PBF +4.60% · RBRK +4.24% · BEP +4.43%
-**Top losers:** MAAS -35.32% · AVRX -5.45% · SITM -5.23% · ALAB -4.98% · AGLT -4.83% · CIFR -3.92% · FIGR -4.15% · CDE -4.06%
-**Most active:** USAR +4.28% · NVDA -0.63% · ANT +0.95% · IONQ +9.99% · IREN +1.35% · NIO -0.40% · SPCX +2.31% · ONDS +1.17%
+**Top gainers:** IONQ +10.27% · NGL +9.00% · MRNA +6.61% · TXG +5.57% · REPL +5.16% · BEP +4.92% · OKTA +4.73% · RBRK +4.53%
+**Top losers:** MAAS -36.05% · SITM -5.24% · AGLT -5.24% · ALAB -5.18% · FIGR -4.03% · CDE -4.33% · BILI -4.07% · MTSI -4.07%
+**Most active:** USAR +3.92% · NVDA -0.68% · ANT +1.01% · IONQ +10.27% · IREN +1.15% · NIO -0.39% · SPCX +2.26% · ONDS +0.81%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -117,8 +117,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [U.S. equities inch lower on the holiday-shortened week](https://seekingalpha.com/news/4687239-us-equities-are-muted-on-the-holiday-shortened-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.](https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories)
+- [Marelli moves closer to Chapter 11 exit after court approval](https://seekingalpha.com/news/4687276-marelli-moves-closer-to-chapter-11-exit-after-court-approval?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
