@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.34% at 7,393.40 at the close; 207 of 503 constituents higher. Energy led (+1.35%), Communication Services lagged (−0.71%).
+SPX −0.34% at 7,393.40 at the close; 207 of 502 constituents higher. Energy led (+1.35%), Communication Services lagged (−0.71%).
 
 **Equities**
-Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 207/296 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
+Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 207/295 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.77 (+0.35%) · Gold 3,554.80 (−1.34%) · WTI 78.70 (−1.49%).
+UST 10Y 5.06% (+3 bp) · DXY 106.77 (+0.35%) · Gold 3,556.30 (−1.30%) · WTI 78.69 (−1.50%).
 
 **Volatility**
 VIX 15.55 (+0.12 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 44.
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,073 (−1.45% 24h, −19.2% 30d) · ETH $1,537 (−1.78% 24h, −6.4% 30d).
-Total mkt cap $1.78T (−3.62%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,076 (−1.64% 24h, −19.2% 30d) · ETH $1,536 (−1.94% 24h, −6.4% 30d).
+Total mkt cap $1.78T (−3.73%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -40,9 +40,9 @@ Total mkt cap $1.78T (−3.62%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
-| Gold | 3,554.80 | -1.34% | -2.23% | -2.33% |
-| Oil (WTI) | 78.70 | -1.49% | -3.95% | -5.27% |
-| Bitcoin | 48,073.00 | -1.45% | -2.31% | -19.86% |
+| Gold | 3,556.30 | -1.30% | -2.19% | -2.29% |
+| Oil (WTI) | 78.69 | -1.50% | -3.97% | -5.28% |
+| Bitcoin | 48,076.00 | -1.64% | -2.25% | -19.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
