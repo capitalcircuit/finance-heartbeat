@@ -178,7 +178,8 @@ def _world(P):
 
 _Y = date.today().year
 TITLES = {   # hand-written search titles, 60 characters or less with the brand where it fits; the main search words first
-    "data-check": ("Data Check: Our Numbers vs. Official Filings",), "hyperliquid-wallet-tracker": ("Hyperliquid Wallet Tracker: PnL, Positions & Top Traders",), "moving-together": ("Stocks Insiders, Congress & Funds Buy Together",),
+    "data-check": ("Data Check: Our Numbers vs. Official Filings",), "hyperliquid-wallet-tracker": ("Hyperliquid Wallet Tracker: PnL, Positions & Top Traders",),
+    "hyperliquid-outcomes": ("Hyperliquid Outcome Markets: Live Odds for Games & Fed",), "moving-together": ("Stocks Insiders, Congress & Funds Buy Together",),
     "8-k-filings": ("Latest 8-K Filings: Company News Sent to the SEC",), "about": ("About Capital Circuit: Sources & Methods",),
     "activist-stakes": ("Activist Stakes: Latest 13D & 13G Filings",), "congress-trades": (f"Congress Stock Trades ({_Y}): Latest Buys & Sells",),
     "crypto": ("Live Crypto Prices, Charts & Funding Rates",), "disclosure-delays": ("How Late Are Insider & Congress Trade Reports?",),
@@ -331,6 +332,29 @@ def sections(P, cong, inst, known, names):
                  ["What is the break-even win rate?", "The win rate at which a trader's average win and average loss would net to zero: average loss divided by the sum of average win and average loss. A trader who wins small and loses big needs a high win rate just to break even, so compare the two numbers, not the win rate alone."],
                  ["Is Hyperliquid wallet data public?", "Yes. Hyperliquid runs on its own blockchain, and positions, trades and balances of every address are public. Addresses are not linked to names unless the owner chooses a display name on the leaderboard."],
                  ["Who are the top traders on Hyperliquid?", f"The tables on this page list the accounts with the highest profit over 30 days, 7 days and all time from Hyperliquid's public leaderboard, refreshed hourly. Past profit says nothing about future results; many top accounts made most of their gain from a few large bets or from tokens they hold."]])
+    O = P.get("hlo") or {}
+    if O.get("g") or O.get("fed"):
+        from zoneinfo import ZoneInfo
+        et = lambda u: datetime.fromtimestamp(u, ZoneInfo("America/New_York")).strftime("%b %-d, %-I:%M %p ET")
+        ch = lambda v: "–" if v is None else f"{v * 100:.0f}%"
+        G = [g for g in O.get("g") or [] if g["st"] > (O.get("at") or 0) - 3 * 3600][:30]
+        fed = O.get("fed") or {}
+        fedp = ""
+        if fed.get("o"):
+            fut = dict(zip(("Cut", "No change", "Hike"), fed.get("fut") or []))
+            fedp = (f"<h3>Fed decision, {esc(fed.get('label') or '')}</h3>" + table(["Outcome", "Hyperliquid", "Fed funds futures"],
+                    [[esc(r[0]), ch(r[2]), f"{fut[r[0]]}%" if r[0] in fut else "–"] for r in fed["o"]]))
+        F = "".join(f"<h3>{esc(f['lg'])} winner ({esc(f.get('season') or '')})</h3>" + table(["Team", "Hyperliquid chance"], [[esc(r[0]), ch(r[2])] for r in f["o"]]) for f in O.get("f") or [])
+        add("hyperliquid-outcomes", "outcomes", "Hyperliquid Outcome Markets: Live Odds for Games, Season Winners & the Fed", "Hyperliquid outcome markets",
+            "Live odds from Hyperliquid's outcome markets: NBA, NFL, college football and soccer games, season winners and the Fed decision, with 24h volume. Free.",
+            "<p>Hyperliquid's outcome markets trade shares that pay $1 if something happens and $0 if not, so a share's price is the chance the market gives it. "
+            "This page lists every open market with its price, the price a day ago and 24-hour volume. The Fed market is shown next to the odds worked out from fed funds futures.</p>"
+            + "<h3>Next games</h3>" + table(["Start", "League", "Game", "Hyperliquid chances", "24h volume"],
+                [[et(g["st"]), esc(g["lg"]), esc(" vs ".join(r[0] for r in g["o"] if r[0] != "Draw")), " · ".join(f"{esc(r[0])} {ch(r[2])}" for r in g["o"]), usd(g.get("vol") or 0)] for g in G])
+            + fedp + F,
+            faq=[["What are Hyperliquid outcome markets?", "Markets on Hyperliquid where each share pays $1 if an outcome happens (a team wins, the Fed hikes) and $0 if not. The share price, between $0 and $1, reads as the chance traders give that outcome."],
+                 ["How is the chance worked out?", "From Hyperliquid's mark price for the outcome's share: the median of the best buy order, the best sell order and the last trade. Thin markets with little volume can be far from other sources."],
+                 ["Why don't the chances add up to 100%?", "Each outcome of a soccer match (win, draw, loss) trades on its own, so their prices can add to a little more or less than 100%, and the gap widens in thin markets."]])
     secs = (P.get("screener") or {}).get("sectors") or []
     add("heatmap", "markets/heat", "S&P 500 Heatmap: Stocks by Sector, Size and Daily Move", "S&P 500 heatmap",
         "S&P 500 heat map grouped by sector, sized by market value and colored by the day's move, with world indexes and the Treasury yield curve.",
@@ -474,6 +498,7 @@ def home(P):
         ("/insider-buying", "Insider buying", "large purchases by company executives and directors"), ("/congress-trades", "Congress stock trades", "what House members and senators disclosed"),
         ("/government-contractors", "Government contractors", "stocks ranked by U.S. government contract dollars"),
         ("/hyperliquid-wallet-tracker", "Hyperliquid wallet tracker", "any wallet's positions, PnL and trades, and the top traders"),
+        ("/hyperliquid-outcomes", "Hyperliquid outcome markets", "live odds for games, season winners and the Fed decision"),
         ("/institutions", "Institutional holdings", "what large managers own, from 13F filings"), ("/activist-stakes", "Activist stakes", "new 13D and 13G filings above 5%"), ("/8-k-filings", "8-K filings", "company news reported to the SEC"), ("/ipo-calendar", "IPO calendar", "expected, priced and newly filed"), ("/options-activity", "Options activity", "put/call ratios and unusual contracts"), ("/strategy-tester", "Rule tester", "backtest a rule on any ticker"), ("/stock-screener", "Stock screener", "about 3,300 U.S. stocks on 114 measures"),
         ("/earnings-calendar", "Earnings calendar", "who reports this week"), ("/heatmap", "S&amp;P 500 heatmap", "sectors and stocks by size and move"), ("/index-funds", "Index funds", "compared by cost"),
         ("/etf-screener", "ETF screener", "returns, fees and yields"), ("/crypto", "Crypto prices", "the top 100 coins"), ("/sectors", "Sectors", "performance of the 11 S&amp;P 500 sectors"), ("/leaderboards", "Leaderboards", "S&amp;P 500 companies ranked by dividends, margins and more"), ("/world-markets", "World markets", "indexes, rates, commodities"), ("/watchlist", "Watchlist", "saved in your browser"), ("/about", "About", "sources, methods and privacy"))) + "</ul>")
@@ -639,6 +664,8 @@ def build(docs, P):
     names = {**scan_names(docs), **names}
     if (docs / "gov.json").exists():
         P = {**P, "gov": json.loads((docs / "gov.json").read_text())}
+    if (docs / "smart" / "outcomes.json").exists():
+        P = {**P, "hlo": json.loads((docs / "smart" / "outcomes.json").read_text())}
     for k in ("filings", "options"):
         if (docs / f"{k}.json").exists():
             P = {**P, k: json.loads((docs / f"{k}.json").read_text())}

@@ -885,6 +885,7 @@
     <div class="dd"><button class="nv" data-g="crypto" aria-haspopup="true" aria-expanded="false">Crypto <i>▾</i></button>
       <div class="menu" role="menu">
         <a role="menuitem" href="/crypto"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5h3.8a2.2 2.2 0 0 1 0 4.5H9.5zm0 4.5h4.3a2.2 2.2 0 0 1 0 4.5H9.5zM9.5 6v12"/></svg></span><div><b>Crypto Markets</b><small>Top 100 coins, sentiment, movers</small></div></a>
+        <a role="menuitem" href="/hyperliquid-outcomes"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 3"/></svg></span><div><b>Outcome Markets</b><small>Hyperliquid odds: games, season winners, the Fed</small></div></a>
         <a role="menuitem" href="#wallet/long-term"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M11 20V5M17 20v-7M3 20h18"/></svg></span><div><b>New Long-Term Positions</b><small>What profitable long holders just started</small></div></a>
         <a role="menuitem" href="#wallet/long-term/moves"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M11 20V5M17 20v-7M3 20h18"/></svg></span><div><b>Long-Term Traders: Moves</b><small>What they opened, added to, cut or closed</small></div></a>
         <a role="menuitem" href="#wallet/winners"><span class="mi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V11M11 20V5M17 20v-7M3 20h18"/></svg></span><div><b>Winners, Last 24h</b><small>What wallets up $1M+ bought and sold</small></div></a>
@@ -1044,6 +1045,13 @@
   <div class="card" id="hw-lb"><h2>Top Hyperliquid traders <span class="tag" id="hw-lbt"></span></h2>
     <div class="seg" id="hw-lw" style="margin:0 0 10px"></div><div class="scroll"><table id="hw-lbx"></table></div><div class="note" id="hw-lbn"></div></div>
 </section>
+<section class="view" id="view-outcomes">
+  <div class="card" style="margin-bottom:16px"><h2>Current odds <span class="tag" id="oc-at"></span></h2>
+    <p class="note" style="margin:0 0 10px">Each share pays $1 if the outcome happens and $0 if not, so its price is the chance traders give it.</p>
+    <div class="seg" id="oc-t" style="margin:0 0 10px"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px"><select class="eq-sel" id="oc-l" aria-label="Filter"></select><select class="eq-sel" id="oc-s" aria-label="Sort by"></select></div>
+    <div class="scroll"><table id="oc-x"></table></div><div class="note" id="oc-n"></div></div>
+</section>
 
 <section class="view" id="view-index">
   <div class="card" style="margin-bottom:16px">
@@ -1182,6 +1190,7 @@
     <li><b>Dec 22, 2026</b> New Hyperliquid wallet tracker: paste any address to see its positions, profit and loss, win rate against its break-even win rate, and every completed trade, plus the top traders on Hyperliquid's leaderboard. Later the same day: a Return % chart (time-weighted, so deposits don't count as gains), % next to each PnL figure, and PnL as a % of margin or trade size.</li>
     <li><b>Dec 25, 2026</b> Wallet tracker: new "Long-term traders" tab with ten profitable wallets that hold for days to months, what they hold now by coin, and how their past shorts did.</li>
     <li><b>Dec 26, 2026</b> New in the wallet tracker: Sharp Whales, the latest $500K+ trades by large accounts that are up $1M+ and up this month, with what they hold now and what prices did 24 hours to 30 days after past trades like these. Wallet tracker is easier to get around: shortcuts at the top, every section has its own link you can share or bookmark, and a Back link when you open a trader. The Crypto menu at the top now leads straight to each section. The Savings page was removed. Also fixed: the VIX showed 0.00% overnight instead of its last change; tiny changes no longer show as "−0.00%"; IPO lists say when their source has stopped answering; and the wallet test figures now come from the full test. "Long-term traders" now opens with New positions: what 32 profitable long-term holders started recently and still hold. The Top traders list and wallet pages no longer treat token vaults as traders (one showed a paper loss of $8.7B). There are five short tabs, including Recent moves, a running list of what they open, add to, cut or close. Its past-shorts numbers were corrected: shorts with missing trades are no longer counted.</li>
+    <li><b>Dec 29, 2026</b> Hyperliquid outcome markets (/hyperliquid-outcomes): current odds for games, season winners, the Fed decision and crypto price questions, sortable by start time, volume, 24-hour move, favorite and closest odds, live every 30 seconds. The Fed market is shown next to the odds from fed funds futures.</li>
     <li><b>Dec 23, 2026</b> Wallet tracker: daily PnL chart (green and red days, best and worst day, streak), money in and out (deposits, withdrawals, transfers), funding paid and received by coin, spot balances, the record split into longs and shorts, a whale summary across all coins (long/short split, most net long and short, last 24 hours of moves) and a guide to what each number means. Also: position length (average, median, winners vs. losers, results by how long trades were held) and how long each open position has been open.</li>
     <li><b>Dec 22, 2026</b> Every Hyperliquid perp's page now shows the largest positions held by the 500 biggest active accounts, the long/short split among them, and their recent $500K+ moves; the wallet tracker lists those moves across all coins.</li>
     <li><b>Dec 21, 2026</b> The Savings page no longer has a referral link. It explains what to look for in a high-yield savings account and keeps the calculator.</li>
@@ -1239,7 +1248,7 @@
       <div><div class="fbrand">Capital Circuit</div><p>Market data, filings and research tools for individual investors.</p></div>
       <div><b>Markets</b><a href="/">Overview</a><a href="/world-markets">World &amp; Rates</a><a href="/heatmap">Heatmaps</a><a href="/earnings-calendar">Calendar</a><a href="/market-expectations">What Markets Expect</a></div>
       <div><b>Invest</b><a href="/stock-screener">Stock Screener</a><a href="/oversold-stocks">Oversold Stocks</a><a href="/insider-buying">Insider Buying</a><a href="/congress-trades">Congress Trades</a><a href="/activist-stakes">SEC Filings</a><a href="/ipo-calendar">IPO Calendar</a><a href="/options-activity">Options Activity</a><a href="/strategy-tester">Rule Tester</a><a href="/government-contractors">Government Contractors</a><a href="/institutions">Institutions</a><a href="/signal-scorecard">Verified Signals</a><a href="/signals-now">Signals Now</a><a href="/moving-together">Moving Together</a><a href="/earnings-reactions">Earnings Reactions</a><a href="/public-flow">Public Flow</a><a href="/etf-screener">Funds &amp; ETFs</a><a href="/index-funds">Index Funds</a></div>
-      <div><b>Crypto</b><a href="/crypto">Crypto Markets</a><a href="/hyperliquid-wallet-tracker">Wallet Tracker</a><a href="/hyperliquid-wallet-tracker#wallet/long-term">Long-Term Traders</a><a href="/hyperliquid-wallet-tracker#wallet/winners">Winners, Last 24h</a><a href="/hyperliquid-wallet-tracker#wallet/sharp">Sharp Whales</a><a href="/hyperliquid-wallet-tracker#wallet/whales">Whale Moves</a></div>
+      <div><b>Crypto</b><a href="/crypto">Crypto Markets</a><a href="/hyperliquid-outcomes">Outcome Markets</a><a href="/hyperliquid-wallet-tracker">Wallet Tracker</a><a href="/hyperliquid-wallet-tracker#wallet/long-term">Long-Term Traders</a><a href="/hyperliquid-wallet-tracker#wallet/winners">Winners, Last 24h</a><a href="/hyperliquid-wallet-tracker#wallet/sharp">Sharp Whales</a><a href="/hyperliquid-wallet-tracker#wallet/whales">Whale Moves</a></div>
       <div><b>My Money</b><a href="/portfolio">Portfolio</a><a href="/watchlist">Watchlist</a></div>
       <div><b>About</b><a href="/about">About &amp; data sources</a><a href="/data-check">Data check</a><a href="/about#about/brief">How the brief works</a><a href="/about#about/changes">Changes</a><a href="/about#about/privacy">Privacy</a><a href="/about#about/disclaimer">Disclaimer</a></div>
     </div>
@@ -3307,6 +3316,7 @@ const VHEAD = {
   index: ["Index funds", "Funds that track the same index, compared on cost."],
   crypto: ["Crypto", "The 100 largest coins by market value, priced live."],
   wallet: ["Hyperliquid wallet tracker", "Positions, profit and loss, win rate and every completed trade for any Hyperliquid address, plus the top traders."],
+  outcomes: ["Hyperliquid outcome markets", "Current odds for games, season winners, the Fed decision and crypto prices, from Hyperliquid's outcome markets."],
   about: ["About this site", "Where the numbers come from, how the brief is written, and what we store."],
   insiders: ["Insider trades", "Stock bought and sold by company officers, directors and large owners, from SEC Form 4 filings. One year of history."],
   options: ["Options activity", "Put/call ratios, implied volatility and unusually busy contracts in the most traded names."],
@@ -3335,6 +3345,7 @@ const LAG = {
   screener: "Yahoo Finance prices, SEC filings",
   react: "Nasdaq earnings dates, Yahoo Finance prices",
   crypto: "Hyperliquid (live), CoinGecko",
+  outcomes: "Hyperliquid outcome markets (live every 30 s) · fed funds futures",
   wallet: "Hyperliquid public API (live) · leaderboard hourly · whale positions every ~15 min",
 };
 function viewHead(v) { document.documentElement.dataset.view = v; const lg = LAG[v]; $("vlag").hidden = !lg;
@@ -4465,7 +4476,7 @@ const CMDS = {
   HEAT: ["markets/heat", "S&P 500 heatmap"], IMAP: ["markets/heat", "S&P 500 heatmap"], PORT: ["portfolio", "My portfolio"],
   INS: ["insiders", "Insider trades"], CG: ["politicians", "Congress trades"], INST: ["inst", "Institutional investors (13F)"], OVER: ["screener/oversold", "Oversold S&P 500 stocks"], SECT: ["sector", "Sectors"], LEAD: ["leaders", "Leaderboards"], HOME: ["stocks", "Market overview"], ABOUT: ["about", "About, sources and changes"],
   NOW: ["now", "Signals now: which are firing"], REACT: ["react", "Earnings reactions"], TOG: ["together", "Moving together: insiders, Congress and funds on the same side"], CHECK: ["check", "Data check: our numbers against official filings"], FLOW: ["flow", "Public flow: buying vs. similar companies"], LAG: ["flow/lag", "How late insider and Congress reports arrive"], GOV: ["gov", "Government contractors"], OPT: ["options", "Options activity"], FIL: ["filings", "Activist and passive stakes over 5%"], "8K": ["filings/ev", "Company news (8-K filings)"], IPO: ["filings/ipo", "IPO calendar"], BT: ["tester", "Rule tester: backtest on any ticker"], TEST: ["evidence", "Verified signals"], WATCH: ["portfolio/wl", "My watchlist"], WL: ["portfolio/wl", "My watchlist"], FUNDS: ["funds", "ETF & fund screener"],
-  INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], WALLET: ["wallet", "Hyperliquid wallet tracker"], LONG: ["wallet/long-term", "Hyperliquid long-term traders"], WHALE: ["wallet/whales", "Hyperliquid whale moves"], HLT: ["wallet", "Hyperliquid wallet tracker"], CAL: ["calendar", "Market calendar"],
+  INDEX: ["index", "Index funds"], EQS: ["screener", "Stock screener"], SCREEN: ["screener", "Stock screener"], CRYPTO: ["crypto", "Crypto"], WALLET: ["wallet", "Hyperliquid wallet tracker"], LONG: ["wallet/long-term", "Hyperliquid long-term traders"], WHALE: ["wallet/whales", "Hyperliquid whale moves"], HLT: ["wallet", "Hyperliquid wallet tracker"], OUTCOMES: ["outcomes", "Hyperliquid outcome markets"], ODDS: ["outcomes", "Hyperliquid outcome markets"], CAL: ["calendar", "Market calendar"],
 };
 const SFN = { GP: ["", "Chart"], OMON: ["opt", "Options"], OPTIONS: ["opt", "Options"], SEC: ["sec", "SEC filings"], SI: ["short", "Short interest"], INS: ["ins", "Insider trades"], CG: ["cg", "Congress trades"], "13F": ["inst", "Changes by large managers"], DES: ["about", "Company description"], CN: ["news", "News"], DVD: ["dvd", "Dividends"], ERN: ["ern", "Earnings"],
   EE: ["ern", "Earnings estimates"], FA: ["fin", "Financial statements"], HDS: ["own", "Institutional holders"], ANR: ["val", "Analyst ratings"], RV: ["val", "Valuation"], COMP: ["comp", "Compare"] };
@@ -4710,10 +4721,89 @@ function evShow(id) {
   const t = id && document.getElementById("ev-" + id); if (t) { t.classList.add("hit"); setTimeout(() => t.scrollIntoView({ block: "center" }), 60); }
 }
 
+// ---------- Hyperliquid outcome markets (#outcomes, /hyperliquid-outcomes): docs/smart/outcomes.json from bot/outcomes.py, prices refreshed live from allMids ----------
+// Hyperliquid only: Polymarket/Kalshi terms bar sharing their data. Sportsbook column only when the bot has The Odds API key ("bk" on a game).
+const OC = { tab: "g", f: "", s: "", mids: null, timer: null, J: null };
+const ocGet = () => getJSON(`/smart/outcomes.json?t=${Math.floor(Date.now() / 3e5)}`);
+const ocP = (coin, px) => OC.mids?.[coin]?.[0] ?? px;
+const ocTh = (coin, th) => OC.mids?.[coin]?.[1] ?? th;   // no usable order book (same rule as _thin in bot/outcomes.py)
+const ocPct = v => v == null ? "–" : v > 0 && v < .005 ? "<1%" : v < 1 && v > .995 ? ">99%" : Math.round(v * 100) + "%";
+const ocPts = d => d == null || !isFinite(d) ? "–" : `<span class="${d >= .005 ? "up" : d <= -.005 ? "down" : ""}">${d >= .0005 ? "+" : d <= -.0005 ? "−" : ""}${Math.abs(d * 100).toFixed(1)}</span>`;
+const ocWhen = u => new Date(u * 1000).toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET";
+const ocSt = a => a.map(x => `<div style="white-space:nowrap;line-height:1.55">${x}</div>`).join("");
+const OC_SORT = { g: [["st", "Start time"], ["vol", "24h volume"], ["mv", "Biggest 24h move"], ["fav", "Biggest favorite"], ["close", "Closest odds"], ["gap", "Biggest gap vs sportsbooks"]],
+  f: [["px", "Chance"], ["mv", "Biggest 24h move"]], fed: [["px", "Chance"]], x: [["t", "Ends soonest"], ["vol", "24h volume"], ["px", "Chance"]] };
+async function ocShow() {
+  setTitle("Hyperliquid Outcome Markets · Capital Circuit");
+  const J = await ocGet(); if (!J) { $("oc-x").innerHTML = '<tr><td class="empty">The markets could not be loaded. Try again in a minute.</td></tr>'; return; }
+  OC.J = J; $("oc-at").textContent = `updated ${ago(J.at)}`;
+  if (!$("oc-t").children.length) {
+    $("oc-l").onchange = () => { OC.f = $("oc-l").value; ocDraw(); };
+    $("oc-s").onchange = () => { OC.s = $("oc-s").value; ocDraw(); };
+    tabs($("oc-t"), [{ k: "g", label: "Games" }, { k: "f", label: "Season winners" }, { k: "fed", label: "Fed decision" }, { k: "x", label: "Crypto prices" }], d => { OC.tab = d.k; OC.f = ""; OC.s = ""; ocDraw(); });
+  } else ocDraw();
+  clearInterval(OC.timer); ocLive(); OC.timer = setInterval(() => { if (lastView !== "outcomes") return clearInterval(OC.timer); if (!document.hidden) ocLive(); }, 30e3);
+}
+// live: Hyperliquid's mark price per outcome share (allMids is useless here: its mid is 0.5 whenever a book is empty or very wide)
+function ocLive() { hlInfo({ type: "spotMetaAndAssetCtxs" }).then(([, c]) => { const m = {};
+  for (const x of c) if (x.coin?.[0] === "#" && x.markPx != null) m[x.coin] = [+x.markPx, +(x.midPx == null || (+x.midPx === .5 && Math.abs(x.markPx - .5) > .05))];
+  OC.mids = m; if (lastView === "outcomes") ocDraw(); }).catch(() => {}); }
+function ocOpts(list, all) {   // filter + sort menus for the open tab
+  const S = OC_SORT[OC.tab].filter(([k]) => k !== "gap" || (OC.J.g || []).some(g => g.bk));
+  if (!S.some(([k]) => k === OC.s)) OC.s = S[0][0];
+  $("oc-s").innerHTML = S.map(([k, t]) => `<option value="${k}"${k === OC.s ? " selected" : ""}>Sort: ${t}</option>`).join("");
+  $("oc-l").hidden = !list; if (list) $("oc-l").innerHTML = `<option value="">${all}</option>` + list.map(x => `<option${x === OC.f ? " selected" : ""}>${esc(x)}</option>`).join("");
+}
+function ocDraw() {
+  const J = OC.J, now = Date.now() / 1000, el = $("oc-x"), books = Object.keys(J.ob || {}).length > 0;
+  if (OC.tab === "g") {
+    const seen = {}, G = [];
+    for (const g of J.g || []) { if (g.st < now - 5 * 3600) continue;   // the same game listed by two market makers: keep the busier one
+      const k = g.lg + g.st + g.o.map(r => r[0].split(" ")[0]).sort().join(); if (seen[k] && seen[k].vol >= g.vol) continue; if (seen[k]) G.splice(G.indexOf(seen[k]), 1); seen[k] = g; G.push(g); }
+    ocOpts([...new Set(G.map(g => g.lg))].sort(), "All leagues");
+    const R = G.filter(g => !OC.f || g.lg === OC.f).map(g => { const p = g.o.map(r => ocP(r[1], r[2])), s = [...p].filter(x => x != null).sort((a, b) => b - a);
+      return { g, p, st: g.st, lg: g.lg, vol: g.vol, fav: s[0] ?? 0, close: s.length > 1 ? s[0] - s[1] : 1,
+        mv: Math.max(0, ...g.o.map((r, i) => r[3] > 0 && p[i] != null ? Math.abs(p[i] - r[3]) : 0)), gap: g.bk ? Math.max(...g.bk.map((b, i) => p[i] != null ? Math.abs(p[i] - b) : 0)) : null }; });
+    const d = { st: 1, close: 1 }[OC.s] ? 1 : -1; R.sort((a, b) => ((a[OC.s] ?? -1e9) - (b[OC.s] ?? -1e9)) * d || a.st - b.st);
+    const anyBk = R.some(r => r.g.bk);
+    const thin = R.some(r => r.g.o.some(o => ocTh(o[1], o[4])));
+    table(el, [{ t: "Start", f: r => (r.st < now ? `<span class="tag">Started</span>` : `<span style="white-space:nowrap">${ocWhen(r.st).replace(/ ET$/, "")}</span>`) + `<br><small class="sub">${esc(r.lg)}${r.g.stg && !/^(Regular Season|Match ?day \d+|MD \d+|Matchweek \d+)$/i.test(r.g.stg) ? " · " + esc(r.g.stg) : ""}</small>` },
+      { t: "Outcome", f: r => ocSt(r.g.o.map((o, i) => (r.p[i] === r.fav ? "<b>" + esc(o[0]) + "</b>" : esc(o[0])))) }, { t: "Hyperliquid", r: 1, f: r => ocSt(r.p.map((p, i) => (ocTh(r.g.o[i][1], r.g.o[i][4]) ? '<small class="sub">thin</small> ' : "") + ocPct(p))) },
+      { t: "24h change, pts", r: 1, f: r => ocSt(r.g.o.map((o, i) => o[3] > 0 && r.p[i] != null ? ocPts(r.p[i] - o[3]) : "–")) },
+      ...(anyBk ? [{ t: "Sportsbooks", r: 1, f: r => r.g.bk ? ocSt(r.g.bk.map(ocPct)) : "–" }, { t: "Hyperliquid minus books, pts", r: 1, f: r => r.g.bk ? ocSt(r.g.bk.map((b, i) => r.p[i] != null ? ocPts(r.p[i] - b) : "–")) : "–" }] : []),
+      { t: "24h volume", r: 1, f: r => r.vol ? hwUsd(r.vol) : "–" }], R, "No open games right now.");
+    $("oc-n").textContent = "Times are U.S. Eastern. Chance = Hyperliquid's mark price for the outcome's share (the median of best bid, best ask and last trade), refreshed every 30 s." + (thin ? " \u201cThin\u201d = no usable order book right now, so that price may be old." : "") + " Soccer: win, draw and loss trade separately, so they can add up to a little more or less than 100%. Markets with low volume can be far off."
+      + (books ? " Sportsbooks = the median chance across U.S. sportsbooks with their margin removed, from The Odds API, updated every few hours; must be 21+ to bet in most states." : "");
+  } else if (OC.tab === "f") {
+    const F = J.f || []; ocOpts(F.length > 1 ? F.map(f => f.lg) : null, "All competitions");
+    const R = F.filter(f => !OC.f || f.lg === OC.f).flatMap(f => f.o.map(o => { const p = ocP(o[1], o[2]); return { lg: f.lg + (f.season ? ` ${f.season}` : ""), n: o[0], px: p, mv: o[3] > 0 && p != null ? p - o[3] : null }; }));
+    R.sort((a, b) => OC.s === "mv" ? Math.abs(b.mv ?? 0) - Math.abs(a.mv ?? 0) : a.lg.localeCompare(b.lg) || (b.px ?? 0) - (a.px ?? 0));
+    table(el, [{ t: "Competition", f: r => esc(r.lg) }, { t: "Team", f: r => esc(r.n) }, { t: "Chance to win", r: 1, f: r => ocPct(r.px) }, { t: "24h change, pts", r: 1, f: r => ocPts(r.mv) }], R, "No season markets open.");
+    $("oc-n").textContent = "Only the teams Hyperliquid lists have their own market; the rest of the field shares one “other” market, so the listed chances add up to less than 100%. Volume, 24h: " + F.map(f => `${f.lg} ${hwUsd(f.vol)}`).join(", ") + ".";
+  } else if (OC.tab === "fed") {
+    const F = J.fed; ocOpts(null);
+    if (!F) { table(el, [], [], "No Fed market open."); $("oc-n").textContent = ""; return; }
+    const fut = F.fut ? { Cut: F.fut[0], "No change": F.fut[1], Hike: F.fut[2] } : {};
+    const R = F.o.map(o => { const p = ocP(o[1], o[2]); return { n: o[0], px: p, mv: o[3] > 0 && p != null ? p - o[3] : null, fu: fut[o[0]] != null ? fut[o[0]] / 100 : null }; }).sort((a, b) => (b.px ?? 0) - (a.px ?? 0));
+    table(el, [{ t: `Fed decision, ${esc(F.label)}`, f: r => esc(r.n) }, { t: "Hyperliquid", r: 1, f: r => ocPct(r.px) }, { t: "24h change, pts", r: 1, f: r => ocPts(r.mv) },
+      { t: "Fed funds futures", r: 1, f: r => r.fu == null ? "–" : ocPct(r.fu) }, { t: "Hyperliquid minus futures, pts", r: 1, f: r => r.fu == null || r.px == null ? "–" : ocPts(r.px - r.fu) }], R);
+    $("oc-n").innerHTML = `Decision on ${esc(F.d)}. Futures odds are worked out from 30-day fed funds futures and the New York Fed's rate (one size of move per meeting); see <a href="/market-expectations">What markets expect</a>.`;
+  } else {
+    const B = {}; for (const x of J.x || []) { if (x.t <= now || x.vol < 100 || ocTh(x.coin, x.th)) continue; const k = x.a + x.k + x.lvl + "@" + x.t; if (!B[k] || B[k].vol < x.vol) B[k] = x; }   // one market per question: the busiest; under $100 a day left out (empty books show stale prices)
+    const X = Object.values(B); ocOpts([...new Set(X.map(x => x.a))].sort(), "All assets");
+    const R = X.filter(x => !OC.f || x.a === OC.f).map(x => ({ ...x, px: ocP(x.coin, x.px) }));
+    R.sort((a, b) => OC.s === "t" ? a.t - b.t : (b[OC.s] ?? 0) - (a[OC.s] ?? 0));
+    const lv = v => "$" + v.toLocaleString("en-US", { maximumFractionDigits: v < 10 ? 4 : v < 1000 ? 2 : 0 });
+    table(el, [{ t: "Asset", f: r => esc(r.a) }, { t: "Question", f: r => (r.k === "touch" ? `Touches ${lv(r.lvl)} before ` : `Above ${lv(r.lvl)} at `) + `<span style="white-space:nowrap">${ocWhen(r.t)}</span>` },
+      { t: "Settles on", f: r => `<small class="sub">${esc(r.src || "–")}</small>` }, { t: "Chance of yes", r: 1, f: r => ocPct(r.px) }, { t: "Ends in", r: 1, f: r => hwDur((r.t - now) / 60) }, { t: "24h volume", r: 1, f: r => r.vol ? hwUsd(r.vol) : "–" }], R, "No crypto price markets open.");
+    $("oc-n").textContent = "When several markets ask the same question, only the busiest is listed; markets without a usable order book or with under $100 of volume in 24 hours are left out, because their prices are often stale. Short markets are created all day; new ones appear with each update.";
+  }
+}
+
 // ---------- top nav + routing: #crypto, #markets, #s/NVDA, #c/BTC ----------
 function show(v) {
   lastView = v;
-  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", wallet: "crypto", together: "invest", check: "invest", evidence: "evidence", portfolio: "money" }[v];
+  const grp = { insiders: "invest", gov: "invest", now: "invest", react: "invest", flow: "invest", inst: "invest", politicians: "invest", leaders: "invest", sector: "markets", screener: "invest", stocks: "overview", markets: "markets", calendar: "markets", funds: "invest", index: "invest", crypto: "crypto", wallet: "crypto", outcomes: "crypto", together: "invest", check: "invest", evidence: "evidence", portfolio: "money" }[v];
   document.querySelectorAll("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.g === grp));
   if (v !== lastShown) { window.scrollTo({ top: 0 }); lastShown = v; }
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("on", el.id === "view-" + v));
@@ -4728,11 +4818,11 @@ function show(v) {
   if (v === "portfolio") { wlRender(); pfRender(true); pfTimer = setInterval(() => { if (!document.hidden) pfRender(true); }, 60e3); }
 }
 let lastShown = null;
-const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "now", "react", "flow", "together", "check", "wallet", "about"];
-const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, now: a => flShow("now", a), react: a => flShow("react", a), flow: a => flShow("flow", a), together: a => tgShow("together", a), check: a => tgShow("check", a), wallet: hwShow, insiders: insShow, evidence: evShow, screener: scrShow };
+const VIEWS = ["screener", "stocks", "crypto", "funds", "index", "portfolio", "calendar", "markets", "inst", "politicians", "sector", "leaders", "evidence", "gov", "insiders", "options", "filings", "tester", "now", "react", "flow", "together", "check", "wallet", "outcomes", "about"];
+const DETAIL = { inst: instShow, politicians: polShow, sector: secShow, leaders: ldShow, gov: govShow, options: optShow, filings: filShow, tester: rtShow, now: a => flShow("now", a), react: a => flShow("react", a), flow: a => flShow("flow", a), together: a => tgShow("together", a), check: a => tgShow("check", a), wallet: hwShow, outcomes: ocShow, insiders: insShow, evidence: evShow, screener: scrShow };
 // Real addresses for the main views (served by functions/_page.js, so they can be shared, bookmarked and found by search engines).
 const PATHS = { portfolio: "/portfolio", "portfolio/wl": "/watchlist", sector: "/sectors", leaders: "/leaderboards", "markets/wei": "/world-markets", markets: "/world-markets", "filings/ipo": "/ipo-calendar", "filings/ev": "/8-k-filings", filings: "/activist-stakes", options: "/options-activity", tester: "/strategy-tester", now: "/signals-now", react: "/earnings-reactions", "flow/lag": "/disclosure-delays", flow: "/public-flow", together: "/moving-together", check: "/data-check", "screener/oversold": "/oversold-stocks", insiders: "/insider-buying", politicians: "/congress-trades", inst: "/institutions", gov: "/government-contractors", evidence: "/signal-scorecard", calendar: "/earnings-calendar", "calendar/expect": "/market-expectations",
-  crypto: "/crypto", wallet: "/hyperliquid-wallet-tracker", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
+  crypto: "/crypto", wallet: "/hyperliquid-wallet-tracker", outcomes: "/hyperliquid-outcomes", "markets/heat": "/heatmap", index: "/index-funds", funds: "/etf-screener", screener: "/stock-screener", about: "/about" };
 const pathRoute = p => { p = p.replace(/\/+$/, "") || "/"; const s = p.match(/^\/stock\/([^/]+)$/); if (s) return "s/" + s[1];
   const w = p.match(/^\/hyperliquid-wallet-tracker\/(0x[0-9a-fA-F]{40})$/); if (w) return "wallet/" + w[1].toLowerCase();
   const d = p.match(/^\/(congress-trades|institutions)\/([a-z0-9-]+)$/); if (d) return (d[1] === "institutions" ? "inst/" : "politicians/") + d[2];

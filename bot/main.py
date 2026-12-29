@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import board, expect, brief as briefing, calendar_data, flow, options, reactions, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart, together, verify, whales, longterm, paper, winners, world
+from . import board, expect, brief as briefing, calendar_data, flow, options, reactions, overnight, premarket, quotes, fundamentals, institutions, shorts, congress, contractors, crypto, outcomes, dashboard, filings, funds, insiders, llm, market, news, notify, report, scan, screener, signals, smart, together, verify, whales, longterm, paper, winners, world
 from .util import http
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,6 +74,7 @@ def main():
     perps = step("Hyperliquid perps", lambda: crypto.perps(ROOT / "data"), [])
     hlb = step("Hyperliquid leaderboard", lambda: crypto.hl_leaders(ROOT / "data"), {})
     step("Hyperliquid whale positions", lambda: whales.run(ROOT / "docs", ROOT / "data"), None)
+    step("Hyperliquid outcome markets", lambda: outcomes.run(ROOT / "docs", ROOT / "data"), None)
     step("Hyperliquid profitable wallets", lambda: winners.run(ROOT / "docs", ROOT / "data", ROOT / "bot"), None)
     step("Hyperliquid long-term wallets", lambda: longterm.run(ROOT / "docs", ROOT / "bot"), None)
     step("Paper trading", lambda: paper.run(ROOT / "docs", ROOT / "data"), None)

@@ -46,6 +46,7 @@
     "/earnings-calendar",
     "/market-expectations",
     "/crypto",
+    "/hyperliquid-outcomes",
     "/hyperliquid-wallet-tracker/*",
     "/hyperliquid-wallet-tracker",
     "/heatmap",
