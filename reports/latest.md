@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:12 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:17 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.01% · NQ +0.13% · YM −0.01%. In Asia, 2 of 3 indexes are higher, from South Korea KOSPI (−2.05%) to Australia ASX 200 (+0.71%).
+U.S. equity futures: ES −0.01% · NQ +0.06% · YM −0.01%. In Asia, 2 of 3 indexes are higher, from South Korea KOSPI (−2.05%) to Japan Nikkei 225 (+0.72%).
 
 **Asia**
-Japan Nikkei 225 +0.62%; South Korea KOSPI −2.05%; Australia ASX 200 +0.71%.
+Japan Nikkei 225 +0.72%; South Korea KOSPI −2.05%; Australia ASX 200 +0.72%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.58 (−0.06%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.10 (+0.26%); Gold 3,618.80 (+0.44%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.56 (−0.07%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.09 (+0.25%); Gold 3,615.90 (+0.36%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
@@ -21,8 +21,8 @@ Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. att
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,890 (−0.38% 24h, −17.5% 30d) · ETH $1,570 (−0.27% 24h, −4.4% 30d).
-Total mkt cap $1.81T (−1.51%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,961 (−0.40% 24h, −17.5% 30d) · ETH $1,573 (−0.25% 24h, −4.4% 30d).
+Total mkt cap $1.80T (−1.76%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,9 +37,9 @@ Total mkt cap $1.81T (−1.51%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,618.90 | -0.76% | -1.60% | +2.35% |
-| Oil (WTI) | 80.16 | -0.95% | -1.34% | -4.21% |
-| Bitcoin | 48,890.00 | -0.38% | +4.03% | -17.58% |
+| Gold | 3,618.50 | -0.77% | -1.62% | +2.34% |
+| Oil (WTI) | 80.09 | -1.04% | -1.43% | -4.29% |
+| Bitcoin | 48,961.00 | -0.40% | +4.10% | -17.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.81T (−1.51%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (1 new, 9 filings checked)
+## 🟢 Insider Buys (1 new, 12 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [API](https://www.sec.gov/Archives/edgar/data/1843236/000119312526511001/0001193125-26-511001-index.htm) | Zhao Bin ⓟ | Chief Executive Officer, Director | $130.43K | 2.1 | +1.1% | 2026-12-28 |
