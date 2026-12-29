@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.12% · NQ −0.24% · YM −0.18%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.76%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES −0.13% · NQ −0.24% · YM −0.22%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.75%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.76%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.75%.
 
 **Europe**
-Euro Stoxx 50 +0.05%; Germany DAX +0.06%; UK FTSE 100 +0.06%; France CAC 40 −0.05%.
+Euro Stoxx 50 +0.09%; Germany DAX +0.10%; UK FTSE 100 +0.08%; France CAC 40 −0.01%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.74 (+0.04%); Dollar-yuan (USD/CNY) 6.66 (−0.16%); Euro (EUR/USD) 1.067 (−0.03%); Oil (WTI) 80.94 (+1.31%); Gold 3,622.40 (+0.54%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.66 (−0.16%); Euro (EUR/USD) 1.067 (+0.00%); Oil (WTI) 80.88 (+1.24%); Gold 3,622.20 (+0.53%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
@@ -21,7 +21,7 @@ Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. att
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,627 (+0.72% 24h, −17.1% 30d) · ETH $1,557 (+1.41% 24h, −4.1% 30d).
+BTC $48,632 (+0.76% 24h, −17.1% 30d) · ETH $1,557 (+1.46% 24h, −4.1% 30d).
 Total mkt cap $1.77T (−2.13%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -34,12 +34,12 @@ Total mkt cap $1.77T (−2.13%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.89 | +2.98% | -6.53% | -33.26% |
+| VIX | 15.88 | +2.92% | -6.59% | -33.31% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.41 | +0.01% | +0.24% | +2.31% |
-| Gold | 3,621.70 | +0.52% | -0.39% | -0.49% |
-| Oil (WTI) | 80.94 | +1.31% | -1.22% | -2.58% |
-| Bitcoin | 48,627.00 | +0.72% | -1.14% | -18.90% |
+| Dollar Index | 106.44 | +0.03% | +0.26% | +2.33% |
+| Gold | 3,622.60 | +0.54% | -0.37% | -0.47% |
+| Oil (WTI) | 80.85 | +1.20% | -1.33% | -2.68% |
+| Bitcoin | 48,632.00 | +0.76% | -1.24% | -18.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,7 +59,7 @@ Total mkt cap $1.77T (−2.13%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -113,11 +113,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million](https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories)
-- [Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it](https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories)
-- [Saudi Prince Alwaleed's firm sells $2B of global stocks](https://seekingalpha.com/news/4687131-saudi-prince-alwaleeds-firm-sells-2b-of-global-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
