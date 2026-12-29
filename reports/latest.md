@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:51 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.07% · NQ −0.28% · YM −0.12% · RTY −0.21%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.06% · NQ −0.25% · YM −0.10% · RTY −0.21%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; CSGP +3.02%; YUM +2.31%; OKTA +2.00%; CRWD +1.97%.
-Down: DG −2.30%; KMI −1.95%; SNDK −1.84%; TER −1.80%; INTC −1.73%; LRCX −1.68%.
+Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; OKTA +1.87%; CRWD +1.78%.
+Down: DG −2.30%; TER −1.80%; SNDK −1.67%; KLAC −1.64%; INTC −1.58%.
 
 **Macro**
-Oil (WTI) 79.97 (+0.10%); Gold 3,604.10 (+0.03%); 10-year Treasury yield 5.06%; Dollar index 106.45 (+0.05%).
+Oil (WTI) 79.80 (−0.11%); Gold 3,606.70 (+0.10%); 10-year Treasury yield 5.07%; Dollar index 106.42 (+0.02%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.01%; Germany DAX +0.00%; UK FTSE 100 −0.06%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 −0.01%; Germany DAX +0.00%; UK FTSE 100 −0.05%.
 
 **Crypto**
-BTC $48,176 (−0.82% 24h, −18.2% 30d) · ETH $1,544 (+0.22% 24h, −5.4% 30d).
-Total mkt cap $1.78T (−2.93%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,276 (−0.69% 24h, −18.2% 30d) · ETH $1,548 (+0.35% 24h, −5.4% 30d).
+Total mkt cap $1.79T (−2.73%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.78T (−2.93%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.80 | +2.40% | -7.06% | -33.64% |
-| 10Y Yield | 5.06 | +0.48% | +1.00% | +2.51% |
-| Dollar Index | 106.47 | +0.07% | +0.29% | +2.37% |
-| Gold | 3,603.00 | -0.00% | -0.90% | -1.01% |
-| Oil (WTI) | 79.95 | +0.08% | -2.43% | -3.77% |
-| Bitcoin | 48,176.00 | -0.82% | -1.93% | -19.55% |
+| VIX | 15.82 | +2.53% | -6.94% | -33.56% |
+| 10Y Yield | 5.07 | +0.60% | +1.12% | +2.63% |
+| Dollar Index | 106.43 | +0.03% | +0.25% | +2.33% |
+| Gold | 3,604.70 | +0.04% | -0.86% | -0.96% |
+| Oil (WTI) | 79.80 | -0.11% | -2.61% | -3.95% |
+| Bitcoin | 48,276.00 | -0.69% | -1.92% | -19.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -42,6 +42,7 @@ Total mkt cap $1.78T (−2.93%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
+| MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
 | AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
 | BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
 | AMZN | 274.04 | -0.06% | +3.65% | +12.11% |
@@ -52,7 +53,7 @@ Total mkt cap $1.78T (−2.93%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -106,13 +107,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Nexera to invest ~$3M in FDA-approved d-Nav insulin platform](https://seekingalpha.com/news/4687175-nexera-to-invest-3m-in-fda-approved-d-nav-insulin-platform?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Canary Staked TRX ETF declares $0.0125 dividend](https://seekingalpha.com/news/4687208-canary-staked-trx-etf-declares-0_0125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi CRWD 2x Daily ETF declares $4.2128 dividend](https://seekingalpha.com/news/4687209-corgi-crwd-2x-daily-etf-declares-4_2128-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi CRDO 2x Daily ETF declares $0.2095 dividend](https://seekingalpha.com/news/4687207-corgi-crdo-2x-daily-etf-declares-0_2095-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi CRCL 2x Daily ETF declares $1.2163 dividend](https://seekingalpha.com/news/4687206-corgi-crcl-2x-daily-etf-declares-1_2163-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [3 stocks to watch on Tuesday: XYZ, BEP, and LBTYA](https://seekingalpha.com/news/4687194-3-stocks-to-watch-on-tuesday-xyz-bep-and-lbtya?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi CART 2x Daily ETF declares $4.8812 dividend](https://seekingalpha.com/news/4687205-corgi-cart-2x-daily-etf-declares-4_8812-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Maple Leaf Foods COO passes away](https://seekingalpha.com/news/4687213-maple-leaf-foods-coo-passes-away?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Carlsmed secures up to $125M in debt financing](https://seekingalpha.com/news/4687211-carlsmed-secures-up-to-125m-in-debt-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
