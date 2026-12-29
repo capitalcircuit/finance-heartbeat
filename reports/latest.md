@@ -1,26 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:26 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.06% · NQ +0.17% · YM −0.05%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.38%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.09% · NQ +0.21% · YM −0.03%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.34%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.15%; Hong Kong Hang Seng +1.08%; China Shanghai Composite +0.34%; China Shenzhen Component +0.36%; South Korea KOSPI +1.72%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.38%.
+Japan Nikkei 225 +1.23%; Hong Kong Hang Seng +1.07%; China Shanghai Composite +0.30%; China Shenzhen Component +0.34%; South Korea KOSPI +1.86%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.34%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.78 (+0.06%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.79 (+1.13%); Gold 3,629.40 (+0.73%); 10-year Treasury yield 5.04%.
+Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.63 (+0.93%); Gold 3,629.30 (+0.73%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Japan M&A deals hit record high for third consecutive year
 China: Chinese tennis star Zheng Qinwen hits an ace with investment in US$1b AI start-up
 Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets
+Europe: Cost of living increases raise debt concerns
 
 **Crypto**
-BTC $48,986 (+1.20% 24h, −17.4% 30d) · ETH $1,574 (+1.18% 24h, −4.1% 30d).
+BTC $48,932 (+1.17% 24h, −17.4% 30d) · ETH $1,573 (+1.19% 24h, −4.1% 30d).
 Total mkt cap $1.81T (−0.33%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,10 +36,10 @@ Total mkt cap $1.81T (−0.33%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.45 | +0.05% | +0.28% | +2.35% |
-| Gold | 3,629.30 | +0.73% | -0.18% | -0.28% |
-| Oil (WTI) | 80.79 | +1.13% | -1.40% | -2.76% |
-| Bitcoin | 48,986.00 | +1.20% | +4.14% | -17.49% |
+| Dollar Index | 106.46 | +0.06% | +0.28% | +2.36% |
+| Gold | 3,629.70 | +0.74% | -0.17% | -0.27% |
+| Oil (WTI) | 80.72 | +1.04% | -1.49% | -2.84% |
+| Bitcoin | 48,932.00 | +1.17% | +4.20% | -17.45% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -114,7 +115,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets](https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html)
+- [Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI](https://seekingalpha.com/news/4687063-asia-markets-advance-on-chipmaker-rebound-eased-cuba-tensions-ahead-of-china-pmi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
