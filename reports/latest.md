@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.02% · NQ −0.13% · YM −0.05% · RTY −0.18%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.03% · NQ −0.18% · YM −0.04% · RTY −0.16%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; AXON +2.67%; CRWD +1.74%; OKTA +1.65%; SNPS +1.51%.
-Down: MCHP −1.53%.
+Up: MRSH +4.78%; CSGP +3.02%; CRWD +2.18%; OKTA +1.65%; SNPS +1.51%.
+Down: MCHP −1.53%; KLAC −1.52%.
 
 **Macro**
-Oil (WTI) 79.83 (−0.08%); Gold 3,603.40 (+0.01%); 10-year Treasury yield 5.04%; Dollar index 106.49 (+0.08%).
+Oil (WTI) 79.78 (−0.14%); Gold 3,602.30 (−0.02%); 10-year Treasury yield 5.04%; Dollar index 106.50 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.06%; Germany DAX +0.04%; UK FTSE 100 −0.01%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.12%; Germany DAX +0.09%; UK FTSE 100 −0.01%.
 
 **Crypto**
-BTC $48,266 (−0.02% 24h, −18.2% 30d) · ETH $1,548 (+0.78% 24h, −5.4% 30d).
+BTC $48,251 (−0.27% 24h, −18.2% 30d) · ETH $1,548 (+0.71% 24h, −5.4% 30d).
 Total mkt cap $1.79T (−2.73%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
@@ -26,12 +26,12 @@ Total mkt cap $1.79T (−2.73%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.84 | +2.66% | -6.82% | -33.47% |
+| VIX | 15.80 | +2.40% | -7.06% | -33.64% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.48 | +0.08% | +0.30% | +2.38% |
-| Gold | 3,599.90 | -0.09% | -0.99% | -1.09% |
-| Oil (WTI) | 79.85 | -0.05% | -2.55% | -3.89% |
-| Bitcoin | 48,266.00 | -0.02% | -1.90% | -19.52% |
+| Dollar Index | 106.50 | +0.09% | +0.32% | +2.39% |
+| Gold | 3,602.40 | -0.02% | -0.92% | -1.02% |
+| Oil (WTI) | 79.76 | -0.16% | -2.66% | -4.00% |
+| Bitcoin | 48,251.00 | -0.27% | -2.01% | -19.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,9 +51,9 @@ Total mkt cap $1.79T (−2.73%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -107,10 +107,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Clockwise declares $0.1864 dividend](https://seekingalpha.com/news/4687174-clockwise-declares-0_1864-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SoFi Social 50 Income ETF declares $0.4558 dividend](https://seekingalpha.com/news/4687172-sofi-social-50-income-etf-declares-0_4558-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Sagtec CEO agrees to invest $5.775M in shares](https://seekingalpha.com/news/4687170-sagtec-ceo-agrees-to-invest-5775m-in-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island](https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html)
+- [21shares declares $0.024 dividend](https://seekingalpha.com/news/4687180-21shares-declares-0_024-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Beyond Oil expands into Guatemala through new partnership with Frita](https://seekingalpha.com/news/4687168-beyond-oil-expands-into-guatemala-through-new-partnership-with-frita?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [American Salars proposes name change to Apex Discoveries](https://seekingalpha.com/news/4687169-american-salars-proposes-name-change-to-apex-discoveries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
