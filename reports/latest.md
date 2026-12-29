@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:16 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ +0.07% · YM −0.06%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.19%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.00% · NQ +0.10% · YM −0.06%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.20%) to Taiwan TAIEX (+2.46%).
 
 **Asia**
-Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +0.99%; China Shanghai Composite +0.19%; China Shenzhen Component +0.77%; South Korea KOSPI +1.48%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.63%.
+Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +1.04%; China Shanghai Composite +0.20%; China Shenzhen Component +0.72%; South Korea KOSPI +1.58%; Taiwan TAIEX +2.46%; Australia ASX 200 +0.58%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.79 (+1.13%); Gold 3,620.80 (+0.49%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.71 (+0.02%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.82 (+1.16%); Gold 3,619.00 (+0.44%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -21,7 +21,7 @@ Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. att
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,866 (+0.66% 24h, −17.6% 30d) · ETH $1,576 (+1.00% 24h, −4.3% 30d).
+BTC $48,935 (+0.98% 24h, −17.6% 30d) · ETH $1,578 (+1.34% 24h, −4.3% 30d).
 Total mkt cap $1.81T (−0.74%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.81T (−0.74%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.44 | +0.35% | +0.14% | +2.67% |
-| Gold | 3,621.50 | -0.69% | -1.53% | +2.42% |
-| Oil (WTI) | 80.76 | -0.21% | -0.60% | -3.49% |
-| Bitcoin | 48,866.00 | +0.66% | +3.99% | -17.61% |
+| Dollar Index | 106.45 | +0.37% | +0.15% | +2.69% |
+| Gold | 3,619.80 | -0.74% | -1.58% | +2.38% |
+| Oil (WTI) | 80.77 | -0.20% | -0.59% | -3.48% |
+| Bitcoin | 48,935.00 | +0.98% | +4.10% | -17.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
