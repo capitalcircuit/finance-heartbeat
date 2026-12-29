@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:01 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ −0.23% · YM −0.05% · RTY −0.18%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES +0.00% · NQ −0.17% · YM −0.03% · RTY −0.14%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.67%.
-Down: DG −2.30%; KLAC −1.95%; TER −1.80%; INTC −1.59%; SNDK −1.58%.
+Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.77%.
+Down: DG −2.30%; KLAC −1.95%; TER −1.80%; SNDK −1.53%.
 
 **Macro**
-Oil (WTI) 79.97 (+0.10%); Gold 3,604.10 (+0.03%); 10-year Treasury yield 5.06%; Dollar index 106.40 (+0.00%).
+Oil (WTI) 79.87 (−0.03%); Gold 3,601.20 (−0.05%); 10-year Treasury yield 5.06%; Dollar index 106.44 (+0.04%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.02%; Germany DAX +0.04%; UK FTSE 100 −0.04%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.03%; Germany DAX +0.04%; UK FTSE 100 −0.05%.
 
 **Crypto**
-BTC $48,258 (−0.60% 24h, −18.1% 30d) · ETH $1,547 (+0.37% 24h, −5.2% 30d).
-Total mkt cap $1.79T (−2.73%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,219 (−0.77% 24h, −18.1% 30d) · ETH $1,546 (+0.20% 24h, −5.2% 30d).
+Total mkt cap $1.79T (−3.23%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.79T (−2.73%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.80 | +2.40% | -7.06% | -33.64% |
-| 10Y Yield | 5.06 | +0.52% | +1.04% | +2.55% |
-| Dollar Index | 106.41 | +0.01% | +0.24% | +2.31% |
-| Gold | 3,604.60 | +0.04% | -0.86% | -0.96% |
-| Oil (WTI) | 79.95 | +0.08% | -2.43% | -3.77% |
-| Bitcoin | 48,258.00 | -0.60% | -2.05% | -19.64% |
+| VIX | 15.77 | +2.20% | -7.24% | -33.77% |
+| 10Y Yield | 5.06 | +0.44% | +0.96% | +2.47% |
+| Dollar Index | 106.42 | +0.02% | +0.25% | +2.32% |
+| Gold | 3,602.60 | -0.01% | -0.92% | -1.02% |
+| Oil (WTI) | 79.86 | -0.04% | -2.54% | -3.88% |
+| Bitcoin | 48,219.00 | -0.77% | -2.03% | -19.63% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.79T (−2.73%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 50 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -107,9 +107,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Starbucks to test new food items in 2027 as turnaround gains steam](https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html)
-- [Corgi ONTO 2x Daily ETF declares $0.655 dividend](https://seekingalpha.com/news/4687216-corgi-onto-2x-daily-etf-declares-0_655-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Blackstone’s new real estate co-chief explains how to make data centers a safe bet](https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html)
+- [Four in a row? S&P 500 eyes its longest streak since 2007](https://seekingalpha.com/news/4687215-four-in-a-row-sp-500-eyes-its-longest-streak-since-2007?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Case-Shiller home price index rises 2.4% Y/Y, in line with expectations, while FHFA reports 0.6% M/M decline](https://seekingalpha.com/news/4687196-case-shiller-home-price-index-rises-24-yy-in-line-with-expectations-while-fhfa-reports-06-mm-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi RGTI 2x Daily ETF declares $0.4884 dividend](https://seekingalpha.com/news/4687219-corgi-rgti-2x-daily-etf-declares-0_4884-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [10-year U.S. Treasury yield set for first year-end above 5% since 2001](https://seekingalpha.com/news/4687214-10-year-u-s-treasury-yield-set-for-first-year-end-above-5-percent-since-2001?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi PLTR 2x Daily ETF declares $11.0135 dividend](https://seekingalpha.com/news/4687218-corgi-pltr-2x-daily-etf-declares-11_0135-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi ORCL 2x Daily ETF declares $0.2329 dividend](https://seekingalpha.com/news/4687217-corgi-orcl-2x-daily-etf-declares-0_2329-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anthropic pulls back Claude fraud prevention test after privacy concerns](https://seekingalpha.com/news/4687176-anthropic-pulls-back-claude-fraud-prevention-test-after-privacy-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
