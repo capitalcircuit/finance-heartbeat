@@ -1,24 +1,24 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:10 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.03% · NQ +0.12% · YM −0.05%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.61%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.04% · NQ +0.13% · YM −0.07%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.64%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.83%; China Shanghai Composite +0.25%; China Shenzhen Component +0.34%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.61%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.83%; China Shanghai Composite +0.29%; China Shenzhen Component +0.41%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.64%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.68 (+0.01%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.03%); Oil (WTI) 80.58 (+0.86%); Gold 3,628.30 (+0.70%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.69 (+0.01%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.02%); Oil (WTI) 80.73 (+1.05%); Gold 3,630.50 (+0.76%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Japan M&A deals hit record high for third consecutive year
 China: How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?
 Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets
-Europe: Cost of living increases raise debt concerns
+Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,865 (+0.93% 24h, −17.8% 30d) · ETH $1,570 (+1.39% 24h, −4.8% 30d).
+BTC $48,894 (+1.41% 24h, −17.8% 30d) · ETH $1,571 (+1.89% 24h, −4.8% 30d).
 Total mkt cap $1.78T (−2.03%) · BTC dominance 55.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.78T (−2.03%) · BTC dominance 55.3% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.46 | +0.05% | +0.28% | +2.35% |
-| Gold | 3,627.90 | +0.69% | -0.22% | -0.32% |
-| Oil (WTI) | 80.52 | +0.79% | -1.73% | -3.08% |
-| Bitcoin | 48,865.00 | +0.93% | +4.04% | -17.57% |
+| Dollar Index | 106.46 | +0.06% | +0.28% | +2.36% |
+| Gold | 3,630.80 | +0.77% | -0.14% | -0.24% |
+| Oil (WTI) | 80.73 | +1.05% | -1.48% | -2.83% |
+| Bitcoin | 48,894.00 | +1.41% | +3.91% | -17.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.78T (−2.03%) · BTC dominance 55.3% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -110,6 +110,11 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [U.S. judge closes $40M fund linked to Elon Musk's 2018 SEC case](https://seekingalpha.com/news/4687070-us-judge-closes-40m-fund-linked-to-elon-musks-2018-sec-case?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI](https://seekingalpha.com/news/4687063-asia-markets-advance-on-chipmaker-rebound-eased-cuba-tensions-ahead-of-china-pmi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets](https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
