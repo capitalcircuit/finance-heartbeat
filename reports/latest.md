@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:21 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.04% · NQ −0.05% · YM −0.22%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.76%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES −0.07% · NQ −0.14% · YM −0.19%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.71%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.76%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.71%.
 
 **Europe**
-Euro Stoxx 50 +0.10%; Germany DAX +0.05%; UK FTSE 100 +0.09%; France CAC 40 +0.00%.
+Euro Stoxx 50 +0.07%; Germany DAX +0.03%; UK FTSE 100 +0.11%; France CAC 40 −0.01%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.66 (−0.01%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 81.14 (+1.56%); Gold 3,630.90 (+0.77%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.68 (+0.01%); Dollar-yuan (USD/CNY) 6.671 (−0.01%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 81.06 (+1.46%); Gold 3,627.80 (+0.69%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
 China: Are China’s hi-tech industrial ambitions at risk from wasteful local investment?
-Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
+Global: Treasury yields rise as investors await Fed Minutes
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,722 (+1.00% 24h, −18.0% 30d) · ETH $1,560 (+1.66% 24h, −5.4% 30d).
-Total mkt cap $1.78T (−1.74%) · BTC dominance 55.3% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,731 (+0.92% 24h, −18.0% 30d) · ETH $1,560 (+1.61% 24h, −5.4% 30d).
+Total mkt cap $1.77T (−1.83%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−1.74%) · BTC dominance 55.3% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.72 | +1.88% | -7.53% | -33.98% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.32 | -0.08% | +0.15% | +2.22% |
-| Gold | 3,631.40 | +0.79% | -0.12% | -0.23% |
-| Oil (WTI) | 81.14 | +1.56% | -0.98% | -2.34% |
-| Bitcoin | 48,722.00 | +1.00% | -1.02% | -18.80% |
+| Dollar Index | 106.36 | -0.04% | +0.18% | +2.25% |
+| Gold | 3,627.60 | +0.68% | -0.23% | -0.33% |
+| Oil (WTI) | 81.11 | +1.53% | -1.01% | -2.37% |
+| Bitcoin | 48,731.00 | +0.92% | -0.97% | -18.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -113,6 +113,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Treasury yields rise as investors await Fed Minutes](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
