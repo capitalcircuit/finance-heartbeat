@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.34% at 7,393.40 at the close; 206 of 503 constituents higher. Energy led (+1.36%), Communication Services lagged (−0.71%).
+SPX −0.34% at 7,393.40 at the close; 207 of 503 constituents higher. Energy led (+1.35%), Communication Services lagged (−0.71%).
 
 **Equities**
-Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 206/297 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
+Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 207/296 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.78 (+0.35%) · Gold 3,553.50 (−1.38%) · WTI 78.75 (−1.43%).
+UST 10Y 5.06% (+3 bp) · DXY 106.77 (+0.35%) · Gold 3,553.20 (−1.38%) · WTI 78.71 (−1.48%).
 
 **Volatility**
-VIX 15.51 (+0.08 pts); SPX 20-day realized 20.4%, implied discount of 4.9 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 44.
+VIX 15.50 (+0.07 pts); SPX 20-day realized 20.4%, implied discount of 4.9 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 44.
 
 **Single names**
 Leaders: MRNA +6.89%; OKTA +4.99% (with other information technology stocks); AKAM +4.02% (with other information technology stocks); VLO +3.18% (with other energy stocks).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,987 (−1.33% 24h, −20.7% 30d) · ETH $1,536 (−1.33% 24h, −8.0% 30d).
-Total mkt cap $1.78T (−3.66%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $47,987 (−1.55% 24h, −20.7% 30d) · ETH $1,536 (−1.60% 24h, −8.0% 30d).
+Total mkt cap $1.78T (−3.71%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,12 +37,12 @@ Total mkt cap $1.78T (−3.66%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.51 | +0.52% | -8.76% | -34.86% |
+| VIX | 15.50 | +0.45% | -8.82% | -34.90% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.78 | +0.35% | +0.58% | +2.66% |
-| Gold | 3,553.50 | -1.38% | -2.27% | -2.37% |
-| Oil (WTI) | 78.75 | -1.43% | -3.89% | -5.21% |
-| Bitcoin | 47,987.00 | -1.33% | -2.44% | -19.97% |
+| Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
+| Gold | 3,553.20 | -1.38% | -2.27% | -2.37% |
+| Oil (WTI) | 78.71 | -1.48% | -3.94% | -5.26% |
+| Bitcoin | 47,987.00 | -1.55% | -2.49% | -20.01% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,12 +60,16 @@ Total mkt cap $1.78T (−3.66%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · USAR +5.00% · NMM +5.30%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.79%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · SNDK -1.35% · IONQ +8.39% · IREN +1.07% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 19 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 15 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [MIND](https://www.sec.gov/Archives/edgar/data/1062154/000143774926040831/0001437749-26-040831-index.htm) | Blum Peter H | Director | $76.00K | 3.4 | +9.7% | 2026-12-28 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -116,11 +120,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Polar Power announces 1-for-15 reverse stock split](https://seekingalpha.com/news/4687347-polar-power-announces-1-for-15-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Dow and S&P 500 see their first ‘death crosses’ since April 2025](https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories)
-- [Wall Street ends lower while yields rise on holiday-shortened week](https://seekingalpha.com/news/4687345-wall-street-ends-lower-while-yields-rise-on-holiday-shortened-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
