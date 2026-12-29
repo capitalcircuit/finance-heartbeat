@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:01 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.16% · NQ −0.36% · YM −0.20% · RTY −0.47%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.15% · NQ −0.35% · YM −0.19% · RTY −0.46%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; AXON +2.67%; FLEX +1.77%; FITB +1.66%.
-Down: TER −1.78%; INTC −1.69%; KLAC −1.62%.
+Up: MRSH +4.78%; AXON +2.67%; FITB +1.66%; OKTA +1.60%.
+Down: KLAC −1.90%; TER −1.78%; INTC −1.71%; MCHP −1.53%; SNDK −1.53%.
 
 **Macro**
-Oil (WTI) 80.42 (+0.66%); Gold 3,601.50 (−0.04%); 10-year Treasury yield 5.04%; Dollar index 106.37 (−0.03%).
+Oil (WTI) 80.32 (+0.54%); Gold 3,601.80 (−0.04%); 10-year Treasury yield 5.04%; Dollar index 106.37 (−0.03%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.00%; Germany DAX +0.02%; UK FTSE 100 −0.01%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 −0.01%; Germany DAX +0.00%; UK FTSE 100 −0.01%.
 
 **Crypto**
-BTC $48,251 (+0.27% 24h, −17.5% 30d) · ETH $1,548 (+1.29% 24h, −4.1% 30d).
-Total mkt cap $1.76T (−2.52%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,213 (+0.20% 24h, −17.5% 30d) · ETH $1,547 (+1.10% 24h, −4.1% 30d).
+Total mkt cap $1.76T (−2.47%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.76T (−2.52%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 16.01 | +3.76% | -5.82% | -32.76% |
+| VIX | 16.03 | +3.89% | -5.71% | -32.68% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.32 | -0.08% | +0.15% | +2.22% |
-| Gold | 3,604.70 | +0.04% | -0.86% | -0.96% |
-| Oil (WTI) | 80.38 | +0.61% | -1.90% | -3.25% |
-| Bitcoin | 48,251.00 | +0.27% | -2.00% | -19.60% |
+| Dollar Index | 106.37 | -0.03% | +0.19% | +2.27% |
+| Gold | 3,600.00 | -0.09% | -0.99% | -1.09% |
+| Oil (WTI) | 80.33 | +0.55% | -1.96% | -3.31% |
+| Bitcoin | 48,213.00 | +0.20% | -1.99% | -19.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,9 +51,9 @@ Total mkt cap $1.76T (−2.52%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -105,6 +105,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Libra Copper Corporation reports Q3 results](https://seekingalpha.com/news/4687142-libra-copper-corporation-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The race to build self-improving AI has an unconventional contender](https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
