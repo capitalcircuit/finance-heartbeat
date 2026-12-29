@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:11 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.10% · NQ −0.03% · YM −0.11%. In Asia, 6 of 7 indexes are higher, from China Shanghai Composite (−0.06%) to Taiwan TAIEX (+2.10%).
+U.S. equity futures: ES −0.12% · NQ −0.09% · YM −0.11%. In Asia, 5 of 7 indexes are higher, from China Shenzhen Component (−0.17%) to Taiwan TAIEX (+1.98%).
 
 **Asia**
-Japan Nikkei 225 +0.70%; Hong Kong Hang Seng +0.80%; China Shanghai Composite −0.06%; China Shenzhen Component +0.08%; South Korea KOSPI +1.45%; Taiwan TAIEX +2.10%; Australia ASX 200 +0.49%.
+Japan Nikkei 225 +0.61%; Hong Kong Hang Seng +0.88%; China Shanghai Composite −0.10%; China Shenzhen Component −0.17%; South Korea KOSPI +1.30%; Taiwan TAIEX +1.98%; Australia ASX 200 +0.55%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.70 (+0.02%); Dollar-yuan (USD/CNY) 6.674 (+0.03%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.51 (+0.78%); Gold 3,615.80 (+0.35%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 80.57 (+0.85%); Gold 3,613.00 (+0.27%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Sony Life turns to $1.7 billion office sale to stem bond losses
@@ -21,8 +21,8 @@ Global: American Airlines pauses Cuba flights until at least Jan. 2, following p
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,714 (+0.07% 24h, −17.2% 30d) · ETH $1,566 (+0.26% 24h, −4.1% 30d).
-Total mkt cap $1.80T (−1.24%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,694 (+0.01% 24h, −17.2% 30d) · ETH $1,565 (+0.07% 24h, −4.1% 30d).
+Total mkt cap $1.80T (−1.42%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -30,16 +30,15 @@ Total mkt cap $1.80T (−1.24%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.35 | +0.28% | +0.06% | +2.59% |
-| Gold | 3,618.20 | -0.78% | -1.62% | +2.33% |
-| Oil (WTI) | 80.47 | -0.57% | -0.96% | -3.84% |
-| Bitcoin | 48,714.00 | +0.07% | +3.67% | -17.86% |
+| Dollar Index | 106.36 | +0.29% | +0.07% | +2.60% |
+| Gold | 3,613.00 | -0.92% | -1.76% | +2.18% |
+| Oil (WTI) | 80.50 | -0.53% | -0.92% | -3.80% |
+| Bitcoin | 48,694.00 | +0.01% | +3.63% | -17.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
