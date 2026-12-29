@@ -1,58 +1,69 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.04% · NQ −0.18% · YM −0.06% · RTY −0.16%. Largest SPX constituent move pre-market: MRSH +4.78%.
+SPX −0.08% at 7,412.99 intraday; 159 of 503 constituents higher. Energy leads (+0.49%), Utilities lags (−0.41%).
 
-**Movers**
-Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.82%.
-Down: TER −2.10%; KLAC −1.95%; AMAT −1.63%; ADI −1.50%.
+**Equities**
+Nasdaq Comp. −0.07% · INDU +0.00% · RTY −0.34%. Internals: A/D 159/344 · 60% above 200-day MA · 31 within 1% of 52-week high · avg. constituent −0.12% vs. index −0.08%.
 
-**Macro**
-Oil (WTI) 79.83 (−0.08%); Gold 3,601.80 (−0.04%); 10-year Treasury yield 5.07%; Dollar index 106.35 (−0.04%).
+**Rates, FX, commodities**
+UST 10Y 5.06% (+3 bp) · DXY 106.36 (−0.04%) · Gold 3,601.50 (−0.04%) · WTI 79.87 (−0.03%).
 
-**Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.03%; UK FTSE 100 −0.01%.
+**Volatility**
+VIX 15.68 (+0.25 pts); SPX 20-day realized 20.3%, implied discount of 4.6 vol pts. SPY 0.6% above its 200-day MA; RSI(2) 64.
 
-**Crypto**
-BTC $48,231 (−0.30% 24h, −18.1% 30d) · ETH $1,548 (+0.76% 24h, −5.2% 30d).
+**Single names**
+Leaders: AKAM +2.68%; CRWD +2.66%; OKTA +2.39% (earnings or outlook news); DDOG +2.00%.
+Laggards: JKHY −2.99%; TER −1.56%; INVH −1.46%; ON −1.27%.
+
+**Disclosed flows**
+Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $48,324 (−0.40% 24h, −18.1% 30d) · ETH $1,551 (+0.71% 24h, −5.2% 30d).
 Total mkt cap $1.79T (−3.13%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+
+**Calendar**
+- Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
-| Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
-| Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
+| S&P 500 | 7,412.99 | -0.08% | +0.87% | +1.58% |
+| Nasdaq | 25,073.57 | -0.07% | +0.23% | +3.91% |
+| Dow | 50,483.90 | +0.00% | +1.37% | -0.57% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.68 | +1.62% | -7.76% | -34.15% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.35 | -0.04% | +0.18% | +2.25% |
-| Gold | 3,602.90 | -0.01% | -0.91% | -1.01% |
-| Oil (WTI) | 79.88 | -0.01% | -2.51% | -3.85% |
-| Bitcoin | 48,231.00 | -0.30% | -1.87% | -19.50% |
+| Dollar Index | 106.36 | -0.04% | +0.19% | +2.26% |
+| Gold | 3,601.50 | -0.04% | -0.95% | -1.05% |
+| Oil (WTI) | 79.87 | -0.03% | -2.53% | -3.86% |
+| Bitcoin | 48,324.00 | -0.40% | -1.43% | -19.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
-| META | 729.11 | -1.06% | +2.34% | +19.55% |
-| GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
-| XOM | 161.40 | +0.77% | +4.59% | +2.10% |
-| PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
-| MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
-| AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
-| BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
-| AMZN | 274.04 | -0.06% | +3.65% | +12.11% |
-| JPM | 311.42 | -0.03% | +2.36% | -1.68% |
-| NVDA | 141.85 | +0.01% | +0.45% | -4.99% |
+| PLTR | 208.38 | +0.75% | +0.64% | +21.03% |
+| META | 724.31 | -0.66% | +0.25% | +15.16% |
+| XOM | 162.14 | +0.46% | +4.00% | +1.22% |
+| TSLA | 387.34 | +0.39% | -1.07% | -3.17% |
+| NVDA | 142.34 | +0.35% | +0.64% | -5.41% |
+| AAPL | 344.61 | +0.25% | +0.76% | -3.89% |
+| AVGO | 403.38 | -0.18% | +0.90% | +29.15% |
+| AMZN | 273.60 | -0.16% | +1.48% | +7.67% |
+| MSFT | 464.45 | +0.16% | +1.24% | -5.76% |
+| BRK-B | 589.62 | +0.07% | +2.06% | +1.52% |
+| JPM | 311.31 | -0.04% | +1.76% | -3.61% |
 
-**Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
-**Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Top gainers:** NLST +1.23% · USAR +9.32% · YOU +6.63% · XPEV +7.28% · QNT +6.38% · QBTS +6.30% · BSP +1.65% · CDLR +0.53%
+**Top losers:** MAAS -11.81% · AGLT -3.34% · MRNA +0.33% · ASTS +3.47% · WRBY -0.70% · WEGZY -4.13% · COIN -0.24% · ENLT +0.77%
+**Most active:** PATH +0.79% · CPRT -0.18% · USAR +9.32% · XPEV +7.32% · LYFT -0.19% · MCHP -1.15% · TSM -0.29% · VRNS +0.00%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -106,9 +117,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Return Stacked Bonds & Futures Yield ETF declares $0.8686 dividend](https://seekingalpha.com/news/4687233-return-stacked-bonds-and-futures-yield-etf-declares-0_8686-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Return Stacked Bonds & Managed Futures ETF declares $1.4788 dividend](https://seekingalpha.com/news/4687232-return-stacked-bonds-and-managed-futures-etf-declares-1_4788-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Return Stacked Bonds & Merger Arbitrage ETF declares $0.079 dividend](https://seekingalpha.com/news/4687231-return-stacked-bonds-and-merger-arbitrage-etf-declares-0_079-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Return Stacked US Stocks & Futures Yield ETF declares $0.0903 dividend](https://seekingalpha.com/news/4687238-return-stacked-us-stocks-and-futures-yield-etf-declares-0_0903-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Return Stacked US Stocks & Managed Futures ETF declares $1.9387 dividend](https://seekingalpha.com/news/4687236-return-stacked-us-stocks-and-managed-futures-etf-declares-1_9387-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Return Stacked Global Stocks & Bonds ETF declares $0.4322 dividend](https://seekingalpha.com/news/4687235-return-stacked-global-stocks-and-bonds-etf-declares-0_4322-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Return Stacked International Stock & Mngd Ftrs ETF declares $0.2538 dividend](https://seekingalpha.com/news/4687234-return-stacked-international-stock-and-mngd-ftrs-etf-declares-0_2538-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
