@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:56 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.06% · NQ +0.05% · YM −0.05%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.67%) to South Korea KOSPI (+1.31%).
+U.S. equity futures: ES −0.04% · NQ +0.06% · YM −0.05%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.67%) to South Korea KOSPI (+1.54%).
 
 **Asia**
-Japan Nikkei 225 +1.03%; South Korea KOSPI +1.31%; Australia ASX 200 +0.67%.
+Japan Nikkei 225 +0.83%; South Korea KOSPI +1.54%; Australia ASX 200 +0.67%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.67 (+0.00%); Dollar-yuan (USD/CNY) 6.681 (+0.15%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 80.09 (+0.25%); Gold 3,617.50 (+0.40%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.59 (−0.05%); Dollar-yuan (USD/CNY) 6.681 (+0.15%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 80.15 (+0.33%); Gold 3,616.70 (+0.38%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
-China: Hong Kong jewellery tycoon’s wife unloads Regalia Bay property at 15% loss
+China: China’s pension-themed FOFs face a wave of liquidations amid record fund closures
 Global: American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,969 (−0.32% 24h, −17.5% 30d) · ETH $1,571 (−0.21% 24h, −4.4% 30d).
+BTC $48,909 (−0.59% 24h, −17.6% 30d) · ETH $1,569 (−0.45% 24h, −4.7% 30d).
 Total mkt cap $1.81T (−1.73%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -36,17 +36,16 @@ Total mkt cap $1.81T (−1.73%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.36 | +0.28% | +0.07% | +2.59% |
-| Gold | 3,616.40 | -0.83% | -1.67% | +2.28% |
-| Oil (WTI) | 80.11 | -1.01% | -1.40% | -4.27% |
-| Bitcoin | 48,969.00 | -0.32% | +4.11% | -17.51% |
+| Dollar Index | 106.36 | +0.29% | +0.07% | +2.60% |
+| Gold | 3,617.70 | -0.80% | -1.64% | +2.32% |
+| Oil (WTI) | 80.14 | -0.98% | -1.37% | -4.23% |
+| Bitcoin | 48,909.00 | -0.59% | +4.04% | -17.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | TSLA | 385.83 | -1.95% | -1.91% | +1.50% |
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
-| META | 729.11 | -1.06% | +2.34% | +19.55% |
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
@@ -61,8 +60,12 @@ Total mkt cap $1.81T (−1.73%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 6 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [DCM](https://www.sec.gov/Archives/edgar/data/1212502/000121465926015849/0001214659-26-015849-index.htm) | Ault Milton C Iii | 10% Owner, Director | $28.94K | 2.5 | +7.3% | 2026-12-28 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -112,9 +115,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Sound smart this holiday season with these conversation starters around AI, wealth and more](https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
