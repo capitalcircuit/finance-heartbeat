@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:31 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.13% · NQ −0.35% · YM −0.12% · RTY −0.40%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.12% · NQ −0.35% · YM −0.09% · RTY −0.33%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
 Up: MRSH +4.78%; AXON +2.67%.
-Down: TER −1.57%; INTC −1.53%; MCHP −1.53%; P −1.50%.
+Down: TER −1.58%; MCHP −1.53%; P −1.50%.
 
 **Macro**
-Oil (WTI) 79.97 (+0.10%); Gold 3,602.40 (−0.02%); 10-year Treasury yield 5.04%; Dollar index 106.42 (+0.02%).
+Oil (WTI) 79.98 (+0.11%); Gold 3,604.00 (+0.02%); 10-year Treasury yield 5.04%; Dollar index 106.41 (+0.01%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.00%; Germany DAX −0.01%; UK FTSE 100 +0.01%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.02%; Germany DAX +0.00%; UK FTSE 100 +0.02%.
 
 **Crypto**
-BTC $48,348 (+0.37% 24h, −17.5% 30d) · ETH $1,549 (+1.17% 24h, −4.1% 30d).
-Total mkt cap $1.76T (−2.33%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,371 (+0.27% 24h, −17.5% 30d) · ETH $1,550 (+1.12% 24h, −4.1% 30d).
+Total mkt cap $1.77T (−2.22%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.76T (−2.33%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 16.00 | +3.69% | -5.88% | -32.80% |
+| VIX | 15.99 | +3.63% | -5.94% | -32.84% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.42 | +0.02% | +0.24% | +2.32% |
-| Gold | 3,602.70 | -0.01% | -0.91% | -1.01% |
-| Oil (WTI) | 80.02 | +0.16% | -2.34% | -3.68% |
-| Bitcoin | 48,348.00 | +0.37% | -1.67% | -19.33% |
+| Gold | 3,603.90 | +0.02% | -0.88% | -0.98% |
+| Oil (WTI) | 79.95 | +0.08% | -2.43% | -3.77% |
+| Bitcoin | 48,371.00 | +0.27% | -1.76% | -19.41% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.76T (−2.33%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -107,13 +107,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street](https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories)
-- [Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?](https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories)
-- [YieldMax Target 12 Semiconductor Option Inc ETF declares $0.7255 dividend](https://seekingalpha.com/news/4687165-yieldmax-target-12-semiconductor-option-inc-etf-declares-0_7255-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax Target 12 Real Estate Option Income ETF declares $0.4815 dividend](https://seekingalpha.com/news/4687164-yieldmax-target-12-real-estate-option-income-etf-declares-0_4815-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax Target 12 Big 50 Option Income ETF declares $0.4973 dividend](https://seekingalpha.com/news/4687163-yieldmax-target-12-big-50-option-income-etf-declares-0_4973-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax Memory & Storage Portfolio Option Inc ETF declares $0.2728 dividend](https://seekingalpha.com/news/4687162-yieldmax-memory-and-storage-portfolio-option-inc-etf-declares-0_2728-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax® Universe Fund of Option Income ETFs declares $0.0482 dividend](https://seekingalpha.com/news/4687161-yieldmax-universe-fund-of-option-income-etfs-declares-0_0482-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YETI expands its product collaboration with John Deere](https://seekingalpha.com/news/4687166-yeti-expands-its-product-collaboration-with-john-deere?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
