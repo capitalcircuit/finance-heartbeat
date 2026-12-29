@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:46 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.06% · NQ −0.19% · YM −0.13% · RTY −0.21%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.07% · NQ −0.28% · YM −0.12% · RTY −0.21%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; CSGP +3.02%; YUM +2.31%; OKTA +2.00%; CRWD +1.65%.
-Down: DG −2.30%; KMI −1.95%; TER −1.91%; LRCX −1.74%; SNDK −1.73%; INTC −1.62%.
+Up: MRSH +4.78%; CSGP +3.02%; YUM +2.31%; OKTA +2.00%; CRWD +1.97%.
+Down: DG −2.30%; KMI −1.95%; SNDK −1.84%; TER −1.80%; INTC −1.73%; LRCX −1.68%.
 
 **Macro**
-Oil (WTI) 79.86 (−0.04%); Gold 3,607.70 (+0.13%); 10-year Treasury yield 5.06%; Dollar index 106.47 (+0.07%).
+Oil (WTI) 79.97 (+0.10%); Gold 3,604.10 (+0.03%); 10-year Treasury yield 5.06%; Dollar index 106.45 (+0.05%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.03%; UK FTSE 100 −0.02%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.01%; Germany DAX +0.00%; UK FTSE 100 −0.06%.
 
 **Crypto**
-BTC $48,130 (−1.38% 24h, −18.2% 30d) · ETH $1,545 (−0.16% 24h, −5.4% 30d).
+BTC $48,176 (−0.82% 24h, −18.2% 30d) · ETH $1,544 (+0.22% 24h, −5.4% 30d).
 Total mkt cap $1.78T (−2.93%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
@@ -28,10 +28,10 @@ Total mkt cap $1.78T (−2.93%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.80 | +2.40% | -7.06% | -33.64% |
 | 10Y Yield | 5.06 | +0.48% | +1.00% | +2.51% |
-| Dollar Index | 106.47 | +0.06% | +0.29% | +2.36% |
-| Gold | 3,609.10 | +0.17% | -0.74% | -0.84% |
-| Oil (WTI) | 79.77 | -0.15% | -2.65% | -3.98% |
-| Bitcoin | 48,130.00 | -1.38% | -2.09% | -19.68% |
+| Dollar Index | 106.47 | +0.07% | +0.29% | +2.37% |
+| Gold | 3,603.00 | -0.00% | -0.90% | -1.01% |
+| Oil (WTI) | 79.95 | +0.08% | -2.43% | -3.77% |
+| Bitcoin | 48,176.00 | -0.82% | -1.93% | -19.55% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -42,7 +42,6 @@ Total mkt cap $1.78T (−2.93%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
-| MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
 | AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
 | BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
 | AMZN | 274.04 | -0.06% | +3.65% | +12.11% |
@@ -105,6 +104,15 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Nexera to invest ~$3M in FDA-approved d-Nav insulin platform](https://seekingalpha.com/news/4687175-nexera-to-invest-3m-in-fda-approved-d-nav-insulin-platform?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Canary Staked TRX ETF declares $0.0125 dividend](https://seekingalpha.com/news/4687208-canary-staked-trx-etf-declares-0_0125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi CRWD 2x Daily ETF declares $4.2128 dividend](https://seekingalpha.com/news/4687209-corgi-crwd-2x-daily-etf-declares-4_2128-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi CRDO 2x Daily ETF declares $0.2095 dividend](https://seekingalpha.com/news/4687207-corgi-crdo-2x-daily-etf-declares-0_2095-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi CRCL 2x Daily ETF declares $1.2163 dividend](https://seekingalpha.com/news/4687206-corgi-crcl-2x-daily-etf-declares-1_2163-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [3 stocks to watch on Tuesday: XYZ, BEP, and LBTYA](https://seekingalpha.com/news/4687194-3-stocks-to-watch-on-tuesday-xyz-bep-and-lbtya?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corgi CART 2x Daily ETF declares $4.8812 dividend](https://seekingalpha.com/news/4687205-corgi-cart-2x-daily-etf-declares-4_8812-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
