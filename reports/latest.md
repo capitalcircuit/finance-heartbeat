@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:11 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.02% · NQ −0.21% · YM −0.07% · RTY −0.18%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.02% · NQ −0.16% · YM −0.08% · RTY −0.19%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.77%; OKTA +1.59%.
-Down: KLAC −1.95%; TER −1.80%; LRCX −1.50%.
+Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.65%.
+Down: KLAC −1.95%; LRCX −1.80%; TER −1.78%; INTC −1.57%; SNDK −1.52%; AMAT −1.51%.
 
 **Macro**
-Oil (WTI) 80.07 (+0.23%); Gold 3,602.20 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 106.40 (+0.00%).
+Oil (WTI) 80.04 (+0.19%); Gold 3,600.80 (−0.06%); 10-year Treasury yield 5.06%; Dollar index 106.39 (−0.01%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.04%; UK FTSE 100 −0.02%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.04%; UK FTSE 100 −0.01%.
 
 **Crypto**
-BTC $48,255 (−0.62% 24h, −18.1% 30d) · ETH $1,547 (+0.30% 24h, −5.2% 30d).
-Total mkt cap $1.79T (−3.23%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,261 (−0.56% 24h, −18.1% 30d) · ETH $1,547 (+0.40% 24h, −5.2% 30d).
+Total mkt cap $1.79T (−3.16%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.79T (−3.23%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.72 | +1.88% | -7.53% | -33.98% |
-| 10Y Yield | 5.06 | +0.40% | +0.92% | +2.43% |
-| Dollar Index | 106.43 | +0.03% | +0.25% | +2.32% |
-| Gold | 3,601.10 | -0.06% | -0.96% | -1.06% |
-| Oil (WTI) | 79.94 | +0.06% | -2.44% | -3.78% |
-| Bitcoin | 48,255.00 | -0.62% | -1.90% | -19.52% |
+| VIX | 15.74 | +2.01% | -7.41% | -33.89% |
+| 10Y Yield | 5.06 | +0.52% | +1.04% | +2.55% |
+| Dollar Index | 106.39 | -0.01% | +0.21% | +2.29% |
+| Gold | 3,603.40 | +0.01% | -0.89% | -0.99% |
+| Oil (WTI) | 80.10 | +0.26% | -2.25% | -3.59% |
+| Bitcoin | 48,261.00 | -0.56% | -1.96% | -19.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -45,19 +45,16 @@ Total mkt cap $1.79T (−3.23%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
 | AAPL | 343.76 | -0.55% | +1.78% | -3.32% |
 | BRK-B | 589.19 | +0.23% | +2.26% | +1.70% |
+| AMZN | 274.04 | -0.06% | +3.65% | +12.11% |
 | JPM | 311.42 | -0.03% | +2.36% | -1.68% |
 | NVDA | 141.85 | +0.01% | +0.45% | -4.99% |
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (1 new, 2 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [MDXG](https://www.sec.gov/Archives/edgar/data/1456817/000137633926000101/0001376339-26-000101-index.htm) | Capper Joseph H | Chief Executive Officer, Director | $958.37K | 7.5 | +31.7% | 2026-12-24 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 3 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -110,13 +107,9 @@ Total mkt cap $1.79T (−3.23%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Corgi TSLA 2x Daily ETF declares $3.3316 dividend](https://seekingalpha.com/news/4687228-corgi-tsla-2x-daily-etf-declares-3_3316-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi TSM 2x Daily ETF declares $1.4997 dividend](https://seekingalpha.com/news/4687227-corgi-tsm-2x-daily-etf-declares-1_4997-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi UMC 2x Daily ETF declares $0.6438 dividend](https://seekingalpha.com/news/4687226-corgi-umc-2x-daily-etf-declares-0_6438-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi U.S. Growth 2x Daily ETF declares $1.4385 dividend](https://seekingalpha.com/news/4687225-corgi-u-s-growth-2x-daily-etf-declares-1_4385-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi U.S. Large-Cap 2x Daily ETF declares $0.6882 dividend](https://seekingalpha.com/news/4687224-corgi-u-s-large-cap-2x-daily-etf-declares-0_6882-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Corgi TEM 2x Daily ETF declares $2.9153 dividend](https://seekingalpha.com/news/4687223-corgi-tem-2x-daily-etf-declares-2_9153-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Defiance Leveraged Long + Income SMCI ETF declares $2.1433 dividend](https://seekingalpha.com/news/4687221-defiance-leveraged-long-income-smci-etf-declares-2_1433-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BOS intends to acquire Dangot Computers for ~$3M](https://seekingalpha.com/news/4687212-bos-intends-to-acquire-dangot-computers-for-3m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds](https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html)
+- [Our top 10 things to watch in the stock market Tuesday](https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
