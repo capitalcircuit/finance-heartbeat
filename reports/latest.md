@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:11 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 4:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.07% · YM −0.21%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.73%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES −0.04% · NQ +0.01% · YM −0.24%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.72%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.73%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.72%.
 
 **Europe**
-Euro Stoxx 50 +0.15%; Germany DAX +0.03%; UK FTSE 100 +0.10%; France CAC 40 +0.03%.
+Euro Stoxx 50 +0.14%; Germany DAX +0.06%; UK FTSE 100 +0.15%; France CAC 40 +0.03%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.67 (+0.00%); Dollar-yuan (USD/CNY) 6.67 (−0.01%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 80.95 (+1.33%); Gold 3,630.10 (+0.75%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.67 (+0.00%); Dollar-yuan (USD/CNY) 6.671 (−0.01%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 81.04 (+1.44%); Gold 3,629.90 (+0.74%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
@@ -21,8 +21,8 @@ Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. att
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,726 (+1.26% 24h, −18.0% 30d) · ETH $1,561 (+1.91% 24h, −5.4% 30d).
-Total mkt cap $1.77T (−1.85%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,761 (+1.26% 24h, −18.0% 30d) · ETH $1,561 (+1.87% 24h, −5.4% 30d).
+Total mkt cap $1.78T (−1.74%) · BTC dominance 55.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.77T (−1.85%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.63 | +1.30% | -8.06% | -34.36% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.33 | -0.07% | +0.16% | +2.23% |
-| Gold | 3,630.80 | +0.77% | -0.14% | -0.24% |
-| Oil (WTI) | 81.06 | +1.46% | -1.07% | -2.43% |
-| Bitcoin | 48,726.00 | +1.26% | -0.88% | -18.69% |
+| Dollar Index | 106.33 | -0.06% | +0.16% | +2.23% |
+| Gold | 3,628.90 | +0.72% | -0.19% | -0.29% |
+| Oil (WTI) | 81.03 | +1.43% | -1.11% | -2.47% |
+| Bitcoin | 48,761.00 | +1.26% | -0.92% | -18.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -115,7 +115,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Skanska wins $57M contract to replace Market Street Bridge in California](https://seekingalpha.com/news/4687127-skanska-wins-57m-contract-to-replace-market-street-bridge-in-california?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Europe markets extend gains in subdued trading as oil prices and yields rise](https://seekingalpha.com/news/4687082-europe-markets-extend-gains-in-subdued-trading-as-oil-prices-and-yields-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
