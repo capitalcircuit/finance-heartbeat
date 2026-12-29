@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:56 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.06% · NQ +0.18% · YM −0.05%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.49%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.04% · NQ +0.13% · YM −0.04%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.55%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.91%; China Shanghai Composite +0.25%; China Shenzhen Component +0.30%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.49%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.88%; China Shanghai Composite +0.25%; China Shenzhen Component +0.29%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.55%.
 
 **Europe**
-Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
+France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.59 (+0.88%); Gold 3,631.20 (+0.78%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.48 (+0.74%); Gold 3,629.10 (+0.72%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Japan M&A deals hit record high for third consecutive year
-China: Chinese tennis star Zheng Qinwen hits an ace with investment in US$1b AI start-up
+China: How exposed are China’s trade, energy and mineral ties in Cuba after US strikes?
 Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets
 Europe: Cost of living increases raise debt concerns
 
 **Crypto**
-BTC $48,946 (+1.25% 24h, −17.4% 30d) · ETH $1,572 (+1.59% 24h, −4.1% 30d).
+BTC $48,906 (+1.02% 24h, −17.8% 30d) · ETH $1,571 (+1.37% 24h, −4.8% 30d).
 Total mkt cap $1.78T (−1.99%) · BTC dominance 55.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−1.99%) · BTC dominance 55.3% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.46 | +0.05% | +0.28% | +2.35% |
-| Gold | 3,631.60 | +0.79% | -0.12% | -0.22% |
-| Oil (WTI) | 80.55 | +0.83% | -1.70% | -3.05% |
-| Bitcoin | 48,946.00 | +1.25% | +3.94% | -17.65% |
+| Dollar Index | 106.46 | +0.06% | +0.28% | +2.36% |
+| Gold | 3,628.70 | +0.71% | -0.20% | -0.30% |
+| Oil (WTI) | 80.61 | +0.90% | -1.62% | -2.97% |
+| Bitcoin | 48,906.00 | +1.02% | +3.99% | -17.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
