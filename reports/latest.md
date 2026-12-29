@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 12:51 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 12:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.38% at 7,391.12 intraday; 134 of 502 constituents higher. Energy leads (+1.11%), Real Estate lags (−0.76%).
+SPX −0.35% at 7,393.07 intraday; 143 of 503 constituents higher. Energy leads (+1.15%), Communication Services lags (−0.73%).
 
 **Equities**
-Nasdaq Comp. −0.44% · INDU −0.14% · RTY −0.23%. Internals: A/D 134/368 · 59% above 200-day MA · 23 within 1% of 52-week high · avg. constituent −0.33% vs. index −0.38%.
+Nasdaq Comp. −0.44% · INDU −0.12% · RTY −0.23%. Internals: A/D 143/360 · 59% above 200-day MA · 23 within 1% of 52-week high · avg. constituent −0.32% vs. index −0.35%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.71 (+0.29%) · Gold 3,562.70 (−1.12%) · WTI 79.39 (−0.63%).
+UST 10Y 5.06% (+3 bp) · DXY 106.74 (+0.32%) · Gold 3,562.80 (−1.12%) · WTI 79.27 (−0.78%).
 
 **Volatility**
-VIX 15.84 (+0.41 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 42.
+VIX 15.81 (+0.38 pts); SPX 20-day realized 20.4%, implied discount of 4.6 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 44.
 
 **Single names**
-Leaders: MRNA +6.36%; OKTA +4.52% (earnings or outlook news); FTNT +2.94% (with other information technology stocks); MPC +2.85% (Energy sector +1.11%).
-Laggards: MU −3.37%; RDDT −3.21%; SKYD −2.93% (with other communication services stocks); TER −2.80% (earnings or outlook news).
+Leaders: MRNA +6.42%; OKTA +4.45% (earnings or outlook news); MPC +2.91% (Energy sector +1.15%); FFIV +2.89% (with other information technology stocks).
+Laggards: RDDT −3.36% (with other communication services stocks); MU −3.27%; SKYD −3.06% (with other communication services stocks); NCLH −2.68%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,013 (−1.07% 24h, −19.6% 30d) · ETH $1,535 (−0.42% 24h, −7.0% 30d).
-Total mkt cap $1.78T (−3.46%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,022 (−1.18% 24h, −19.6% 30d) · ETH $1,534 (−0.63% 24h, −7.0% 30d).
+Total mkt cap $1.78T (−3.48%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,38 +33,38 @@ Total mkt cap $1.78T (−3.46%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,391.12 | -0.38% | +0.57% | +1.28% |
-| Nasdaq | 24,980.26 | -0.44% | -0.15% | +3.53% |
-| Dow | 50,412.74 | -0.14% | +1.23% | -0.71% |
-| Russell 2000 | 2,685.86 | -0.23% | -0.36% | -2.34% |
-| VIX | 15.84 | +2.66% | -6.82% | -33.47% |
-| 10Y Yield | 5.06 | +0.52% | +1.04% | +2.55% |
-| Dollar Index | 106.71 | +0.29% | +0.52% | +2.60% |
-| Gold | 3,562.70 | -1.12% | -2.01% | -2.11% |
-| Oil (WTI) | 79.39 | -0.63% | -3.11% | -4.44% |
-| Bitcoin | 48,013.00 | -1.07% | -2.34% | -19.89% |
+| S&P 500 | 7,393.07 | -0.35% | +0.60% | +1.31% |
+| Nasdaq | 24,980.40 | -0.44% | -0.15% | +3.53% |
+| Dow | 50,421.85 | -0.12% | +1.25% | -0.70% |
+| Russell 2000 | 2,685.88 | -0.23% | -0.36% | -2.34% |
+| VIX | 15.81 | +2.46% | -7.00% | -33.60% |
+| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
+| Dollar Index | 106.74 | +0.32% | +0.55% | +2.62% |
+| Gold | 3,562.80 | -1.12% | -2.01% | -2.11% |
+| Oil (WTI) | 79.27 | -0.78% | -3.26% | -4.59% |
+| Bitcoin | 48,022.00 | -1.18% | -2.27% | -19.83% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 286.69 | -1.20% | -1.20% | +4.27% |
-| NVDA | 140.42 | -1.01% | -0.72% | -6.69% |
-| XOM | 163.01 | +1.00% | +4.56% | +1.77% |
-| MSFT | 460.19 | -0.76% | +0.31% | -6.63% |
-| PLTR | 208.26 | +0.70% | +0.59% | +20.96% |
-| AVGO | 401.50 | -0.65% | +0.43% | +28.55% |
-| META | 725.00 | -0.56% | +0.35% | +15.27% |
-| AAPL | 342.21 | -0.45% | +0.06% | -4.55% |
-| AMZN | 273.14 | -0.33% | +1.31% | +7.48% |
-| BRK-B | 588.61 | -0.10% | +1.88% | +1.35% |
-| JPM | 311.24 | -0.06% | +1.74% | -3.63% |
-| TSLA | 385.63 | -0.05% | -1.51% | -3.59% |
+| GOOGL | 286.75 | -1.18% | -1.18% | +4.29% |
+| XOM | 163.19 | +1.11% | +4.67% | +1.88% |
+| NVDA | 140.50 | -0.96% | -0.67% | -6.64% |
+| MSFT | 460.02 | -0.80% | +0.28% | -6.66% |
+| PLTR | 208.31 | +0.72% | +0.61% | +20.99% |
+| AVGO | 401.68 | -0.61% | +0.47% | +28.60% |
+| META | 724.93 | -0.57% | +0.34% | +15.26% |
+| AMZN | 272.99 | -0.38% | +1.25% | +7.43% |
+| AAPL | 342.63 | -0.33% | +0.18% | -4.44% |
+| TSLA | 385.45 | -0.10% | -1.56% | -3.64% |
+| BRK-B | 588.71 | -0.08% | +1.90% | +1.36% |
+| JPM | 311.37 | -0.02% | +1.78% | -3.59% |
 
-**Top gainers:** IONQ +9.32% · NGL +8.97% · MRNA +6.52% · TXG +5.31% · BEP +5.30% · PBF +5.16% · OKTA +4.52% · INSW +4.60%
-**Top losers:** MAAS -41.15% · PLBL -8.10% · AGLT -6.31% · PURR -4.78% · AVRX -5.01% · SITM -4.54% · ALAB -4.55% · FIGR -4.15%
-**Most active:** USAR +3.34% · NVDA -1.01% · ANT +0.21% · IONQ +9.32% · SPCX +2.28% · IREN +1.40% · NIO -0.20% · SNDK -1.58%
+**Top gainers:** NGL +9.26% · IONQ +8.89% · MRNA +6.44% · BEP +5.51% · PBF +5.26% · TXG +4.83% · NMM +4.85% · INSW +4.71%
+**Top losers:** MAAS -41.32% · PLBL -8.10% · AGLT -6.21% · AVRX -5.41% · SITM -4.92% · PURR -4.54% · DFTX -4.40% · ALAB -4.29%
+**Most active:** USAR +3.04% · NVDA -0.96% · ANT -0.66% · IONQ +8.94% · SPCX +2.27% · IREN +1.54% · NIO -0.22% · SNDK -1.37%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -116,6 +116,16 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Overlay Shares Short Term Bond ETF declares $0.119 dividend](https://seekingalpha.com/news/4687313-overlay-shares-short-term-bond-etf-declares-0_119-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Overlay Shares Small Cap Equity ETF declares $0.3227 dividend](https://seekingalpha.com/news/4687312-overlay-shares-small-cap-equity-etf-declares-0_3227-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Rigetti deploys India's largest operational quantum computer](https://seekingalpha.com/news/4687305-rigetti-deploys-indias-largest-operational-quantum-computer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Overlay Shares Nasdaq 100 Income ETF declares $0.2301 dividend](https://seekingalpha.com/news/4687311-overlay-shares-nasdaq-100-income-etf-declares-0_2301-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Overlay Shares Municipal Bond ETF declares $0.097 dividend](https://seekingalpha.com/news/4687310-overlay-shares-municipal-bond-etf-declares-0_097-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Overlay Shares Foreign Equity ETF declares $0.249 dividend](https://seekingalpha.com/news/4687309-overlay-shares-foreign-equity-etf-declares-0_249-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Want to work less but not ready to retire? Here’s how to make the shift.](https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories)
+- [Overlay Shares Core Bond ETF declares $0.104 dividend](https://seekingalpha.com/news/4687308-overlay-shares-core-bond-etf-declares-0_104-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
