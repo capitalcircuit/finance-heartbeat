@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 3:26 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 3:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ +0.17% · YM −0.13%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.68%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.08% · NQ +0.20% · YM −0.10%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.65%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.68%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.65%.
 
 **Europe**
-Euro Stoxx 50 +0.31%; Germany DAX +0.27%; UK FTSE 100 +0.32%; France CAC 40 +0.11%.
+Euro Stoxx 50 +0.30%; Germany DAX +0.24%; UK FTSE 100 +0.29%; France CAC 40 +0.13%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.60 (−0.05%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.56 (+0.84%); Gold 3,633.50 (+0.84%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.61 (−0.04%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.067 (+0.00%); Oil (WTI) 80.64 (+0.94%); Gold 3,633.40 (+0.84%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
@@ -21,7 +21,7 @@ Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,582 (+1.19% 24h, −18.4% 30d) · ETH $1,557 (+1.62% 24h, −5.7% 30d).
+BTC $48,591 (+1.39% 24h, −18.4% 30d) · ETH $1,557 (+1.85% 24h, −5.7% 30d).
 Total mkt cap $1.77T (−1.78%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -34,19 +34,18 @@ Total mkt cap $1.77T (−1.78%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.43 | +4.12% | -11.27% | -42.43% |
+| VIX | 15.57 | +0.91% | -8.41% | -34.61% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.39 | -0.01% | +0.22% | +2.29% |
-| Gold | 3,632.00 | +0.80% | -0.11% | -0.21% |
-| Oil (WTI) | 80.58 | +0.86% | -1.66% | -3.01% |
-| Bitcoin | 48,582.00 | +1.19% | -1.24% | -18.99% |
+| Dollar Index | 106.36 | -0.04% | +0.19% | +2.26% |
+| Gold | 3,634.30 | +0.87% | -0.04% | -0.15% |
+| Oil (WTI) | 80.57 | +0.85% | -1.67% | -3.02% |
+| Bitcoin | 48,591.00 | +1.39% | -1.25% | -18.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | TSLA | 385.83 | -1.95% | -1.91% | +1.50% |
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
-| META | 729.11 | -1.06% | +2.34% | +19.55% |
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
@@ -59,7 +58,7 @@ Total mkt cap $1.77T (−1.78%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -115,8 +114,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [VanEck Vectors Short Municipal Index ETF declares monthly distribution of $0.0422](https://seekingalpha.com/news/4687101-vaneck-vectors-short-municipal-index-etf-declares-monthly-distribution-of-00422?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [VanEck Vectors Short High-Yield Municipal Index ETF declares monthly distribution of $0.0680](https://seekingalpha.com/news/4687100-vaneck-vectors-short-high-yield-municipal-index-etf-declares-monthly-distribution-of-00680?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Technology TruSector ETF declares quarterly distribution of $0.0313](https://seekingalpha.com/news/4687117-vaneck-technology-trusector-etf-declares-quarterly-distribution-of-00313?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Consumer Discretionary TruSector ETF declares quarterly distribution of $0.0382](https://seekingalpha.com/news/4687116-vaneck-consumer-discretionary-trusector-etf-declares-quarterly-distribution-of-00382?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Pharmaceutical ETF declares quarterly distribution of $0.4679](https://seekingalpha.com/news/4687115-vaneck-vectors-pharmaceutical-etf-declares-quarterly-distribution-of-04679?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Mortgage REIT Income ETF declares quarterly distribution of $0.3077](https://seekingalpha.com/news/4687114-vaneck-vectors-mortgage-reit-income-etf-declares-quarterly-distribution-of-03077?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Morningstar Durable Dividend ETF declares quarterly distribution of $0.3773](https://seekingalpha.com/news/4687113-vaneck-vectors-morningstar-durable-dividend-etf-declares-quarterly-distribution-of-03773?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vaneck Office And Commercial REIT ETF declares quarterly distribution of $0.4958](https://seekingalpha.com/news/4687112-vaneck-office-and-commercial-reit-etf-declares-quarterly-distribution-of-04958?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors BDC Income ETF declares quarterly distribution of $0.3768](https://seekingalpha.com/news/4687111-vaneck-vectors-bdc-income-etf-declares-quarterly-distribution-of-03768?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
