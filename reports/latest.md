@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:15 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:17 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.14% · YM −0.10%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.31%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.03% · NQ +0.15% · YM −0.10%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.33%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.04%; Hong Kong Hang Seng +0.94%; China Shanghai Composite +0.19%; China Shenzhen Component +0.10%; South Korea KOSPI +1.65%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.31%.
+Japan Nikkei 225 +1.06%; Hong Kong Hang Seng +0.97%; China Shanghai Composite +0.17%; China Shenzhen Component +0.11%; South Korea KOSPI +1.68%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.33%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.77 (+0.06%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.04%); Oil (WTI) 80.93 (+1.30%); Gold 3,626.70 (+0.65%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.78 (+0.07%); Dollar-yuan (USD/CNY) 6.672 (+0.02%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.91 (+1.28%); Gold 3,627.40 (+0.67%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Big deals dominated 2026. Can 2027 repeat that success?
@@ -20,7 +20,7 @@ China: Chinese tennis star Zheng Qinwen hits an ace with investment in US$1b AI 
 Global: Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks
 
 **Crypto**
-BTC $48,994 (+1.33% 24h, −17.4% 30d) · ETH $1,574 (+1.30% 24h, −4.1% 30d).
+BTC $48,970 (+1.21% 24h, −17.4% 30d) · ETH $1,573 (+1.20% 24h, −4.1% 30d).
 Total mkt cap $1.81T (−0.31%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,10 +35,10 @@ Total mkt cap $1.81T (−0.31%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.45 | +0.04% | +0.27% | +2.34% |
-| Gold | 3,627.00 | +0.66% | -0.24% | -0.35% |
-| Oil (WTI) | 80.91 | +1.28% | -1.26% | -2.61% |
-| Bitcoin | 48,994.00 | +1.33% | +4.16% | -17.47% |
+| Dollar Index | 106.45 | +0.05% | +0.27% | +2.34% |
+| Gold | 3,626.70 | +0.65% | -0.25% | -0.35% |
+| Oil (WTI) | 80.92 | +1.29% | -1.24% | -2.60% |
+| Bitcoin | 48,970.00 | +1.21% | +4.12% | -17.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.81T (−0.31%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -112,11 +112,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [China to cut import tariffs on 936 goods starting Jan. 1, 2027](https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gix Internet reports 2H results](https://seekingalpha.com/news/4687072-gix-internet-reports-2h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [China's JD.com in talks to acquire minority stake in Brazil's Magazine Luiza - report](https://seekingalpha.com/news/4687069-chinas-jdcom-in-talks-to-acquire-minority-stake-in-brazils-magazine-luiza---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
