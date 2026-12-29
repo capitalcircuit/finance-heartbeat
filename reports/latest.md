@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.12% · NQ −0.21% · YM −0.22%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.12%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES −0.16% · NQ −0.28% · YM −0.25%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.37%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.12%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.37%.
 
 **Europe**
-Euro Stoxx 50 +0.12%; Germany DAX +0.13%; UK FTSE 100 +0.10%; France CAC 40 +0.00%.
+Euro Stoxx 50 +0.10%; Germany DAX +0.10%; UK FTSE 100 +0.06%; France CAC 40 −0.02%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.71 (+0.02%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.91 (+1.28%); Gold 3,622.40 (+0.54%); 10-year Treasury yield 5.04%.
+Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 80.90 (+1.26%); Gold 3,621.20 (+0.50%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
@@ -21,7 +21,7 @@ Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. att
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,569 (+0.61% 24h, −17.1% 30d) · ETH $1,556 (+1.44% 24h, −4.1% 30d).
+BTC $48,570 (+0.56% 24h, −17.1% 30d) · ETH $1,556 (+1.36% 24h, −4.1% 30d).
 Total mkt cap $1.77T (−2.19%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -34,12 +34,12 @@ Total mkt cap $1.77T (−2.19%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.89 | +2.98% | -6.53% | -33.26% |
+| VIX | 15.92 | +3.18% | -6.35% | -33.14% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.42 | +0.02% | +0.25% | +2.32% |
-| Gold | 3,622.00 | +0.52% | -0.38% | -0.48% |
-| Oil (WTI) | 80.95 | +1.33% | -1.21% | -2.56% |
-| Bitcoin | 48,569.00 | +0.61% | -1.35% | -19.07% |
+| Dollar Index | 106.40 | -0.00% | +0.22% | +2.29% |
+| Gold | 3,620.90 | +0.49% | -0.41% | -0.51% |
+| Oil (WTI) | 80.89 | +1.25% | -1.28% | -2.64% |
+| Bitcoin | 48,570.00 | +0.56% | -1.31% | -19.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
