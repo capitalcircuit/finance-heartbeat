@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:41 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.06% · NQ −0.19% · YM −0.10% · RTY −0.21%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.06% · NQ −0.19% · YM −0.13% · RTY −0.21%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; CSGP +3.02%; YUM +2.31%; CRWD +1.66%; OKTA +1.58%.
-Down: DG −2.30%; KMI −1.95%; TER −1.91%; INTC −1.78%; SNDK −1.65%; KLAC −1.52%.
+Up: MRSH +4.78%; CSGP +3.02%; YUM +2.31%; OKTA +2.00%; CRWD +1.65%.
+Down: DG −2.30%; KMI −1.95%; TER −1.91%; LRCX −1.74%; SNDK −1.73%; INTC −1.62%.
 
 **Macro**
-Oil (WTI) 79.81 (−0.10%); Gold 3,608.60 (+0.15%); 10-year Treasury yield 5.06%; Dollar index 106.46 (+0.05%).
+Oil (WTI) 79.86 (−0.04%); Gold 3,607.70 (+0.13%); 10-year Treasury yield 5.06%; Dollar index 106.47 (+0.07%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.08%; Germany DAX +0.07%; UK FTSE 100 +0.02%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.03%; UK FTSE 100 −0.02%.
 
 **Crypto**
-BTC $48,226 (−1.30% 24h, −18.2% 30d) · ETH $1,548 (−0.12% 24h, −5.4% 30d).
-Total mkt cap $1.79T (−2.79%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,130 (−1.38% 24h, −18.2% 30d) · ETH $1,545 (−0.16% 24h, −5.4% 30d).
+Total mkt cap $1.78T (−2.93%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.79T (−2.79%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.79 | +2.33% | -7.12% | -33.68% |
-| 10Y Yield | 5.06 | +0.40% | +0.92% | +2.43% |
-| Dollar Index | 106.48 | +0.07% | +0.30% | +2.37% |
-| Gold | 3,608.10 | +0.14% | -0.76% | -0.87% |
-| Oil (WTI) | 79.82 | -0.09% | -2.59% | -3.92% |
-| Bitcoin | 48,226.00 | -1.30% | -2.23% | -19.79% |
+| VIX | 15.80 | +2.40% | -7.06% | -33.64% |
+| 10Y Yield | 5.06 | +0.48% | +1.00% | +2.51% |
+| Dollar Index | 106.47 | +0.06% | +0.29% | +2.36% |
+| Gold | 3,609.10 | +0.17% | -0.74% | -0.84% |
+| Oil (WTI) | 79.77 | -0.15% | -2.65% | -3.98% |
+| Bitcoin | 48,130.00 | -1.38% | -2.09% | -19.68% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.79T (−2.79%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -105,12 +105,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Roundhill S&P 500 0DTE Covered Call Strategy ETF declares $1.597 dividend](https://seekingalpha.com/news/4687192-roundhill-s-and-p-500-0dte-covered-call-strategy-etf-declares-1_597-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Burford Capital signs new employment pacts with its CFO, COO, and strategy chief](https://seekingalpha.com/news/4687182-burford-capital-signs-new-employment-pacts-with-its-cfo-coo-and-strategy-chief?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Here’s how to get your spark back at work in the new year](https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories)
-- [Tesla door handles face broader NHTSA engineering analysis](https://seekingalpha.com/news/4687171-tesla-door-handles-face-broader-nhtsa-engineering-analysis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
