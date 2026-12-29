@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:37 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.06% · NQ +0.17% · YM −0.04%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.32%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.08% · NQ +0.20% · YM −0.04%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.34%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.28%; Hong Kong Hang Seng +0.99%; China Shanghai Composite +0.28%; China Shenzhen Component +0.34%; South Korea KOSPI +1.84%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.32%.
+Japan Nikkei 225 +1.27%; Hong Kong Hang Seng +1.00%; China Shanghai Composite +0.30%; China Shenzhen Component +0.32%; South Korea KOSPI +1.89%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.34%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.56 (+0.84%); Gold 3,626.60 (+0.65%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.73 (+0.04%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.61 (+0.90%); Gold 3,631.10 (+0.78%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Japan M&A deals hit record high for third consecutive year
@@ -21,7 +21,7 @@ Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in
 Europe: Cost of living increases raise debt concerns
 
 **Crypto**
-BTC $48,967 (+1.41% 24h, −17.4% 30d) · ETH $1,573 (+1.37% 24h, −4.1% 30d).
+BTC $48,955 (+1.39% 24h, −17.4% 30d) · ETH $1,573 (+1.32% 24h, −4.1% 30d).
 Total mkt cap $1.78T (−1.93%) · BTC dominance 55.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,11 +35,10 @@ Total mkt cap $1.78T (−1.93%) · BTC dominance 55.3% · Fear & Greed 12 (extre
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
-| 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.47 | +0.06% | +0.29% | +2.36% |
-| Gold | 3,626.10 | +0.64% | -0.27% | -0.37% |
-| Oil (WTI) | 80.53 | +0.80% | -1.72% | -3.07% |
-| Bitcoin | 48,967.00 | +1.41% | +4.18% | -17.46% |
+| Dollar Index | 106.45 | +0.05% | +0.28% | +2.35% |
+| Gold | 3,628.90 | +0.72% | -0.19% | -0.29% |
+| Oil (WTI) | 80.59 | +0.88% | -1.65% | -3.00% |
+| Bitcoin | 48,955.00 | +1.39% | +4.11% | -17.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
