@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:15 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 2:17 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.07% · NQ +0.20% · YM −0.03%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.69%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.07% · NQ +0.19% · YM −0.02%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.62%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.83%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.69%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.79%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.62%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.69 (+0.01%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.02%); Oil (WTI) 80.78 (+1.11%); Gold 3,631.70 (+0.79%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.71 (+0.02%); Dollar-yuan (USD/CNY) 6.673 (+0.02%); Euro (EUR/USD) 1.067 (−0.03%); Oil (WTI) 80.72 (+1.04%); Gold 3,631.40 (+0.79%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Japan M&A deals hit record high for third consecutive year
@@ -18,7 +18,7 @@ Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,824 (+1.81% 24h, −17.8% 30d) · ETH $1,569 (+2.15% 24h, −4.8% 30d).
+BTC $48,822 (+1.94% 24h, −17.8% 30d) · ETH $1,568 (+2.29% 24h, −4.8% 30d).
 Total mkt cap $1.77T (−2.10%) · BTC dominance 55.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -33,10 +33,10 @@ Total mkt cap $1.77T (−2.10%) · BTC dominance 55.3% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.45 | +0.04% | +0.27% | +2.34% |
-| Gold | 3,630.90 | +0.77% | -0.14% | -0.24% |
-| Oil (WTI) | 80.74 | +1.06% | -1.46% | -2.82% |
-| Bitcoin | 48,824.00 | +1.81% | -0.78% | -18.61% |
+| Dollar Index | 106.44 | +0.03% | +0.26% | +2.33% |
+| Gold | 3,632.20 | +0.81% | -0.10% | -0.20% |
+| Oil (WTI) | 80.73 | +1.05% | -1.48% | -2.83% |
+| Bitcoin | 48,822.00 | +1.94% | -0.76% | -18.59% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -110,9 +110,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [U.S. judge closes $40M fund linked to Elon Musk's 2018 SEC case](https://seekingalpha.com/news/4687070-us-judge-closes-40m-fund-linked-to-elon-musks-2018-sec-case?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
