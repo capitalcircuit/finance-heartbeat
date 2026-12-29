@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:16 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.13% · NQ −0.35% · YM −0.14% · RTY −0.43%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.13% · NQ −0.35% · YM −0.14% · RTY −0.44%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
 Up: MRSH +4.78%; AXON +2.67%; JBL +1.80%; FITB +1.66%.
-Down: TER −1.78%; INTC −1.71%; KLAC −1.57%; MCHP −1.53%.
+Down: TER −1.76%; INTC −1.73%; KLAC −1.70%; SNDK −1.64%; MCHP −1.53%; P −1.50%.
 
 **Macro**
-Oil (WTI) 79.99 (+0.13%); Gold 3,603.30 (+0.01%); 10-year Treasury yield 5.04%; Dollar index 106.38 (−0.02%).
+Oil (WTI) 80.02 (+0.16%); Gold 3,603.60 (+0.01%); 10-year Treasury yield 5.04%; Dollar index 106.38 (−0.02%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.01%; Germany DAX +0.03%; UK FTSE 100 +0.01%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.05%; UK FTSE 100 +0.01%.
 
 **Crypto**
-BTC $48,282 (+0.31% 24h, −17.5% 30d) · ETH $1,548 (+1.10% 24h, −4.1% 30d).
+BTC $48,318 (+0.42% 24h, −17.5% 30d) · ETH $1,548 (+1.12% 24h, −4.1% 30d).
 Total mkt cap $1.76T (−2.39%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
@@ -25,12 +25,13 @@ Total mkt cap $1.76T (−2.39%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 | S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
-| VIX | 16.04 | +3.95% | -5.65% | -32.63% |
+| Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
+| VIX | 15.98 | +3.56% | -6.00% | -32.89% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.38 | -0.02% | +0.21% | +2.28% |
-| Gold | 3,603.40 | +0.01% | -0.89% | -0.99% |
-| Oil (WTI) | 79.97 | +0.10% | -2.40% | -3.74% |
-| Bitcoin | 48,282.00 | +0.31% | -1.87% | -19.50% |
+| Dollar Index | 106.37 | -0.03% | +0.20% | +2.27% |
+| Gold | 3,604.30 | +0.03% | -0.87% | -0.97% |
+| Oil (WTI) | 80.05 | +0.20% | -2.31% | -3.65% |
+| Bitcoin | 48,318.00 | +0.42% | -1.84% | -19.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -106,7 +107,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Anaergia Technologies awarded C$8M contract by Overaa Construction](https://seekingalpha.com/news/4687148-anaergia-technologies-awarded-c8m-contract-by-overaa-construction?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax® Crypto Industry & Tech Portfolio Option Income ETF declares $0.0944 dividend](https://seekingalpha.com/news/4687153-yieldmax-crypto-industry-and-tech-portfolio-option-income-etf-declares-0_0944-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax AI & Tech Portfolio Option Income ETF declares $0.2364 dividend](https://seekingalpha.com/news/4687152-yieldmax-ai-and-tech-portfolio-option-income-etf-declares-0_2364-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brookfield Renewable announces renewal of share buyback plans](https://seekingalpha.com/news/4687147-brookfield-renewable-announces-renewal-of-share-buyback-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax® Semiconductor Portfolio Option Income ETF declares $0.3848 dividend](https://seekingalpha.com/news/4687151-yieldmax-semiconductor-portfolio-option-income-etf-declares-0_3848-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Volkswagen brings back the Up nameplate for its electric city car with Rivian software](https://seekingalpha.com/news/4687150-volkswagen-brings-back-the-up-nameplate-for-its-electric-city-car-with-rivian-software?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lesaka launches $15M share repurchase program](https://seekingalpha.com/news/4687149-lesaka-launches-15m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Seeking Alpha readers called the 2026 S&P 500 to the decimal](https://seekingalpha.com/news/4687141-seeking-alpha-readers-called-the-2026-s-and-p-500-to-the-decimal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
