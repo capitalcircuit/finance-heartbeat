@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:51 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.34% at 7,393.40 at the close; 207 of 503 constituents higher. Energy le
 Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 207/296 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.77 (+0.35%) · Gold 3,551.70 (−1.43%) · WTI 78.57 (−1.65%).
+UST 10Y 5.06% (+3 bp) · DXY 106.77 (+0.35%) · Gold 3,551.70 (−1.43%) · WTI 78.60 (−1.61%).
 
 **Volatility**
 VIX 15.55 (+0.12 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 44.
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,060 (−2.13% 24h, −19.2% 30d) · ETH $1,536 (−2.53% 24h, −6.4% 30d).
+BTC $48,030 (−1.92% 24h, −19.2% 30d) · ETH $1,536 (−2.32% 24h, −6.4% 30d).
 Total mkt cap $1.78T (−3.75%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -41,8 +41,8 @@ Total mkt cap $1.78T (−3.75%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
 | Gold | 3,551.70 | -1.43% | -2.32% | -2.42% |
-| Oil (WTI) | 78.57 | -1.65% | -4.11% | -5.43% |
-| Bitcoin | 48,060.00 | -2.13% | -2.32% | -19.87% |
+| Oil (WTI) | 78.60 | -1.61% | -4.08% | -5.39% |
+| Bitcoin | 48,030.00 | -1.92% | -2.37% | -19.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -64,7 +64,7 @@ Total mkt cap $1.78T (−3.75%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
