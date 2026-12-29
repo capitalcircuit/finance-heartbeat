@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:41 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.13% · NQ −0.30% · YM −0.17% · RTY −0.41%. Largest SPX constituent move pre-market: AXON +2.67%.
+U.S. equity futures: ES −0.10% · NQ −0.24% · YM −0.13% · RTY −0.37%. Largest SPX constituent move pre-market: AXON +2.67%.
 
 **Movers**
 Up: AXON +2.67%; FITB +1.66%.
 Down: HCA −1.91%; XYZ −1.87%.
 
 **Macro**
-Oil (WTI) 80.04 (+0.19%); Gold 3,602.70 (−0.01%); 10-year Treasury yield 5.04%; Dollar index 106.33 (−0.07%).
+Oil (WTI) 79.87 (−0.03%); Gold 3,607.70 (+0.13%); 10-year Treasury yield 5.04%; Dollar index 106.30 (−0.10%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.02%; UK FTSE 100 +0.05%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.05%; Germany DAX +0.05%; UK FTSE 100 +0.07%.
 
 **Crypto**
-BTC $48,285 (+0.04% 24h, −17.6% 30d) · ETH $1,548 (+0.79% 24h, −4.4% 30d).
-Total mkt cap $1.76T (−2.48%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,287 (+0.06% 24h, −17.6% 30d) · ETH $1,548 (+0.83% 24h, −4.4% 30d).
+Total mkt cap $1.76T (−2.42%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.76T (−2.48%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 16.04 | +3.95% | -5.65% | -32.63% |
+| VIX | 15.98 | +3.56% | -6.00% | -32.89% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.33 | -0.06% | +0.16% | +2.23% |
-| Gold | 3,603.10 | -0.00% | -0.90% | -1.00% |
-| Oil (WTI) | 80.11 | +0.28% | -2.23% | -3.57% |
-| Bitcoin | 48,285.00 | +0.04% | -1.90% | -19.52% |
+| Dollar Index | 106.30 | -0.09% | +0.13% | +2.20% |
+| Gold | 3,607.10 | +0.11% | -0.79% | -0.89% |
+| Oil (WTI) | 79.97 | +0.10% | -2.40% | -3.74% |
+| Bitcoin | 48,287.00 | +0.06% | -1.69% | -19.35% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,7 @@ Total mkt cap $1.76T (−2.48%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -105,9 +105,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Ant Group-backed Robbyant raises $840M in maiden funding round](https://seekingalpha.com/news/4687138-ant-group-backed-robbyant-raises-840m-in-maiden-funding-round?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
