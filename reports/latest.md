@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:41 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 1:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.52% at 7,380.60 intraday; 122 of 503 constituents higher. Energy leads (+1.00%), Communication Services lags (−0.93%).
+SPX −0.53% at 7,379.28 intraday; 124 of 503 constituents higher. Energy leads (+1.01%), Communication Services lags (−0.90%).
 
 **Equities**
-Nasdaq Comp. −0.69% · INDU −0.22% · RTY −0.39%. Internals: A/D 122/381 · 59% above 200-day MA · 23 within 1% of 52-week high · avg. constituent −0.43% vs. index −0.52%.
+Nasdaq Comp. −0.70% · INDU −0.25% · RTY −0.39%. Internals: A/D 124/379 · 59% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.43% vs. index −0.53%.
 
 **Rates, FX, commodities**
-UST 10Y 5.07% (+3 bp) · DXY 106.77 (+0.34%) · Gold 3,562.00 (−1.14%) · WTI 79.02 (−1.09%).
+UST 10Y 5.06% (+3 bp) · DXY 106.79 (+0.37%) · Gold 3,561.30 (−1.16%) · WTI 78.96 (−1.16%).
 
 **Volatility**
-VIX 15.87 (+0.44 pts); SPX 20-day realized 20.4%, implied discount of 4.5 vol pts. SPY 0.2% above its 200-day MA; RSI(2) 36.
+VIX 15.93 (+0.50 pts); SPX 20-day realized 20.4%, implied discount of 4.5 vol pts. SPY 0.2% above its 200-day MA; RSI(2) 36.
 
 **Single names**
-Leaders: MRNA +6.79%; OKTA +5.03% (earnings or outlook news); AKAM +3.41% (with other information technology stocks); FTNT +3.03% (with other information technology stocks).
-Laggards: MU −4.09%; RDDT −3.76% (with other communication services stocks); TER −3.44% (earnings or outlook news); SKYD −3.10% (with other communication services stocks).
+Leaders: MRNA +7.10%; OKTA +4.84% (earnings or outlook news); AKAM +3.56% (with other information technology stocks); FFIV +2.95% (with other information technology stocks).
+Laggards: MU −4.28%; RDDT −3.71%; TER −3.38% (earnings or outlook news); NCLH −3.01%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,820 (−1.34% 24h, −20.1% 30d) · ETH $1,532 (−0.58% 24h, −7.8% 30d).
+BTC $47,812 (−1.46% 24h, −20.1% 30d) · ETH $1,530 (−0.80% 24h, −7.8% 30d).
 Total mkt cap $1.77T (−3.79%) · BTC dominance 54.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -33,38 +33,38 @@ Total mkt cap $1.77T (−3.79%) · BTC dominance 54.1% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,380.60 | -0.52% | +0.43% | +1.14% |
-| Nasdaq | 24,917.38 | -0.69% | -0.40% | +3.27% |
-| Dow | 50,369.06 | -0.22% | +1.14% | -0.80% |
-| Russell 2000 | 2,681.71 | -0.39% | -0.52% | -2.49% |
-| VIX | 15.87 | +2.85% | -6.65% | -33.35% |
-| 10Y Yield | 5.07 | +0.64% | +1.16% | +2.67% |
-| Dollar Index | 106.77 | +0.34% | +0.57% | +2.65% |
-| Gold | 3,562.00 | -1.14% | -2.03% | -2.13% |
-| Oil (WTI) | 79.02 | -1.09% | -3.56% | -4.89% |
-| Bitcoin | 47,820.00 | -1.34% | -2.87% | -20.32% |
+| S&P 500 | 7,379.28 | -0.53% | +0.41% | +1.12% |
+| Nasdaq | 24,914.54 | -0.70% | -0.41% | +3.25% |
+| Dow | 50,353.63 | -0.25% | +1.11% | -0.83% |
+| Russell 2000 | 2,681.63 | -0.39% | -0.52% | -2.50% |
+| VIX | 15.93 | +3.24% | -6.29% | -33.10% |
+| 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
+| Dollar Index | 106.79 | +0.37% | +0.60% | +2.68% |
+| Gold | 3,561.30 | -1.16% | -2.05% | -2.15% |
+| Oil (WTI) | 78.96 | -1.16% | -3.64% | -4.96% |
+| Bitcoin | 47,812.00 | -1.46% | -2.85% | -20.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 285.24 | -1.70% | -1.70% | +3.74% |
-| NVDA | 139.52 | -1.64% | -1.36% | -7.29% |
-| AVGO | 399.01 | -1.26% | -0.20% | +27.75% |
+| GOOGL | 285.35 | -1.66% | -1.66% | +3.78% |
+| NVDA | 139.54 | -1.63% | -1.34% | -7.28% |
+| AVGO | 399.14 | -1.23% | -0.16% | +27.79% |
+| META | 721.31 | -1.07% | -0.16% | +14.68% |
 | XOM | 162.98 | +0.98% | +4.54% | +1.75% |
-| META | 722.00 | -0.98% | -0.07% | +14.79% |
-| MSFT | 459.98 | -0.81% | +0.27% | -6.67% |
-| PLTR | 207.91 | +0.53% | +0.42% | +20.76% |
-| AMZN | 272.68 | -0.50% | +1.13% | +7.30% |
-| TSLA | 384.03 | -0.47% | -1.92% | -3.99% |
-| AAPL | 342.94 | -0.24% | +0.27% | -4.35% |
-| JPM | 310.89 | -0.17% | +1.62% | -3.74% |
-| BRK-B | 589.21 | +0.00% | +1.99% | +1.45% |
+| MSFT | 460.26 | -0.75% | +0.33% | -6.61% |
+| PLTR | 207.93 | +0.54% | +0.43% | +20.77% |
+| AMZN | 272.74 | -0.48% | +1.16% | +7.33% |
+| TSLA | 384.02 | -0.47% | -1.92% | -4.00% |
+| AAPL | 342.92 | -0.24% | +0.27% | -4.36% |
+| JPM | 310.70 | -0.23% | +1.56% | -3.79% |
+| BRK-B | 588.93 | -0.04% | +1.94% | +1.40% |
 
-**Top gainers:** NGL +8.90% · IONQ +7.68% · MRNA +6.78% · PBF +5.39% · BEP +5.49% · INSW +5.26% · OKTA +5.04% · NMM +4.96%
-**Top losers:** MAAS -45.18% · PLBL -9.16% · PURR -7.41% · AGLT -6.46% · SITM -5.95% · CIFR -5.70% · AVRX -5.14% · GLXY -5.31%
-**Most active:** USAR +3.19% · NVDA -1.64% · ANT -0.33% · SPCX +1.07% · IONQ +7.66% · IREN +0.04% · NIO -0.59% · SNDK -1.78%
+**Top gainers:** NGL +8.90% · IONQ +7.34% · MRNA +6.92% · PBF +5.36% · BEP +5.35% · INSW +5.38% · NMM +5.19% · NLST +4.87%
+**Top losers:** MAAS -45.01% · PLBL -9.16% · PURR -7.17% · AGLT -6.21% · SITM -6.07% · CIFR -5.70% · GLXY -5.31% · CDE -5.05%
+**Most active:** USAR +2.10% · NVDA -1.63% · ANT -0.30% · SPCX +1.11% · IONQ +7.34% · IREN +0.18% · NIO -0.55% · SNDK -1.78%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -118,8 +118,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Court temporarily blocks single-stock perp trading on Coinbase, Kalshi - report](https://seekingalpha.com/news/4687316-court-temporarily-blocks-single-stock-perp-trading-on-coinbase-kalshi---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Treasury options activity heats up on bets for 20-bp yield drop - report](https://seekingalpha.com/news/4687315-treasury-options-activity-heats-up-on-bets-for-20-bp-yield-drop---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.](https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
