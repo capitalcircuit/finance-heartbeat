@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:31 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,185 (−0.69% 24h, −20.1% 30d) · ETH $1,542 (−0.76% 24h, −7.5% 30d).
+BTC $48,094 (−0.83% 24h, −20.1% 30d) · ETH $1,538 (−0.97% 24h, −7.5% 30d).
 Total mkt cap $1.78T (−3.38%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -42,7 +42,7 @@ Total mkt cap $1.78T (−3.38%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | Dollar Index | 106.78 | +0.35% | +0.58% | +2.66% |
 | Gold | 3,556.20 | -1.30% | -2.19% | -2.29% |
 | Oil (WTI) | 78.75 | -1.43% | -3.89% | -5.21% |
-| Bitcoin | 48,185.00 | -0.69% | -2.22% | -19.79% |
+| Bitcoin | 48,094.00 | -0.83% | -2.42% | -19.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,16 +60,12 @@ Total mkt cap $1.78T (−3.38%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (1 new, 11 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [PCQ](https://www.sec.gov/Archives/edgar/data/1651747/000165174726000007/0001651747-26-000007-index.htm) | Hammer David S | SEE REMARKS | $190.95K | 1.3 |  | 2026-12-23 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 2 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -121,6 +117,10 @@ Total mkt cap $1.78T (−3.38%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Local Bounti faces NYSE delisting, plans to appeal](https://seekingalpha.com/news/4687370-local-bounti-faces-nyse-delisting-plans-to-appeal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Tony G expands crypto and digital asset holdings with $4.37M investments](https://seekingalpha.com/news/4687369-tony-g-expands-crypto-and-digital-asset-holdings-with-4_37m-investments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
