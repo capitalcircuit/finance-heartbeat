@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:16 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 9:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.12% · NQ −0.09% · YM −0.11%. In Asia, 5 of 7 indexes are higher, from China Shenzhen Component (−0.17%) to Taiwan TAIEX (+1.98%).
+U.S. equity futures: ES −0.12% · NQ −0.12% · YM −0.09%. In Asia, 5 of 7 indexes are higher, from China Shenzhen Component (−0.19%) to Taiwan TAIEX (+1.88%).
 
 **Asia**
-Japan Nikkei 225 +0.61%; Hong Kong Hang Seng +0.88%; China Shanghai Composite −0.10%; China Shenzhen Component −0.17%; South Korea KOSPI +1.30%; Taiwan TAIEX +1.98%; Australia ASX 200 +0.55%.
+Japan Nikkei 225 +0.72%; Hong Kong Hang Seng +1.02%; China Shanghai Composite −0.11%; China Shenzhen Component −0.19%; South Korea KOSPI +1.15%; Taiwan TAIEX +1.88%; Australia ASX 200 +0.54%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.068 (+0.02%); Oil (WTI) 80.57 (+0.85%); Gold 3,613.00 (+0.27%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.72 (+0.03%); Dollar-yuan (USD/CNY) 6.672 (+0.01%); Euro (EUR/USD) 1.068 (+0.01%); Oil (WTI) 80.50 (+0.76%); Gold 3,609.80 (+0.19%); 10-year Treasury yield 5.04%.
 
 **Headlines**
-Japan & Asia: Sony Life turns to $1.7 billion office sale to stem bond losses
+Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
 China: China’s pension-themed FOFs face a wave of liquidations amid record fund closures
 Global: American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,694 (+0.01% 24h, −17.2% 30d) · ETH $1,565 (+0.07% 24h, −4.1% 30d).
+BTC $48,755 (+0.24% 24h, −17.2% 30d) · ETH $1,567 (+0.31% 24h, −4.1% 30d).
 Total mkt cap $1.80T (−1.42%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -30,15 +30,16 @@ Total mkt cap $1.80T (−1.42%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.36 | +0.29% | +0.07% | +2.60% |
-| Gold | 3,613.00 | -0.92% | -1.76% | +2.18% |
+| Dollar Index | 106.37 | +0.29% | +0.07% | +2.60% |
+| Gold | 3,608.80 | -1.04% | -1.88% | +2.06% |
 | Oil (WTI) | 80.50 | -0.53% | -0.92% | -3.80% |
-| Bitcoin | 48,694.00 | +0.01% | +3.63% | -17.90% |
+| Bitcoin | 48,755.00 | +0.24% | +3.68% | -17.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,10 +59,14 @@ Total mkt cap $1.80T (−1.42%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 1 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [SNES](https://www.sec.gov/Archives/edgar/data/1680378/000173112226001566/0001731122-26-001566-index.htm) | Glenbrook Capital Management | 10% Owner | $57.70K | -0.2 | +3.8% | 2026-12-28 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
