@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.15% · NQ −0.35% · YM −0.19% · RTY −0.46%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.16% · NQ −0.40% · YM −0.18% · RTY −0.48%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; AXON +2.67%; FITB +1.66%; OKTA +1.60%.
-Down: KLAC −1.90%; TER −1.78%; INTC −1.71%; MCHP −1.53%; SNDK −1.53%.
+Up: MRSH +4.78%; AXON +2.67%; JBL +1.80%; FITB +1.66%.
+Down: TER −1.78%; INTC −1.69%; MCHP −1.53%; SNDK −1.51%.
 
 **Macro**
-Oil (WTI) 80.32 (+0.54%); Gold 3,601.80 (−0.04%); 10-year Treasury yield 5.04%; Dollar index 106.37 (−0.03%).
+Oil (WTI) 80.19 (+0.38%); Gold 3,602.00 (−0.03%); 10-year Treasury yield 5.04%; Dollar index 106.38 (−0.02%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 −0.01%; Germany DAX +0.00%; UK FTSE 100 −0.01%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.01%; Germany DAX +0.02%; UK FTSE 100 +0.01%.
 
 **Crypto**
-BTC $48,213 (+0.20% 24h, −17.5% 30d) · ETH $1,547 (+1.10% 24h, −4.1% 30d).
+BTC $48,221 (+0.13% 24h, −17.5% 30d) · ETH $1,546 (+0.96% 24h, −4.1% 30d).
 Total mkt cap $1.76T (−2.47%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
@@ -28,10 +28,10 @@ Total mkt cap $1.76T (−2.47%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 16.03 | +3.89% | -5.71% | -32.68% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.37 | -0.03% | +0.19% | +2.27% |
-| Gold | 3,600.00 | -0.09% | -0.99% | -1.09% |
-| Oil (WTI) | 80.33 | +0.55% | -1.96% | -3.31% |
-| Bitcoin | 48,213.00 | +0.20% | -1.99% | -19.60% |
+| Dollar Index | 106.37 | -0.03% | +0.20% | +2.27% |
+| Gold | 3,602.60 | -0.01% | -0.92% | -1.02% |
+| Oil (WTI) | 80.21 | +0.40% | -2.11% | -3.45% |
+| Bitcoin | 48,221.00 | +0.13% | -1.87% | -19.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,8 +107,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Libra Copper Corporation reports Q3 results](https://seekingalpha.com/news/4687142-libra-copper-corporation-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The race to build self-improving AI has an unconventional contender](https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories)
+- [Mobix Labs sees Q1 revenue to be 10% to 12% higher than preceding quarter](https://seekingalpha.com/news/4687144-mobix-labs-sees-q1-revenue-to-be-10-to-12-higher-than-preceding-quarter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NFT falls 5% after pricing up to $2.5M convertible note deal](https://seekingalpha.com/news/4687145-nft-falls-5-after-pricing-up-to-25m-convertible-note-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [BetterLife Pharma reports Q3 loss of C$0.015 per share](https://seekingalpha.com/news/4687146-betterlife-pharma-reports-q3-loss-of-c0015-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
