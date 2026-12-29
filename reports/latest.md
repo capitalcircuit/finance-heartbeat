@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 8:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.14% · NQ −0.08% · YM −0.17%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.22%) to Taiwan TAIEX (+1.89%).
+U.S. equity futures: ES −0.12% · NQ −0.07% · YM −0.16%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.11%) to Taiwan TAIEX (+1.85%).
 
 **Asia**
-Japan Nikkei 225 +0.89%; Hong Kong Hang Seng +0.91%; China Shanghai Composite +0.22%; China Shenzhen Component +0.35%; South Korea KOSPI +1.22%; Taiwan TAIEX +1.89%; Australia ASX 200 +0.50%.
+Japan Nikkei 225 +0.81%; Hong Kong Hang Seng +0.83%; China Shanghai Composite +0.11%; China Shenzhen Component +0.29%; South Korea KOSPI +1.29%; Taiwan TAIEX +1.85%; Australia ASX 200 +0.46%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.64 (−0.02%); Dollar-yuan (USD/CNY) 6.675 (+0.05%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.65 (+0.95%); Gold 3,625.30 (+0.62%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.66 (−0.01%); Dollar-yuan (USD/CNY) 6.674 (+0.04%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.62 (+0.91%); Gold 3,625.30 (+0.62%); 10-year Treasury yield 5.04%.
 
 **Headlines**
-Japan & Asia: As AI raises cyber risks for financial firms, what does it mean for consumers?
+Japan & Asia: China tightens corporate payment controls following cyberattacks
 China: China’s pension-themed FOFs face a wave of liquidations amid record fund closures
 Global: American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,990 (+0.16% 24h, −17.6% 30d) · ETH $1,574 (+0.43% 24h, −4.7% 30d).
+BTC $49,030 (+0.58% 24h, −17.6% 30d) · ETH $1,575 (+0.81% 24h, −4.7% 30d).
 Total mkt cap $1.81T (−1.59%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -36,17 +36,16 @@ Total mkt cap $1.81T (−1.59%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.35 | +0.27% | +0.06% | +2.59% |
-| Gold | 3,624.80 | -0.60% | -1.44% | +2.52% |
-| Oil (WTI) | 80.75 | -0.22% | -0.62% | -3.50% |
-| Bitcoin | 48,990.00 | +0.16% | +4.24% | -17.41% |
+| Dollar Index | 106.36 | +0.28% | +0.07% | +2.59% |
+| Gold | 3,626.30 | -0.56% | -1.40% | +2.56% |
+| Oil (WTI) | 80.67 | -0.32% | -0.71% | -3.60% |
+| Bitcoin | 49,030.00 | +0.58% | +4.28% | -17.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | TSLA | 385.83 | -1.95% | -1.91% | +1.50% |
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
-| META | 729.11 | -1.06% | +2.34% | +19.55% |
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
@@ -59,9 +58,9 @@ Total mkt cap $1.81T (−1.59%) · BTC dominance 54.5% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
