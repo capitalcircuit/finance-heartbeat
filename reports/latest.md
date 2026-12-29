@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:11 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.16% · NQ −0.40% · YM −0.18% · RTY −0.48%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.13% · NQ −0.35% · YM −0.14% · RTY −0.43%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
 Up: MRSH +4.78%; AXON +2.67%; JBL +1.80%; FITB +1.66%.
-Down: TER −1.78%; INTC −1.69%; MCHP −1.53%; SNDK −1.51%.
+Down: TER −1.78%; INTC −1.71%; KLAC −1.57%; MCHP −1.53%.
 
 **Macro**
-Oil (WTI) 80.19 (+0.38%); Gold 3,602.00 (−0.03%); 10-year Treasury yield 5.04%; Dollar index 106.38 (−0.02%).
+Oil (WTI) 79.99 (+0.13%); Gold 3,603.30 (+0.01%); 10-year Treasury yield 5.04%; Dollar index 106.38 (−0.02%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.01%; Germany DAX +0.02%; UK FTSE 100 +0.01%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.01%; Germany DAX +0.03%; UK FTSE 100 +0.01%.
 
 **Crypto**
-BTC $48,221 (+0.13% 24h, −17.5% 30d) · ETH $1,546 (+0.96% 24h, −4.1% 30d).
-Total mkt cap $1.76T (−2.47%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,282 (+0.31% 24h, −17.5% 30d) · ETH $1,548 (+1.10% 24h, −4.1% 30d).
+Total mkt cap $1.76T (−2.39%) · BTC dominance 55.1% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -25,13 +25,12 @@ Total mkt cap $1.76T (−2.47%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 | S&P 500 | 7,418.97 | -0.16% | +1.61% | +3.29% |
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
-| Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 16.03 | +3.89% | -5.71% | -32.68% |
+| VIX | 16.04 | +3.95% | -5.65% | -32.63% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.37 | -0.03% | +0.20% | +2.27% |
-| Gold | 3,602.60 | -0.01% | -0.92% | -1.02% |
-| Oil (WTI) | 80.21 | +0.40% | -2.11% | -3.45% |
-| Bitcoin | 48,221.00 | +0.13% | -1.87% | -19.50% |
+| Dollar Index | 106.38 | -0.02% | +0.21% | +2.28% |
+| Gold | 3,603.40 | +0.01% | -0.89% | -0.99% |
+| Oil (WTI) | 79.97 | +0.10% | -2.40% | -3.74% |
+| Bitcoin | 48,282.00 | +0.31% | -1.87% | -19.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,7 +50,7 @@ Total mkt cap $1.76T (−2.47%) · BTC dominance 55.1% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
+**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -107,9 +106,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Mobix Labs sees Q1 revenue to be 10% to 12% higher than preceding quarter](https://seekingalpha.com/news/4687144-mobix-labs-sees-q1-revenue-to-be-10-to-12-higher-than-preceding-quarter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [NFT falls 5% after pricing up to $2.5M convertible note deal](https://seekingalpha.com/news/4687145-nft-falls-5-after-pricing-up-to-25m-convertible-note-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BetterLife Pharma reports Q3 loss of C$0.015 per share](https://seekingalpha.com/news/4687146-betterlife-pharma-reports-q3-loss-of-c0015-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Anaergia Technologies awarded C$8M contract by Overaa Construction](https://seekingalpha.com/news/4687148-anaergia-technologies-awarded-c8m-contract-by-overaa-construction?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
