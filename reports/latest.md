@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:11 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,073 (−1.27% 24h, −20.1% 30d) · ETH $1,538 (−1.31% 24h, −7.5% 30d).
+BTC $48,162 (−0.89% 24h, −20.1% 30d) · ETH $1,541 (−1.01% 24h, −7.5% 30d).
 Total mkt cap $1.78T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Calendar**
@@ -39,10 +39,10 @@ Total mkt cap $1.78T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.79 | +0.37% | +0.60% | +2.68% |
+| Dollar Index | 106.79 | +0.37% | +0.60% | +2.67% |
 | Gold | 3,556.20 | -1.30% | -2.19% | -2.29% |
 | Oil (WTI) | 78.75 | -1.43% | -3.89% | -5.21% |
-| Bitcoin | 48,073.00 | -1.27% | -2.25% | -19.81% |
+| Bitcoin | 48,162.00 | -0.89% | -2.13% | -19.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,11 +60,11 @@ Total mkt cap $1.78T (−3.65%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 18 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -119,9 +119,12 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [SureNano Science CFO resigns](https://seekingalpha.com/news/4687361-surenano-science-cfo-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [J-Long Group Limited 1H 2027 GAAP EPS of $0.77, revenue of $21.77M](https://seekingalpha.com/news/4687360-j-long-group-limited-1h-2027-gaap-eps-of-0_77-revenue-of-21_77m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Concord Medical 1H 2026 GAAP EPS of -$0.20](https://seekingalpha.com/news/4687358-concord-medical-1h-2026-gaap-eps-of-0_20?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AllianceBernstein National Municipal Income reports results](https://seekingalpha.com/news/4687367-alliancebernstein-national-municipal-income-reports-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Ascend Wellness repurchases 2.68M shares at discount](https://seekingalpha.com/news/4687366-ascend-wellness-repurchases-2_68m-shares-at-discount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Kane Biotech secures additional $500K unsecured loan](https://seekingalpha.com/news/4687364-kane-biotech-secures-additional-500k-unsecured-loan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [American Overseas Group GAAP EPS of $44.69, revenue of $17.28M](https://seekingalpha.com/news/4687365-american-overseas-group-gaap-eps-of-44_69-revenue-of-17_28m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Fairfax Financial increases stake in Helios Fairfax Partners](https://seekingalpha.com/news/4687363-fairfax-financial-increases-stake-in-helios-fairfax-partners?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Canamera Energy Metals appoints interim CFO](https://seekingalpha.com/news/4687362-canamera-energy-metals-appoints-interim-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
