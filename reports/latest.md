@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:31 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 7:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.04% · NQ +0.04% · YM −0.02%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.60%) to South Korea KOSPI (+1.14%).
+U.S. equity futures: ES −0.07% · NQ −0.01% · YM −0.04%. In Asia, 3 of 3 indexes are higher, from Australia ASX 200 (+0.60%) to South Korea KOSPI (+1.14%).
 
 **Asia**
-Japan Nikkei 225 +0.92%; South Korea KOSPI +1.14%; Australia ASX 200 +0.60%.
+Japan Nikkei 225 +0.88%; South Korea KOSPI +1.14%; Australia ASX 200 +0.60%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.57 (−0.06%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.07 (+0.23%); Gold 3,616.10 (+0.36%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.58 (−0.06%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.07 (+0.23%); Gold 3,617.10 (+0.39%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses
@@ -21,8 +21,8 @@ Global: The Iran war tested crypto. Here's how Dubai and bitcoin fared
 Europe: 'I'm not a size 10!' - Your rights to return Christmas presents
 
 **Crypto**
-BTC $48,941 (−0.39% 24h, −17.5% 30d) · ETH $1,572 (−0.25% 24h, −4.4% 30d).
-Total mkt cap $1.81T (−1.77%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $49,022 (−0.18% 24h, −17.5% 30d) · ETH $1,574 (−0.02% 24h, −4.4% 30d).
+Total mkt cap $1.81T (−1.65%) · BTC dominance 54.5% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,9 +37,9 @@ Total mkt cap $1.81T (−1.77%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
 | Dollar Index | 106.42 | +0.34% | +0.12% | +2.65% |
-| Gold | 3,616.60 | -0.83% | -1.67% | +2.29% |
-| Oil (WTI) | 80.08 | -1.05% | -1.44% | -4.30% |
-| Bitcoin | 48,941.00 | -0.39% | +4.11% | -17.51% |
+| Gold | 3,615.90 | -0.84% | -1.69% | +2.27% |
+| Oil (WTI) | 80.10 | -1.03% | -1.42% | -4.28% |
+| Bitcoin | 49,022.00 | -0.18% | +4.31% | -17.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.81T (−1.77%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
 **Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
