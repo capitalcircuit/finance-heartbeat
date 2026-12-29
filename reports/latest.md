@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:26 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 5:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.15% · NQ −0.29% · YM −0.24%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.74%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES −0.12% · NQ −0.22% · YM −0.22%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.41%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.74%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.41%.
 
 **Europe**
-Euro Stoxx 50 +0.05%; Germany DAX +0.04%; UK FTSE 100 −0.02%; France CAC 40 −0.06%.
+Euro Stoxx 50 +0.00%; Germany DAX −0.01%; UK FTSE 100 +0.00%; France CAC 40 −0.08%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.70 (+0.01%); Dollar-yuan (USD/CNY) 6.671 (+0.00%); Euro (EUR/USD) 1.068 (+0.04%); Oil (WTI) 81.04 (+1.44%); Gold 3,619.70 (+0.46%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.71 (+0.02%); Dollar-yuan (USD/CNY) 6.661 (−0.16%); Euro (EUR/USD) 1.068 (+0.05%); Oil (WTI) 80.92 (+1.29%); Gold 3,618.40 (+0.42%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Yen falls as U.S. airstrikes against Cuba fuel dollar rally
@@ -21,7 +21,7 @@ Global: U.S. strikes on Cuba disrupted flights. What travel insurance may cover
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,555 (+0.53% 24h, −17.1% 30d) · ETH $1,556 (+1.33% 24h, −4.1% 30d).
+BTC $48,543 (+0.62% 24h, −17.1% 30d) · ETH $1,557 (+1.43% 24h, −4.1% 30d).
 Total mkt cap $1.77T (−2.23%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
@@ -35,10 +35,11 @@ Total mkt cap $1.77T (−2.23%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.97 | +3.50% | -6.06% | -32.93% |
-| Dollar Index | 106.38 | -0.02% | +0.21% | +2.28% |
-| Gold | 3,620.80 | +0.49% | -0.42% | -0.52% |
-| Oil (WTI) | 81.01 | +1.40% | -1.13% | -2.49% |
-| Bitcoin | 48,555.00 | +0.53% | -1.33% | -19.06% |
+| 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
+| Dollar Index | 106.36 | -0.04% | +0.19% | +2.26% |
+| Gold | 3,618.50 | +0.43% | -0.48% | -0.58% |
+| Oil (WTI) | 80.91 | +1.28% | -1.26% | -2.61% |
+| Bitcoin | 48,543.00 | +0.62% | -1.40% | -19.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -112,6 +113,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [XPENG’s chip arm XENITH partners with SENIOR AUTO, JOYNEXT on L4 heavy-duty AI](https://seekingalpha.com/news/4687132-xpengs-chip-arm-xenith-partners-with-senior-auto-joynext-on-l4-heavy-duty-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SEALSQ stock pops on $150M capital allocation plan](https://seekingalpha.com/news/4687133-sealsq-stock-pops-on-150m-capital-allocation-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
