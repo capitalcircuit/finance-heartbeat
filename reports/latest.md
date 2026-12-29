@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:21 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.02% · NQ −0.14% · YM −0.08% · RTY −0.18%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.04% · NQ −0.18% · YM −0.06% · RTY −0.16%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.70%.
-Down: KLAC −1.95%; LRCX −1.82%; AMAT −1.65%; TER −1.59%; INTC −1.56%.
+Up: MRSH +4.78%; CSGP +3.02%; YUM +2.32%; CRWD +1.82%.
+Down: TER −2.10%; KLAC −1.95%; AMAT −1.63%; ADI −1.50%.
 
 **Macro**
-Oil (WTI) 80.01 (+0.15%); Gold 3,601.40 (−0.05%); 10-year Treasury yield 5.06%; Dollar index 106.39 (−0.01%).
+Oil (WTI) 79.83 (−0.08%); Gold 3,601.80 (−0.04%); 10-year Treasury yield 5.07%; Dollar index 106.35 (−0.04%).
 
 **Overseas**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.02%; UK FTSE 100 −0.02%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.04%; Germany DAX +0.03%; UK FTSE 100 −0.01%.
 
 **Crypto**
-BTC $48,231 (−0.51% 24h, −18.1% 30d) · ETH $1,546 (+0.52% 24h, −5.2% 30d).
-Total mkt cap $1.79T (−3.16%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,231 (−0.30% 24h, −18.1% 30d) · ETH $1,548 (+0.76% 24h, −5.2% 30d).
+Total mkt cap $1.79T (−3.13%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,17 +26,16 @@ Total mkt cap $1.79T (−3.16%) · BTC dominance 54.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.70 | +1.75% | -7.65% | -34.06% |
+| VIX | 15.68 | +1.62% | -7.76% | -34.15% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.39 | -0.01% | +0.22% | +2.29% |
-| Gold | 3,599.90 | -0.09% | -0.99% | -1.09% |
-| Oil (WTI) | 79.99 | +0.13% | -2.38% | -3.72% |
-| Bitcoin | 48,231.00 | -0.51% | -2.00% | -19.61% |
+| Dollar Index | 106.35 | -0.04% | +0.18% | +2.25% |
+| Gold | 3,602.90 | -0.01% | -0.91% | -1.01% |
+| Oil (WTI) | 79.88 | -0.01% | -2.51% | -3.85% |
+| Bitcoin | 48,231.00 | -0.30% | -1.87% | -19.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| TSLA | 385.83 | -1.95% | -1.91% | +1.50% |
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
 | META | 729.11 | -1.06% | +2.34% | +19.55% |
 | GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
@@ -105,6 +104,11 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Return Stacked Bonds & Futures Yield ETF declares $0.8686 dividend](https://seekingalpha.com/news/4687233-return-stacked-bonds-and-futures-yield-etf-declares-0_8686-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Return Stacked Bonds & Managed Futures ETF declares $1.4788 dividend](https://seekingalpha.com/news/4687232-return-stacked-bonds-and-managed-futures-etf-declares-1_4788-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Return Stacked Bonds & Merger Arbitrage ETF declares $0.079 dividend](https://seekingalpha.com/news/4687231-return-stacked-bonds-and-merger-arbitrage-etf-declares-0_079-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
