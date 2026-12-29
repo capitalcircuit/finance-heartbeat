@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:01 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.05% · NQ −0.22% · YM −0.07% · RTY −0.23%. Largest SPX constituent move pre-market: MRSH +4.78%.
+U.S. equity futures: ES −0.06% · NQ −0.21% · YM −0.08% · RTY −0.25%. Largest SPX constituent move pre-market: MRSH +4.78%.
 
 **Movers**
-Up: MRSH +4.78%; AXON +2.67%; OKTA +1.95%; CRWD +1.92%; SNPS +1.51%.
-Down: KLAC −1.59%; MCHP −1.53%.
+Up: MRSH +4.78%; AXON +2.67%; CRWD +1.92%; OKTA +1.90%; SNPS +1.51%.
+Down: MCHP −1.53%.
 
 **Macro**
-Oil (WTI) 79.86 (−0.04%); Gold 3,601.20 (−0.05%); 10-year Treasury yield 5.04%; Dollar index 106.46 (+0.05%).
+Oil (WTI) 79.95 (+0.08%); Gold 3,600.20 (−0.08%); 10-year Treasury yield 5.04%; Dollar index 106.49 (+0.09%).
 
 **Overseas**
 Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.50%; Shanghai Composite +0.25%; Euro Stoxx 50 +0.10%; Germany DAX +0.09%; UK FTSE 100 +0.04%.
 
 **Crypto**
-BTC $48,325 (+0.09% 24h, −18.2% 30d) · ETH $1,548 (+0.93% 24h, −5.4% 30d).
-Total mkt cap $1.76T (−2.30%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,263 (−0.07% 24h, −18.2% 30d) · ETH $1,547 (+0.78% 24h, −5.4% 30d).
+Total mkt cap $1.79T (−2.76%) · BTC dominance 54.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -26,12 +26,12 @@ Total mkt cap $1.76T (−2.30%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Nasdaq | 25,090.63 | -0.38% | +0.81% | +6.38% |
 | Dow | 50,481.92 | -0.11% | +1.83% | +0.60% |
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
-| VIX | 15.86 | +2.79% | -6.71% | -33.39% |
+| VIX | 15.84 | +2.66% | -6.82% | -33.47% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.46 | +0.05% | +0.28% | +2.35% |
-| Gold | 3,601.90 | -0.03% | -0.94% | -1.04% |
-| Oil (WTI) | 79.85 | -0.05% | -2.55% | -3.89% |
-| Bitcoin | 48,325.00 | +0.09% | -1.93% | -19.55% |
+| Dollar Index | 106.48 | +0.08% | +0.31% | +2.38% |
+| Gold | 3,601.20 | -0.05% | -0.95% | -1.06% |
+| Oil (WTI) | 79.90 | +0.01% | -2.49% | -3.83% |
+| Bitcoin | 48,263.00 | -0.07% | -1.87% | -19.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -39,7 +39,6 @@ Total mkt cap $1.76T (−2.30%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | TSLA | 385.83 | -1.95% | -1.91% | +1.50% |
 | AVGO | 404.12 | +1.44% | +3.34% | +34.32% |
 | META | 729.11 | -1.06% | +2.34% | +19.55% |
-| GOOGL | 290.16 | -0.94% | +2.72% | +6.25% |
 | XOM | 161.40 | +0.77% | +4.59% | +2.10% |
 | PLTR | 206.82 | -0.64% | +1.25% | +26.43% |
 | MSFT | 463.73 | -0.62% | +2.56% | -5.35% |
@@ -51,9 +50,9 @@ Total mkt cap $1.76T (−2.30%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -105,6 +104,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Treasury yields rise as investors look ahead to Fed minutes](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)
+- [Blackstone's global co-head of real estate David Levine on what he's buying now](https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
