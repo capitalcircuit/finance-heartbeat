@@ -1,15 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 3:06 AM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 3:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.01% · NQ +0.10% · YM −0.11%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.66%) to Taiwan TAIEX (+2.39%).
+U.S. equity futures: ES +0.01% · NQ +0.11% · YM −0.12%. In Asia, 7 of 8 indexes are higher, from India Sensex (−0.65%) to Taiwan TAIEX (+2.39%).
 
 **Asia**
-Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.58%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.66%.
+Japan Nikkei 225 +1.35%; Hong Kong Hang Seng +0.47%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI +1.93%; Taiwan TAIEX +2.39%; Australia ASX 200 +0.57%; India Sensex −0.65%.
+
+**Europe**
+Euro Stoxx 50 +0.35%; Germany DAX +0.29%; UK FTSE 100 +0.29%; France CAC 40 +0.09%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.65 (−0.02%); Dollar-yuan (USD/CNY) 6.672 (+0.01%); Euro (EUR/USD) 1.067 (−0.07%); Oil (WTI) 80.50 (+0.76%); Gold 3,625.60 (+0.62%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.63 (−0.03%); Dollar-yuan (USD/CNY) 6.672 (+0.00%); Euro (EUR/USD) 1.068 (+0.03%); Oil (WTI) 80.43 (+0.68%); Gold 3,626.70 (+0.65%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Prices of 4,445 food and drink products set to rise in first quarter of 2027
@@ -18,8 +21,8 @@ Global: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in
 Europe: Man who sofa surfed for two years calls for housing action
 
 **Crypto**
-BTC $48,442 (+1.12% 24h, −18.4% 30d) · ETH $1,553 (+1.64% 24h, −5.7% 30d).
-Total mkt cap $1.76T (−2.01%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,490 (+1.09% 24h, −18.4% 30d) · ETH $1,553 (+1.51% 24h, −5.7% 30d).
+Total mkt cap $1.77T (−1.88%) · BTC dominance 55.2% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,10 +36,10 @@ Total mkt cap $1.76T (−2.01%) · BTC dominance 55.2% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.49 | +0.08% | +0.31% | +2.38% |
-| Gold | 3,626.60 | +0.65% | -0.26% | -0.36% |
-| Oil (WTI) | 80.48 | +0.74% | -1.78% | -3.13% |
-| Bitcoin | 48,442.00 | +1.12% | -1.54% | -19.23% |
+| Dollar Index | 106.48 | +0.08% | +0.30% | +2.38% |
+| Gold | 3,626.80 | +0.66% | -0.25% | -0.35% |
+| Oil (WTI) | 80.46 | +0.71% | -1.81% | -3.15% |
+| Bitcoin | 48,490.00 | +1.09% | -1.51% | -19.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -112,7 +115,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Northrop Grumman Systems secures $14.15M foreign military sales award for Iraq aircraft support](https://seekingalpha.com/news/4687079-northrop-grumman-systems-secures-1415m-foreign-military-sales-award-for-iraq-aircraft-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors High-Yield Municipal Index ETF declares monthly distribution of $0.1829](https://seekingalpha.com/news/4687092-vaneck-vectors-high-yield-municipal-index-etf-declares-monthly-distribution-of-01829?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Green Bond ETF declares monthly distribution of $0.0927](https://seekingalpha.com/news/4687091-vaneck-vectors-green-bond-etf-declares-monthly-distribution-of-00927?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Investment Grade Floating Rate ETF declares monthly distribution of $0.1005](https://seekingalpha.com/news/4687090-vaneck-vectors-investment-grade-floating-rate-etf-declares-monthly-distribution-of-01005?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Vectors Emerging Markets Local Currency Bond ETF declares monthly distribution of $0.1409](https://seekingalpha.com/news/4687089-vaneck-vectors-emerging-markets-local-currency-bond-etf-declares-monthly-distribution-of-01409?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck Emerging Markets Bond ETF declares monthly distribution of $0.2761](https://seekingalpha.com/news/4687088-vaneck-emerging-markets-bond-etf-declares-monthly-distribution-of-02761?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck CLO ETF declares monthly distribution of $0.2327](https://seekingalpha.com/news/4687087-vaneck-clo-etf-declares-monthly-distribution-of-02327?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [VanEck AA-BB CLO ETF declares monthly distribution of $0.2642](https://seekingalpha.com/news/4687086-vaneck-aa-bb-clo-etf-declares-monthly-distribution-of-02642?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
