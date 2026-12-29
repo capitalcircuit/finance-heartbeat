@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:31 PM ET
+# 📈 Finance Heartbeat — Mon Dec 28, 2026 10:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ +0.19% · YM −0.01%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.31%) to Taiwan TAIEX (+2.56%).
+U.S. equity futures: ES +0.02% · NQ +0.18% · YM −0.05%. In Asia, 7 of 7 indexes are higher, from China Shanghai Composite (+0.31%) to Taiwan TAIEX (+2.77%).
 
 **Asia**
-Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +1.02%; China Shanghai Composite +0.31%; China Shenzhen Component +0.88%; South Korea KOSPI +1.55%; Taiwan TAIEX +2.56%; Australia ASX 200 +0.63%.
+Japan Nikkei 225 +1.03%; Hong Kong Hang Seng +1.05%; China Shanghai Composite +0.31%; China Shenzhen Component +0.85%; South Korea KOSPI +1.72%; Taiwan TAIEX +2.77%; Australia ASX 200 +0.64%.
 
 **Europe**
 Euro Stoxx 50 +0.53%; Germany DAX +0.57%; France CAC 40 +0.23%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.75 (+0.05%); Dollar-yuan (USD/CNY) 6.674 (+0.04%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.76 (+1.09%); Gold 3,621.20 (+0.50%); 10-year Treasury yield 5.04%.
+Dollar-yen (USD/JPY) 162.74 (+0.04%); Dollar-yuan (USD/CNY) 6.673 (+0.03%); Euro (EUR/USD) 1.067 (−0.05%); Oil (WTI) 80.73 (+1.05%); Gold 3,619.20 (+0.45%); 10-year Treasury yield 5.04%.
 
 **Headlines**
 Japan & Asia: Wages in Japan still low among G7 countries, Rengo head says
@@ -20,8 +20,8 @@ China: Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy 
 Global: Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
 
 **Crypto**
-BTC $48,936 (+0.86% 24h, −17.6% 30d) · ETH $1,577 (+1.15% 24h, −4.3% 30d).
-Total mkt cap $1.81T (−0.53%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
+BTC $48,974 (+1.03% 24h, −17.6% 30d) · ETH $1,579 (+1.30% 24h, −4.3% 30d).
+Total mkt cap $1.81T (−0.50%) · BTC dominance 54.4% · Fear & Greed 12 (extreme fear; prior 13).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -35,10 +35,10 @@ Total mkt cap $1.81T (−0.53%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 | Russell 2000 | 2,692.19 | -0.34% | +0.19% | -0.44% |
 | VIX | 15.43 | +4.12% | -11.27% | -42.43% |
 | 10Y Yield | 5.04 | +0.16% | +1.14% | +3.88% |
-| Dollar Index | 106.44 | +0.36% | +0.14% | +2.67% |
-| Gold | 3,620.30 | -0.72% | -1.57% | +2.39% |
-| Oil (WTI) | 80.81 | -0.15% | -0.54% | -3.43% |
-| Bitcoin | 48,936.00 | +0.86% | +4.16% | -17.47% |
+| Dollar Index | 106.46 | +0.37% | +0.16% | +2.69% |
+| Gold | 3,619.80 | -0.74% | -1.58% | +2.38% |
+| Oil (WTI) | 80.73 | -0.25% | -0.64% | -3.53% |
+| Bitcoin | 48,974.00 | +1.03% | +4.22% | -17.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,7 @@ Total mkt cap $1.81T (−0.53%) · BTC dominance 54.4% · Fear & Greed 12 (extre
 
 **Top gainers:** NLST +17.04% · USAR +13.13% · PLBL +8.26% · YOU +6.54% · CIFR +5.66% · BOOT +5.62% · ASML +4.28% · DLTR +4.26%
 **Top losers:** MAAS -16.34% · AGLT -11.20% · BILI -8.14% · QNT -7.28% · DAVE -6.59% · MRNA -6.39% · XPEV -5.82% · IQMX -5.42%
-**Most active:** USAR +13.13% · NVDA +0.01% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · IREN +1.67% · GRAB -1.45% · SPCX -0.44%
+**Most active:** NVDA +0.01% · USAR +13.13% · STLA -3.73% · ANT -1.84% · SNDK +0.27% · INTC +2.40% · IREN +1.67% · GRAB -1.45%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
