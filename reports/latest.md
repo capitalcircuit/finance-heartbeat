@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:31 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Tue 6:31 PM ET)_
+
 **Bottom line**
 SPX −0.34% at 7,393.40 at the close; 207 of 502 constituents higher. Energy led (+1.35%), Communication Services lagged (−0.71%).
 
@@ -33,16 +35,15 @@ Total mkt cap $1.78T (−3.73%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
-| Gold | 3,556.30 | -1.30% | -2.19% | -2.29% |
+| Gold | 3,556.90 | -1.28% | -2.17% | -2.27% |
 | Oil (WTI) | 78.69 | -1.50% | -3.97% | -5.28% |
-| Bitcoin | 48,076.00 | -1.64% | -2.25% | -19.81% |
+| Bitcoin | 48,082.00 | -1.77% | -2.26% | -19.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,9 +63,9 @@ Total mkt cap $1.78T (−3.73%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 
 **Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
