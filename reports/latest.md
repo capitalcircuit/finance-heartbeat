@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.10% · YM +0.04%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.82%) to Taiwan TAIEX (+2.16%).
+U.S. equity futures: ES +0.04% · NQ +0.13% · YM +0.04%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.78%) to Taiwan TAIEX (+2.36%).
 
 **Asia**
-Japan Nikkei 225 +0.36%; Hong Kong Hang Seng +1.45%; China Shanghai Composite +0.12%; China Shenzhen Component −0.41%; South Korea KOSPI −1.82%; Taiwan TAIEX +2.16%; Australia ASX 200 −0.37%; India Sensex +0.84%.
+Japan Nikkei 225 +0.37%; Hong Kong Hang Seng +1.45%; China Shanghai Composite +0.12%; China Shenzhen Component −0.41%; South Korea KOSPI −1.78%; Taiwan TAIEX +2.36%; Australia ASX 200 −0.36%; India Sensex +0.91%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.65 (−0.02%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (−0.04%); Oil (WTI) 78.09 (−1.06%); Gold 3,557.50 (−0.19%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.67 (−0.01%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.062 (−0.05%); Oil (WTI) 78.03 (−1.14%); Gold 3,558.80 (−0.15%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
@@ -21,8 +21,8 @@ Global: Trump says patience with 'Cuban dictatorship is not unlimited' as UN chi
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,045 (−2.31% 24h, −20.7% 30d) · ETH $1,544 (−2.30% 24h, −7.9% 30d).
-Total mkt cap $1.78T (−4.62%) · BTC dominance 54.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,965 (−2.46% 24h, −20.7% 30d) · ETH $1,541 (−2.50% 24h, −7.9% 30d).
+Total mkt cap $1.78T (−4.53%) · BTC dominance 54.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−4.62%) · BTC dominance 54.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.82 | +0.40% | +0.62% | +2.70% |
+| Dollar Index | 106.80 | +0.37% | +0.60% | +2.68% |
 | Gold | 3,558.30 | -1.24% | -2.13% | -2.23% |
-| Oil (WTI) | 78.16 | -2.17% | -4.61% | -5.92% |
-| Bitcoin | 48,045.00 | -2.31% | -2.43% | -19.96% |
+| Oil (WTI) | 78.02 | -2.34% | -4.78% | -6.09% |
+| Bitcoin | 47,965.00 | -2.46% | -2.61% | -20.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,9 +57,9 @@ Total mkt cap $1.78T (−4.62%) · BTC dominance 54.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
