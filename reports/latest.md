@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.20% · NQ +0.59% · YM +0.12% · RTY +0.26%. Largest SPX constituent move pre-market: AKAM +4.61%.
+U.S. equity futures: ES +0.20% · NQ +0.58% · YM +0.13% · RTY +0.25%. Largest SPX constituent move pre-market: AKAM +4.85%.
 
 **Movers**
-Up: AKAM +4.61%; OKTA +3.96%; CRWD +3.48%; PANW +3.16%; NRG +3.16%; FTNT +2.92%.
+Up: AKAM +4.85%; OKTA +3.96%; CRWD +3.52%; PANW +3.27%; FTNT +3.23%; NRG +3.16%.
 Down: APA −1.67%; TPL −1.63%; TRGP −1.61%.
 
 **Macro**
-Oil (WTI) 76.77 (−2.74%); Gold 3,538.30 (−0.73%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.12%).
+Oil (WTI) 76.79 (−2.71%); Gold 3,538.80 (−0.71%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.19%; Germany DAX +0.26%; UK FTSE 100 +0.12%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.20%; Germany DAX +0.28%; UK FTSE 100 +0.13%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,638 (+0.72% 24h, −18.0% 30d) · ETH $1,577 (+1.92% 24h, −4.7% 30d).
+BTC $48,579 (+0.64% 24h, −18.0% 30d) · ETH $1,576 (+1.83% 24h, −4.7% 30d).
 Total mkt cap $1.77T (−3.54%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,17 +29,16 @@ Total mkt cap $1.77T (−3.54%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.55 | -0.00% | -10.37% | -29.19% |
+| VIX | 15.53 | -0.13% | -10.49% | -29.28% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.93 | +0.11% | +0.77% | +2.43% |
-| Gold | 3,538.90 | -0.71% | -1.90% | -3.46% |
+| Gold | 3,538.80 | -0.71% | -1.90% | -3.46% |
 | Oil (WTI) | 76.78 | -2.72% | -8.96% | -6.82% |
-| Bitcoin | 48,638.00 | +0.72% | -2.58% | -18.42% |
+| Bitcoin | 48,579.00 | +0.64% | -2.55% | -18.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| GOOGL | 285.55 | -1.59% | -1.59% | +3.85% |
 | AVGO | 397.98 | -1.52% | -0.45% | +27.42% |
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
 | META | 722.07 | -0.97% | -0.06% | +14.80% |
@@ -52,11 +51,11 @@ Total mkt cap $1.77T (−3.54%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,13 +102,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Amplify AI Powered Equity ETF declares annual dividend of $0.23618](https://seekingalpha.com/news/4687549-amplify-ai-powered-equity-etf-declares-annual-dividend-of-023618?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF declares $0.0484 dividend](https://seekingalpha.com/news/4687548-pacer-s-and-p-smallcap-600-quality-fcf-aristocrats-etf-declares-0_0484-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pacer S&P 500 Quality FCF R&D Leaders ETF declares $0.0229 dividend](https://seekingalpha.com/news/4687547-pacer-s-and-p-500-quality-fcf-r-and-d-leaders-etf-declares-0_0229-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pacer S&P 500 Quality FCF High Dividend ETF declares $0.2739 dividend](https://seekingalpha.com/news/4687546-pacer-s-and-p-500-quality-fcf-high-dividend-etf-declares-0_2739-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pacer WealthShield ETF declares $0.2413 dividend](https://seekingalpha.com/news/4687545-pacer-wealthshield-etf-declares-0_2413-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Pacer S&P World 3AI Top 300 ETF declares $0.2022 dividend](https://seekingalpha.com/news/4687544-pacer-s-and-p-world-3ai-top-300-etf-declares-0_2022-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify Lithium & Battery Technology ETF declares annual dividend of $0.25773](https://seekingalpha.com/news/4687543-amplify-lithium-battery-technology-etf-declares-annual-dividend-of-025773?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Taiwan Semiconductor capex could reach $80B in 2027, Wedbush says](https://seekingalpha.com/news/4687518-taiwan-semiconductor-capex-could-reach-80b-in-2027-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
