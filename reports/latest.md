@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.55% · YM +0.03% · RTY +0.15%. Largest SPX constituent move pre-market: AKAM +4.10%.
+U.S. equity futures: ES +0.18% · NQ +0.58% · YM +0.06% · RTY +0.19%. Largest SPX constituent move pre-market: AKAM +3.88%.
 
 **Movers**
-Up: AKAM +4.10%; OKTA +3.92%; NRG +3.89%; CRWD +3.37%; FTNT +3.07%; PANW +2.92%.
+Up: AKAM +3.88%; OKTA +3.51%; NRG +3.38%; CRWD +3.21%; PANW +3.02%; FTNT +3.02%.
 Down: APA −1.67%; TPL −1.63%.
 
 **Macro**
-Oil (WTI) 77.04 (−2.39%); Gold 3,537.10 (−0.76%); 10-year Treasury yield 5.06%; Dollar index 106.98 (+0.17%).
+Oil (WTI) 76.95 (−2.51%); Gold 3,537.70 (−0.74%); 10-year Treasury yield 5.06%; Dollar index 106.98 (+0.16%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.24%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.26%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,565 (+0.74% 24h, −18.0% 30d) · ETH $1,574 (+1.75% 24h, −4.7% 30d).
+BTC $48,538 (+0.71% 24h, −18.0% 30d) · ETH $1,573 (+1.67% 24h, −4.7% 30d).
 Total mkt cap $1.80T (−2.18%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−2.18%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.57 | +0.13% | -10.26% | -29.10% |
+| VIX | 15.58 | +0.19% | -10.20% | -29.05% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 107.00 | +0.18% | +0.84% | +2.50% |
-| Gold | 3,535.90 | -0.79% | -1.98% | -3.54% |
-| Oil (WTI) | 77.05 | -2.38% | -8.64% | -6.49% |
-| Bitcoin | 48,565.00 | +0.74% | -2.63% | -18.46% |
+| Dollar Index | 106.99 | +0.16% | +0.83% | +2.49% |
+| Gold | 3,536.00 | -0.79% | -1.98% | -3.54% |
+| Oil (WTI) | 76.97 | -2.48% | -8.74% | -6.59% |
+| Bitcoin | 48,538.00 | +0.71% | -2.68% | -18.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,13 +49,14 @@ Total mkt cap $1.80T (−2.18%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
 | AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
+| JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -102,8 +103,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Bombshell court ruling takes down one of crypto’s hottest trades](https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html)
-- [Amplify Bloomberg AI Equal Weight ETF declares annual dividend of $0.13828](https://seekingalpha.com/news/4687552-amplify-bloomberg-ai-equal-weight-etf-declares-annual-dividend-of-013828?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify Travel Tech ETF declares annual dividend of $0.03693](https://seekingalpha.com/news/4687556-amplify-travel-tech-etf-declares-annual-dividend-of-003693?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Talen Energy leads utilities stocks with the highest RSI readings](https://seekingalpha.com/news/4687485-talen-energy-leads-utilities-stocks-with-the-highest-rsi-readings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Riot Platform extends $573M interim financing for Rockdale project](https://seekingalpha.com/news/4687550-riot-platform-extends-573m-interim-financing-for-rockdale-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify Video Game Leaders ETF declares annual dividend of $0.44328](https://seekingalpha.com/news/4687554-amplify-video-game-leaders-etf-declares-annual-dividend-of-044328?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
