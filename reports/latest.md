@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:41 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ +0.13% · YM +0.06%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.71%) to Taiwan TAIEX (+2.42%).
+U.S. equity futures: ES +0.04% · NQ +0.11% · YM +0.07%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.70%) to Taiwan TAIEX (+2.41%).
 
 **Asia**
-Japan Nikkei 225 +0.38%; Hong Kong Hang Seng +1.45%; China Shanghai Composite +0.12%; China Shenzhen Component −0.41%; South Korea KOSPI −1.71%; Taiwan TAIEX +2.42%; Australia ASX 200 −0.33%; India Sensex +0.78%.
+Japan Nikkei 225 +0.40%; Hong Kong Hang Seng +1.45%; China Shanghai Composite +0.12%; China Shenzhen Component −0.41%; South Korea KOSPI −1.70%; Taiwan TAIEX +2.41%; Australia ASX 200 −0.33%; India Sensex +0.76%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.60 (−0.05%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (−0.04%); Oil (WTI) 78.00 (−1.18%); Gold 3,557.70 (−0.18%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.47 (−0.13%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (−0.03%); Oil (WTI) 77.97 (−1.22%); Gold 3,557.80 (−0.18%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
@@ -21,7 +21,7 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Wh
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $47,919 (−2.53% 24h, −20.7% 30d) · ETH $1,542 (−2.47% 24h, −7.9% 30d).
+BTC $47,921 (−2.59% 24h, −20.7% 30d) · ETH $1,542 (−2.50% 24h, −7.9% 30d).
 Total mkt cap $1.78T (−4.60%) · BTC dominance 54.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−4.60%) · BTC dominance 54.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.81 | +0.39% | +0.62% | +2.70% |
-| Gold | 3,558.70 | -1.23% | -2.12% | -2.22% |
-| Oil (WTI) | 77.94 | -2.44% | -4.88% | -6.19% |
-| Bitcoin | 47,919.00 | -2.53% | -2.54% | -20.05% |
+| Dollar Index | 106.80 | +0.38% | +0.60% | +2.68% |
+| Gold | 3,558.80 | -1.23% | -2.12% | -2.22% |
+| Oil (WTI) | 77.96 | -2.42% | -4.86% | -6.16% |
+| Bitcoin | 47,921.00 | -2.59% | -2.66% | -20.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
