@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.03% · NQ +0.34% · YM −0.01% · RTY +0.03%. Largest SPX constituent move pre-market: DD +9.39%.
+U.S. equity futures: ES +0.03% · NQ +0.33% · YM +0.00% · RTY +0.05%. Largest SPX constituent move pre-market: DD +9.39%.
 
 **Movers**
-Up: DD +9.39%; OKTA +4.54%; CRWD +3.75%; AKAM +3.70%; FTNT +3.50%; PANW +3.12%.
+Up: DD +9.39%; OKTA +4.54%; AKAM +3.70%; FTNT +3.50%; CRWD +3.47%; PANW +3.11%.
 Down: NOC −3.49%.
 
 **Macro**
-Oil (WTI) 76.92 (−2.55%); Gold 3,551.80 (−0.35%); 10-year Treasury yield 5.06%; Dollar index 106.90 (+0.09%).
+Oil (WTI) 77.02 (−2.42%); Gold 3,551.20 (−0.36%); 10-year Treasury yield 5.06%; Dollar index 106.91 (+0.10%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.25%; Germany DAX +0.30%; UK FTSE 100 +0.15%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.21%; Germany DAX +0.26%; UK FTSE 100 +0.11%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,882 (+1.25% 24h, −17.6% 30d) · ETH $1,585 (+2.36% 24h, −4.2% 30d).
-Total mkt cap $1.78T (−1.69%) · BTC dominance 55.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,852 (+1.20% 24h, −17.6% 30d) · ETH $1,585 (+2.37% 24h, −4.2% 30d).
+Total mkt cap $1.78T (−1.68%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -32,9 +32,9 @@ Total mkt cap $1.78T (−1.69%) · BTC dominance 55.2% · Fear & Greed 10 (extre
 | VIX | 15.67 | +0.77% | -9.68% | -28.64% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
-| Gold | 3,552.30 | -0.33% | -1.52% | -3.10% |
-| Oil (WTI) | 76.91 | -2.56% | -8.81% | -6.66% |
-| Bitcoin | 48,882.00 | +1.25% | -1.90% | -17.85% |
+| Gold | 3,551.60 | -0.35% | -1.54% | -3.12% |
+| Oil (WTI) | 76.99 | -2.46% | -8.71% | -6.57% |
+| Bitcoin | 48,852.00 | +1.20% | -2.02% | -17.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,11 +52,11 @@ Total mkt cap $1.78T (−1.69%) · BTC dominance 55.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,8 +103,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Year-end momentum check: These 10 financial stocks have the highest RSI](https://seekingalpha.com/news/4687427-year-end-momentum-check-these-10-financial-stocks-have-the-highest-rsi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [What investors can expect with Comcast's NBCUniversal spinoff in 2027](https://seekingalpha.com/news/4687317-what-investors-can-expect-with-comcasts-nbcuniversal-spinoff-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brandes U.S. Value ETF declares $0.1301 dividend](https://seekingalpha.com/news/4687432-brandes-u-s-value-etf-declares-0_1301-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brandes U.S. Small-Mid Cap Value ETF declares $0.1233 dividend](https://seekingalpha.com/news/4687430-brandes-u-s-small-mid-cap-value-etf-declares-0_1233-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brandes International ETF declares $0.248 dividend](https://seekingalpha.com/news/4687429-brandes-international-etf-declares-0_248-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
