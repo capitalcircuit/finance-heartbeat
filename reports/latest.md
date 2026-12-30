@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:51 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ +0.02% · YM +0.02%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.40%) to Japan Nikkei 225 (−0.09%).
+U.S. equity futures: ES −0.03% · NQ +0.01% · YM +0.03%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.21%) to Japan Nikkei 225 (−0.03%).
 
 **Asia**
-Japan Nikkei 225 −0.09%; South Korea KOSPI −1.40%; Australia ASX 200 −0.34%.
+Japan Nikkei 225 −0.03%; South Korea KOSPI −1.21%; Australia ASX 200 −0.35%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.72 (+0.02%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (+0.03%); Oil (WTI) 78.69 (−0.30%); Gold 3,555.40 (−0.25%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.70 (+0.01%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (+0.04%); Oil (WTI) 78.71 (−0.28%); Gold 3,556.40 (−0.22%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
@@ -21,7 +21,7 @@ Global: China's stock market is headed for its worst year since 2022. Here’s w
 Europe: Discount retailer Poundstretcher on brink of administration
 
 **Crypto**
-BTC $48,090 (−1.86% 24h, −19.1% 30d) · ETH $1,540 (−2.05% 24h, −6.2% 30d).
+BTC $48,100 (−1.77% 24h, −19.1% 30d) · ETH $1,540 (−1.97% 24h, −6.2% 30d).
 Total mkt cap $1.78T (−4.18%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−4.18%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
-| Gold | 3,554.50 | -1.35% | -2.24% | -2.34% |
-| Oil (WTI) | 78.71 | -1.48% | -3.94% | -5.26% |
-| Bitcoin | 48,090.00 | -1.86% | -2.26% | -19.82% |
+| Dollar Index | 106.77 | +0.35% | +0.57% | +2.65% |
+| Gold | 3,556.50 | -1.29% | -2.18% | -2.28% |
+| Oil (WTI) | 78.70 | -1.49% | -3.95% | -5.27% |
+| Bitcoin | 48,100.00 | -1.77% | -2.17% | -19.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,7 +49,6 @@ Total mkt cap $1.78T (−4.18%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
 | META | 722.07 | -0.97% | -0.06% | +14.80% |
 | XOM | 162.84 | +0.89% | +4.45% | +1.66% |
-| PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
@@ -57,11 +56,11 @@ Total mkt cap $1.78T (−4.18%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
