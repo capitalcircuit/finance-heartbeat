@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.49% · YM +0.05% · RTY +0.15%. Largest SPX constituent move pre-market: OKTA +3.96%.
+U.S. equity futures: ES +0.16% · NQ +0.53% · YM +0.06% · RTY +0.19%. Largest SPX constituent move pre-market: AKAM +3.90%.
 
 **Movers**
-Up: OKTA +3.96%; AKAM +3.65%; PANW +3.31%; CRWD +3.30%; FTNT +3.03%; NRG +2.69%.
-Down: AZO −2.33%; EBAY −1.71%.
+Up: AKAM +3.90%; OKTA +3.76%; CRWD +3.32%; PANW +3.07%; FTNT +2.88%; NRG +2.69%.
+Down: AZO −2.33%.
 
 **Macro**
-Oil (WTI) 76.76 (−2.75%); Gold 3,540.60 (−0.66%); 10-year Treasury yield 5.06%; Dollar index 106.92 (+0.10%).
+Oil (WTI) 76.87 (−2.61%); Gold 3,539.90 (−0.68%); 10-year Treasury yield 5.06%; Dollar index 106.92 (+0.10%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.17%; Germany DAX +0.21%; UK FTSE 100 +0.07%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.14%; Germany DAX +0.18%; UK FTSE 100 +0.06%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,675 (+0.78% 24h, −18.5% 30d) · ETH $1,578 (+2.00% 24h, −5.2% 30d).
-Total mkt cap $1.77T (−3.58%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,665 (+0.68% 24h, −18.5% 30d) · ETH $1,578 (+1.90% 24h, −5.2% 30d).
+Total mkt cap $1.77T (−3.52%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -32,9 +32,9 @@ Total mkt cap $1.77T (−3.58%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | VIX | 15.59 | +0.26% | -10.14% | -29.01% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.92 | +0.10% | +0.76% | +2.42% |
-| Gold | 3,539.60 | -0.69% | -1.88% | -3.44% |
-| Oil (WTI) | 76.77 | -2.74% | -8.98% | -6.83% |
-| Bitcoin | 48,675.00 | +0.78% | -2.38% | -18.25% |
+| Gold | 3,540.70 | -0.66% | -1.85% | -3.41% |
+| Oil (WTI) | 76.84 | -2.65% | -8.89% | -6.75% |
+| Bitcoin | 48,665.00 | +0.68% | -2.44% | -18.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,11 +52,11 @@ Total mkt cap $1.77T (−3.58%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,7 +103,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Amplify Junior Silver Miners ETF declares annual dividend of $0.55119](https://seekingalpha.com/news/4687528-amplify-junior-silver-miners-etf-declares-annual-dividend-of-055119?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Pacer US Cash Cows Bond ETF declares $0.2114 dividend](https://seekingalpha.com/news/4687530-pacer-us-cash-cows-bond-etf-declares-0_2114-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify Blockchain Technology ETF declares annual dividend of 0.01071](https://seekingalpha.com/news/4687529-amplify-blockchain-technology-etf-declares-annual-dividend-of-001071?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Google expects AI chip production to match Nvidia's volume next year: report](https://seekingalpha.com/news/4687526-google-expects-ai-chip-production-to-match-nvidias-volume-next-year-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.](https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
