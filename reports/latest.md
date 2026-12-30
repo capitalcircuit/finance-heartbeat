@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 2:41 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 2:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 2:41 PM ET)_
+
 **Bottom line**
 SPX −1.23% at 7,302.72 intraday; 38 of 503 constituents higher. Health Care leads (−0.67%), Materials lags (−1.58%).
 
@@ -34,37 +36,37 @@ Total mkt cap $1.79T (−2.32%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,302.72 | -1.23% | -0.21% | -0.57% |
-| Nasdaq | 24,575.53 | -1.45% | -0.69% | +0.39% |
-| Dow | 49,874.44 | -1.15% | +0.19% | -1.87% |
-| Russell 2000 | 2,640.29 | -1.71% | -1.37% | -4.03% |
-| VIX | 17.26 | +11.00% | -0.52% | -21.40% |
-| 10Y Yield | 5.05 | -0.24% | +0.82% | +2.62% |
-| Dollar Index | 106.92 | +0.10% | +0.76% | +2.42% |
+| Nasdaq | 24,617.63 | -1.28% | -0.52% | +0.57% |
+| Dow | 49,908.62 | -1.08% | +0.26% | -1.80% |
+| Russell 2000 | 2,639.41 | -1.75% | -1.40% | -4.07% |
+| VIX | 17.19 | +10.55% | -0.92% | -21.72% |
+| 10Y Yield | 5.05 | -0.20% | +0.86% | +2.66% |
+| Dollar Index | 106.93 | +0.11% | +0.77% | +2.43% |
 | Gold | 3,539.80 | -0.68% | -1.87% | -3.44% |
 | Oil (WTI) | 76.63 | -2.91% | -9.14% | -7.00% |
+| Bitcoin | 48,322.00 | +1.19% | -3.04% | -18.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 135.37 | -3.38% | +0.33% | -11.26% |
-| META | 699.78 | -3.09% | -4.41% | +10.47% |
-| GOOGL | 280.06 | -1.92% | -3.40% | -5.12% |
-| AVGO | 390.99 | -1.76% | +0.53% | +20.56% |
-| AAPL | 338.50 | -1.43% | -0.89% | -4.38% |
-| AMZN | 270.20 | -1.38% | -0.96% | +4.43% |
-| JPM | 307.88 | -1.07% | +0.12% | -4.48% |
-| MSFT | 458.06 | -0.82% | -0.19% | -5.98% |
-| XOM | 161.86 | -0.60% | +2.01% | +0.22% |
-| TSLA | 382.88 | -0.35% | -2.37% | -7.46% |
-| PLTR | 208.88 | +0.17% | +1.52% | +24.05% |
-| BRK-B | 591.34 | +0.08% | +1.23% | +3.00% |
+| NVDA | 135.84 | -3.05% | +0.67% | -10.96% |
+| META | 700.56 | -2.98% | -4.30% | +10.59% |
+| GOOGL | 280.82 | -1.66% | -3.14% | -4.86% |
+| AVGO | 392.32 | -1.42% | +0.87% | +20.97% |
+| AAPL | 338.59 | -1.40% | -0.86% | -4.35% |
+| AMZN | 270.72 | -1.19% | -0.77% | +4.63% |
+| JPM | 308.12 | -0.99% | +0.20% | -4.40% |
+| MSFT | 459.09 | -0.60% | +0.04% | -5.77% |
+| XOM | 161.88 | -0.59% | +2.03% | +0.24% |
+| PLTR | 209.43 | +0.43% | +1.79% | +24.37% |
+| TSLA | 383.83 | -0.11% | -2.12% | -7.23% |
+| BRK-B | 591.45 | +0.10% | +1.25% | +3.02% |
 
-**Top gainers:** AVPT +13.21% · RGC +12.42% · BB +10.51% · RBRK +9.44% · S +7.72% · ULCC +7.15% · NTSK +7.10% · FSLY +6.25%
-**Top losers:** MAAS -13.26% · AGLT -10.64% · PLBL -9.77% · USAR -9.07% · ASTS -8.12% · HUT -7.85% · WULF -7.78% · CIFR -7.58%
-**Most active:** NVDA -3.38% · ANT +0.47% · SPCX -3.66% · USAR -9.07% · SNDK -1.59% · IONQ +5.66% · IREN -7.26% · GRAB -2.25%
+**Top gainers:** AVPT +13.88% · RGC +12.64% · BB +11.16% · RBRK +9.72% · S +8.38% · ULCC +7.64% · NTSK +7.46% · FSLY +6.72%
+**Top losers:** MAAS -13.37% · AGLT -10.35% · PLBL -9.27% · USAR -8.50% · ASTS -7.80% · HUT -7.69% · WULF -7.44% · COAG -7.27%
+**Most active:** NVDA -3.05% · ANT +0.68% · SPCX -3.34% · USAR -8.50% · SNDK -1.28% · IONQ +6.58% · IREN -6.80% · GRAB -2.43%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -111,7 +113,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Elon Musk disputes a New York Times article that's pressuring SpaceX stock](https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html)
+- [Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
