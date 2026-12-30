@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:01 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −1.10% at 7,312.44 intraday; 43 of 503 constituents higher. Health Care leads (−0.74%), Materials lags (−1.63%).
+SPX −1.12% at 7,310.66 intraday; 39 of 503 constituents higher. Health Care leads (−0.77%), Materials lags (−1.72%).
 
 **Equities**
-Nasdaq Comp. −1.22% · INDU −1.11% · RTY −1.78%. Internals: A/D 43/460 · 56% above 200-day MA · 14 within 1% of 52-week high · avg. constituent −1.08% vs. index −1.10%.
+Nasdaq Comp. −1.25% · INDU −1.13% · RTY −1.78%. Internals: A/D 39/464 · 56% above 200-day MA · 14 within 1% of 52-week high · avg. constituent −1.15% vs. index −1.12%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (unch.) · DXY 106.98 (+0.16%) · Gold 3,539.80 (−0.68%) · WTI 76.63 (−2.91%).
+UST 10Y 5.06% (−1 bp) · DXY 107.00 (+0.17%) · Gold 3,539.80 (−0.68%) · WTI 76.63 (−2.91%).
 
 **Volatility**
-VIX 17.19 (+1.64 pts); SPX 20-day realized 20.5%, implied discount of 3.3 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 12.
+VIX 17.17 (+1.62 pts); SPX 20-day realized 20.5%, implied discount of 3.3 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 12.
 
 **Single names**
-Leaders: OKTA +4.49% (with other information technology stocks); ABT +3.74%; GEN +3.59% (with other information technology stocks); CRWD +3.01% (with other information technology stocks).
-Laggards: SKYD −5.93% (Communication Services sector −1.25%); FIS −3.79% (with other financials stocks); CEG −3.75% (with other utilities stocks); RKT −3.65% (with other financials stocks).
+Leaders: OKTA +4.30% (with other information technology stocks); ABT +3.61% (with other health care stocks); GEN +3.39% (with other information technology stocks); CRWD +3.05% (with other information technology stocks).
+Laggards: SKYD −5.76% (Communication Services sector −1.31%); FIS −3.93% (with other financials stocks); RKT −3.81% (with other financials stocks); CEG −3.70% (with other utilities stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,365 (+1.10% 24h, −17.0% 30d) · ETH $1,559 (+1.85% 24h, −4.3% 30d).
+BTC $48,356 (+1.03% 24h, −17.0% 30d) · ETH $1,559 (+1.83% 24h, −4.3% 30d).
 Total mkt cap $1.79T (−1.88%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -34,35 +34,35 @@ Total mkt cap $1.79T (−1.88%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,312.44 | -1.10% | -0.08% | -0.44% |
-| Nasdaq | 24,632.67 | -1.22% | -0.46% | +0.63% |
-| Dow | 49,895.44 | -1.11% | +0.23% | -1.83% |
-| Russell 2000 | 2,638.52 | -1.78% | -1.43% | -4.10% |
-| VIX | 17.19 | +10.55% | -0.92% | -21.72% |
-| 10Y Yield | 5.06 | -0.08% | +0.98% | +2.78% |
-| Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
+| S&P 500 | 7,310.66 | -1.12% | -0.10% | -0.46% |
+| Nasdaq | 24,625.35 | -1.25% | -0.49% | +0.60% |
+| Dow | 49,887.99 | -1.13% | +0.21% | -1.84% |
+| Russell 2000 | 2,638.41 | -1.78% | -1.44% | -4.10% |
+| VIX | 17.17 | +10.42% | -1.04% | -21.81% |
+| 10Y Yield | 5.06 | -0.12% | +0.94% | +2.74% |
+| Dollar Index | 107.00 | +0.17% | +0.83% | +2.50% |
 | Gold | 3,539.80 | -0.68% | -1.87% | -3.44% |
 | Oil (WTI) | 76.63 | -2.91% | -9.14% | -7.00% |
-| Bitcoin | 48,365.00 | +1.10% | -2.99% | -18.76% |
+| Bitcoin | 48,356.00 | +1.03% | -3.00% | -18.77% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.00 | -2.93% | +0.79% | -10.85% |
-| META | 701.06 | -2.91% | -4.23% | +10.67% |
-| GOOGL | 281.12 | -1.55% | -3.04% | -4.76% |
-| AVGO | 392.60 | -1.35% | +0.94% | +21.06% |
-| AAPL | 338.83 | -1.33% | -0.79% | -4.29% |
-| AMZN | 270.81 | -1.16% | -0.74% | +4.66% |
-| JPM | 307.94 | -1.04% | +0.14% | -4.46% |
-| PLTR | 210.00 | +0.70% | +2.07% | +24.71% |
-| XOM | 161.77 | -0.66% | +1.95% | +0.17% |
-| MSFT | 459.50 | -0.51% | +0.13% | -5.69% |
-| TSLA | 384.69 | +0.12% | -1.90% | -7.02% |
+| NVDA | 135.89 | -3.01% | +0.71% | -10.92% |
+| META | 700.86 | -2.94% | -4.26% | +10.64% |
+| GOOGL | 280.92 | -1.62% | -3.10% | -4.82% |
+| AVGO | 392.56 | -1.36% | +0.93% | +21.05% |
+| AAPL | 338.84 | -1.33% | -0.79% | -4.28% |
+| AMZN | 270.85 | -1.15% | -0.73% | +4.68% |
+| JPM | 307.88 | -1.06% | +0.13% | -4.48% |
+| PLTR | 210.10 | +0.75% | +2.11% | +24.77% |
+| XOM | 161.78 | -0.65% | +1.96% | +0.18% |
+| BRK-B | 591.63 | +0.13% | +1.28% | +3.05% |
+| TSLA | 384.31 | +0.02% | -2.00% | -7.11% |
 
-**Top gainers:** AVPT +12.87% · RGC +11.11% · BB +10.66% · RBRK +8.58% · S +7.56% · NTSK +7.09% · IONQ +6.49% · FSLY +6.30%
-**Top losers:** MAAS -12.34% · AGLT -10.19% · USAR -9.27% · PLBL -8.87% · HUT -7.66% · ASTS -7.57% · WULF -7.49% · COAG -7.21%
-**Most active:** NVDA -2.93% · ANT +1.11% · SPCX -3.01% · USAR -9.27% · SNDK -1.10% · IONQ +6.45% · IREN -7.01% · GRAB -2.62%
+**Top gainers:** AVPT +13.21% · RGC +14.60% · BB +10.15% · RBRK +8.70% · S +7.56% · NTSK +7.09% · IONQ +6.66% · FSLY +6.11%
+**Top losers:** MAAS -12.67% · AGLT -9.99% · USAR -9.55% · PLBL -7.93% · HUT -7.72% · COAG -7.76% · WULF -7.54% · IREN -7.37%
+**Most active:** NVDA -3.01% · ANT +1.13% · SPCX -3.16% · USAR -9.55% · SNDK -1.27% · IONQ +6.66% · IREN -7.37% · GRAB -2.62%
 
 ## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
@@ -111,7 +111,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Fed officials backed more aggressive rate hikes after inflation fight ‘stalled,’ minutes show](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories)
+- [Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
