@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:11 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.53% · YM +0.06% · RTY +0.18%. Largest SPX constituent move pre-market: NRG +3.61%.
+U.S. equity futures: ES +0.12% · NQ +0.50% · YM +0.00% · RTY +0.10%. Largest SPX constituent move pre-market: AKAM +3.81%.
 
 **Movers**
-Up: NRG +3.61%; CRWD +3.47%; AKAM +3.38%; OKTA +3.35%; PANW +3.19%; FTNT +2.96%.
+Up: AKAM +3.81%; NRG +3.61%; CRWD +3.33%; OKTA +3.32%; PANW +3.15%; FTNT +2.88%.
 Down: TPL −1.63%.
 
 **Macro**
-Oil (WTI) 76.86 (−2.62%); Gold 3,537.90 (−0.74%); 10-year Treasury yield 5.07%; Dollar index 106.89 (+0.08%).
+Oil (WTI) 77.11 (−2.31%); Gold 3,555.50 (−0.24%); 10-year Treasury yield 5.07%; Dollar index 106.87 (+0.06%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.29%; Germany DAX +0.35%; UK FTSE 100 +0.15%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.28%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,774 (+1.07% 24h, −18.2% 30d) · ETH $1,579 (+2.07% 24h, −4.8% 30d).
+BTC $48,844 (+1.16% 24h, −18.2% 30d) · ETH $1,583 (+2.28% 24h, −4.8% 30d).
 Total mkt cap $1.81T (−1.77%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.81T (−1.77%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.58 | +0.19% | -10.20% | -29.05% |
-| 10Y Yield | 5.07 | +0.20% | +1.26% | +3.07% |
-| Dollar Index | 106.90 | +0.08% | +0.74% | +2.40% |
-| Gold | 3,553.70 | -0.29% | -1.49% | -3.06% |
-| Oil (WTI) | 77.06 | -2.37% | -8.63% | -6.48% |
-| Bitcoin | 48,774.00 | +1.07% | -2.20% | -18.10% |
+| VIX | 15.60 | +0.32% | -10.09% | -28.96% |
+| 10Y Yield | 5.07 | +0.16% | +1.22% | +3.03% |
+| Dollar Index | 106.87 | +0.06% | +0.72% | +2.37% |
+| Gold | 3,555.00 | -0.26% | -1.45% | -3.02% |
+| Oil (WTI) | 77.14 | -2.27% | -8.54% | -6.38% |
+| Bitcoin | 48,844.00 | +1.16% | -1.67% | -17.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -42,6 +42,7 @@ Total mkt cap $1.81T (−1.77%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | GOOGL | 285.55 | -1.59% | -1.59% | +3.85% |
 | AVGO | 397.98 | -1.52% | -0.45% | +27.42% |
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
+| META | 722.07 | -0.97% | -0.06% | +14.80% |
 | XOM | 162.84 | +0.89% | +4.45% | +1.66% |
 | PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
@@ -55,7 +56,7 @@ Total mkt cap $1.81T (−1.77%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -100,6 +101,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Fermi stock surges after amending Project Matador ground lease, signing sublease with hyperscaler](https://seekingalpha.com/news/4687571-fermi-stock-surges-after-amending-project-matador-ground-lease-signing-sublease-with-hyperscaler?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [4 stocks to watch on Wednesday: ORCL, SKHY, DJT, and BSX](https://seekingalpha.com/news/4687557-4-stocks-to-watch-on-wednesday-orcl-skhy-djt-and-bsx?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
