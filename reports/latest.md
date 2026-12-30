@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:01 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.60% at 7,348.71 intraday; 63 of 503 constituents higher. Information Technology leads (+0.16%), Materials lags (−1.23%).
+SPX −0.64% at 7,345.91 intraday; 61 of 503 constituents higher. Information Technology leads (+0.09%), Materials lags (−1.23%).
 
 **Equities**
-Nasdaq Comp. −0.66% · INDU −0.67% · RTY −1.43%. Internals: A/D 63/440 · 57% above 200-day MA · 20 within 1% of 52-week high · avg. constituent −0.69% vs. index −0.60%.
+Nasdaq Comp. −0.75% · INDU −0.68% · RTY −1.43%. Internals: A/D 61/442 · 58% above 200-day MA · 20 within 1% of 52-week high · avg. constituent −0.68% vs. index −0.64%.
 
 **Rates, FX, commodities**
 UST 10Y 5.06% (unch.) · DXY 106.97 (+0.15%) · Gold 3,543.70 (−0.58%) · WTI 76.80 (−2.70%).
 
 **Volatility**
-VIX 16.40 (+0.85 pts); SPX 20-day realized 20.3%, implied discount of 3.9 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 18.
+VIX 16.39 (+0.84 pts); SPX 20-day realized 20.3%, implied discount of 3.9 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 17.
 
 **Single names**
-Leaders: OKTA +7.86% (with other information technology stocks); AKAM +5.54% (with other information technology stocks); DDOG +5.40% (with other information technology stocks); CRWD +5.35% (with other information technology stocks).
-Laggards: SKYD −6.68% (giving back part of a +25% month); CEG −3.18% (Utilities sector −1.13%); ULTA −3.10%; RKT −2.95%.
+Leaders: OKTA +7.69% (with other information technology stocks); AKAM +5.21% (with other information technology stocks); DDOG +5.21% (with other information technology stocks); CRWD +5.13% (with other information technology stocks).
+Laggards: SKYD −6.80% (giving back part of a +24% month); ULTA −3.12%; CEG −3.11% (Utilities sector −1.09%); RKT −2.92%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,649 (+1.01% 24h, −17.3% 30d) · ETH $1,570 (+1.80% 24h, −3.9% 30d).
+BTC $48,556 (+0.97% 24h, −17.3% 30d) · ETH $1,565 (+1.57% 24h, −3.9% 30d).
 Total mkt cap $1.80T (−2.02%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -34,43 +34,39 @@ Total mkt cap $1.80T (−2.02%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,348.71 | -0.60% | +0.42% | +0.05% |
-| Nasdaq | 24,772.69 | -0.66% | +0.11% | +1.20% |
-| Dow | 50,116.69 | -0.67% | +0.67% | -1.39% |
-| Russell 2000 | 2,647.79 | -1.43% | -1.09% | -3.76% |
-| VIX | 16.40 | +5.47% | -5.48% | -25.32% |
+| S&P 500 | 7,345.91 | -0.64% | +0.38% | +0.02% |
+| Nasdaq | 24,748.17 | -0.75% | +0.01% | +1.10% |
+| Dow | 50,113.20 | -0.68% | +0.67% | -1.40% |
+| Russell 2000 | 2,647.86 | -1.43% | -1.08% | -3.76% |
+| VIX | 16.39 | +5.40% | -5.53% | -25.36% |
 | 10Y Yield | 5.06 | -0.04% | +1.02% | +2.82% |
 | Dollar Index | 106.97 | +0.15% | +0.81% | +2.47% |
 | Gold | 3,543.70 | -0.58% | -1.76% | -3.33% |
 | Oil (WTI) | 76.80 | -2.70% | -8.94% | -6.80% |
-| Bitcoin | 48,649.00 | +1.01% | -2.50% | -18.35% |
+| Bitcoin | 48,556.00 | +0.97% | -2.55% | -18.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.00 | -2.22% | +1.54% | -10.19% |
-| META | 706.79 | -2.12% | -3.45% | +11.57% |
-| PLTR | 212.30 | +1.81% | +3.18% | +26.08% |
-| GOOGL | 281.68 | -1.36% | -2.84% | -4.57% |
-| AAPL | 340.24 | -0.92% | -0.38% | -3.89% |
-| JPM | 308.99 | -0.71% | +0.48% | -4.13% |
-| XOM | 162.15 | -0.42% | +2.19% | +0.40% |
-| AVGO | 396.39 | -0.40% | +1.92% | +22.23% |
-| AMZN | 273.10 | -0.32% | +0.10% | +5.55% |
-| MSFT | 462.93 | +0.24% | +0.88% | -4.98% |
-| TSLA | 384.94 | +0.18% | -1.84% | -6.96% |
-| BRK-B | 591.50 | +0.10% | +1.25% | +3.03% |
+| NVDA | 136.81 | -2.35% | +1.40% | -10.32% |
+| META | 705.91 | -2.24% | -3.57% | +11.44% |
+| PLTR | 211.99 | +1.66% | +3.03% | +25.89% |
+| GOOGL | 281.44 | -1.44% | -2.92% | -4.65% |
+| AAPL | 340.10 | -0.96% | -0.42% | -3.93% |
+| JPM | 309.15 | -0.65% | +0.54% | -4.08% |
+| AVGO | 395.60 | -0.60% | +1.71% | +21.99% |
+| XOM | 162.14 | -0.43% | +2.19% | +0.40% |
+| AMZN | 272.90 | -0.40% | +0.03% | +5.47% |
+| BRK-B | 591.91 | +0.17% | +1.32% | +3.10% |
+| MSFT | 462.47 | +0.14% | +0.78% | -5.08% |
+| TSLA | 384.72 | +0.12% | -1.90% | -7.01% |
 
-**Top gainers:** AVPT +12.82% · S +11.98% · BB +11.16% · RBRK +10.63% · FSLY +7.93% · SAIL +7.92% · OKTA +7.66% · RDWR +7.16%
-**Top losers:** MAAS -15.16% · AGLT -9.54% · PLBL -8.72% · USAR -8.86% · ELVN -7.72% · REPL -7.69% · BRVE -8.34% · ASTS -7.08%
-**Most active:** NVDA -2.22% · ANT +1.17% · USAR -8.86% · SNDK -0.34% · SPCX -3.21% · IREN -5.95% · IONQ +6.19% · STLA -2.25%
+**Top gainers:** AVPT +12.41% · S +11.95% · BB +11.00% · RBRK +10.53% · SAIL +7.94% · OKTA +7.65% · FSLY +7.43% · RDWR +7.10%
+**Top losers:** MAAS -15.04% · AGLT -9.35% · USAR -9.08% · PLBL -8.72% · ELVN -8.31% · BRVE -7.44% · ASTS -7.39% · REPL -7.60%
+**Most active:** NVDA -2.35% · ANT +0.95% · USAR -9.08% · SNDK -0.87% · SPCX -3.26% · IREN -6.29% · IONQ +5.78% · STLA -2.23%
 
-## 🟢 Insider Buys (1 new, 7 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [PRTA](https://www.sec.gov/Archives/edgar/data/1559053/000104546326000033/0001045463-26-000033-index.htm) | Scully William P | 10% Owner | $371.11K | 2.3 | +3.5% | 2026-12-29 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 6 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -114,6 +110,15 @@ Total mkt cap $1.80T (−2.02%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [ClimateTech ETF declares semi-annual distribution of $0.7400](https://seekingalpha.com/news/4687637-climatetech-etf-declares-semi-annual-distribution-of-07400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Renewable Energy Producers ETF declares semi-annual distribution of $0.2000](https://seekingalpha.com/news/4687636-renewable-energy-producers-etf-declares-semi-annual-distribution-of-02000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [E-commerce ETF declares semi-annual distribution of $0.1000](https://seekingalpha.com/news/4687635-e-commerce-etf-declares-semi-annual-distribution-of-01000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Clean Water ETF declares semi-annual distribution of $0.2500](https://seekingalpha.com/news/4687634-clean-water-etf-declares-semi-annual-distribution-of-02500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Brazil Active ETF declares semi-annual distribution of $0.5700](https://seekingalpha.com/news/4687633-brazil-active-etf-declares-semi-annual-distribution-of-05700?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AgTech & Food Innovation ETF declares semi-annual distribution of $0.2100](https://seekingalpha.com/news/4687632-agtech-food-innovation-etf-declares-semi-annual-distribution-of-02100?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Regencell Bioscience Holdings rises over 6% amid recent volatility](https://seekingalpha.com/news/4687591-regencell-bioscience-holdings-rises-over-6-amid-recent-volatility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
