@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.11% · YM +0.03%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−1.44%) to Japan Nikkei 225 (+0.06%).
+U.S. equity futures: ES −0.03% · NQ −0.01% · YM +0.03%. In Asia, 1 of 3 indexes are higher, from South Korea KOSPI (−1.42%) to Japan Nikkei 225 (+0.28%).
 
 **Asia**
-Japan Nikkei 225 +0.06%; South Korea KOSPI −1.44%; Australia ASX 200 −0.37%.
+Japan Nikkei 225 +0.28%; South Korea KOSPI −1.42%; Australia ASX 200 −0.31%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.65 (−0.02%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (+0.03%); Oil (WTI) 78.76 (−0.22%); Gold 3,560.70 (−0.10%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.66 (−0.01%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (+0.02%); Oil (WTI) 78.42 (−0.65%); Gold 3,554.50 (−0.27%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
@@ -21,8 +21,8 @@ Global: China's stock market is headed for its worst year since 2022. Here’s w
 Europe: Discount retailer Poundstretcher on brink of administration
 
 **Crypto**
-BTC $47,999 (−1.80% 24h, −19.7% 30d) · ETH $1,536 (−2.18% 24h, −6.9% 30d).
-Total mkt cap $1.78T (−4.19%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,999 (−1.84% 24h, −19.7% 30d) · ETH $1,535 (−2.36% 24h, −6.9% 30d).
+Total mkt cap $1.78T (−4.22%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−4.19%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.75 | +0.33% | +0.55% | +2.63% |
-| Gold | 3,559.80 | -1.20% | -2.09% | -2.19% |
-| Oil (WTI) | 78.76 | -1.41% | -3.88% | -5.20% |
-| Bitcoin | 47,999.00 | -1.80% | -2.44% | -19.97% |
+| Dollar Index | 106.74 | +0.32% | +0.55% | +2.62% |
+| Gold | 3,556.30 | -1.30% | -2.19% | -2.29% |
+| Oil (WTI) | 78.42 | -1.84% | -4.30% | -5.61% |
+| Bitcoin | 47,999.00 | -1.84% | -2.44% | -19.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,10 +49,10 @@ Total mkt cap $1.78T (−4.19%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
 | META | 722.07 | -0.97% | -0.06% | +14.80% |
 | XOM | 162.84 | +0.89% | +4.45% | +1.66% |
-| PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
+| AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
@@ -60,12 +60,8 @@ Total mkt cap $1.78T (−4.19%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (1 new, 1 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [XRPN](https://www.sec.gov/Archives/edgar/data/2107413/000114036126049789/0001140361-26-049789-index.htm) | Sbi Holdings Usa, Inc. & Sbi Holdings, Inc. | 10% Owner | $4.31M | 3.6 | +8.6% | 2026-12-29 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
