@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.42% · YM +0.08%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.22%) to Taiwan TAIEX (+3.20%).
+U.S. equity futures: ES +0.19% · NQ +0.46% · YM +0.10%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.29%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.45%; Hong Kong Hang Seng +1.57%; China Shanghai Composite +0.93%; China Shenzhen Component +0.78%; South Korea KOSPI −1.22%; Taiwan TAIEX +3.20%; Australia ASX 200 −0.23%; India Sensex +0.24%.
+Japan Nikkei 225 +0.41%; Hong Kong Hang Seng +1.61%; China Shanghai Composite +0.83%; China Shenzhen Component +0.61%; South Korea KOSPI −1.29%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.09%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.53 (−0.10%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.23 (−0.89%); Gold 3,574.20 (+0.28%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.53 (−0.09%); Dollar-yuan (USD/CNY) 6.664 (+0.05%); Euro (EUR/USD) 1.063 (+0.00%); Oil (WTI) 78.15 (−0.99%); Gold 3,576.40 (+0.34%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
@@ -21,7 +21,7 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Cu
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,589 (−1.05% 24h, −20.7% 30d) · ETH $1,571 (−0.63% 24h, −7.9% 30d).
+BTC $48,594 (−0.79% 24h, −20.7% 30d) · ETH $1,572 (−0.24% 24h, −7.9% 30d).
 Total mkt cap $1.80T (−3.46%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -38,9 +38,9 @@ Total mkt cap $1.80T (−3.46%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.76 | -0.04% | +0.62% | +2.27% |
-| Gold | 3,576.20 | +0.34% | -0.86% | -2.44% |
-| Oil (WTI) | 78.20 | -0.92% | -7.28% | -5.10% |
-| Bitcoin | 48,589.00 | -1.05% | -1.25% | -18.99% |
+| Gold | 3,576.70 | +0.35% | -0.85% | -2.43% |
+| Oil (WTI) | 78.11 | -1.04% | -7.39% | -5.21% |
+| Bitcoin | 48,594.00 | -0.79% | -1.19% | -18.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,11 +56,10 @@ Total mkt cap $1.80T (−3.46%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
 | AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
-| AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -107,6 +106,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Asian stocks diverge amid fresh U.S.-China tech restrictions and steady U.S. futures](https://seekingalpha.com/news/4687374-asian-stocks-diverge-amid-fresh-us-china-tech-restrictions-steady-us-futures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
