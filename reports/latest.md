@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:41 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.04% · NQ +0.12% · YM −0.06%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES −0.01% · NQ +0.16% · YM −0.03%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.12%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.04%.
 
 **Europe**
-Euro Stoxx 50 +0.22%; Germany DAX +0.37%; UK FTSE 100 +0.32%; France CAC 40 +0.19%.
+Euro Stoxx 50 +0.16%; Germany DAX +0.31%; UK FTSE 100 +0.25%; France CAC 40 +0.09%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.45 (−0.14%); Dollar-yuan (USD/CNY) 6.662 (+0.01%); Euro (EUR/USD) 1.062 (−0.13%); Oil (WTI) 77.89 (−1.32%); Gold 3,568.20 (+0.11%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.46 (−0.14%); Dollar-yuan (USD/CNY) 6.662 (+0.01%); Euro (EUR/USD) 1.062 (−0.12%); Oil (WTI) 77.79 (−1.44%); Gold 3,567.20 (+0.08%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -21,7 +21,7 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Cu
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,697 (+0.06% 24h, −19.1% 30d) · ETH $1,576 (+0.93% 24h, −6.0% 30d).
+BTC $48,690 (−0.21% 24h, −19.1% 30d) · ETH $1,575 (+0.72% 24h, −6.0% 30d).
 Total mkt cap $1.81T (−0.65%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -35,12 +35,11 @@ Total mkt cap $1.81T (−0.65%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.90 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.82 | +1.74% | -8.82% | -27.96% |
+| VIX | 15.83 | +1.80% | -8.76% | -27.91% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.91 | +0.10% | +0.76% | +2.42% |
-| Gold | 3,568.20 | +0.11% | -1.08% | -2.66% |
-| Oil (WTI) | 77.93 | -1.27% | -7.60% | -5.42% |
-| Bitcoin | 48,697.00 | +0.06% | -2.28% | -18.16% |
+| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
+| Gold | 3,566.70 | +0.07% | -1.13% | -2.70% |
+| Bitcoin | 48,690.00 | -0.21% | -2.47% | -18.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,9 +57,9 @@ Total mkt cap $1.81T (−0.65%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -107,9 +106,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Stellantis to sell StarPlus Energy stake to Samsung SDI](https://seekingalpha.com/news/4687390-stellantis-to-sell-starplus-energy-stake-to-samsung-sdi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
