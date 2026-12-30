@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:41 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.52% · YM +0.07% · RTY +0.16%. Largest SPX constituent move pre-market: OKTA +4.11%.
+U.S. equity futures: ES +0.13% · NQ +0.49% · YM +0.05% · RTY +0.15%. Largest SPX constituent move pre-market: OKTA +3.96%.
 
 **Movers**
-Up: OKTA +4.11%; AKAM +3.65%; CRWD +3.29%; PANW +3.07%; FTNT +2.96%; NRG +2.69%.
-Down: AZO −2.33%; VLO −1.79%; EBAY −1.71%.
+Up: OKTA +3.96%; AKAM +3.65%; PANW +3.31%; CRWD +3.30%; FTNT +3.03%; NRG +2.69%.
+Down: AZO −2.33%; EBAY −1.71%.
 
 **Macro**
-Oil (WTI) 76.77 (−2.74%); Gold 3,540.40 (−0.67%); 10-year Treasury yield 5.06%; Dollar index 106.92 (+0.10%).
+Oil (WTI) 76.76 (−2.75%); Gold 3,540.60 (−0.66%); 10-year Treasury yield 5.06%; Dollar index 106.92 (+0.10%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.15%; Germany DAX +0.20%; UK FTSE 100 +0.08%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.17%; Germany DAX +0.21%; UK FTSE 100 +0.07%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,658 (+0.67% 24h, −18.5% 30d) · ETH $1,577 (+1.83% 24h, −5.2% 30d).
+BTC $48,675 (+0.78% 24h, −18.5% 30d) · ETH $1,578 (+2.00% 24h, −5.2% 30d).
 Total mkt cap $1.77T (−3.58%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.77T (−3.58%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.57 | +0.13% | -10.26% | -29.10% |
+| VIX | 15.59 | +0.26% | -10.14% | -29.01% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.92 | +0.10% | +0.76% | +2.42% |
-| Gold | 3,538.90 | -0.71% | -1.90% | -3.46% |
-| Oil (WTI) | 76.80 | -2.70% | -8.94% | -6.80% |
-| Bitcoin | 48,658.00 | +0.67% | -2.38% | -18.25% |
+| Gold | 3,539.60 | -0.69% | -1.88% | -3.44% |
+| Oil (WTI) | 76.77 | -2.74% | -8.98% | -6.83% |
+| Bitcoin | 48,675.00 | +0.78% | -2.38% | -18.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.77T (−3.58%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,8 +103,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Roblox, Liftoff Mobile lead 10 communication services stocks with highest RSI readings](https://seekingalpha.com/news/4687449-roblox-liftoff-mobile-lead-10-communication-services-stocks-with-highest-rsi-readings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify Samsung U.S. Natural Gas Infrastructure ETF declares quarterly dividend of $0.11321](https://seekingalpha.com/news/4687525-amplify-samsung-us-natural-gas-infrastructure-etf-declares-quarterly-dividend-of-011321?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify Junior Silver Miners ETF declares annual dividend of $0.55119](https://seekingalpha.com/news/4687528-amplify-junior-silver-miners-etf-declares-annual-dividend-of-055119?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
