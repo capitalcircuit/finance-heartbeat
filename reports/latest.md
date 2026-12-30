@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 2:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 2:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.29% · YM +0.01%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.09% · NQ +0.31% · YM +0.02%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.57%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.35%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.48%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.36%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (−0.03%); Oil (WTI) 77.98 (−1.20%); Gold 3,573.10 (+0.25%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.45 (−0.14%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 78.04 (−1.13%); Gold 3,572.10 (+0.22%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -18,7 +18,7 @@ Global: The boldest bitcoin predictions for 2027 are in — from $25,000 to $150
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,496 (−0.68% 24h, −19.0% 30d) · ETH $1,567 (−0.05% 24h, −6.1% 30d).
+BTC $48,462 (−0.53% 24h, −19.0% 30d) · ETH $1,567 (+0.21% 24h, −6.1% 30d).
 Total mkt cap $1.80T (−1.74%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -34,10 +34,10 @@ Total mkt cap $1.80T (−1.74%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.79 | -0.02% | +0.64% | +2.30% |
-| Gold | 3,573.00 | +0.25% | -0.95% | -2.53% |
-| Oil (WTI) | 77.98 | -1.20% | -7.54% | -5.36% |
-| Bitcoin | 48,496.00 | -0.68% | -2.77% | -18.58% |
+| Dollar Index | 106.77 | -0.03% | +0.62% | +2.28% |
+| Gold | 3,572.60 | +0.24% | -0.96% | -2.54% |
+| Oil (WTI) | 78.00 | -1.18% | -7.52% | -5.34% |
+| Bitcoin | 48,462.00 | -0.53% | -2.63% | -18.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,9 +55,9 @@ Total mkt cap $1.80T (−1.74%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -104,9 +104,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Dream Finders Homes files Form S-3 for resale of 675K preferred shares and up to 161.1M Class A shares](https://seekingalpha.com/news/4687386-dream-finders-homes-files-form-s-3-for-resale-of-675k-preferred-shares-and-up-to-1611m-class-a-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
