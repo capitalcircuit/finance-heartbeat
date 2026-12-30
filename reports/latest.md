@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.96% at 7,322.57 intraday; 53 of 503 constituents higher. Information Technology leads (−0.60%), Materials lags (−1.77%).
+SPX −0.95% at 7,322.80 intraday; 54 of 503 constituents higher. Information Technology leads (−0.48%), Materials lags (−1.78%).
 
 **Equities**
-Nasdaq Comp. −1.03% · INDU −1.00% · RTY −1.88%. Internals: A/D 53/450 · 56% above 200-day MA · 14 within 1% of 52-week high · avg. constituent −1.01% vs. index −0.96%.
+Nasdaq Comp. −1.03% · INDU −1.01% · RTY −1.85%. Internals: A/D 54/449 · 56% above 200-day MA · 15 within 1% of 52-week high · avg. constituent −0.98% vs. index −0.95%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (−1 bp) · DXY 106.96 (+0.14%) · Gold 3,532.40 (−0.89%) · WTI 76.35 (−3.27%).
+UST 10Y 5.06% (−1 bp) · DXY 106.97 (+0.15%) · Gold 3,532.40 (−0.89%) · WTI 76.35 (−3.27%).
 
 **Volatility**
-VIX 17.33 (+1.78 pts); SPX 20-day realized 20.4%, implied discount of 3.1 vol pts. SPY 0.7% below its 200-day MA; RSI(2) 13.
+SPY 0.7% below its 200-day MA; RSI(2) 13.
 
 **Single names**
-Leaders: OKTA +5.06% (with other information technology stocks); ABT +3.78% (with other health care stocks); CRWD +3.52% (with other information technology stocks); MRNA +3.51% (with other health care stocks).
-Laggards: SKYD −6.05% (Communication Services sector −1.13%); FIS −3.95% (with other financials stocks); RKT −3.71% (with other financials stocks); LEN −3.61% (Consumer Discretionary sector −1.06%).
+Leaders: OKTA +5.02% (with other information technology stocks); ABT +3.71% (with other health care stocks); CRWD +3.71% (with other information technology stocks); GEN +3.66% (with other information technology stocks).
+Laggards: SKYD −6.05% (Communication Services sector −1.11%); FIS −3.95% (with other financials stocks); LEN −3.71% (Consumer Discretionary sector −1.12%); RKT −3.68% (with other financials stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,371 (+0.99% 24h, −17.0% 30d) · ETH $1,564 (+2.10% 24h, −4.3% 30d).
-Total mkt cap $1.79T (−1.81%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,350 (+0.98% 24h, −17.0% 30d) · ETH $1,563 (+2.03% 24h, −4.3% 30d).
+Total mkt cap $1.79T (−1.87%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,38 +34,37 @@ Total mkt cap $1.79T (−1.81%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,322.57 | -0.96% | +0.06% | -0.30% |
-| Nasdaq | 24,680.43 | -1.03% | -0.26% | +0.82% |
-| Dow | 49,952.40 | -1.00% | +0.34% | -1.71% |
-| Russell 2000 | 2,635.81 | -1.88% | -1.53% | -4.20% |
-| VIX | 17.33 | +11.45% | -0.12% | -21.08% |
+| S&P 500 | 7,322.80 | -0.95% | +0.06% | -0.30% |
+| Nasdaq | 24,678.47 | -1.03% | -0.27% | +0.81% |
+| Dow | 49,946.37 | -1.01% | +0.33% | -1.73% |
+| Russell 2000 | 2,636.54 | -1.85% | -1.51% | -4.17% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.96 | +0.14% | +0.80% | +2.46% |
+| Dollar Index | 106.97 | +0.15% | +0.81% | +2.47% |
 | Gold | 3,532.40 | -0.89% | -2.08% | -3.64% |
 | Oil (WTI) | 76.35 | -3.27% | -9.47% | -7.34% |
-| Bitcoin | 48,371.00 | +0.99% | -2.96% | -18.74% |
+| Bitcoin | 48,350.00 | +0.98% | -3.10% | -18.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.33 | -2.70% | +1.04% | -10.63% |
-| META | 702.83 | -2.66% | -3.99% | +10.95% |
-| PLTR | 211.44 | +1.39% | +2.76% | +25.56% |
-| GOOGL | 281.73 | -1.34% | -2.82% | -4.55% |
-| AAPL | 339.31 | -1.19% | -0.65% | -4.15% |
-| AVGO | 393.56 | -1.11% | +1.19% | +21.36% |
-| JPM | 308.33 | -0.92% | +0.27% | -4.34% |
-| AMZN | 271.48 | -0.92% | -0.50% | +4.92% |
-| XOM | 161.70 | -0.70% | +1.91% | +0.12% |
-| TSLA | 386.12 | +0.49% | -1.54% | -6.67% |
-| MSFT | 460.36 | -0.32% | +0.32% | -5.51% |
-| BRK-B | 591.69 | +0.14% | +1.29% | +3.06% |
+| NVDA | 136.28 | -2.73% | +1.00% | -10.67% |
+| META | 702.84 | -2.66% | -3.99% | +10.95% |
+| PLTR | 211.59 | +1.47% | +2.84% | +25.66% |
+| GOOGL | 281.87 | -1.29% | -2.78% | -4.50% |
+| AAPL | 339.12 | -1.24% | -0.71% | -4.20% |
+| AVGO | 393.36 | -1.16% | +1.14% | +21.30% |
+| AMZN | 271.37 | -0.96% | -0.54% | +4.88% |
+| JPM | 308.49 | -0.87% | +0.32% | -4.29% |
+| XOM | 161.66 | -0.72% | +1.88% | +0.10% |
+| TSLA | 385.85 | +0.42% | -1.61% | -6.74% |
+| MSFT | 460.02 | -0.39% | +0.24% | -5.58% |
+| BRK-B | 591.88 | +0.17% | +1.32% | +3.09% |
 
-**Top gainers:** RGC +14.38% · AVPT +13.26% · BB +10.77% · RBRK +9.58% · NTSK +8.03% · S +7.86% · ULCC +7.27% · IONQ +7.02%
-**Top losers:** MAAS -12.43% · AGLT -8.77% · PLBL -8.57% · USAR -8.31% · ELVN -7.68% · HUT -7.57% · WULF -7.49% · CIFR -7.29%
-**Most active:** NVDA -2.70% · ANT +1.99% · SPCX -2.99% · USAR -8.31% · SNDK -1.03% · IONQ +7.02% · IREN -7.08% · GRAB -2.43%
+**Top gainers:** RGC +14.63% · AVPT +12.92% · BB +10.69% · RBRK +10.01% · NTSK +8.25% · S +8.28% · IONQ +6.92% · ULCC +7.52%
+**Top losers:** MAAS -12.63% · AGLT -9.21% · PLBL -8.57% · USAR -8.28% · ELVN -7.91% · HUT -7.50% · WULF -7.59% · COAG -7.46%
+**Most active:** NVDA -2.75% · ANT +2.20% · SPCX -3.05% · USAR -8.28% · SNDK -0.83% · IONQ +6.91% · IREN -6.94% · GRAB -2.52%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -112,8 +111,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Stocks got cheaper in 2026 without falling. But don’t get too excited yet.](https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories)
-- [Hawkish Fed minutes reinforce case for more rate hikes](https://seekingalpha.com/news/4687707-hawkish-fed-minutes-reinforce-case-for-more-rate-hikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [SK Hynix in spotlight as BofA cuts estimates on weak China demand](https://seekingalpha.com/news/4687708-sk-hynix-in-spotlight-as-bofa-cuts-estimates-on-weak-china-demand?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
