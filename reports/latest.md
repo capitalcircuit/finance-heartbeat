@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:31 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.84% at 7,331.44 at the close; 67 of 503 constituents higher. Informatio
 Nasdaq Comp. −0.83% · INDU −0.98% · RTY −1.53%. Internals: A/D 67/436 · 56% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.93% vs. index −0.84%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (−1 bp) · DXY 106.98 (+0.16%) · WTI 77.07 (−2.36%).
+UST 10Y 5.06% (−1 bp) · DXY 106.98 (+0.16%) · Gold 3,532.40 (−0.89%) · WTI 77.07 (−2.36%).
 
 **Volatility**
 VIX 16.82 (+1.27 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,670 (+1.55% 24h, −16.9% 30d) · ETH $1,563 (+1.89% 24h, −4.0% 30d).
+BTC $48,863 (+1.83% 24h, −16.9% 30d) · ETH $1,569 (+2.13% 24h, −4.0% 30d).
 Total mkt cap $1.80T (−1.61%) · BTC dominance 54.4% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -41,8 +41,9 @@ Total mkt cap $1.80T (−1.61%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
 | Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
+| Gold | 3,532.40 | -0.89% | -2.08% | -3.64% |
 | Oil (WTI) | 77.07 | -2.36% | -8.62% | -6.47% |
-| Bitcoin | 48,670.00 | +1.55% | -2.13% | -18.05% |
+| Bitcoin | 48,863.00 | +1.83% | -1.83% | -17.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,12 +63,13 @@ Total mkt cap $1.80T (−1.61%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12% · GRAB -2.25%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · GRAB -2.25% · IREN -7.65%
 
-## 🟢 Insider Buys (1 new, 15 filings checked)
+## 🟢 Insider Buys (2 new, 15 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [LX](https://www.sec.gov/Archives/edgar/data/1730801/000119312526515352/0001193125-26-515352-index.htm) | Xiao Wenjie | Chief Executive Officer, Director | $149.74K | 3.7 | +1.8% | 2026-12-29 |
+| [VRSA](https://www.sec.gov/Archives/edgar/data/2161473/000110465926141711/0001104659-26-141711-index.htm) | Taylor David Roy | Director, See Remarks | $27.95K | 2.2 | +0.3% | 2026-12-29 |
+| [MXF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000577/0001510281-26-000577-index.htm) | Saba Capital Management, L.P. | 10% Owner | $77.75K | 0.4 | +0.1% | 2026-12-29 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -115,7 +117,7 @@ Total mkt cap $1.80T (−1.61%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Seres Therapeutics stock rises on strategic review](https://seekingalpha.com/news/4687713-seres-therapeutics-stock-rises-on-strategic-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NIP Group 1H 2026 GAAP EPS of -$0.09, revenue of $44.91M](https://seekingalpha.com/news/4687717-nip-group-1h-2026-gaap-eps-of-0_09-revenue-of-44_91m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
