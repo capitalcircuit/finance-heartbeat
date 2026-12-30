@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.06% · NQ +0.35% · YM +0.03% · RTY +0.10%. Largest SPX constituent move pre-market: OKTA +4.25%.
+U.S. equity futures: ES +0.04% · NQ +0.33% · YM +0.04% · RTY +0.11%. Largest SPX constituent move pre-market: OKTA +4.25%.
 
 **Movers**
-Up: OKTA +4.25%; AKAM +3.70%; CRWD +3.56%; FTNT +3.42%; PANW +3.16%; FFIV +2.63%.
+Up: OKTA +4.25%; AKAM +3.89%; CRWD +3.45%; FTNT +3.40%; PANW +3.01%; FFIV +2.63%.
 Down: NOC −3.49%.
 
 **Macro**
-Oil (WTI) 76.78 (−2.72%); Gold 3,550.50 (−0.38%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.12%).
+Oil (WTI) 76.84 (−2.65%); Gold 3,550.90 (−0.37%); 10-year Treasury yield 5.06%; Dollar index 106.92 (+0.11%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.24%; Germany DAX +0.30%; UK FTSE 100 +0.15%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.24%; Germany DAX +0.28%; UK FTSE 100 +0.15%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,721 (+0.91% 24h, −17.6% 30d) · ETH $1,584 (+2.28% 24h, −4.2% 30d).
+BTC $48,672 (+0.85% 24h, −17.6% 30d) · ETH $1,581 (+2.13% 24h, −4.2% 30d).
 Total mkt cap $1.77T (−1.82%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.77T (−1.82%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.67 | +0.77% | -9.68% | -28.64% |
+| VIX | 15.66 | +0.71% | -9.74% | -28.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.93 | +0.11% | +0.77% | +2.43% |
-| Gold | 3,549.60 | -0.41% | -1.60% | -3.17% |
-| Oil (WTI) | 76.86 | -2.62% | -8.87% | -6.72% |
-| Bitcoin | 48,721.00 | +0.91% | -2.37% | -18.24% |
+| Dollar Index | 106.92 | +0.11% | +0.77% | +2.43% |
+| Gold | 3,554.60 | -0.27% | -1.46% | -3.03% |
+| Oil (WTI) | 77.04 | -2.39% | -8.66% | -6.50% |
+| Bitcoin | 48,672.00 | +0.85% | -2.37% | -18.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -103,13 +103,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Aptus Large Cap Upside ETF declares $0.0432 dividend](https://seekingalpha.com/news/4687448-aptus-large-cap-upside-etf-declares-00432-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Opus Small Cap Value Plus ETF declares $0.1885 dividend](https://seekingalpha.com/news/4687447-opus-small-cap-value-plus-etf-declares-01885-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [McElhenny Sheffield Managed Risk ETF declares $0.1825 dividend](https://seekingalpha.com/news/4687446-mcelhenny-sheffield-managed-risk-etf-declares-01825-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.](https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories)
-- [BondBloxx JP Morgan USD Emerging Mkts 1-10 Yr ETF declares $0.2232 dividend](https://seekingalpha.com/news/4687445-bondbloxx-jp-morgan-usd-emerging-mkts-1minus-10-yr-etf-declares-0_2232-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aptus Enhanced Yield ETF declares $0.1452 dividend](https://seekingalpha.com/news/4687444-aptus-enhanced-yield-etf-declares-01452-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aptus International Enhanced Yield ETF declares $0.3205 dividend](https://seekingalpha.com/news/4687443-aptus-international-enhanced-yield-etf-declares-03205-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Banks worldwide tighten cybersecurity as hackers target payment systems](https://seekingalpha.com/news/4687431-banks-worldwide-tighten-cybersecurity-as-hackers-target-payment-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These 10 technology stocks are trading in overbought territory at year-end](https://seekingalpha.com/news/4687433-these-10-technology-stocks-are-trading-in-overbought-territory-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
