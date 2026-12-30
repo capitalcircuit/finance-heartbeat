@@ -1,28 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Wed 7:01 AM ET)_
-
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.38% · YM +0.06% · RTY +0.12%. Largest SPX constituent move pre-market: OKTA +4.01%.
+U.S. equity futures: ES +0.09% · NQ +0.43% · YM +0.05% · RTY +0.13%. Largest SPX constituent move pre-market: AKAM +4.16%.
 
 **Movers**
-Up: OKTA +4.01%; AKAM +3.85%; FTNT +3.24%; CRWD +3.06%; PANW +2.93%; FFIV +2.63%.
-Down: NOC −3.49%; EBAY −1.71%.
+Up: AKAM +4.16%; OKTA +4.02%; CRWD +2.96%; FTNT +2.93%; PANW +2.81%; FFIV +2.52%.
+Down: EBAY −1.71%; EQT −1.64%.
 
 **Macro**
-Oil (WTI) 76.66 (−2.88%); Gold 3,547.90 (−0.46%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.11%).
+Oil (WTI) 76.69 (−2.84%); Gold 3,545.60 (−0.52%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.25%; Germany DAX +0.33%; UK FTSE 100 +0.18%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.25%; Germany DAX +0.33%; UK FTSE 100 +0.15%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,628 (+0.79% 24h, −18.5% 30d) · ETH $1,578 (+1.98% 24h, −5.2% 30d).
-Total mkt cap $1.77T (−2.08%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,720 (+0.91% 24h, −18.5% 30d) · ETH $1,580 (+2.09% 24h, −5.2% 30d).
+Total mkt cap $1.78T (−3.43%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,12 +29,11 @@ Total mkt cap $1.77T (−2.08%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.66 | +0.71% | -9.74% | -28.69% |
+| VIX | 15.58 | +0.19% | -10.20% | -29.05% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.93 | +0.12% | +0.78% | +2.44% |
-| Gold | 3,545.90 | -0.51% | -1.70% | -3.27% |
-| Oil (WTI) | 76.68 | -2.85% | -9.08% | -6.94% |
-| Bitcoin | 48,670.00 | +0.95% | -2.34% | -18.22% |
+| Dollar Index | 106.93 | +0.11% | +0.77% | +2.43% |
+| Gold | 3,545.40 | -0.53% | -1.72% | -3.28% |
+| Oil (WTI) | 76.83 | -2.66% | -8.90% | -6.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +55,7 @@ Total mkt cap $1.77T (−2.08%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -105,15 +102,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [YieldMax™ Short COIN Option Income Strategy ETF declares $0.2296 dividend](https://seekingalpha.com/news/4687468-yieldmax-short-coin-option-income-strategy-etf-declares-0_2296-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax Gold Miners Option Income Strategy ETF declares $0.0684 dividend](https://seekingalpha.com/news/4687467-yieldmax-gold-miners-option-income-strategy-etf-declares-0_0684-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax GME Option Income Strategy ETF declares $0.1442 dividend](https://seekingalpha.com/news/4687466-yieldmax-gme-option-income-strategy-etf-declares-0_1442-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax META Option Income Strategy ETF declares $0.0919 dividend](https://seekingalpha.com/news/4687465-yieldmax-meta-option-income-strategy-etf-declares-0_0919-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax CVNA Option Income Strategy ETF declares $0.2546 dividend](https://seekingalpha.com/news/4687464-yieldmax-cvna-option-income-strategy-etf-declares-0_2546-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax DKNG Option Income Strategy ETF declares $0.0783 dividend](https://seekingalpha.com/news/4687463-yieldmax-dkng-option-income-strategy-etf-declares-0_0783-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax CRCL Option Income Strategy ETF declares $0.0959 dividend](https://seekingalpha.com/news/4687462-yieldmax-crcl-option-income-strategy-etf-declares-0_0959-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?](https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories)
-- [The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.](https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories)
+- [YieldMax MRNA Option Income Strategy ETF declares $4.7349 dividend](https://seekingalpha.com/news/4687475-yieldmax-mrna-option-income-strategy-etf-declares-4_7349-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax MARA Option Income Strategy ETF declares $0.0216 dividend](https://seekingalpha.com/news/4687474-yieldmax-mara-option-income-strategy-etf-declares-0_0216-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax JP Option Income Strategy ETF declares $0.0436 dividend](https://seekingalpha.com/news/4687473-yieldmax-jp-option-income-strategy-etf-declares-0_0436-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax INTC Option Income Strategy ETF declares $0.2526 dividend](https://seekingalpha.com/news/4687472-yieldmax-intc-option-income-strategy-etf-declares-0_2526-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax HOOD Option Income Strategy ETF declares $0.2537 dividend](https://seekingalpha.com/news/4687471-yieldmax-hood-option-income-strategy-etf-declares-0_2537-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax HIMS Option Income Strategy ETF declares $0.0601 dividend](https://seekingalpha.com/news/4687470-yieldmax-hims-option-income-strategy-etf-declares-0_0601-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax™ GOOGL Option Income Strategy ETF declares $0.0541 dividend](https://seekingalpha.com/news/4687469-yieldmax-googl-option-income-strategy-etf-declares-0_0541-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
