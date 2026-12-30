@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 2:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 2:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ +0.32% · YM +0.03%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.08% · NQ +0.29% · YM +0.01%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.59%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.30%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.57%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.35%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.43 (−0.16%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 77.92 (−1.28%); Gold 3,576.20 (+0.34%); 10-year Treasury yield 5.06%.
+Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (−0.03%); Oil (WTI) 77.98 (−1.20%); Gold 3,573.10 (+0.25%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -18,8 +18,8 @@ Global: The boldest bitcoin predictions for 2027 are in — from $25,000 to $150
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,533 (−0.71% 24h, −19.0% 30d) · ETH $1,568 (−0.06% 24h, −6.1% 30d).
-Total mkt cap $1.80T (−1.68%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,496 (−0.68% 24h, −19.0% 30d) · ETH $1,567 (−0.05% 24h, −6.1% 30d).
+Total mkt cap $1.80T (−1.74%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,10 +34,10 @@ Total mkt cap $1.80T (−1.68%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.78 | -0.03% | +0.63% | +2.29% |
-| Gold | 3,576.60 | +0.35% | -0.85% | -2.43% |
-| Oil (WTI) | 77.99 | -1.19% | -7.53% | -5.35% |
-| Bitcoin | 48,533.00 | -0.71% | -2.66% | -18.49% |
+| Dollar Index | 106.79 | -0.02% | +0.64% | +2.30% |
+| Gold | 3,573.00 | +0.25% | -0.95% | -2.53% |
+| Oil (WTI) | 77.98 | -1.20% | -7.54% | -5.36% |
+| Bitcoin | 48,496.00 | -0.68% | -2.77% | -18.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -104,6 +104,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Dream Finders Homes files Form S-3 for resale of 675K preferred shares and up to 161.1M Class A shares](https://seekingalpha.com/news/4687386-dream-finders-homes-files-form-s-3-for-resale-of-675k-preferred-shares-and-up-to-1611m-class-a-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
