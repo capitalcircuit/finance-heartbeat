@@ -1,33 +1,30 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.34% at 7,393.40 at the close; 207 of 503 constituents higher. Energy led (+1.35%), Communication Services lagged (−0.71%).
+U.S. equity futures: ES −0.08% · NQ −0.12% · YM +0.01%. In Asia, 1 of 3 indexes are higher, from India Sensex (−0.74%) to South Korea KOSPI (+1.93%).
 
-**Equities**
-Nasdaq Comp. −0.61% · INDU −0.05% · RTY −0.22%. Internals: A/D 207/296 · 60% above 200-day MA · 24 within 1% of 52-week high · avg. constituent −0.16% vs. index −0.34%.
+**Asia**
+South Korea KOSPI +1.93%; Australia ASX 200 −0.25%; India Sensex −0.74%.
 
-**Rates, FX, commodities**
-UST 10Y 5.06% (+3 bp) · DXY 106.77 (+0.35%) · Gold 3,551.70 (−1.43%) · WTI 78.60 (−1.61%).
+**Europe**
+Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
-**Volatility**
-VIX 15.55 (+0.12 pts); SPX 20-day realized 20.4%, implied discount of 4.8 vol pts. SPY 0.4% above its 200-day MA; RSI(2) 44.
+**Macro**
+Dollar-yen (USD/JPY) 162.75 (+0.04%); Dollar-yuan (USD/CNY) 6.661 (−0.16%); Euro (EUR/USD) 1.063 (−0.43%); Oil (WTI) 78.56 (−0.47%); Gold 3,554.30 (−0.28%); 10-year Treasury yield 5.06%.
 
-**Single names**
-Leaders: MRNA +6.89%; OKTA +4.99% (with other information technology stocks); AKAM +4.02% (with other information technology stocks); VLO +3.18% (with other energy stocks).
-Laggards: MU −4.54%; RDDT −3.93%; TER −3.40% (with other information technology stocks); UBER −3.29%.
+**Headlines**
+Japan & Asia: Japan’s land-based salmon farming dream challenged by a cash crunch
+China: From local comfort food to global franchise: Chinese ‘malatang’ king’s South Korea test
+Global: China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
+Europe: Discount retailer Poundstretcher on brink of administration
 
-**Disclosed flows**
-Insider cluster buys (14d): EML (4 insiders, $119.61K); CMCT (3 insiders, $7.66M); BORR (3 insiders, $2.91M).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (6), NVDA (6), AMD (3), ANT (3).
+**Crypto**
+BTC $48,044 (−2.00% 24h, −19.1% 30d) · ETH $1,537 (−2.48% 24h, −6.2% 30d).
+Total mkt cap $1.78T (−3.78%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
-**Digital assets**
-BTC $48,030 (−1.92% 24h, −19.2% 30d) · ETH $1,536 (−2.32% 24h, −6.4% 30d).
-Total mkt cap $1.78T (−3.75%) · BTC dominance 54.3% · Fear & Greed 12 (extreme fear; prior 13).
-
-**Calendar**
+**Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 
 ## Market
@@ -40,9 +37,9 @@ Total mkt cap $1.78T (−3.75%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
-| Gold | 3,551.70 | -1.43% | -2.32% | -2.42% |
-| Oil (WTI) | 78.60 | -1.61% | -4.08% | -5.39% |
-| Bitcoin | 48,030.00 | -1.92% | -2.37% | -19.91% |
+| Gold | 3,552.90 | -1.39% | -2.28% | -2.38% |
+| Oil (WTI) | 78.59 | -1.63% | -4.09% | -5.40% |
+| Bitcoin | 48,044.00 | -2.00% | -2.29% | -19.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,12 +57,16 @@ Total mkt cap $1.78T (−3.75%) · BTC dominance 54.3% · Fear & Greed 12 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 4 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [MXF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000575/0001510281-26-000575-index.htm) | Saba Capital Management, L.P. | 10% Owner | $192.64K | 0.8 | +0.3% | 2026-12-28 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -74,7 +75,6 @@ _No new open-market insider buys above threshold._
 - **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
 - **CLDI** (Calidi Biotherapeutics, Inc.): 3 insiders, $950.00K
 - **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
-- **MTDR** (Matador Resources Co): 3 insiders, $264.37K
 - **FISI** (FINANCIAL INSTITUTIONS INC): 3 insiders, $120.59K
 - **PRLD** (Prelude Therapeutics Inc): 2 insiders, $16.00M
 - **JUSH** (Jushi Holdings Inc.): 2 insiders, $10.20M
@@ -83,23 +83,16 @@ _No new open-market insider buys above threshold._
 - **ABSI** (Absci Corp): 2 insiders, $507.33K
 - **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
 - **ELUT** (ELUTIA INC.): 2 insiders, $392.40K
-- **CAPL** (CrossAmerica Partners LP): 2 insiders, $385.55K
 - **XPRO** (Expro Ltd): 2 insiders, $359.71K
-- **CMCL** (Caledonia Mining Corp Plc): 2 insiders, $281.28K
 - **TMCR** (Metals Royalty Co Inc.): 2 insiders, $265.37K
-- **EQBK** (EQUITY BANCSHARES INC): 2 insiders, $262.31K
 - **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $235.01K
 - **IE** (Ivanhoe Electric Inc.): 2 insiders, $216.44K
 - **FBLG** (FibroBiologics, Inc.): 2 insiders, $208.27K
-- **AOMC** (ODYSSEY MARINE EXPLORATION INC): 2 insiders, $174.81K
 - **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
-- **HTLM** (HomesToLife Ltd): 2 insiders, $118.36K
 - **FSSL** (FS Specialty Lending Fund): 2 insiders, $109.80K
 - **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
-- **ASYS** (AMTECH SYSTEMS INC): 2 insiders, $61.93K
 - **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
 - **BBT** (Beacon Financial Corp): 2 insiders, $54.05K
-- **HBCP** (HOME BANCORP, INC.): 2 insiders, $54.04K
 
 ## 🔴 Large Insider Sells
 - [SYY](https://www.sec.gov/Archives/edgar/data/2168014/000114036126048884/0001140361-26-048884-index.htm) Ki Atlantic Holdings Limited (10% Owner): $5.05B @ $75.67
@@ -117,6 +110,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027](https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
