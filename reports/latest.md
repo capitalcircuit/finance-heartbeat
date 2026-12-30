@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:31 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.64% at 7,346.23 intraday; 58 of 503 constituents higher. Information Technology leads (+0.18%), Materials lags (−1.32%).
+SPX −0.65% at 7,345.09 intraday; 59 of 503 constituents higher. Information Technology leads (+0.16%), Materials lags (−1.36%).
 
 **Equities**
-Nasdaq Comp. −0.69% · INDU −0.73% · RTY −1.49%. Internals: A/D 58/445 · 57% above 200-day MA · 21 within 1% of 52-week high · avg. constituent −0.72% vs. index −0.64%.
+Nasdaq Comp. −0.70% · INDU −0.73% · RTY −1.50%. Internals: A/D 59/444 · 57% above 200-day MA · 20 within 1% of 52-week high · avg. constituent −0.75% vs. index −0.65%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (unch.) · DXY 106.98 (+0.16%) · Gold 3,529.50 (−0.97%) · WTI 76.89 (−2.58%).
+UST 10Y 5.06% (unch.) · DXY 106.97 (+0.15%) · Gold 3,529.50 (−0.97%) · WTI 76.89 (−2.58%).
 
 **Volatility**
-VIX 16.27 (+0.72 pts); SPX 20-day realized 20.3%, implied discount of 4.0 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 17.
+VIX 16.35 (+0.80 pts); SPX 20-day realized 20.3%, implied discount of 3.9 vol pts. SPY 0.4% below its 200-day MA; RSI(2) 17.
 
 **Single names**
-Leaders: OKTA +8.39% (with other information technology stocks); CRWD +5.53% (with other information technology stocks); AKAM +5.14% (with other information technology stocks); DDOG +5.05% (with other information technology stocks).
-Laggards: SKYD −5.99% (giving back part of a +25% month); CEG −3.44% (with other utilities stocks); ULTA −3.39% (with other consumer discretionary stocks); EBAY −3.14% (earnings or outlook news).
+Leaders: OKTA +7.92% (with other information technology stocks); CRWD +5.45% (with other information technology stocks); AKAM +5.11% (with other information technology stocks); DDOG +4.93% (with other information technology stocks).
+Laggards: SKYD −6.16% (giving back part of a +25% month); ULTA −3.53% (with other consumer discretionary stocks); CEG −3.29% (with other utilities stocks); RKT −3.22% (Financials sector −1.03%).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,632 (+0.98% 24h, −17.3% 30d) · ETH $1,567 (+1.56% 24h, −3.9% 30d).
+BTC $48,621 (+0.92% 24h, −17.3% 30d) · ETH $1,567 (+1.66% 24h, −3.9% 30d).
 Total mkt cap $1.80T (−2.09%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -34,36 +34,36 @@ Total mkt cap $1.80T (−2.09%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,346.23 | -0.64% | +0.38% | +0.02% |
-| Nasdaq | 24,764.46 | -0.69% | +0.07% | +1.17% |
-| Dow | 50,090.13 | -0.73% | +0.62% | -1.44% |
-| Russell 2000 | 2,646.21 | -1.49% | -1.15% | -3.82% |
-| VIX | 16.27 | +4.63% | -6.22% | -25.91% |
+| S&P 500 | 7,345.09 | -0.65% | +0.37% | +0.00% |
+| Nasdaq | 24,762.90 | -0.70% | +0.07% | +1.16% |
+| Dow | 50,086.48 | -0.73% | +0.61% | -1.45% |
+| Russell 2000 | 2,646.14 | -1.50% | -1.15% | -3.82% |
+| VIX | 16.35 | +5.14% | -5.76% | -25.55% |
 | 10Y Yield | 5.06 | -0.08% | +0.98% | +2.78% |
-| Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
+| Dollar Index | 106.97 | +0.15% | +0.81% | +2.47% |
 | Gold | 3,529.50 | -0.97% | -2.16% | -3.72% |
 | Oil (WTI) | 76.89 | -2.58% | -8.83% | -6.69% |
-| Bitcoin | 48,632.00 | +0.98% | -2.49% | -18.34% |
+| Bitcoin | 48,621.00 | +0.92% | -2.48% | -18.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.96 | -2.25% | +1.50% | -10.22% |
 | META | 706.05 | -2.22% | -3.55% | +11.46% |
-| PLTR | 212.58 | +1.94% | +3.32% | +26.24% |
-| GOOGL | 282.08 | -1.22% | -2.70% | -4.43% |
-| AAPL | 340.01 | -0.99% | -0.45% | -3.95% |
+| NVDA | 137.02 | -2.21% | +1.55% | -10.18% |
+| PLTR | 212.31 | +1.81% | +3.19% | +26.08% |
+| GOOGL | 282.01 | -1.24% | -2.73% | -4.45% |
+| AAPL | 339.93 | -1.01% | -0.47% | -3.98% |
 | JPM | 308.71 | -0.80% | +0.39% | -4.22% |
-| AVGO | 395.75 | -0.56% | +1.75% | +22.03% |
-| XOM | 161.96 | -0.54% | +2.07% | +0.28% |
+| AVGO | 395.45 | -0.63% | +1.68% | +21.94% |
+| XOM | 161.97 | -0.53% | +2.08% | +0.29% |
 | AMZN | 273.22 | -0.28% | +0.14% | +5.60% |
-| MSFT | 462.89 | +0.23% | +0.87% | -4.99% |
-| BRK-B | 591.47 | +0.10% | +1.25% | +3.02% |
-| TSLA | 384.44 | +0.05% | -1.97% | -7.08% |
+| MSFT | 462.66 | +0.18% | +0.82% | -5.04% |
+| BRK-B | 591.42 | +0.09% | +1.24% | +3.01% |
+| TSLA | 384.31 | +0.02% | -2.00% | -7.11% |
 
-**Top gainers:** RGC +19.91% · AVPT +13.59% · BB +12.47% · S +12.33% · RBRK +11.63% · SAIL +8.29% · OKTA +8.32% · FSLY +7.68%
-**Top losers:** MAAS -14.67% · AGLT -9.45% · USAR -8.58% · PLBL -6.77% · BRVE -7.94% · ELVN -8.09% · ASTS -7.32% · COAG -7.15%
-**Most active:** NVDA -2.25% · ANT +1.51% · USAR -8.58% · SNDK -0.43% · SPCX -2.98% · IREN -5.56% · IONQ +6.05% · GRAB -1.49%
+**Top gainers:** RGC +17.65% · AVPT +13.57% · BB +12.05% · S +11.92% · RBRK +11.41% · OKTA +7.92% · SAIL +7.97% · FSLY +7.53%
+**Top losers:** MAAS -15.08% · AGLT -10.13% · USAR -8.72% · ELVN -8.50% · BRVE -8.05% · ASTS -7.44% · COAG -6.06% · WULF -6.27%
+**Most active:** NVDA -2.21% · ANT +1.46% · USAR -8.72% · SPCX -2.73% · SNDK -0.49% · IREN -5.54% · IONQ +5.74% · GRAB -1.26%
 
 ## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
@@ -112,14 +112,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Autonomous & Electric Vehicles ETF declares semi-annual distribution of $0.1500](https://seekingalpha.com/news/4687664-autonomous-electric-vehicles-etf-declares-semi-annual-distribution-of-01500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MSCI Greece ETF declares semi-annual distribution of $2.0400](https://seekingalpha.com/news/4687662-msci-greece-etf-declares-semi-annual-distribution-of-20400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Apple stock leads Mag 7 this year, but $345 level stands in the way](https://seekingalpha.com/news/4687644-apple-stock-leads-mag-7-this-year-but-345-level-stands-in-the-way?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Internet of Things ETF declares semi-annual distribution of $0.1200](https://seekingalpha.com/news/4687660-internet-of-things-etf-declares-semi-annual-distribution-of-01200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [DAX Germany ETF declares semi-annual distribution of $0.1700](https://seekingalpha.com/news/4687659-dax-germany-etf-declares-semi-annual-distribution-of-01700?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MSCI Colombia ETF declares semi-annual distribution of $2.8700](https://seekingalpha.com/news/4687658-msci-colombia-etf-declares-semi-annual-distribution-of-28700?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MSCI China Consumer Discretionary ETF declares semi-annual distribution of $0.2000](https://seekingalpha.com/news/4687657-msci-china-consumer-discretionary-etf-declares-semi-annual-distribution-of-02000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova](https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html)
+- [Lithium & Battery Tech ETF declares semi-annual distribution of $0.4500](https://seekingalpha.com/news/4687667-lithium-battery-tech-etf-declares-semi-annual-distribution-of-04500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MSCI Argentina ETF declares semi-annual distribution of $0.9700](https://seekingalpha.com/news/4687666-msci-argentina-etf-declares-semi-annual-distribution-of-09700?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Bond markets are under pressure as the 30-year yield extends a rare rally](https://seekingalpha.com/news/4687651-bond-markets-are-under-pressure-as-the-30-year-yield-extends-rare-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
