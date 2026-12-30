@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:38 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.03% · NQ +0.03% · YM +0.01%. In Asia, 1 of 5 indexes are higher, from South Korea KOSPI (−1.65%) to Japan Nikkei 225 (+0.35%).
+U.S. equity futures: ES +0.02% · NQ +0.15% · YM +0.01%. In Asia, 3 of 7 indexes are higher, from South Korea KOSPI (−1.65%) to China Shenzhen Component (+0.42%).
 
 **Asia**
-Japan Nikkei 225 +0.35%; Hong Kong Hang Seng −0.31%; South Korea KOSPI −1.65%; Taiwan TAIEX −0.70%; Australia ASX 200 −0.30%.
+Japan Nikkei 225 +0.34%; Hong Kong Hang Seng −0.31%; China Shanghai Composite +0.25%; China Shenzhen Component +0.42%; South Korea KOSPI −1.65%; Taiwan TAIEX −0.79%; Australia ASX 200 −0.28%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.70 (+0.01%); Dollar-yuan (USD/CNY) 6.666 (+0.08%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 78.42 (−0.65%); Gold 3,548.90 (−0.43%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.72 (+0.02%); Dollar-yuan (USD/CNY) 6.665 (+0.06%); Euro (EUR/USD) 1.063 (−0.03%); Oil (WTI) 78.48 (−0.57%); Gold 3,556.90 (−0.20%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
@@ -21,7 +21,7 @@ Global: China's stock market is headed for its worst year since 2022. Here’s w
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,184 (−1.59% 24h, −19.7% 30d) · ETH $1,542 (−1.97% 24h, −6.9% 30d).
+BTC $48,187 (−1.66% 24h, −19.7% 30d) · ETH $1,542 (−2.03% 24h, −6.9% 30d).
 Total mkt cap $1.78T (−3.91%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -36,10 +36,9 @@ Total mkt cap $1.78T (−3.91%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.82 | +0.40% | +0.62% | +2.70% |
-| Gold | 3,545.70 | -1.59% | -2.48% | -2.58% |
-| Oil (WTI) | 78.42 | -1.84% | -4.30% | -5.61% |
-| Bitcoin | 48,184.00 | -1.59% | -2.06% | -19.65% |
+| Dollar Index | 106.81 | +0.39% | +0.62% | +2.69% |
+| Gold | 3,556.50 | -1.29% | -2.18% | -2.28% |
+| Oil (WTI) | 78.43 | -1.83% | -4.28% | -5.60% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,7 +58,7 @@ Total mkt cap $1.78T (−3.91%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 
 **Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
