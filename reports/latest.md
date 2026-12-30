@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ +0.33% · YM +0.04% · RTY +0.11%. Largest SPX constituent move pre-market: OKTA +4.25%.
+U.S. equity futures: ES +0.08% · NQ +0.38% · YM +0.06% · RTY +0.12%. Largest SPX constituent move pre-market: OKTA +4.01%.
 
 **Movers**
-Up: OKTA +4.25%; AKAM +3.89%; CRWD +3.45%; FTNT +3.40%; PANW +3.01%; FFIV +2.63%.
-Down: NOC −3.49%.
+Up: OKTA +4.01%; AKAM +3.85%; FTNT +3.24%; CRWD +3.06%; PANW +2.93%; FFIV +2.63%.
+Down: NOC −3.49%; EBAY −1.71%.
 
 **Macro**
-Oil (WTI) 76.84 (−2.65%); Gold 3,550.90 (−0.37%); 10-year Treasury yield 5.06%; Dollar index 106.92 (+0.11%).
+Oil (WTI) 76.66 (−2.88%); Gold 3,547.90 (−0.46%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.11%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.24%; Germany DAX +0.28%; UK FTSE 100 +0.15%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.25%; Germany DAX +0.33%; UK FTSE 100 +0.18%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,672 (+0.85% 24h, −17.6% 30d) · ETH $1,581 (+2.13% 24h, −4.2% 30d).
-Total mkt cap $1.77T (−1.82%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,628 (+0.79% 24h, −18.5% 30d) · ETH $1,578 (+1.98% 24h, −5.2% 30d).
+Total mkt cap $1.77T (−2.08%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -31,10 +31,10 @@ Total mkt cap $1.77T (−1.82%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.66 | +0.71% | -9.74% | -28.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.92 | +0.11% | +0.77% | +2.43% |
-| Gold | 3,554.60 | -0.27% | -1.46% | -3.03% |
-| Oil (WTI) | 77.04 | -2.39% | -8.66% | -6.50% |
-| Bitcoin | 48,672.00 | +0.85% | -2.37% | -18.24% |
+| Dollar Index | 106.92 | +0.10% | +0.76% | +2.42% |
+| Gold | 3,547.60 | -0.47% | -1.65% | -3.22% |
+| Oil (WTI) | 76.75 | -2.76% | -9.00% | -6.86% |
+| Bitcoin | 48,628.00 | +0.79% | -2.54% | -18.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,11 +52,11 @@ Total mkt cap $1.77T (−1.82%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,8 +103,14 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Banks worldwide tighten cybersecurity as hackers target payment systems](https://seekingalpha.com/news/4687431-banks-worldwide-tighten-cybersecurity-as-hackers-target-payment-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [These 10 technology stocks are trading in overbought territory at year-end](https://seekingalpha.com/news/4687433-these-10-technology-stocks-are-trading-in-overbought-territory-at-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax BABA Option Income Strategy ETF declares $0.0481 dividend](https://seekingalpha.com/news/4687459-yieldmax-baba-option-income-strategy-etf-declares-0_0481-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax™ AMD Option Income Strategy ETF declares $0.4921 dividend](https://seekingalpha.com/news/4687458-yieldmax-amd-option-income-strategy-etf-declares-0_4921-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax™ AMZN Option Income Strategy ETF declares $0.0807 dividend](https://seekingalpha.com/news/4687457-yieldmax-amzn-option-income-strategy-etf-declares-0_0807-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump's Cuba strikes raise stakes for Rubio in 2028](https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html)
+- [YieldMax™ AAPL Option Income Strategy ETF declares $0.0443 dividend](https://seekingalpha.com/news/4687456-yieldmax-aapl-option-income-strategy-etf-declares-0_0443-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax BRK.B Option Income Strategy ETF declares $0.1317 dividend](https://seekingalpha.com/news/4687455-yieldmax-brk-b-option-income-strategy-etf-declares-0_1317-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax COIN Option Income Strategy ETF declares $0.1131 dividend](https://seekingalpha.com/news/4687454-yieldmax-coin-option-income-strategy-etf-declares-0_1131-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax AI Option Income Strategy ETF declares $0.024 dividend](https://seekingalpha.com/news/4687453-yieldmax-ai-option-income-strategy-etf-declares-0_024-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
