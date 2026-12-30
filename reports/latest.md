@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:51 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.26% · YM +0.03%. In Asia, 4 of 7 indexes are higher, from South Korea KOSPI (−1.36%) to Japan Nikkei 225 (+0.57%).
+U.S. equity futures: ES +0.09% · NQ +0.26% · YM +0.04%. In Asia, 4 of 7 indexes are higher, from South Korea KOSPI (−1.34%) to Japan Nikkei 225 (+0.63%).
 
 **Asia**
-Japan Nikkei 225 +0.57%; Hong Kong Hang Seng +0.32%; China Shanghai Composite +0.20%; China Shenzhen Component +0.08%; South Korea KOSPI −1.36%; Taiwan TAIEX −0.71%; Australia ASX 200 −0.33%.
+Japan Nikkei 225 +0.63%; Hong Kong Hang Seng +0.42%; China Shanghai Composite +0.27%; China Shenzhen Component +0.10%; South Korea KOSPI −1.34%; Taiwan TAIEX −0.49%; Australia ASX 200 −0.35%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.73 (+0.03%); Dollar-yuan (USD/CNY) 6.665 (+0.05%); Euro (EUR/USD) 1.063 (+0.00%); Oil (WTI) 78.61 (−0.41%); Gold 3,562.60 (−0.04%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.74 (+0.03%); Dollar-yuan (USD/CNY) 6.665 (+0.06%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.46 (−0.60%); Gold 3,562.10 (−0.06%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
@@ -21,7 +21,7 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Wh
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,164 (−1.80% 24h, −19.7% 30d) · ETH $1,540 (−2.21% 24h, −6.9% 30d).
+BTC $48,210 (−1.57% 24h, −19.7% 30d) · ETH $1,541 (−2.04% 24h, −6.9% 30d).
 Total mkt cap $1.78T (−3.89%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−3.89%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.81 | +0.39% | +0.61% | +2.69% |
-| Gold | 3,562.40 | -1.13% | -2.02% | -2.12% |
-| Oil (WTI) | 78.54 | -1.69% | -4.15% | -5.46% |
-| Bitcoin | 48,164.00 | -1.80% | -2.10% | -19.69% |
+| Dollar Index | 106.81 | +0.39% | +0.62% | +2.70% |
+| Gold | 3,560.30 | -1.19% | -2.08% | -2.18% |
+| Oil (WTI) | 78.50 | -1.74% | -4.20% | -5.51% |
+| Bitcoin | 48,210.00 | -1.57% | -2.04% | -19.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -106,9 +106,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027](https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
