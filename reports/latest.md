@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 3:46 AM ET)_
+
 **Bottom line**
 U.S. equity futures: ES −0.01% · NQ +0.16% · YM −0.03%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
@@ -33,13 +35,14 @@ Total mkt cap $1.81T (−0.65%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
-| Dow | 50,455.90 | -0.05% | +1.32% | -0.63% |
+| Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.83 | +1.80% | -8.76% | -27.91% |
+| VIX | 15.80 | +1.61% | -8.93% | -28.05% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
-| Gold | 3,566.70 | +0.07% | -1.13% | -2.70% |
-| Bitcoin | 48,690.00 | -0.21% | -2.47% | -18.33% |
+| Dollar Index | 106.87 | +0.05% | +0.71% | +2.37% |
+| Gold | 3,566.80 | +0.07% | -1.12% | -2.70% |
+| Oil (WTI) | 78.03 | -1.14% | -7.48% | -5.30% |
+| Bitcoin | 48,702.00 | -0.05% | -2.23% | -18.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -106,6 +109,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Autoliv retires repurchased shares, decreases number of issued shares](https://seekingalpha.com/news/4687416-autoliv-retires-repurchased-shares-decreases-number-of-issued-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
