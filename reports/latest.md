@@ -1,27 +1,31 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:21 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.61% at 7,348.34 intraday; 61 of 503 constituents higher. Information Technology leads (+0.30%), Materials lags (−1.35%).
+SPX −0.63% at 7,346.96 intraday; 57 of 503 constituents higher. Information Technology leads (+0.28%), Materials lags (−1.33%).
 
 **Equities**
-Nasdaq Comp. −0.66% · INDU −0.71% · RTY −1.52%. Internals: A/D 61/442 · 57% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.70% vs. index −0.61%.
+Nasdaq Comp. −0.67% · INDU −0.72% · RTY −1.52%. Internals: A/D 57/446 · 57% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.71% vs. index −0.63%.
 
 **Rates, FX, commodities**
-UST 10Y 5.05% (−1 bp) · DXY 107.00 (+0.18%) · Gold 3,529.50 (−0.97%) · WTI 76.89 (−2.58%).
+UST 10Y 5.06% (−1 bp) · DXY 106.99 (+0.17%) · Gold 3,529.50 (−0.97%) · WTI 76.89 (−2.58%).
 
 **Volatility**
-VIX 16.44 (+0.89 pts); SPX 20-day realized 20.3%, implied discount of 3.9 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 18.
+VIX 16.45 (+0.90 pts); SPX 20-day realized 20.3%, implied discount of 3.9 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 17.
 
 **Single names**
-Leaders: OKTA +8.54% (with other information technology stocks); CRWD +5.46% (with other information technology stocks); DDOG +5.45% (with other information technology stocks); AKAM +5.37% (with other information technology stocks).
-Laggards: SKYD −6.05% (giving back part of a +25% month); ULTA −3.43% (with other consumer discretionary stocks); CEG −3.20% (Utilities sector −1.19%); EBAY −3.16% (earnings or outlook news).
+Leaders: OKTA +8.45% (with other information technology stocks); CRWD +5.70% (with other information technology stocks); DDOG +5.38% (with other information technology stocks); AKAM +5.28% (with other information technology stocks).
+Laggards: SKYD −6.11% (giving back part of a +25% month); ULTA −3.49% (with other consumer discretionary stocks); CEG −3.35% (with other utilities stocks); EBAY −3.14% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
 Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $48,571 (+0.68% 24h, −17.3% 30d) · ETH $1,565 (+1.25% 24h, −3.9% 30d).
+Total mkt cap $1.80T (−2.09%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -30,38 +34,38 @@ Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,348.34 | -0.61% | +0.41% | +0.05% |
-| Nasdaq | 24,771.62 | -0.66% | +0.10% | +1.19% |
-| Dow | 50,095.70 | -0.71% | +0.63% | -1.43% |
+| S&P 500 | 7,346.96 | -0.63% | +0.39% | +0.03% |
+| Nasdaq | 24,769.50 | -0.67% | +0.10% | +1.19% |
+| Dow | 50,092.21 | -0.72% | +0.62% | -1.44% |
 | Russell 2000 | 2,645.52 | -1.52% | -1.17% | -3.84% |
-| VIX | 16.44 | +5.72% | -5.24% | -25.14% |
-| 10Y Yield | 5.05 | -0.24% | +0.82% | +2.62% |
-| Dollar Index | 107.00 | +0.18% | +0.84% | +2.50% |
+| VIX | 16.45 | +5.79% | -5.19% | -25.09% |
+| 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
+| Dollar Index | 106.99 | +0.17% | +0.83% | +2.49% |
 | Gold | 3,529.50 | -0.97% | -2.16% | -3.72% |
 | Oil (WTI) | 76.89 | -2.58% | -8.83% | -6.69% |
-| Bitcoin | 48,578.43 | +1.14% | -2.56% | -18.40% |
+| Bitcoin | 48,571.00 | +0.68% | -2.54% | -18.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.91 | -2.28% | +1.47% | -10.25% |
-| META | 706.29 | -2.18% | -3.52% | +11.50% |
-| PLTR | 212.77 | +2.03% | +3.41% | +26.36% |
-| GOOGL | 281.82 | -1.31% | -2.79% | -4.52% |
-| AAPL | 340.06 | -0.97% | -0.43% | -3.94% |
-| JPM | 308.91 | -0.73% | +0.46% | -4.16% |
-| XOM | 162.04 | -0.49% | +2.12% | +0.33% |
-| AVGO | 396.35 | -0.41% | +1.91% | +22.22% |
-| AMZN | 273.16 | -0.30% | +0.12% | +5.57% |
-| MSFT | 463.09 | +0.27% | +0.91% | -4.95% |
-| TSLA | 384.99 | +0.20% | -1.83% | -6.95% |
-| BRK-B | 591.62 | +0.13% | +1.28% | +3.05% |
+| NVDA | 136.97 | -2.24% | +1.51% | -10.22% |
+| META | 706.09 | -2.21% | -3.55% | +11.46% |
+| PLTR | 212.86 | +2.08% | +3.46% | +26.41% |
+| GOOGL | 281.99 | -1.25% | -2.74% | -4.46% |
+| AAPL | 339.97 | -1.00% | -0.46% | -3.96% |
+| JPM | 308.84 | -0.76% | +0.44% | -4.18% |
+| AVGO | 395.91 | -0.52% | +1.79% | +22.08% |
+| XOM | 162.01 | -0.51% | +2.10% | +0.32% |
+| AMZN | 273.17 | -0.30% | +0.12% | +5.58% |
+| MSFT | 463.19 | +0.29% | +0.93% | -4.93% |
+| TSLA | 384.74 | +0.13% | -1.89% | -7.01% |
+| BRK-B | 591.49 | +0.10% | +1.25% | +3.03% |
 
-**Top gainers:** AVPT +13.80% · S +12.41% · BB +12.16% · RBRK +11.53% · OKTA +8.47% · SAIL +8.40% · FSLY +8.17% · RDWR +7.94%
-**Top losers:** MAAS -15.81% · AGLT -9.55% · PLBL -8.57% · USAR -8.41% · BRVE -8.37% · ELVN -7.90% · ASTS -7.35% · COAG -7.15%
-**Most active:** NVDA -2.28% · ANT +1.40% · USAR -8.41% · SNDK -0.24% · SPCX -2.92% · IREN -6.06% · IONQ +6.05% · GRAB -1.69%
+**Top gainers:** AVPT +13.80% · S +12.51% · BB +12.28% · RGC +13.29% · RBRK +11.41% · SAIL +8.52% · OKTA +8.54% · RDWR +8.01%
+**Top losers:** MAAS -15.49% · AGLT -9.79% · USAR -8.93% · BRVE -8.59% · PLBL -8.18% · ELVN -7.80% · ASTS -7.52% · COAG -7.15%
+**Most active:** NVDA -2.25% · ANT +1.67% · USAR -8.93% · SNDK -0.35% · SPCX -2.96% · IREN -5.78% · IONQ +5.63% · GRAB -1.50%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -108,12 +112,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [FTSE Southeast Asia ETF declares semi-annual distribution of $0.4000](https://seekingalpha.com/news/4687652-ftse-southeast-asia-etf-declares-semi-annual-distribution-of-04000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Social Media ETF declares semi-annual distribution of $0.2600](https://seekingalpha.com/news/4687650-social-media-etf-declares-semi-annual-distribution-of-02600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [New York state harmonizes its stablecoin framework with GENIUS Act rules](https://seekingalpha.com/news/4687628-new-york-state-harmonizes-its-stablecoin-framework-with-genius-act-rules?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aging Population ETF declares semi-annual distribution of $0.1900](https://seekingalpha.com/news/4687649-aging-population-etf-declares-semi-annual-distribution-of-01900?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [NuRAN Wireless authorizes buyback of up to 5% of shares](https://seekingalpha.com/news/4687648-nuran-wireless-authorizes-buyback-of-up-to-5-percent-of-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Top Ships announces additional Q4 revenue of $5.25M](https://seekingalpha.com/news/4687643-top-ships-reports-525m-in-additional-fourth-quarter-revenue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Gold Explorers ETF declares semi-annual distribution of $1.1200](https://seekingalpha.com/news/4687653-gold-explorers-etf-declares-semi-annual-distribution-of-11200?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Google says the Gemini hack was material. It hasn’t said why](https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html)
+- [How Trump is wielding Venezuela's oil to push for regime change in Cuba](https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
