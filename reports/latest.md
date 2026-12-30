@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.46% · YM +0.08%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.07%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.17% · NQ +0.44% · YM +0.07%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−0.96%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.44%; Hong Kong Hang Seng +1.59%; China Shanghai Composite +0.99%; China Shenzhen Component +0.78%; South Korea KOSPI −1.07%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.14%.
+Japan Nikkei 225 +0.42%; Hong Kong Hang Seng +1.51%; China Shanghai Composite +0.95%; China Shenzhen Component +0.65%; South Korea KOSPI −0.96%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.07%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.45 (−0.15%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 77.98 (−1.20%); Gold 3,580.50 (+0.46%); 10-year Treasury yield 5.06%.
+Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 77.95 (−1.24%); Gold 3,580.00 (+0.44%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
 China: Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
 Global: The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000
-Europe: Google says cutting-edge AI code stolen in Christmas hack
+Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,639 (−0.66% 24h, −19.3% 30d) · ETH $1,575 (+0.10% 24h, −6.2% 30d).
-Total mkt cap $1.80T (−1.53%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,559 (−0.82% 24h, −19.3% 30d) · ETH $1,572 (−0.12% 24h, −6.2% 30d).
+Total mkt cap $1.80T (−1.72%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,10 +37,10 @@ Total mkt cap $1.80T (−1.53%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.75 | -0.05% | +0.61% | +2.27% |
-| Gold | 3,580.80 | +0.47% | -0.73% | -2.32% |
-| Oil (WTI) | 77.95 | -1.24% | -7.58% | -5.40% |
-| Bitcoin | 48,639.00 | -0.66% | -1.16% | -18.92% |
+| Dollar Index | 106.76 | -0.04% | +0.62% | +2.27% |
+| Gold | 3,580.90 | +0.47% | -0.73% | -2.32% |
+| Oil (WTI) | 78.00 | -1.18% | -7.52% | -5.34% |
+| Bitcoin | 48,559.00 | -0.82% | -1.34% | -19.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,9 +58,9 @@ Total mkt cap $1.80T (−1.53%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -109,7 +109,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report](https://seekingalpha.com/news/4687387-oracle-to-secure-up-to-157b-from-broadcom-for-openais-jalapeno-chips---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000](https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html)
+- [Meta's Alexandr Wang apologizes after leaked remarks say AI will surpass humans at business](https://seekingalpha.com/news/4687379-metas-alexandr-wang-apologizes-after-leaked-remarks-say-ai-will-surpass-humans-at-business?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
