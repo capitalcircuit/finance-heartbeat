@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:11 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.03% · NQ +0.27% · YM +0.00%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.02% · NQ +0.28% · YM −0.03%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.07%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.96%.
 
 **Europe**
-Euro Stoxx 50 +0.45%; Germany DAX +0.53%; UK FTSE 100 +0.33%; France CAC 40 +0.20%.
+Euro Stoxx 50 +0.40%; Germany DAX +0.48%; UK FTSE 100 +0.31%; France CAC 40 +0.16%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.46 (−0.14%); Dollar-yuan (USD/CNY) 6.652 (−0.13%); Euro (EUR/USD) 1.061 (−0.17%); Oil (WTI) 77.17 (−2.23%); Gold 3,558.80 (−0.15%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.46 (−0.14%); Dollar-yuan (USD/CNY) 6.652 (−0.13%); Euro (EUR/USD) 1.062 (−0.14%); Oil (WTI) 77.25 (−2.13%); Gold 3,561.00 (−0.09%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
 China: Mainland hotel operator hedges peak demand with lease on Hong Kong student housing: analysts
-Global: Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes
+Global: Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,670 (+0.15% 24h, −18.3% 30d) · ETH $1,574 (+1.17% 24h, −5.1% 30d).
+BTC $48,647 (+0.20% 24h, −18.3% 30d) · ETH $1,574 (+1.16% 24h, −5.1% 30d).
 Total mkt cap $1.78T (−2.59%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -35,12 +35,12 @@ Total mkt cap $1.78T (−2.59%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.62 | +0.45% | -9.97% | -28.87% |
+| VIX | 15.66 | +0.71% | -9.74% | -28.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
-| Gold | 3,559.10 | -0.14% | -1.34% | -2.91% |
-| Oil (WTI) | 77.15 | -2.26% | -8.53% | -6.37% |
-| Bitcoin | 48,670.00 | +0.15% | -2.48% | -18.33% |
+| Dollar Index | 106.90 | +0.09% | +0.75% | +2.41% |
+| Gold | 3,560.20 | -0.11% | -1.31% | -2.88% |
+| Oil (WTI) | 77.24 | -2.14% | -8.42% | -6.26% |
+| Bitcoin | 48,647.00 | +0.20% | -2.49% | -18.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,9 +58,9 @@ Total mkt cap $1.78T (−2.59%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
