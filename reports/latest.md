@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:41 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.03% · NQ +0.33% · YM +0.00% · RTY +0.05%. Largest SPX constituent move pre-market: DD +9.39%.
+U.S. equity futures: ES +0.03% · NQ +0.33% · YM −0.02% · RTY +0.06%. Largest SPX constituent move pre-market: DD +9.39%.
 
 **Movers**
-Up: DD +9.39%; OKTA +4.54%; AKAM +3.70%; FTNT +3.50%; CRWD +3.47%; PANW +3.11%.
+Up: DD +9.39%; OKTA +4.16%; AKAM +3.70%; CRWD +3.56%; FTNT +3.50%; PANW +3.07%.
 Down: NOC −3.49%.
 
 **Macro**
-Oil (WTI) 77.02 (−2.42%); Gold 3,551.20 (−0.36%); 10-year Treasury yield 5.06%; Dollar index 106.91 (+0.10%).
+Oil (WTI) 76.96 (−2.50%); Gold 3,550.60 (−0.38%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.21%; Germany DAX +0.26%; UK FTSE 100 +0.11%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.25%; Germany DAX +0.31%; UK FTSE 100 +0.14%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,852 (+1.20% 24h, −17.6% 30d) · ETH $1,585 (+2.37% 24h, −4.2% 30d).
+BTC $48,831 (+1.00% 24h, −17.6% 30d) · ETH $1,584 (+2.16% 24h, −4.2% 30d).
 Total mkt cap $1.78T (−1.68%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.78T (−1.68%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.67 | +0.77% | -9.68% | -28.64% |
+| VIX | 15.68 | +0.84% | -9.63% | -28.60% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
-| Gold | 3,551.60 | -0.35% | -1.54% | -3.12% |
-| Oil (WTI) | 76.99 | -2.46% | -8.71% | -6.57% |
-| Bitcoin | 48,852.00 | +1.20% | -2.02% | -17.95% |
+| Dollar Index | 106.92 | +0.11% | +0.77% | +2.43% |
+| Gold | 3,550.90 | -0.37% | -1.56% | -3.13% |
+| Oil (WTI) | 76.94 | -2.52% | -8.77% | -6.63% |
+| Bitcoin | 48,831.00 | +1.00% | -2.10% | -18.02% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,7 +48,6 @@ Total mkt cap $1.78T (−1.68%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
-| AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
@@ -103,9 +102,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Brandes U.S. Value ETF declares $0.1301 dividend](https://seekingalpha.com/news/4687432-brandes-u-s-value-etf-declares-0_1301-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Brandes U.S. Small-Mid Cap Value ETF declares $0.1233 dividend](https://seekingalpha.com/news/4687430-brandes-u-s-small-mid-cap-value-etf-declares-0_1233-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Brandes International ETF declares $0.248 dividend](https://seekingalpha.com/news/4687429-brandes-international-etf-declares-0_248-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Abacus Flexible Bond Leaders ETF declares $0.0303 dividend](https://seekingalpha.com/news/4687442-abacus-flexible-bond-leaders-etf-declares-0_0303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aptus Enhanced Large Cap ETF declares $0.229 dividend](https://seekingalpha.com/news/4687441-aptus-enhanced-large-cap-etf-declares-0229-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Abacus FCF Innovation Leaders ETF declares $0.0149 dividend](https://seekingalpha.com/news/4687440-abacus-fcf-innovation-leaders-etf-declares-0_0149-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aptus Defined Risk ETF declares $0.3324 dividend](https://seekingalpha.com/news/4687439-aptus-defined-risk-etf-declares-03324-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aptus Drawdown Managed Equity ETF declares $0.0566 dividend](https://seekingalpha.com/news/4687438-aptus-drawdown-managed-equity-etf-declares-00566-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Abacus FCF Leaders ETF declares $0.1733 dividend](https://seekingalpha.com/news/4687437-abacus-fcf-leaders-etf-declares-0_1733-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Abacus FCF International Leaders ETF declares $0.1802 dividend](https://seekingalpha.com/news/4687435-abacus-fcf-international-leaders-etf-declares-0_1802-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
