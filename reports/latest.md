@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:11 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.07% · YM +0.04%. In Asia, 4 of 7 indexes are higher, from South Korea KOSPI (−1.69%) to Taiwan TAIEX (+2.36%).
+U.S. equity futures: ES +0.03% · NQ +0.08% · YM +0.05%. In Asia, 4 of 7 indexes are higher, from South Korea KOSPI (−1.81%) to Taiwan TAIEX (+2.31%).
 
 **Asia**
-Japan Nikkei 225 +0.30%; Hong Kong Hang Seng +1.44%; China Shenzhen Component −0.41%; South Korea KOSPI −1.69%; Taiwan TAIEX +2.36%; Australia ASX 200 −0.33%; India Sensex +0.75%.
+Japan Nikkei 225 +0.29%; Hong Kong Hang Seng +1.45%; China Shenzhen Component −0.41%; South Korea KOSPI −1.81%; Taiwan TAIEX +2.31%; Australia ASX 200 −0.35%; India Sensex +0.69%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.72 (+0.02%); Dollar-yuan (USD/CNY) 6.654 (−0.10%); Euro (EUR/USD) 1.062 (−0.06%); Oil (WTI) 78.30 (−0.80%); Gold 3,559.10 (−0.14%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.70 (+0.01%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.062 (−0.05%); Oil (WTI) 78.15 (−0.99%); Gold 3,558.20 (−0.17%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
@@ -21,7 +21,7 @@ Global: Trump says patience with 'Cuban dictatorship is not unlimited' as UN chi
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $47,699 (−2.96% 24h, −20.7% 30d) · ETH $1,535 (−2.89% 24h, −7.9% 30d).
+BTC $47,779 (−2.87% 24h, −20.7% 30d) · ETH $1,536 (−2.82% 24h, −7.9% 30d).
 Total mkt cap $1.77T (−4.90%) · BTC dominance 54.0% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.77T (−4.90%) · BTC dominance 54.0% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.83 | +0.41% | +0.63% | +2.71% |
-| Gold | 3,558.90 | -1.23% | -2.12% | -2.22% |
-| Oil (WTI) | 78.21 | -2.10% | -4.55% | -5.86% |
-| Bitcoin | 47,699.00 | -2.96% | -2.77% | -20.24% |
+| Dollar Index | 106.83 | +0.40% | +0.63% | +2.71% |
+| Gold | 3,559.30 | -1.22% | -2.11% | -2.21% |
+| Oil (WTI) | 78.15 | -2.18% | -4.63% | -5.93% |
+| Bitcoin | 47,779.00 | -2.87% | -2.63% | -20.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -106,9 +106,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes](https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
