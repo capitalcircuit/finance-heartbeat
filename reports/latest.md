@@ -1,31 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:16 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.59% at 7,350.07 intraday; 63 of 503 constituents higher. Information Technology leads (+0.32%), Materials lags (−1.29%).
+SPX −0.61% at 7,348.34 intraday; 61 of 503 constituents higher. Information Technology leads (+0.30%), Materials lags (−1.35%).
 
 **Equities**
-Nasdaq Comp. −0.62% · INDU −0.70% · RTY −1.48%. Internals: A/D 63/440 · 57% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.67% vs. index −0.59%.
+Nasdaq Comp. −0.66% · INDU −0.71% · RTY −1.52%. Internals: A/D 61/442 · 57% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.70% vs. index −0.61%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (unch.) · DXY 106.98 (+0.16%) · Gold 3,529.50 (−0.97%).
+UST 10Y 5.05% (−1 bp) · DXY 107.00 (+0.18%) · Gold 3,529.50 (−0.97%) · WTI 76.89 (−2.58%).
 
 **Volatility**
-VIX 16.32 (+0.77 pts); SPX 20-day realized 20.3%, implied discount of 4.0 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 18.
+VIX 16.44 (+0.89 pts); SPX 20-day realized 20.3%, implied discount of 3.9 vol pts. SPY 0.3% below its 200-day MA; RSI(2) 18.
 
 **Single names**
-Leaders: OKTA +8.59% (with other information technology stocks); CRWD +5.66% (with other information technology stocks); DDOG +5.58% (with other information technology stocks); AKAM +5.33% (with other information technology stocks).
-Laggards: SKYD −6.22% (giving back part of a +25% month); ULTA −3.31% (Consumer Discretionary sector −1.00%); CEG −3.21% (Utilities sector −1.12%); RKT −2.98%.
+Leaders: OKTA +8.54% (with other information technology stocks); CRWD +5.46% (with other information technology stocks); DDOG +5.45% (with other information technology stocks); AKAM +5.37% (with other information technology stocks).
+Laggards: SKYD −6.05% (giving back part of a +25% month); ULTA −3.43% (with other consumer discretionary stocks); CEG −3.20% (Utilities sector −1.19%); EBAY −3.16% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
 Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
-
-**Digital assets**
-BTC $48,688 (+1.24% 24h, −17.3% 30d) · ETH $1,569 (+1.77% 24h, −3.9% 30d).
-Total mkt cap $1.80T (−2.07%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,37 +30,38 @@ Total mkt cap $1.80T (−2.07%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,350.07 | -0.59% | +0.44% | +0.07% |
-| Nasdaq | 24,780.69 | -0.62% | +0.14% | +1.23% |
-| Dow | 50,104.11 | -0.70% | +0.65% | -1.42% |
-| Russell 2000 | 2,646.59 | -1.48% | -1.13% | -3.80% |
-| VIX | 16.32 | +4.95% | -5.94% | -25.68% |
-| 10Y Yield | 5.06 | -0.04% | +1.02% | +2.82% |
-| Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
+| S&P 500 | 7,348.34 | -0.61% | +0.41% | +0.05% |
+| Nasdaq | 24,771.62 | -0.66% | +0.10% | +1.19% |
+| Dow | 50,095.70 | -0.71% | +0.63% | -1.43% |
+| Russell 2000 | 2,645.52 | -1.52% | -1.17% | -3.84% |
+| VIX | 16.44 | +5.72% | -5.24% | -25.14% |
+| 10Y Yield | 5.05 | -0.24% | +0.82% | +2.62% |
+| Dollar Index | 107.00 | +0.18% | +0.84% | +2.50% |
 | Gold | 3,529.50 | -0.97% | -2.16% | -3.72% |
-| Bitcoin | 48,688.00 | +1.24% | -2.38% | -18.25% |
+| Oil (WTI) | 76.89 | -2.58% | -8.83% | -6.69% |
+| Bitcoin | 48,578.43 | +1.14% | -2.56% | -18.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 137.07 | -2.17% | +1.59% | -10.15% |
-| META | 707.13 | -2.07% | -3.40% | +11.63% |
-| PLTR | 212.67 | +1.99% | +3.36% | +26.30% |
-| GOOGL | 281.73 | -1.34% | -2.83% | -4.55% |
-| AAPL | 340.15 | -0.94% | -0.41% | -3.91% |
-| JPM | 309.04 | -0.69% | +0.50% | -4.12% |
-| XOM | 161.99 | -0.52% | +2.09% | +0.30% |
-| AVGO | 396.65 | -0.33% | +1.98% | +22.31% |
-| MSFT | 463.06 | +0.26% | +0.90% | -4.96% |
-| AMZN | 273.29 | -0.26% | +0.17% | +5.62% |
-| TSLA | 385.14 | +0.23% | -1.79% | -6.91% |
-| BRK-B | 591.78 | +0.15% | +1.30% | +3.08% |
+| NVDA | 136.91 | -2.28% | +1.47% | -10.25% |
+| META | 706.29 | -2.18% | -3.52% | +11.50% |
+| PLTR | 212.77 | +2.03% | +3.41% | +26.36% |
+| GOOGL | 281.82 | -1.31% | -2.79% | -4.52% |
+| AAPL | 340.06 | -0.97% | -0.43% | -3.94% |
+| JPM | 308.91 | -0.73% | +0.46% | -4.16% |
+| XOM | 162.04 | -0.49% | +2.12% | +0.33% |
+| AVGO | 396.35 | -0.41% | +1.91% | +22.22% |
+| AMZN | 273.16 | -0.30% | +0.12% | +5.57% |
+| MSFT | 463.09 | +0.27% | +0.91% | -4.95% |
+| TSLA | 384.99 | +0.20% | -1.83% | -6.95% |
+| BRK-B | 591.62 | +0.13% | +1.28% | +3.05% |
 
-**Top gainers:** AVPT +13.11% · S +12.52% · BB +11.89% · RBRK +11.33% · FSLY +8.57% · OKTA +8.59% · SAIL +8.25% · RDWR +7.59%
-**Top losers:** MAAS -15.33% · AGLT -9.59% · USAR -8.86% · PLBL -8.72% · BRVE -7.88% · ELVN -7.87% · ASTS -7.39% · COAG -7.15%
-**Most active:** NVDA -2.17% · ANT +1.57% · USAR -8.86% · SNDK -0.13% · SPCX -2.89% · IREN -5.66% · IONQ +5.80% · STLA -2.26%
+**Top gainers:** AVPT +13.80% · S +12.41% · BB +12.16% · RBRK +11.53% · OKTA +8.47% · SAIL +8.40% · FSLY +8.17% · RDWR +7.94%
+**Top losers:** MAAS -15.81% · AGLT -9.55% · PLBL -8.57% · USAR -8.41% · BRVE -8.37% · ELVN -7.90% · ASTS -7.35% · COAG -7.15%
+**Most active:** NVDA -2.28% · ANT +1.40% · USAR -8.41% · SNDK -0.24% · SPCX -2.92% · IREN -6.06% · IONQ +6.05% · GRAB -1.69%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -111,11 +108,12 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Emerging Markets Great Consumer ETF declares semi-annual distribution of $0.1800](https://seekingalpha.com/news/4687647-emerging-markets-great-consumer-etf-declares-semi-annual-distribution-of-01800?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Top Ships reports $5.25M in additional fourth-quarter revenue](https://seekingalpha.com/news/4687643-top-ships-reports-525m-in-additional-fourth-quarter-revenue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lifezone Metals details proposed $831M Tembo Nickel sale](https://seekingalpha.com/news/4687646-lifezone-metals-details-proposed-831m-tembo-nickel-sale?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Emerging Markets ex-China ETF declares semi-annual distribution of $0.4000](https://seekingalpha.com/news/4687645-emerging-markets-ex-china-etf-declares-semi-annual-distribution-of-04000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Video Games & Esports ETF declares semi-annual distribution of $0.5400](https://seekingalpha.com/news/4687642-video-games-esports-etf-declares-semi-annual-distribution-of-05400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [FTSE Southeast Asia ETF declares semi-annual distribution of $0.4000](https://seekingalpha.com/news/4687652-ftse-southeast-asia-etf-declares-semi-annual-distribution-of-04000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Social Media ETF declares semi-annual distribution of $0.2600](https://seekingalpha.com/news/4687650-social-media-etf-declares-semi-annual-distribution-of-02600?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [New York state harmonizes its stablecoin framework with GENIUS Act rules](https://seekingalpha.com/news/4687628-new-york-state-harmonizes-its-stablecoin-framework-with-genius-act-rules?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aging Population ETF declares semi-annual distribution of $0.1900](https://seekingalpha.com/news/4687649-aging-population-etf-declares-semi-annual-distribution-of-01900?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [NuRAN Wireless authorizes buyback of up to 5% of shares](https://seekingalpha.com/news/4687648-nuran-wireless-authorizes-buyback-of-up-to-5-percent-of-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Top Ships announces additional Q4 revenue of $5.25M](https://seekingalpha.com/news/4687643-top-ships-reports-525m-in-additional-fourth-quarter-revenue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
