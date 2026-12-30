@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ +0.46% · YM +0.01% · RTY +0.09%. Largest SPX constituent move pre-market: NRG +3.38%.
+U.S. equity futures: ES +0.09% · NQ +0.45% · YM +0.00% · RTY +0.08%. Largest SPX constituent move pre-market: NRG +3.38%.
 
 **Movers**
-Up: NRG +3.38%; AKAM +3.29%; CRWD +3.18%; OKTA +3.13%; PANW +2.85%; FTNT +2.73%.
+Up: NRG +3.38%; OKTA +3.33%; AKAM +3.20%; CRWD +3.18%; PANW +2.97%; FTNT +2.83%.
 Down: TPL −1.63%.
 
 **Macro**
-Oil (WTI) 77.29 (−2.08%); Gold 3,538.10 (−0.73%); 10-year Treasury yield 5.09%; Dollar index 106.90 (+0.09%).
+Oil (WTI) 77.14 (−2.27%); Gold 3,543.80 (−0.57%); 10-year Treasury yield 5.09%; Dollar index 106.88 (+0.07%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.26%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.26%; Germany DAX +0.35%; UK FTSE 100 +0.11%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,664 (+0.96% 24h, −18.0% 30d) · ETH $1,576 (+2.05% 24h, −4.7% 30d).
+BTC $48,693 (+0.89% 24h, −18.0% 30d) · ETH $1,577 (+1.93% 24h, −4.7% 30d).
 Total mkt cap $1.81T (−2.00%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.81T (−2.00%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.59 | +0.26% | -10.14% | -29.01% |
-| 10Y Yield | 5.09 | +0.57% | +1.64% | +3.45% |
-| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
-| Gold | 3,537.80 | -0.74% | -1.93% | -3.49% |
-| Oil (WTI) | 77.26 | -2.12% | -8.39% | -6.24% |
-| Bitcoin | 48,664.00 | +0.96% | -2.34% | -18.22% |
+| VIX | 15.61 | +0.39% | -10.03% | -28.92% |
+| 10Y Yield | 5.09 | +0.49% | +1.56% | +3.37% |
+| Dollar Index | 106.89 | +0.07% | +0.73% | +2.39% |
+| Gold | 3,541.60 | -0.63% | -1.82% | -3.39% |
+| Oil (WTI) | 77.11 | -2.31% | -8.57% | -6.42% |
+| Bitcoin | 48,693.00 | +0.89% | -2.32% | -18.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -103,10 +103,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Cycurion signs three-year Medicaid technology subcontract](https://seekingalpha.com/news/4687567-cycurion-signs-three-year-medicaid-technology-subcontract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [MGM Resorts: What investors should watch for in 2027](https://seekingalpha.com/news/4687559-mgm-resorts-what-investors-should-watch-for-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [PBT Land and Minerals sets $250M share buyback plan](https://seekingalpha.com/news/4687564-pbt-land-and-minerals-sets-250m-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Huachen AI Parking Management Technology Holding announces 1-for-250 reverse stock split](https://seekingalpha.com/news/4687566-huachen-ai-parking-management-technology-holding-announces-1-for-250-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Options traders bet big on 2027 tech rebound](https://seekingalpha.com/news/4687568-options-traders-bet-big-on-2027-tech-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
