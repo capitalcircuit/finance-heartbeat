@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:16 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.84% at 7,331.44 at the close; 67 of 503 constituents higher. Informatio
 Nasdaq Comp. −0.83% · INDU −0.98% · RTY −1.53%. Internals: A/D 67/436 · 56% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.93% vs. index −0.84%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (−1 bp) · DXY 106.96 (+0.14%) · Gold 3,537.00 (−0.76%).
+UST 10Y 5.06% (−1 bp) · DXY 106.95 (+0.13%) · Gold 3,537.00 (−0.76%) · WTI 77.43 (−1.90%).
 
 **Volatility**
 VIX 16.82 (+1.27 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,745 (+3.27% 24h, −16.2% 30d) · ETH $1,591 (+3.22% 24h, −3.8% 30d).
-Total mkt cap $1.82T (−1.27%) · BTC dominance 54.5% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $49,745 (+3.30% 24h, −16.2% 30d) · ETH $1,590 (+3.26% 24h, −3.8% 30d).
+Total mkt cap $1.82T (−0.47%) · BTC dominance 54.6% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -40,9 +40,10 @@ Total mkt cap $1.82T (−1.27%) · BTC dominance 54.5% · Fear & Greed 10 (extre
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.96 | +0.14% | +0.80% | +2.46% |
+| Dollar Index | 106.95 | +0.13% | +0.79% | +2.45% |
 | Gold | 3,537.00 | -0.76% | -1.95% | -3.51% |
-| Bitcoin | 49,745.00 | +3.27% | -0.24% | -16.46% |
+| Oil (WTI) | 77.43 | -1.90% | -8.19% | -6.03% |
+| Bitcoin | 49,745.00 | +3.30% | -0.56% | -16.73% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,13 +59,12 @@ Total mkt cap $1.82T (−1.27%) · BTC dominance 54.5% · Fear & Greed 10 (extre
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
 | XOM | 161.81 | -0.63% | +1.98% | +0.19% |
 | BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
-| MSFT | 462.17 | +0.07% | +0.71% | -5.14% |
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
+## 🟢 Insider Buys (0 new, 12 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -111,7 +111,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Patagonia Gold increases Cantomi Loan facility to $65M and extends maturity](https://seekingalpha.com/news/4687724-patagonia-gold-increases-cantomi-loan-facility-to-65m-and-extends-maturity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [American Industrial Technologies to go public via $450M SPAC deal](https://seekingalpha.com/news/4687720-american-industrial-technologies-to-go-public-via-450m-spac-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
