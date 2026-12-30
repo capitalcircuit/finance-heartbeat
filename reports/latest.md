@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.17% · NQ +0.45% · YM +0.07%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.31%) to Taiwan TAIEX (+3.20%).
+U.S. equity futures: ES +0.16% · NQ +0.42% · YM +0.08%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.22%) to Taiwan TAIEX (+3.20%).
 
 **Asia**
-Japan Nikkei 225 +0.46%; Hong Kong Hang Seng +1.73%; China Shanghai Composite +1.01%; China Shenzhen Component +1.01%; South Korea KOSPI −1.31%; Taiwan TAIEX +3.20%; Australia ASX 200 −0.23%; India Sensex +0.30%.
+Japan Nikkei 225 +0.45%; Hong Kong Hang Seng +1.57%; China Shanghai Composite +0.93%; China Shenzhen Component +0.78%; South Korea KOSPI −1.22%; Taiwan TAIEX +3.20%; Australia ASX 200 −0.23%; India Sensex +0.24%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.51 (−0.10%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (+0.00%); Oil (WTI) 78.13 (−1.01%); Gold 3,576.80 (+0.35%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.53 (−0.10%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.23 (−0.89%); Gold 3,574.20 (+0.28%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
@@ -21,8 +21,8 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Cu
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,605 (−1.12% 24h, −20.7% 30d) · ETH $1,571 (−0.67% 24h, −7.9% 30d).
-Total mkt cap $1.80T (−3.57%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,589 (−1.05% 24h, −20.7% 30d) · ETH $1,571 (−0.63% 24h, −7.9% 30d).
+Total mkt cap $1.80T (−3.46%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,10 +37,10 @@ Total mkt cap $1.80T (−3.57%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.77 | -0.04% | +0.62% | +2.28% |
-| Gold | 3,575.80 | +0.33% | -0.87% | -2.46% |
-| Oil (WTI) | 78.17 | -0.96% | -7.32% | -5.13% |
-| Bitcoin | 48,605.00 | -1.12% | -1.18% | -18.94% |
+| Dollar Index | 106.76 | -0.04% | +0.62% | +2.27% |
+| Gold | 3,576.20 | +0.34% | -0.86% | -2.44% |
+| Oil (WTI) | 78.20 | -0.92% | -7.28% | -5.10% |
+| Bitcoin | 48,589.00 | -1.05% | -1.25% | -18.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,9 +107,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits](https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
