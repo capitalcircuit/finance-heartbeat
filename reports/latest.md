@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.01% · NQ +0.05% · YM +0.04%. In Asia, 1 of 4 indexes are higher, from South Korea KOSPI (−1.52%) to Japan Nikkei 225 (+0.58%).
+U.S. equity futures: ES −0.02% · NQ +0.01% · YM +0.04%. In Asia, 1 of 4 indexes are higher, from South Korea KOSPI (−1.41%) to Japan Nikkei 225 (+0.38%).
 
 **Asia**
-Japan Nikkei 225 +0.58%; South Korea KOSPI −1.52%; Taiwan TAIEX −0.65%; Australia ASX 200 −0.33%.
+Japan Nikkei 225 +0.38%; South Korea KOSPI −1.41%; Taiwan TAIEX −0.52%; Australia ASX 200 −0.38%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.71 (+0.02%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (−0.03%); Oil (WTI) 78.40 (−0.67%); Gold 3,550.40 (−0.39%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.71 (+0.02%); Dollar-yuan (USD/CNY) 6.656 (−0.07%); Euro (EUR/USD) 1.063 (−0.04%); Oil (WTI) 78.40 (−0.67%); Gold 3,551.50 (−0.36%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
 China: China pushes powerful SOEs to take greater role in stabilising stock market
 Global: China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
-Europe: Discount retailer Poundstretcher on brink of administration
+Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,082 (−1.87% 24h, −19.7% 30d) · ETH $1,538 (−2.35% 24h, −6.9% 30d).
-Total mkt cap $1.78T (−4.17%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,172 (−1.69% 24h, −19.7% 30d) · ETH $1,542 (−2.08% 24h, −6.9% 30d).
+Total mkt cap $1.78T (−4.00%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−4.17%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.76 | +0.34% | +0.56% | +2.64% |
-| Gold | 3,549.10 | -1.50% | -2.39% | -2.49% |
-| Oil (WTI) | 78.41 | -1.85% | -4.31% | -5.62% |
-| Bitcoin | 48,082.00 | -1.87% | -2.17% | -19.75% |
+| Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
+| Gold | 3,550.20 | -1.47% | -2.36% | -2.46% |
+| Oil (WTI) | 78.40 | -1.87% | -4.32% | -5.63% |
+| Bitcoin | 48,172.00 | -1.69% | -2.08% | -19.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,7 @@ Total mkt cap $1.78T (−4.17%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
