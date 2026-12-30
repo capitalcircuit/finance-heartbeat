@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:01 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.84% at 7,331.30 at the close; 67 of 503 constituents higher. Information Technology led (−0.34%), Materials lagged (−1.77%).
+SPX −0.84% at 7,331.44 at the close; 67 of 503 constituents higher. Information Technology led (−0.34%), Materials lagged (−1.77%).
 
 **Equities**
-Nasdaq Comp. −0.83% · INDU −0.98% · RTY −1.67%. Internals: A/D 67/436 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.94% vs. index −0.84%.
+Nasdaq Comp. −0.83% · INDU −0.98% · RTY −1.58%. Internals: A/D 67/436 · 56% above 200-day MA · 12 within 1% of 52-week high · avg. constituent −0.94% vs. index −0.84%.
 
 **Rates, FX, commodities**
 UST 10Y 5.06% (−1 bp) · DXY 106.98 (+0.16%) · Gold 3,532.40 (−0.89%) · WTI 76.35 (−3.27%).
 
 **Volatility**
-VIX 16.95 (+1.40 pts); SPX 20-day realized 20.4%, implied discount of 3.4 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
+VIX 16.81 (+1.26 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
 
 **Single names**
 Leaders: OKTA +4.76% (with other information technology stocks); GEN +4.59% (with other information technology stocks); ABT +4.15% (with other health care stocks); DDOG +3.79% (with other information technology stocks).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,259 (+0.63% 24h, −16.9% 30d) · ETH $1,558 (+1.50% 24h, −4.0% 30d).
+BTC $48,210 (+0.39% 24h, −16.9% 30d) · ETH $1,556 (+1.30% 24h, −4.0% 30d).
 Total mkt cap $1.79T (−2.26%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -34,16 +34,16 @@ Total mkt cap $1.79T (−2.26%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,331.30 | -0.84% | +0.18% | -0.18% |
+| S&P 500 | 7,331.44 | -0.84% | +0.18% | -0.18% |
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
-| Dow | 49,962.06 | -0.98% | +0.36% | -1.70% |
-| Russell 2000 | 2,641.40 | -1.67% | -1.32% | -3.99% |
-| VIX | 16.95 | +9.00% | -2.31% | -22.81% |
+| Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
+| Russell 2000 | 2,643.90 | -1.58% | -1.23% | -3.90% |
+| VIX | 16.81 | +8.10% | -3.11% | -23.45% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
 | Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
 | Gold | 3,532.40 | -0.89% | -2.08% | -3.64% |
 | Oil (WTI) | 76.35 | -3.27% | -9.47% | -7.34% |
-| Bitcoin | 48,259.00 | +0.63% | -3.27% | -19.00% |
+| Bitcoin | 48,210.00 | +0.39% | -3.32% | -19.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,11 +62,15 @@ Total mkt cap $1.79T (−2.26%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | BRK-B | 590.96 | +0.01% | +1.16% | +2.93% |
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.58% · RBRK +10.16% · NTSK +8.17% · S +7.79% · FSLY +6.70% · IONQ +5.87%
-**Top losers:** AGLT -9.59% · PLBL -10.00% · USAR -8.38% · ETSY -7.94% · WULF -7.73% · IREN -7.65% · ELVN -7.36% · HUT -7.19%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · SNDK -1.12% · IREN -7.65% · GRAB -2.25% · IONQ +5.87%
+**Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.94% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · SNDK -1.12% · GRAB -2.25% · IREN -7.65% · IONQ +5.87%
 
-## 🟢 Insider Buys (0 new, 11 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 41 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [VRNO](https://www.sec.gov/Archives/edgar/data/1935777/000149315226058850/0001493152-26-058850-index.htm) | Archos George Peter | CEO, President, Director | $1.28M | 7.1 | +21.4% | 2026-12-29 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
