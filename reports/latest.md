@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.21% · YM −0.03%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.03% · NQ +0.24% · YM −0.01%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.93%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.96%.
 
 **Europe**
-Euro Stoxx 50 +0.25%; Germany DAX +0.36%; UK FTSE 100 +0.28%; France CAC 40 +0.12%.
+Euro Stoxx 50 +0.26%; Germany DAX +0.39%; UK FTSE 100 +0.28%; France CAC 40 +0.12%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.47 (−0.13%); Dollar-yuan (USD/CNY) 6.662 (+0.01%); Euro (EUR/USD) 1.061 (−0.18%); Oil (WTI) 78.22 (−0.90%); Gold 3,565.20 (+0.03%); 10-year Treasury yield 5.06%.
+Dollar-yuan (USD/CNY) 6.662 (+0.01%); Euro (EUR/USD) 1.061 (−0.16%); Oil (WTI) 78.07 (−1.09%); Gold 3,565.80 (+0.04%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -21,8 +21,8 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Cu
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,856 (+0.21% 24h, −18.2% 30d) · ETH $1,579 (+1.09% 24h, −5.1% 30d).
-Total mkt cap $1.78T (−2.17%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,741 (+0.03% 24h, −18.2% 30d) · ETH $1,575 (+0.91% 24h, −5.1% 30d).
+Total mkt cap $1.78T (−2.42%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -33,14 +33,14 @@ Total mkt cap $1.78T (−2.17%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
-| Dow | 50,455.90 | -0.05% | +1.32% | -0.63% |
+| Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.75 | +1.29% | -9.22% | -28.28% |
+| VIX | 15.76 | +1.35% | -9.16% | -28.23% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.88 | +0.06% | +0.72% | +2.38% |
-| Gold | 3,564.90 | +0.02% | -1.18% | -2.75% |
-| Oil (WTI) | 78.22 | -0.90% | -7.26% | -5.07% |
-| Bitcoin | 48,856.00 | +0.21% | -2.21% | -18.11% |
+| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
+| Gold | 3,565.10 | +0.03% | -1.17% | -2.75% |
+| Oil (WTI) | 78.02 | -1.15% | -7.49% | -5.32% |
+| Bitcoin | 48,741.00 | +0.03% | -2.30% | -18.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,9 +58,9 @@ Total mkt cap $1.78T (−2.17%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -109,7 +109,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [European markets hold gains, Stoxx 600 on course for strongest month since April](https://seekingalpha.com/news/4687415-european-markets-hold-gains-stoxx-600-on-course-for-strongest-month-since-april?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Stock futures mixed as investors await Fed minutes](https://seekingalpha.com/news/4687417-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
