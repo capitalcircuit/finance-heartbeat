@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:21 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.09% · NQ −0.14% · YM +0.02%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.53%) to Japan Nikkei 225 (−0.17%).
+U.S. equity futures: ES −0.08% · NQ −0.13% · YM +0.02%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.79%) to Japan Nikkei 225 (−0.27%).
 
 **Asia**
-Japan Nikkei 225 −0.17%; South Korea KOSPI −1.53%; Australia ASX 200 −0.42%.
+Japan Nikkei 225 −0.27%; South Korea KOSPI −1.79%; Australia ASX 200 −0.33%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.661 (−0.16%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.68 (−0.32%); Gold 3,553.00 (−0.31%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.75 (+0.04%); Dollar-yuan (USD/CNY) 6.661 (−0.16%); Euro (EUR/USD) 1.063 (+0.00%); Oil (WTI) 78.64 (−0.37%); Gold 3,554.30 (−0.28%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Japan’s land-based salmon farming dream challenged by a cash crunch
@@ -21,7 +21,7 @@ Global: China's stock market is headed for its worst year since 2022. Here’s w
 Europe: Discount retailer Poundstretcher on brink of administration
 
 **Crypto**
-BTC $47,996 (−1.92% 24h, −19.1% 30d) · ETH $1,537 (−2.22% 24h, −6.2% 30d).
+BTC $48,065 (−1.78% 24h, −19.1% 30d) · ETH $1,539 (−2.06% 24h, −6.2% 30d).
 Total mkt cap $1.77T (−4.40%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -37,9 +37,8 @@ Total mkt cap $1.77T (−4.40%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
-| Gold | 3,552.60 | -1.40% | -2.29% | -2.39% |
-| Oil (WTI) | 78.69 | -1.50% | -3.97% | -5.28% |
-| Bitcoin | 47,996.00 | -1.92% | -2.31% | -19.86% |
+| Gold | 3,551.90 | -1.42% | -2.31% | -2.41% |
+| Oil (WTI) | 78.64 | -1.56% | -4.03% | -5.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,14 +58,10 @@ Total mkt cap $1.77T (−4.40%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 
 **Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000576/0001510281-26-000576-index.htm) | Saba Capital Management, L.P. | 10% Owner | $29.02K | -0.0 | +0.1% | 2026-12-28 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 0 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
