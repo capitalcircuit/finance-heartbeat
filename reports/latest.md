@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 2:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 2:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.09% · NQ +0.30% · YM +0.01%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.10% · NQ +0.32% · YM +0.03%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.50%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.27%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.59%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.30%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (−0.03%); Oil (WTI) 77.96 (−1.23%); Gold 3,576.20 (+0.34%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.43 (−0.16%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 77.92 (−1.28%); Gold 3,576.20 (+0.34%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -18,7 +18,7 @@ Global: The boldest bitcoin predictions for 2027 are in — from $25,000 to $150
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,541 (−0.69% 24h, −19.0% 30d) · ETH $1,568 (−0.04% 24h, −6.1% 30d).
+BTC $48,533 (−0.71% 24h, −19.0% 30d) · ETH $1,568 (−0.06% 24h, −6.1% 30d).
 Total mkt cap $1.80T (−1.68%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -34,10 +34,10 @@ Total mkt cap $1.80T (−1.68%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.79 | -0.02% | +0.64% | +2.30% |
-| Gold | 3,575.90 | +0.33% | -0.87% | -2.45% |
-| Oil (WTI) | 77.93 | -1.27% | -7.60% | -5.42% |
-| Bitcoin | 48,541.00 | -0.69% | -2.67% | -18.50% |
+| Dollar Index | 106.78 | -0.03% | +0.63% | +2.29% |
+| Gold | 3,576.60 | +0.35% | -0.85% | -2.43% |
+| Oil (WTI) | 77.99 | -1.19% | -7.53% | -5.35% |
+| Bitcoin | 48,533.00 | -0.71% | -2.66% | -18.49% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
