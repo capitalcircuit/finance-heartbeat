@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.39% · YM +0.07%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.15% · NQ +0.39% · YM +0.06%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.48%; China Shanghai Composite +0.92%; China Shenzhen Component +0.57%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.02%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.54%; China Shanghai Composite +0.91%; China Shenzhen Component +0.56%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.08%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.48 (−0.13%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.062 (−0.05%); Oil (WTI) 78.10 (−1.05%); Gold 3,576.90 (+0.36%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.44 (−0.15%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.062 (−0.06%); Oil (WTI) 78.19 (−0.94%); Gold 3,578.00 (+0.39%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
@@ -21,7 +21,7 @@ Global: The boldest bitcoin predictions for 2027 are in — from $25,000 to $150
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,610 (−0.69% 24h, −19.3% 30d) · ETH $1,570 (−0.14% 24h, −6.2% 30d).
+BTC $48,618 (−0.66% 24h, −19.3% 30d) · ETH $1,570 (−0.14% 24h, −6.2% 30d).
 Total mkt cap $1.80T (−1.69%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -34,12 +34,13 @@ Total mkt cap $1.80T (−1.69%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
+| Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.78 | -0.03% | +0.63% | +2.29% |
-| Gold | 3,577.60 | +0.38% | -0.82% | -2.41% |
-| Oil (WTI) | 77.98 | -1.20% | -7.54% | -5.36% |
-| Bitcoin | 48,610.00 | -0.69% | -1.13% | -18.89% |
+| Dollar Index | 106.78 | -0.03% | +0.63% | +2.28% |
+| Gold | 3,578.10 | +0.39% | -0.81% | -2.39% |
+| Oil (WTI) | 78.10 | -1.05% | -7.40% | -5.22% |
+| Bitcoin | 48,618.00 | -0.66% | -1.14% | -18.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,9 +58,9 @@ Total mkt cap $1.80T (−1.69%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
