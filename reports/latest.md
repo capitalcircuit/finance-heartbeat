@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.11% · NQ +0.48% · YM −0.02% · RTY +0.10%. Largest SPX constituent move pre-market: OKTA +3.92%.
+U.S. equity futures: ES +0.13% · NQ +0.52% · YM +0.01% · RTY +0.11%. Largest SPX constituent move pre-market: NRG +3.80%.
 
 **Movers**
-Up: OKTA +3.92%; AKAM +3.57%; CRWD +3.51%; NRG +3.38%; PANW +2.95%; FTNT +2.93%.
+Up: NRG +3.80%; OKTA +3.78%; AKAM +3.44%; CRWD +3.37%; PANW +2.92%; FTNT +2.78%.
 Down: TPL −1.63%; VLO −1.52%.
 
 **Macro**
-Oil (WTI) 77.11 (−2.31%); Gold 3,533.40 (−0.86%); 10-year Treasury yield 5.08%; Dollar index 106.97 (+0.16%).
+Oil (WTI) 77.06 (−2.37%); Gold 3,539.00 (−0.71%); 10-year Treasury yield 5.08%; Dollar index 106.95 (+0.13%).
 
 **Overseas**
 Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.26%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
@@ -19,8 +19,8 @@ Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; 
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,574 (+0.70% 24h, −18.0% 30d) · ETH $1,573 (+1.60% 24h, −4.7% 30d).
-Total mkt cap $1.80T (−2.20%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,608 (+1.02% 24h, −18.0% 30d) · ETH $1,574 (+1.92% 24h, −4.7% 30d).
+Total mkt cap $1.80T (−2.13%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−2.20%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.53 | -0.13% | -10.49% | -29.28% |
+| VIX | 15.60 | +0.32% | -10.09% | -28.96% |
 | 10Y Yield | 5.08 | +0.41% | +1.48% | +3.29% |
-| Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
-| Gold | 3,533.40 | -0.86% | -2.05% | -3.61% |
-| Oil (WTI) | 77.10 | -2.32% | -8.58% | -6.43% |
-| Bitcoin | 48,574.00 | +0.70% | -2.59% | -18.42% |
+| Dollar Index | 106.95 | +0.13% | +0.80% | +2.46% |
+| Gold | 3,537.70 | -0.74% | -1.93% | -3.49% |
+| Oil (WTI) | 77.12 | -2.29% | -8.56% | -6.41% |
+| Bitcoin | 48,608.00 | +1.02% | -2.49% | -18.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,11 +52,11 @@ Total mkt cap $1.80T (−2.20%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,7 +103,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Amplify Tokenization Technology Leaders ETF declares annual dividend of $0.23928](https://seekingalpha.com/news/4687561-amplify-tokenization-technology-leaders-etf-declares-annual-dividend-of-023928?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oxford Lane Capital announces 1-for-10 reverse stock split](https://seekingalpha.com/news/4687562-oxford-lane-capital-announces-1-for-10-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
