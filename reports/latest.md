@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.47% · YM +0.09%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.41%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.19% · NQ +0.46% · YM +0.10%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.24%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.46%; Hong Kong Hang Seng +1.77%; China Shanghai Composite +1.03%; China Shenzhen Component +0.85%; South Korea KOSPI −1.41%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.02%.
+Japan Nikkei 225 +0.43%; Hong Kong Hang Seng +1.70%; China Shanghai Composite +0.94%; China Shenzhen Component +0.69%; South Korea KOSPI −1.24%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.08%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.50 (−0.12%); Euro (EUR/USD) 1.063 (+0.00%); Oil (WTI) 78.08 (−1.08%); Gold 3,577.40 (+0.37%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.47 (−0.13%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (+0.01%); Oil (WTI) 77.99 (−1.19%); Gold 3,579.10 (+0.42%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
 China: Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
-Global: Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes
+Global: Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,740 (−0.54% 24h, −19.3% 30d) · ETH $1,578 (+0.19% 24h, −6.2% 30d).
+BTC $48,751 (−0.43% 24h, −19.3% 30d) · ETH $1,578 (+0.31% 24h, −6.2% 30d).
 Total mkt cap $1.81T (−1.50%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -38,9 +38,9 @@ Total mkt cap $1.81T (−1.50%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.79 | -0.02% | +0.64% | +2.30% |
-| Gold | 3,576.20 | +0.34% | -0.86% | -2.44% |
-| Oil (WTI) | 78.06 | -1.10% | -7.45% | -5.27% |
-| Bitcoin | 48,740.00 | -0.54% | -0.85% | -18.67% |
+| Gold | 3,578.60 | +0.40% | -0.80% | -2.38% |
+| Oil (WTI) | 78.05 | -1.11% | -7.46% | -5.28% |
+| Bitcoin | 48,751.00 | -0.43% | -0.96% | -18.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +49,7 @@ Total mkt cap $1.81T (−1.50%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | AVGO | 397.98 | -1.52% | -0.45% | +27.42% |
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
 | META | 722.07 | -0.97% | -0.06% | +14.80% |
+| XOM | 162.84 | +0.89% | +4.45% | +1.66% |
 | PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
@@ -106,6 +107,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
