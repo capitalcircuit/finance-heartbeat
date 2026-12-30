@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,768 (+3.41% 24h, −16.2% 30d) · ETH $1,585 (+3.08% 24h, −3.8% 30d).
-Total mkt cap $1.83T (−0.40%) · BTC dominance 54.7% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $49,680 (+3.28% 24h, −16.2% 30d) · ETH $1,584 (+3.04% 24h, −3.8% 30d).
+Total mkt cap $1.83T (−0.54%) · BTC dominance 54.7% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -43,7 +43,7 @@ Total mkt cap $1.83T (−0.40%) · BTC dominance 54.7% · Fear & Greed 10 (extre
 | Dollar Index | 106.95 | +0.14% | +0.80% | +2.46% |
 | Gold | 3,537.00 | -0.76% | -1.95% | -3.51% |
 | Oil (WTI) | 77.43 | -1.90% | -8.19% | -6.03% |
-| Bitcoin | 49,768.00 | +3.41% | -0.17% | -16.40% |
+| Bitcoin | 49,680.00 | +3.28% | -0.36% | -16.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,6 +51,7 @@ Total mkt cap $1.83T (−0.40%) · BTC dominance 54.7% · Fear & Greed 10 (extre
 | NVDA | 136.67 | -2.46% | +1.29% | -10.41% |
 | META | 705.19 | -2.34% | -3.67% | +11.32% |
 | PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
+| GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
 | AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
@@ -64,7 +65,7 @@ Total mkt cap $1.83T (−0.40%) · BTC dominance 54.7% · Fear & Greed 10 (extre
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -109,9 +110,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’](https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
