@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.48% · YM +0.09% · RTY +0.19%. Largest SPX constituent move pre-market: AKAM +4.10%.
+U.S. equity futures: ES −0.23% · NQ −0.13% · YM +0.02% · RTY −0.11%. Largest SPX constituent move pre-market: AKAM +3.67%.
 
 **Movers**
-Up: AKAM +4.10%; OKTA +3.87%; PANW +3.21%; CRWD +3.03%; FTNT +2.88%; FFIV +2.52%.
-Down: AZO −2.33%; EBAY −1.71%; EQT −1.64%.
+Up: AKAM +3.67%; OKTA +3.51%; CRWD +2.92%; PANW +2.91%; FTNT +2.88%; FFIV +2.52%.
+Down: AZO −2.33%; VLO −1.79%; EBAY −1.71%.
 
 **Macro**
-Oil (WTI) 76.85 (−2.64%); Gold 3,547.10 (−0.48%); 10-year Treasury yield 5.06%; Dollar index 106.91 (+0.10%).
+Oil (WTI) 76.72 (−3.97%); Gold 3,547.90 (−1.53%); 10-year Treasury yield 5.06%; Dollar index 106.91 (+0.10%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.20%; Germany DAX +0.29%; UK FTSE 100 +0.14%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.16%; Germany DAX +0.25%; UK FTSE 100 +0.08%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,624 (+0.64% 24h, −18.5% 30d) · ETH $1,574 (+1.70% 24h, −5.2% 30d).
+BTC $48,656 (+0.75% 24h, −18.5% 30d) · ETH $1,576 (+1.85% 24h, −5.2% 30d).
 Total mkt cap $1.77T (−3.60%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.77T (−3.60%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.59 | +0.26% | -10.14% | -29.01% |
+| VIX | 15.56 | +0.06% | -10.32% | -29.14% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
-| Gold | 3,549.30 | -0.42% | -1.61% | -3.18% |
-| Oil (WTI) | 76.80 | -2.70% | -8.94% | -6.80% |
-| Bitcoin | 48,624.00 | +0.64% | -2.53% | -18.38% |
+| Gold | 3,544.60 | -0.55% | -1.74% | -3.31% |
+| Oil (WTI) | 76.82 | -2.67% | -8.92% | -6.77% |
+| Bitcoin | 48,656.00 | +0.75% | -2.33% | -18.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -44,6 +44,7 @@ Total mkt cap $1.77T (−3.60%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
 | META | 722.07 | -0.97% | -0.06% | +14.80% |
 | XOM | 162.84 | +0.89% | +4.45% | +1.66% |
+| PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
@@ -55,7 +56,7 @@ Total mkt cap $1.77T (−3.60%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -102,9 +103,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Amplify Samsung SOFR ETF declares $0.3362 dividend](https://seekingalpha.com/news/4687501-amplify-samsung-sofr-etf-declares-0_3362-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax SMCI Option Income Strategy ETF declares $0.0398 dividend](https://seekingalpha.com/news/4687500-yieldmax-smci-option-income-strategy-etf-declares-0_0398-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [After years of waiting, some rare disease patients got first treatments this year](https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html)
+- [Rafael Holdings announces intention to conduct rights offering of up to $12M of units](https://seekingalpha.com/news/4687496-rafael-holdings-announces-intention-to-conduct-rights-offering-of-up-to-12m-of-units?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [XPeng hits milestone mark of 100K overseas deliveries](https://seekingalpha.com/news/4687428-xpeng-hits-milestone-mark-of-100k-overseas-deliveries?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
