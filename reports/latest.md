@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:41 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.86% at 7,329.85 intraday; 57 of 502 constituents higher. Information Technology leads (−0.23%), Materials lags (−1.38%).
+SPX −0.91% at 7,326.28 intraday; 52 of 503 constituents higher. Information Technology leads (−0.36%), Materials lags (−1.38%).
 
 **Equities**
-Nasdaq Comp. −0.99% · INDU −0.83% · RTY −1.60%. Internals: A/D 57/445 · 57% above 200-day MA · 17 within 1% of 52-week high · avg. constituent −0.83% vs. index −0.86%.
+Nasdaq Comp. −1.07% · INDU −0.87% · RTY −1.58%. Internals: A/D 52/451 · 57% above 200-day MA · 17 within 1% of 52-week high · avg. constituent −0.86% vs. index −0.91%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (unch.) · Gold 3,528.60 (−1.00%) · WTI 76.98 (−2.47%).
+UST 10Y 5.06% (unch.) · DXY 106.95 (+0.13%) · Gold 3,528.60 (−1.00%) · WTI 76.98 (−2.47%).
 
 **Volatility**
-VIX 16.78 (+1.23 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
+VIX 16.77 (+1.22 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
 
 **Single names**
-Leaders: OKTA +7.11% (with other information technology stocks); CRWD +4.49% (with other information technology stocks); DDOG +4.26% (with other information technology stocks); GEN +4.07% (with other information technology stocks).
-Laggards: SKYD −6.05% (Communication Services sector −1.06%); CEG −3.54% (with other utilities stocks); RKT −3.25%; EBAY −3.19% (earnings or outlook news).
+Leaders: OKTA +6.64% (with other information technology stocks); CRWD +4.13% (with other information technology stocks); ABT +3.85% (with other health care stocks); DDOG +3.81% (with other information technology stocks).
+Laggards: SKYD −5.79% (Communication Services sector −1.06%); CEG −3.63% (with other utilities stocks); ULTA −3.27% (with other consumer discretionary stocks); RKT −3.22% (Financials sector −1.01%).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,415 (+1.32% 24h, −17.9% 30d) · ETH $1,563 (+2.12% 24h, −4.8% 30d).
+BTC $48,429 (+1.31% 24h, −17.9% 30d) · ETH $1,563 (+2.23% 24h, −4.8% 30d).
 Total mkt cap $1.79T (−2.10%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -34,37 +34,37 @@ Total mkt cap $1.79T (−2.10%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,329.85 | -0.86% | +0.16% | -0.20% |
-| Nasdaq | 24,688.30 | -0.99% | -0.23% | +0.85% |
-| Dow | 50,035.22 | -0.83% | +0.51% | -1.55% |
-| Russell 2000 | 2,643.41 | -1.60% | -1.25% | -3.92% |
-| VIX | 16.78 | +7.91% | -3.29% | -23.59% |
-| 10Y Yield | 5.06 | -0.08% | +0.98% | +2.78% |
+| S&P 500 | 7,326.28 | -0.91% | +0.11% | -0.25% |
+| Nasdaq | 24,668.45 | -1.07% | -0.31% | +0.77% |
+| Dow | 50,018.77 | -0.87% | +0.48% | -1.58% |
+| Russell 2000 | 2,643.79 | -1.58% | -1.24% | -3.91% |
+| VIX | 16.77 | +7.85% | -3.34% | -23.63% |
+| 10Y Yield | 5.06 | -0.04% | +1.02% | +2.82% |
+| Dollar Index | 106.95 | +0.13% | +0.79% | +2.45% |
 | Gold | 3,528.60 | -1.00% | -2.18% | -3.74% |
 | Oil (WTI) | 76.98 | -2.47% | -8.73% | -6.58% |
-| Bitcoin | 48,415.00 | +1.32% | -2.93% | -18.71% |
+| Bitcoin | 48,429.00 | +1.31% | -2.93% | -18.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 703.57 | -2.56% | -3.89% | +11.07% |
-| NVDA | 136.56 | -2.53% | +1.21% | -10.48% |
-| GOOGL | 281.14 | -1.54% | -3.03% | -4.75% |
-| AAPL | 338.74 | -1.36% | -0.82% | -4.31% |
-| AMZN | 271.22 | -1.01% | -0.59% | +4.82% |
-| PLTR | 210.31 | +0.85% | +2.22% | +24.89% |
-| AVGO | 394.83 | -0.79% | +1.51% | +21.75% |
-| JPM | 308.83 | -0.76% | +0.43% | -4.18% |
-| XOM | 161.97 | -0.53% | +2.08% | +0.29% |
-| MSFT | 460.82 | -0.22% | +0.42% | -5.41% |
-| BRK-B | 591.50 | +0.10% | +1.25% | +3.03% |
-| TSLA | 384.24 | +0.00% | -2.02% | -7.13% |
+| META | 702.35 | -2.73% | -4.06% | +10.87% |
+| NVDA | 136.44 | -2.62% | +1.12% | -10.56% |
+| GOOGL | 280.73 | -1.69% | -3.17% | -4.89% |
+| AAPL | 338.71 | -1.37% | -0.83% | -4.32% |
+| AVGO | 394.26 | -0.93% | +1.37% | +21.57% |
+| JPM | 308.76 | -0.78% | +0.41% | -4.20% |
+| PLTR | 210.00 | +0.70% | +2.06% | +24.71% |
+| XOM | 161.96 | -0.54% | +2.07% | +0.28% |
+| MSFT | 460.56 | -0.28% | +0.36% | -5.47% |
+| BRK-B | 591.49 | +0.10% | +1.25% | +3.03% |
+| TSLA | 383.97 | -0.07% | -2.09% | -7.19% |
 
-**Top gainers:** AVPT +16.61% · BB +12.72% · RBRK +11.10% · RGC +10.89% · S +10.22% · NTSK +8.77% · FSLY +7.63% · OKTA +7.11%
-**Top losers:** MAAS -13.88% · AGLT -10.54% · USAR -8.79% · PLBL -8.12% · ASTS -7.27% · BRVE -7.26% · ELVN -6.93% · COAG -6.90%
-**Most active:** NVDA -2.53% · ANT +0.98% · SPCX -3.25% · USAR -8.79% · SNDK -1.01% · IREN -5.91% · IONQ +6.44% · GRAB -1.69%
+**Top gainers:** AVPT +15.91% · BB +11.98% · RBRK +10.77% · RGC +7.61% · S +9.66% · NTSK +8.52% · FSLY +7.19% · OKTA +6.89%
+**Top losers:** MAAS -14.42% · AGLT -10.57% · PLBL -9.35% · USAR -9.20% · ASTS -7.82% · ELVN -6.74% · BRVE -6.76% · HUT -6.99%
+**Most active:** NVDA -2.63% · ANT +0.76% · SPCX -3.63% · USAR -9.20% · SNDK -0.93% · IREN -6.03% · IONQ +6.83% · GRAB -1.69%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 96 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -111,7 +111,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [European stocks could gain 13% in 2027: 10 Strong Buy-rated stocks to watch](https://seekingalpha.com/news/4687697-european-stocks-could-gain-13-in-2027-10-strong-buy-rated-stocks-to-watch?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [How Frontier became 2026's highest-flying airline stock](https://seekingalpha.com/news/4687700-how-frontier-became-2026s-highest-flying-airline-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
