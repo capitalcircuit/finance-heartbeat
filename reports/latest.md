@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:16 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 7:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.08% · NQ −0.12% · YM +0.03%. In Asia, 1 of 3 indexes are higher, from Australia ASX 200 (−0.28%) to South Korea KOSPI (+1.93%).
+U.S. equity futures: ES −0.09% · NQ −0.14% · YM +0.02%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.53%) to Japan Nikkei 225 (−0.17%).
 
 **Asia**
-Japan Nikkei 225 −0.18%; South Korea KOSPI +1.93%; Australia ASX 200 −0.28%.
+Japan Nikkei 225 −0.17%; South Korea KOSPI −1.53%; Australia ASX 200 −0.42%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.75 (+0.04%); Dollar-yuan (USD/CNY) 6.661 (−0.16%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 78.70 (−0.29%); Gold 3,554.00 (−0.29%); 10-year Treasury yield 5.06%.
+Dollar-yuan (USD/CNY) 6.661 (−0.16%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.68 (−0.32%); Gold 3,553.00 (−0.31%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Japan’s land-based salmon farming dream challenged by a cash crunch
@@ -21,8 +21,8 @@ Global: China's stock market is headed for its worst year since 2022. Here’s w
 Europe: Discount retailer Poundstretcher on brink of administration
 
 **Crypto**
-BTC $48,079 (−1.84% 24h, −19.1% 30d) · ETH $1,538 (−2.27% 24h, −6.2% 30d).
-Total mkt cap $1.78T (−4.23%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $47,996 (−1.92% 24h, −19.1% 30d) · ETH $1,537 (−2.22% 24h, −6.2% 30d).
+Total mkt cap $1.77T (−4.40%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,9 +37,9 @@ Total mkt cap $1.78T (−4.23%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.77 | +0.35% | +0.58% | +2.66% |
-| Gold | 3,554.20 | -1.36% | -2.25% | -2.35% |
+| Gold | 3,552.60 | -1.40% | -2.29% | -2.39% |
 | Oil (WTI) | 78.69 | -1.50% | -3.97% | -5.28% |
-| Bitcoin | 48,079.00 | -1.84% | -2.47% | -19.99% |
+| Bitcoin | 47,996.00 | -1.92% | -2.31% | -19.86% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,8 +61,12 @@ Total mkt cap $1.78T (−4.23%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 3 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000576/0001510281-26-000576-index.htm) | Saba Capital Management, L.P. | 10% Owner | $29.02K | -0.0 | +0.1% | 2026-12-28 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -106,9 +110,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Anavex outlines cash runway through fiscal 2028 while targeting Q1 2027 topline pharmacology results](https://seekingalpha.com/news/4687371-anavex-outlines-cash-runway-through-fiscal-2028-while-targeting-q1-2027-topline-pharmacology?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
