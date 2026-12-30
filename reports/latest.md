@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.11% · NQ +0.47% · YM +0.02% · RTY +0.10%. Largest SPX constituent move pre-market: NRG +3.61%.
+U.S. equity futures: ES +0.10% · NQ +0.46% · YM +0.01% · RTY +0.09%. Largest SPX constituent move pre-market: NRG +3.38%.
 
 **Movers**
-Up: NRG +3.61%; OKTA +3.59%; CRWD +3.37%; AKAM +3.28%; PANW +2.95%; FTNT +2.88%.
-Down: TPL −1.63%; VLO −1.52%.
+Up: NRG +3.38%; AKAM +3.29%; CRWD +3.18%; OKTA +3.13%; PANW +2.85%; FTNT +2.73%.
+Down: TPL −1.63%.
 
 **Macro**
-Oil (WTI) 77.15 (−2.26%); Gold 3,538.90 (−0.71%); 10-year Treasury yield 5.09%; Dollar index 106.90 (+0.09%).
+Oil (WTI) 77.29 (−2.08%); Gold 3,538.10 (−0.73%); 10-year Treasury yield 5.09%; Dollar index 106.90 (+0.09%).
 
 **Overseas**
 Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.26%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
@@ -19,8 +19,8 @@ Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; 
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,643 (+1.05% 24h, −18.0% 30d) · ETH $1,575 (+2.10% 24h, −4.7% 30d).
-Total mkt cap $1.80T (−2.13%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,664 (+0.96% 24h, −18.0% 30d) · ETH $1,576 (+2.05% 24h, −4.7% 30d).
+Total mkt cap $1.81T (−2.00%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -30,11 +30,11 @@ Total mkt cap $1.80T (−2.13%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.59 | +0.26% | -10.14% | -29.01% |
-| 10Y Yield | 5.09 | +0.49% | +1.56% | +3.37% |
-| Dollar Index | 106.91 | +0.10% | +0.76% | +2.42% |
-| Gold | 3,538.50 | -0.72% | -1.91% | -3.47% |
-| Oil (WTI) | 77.18 | -2.22% | -8.49% | -6.33% |
-| Bitcoin | 48,643.00 | +1.05% | -2.32% | -18.20% |
+| 10Y Yield | 5.09 | +0.57% | +1.64% | +3.45% |
+| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
+| Gold | 3,537.80 | -0.74% | -1.93% | -3.49% |
+| Oil (WTI) | 77.26 | -2.12% | -8.39% | -6.24% |
+| Bitcoin | 48,664.00 | +0.96% | -2.34% | -18.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,16 +52,12 @@ Total mkt cap $1.80T (−2.13%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (1 new, 7 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [BORR](https://www.sec.gov/Archives/edgar/data/1715497/000162828026081463/0001628280-26-081463-index.htm) | Troim Tor Olav | Director | $18.20M | 7.8 | +7.8% | 2026-12-30 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 2 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -107,9 +103,10 @@ Total mkt cap $1.80T (−2.13%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Biofrontera announces $7M private placement](https://seekingalpha.com/news/4687565-biofrontera-announces-7m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Cuba strike poses limited near-term market risk, Brooks says](https://seekingalpha.com/news/4687563-cuba-strike-poses-limited-near-term-market-risk-brooks-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Applied Materials, KLA Corp may benefit as 3D-stacked DRAM usage rises: Wedbush](https://seekingalpha.com/news/4687560-applied-materials-kla-corp-may-benefit-as-3d-stacked-dram-usage-rises-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cycurion signs three-year Medicaid technology subcontract](https://seekingalpha.com/news/4687567-cycurion-signs-three-year-medicaid-technology-subcontract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MGM Resorts: What investors should watch for in 2027](https://seekingalpha.com/news/4687559-mgm-resorts-what-investors-should-watch-for-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [PBT Land and Minerals sets $250M share buyback plan](https://seekingalpha.com/news/4687564-pbt-land-and-minerals-sets-250m-share-buyback-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Huachen AI Parking Management Technology Holding announces 1-for-250 reverse stock split](https://seekingalpha.com/news/4687566-huachen-ai-parking-management-technology-holding-announces-1-for-250-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
