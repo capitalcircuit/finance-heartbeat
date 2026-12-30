@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:26 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.20% · YM +0.09%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−1.58%) to Japan Nikkei 225 (+0.49%).
+U.S. equity futures: ES +0.11% · NQ +0.26% · YM +0.10%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−1.61%) to Hong Kong Hang Seng (+0.59%).
 
 **Asia**
-Japan Nikkei 225 +0.49%; Hong Kong Hang Seng +0.48%; China Shanghai Composite −0.22%; China Shenzhen Component −0.87%; South Korea KOSPI −1.58%; Taiwan TAIEX −0.49%; Australia ASX 200 −0.16%.
+Japan Nikkei 225 +0.35%; Hong Kong Hang Seng +0.59%; China Shanghai Composite −0.15%; China Shenzhen Component −0.72%; South Korea KOSPI −1.61%; Taiwan TAIEX −0.36%; Australia ASX 200 −0.14%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.74 (+0.03%); Dollar-yuan (USD/CNY) 6.664 (+0.05%); Euro (EUR/USD) 1.063 (+0.01%); Oil (WTI) 78.25 (−0.86%); Gold 3,560.60 (−0.10%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.74 (+0.03%); Dollar-yuan (USD/CNY) 6.664 (+0.04%); Euro (EUR/USD) 1.063 (+0.01%); Oil (WTI) 78.27 (−0.84%); Gold 3,562.10 (−0.06%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
-China: China pushes powerful SOEs to take greater role in stabilising stock market
+China: Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar
 Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,247 (−1.04% 24h, −19.9% 30d) · ETH $1,544 (−1.48% 24h, −7.2% 30d).
-Total mkt cap $1.79T (−3.96%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,376 (−1.22% 24h, −19.9% 30d) · ETH $1,547 (−1.75% 24h, −7.2% 30d).
+Total mkt cap $1.79T (−3.81%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,14 +36,15 @@ Total mkt cap $1.79T (−3.96%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.78 | +0.35% | +0.58% | +2.66% |
-| Gold | 3,560.10 | -1.19% | -2.08% | -2.18% |
-| Oil (WTI) | 78.23 | -2.08% | -4.53% | -5.84% |
-| Bitcoin | 48,247.00 | -1.04% | -1.82% | -19.46% |
+| Dollar Index | 106.77 | +0.35% | +0.57% | +2.65% |
+| Gold | 3,560.20 | -1.19% | -2.08% | -2.18% |
+| Oil (WTI) | 78.27 | -2.03% | -4.48% | -5.79% |
+| Bitcoin | 48,376.00 | -1.22% | -1.74% | -19.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| GOOGL | 285.55 | -1.59% | -1.59% | +3.85% |
 | AVGO | 397.98 | -1.52% | -0.45% | +27.42% |
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
 | META | 722.07 | -0.97% | -0.06% | +14.80% |
@@ -56,9 +57,9 @@ Total mkt cap $1.79T (−3.96%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
