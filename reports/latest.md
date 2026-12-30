@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 7:01 AM ET)_
+
 **Bottom line**
 U.S. equity futures: ES +0.08% · NQ +0.38% · YM +0.06% · RTY +0.12%. Largest SPX constituent move pre-market: OKTA +4.01%.
 
@@ -31,10 +33,10 @@ Total mkt cap $1.77T (−2.08%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.66 | +0.71% | -9.74% | -28.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.92 | +0.10% | +0.76% | +2.42% |
-| Gold | 3,547.60 | -0.47% | -1.65% | -3.22% |
-| Oil (WTI) | 76.75 | -2.76% | -9.00% | -6.86% |
-| Bitcoin | 48,628.00 | +0.79% | -2.54% | -18.39% |
+| Dollar Index | 106.93 | +0.12% | +0.78% | +2.44% |
+| Gold | 3,545.90 | -0.51% | -1.70% | -3.27% |
+| Oil (WTI) | 76.68 | -2.85% | -9.08% | -6.94% |
+| Bitcoin | 48,670.00 | +0.95% | -2.34% | -18.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,9 +54,9 @@ Total mkt cap $1.77T (−2.08%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
@@ -103,14 +105,15 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [YieldMax BABA Option Income Strategy ETF declares $0.0481 dividend](https://seekingalpha.com/news/4687459-yieldmax-baba-option-income-strategy-etf-declares-0_0481-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax™ AMD Option Income Strategy ETF declares $0.4921 dividend](https://seekingalpha.com/news/4687458-yieldmax-amd-option-income-strategy-etf-declares-0_4921-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax™ AMZN Option Income Strategy ETF declares $0.0807 dividend](https://seekingalpha.com/news/4687457-yieldmax-amzn-option-income-strategy-etf-declares-0_0807-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Trump's Cuba strikes raise stakes for Rubio in 2028](https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html)
-- [YieldMax™ AAPL Option Income Strategy ETF declares $0.0443 dividend](https://seekingalpha.com/news/4687456-yieldmax-aapl-option-income-strategy-etf-declares-0_0443-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax BRK.B Option Income Strategy ETF declares $0.1317 dividend](https://seekingalpha.com/news/4687455-yieldmax-brk-b-option-income-strategy-etf-declares-0_1317-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax COIN Option Income Strategy ETF declares $0.1131 dividend](https://seekingalpha.com/news/4687454-yieldmax-coin-option-income-strategy-etf-declares-0_1131-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax AI Option Income Strategy ETF declares $0.024 dividend](https://seekingalpha.com/news/4687453-yieldmax-ai-option-income-strategy-etf-declares-0_024-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax™ Short COIN Option Income Strategy ETF declares $0.2296 dividend](https://seekingalpha.com/news/4687468-yieldmax-short-coin-option-income-strategy-etf-declares-0_2296-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax Gold Miners Option Income Strategy ETF declares $0.0684 dividend](https://seekingalpha.com/news/4687467-yieldmax-gold-miners-option-income-strategy-etf-declares-0_0684-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax GME Option Income Strategy ETF declares $0.1442 dividend](https://seekingalpha.com/news/4687466-yieldmax-gme-option-income-strategy-etf-declares-0_1442-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax META Option Income Strategy ETF declares $0.0919 dividend](https://seekingalpha.com/news/4687465-yieldmax-meta-option-income-strategy-etf-declares-0_0919-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax CVNA Option Income Strategy ETF declares $0.2546 dividend](https://seekingalpha.com/news/4687464-yieldmax-cvna-option-income-strategy-etf-declares-0_2546-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax DKNG Option Income Strategy ETF declares $0.0783 dividend](https://seekingalpha.com/news/4687463-yieldmax-dkng-option-income-strategy-etf-declares-0_0783-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax CRCL Option Income Strategy ETF declares $0.0959 dividend](https://seekingalpha.com/news/4687462-yieldmax-crcl-option-income-strategy-etf-declares-0_0959-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?](https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories)
+- [The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.](https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
