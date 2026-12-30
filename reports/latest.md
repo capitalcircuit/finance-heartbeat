@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:36 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:38 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.05% · NQ −0.01% · YM +0.02%. In Asia, 1 of 5 indexes are higher, from South Korea KOSPI (−1.55%) to Japan Nikkei 225 (+0.38%).
+U.S. equity futures: ES −0.03% · NQ +0.03% · YM +0.01%. In Asia, 1 of 5 indexes are higher, from South Korea KOSPI (−1.65%) to Japan Nikkei 225 (+0.35%).
 
 **Asia**
-Japan Nikkei 225 +0.38%; Hong Kong Hang Seng −0.31%; South Korea KOSPI −1.55%; Taiwan TAIEX −0.65%; Australia ASX 200 −0.29%.
+Japan Nikkei 225 +0.35%; Hong Kong Hang Seng −0.31%; South Korea KOSPI −1.65%; Taiwan TAIEX −0.70%; Australia ASX 200 −0.30%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.70 (+0.01%); Dollar-yuan (USD/CNY) 6.666 (+0.08%); Euro (EUR/USD) 1.063 (−0.04%); Oil (WTI) 78.46 (−0.60%); Gold 3,546.80 (−0.49%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.70 (+0.01%); Dollar-yuan (USD/CNY) 6.666 (+0.08%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 78.42 (−0.65%); Gold 3,548.90 (−0.43%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
@@ -21,8 +21,8 @@ Global: China's stock market is headed for its worst year since 2022. Here’s w
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,203 (−1.63% 24h, −19.7% 30d) · ETH $1,542 (−2.03% 24h, −6.9% 30d).
-Total mkt cap $1.78T (−4.00%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,184 (−1.59% 24h, −19.7% 30d) · ETH $1,542 (−1.97% 24h, −6.9% 30d).
+Total mkt cap $1.78T (−3.91%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−4.00%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.80 | +0.38% | +0.61% | +2.69% |
-| Gold | 3,548.30 | -1.52% | -2.41% | -2.51% |
-| Oil (WTI) | 78.44 | -1.81% | -4.27% | -5.58% |
-| Bitcoin | 48,203.00 | -1.63% | -2.03% | -19.63% |
+| Dollar Index | 106.82 | +0.40% | +0.62% | +2.70% |
+| Gold | 3,545.70 | -1.59% | -2.48% | -2.58% |
+| Oil (WTI) | 78.42 | -1.84% | -4.30% | -5.61% |
+| Bitcoin | 48,184.00 | -1.59% | -2.06% | -19.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
