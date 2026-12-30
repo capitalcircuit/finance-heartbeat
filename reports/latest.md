@@ -1,40 +1,39 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.03% · NQ +0.31% · YM −0.01% · RTY +0.02%. Largest SPX constituent move pre-market: DD +9.39%.
+U.S. equity futures: ES +0.04% · NQ +0.35% · YM +0.01% · RTY +0.04%. Largest SPX constituent move pre-market: DD +9.39%.
 
 **Movers**
-Up: DD +9.39%; OKTA +4.33%; CRWD +3.49%; AKAM +3.44%; PANW +3.41%; FTNT +3.26%.
+Up: DD +9.39%; OKTA +4.33%; CRWD +3.49%; AKAM +3.44%; FTNT +3.36%; PANW +3.35%.
 Down: NOC −3.49%.
 
 **Macro**
-Oil (WTI) 76.83 (−2.66%); Gold 3,554.50 (−0.27%); 10-year Treasury yield 5.06%; Dollar index 106.91 (+0.09%).
+Oil (WTI) 76.90 (−2.57%); Gold 3,555.20 (−0.25%); 10-year Treasury yield 5.06%; Dollar index 106.90 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.24%; Germany DAX +0.30%; UK FTSE 100 +0.13%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.21%; Germany DAX +0.29%; UK FTSE 100 +0.13%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,860 (+1.28% 24h, −17.6% 30d) · ETH $1,585 (+2.48% 24h, −4.2% 30d).
-Total mkt cap $1.78T (−1.93%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,877 (+1.24% 24h, −17.6% 30d) · ETH $1,585 (+2.33% 24h, −4.2% 30d).
+Total mkt cap $1.78T (−1.69%) · BTC dominance 55.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
-| Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.69 | +0.90% | -9.57% | -28.55% |
+| VIX | 15.70 | +0.96% | -9.51% | -28.51% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
-| Gold | 3,554.80 | -0.26% | -1.46% | -3.03% |
-| Oil (WTI) | 76.88 | -2.60% | -8.85% | -6.70% |
-| Bitcoin | 48,860.00 | +1.28% | -1.97% | -17.91% |
+| Dollar Index | 106.90 | +0.09% | +0.75% | +2.41% |
+| Gold | 3,555.00 | -0.26% | -1.45% | -3.02% |
+| Oil (WTI) | 76.92 | -2.55% | -8.80% | -6.65% |
+| Bitcoin | 48,877.00 | +1.24% | -2.01% | -17.94% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,12 +51,16 @@ Total mkt cap $1.78T (−1.93%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 7 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [COE](https://www.sec.gov/Archives/edgar/data/2029760/000202976026000012/0002029760-26-000012-index.htm) | Huang Jack Jiajia ⓟ | 10% Owner, Chief Executive Officer, Director | $129.79K | 4.1 |  | 2026-12-23 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
