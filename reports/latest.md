@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.10% · NQ +0.44% · YM +0.02% · RTY +0.10%. Largest SPX constituent move pre-market: NRG +3.79%.
+U.S. equity futures: ES +0.12% · NQ +0.48% · YM +0.03% · RTY +0.11%. Largest SPX constituent move pre-market: OKTA +3.75%.
 
 **Movers**
-Up: NRG +3.79%; OKTA +3.50%; AKAM +3.44%; CRWD +3.24%; FTNT +3.00%; PANW +2.97%.
+Up: OKTA +3.75%; NRG +3.75%; CRWD +3.53%; AKAM +3.38%; PANW +3.15%; FTNT +3.07%.
 Down: TPL −1.63%.
 
 **Macro**
-Oil (WTI) 77.06 (−2.37%); Gold 3,547.90 (−0.46%); 10-year Treasury yield 5.08%; Dollar index 106.90 (+0.09%).
+Oil (WTI) 77.05 (−2.38%); Gold 3,548.90 (−0.43%); 10-year Treasury yield 5.07%; Dollar index 106.90 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.27%; Germany DAX +0.35%; UK FTSE 100 +0.11%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.28%; Germany DAX +0.35%; UK FTSE 100 +0.13%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,755 (+1.17% 24h, −18.2% 30d) · ETH $1,579 (+2.20% 24h, −4.8% 30d).
+BTC $48,767 (+1.13% 24h, −18.2% 30d) · ETH $1,579 (+2.15% 24h, −4.8% 30d).
 Total mkt cap $1.81T (−1.95%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,11 @@ Total mkt cap $1.81T (−1.95%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.59 | +0.26% | -10.14% | -29.01% |
-| 10Y Yield | 5.08 | +0.38% | +1.44% | +3.25% |
-| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
-| Gold | 3,544.90 | -0.54% | -1.73% | -3.30% |
-| Oil (WTI) | 76.93 | -2.53% | -8.79% | -6.64% |
-| Bitcoin | 48,755.00 | +1.17% | -2.22% | -18.12% |
+| VIX | 15.62 | +0.45% | -9.97% | -28.87% |
+| 10Y Yield | 5.08 | +0.24% | +1.30% | +3.11% |
+| Gold | 3,550.30 | -0.39% | -1.58% | -3.15% |
+| Oil (WTI) | 76.98 | -2.47% | -8.73% | -6.58% |
+| Bitcoin | 48,767.00 | +1.13% | -2.24% | -18.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +55,7 @@ Total mkt cap $1.81T (−1.95%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 15 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -101,10 +100,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?](https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories)
-- [Apple agrees to pay Samsung 30% more for mobile memory chips: report](https://seekingalpha.com/news/4687569-apple-agrees-to-pay-samsung-30-percent-more-for-mobile-memory-chips-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
