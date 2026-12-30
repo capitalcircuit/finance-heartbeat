@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX +0.07% at 7,398.54 intraday; 207 of 503 constituents higher. Information Technology leads (+0.75%), Energy lags (−0.52%).
+SPX +0.01% at 7,394.48 intraday; 237 of 503 constituents higher. Health Care leads (+0.50%), Energy lags (−0.34%).
 
 **Equities**
-Nasdaq Comp. +0.19% · INDU −0.07% · RTY −0.22%. Internals: A/D 207/296 · 59% above 200-day MA · 30 within 1% of 52-week high · avg. constituent +0.06% vs. index +0.07%.
+Nasdaq Comp. +0.00% · INDU +0.00% · RTY −0.22%. Internals: A/D 237/266 · 60% above 200-day MA · 23 within 1% of 52-week high · avg. constituent +0.06% vs. index +0.01%.
 
 **Rates, FX, commodities**
-UST 10Y 5.08% (+1 bp) · DXY 106.88 (+0.07%) · Gold 3,557.10 (−0.20%) · WTI 77.24 (−2.14%).
+UST 10Y 5.08% (+2 bp) · DXY 106.90 (+0.09%) · Gold 3,555.10 (−0.26%) · WTI 77.25 (−2.13%).
 
 **Volatility**
-VIX 15.56 (+0.01 pts); SPX 20-day realized 20.2%, implied discount of 4.6 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 50.
+VIX 15.63 (+0.08 pts); SPX 20-day realized 20.2%, implied discount of 4.6 vol pts. SPY 0.3% above its 200-day MA; RSI(2) 45.
 
 **Single names**
-Leaders: AKAM +4.64% (with other information technology stocks); ABT +4.60%; CRWD +3.88% (with other information technology stocks); OKTA +3.74% (with other information technology stocks).
-Laggards: GPN −1.62%; NVR −1.55%; VLO −1.13% (oil −2.14%); BXP −1.10%.
+Leaders: OKTA +6.40% (with other information technology stocks); ABT +5.20% (with other health care stocks); CRWD +4.48% (with other information technology stocks); NRG +3.74%.
+Laggards: SKYD −2.65% (giving back part of a +30% month); RKT −1.87%; CDNS −1.54%; NVDA −1.48%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,924 (+1.18% 24h, −18.2% 30d) · ETH $1,588 (+2.37% 24h, −4.8% 30d).
+BTC $48,860 (+0.77% 24h, −18.2% 30d) · ETH $1,584 (+1.75% 24h, −4.8% 30d).
 Total mkt cap $1.81T (−1.45%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -34,38 +34,38 @@ Total mkt cap $1.81T (−1.45%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,398.54 | +0.07% | +1.10% | +0.73% |
-| Nasdaq | 24,984.56 | +0.19% | +0.96% | +2.06% |
-| Dow | 50,421.67 | -0.07% | +1.29% | -0.79% |
+| S&P 500 | 7,394.48 | +0.01% | +1.04% | +0.68% |
+| Nasdaq | 24,936.56 | +0.00% | +0.77% | +1.87% |
+| Dow | 50,456.52 | +0.00% | +1.36% | -0.72% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.56 | +0.06% | -10.32% | -29.14% |
-| 10Y Yield | 5.08 | +0.30% | +1.36% | +3.17% |
-| Dollar Index | 106.88 | +0.07% | +0.73% | +2.39% |
-| Gold | 3,557.10 | -0.20% | -1.39% | -2.97% |
-| Oil (WTI) | 77.24 | -2.14% | -8.42% | -6.26% |
-| Bitcoin | 48,924.00 | +1.18% | -1.67% | -17.66% |
+| VIX | 15.63 | +0.51% | -9.91% | -28.83% |
+| 10Y Yield | 5.08 | +0.32% | +1.38% | +3.19% |
+| Dollar Index | 106.90 | +0.09% | +0.75% | +2.41% |
+| Gold | 3,555.10 | -0.26% | -1.45% | -3.02% |
+| Oil (WTI) | 77.25 | -2.13% | -8.41% | -6.25% |
+| Bitcoin | 48,860.00 | +0.77% | -2.22% | -18.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 210.74 | +1.06% | +2.43% | +25.15% |
-| TSLA | 388.24 | +1.04% | -1.00% | -6.16% |
-| META | 716.53 | -0.77% | -2.12% | +13.11% |
-| GOOGL | 283.83 | -0.60% | -2.10% | -3.84% |
-| AAPL | 341.55 | -0.54% | +0.00% | -3.52% |
-| AVGO | 400.02 | +0.51% | +2.85% | +23.35% |
+| PLTR | 211.99 | +1.66% | +3.03% | +25.89% |
+| TSLA | 389.21 | +1.29% | -0.75% | -5.93% |
+| NVDA | 138.34 | -1.26% | +2.53% | -9.31% |
+| META | 713.01 | -1.25% | -2.60% | +12.56% |
+| GOOGL | 283.41 | -0.75% | -2.25% | -3.98% |
 | XOM | 162.04 | -0.49% | +2.13% | +0.34% |
-| MSFT | 460.56 | -0.28% | +0.36% | -5.47% |
-| NVDA | 140.45 | +0.24% | +4.09% | -7.93% |
-| BRK-B | 589.50 | -0.23% | +0.91% | +2.68% |
-| JPM | 310.69 | -0.16% | +1.04% | -3.61% |
-| AMZN | 273.89 | -0.04% | +0.39% | +5.86% |
+| AVGO | 399.75 | +0.44% | +2.78% | +23.27% |
+| AAPL | 342.32 | -0.31% | +0.23% | -3.30% |
+| JPM | 310.47 | -0.23% | +0.97% | -3.67% |
+| MSFT | 461.15 | -0.15% | +0.49% | -5.35% |
+| BRK-B | 591.72 | +0.14% | +1.29% | +3.07% |
+| AMZN | 273.77 | -0.08% | +0.34% | +5.81% |
 
-**Top gainers:** IONQ +0.51% · INSW -0.37% · AVPT +6.80% · BB +6.60% · BCO -0.15% · USAR -5.34% · OKTA +3.74% · DHT -0.04%
-**Top losers:** PLBL +0.00% · MAAS -14.90% · AGLT -0.88% · BILI +3.26% · SIG +0.43% · MFP -1.04% · FRHC -4.32% · CHYM +1.10%
-**Most active:** USAR -5.34% · IONQ +0.51% · NIO +0.99% · STLA +0.65% · SOFI +0.16% · WULF -0.85% · BMNR +4.43% · SNAP +0.18%
+**Top gainers:** S +6.81% · RBRK +6.43% · ABT +5.40% · BB +6.29% · FSLY +5.42% · OKTA +6.70% · AVPT +5.28% · CRWD +4.96%
+**Top losers:** USAR -9.08% · WULF -4.76% · FA -3.33% · MAAS -3.23% · ASTS -3.36% · HUT -2.46% · AGLT -2.86%
+**Most active:** USAR -9.07% · NVDA -1.27% · ANT +1.44% · SNDK +0.64% · VRNS +0.00% · IREN -2.51% · IONQ -0.53%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 15 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -112,8 +112,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Amazon is the only hyperscaler beating the Nasdaq-100 in 2026](https://seekingalpha.com/news/4687570-amazon-is-the-only-hyperscaler-beating-the-nasdaqminus-100-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Intel has discussed investing in CPU startup RosaicLabs: report](https://seekingalpha.com/news/4687574-intel-has-discussed-investing-in-cpu-startup-rosaiclabs-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street muted as investors await Fed minutes](https://seekingalpha.com/news/4687417-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
