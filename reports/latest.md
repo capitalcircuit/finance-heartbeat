@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.46% · YM +0.10%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.29%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.19% · NQ +0.47% · YM +0.10%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.35%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.41%; Hong Kong Hang Seng +1.61%; China Shanghai Composite +0.83%; China Shenzhen Component +0.61%; South Korea KOSPI −1.29%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.09%.
+Japan Nikkei 225 +0.44%; Hong Kong Hang Seng +1.73%; China Shanghai Composite +0.93%; China Shenzhen Component +0.72%; South Korea KOSPI −1.35%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.01%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.53 (−0.09%); Dollar-yuan (USD/CNY) 6.664 (+0.05%); Euro (EUR/USD) 1.063 (+0.00%); Oil (WTI) 78.15 (−0.99%); Gold 3,576.40 (+0.34%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.54 (−0.09%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.22 (−0.90%); Gold 3,575.00 (+0.30%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
-China: Hong Kong’s fine for ex-HKMA chief’s fintech start-up thwarts firm’s stablecoin ambitions
-Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits
+China: Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
+Global: From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,594 (−0.79% 24h, −20.7% 30d) · ETH $1,572 (−0.24% 24h, −7.9% 30d).
-Total mkt cap $1.80T (−3.46%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,651 (−0.72% 24h, −19.3% 30d) · ETH $1,575 (−0.04% 24h, −6.2% 30d).
+Total mkt cap $1.80T (−3.40%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,10 +37,10 @@ Total mkt cap $1.80T (−3.46%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.76 | -0.04% | +0.62% | +2.27% |
-| Gold | 3,576.70 | +0.35% | -0.85% | -2.43% |
-| Oil (WTI) | 78.11 | -1.04% | -7.39% | -5.21% |
-| Bitcoin | 48,594.00 | -0.79% | -1.19% | -18.94% |
+| Dollar Index | 106.77 | -0.04% | +0.62% | +2.28% |
+| Gold | 3,573.10 | +0.25% | -0.95% | -2.53% |
+| Oil (WTI) | 78.22 | -0.90% | -7.26% | -5.07% |
+| Bitcoin | 48,651.00 | -0.72% | -1.02% | -18.80% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,10 +56,11 @@ Total mkt cap $1.80T (−3.46%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
 | AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
+| AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -108,7 +109,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Asian stocks diverge amid fresh U.S.-China tech restrictions and steady U.S. futures](https://seekingalpha.com/news/4687374-asian-stocks-diverge-amid-fresh-us-china-tech-restrictions-steady-us-futures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out](https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html)
+- [Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report](https://seekingalpha.com/news/4687380-jensen-huang-megaspeed-ties-opened-doors-for-nvidia-ai-chips-in-china---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
