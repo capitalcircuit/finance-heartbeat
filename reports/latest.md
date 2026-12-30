@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ +0.29% · YM +0.00%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.05% · NQ +0.30% · YM +0.01%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.01%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.05%.
 
 **Europe**
-Euro Stoxx 50 +0.39%; Germany DAX +0.53%; UK FTSE 100 +0.31%; France CAC 40 +0.19%.
+Euro Stoxx 50 +0.41%; Germany DAX +0.54%; UK FTSE 100 +0.33%; France CAC 40 +0.21%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.47 (−0.13%); Dollar-yuan (USD/CNY) 6.652 (−0.13%); Euro (EUR/USD) 1.061 (−0.17%); Oil (WTI) 77.88 (−1.33%); Gold 3,560.30 (−0.11%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.48 (−0.13%); Dollar-yuan (USD/CNY) 6.652 (−0.13%); Euro (EUR/USD) 1.061 (−0.16%); Oil (WTI) 77.67 (−1.60%); Gold 3,561.40 (−0.08%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -21,8 +21,8 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Cu
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,662 (−0.07% 24h, −18.2% 30d) · ETH $1,573 (+0.83% 24h, −5.1% 30d).
-Total mkt cap $1.78T (−2.66%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,623 (−0.01% 24h, −18.2% 30d) · ETH $1,572 (+0.95% 24h, −5.1% 30d).
+Total mkt cap $1.77T (−2.69%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -35,12 +35,12 @@ Total mkt cap $1.78T (−2.66%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.72 | +1.09% | -9.39% | -28.42% |
+| VIX | 15.68 | +0.84% | -9.63% | -28.60% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
-| Gold | 3,561.20 | -0.08% | -1.28% | -2.85% |
-| Oil (WTI) | 77.82 | -1.41% | -7.73% | -5.56% |
-| Bitcoin | 48,662.00 | -0.07% | -2.46% | -18.32% |
+| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
+| Gold | 3,561.50 | -0.08% | -1.27% | -2.85% |
+| Oil (WTI) | 77.77 | -1.47% | -7.79% | -5.62% |
+| Bitcoin | 48,623.00 | -0.01% | -2.39% | -18.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
