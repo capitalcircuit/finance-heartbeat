@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:36 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.14% · NQ +0.51% · YM +0.05% · RTY +0.15%. Largest SPX constituent move pre-market: AKAM +3.77%.
+U.S. equity futures: ES +0.15% · NQ +0.52% · YM +0.07% · RTY +0.16%. Largest SPX constituent move pre-market: OKTA +4.11%.
 
 **Movers**
-Up: AKAM +3.77%; OKTA +3.60%; CRWD +3.22%; PANW +3.01%; FTNT +2.69%; FFIV +2.52%.
+Up: OKTA +4.11%; AKAM +3.65%; CRWD +3.29%; PANW +3.07%; FTNT +2.96%; NRG +2.69%.
 Down: AZO −2.33%; VLO −1.79%; EBAY −1.71%.
 
 **Macro**
-Oil (WTI) 76.84 (−2.65%); Gold 3,540.90 (−0.65%); 10-year Treasury yield 5.06%; Dollar index 106.92 (+0.11%).
+Oil (WTI) 76.77 (−2.74%); Gold 3,540.40 (−0.67%); 10-year Treasury yield 5.06%; Dollar index 106.92 (+0.10%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.13%; Germany DAX +0.19%; UK FTSE 100 +0.06%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.15%; Germany DAX +0.20%; UK FTSE 100 +0.08%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,620 (+0.58% 24h, −18.5% 30d) · ETH $1,575 (+1.65% 24h, −5.2% 30d).
-Total mkt cap $1.78T (−3.51%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,658 (+0.67% 24h, −18.5% 30d) · ETH $1,577 (+1.83% 24h, −5.2% 30d).
+Total mkt cap $1.77T (−3.58%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.78T (−3.51%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.59 | +0.26% | -10.14% | -29.01% |
+| VIX | 15.57 | +0.13% | -10.26% | -29.10% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.92 | +0.11% | +0.77% | +2.43% |
-| Gold | 3,547.90 | -0.46% | -1.65% | -3.22% |
-| Oil (WTI) | 76.72 | -2.80% | -9.03% | -6.89% |
-| Bitcoin | 48,620.00 | +0.58% | -2.50% | -18.35% |
+| Dollar Index | 106.92 | +0.10% | +0.76% | +2.42% |
+| Gold | 3,538.90 | -0.71% | -1.90% | -3.46% |
+| Oil (WTI) | 76.80 | -2.70% | -8.94% | -6.80% |
+| Bitcoin | 48,658.00 | +0.67% | -2.38% | -18.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -103,14 +103,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Amplify BlackSwan ISWN ETF (International) declares quarterly dividend of $0.16301](https://seekingalpha.com/news/4687524-amplify-blackswan-iswn-etf-international-declares-quarterly-dividend-of-016301?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify Municipal CEF High Income ETF declares $0.0973 dividend](https://seekingalpha.com/news/4687523-amplify-municipal-cef-high-income-etf-declares-0_0973-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify High Income ETF declares $0.12 dividend](https://seekingalpha.com/news/4687522-amplify-high-income-etf-declares-0_12-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify XRP 3% Monthly Option Income ETF declares $0.1218 dividend](https://seekingalpha.com/news/4687521-amplify-xrp-3-percent-monthly-option-income-etf-declares-0_1218-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify Solana 3% Monthly Option Income ETF declares $0.1296 dividend](https://seekingalpha.com/news/4687520-amplify-solana-3-percent-monthly-option-income-etf-declares-0_1296-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify Ethereum 3% Monthly Option Income ETF declares $0.1506 dividend](https://seekingalpha.com/news/4687519-amplify-ethereum-3-percent-monthly-option-income-etf-declares-0_1506-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify YieldShares CWP Dividend & Option Income ETF declares $0.1817 dividend](https://seekingalpha.com/news/4687517-amplify-yieldshares-cwp-dividend-and-option-income-etf-declares-0_1817-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [6 stocks that look attractive because they are beaten down by tax-loss selling](https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories)
+- [Roblox, Liftoff Mobile lead 10 communication services stocks with highest RSI readings](https://seekingalpha.com/news/4687449-roblox-liftoff-mobile-lead-10-communication-services-stocks-with-highest-rsi-readings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify Samsung U.S. Natural Gas Infrastructure ETF declares quarterly dividend of $0.11321](https://seekingalpha.com/news/4687525-amplify-samsung-us-natural-gas-infrastructure-etf-declares-quarterly-dividend-of-011321?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
