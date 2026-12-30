@@ -1,24 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 11:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 11:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Wed 11:01 AM ET)_
-
 **Bottom line**
-SPX −0.37% at 7,366.12 intraday; 92 of 503 constituents higher. Information Technology leads (+0.57%), Materials lags (−0.90%).
+SPX −0.49% at 7,357.16 intraday; 72 of 503 constituents higher. Information Technology leads (+0.31%), Materials lags (−1.05%).
 
 **Equities**
-Nasdaq Comp. −0.46% · INDU −0.43% · RTY −0.99%. Internals: A/D 92/411 · 58% above 200-day MA · 23 within 1% of 52-week high · avg. constituent −0.39% vs. index −0.37%.
+Nasdaq Comp. −0.61% · INDU −0.55% · RTY −1.02%. Internals: A/D 72/431 · 58% above 200-day MA · 22 within 1% of 52-week high · avg. constituent −0.52% vs. index −0.49%.
 
 **Rates, FX, commodities**
-UST 10Y 5.07% (unch.) · DXY 106.78 (−0.03%) · Gold 3,550.00 (−0.40%) · WTI 76.88 (−2.60%).
+UST 10Y 5.07% (unch.) · DXY 106.77 (−0.03%) · Gold 3,548.50 (−0.44%) · WTI 76.83 (−2.66%).
 
 **Volatility**
-VIX 16.06 (+0.51 pts); SPX 20-day realized 20.2%, implied discount of 4.1 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 23.
+VIX 15.97 (+0.42 pts); SPX 20-day realized 20.2%, implied discount of 4.2 vol pts. SPY 0.2% below its 200-day MA; RSI(2) 20.
 
 **Single names**
-Leaders: OKTA +8.72% (with other information technology stocks); DDOG +6.81% (with other information technology stocks); CRWD +6.45% (with other information technology stocks); AKAM +5.61% (with other information technology stocks).
-Laggards: SKYD −4.21% (giving back part of a +28% month); ULTA −3.19%; CEG −2.91%; LRCX −2.66%.
+Leaders: OKTA +8.05% (with other information technology stocks); DDOG +6.19% (with other information technology stocks); CRWD +5.79% (with other information technology stocks); AKAM +5.26% (with other information technology stocks).
+Laggards: SKYD −5.65% (giving back part of a +26% month); CEG −3.08%; ULTA −3.05%; LRCX −2.74%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -26,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,842 (+1.32% 24h, −17.2% 30d) · ETH $1,576 (+2.13% 24h, −3.8% 30d).
-Total mkt cap $1.81T (−1.79%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,812 (+1.59% 24h, −17.2% 30d) · ETH $1,575 (+2.30% 24h, −3.8% 30d).
+Total mkt cap $1.81T (−1.87%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,37 +34,38 @@ Total mkt cap $1.81T (−1.79%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| Nasdaq | 24,811.41 | -0.50% | +0.26% | +1.36% |
-| Dow | 50,221.44 | -0.46% | +0.88% | -1.19% |
-| Russell 2000 | 2,660.12 | -0.98% | -0.63% | -3.31% |
-| VIX | 15.93 | +2.44% | -8.18% | -27.46% |
-| 10Y Yield | 5.07 | +0.16% | +1.22% | +3.03% |
-| Dollar Index | 106.81 | +0.00% | +0.66% | +2.32% |
-| Gold | 3,547.60 | -0.47% | -1.65% | -3.22% |
-| Oil (WTI) | 76.88 | -2.60% | -8.85% | -6.70% |
-| Bitcoin | 48,858.00 | +1.43% | -1.96% | -17.90% |
+| S&P 500 | 7,357.16 | -0.49% | +0.53% | +0.17% |
+| Nasdaq | 24,785.00 | -0.61% | +0.16% | +1.25% |
+| Dow | 50,179.84 | -0.55% | +0.80% | -1.27% |
+| Russell 2000 | 2,658.96 | -1.02% | -0.67% | -3.35% |
+| VIX | 15.97 | +2.70% | -7.95% | -27.28% |
+| 10Y Yield | 5.07 | +0.08% | +1.14% | +2.95% |
+| Dollar Index | 106.77 | -0.03% | +0.62% | +2.28% |
+| Gold | 3,548.50 | -0.44% | -1.63% | -3.20% |
+| Oil (WTI) | 76.83 | -2.66% | -8.90% | -6.76% |
+| Bitcoin | 48,812.00 | +1.59% | -2.25% | -18.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 213.68 | +2.47% | +3.85% | +26.90% |
-| NVDA | 137.54 | -1.83% | +1.93% | -9.84% |
-| META | 709.01 | -1.81% | -3.15% | +11.93% |
-| GOOGL | 281.89 | -1.28% | -2.77% | -4.49% |
-| AAPL | 340.24 | -0.92% | -0.38% | -3.89% |
-| JPM | 309.48 | -0.55% | +0.64% | -3.98% |
-| MSFT | 464.12 | +0.49% | +1.14% | -4.74% |
-| XOM | 162.05 | -0.49% | +2.13% | +0.34% |
-| TSLA | 385.56 | +0.34% | -1.68% | -6.81% |
-| AVGO | 396.72 | -0.32% | +2.00% | +22.33% |
-| BRK-B | 591.90 | +0.17% | +1.32% | +3.10% |
-| AMZN | 273.75 | -0.09% | +0.34% | +5.80% |
+| PLTR | 213.29 | +2.28% | +3.67% | +26.67% |
+| META | 708.24 | -1.92% | -3.25% | +11.80% |
+| NVDA | 137.46 | -1.89% | +1.87% | -9.90% |
+| GOOGL | 281.67 | -1.36% | -2.85% | -4.57% |
+| AAPL | 340.03 | -0.98% | -0.44% | -3.95% |
+| JPM | 309.21 | -0.64% | +0.56% | -4.06% |
+| XOM | 161.95 | -0.55% | +2.07% | +0.28% |
+| MSFT | 464.11 | +0.49% | +1.13% | -4.74% |
+| AVGO | 396.16 | -0.46% | +1.86% | +22.16% |
+| TSLA | 385.28 | +0.27% | -1.75% | -6.88% |
+| AMZN | 273.48 | -0.19% | +0.24% | +5.70% |
+| BRK-B | 591.38 | +0.09% | +1.24% | +3.01% |
 
-**Top gainers:** BB +12.52% · S +11.32% · RBRK +10.60% · AVPT +10.67% · FSLY +8.81% · OKTA +8.27% · RDWR +7.96% · ESTC +7.42%
-**Top losers:** MAAS -10.94% · USAR -8.28% · AGLT -8.17% · PLBL -8.27% · ELVN -6.76% · ASTS -6.57% · HUT -5.60% · COAG -5.22%
-**Most active:** NVDA -1.83% · ANT -0.63% · USAR -8.28% · SNDK +0.05% · IREN -4.22% · SPCX -3.11% · IONQ +3.57% · STLA -0.97%
+**Top gainers:** BB +12.60% · S +11.32% · RBRK +10.52% · AVPT +10.14% · OKTA +8.04% · RDWR +7.71% · FSLY +8.02% · JBS +6.46%
+**Top losers:** MAAS -11.35% · AGLT -8.91% · USAR -8.98% · PLBL -8.27% · ELVN -7.08% · ASTS -6.69% · COAG -6.03% · HUT -6.09%
+**Most active:** NVDA -1.89% · ANT -0.84% · USAR -8.98% · SNDK -0.06% · IREN -4.57% · SPCX -3.32% · IONQ +3.40% · STLA -1.29%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 16 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -113,9 +112,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk](https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories)
-- [U.S. equities drift lower heading into year-end](https://seekingalpha.com/news/4687575-u-s-equities-and-yields-tread-water-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify HYG High Yield 10% Target Income ETF declares $0.1959 dividend](https://seekingalpha.com/news/4687615-amplify-hyg-high-yield-10-percent-target-income-etf-declares-0_1959-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Business uncertainty on revenue, employment tick up in December](https://seekingalpha.com/news/4687602-business-uncertainty-on-revenue-employment-tick-up-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify Ethereum Max Income Covered Call ETF declares $0.17 dividend](https://seekingalpha.com/news/4687622-amplify-ethereum-max-income-covered-call-etf-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify HACK Cybersecurity Covered Call ETF declares $0.4528 dividend](https://seekingalpha.com/news/4687620-amplify-hack-cybersecurity-covered-call-etf-declares-0_4528-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify LQD Investment Grade 12% Target Income ETF declares $0.2286 dividend](https://seekingalpha.com/news/4687619-amplify-lqd-investment-grade-12-percent-target-income-etf-declares-0_2286-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
