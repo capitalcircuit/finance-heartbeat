@@ -1,20 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:51 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 3:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Wed 3:46 AM ET)_
-
 **Bottom line**
-U.S. equity futures: ES −0.01% · NQ +0.16% · YM −0.03%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES −0.01% · NQ +0.17% · YM −0.05%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.04%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.92%.
 
 **Europe**
-Euro Stoxx 50 +0.16%; Germany DAX +0.31%; UK FTSE 100 +0.25%; France CAC 40 +0.09%.
+Euro Stoxx 50 +0.18%; Germany DAX +0.30%; UK FTSE 100 +0.26%; France CAC 40 +0.09%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.46 (−0.14%); Dollar-yuan (USD/CNY) 6.662 (+0.01%); Euro (EUR/USD) 1.062 (−0.12%); Oil (WTI) 77.79 (−1.44%); Gold 3,567.20 (+0.08%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.49 (−0.12%); Dollar-yuan (USD/CNY) 6.662 (+0.01%); Euro (EUR/USD) 1.062 (−0.14%); Oil (WTI) 78.08 (−1.08%); Gold 3,566.70 (+0.07%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -23,8 +21,8 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Cu
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,690 (−0.21% 24h, −19.1% 30d) · ETH $1,575 (+0.72% 24h, −6.0% 30d).
-Total mkt cap $1.81T (−0.65%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,738 (+0.19% 24h, −19.1% 30d) · ETH $1,577 (+1.11% 24h, −6.0% 30d).
+Total mkt cap $1.77T (−2.28%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -35,14 +33,14 @@ Total mkt cap $1.81T (−0.65%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
-| Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
+| Dow | 50,455.90 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.80 | +1.61% | -8.93% | -28.05% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.87 | +0.05% | +0.71% | +2.37% |
-| Gold | 3,566.80 | +0.07% | -1.12% | -2.70% |
-| Oil (WTI) | 78.03 | -1.14% | -7.48% | -5.30% |
-| Bitcoin | 48,702.00 | -0.05% | -2.23% | -18.13% |
+| Dollar Index | 106.87 | +0.06% | +0.72% | +2.38% |
+| Gold | 3,566.90 | +0.08% | -1.12% | -2.70% |
+| Oil (WTI) | 78.07 | -1.09% | -7.43% | -5.25% |
+| Bitcoin | 48,738.00 | +0.19% | -2.25% | -18.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,9 +58,9 @@ Total mkt cap $1.81T (−0.65%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -109,9 +107,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Autoliv retires repurchased shares, decreases number of issued shares](https://seekingalpha.com/news/4687416-autoliv-retires-repurchased-shares-decreases-number-of-issued-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
