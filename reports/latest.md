@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:51 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,006 (+2.01% 24h, −16.9% 30d) · ETH $1,574 (+2.34% 24h, −4.0% 30d).
+BTC $48,799 (+1.56% 24h, −16.9% 30d) · ETH $1,569 (+2.00% 24h, −4.0% 30d).
 Total mkt cap $1.81T (−1.14%) · BTC dominance 54.4% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -43,7 +43,7 @@ Total mkt cap $1.81T (−1.14%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 | Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
 | Gold | 3,532.40 | -0.89% | -2.08% | -3.64% |
 | Oil (WTI) | 77.07 | -2.36% | -8.62% | -6.47% |
-| Bitcoin | 49,006.00 | +2.01% | -1.80% | -17.76% |
+| Bitcoin | 48,799.00 | +1.56% | -2.24% | -18.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,12 +63,13 @@ Total mkt cap $1.81T (−1.14%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12% · GRAB -2.25%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · GRAB -2.25% · IREN -7.65%
 
-## 🟢 Insider Buys (1 new, 16 filings checked)
+## 🟢 Insider Buys (2 new, 11 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [FUND](https://www.sec.gov/Archives/edgar/data/1185838/000119312526515397/0001193125-26-515397-index.htm) | George W Whitney | 10% Owner, Director, Senior Portfolio Manager | $4.81M | 4.2 | +23.5% | 2026-12-29 |
+| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000065/0001666120-26-000065-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.72M | 4.5 | +1.9% | 2026-12-29 |
+| [GF](https://www.sec.gov/Archives/edgar/data/1510281/000151028126000578/0001510281-26-000578-index.htm) | Saba Capital Management, L.P. | 10% Owner | $40.95K | 0.1 | +0.1% | 2026-12-29 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
