@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:07 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,907 (+1.88% 24h, −16.2% 30d) · ETH $1,570 (+2.12% 24h, −3.8% 30d).
-Total mkt cap $1.80T (−1.73%) · BTC dominance 54.4% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $49,053 (+2.16% 24h, −16.2% 30d) · ETH $1,573 (+2.35% 24h, −3.8% 30d).
+Total mkt cap $1.82T (−1.27%) · BTC dominance 54.5% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -43,7 +43,7 @@ Total mkt cap $1.80T (−1.73%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 | Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
 | Gold | 3,532.40 | -0.89% | -2.08% | -3.64% |
 | Oil (WTI) | 77.07 | -2.36% | -8.62% | -6.47% |
-| Bitcoin | 48,907.00 | +1.88% | -1.57% | -17.58% |
+| Bitcoin | 49,053.00 | +2.16% | -0.33% | -16.54% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,7 +65,7 @@ Total mkt cap $1.80T (−1.73%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (1 new, 25 filings checked)
+## 🟢 Insider Buys (1 new, 18 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
 | [ISD](https://www.sec.gov/Archives/edgar/data/1601702/000160170226000002/0001601702-26-000002-index.htm) | Cignarella Robert | Portfolio Manager | $99.44K | 1.0 |  | 2026-12-29 |
@@ -116,8 +116,10 @@ Total mkt cap $1.80T (−1.73%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
+- [Principal Technologies proposes increasing stock option plan and grants 3.29M options](https://seekingalpha.com/news/4687723-principal-technologies-proposes-increasing-stock-option-plan-and-grants-3_29m-options?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Hub Group secures Nasdaq listing extension through February 2027](https://seekingalpha.com/news/4687722-hub-group-secures-nasdaq-listing-extension-through-february-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cardiol Therapeutics receives Nasdaq bid price deficiency notice](https://seekingalpha.com/news/4687721-cardiol-therapeutics-receives-nasdaq-bid-price-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 - [Apollo Global's Black, Rowan waive board nomination rights](https://seekingalpha.com/news/4687718-apollo-globals-black-rowan-waive-board-nomination-rights?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [ContextLogic launches $650M rights offering to fund gChem acquisition](https://seekingalpha.com/news/4687719-contextlogic-launches-650m-rights-offering-to-fund-gchem-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
