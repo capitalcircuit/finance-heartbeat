@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.83% at 7,332.30 intraday; 51 of 503 constituents higher. Information Technology leads (−0.14%), Materials lags (−1.43%).
+SPX −0.79% at 7,335.31 intraday; 56 of 503 constituents higher. Information Technology leads (−0.07%), Materials lags (−1.37%).
 
 **Equities**
-Nasdaq Comp. −0.95% · INDU −0.84% · RTY −1.54%. Internals: A/D 51/452 · 57% above 200-day MA · 20 within 1% of 52-week high · avg. constituent −0.84% vs. index −0.83%.
+Nasdaq Comp. −0.91% · INDU −0.80% · RTY −1.54%. Internals: A/D 56/447 · 57% above 200-day MA · 19 within 1% of 52-week high · avg. constituent −0.79% vs. index −0.79%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (unch.) · DXY 106.95 (+0.13%) · Gold 3,529.50 (−0.97%) · WTI 76.89 (−2.58%).
+UST 10Y 5.06% (unch.) · DXY 106.93 (+0.11%) · Gold 3,529.50 (−0.97%) · WTI 76.89 (−2.58%).
 
 **Volatility**
-VIX 16.48 (+0.93 pts); SPX 20-day realized 20.4%, implied discount of 3.9 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 15.
+VIX 16.55 (+1.00 pts); SPX 20-day realized 20.4%, implied discount of 3.8 vol pts. SPY 0.5% below its 200-day MA; RSI(2) 15.
 
 **Single names**
-Leaders: OKTA +7.63% (with other information technology stocks); CRWD +5.11% (with other information technology stocks); AKAM +4.93% (with other information technology stocks); DDOG +4.78% (with other information technology stocks).
-Laggards: SKYD −6.57% (Communication Services sector −1.10%); ULTA −3.54% (Consumer Discretionary sector −1.13%); CEG −3.37% (with other utilities stocks); RKT −3.30% (with other financials stocks).
+Leaders: OKTA +7.75% (with other information technology stocks); CRWD +5.05% (with other information technology stocks); DDOG +4.89% (with other information technology stocks); AKAM +4.73% (with other information technology stocks).
+Laggards: SKYD −6.80% (Communication Services sector −1.12%); ULTA −3.44% (Consumer Discretionary sector −1.06%); RKT −3.25% (Financials sector −1.04%); CEG −3.24% (with other utilities stocks).
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,413 (+0.77% 24h, −17.3% 30d) · ETH $1,559 (+1.57% 24h, −3.9% 30d).
-Total mkt cap $1.80T (−2.22%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,371 (+0.77% 24h, −17.9% 30d) · ETH $1,557 (+1.62% 24h, −4.8% 30d).
+Total mkt cap $1.79T (−2.19%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,38 +34,38 @@ Total mkt cap $1.80T (−2.22%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,332.30 | -0.83% | +0.19% | -0.17% |
-| Nasdaq | 24,699.27 | -0.95% | -0.19% | +0.90% |
-| Dow | 50,030.51 | -0.84% | +0.50% | -1.56% |
-| Russell 2000 | 2,645.05 | -1.54% | -1.19% | -3.86% |
-| VIX | 16.48 | +5.98% | -5.01% | -24.95% |
-| 10Y Yield | 5.06 | -0.00% | +1.06% | +2.86% |
-| Dollar Index | 106.95 | +0.13% | +0.79% | +2.45% |
+| S&P 500 | 7,335.31 | -0.79% | +0.24% | -0.13% |
+| Nasdaq | 24,710.28 | -0.91% | -0.14% | +0.94% |
+| Dow | 50,050.95 | -0.80% | +0.54% | -1.52% |
+| Russell 2000 | 2,644.92 | -1.54% | -1.19% | -3.87% |
+| VIX | 16.55 | +6.43% | -4.61% | -24.64% |
+| 10Y Yield | 5.06 | -0.04% | +1.02% | +2.82% |
+| Dollar Index | 106.93 | +0.11% | +0.77% | +2.44% |
 | Gold | 3,529.50 | -0.97% | -2.16% | -3.72% |
 | Oil (WTI) | 76.89 | -2.58% | -8.83% | -6.69% |
-| Bitcoin | 48,413.00 | +0.77% | -2.97% | -18.74% |
+| Bitcoin | 48,371.00 | +0.77% | -3.01% | -18.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| META | 704.75 | -2.40% | -3.73% | +11.25% |
-| NVDA | 136.75 | -2.39% | +1.35% | -10.35% |
-| GOOGL | 281.46 | -1.43% | -2.92% | -4.64% |
-| AAPL | 339.04 | -1.27% | -0.73% | -4.23% |
-| PLTR | 211.14 | +1.25% | +2.62% | +25.39% |
-| JPM | 308.38 | -0.90% | +0.29% | -4.32% |
-| AVGO | 394.81 | -0.80% | +1.51% | +21.74% |
-| AMZN | 272.20 | -0.65% | -0.23% | +5.20% |
-| XOM | 162.07 | -0.47% | +2.15% | +0.36% |
-| MSFT | 461.16 | -0.15% | +0.49% | -5.34% |
-| TSLA | 383.72 | -0.14% | -2.15% | -7.25% |
-| BRK-B | 591.07 | +0.03% | +1.18% | +2.95% |
+| META | 704.25 | -2.47% | -3.80% | +11.17% |
+| NVDA | 136.74 | -2.41% | +1.34% | -10.37% |
+| GOOGL | 281.40 | -1.45% | -2.94% | -4.66% |
+| PLTR | 211.06 | +1.21% | +2.58% | +25.34% |
+| AAPL | 339.28 | -1.20% | -0.66% | -4.16% |
+| JPM | 308.55 | -0.85% | +0.34% | -4.27% |
+| AVGO | 395.25 | -0.68% | +1.62% | +21.88% |
+| AMZN | 272.13 | -0.68% | -0.26% | +5.18% |
+| XOM | 162.08 | -0.47% | +2.15% | +0.36% |
+| MSFT | 460.70 | -0.25% | +0.39% | -5.44% |
+| BRK-B | 591.38 | +0.08% | +1.23% | +3.01% |
+| TSLA | 383.97 | -0.07% | -2.09% | -7.19% |
 
-**Top gainers:** AVPT +14.34% · BB +11.63% · RBRK +11.20% · S +10.95% · SAIL +8.54% · OKTA +7.69% · NTSK +7.82% · FSLY +7.07%
-**Top losers:** MAAS -13.00% · AGLT -10.98% · USAR -8.72% · BRVE -8.50% · ASTS -7.86% · ELVN -7.67% · CIFR -7.14% · HUT -7.04%
-**Most active:** NVDA -2.39% · ANT +1.06% · USAR -8.72% · SPCX -3.42% · SNDK -0.91% · IREN -6.48% · IONQ +4.87% · GRAB -1.69%
+**Top gainers:** AVPT +14.47% · BB +11.78% · RBRK +11.26% · S +10.88% · NTSK +8.18% · SAIL +7.97% · OKTA +7.79% · FSLY +7.11%
+**Top losers:** MAAS -13.84% · AGLT -11.01% · BRVE -8.50% · USAR -8.52% · ASTS -7.54% · ELVN -6.61% · CIFR -6.79% · WULF -6.74%
+**Most active:** NVDA -2.40% · ANT +0.94% · USAR -8.52% · SPCX -3.35% · SNDK -0.72% · IREN -6.16% · IONQ +5.49% · GRAB -1.66%
 
-## 🟢 Insider Buys (0 new, 8 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -112,11 +112,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Copper Miners ETF declares semi-annual distribution of $0.9300](https://seekingalpha.com/news/4687684-copper-miners-etf-declares-semi-annual-distribution-of-09300?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Artificial Intelligence & Technology ETF declares semi-annual distribution of $3.0100](https://seekingalpha.com/news/4687683-artificial-intelligence-technology-etf-declares-semi-annual-distribution-of-30100?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [U.S. Infrastructure Development ETF declares semi-annual distribution of $0.4000](https://seekingalpha.com/news/4687682-us-infrastructure-development-etf-declares-semi-annual-distribution-of-04000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Nasdaq 100® Tail Risk ETF declares semi-annual distribution of $0.0800](https://seekingalpha.com/news/4687681-nasdaq-100-tail-risk-etf-declares-semi-annual-distribution-of-00800?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [S&P 500® Christian Values ETF declares semi-annual distribution of $0.3500](https://seekingalpha.com/news/4687680-sp-500-christian-values-etf-declares-semi-annual-distribution-of-03500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [US removing CXMT from Pentagon is an 'optical olive branch,' Wedbush says](https://seekingalpha.com/news/4687678-us-removing-cxmt-from-pentagon-is-an-optical-olive-branch-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Adaptive U.S. Risk Management ETF declares semi-annual distribution of $1.1400](https://seekingalpha.com/news/4687686-adaptive-us-risk-management-etf-declares-semi-annual-distribution-of-11400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [S&P 500® Catholic Values ETF declares semi-annual distribution of $0.4400](https://seekingalpha.com/news/4687685-sp-500-catholic-values-etf-declares-semi-annual-distribution-of-04400?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
