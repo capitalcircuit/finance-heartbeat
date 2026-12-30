@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.16% · NQ +0.43% · YM +0.06%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−0.96%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.16% · NQ +0.39% · YM +0.07%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.46%; China Shanghai Composite +0.93%; China Shenzhen Component +0.57%; South Korea KOSPI −0.96%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.03%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.48%; China Shanghai Composite +0.92%; China Shenzhen Component +0.57%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.02%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.45 (−0.14%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 77.93 (−1.27%); Gold 3,577.10 (+0.36%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.48 (−0.13%); Dollar-yuan (USD/CNY) 6.662 (+0.02%); Euro (EUR/USD) 1.062 (−0.05%); Oil (WTI) 78.10 (−1.05%); Gold 3,576.90 (+0.36%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
-China: Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
+China: China’s cooling price wars
 Global: The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,575 (−0.77% 24h, −19.3% 30d) · ETH $1,571 (−0.09% 24h, −6.2% 30d).
-Total mkt cap $1.80T (−1.72%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,610 (−0.69% 24h, −19.3% 30d) · ETH $1,570 (−0.14% 24h, −6.2% 30d).
+Total mkt cap $1.80T (−1.69%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -34,13 +34,12 @@ Total mkt cap $1.80T (−1.72%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
-| Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.77 | -0.04% | +0.62% | +2.28% |
-| Gold | 3,577.30 | +0.37% | -0.83% | -2.41% |
-| Oil (WTI) | 77.94 | -1.25% | -7.59% | -5.41% |
-| Bitcoin | 48,575.00 | -0.77% | -1.21% | -18.96% |
+| Dollar Index | 106.78 | -0.03% | +0.63% | +2.29% |
+| Gold | 3,577.60 | +0.38% | -0.82% | -2.41% |
+| Oil (WTI) | 77.98 | -1.20% | -7.54% | -5.36% |
+| Bitcoin | 48,610.00 | -0.69% | -1.13% | -18.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,9 +106,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [South Korea blocks Naver's $11.34B takeover of crypto exchange Upbit's parent, Dunamu](https://seekingalpha.com/news/4687388-south-korea-blocks-navers-1134b-takeover-of-crypto-exchange-upbits-parent-dunamu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
