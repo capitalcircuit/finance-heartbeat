@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 10:41 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 10:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.20% · YM +0.06%. In Asia, 3 of 7 indexes are higher, from South Korea KOSPI (−1.34%) to Hong Kong Hang Seng (+1.16%).
+U.S. equity futures: ES +0.09% · NQ +0.20% · YM +0.08%. In Asia, 3 of 7 indexes are higher, from South Korea KOSPI (−1.40%) to Hong Kong Hang Seng (+1.11%).
 
 **Asia**
-Japan Nikkei 225 +0.38%; Hong Kong Hang Seng +1.16%; China Shanghai Composite +0.00%; China Shenzhen Component −0.66%; South Korea KOSPI −1.34%; Taiwan TAIEX +0.05%; Australia ASX 200 −0.08%.
+Japan Nikkei 225 +0.25%; Hong Kong Hang Seng +1.11%; China Shanghai Composite −0.13%; China Shenzhen Component −0.83%; South Korea KOSPI −1.40%; Taiwan TAIEX +0.03%; Australia ASX 200 −0.06%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.78 (+0.06%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.062 (−0.05%); Oil (WTI) 78.42 (−0.65%); Gold 3,560.10 (−0.12%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.77 (+0.05%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.062 (−0.05%); Oil (WTI) 78.37 (−0.71%); Gold 3,561.00 (−0.09%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
@@ -21,7 +21,7 @@ Global: Claude Desktop privacy backlash tests Anthropic’s safety pitch
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,100 (−1.95% 24h, −19.5% 30d) · ETH $1,544 (−2.40% 24h, −6.6% 30d).
+BTC $48,099 (−2.09% 24h, −19.5% 30d) · ETH $1,544 (−2.55% 24h, −6.6% 30d).
 Total mkt cap $1.78T (−3.91%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -36,10 +36,10 @@ Total mkt cap $1.78T (−3.91%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.82 | +0.39% | +0.62% | +2.70% |
-| Gold | 3,560.60 | -1.18% | -2.07% | -2.17% |
-| Oil (WTI) | 78.45 | -1.80% | -4.26% | -5.57% |
-| Bitcoin | 48,100.00 | -1.95% | -2.25% | -19.81% |
+| Dollar Index | 106.83 | +0.40% | +0.63% | +2.71% |
+| Gold | 3,559.30 | -1.22% | -2.11% | -2.21% |
+| Oil (WTI) | 78.39 | -1.88% | -4.33% | -5.65% |
+| Bitcoin | 48,099.00 | -2.09% | -2.24% | -19.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
