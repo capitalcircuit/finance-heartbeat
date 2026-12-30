@@ -1,27 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:06 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.47% · YM +0.10%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.24%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.16% · NQ +0.42% · YM +0.09%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.41%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.37%; Hong Kong Hang Seng +1.72%; China Shanghai Composite +0.87%; China Shenzhen Component +0.64%; South Korea KOSPI −1.24%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.05%.
+Japan Nikkei 225 +0.44%; Hong Kong Hang Seng +1.75%; China Shanghai Composite +0.99%; China Shenzhen Component +0.78%; South Korea KOSPI −1.41%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.03%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.53 (−0.10%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.22 (−0.90%); Gold 3,574.80 (+0.30%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.53 (−0.10%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 78.20 (−0.92%); Gold 3,575.80 (+0.33%); 10-year Treasury yield 5.06%.
 
 **Headlines**
+Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
 China: Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
 Global: Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,729 (−0.58% 24h, −19.3% 30d) · ETH $1,576 (+0.02% 24h, −6.2% 30d).
-Total mkt cap $1.80T (−3.40%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,744 (−0.46% 24h, −19.3% 30d) · ETH $1,577 (+0.21% 24h, −6.2% 30d).
+Total mkt cap $1.81T (−1.47%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +37,10 @@ Total mkt cap $1.80T (−3.40%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.77 | -0.04% | +0.62% | +2.28% |
-| Gold | 3,575.50 | +0.32% | -0.88% | -2.46% |
-| Oil (WTI) | 78.26 | -0.85% | -7.21% | -5.02% |
-| Bitcoin | 48,729.00 | -0.58% | -0.85% | -18.66% |
+| Dollar Index | 106.78 | -0.03% | +0.63% | +2.29% |
+| Gold | 3,575.00 | +0.30% | -0.90% | -2.48% |
+| Oil (WTI) | 78.21 | -0.91% | -7.27% | -5.08% |
+| Bitcoin | 48,744.00 | -0.46% | -0.98% | -18.77% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -106,6 +107,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000](https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
