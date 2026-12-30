@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 8:56 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 9:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.09% · NQ +0.26% · YM +0.04%. In Asia, 4 of 7 indexes are higher, from South Korea KOSPI (−1.34%) to Japan Nikkei 225 (+0.63%).
+U.S. equity futures: ES +0.12% · NQ +0.30% · YM +0.07%. In Asia, 4 of 7 indexes are higher, from South Korea KOSPI (−1.34%) to Japan Nikkei 225 (+0.57%).
 
 **Asia**
-Japan Nikkei 225 +0.63%; Hong Kong Hang Seng +0.42%; China Shanghai Composite +0.27%; China Shenzhen Component +0.10%; South Korea KOSPI −1.34%; Taiwan TAIEX −0.49%; Australia ASX 200 −0.35%.
+Japan Nikkei 225 +0.57%; Hong Kong Hang Seng +0.33%; China Shanghai Composite +0.25%; China Shenzhen Component +0.05%; South Korea KOSPI −1.34%; Taiwan TAIEX −0.32%; Australia ASX 200 −0.32%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.74 (+0.03%); Dollar-yuan (USD/CNY) 6.665 (+0.06%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.46 (−0.60%); Gold 3,562.10 (−0.06%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.74 (+0.04%); Dollar-yuan (USD/CNY) 6.665 (+0.06%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.49 (−0.56%); Gold 3,566.70 (+0.07%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
@@ -21,8 +21,8 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Wh
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,210 (−1.57% 24h, −19.7% 30d) · ETH $1,541 (−2.04% 24h, −6.9% 30d).
-Total mkt cap $1.78T (−3.89%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,155 (−1.49% 24h, −19.9% 30d) · ETH $1,540 (−1.98% 24h, −7.2% 30d).
+Total mkt cap $1.78T (−3.90%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -31,15 +31,14 @@ Total mkt cap $1.78T (−3.89%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
-| Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.81 | +0.39% | +0.62% | +2.70% |
-| Gold | 3,560.30 | -1.19% | -2.08% | -2.18% |
-| Oil (WTI) | 78.50 | -1.74% | -4.20% | -5.51% |
-| Bitcoin | 48,210.00 | -1.57% | -2.04% | -19.64% |
+| Dollar Index | 106.78 | +0.36% | +0.59% | +2.67% |
+| Gold | 3,564.30 | -1.08% | -1.97% | -2.07% |
+| Oil (WTI) | 78.47 | -1.78% | -4.23% | -5.55% |
+| Bitcoin | 48,155.00 | -1.49% | -2.17% | -19.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +60,7 @@ Total mkt cap $1.78T (−3.89%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
