@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:46 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 11:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ +0.11% · YM +0.07%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.70%) to Taiwan TAIEX (+2.41%).
+U.S. equity futures: ES +0.02% · NQ +0.07% · YM +0.06%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.77%) to Taiwan TAIEX (+2.50%).
 
 **Asia**
-Japan Nikkei 225 +0.40%; Hong Kong Hang Seng +1.45%; China Shanghai Composite +0.12%; China Shenzhen Component −0.41%; South Korea KOSPI −1.70%; Taiwan TAIEX +2.41%; Australia ASX 200 −0.33%; India Sensex +0.76%.
+Japan Nikkei 225 +0.36%; Hong Kong Hang Seng +1.45%; China Shanghai Composite +0.12%; China Shenzhen Component −0.41%; South Korea KOSPI −1.77%; Taiwan TAIEX +2.50%; Australia ASX 200 −0.33%; India Sensex +0.76%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.47 (−0.13%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (−0.03%); Oil (WTI) 77.97 (−1.22%); Gold 3,557.80 (−0.18%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.21 (−0.29%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (+0.01%); Oil (WTI) 78.02 (−1.15%); Gold 3,558.90 (−0.15%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
 China: Why young global talent choose to develop their careers in Hong Kong
-Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027
+Global: China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $47,921 (−2.59% 24h, −20.7% 30d) · ETH $1,542 (−2.50% 24h, −7.9% 30d).
+BTC $47,869 (−2.71% 24h, −20.7% 30d) · ETH $1,542 (−2.57% 24h, −7.9% 30d).
 Total mkt cap $1.78T (−4.60%) · BTC dominance 54.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -37,9 +37,9 @@ Total mkt cap $1.78T (−4.60%) · BTC dominance 54.1% · Fear & Greed 10 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.80 | +0.38% | +0.60% | +2.68% |
-| Gold | 3,558.80 | -1.23% | -2.12% | -2.22% |
-| Oil (WTI) | 77.96 | -2.42% | -4.86% | -6.16% |
-| Bitcoin | 47,921.00 | -2.59% | -2.66% | -20.15% |
+| Gold | 3,559.10 | -1.22% | -2.11% | -2.21% |
+| Oil (WTI) | 78.01 | -2.35% | -4.80% | -6.10% |
+| Bitcoin | 47,869.00 | -2.71% | -2.70% | -20.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
