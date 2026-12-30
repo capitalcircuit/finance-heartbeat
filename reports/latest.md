@@ -1,32 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.01% · NQ +0.30% · YM −0.07%. In Asia, 5 of 8 indexes are higher, from India Sensex (−1.18%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.03% · NQ +0.33% · YM −0.03% · RTY +0.00%. Largest SPX constituent move pre-market: OKTA +4.12%.
 
-**Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.18%.
-
-**Europe**
-Euro Stoxx 50 +0.25%; Germany DAX +0.32%; UK FTSE 100 +0.18%; France CAC 40 +0.05%.
+**Movers**
+Up: OKTA +4.12%; AKAM +3.84%; CRWD +3.63%; PANW +3.51%; FTNT +3.45%; FFIV +2.63%.
+Down: NOC −3.49%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.46 (−0.14%); Dollar-yuan (USD/CNY) 6.662 (+0.01%); Euro (EUR/USD) 1.061 (−0.17%); Oil (WTI) 77.31 (−2.05%); Gold 3,560.20 (−0.11%); 10-year Treasury yield 5.06%.
+Oil (WTI) 77.10 (−2.32%); Gold 3,556.90 (−0.20%); 10-year Treasury yield 5.06%; Dollar index 106.91 (+0.09%).
 
-**Headlines**
-Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
-China: Mainland hotel operator hedges peak demand with lease on Hong Kong student housing: analysts
-Global: Claude Desktop privacy backlash tests Anthropic’s safety pitch
-Europe: Google says cutting-edge AI code stolen in Christmas hack
+**Overseas**
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.22%; Germany DAX +0.31%; UK FTSE 100 +0.15%.
+
+**Today**
+U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,762 (+1.03% 24h, −18.3% 30d) · ETH $1,578 (+1.98% 24h, −5.1% 30d).
-Total mkt cap $1.77T (−2.57%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
-
-**Watch next**
-- Thursday, 8:30 AM ET: Initial Jobless Claims.
-- Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
+BTC $48,786 (+1.11% 24h, −17.6% 30d) · ETH $1,579 (+2.08% 24h, −4.2% 30d).
+Total mkt cap $1.78T (−2.40%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -35,12 +29,12 @@ Total mkt cap $1.77T (−2.57%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.72 | +1.09% | -9.39% | -28.42% |
+| VIX | 15.70 | +0.96% | -9.51% | -28.51% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.91 | +0.10% | +0.76% | +2.42% |
-| Gold | 3,559.90 | -0.12% | -1.31% | -2.89% |
-| Oil (WTI) | 77.35 | -2.00% | -8.29% | -6.13% |
-| Bitcoin | 48,762.00 | +1.03% | -2.17% | -18.08% |
+| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
+| Gold | 3,557.00 | -0.20% | -1.39% | -2.97% |
+| Oil (WTI) | 77.27 | -2.10% | -8.38% | -6.23% |
+| Bitcoin | 48,786.00 | +1.11% | -1.99% | -17.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,7 +46,6 @@ Total mkt cap $1.77T (−2.57%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | XOM | 162.84 | +0.89% | +4.45% | +1.66% |
 | PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
-| MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
 | AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
@@ -62,7 +55,7 @@ Total mkt cap $1.77T (−2.57%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 17 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -109,7 +102,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Reckitt to pay up to $425M to settle over 15,000 U.S. baby formula claims, suspends £500M buyback](https://seekingalpha.com/news/4687421-reckitt-to-pay-up-to-425m-to-settle-over-15000-u-s-baby-formula-claims-suspends-500m-buyback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cybersecurity stocks rise after Google AI code breach](https://seekingalpha.com/news/4687422-cybersecurity-stocks-rise-after-google-ai-code-breach?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
