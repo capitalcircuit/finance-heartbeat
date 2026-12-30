@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:26 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.18% · NQ +0.58% · YM +0.06% · RTY +0.19%. Largest SPX constituent move pre-market: AKAM +3.88%.
+U.S. equity futures: ES +0.16% · NQ +0.55% · YM +0.05% · RTY +0.16%. Largest SPX constituent move pre-market: OKTA +3.92%.
 
 **Movers**
-Up: AKAM +3.88%; OKTA +3.51%; NRG +3.38%; CRWD +3.21%; PANW +3.02%; FTNT +3.02%.
+Up: OKTA +3.92%; AKAM +3.88%; CRWD +3.42%; NRG +3.38%; PANW +3.03%; FTNT +2.91%.
 Down: APA −1.67%; TPL −1.63%.
 
 **Macro**
-Oil (WTI) 76.95 (−2.51%); Gold 3,537.70 (−0.74%); 10-year Treasury yield 5.06%; Dollar index 106.98 (+0.16%).
+Oil (WTI) 76.93 (−2.53%); Gold 3,533.90 (−0.85%); 10-year Treasury yield 5.06%; Dollar index 106.97 (+0.16%).
 
 **Overseas**
 Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.26%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
@@ -19,8 +19,8 @@ Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; 
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,538 (+0.71% 24h, −18.0% 30d) · ETH $1,573 (+1.67% 24h, −4.7% 30d).
-Total mkt cap $1.80T (−2.18%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,543 (+0.71% 24h, −18.0% 30d) · ETH $1,573 (+1.66% 24h, −4.7% 30d).
+Total mkt cap $1.80T (−2.20%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−2.18%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.58 | +0.19% | -10.20% | -29.05% |
+| VIX | 15.53 | -0.13% | -10.49% | -29.28% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.99 | +0.16% | +0.83% | +2.49% |
-| Gold | 3,536.00 | -0.79% | -1.98% | -3.54% |
-| Oil (WTI) | 76.97 | -2.48% | -8.74% | -6.59% |
-| Bitcoin | 48,538.00 | +0.71% | -2.68% | -18.50% |
+| Dollar Index | 106.99 | +0.17% | +0.83% | +2.49% |
+| Gold | 3,533.40 | -0.86% | -2.05% | -3.61% |
+| Oil (WTI) | 76.96 | -2.50% | -8.75% | -6.60% |
+| Bitcoin | 48,543.00 | +0.71% | -2.59% | -18.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.80T (−2.18%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,10 +103,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Amplify Travel Tech ETF declares annual dividend of $0.03693](https://seekingalpha.com/news/4687556-amplify-travel-tech-etf-declares-annual-dividend-of-003693?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Talen Energy leads utilities stocks with the highest RSI readings](https://seekingalpha.com/news/4687485-talen-energy-leads-utilities-stocks-with-the-highest-rsi-readings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Riot Platform extends $573M interim financing for Rockdale project](https://seekingalpha.com/news/4687550-riot-platform-extends-573m-interim-financing-for-rockdale-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify Video Game Leaders ETF declares annual dividend of $0.44328](https://seekingalpha.com/news/4687554-amplify-video-game-leaders-etf-declares-annual-dividend-of-044328?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Biggest stock movers Wednesday: ROIV, CRML, SHAZ](https://seekingalpha.com/news/4687389-biggest-stock-movers-wednesday-roiv-crml?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Sprouts Farmers Markets announces sweeping price cuts amid traffic pressure](https://seekingalpha.com/news/4687553-sprouts-farmers-markets-announces-sweeping-price-cuts-amid-traffic-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify Stablecoin Technology Leaders ETF declares annual dividend of $0.30165](https://seekingalpha.com/news/4687558-amplify-stablecoin-technology-leaders-etf-declares-annual-dividend-of-030165?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Slow and steady wins the race? Dollar bulls vs. chip bulls](https://seekingalpha.com/news/4687555-slow-and-steady-wins-the-race-dollar-bulls-vs-chip-bulls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
