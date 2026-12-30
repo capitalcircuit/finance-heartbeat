@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:41 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.32% at 7,369.86 intraday; 84 of 503 constituents higher. Information Technology leads (+0.46%), Materials lags (−0.83%).
+SPX −0.37% at 7,366.40 intraday; 85 of 503 constituents higher. Information Technology leads (+0.48%), Materials lags (−0.81%).
 
 **Equities**
-Nasdaq Comp. −0.37% · INDU −0.42% · RTY −0.68%. Internals: A/D 84/419 · 58% above 200-day MA · 23 within 1% of 52-week high · avg. constituent −0.42% vs. index −0.32%.
+Nasdaq Comp. −0.46% · INDU −0.45% · RTY −0.78%. Internals: A/D 85/418 · 58% above 200-day MA · 25 within 1% of 52-week high · avg. constituent −0.42% vs. index −0.37%.
 
 **Rates, FX, commodities**
-UST 10Y 5.07% (unch.) · DXY 106.81 (−0.00%) · Gold 3,556.80 (−0.21%) · WTI 76.93 (−2.53%).
+UST 10Y 5.07% (unch.) · DXY 106.80 (−0.01%) · Gold 3,550.30 (−0.39%) · WTI 76.85 (−2.64%).
 
 **Volatility**
-VIX 15.44 (−0.11 pts); SPX 20-day realized 20.2%, implied discount of 4.8 vol pts. SPY 0.0% below its 200-day MA; RSI(2) 25.
+VIX 15.68 (+0.13 pts); SPX 20-day realized 20.2%, implied discount of 4.5 vol pts. SPY 0.1% below its 200-day MA; RSI(2) 23.
 
 **Single names**
-Leaders: OKTA +8.14% (with other information technology stocks); DDOG +7.21% (with other information technology stocks); CRWD +6.43% (with other information technology stocks); AKAM +5.55% (with other information technology stocks).
-Laggards: SKYD −4.79% (giving back part of a +27% month); ULTA −3.39%; LRCX −3.05%; CEG −2.63%.
+Leaders: OKTA +8.00% (with other information technology stocks); DDOG +6.93% (with other information technology stocks); CRWD +6.23% (with other information technology stocks); PANW +5.13% (with other information technology stocks).
+Laggards: SKYD −3.92% (giving back part of a +28% month); ULTA −3.32%; LRCX −2.86%; CEG −2.83%.
 
 **Disclosed flows**
 Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,802 (+1.16% 24h, −16.9% 30d) · ETH $1,575 (+1.91% 24h, −3.2% 30d).
+BTC $48,703 (+1.22% 24h, −16.9% 30d) · ETH $1,572 (+2.05% 24h, −3.2% 30d).
 Total mkt cap $1.80T (−2.13%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -34,36 +34,36 @@ Total mkt cap $1.80T (−2.13%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,369.86 | -0.32% | +0.71% | +0.34% |
-| Nasdaq | 24,843.91 | -0.37% | +0.40% | +1.49% |
-| Dow | 50,242.57 | -0.42% | +0.93% | -1.14% |
-| Russell 2000 | 2,668.01 | -0.68% | -0.33% | -3.03% |
-| VIX | 15.44 | -0.71% | -11.01% | -29.69% |
+| S&P 500 | 7,366.40 | -0.37% | +0.66% | +0.30% |
+| Nasdaq | 24,821.12 | -0.46% | +0.30% | +1.40% |
+| Dow | 50,231.31 | -0.45% | +0.90% | -1.17% |
+| Russell 2000 | 2,665.45 | -0.78% | -0.43% | -3.12% |
+| VIX | 15.68 | +0.84% | -9.63% | -28.60% |
 | 10Y Yield | 5.07 | +0.08% | +1.14% | +2.95% |
-| Dollar Index | 106.81 | -0.00% | +0.66% | +2.31% |
-| Gold | 3,556.80 | -0.21% | -1.40% | -2.97% |
-| Oil (WTI) | 76.93 | -2.53% | -8.79% | -6.64% |
-| Bitcoin | 48,802.00 | +1.16% | -2.04% | -17.96% |
+| Dollar Index | 106.80 | -0.01% | +0.65% | +2.31% |
+| Gold | 3,550.30 | -0.39% | -1.58% | -3.15% |
+| Oil (WTI) | 76.85 | -2.64% | -8.88% | -6.74% |
+| Bitcoin | 48,703.00 | +1.22% | -2.30% | -18.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 215.07 | +3.14% | +4.53% | +27.72% |
-| NVDA | 137.77 | -1.67% | +2.10% | -9.69% |
-| META | 710.32 | -1.63% | -2.97% | +12.13% |
-| GOOGL | 281.82 | -1.31% | -2.79% | -4.52% |
-| AAPL | 340.63 | -0.81% | -0.27% | -3.78% |
-| MSFT | 464.71 | +0.62% | +1.26% | -4.62% |
-| JPM | 309.71 | -0.48% | +0.72% | -3.91% |
-| TSLA | 385.78 | +0.40% | -1.63% | -6.76% |
-| XOM | 162.26 | -0.36% | +2.26% | +0.47% |
-| BRK-B | 591.41 | +0.09% | +1.24% | +3.01% |
-| AVGO | 398.19 | +0.05% | +2.38% | +22.78% |
-| AMZN | 274.01 | +0.01% | +0.43% | +5.90% |
+| PLTR | 214.88 | +3.05% | +4.44% | +27.61% |
+| NVDA | 137.67 | -1.74% | +2.03% | -9.75% |
+| META | 709.67 | -1.72% | -3.06% | +12.03% |
+| GOOGL | 281.26 | -1.50% | -2.99% | -4.71% |
+| AAPL | 340.57 | -0.82% | -0.28% | -3.79% |
+| JPM | 309.34 | -0.59% | +0.60% | -4.02% |
+| MSFT | 464.07 | +0.48% | +1.12% | -4.75% |
+| TSLA | 385.71 | +0.38% | -1.64% | -6.77% |
+| XOM | 162.33 | -0.31% | +2.31% | +0.51% |
+| AVGO | 397.54 | -0.11% | +2.21% | +22.58% |
+| BRK-B | 591.49 | +0.10% | +1.25% | +3.03% |
+| AMZN | 273.89 | -0.04% | +0.39% | +5.86% |
 
-**Top gainers:** BB +11.08% · S +11.07% · RBRK +10.81% · AVPT +10.35% · FSLY +9.20% · OKTA +8.15% · RDWR +8.11% · ESTC +7.56%
-**Top losers:** PLBL -7.67% · MAAS -7.43% · USAR -6.85% · ASTS -5.89% · WULF -6.08% · ELVN -6.00% · AGLT -6.02% · HUT -5.70%
-**Most active:** NVDA -1.68% · ANT -0.11% · USAR -6.85% · SNDK -0.14% · IREN -4.53% · IONQ +3.37% · SPCX -2.23% · BB +11.08%
+**Top gainers:** S +11.21% · RBRK +10.69% · BB +11.70% · AVPT +10.35% · FSLY +9.18% · OKTA +8.06% · RDWR +7.74% · NET +7.04%
+**Top losers:** MAAS -8.04% · PLBL -7.97% · USAR -6.26% · ASTS -6.28% · WULF -6.46% · AGLT -6.15% · ELVN -5.81% · HUT -5.89%
+**Most active:** NVDA -1.73% · ANT -0.25% · USAR -6.26% · SNDK -0.24% · IREN -4.69% · SPCX -2.93% · IONQ +3.21% · BB +11.70%
 
 ## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
@@ -112,12 +112,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [NexPoint Real Estate Finance, Inc. 8.50% RED PFD A declares $0.5313 dividend](https://seekingalpha.com/news/4687596-nexpoint-real-estate-finance-inc-8_50-percent-red-pfd-a-declares-0_5313-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Allot climbs 11%, extending its one-month rally](https://seekingalpha.com/news/4687592-allot-climbs-11-percent-extending-its-one-month-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Powerlaw Corp. declares $0.0812 dividend](https://seekingalpha.com/news/4687595-powerlaw-corp-declares-0_0812-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [BlackBerry advances 12% to a new 52-week high](https://seekingalpha.com/news/4687590-blackberry-advances-12-percent-to-a-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Londian Wason New Energy Tech advances 10%, extending its monthly gain](https://seekingalpha.com/news/4687581-londian-wason-new-energy-tech-advances-10-percent-extending-its-monthly-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [newcleo climbs 14% as four-day gains extend](https://seekingalpha.com/news/4687582-newcleo-climbs-14-as-four-day-gains-extend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cloudflare climbs 7% amid cybersecurity stock gains and a 52-week high](https://seekingalpha.com/news/4687599-cloudflare-climbs-7-percent-amid-cybersecurity-stock-gains-and-a-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
