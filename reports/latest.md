@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:56 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.09% · NQ +0.45% · YM +0.00% · RTY +0.08%. Largest SPX constituent move pre-market: NRG +3.38%.
+U.S. equity futures: ES +0.10% · NQ +0.44% · YM +0.02% · RTY +0.10%. Largest SPX constituent move pre-market: NRG +3.79%.
 
 **Movers**
-Up: NRG +3.38%; OKTA +3.33%; AKAM +3.20%; CRWD +3.18%; PANW +2.97%; FTNT +2.83%.
+Up: NRG +3.79%; OKTA +3.50%; AKAM +3.44%; CRWD +3.24%; FTNT +3.00%; PANW +2.97%.
 Down: TPL −1.63%.
 
 **Macro**
-Oil (WTI) 77.14 (−2.27%); Gold 3,543.80 (−0.57%); 10-year Treasury yield 5.09%; Dollar index 106.88 (+0.07%).
+Oil (WTI) 77.06 (−2.37%); Gold 3,547.90 (−0.46%); 10-year Treasury yield 5.08%; Dollar index 106.90 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.26%; Germany DAX +0.35%; UK FTSE 100 +0.11%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.27%; Germany DAX +0.35%; UK FTSE 100 +0.11%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,693 (+0.89% 24h, −18.0% 30d) · ETH $1,577 (+1.93% 24h, −4.7% 30d).
-Total mkt cap $1.81T (−2.00%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,755 (+1.17% 24h, −18.2% 30d) · ETH $1,579 (+2.20% 24h, −4.8% 30d).
+Total mkt cap $1.81T (−1.95%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.81T (−2.00%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.61 | +0.39% | -10.03% | -28.92% |
-| 10Y Yield | 5.09 | +0.49% | +1.56% | +3.37% |
-| Dollar Index | 106.89 | +0.07% | +0.73% | +2.39% |
-| Gold | 3,541.60 | -0.63% | -1.82% | -3.39% |
-| Oil (WTI) | 77.11 | -2.31% | -8.57% | -6.42% |
-| Bitcoin | 48,693.00 | +0.89% | -2.32% | -18.20% |
+| VIX | 15.59 | +0.26% | -10.14% | -29.01% |
+| 10Y Yield | 5.08 | +0.38% | +1.44% | +3.25% |
+| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
+| Gold | 3,544.90 | -0.54% | -1.73% | -3.30% |
+| Oil (WTI) | 76.93 | -2.53% | -8.79% | -6.64% |
+| Bitcoin | 48,755.00 | +1.17% | -2.22% | -18.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,11 +52,11 @@ Total mkt cap $1.81T (−2.00%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 15 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -103,7 +103,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Options traders bet big on 2027 tech rebound](https://seekingalpha.com/news/4687568-options-traders-bet-big-on-2027-tech-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?](https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories)
+- [Apple agrees to pay Samsung 30% more for mobile memory chips: report](https://seekingalpha.com/news/4687569-apple-agrees-to-pay-samsung-30-percent-more-for-mobile-memory-chips-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
