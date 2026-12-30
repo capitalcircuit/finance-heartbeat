@@ -1,27 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 1:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.19% · NQ +0.47% · YM +0.10%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.35%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.19% · NQ +0.47% · YM +0.10%. In Asia, 6 of 8 indexes are higher, from South Korea KOSPI (−1.24%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.44%; Hong Kong Hang Seng +1.73%; China Shanghai Composite +0.93%; China Shenzhen Component +0.72%; South Korea KOSPI −1.35%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.01%.
+Japan Nikkei 225 +0.37%; Hong Kong Hang Seng +1.72%; China Shanghai Composite +0.87%; China Shenzhen Component +0.64%; South Korea KOSPI −1.24%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex +0.05%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.54 (−0.09%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.22 (−0.90%); Gold 3,575.00 (+0.30%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.53 (−0.10%); Dollar-yuan (USD/CNY) 6.663 (+0.03%); Euro (EUR/USD) 1.063 (−0.01%); Oil (WTI) 78.22 (−0.90%); Gold 3,574.80 (+0.30%); 10-year Treasury yield 5.06%.
 
 **Headlines**
-Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
 China: Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules
-Global: From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out
+Global: Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,651 (−0.72% 24h, −19.3% 30d) · ETH $1,575 (−0.04% 24h, −6.2% 30d).
+BTC $48,729 (−0.58% 24h, −19.3% 30d) · ETH $1,576 (+0.02% 24h, −6.2% 30d).
 Total mkt cap $1.80T (−3.40%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -38,9 +37,9 @@ Total mkt cap $1.80T (−3.40%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 106.77 | -0.04% | +0.62% | +2.28% |
-| Gold | 3,573.10 | +0.25% | -0.95% | -2.53% |
-| Oil (WTI) | 78.22 | -0.90% | -7.26% | -5.07% |
-| Bitcoin | 48,651.00 | -0.72% | -1.02% | -18.80% |
+| Gold | 3,575.50 | +0.32% | -0.88% | -2.46% |
+| Oil (WTI) | 78.26 | -0.85% | -7.21% | -5.02% |
+| Bitcoin | 48,729.00 | -0.58% | -0.85% | -18.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,9 +57,9 @@ Total mkt cap $1.80T (−3.40%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -107,10 +106,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out](https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html)
-- [Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report](https://seekingalpha.com/news/4687380-jensen-huang-megaspeed-ties-opened-doors-for-nvidia-ai-chips-in-china---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
