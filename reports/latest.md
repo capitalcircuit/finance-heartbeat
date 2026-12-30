@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:46 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.03% · NQ +0.33% · YM −0.02% · RTY +0.06%. Largest SPX constituent move pre-market: DD +9.39%.
+U.S. equity futures: ES +0.06% · NQ +0.35% · YM +0.03% · RTY +0.10%. Largest SPX constituent move pre-market: OKTA +4.25%.
 
 **Movers**
-Up: DD +9.39%; OKTA +4.16%; AKAM +3.70%; CRWD +3.56%; FTNT +3.50%; PANW +3.07%.
+Up: OKTA +4.25%; AKAM +3.70%; CRWD +3.56%; FTNT +3.42%; PANW +3.16%; FFIV +2.63%.
 Down: NOC −3.49%.
 
 **Macro**
-Oil (WTI) 76.96 (−2.50%); Gold 3,550.60 (−0.38%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.12%).
+Oil (WTI) 76.78 (−2.72%); Gold 3,550.50 (−0.38%); 10-year Treasury yield 5.06%; Dollar index 106.93 (+0.12%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.25%; Germany DAX +0.31%; UK FTSE 100 +0.14%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.24%; Germany DAX +0.30%; UK FTSE 100 +0.15%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,831 (+1.00% 24h, −17.6% 30d) · ETH $1,584 (+2.16% 24h, −4.2% 30d).
-Total mkt cap $1.78T (−1.68%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,721 (+0.91% 24h, −17.6% 30d) · ETH $1,584 (+2.28% 24h, −4.2% 30d).
+Total mkt cap $1.77T (−1.82%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.78T (−1.68%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.68 | +0.84% | -9.63% | -28.60% |
+| VIX | 15.67 | +0.77% | -9.68% | -28.64% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.92 | +0.11% | +0.77% | +2.43% |
-| Gold | 3,550.90 | -0.37% | -1.56% | -3.13% |
-| Oil (WTI) | 76.94 | -2.52% | -8.77% | -6.63% |
-| Bitcoin | 48,831.00 | +1.00% | -2.10% | -18.02% |
+| Dollar Index | 106.93 | +0.11% | +0.77% | +2.43% |
+| Gold | 3,549.60 | -0.41% | -1.60% | -3.17% |
+| Oil (WTI) | 76.86 | -2.62% | -8.87% | -6.72% |
+| Bitcoin | 48,721.00 | +0.91% | -2.37% | -18.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -48,12 +48,13 @@ Total mkt cap $1.78T (−1.68%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
+| AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -102,13 +103,13 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Abacus Flexible Bond Leaders ETF declares $0.0303 dividend](https://seekingalpha.com/news/4687442-abacus-flexible-bond-leaders-etf-declares-0_0303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aptus Enhanced Large Cap ETF declares $0.229 dividend](https://seekingalpha.com/news/4687441-aptus-enhanced-large-cap-etf-declares-0229-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Abacus FCF Innovation Leaders ETF declares $0.0149 dividend](https://seekingalpha.com/news/4687440-abacus-fcf-innovation-leaders-etf-declares-0_0149-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aptus Defined Risk ETF declares $0.3324 dividend](https://seekingalpha.com/news/4687439-aptus-defined-risk-etf-declares-03324-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Aptus Drawdown Managed Equity ETF declares $0.0566 dividend](https://seekingalpha.com/news/4687438-aptus-drawdown-managed-equity-etf-declares-00566-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Abacus FCF Leaders ETF declares $0.1733 dividend](https://seekingalpha.com/news/4687437-abacus-fcf-leaders-etf-declares-0_1733-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Abacus FCF International Leaders ETF declares $0.1802 dividend](https://seekingalpha.com/news/4687435-abacus-fcf-international-leaders-etf-declares-0_1802-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aptus Large Cap Upside ETF declares $0.0432 dividend](https://seekingalpha.com/news/4687448-aptus-large-cap-upside-etf-declares-00432-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Opus Small Cap Value Plus ETF declares $0.1885 dividend](https://seekingalpha.com/news/4687447-opus-small-cap-value-plus-etf-declares-01885-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [McElhenny Sheffield Managed Risk ETF declares $0.1825 dividend](https://seekingalpha.com/news/4687446-mcelhenny-sheffield-managed-risk-etf-declares-01825-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.](https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories)
+- [BondBloxx JP Morgan USD Emerging Mkts 1-10 Yr ETF declares $0.2232 dividend](https://seekingalpha.com/news/4687445-bondbloxx-jp-morgan-usd-emerging-mkts-1minus-10-yr-etf-declares-0_2232-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aptus Enhanced Yield ETF declares $0.1452 dividend](https://seekingalpha.com/news/4687444-aptus-enhanced-yield-etf-declares-01452-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Aptus International Enhanced Yield ETF declares $0.3205 dividend](https://seekingalpha.com/news/4687443-aptus-international-enhanced-yield-etf-declares-03205-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
