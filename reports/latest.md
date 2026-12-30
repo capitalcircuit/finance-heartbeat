@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:41 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.13% · NQ +0.52% · YM +0.01% · RTY +0.11%. Largest SPX constituent move pre-market: NRG +3.80%.
+U.S. equity futures: ES +0.11% · NQ +0.47% · YM +0.02% · RTY +0.10%. Largest SPX constituent move pre-market: NRG +3.61%.
 
 **Movers**
-Up: NRG +3.80%; OKTA +3.78%; AKAM +3.44%; CRWD +3.37%; PANW +2.92%; FTNT +2.78%.
+Up: NRG +3.61%; OKTA +3.59%; CRWD +3.37%; AKAM +3.28%; PANW +2.95%; FTNT +2.88%.
 Down: TPL −1.63%; VLO −1.52%.
 
 **Macro**
-Oil (WTI) 77.06 (−2.37%); Gold 3,539.00 (−0.71%); 10-year Treasury yield 5.08%; Dollar index 106.95 (+0.13%).
+Oil (WTI) 77.15 (−2.26%); Gold 3,538.90 (−0.71%); 10-year Treasury yield 5.09%; Dollar index 106.90 (+0.09%).
 
 **Overseas**
 Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.26%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
@@ -19,7 +19,7 @@ Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; 
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,608 (+1.02% 24h, −18.0% 30d) · ETH $1,574 (+1.92% 24h, −4.7% 30d).
+BTC $48,643 (+1.05% 24h, −18.0% 30d) · ETH $1,575 (+2.10% 24h, −4.7% 30d).
 Total mkt cap $1.80T (−2.13%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−2.13%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.60 | +0.32% | -10.09% | -28.96% |
-| 10Y Yield | 5.08 | +0.41% | +1.48% | +3.29% |
-| Dollar Index | 106.95 | +0.13% | +0.80% | +2.46% |
-| Gold | 3,537.70 | -0.74% | -1.93% | -3.49% |
-| Oil (WTI) | 77.12 | -2.29% | -8.56% | -6.41% |
-| Bitcoin | 48,608.00 | +1.02% | -2.49% | -18.34% |
+| VIX | 15.59 | +0.26% | -10.14% | -29.01% |
+| 10Y Yield | 5.09 | +0.49% | +1.56% | +3.37% |
+| Dollar Index | 106.91 | +0.10% | +0.76% | +2.42% |
+| Gold | 3,538.50 | -0.72% | -1.91% | -3.47% |
+| Oil (WTI) | 77.18 | -2.22% | -8.49% | -6.33% |
+| Bitcoin | 48,643.00 | +1.05% | -2.32% | -18.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,13 +56,17 @@ Total mkt cap $1.80T (−2.13%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 7 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BORR](https://www.sec.gov/Archives/edgar/data/1715497/000162828026081463/0001628280-26-081463-index.htm) | Troim Tor Olav | Director | $18.20M | 7.8 | +7.8% | 2026-12-30 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
+- **BORR** (Borr Drilling Ltd): 3 insiders, $21.11M
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
-- **BORR** (Borr Drilling Ltd): 3 insiders, $2.91M
 - **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
 - **CLDI** (Calidi Biotherapeutics, Inc.): 3 insiders, $950.00K
 - **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
@@ -103,7 +107,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Oxford Lane Capital announces 1-for-10 reverse stock split](https://seekingalpha.com/news/4687562-oxford-lane-capital-announces-1-for-10-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Biofrontera announces $7M private placement](https://seekingalpha.com/news/4687565-biofrontera-announces-7m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cuba strike poses limited near-term market risk, Brooks says](https://seekingalpha.com/news/4687563-cuba-strike-poses-limited-near-term-market-risk-brooks-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Applied Materials, KLA Corp may benefit as 3D-stacked DRAM usage rises: Wedbush](https://seekingalpha.com/news/4687560-applied-materials-kla-corp-may-benefit-as-3d-stacked-dram-usage-rises-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
