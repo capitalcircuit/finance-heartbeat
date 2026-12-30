@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -24,8 +24,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,893 (+1.90% 24h, −16.9% 30d) · ETH $1,572 (+2.34% 24h, −4.0% 30d).
-Total mkt cap $1.80T (−1.33%) · BTC dominance 54.4% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $49,006 (+2.01% 24h, −16.9% 30d) · ETH $1,574 (+2.34% 24h, −4.0% 30d).
+Total mkt cap $1.81T (−1.14%) · BTC dominance 54.4% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -43,7 +43,7 @@ Total mkt cap $1.80T (−1.33%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 | Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
 | Gold | 3,532.40 | -0.89% | -2.08% | -3.64% |
 | Oil (WTI) | 77.07 | -2.36% | -8.62% | -6.47% |
-| Bitcoin | 48,893.00 | +1.90% | -1.70% | -17.68% |
+| Bitcoin | 49,006.00 | +2.01% | -1.80% | -17.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,10 +65,10 @@ Total mkt cap $1.80T (−1.33%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12% · GRAB -2.25%
 
-## 🟢 Insider Buys (1 new, 9 filings checked)
+## 🟢 Insider Buys (1 new, 16 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [SDHY](https://www.sec.gov/Archives/edgar/data/1601702/000160170226000001/0001601702-26-000001-index.htm) | Cignarella Robert | Portfolio Manager | $668.33K | 3.8 | +128.6% | 2026-12-29 |
+| [FUND](https://www.sec.gov/Archives/edgar/data/1185838/000119312526515397/0001193125-26-515397-index.htm) | George W Whitney | 10% Owner, Director, Senior Portfolio Manager | $4.81M | 4.2 | +23.5% | 2026-12-29 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -114,9 +114,6 @@ Total mkt cap $1.80T (−1.33%) · BTC dominance 54.4% · Fear & Greed 10 (extre
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [GBX International to acquire Alternative Canning Solutions](https://seekingalpha.com/news/4687716-gbx-international-to-acquire-alternative-canning-solutions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
