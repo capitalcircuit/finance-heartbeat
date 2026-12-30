@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Tue Dec 29, 2026 10:06 PM ET
+# 📈 Finance Heartbeat — Tue Dec 29, 2026 10:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.06% · NQ +0.15% · YM +0.03%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−1.61%) to Hong Kong Hang Seng (+1.08%).
+U.S. equity futures: ES +0.04% · NQ +0.16% · YM +0.02%. In Asia, 2 of 7 indexes are higher, from South Korea KOSPI (−1.61%) to Hong Kong Hang Seng (+1.03%).
 
 **Asia**
-Japan Nikkei 225 +0.38%; Hong Kong Hang Seng +1.08%; China Shanghai Composite −0.08%; China Shenzhen Component −0.75%; South Korea KOSPI −1.61%; Taiwan TAIEX −0.31%; Australia ASX 200 −0.10%.
+Japan Nikkei 225 +0.38%; Hong Kong Hang Seng +1.03%; China Shanghai Composite −0.07%; China Shenzhen Component −0.79%; South Korea KOSPI −1.61%; Taiwan TAIEX −0.18%; Australia ASX 200 −0.09%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.77 (+0.05%); Dollar-yuan (USD/CNY) 6.664 (+0.04%); Euro (EUR/USD) 1.063 (−0.03%); Oil (WTI) 78.65 (−0.35%); Gold 3,562.90 (−0.04%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.78 (+0.06%); Dollar-yuan (USD/CNY) 6.664 (+0.04%); Euro (EUR/USD) 1.062 (−0.05%); Oil (WTI) 78.53 (−0.51%); Gold 3,563.00 (−0.03%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Google says hacker stole code of two Gemini AI models in data breach
 China: China offers first-time EV buyers 12% subsidy to revive slowing car market
-Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027
+Global: Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $48,176 (−1.44% 24h, −19.5% 30d) · ETH $1,544 (−1.89% 24h, −6.6% 30d).
-Total mkt cap $1.79T (−3.87%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,215 (−1.30% 24h, −19.5% 30d) · ETH $1,545 (−1.85% 24h, −6.6% 30d).
+Total mkt cap $1.79T (−3.80%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -36,10 +36,10 @@ Total mkt cap $1.79T (−3.87%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.78 | +0.36% | +0.58% | +2.66% |
-| Gold | 3,562.80 | -1.12% | -2.01% | -2.11% |
-| Oil (WTI) | 78.66 | -1.54% | -4.00% | -5.32% |
-| Bitcoin | 48,176.00 | -1.44% | -2.04% | -19.63% |
+| Dollar Index | 106.78 | +0.36% | +0.59% | +2.67% |
+| Gold | 3,562.00 | -1.14% | -2.03% | -2.13% |
+| Oil (WTI) | 78.52 | -1.71% | -4.17% | -5.49% |
+| Bitcoin | 48,215.00 | -1.30% | -1.94% | -19.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -47,6 +47,7 @@ Total mkt cap $1.79T (−3.87%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | GOOGL | 285.55 | -1.59% | -1.59% | +3.85% |
 | AVGO | 397.98 | -1.52% | -0.45% | +27.42% |
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
+| META | 722.07 | -0.97% | -0.06% | +14.80% |
 | XOM | 162.84 | +0.89% | +4.45% | +1.66% |
 | PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
@@ -105,6 +106,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes](https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
