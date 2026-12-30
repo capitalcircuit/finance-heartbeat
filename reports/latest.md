@@ -1,22 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.14% · NQ +0.49% · YM +0.10% · RTY +0.18%. Largest SPX constituent move pre-market: AKAM +3.87%.
+U.S. equity futures: ES +0.13% · NQ +0.48% · YM +0.09% · RTY +0.19%. Largest SPX constituent move pre-market: AKAM +4.10%.
 
 **Movers**
-Up: AKAM +3.87%; OKTA +3.84%; CRWD +3.26%; PANW +3.16%; FTNT +3.10%; FFIV +2.52%.
-Down: EBAY −1.71%; EQT −1.64%.
+Up: AKAM +4.10%; OKTA +3.87%; PANW +3.21%; CRWD +3.03%; FTNT +2.88%; FFIV +2.52%.
+Down: AZO −2.33%; EBAY −1.71%; EQT −1.64%.
 
 **Macro**
-Oil (WTI) 76.79 (−2.71%); Gold 3,547.60 (−0.47%); 10-year Treasury yield 5.06%; Dollar index 106.91 (+0.10%).
+Oil (WTI) 76.85 (−2.64%); Gold 3,547.10 (−0.48%); 10-year Treasury yield 5.06%; Dollar index 106.91 (+0.10%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.22%; Germany DAX +0.29%; UK FTSE 100 +0.13%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.20%; Germany DAX +0.29%; UK FTSE 100 +0.14%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
+
+**Crypto**
+BTC $48,624 (+0.64% 24h, −18.5% 30d) · ETH $1,574 (+1.70% 24h, −5.2% 30d).
+Total mkt cap $1.77T (−3.60%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -25,12 +29,12 @@ U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.63 | +0.51% | -9.91% | -28.83% |
+| VIX | 15.59 | +0.26% | -10.14% | -29.01% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.92 | +0.10% | +0.76% | +2.42% |
-| Gold | 3,547.20 | -0.48% | -1.67% | -3.24% |
-| Oil (WTI) | 76.76 | -2.75% | -8.99% | -6.84% |
-| Bitcoin | 48,660.38 | +1.31% | -2.40% | -18.27% |
+| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
+| Gold | 3,549.30 | -0.42% | -1.61% | -3.18% |
+| Oil (WTI) | 76.80 | -2.70% | -8.94% | -6.80% |
+| Bitcoin | 48,624.00 | +0.64% | -2.53% | -18.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -40,7 +44,6 @@ U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 | NVDA | 140.11 | -1.23% | -0.94% | -6.90% |
 | META | 722.07 | -0.97% | -0.06% | +14.80% |
 | XOM | 162.84 | +0.89% | +4.45% | +1.66% |
-| PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
@@ -48,11 +51,11 @@ U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -99,13 +102,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [YieldMax SNOW Option Income Strategy ETF declares $0.1072 dividend](https://seekingalpha.com/news/4687499-yieldmax-snow-option-income-strategy-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax TSLA Option Income Strategy ETF declares $0.1502 dividend](https://seekingalpha.com/news/4687498-yieldmax-tsla-option-income-strategy-etf-declares-0_1502-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax TSM Option Income Strategy ETF declares $0.0747 dividend](https://seekingalpha.com/news/4687497-yieldmax-tsm-option-income-strategy-etf-declares-0_0747-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax MSTR Short Option Income Strategy ETF declares $0.3642 dividend](https://seekingalpha.com/news/4687495-yieldmax-mstr-short-option-income-strategy-etf-declares-0_3642-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax XOM Option Income Strategy ETF declares $0.0487 dividend](https://seekingalpha.com/news/4687494-yieldmax-xom-option-income-strategy-etf-declares-0_0487-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax XYZ Option Income Strategy ETF declares $0.1579 dividend](https://seekingalpha.com/news/4687493-yieldmax-xyz-option-income-strategy-etf-declares-0_1579-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [YieldMax ANT Option Income Strategy ETF declares $1.3379 dividend](https://seekingalpha.com/news/4687492-yieldmax-ant-option-income-strategy-etf-declares-1_3379-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify Samsung SOFR ETF declares $0.3362 dividend](https://seekingalpha.com/news/4687501-amplify-samsung-sofr-etf-declares-0_3362-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [YieldMax SMCI Option Income Strategy ETF declares $0.0398 dividend](https://seekingalpha.com/news/4687500-yieldmax-smci-option-income-strategy-etf-declares-0_0398-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [After years of waiting, some rare disease patients got first treatments this year](https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
