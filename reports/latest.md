@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:16 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.15% · NQ +0.53% · YM +0.05% · RTY +0.17%. Largest SPX constituent move pre-market: AKAM +4.55%.
+U.S. equity futures: ES +0.15% · NQ +0.55% · YM +0.03% · RTY +0.15%. Largest SPX constituent move pre-market: AKAM +4.10%.
 
 **Movers**
-Up: AKAM +4.55%; OKTA +4.08%; NRG +3.89%; CRWD +3.52%; PANW +3.16%; FTNT +2.95%.
+Up: AKAM +4.10%; OKTA +3.92%; NRG +3.89%; CRWD +3.37%; FTNT +3.07%; PANW +2.92%.
 Down: APA −1.67%; TPL −1.63%.
 
 **Macro**
-Oil (WTI) 76.87 (−2.61%); Gold 3,537.80 (−0.74%); 10-year Treasury yield 5.06%; Dollar index 107.01 (+0.19%).
+Oil (WTI) 77.04 (−2.39%); Gold 3,537.10 (−0.76%); 10-year Treasury yield 5.06%; Dollar index 106.98 (+0.17%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.20%; Germany DAX +0.29%; UK FTSE 100 +0.12%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.24%; Germany DAX +0.35%; UK FTSE 100 +0.14%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,574 (+0.59% 24h, −18.0% 30d) · ETH $1,575 (+1.71% 24h, −4.7% 30d).
-Total mkt cap $1.80T (−2.14%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,565 (+0.74% 24h, −18.0% 30d) · ETH $1,574 (+1.75% 24h, −4.7% 30d).
+Total mkt cap $1.80T (−2.18%) · BTC dominance 54.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.80T (−2.14%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.56 | +0.06% | -10.32% | -29.14% |
+| VIX | 15.57 | +0.13% | -10.26% | -29.10% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
 | Dollar Index | 107.00 | +0.18% | +0.84% | +2.50% |
-| Gold | 3,536.50 | -0.78% | -1.96% | -3.53% |
-| Oil (WTI) | 76.87 | -2.61% | -8.86% | -6.71% |
-| Bitcoin | 48,574.00 | +0.59% | -2.60% | -18.43% |
+| Gold | 3,535.90 | -0.79% | -1.98% | -3.54% |
+| Oil (WTI) | 77.05 | -2.38% | -8.64% | -6.49% |
+| Bitcoin | 48,565.00 | +0.74% | -2.63% | -18.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,14 +49,13 @@ Total mkt cap $1.80T (−2.14%) · BTC dominance 54.2% · Fear & Greed 10 (extre
 | MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
 | AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
-| JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -101,6 +100,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Bombshell court ruling takes down one of crypto’s hottest trades](https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html)
+- [Amplify Bloomberg AI Equal Weight ETF declares annual dividend of $0.13828](https://seekingalpha.com/news/4687552-amplify-bloomberg-ai-equal-weight-etf-declares-annual-dividend-of-013828?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
