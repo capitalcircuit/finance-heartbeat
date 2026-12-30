@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 11:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 11:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Wed 11:01 AM ET)_
+
 **Bottom line**
 SPX −0.37% at 7,366.12 intraday; 92 of 503 constituents higher. Information Technology leads (+0.57%), Materials lags (−0.90%).
 
@@ -34,38 +36,37 @@ Total mkt cap $1.81T (−1.79%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,366.12 | -0.37% | +0.66% | +0.29% |
-| Nasdaq | 24,822.59 | -0.46% | +0.31% | +1.40% |
-| Dow | 50,239.46 | -0.43% | +0.92% | -1.15% |
-| Russell 2000 | 2,659.63 | -0.99% | -0.64% | -3.33% |
-| VIX | 16.06 | +3.28% | -7.44% | -26.87% |
-| 10Y Yield | 5.07 | +0.08% | +1.14% | +2.95% |
-| Dollar Index | 106.78 | -0.03% | +0.63% | +2.29% |
-| Gold | 3,550.00 | -0.40% | -1.59% | -3.16% |
+| Nasdaq | 24,811.41 | -0.50% | +0.26% | +1.36% |
+| Dow | 50,221.44 | -0.46% | +0.88% | -1.19% |
+| Russell 2000 | 2,660.12 | -0.98% | -0.63% | -3.31% |
+| VIX | 15.93 | +2.44% | -8.18% | -27.46% |
+| 10Y Yield | 5.07 | +0.16% | +1.22% | +3.03% |
+| Dollar Index | 106.81 | +0.00% | +0.66% | +2.32% |
+| Gold | 3,547.60 | -0.47% | -1.65% | -3.22% |
 | Oil (WTI) | 76.88 | -2.60% | -8.85% | -6.70% |
-| Bitcoin | 48,842.00 | +1.32% | -2.09% | -18.01% |
+| Bitcoin | 48,858.00 | +1.43% | -1.96% | -17.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 214.24 | +2.74% | +4.13% | +27.23% |
-| NVDA | 137.60 | -1.79% | +1.98% | -9.80% |
-| META | 709.14 | -1.79% | -3.13% | +11.95% |
-| GOOGL | 281.88 | -1.29% | -2.77% | -4.50% |
-| AAPL | 339.96 | -1.00% | -0.46% | -3.97% |
-| JPM | 309.36 | -0.59% | +0.60% | -4.02% |
-| TSLA | 386.25 | +0.52% | -1.51% | -6.64% |
-| MSFT | 463.88 | +0.44% | +1.08% | -4.79% |
-| XOM | 162.17 | -0.41% | +2.21% | +0.41% |
-| AVGO | 396.90 | -0.27% | +2.05% | +22.39% |
-| BRK-B | 592.13 | +0.21% | +1.36% | +3.14% |
-| AMZN | 273.82 | -0.06% | +0.36% | +5.83% |
+| PLTR | 213.68 | +2.47% | +3.85% | +26.90% |
+| NVDA | 137.54 | -1.83% | +1.93% | -9.84% |
+| META | 709.01 | -1.81% | -3.15% | +11.93% |
+| GOOGL | 281.89 | -1.28% | -2.77% | -4.49% |
+| AAPL | 340.24 | -0.92% | -0.38% | -3.89% |
+| JPM | 309.48 | -0.55% | +0.64% | -3.98% |
+| MSFT | 464.12 | +0.49% | +1.14% | -4.74% |
+| XOM | 162.05 | -0.49% | +2.13% | +0.34% |
+| TSLA | 385.56 | +0.34% | -1.68% | -6.81% |
+| AVGO | 396.72 | -0.32% | +2.00% | +22.33% |
+| BRK-B | 591.90 | +0.17% | +1.32% | +3.10% |
+| AMZN | 273.75 | -0.09% | +0.34% | +5.80% |
 
-**Top gainers:** BB +13.01% · S +11.96% · RBRK +10.95% · AVPT +10.56% · FSLY +9.55% · OKTA +8.46% · RDWR +7.98% · ESTC +7.04%
-**Top losers:** MAAS -11.14% · USAR -8.03% · PLBL -7.97% · AGLT -6.80% · ELVN -6.95% · ASTS -6.61% · HUT -5.58% · WULF -5.16%
-**Most active:** NVDA -1.79% · ANT -0.30% · USAR -8.03% · SNDK -0.02% · IREN -4.18% · SPCX -2.89% · IONQ +3.34% · STLA -1.13%
+**Top gainers:** BB +12.52% · S +11.32% · RBRK +10.60% · AVPT +10.67% · FSLY +8.81% · OKTA +8.27% · RDWR +7.96% · ESTC +7.42%
+**Top losers:** MAAS -10.94% · USAR -8.28% · AGLT -8.17% · PLBL -8.27% · ELVN -6.76% · ASTS -6.57% · HUT -5.60% · COAG -5.22%
+**Most active:** NVDA -1.83% · ANT -0.63% · USAR -8.28% · SNDK +0.05% · IREN -4.22% · SPCX -3.11% · IONQ +3.57% · STLA -0.97%
 
-## 🟢 Insider Buys (0 new, 38 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -112,11 +113,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Amplify SILJ Junior Silver Miners Covered Call ETF declares $0.395 dividend](https://seekingalpha.com/news/4687613-amplify-silj-junior-silver-miners-covered-call-etf-declares-0_395-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify Samsung SOFR ETF declares $0.3361 dividend](https://seekingalpha.com/news/4687612-amplify-samsung-sofr-etf-declares-0_3361-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify Cash Flow Dividend Leaders ETF declares $0.0365 dividend](https://seekingalpha.com/news/4687610-amplify-cash-flow-dividend-leaders-etf-declares-0_0365-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify TLT US Treasury 12% Option Income ETF declares $0.206 dividend](https://seekingalpha.com/news/4687609-amplify-tlt-us-treasury-12-percent-option-income-etf-declares-0_206-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Amplify COWS Covered Call ETF declares $0.21 dividend](https://seekingalpha.com/news/4687608-amplify-cows-covered-call-etf-declares-0_21-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk](https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories)
+- [U.S. equities drift lower heading into year-end](https://seekingalpha.com/news/4687575-u-s-equities-and-yields-tread-water-into-year-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Amplify HYG High Yield 10% Target Income ETF declares $0.1959 dividend](https://seekingalpha.com/news/4687615-amplify-hyg-high-yield-10-percent-target-income-etf-declares-0_1959-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
