@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:12 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.30% · YM −0.05% · RTY −0.01%. Largest SPX constituent move pre-market: OKTA +4.12%.
+U.S. equity futures: ES +0.00% · NQ +0.28% · YM −0.06% · RTY −0.01%. Largest SPX constituent move pre-market: OKTA +4.12%.
 
 **Movers**
-Up: OKTA +4.12%; AKAM +3.44%; CRWD +3.40%; FTNT +3.36%; PANW +3.07%; FFIV +2.63%.
+Up: OKTA +4.12%; CRWD +3.52%; AKAM +3.44%; PANW +3.35%; FTNT +3.26%; FFIV +2.63%.
 Down: NOC −3.49%.
 
 **Macro**
-Oil (WTI) 77.04 (−2.39%); Gold 3,555.60 (−0.24%); 10-year Treasury yield 5.06%; Dollar index 106.89 (+0.08%).
+Oil (WTI) 77.03 (−2.41%); Gold 3,555.30 (−0.25%); 10-year Treasury yield 5.06%; Dollar index 106.89 (+0.08%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.28%; Germany DAX +0.35%; UK FTSE 100 +0.13%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.22%; Germany DAX +0.29%; UK FTSE 100 +0.10%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,720 (+1.00% 24h, −17.6% 30d) · ETH $1,578 (+2.00% 24h, −4.2% 30d).
+BTC $48,692 (+0.95% 24h, −17.6% 30d) · ETH $1,578 (+2.01% 24h, −4.2% 30d).
 Total mkt cap $1.77T (−1.97%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.77T (−1.97%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.68 | +0.84% | -9.63% | -28.60% |
+| VIX | 15.70 | +0.96% | -9.51% | -28.51% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.87 | +0.06% | +0.72% | +2.38% |
-| Gold | 3,556.20 | -0.22% | -1.42% | -2.99% |
-| Oil (WTI) | 77.06 | -2.37% | -8.63% | -6.48% |
-| Bitcoin | 48,720.00 | +1.00% | -2.27% | -18.16% |
+| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
+| Gold | 3,555.40 | -0.25% | -1.44% | -3.01% |
+| Oil (WTI) | 76.98 | -2.47% | -8.73% | -6.58% |
+| Bitcoin | 48,692.00 | +0.95% | -2.25% | -18.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,16 +52,12 @@ Total mkt cap $1.77T (−1.97%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
+**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [YSG](https://www.sec.gov/Archives/edgar/data/1819580/000119312526513915/0001193125-26-513915-index.htm) | Yang Donghao | Chief Financial Officer, Director | $184.65K | 3.3 | +1.5% | 2026-12-29 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 4 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -107,7 +103,7 @@ Total mkt cap $1.77T (−1.97%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [AM Markets: Nvidia's China channel, Naver deal blocked, and more](https://seekingalpha.com/news/4687424-am-markets-nvidias-china-channel-naver-deal-blocked-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Microsoft, Palantir, Apple, CrowdStrike and Amazon are Dan Ives’ top tech picks for 2027](https://seekingalpha.com/news/4687425-microsoft-palantir-apple-crowdstrike-and-amazon-are-dan-ives-top-tech-picks-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
