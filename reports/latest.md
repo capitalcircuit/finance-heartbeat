@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.08% · NQ +0.35% · YM +0.02%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.08% · NQ +0.34% · YM +0.02%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
 Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.41%.
 
 **Europe**
-Euro Stoxx 50 +0.42%; Germany DAX +0.51%; UK FTSE 100 +0.31%; France CAC 40 +0.21%.
+Euro Stoxx 50 +0.45%; Germany DAX +0.53%; UK FTSE 100 +0.31%; France CAC 40 +0.22%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.46 (−0.14%); Dollar-yuan (USD/CNY) 6.652 (−0.13%); Euro (EUR/USD) 1.061 (−0.16%); Oil (WTI) 77.22 (−2.17%); Gold 3,559.10 (−0.14%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.48 (−0.13%); Dollar-yuan (USD/CNY) 6.652 (−0.13%); Euro (EUR/USD) 1.061 (−0.17%); Oil (WTI) 77.15 (−2.26%); Gold 3,559.40 (−0.13%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -21,7 +21,7 @@ Global: Trump says patience with 'Cuban dictatorship is not unlimited' as UN chi
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,625 (+0.04% 24h, −18.3% 30d) · ETH $1,573 (+1.03% 24h, −5.1% 30d).
+BTC $48,613 (−0.03% 24h, −18.3% 30d) · ETH $1,573 (+1.01% 24h, −5.1% 30d).
 Total mkt cap $1.77T (−2.67%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -37,10 +37,10 @@ Total mkt cap $1.77T (−2.67%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.64 | +0.58% | -9.86% | -28.78% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.93 | +0.11% | +0.77% | +2.43% |
-| Gold | 3,559.10 | -0.14% | -1.34% | -2.91% |
-| Oil (WTI) | 77.41 | -1.93% | -8.22% | -6.06% |
-| Bitcoin | 48,625.00 | +0.04% | -2.47% | -18.33% |
+| Dollar Index | 106.90 | +0.09% | +0.75% | +2.41% |
+| Gold | 3,559.70 | -0.13% | -1.32% | -2.89% |
+| Oil (WTI) | 77.11 | -2.31% | -8.57% | -6.42% |
+| Bitcoin | 48,613.00 | -0.03% | -2.44% | -18.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,6 +107,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years](https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
