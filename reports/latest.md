@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:21 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,10 +9,10 @@ SPX −0.84% at 7,331.44 at the close; 67 of 503 constituents higher. Informatio
 Nasdaq Comp. −0.83% · INDU −0.98% · RTY −1.53%. Internals: A/D 67/436 · 56% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.93% vs. index −0.84%.
 
 **Rates, FX, commodities**
-UST 10Y 5.06% (−1 bp) · DXY 106.98 (+0.16%) · Gold 3,532.40 (−0.89%) · WTI 77.07 (−2.36%).
+UST 10Y 5.06% (−1 bp) · DXY 106.99 (+0.17%) · Gold 3,532.40 (−0.89%) · WTI 77.07 (−2.36%).
 
 **Volatility**
-VIX 16.84 (+1.29 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
+VIX 16.77 (+1.22 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
 
 **Single names**
 Leaders: OKTA +4.76% (with other information technology stocks); GEN +4.59% (with other information technology stocks); ABT +4.17% (with other health care stocks); DDOG +3.79% (with other information technology stocks).
@@ -24,7 +24,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,396 (+0.89% 24h, −16.9% 30d) · ETH $1,559 (+1.51% 24h, −4.0% 30d).
+BTC $48,505 (+1.13% 24h, −16.9% 30d) · ETH $1,560 (+1.60% 24h, −4.0% 30d).
 Total mkt cap $1.79T (−2.10%) · BTC dominance 54.3% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Calendar**
@@ -38,12 +38,12 @@ Total mkt cap $1.79T (−2.10%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 16.84 | +8.30% | -2.94% | -23.32% |
+| VIX | 16.77 | +7.85% | -3.34% | -23.63% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
+| Dollar Index | 106.99 | +0.17% | +0.83% | +2.49% |
 | Gold | 3,532.40 | -0.89% | -2.08% | -3.64% |
 | Oil (WTI) | 77.07 | -2.36% | -8.62% | -6.47% |
-| Bitcoin | 48,396.00 | +0.89% | -2.92% | -18.70% |
+| Bitcoin | 48,505.00 | +1.13% | -2.67% | -18.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,9 +63,9 @@ Total mkt cap $1.79T (−2.10%) · BTC dominance 54.3% · Fear & Greed 10 (extre
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12% · GRAB -2.25%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · GRAB -2.25% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 24 filings checked)
+## 🟢 Insider Buys (0 new, 13 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -112,8 +112,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [SA analyst warns that Fed minutes signal a difficult 2027 ahead](https://seekingalpha.com/news/4687711-sa-analyst-warns-that-fed-minutes-signal-a-difficult-2027-ahead?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Fiserv names Andrew Gelb chief operating officer](https://seekingalpha.com/news/4687712-fiserv-names-andrew-gelb-chief-operating-officer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Cemtrex reports FY 2026 results](https://seekingalpha.com/news/4687715-cemtrex-reports-fy-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [3 things to look out for on Thursday](https://seekingalpha.com/news/4687714-3-things-to-look-out-for-on-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
