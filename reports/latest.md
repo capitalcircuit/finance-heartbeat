@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 12:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.06% · NQ +0.13% · YM +0.09%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.78%) to Taiwan TAIEX (+2.40%).
+U.S. equity futures: ES +0.04% · NQ +0.11% · YM +0.09%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.78%) to Taiwan TAIEX (+2.34%).
 
 **Asia**
-Japan Nikkei 225 +0.31%; Hong Kong Hang Seng +1.45%; China Shanghai Composite +0.12%; China Shenzhen Component −0.41%; South Korea KOSPI −1.78%; Taiwan TAIEX +2.40%; Australia ASX 200 −0.31%; India Sensex +0.69%.
+Japan Nikkei 225 +0.28%; Hong Kong Hang Seng +1.45%; China Shanghai Composite +0.12%; China Shenzhen Component −0.41%; South Korea KOSPI −1.78%; Taiwan TAIEX +2.34%; Australia ASX 200 −0.32%; India Sensex +0.72%.
 
 **Europe**
 Euro Stoxx 50 +0.10%; Germany DAX +0.15%; UK FTSE 100 +0.07%; France CAC 40 −0.06%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.34 (−0.21%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 77.93 (−1.27%); Gold 3,564.30 (+0.00%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.33 (−0.22%); Dollar-yuan (USD/CNY) 6.663 (+0.04%); Euro (EUR/USD) 1.063 (−0.02%); Oil (WTI) 77.99 (−1.19%); Gold 3,564.60 (+0.01%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Nissan shares head for worst year since 2008 as woes persist
@@ -21,7 +21,7 @@ Global: China's stock market is headed for its worst year since 2022. Here’s w
 Europe: Google says cutting-edge AI code stolen in Christmas hack
 
 **Crypto**
-BTC $47,894 (−2.46% 24h, −20.7% 30d) · ETH $1,543 (−2.26% 24h, −7.9% 30d).
+BTC $48,059 (−2.15% 24h, −20.7% 30d) · ETH $1,548 (−1.98% 24h, −7.9% 30d).
 Total mkt cap $1.78T (−4.58%) · BTC dominance 54.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -37,10 +37,10 @@ Total mkt cap $1.78T (−4.58%) · BTC dominance 54.1% · Fear & Greed 10 (extre
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
 | VIX | 15.55 | +0.78% | -8.53% | -34.69% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.70 | +0.29% | +0.51% | +2.59% |
-| Gold | 3,564.70 | -1.07% | -1.96% | -2.06% |
-| Oil (WTI) | 77.92 | -2.47% | -4.91% | -6.21% |
-| Bitcoin | 47,894.00 | -2.46% | -2.50% | -20.02% |
+| Dollar Index | 106.74 | +0.32% | +0.55% | +2.63% |
+| Gold | 3,564.60 | -1.07% | -1.96% | -2.06% |
+| Oil (WTI) | 77.93 | -2.45% | -4.89% | -6.20% |
+| Bitcoin | 48,059.00 | -2.15% | -2.30% | -19.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,9 +58,9 @@ Total mkt cap $1.78T (−4.58%) · BTC dominance 54.1% · Fear & Greed 10 (extre
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -109,9 +109,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Delixy Holdings Limited GAAP EPS of $0.07, revenue of $119.17M](https://seekingalpha.com/news/4687377-delixy-holdings-limited-gaap-eps-of-007-revenue-of-11917m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [1933 Industries reports Q1 results](https://seekingalpha.com/news/4687376-1933-industries-reports-q1-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Medical Properties Trust declares $0.09 per share quarterly dividend split between cash and stock](https://seekingalpha.com/news/4687375-medical-properties-trust-declares-009-per-share-quarterly-dividend-split-between-cash-and-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wednesday's Economic Calendar](https://seekingalpha.com/news/4687126-wednesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
