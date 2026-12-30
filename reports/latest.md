@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:21 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 5:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.25% · YM −0.04%. In Asia, 5 of 8 indexes are higher, from India Sensex (−1.32%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES −0.02% · NQ +0.22% · YM −0.07%. In Asia, 5 of 8 indexes are higher, from India Sensex (−1.18%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.32%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −1.18%.
 
 **Europe**
-Euro Stoxx 50 +0.34%; Germany DAX +0.42%; UK FTSE 100 +0.27%; France CAC 40 +0.10%.
+Euro Stoxx 50 +0.30%; Germany DAX +0.39%; UK FTSE 100 +0.25%; France CAC 40 +0.09%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.47 (−0.13%); Dollar-yuan (USD/CNY) 6.652 (−0.13%); Euro (EUR/USD) 1.061 (−0.15%); Oil (WTI) 77.28 (−2.09%); Gold 3,560.90 (−0.09%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.46 (−0.14%); Dollar-yuan (USD/CNY) 6.652 (−0.13%); Euro (EUR/USD) 1.061 (−0.18%); Oil (WTI) 77.21 (−2.18%); Gold 3,559.40 (−0.13%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -21,7 +21,7 @@ Global: Treasury yields edge higher ahead of Fed minutes, as traders weigh a Jan
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,617 (+0.11% 24h, −18.3% 30d) · ETH $1,574 (+1.15% 24h, −5.1% 30d).
+BTC $48,621 (+0.14% 24h, −18.3% 30d) · ETH $1,574 (+1.13% 24h, −5.1% 30d).
 Total mkt cap $1.77T (−2.68%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -35,12 +35,12 @@ Total mkt cap $1.77T (−2.68%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.70 | +0.96% | -9.51% | -28.51% |
+| VIX | 15.74 | +1.22% | -9.28% | -28.32% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.91 | +0.10% | +0.76% | +2.42% |
-| Gold | 3,561.00 | -0.09% | -1.28% | -2.86% |
-| Oil (WTI) | 77.29 | -2.08% | -8.36% | -6.20% |
-| Bitcoin | 48,617.00 | +0.11% | -2.48% | -18.33% |
+| Dollar Index | 106.88 | +0.06% | +0.72% | +2.38% |
+| Gold | 3,559.50 | -0.13% | -1.33% | -2.90% |
+| Oil (WTI) | 77.21 | -2.18% | -8.45% | -6.30% |
+| Bitcoin | 48,621.00 | +0.14% | -2.43% | -18.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,9 +107,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?](https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
