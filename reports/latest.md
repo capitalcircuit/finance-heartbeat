@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:31 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.04% · NQ +0.35% · YM +0.01% · RTY +0.04%. Largest SPX constituent move pre-market: DD +9.39%.
+U.S. equity futures: ES +0.03% · NQ +0.34% · YM −0.01% · RTY +0.03%. Largest SPX constituent move pre-market: DD +9.39%.
 
 **Movers**
-Up: DD +9.39%; OKTA +4.33%; CRWD +3.49%; AKAM +3.44%; FTNT +3.36%; PANW +3.35%.
+Up: DD +9.39%; OKTA +4.54%; CRWD +3.75%; AKAM +3.70%; FTNT +3.50%; PANW +3.12%.
 Down: NOC −3.49%.
 
 **Macro**
-Oil (WTI) 76.90 (−2.57%); Gold 3,555.20 (−0.25%); 10-year Treasury yield 5.06%; Dollar index 106.90 (+0.09%).
+Oil (WTI) 76.92 (−2.55%); Gold 3,551.80 (−0.35%); 10-year Treasury yield 5.06%; Dollar index 106.90 (+0.09%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.21%; Germany DAX +0.29%; UK FTSE 100 +0.13%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.25%; Germany DAX +0.30%; UK FTSE 100 +0.15%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,877 (+1.24% 24h, −17.6% 30d) · ETH $1,585 (+2.33% 24h, −4.2% 30d).
+BTC $48,882 (+1.25% 24h, −17.6% 30d) · ETH $1,585 (+2.36% 24h, −4.2% 30d).
 Total mkt cap $1.78T (−1.69%) · BTC dominance 55.2% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
@@ -27,13 +27,14 @@ Total mkt cap $1.78T (−1.69%) · BTC dominance 55.2% · Fear & Greed 10 (extre
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,393.40 | -0.34% | +0.60% | +1.31% |
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
+| Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.70 | +0.96% | -9.51% | -28.51% |
+| VIX | 15.67 | +0.77% | -9.68% | -28.64% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.90 | +0.09% | +0.75% | +2.41% |
-| Gold | 3,555.00 | -0.26% | -1.45% | -3.02% |
-| Oil (WTI) | 76.92 | -2.55% | -8.80% | -6.65% |
-| Bitcoin | 48,877.00 | +1.24% | -2.01% | -17.94% |
+| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
+| Gold | 3,552.30 | -0.33% | -1.52% | -3.10% |
+| Oil (WTI) | 76.91 | -2.56% | -8.81% | -6.66% |
+| Bitcoin | 48,882.00 | +1.25% | -1.90% | -17.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,12 +56,8 @@ Total mkt cap $1.78T (−1.69%) · BTC dominance 55.2% · Fear & Greed 10 (extre
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
 **Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
 
-## 🟢 Insider Buys (1 new, 7 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [COE](https://www.sec.gov/Archives/edgar/data/2029760/000202976026000012/0002029760-26-000012-index.htm) | Huang Jack Jiajia ⓟ | 10% Owner, Chief Executive Officer, Director | $129.79K | 4.1 |  | 2026-12-23 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 5 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **EML** (EASTERN CO): 4 insiders, $119.61K
@@ -104,6 +101,10 @@ Total mkt cap $1.78T (−1.69%) · BTC dominance 55.2% · Fear & Greed 10 (extre
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Year-end momentum check: These 10 financial stocks have the highest RSI](https://seekingalpha.com/news/4687427-year-end-momentum-check-these-10-financial-stocks-have-the-highest-rsi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [What investors can expect with Comcast's NBCUniversal spinoff in 2027](https://seekingalpha.com/news/4687317-what-investors-can-expect-with-comcasts-nbcuniversal-spinoff-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
