@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:01 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 4:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.00% · NQ +0.19% · YM −0.05%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
+U.S. equity futures: ES +0.02% · NQ +0.21% · YM −0.03%. In Asia, 5 of 8 indexes are higher, from South Korea KOSPI (−1.16%) to Taiwan TAIEX (+3.18%).
 
 **Asia**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.98%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; South Korea KOSPI −1.16%; Taiwan TAIEX +3.18%; Australia ASX 200 −0.23%; India Sensex −0.93%.
 
 **Europe**
-Euro Stoxx 50 +0.21%; Germany DAX +0.34%; UK FTSE 100 +0.25%; France CAC 40 +0.10%.
+Euro Stoxx 50 +0.25%; Germany DAX +0.36%; UK FTSE 100 +0.28%; France CAC 40 +0.12%.
 
 **Macro**
-Euro (EUR/USD) 1.061 (−0.18%); Oil (WTI) 78.29 (−0.81%); Gold 3,566.30 (+0.06%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.47 (−0.13%); Dollar-yuan (USD/CNY) 6.662 (+0.01%); Euro (EUR/USD) 1.061 (−0.18%); Oil (WTI) 78.22 (−0.90%); Gold 3,565.20 (+0.03%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Yen’s sudden spike puts traders on alert for intervention
@@ -21,7 +21,7 @@ Global: Asian bank cyberattacks led to $20 million in unauthorized transfers. Cu
 Europe: Young people have 'important part' in politics
 
 **Crypto**
-BTC $48,777 (+0.23% 24h, −18.2% 30d) · ETH $1,578 (+1.18% 24h, −5.1% 30d).
+BTC $48,856 (+0.21% 24h, −18.2% 30d) · ETH $1,579 (+1.09% 24h, −5.1% 30d).
 Total mkt cap $1.78T (−2.17%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 **Watch next**
@@ -35,12 +35,12 @@ Total mkt cap $1.78T (−2.17%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.90 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.80 | +1.61% | -8.93% | -28.05% |
+| VIX | 15.75 | +1.29% | -9.22% | -28.28% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.84 | +0.03% | +0.69% | +2.35% |
-| Gold | 3,567.80 | +0.10% | -1.10% | -2.67% |
-| Oil (WTI) | 78.12 | -1.03% | -7.37% | -5.19% |
-| Bitcoin | 48,777.00 | +0.23% | -2.10% | -18.01% |
+| Dollar Index | 106.88 | +0.06% | +0.72% | +2.38% |
+| Gold | 3,564.90 | +0.02% | -1.18% | -2.75% |
+| Oil (WTI) | 78.22 | -0.90% | -7.26% | -5.07% |
+| Bitcoin | 48,856.00 | +0.21% | -2.21% | -18.11% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -107,6 +107,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [European markets hold gains, Stoxx 600 on course for strongest month since April](https://seekingalpha.com/news/4687415-european-markets-hold-gains-stoxx-600-on-course-for-strongest-month-since-april?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
