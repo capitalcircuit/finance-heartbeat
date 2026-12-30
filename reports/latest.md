@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:05 AM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:10 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES +0.02% · NQ +0.31% · YM −0.03% · RTY +0.00%. Largest SPX constituent move pre-market: OKTA +4.12%.
+U.S. equity futures: ES +0.01% · NQ +0.29% · YM −0.04% · RTY −0.01%. Largest SPX constituent move pre-market: OKTA +4.19%.
 
 **Movers**
-Up: OKTA +4.12%; CRWD +3.70%; PANW +3.51%; AKAM +3.43%; FTNT +3.36%; FFIV +2.63%.
+Up: OKTA +4.19%; AKAM +3.43%; CRWD +3.40%; FTNT +3.36%; PANW +3.13%; FFIV +2.63%.
 Down: NOC −3.49%.
 
 **Macro**
-Oil (WTI) 77.05 (−2.38%); Gold 3,555.40 (−0.25%); 10-year Treasury yield 5.06%; Dollar index 106.90 (+0.08%).
+Oil (WTI) 77.12 (−2.29%); Gold 3,555.70 (−0.24%); 10-year Treasury yield 5.06%; Dollar index 106.89 (+0.08%).
 
 **Overseas**
-Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.29%; Germany DAX +0.36%; UK FTSE 100 +0.14%.
+Japan Nikkei 225 +0.50%; Hong Kong Hang Seng +1.52%; Shanghai Composite +0.84%; Euro Stoxx 50 +0.29%; Germany DAX +0.35%; UK FTSE 100 +0.13%.
 
 **Today**
 U.S. data, ET: 10:30 AM EIA Crude Oil Inventories, weekly change.
 
 **Crypto**
-BTC $48,744 (+1.07% 24h, −17.6% 30d) · ETH $1,578 (+2.07% 24h, −4.2% 30d).
-Total mkt cap $1.78T (−2.40%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
+BTC $48,711 (+1.00% 24h, −17.6% 30d) · ETH $1,577 (+2.01% 24h, −4.2% 30d).
+Total mkt cap $1.77T (−1.97%) · BTC dominance 55.1% · Fear & Greed 10 (extreme fear; prior 12).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.78T (−2.40%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | Nasdaq | 24,936.33 | -0.61% | -0.32% | +3.34% |
 | Dow | 50,455.94 | -0.05% | +1.32% | -0.63% |
 | Russell 2000 | 2,686.33 | -0.22% | -0.35% | -2.33% |
-| VIX | 15.71 | +1.03% | -9.45% | -28.46% |
+| VIX | 15.68 | +0.84% | -9.63% | -28.60% |
 | 10Y Yield | 5.06 | +0.56% | +1.08% | +2.59% |
-| Dollar Index | 106.91 | +0.09% | +0.75% | +2.41% |
-| Gold | 3,557.20 | -0.20% | -1.39% | -2.96% |
-| Oil (WTI) | 77.07 | -2.36% | -8.62% | -6.47% |
-| Bitcoin | 48,744.00 | +1.07% | -2.18% | -18.08% |
+| Dollar Index | 106.89 | +0.08% | +0.74% | +2.40% |
+| Gold | 3,555.50 | -0.24% | -1.44% | -3.01% |
+| Oil (WTI) | 77.05 | -2.38% | -8.64% | -6.49% |
+| Bitcoin | 48,711.00 | +1.00% | -2.25% | -18.14% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -46,16 +46,17 @@ Total mkt cap $1.78T (−2.40%) · BTC dominance 55.1% · Fear & Greed 10 (extre
 | XOM | 162.84 | +0.89% | +4.45% | +1.66% |
 | PLTR | 208.53 | +0.83% | +0.72% | +21.12% |
 | TSLA | 384.24 | -0.41% | -1.86% | -3.94% |
+| MSFT | 461.84 | -0.41% | +0.67% | -6.29% |
 | BRK-B | 590.88 | +0.29% | +2.27% | +1.74% |
 | AAPL | 343.40 | -0.10% | +0.41% | -4.22% |
 | JPM | 311.19 | -0.07% | +1.72% | -3.64% |
 | AMZN | 273.99 | -0.02% | +1.62% | +7.82% |
 
-**Top gainers:** NGL +12.35% · IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02%
+**Top gainers:** IONQ +8.39% · BEP +6.92% · MRNA +6.89% · INSW +6.09% · PBF +5.78% · NMM +5.30% · S +5.02% · BCO +5.00%
 **Top losers:** MAAS -40.63% · PLBL -15.39% · PURR -8.46% · AGLT -7.25% · GLXY -6.29% · CIFR -5.91% · BILI -5.37% · ALAB -5.31%
-**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IONQ +8.39% · IREN +1.07% · SNDK -1.35% · NIO -0.39%
+**Most active:** USAR +5.00% · NVDA -1.23% · ANT -2.48% · SPCX +0.02% · IREN +1.07% · SNDK -1.35% · IONQ +8.39% · NIO -0.39%
 
-## 🟢 Insider Buys (0 new, 24 filings checked)
+## 🟢 Insider Buys (0 new, 25 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -102,7 +103,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Cybersecurity stocks rise after Google AI code breach](https://seekingalpha.com/news/4687422-cybersecurity-stocks-rise-after-google-ai-code-breach?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [AM Markets: Nvidia's China channel, Naver deal blocked, and more](https://seekingalpha.com/news/4687424-am-markets-nvidias-china-channel-naver-deal-blocked-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
