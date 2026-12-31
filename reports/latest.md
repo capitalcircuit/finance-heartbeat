@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.31% · NQ −1.23% · YM −1.45%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
+U.S. equity futures: ES −1.18% · NQ −1.00% · YM −1.39%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.09%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.14%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 −0.04%; France CAC 40 −0.65%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 +0.00%; France CAC 40 −0.62%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.54 (+0.10%); Dollar-yuan (USD/CNY) 6.653 (−0.01%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 80.64 (+2.17%); Gold 3,575.30 (+0.31%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.55 (+0.10%); Dollar-yuan (USD/CNY) 6.652 (−0.01%); Euro (EUR/USD) 1.06 (−0.03%); Oil (WTI) 80.55 (+2.05%); Gold 3,574.90 (+0.30%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Toho tops tech stocks with a little help from anime hits and Godzilla
@@ -21,8 +21,8 @@ Global: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $50,864 (+4.50% 24h, −16.4% 30d) · ETH $1,632 (+3.70% 24h, −4.0% 30d).
-Total mkt cap $1.86T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,920 (+4.70% 24h, −16.4% 30d) · ETH $1,634 (+3.84% 24h, −4.0% 30d).
+Total mkt cap $1.86T (+2.12%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -36,18 +36,17 @@ Total mkt cap $1.86T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.61 | +4.70% | +12.31% | -8.57% |
+| VIX | 17.57 | +4.46% | +12.05% | -8.77% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.94 | -0.05% | +0.54% | +2.12% |
-| Gold | 3,575.30 | +1.18% | -1.20% | -1.44% |
-| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 50,864.00 | +4.50% | +3.16% | -14.70% |
+| Dollar Index | 106.96 | -0.04% | +0.56% | +2.14% |
+| Gold | 3,574.90 | +1.17% | -1.21% | -1.46% |
+| Oil (WTI) | 80.55 | +5.49% | -0.91% | -6.78% |
+| Bitcoin | 50,920.00 | +4.70% | +3.31% | -14.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 136.67 | -2.46% | +1.29% | -10.41% |
-| META | 705.19 | -2.34% | -3.67% | +11.32% |
 | PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
 | GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
@@ -103,6 +102,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [GE has been awarded estimated $169.9M U.S. Army contract modification for T700 engine supplies](https://seekingalpha.com/news/4687782-ge-awarded-estimated-1699m-us-army-contract-modification-for-t700-engine-supplies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
