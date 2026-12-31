@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,21 +6,21 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +11.17%.
 
 **Movers**
-Up: FCX +11.17%; EOG +4.53%; COIN +3.87%; LYB +2.20%; XEL +2.07%; AKAM +1.95%.
-Down: UAL −2.26%; VEEV −2.13%; NCLH −1.78%; MU −1.57%.
+Up: FCX +11.17%; EOG +4.53%; COIN +3.64%; LYB +2.20%; XEL +2.07%; COP +1.88%.
+Down: UAL −2.36%; VEEV −2.13%; NCLH −1.78%; DAL −1.69%; MU −1.54%.
 
 **Macro**
-Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.06 (+0.06%).
+Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.07 (+0.07%).
 
 **Overseas**
-Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
+Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.06%.
 
 **Today**
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $51,013 (+4.97% 24h, −16.7% 30d) · ETH $1,640 (+4.00% 24h, −4.1% 30d).
-Total mkt cap $1.87T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,938 (+4.64% 24h, −16.7% 30d) · ETH $1,637 (+3.73% 24h, −4.1% 30d).
+Total mkt cap $1.86T (+0.53%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.87T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.81 | +5.89% | +13.58% | -7.53% |
+| VIX | 17.82 | +5.95% | +13.65% | -7.48% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.06 | +0.05% | +0.64% | +2.23% |
+| Dollar Index | 107.07 | +0.07% | +0.66% | +2.25% |
 | Gold | 3,563.60 | +0.85% | -1.52% | -1.77% |
 | Oil (WTI) | 81.06 | +6.16% | -0.28% | -6.19% |
-| Bitcoin | 51,013.00 | +4.97% | +3.31% | -14.58% |
+| Bitcoin | 50,938.00 | +4.64% | +3.31% | -14.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -46,6 +46,7 @@ Total mkt cap $1.87T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
 | AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
+| TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
 | XOM | 161.81 | -0.63% | +1.98% | +0.19% |
 | BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
@@ -55,7 +56,7 @@ Total mkt cap $1.87T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -97,7 +98,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [China Natural Resources 1H 2026 GAAP EPS of -$1.21](https://seekingalpha.com/news/4687809-china-natural-resources-1h-2026-gaap-eps-of-1_21?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Euro Tech Holdings 1H 2026 GAAP EPS of -$0.03, revenue of $5.23M](https://seekingalpha.com/news/4687812-euro-tech-holdings-1h-2026-gaap-eps-of--003-revenue-of-523m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Multi Ways Holdings reports 1H 2026 results](https://seekingalpha.com/news/4687811-multi-ways-holdings-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [You may qualify for more student loan assistance at work in 2027. Here's how](https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html)
+- [Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds](https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
