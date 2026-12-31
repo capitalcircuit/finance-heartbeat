@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 2:26 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 2:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −1.20% at 7,243.31 intraday; 31 of 503 constituents higher. Consumer Staples leads (−0.37%), Industrials lags (−1.70%).
+SPX −1.24% at 7,240.17 intraday; 31 of 503 constituents higher. Consumer Staples leads (−0.35%), Industrials lags (−1.71%).
 
 **Equities**
-Nasdaq Comp. −1.34% · INDU −1.12% · RTY −1.33%. Internals: A/D 31/472 · 52% above 200-day MA · 5 within 1% of 52-week high · avg. constituent −1.23% vs. index −1.20%.
+Nasdaq Comp. −1.42% · INDU −1.14% · RTY −1.38%. Internals: A/D 31/472 · 52% above 200-day MA · 6 within 1% of 52-week high · avg. constituent −1.23% vs. index −1.24%.
 
 **Rates, FX, commodities**
-UST 10Y 5.21% (+15 bp) · DXY 107.43 (+0.40%) · Gold 3,590.30 (+1.60%) · WTI 80.98 (+6.05%).
+UST 10Y 5.21% (+15 bp) · DXY 107.42 (+0.40%) · Gold 3,590.30 (+1.60%) · WTI 80.98 (+6.05%).
 Largest move vs. 60-day vol: 10Y Yield +3.01% (2.7σ).
 
 **Volatility**
-VIX 18.39 (+1.57 pts); SPX 20-day realized 20.8%, implied discount of 2.4 vol pts. SPY 1.8% below its 200-day MA; RSI(2) 5 (oversold).
+VIX 18.49 (+1.67 pts); SPX 20-day realized 20.8%, implied discount of 2.3 vol pts. SPY 1.8% below its 200-day MA; RSI(2) 5 (oversold).
 
 **Single names**
-Leaders: FCX +12.42% (2.5x normal volume); CHRW +3.75% (earnings or outlook news); BG +3.30%; ALB +1.78% (with other materials stocks).
-Laggards: NCLH −5.62% (oil +6.05%: pricier fuel); CCL −4.98% (oil +6.05%: pricier fuel); LII −4.43% (earnings or outlook news); CARR −4.34% (with other industrials stocks).
+Leaders: FCX +12.23% (2.5x normal volume); CHRW +3.63%; BG +3.36%; ALB +1.84% (with other materials stocks).
+Laggards: NCLH −5.68% (oil +6.05%: pricier fuel); CCL −4.95% (oil +6.05%: pricier fuel); CARR −4.43% (with other industrials stocks); LII −4.41% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
@@ -25,7 +25,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,190 (+2.01% 24h, −18.8% 30d) · ETH $1,582 (+1.82% 24h, −6.0% 30d).
+BTC $49,181 (+2.06% 24h, −18.8% 30d) · ETH $1,581 (+1.91% 24h, −6.0% 30d).
 Total mkt cap $1.82T (−1.46%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -35,36 +35,36 @@ Total mkt cap $1.82T (−1.46%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,243.31 | -1.20% | -1.83% | -2.17% |
-| Nasdaq | 24,397.99 | -1.34% | -2.52% | -1.62% |
-| Dow | 49,402.90 | -1.12% | -1.40% | -3.01% |
-| Russell 2000 | 2,610.04 | -1.33% | -2.93% | -5.64% |
-| VIX | 18.39 | +9.33% | +17.28% | -4.52% |
+| S&P 500 | 7,240.17 | -1.24% | -1.87% | -2.22% |
+| Nasdaq | 24,379.41 | -1.42% | -2.60% | -1.70% |
+| Dow | 49,393.68 | -1.14% | -1.42% | -3.03% |
+| Russell 2000 | 2,608.57 | -1.38% | -2.98% | -5.69% |
+| VIX | 18.49 | +9.93% | +17.92% | -4.00% |
 | 10Y Yield | 5.21 | +3.01% | +3.58% | +3.05% |
-| Dollar Index | 107.43 | +0.40% | +1.00% | +2.59% |
+| Dollar Index | 107.42 | +0.40% | +0.99% | +2.58% |
 | Gold | 3,590.30 | +1.60% | -0.78% | -1.03% |
 | Oil (WTI) | 80.98 | +6.05% | -0.38% | -6.28% |
-| Bitcoin | 49,190.00 | +2.01% | -0.26% | -17.53% |
+| Bitcoin | 49,181.00 | +2.06% | -0.20% | -17.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 134.22 | -1.80% | -4.68% | -14.33% |
-| PLTR | 209.32 | -1.69% | +0.72% | +15.94% |
-| AVGO | 387.27 | -1.63% | -3.10% | +13.28% |
-| MSFT | 455.26 | -1.50% | -1.08% | -4.25% |
-| META | 697.27 | -1.12% | -4.51% | +7.61% |
-| JPM | 305.03 | -1.03% | -1.28% | -5.89% |
-| AAPL | 336.79 | -0.94% | -1.65% | -4.10% |
-| AMZN | 269.30 | -0.94% | -1.44% | +2.60% |
-| GOOGL | 279.72 | -0.83% | -3.35% | -6.75% |
-| BRK-B | 586.89 | -0.76% | +0.25% | +2.30% |
-| XOM | 162.72 | +0.57% | +2.23% | +0.38% |
-| TSLA | 387.63 | +0.02% | -1.62% | -8.68% |
+| NVDA | 134.06 | -1.91% | -4.79% | -14.43% |
+| PLTR | 209.00 | -1.84% | +0.56% | +15.76% |
+| AVGO | 387.03 | -1.69% | -3.16% | +13.21% |
+| MSFT | 454.74 | -1.61% | -1.19% | -4.36% |
+| META | 696.96 | -1.17% | -4.55% | +7.56% |
+| JPM | 304.98 | -1.05% | -1.30% | -5.90% |
+| AMZN | 269.10 | -1.01% | -1.52% | +2.52% |
+| AAPL | 336.67 | -0.97% | -1.68% | -4.13% |
+| GOOGL | 279.59 | -0.87% | -3.40% | -6.80% |
+| BRK-B | 586.97 | -0.74% | +0.26% | +2.31% |
+| XOM | 162.69 | +0.55% | +2.21% | +0.36% |
+| TSLA | 387.05 | -0.13% | -1.77% | -8.81% |
 
-**Top gainers:** TGB +24.78% · HBM +12.44% · FCX +12.34% · JSM +6.14% · PSLV +5.34% · SCCO +5.11% · ERO +5.04% · HCM +4.88%
-**Top losers:** FTAI -6.90% · RGTI -6.35% · ALK -6.23% · RGC -6.27% · YOU -5.98% · SNAP -6.02% · ANT -6.04% · ALGT -5.76%
-**Most active:** NVDA -1.80% · ANT -6.04% · SNDK -2.88% · IREN -4.72% · USAR -5.05% · SPCX +0.16% · IONQ -4.04% · STLA -1.95%
+**Top gainers:** TGB +24.85% · HBM +12.33% · FCX +12.14% · JSM +6.14% · PSLV +5.30% · ERO +5.04% · SCCO +4.90% · HCM +4.88%
+**Top losers:** FTAI -6.93% · RGC -6.37% · RGTI -6.30% · ANT -6.24% · ALK -6.32% · SNAP -6.10% · YOU -5.91% · ALGT -5.93%
+**Most active:** NVDA -1.91% · ANT -6.27% · SNDK -2.94% · IREN -4.49% · USAR -4.75% · SPCX +0.12% · STLA -1.81% · IONQ -4.01%
 
 ## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
@@ -108,9 +108,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Stocks drop on final day of 2026. Plus, how our portfolio may change in 2027](https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html)
-- [Copper prices jump the most since July 2025 after Trump’s 15% tariff](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html)
-- [Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.](https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories)
+- [Our top and bottom 3 stocks this year — and what the laggards need to get back on track](https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
