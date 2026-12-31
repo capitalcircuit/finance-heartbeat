@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.36% · NQ −0.43% · YM −0.42% · RTY −0.43%. Largest SPX constituent move pre-market: FCX +12.16%.
+U.S. equity futures: ES −0.36% · NQ −0.43% · YM −0.42% · RTY −0.43%. Largest SPX constituent move pre-market: FCX +12.80%.
 
 **Movers**
-Up: FCX +12.16%; EOG +4.53%; COIN +3.70%; NEM +2.38%; MPC +2.33%; OXY +2.26%.
-Down: UAL −2.81%; SN −2.42%; NCLH −2.00%; LUV −1.94%; DAL −1.91%; CCL −1.89%.
+Up: FCX +12.80%; EOG +4.53%; COIN +3.64%; NEM +2.40%; MPC +2.33%; APA +2.26%.
+Down: UAL −2.81%; SN −2.42%; LUV −2.08%; MU −2.02%; NCLH −2.00%; DAL −1.98%.
 
 **Macro**
-Oil (WTI) 80.39 (+5.28%); Gold 3,583.60 (+1.41%); 10-year Treasury yield 5.15%; Dollar index 107.08 (+0.08%).
+Oil (WTI) 80.39 (+5.28%); Gold 3,583.60 (+1.41%); 10-year Treasury yield 5.15%; Dollar index 107.15 (+0.14%).
 
 **Overseas**
 Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
@@ -19,8 +19,8 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,923 (+4.03% 24h, −16.8% 30d) · ETH $1,642 (+3.20% 24h, −4.5% 30d).
-Total mkt cap $1.87T (+0.46%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,722 (+3.59% 24h, −16.8% 30d) · ETH $1,639 (+3.06% 24h, −4.5% 30d).
+Total mkt cap $1.86T (+0.23%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.87T (+0.46%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.58 | +4.52% | +12.12% | -8.72% |
-| 10Y Yield | 5.15 | +1.78% | +2.35% | +1.82% |
-| Dollar Index | 107.07 | +0.06% | +0.66% | +2.24% |
+| VIX | 17.57 | +4.46% | +12.05% | -8.77% |
+| 10Y Yield | 5.15 | +1.82% | +2.39% | +1.86% |
+| Dollar Index | 107.15 | +0.14% | +0.73% | +2.32% |
 | Gold | 3,583.60 | +1.41% | -0.97% | -1.22% |
 | Oil (WTI) | 80.39 | +5.28% | -1.11% | -6.97% |
-| Bitcoin | 50,923.00 | +4.03% | +3.09% | -14.76% |
+| Bitcoin | 50,722.00 | +3.59% | +2.91% | -14.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,9 +54,9 @@ Total mkt cap $1.87T (+0.46%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 5 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -96,6 +96,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [C.H. Robinson touts effective risk management as 2027 insurance costs remain low](https://seekingalpha.com/news/4687833-ch-robinson-touts-effective-risk-management-as-2027-insurance-costs-remain-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Industrial stocks see December gains led by building products and robotics companies](https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
