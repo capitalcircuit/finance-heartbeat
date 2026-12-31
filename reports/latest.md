@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.08% · NQ −0.89% · YM −1.31%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.82%).
+U.S. equity futures: ES −1.08% · NQ −0.89% · YM −1.31%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.72%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.39%; China Shenzhen Component +1.82%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.02%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.35%; China Shenzhen Component +1.72%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.04%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.666 (+0.19%); Euro (EUR/USD) 1.059 (−0.12%); Oil (WTI) 79.39 (+0.58%); Gold 3,576.10 (+0.33%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.42 (+0.03%); Dollar-yuan (USD/CNY) 6.666 (+0.20%); Euro (EUR/USD) 1.059 (−0.11%); Oil (WTI) 79.39 (+0.58%); Gold 3,576.10 (+0.33%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Trump signs legislation to ban Chinese cars through at least 2042
@@ -21,8 +21,8 @@ Global: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer tria
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,151 (+5.38% 24h, −15.1% 30d) · ETH $1,648 (+4.99% 24h, −2.8% 30d).
-Total mkt cap $1.87T (+0.91%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,131 (+5.19% 24h, −15.1% 30d) · ETH $1,646 (+4.83% 24h, −2.8% 30d).
+Total mkt cap $1.87T (+0.93%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -41,7 +41,7 @@ Total mkt cap $1.87T (+0.91%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Dollar Index | 107.03 | +0.03% | +0.62% | +2.21% |
 | Gold | 3,576.10 | +1.20% | -1.17% | -1.42% |
 | Oil (WTI) | 79.39 | +3.97% | -2.34% | -8.12% |
-| Bitcoin | 51,151.00 | +5.38% | +2.52% | -14.15% |
+| Bitcoin | 51,131.00 | +5.19% | +2.59% | -14.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -103,6 +103,11 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [JPMorgan BetaBuilders U.S. Aggregate Bond ETF declares monthly distribution of $0.1724](https://seekingalpha.com/news/4687748-jpmorgan-betabuilders-us-aggregate-bond-etf-declares-monthly-distribution-of-01724?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Active High Yield ETF declares monthly distribution of $0.2892](https://seekingalpha.com/news/4687747-jpmorgan-active-high-yield-etf-declares-monthly-distribution-of-02892?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Active Bond ETF declares monthly distribution of $0.2078](https://seekingalpha.com/news/4687746-jpmorgan-active-bond-etf-declares-monthly-distribution-of-02078?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
