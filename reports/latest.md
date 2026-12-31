@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +8.77%.
+U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +8.97%.
 
 **Movers**
-Up: FCX +8.77%; EOG +4.53%; COIN +3.85%; APA +2.98%; FITB +2.76%; MPC +2.33%.
-Down: UAL −2.66%; DAL −2.15%; MU −2.10%; BE −2.06%; LUV −1.99%; CCL −1.92%.
+Up: FCX +8.97%; EOG +4.53%; COIN +3.84%; APA +2.98%; FITB +2.76%; MPC +2.33%.
+Down: UAL −2.66%; MU −2.26%; BE −2.15%; DAL −2.13%; CCL −2.02%; LUV −1.99%.
 
 **Macro**
-Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.06%; Dollar index 107.06 (+0.05%).
+Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.06%; Dollar index 107.11 (+0.11%).
 
 **Overseas**
 Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
@@ -19,7 +19,7 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,903 (+4.80% 24h, −16.7% 30d) · ETH $1,635 (+3.87% 24h, −4.2% 30d).
+BTC $50,898 (+4.80% 24h, −16.7% 30d) · ETH $1,635 (+3.84% 24h, −4.2% 30d).
 Total mkt cap $1.87T (+0.50%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.87T (+0.50%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 18.07 | +7.43% | +15.24% | -6.18% |
+| VIX | 18.03 | +7.19% | +14.99% | -6.39% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.07 | +0.07% | +0.66% | +2.25% |
+| Dollar Index | 107.12 | +0.11% | +0.70% | +2.29% |
 | Gold | 3,564.00 | +0.86% | -1.51% | -1.76% |
 | Oil (WTI) | 80.71 | +5.70% | -0.71% | -6.60% |
-| Bitcoin | 50,903.00 | +4.80% | +3.40% | -14.50% |
+| Bitcoin | 50,898.00 | +4.80% | +3.24% | -14.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.87T (+0.50%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -98,7 +98,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Village Farms to close botanical business on federal hemp ban](https://seekingalpha.com/news/4687816-village-farms-to-close-botanicals-business-on-federal-hemp-ban?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Robinhood's December trading indicates Q4 activity is running above consensus](https://seekingalpha.com/news/4687814-robinhood-december-trading-indicates-q4-activity-is-running-above-consensus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Is the stock market open on New Year's Eve and New Year's Day?](https://seekingalpha.com/news/4687824-is-the-stock-market-open-on-new-years-eve-and-new-years-day?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [My financial planner is targeting a 12% return in my 60s. Is that realistic?](https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
