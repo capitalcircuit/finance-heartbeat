@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:21 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:26 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,11 +9,11 @@ SPX −0.90% at 7,265.61 at the close; 58 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/445 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
 
 **Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.50 (+0.46%) · Gold 3,584.80 (+1.45%) · WTI 80.63 (+5.59%).
+UST 10Y 5.20% (+14 bp) · DXY 107.48 (+0.45%) · Gold 3,584.80 (+1.45%) · WTI 80.63 (+5.59%).
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
-VIX 17.59 (+0.77 pts); SPX 20-day realized 20.6%, implied discount of 3.0 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
+VIX 17.67 (+0.85 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
 
 **Single names**
 Leaders: FCX +12.53% (3.5x normal volume); BG +3.73%; CHRW +3.31%; ALB +1.96% (with other materials stocks).
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,256 (+1.76% 24h, −18.8% 30d) · ETH $1,589 (+1.94% 24h, −6.1% 30d).
-Total mkt cap $1.81T (−1.38%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $49,411 (+1.80% 24h, −18.8% 30d) · ETH $1,594 (+2.19% 24h, −6.1% 30d).
+Total mkt cap $1.83T (−1.03%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -40,12 +40,12 @@ Total mkt cap $1.81T (−1.38%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Nasdaq | 24,493.17 | -0.96% | -2.14% | -1.24% |
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
-| VIX | 17.59 | +4.58% | +12.18% | -8.67% |
+| VIX | 17.67 | +5.05% | +12.69% | -8.26% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
-| Dollar Index | 107.50 | +0.46% | +1.06% | +2.65% |
+| Dollar Index | 107.48 | +0.45% | +1.04% | +2.63% |
 | Gold | 3,584.80 | +1.45% | -0.93% | -1.18% |
 | Oil (WTI) | 80.63 | +5.59% | -0.81% | -6.69% |
-| Bitcoin | 49,256.00 | +1.76% | +0.11% | -17.22% |
+| Bitcoin | 49,411.00 | +1.80% | +0.18% | -17.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -67,7 +67,7 @@ Total mkt cap $1.81T (−1.38%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · GRAB +1.92% · IREN -3.14% · USAR -2.71% · SPCX +0.89% · SOFI -0.39%
 
-## 🟢 Insider Buys (0 new, 17 filings checked)
+## 🟢 Insider Buys (0 new, 10 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -107,11 +107,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [America's Car-Mart to delist from Nasdaq](https://seekingalpha.com/news/4687874-americas-car-mart-to-delist-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [F3 to issue shares for debt settlement with Denison Mines](https://seekingalpha.com/news/4687875-f3-to-issue-shares-for-debt-settlement-with-denison-mines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
