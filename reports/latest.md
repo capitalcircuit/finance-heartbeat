@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:31 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +9.67%.
+U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +10.25%.
 
 **Movers**
-Up: FCX +9.67%; EOG +4.53%; COIN +3.56%; FITB +2.76%; NUE +2.51%; COP +2.47%.
-Down: UAL −2.78%; BE −2.30%; NCLH −2.17%; DAL −2.13%; MU −2.09%; CCL −2.02%.
+Up: FCX +10.25%; EOG +4.53%; COIN +3.65%; FITB +2.76%; NUE +2.51%; OXY +2.37%.
+Down: UAL −2.68%; NCLH −2.17%; LUV −1.99%; CCL −1.95%; MU −1.95%; BE −1.93%.
 
 **Macro**
-Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.06%; Dollar index 107.15 (+0.14%).
+Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.14%; Dollar index 107.14 (+0.13%).
 
 **Overseas**
 Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
@@ -19,8 +19,8 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,846 (+4.73% 24h, −16.7% 30d) · ETH $1,634 (+3.88% 24h, −4.2% 30d).
-Total mkt cap $1.86T (+0.49%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,814 (+4.61% 24h, −16.7% 30d) · ETH $1,634 (+3.87% 24h, −4.2% 30d).
+Total mkt cap $1.86T (+0.34%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.86T (+0.49%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.89 | +6.36% | +14.09% | -7.11% |
-| 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
+| VIX | 17.94 | +6.66% | +14.41% | -6.85% |
+| 10Y Yield | 5.14 | +1.58% | +2.15% | +1.62% |
 | Dollar Index | 107.14 | +0.14% | +0.73% | +2.32% |
 | Gold | 3,564.00 | +0.86% | -1.51% | -1.76% |
 | Oil (WTI) | 80.71 | +5.70% | -0.71% | -6.60% |
-| Bitcoin | 50,846.00 | +4.73% | +3.02% | -14.82% |
+| Bitcoin | 50,814.00 | +4.61% | +3.12% | -14.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.86T (+0.49%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -98,10 +98,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026](https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories)
-- [Nike: Just buy it — for less, says Mike Khouw](https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html)
-- [Supremex amends credit facility, suspends quarterly dividend](https://seekingalpha.com/news/4687822-supremex-amends-credit-facility-suspends-quarterly-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [December's best-performing materials stocks show mixed full-year returns](https://seekingalpha.com/news/4687815-decembers-best-performing-materials-stocks-show-mixed-full-year-returns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December](https://seekingalpha.com/news/4687826-micron-sk-hynix-in-focus-as-report-says-dram-contract-prices-flatlined-in-december?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Initial jobless claims creep up, roughly in line with consensus](https://seekingalpha.com/news/4687825-initial-jobless-claims-creep-up-roughly-in-line-with-consensus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
