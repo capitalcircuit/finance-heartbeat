@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 3:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,22 +6,22 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.24% · NQ −1.11% · YM −1.39%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.45%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.28%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 +0.02%; France CAC 40 −0.75%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 +0.06%; France CAC 40 −0.72%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.52 (+0.09%); Dollar-yuan (USD/CNY) 6.668 (+0.22%); Euro (EUR/USD) 1.058 (−0.19%); Oil (WTI) 79.85 (+1.17%); Gold 3,572.00 (+0.22%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.50 (+0.07%); Dollar-yuan (USD/CNY) 6.668 (+0.22%); Euro (EUR/USD) 1.059 (−0.11%); Oil (WTI) 79.85 (+1.17%); Gold 3,572.00 (+0.22%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Asian financial firms sacrifice speed, efficiency as cyber threats mount
-China: China’s economic and trade policies make it hard to ignore in 2027
-Global: Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years
+China: China passes first overarching financial law to underpin powerhouse ambitions
+Global: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $51,002 (+4.63% 24h, −15.4% 30d) · ETH $1,636 (+3.76% 24h, −3.1% 30d).
+BTC $50,956 (+4.46% 24h, −15.9% 30d) · ETH $1,635 (+3.62% 24h, −3.9% 30d).
 Total mkt cap $1.86T (+2.32%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -36,12 +36,12 @@ Total mkt cap $1.86T (+2.32%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.50 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.83 | +6.00% | +13.71% | -7.42% |
+| VIX | 17.81 | +5.89% | +13.58% | -7.53% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.16 | +0.15% | +0.74% | +2.33% |
+| Dollar Index | 107.12 | +0.12% | +0.71% | +2.30% |
 | Gold | 3,572.00 | +1.09% | -1.29% | -1.54% |
 | Oil (WTI) | 79.85 | +4.57% | -1.77% | -7.59% |
-| Bitcoin | 51,002.00 | +4.63% | +3.39% | -14.51% |
+| Bitcoin | 50,956.00 | +4.46% | +3.32% | -14.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -103,12 +103,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Stock futures decline as Wall Street heads into year-end](https://seekingalpha.com/news/4687796-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Lockheed Martin's Sikorsky lands $293.2M U.S. Air Force modification for six combat rescue helicopters](https://seekingalpha.com/news/4687785-lockheed-martins-sikorsky-lands-2932m-us-air-force-modification-for-six-combat-rescue-helicopters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Energy and AI stocks lead Europe's 2026 gains as luxury lags](https://seekingalpha.com/news/4687767-energy-and-ai-stocks-lead-europes-2026-gains-as-luxury-lags?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [RTX's Raytheon awarded $548.5M Navy jammer contract, $20.7M SM-6 modification](https://seekingalpha.com/news/4687787-rtxs-raytheon-awarded-5485m-navy-jammer-contract-207m-sm-6-modification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
