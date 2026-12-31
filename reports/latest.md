@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,21 +6,22 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.88%; China Shenzhen Component +0.93%; Taiwan TAIEX +0.38%; Australia ASX 200 −0.92%; India Sensex +0.17%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.85%; China Shenzhen Component +0.90%; Taiwan TAIEX +0.37%; Australia ASX 200 −0.92%; India Sensex +0.17%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.43 (+0.03%); Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.44 (+0.04%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.059 (−0.10%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
 
 **Headlines**
+Japan & Asia: Bank of Japan might be forced to tighten in 2027 more than forecast
 China: Cash is king again? AI cyberattacks give physical money a new lease of life
-Global: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion
+Global: China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,176 (+5.40% 24h, −15.1% 30d) · ETH $1,646 (+4.86% 24h, −3.3% 30d).
+BTC $51,194 (+5.41% 24h, −15.1% 30d) · ETH $1,648 (+4.97% 24h, −3.3% 30d).
 Total mkt cap $1.87T (+2.16%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -37,10 +38,10 @@ Total mkt cap $1.87T (+2.16%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.02 | +0.02% | +0.61% | +2.20% |
+| Dollar Index | 107.05 | +0.04% | +0.63% | +2.22% |
 | Gold | 3,588.00 | +1.54% | -0.85% | -1.09% |
 | Oil (WTI) | 79.19 | +3.71% | -2.58% | -8.36% |
-| Bitcoin | 51,176.00 | +5.40% | +2.73% | -13.97% |
+| Bitcoin | 51,194.00 | +5.41% | +2.72% | -13.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
