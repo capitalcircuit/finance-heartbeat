@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.77%; China Shenzhen Component +0.89%; Taiwan TAIEX +0.46%; Australia ASX 200 −0.92%; India Sensex +0.01%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.79%; China Shenzhen Component +0.88%; Taiwan TAIEX +0.49%; Australia ASX 200 −0.92%; India Sensex +0.01%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.42 (+0.03%); Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Japanese trains face hurdle in India’s bullet train project
@@ -21,7 +21,7 @@ Global: Crypto hack losses more than tripled to a record high in 2026 with overa
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,241 (+5.38% 24h, −15.1% 30d) · ETH $1,645 (+5.10% 24h, −3.3% 30d).
+BTC $51,245 (+5.39% 24h, −15.1% 30d) · ETH $1,645 (+4.93% 24h, −3.3% 30d).
 Total mkt cap $1.87T (+2.35%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -41,7 +41,7 @@ Total mkt cap $1.87T (+2.35%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Dollar Index | 107.00 | +0.00% | +0.60% | +2.18% |
 | Gold | 3,588.00 | +1.54% | -0.85% | -1.09% |
 | Oil (WTI) | 79.19 | +3.71% | -2.58% | -8.36% |
-| Bitcoin | 51,241.00 | +5.38% | +2.77% | -13.94% |
+| Bitcoin | 51,245.00 | +5.39% | +2.76% | -13.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.87T (+2.35%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -105,8 +105,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Yiren Digital GAAP EPADS of -$6.90, revenue of $101.58M](https://seekingalpha.com/news/4687738-yiren-digital-gaap-epads-of--690-revenue-of-10158m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Micropolis 1H 2026 GAAP EPS of -$0.18, revenue of $0.05M](https://seekingalpha.com/news/4687736-micropolis-1h-2026-gaap-eps-of--018-revenue-of-005m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Vencanna Ventures 1H 2026 GAAP EPS of -$0.01, revenue of $0.45M](https://seekingalpha.com/news/4687740-vencanna-ventures-1h-2026-gaap-eps-of-001-revenue-of-045m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
