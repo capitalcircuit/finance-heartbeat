@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.85% at 7,269.03 intraday; 46 of 503 constituents higher. Materials leads (+0.24%), Consumer Discretionary lags (−1.29%).
+SPX −0.95% at 7,262.07 intraday; 45 of 503 constituents higher. Energy leads (+0.24%), Consumer Discretionary lags (−1.43%).
 
 **Equities**
-Nasdaq Comp. −1.07% · INDU −0.82% · RTY −0.84%. Internals: A/D 46/457 · 53% above 200-day MA · 10 within 1% of 52-week high · avg. constituent −0.80% vs. index −0.85%.
+Nasdaq Comp. −1.21% · INDU −0.91% · RTY −0.92%. Internals: A/D 45/458 · 53% above 200-day MA · 6 within 1% of 52-week high · avg. constituent −0.87% vs. index −0.95%.
 
 **Rates, FX, commodities**
-UST 10Y 5.17% (+12 bp) · DXY 107.20 (+0.19%) · Gold 3,603.20 (+1.97%) · WTI 81.27 (+6.43%).
+UST 10Y 5.18% (+12 bp) · DXY 107.18 (+0.16%) · Gold 3,603.20 (+1.97%) · WTI 81.27 (+6.43%).
 Largest move vs. 60-day vol: WTI +6.43% (2.3σ).
 
 **Volatility**
-VIX 17.63 (+0.81 pts); SPX 20-day realized 20.6%, implied discount of 3.0 vol pts. SPY 1.4% below its 200-day MA; RSI(2) 6 (oversold).
+VIX 17.98 (+1.16 pts); SPX 20-day realized 20.6%, implied discount of 2.6 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
 
 **Single names**
-Leaders: FCX +13.38%; CHRW +3.18% (earnings or outlook news); COIN +2.97% (Bitcoin +3.14%); BG +2.91%.
-Laggards: NCLH −4.56% (oil +6.43%: pricier fuel); UAL −4.01% (oil +6.43%: pricier fuel); LII −3.90% (earnings or outlook news); CCL −3.89% (oil +6.43%: pricier fuel).
+Leaders: FCX +13.23%; BG +3.18%; COIN +3.09%; CHRW +2.91% (earnings or outlook news).
+Laggards: NCLH −4.79% (oil +6.43%: pricier fuel); UAL −4.34% (oil +6.43%: pricier fuel); CCL −4.15% (oil +6.43%: pricier fuel); LII −4.02% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
@@ -25,7 +25,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $50,235 (+3.14% 24h, −16.5% 30d) · ETH $1,626 (+3.33% 24h, −4.3% 30d).
+BTC $50,199 (+2.82% 24h, −16.5% 30d) · ETH $1,623 (+2.99% 24h, −4.3% 30d).
 Total mkt cap $1.84T (−1.10%) · BTC dominance 54.7% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -35,38 +35,38 @@ Total mkt cap $1.84T (−1.10%) · BTC dominance 54.7% · Fear & Greed 19 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,269.03 | -0.85% | -1.48% | -1.83% |
-| Nasdaq | 24,465.42 | -1.07% | -2.25% | -1.35% |
-| Dow | 49,554.56 | -0.82% | -1.10% | -2.71% |
-| Russell 2000 | 2,623.05 | -0.84% | -2.44% | -5.17% |
-| VIX | 17.63 | +4.82% | +12.44% | -8.46% |
-| 10Y Yield | 5.17 | +2.35% | +2.92% | +2.39% |
-| Dollar Index | 107.20 | +0.19% | +0.78% | +2.37% |
+| S&P 500 | 7,262.07 | -0.95% | -1.58% | -1.92% |
+| Nasdaq | 24,430.98 | -1.21% | -2.39% | -1.49% |
+| Dow | 49,505.83 | -0.91% | -1.20% | -2.81% |
+| Russell 2000 | 2,620.85 | -0.92% | -2.53% | -5.25% |
+| VIX | 17.98 | +6.90% | +14.67% | -6.65% |
+| 10Y Yield | 5.18 | +2.43% | +3.00% | +2.47% |
+| Dollar Index | 107.18 | +0.16% | +0.76% | +2.35% |
 | Gold | 3,603.20 | +1.97% | -0.43% | -0.68% |
 | Oil (WTI) | 81.27 | +6.43% | -0.02% | -5.95% |
-| Bitcoin | 50,235.00 | +3.14% | +1.88% | -15.76% |
+| Bitcoin | 50,199.00 | +2.82% | +1.56% | -16.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 387.10 | -1.67% | -3.14% | +13.23% |
-| NVDA | 135.14 | -1.12% | -4.03% | -13.74% |
-| MSFT | 457.07 | -1.10% | -0.68% | -3.87% |
-| PLTR | 210.75 | -1.02% | +1.40% | +16.73% |
-| AMZN | 269.20 | -0.97% | -1.48% | +2.56% |
-| META | 699.06 | -0.87% | -4.27% | +7.88% |
-| GOOGL | 279.80 | -0.80% | -3.33% | -6.73% |
-| BRK-B | 586.66 | -0.79% | +0.21% | +2.26% |
-| JPM | 305.85 | -0.77% | -1.02% | -5.63% |
-| AAPL | 338.00 | -0.58% | -1.29% | -3.76% |
-| TSLA | 385.71 | -0.47% | -2.11% | -9.13% |
-| XOM | 162.44 | +0.39% | +2.05% | +0.20% |
+| AVGO | 386.55 | -1.81% | -3.28% | +13.07% |
+| NVDA | 135.00 | -1.23% | -4.13% | -13.83% |
+| MSFT | 456.65 | -1.19% | -0.77% | -3.96% |
+| PLTR | 210.42 | -1.17% | +1.25% | +16.54% |
+| META | 697.93 | -1.03% | -4.42% | +7.71% |
+| AMZN | 269.09 | -1.01% | -1.52% | +2.52% |
+| GOOGL | 279.36 | -0.96% | -3.48% | -6.88% |
+| JPM | 305.37 | -0.92% | -1.17% | -5.78% |
+| BRK-B | 586.20 | -0.87% | +0.13% | +2.18% |
+| AAPL | 337.61 | -0.70% | -1.41% | -3.87% |
+| XOM | 162.66 | +0.53% | +2.19% | +0.34% |
+| TSLA | 385.52 | -0.52% | -2.16% | -9.17% |
 
-**Top gainers:** TGB +24.38% · FCX +13.46% · HBM +11.95% · ERO +6.39% · PURR +6.04% · SCCO +5.92% · PSLV +5.57% · KC +5.93%
-**Top losers:** CAVA -6.42% · ANT -6.17% · YOU -5.35% · RGC -4.07% · RGTI -4.92% · ALK -4.84% · AXTI -5.11% · USAR -4.75%
-**Most active:** ANT -6.17% · NVDA -1.12% · USAR -4.75% · SNDK -0.61% · IREN -2.53% · FCX +13.46% · IONQ -3.30% · MSTR +5.82%
+**Top gainers:** TGB +25.30% · FCX +13.23% · HBM +12.58% · ERO +6.54% · MSTR +5.86% · SCCO +5.90% · PURR +5.88% · BLSH +5.74%
+**Top losers:** CAVA -6.59% · ANT -5.98% · YOU -6.58% · ALK -5.42% · USAR -5.10% · AXTI -5.03% · RGTI -4.97% · LBRT -4.67%
+**Most active:** ANT -5.98% · NVDA -1.24% · USAR -5.10% · SNDK -0.51% · IREN -2.23% · FCX +13.25% · IONQ -3.71% · BB +2.04%
 
-## 🟢 Insider Buys (0 new, 10 filings checked)
+## 🟢 Insider Buys (0 new, 6 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -108,11 +108,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Julong jumps 27%, extending its sharp run](https://seekingalpha.com/news/4687842-julong-jumps-27-extending-its-sharp-run?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way](https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories)
-- [Trekor Metals leaps 26% amid refined-copper tariff attention](https://seekingalpha.com/news/4687845-trekor-metals-leaps-26-percent-amid-refined-copper-tariff-attention?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Ivanhoe Electric rises 20% as mining peers also rise](https://seekingalpha.com/news/4687843-ivanhoe-electric-rises-20-as-mining-peers-also-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Strategy Inc. climbs 6%, rebounding after three-day slide](https://seekingalpha.com/news/4687844-strategy-inc-climbs-6-rebounding-after-three-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.](https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
