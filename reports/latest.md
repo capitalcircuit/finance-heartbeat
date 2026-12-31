@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.92% · NQ −0.70% · YM −1.10%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.93%) to China Shenzhen Component (+0.18%).
+U.S. equity futures: ES −0.92% · NQ −0.70% · YM −1.10%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.99%) to China Shenzhen Component (+0.42%).
 
 **Asia**
-Hong Kong Hang Seng −0.46%; China Shanghai Composite +0.07%; China Shenzhen Component +0.18%; Taiwan TAIEX −0.59%; Australia ASX 200 −0.93%.
+Hong Kong Hang Seng −0.33%; China Shanghai Composite +0.07%; China Shenzhen Component +0.42%; Taiwan TAIEX −0.69%; Australia ASX 200 −0.99%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.28 (−0.06%); Dollar-yuan (USD/CNY) 6.672 (+0.28%); Euro (EUR/USD) 1.06 (−0.03%); Oil (WTI) 77.74 (−1.51%); Gold 3,521.60 (−1.20%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.32 (−0.03%); Dollar-yuan (USD/CNY) 6.671 (+0.27%); Euro (EUR/USD) 1.06 (−0.06%); Oil (WTI) 77.74 (−1.51%); Gold 3,521.60 (−1.20%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
@@ -21,7 +21,7 @@ Global: China's factory activity contracts for a third straight month
 Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 **Crypto**
-BTC $50,746 (+5.20% 24h, −14.4% 30d) · ETH $1,634 (+5.95% 24h, −1.7% 30d).
+BTC $50,716 (+5.29% 24h, −14.4% 30d) · ETH $1,635 (+6.15% 24h, −1.7% 30d).
 Total mkt cap $1.86T (+1.43%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -37,10 +37,10 @@ Total mkt cap $1.86T (+1.43%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.96 | +0.14% | +0.80% | +2.46% |
+| Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
 | Gold | 3,521.60 | -1.20% | -2.38% | -3.93% |
 | Oil (WTI) | 77.74 | -1.51% | -7.83% | -5.66% |
-| Bitcoin | 50,746.00 | +5.20% | +1.65% | -14.88% |
+| Bitcoin | 50,716.00 | +5.29% | +2.08% | -14.52% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,15 +53,16 @@ Total mkt cap $1.86T (+1.43%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
 | TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
+| AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
 | XOM | 161.81 | -0.63% | +1.98% | +0.19% |
 | BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
 | MSFT | 462.17 | +0.07% | +0.71% | -5.14% |
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -101,6 +102,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?](https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
