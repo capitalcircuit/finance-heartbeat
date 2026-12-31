@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.24% · NQ −1.11% · YM −1.39%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.21%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.24%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 +0.07%; France CAC 40 −0.70%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 +0.08%; France CAC 40 −0.69%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.51 (+0.08%); Dollar-yuan (USD/CNY) 6.668 (+0.22%); Euro (EUR/USD) 1.059 (−0.13%); Oil (WTI) 79.85 (+1.17%); Gold 3,572.00 (+0.22%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.53 (+0.09%); Dollar-yuan (USD/CNY) 6.667 (+0.21%); Euro (EUR/USD) 1.059 (−0.13%); Oil (WTI) 79.85 (+1.17%); Gold 3,572.00 (+0.22%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Asian financial firms sacrifice speed, efficiency as cyber threats mount
@@ -21,7 +21,7 @@ Global: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $50,962 (+4.46% 24h, −15.9% 30d) · ETH $1,635 (+3.66% 24h, −3.9% 30d).
+BTC $50,982 (+4.70% 24h, −15.9% 30d) · ETH $1,636 (+4.00% 24h, −3.9% 30d).
 Total mkt cap $1.86T (+1.91%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -35,12 +35,12 @@ Total mkt cap $1.86T (+1.91%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | S&P 500 | 7,331.44 | -0.84% | +0.18% | -0.18% |
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
-| Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.85 | +6.12% | +13.84% | -7.32% |
+| VIX | 17.80 | +5.83% | +13.52% | -7.58% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.13 | +0.12% | +0.71% | +2.30% |
+| Dollar Index | 107.08 | +0.07% | +0.67% | +2.25% |
 | Gold | 3,572.00 | +1.09% | -1.29% | -1.54% |
-| Bitcoin | 50,962.00 | +4.46% | +3.42% | -14.48% |
+| Oil (WTI) | 79.85 | +4.57% | -1.77% | -7.59% |
+| Bitcoin | 50,982.00 | +4.70% | +3.42% | -14.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -104,8 +104,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [10-year Treasury yield jumps above 5.1% as oil rallies on Iran report](https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html)
-- [BAE Systems's unit awarded $150M U.S. Army contract for Radford Ammunition Plant modernization](https://seekingalpha.com/news/4687784-bae-systemss-unit-awarded-150m-us-army-contract-for-radford-ammunition-plant-modernization?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [GE awarded estimated $169.9M U.S. Army contract modification for T700 engine supplies](https://seekingalpha.com/news/4687782-ge-awarded-estimated-1699m-us-army-contract-modification-for-t700-engine-supplies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
