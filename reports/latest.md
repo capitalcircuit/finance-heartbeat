@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.36% · NQ −0.43% · YM −0.42% · RTY −0.43%. Largest SPX constituent move pre-market: FCX +11.91%.
+U.S. equity futures: ES −0.36% · NQ −0.43% · YM −0.42% · RTY −0.43%. Largest SPX constituent move pre-market: FCX +12.16%.
 
 **Movers**
-Up: FCX +11.91%; EOG +4.53%; COIN +3.69%; NEM +2.38%; APA +2.26%; OXY +2.19%.
-Down: UAL −2.90%; SN −2.42%; CCL −2.15%; NCLH −2.00%; LUV −1.94%; DAL −1.91%.
+Up: FCX +12.16%; EOG +4.53%; COIN +3.70%; NEM +2.38%; MPC +2.33%; OXY +2.26%.
+Down: UAL −2.81%; SN −2.42%; NCLH −2.00%; LUV −1.94%; DAL −1.91%; CCL −1.89%.
 
 **Macro**
-Oil (WTI) 80.39 (+5.28%); Gold 3,583.60 (+1.41%); 10-year Treasury yield 5.15%; Dollar index 107.10 (+0.09%).
+Oil (WTI) 80.39 (+5.28%); Gold 3,583.60 (+1.41%); 10-year Treasury yield 5.15%; Dollar index 107.08 (+0.08%).
 
 **Overseas**
 Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
@@ -19,7 +19,7 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,971 (+4.48% 24h, −16.8% 30d) · ETH $1,644 (+4.04% 24h, −4.5% 30d).
+BTC $50,923 (+4.03% 24h, −16.8% 30d) · ETH $1,642 (+3.20% 24h, −4.5% 30d).
 Total mkt cap $1.87T (+0.46%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.87T (+0.46%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.65 | +4.93% | +12.56% | -8.36% |
-| 10Y Yield | 5.14 | +1.74% | +2.31% | +1.78% |
-| Dollar Index | 107.11 | +0.10% | +0.70% | +2.28% |
+| VIX | 17.58 | +4.52% | +12.12% | -8.72% |
+| 10Y Yield | 5.15 | +1.78% | +2.35% | +1.82% |
+| Dollar Index | 107.07 | +0.06% | +0.66% | +2.24% |
 | Gold | 3,583.60 | +1.41% | -0.97% | -1.22% |
 | Oil (WTI) | 80.39 | +5.28% | -1.11% | -6.97% |
-| Bitcoin | 50,971.00 | +4.48% | +3.33% | -14.56% |
+| Bitcoin | 50,923.00 | +4.03% | +3.09% | -14.76% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.87T (+0.46%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 4 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -96,9 +96,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [U.S. 10-year yield rises above 5.15% on new copper import tariff](https://seekingalpha.com/news/4687832-us-10-year-yield-rises-above-515-on-new-copper-import-tariff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
