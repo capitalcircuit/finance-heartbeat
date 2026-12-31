@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:01 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,10 +9,10 @@ U.S. equity futures: ES −1.31% · NQ −1.23% · YM −1.45%. In Asia, 4 of 6 
 Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.77%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 −0.08%; France CAC 40 −0.68%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 −0.04%; France CAC 40 −0.66%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.55 (+0.11%); Dollar-yuan (USD/CNY) 6.664 (+0.17%); Euro (EUR/USD) 1.061 (+0.03%); Oil (WTI) 80.64 (+2.17%); Gold 3,575.30 (+0.31%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.55 (+0.11%); Dollar-yuan (USD/CNY) 6.665 (+0.17%); Euro (EUR/USD) 1.06 (+0.01%); Oil (WTI) 80.64 (+2.17%); Gold 3,575.30 (+0.31%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Toho tops tech stocks with a little help from anime hits and Godzilla
@@ -21,8 +21,8 @@ Global: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $50,848 (+4.58% 24h, −16.4% 30d) · ETH $1,633 (+3.89% 24h, −4.0% 30d).
-Total mkt cap $1.87T (+1.78%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,827 (+4.54% 24h, −16.4% 30d) · ETH $1,631 (+3.71% 24h, −4.0% 30d).
+Total mkt cap $1.86T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -38,15 +38,16 @@ Total mkt cap $1.87T (+1.78%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 17.64 | +4.88% | +12.50% | -8.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.96 | -0.04% | +0.55% | +2.14% |
+| Dollar Index | 106.94 | -0.06% | +0.53% | +2.12% |
 | Gold | 3,575.30 | +1.18% | -1.20% | -1.44% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 50,848.00 | +4.58% | +3.13% | -14.73% |
+| Bitcoin | 50,827.00 | +4.54% | +3.06% | -14.79% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 136.67 | -2.46% | +1.29% | -10.41% |
+| META | 705.19 | -2.34% | -3.67% | +11.32% |
 | PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
 | GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
@@ -60,7 +61,7 @@ Total mkt cap $1.87T (+1.78%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -102,6 +103,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [7 celebrities who celebrated their success by buying homes for their parents](https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories)
+- [Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.](https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
