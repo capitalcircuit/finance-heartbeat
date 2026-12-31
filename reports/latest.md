@@ -1,33 +1,30 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.84% at 7,331.44 at the close; 67 of 503 constituents higher. Information Technology led (−0.34%), Materials lagged (−1.77%).
+U.S. equity futures: ES −0.91% · NQ −0.76% · YM −1.00%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.16%) to Australia ASX 200 (−0.81%).
 
-**Equities**
-Nasdaq Comp. −0.83% · INDU −0.98% · RTY −1.53%. Internals: A/D 67/436 · 56% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.93% vs. index −0.84%.
+**Asia**
+South Korea KOSPI −1.16%; Australia ASX 200 −0.81%; India Sensex −1.06%.
 
-**Rates, FX, commodities**
-UST 10Y 5.06% (−1 bp) · DXY 106.98 (+0.16%) · Gold 3,534.50 (−0.83%) · WTI 77.42 (−1.91%).
+**Europe**
+Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
-**Volatility**
-VIX 16.82 (+1.27 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
+**Macro**
+Dollar-yen (USD/JPY) 162.41 (−0.17%); Dollar-yuan (USD/CNY) 6.653 (−0.12%); Euro (EUR/USD) 1.06 (−0.29%); Oil (WTI) 77.42 (−1.91%); Gold 3,534.50 (−0.83%); 10-year Treasury yield 5.06%.
 
-**Single names**
-Leaders: OKTA +4.76% (with other information technology stocks); GEN +4.59% (with other information technology stocks); ABT +4.17% (with other health care stocks); DDOG +3.79% (with other information technology stocks).
-Laggards: SKYD −6.34% (Communication Services sector −1.03%); LEN −4.20% (Consumer Discretionary sector −1.07%); RKT −4.01% (with other financials stocks); FICO −3.97%.
+**Headlines**
+Japan & Asia: Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal
+China: All change? Hong Kong faces upheaval with 8 head regulators due to finish terms in 2027
+Global: This tiny Asian country is set to be the first to fly tourists in air taxis
+Europe: Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
 
-**Disclosed flows**
-Insider cluster buys (14d): EML (4 insiders, $119.61K); BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
+**Crypto**
+BTC $49,948 (+3.97% 24h, −15.7% 30d) · ETH $1,595 (+3.83% 24h, −3.9% 30d).
+Total mkt cap $1.83T (+0.05%) · BTC dominance 54.7% · Fear & Greed 19 (extreme fear; prior 10).
 
-**Digital assets**
-BTC $49,867 (+3.81% 24h, −15.9% 30d) · ETH $1,591 (+3.56% 24h, −4.0% 30d).
-Total mkt cap $1.83T (−0.12%) · BTC dominance 54.8% · Fear & Greed 10 (extreme fear; prior 12).
-
-**Calendar**
+**Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
 
@@ -43,7 +40,7 @@ Total mkt cap $1.83T (−0.12%) · BTC dominance 54.8% · Fear & Greed 10 (extre
 | Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
 | Gold | 3,534.50 | -0.83% | -2.02% | -3.58% |
 | Oil (WTI) | 77.42 | -1.91% | -8.20% | -6.04% |
-| Bitcoin | 49,867.00 | +3.81% | +0.19% | -16.10% |
+| Bitcoin | 49,948.00 | +3.97% | +0.17% | -16.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -63,33 +60,28 @@ Total mkt cap $1.83T (−0.12%) · BTC dominance 54.8% · Fear & Greed 10 (extre
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
-- **EML** (EASTERN CO): 4 insiders, $119.61K
 - **BORR** (Borr Drilling Ltd): 3 insiders, $21.11M
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
 - **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
 - **CLDI** (Calidi Biotherapeutics, Inc.): 3 insiders, $950.00K
 - **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
-- **FISI** (FINANCIAL INSTITUTIONS INC): 3 insiders, $120.59K
 - **PRLD** (Prelude Therapeutics Inc): 2 insiders, $16.00M
-- **JUSH** (Jushi Holdings Inc.): 2 insiders, $10.20M
 - **GLNG** (GOLAR LNG LTD): 2 insiders, $5.20M
 - **MITT** (TPG Mortgage Investment Trust, Inc.): 2 insiders, $1.24M
-- **ABSI** (Absci Corp): 2 insiders, $507.33K
 - **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
 - **ELUT** (ELUTIA INC.): 2 insiders, $392.40K
 - **XPRO** (Expro Ltd): 2 insiders, $359.71K
-- **TMCR** (Metals Royalty Co Inc.): 2 insiders, $265.37K
 - **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $235.01K
 - **IE** (Ivanhoe Electric Inc.): 2 insiders, $216.44K
 - **FBLG** (FibroBiologics, Inc.): 2 insiders, $208.27K
+- **JUSH** (Jushi Holdings Inc.): 2 insiders, $201.71K
 - **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
-- **FSSL** (FS Specialty Lending Fund): 2 insiders, $109.80K
 - **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
 - **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
 - **BBT** (Beacon Financial Corp): 2 insiders, $54.05K
