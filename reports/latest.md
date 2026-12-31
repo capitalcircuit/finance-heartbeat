@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
+U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.82%; China Shenzhen Component +0.95%; Taiwan TAIEX +0.42%; Australia ASX 200 −0.92%; India Sensex −0.01%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.83%; China Shenzhen Component +0.94%; Taiwan TAIEX +0.26%; Australia ASX 200 −0.92%; India Sensex +0.10%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.42 (+0.03%); Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.059 (−0.08%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
+Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.059 (−0.11%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Bank of Japan might be forced to tighten in 2027 more than forecast
@@ -21,7 +21,7 @@ Global: Crypto hack losses more than tripled to a record high in 2026 with overa
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,176 (+5.23% 24h, −15.1% 30d) · ETH $1,644 (+4.49% 24h, −3.3% 30d).
+BTC $51,158 (+5.13% 24h, −15.1% 30d) · ETH $1,644 (+4.39% 24h, −3.3% 30d).
 Total mkt cap $1.87T (+2.33%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -41,7 +41,7 @@ Total mkt cap $1.87T (+2.33%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Dollar Index | 107.00 | +0.00% | +0.60% | +2.18% |
 | Gold | 3,588.00 | +1.54% | -0.85% | -1.09% |
 | Oil (WTI) | 79.19 | +3.71% | -2.58% | -8.36% |
-| Bitcoin | 51,176.00 | +5.23% | +2.59% | -14.09% |
+| Bitcoin | 51,158.00 | +5.13% | +2.47% | -14.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +49,7 @@ Total mkt cap $1.87T (+2.33%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | NVDA | 136.67 | -2.46% | +1.29% | -10.41% |
 | META | 705.19 | -2.34% | -3.67% | +11.32% |
 | PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
+| GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
 | AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
@@ -60,7 +61,7 @@ Total mkt cap $1.87T (+2.33%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -102,9 +103,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Mercanto Holdings reports Q1 results](https://seekingalpha.com/news/4687739-mercanto-holdings-reports-q1-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
