@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.99% · NQ −0.82% · YM −1.17%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.90%) to China Shenzhen Component (+1.20%).
+U.S. equity futures: ES −0.99% · NQ −0.82% · YM −1.17%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.82%) to China Shenzhen Component (+1.30%).
 
 **Asia**
-Hong Kong Hang Seng −0.15%; China Shanghai Composite +0.31%; China Shenzhen Component +1.20%; Taiwan TAIEX −0.50%; Australia ASX 200 −0.90%.
+Hong Kong Hang Seng −0.15%; China Shanghai Composite +0.34%; China Shenzhen Component +1.30%; Taiwan TAIEX −0.43%; Australia ASX 200 −0.82%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.37 (−0.01%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 78.49 (−0.56%); Gold 3,541.70 (−0.63%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.36 (−0.01%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.01%); Oil (WTI) 78.49 (−0.56%); Gold 3,541.70 (−0.63%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
@@ -21,7 +21,7 @@ Global: China's factory activity contracts for a third straight month
 Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 **Crypto**
-BTC $50,789 (+5.39% 24h, −14.1% 30d) · ETH $1,643 (+6.35% 24h, −0.6% 30d).
+BTC $50,794 (+5.33% 24h, −14.1% 30d) · ETH $1,642 (+6.25% 24h, −0.6% 30d).
 Total mkt cap $1.86T (+1.48%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -37,10 +37,10 @@ Total mkt cap $1.86T (+1.48%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.97 | +0.15% | +0.81% | +2.47% |
+| Dollar Index | 106.98 | +0.16% | +0.82% | +2.49% |
 | Gold | 3,541.70 | -0.63% | -1.82% | -3.39% |
 | Oil (WTI) | 78.49 | -0.56% | -6.94% | -4.75% |
-| Bitcoin | 50,789.00 | +5.39% | +1.87% | -14.70% |
+| Bitcoin | 50,794.00 | +5.33% | +1.85% | -14.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
