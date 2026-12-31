@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.72% at 7,278.43 intraday; 49 of 503 constituents higher. Energy leads (+0.37%), Consumer Discretionary lags (−1.21%).
+SPX −0.70% at 7,280.31 intraday; 50 of 503 constituents higher. Materials leads (+0.32%), Consumer Discretionary lags (−1.16%).
 
 **Equities**
-Nasdaq Comp. −0.91% · INDU −0.73% · RTY −0.85%. Internals: A/D 49/454 · 54% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.66% vs. index −0.72%.
+Nasdaq Comp. −0.88% · INDU −0.70% · RTY −0.86%. Internals: A/D 50/453 · 53% above 200-day MA · 11 within 1% of 52-week high · avg. constituent −0.67% vs. index −0.70%.
 
 **Rates, FX, commodities**
-UST 10Y 5.17% (+12 bp) · DXY 107.18 (+0.17%) · Gold 3,603.20 (+1.97%) · WTI 81.27 (+6.43%).
+UST 10Y 5.17% (+12 bp) · DXY 107.17 (+0.16%) · Gold 3,603.20 (+1.97%) · WTI 81.27 (+6.43%).
 Largest move vs. 60-day vol: WTI +6.43% (2.3σ).
 
 **Volatility**
-VIX 17.49 (+0.67 pts); SPX 20-day realized 20.5%, implied discount of 3.0 vol pts. SPY 1.3% below its 200-day MA; RSI(2) 7 (oversold).
+VIX 17.56 (+0.74 pts); SPX 20-day realized 20.5%, implied discount of 2.9 vol pts. SPY 1.3% below its 200-day MA; RSI(2) 7 (oversold).
 
 **Single names**
-Leaders: FCX +13.85%; COIN +3.66% (Bitcoin +3.10%); CHRW +3.51% (earnings or outlook news); BG +2.90%.
-Laggards: NCLH −4.36% (oil +6.43%: pricier fuel); CCL −3.84% (oil +6.43%: pricier fuel); UAL −3.81% (oil +6.43%: pricier fuel); LII −3.51% (earnings or outlook news).
+Leaders: FCX +13.84%; CHRW +3.49% (earnings or outlook news); COIN +3.33% (Bitcoin +3.19%); BG +2.79%.
+Laggards: NCLH −4.26% (oil +6.43%: pricier fuel); CCL −3.66% (oil +6.43%: pricier fuel); UAL −3.65% (oil +6.43%: pricier fuel); LII −3.63% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
@@ -25,7 +25,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $50,379 (+3.10% 24h, −16.5% 30d) · ETH $1,627 (+2.87% 24h, −4.3% 30d).
+BTC $50,455 (+3.19% 24h, −16.5% 30d) · ETH $1,631 (+3.06% 24h, −4.3% 30d).
 Total mkt cap $1.85T (−0.91%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -35,38 +35,38 @@ Total mkt cap $1.85T (−0.91%) · BTC dominance 54.8% · Fear & Greed 19 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,278.43 | -0.72% | -1.36% | -1.70% |
-| Nasdaq | 24,503.72 | -0.91% | -2.10% | -1.19% |
-| Dow | 49,596.22 | -0.73% | -1.02% | -2.63% |
-| Russell 2000 | 2,622.67 | -0.85% | -2.46% | -5.18% |
-| VIX | 17.49 | +3.98% | +11.54% | -9.19% |
+| S&P 500 | 7,280.31 | -0.70% | -1.33% | -1.67% |
+| Nasdaq | 24,513.10 | -0.88% | -2.06% | -1.16% |
+| Dow | 49,614.63 | -0.70% | -0.98% | -2.59% |
+| Russell 2000 | 2,622.51 | -0.86% | -2.46% | -5.19% |
+| VIX | 17.56 | +4.40% | +11.99% | -8.83% |
 | 10Y Yield | 5.17 | +2.31% | +2.88% | +2.35% |
-| Dollar Index | 107.18 | +0.17% | +0.77% | +2.35% |
+| Dollar Index | 107.17 | +0.16% | +0.76% | +2.34% |
 | Gold | 3,603.20 | +1.97% | -0.43% | -0.68% |
 | Oil (WTI) | 81.27 | +6.43% | -0.02% | -5.95% |
-| Bitcoin | 50,379.00 | +3.10% | +2.18% | -15.51% |
+| Bitcoin | 50,455.00 | +3.19% | +2.11% | -15.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 387.79 | -1.50% | -2.97% | +13.44% |
+| AVGO | 387.87 | -1.48% | -2.95% | +13.46% |
 | MSFT | 457.78 | -0.95% | -0.53% | -3.72% |
-| META | 698.55 | -0.94% | -4.34% | +7.81% |
-| AMZN | 269.29 | -0.94% | -1.45% | +2.59% |
-| PLTR | 211.36 | -0.73% | +1.70% | +17.06% |
-| JPM | 305.99 | -0.72% | -0.97% | -5.59% |
-| NVDA | 135.71 | -0.70% | -3.62% | -13.38% |
-| BRK-B | 587.39 | -0.67% | +0.34% | +2.38% |
-| XOM | 162.78 | +0.60% | +2.26% | +0.41% |
-| GOOGL | 280.37 | -0.60% | -3.13% | -6.54% |
-| TSLA | 385.87 | -0.43% | -2.07% | -9.09% |
-| AAPL | 338.55 | -0.42% | -1.13% | -3.60% |
+| META | 699.38 | -0.82% | -4.22% | +7.93% |
+| NVDA | 135.56 | -0.81% | -3.73% | -13.47% |
+| AMZN | 269.64 | -0.81% | -1.32% | +2.73% |
+| BRK-B | 587.21 | -0.70% | +0.31% | +2.35% |
+| GOOGL | 280.33 | -0.61% | -3.14% | -6.55% |
+| JPM | 306.35 | -0.61% | -0.85% | -5.48% |
+| XOM | 162.68 | +0.54% | +2.20% | +0.35% |
+| PLTR | 211.88 | -0.49% | +1.95% | +17.35% |
+| AAPL | 338.49 | -0.44% | -1.15% | -3.62% |
+| TSLA | 386.19 | -0.35% | -1.99% | -9.02% |
 
-**Top gainers:** TGB +25.91% · FCX +13.75% · HBM +12.53% · ERO +7.18% · MSTR +6.54% · PSLV +5.69% · PURR +6.41% · SCCO +6.19%
-**Top losers:** CAVA -6.57% · LBRT -6.28% · ANT -5.35% · MDLN -5.08% · AXTI -5.14% · ALGT -4.85% · FBK -4.68% · YOU -4.45%
-**Most active:** NVDA -0.70% · ANT -5.32% · USAR -4.60% · IREN -1.80% · SNDK -0.34% · FCX +13.74% · IONQ -3.24% · MSTR +6.54%
+**Top gainers:** TGB +25.56% · FCX +13.93% · HBM +12.72% · ERO +6.82% · PURR +6.41% · MSTR +5.99% · SCCO +6.06% · KC +5.92%
+**Top losers:** CAVA -6.51% · LBRT -5.59% · ANT -5.42% · AXTI -4.90% · MDLN -4.66% · ALK -4.69% · YOU -4.46% · ALGT -4.39%
+**Most active:** ANT -5.39% · NVDA -0.81% · USAR -4.67% · SNDK -0.37% · IREN -1.92% · FCX +13.93% · IONQ -3.24% · MSTR +6.01%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -108,7 +108,10 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Your boss can put $5,400 toward your student loans in 2027. Here's what to know](https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html)
+- [2027 housing market forecast: Mortgage rates, home prices and the AI wild card](https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html)
+- [JetBlue Airways retreats 9% amid rising oil prices and airline pressure](https://seekingalpha.com/news/4687846-jetblue-airways-retreats-9-percent-amid-rising-oil-prices-and-airline-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Wall Street slides on New Year's Eve as oil and copper climb](https://seekingalpha.com/news/4687839-wall-street-slides-on-new-years-eve-as-oil-and-copper-climb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals](https://seekingalpha.com/news/4687835-odds-of-a-quantum-resistant-bitcoin-upgrade-rise-after-early-draft-proposals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
