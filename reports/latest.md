@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:06 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.90% at 7,265.61 at the close; 58 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/445 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
 
 **Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.47 (+0.44%) · Gold 3,584.80 (+1.45%) · WTI 80.63 (+5.59%).
+UST 10Y 5.20% (+14 bp) · DXY 107.46 (+0.43%) · Gold 3,584.80 (+1.45%) · WTI 80.63 (+5.59%).
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,396 (+0.89% 24h, −18.3% 30d) · ETH $1,597 (+1.66% 24h, −5.3% 30d).
+BTC $49,516 (+0.77% 24h, −18.3% 30d) · ETH $1,602 (+1.70% 24h, −5.3% 30d).
 Total mkt cap $1.82T (−1.84%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -42,10 +42,10 @@ Total mkt cap $1.82T (−1.84%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
-| Dollar Index | 107.47 | +0.44% | +1.04% | +2.63% |
+| Dollar Index | 107.46 | +0.43% | +1.03% | +2.62% |
 | Gold | 3,584.80 | +1.45% | -0.93% | -1.18% |
 | Oil (WTI) | 80.63 | +5.59% | -0.81% | -6.69% |
-| Bitcoin | 49,396.00 | +0.89% | +0.24% | -17.12% |
+| Bitcoin | 49,516.00 | +0.77% | +0.38% | -17.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,14 +60,19 @@ Total mkt cap $1.82T (−1.84%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
+| META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
 
 **Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 11 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [BBTX](https://www.sec.gov/Archives/edgar/data/2044950/000123191926001805/0001231919-26-001805-index.htm) | Ra Capital Management, L.P. & Ra Capital Healthcare Fund Lp & Ra Capital Nexus F | 10% Owner, Director | $1.86M | 3.5 | +2.1% | 2026-12-31 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **BORR** (Borr Drilling Ltd): 3 insiders, $21.11M
@@ -108,7 +113,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Arbor Realty Trust gets non-compliance notice from NYSE](https://seekingalpha.com/news/4687879-arbor-realty-trust-gets-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [MindWalk Holdings receives Nasdaq notice over minimum bid price deficiency](https://seekingalpha.com/news/4687881-mindwalk-holdings-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
