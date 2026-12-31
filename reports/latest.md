@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:31 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.31% · NQ −1.28% · YM −1.49% · RTY −1.93%. Largest SPX constituent move pre-market: FCX +11.60%.
+U.S. equity futures: ES −1.31% · NQ −1.28% · YM −1.49% · RTY −1.93%. Largest SPX constituent move pre-market: FCX +10.97%.
 
 **Movers**
-Up: FCX +11.60%; EOG +4.53%; COIN +3.75%; APA +2.31%; COP +2.17%; PSX +2.09%.
-Down: UAL −2.36%; DAL −1.80%; STX −1.74%; LUV −1.74%; P −1.73%; MU −1.66%.
+Up: FCX +10.97%; EOG +4.53%; COIN +3.93%; APA +2.31%; OXY +2.19%; COP +2.17%.
+Down: UAL −2.13%; DAL −1.80%; NCLH −1.79%; STX −1.74%; LUV −1.74%; P −1.73%.
 
 **Macro**
-Oil (WTI) 80.69 (+2.23%); Gold 3,567.00 (+0.08%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.05%).
+Oil (WTI) 80.69 (+2.23%); Gold 3,567.00 (+0.08%); 10-year Treasury yield 5.06%; Dollar index 107.08 (+0.07%).
 
 **Overseas**
-Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.13%.
+Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.09%.
 
 **Today**
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,836 (+4.56% 24h, −16.7% 30d) · ETH $1,634 (+3.74% 24h, −4.1% 30d).
-Total mkt cap $1.86T (+0.35%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,909 (+4.70% 24h, −16.7% 30d) · ETH $1,636 (+3.86% 24h, −4.1% 30d).
+Total mkt cap $1.87T (+0.49%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.86T (+0.35%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.80 | +5.83% | +13.52% | -7.58% |
+| VIX | 17.91 | +6.48% | +14.22% | -7.01% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.05 | +0.04% | +0.64% | +2.22% |
+| Dollar Index | 107.08 | +0.07% | +0.66% | +2.25% |
 | Gold | 3,567.00 | +0.95% | -1.43% | -1.67% |
 | Oil (WTI) | 80.69 | +5.67% | -0.74% | -6.62% |
-| Bitcoin | 50,836.00 | +4.56% | +3.26% | -14.62% |
+| Bitcoin | 50,909.00 | +4.70% | +3.27% | -14.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -96,6 +96,11 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Forget the ‘death cross.’ The stock market just flashed a buy signal.](https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories)
+- [Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.](https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories)
+- [After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027](https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
