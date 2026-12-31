@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 2:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 2:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,10 +6,10 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.23% · NQ −1.07% · YM −1.44%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.21%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.22%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.44 (+0.04%); Dollar-yuan (USD/CNY) 6.665 (+0.18%); Euro (EUR/USD) 1.058 (−0.18%); Oil (WTI) 79.72 (+1.00%); Gold 3,581.40 (+0.48%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.43 (+0.03%); Dollar-yuan (USD/CNY) 6.665 (+0.18%); Euro (EUR/USD) 1.058 (−0.21%); Oil (WTI) 79.72 (+1.00%); Gold 3,581.40 (+0.48%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Trump signs legislation to ban Chinese cars through at least 2042
@@ -18,7 +18,7 @@ Global: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer tria
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,162 (+5.50% 24h, −15.6% 30d) · ETH $1,645 (+4.93% 24h, −3.2% 30d).
+BTC $51,222 (+5.46% 24h, −15.6% 30d) · ETH $1,646 (+4.76% 24h, −3.2% 30d).
 Total mkt cap $1.87T (+0.54%) · BTC dominance 55.2% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -35,10 +35,10 @@ Total mkt cap $1.87T (+0.54%) · BTC dominance 55.2% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.07 | +0.07% | +0.66% | +2.25% |
+| Dollar Index | 107.08 | +0.08% | +0.67% | +2.26% |
 | Gold | 3,581.40 | +1.35% | -1.03% | -1.28% |
 | Oil (WTI) | 79.72 | +4.40% | -1.93% | -7.74% |
-| Bitcoin | 51,162.00 | +5.50% | +3.78% | -14.19% |
+| Bitcoin | 51,222.00 | +5.46% | +3.80% | -14.17% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -100,9 +100,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Trump imposes 15% tariff on refined copper, with rate doubling in 2028](https://seekingalpha.com/news/4687765-trump-imposes-15-tariff-on-refined-copper-with-rate-doubling-in-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
