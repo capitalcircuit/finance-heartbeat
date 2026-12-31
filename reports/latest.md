@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 2:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.08% · NQ −0.89% · YM −1.31%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.59%).
+U.S. equity futures: ES −1.08% · NQ −0.89% · YM −1.31%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.69%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.26%; China Shenzhen Component +1.59%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.04%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.27%; China Shenzhen Component +1.69%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.04%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; Germany DAX +0.35%; France CAC 40 +0.11%.
+France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.44 (+0.04%); Dollar-yuan (USD/CNY) 6.668 (+0.22%); Euro (EUR/USD) 1.059 (−0.12%); Oil (WTI) 79.39 (+0.58%); Gold 3,576.10 (+0.33%); 10-year Treasury yield 5.06%.
+Euro (EUR/USD) 1.059 (−0.12%); Oil (WTI) 79.39 (+0.58%); Gold 3,576.10 (+0.33%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Trump signs legislation to ban Chinese cars through at least 2042
-China: Cash is king again? AI cyberattacks give physical money a new lease of life
+China: ‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong
 Global: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,019 (+4.89% 24h, −15.1% 30d) · ETH $1,642 (+4.51% 24h, −2.8% 30d).
+BTC $50,945 (+4.85% 24h, −15.6% 30d) · ETH $1,642 (+4.61% 24h, −3.2% 30d).
 Total mkt cap $1.86T (+0.68%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total mkt cap $1.86T (+0.68%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.03 | +0.03% | +0.62% | +2.20% |
+| Dollar Index | 107.05 | +0.04% | +0.63% | +2.22% |
 | Gold | 3,576.10 | +1.20% | -1.17% | -1.42% |
 | Oil (WTI) | 79.39 | +3.97% | -2.34% | -8.12% |
-| Bitcoin | 51,019.00 | +4.89% | +2.30% | -14.33% |
+| Bitcoin | 50,945.00 | +4.85% | +2.03% | -14.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -105,13 +105,11 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [JPMorgan High Yield Municipal ETF declares monthly distribution of $0.1926](https://seekingalpha.com/news/4687757-jpmorgan-high-yield-municipal-etf-declares-monthly-distribution-of-01926?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Flexible Debt ETF declares monthly distribution of $0.1598](https://seekingalpha.com/news/4687756-jpmorgan-flexible-debt-etf-declares-monthly-distribution-of-01598?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Equity Premium Income ETF declares monthly distribution of $0.4679](https://seekingalpha.com/news/4687755-jpmorgan-equity-premium-income-etf-declares-monthly-distribution-of-04679?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Core Plus Bond ETF declares monthly distribution of $0.1898](https://seekingalpha.com/news/4687754-jpmorgan-core-plus-bond-etf-declares-monthly-distribution-of-01898?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan BetaBuilders USD High Yield Corporate Bond ETF declares monthly distribution of $0.2792](https://seekingalpha.com/news/4687753-jpmorgan-betabuilders-usd-high-yield-corporate-bond-etf-declares-monthly-distribution-of-02792?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan BetaBuilders USD Investment Grade Corporate Bond ETF declares monthly distribution of $0.1884](https://seekingalpha.com/news/4687752-jpmorgan-betabuilders-usd-investment-grade-corporate-bond-etf-declares-monthly-distribution-of-01884?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Betabuilders U.S. Treasury Bond 20+ Year ETF declares monthly distribution of $0.3396](https://seekingalpha.com/news/4687751-jpmorgan-betabuilders-us-treasury-bond-20-year-etf-declares-monthly-distribution-of-03396?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Mortgage-Backed Securities ETF declares monthly distribution of $0.1861](https://seekingalpha.com/news/4687762-jpmorgan-mortgage-backed-securities-etf-declares-monthly-distribution-of-01861?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Inflation Managed Bond ETF declares monthly distribution of $0.1560](https://seekingalpha.com/news/4687761-jpmorgan-inflation-managed-bond-etf-declares-monthly-distribution-of-01560?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Sustainable Municipal Income ETF declares monthly distribution of $0.1655](https://seekingalpha.com/news/4687760-jpmorgan-sustainable-municipal-income-etf-declares-monthly-distribution-of-01655?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Short Duration Core Plus ETF declares monthly distribution of $0.1948](https://seekingalpha.com/news/4687759-jpmorgan-short-duration-core-plus-etf-declares-monthly-distribution-of-01948?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Limited Duration Bond ETF declares monthly distribution of $0.2080](https://seekingalpha.com/news/4687758-jpmorgan-limited-duration-bond-etf-declares-monthly-distribution-of-02080?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
