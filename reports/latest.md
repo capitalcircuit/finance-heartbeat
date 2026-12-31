@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:36 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.90% at 7,265.61 at the close; 58 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/445 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
 
 **Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.46 (+0.43%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
+UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,522 (−0.10% 24h, −18.3% 30d) · ETH $1,604 (+1.26% 24h, −5.3% 30d).
+BTC $49,560 (−0.40% 24h, −18.3% 30d) · ETH $1,605 (+1.20% 24h, −5.3% 30d).
 Total mkt cap $1.83T (−1.60%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -42,10 +42,10 @@ Total mkt cap $1.83T (−1.60%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
-| Dollar Index | 107.46 | +0.43% | +1.03% | +2.62% |
+| Dollar Index | 107.45 | +0.42% | +1.01% | +2.61% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,522.00 | -0.10% | +0.39% | -16.99% |
+| Bitcoin | 49,560.00 | -0.40% | +0.52% | -16.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -67,12 +67,8 @@ Total mkt cap $1.83T (−1.60%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (1 new, 2 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000066/0001666120-26-000066-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.72M | 4.5 | +1.9% | 2026-12-30 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 4 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **BORR** (Borr Drilling Ltd): 3 insiders, $21.11M
