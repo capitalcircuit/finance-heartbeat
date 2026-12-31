@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +10.05%.
+U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +10.31%.
 
 **Movers**
-Up: FCX +10.05%; EOG +4.53%; COIN +3.59%; FITB +2.76%; NUE +2.51%; APA +2.26%.
-Down: UAL −2.68%; NCLH −2.17%; DAL −2.15%; CCL −2.05%; MU −1.99%; LUV −1.99%.
+Up: FCX +10.31%; EOG +4.53%; COIN +3.77%; FITB +2.76%; NUE +2.51%; APA +2.26%.
+Down: UAL −2.69%; DAL −2.19%; CCL −2.15%; LUV −1.99%; RCL −1.91%; HPE −1.86%.
 
 **Macro**
-Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.14%; Dollar index 107.16 (+0.15%).
+Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.15%; Dollar index 107.17 (+0.16%).
 
 **Overseas**
 Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
@@ -19,8 +19,8 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,798 (+4.48% 24h, −16.7% 30d) · ETH $1,634 (+3.77% 24h, −4.2% 30d).
-Total mkt cap $1.86T (+0.34%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,827 (+4.43% 24h, −16.7% 30d) · ETH $1,635 (+3.73% 24h, −4.2% 30d).
+Total mkt cap $1.86T (+0.39%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,11 @@ Total mkt cap $1.86T (+0.34%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.96 | +6.78% | +14.54% | -6.75% |
-| 10Y Yield | 5.14 | +1.62% | +2.19% | +1.66% |
-| Dollar Index | 107.16 | +0.15% | +0.74% | +2.33% |
+| VIX | 17.91 | +6.48% | +14.22% | -7.01% |
+| 10Y Yield | 5.15 | +1.78% | +2.35% | +1.82% |
+| Dollar Index | 107.17 | +0.16% | +0.75% | +2.34% |
 | Gold | 3,564.00 | +0.86% | -1.51% | -1.76% |
-| Oil (WTI) | 80.71 | +5.70% | -0.71% | -6.60% |
-| Bitcoin | 50,798.00 | +4.48% | +3.10% | -14.75% |
+| Bitcoin | 50,827.00 | +4.43% | +3.11% | -14.75% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +55,7 @@ Total mkt cap $1.86T (+0.34%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -96,9 +95,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Airline, cruise stocks turn defensive on geopolitically fueled oil spike](https://seekingalpha.com/news/4687823-airline-cruise-stocks-turn-defensive-on-geopolitically-fueled-oil-spike?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
