@@ -1,13 +1,13 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.31% · NQ −1.28% · YM −1.49% · RTY −1.93%. Largest SPX constituent move pre-market: FCX +10.09%.
+U.S. equity futures: ES −1.31% · NQ −1.28% · YM −1.49% · RTY −1.93%. Largest SPX constituent move pre-market: FCX +9.61%.
 
 **Movers**
-Up: FCX +10.09%; EOG +4.53%; COIN +3.95%; APA +2.98%; LYB +2.25%; COP +2.24%.
-Down: UAL −2.25%; LUV −1.99%; P −1.98%; MU −1.96%; BE −1.93%; NCLH −1.89%.
+Up: FCX +9.61%; EOG +4.53%; COIN +3.88%; APA +2.98%; LYB +2.25%; COP +2.24%.
+Down: UAL −2.25%; LUV −1.99%; P −1.98%; BE −1.94%; NCLH −1.85%; MU −1.82%.
 
 **Macro**
 Oil (WTI) 80.69 (+2.23%); Gold 3,567.00 (+0.08%); 10-year Treasury yield 5.06%; Dollar index 107.06 (+0.06%).
@@ -19,8 +19,8 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,943 (+4.72% 24h, −16.7% 30d) · ETH $1,638 (+3.86% 24h, −4.1% 30d).
-Total mkt cap $1.87T (+0.63%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,920 (+4.67% 24h, −16.7% 30d) · ETH $1,638 (+3.83% 24h, −4.1% 30d).
+Total mkt cap $1.86T (+0.60%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,11 +29,12 @@ Total mkt cap $1.87T (+0.63%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.85 | +6.12% | +13.84% | -7.32% |
+| VIX | 17.89 | +6.36% | +14.09% | -7.11% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.06 | +0.06% | +0.65% | +2.24% |
+| Dollar Index | 107.07 | +0.06% | +0.66% | +2.24% |
 | Gold | 3,567.00 | +0.95% | -1.43% | -1.67% |
 | Oil (WTI) | 80.69 | +5.67% | -0.74% | -6.62% |
+| Bitcoin | 50,920.00 | +4.67% | +3.26% | -14.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -97,8 +98,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [The unlikely driver of value stocks’ dramatic outperformance this year](https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories)
-- [Enlight acquires 300 MW Romania wind project from OX2](https://seekingalpha.com/news/4687813-enlight-acquires-300-mw-romania-wind-project-from-ox2?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Copper prices surge as Trump puts 15% tariff on refined product](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
