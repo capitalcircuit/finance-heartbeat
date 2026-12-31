@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.99% · NQ −0.82% · YM −1.17%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−1.11%) to China Shenzhen Component (+0.74%).
+U.S. equity futures: ES −0.99% · NQ −0.82% · YM −1.17%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−1.10%) to China Shenzhen Component (+1.11%).
 
 **Asia**
-Hong Kong Hang Seng −0.35%; China Shanghai Composite +0.01%; China Shenzhen Component +0.74%; Taiwan TAIEX −0.83%; Australia ASX 200 −1.11%.
+Hong Kong Hang Seng −0.24%; China Shanghai Composite +0.20%; China Shenzhen Component +1.11%; Taiwan TAIEX −0.67%; Australia ASX 200 −1.10%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.39 (+0.01%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.01%); Oil (WTI) 78.49 (−0.56%); Gold 3,541.70 (−0.63%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.38 (+0.00%); Dollar-yuan (USD/CNY) 6.652 (−0.01%); Euro (EUR/USD) 1.06 (−0.03%); Oil (WTI) 78.49 (−0.56%); Gold 3,541.70 (−0.63%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
-China: Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?
+China: Wan Chai rooftop sells for US$19m as firm eyes prime Hong Kong advertising spot
 Global: China's factory activity contracts for a third straight month
 Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 **Crypto**
-BTC $51,035 (+5.98% 24h, −14.5% 30d) · ETH $1,649 (+6.84% 24h, −1.2% 30d).
+BTC $50,974 (+5.74% 24h, −14.1% 30d) · ETH $1,648 (+6.68% 24h, −0.6% 30d).
 Total mkt cap $1.87T (+1.67%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -37,10 +37,10 @@ Total mkt cap $1.87T (+1.67%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.99 | +0.17% | +0.83% | +2.49% |
+| Dollar Index | 106.97 | +0.15% | +0.81% | +2.48% |
 | Gold | 3,541.70 | -0.63% | -1.82% | -3.39% |
 | Oil (WTI) | 78.49 | -0.56% | -6.94% | -4.75% |
-| Bitcoin | 51,035.00 | +5.98% | +2.23% | -14.39% |
+| Bitcoin | 50,974.00 | +5.74% | +1.96% | -14.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,6 @@ Total mkt cap $1.87T (+1.67%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
 | XOM | 161.81 | -0.63% | +1.98% | +0.19% |
 | BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
-| MSFT | 462.17 | +0.07% | +0.71% | -5.14% |
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
