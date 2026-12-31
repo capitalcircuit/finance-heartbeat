@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:41 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.18% · NQ −1.00% · YM −1.39%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
+U.S. equity futures: ES −1.18% · NQ −1.00% · YM −1.39%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.08%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.08%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%; France CAC 40 −0.64%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 +0.04%; France CAC 40 −0.65%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.53 (+0.09%); Dollar-yuan (USD/CNY) 6.652 (−0.01%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 80.55 (+2.05%); Gold 3,574.90 (+0.30%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.53 (+0.09%); Dollar-yuan (USD/CNY) 6.652 (−0.01%); Euro (EUR/USD) 1.06 (−0.03%); Oil (WTI) 80.55 (+2.05%); Gold 3,574.90 (+0.30%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Trump hits refined copper imports with 15% import tariff
@@ -21,8 +21,8 @@ Global: Oil prices jump 6% on report Trump is weighing major new strikes on Iran
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $50,754 (+4.55% 24h, −16.4% 30d) · ETH $1,630 (+3.71% 24h, −4.0% 30d).
-Total mkt cap $1.86T (+1.93%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,940 (+4.63% 24h, −16.4% 30d) · ETH $1,633 (+3.68% 24h, −4.0% 30d).
+Total mkt cap $1.87T (+2.22%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -38,10 +38,10 @@ Total mkt cap $1.86T (+1.93%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 17.70 | +5.23% | +12.88% | -8.10% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.02 | +0.02% | +0.61% | +2.19% |
+| Dollar Index | 106.99 | -0.01% | +0.58% | +2.17% |
 | Gold | 3,574.90 | +1.17% | -1.21% | -1.46% |
 | Oil (WTI) | 80.55 | +5.49% | -0.91% | -6.78% |
-| Bitcoin | 50,754.00 | +4.55% | +3.34% | -14.55% |
+| Bitcoin | 50,940.00 | +4.63% | +3.27% | -14.61% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -51,6 +51,7 @@ Total mkt cap $1.86T (+1.93%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
 | GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
+| AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
 | TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
@@ -102,6 +103,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Copper jumps nearly 10% as miners rally on tariff outlookCopper futures](https://seekingalpha.com/news/4687800-copper-jumps-nearly-10-as-miners-rally-on-tariff-outlookcopper-futures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
