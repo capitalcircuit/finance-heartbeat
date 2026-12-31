@@ -1,30 +1,33 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:41 PM ET
-_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:43 PM ET
+_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.88% · NQ −0.56% · YM −1.15%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.90%) to China Shenzhen Component (+0.90%).
+SPX −0.84% at 7,331.44 at the close; 67 of 503 constituents higher. Information Technology led (−0.34%), Materials lagged (−1.77%).
 
-**Asia**
-Hong Kong Hang Seng −0.29%; China Shanghai Composite +0.13%; China Shenzhen Component +0.90%; Taiwan TAIEX −0.41%; Australia ASX 200 −0.90%.
+**Equities**
+Nasdaq Comp. −0.83% · INDU −0.98% · RTY −1.53%. Internals: A/D 67/436 · 56% above 200-day MA · 13 within 1% of 52-week high · avg. constituent −0.93% vs. index −0.84%.
 
-**Europe**
-Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
+**Rates, FX, commodities**
+UST 10Y 5.06% (−1 bp) · DXY 106.94 (+0.12%) · Gold 3,580.30 (+0.45%) · WTI 78.88 (−0.06%).
 
-**Macro**
-Dollar-yen (USD/JPY) 162.33 (−0.03%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.05%); Oil (WTI) 78.88 (−0.06%); Gold 3,580.30 (+0.45%); 10-year Treasury yield 5.06%.
+**Volatility**
+VIX 16.82 (+1.27 pts); SPX 20-day realized 20.4%, implied discount of 3.6 vol pts. SPY 0.6% below its 200-day MA; RSI(2) 14.
 
-**Headlines**
-Japan & Asia: AI warnings trigger a push to replace world’s cryptography
-China: Wan Chai rooftop sells for US$19m as firm eyes prime Hong Kong advertising spot
-Global: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion
-Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
+**Single names**
+Leaders: OKTA +4.76% (with other information technology stocks); GEN +4.59% (with other information technology stocks); ABT +4.17% (with other health care stocks); DDOG +3.79% (with other information technology stocks).
+Laggards: SKYD −6.34% (Communication Services sector −1.03%); LEN −4.20% (Consumer Discretionary sector −1.07%); RKT −4.01% (with other financials stocks); FICO −3.97%.
 
-**Crypto**
-BTC $50,998 (+6.04% 24h, −14.1% 30d) · ETH $1,644 (+6.56% 24h, −0.6% 30d).
-Total mkt cap $1.86T (+1.32%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
+**Disclosed flows**
+Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): NVDA (6), MSFT (5), AMD (3), ANT (3).
 
-**Watch next**
+**Digital assets**
+BTC $51,017 (+6.03% 24h, −14.1% 30d) · ETH $1,645 (+6.50% 24h, −0.6% 30d).
+Total mkt cap $1.87T (+1.59%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+
+**Calendar**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
 
@@ -37,10 +40,10 @@ Total mkt cap $1.86T (+1.32%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.97 | +0.15% | +0.81% | +2.47% |
+| Dollar Index | 106.94 | +0.12% | +0.78% | +2.44% |
 | Gold | 3,580.30 | +0.45% | -0.75% | -2.33% |
 | Oil (WTI) | 78.88 | -0.06% | -6.47% | -4.27% |
-| Bitcoin | 50,998.00 | +6.04% | +2.31% | -14.32% |
+| Bitcoin | 51,017.00 | +6.03% | +2.27% | -14.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
