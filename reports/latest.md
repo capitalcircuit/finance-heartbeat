@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:00 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:05 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.96% · NQ −0.81% · YM −1.05%. In Asia, 0 of 2 indexes are higher, from South Korea KOSPI (−1.16%) to Australia ASX 200 (−0.84%).
+U.S. equity futures: ES −0.96% · NQ −0.81% · YM −1.05%. In Asia, 0 of 1 indexes are higher, from Australia ASX 200 (−0.84%) to Australia ASX 200 (−0.84%).
 
 **Asia**
-South Korea KOSPI −1.16%; Australia ASX 200 −0.84%.
+Australia ASX 200 −0.84%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.34 (−0.02%); Dollar-yuan (USD/CNY) 6.653 (+0.00%); Euro (EUR/USD) 1.06 (−0.04%); Oil (WTI) 77.24 (−2.14%); Gold 3,530.10 (−0.96%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.35 (−0.02%); Dollar-yuan (USD/CNY) 6.653 (+0.00%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 77.24 (−2.14%); Gold 3,530.10 (−0.96%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: China set to start with measured retaliation over U.S. chip curbs
 China: China’s fiscal overhaul, Xi-Trump summits: the year’s biggest economic stories
 Global: Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk
-Europe: Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
+Europe: Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
 
 **Crypto**
-BTC $50,985 (+5.90% 24h, −15.7% 30d) · ETH $1,635 (+6.18% 24h, −3.9% 30d).
-Total mkt cap $1.86T (+1.34%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,468 (+7.23% 24h, −14.4% 30d) · ETH $1,648 (+7.34% 24h, −1.7% 30d).
+Total mkt cap $1.89T (+2.05%) · BTC dominance 55.1% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -40,7 +40,7 @@ Total mkt cap $1.86T (+1.34%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Dollar Index | 106.95 | +0.13% | +0.79% | +2.45% |
 | Gold | 3,530.10 | -0.96% | -2.14% | -3.70% |
 | Oil (WTI) | 77.24 | -2.14% | -8.42% | -6.26% |
-| Bitcoin | 50,985.00 | +5.90% | +2.43% | -14.22% |
+| Bitcoin | 51,468.00 | +7.23% | +3.56% | -13.28% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
