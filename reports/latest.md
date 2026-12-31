@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:16 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,10 +6,10 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.31% · NQ −1.23% · YM −1.45%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.28%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.24%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 +0.04%; France CAC 40 −0.66%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 +0.06%; France CAC 40 −0.68%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.51 (+0.08%); Dollar-yuan (USD/CNY) 6.666 (+0.19%); Euro (EUR/USD) 1.06 (−0.05%); Oil (WTI) 80.64 (+2.17%); Gold 3,575.30 (+0.31%); 10-year Treasury yield 5.06%.
@@ -21,7 +21,7 @@ Global: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $51,032 (+4.86% 24h, −15.9% 30d) · ETH $1,637 (+4.19% 24h, −3.9% 30d).
+BTC $50,853 (+4.67% 24h, −15.9% 30d) · ETH $1,633 (+3.99% 24h, −3.9% 30d).
 Total mkt cap $1.86T (+1.96%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -36,12 +36,11 @@ Total mkt cap $1.86T (+1.96%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.78 | +5.71% | +13.39% | -7.68% |
+| VIX | 17.72 | +5.35% | +13.01% | -8.00% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.07 | +0.06% | +0.65% | +2.24% |
+| Dollar Index | 107.06 | +0.06% | +0.65% | +2.24% |
 | Gold | 3,575.30 | +1.18% | -1.20% | -1.44% |
-| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 51,032.00 | +4.86% | +3.52% | -14.41% |
+| Bitcoin | 50,853.00 | +4.67% | +2.94% | -14.89% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -103,6 +102,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [General Dynamics Electric Boat lands $14.8M U.S. Navy modification for Columbia-class trainer support](https://seekingalpha.com/news/4687780-general-dynamics-electric-boat-lands-148m-us-navy-modification-for-columbia-class-trainer-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
