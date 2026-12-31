@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.24%).
+U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.38%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.04%; China Shenzhen Component +1.24%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.11%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.12%; China Shenzhen Component +1.38%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.07%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.666 (+0.19%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.37 (+0.00%); Dollar-yuan (USD/CNY) 6.665 (+0.18%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Bank of Japan might be forced to tighten in 2027 more than forecast
@@ -21,7 +21,7 @@ Global: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer tria
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,322 (+5.24% 24h, −15.1% 30d) · ETH $1,651 (+4.75% 24h, −2.8% 30d).
+BTC $51,294 (+5.24% 24h, −15.1% 30d) · ETH $1,651 (+4.72% 24h, −2.8% 30d).
 Total mkt cap $1.88T (+1.21%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total mkt cap $1.88T (+1.21%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.03 | +0.03% | +0.62% | +2.20% |
+| Dollar Index | 107.02 | +0.02% | +0.61% | +2.20% |
 | Gold | 3,588.00 | +1.54% | -0.85% | -1.09% |
 | Oil (WTI) | 79.19 | +3.71% | -2.58% | -8.36% |
-| Bitcoin | 51,322.00 | +5.24% | +2.86% | -13.87% |
+| Bitcoin | 51,294.00 | +5.24% | +2.79% | -13.92% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -53,7 +53,6 @@ Total mkt cap $1.88T (+1.21%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
 | AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
-| TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
 | XOM | 161.81 | -0.63% | +1.98% | +0.19% |
 | BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
