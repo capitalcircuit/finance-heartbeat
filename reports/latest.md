@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:31 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,23 +6,22 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.83%; China Shenzhen Component +0.94%; Taiwan TAIEX +0.26%; Australia ASX 200 −0.92%; India Sensex +0.10%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.88%; China Shenzhen Component +0.93%; Taiwan TAIEX +0.38%; Australia ASX 200 −0.92%; India Sensex +0.17%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.059 (−0.11%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.43 (+0.03%); Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
 
 **Headlines**
-Japan & Asia: Bank of Japan might be forced to tighten in 2027 more than forecast
 China: Cash is king again? AI cyberattacks give physical money a new lease of life
 Global: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,158 (+5.13% 24h, −15.1% 30d) · ETH $1,644 (+4.39% 24h, −3.3% 30d).
-Total mkt cap $1.87T (+2.33%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,176 (+5.40% 24h, −15.1% 30d) · ETH $1,646 (+4.86% 24h, −3.3% 30d).
+Total mkt cap $1.87T (+2.16%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -38,10 +37,10 @@ Total mkt cap $1.87T (+2.33%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.00 | +0.00% | +0.60% | +2.18% |
+| Dollar Index | 107.02 | +0.02% | +0.61% | +2.20% |
 | Gold | 3,588.00 | +1.54% | -0.85% | -1.09% |
 | Oil (WTI) | 79.19 | +3.71% | -2.58% | -8.36% |
-| Bitcoin | 51,158.00 | +5.13% | +2.47% | -14.19% |
+| Bitcoin | 51,176.00 | +5.40% | +2.73% | -13.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
