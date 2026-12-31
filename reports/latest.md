@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 11:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −1.24% at 7,240.33 intraday; 29 of 503 constituents higher. Materials leads (−0.22%), Information Technology lags (−1.80%).
+SPX −1.21% at 7,242.75 intraday; 29 of 503 constituents higher. Materials leads (−0.20%), Information Technology lags (−1.65%).
 
 **Equities**
-Nasdaq Comp. −1.51% · INDU −1.15% · RTY −1.35%. Internals: A/D 29/474 · 52% above 200-day MA · 3 within 1% of 52-week high · avg. constituent −1.19% vs. index −1.24%.
+Nasdaq Comp. −1.45% · INDU −1.13% · RTY −1.34%. Internals: A/D 29/474 · 52% above 200-day MA · 3 within 1% of 52-week high · avg. constituent −1.15% vs. index −1.21%.
 
 **Rates, FX, commodities**
-UST 10Y 5.19% (+13 bp) · DXY 107.38 (+0.36%) · WTI 81.16 (+6.29%).
-Largest move vs. 60-day vol: 10Y Yield +2.59% (2.4σ).
+UST 10Y 5.18% (+13 bp) · DXY 107.35 (+0.33%) · Gold 3,581.80 (+1.36%) · WTI 81.16 (+6.29%).
+Largest move vs. 60-day vol: 10Y Yield +2.51% (2.3σ).
 
 **Volatility**
-VIX 18.70 (+1.88 pts); SPX 20-day realized 20.8%, implied discount of 2.1 vol pts. SPY 1.8% below its 200-day MA; RSI(2) 5 (oversold).
+VIX 18.60 (+1.78 pts); SPX 20-day realized 20.8%, implied discount of 2.2 vol pts. SPY 1.8% below its 200-day MA; RSI(2) 5 (oversold).
 
 **Single names**
-Leaders: FCX +12.79%; BG +3.42%; CHRW +3.05% (earnings or outlook news); NEM +1.60% (with other materials stocks).
-Laggards: NCLH −5.82% (oil +6.29%: pricier fuel); CCL −4.77% (oil +6.29%: pricier fuel); UAL −4.62% (oil +6.29%: pricier fuel); LII −4.21% (earnings or outlook news).
+Leaders: FCX +12.55%; BG +3.47%; CHRW +3.18% (earnings or outlook news); ALB +1.72% (with other materials stocks).
+Laggards: NCLH −5.70% (oil +6.29%: pricier fuel); CCL −4.85% (oil +6.29%: pricier fuel); UAL −4.55% (oil +6.29%: pricier fuel); LII −4.35% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
@@ -25,7 +25,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,033 (+0.76% 24h, −18.6% 30d) · ETH $1,586 (+0.99% 24h, −5.7% 30d).
+BTC $49,066 (+0.81% 24h, −19.6% 30d) · ETH $1,585 (+0.93% 24h, −6.7% 30d).
 Total mkt cap $1.81T (−2.64%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -35,37 +35,37 @@ Total mkt cap $1.81T (−2.64%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,240.33 | -1.24% | -1.87% | -2.21% |
-| Nasdaq | 24,356.74 | -1.51% | -2.69% | -1.79% |
-| Dow | 49,388.38 | -1.15% | -1.43% | -3.04% |
-| Russell 2000 | 2,609.49 | -1.35% | -2.95% | -5.66% |
-| VIX | 18.70 | +11.18% | +19.26% | -2.91% |
-| 10Y Yield | 5.19 | +2.59% | +3.16% | +2.63% |
-| Dollar Index | 107.38 | +0.36% | +0.95% | +2.54% |
+| S&P 500 | 7,242.75 | -1.21% | -1.84% | -2.18% |
+| Nasdaq | 24,371.08 | -1.45% | -2.63% | -1.73% |
+| Dow | 49,399.20 | -1.13% | -1.41% | -3.02% |
+| Russell 2000 | 2,609.76 | -1.34% | -2.94% | -5.65% |
+| VIX | 18.60 | +10.58% | +18.62% | -3.43% |
+| 10Y Yield | 5.18 | +2.51% | +3.08% | +2.55% |
+| Dollar Index | 107.35 | +0.33% | +0.92% | +2.51% |
+| Gold | 3,581.80 | +1.36% | -1.02% | -1.27% |
 | Oil (WTI) | 81.16 | +6.29% | -0.16% | -6.08% |
-| Bitcoin | 49,033.00 | +0.76% | -0.65% | -17.85% |
+| Bitcoin | 49,066.00 | +0.81% | -0.47% | -17.71% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 208.00 | -2.31% | +0.08% | +15.20% |
-| AVGO | 385.98 | -1.96% | -3.42% | +12.91% |
-| MSFT | 454.55 | -1.65% | -1.23% | -4.40% |
-| AMZN | 267.81 | -1.48% | -1.99% | +2.03% |
-| META | 694.89 | -1.46% | -4.84% | +7.24% |
-| NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
-| GOOGL | 278.88 | -1.12% | -3.64% | -7.03% |
-| AAPL | 336.23 | -1.10% | -1.81% | -4.26% |
-| BRK-B | 585.62 | -0.97% | +0.04% | +2.08% |
-| JPM | 305.25 | -0.96% | -1.21% | -5.82% |
-| XOM | 162.39 | +0.36% | +2.02% | +0.17% |
-| TSLA | 387.06 | -0.12% | -1.77% | -8.81% |
+| PLTR | 208.23 | -2.20% | +0.19% | +15.33% |
+| MSFT | 454.88 | -1.58% | -1.16% | -4.33% |
+| META | 695.23 | -1.41% | -4.79% | +7.29% |
+| NVDA | 134.77 | -1.39% | -4.29% | -13.98% |
+| AMZN | 268.10 | -1.38% | -1.88% | +2.14% |
+| AAPL | 336.25 | -1.10% | -1.81% | -4.26% |
+| GOOGL | 279.07 | -1.06% | -3.58% | -6.97% |
+| JPM | 305.15 | -1.00% | -1.24% | -5.85% |
+| BRK-B | 585.86 | -0.93% | +0.08% | +2.12% |
+| XOM | 162.62 | +0.50% | +2.16% | +0.31% |
+| TSLA | 387.28 | -0.07% | -1.71% | -8.76% |
 
-**Top gainers:** TGB +24.21% · HBM +12.80% · FCX +12.71% · ERO +5.72% · SCCO +5.34% · PSLV +5.08% · TECK +4.76% · KC +4.66%
-**Top losers:** ANT -7.10% · FTAI -6.95% · YOU -7.01% · ALGT -5.96% · ALK -5.83% · RGTI -5.83% · NCLH -5.76% · KRMN -5.53%
-**Most active:** ANT -7.10% · NVDA -1.32% · SNDK -1.38% · USAR -5.43% · IREN -3.26% · BB -1.19% · IONQ -3.94% · SPCX -0.88%
+**Top gainers:** TGB +24.07% · HBM +12.78% · FCX +12.45% · ERO +5.72% · SCCO +5.39% · PSLV +5.36% · TECK +4.71% · KC +4.66%
+**Top losers:** ANT -6.96% · FTAI -7.00% · YOU -6.73% · RGC -6.37% · RGTI -5.97% · ALK -5.75% · KRMN -5.82% · USAR -5.88%
+**Most active:** ANT -6.97% · NVDA -1.39% · SNDK -1.43% · USAR -5.88% · IREN -3.57% · BB -0.86% · IONQ -3.99% · SPCX -0.79%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 8 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -107,7 +107,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Three big things that will shape the U.S. economy in 2027](https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories)
+- [My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?](https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories)
+- [China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives](https://seekingalpha.com/news/4687856-chinas-response-to-export-controls-is-a-wild-card-but-ai-demand-unchanged-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
