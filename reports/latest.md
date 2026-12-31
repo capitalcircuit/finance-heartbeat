@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 11:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 11:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −1.23% at 7,241.37 intraday; 30 of 503 constituents higher. Materials leads (−0.18%), Information Technology lags (−1.72%).
+SPX −1.21% at 7,242.46 intraday; 31 of 503 constituents higher. Materials leads (−0.25%), Information Technology lags (−1.68%).
 
 **Equities**
-Nasdaq Comp. −1.50% · INDU −1.12% · RTY −1.24%. Internals: A/D 30/473 · 52% above 200-day MA · 3 within 1% of 52-week high · avg. constituent −1.16% vs. index −1.23%.
+Nasdaq Comp. −1.47% · INDU −1.11% · RTY −1.27%. Internals: A/D 31/472 · 52% above 200-day MA · 3 within 1% of 52-week high · avg. constituent −1.15% vs. index −1.21%.
 
 **Rates, FX, commodities**
-UST 10Y 5.18% (+13 bp) · DXY 107.28 (+0.26%) · Gold 3,581.80 (+1.36%) · WTI 81.16 (+6.29%).
-Largest move vs. 60-day vol: 10Y Yield +2.51% (2.3σ).
+UST 10Y 5.18% (+13 bp) · DXY 107.30 (+0.28%) · Gold 3,581.80 (+1.36%) · WTI 81.16 (+6.29%).
+Largest move vs. 60-day vol: 10Y Yield +2.55% (2.3σ).
 
 **Volatility**
-VIX 18.62 (+1.80 pts); SPX 20-day realized 20.8%, implied discount of 2.2 vol pts. SPY 1.8% below its 200-day MA; RSI(2) 5 (oversold).
+VIX 18.67 (+1.85 pts); SPX 20-day realized 20.8%, implied discount of 2.1 vol pts. SPY 1.8% below its 200-day MA; RSI(2) 5 (oversold).
 
 **Single names**
-Leaders: FCX +12.75%; BG +3.69%; CHRW +3.13% (earnings or outlook news); ALB +1.81% (with other materials stocks).
-Laggards: NCLH −5.48% (oil +6.29%: pricier fuel); CCL −4.65% (oil +6.29%: pricier fuel); UAL −4.53% (oil +6.29%: pricier fuel); LII −4.42% (earnings or outlook news).
+Leaders: FCX +12.36%; BG +3.67%; CHRW +3.09% (earnings or outlook news); ALB +1.69% (with other materials stocks).
+Laggards: NCLH −5.54% (oil +6.29%: pricier fuel); CCL −4.58% (oil +6.29%: pricier fuel); UAL −4.53% (oil +6.29%: pricier fuel); LII −4.45% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
@@ -25,7 +25,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,344 (+1.08% 24h, −18.6% 30d) · ETH $1,589 (+0.83% 24h, −5.7% 30d).
+BTC $49,212 (+1.02% 24h, −18.6% 30d) · ETH $1,585 (+0.81% 24h, −5.7% 30d).
 Total mkt cap $1.82T (−2.23%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -35,38 +35,38 @@ Total mkt cap $1.82T (−2.23%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,241.37 | -1.23% | -1.86% | -2.20% |
-| Nasdaq | 24,359.14 | -1.50% | -2.68% | -1.78% |
-| Dow | 49,402.76 | -1.12% | -1.40% | -3.01% |
-| Russell 2000 | 2,612.28 | -1.24% | -2.85% | -5.56% |
-| VIX | 18.62 | +10.70% | +18.75% | -3.32% |
-| 10Y Yield | 5.18 | +2.51% | +3.08% | +2.55% |
-| Dollar Index | 107.28 | +0.26% | +0.85% | +2.44% |
+| S&P 500 | 7,242.46 | -1.21% | -1.84% | -2.18% |
+| Nasdaq | 24,365.66 | -1.47% | -2.65% | -1.75% |
+| Dow | 49,405.59 | -1.11% | -1.40% | -3.00% |
+| Russell 2000 | 2,611.66 | -1.27% | -2.87% | -5.58% |
+| VIX | 18.67 | +11.00% | +19.07% | -3.06% |
+| 10Y Yield | 5.18 | +2.55% | +3.12% | +2.59% |
+| Dollar Index | 107.30 | +0.28% | +0.88% | +2.47% |
 | Gold | 3,581.80 | +1.36% | -1.02% | -1.27% |
 | Oil (WTI) | 81.16 | +6.29% | -0.16% | -6.08% |
-| Bitcoin | 49,344.00 | +1.08% | -0.06% | -17.36% |
+| Bitcoin | 49,212.00 | +1.02% | -0.17% | -17.46% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| PLTR | 208.65 | -2.01% | +0.39% | +15.56% |
-| AVGO | 386.18 | -1.91% | -3.37% | +12.96% |
-| MSFT | 455.46 | -1.45% | -1.03% | -4.21% |
-| AMZN | 268.00 | -1.41% | -1.92% | +2.10% |
-| META | 695.45 | -1.38% | -4.76% | +7.33% |
-| NVDA | 134.81 | -1.36% | -4.26% | -13.96% |
-| GOOGL | 278.66 | -1.20% | -3.72% | -7.11% |
-| AAPL | 336.34 | -1.07% | -1.78% | -4.23% |
-| JPM | 305.31 | -0.95% | -1.19% | -5.80% |
-| BRK-B | 585.82 | -0.94% | +0.07% | +2.11% |
-| TSLA | 384.09 | -0.89% | -2.52% | -9.51% |
-| XOM | 162.28 | +0.29% | +1.95% | +0.10% |
+| AVGO | 385.91 | -1.98% | -3.44% | +12.89% |
+| PLTR | 208.76 | -1.95% | +0.45% | +15.63% |
+| META | 695.19 | -1.42% | -4.80% | +7.29% |
+| MSFT | 455.68 | -1.40% | -0.98% | -4.16% |
+| AMZN | 268.04 | -1.40% | -1.90% | +2.12% |
+| NVDA | 134.94 | -1.26% | -4.17% | -13.87% |
+| GOOGL | 278.86 | -1.13% | -3.65% | -7.04% |
+| AAPL | 336.26 | -1.09% | -1.80% | -4.25% |
+| BRK-B | 585.90 | -0.92% | +0.08% | +2.12% |
+| JPM | 305.40 | -0.91% | -1.16% | -5.77% |
+| TSLA | 386.24 | -0.34% | -1.97% | -9.00% |
+| XOM | 162.34 | +0.33% | +1.99% | +0.14% |
 
-**Top gainers:** TGB +23.75% · FCX +12.88% · HBM +12.53% · ERO +5.61% · SCCO +5.33% · KC +4.90% · PSLV +4.93% · CDE +4.46%
-**Top losers:** YOU -6.30% · FTAI -6.45% · ANT -6.44% · LBRT -5.67% · ALGT -5.68% · KRMN -5.54% · ALK -5.46% · NCLH -5.40%
-**Most active:** ANT -6.44% · NVDA -1.35% · SNDK -1.50% · USAR -4.68% · IONQ -3.83% · IREN -2.98% · BB +0.24% · SPCX -1.45%
+**Top gainers:** TGB +23.92% · FCX +12.43% · HBM +12.36% · ERO +5.46% · SCCO +5.16% · PSLV +4.84% · HCM +4.28% · TECK +4.68%
+**Top losers:** ANT -6.96% · FTAI -6.80% · YOU -6.27% · ALGT -5.85% · ALK -5.64% · RGTI -5.92% · KRMN -5.60% · NCLH -5.51%
+**Most active:** ANT -6.96% · NVDA -1.25% · SNDK -1.26% · USAR -4.75% · IREN -3.13% · IONQ -4.17% · BB -0.17% · SPCX -1.26%
 
-## 🟢 Insider Buys (0 new, 7 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -108,7 +108,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Midday Need to Know: Oil prices spike, copper surges & more](https://seekingalpha.com/news/4687853-midday-need-to-know-oil-prices-spike-copper-surges-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says](https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
