@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +10.67%.
+U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +11.25%.
 
 **Movers**
-Up: FCX +10.67%; EOG +4.53%; COIN +3.86%; NUE +2.51%; OXY +2.26%; APA +2.26%.
-Down: SN −2.42%; UAL −2.32%; CCL −1.99%; LUV −1.99%; DAL −1.95%; RCL −1.91%.
+Up: FCX +11.25%; EOG +4.53%; COIN +3.75%; APA +2.26%; NUE +2.17%; NEM +2.16%.
+Down: NCLH −2.51%; SN −2.42%; UAL −2.32%; LUV −1.94%; DAL −1.92%; CCL −1.91%.
 
 **Macro**
-Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.14%; Dollar index 107.17 (+0.16%).
+Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.14%; Dollar index 107.20 (+0.19%).
 
 **Overseas**
 Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
@@ -19,7 +19,7 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,867 (+4.46% 24h, −16.7% 30d) · ETH $1,637 (+3.77% 24h, −4.2% 30d).
+BTC $50,915 (+4.39% 24h, −16.8% 30d) · ETH $1,639 (+3.78% 24h, −4.5% 30d).
 Total mkt cap $1.86T (+0.45%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
@@ -30,11 +30,11 @@ Total mkt cap $1.86T (+0.45%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 17.87 | +6.24% | +13.97% | -7.22% |
-| 10Y Yield | 5.15 | +1.78% | +2.35% | +1.82% |
-| Dollar Index | 107.17 | +0.16% | +0.75% | +2.34% |
+| 10Y Yield | 5.14 | +1.70% | +2.27% | +1.74% |
+| Dollar Index | 107.18 | +0.17% | +0.76% | +2.35% |
 | Gold | 3,564.00 | +0.86% | -1.51% | -1.76% |
 | Oil (WTI) | 80.71 | +5.70% | -0.71% | -6.60% |
-| Bitcoin | 50,867.00 | +4.46% | +3.22% | -14.66% |
+| Bitcoin | 50,915.00 | +4.39% | +3.32% | -14.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.86T (+0.45%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 6 filings checked)
+## 🟢 Insider Buys (0 new, 7 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -98,7 +98,9 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Flux Power announces 1-for-30 reverse stock split to regain compliance with Nasdaq](https://seekingalpha.com/news/4687827-flux-power-announces-1-for-30-reverse-stock-split-to-regain-compliance-with-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Golden arches, golden cross: McDonald's flashes a bullish signal](https://seekingalpha.com/news/4687830-golden-arches-golden-cross-mcdonalds-flashes-a-bullish-signal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [InterCure reports H1 2026 results](https://seekingalpha.com/news/4687828-intercure-reports-h1-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [History favors the S&P 500 entering 2027](https://seekingalpha.com/news/4687829-history-favors-the-s-and-p-500-entering-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
