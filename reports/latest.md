@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 2:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 2:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,10 +6,10 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.23% · NQ −1.07% · YM −1.44%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.04%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.01%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.42 (+0.03%); Dollar-yuan (USD/CNY) 6.667 (+0.20%); Euro (EUR/USD) 1.059 (−0.14%); Oil (WTI) 79.72 (+1.00%); Gold 3,581.40 (+0.48%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.43 (+0.03%); Dollar-yuan (USD/CNY) 6.667 (+0.21%); Euro (EUR/USD) 1.059 (−0.15%); Oil (WTI) 79.72 (+1.00%); Gold 3,581.40 (+0.48%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Trump signs legislation to ban Chinese cars through at least 2042
@@ -18,8 +18,8 @@ Global: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer tria
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $50,953 (+5.01% 24h, −15.6% 30d) · ETH $1,641 (+4.70% 24h, −3.2% 30d).
-Total mkt cap $1.86T (+0.57%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,952 (+5.03% 24h, −15.6% 30d) · ETH $1,641 (+4.70% 24h, −3.2% 30d).
+Total mkt cap $1.87T (+0.67%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -35,10 +35,10 @@ Total mkt cap $1.86T (+0.57%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.06 | +0.06% | +0.65% | +2.23% |
+| Dollar Index | 107.05 | +0.05% | +0.64% | +2.23% |
 | Gold | 3,581.40 | +1.35% | -1.03% | -1.28% |
 | Oil (WTI) | 79.72 | +4.40% | -1.93% | -7.74% |
-| Bitcoin | 50,953.00 | +5.01% | +3.24% | -14.64% |
+| Bitcoin | 50,952.00 | +5.03% | +3.36% | -14.53% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
