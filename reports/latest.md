@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:56 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,369 (+1.22% 24h, −18.8% 30d) · ETH $1,594 (+1.64% 24h, −6.1% 30d).
+BTC $49,374 (+1.20% 24h, −18.3% 30d) · ETH $1,594 (+1.79% 24h, −5.3% 30d).
 Total mkt cap $1.82T (−1.11%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -45,7 +45,7 @@ Total mkt cap $1.82T (−1.11%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.47 | +0.44% | +1.03% | +2.62% |
 | Gold | 3,584.80 | +1.45% | -0.93% | -1.18% |
 | Oil (WTI) | 80.63 | +5.59% | -0.81% | -6.69% |
-| Bitcoin | 49,369.00 | +1.22% | +0.14% | -17.20% |
+| Bitcoin | 49,374.00 | +1.20% | +0.13% | -17.21% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -65,9 +65,9 @@ Total mkt cap $1.82T (−1.11%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 
 **Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
-**Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71% · SOFI -0.39%
+**Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · GRAB +1.92% · IREN -3.14% · USAR -2.71% · SPCX +0.89%
 
-## 🟢 Insider Buys (0 new, 4 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -109,8 +109,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Trump taps EPA boss Lee Zeldin for acting UN ambassador](https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html)
-- [FAA strikes deal for potential stake in AI firm Air Space Intelligence](https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html)
+- [Arbor Realty Trust gets non-compliance notice from NYSE](https://seekingalpha.com/news/4687879-arbor-realty-trust-gets-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
