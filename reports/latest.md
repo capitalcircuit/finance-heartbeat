@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.08% · NQ −0.89% · YM −1.31%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.72%).
+U.S. equity futures: ES −1.08% · NQ −0.89% · YM −1.31%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.65%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.35%; China Shenzhen Component +1.72%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.04%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.34%; China Shenzhen Component +1.65%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.00%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.42 (+0.03%); Dollar-yuan (USD/CNY) 6.666 (+0.20%); Euro (EUR/USD) 1.059 (−0.11%); Oil (WTI) 79.39 (+0.58%); Gold 3,576.10 (+0.33%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.44 (+0.04%); Dollar-yuan (USD/CNY) 6.667 (+0.20%); Euro (EUR/USD) 1.059 (−0.12%); Oil (WTI) 79.39 (+0.58%); Gold 3,576.10 (+0.33%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Trump signs legislation to ban Chinese cars through at least 2042
@@ -21,7 +21,7 @@ Global: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer tria
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,131 (+5.19% 24h, −15.1% 30d) · ETH $1,646 (+4.83% 24h, −2.8% 30d).
+BTC $51,084 (+5.05% 24h, −15.1% 30d) · ETH $1,644 (+4.62% 24h, −2.8% 30d).
 Total mkt cap $1.87T (+0.93%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total mkt cap $1.87T (+0.93%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.03 | +0.03% | +0.62% | +2.21% |
+| Dollar Index | 107.04 | +0.04% | +0.63% | +2.22% |
 | Gold | 3,576.10 | +1.20% | -1.17% | -1.42% |
 | Oil (WTI) | 79.39 | +3.97% | -2.34% | -8.12% |
-| Bitcoin | 51,131.00 | +5.19% | +2.59% | -14.09% |
+| Bitcoin | 51,084.00 | +5.05% | +2.27% | -14.36% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.87T (+0.93%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -105,9 +105,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [JPMorgan BetaBuilders U.S. Aggregate Bond ETF declares monthly distribution of $0.1724](https://seekingalpha.com/news/4687748-jpmorgan-betabuilders-us-aggregate-bond-etf-declares-monthly-distribution-of-01724?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Active High Yield ETF declares monthly distribution of $0.2892](https://seekingalpha.com/news/4687747-jpmorgan-active-high-yield-etf-declares-monthly-distribution-of-02892?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [JPMorgan Active Bond ETF declares monthly distribution of $0.2078](https://seekingalpha.com/news/4687746-jpmorgan-active-bond-etf-declares-monthly-distribution-of-02078?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Betabuilders U.S. Treasury Bond 1-3 Year ETF declares monthly distribution of $0.3399](https://seekingalpha.com/news/4687749-jpmorgan-betabuilders-us-treasury-bond-1-3-year-etf-declares-monthly-distribution-of-03399?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
