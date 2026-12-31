@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.99% · NQ −0.82% · YM −1.17%. In Asia, 1 of 5 indexes are higher, from Australia ASX 200 (−1.07%) to China Shenzhen Component (+0.86%).
+U.S. equity futures: ES −0.99% · NQ −0.82% · YM −1.17%. In Asia, 1 of 5 indexes are higher, from Australia ASX 200 (−0.99%) to China Shenzhen Component (+0.76%).
 
 **Asia**
-Hong Kong Hang Seng −0.45%; China Shanghai Composite −0.04%; China Shenzhen Component +0.86%; Taiwan TAIEX −0.55%; Australia ASX 200 −1.07%.
+Hong Kong Hang Seng −0.42%; China Shanghai Composite −0.06%; China Shenzhen Component +0.76%; Taiwan TAIEX −0.78%; Australia ASX 200 −0.99%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.34 (−0.02%); Dollar-yuan (USD/CNY) 6.664 (+0.16%); Euro (EUR/USD) 1.06 (−0.06%); Oil (WTI) 78.49 (−0.56%); Gold 3,541.70 (−0.63%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.38 (+0.00%); Dollar-yuan (USD/CNY) 6.664 (+0.16%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 78.49 (−0.56%); Gold 3,541.70 (−0.63%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
@@ -21,7 +21,7 @@ Global: China's factory activity contracts for a third straight month
 Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 **Crypto**
-BTC $50,879 (+6.10% 24h, −14.5% 30d) · ETH $1,644 (+6.86% 24h, −1.2% 30d).
+BTC $50,849 (+5.89% 24h, −14.5% 30d) · ETH $1,641 (+6.62% 24h, −1.2% 30d).
 Total mkt cap $1.87T (+1.59%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -37,10 +37,10 @@ Total mkt cap $1.87T (+1.59%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.05 | +0.22% | +0.88% | +2.55% |
+| Dollar Index | 107.04 | +0.22% | +0.88% | +2.54% |
 | Gold | 3,541.70 | -0.63% | -1.82% | -3.39% |
 | Oil (WTI) | 78.49 | -0.56% | -6.94% | -4.75% |
-| Bitcoin | 50,879.00 | +6.10% | +1.84% | -14.72% |
+| Bitcoin | 50,849.00 | +5.89% | +2.09% | -14.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,9 +60,9 @@ Total mkt cap $1.87T (+1.59%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
