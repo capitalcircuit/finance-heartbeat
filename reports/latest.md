@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 11:56 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,27 +6,28 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.01% · NQ −0.69% · YM −1.25%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.75%; China Shenzhen Component +1.03%; Taiwan TAIEX +0.47%; Australia ASX 200 −0.92%; India Sensex +0.20%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.75%; China Shenzhen Component +1.03%; Taiwan TAIEX +0.33%; Australia ASX 200 −0.92%; India Sensex +0.16%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.40 (+0.01%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.05%); Oil (WTI) 79.18 (+0.32%); Gold 3,587.80 (+0.66%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.40 (+0.01%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 79.18 (+0.32%); Gold 3,587.80 (+0.66%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Takaichi touts stock gain benefits for wider economy
-China: Wan Chai rooftop sells for US$19m as firm eyes prime Hong Kong advertising spot
+China: Cash is king again? AI cyberattacks give physical money a new lease of life
 Global: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,374 (+7.18% 24h, −15.1% 30d) · ETH $1,649 (+6.85% 24h, −2.6% 30d).
+BTC $51,307 (+6.97% 24h, −15.1% 30d) · ETH $1,647 (+6.58% 24h, −3.3% 30d).
 Total mkt cap $1.87T (+2.38%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
-- Thursday, 8:30 AM ET: Initial Jobless Claims.
+- Today, 8:30 AM ET: Initial Jobless Claims.
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
+- Wednesday after the close: Constellation Brands, Inc. (STZ) reports earnings; analysts expect EPS of $2.72.
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -37,10 +38,10 @@ Total mkt cap $1.87T (+2.38%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.00 | +0.18% | +0.84% | +2.51% |
+| Dollar Index | 107.01 | +0.18% | +0.85% | +2.51% |
 | Gold | 3,587.80 | +0.66% | -0.54% | -2.13% |
 | Oil (WTI) | 79.18 | +0.32% | -6.12% | -3.91% |
-| Bitcoin | 51,374.00 | +7.18% | +2.94% | -13.79% |
+| Bitcoin | 51,307.00 | +6.97% | +2.82% | -13.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -102,6 +103,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Inland Real Estate Income Trust, Inc. declares $0.1356 dividend](https://seekingalpha.com/news/4687729-inland-real-estate-income-trust-inc-declares-01356-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
