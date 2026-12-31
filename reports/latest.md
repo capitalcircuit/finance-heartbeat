@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +10.88%.
+U.S. equity futures: ES −1.31% · NQ −1.28% · YM −1.49% · RTY −1.93%. Largest SPX constituent move pre-market: FCX +11.01%.
 
 **Movers**
-Up: FCX +10.88%; EOG +4.53%; COIN +3.64%; LYB +2.19%; XEL +2.07%; COP +1.88%.
-Down: UAL −2.36%; VEEV −2.13%; DAL −1.52%; MU −1.52%; CIEN −1.50%; NCLH −1.50%.
+Up: FCX +11.01%; EOG +4.53%; COIN +3.83%; XEL +2.07%; LYB +2.07%; DVN +2.07%.
+Down: UAL −2.36%; NCLH −1.89%; LUV −1.74%; MU −1.72%; DAL −1.68%; CIEN −1.55%.
 
 **Macro**
-Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.04%).
+Oil (WTI) 80.69 (+2.23%); Gold 3,567.00 (+0.08%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.05%).
 
 **Overseas**
-Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.07%.
+Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.04%.
 
 **Today**
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,980 (+4.61% 24h, −16.7% 30d) · ETH $1,638 (+3.67% 24h, −4.1% 30d).
-Total mkt cap $1.86T (+0.53%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,961 (+4.70% 24h, −16.7% 30d) · ETH $1,637 (+3.94% 24h, −4.1% 30d).
+Total mkt cap $1.86T (+0.50%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.86T (+0.53%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.86 | +6.18% | +13.90% | -7.27% |
+| VIX | 17.90 | +6.42% | +14.16% | -7.06% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.05 | +0.05% | +0.64% | +2.23% |
-| Gold | 3,563.60 | +0.85% | -1.52% | -1.77% |
-| Oil (WTI) | 81.06 | +6.16% | -0.28% | -6.19% |
-| Bitcoin | 50,980.00 | +4.61% | +3.32% | -14.57% |
+| Dollar Index | 107.06 | +0.05% | +0.65% | +2.23% |
+| Gold | 3,567.00 | +0.95% | -1.43% | -1.67% |
+| Oil (WTI) | 80.69 | +5.67% | -0.74% | -6.62% |
+| Bitcoin | 50,961.00 | +4.70% | +3.32% | -14.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
