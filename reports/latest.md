@@ -1,15 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 3:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 3:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.23% · NQ −1.07% · YM −1.44%. In Asia, 1 of 2 indexes are higher, from India Sensex (−0.28%) to China Shanghai Composite (+1.36%).
+U.S. equity futures: ES −1.24% · NQ −1.11% · YM −1.39%. In Asia, 3 of 5 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-China Shanghai Composite +1.36%; India Sensex −0.28%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Australia ASX 200 −0.92%; India Sensex −0.32%.
+
+**Europe**
+Euro Stoxx 50 +0.23%; UK FTSE 100 +0.06%; France CAC 40 −0.39%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.50 (+0.08%); Dollar-yuan (USD/CNY) 6.666 (+0.20%); Euro (EUR/USD) 1.056 (−0.37%); Oil (WTI) 79.72 (+1.00%); Gold 3,581.40 (+0.48%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.51 (+0.08%); Dollar-yuan (USD/CNY) 6.667 (+0.21%); Euro (EUR/USD) 1.057 (−0.31%); Oil (WTI) 79.85 (+1.17%); Gold 3,572.00 (+0.22%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Trump signs legislation to ban Chinese cars through at least 2042
@@ -18,8 +21,8 @@ Global: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer tria
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $51,056 (+5.21% 24h, −15.4% 30d) · ETH $1,639 (+4.33% 24h, −3.1% 30d).
-Total mkt cap $1.86T (+2.30%) · BTC dominance 55.2% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,010 (+5.09% 24h, −15.4% 30d) · ETH $1,637 (+4.12% 24h, −3.1% 30d).
+Total mkt cap $1.86T (+1.97%) · BTC dominance 55.2% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -32,13 +35,13 @@ Total mkt cap $1.86T (+2.30%) · BTC dominance 55.2% · Fear & Greed 19 (extreme
 | S&P 500 | 7,331.44 | -0.84% | +0.18% | -0.18% |
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.50 | -0.98% | +0.36% | -1.69% |
-| Russell 2000 | 2,645.18 | -1.53% | -1.18% | -3.86% |
+| Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
 | Dollar Index | 107.25 | +0.23% | +0.83% | +2.42% |
-| Gold | 3,581.40 | +1.35% | -1.03% | -1.28% |
-| Oil (WTI) | 79.72 | +4.40% | -1.93% | -7.74% |
-| Bitcoin | 51,056.00 | +5.21% | +3.50% | -14.42% |
+| Gold | 3,572.00 | +1.09% | -1.29% | -1.54% |
+| Oil (WTI) | 79.85 | +4.57% | -1.77% | -7.59% |
+| Bitcoin | 51,010.00 | +5.09% | +3.50% | -14.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -102,7 +105,11 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [JPMorgan Municipal ETF declares monthly distribution of $0.1619](https://seekingalpha.com/news/4687768-jpmorgan-municipal-etf-declares-monthly-distribution-of-01619?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Flexible Income ETF declares monthly distribution of $0.3059](https://seekingalpha.com/news/4687773-jpmorgan-flexible-income-etf-declares-monthly-distribution-of-03059?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Ultra-Short Income ETF declares monthly distribution of $0.1833](https://seekingalpha.com/news/4687772-jpmorgan-ultra-short-income-etf-declares-monthly-distribution-of-01833?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan USD Emerging Markets Sovereign Bond ETF declares monthly distribution of $0.2303](https://seekingalpha.com/news/4687771-jpmorgan-usd-emerging-markets-sovereign-bond-etf-declares-monthly-distribution-of-02303?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan Income ETF declares monthly distribution of $0.2061](https://seekingalpha.com/news/4687770-jpmorgan-income-etf-declares-monthly-distribution-of-02061?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [JPMorgan International Bond Opportunities ETF declares monthly distribution of $0.1194](https://seekingalpha.com/news/4687769-jpmorgan-international-bond-opportunities-etf-declares-monthly-distribution-of-01194?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
