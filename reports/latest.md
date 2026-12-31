@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.31% · NQ −1.28% · YM −1.49% · RTY −1.93%. Largest SPX constituent move pre-market: FCX +9.33%.
+U.S. equity futures: ES −1.31% · NQ −1.28% · YM −1.49% · RTY −1.93%. Largest SPX constituent move pre-market: FCX +8.82%.
 
 **Movers**
-Up: FCX +9.33%; EOG +4.53%; COIN +3.87%; APA +2.98%; FITB +2.76%; OXY +2.37%.
-Down: UAL −2.67%; BE −2.19%; MU −2.06%; DAL −2.04%; LUV −1.99%; CCL −1.89%.
+Up: FCX +8.82%; EOG +4.53%; COIN +3.62%; APA +2.98%; FITB +2.76%; MPC +2.33%.
+Down: UAL −2.59%; DAL −2.13%; BE −2.06%; MU −2.06%; CCL −2.05%; LUV −1.99%.
 
 **Macro**
-Oil (WTI) 80.69 (+2.23%); Gold 3,567.00 (+0.08%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.04%).
+Oil (WTI) 80.69 (+2.23%); Gold 3,567.00 (+0.08%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.05%).
 
 **Overseas**
 Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
@@ -19,7 +19,7 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,924 (+4.83% 24h, −16.7% 30d) · ETH $1,636 (+3.84% 24h, −4.2% 30d).
+BTC $50,882 (+4.81% 24h, −16.7% 30d) · ETH $1,635 (+3.87% 24h, −4.2% 30d).
 Total mkt cap $1.87T (+0.61%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
@@ -30,10 +30,11 @@ Total mkt cap $1.87T (+0.61%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 18.02 | +7.13% | +14.92% | -6.44% |
-| Dollar Index | 107.07 | +0.06% | +0.66% | +2.24% |
+| 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
+| Dollar Index | 107.05 | +0.04% | +0.64% | +2.22% |
 | Gold | 3,567.00 | +0.95% | -1.43% | -1.67% |
 | Oil (WTI) | 80.69 | +5.67% | -0.74% | -6.62% |
-| Bitcoin | 50,924.00 | +4.83% | +3.25% | -14.63% |
+| Bitcoin | 50,882.00 | +4.81% | +3.14% | -14.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,7 +56,7 @@ Total mkt cap $1.87T (+0.61%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -97,7 +98,8 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Patterson-UTI to acquire Ensign's Argentina contract drilling business for $45M](https://seekingalpha.com/news/4687818-patterson-uti-to-acquire-ensigns-argentina-contract-drilling-business-for-45m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [These 10 energy stocks posted the biggest gains in December 2026](https://seekingalpha.com/news/4687810-these-10-energy-stocks-posted-the-biggest-gains-in-december-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes.](https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
