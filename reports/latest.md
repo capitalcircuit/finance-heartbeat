@@ -1,13 +1,13 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:24 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:27 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +10.83%.
+U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +10.47%.
 
 **Movers**
-Up: FCX +10.83%; INVH +5.19%; EOG +4.53%; COIN +4.21%; OKTA +2.90%; DDOG +2.74%.
-Down: UAL −2.13%; DAL −1.74%.
+Up: FCX +10.47%; INVH +5.19%; EOG +4.53%; COIN +4.21%; OKTA +2.90%; DDOG +2.74%.
+Down: UAL −2.13%; NCLH −1.89%; DAL −1.74%.
 
 **Macro**
 Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.05%).
@@ -19,7 +19,7 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.04%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,999 (+4.34% 24h, −16.5% 30d) · ETH $1,638 (+3.30% 24h, −4.1% 30d).
+BTC $51,025 (+4.43% 24h, −16.5% 30d) · ETH $1,639 (+3.43% 24h, −4.1% 30d).
 Total mkt cap $1.86T (+2.01%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
@@ -31,10 +31,10 @@ Total mkt cap $1.86T (+2.01%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 17.58 | +4.52% | +12.12% | -8.72% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.04 | +0.04% | +0.63% | +2.22% |
+| Dollar Index | 107.06 | +0.05% | +0.65% | +2.23% |
 | Gold | 3,563.60 | +0.85% | -1.52% | -1.77% |
 | Oil (WTI) | 81.06 | +6.16% | -0.28% | -6.19% |
-| Bitcoin | 50,999.00 | +4.34% | +3.51% | -14.42% |
+| Bitcoin | 51,025.00 | +4.43% | +3.41% | -14.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
