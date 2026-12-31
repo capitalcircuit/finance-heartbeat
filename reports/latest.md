@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:51 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,334 (−1.23% 24h, −17.9% 30d) · ETH $1,597 (+0.21% 24h, −4.4% 30d).
-Total mkt cap $1.82T (−3.11%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $49,350 (−1.11% 24h, −17.9% 30d) · ETH $1,598 (+0.32% 24h, −4.4% 30d).
+Total mkt cap $1.82T (−2.95%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -45,7 +45,7 @@ Total mkt cap $1.82T (−3.11%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,334.00 | -1.23% | +0.08% | -17.25% |
+| Bitcoin | 49,350.00 | -1.11% | +0.10% | -17.23% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -67,7 +67,7 @@ Total mkt cap $1.82T (−3.11%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
