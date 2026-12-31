@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.31% · NQ −1.23% · YM −1.45%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.24%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.30%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 +0.06%; France CAC 40 −0.68%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%; France CAC 40 −0.69%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.51 (+0.08%); Dollar-yuan (USD/CNY) 6.666 (+0.19%); Euro (EUR/USD) 1.06 (−0.05%); Oil (WTI) 80.64 (+2.17%); Gold 3,575.30 (+0.31%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.49 (+0.07%); Dollar-yuan (USD/CNY) 6.666 (+0.19%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 80.64 (+2.17%); Gold 3,575.30 (+0.31%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Asian financial firms sacrifice speed, efficiency as cyber threats mount
@@ -21,8 +21,8 @@ Global: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $50,853 (+4.67% 24h, −15.9% 30d) · ETH $1,633 (+3.99% 24h, −3.9% 30d).
-Total mkt cap $1.86T (+1.96%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,785 (+4.44% 24h, −15.9% 30d) · ETH $1,631 (+3.79% 24h, −3.9% 30d).
+Total mkt cap $1.86T (+1.66%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -36,11 +36,12 @@ Total mkt cap $1.86T (+1.96%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.72 | +5.35% | +13.01% | -8.00% |
+| VIX | 17.76 | +5.59% | +13.27% | -7.79% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.06 | +0.06% | +0.65% | +2.24% |
+| Dollar Index | 107.01 | +0.01% | +0.60% | +2.19% |
 | Gold | 3,575.30 | +1.18% | -1.20% | -1.44% |
-| Bitcoin | 50,853.00 | +4.67% | +2.94% | -14.89% |
+| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
+| Bitcoin | 50,785.00 | +4.44% | +2.83% | -14.97% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,7 +61,7 @@ Total mkt cap $1.86T (+1.96%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -104,7 +105,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [General Dynamics Electric Boat lands $14.8M U.S. Navy modification for Columbia-class trainer support](https://seekingalpha.com/news/4687780-general-dynamics-electric-boat-lands-148m-us-navy-modification-for-columbia-class-trainer-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Trump signs law banning Chinese cars from U.S. through at least 2042 - report](https://seekingalpha.com/news/4687774-trump-signs-law-banning-chinese-cars-from-us-through-at-least-2042---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
