@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:06 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 9:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.92% · NQ −0.70% · YM −1.10%. In Asia, 1 of 5 indexes are higher, from Taiwan TAIEX (−1.01%) to China Shenzhen Component (+0.32%).
+U.S. equity futures: ES −0.92% · NQ −0.70% · YM −1.10%. In Asia, 1 of 5 indexes are higher, from Australia ASX 200 (−0.94%) to China Shenzhen Component (+0.43%).
 
 **Asia**
-Hong Kong Hang Seng −0.47%; China Shanghai Composite −0.07%; China Shenzhen Component +0.32%; Taiwan TAIEX −1.01%; Australia ASX 200 −0.99%.
+Hong Kong Hang Seng −0.43%; China Shanghai Composite −0.09%; China Shenzhen Component +0.43%; Taiwan TAIEX −0.71%; Australia ASX 200 −0.94%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.35 (−0.02%); Dollar-yuan (USD/CNY) 6.665 (+0.18%); Euro (EUR/USD) 1.059 (−0.08%); Oil (WTI) 77.74 (−1.51%); Gold 3,521.60 (−1.20%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.35 (−0.02%); Dollar-yuan (USD/CNY) 6.665 (+0.18%); Euro (EUR/USD) 1.059 (−0.14%); Oil (WTI) 77.74 (−1.51%); Gold 3,521.60 (−1.20%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
@@ -21,7 +21,7 @@ Global: China's factory activity contracts for a third straight month
 Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 **Crypto**
-BTC $50,680 (+5.29% 24h, −14.5% 30d) · ETH $1,637 (+6.35% 24h, −1.2% 30d).
+BTC $50,754 (+5.37% 24h, −14.5% 30d) · ETH $1,640 (+6.52% 24h, −1.2% 30d).
 Total mkt cap $1.86T (+1.29%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -37,10 +37,10 @@ Total mkt cap $1.86T (+1.29%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.03 | +0.21% | +0.87% | +2.53% |
+| Dollar Index | 107.02 | +0.20% | +0.86% | +2.52% |
 | Gold | 3,521.60 | -1.20% | -2.38% | -3.93% |
 | Oil (WTI) | 77.74 | -1.51% | -7.83% | -5.66% |
-| Bitcoin | 50,680.00 | +5.29% | +1.75% | -14.79% |
+| Bitcoin | 50,754.00 | +5.37% | +1.93% | -14.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,8 +54,8 @@ Total mkt cap $1.86T (+1.29%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
 | TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
-| XOM | 161.81 | -0.63% | +1.98% | +0.19% |
 | BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
+| MSFT | 462.17 | +0.07% | +0.71% | -5.14% |
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
@@ -101,9 +101,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?](https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
