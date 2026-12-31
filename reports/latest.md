@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:46 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −0.88% · NQ −0.56% · YM −1.15%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.90%) to China Shenzhen Component (+0.96%).
 
 **Asia**
-Hong Kong Hang Seng −0.19%; China Shanghai Composite +0.15%; China Shenzhen Component +0.96%; Taiwan TAIEX −0.38%; Australia ASX 200 −0.90%.
+Hong Kong Hang Seng −0.25%; China Shanghai Composite +0.15%; China Shenzhen Component +0.96%; Taiwan TAIEX −0.40%; Australia ASX 200 −0.90%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.36 (−0.01%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 78.88 (−0.06%); Gold 3,580.30 (+0.45%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.36 (−0.01%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 78.88 (−0.06%); Gold 3,580.30 (+0.45%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
@@ -21,7 +21,7 @@ Global: Crypto hack losses more than tripled to a record high in 2026 with overa
 Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 **Crypto**
-BTC $51,003 (+6.05% 24h, −14.1% 30d) · ETH $1,642 (+6.41% 24h, −0.6% 30d).
+BTC $51,003 (+6.38% 24h, −14.1% 30d) · ETH $1,643 (+6.74% 24h, −0.6% 30d).
 Total mkt cap $1.87T (+1.59%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -37,15 +37,16 @@ Total mkt cap $1.87T (+1.59%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.96 | +0.14% | +0.80% | +2.46% |
+| Dollar Index | 106.99 | +0.17% | +0.83% | +2.49% |
 | Gold | 3,580.30 | +0.45% | -0.75% | -2.33% |
 | Oil (WTI) | 78.88 | -0.06% | -6.47% | -4.27% |
-| Bitcoin | 51,003.00 | +6.05% | +2.29% | -14.34% |
+| Bitcoin | 51,003.00 | +6.38% | +2.40% | -14.25% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | NVDA | 136.67 | -2.46% | +1.29% | -10.41% |
+| META | 705.19 | -2.34% | -3.67% | +11.32% |
 | PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
 | GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
@@ -59,7 +60,7 @@ Total mkt cap $1.87T (+1.59%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
