@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.18% · NQ −1.00% · YM −1.39%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
+U.S. equity futures: ES −1.18% · NQ −1.00% · YM −1.39%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.08%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.08%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 +0.03%; France CAC 40 −0.61%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%; France CAC 40 −0.59%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.55 (+0.11%); Dollar-yuan (USD/CNY) 6.652 (−0.01%); Euro (EUR/USD) 1.06 (−0.01%); Oil (WTI) 80.55 (+2.05%); Gold 3,574.90 (+0.30%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.53 (+0.09%); Dollar-yuan (USD/CNY) 6.652 (−0.01%); Euro (EUR/USD) 1.06 (−0.03%); Oil (WTI) 80.55 (+2.05%); Gold 3,574.90 (+0.30%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Toho tops tech stocks with a little help from anime hits and Godzilla
@@ -21,8 +21,8 @@ Global: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $50,840 (+4.56% 24h, −16.4% 30d) · ETH $1,633 (+3.72% 24h, −4.0% 30d).
-Total mkt cap $1.86T (+2.12%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,802 (+4.47% 24h, −16.4% 30d) · ETH $1,631 (+3.63% 24h, −4.0% 30d).
+Total mkt cap $1.86T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -36,12 +36,12 @@ Total mkt cap $1.86T (+2.12%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.56 | +4.40% | +11.99% | -8.83% |
+| VIX | 17.65 | +4.93% | +12.56% | -8.36% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.99 | -0.01% | +0.59% | +2.17% |
+| Dollar Index | 107.01 | +0.01% | +0.60% | +2.18% |
 | Gold | 3,574.90 | +1.17% | -1.21% | -1.46% |
 | Oil (WTI) | 80.55 | +5.49% | -0.91% | -6.78% |
-| Bitcoin | 50,840.00 | +4.56% | +3.13% | -14.73% |
+| Bitcoin | 50,802.00 | +4.47% | +2.95% | -14.88% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.86T (+2.12%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -103,9 +103,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Concorde International Group Ltd. reports 1H 2026 results](https://seekingalpha.com/news/4687797-concorde-international-group-ltd-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
