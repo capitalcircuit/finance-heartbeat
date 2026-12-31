@@ -1,23 +1,23 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 11:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 11:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −1.23% at 7,241.36 intraday; 27 of 503 constituents higher. Materials leads (−0.28%), Information Technology lags (−1.79%).
+SPX −1.24% at 7,240.33 intraday; 29 of 503 constituents higher. Materials leads (−0.22%), Information Technology lags (−1.80%).
 
 **Equities**
-Nasdaq Comp. −1.49% · INDU −1.13% · RTY −1.35%. Internals: A/D 27/476 · 52% above 200-day MA · 3 within 1% of 52-week high · avg. constituent −1.19% vs. index −1.23%.
+Nasdaq Comp. −1.51% · INDU −1.15% · RTY −1.35%. Internals: A/D 29/474 · 52% above 200-day MA · 3 within 1% of 52-week high · avg. constituent −1.19% vs. index −1.24%.
 
 **Rates, FX, commodities**
-UST 10Y 5.19% (+13 bp) · DXY 107.35 (+0.32%) · Gold 3,581.80 (+1.36%) · WTI 81.16 (+6.29%).
+UST 10Y 5.19% (+13 bp) · DXY 107.38 (+0.36%) · WTI 81.16 (+6.29%).
 Largest move vs. 60-day vol: 10Y Yield +2.59% (2.4σ).
 
 **Volatility**
-VIX 18.82 (+2.00 pts); SPX 20-day realized 20.8%, implied discount of 2.0 vol pts. SPY 1.8% below its 200-day MA; RSI(2) 5 (oversold).
+VIX 18.70 (+1.88 pts); SPX 20-day realized 20.8%, implied discount of 2.1 vol pts. SPY 1.8% below its 200-day MA; RSI(2) 5 (oversold).
 
 **Single names**
-Leaders: FCX +12.09%; BG +3.28%; CHRW +3.17% (earnings or outlook news); ALB +1.57% (with other materials stocks).
-Laggards: NCLH −5.76% (oil +6.29%: pricier fuel); CCL −4.71% (oil +6.29%: pricier fuel); UAL −4.64% (oil +6.29%: pricier fuel); LII −4.31% (earnings or outlook news).
+Leaders: FCX +12.79%; BG +3.42%; CHRW +3.05% (earnings or outlook news); NEM +1.60% (with other materials stocks).
+Laggards: NCLH −5.82% (oil +6.29%: pricier fuel); CCL −4.77% (oil +6.29%: pricier fuel); UAL −4.62% (oil +6.29%: pricier fuel); LII −4.21% (earnings or outlook news).
 
 **Disclosed flows**
 Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
@@ -25,8 +25,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,126 (+0.90% 24h, −18.6% 30d) · ETH $1,585 (+0.97% 24h, −5.7% 30d).
-Total mkt cap $1.81T (−2.45%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $49,033 (+0.76% 24h, −18.6% 30d) · ETH $1,586 (+0.99% 24h, −5.7% 30d).
+Total mkt cap $1.81T (−2.64%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -35,38 +35,37 @@ Total mkt cap $1.81T (−2.45%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,241.36 | -1.23% | -1.86% | -2.20% |
-| Nasdaq | 24,361.92 | -1.49% | -2.67% | -1.77% |
-| Dow | 49,397.27 | -1.13% | -1.42% | -3.02% |
-| Russell 2000 | 2,609.46 | -1.35% | -2.95% | -5.66% |
-| VIX | 18.82 | +11.89% | +20.03% | -2.28% |
+| S&P 500 | 7,240.33 | -1.24% | -1.87% | -2.21% |
+| Nasdaq | 24,356.74 | -1.51% | -2.69% | -1.79% |
+| Dow | 49,388.38 | -1.15% | -1.43% | -3.04% |
+| Russell 2000 | 2,609.49 | -1.35% | -2.95% | -5.66% |
+| VIX | 18.70 | +11.18% | +19.26% | -2.91% |
 | 10Y Yield | 5.19 | +2.59% | +3.16% | +2.63% |
-| Dollar Index | 107.35 | +0.32% | +0.92% | +2.51% |
-| Gold | 3,581.80 | +1.36% | -1.02% | -1.27% |
+| Dollar Index | 107.38 | +0.36% | +0.95% | +2.54% |
 | Oil (WTI) | 81.16 | +6.29% | -0.16% | -6.08% |
-| Bitcoin | 49,126.00 | +0.90% | -0.48% | -17.71% |
+| Bitcoin | 49,033.00 | +0.76% | -0.65% | -17.85% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | PLTR | 208.00 | -2.31% | +0.08% | +15.20% |
 | AVGO | 385.98 | -1.96% | -3.42% | +12.91% |
-| MSFT | 454.82 | -1.59% | -1.17% | -4.34% |
-| META | 694.95 | -1.45% | -4.83% | +7.25% |
-| AMZN | 267.95 | -1.43% | -1.94% | +2.08% |
-| NVDA | 134.90 | -1.30% | -4.20% | -13.90% |
-| AAPL | 336.20 | -1.11% | -1.82% | -4.27% |
-| GOOGL | 278.99 | -1.08% | -3.60% | -7.00% |
-| BRK-B | 585.63 | -0.97% | +0.04% | +2.08% |
-| JPM | 305.29 | -0.95% | -1.20% | -5.81% |
-| XOM | 162.34 | +0.32% | +1.98% | +0.14% |
-| TSLA | 387.81 | +0.07% | -1.58% | -8.64% |
+| MSFT | 454.55 | -1.65% | -1.23% | -4.40% |
+| AMZN | 267.81 | -1.48% | -1.99% | +2.03% |
+| META | 694.89 | -1.46% | -4.84% | +7.24% |
+| NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
+| GOOGL | 278.88 | -1.12% | -3.64% | -7.03% |
+| AAPL | 336.23 | -1.10% | -1.81% | -4.26% |
+| BRK-B | 585.62 | -0.97% | +0.04% | +2.08% |
+| JPM | 305.25 | -0.96% | -1.21% | -5.82% |
+| XOM | 162.39 | +0.36% | +2.02% | +0.17% |
+| TSLA | 387.06 | -0.12% | -1.77% | -8.81% |
 
-**Top gainers:** TGB +24.09% · HBM +12.65% · FCX +12.17% · ERO +5.62% · PSLV +5.03% · SCCO +4.96% · KC +4.66% · TECK +4.76%
-**Top losers:** ANT -7.28% · FTAI -6.92% · YOU -6.47% · RGTI -5.87% · ALGT -5.97% · NCLH -5.82% · ALK -5.83% · KRMN -5.53%
-**Most active:** ANT -7.28% · NVDA -1.30% · SNDK -1.42% · USAR -5.12% · IONQ -3.83% · BB -1.24% · IREN -3.06% · SPCX -1.01%
+**Top gainers:** TGB +24.21% · HBM +12.80% · FCX +12.71% · ERO +5.72% · SCCO +5.34% · PSLV +5.08% · TECK +4.76% · KC +4.66%
+**Top losers:** ANT -7.10% · FTAI -6.95% · YOU -7.01% · ALGT -5.96% · ALK -5.83% · RGTI -5.83% · NCLH -5.76% · KRMN -5.53%
+**Most active:** ANT -7.10% · NVDA -1.32% · SNDK -1.38% · USAR -5.43% · IREN -3.26% · BB -1.19% · IONQ -3.94% · SPCX -0.88%
 
-## 🟢 Insider Buys (0 new, 16 filings checked)
+## 🟢 Insider Buys (0 new, 9 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -108,7 +107,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose](https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories)
+- [Three big things that will shape the U.S. economy in 2027](https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
