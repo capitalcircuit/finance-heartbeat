@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:26 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,644 (−0.08% 24h, −18.3% 30d) · ETH $1,607 (+1.36% 24h, −5.3% 30d).
+BTC $49,538 (−0.01% 24h, −18.3% 30d) · ETH $1,604 (+1.22% 24h, −5.3% 30d).
 Total mkt cap $1.83T (−1.44%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -45,7 +45,7 @@ Total mkt cap $1.83T (−1.44%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.46 | +0.43% | +1.03% | +2.62% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,644.00 | -0.08% | +0.52% | -16.89% |
+| Bitcoin | 49,538.00 | -0.01% | +0.44% | -16.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -67,7 +67,7 @@ Total mkt cap $1.83T (−1.44%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 14 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -107,9 +107,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Trump hikes Canada auto tariffs to 35%](https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
