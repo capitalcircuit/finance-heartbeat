@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:56 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +11.05%.
+U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +11.17%.
 
 **Movers**
-Up: FCX +11.05%; INVH +5.19%; EOG +4.53%; COIN +4.01%; OKTA +2.52%; XEL +2.25%.
-Down: UAL −2.13%; VEEV −2.13%; NCLH −1.78%; DAL −1.74%; MU −1.52%.
+Up: FCX +11.17%; EOG +4.53%; COIN +3.87%; LYB +2.20%; XEL +2.07%; AKAM +1.95%.
+Down: UAL −2.26%; VEEV −2.13%; NCLH −1.78%; MU −1.57%.
 
 **Macro**
-Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.05%).
+Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.06 (+0.06%).
 
 **Overseas**
-Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.01%.
+Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 
 **Today**
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $51,017 (+4.80% 24h, −16.5% 30d) · ETH $1,640 (+3.74% 24h, −4.1% 30d).
+BTC $51,013 (+4.97% 24h, −16.7% 30d) · ETH $1,640 (+4.00% 24h, −4.1% 30d).
 Total mkt cap $1.87T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.87T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.80 | +5.83% | +13.52% | -7.58% |
+| VIX | 17.81 | +5.89% | +13.58% | -7.53% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.04 | +0.04% | +0.63% | +2.21% |
+| Dollar Index | 107.06 | +0.05% | +0.64% | +2.23% |
 | Gold | 3,563.60 | +0.85% | -1.52% | -1.77% |
 | Oil (WTI) | 81.06 | +6.16% | -0.28% | -6.19% |
-| Bitcoin | 51,017.00 | +4.80% | +3.48% | -14.44% |
+| Bitcoin | 51,013.00 | +4.97% | +3.31% | -14.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -46,7 +46,6 @@ Total mkt cap $1.87T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
 | AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
-| TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
 | XOM | 161.81 | -0.63% | +1.98% | +0.19% |
 | BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
@@ -56,7 +55,7 @@ Total mkt cap $1.87T (+2.07%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 3 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -98,7 +97,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way](https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories)
+- [China Natural Resources 1H 2026 GAAP EPS of -$1.21](https://seekingalpha.com/news/4687809-china-natural-resources-1h-2026-gaap-eps-of-1_21?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
