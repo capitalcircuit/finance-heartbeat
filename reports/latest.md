@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:21 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
+U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.79%; China Shenzhen Component +0.88%; Taiwan TAIEX +0.49%; Australia ASX 200 −0.92%; India Sensex +0.01%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.82%; China Shenzhen Component +0.95%; Taiwan TAIEX +0.42%; Australia ASX 200 −0.92%; India Sensex −0.01%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.42 (+0.03%); Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.42 (+0.03%); Dollar-yuan (USD/CNY) 6.663 (+0.14%); Euro (EUR/USD) 1.059 (−0.08%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
 
 **Headlines**
-Japan & Asia: Japanese trains face hurdle in India’s bullet train project
+Japan & Asia: Bank of Japan might be forced to tighten in 2027 more than forecast
 China: Cash is king again? AI cyberattacks give physical money a new lease of life
 Global: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,245 (+5.39% 24h, −15.1% 30d) · ETH $1,645 (+4.93% 24h, −3.3% 30d).
-Total mkt cap $1.87T (+2.35%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,176 (+5.23% 24h, −15.1% 30d) · ETH $1,644 (+4.49% 24h, −3.3% 30d).
+Total mkt cap $1.87T (+2.33%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -41,7 +41,7 @@ Total mkt cap $1.87T (+2.35%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Dollar Index | 107.00 | +0.00% | +0.60% | +2.18% |
 | Gold | 3,588.00 | +1.54% | -0.85% | -1.09% |
 | Oil (WTI) | 79.19 | +3.71% | -2.58% | -8.36% |
-| Bitcoin | 51,245.00 | +5.39% | +2.76% | -13.95% |
+| Bitcoin | 51,176.00 | +5.23% | +2.59% | -14.09% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,7 +49,6 @@ Total mkt cap $1.87T (+2.35%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | NVDA | 136.67 | -2.46% | +1.29% | -10.41% |
 | META | 705.19 | -2.34% | -3.67% | +11.32% |
 | PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
-| GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
 | AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
 | AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
@@ -105,7 +104,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [Vencanna Ventures 1H 2026 GAAP EPS of -$0.01, revenue of $0.45M](https://seekingalpha.com/news/4687740-vencanna-ventures-1h-2026-gaap-eps-of-001-revenue-of-045m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Mercanto Holdings reports Q1 results](https://seekingalpha.com/news/4687739-mercanto-holdings-reports-q1-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
