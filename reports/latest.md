@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.31% · NQ −1.23% · YM −1.45%. In Asia, 4 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.74%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.11%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.36%; China Shenzhen Component +1.74%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex −0.10%.
 
 **Europe**
-Euro Stoxx 50 +0.23%; UK FTSE 100 −0.03%; France CAC 40 −0.68%.
+Euro Stoxx 50 +0.23%; UK FTSE 100 −0.04%; France CAC 40 −0.66%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.49 (+0.07%); Dollar-yuan (USD/CNY) 6.666 (+0.19%); Euro (EUR/USD) 1.061 (+0.06%); Oil (WTI) 80.64 (+2.17%); Gold 3,575.30 (+0.31%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.52 (+0.09%); Dollar-yuan (USD/CNY) 6.665 (+0.18%); Euro (EUR/USD) 1.061 (+0.05%); Oil (WTI) 80.64 (+2.17%); Gold 3,575.30 (+0.31%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Toho tops tech stocks with a little help from anime hits and Godzilla
@@ -21,8 +21,8 @@ Global: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report
 Europe: Household energy bills forecast to fall in spring - but by just 1%
 
 **Crypto**
-BTC $50,812 (+4.57% 24h, −15.9% 30d) · ETH $1,632 (+3.75% 24h, −3.9% 30d).
-Total mkt cap $1.86T (+1.68%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,854 (+4.59% 24h, −15.9% 30d) · ETH $1,634 (+3.84% 24h, −3.9% 30d).
+Total mkt cap $1.87T (+1.78%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -36,12 +36,12 @@ Total mkt cap $1.86T (+1.68%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.73 | +5.41% | +13.07% | -7.94% |
+| VIX | 17.60 | +4.64% | +12.24% | -8.62% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.97 | -0.03% | +0.57% | +2.15% |
+| Dollar Index | 106.94 | -0.06% | +0.53% | +2.12% |
 | Gold | 3,575.30 | +1.18% | -1.20% | -1.44% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 50,812.00 | +4.57% | +3.13% | -14.73% |
+| Bitcoin | 50,854.00 | +4.59% | +3.13% | -14.73% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -55,7 +55,6 @@ Total mkt cap $1.86T (+1.68%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | JPM | 308.22 | -0.95% | +0.23% | -4.37% |
 | TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
-| XOM | 161.81 | -0.63% | +1.98% | +0.19% |
 | BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
 | MSFT | 462.17 | +0.07% | +0.71% | -5.14% |
 
@@ -103,6 +102,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM](https://seekingalpha.com/news/4687744-biggest-stock-movers-thursday-cai-veea-and-copper-tariff-lifts-fcx-hbm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
