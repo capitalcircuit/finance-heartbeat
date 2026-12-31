@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:36 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,399 (+0.89% 24h, −18.8% 30d) · ETH $1,595 (+1.46% 24h, −6.1% 30d).
+BTC $49,348 (+0.95% 24h, −18.8% 30d) · ETH $1,595 (+1.45% 24h, −6.1% 30d).
 Total mkt cap $1.82T (−0.99%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -45,7 +45,7 @@ Total mkt cap $1.82T (−0.99%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.48 | +0.45% | +1.05% | +2.64% |
 | Gold | 3,584.80 | +1.45% | -0.93% | -1.18% |
 | Oil (WTI) | 80.63 | +5.59% | -0.81% | -6.69% |
-| Bitcoin | 49,399.00 | +0.89% | +0.13% | -17.21% |
+| Bitcoin | 49,348.00 | +0.95% | +0.06% | -17.26% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,15 +58,15 @@ Total mkt cap $1.82T (−0.99%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
-| AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
+| META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
 
 **Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · GRAB +1.92% · IREN -3.14% · USAR -2.71% · SPCX +0.89% · SOFI -0.39%
 
-## 🟢 Insider Buys (0 new, 9 filings checked)
+## 🟢 Insider Buys (0 new, 14 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -106,9 +106,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Ensysce Biosciences stockholders approve reverse stock split proposal](https://seekingalpha.com/news/4687876-ensysce-biosciences-stockholders-approve-reverse-stock-split-proposal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
