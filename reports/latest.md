@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:36 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 1:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.08% · NQ −0.89% · YM −1.31%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.85%).
+U.S. equity futures: ES −1.08% · NQ −0.89% · YM −1.31%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to China Shenzhen Component (+1.82%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.43%; China Shenzhen Component +1.85%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.04%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +1.39%; China Shenzhen Component +1.82%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.02%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.665 (+0.17%); Euro (EUR/USD) 1.059 (−0.10%); Oil (WTI) 79.39 (+0.58%); Gold 3,576.10 (+0.33%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.666 (+0.19%); Euro (EUR/USD) 1.059 (−0.12%); Oil (WTI) 79.39 (+0.58%); Gold 3,576.10 (+0.33%); 10-year Treasury yield 5.06%.
 
 **Headlines**
-Japan & Asia: Bank of Japan might be forced to tighten in 2027 more than forecast
+Japan & Asia: Trump signs legislation to ban Chinese cars through at least 2042
 China: Cash is king again? AI cyberattacks give physical money a new lease of life
 Global: Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,170 (+5.27% 24h, −15.1% 30d) · ETH $1,648 (+4.72% 24h, −2.8% 30d).
+BTC $51,151 (+5.38% 24h, −15.1% 30d) · ETH $1,648 (+4.99% 24h, −2.8% 30d).
 Total mkt cap $1.87T (+0.91%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total mkt cap $1.87T (+0.91%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.02 | +0.02% | +0.61% | +2.19% |
+| Dollar Index | 107.03 | +0.03% | +0.62% | +2.21% |
 | Gold | 3,576.10 | +1.20% | -1.17% | -1.42% |
 | Oil (WTI) | 79.39 | +3.97% | -2.34% | -8.12% |
-| Bitcoin | 51,170.00 | +5.27% | +2.73% | -13.97% |
+| Bitcoin | 51,151.00 | +5.38% | +2.52% | -14.15% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.87T (+0.91%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
