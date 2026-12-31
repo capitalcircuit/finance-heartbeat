@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:56 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 11:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −0.88% · NQ −0.56% · YM −1.15%. In Asia, 3 of 6 indexes are higher, from Australia ASX 200 (−0.90%) to China Shenzhen Component (+0.96%).
 
 **Asia**
-Hong Kong Hang Seng −0.25%; China Shanghai Composite +0.15%; China Shenzhen Component +0.96%; Taiwan TAIEX −0.21%; Australia ASX 200 −0.90%; India Sensex +0.25%.
+Hong Kong Hang Seng −0.22%; China Shanghai Composite +0.15%; China Shenzhen Component +0.96%; Taiwan TAIEX −0.34%; Australia ASX 200 −0.90%; India Sensex +0.06%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.35 (−0.02%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.07%); Oil (WTI) 78.88 (−0.06%); Gold 3,580.30 (+0.45%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.35 (−0.02%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.05%); Oil (WTI) 78.88 (−0.06%); Gold 3,580.30 (+0.45%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
@@ -21,7 +21,7 @@ Global: Crypto hack losses more than tripled to a record high in 2026 with overa
 Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 **Crypto**
-BTC $51,037 (+6.61% 24h, −14.1% 30d) · ETH $1,644 (+6.88% 24h, −0.6% 30d).
+BTC $51,086 (+6.75% 24h, −15.1% 30d) · ETH $1,643 (+6.90% 24h, −2.6% 30d).
 Total mkt cap $1.87T (+1.66%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -40,7 +40,7 @@ Total mkt cap $1.87T (+1.66%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Dollar Index | 107.01 | +0.19% | +0.85% | +2.51% |
 | Gold | 3,580.30 | +0.45% | -0.75% | -2.33% |
 | Oil (WTI) | 78.88 | -0.06% | -6.47% | -4.27% |
-| Bitcoin | 51,037.00 | +6.61% | +2.40% | -14.25% |
+| Bitcoin | 51,086.00 | +6.75% | +2.61% | -14.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
