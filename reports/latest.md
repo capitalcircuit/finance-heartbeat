@@ -1,62 +1,71 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:26 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.36% · NQ −0.43% · YM −0.42% · RTY −0.43%. Largest SPX constituent move pre-market: FCX +12.80%.
+SPX −0.25% at 7,313.16 intraday; 103 of 503 constituents higher. Energy leads (+0.71%), Consumer Discretionary lags (−0.71%).
 
-**Movers**
-Up: FCX +12.80%; EOG +4.53%; COIN +3.64%; NEM +2.40%; MPC +2.33%; APA +2.26%.
-Down: UAL −2.81%; SN −2.42%; LUV −2.08%; MU −2.02%; NCLH −2.00%; DAL −1.98%.
+**Equities**
+Nasdaq Comp. −0.28% · INDU −0.30% · RTY −1.53%. Internals: A/D 103/400 · 54% above 200-day MA · 21 within 1% of 52-week high · avg. constituent −0.24% vs. index −0.25%.
 
-**Macro**
-Oil (WTI) 80.39 (+5.28%); Gold 3,583.60 (+1.41%); 10-year Treasury yield 5.15%; Dollar index 107.15 (+0.14%).
+**Rates, FX, commodities**
+UST 10Y 5.16% (+10 bp) · DXY 107.17 (+0.16%) · Gold 3,583.60 (+1.41%) · WTI 80.39 (+5.28%).
 
-**Overseas**
-Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
+**Volatility**
+VIX 17.57 (+0.75 pts); SPX 20-day realized 20.4%, implied discount of 2.8 vol pts. SPY 0.8% below its 200-day MA; RSI(2) 11.
 
-**Today**
-U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
+**Single names**
+Leaders: FCX +12.21%; COIN +5.09% (Bitcoin +3.55%); CHRW +3.36% (earnings or outlook news); NEM +2.39% (with other materials stocks).
+Laggards: UAL −3.17% (oil +5.28%: pricier fuel); CCL −2.45% (oil +5.28%: pricier fuel); HST −2.34% (10Y yield +10 bp); NCLH −2.31% (oil +5.28%: pricier fuel).
 
-**Crypto**
-BTC $50,722 (+3.59% 24h, −16.8% 30d) · ETH $1,639 (+3.06% 24h, −4.5% 30d).
+**Disclosed flows**
+Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
+Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
+Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
+
+**Digital assets**
+BTC $50,726 (+3.55% 24h, −16.8% 30d) · ETH $1,640 (+3.23% 24h, −4.5% 30d).
 Total mkt cap $1.86T (+0.23%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
+
+**Calendar**
+- Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
+- Wednesday after the close: Constellation Brands, Inc. (STZ) reports earnings; analysts expect EPS of $2.72.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,331.44 | -0.84% | +0.18% | -0.18% |
-| Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
-| Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
+| S&P 500 | 7,313.16 | -0.25% | -0.88% | -1.23% |
+| Nasdaq | 24,661.67 | -0.28% | -1.47% | -0.56% |
+| Dow | 49,811.36 | -0.30% | -0.59% | -2.21% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 17.57 | +4.46% | +12.05% | -8.77% |
-| 10Y Yield | 5.15 | +1.82% | +2.39% | +1.86% |
-| Dollar Index | 107.15 | +0.14% | +0.73% | +2.32% |
+| 10Y Yield | 5.16 | +1.98% | +2.55% | +2.02% |
+| Dollar Index | 107.17 | +0.16% | +0.75% | +2.34% |
 | Gold | 3,583.60 | +1.41% | -0.97% | -1.22% |
 | Oil (WTI) | 80.39 | +5.28% | -1.11% | -6.97% |
-| Bitcoin | 50,722.00 | +3.59% | +2.91% | -14.91% |
+| Bitcoin | 50,726.00 | +3.55% | +3.43% | -14.48% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| NVDA | 136.67 | -2.46% | +1.29% | -10.41% |
-| META | 705.19 | -2.34% | -3.67% | +11.32% |
-| PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
-| GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
-| AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
-| AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
-| JPM | 308.22 | -0.95% | +0.23% | -4.37% |
-| TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
-| AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
-| XOM | 161.81 | -0.63% | +1.98% | +0.19% |
-| BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
-| MSFT | 462.17 | +0.07% | +0.71% | -5.14% |
+| AVGO | 390.01 | -0.93% | -2.41% | +14.08% |
+| PLTR | 214.75 | +0.86% | +3.33% | +18.94% |
+| TSLA | 390.60 | +0.79% | -0.87% | -7.98% |
+| XOM | 163.08 | +0.78% | +2.45% | +0.60% |
+| NVDA | 135.98 | -0.50% | -3.43% | -13.21% |
+| AAPL | 338.42 | -0.46% | -1.17% | -3.64% |
+| META | 702.64 | -0.36% | -3.78% | +8.44% |
+| GOOGL | 281.21 | -0.30% | -2.83% | -6.26% |
+| AMZN | 271.17 | -0.25% | -0.76% | +3.31% |
+| BRK-B | 590.08 | -0.22% | +0.80% | +2.85% |
+| MSFT | 461.30 | -0.19% | +0.24% | -2.98% |
+| JPM | 307.64 | -0.19% | -0.44% | -5.08% |
 
-**Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
-**Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
+**Top gainers:** TGB +21.16% · FCX +11.85% · PURR +8.89% · MSTR +7.58% · BMNR +7.25% · ERO +7.06% · SCCO +6.02% · IONQ +0.96%
+**Top losers:** PLBL -0.42% · USAR +1.13% · WULF +0.10% · ELVN -2.07% · HUT +1.39% · FIGS -0.19% · APLD +0.55% · KMX +0.03%
+**Most active:** GRAB +0.00% · USAR +1.13% · HL +4.17% · BMNR +7.25% · CDE +4.15% · RIVN -0.39% · AMZN -0.26% · PFE -0.19%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 11 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -96,10 +105,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [C.H. Robinson touts effective risk management as 2027 insurance costs remain low](https://seekingalpha.com/news/4687833-ch-robinson-touts-effective-risk-management-as-2027-insurance-costs-remain-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Industrial stocks see December gains led by building products and robotics companies](https://seekingalpha.com/news/4687820-industrial-stocks-see-december-gains-led-by-building-products-and-robotics-companies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
