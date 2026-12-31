@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:31 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.92% · NQ −0.70% · YM −1.10%. In Asia, 0 of 2 indexes are higher, from Taiwan TAIEX (−0.93%) to Australia ASX 200 (−0.87%).
+U.S. equity futures: ES −0.92% · NQ −0.70% · YM −1.10%. In Asia, 0 of 3 indexes are higher, from Australia ASX 200 (−0.89%) to Hong Kong Hang Seng (−0.66%).
 
 **Asia**
-Taiwan TAIEX −0.93%; Australia ASX 200 −0.87%.
+Hong Kong Hang Seng −0.66%; Taiwan TAIEX −0.82%; Australia ASX 200 −0.89%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.32 (−0.03%); Dollar-yuan (USD/CNY) 6.665 (+0.17%); Euro (EUR/USD) 1.06 (−0.03%); Oil (WTI) 77.74 (−1.51%); Gold 3,521.60 (−1.20%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.31 (−0.04%); Dollar-yuan (USD/CNY) 6.666 (+0.20%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 77.74 (−1.51%); Gold 3,521.60 (−1.20%); 10-year Treasury yield 5.06%.
 
 **Headlines**
-Japan & Asia: China set to start with measured retaliation over U.S. chip curbs
+Japan & Asia: AI warnings trigger a push to replace world’s cryptography
 China: China’s fiscal overhaul, Xi-Trump summits: the year’s biggest economic stories
 Global: Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk
 Europe: Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
 
 **Crypto**
-BTC $51,420 (+6.71% 24h, −14.4% 30d) · ETH $1,652 (+7.16% 24h, −1.7% 30d).
-Total mkt cap $1.88T (+2.28%) · BTC dominance 55.1% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,048 (+5.96% 24h, −14.4% 30d) · ETH $1,641 (+6.46% 24h, −1.7% 30d).
+Total mkt cap $1.87T (+2.08%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -37,10 +37,10 @@ Total mkt cap $1.88T (+2.28%) · BTC dominance 55.1% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.96 | +0.14% | +0.80% | +2.46% |
+| Dollar Index | 106.97 | +0.15% | +0.81% | +2.47% |
 | Gold | 3,521.60 | -1.20% | -2.38% | -3.93% |
 | Oil (WTI) | 77.74 | -1.51% | -7.83% | -5.66% |
-| Bitcoin | 51,420.00 | +6.71% | +2.74% | -13.96% |
+| Bitcoin | 51,048.00 | +5.96% | +2.32% | -14.32% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
