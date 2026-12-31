@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.96% · NQ −0.81% · YM −1.05%. In Asia, 0 of 2 indexes are higher, from South Korea KOSPI (−1.16%) to Australia ASX 200 (−0.80%).
+U.S. equity futures: ES −0.96% · NQ −0.81% · YM −1.05%. In Asia, 0 of 2 indexes are higher, from South Korea KOSPI (−1.16%) to Australia ASX 200 (−0.78%).
 
 **Asia**
-South Korea KOSPI −1.16%; Australia ASX 200 −0.80%.
+South Korea KOSPI −1.16%; Australia ASX 200 −0.78%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.35 (−0.02%); Dollar-yuan (USD/CNY) 6.653 (+0.00%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 77.24 (−2.14%); Gold 3,530.10 (−0.96%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.38 (+0.00%); Dollar-yuan (USD/CNY) 6.653 (+0.00%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 77.24 (−2.14%); Gold 3,530.10 (−0.96%); 10-year Treasury yield 5.06%.
 
 **Headlines**
-Japan & Asia: Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal
+Japan & Asia: China set to start with measured retaliation over U.S. chip curbs
 China: All change? Hong Kong faces upheaval with 8 head regulators due to finish terms in 2027
 Global: Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk
 Europe: Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
 
 **Crypto**
-BTC $50,808 (+5.68% 24h, −15.7% 30d) · ETH $1,618 (+5.00% 24h, −3.9% 30d).
-Total mkt cap $1.85T (+1.13%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,680 (+5.31% 24h, −15.7% 30d) · ETH $1,621 (+5.16% 24h, −3.9% 30d).
+Total mkt cap $1.85T (+1.19%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Thursday, 8:30 AM ET: Initial Jobless Claims.
@@ -31,6 +31,7 @@ Total mkt cap $1.85T (+1.13%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,331.44 | -0.84% | +0.18% | -0.18% |
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
@@ -39,7 +40,7 @@ Total mkt cap $1.85T (+1.13%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
 | Gold | 3,530.10 | -0.96% | -2.14% | -3.70% |
 | Oil (WTI) | 77.24 | -2.14% | -8.42% | -6.26% |
-| Bitcoin | 50,808.00 | +5.68% | +2.02% | -14.56% |
+| Bitcoin | 50,680.00 | +5.31% | +1.91% | -14.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,14 +55,13 @@ Total mkt cap $1.85T (+1.13%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
 | AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
 | XOM | 161.81 | -0.63% | +1.98% | +0.19% |
-| BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
 | MSFT | 462.17 | +0.07% | +0.71% | -5.14% |
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
