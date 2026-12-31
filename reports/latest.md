@@ -1,27 +1,27 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:36 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 8:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.92% · NQ −0.70% · YM −1.10%. In Asia, 0 of 3 indexes are higher, from Australia ASX 200 (−0.89%) to Hong Kong Hang Seng (−0.66%).
+U.S. equity futures: ES −0.92% · NQ −0.70% · YM −1.10%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.88%) to China Shanghai Composite (+0.84%).
 
 **Asia**
-Hong Kong Hang Seng −0.66%; Taiwan TAIEX −0.82%; Australia ASX 200 −0.89%.
+Hong Kong Hang Seng −0.66%; China Shanghai Composite +0.84%; China Shenzhen Component +0.48%; Taiwan TAIEX −0.62%; Australia ASX 200 −0.88%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.31 (−0.04%); Dollar-yuan (USD/CNY) 6.666 (+0.20%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 77.74 (−1.51%); Gold 3,521.60 (−1.20%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.32 (−0.04%); Dollar-yuan (USD/CNY) 6.67 (+0.25%); Euro (EUR/USD) 1.06 (−0.03%); Oil (WTI) 77.74 (−1.51%); Gold 3,521.60 (−1.20%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
 China: China’s fiscal overhaul, Xi-Trump summits: the year’s biggest economic stories
-Global: Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk
+Global: China's factory activity contracts for a third straight month
 Europe: Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on
 
 **Crypto**
-BTC $51,048 (+5.96% 24h, −14.4% 30d) · ETH $1,641 (+6.46% 24h, −1.7% 30d).
+BTC $50,947 (+5.55% 24h, −14.4% 30d) · ETH $1,636 (+6.10% 24h, −1.7% 30d).
 Total mkt cap $1.87T (+2.08%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -34,13 +34,12 @@ Total mkt cap $1.87T (+2.08%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | S&P 500 | 7,331.44 | -0.84% | +0.18% | -0.18% |
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
-| Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.97 | +0.15% | +0.81% | +2.47% |
+| Dollar Index | 106.98 | +0.16% | +0.82% | +2.49% |
 | Gold | 3,521.60 | -1.20% | -2.38% | -3.93% |
 | Oil (WTI) | 77.74 | -1.51% | -7.83% | -5.66% |
-| Bitcoin | 51,048.00 | +5.96% | +2.32% | -14.32% |
+| Bitcoin | 50,947.00 | +5.55% | +2.09% | -14.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -60,9 +59,9 @@ Total mkt cap $1.87T (+2.08%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -102,6 +101,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [China's factory activity contracts for a third straight month](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
