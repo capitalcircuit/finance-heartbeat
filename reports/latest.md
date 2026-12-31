@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:31 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,538 (−0.01% 24h, −18.3% 30d) · ETH $1,604 (+1.22% 24h, −5.3% 30d).
-Total mkt cap $1.83T (−1.44%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $49,522 (−0.10% 24h, −18.3% 30d) · ETH $1,604 (+1.26% 24h, −5.3% 30d).
+Total mkt cap $1.83T (−1.60%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -45,7 +45,7 @@ Total mkt cap $1.83T (−1.44%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.46 | +0.43% | +1.03% | +2.62% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,538.00 | -0.01% | +0.44% | -16.95% |
+| Bitcoin | 49,522.00 | -0.10% | +0.39% | -16.99% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -67,8 +67,12 @@ Total mkt cap $1.83T (−1.44%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 14 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 2 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [TEAM](https://www.sec.gov/Archives/edgar/data/1666120/000166612026000066/0001666120-26-000066-index.htm) | Cannon-Brookes Michael ⓟ | 10% Owner, CEO, Co-Founder, Director | $1.72M | 4.5 | +1.9% | 2026-12-30 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **BORR** (Borr Drilling Ltd): 3 insiders, $21.11M
