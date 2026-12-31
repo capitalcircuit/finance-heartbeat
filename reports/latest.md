@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:01 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 7:07 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.91% · NQ −0.76% · YM −1.00%. In Asia, 0 of 3 indexes are higher, from South Korea KOSPI (−1.16%) to Australia ASX 200 (−0.81%).
+U.S. equity futures: ES −0.91% · NQ −0.76% · YM −1.00%. In Asia, 0 of 2 indexes are higher, from South Korea KOSPI (−1.16%) to Australia ASX 200 (−0.89%).
 
 **Asia**
-South Korea KOSPI −1.16%; Australia ASX 200 −0.81%; India Sensex −1.06%.
+South Korea KOSPI −1.16%; Australia ASX 200 −0.89%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.41 (−0.17%); Dollar-yuan (USD/CNY) 6.653 (−0.12%); Euro (EUR/USD) 1.06 (−0.29%); Oil (WTI) 77.42 (−1.91%); Gold 3,534.50 (−0.83%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.42 (−0.16%); Dollar-yuan (USD/CNY) 6.653 (−0.12%); Euro (EUR/USD) 1.06 (−0.29%); Oil (WTI) 77.42 (−1.91%); Gold 3,534.50 (−0.83%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal
@@ -21,7 +21,7 @@ Global: This tiny Asian country is set to be the first to fly tourists in air ta
 Europe: Boss of Gucci owner apologises after saying they 'milk' big spenders like cows
 
 **Crypto**
-BTC $49,948 (+3.97% 24h, −15.7% 30d) · ETH $1,595 (+3.83% 24h, −3.9% 30d).
+BTC $49,960 (+3.83% 24h, −15.7% 30d) · ETH $1,596 (+3.79% 24h, −3.9% 30d).
 Total mkt cap $1.83T (+0.05%) · BTC dominance 54.7% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -40,7 +40,7 @@ Total mkt cap $1.83T (+0.05%) · BTC dominance 54.7% · Fear & Greed 19 (extreme
 | Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
 | Gold | 3,534.50 | -0.83% | -2.02% | -3.58% |
 | Oil (WTI) | 77.42 | -1.91% | -8.20% | -6.04% |
-| Bitcoin | 49,948.00 | +3.97% | +0.17% | -16.12% |
+| Bitcoin | 49,960.00 | +3.83% | +0.16% | -16.12% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -62,7 +62,7 @@ Total mkt cap $1.83T (+0.05%) · BTC dominance 54.7% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
