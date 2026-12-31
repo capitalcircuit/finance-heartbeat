@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:27 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +10.47%.
+U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +10.51%.
 
 **Movers**
-Up: FCX +10.47%; INVH +5.19%; EOG +4.53%; COIN +4.21%; OKTA +2.90%; DDOG +2.74%.
-Down: UAL −2.13%; NCLH −1.89%; DAL −1.74%.
+Up: FCX +10.51%; INVH +5.19%; EOG +4.53%; COIN +4.11%; DDOG +2.74%; CRWD +2.58%.
+Down: UAL −2.13%; NCLH −1.78%; DAL −1.74%.
 
 **Macro**
-Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.05%).
+Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.03 (+0.03%).
 
 **Overseas**
-Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.04%.
+Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 −0.02%.
 
 **Today**
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $51,025 (+4.43% 24h, −16.5% 30d) · ETH $1,639 (+3.43% 24h, −4.1% 30d).
-Total mkt cap $1.86T (+2.01%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,038 (+4.42% 24h, −16.5% 30d) · ETH $1,640 (+3.45% 24h, −4.1% 30d).
+Total mkt cap $1.87T (+2.02%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.86T (+2.01%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.58 | +4.52% | +12.12% | -8.72% |
+| VIX | 17.65 | +4.93% | +12.56% | -8.36% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.06 | +0.05% | +0.65% | +2.23% |
+| Dollar Index | 107.02 | +0.02% | +0.61% | +2.20% |
 | Gold | 3,563.60 | +0.85% | -1.52% | -1.77% |
 | Oil (WTI) | 81.06 | +6.16% | -0.28% | -6.19% |
-| Bitcoin | 51,025.00 | +4.43% | +3.41% | -14.50% |
+| Bitcoin | 51,038.00 | +4.42% | +3.53% | -14.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.86T (+2.01%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -96,6 +96,10 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [2026 Year in Review: Top 10 events that moved markets](https://seekingalpha.com/news/4687802-2026-year-in-review-top-10-events-that-moved-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Quantum of solace? Bitcoin’s year end rally bursts through $50,000 on cryptography hopes](https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
