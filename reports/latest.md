@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:46 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.84%; China Shenzhen Component +0.85%; Taiwan TAIEX +0.18%; Australia ASX 200 −0.92%; India Sensex +0.22%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.87%; China Shenzhen Component +1.01%; Taiwan TAIEX +0.18%; Australia ASX 200 −0.92%; India Sensex +0.16%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.059 (−0.11%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.664 (+0.17%); Euro (EUR/USD) 1.059 (−0.11%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Bank of Japan might be forced to tighten in 2027 more than forecast
@@ -21,7 +21,7 @@ Global: China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon s
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,209 (+5.31% 24h, −15.1% 30d) · ETH $1,647 (+4.80% 24h, −3.3% 30d).
+BTC $51,183 (+5.30% 24h, −15.1% 30d) · ETH $1,647 (+4.78% 24h, −3.3% 30d).
 Total mkt cap $1.88T (+2.30%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -38,10 +38,10 @@ Total mkt cap $1.88T (+2.30%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.03 | +0.02% | +0.62% | +2.20% |
+| Dollar Index | 107.04 | +0.04% | +0.63% | +2.21% |
 | Gold | 3,588.00 | +1.54% | -0.85% | -1.09% |
 | Oil (WTI) | 79.19 | +3.71% | -2.58% | -8.36% |
-| Bitcoin | 51,209.00 | +5.31% | +2.67% | -14.02% |
+| Bitcoin | 51,183.00 | +5.30% | +2.66% | -14.03% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -105,8 +105,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [China's NBS manufacturing PMI edges up to 49.5 in December; composite hits 3-month high](https://seekingalpha.com/news/4687741-chinas-nbs-manufacturing-pmi-edges-up-to-495-in-december-composite-hits-3-month-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says](https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html)
+- [Pure Energy Minerals CFO and Corporate Secretary Xavier Wenzel resigns](https://seekingalpha.com/news/4687742-pure-energy-minerals-cfo-and-corporate-secretary-xavier-wenzel-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
