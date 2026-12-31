@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:16 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:21 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.90% at 7,265.61 at the close; 58 of 503 constituents higher. Consumer Staples led (−0.12%), Industrials lagged (−1.44%).
+SPX −0.90% at 7,265.61 at the close; 58 of 502 constituents higher. Consumer Staples led (−0.12%), Industrials lagged (−1.44%).
 
 **Equities**
-Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/445 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
+Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/444 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
 
 **Rates, FX, commodities**
 UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,263 (−1.05% 24h, −17.9% 30d) · ETH $1,596 (+0.87% 24h, −4.4% 30d).
+BTC $49,317 (−0.91% 24h, −17.9% 30d) · ETH $1,598 (+0.85% 24h, −4.4% 30d).
 Total mkt cap $1.81T (−3.09%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -45,7 +45,7 @@ Total mkt cap $1.81T (−3.09%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,263.00 | -1.05% | -0.11% | -17.41% |
+| Bitcoin | 49,317.00 | -0.91% | +0.02% | -17.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -67,7 +67,7 @@ Total mkt cap $1.81T (−3.09%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 5 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
