@@ -1,26 +1,26 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.18% · NQ −1.00% · YM −1.39% · RTY −1.87%. Largest SPX constituent move pre-market: FCX +11.71%.
+U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +11.05%.
 
 **Movers**
-Up: FCX +11.71%; INVH +5.19%; EOG +4.53%; COIN +4.07%; CRWD +3.13%; OKTA +2.99%.
-Down: ADI −1.53%; DAL −1.50%.
+Up: FCX +11.05%; INVH +5.19%; EOG +4.53%; COIN +4.07%; CRWD +3.13%; OKTA +2.99%.
+Down: UAL −2.13%; DAL −1.50%.
 
 **Macro**
-Oil (WTI) 80.55 (+2.05%); Gold 3,574.90 (+0.30%); 10-year Treasury yield 5.06%; Dollar index 107.02 (+0.02%).
+Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.03 (+0.03%).
 
 **Overseas**
-Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 −0.01%.
+Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.02%.
 
 **Today**
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,930 (+4.50% 24h, −16.5% 30d) · ETH $1,634 (+3.55% 24h, −4.1% 30d).
-Total mkt cap $1.86T (+1.71%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,024 (+4.80% 24h, −16.5% 30d) · ETH $1,636 (+3.73% 24h, −4.1% 30d).
+Total mkt cap $1.87T (+2.02%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.86T (+1.71%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.68 | +5.11% | +12.76% | -8.20% |
+| VIX | 17.66 | +4.99% | +12.63% | -8.31% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.01 | +0.01% | +0.60% | +2.19% |
-| Gold | 3,574.90 | +1.17% | -1.21% | -1.46% |
-| Oil (WTI) | 80.55 | +5.49% | -0.91% | -6.78% |
-| Bitcoin | 50,930.00 | +4.50% | +3.43% | -14.48% |
+| Dollar Index | 107.02 | +0.02% | +0.61% | +2.20% |
+| Gold | 3,563.60 | +0.85% | -1.52% | -1.77% |
+| Oil (WTI) | 81.06 | +6.16% | -0.28% | -6.19% |
+| Bitcoin | 51,024.00 | +4.80% | +3.48% | -14.44% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,9 +54,9 @@ Total mkt cap $1.86T (+1.71%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -96,6 +96,9 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+
+## 📰 Headlines
+- [AM Markets Need to Know: Fed minutes, copper tariffs, and more](https://seekingalpha.com/news/4687801-am-markets-need-to-know-fed-minutes-copper-tariffs-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
