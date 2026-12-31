@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:51 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 12:56 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -6,13 +6,13 @@ _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 U.S. equity futures: ES −1.04% · NQ −0.74% · YM −1.30%. In Asia, 5 of 6 indexes are higher, from Australia ASX 200 (−0.92%) to Hong Kong Hang Seng (+1.23%).
 
 **Asia**
-Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.87%; China Shenzhen Component +1.01%; Taiwan TAIEX +0.18%; Australia ASX 200 −0.92%; India Sensex +0.16%.
+Hong Kong Hang Seng +1.23%; China Shanghai Composite +0.95%; China Shenzhen Component +1.15%; Taiwan TAIEX +0.16%; Australia ASX 200 −0.92%; India Sensex +0.17%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.664 (+0.17%); Euro (EUR/USD) 1.059 (−0.11%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.41 (+0.02%); Dollar-yuan (USD/CNY) 6.667 (+0.21%); Euro (EUR/USD) 1.059 (−0.10%); Oil (WTI) 79.19 (+0.33%); Gold 3,588.00 (+0.67%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: Bank of Japan might be forced to tighten in 2027 more than forecast
@@ -21,8 +21,8 @@ Global: China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon s
 Europe: Trump signs legislation to ban Chinese cars from US market
 
 **Crypto**
-BTC $51,183 (+5.30% 24h, −15.1% 30d) · ETH $1,647 (+4.78% 24h, −3.3% 30d).
-Total mkt cap $1.88T (+2.30%) · BTC dominance 55.0% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $51,266 (+5.45% 24h, −15.1% 30d) · ETH $1,650 (+4.90% 24h, −3.3% 30d).
+Total mkt cap $1.87T (+2.24%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
 - Today, 8:30 AM ET: Initial Jobless Claims.
@@ -38,10 +38,10 @@ Total mkt cap $1.88T (+2.30%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.04 | +0.04% | +0.63% | +2.21% |
+| Dollar Index | 107.04 | +0.03% | +0.63% | +2.21% |
 | Gold | 3,588.00 | +1.54% | -0.85% | -1.09% |
 | Oil (WTI) | 79.19 | +3.71% | -2.58% | -8.36% |
-| Bitcoin | 51,183.00 | +5.30% | +2.66% | -14.03% |
+| Bitcoin | 51,266.00 | +5.45% | +2.80% | -13.91% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,7 @@ Total mkt cap $1.88T (+2.30%) · BTC dominance 55.0% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
@@ -103,9 +103,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Pure Energy Minerals CFO and Corporate Secretary Xavier Wenzel resigns](https://seekingalpha.com/news/4687742-pure-energy-minerals-cfo-and-corporate-secretary-xavier-wenzel-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
