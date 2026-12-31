@@ -1,18 +1,18 @@
-# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:26 PM ET
+# 📈 Finance Heartbeat — Wed Dec 30, 2026 10:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −0.88% · NQ −0.56% · YM −1.15%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.87%) to China Shenzhen Component (+1.13%).
+U.S. equity futures: ES −0.88% · NQ −0.56% · YM −1.15%. In Asia, 2 of 5 indexes are higher, from Australia ASX 200 (−0.90%) to China Shenzhen Component (+0.95%).
 
 **Asia**
-Hong Kong Hang Seng −0.15%; China Shanghai Composite +0.29%; China Shenzhen Component +1.13%; Taiwan TAIEX −0.51%; Australia ASX 200 −0.87%.
+Hong Kong Hang Seng −0.25%; China Shanghai Composite +0.19%; China Shenzhen Component +0.95%; Taiwan TAIEX −0.33%; Australia ASX 200 −0.90%.
 
 **Europe**
 Euro Stoxx 50 +0.23%; Germany DAX +0.35%; UK FTSE 100 +0.03%; France CAC 40 +0.11%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.34 (−0.02%); Dollar-yuan (USD/CNY) 6.664 (+0.16%); Euro (EUR/USD) 1.06 (−0.03%); Oil (WTI) 78.88 (−0.06%); Gold 3,580.30 (+0.45%); 10-year Treasury yield 5.06%.
+Dollar-yen (USD/JPY) 162.30 (−0.05%); Dollar-yuan (USD/CNY) 6.663 (+0.15%); Euro (EUR/USD) 1.06 (−0.02%); Oil (WTI) 78.88 (−0.06%); Gold 3,580.30 (+0.45%); 10-year Treasury yield 5.06%.
 
 **Headlines**
 Japan & Asia: AI warnings trigger a push to replace world’s cryptography
@@ -21,7 +21,7 @@ Global: Crypto hack losses more than tripled to a record high in 2026 with overa
 Europe: Australian supermarket giant Woolworths says cyber-attack cost it $647m
 
 **Crypto**
-BTC $50,854 (+5.45% 24h, −14.1% 30d) · ETH $1,640 (+6.02% 24h, −0.6% 30d).
+BTC $50,830 (+5.46% 24h, −14.1% 30d) · ETH $1,639 (+6.06% 24h, −0.6% 30d).
 Total mkt cap $1.86T (+1.30%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Watch next**
@@ -37,10 +37,10 @@ Total mkt cap $1.86T (+1.30%) · BTC dominance 54.8% · Fear & Greed 19 (extreme
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
 | VIX | 16.82 | +8.17% | -3.05% | -23.41% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 106.98 | +0.16% | +0.82% | +2.48% |
+| Dollar Index | 106.97 | +0.15% | +0.81% | +2.47% |
 | Gold | 3,580.30 | +0.45% | -0.75% | -2.33% |
 | Oil (WTI) | 78.88 | -0.06% | -6.47% | -4.27% |
-| Bitcoin | 50,854.00 | +5.45% | +1.91% | -14.66% |
+| Bitcoin | 50,830.00 | +5.46% | +1.90% | -14.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -102,9 +102,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion](https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
