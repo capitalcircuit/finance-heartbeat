@@ -1,16 +1,16 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:11 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.31% · NQ −1.28% · YM −1.49% · RTY −1.93%. Largest SPX constituent move pre-market: FCX +8.82%.
+U.S. equity futures: ES −0.57% · NQ −0.78% · YM −0.55% · RTY −0.55%. Largest SPX constituent move pre-market: FCX +8.77%.
 
 **Movers**
-Up: FCX +8.82%; EOG +4.53%; COIN +3.62%; APA +2.98%; FITB +2.76%; MPC +2.33%.
-Down: UAL −2.59%; DAL −2.13%; BE −2.06%; MU −2.06%; CCL −2.05%; LUV −1.99%.
+Up: FCX +8.77%; EOG +4.53%; COIN +3.85%; APA +2.98%; FITB +2.76%; MPC +2.33%.
+Down: UAL −2.66%; DAL −2.15%; MU −2.10%; BE −2.06%; LUV −1.99%; CCL −1.92%.
 
 **Macro**
-Oil (WTI) 80.69 (+2.23%); Gold 3,567.00 (+0.08%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.05%).
+Oil (WTI) 80.71 (+5.70%); Gold 3,564.00 (+0.86%); 10-year Treasury yield 5.06%; Dollar index 107.06 (+0.05%).
 
 **Overseas**
 Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
@@ -19,8 +19,8 @@ Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.05%.
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,882 (+4.81% 24h, −16.7% 30d) · ETH $1,635 (+3.87% 24h, −4.2% 30d).
-Total mkt cap $1.87T (+0.61%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $50,903 (+4.80% 24h, −16.7% 30d) · ETH $1,635 (+3.87% 24h, −4.2% 30d).
+Total mkt cap $1.87T (+0.50%) · BTC dominance 54.8% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -29,12 +29,12 @@ Total mkt cap $1.87T (+0.61%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 18.02 | +7.13% | +14.92% | -6.44% |
+| VIX | 18.07 | +7.43% | +15.24% | -6.18% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.05 | +0.04% | +0.64% | +2.22% |
-| Gold | 3,567.00 | +0.95% | -1.43% | -1.67% |
-| Oil (WTI) | 80.69 | +5.67% | -0.74% | -6.62% |
-| Bitcoin | 50,882.00 | +4.81% | +3.14% | -14.72% |
+| Dollar Index | 107.07 | +0.07% | +0.66% | +2.25% |
+| Gold | 3,564.00 | +0.86% | -1.51% | -1.76% |
+| Oil (WTI) | 80.71 | +5.70% | -0.71% | -6.60% |
+| Bitcoin | 50,903.00 | +4.80% | +3.40% | -14.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,9 +54,9 @@ Total mkt cap $1.87T (+0.61%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 
 **Top gainers:** RGC +16.34% · AVPT +13.49% · BB +11.66% · RBRK +10.17% · NTSK +8.17% · S +7.74% · FSLY +6.70% · IONQ +5.83%
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
-**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
+**Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IREN -7.65% · IONQ +5.83% · SNDK -1.12%
 
-## 🟢 Insider Buys (0 new, 1 filings checked)
+## 🟢 Insider Buys (0 new, 3 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -98,8 +98,7 @@ _No new open-market insider buys above threshold._
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [These 10 energy stocks posted the biggest gains in December 2026](https://seekingalpha.com/news/4687810-these-10-energy-stocks-posted-the-biggest-gains-in-december-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes.](https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories)
+- [Village Farms to close botanical business on federal hemp ban](https://seekingalpha.com/news/4687816-village-farms-to-close-botanicals-business-on-federal-hemp-ban?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
