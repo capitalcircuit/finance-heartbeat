@@ -1,25 +1,25 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:06 AM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +11.17%.
+U.S. equity futures: ES −1.22% · NQ −1.11% · YM −1.43% · RTY −1.90%. Largest SPX constituent move pre-market: FCX +10.88%.
 
 **Movers**
-Up: FCX +11.17%; EOG +4.53%; COIN +3.64%; LYB +2.20%; XEL +2.07%; COP +1.88%.
-Down: UAL −2.36%; VEEV −2.13%; NCLH −1.78%; DAL −1.69%; MU −1.54%.
+Up: FCX +10.88%; EOG +4.53%; COIN +3.64%; LYB +2.19%; XEL +2.07%; COP +1.88%.
+Down: UAL −2.36%; VEEV −2.13%; DAL −1.52%; MU −1.52%; CIEN −1.50%; NCLH −1.50%.
 
 **Macro**
-Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.07 (+0.07%).
+Oil (WTI) 81.06 (+2.70%); Gold 3,563.60 (−0.02%); 10-year Treasury yield 5.06%; Dollar index 107.05 (+0.04%).
 
 **Overseas**
-Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.06%.
+Shanghai Composite +1.36%; Euro Stoxx 50 +0.23%; UK FTSE 100 +0.07%.
 
 **Today**
 U.S. data, ET: 8:30 AM Initial Jobless Claims; 8:30 AM Continuing Jobless Claims.
 
 **Crypto**
-BTC $50,938 (+4.64% 24h, −16.7% 30d) · ETH $1,637 (+3.73% 24h, −4.1% 30d).
+BTC $50,980 (+4.61% 24h, −16.7% 30d) · ETH $1,638 (+3.67% 24h, −4.1% 30d).
 Total mkt cap $1.86T (+0.53%) · BTC dominance 54.9% · Fear & Greed 19 (extreme fear; prior 10).
 
 ## Market
@@ -29,12 +29,12 @@ Total mkt cap $1.86T (+0.53%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 | Nasdaq | 24,729.82 | -0.83% | -0.07% | +1.02% |
 | Dow | 49,962.51 | -0.98% | +0.36% | -1.69% |
 | Russell 2000 | 2,645.17 | -1.53% | -1.18% | -3.86% |
-| VIX | 17.82 | +5.95% | +13.65% | -7.48% |
+| VIX | 17.86 | +6.18% | +13.90% | -7.27% |
 | 10Y Yield | 5.06 | -0.16% | +0.90% | +2.70% |
-| Dollar Index | 107.07 | +0.07% | +0.66% | +2.25% |
+| Dollar Index | 107.05 | +0.05% | +0.64% | +2.23% |
 | Gold | 3,563.60 | +0.85% | -1.52% | -1.77% |
 | Oil (WTI) | 81.06 | +6.16% | -0.28% | -6.19% |
-| Bitcoin | 50,938.00 | +4.64% | +3.31% | -14.58% |
+| Bitcoin | 50,980.00 | +4.61% | +3.32% | -14.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -56,7 +56,7 @@ Total mkt cap $1.86T (+0.53%) · BTC dominance 54.9% · Fear & Greed 19 (extreme
 **Top losers:** PLBL -10.00% · MAAS -9.61% · AGLT -9.59% · USAR -8.38% · ETSY -7.97% · WULF -7.73% · IREN -7.65% · ELVN -7.36%
 **Most active:** NVDA -2.46% · ANT +2.02% · SPCX -2.27% · GRAB -2.25% · USAR -8.38% · IONQ +5.83% · SNDK -1.12% · IREN -7.65%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
@@ -96,12 +96,6 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
-
-## 📰 Headlines
-- [Euro Tech Holdings 1H 2026 GAAP EPS of -$0.03, revenue of $5.23M](https://seekingalpha.com/news/4687812-euro-tech-holdings-1h-2026-gaap-eps-of--003-revenue-of-523m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Multi Ways Holdings reports 1H 2026 results](https://seekingalpha.com/news/4687811-multi-ways-holdings-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [You may qualify for more student loan assistance at work in 2027. Here's how](https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html)
-- [Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds](https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
