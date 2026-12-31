@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:11 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 5:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.90% at 7,265.61 at the close; 58 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/445 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
 
 **Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.46 (+0.43%) · Gold 3,584.80 (+1.45%) · WTI 80.63 (+5.59%).
+UST 10Y 5.20% (+14 bp) · DXY 107.46 (+0.43%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
@@ -17,7 +17,7 @@ VIX 17.69 (+0.87 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pt
 
 **Single names**
 Leaders: FCX +12.53% (3.5x normal volume); BG +3.73%; CHRW +3.31%; ALB +1.96% (with other materials stocks).
-Laggards: NCLH −5.06% (oil +5.59%: pricier fuel); UAL −4.21% (oil +5.59%: pricier fuel); CARR −4.03% (with other industrials stocks); CCL −4.00% (oil +5.59%: pricier fuel).
+Laggards: NCLH −5.06% (oil +5.61%: pricier fuel); UAL −4.21% (oil +5.61%: pricier fuel); CARR −4.03% (with other industrials stocks); CCL −4.00% (oil +5.61%: pricier fuel).
 Relative volume (session vs. 20-day avg.): FCX 3.5x, NWS 3.1x, NWSA 3.0x.
 
 **Disclosed flows**
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,516 (+0.77% 24h, −18.3% 30d) · ETH $1,602 (+1.70% 24h, −5.3% 30d).
-Total mkt cap $1.82T (−1.84%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
+BTC $49,573 (−0.22% 24h, −18.3% 30d) · ETH $1,603 (+0.93% 24h, −5.3% 30d).
+Total mkt cap $1.83T (−1.57%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -43,15 +43,14 @@ Total mkt cap $1.82T (−1.84%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.46 | +0.43% | +1.03% | +2.62% |
-| Gold | 3,584.80 | +1.45% | -0.93% | -1.18% |
-| Oil (WTI) | 80.63 | +5.59% | -0.81% | -6.69% |
-| Bitcoin | 49,516.00 | +0.77% | +0.38% | -17.00% |
+| Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
+| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
+| Bitcoin | 49,573.00 | -0.22% | +0.50% | -16.90% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | AVGO | 386.85 | -1.74% | -3.20% | +13.16% |
-| NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
 | XOM | 163.73 | +1.19% | +2.86% | +1.00% |
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
 | MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
@@ -67,10 +66,10 @@ Total mkt cap $1.82T (−1.84%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (1 new, 11 filings checked)
+## 🟢 Insider Buys (1 new, 10 filings checked)
 | Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
 |---|---|---|---:|---:|---:|---|
-| [BBTX](https://www.sec.gov/Archives/edgar/data/2044950/000123191926001805/0001231919-26-001805-index.htm) | Ra Capital Management, L.P. & Ra Capital Healthcare Fund Lp & Ra Capital Nexus F | 10% Owner, Director | $1.86M | 3.5 | +2.1% | 2026-12-31 |
+| [NESR](https://www.sec.gov/Archives/edgar/data/2107083/000094787126001151/0000947871-26-001151-index.htm) | Al-Nowais Yousif Mohammed Ali Nasser | Director | $10.13M | 6.5 | +204.4% | 2026-12-30 |
 
 <sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
@@ -113,7 +112,7 @@ Total mkt cap $1.82T (−1.84%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [MindWalk Holdings receives Nasdaq notice over minimum bid price deficiency](https://seekingalpha.com/news/4687881-mindwalk-holdings-receives-nasdaq-notice-over-minimum-bid-price-deficiency?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Lundin Mining repurchased 16.2M shares for approximately $350M in 2026](https://seekingalpha.com/news/4687882-lundin-mining-repurchased-16_2m-shares-for-approximately-350m-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
