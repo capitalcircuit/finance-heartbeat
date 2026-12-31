@@ -1,22 +1,22 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:16 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 4:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.90% at 7,265.61 at the close; 58 of 503 constituents higher. Consumer Staples led (−0.12%), Real Estate lagged (−1.44%).
+SPX −0.90% at 7,265.61 at the close; 58 of 503 constituents higher. Consumer Staples led (−0.12%), Industrials lagged (−1.44%).
 
 **Equities**
-Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/445 · 52% above 200-day MA · 8 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
+Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/445 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
 
 **Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.49 (+0.46%) · Gold 3,584.80 (+1.45%) · WTI 80.63 (+5.59%).
+UST 10Y 5.20% (+14 bp) · DXY 107.50 (+0.46%) · Gold 3,584.80 (+1.45%) · WTI 80.63 (+5.59%).
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
-VIX 17.70 (+0.88 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
+VIX 17.59 (+0.77 pts); SPX 20-day realized 20.6%, implied discount of 3.0 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
 
 **Single names**
-Leaders: FCX +12.49% (3.5x normal volume); BG +3.73%; CHRW +3.31%; ALB +1.96% (with other materials stocks).
+Leaders: FCX +12.53% (3.5x normal volume); BG +3.73%; CHRW +3.31%; ALB +1.96% (with other materials stocks).
 Laggards: NCLH −5.06% (oil +5.59%: pricier fuel); UAL −4.21% (oil +5.59%: pricier fuel); CARR −4.03% (with other industrials stocks); CCL −4.00% (oil +5.59%: pricier fuel).
 Relative volume (session vs. 20-day avg.): FCX 3.5x, NWS 3.1x, NWSA 3.0x.
 
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,211 (+1.76% 24h, −18.8% 30d) · ETH $1,587 (+1.78% 24h, −6.1% 30d).
+BTC $49,256 (+1.76% 24h, −18.8% 30d) · ETH $1,589 (+1.94% 24h, −6.1% 30d).
 Total mkt cap $1.81T (−1.38%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
 
 **Calendar**
@@ -40,40 +40,35 @@ Total mkt cap $1.81T (−1.38%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Nasdaq | 24,493.17 | -0.96% | -2.14% | -1.24% |
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
-| VIX | 17.70 | +5.23% | +12.88% | -8.10% |
+| VIX | 17.59 | +4.58% | +12.18% | -8.67% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
-| Dollar Index | 107.49 | +0.46% | +1.05% | +2.65% |
+| Dollar Index | 107.50 | +0.46% | +1.06% | +2.65% |
 | Gold | 3,584.80 | +1.45% | -0.93% | -1.18% |
 | Oil (WTI) | 80.63 | +5.59% | -0.81% | -6.69% |
-| Bitcoin | 49,211.00 | +1.76% | -0.18% | -17.46% |
+| Bitcoin | 49,256.00 | +1.76% | +0.11% | -17.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | AVGO | 386.85 | -1.74% | -3.20% | +13.16% |
 | NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
+| XOM | 163.73 | +1.19% | +2.86% | +1.00% |
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
 | MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
-| XOM | 163.51 | +1.05% | +2.72% | +0.86% |
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
-| BRK-B | 586.94 | -0.75% | +0.26% | +2.30% |
+| BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
 | META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
 
-**Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.49% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
+**Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
-**Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · IREN -3.14% · USAR -2.71% · SPCX +0.89% · SOFI -0.39% · GRAB +1.92%
+**Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · GRAB +1.92% · IREN -3.14% · USAR -2.71% · SPCX +0.89% · SOFI -0.39%
 
-## 🟢 Insider Buys (2 new, 27 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [MIND](https://www.sec.gov/Archives/edgar/data/1062154/000143774926040978/0001437749-26-040978-index.htm) | Blum Peter H | Director | $35.10K | 2.0 | +4.2% | 2026-12-30 |
-| [CRT](https://www.sec.gov/Archives/edgar/data/2077837/000110465926141976/0001104659-26-141976-index.htm) | Oliver Eric L & Softvest, Lp & Softvest Gp I, Llc | 10% Owner | $347.81K | 1.0 | +2.4% | 2026-12-30 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 17 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **BORR** (Borr Drilling Ltd): 3 insiders, $21.11M
@@ -114,8 +109,9 @@ Total mkt cap $1.81T (−1.38%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 
 ## 📰 Headlines
-- [S&P 500 logs weekly decline as broad-based sector weakness weighs](https://seekingalpha.com/news/4687872-s-and-p-500-logs-weekly-decline-as-broad-based-sector-weakness-weighs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [SpaceX rises as it gives update on its Grok 5 AI model](https://seekingalpha.com/news/4687871-spacex-rises-as-it-gives-update-on-its-grok-5-ai-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [America's Car-Mart to delist from Nasdaq](https://seekingalpha.com/news/4687874-americas-car-mart-to-delist-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [F3 to issue shares for debt settlement with Denison Mines](https://seekingalpha.com/news/4687875-f3-to-issue-shares-for-debt-settlement-with-denison-mines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
