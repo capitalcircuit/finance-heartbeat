@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:10 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,17 +9,17 @@ U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%.
 Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
 
 **Macro**
-Euro (EUR/USD) 1.054 (−0.60%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
+Dollar-yen (USD/JPY) 162.75 (+0.00%); Dollar-yuan (USD/CNY) 6.665 (+0.17%); Euro (EUR/USD) 1.054 (+0.00%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
 
 **Headlines**
 Japan & Asia: U.S. raises tariff on Canadian autos, intensifying trade war
 China: Golden hour: HKGX chairman says exchange can bridge mainland refineries, global firms
 Global: Trump hikes Canada auto tariffs to 35%
-Europe: Energy bills rise for millions as new price cap kicks in
+Europe: Businesses must now make it easier to cancel an unwanted subscription - here's how
 
 **Crypto**
-BTC $49,371 (−1.31% 24h, −17.5% 30d) · ETH $1,601 (+0.20% 24h, −3.9% 30d).
-Total mkt cap $1.82T (−3.50%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,376 (−1.14% 24h, −17.5% 30d) · ETH $1,602 (+0.38% 24h, −3.9% 30d).
+Total mkt cap $1.82T (−3.42%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -37,7 +37,7 @@ Total mkt cap $1.82T (−3.50%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,371.00 | -1.31% | +0.09% | -17.24% |
+| Bitcoin | 49,376.00 | -1.14% | +0.12% | -17.22% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
