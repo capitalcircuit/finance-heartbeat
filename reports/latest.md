@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 6:41 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 6:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,215 (−4.05% 24h, −19.6% 30d) · ETH $1,543 (−3.24% 24h, −5.8% 30d).
+BTC $47,292 (−3.93% 24h, −19.6% 30d) · ETH $1,549 (−2.90% 24h, −5.8% 30d).
 Total mkt cap $1.77T (−5.94%) · BTC dominance 53.7% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
@@ -46,7 +46,7 @@ Total mkt cap $1.77T (−5.94%) · BTC dominance 53.7% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,215.00 | -4.05% | -4.16% | -19.84% |
+| Bitcoin | 47,292.00 | -3.93% | -4.09% | -19.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -101,6 +101,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
+
+## 📰 Headlines
+- [Trump says the U.S. has launched airstrikes against Iran](https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
