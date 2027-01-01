@@ -1,9 +1,7 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:36 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Fri 4:31 PM ET)_
-
 **Bottom line**
 SPX −0.90% at 7,265.61 at the close; 59 of 503 constituents higher. Consumer Staples led (−0.09%), Industrials lagged (−1.43%).
 
@@ -11,8 +9,8 @@ SPX −0.90% at 7,265.61 at the close; 59 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 59/444 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.90% vs. index −0.90%.
 
 **Rates, FX, commodities**
-DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
-Largest move vs. 60-day vol: WTI +5.61% (2.0σ).
+UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
+Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
 VIX 17.69 (+0.87 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
@@ -28,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,885 (−3.10% 24h, −18.3% 30d) · ETH $1,570 (−1.64% 24h, −4.4% 30d).
-Total mkt cap $1.78T (−4.37%) · BTC dominance 53.9% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $48,002 (−2.69% 24h, −18.3% 30d) · ETH $1,574 (−1.29% 24h, −4.4% 30d).
+Total mkt cap $1.80T (−4.10%) · BTC dominance 53.9% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -39,6 +37,7 @@ Total mkt cap $1.78T (−4.37%) · BTC dominance 53.9% · Fear & Greed 19 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| S&P 500 | 7,265.61 | -0.90% | -1.53% | -1.87% |
 | Nasdaq | 24,493.17 | -0.96% | -2.14% | -1.24% |
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
@@ -47,12 +46,11 @@ Total mkt cap $1.78T (−4.37%) · BTC dominance 53.9% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,997.00 | -2.81% | -2.41% | -18.38% |
+| Bitcoin | 48,002.00 | -2.69% | -3.50% | -19.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 386.85 | -1.74% | -3.20% | +13.16% |
 | NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
 | XOM | 163.73 | +1.19% | +2.86% | +1.00% |
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
