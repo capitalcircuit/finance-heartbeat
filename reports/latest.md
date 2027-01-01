@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:31 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Fri 4:31 PM ET)_
+
 **Bottom line**
 SPX −0.90% at 7,265.61 at the close; 59 of 503 constituents higher. Consumer Staples led (−0.09%), Industrials lagged (−1.43%).
 
@@ -37,15 +39,15 @@ Total mkt cap $1.78T (−4.37%) · BTC dominance 53.9% · Fear & Greed 19 (extre
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| S&P 500 | 7,265.61 | -0.90% | -1.53% | -1.87% |
 | Nasdaq | 24,493.17 | -0.96% | -2.14% | -1.24% |
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
+| 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,885.00 | -3.10% | -2.71% | -18.63% |
+| Bitcoin | 47,997.00 | -2.81% | -2.41% | -18.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
