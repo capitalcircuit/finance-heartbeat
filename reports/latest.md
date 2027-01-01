@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 3:06 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 3:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.12%) to India Sensex (+0.12%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.97%) to India Sensex (+0.97%).
 
 **Asia**
-India Sensex +0.12%.
+India Sensex +0.97%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
@@ -18,8 +18,8 @@ Global: Will the Iran war end in 2027? Why experts see a prolonged standoff
 Europe: Why it's getting easier to end your subscriptions
 
 **Crypto**
-BTC $49,366 (−3.43% 24h, −17.5% 30d) · ETH $1,599 (−2.61% 24h, −4.1% 30d).
-Total mkt cap $1.82T (−5.01%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,368 (−3.28% 24h, −17.5% 30d) · ETH $1,600 (−2.39% 24h, −4.1% 30d).
+Total mkt cap $1.82T (−4.98%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -31,14 +31,14 @@ Total mkt cap $1.82T (−5.01%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,265.61 | -0.90% | -1.53% | -1.87% |
 | Nasdaq | 24,493.17 | -0.96% | -2.14% | -1.24% |
-| Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
+| Dow | 49,520.80 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,366.00 | -3.43% | +0.23% | -16.17% |
+| Bitcoin | 49,368.00 | -3.28% | +0.20% | -16.19% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -93,10 +93,6 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
-
-## 📰 Headlines
-- [Will the Iran war end in 2027? Why experts see a prolonged standoff](https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html)
-- [The strongest El Niño in decades is set to push up shipping and food prices in 2027](https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
