@@ -1,15 +1,12 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 2:01 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 2:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.08%) to India Sensex (+0.08%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.11%) to India Sensex (+0.11%).
 
 **Asia**
-India Sensex +0.08%.
-
-**Europe**
-France CAC 40 −0.32%.
+India Sensex +0.11%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
@@ -21,7 +18,7 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Why it's getting easier to end your subscriptions
 
 **Crypto**
-BTC $49,353 (−3.05% 24h, −17.6% 30d) · ETH $1,602 (−2.39% 24h, −4.0% 30d).
+BTC $49,331 (−3.05% 24h, −17.6% 30d) · ETH $1,601 (−2.49% 24h, −4.0% 30d).
 Total mkt cap $1.82T (−5.62%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -40,7 +37,8 @@ Total mkt cap $1.82T (−5.62%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
-| Bitcoin | 49,353.00 | -3.05% | +0.03% | -17.29% |
+| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
+| Bitcoin | 49,331.00 | -3.05% | +0.01% | -17.30% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -95,6 +93,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
+
+## 📰 Headlines
+- [Taylor Devices GAAP EPS of $0.20, revenue of $9.44M](https://seekingalpha.com/news/4687888-taylor-devices-gaap-eps-of-0_20-revenue-of-9_44m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
