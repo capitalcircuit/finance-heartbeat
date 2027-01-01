@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 2:46 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 2:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -18,8 +18,8 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Why it's getting easier to end your subscriptions
 
 **Crypto**
-BTC $49,307 (−3.80% 24h, −17.6% 30d) · ETH $1,597 (−3.09% 24h, −4.0% 30d).
-Total mkt cap $1.82T (−5.13%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,336 (−3.75% 24h, −17.6% 30d) · ETH $1,599 (−2.99% 24h, −4.0% 30d).
+Total mkt cap $1.82T (−5.15%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -38,7 +38,7 @@ Total mkt cap $1.82T (−5.13%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,307.00 | -3.80% | +0.10% | -16.28% |
+| Bitcoin | 49,336.00 | -3.75% | +0.14% | -16.24% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -93,6 +93,10 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
+
+## 📰 Headlines
+- [TNL Mediagene reports 1H 2026 results](https://seekingalpha.com/news/4687891-tnl-mediagene-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [InterCure reports 1H 2026 results](https://seekingalpha.com/news/4687890-intercure-reports-1h-2026-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
