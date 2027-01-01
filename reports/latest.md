@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:56 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 6:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -25,6 +25,10 @@ Insider cluster buys (14d): CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39
 Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
+**Digital assets**
+BTC $47,509 (−3.97% 24h, −19.6% 30d) · ETH $1,561 (−2.62% 24h, −5.8% 30d).
+Total mkt cap $1.77T (−5.17%) · BTC dominance 53.8% · Fear & Greed 19 (extreme fear; prior 19).
+
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
 - Wednesday after the close: Constellation Brands, Inc. (STZ) reports earnings; analysts expect EPS of $2.72.
@@ -42,12 +46,11 @@ Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), 
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,581.09 | -3.53% | -3.36% | -19.17% |
+| Bitcoin | 47,509.00 | -3.97% | -3.62% | -19.39% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 386.85 | -1.74% | -3.20% | +13.16% |
 | NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
 | XOM | 163.73 | +1.19% | +2.86% | +1.00% |
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
