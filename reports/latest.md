@@ -1,35 +1,30 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 6:56 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.90% at 7,265.61 at the close; 58 of 503 constituents higher. Consumer Staples led (−0.12%), Industrials lagged (−1.44%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.08%) to India Sensex (−0.08%).
 
-**Equities**
-Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 58/445 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.92% vs. index −0.90%.
+**Asia**
+India Sensex −0.08%.
 
-**Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
-Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
+**Europe**
+Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
 
-**Volatility**
-VIX 17.69 (+0.87 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
+**Macro**
+Dollar-yen (USD/JPY) 162.75 (+0.23%); Dollar-yuan (USD/CNY) 6.665 (+0.18%); Euro (EUR/USD) 1.054 (−0.60%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
 
-**Single names**
-Leaders: FCX +12.53% (3.5x normal volume); BG +3.73%; CHRW +3.31%; ALB +1.96% (with other materials stocks).
-Laggards: NCLH −5.06% (oil +5.61%: pricier fuel); UAL −4.21% (oil +5.61%: pricier fuel); CARR −4.03% (with other industrials stocks); CCL −4.00% (oil +5.61%: pricier fuel).
-Relative volume (session vs. 20-day avg.): FCX 3.5x, NWS 3.1x, NWSA 3.0x.
+**Headlines**
+Japan & Asia: U.S. raises tariff on Canadian autos, intensifying trade war
+China: Golden hour: HKGX chairman says exchange can bridge mainland refineries, global firms
+Global: Trump hikes Canada auto tariffs to 35%
+Europe: Energy bills rise for millions as new price cap kicks in
 
-**Disclosed flows**
-Insider cluster buys (14d): BORR (3 insiders, $21.11M); CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K).
-Largest open-market insider purchases (30d): KOD $163.80M; NNI $127.31M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
+**Crypto**
+BTC $49,333 (−1.28% 24h, −17.5% 30d) · ETH $1,598 (+0.12% 24h, −3.9% 30d).
+Total mkt cap $1.82T (−2.95%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
 
-**Digital assets**
-BTC $49,350 (−1.11% 24h, −17.9% 30d) · ETH $1,598 (+0.32% 24h, −4.4% 30d).
-Total mkt cap $1.82T (−2.95%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 10).
-
-**Calendar**
+**Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
 - Wednesday after the close: Constellation Brands, Inc. (STZ) reports earnings; analysts expect EPS of $2.72.
 
@@ -45,7 +40,7 @@ Total mkt cap $1.82T (−2.95%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,350.00 | -1.11% | +0.10% | -17.23% |
+| Bitcoin | 49,333.00 | -1.28% | +0.03% | -17.29% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -71,7 +66,6 @@ Total mkt cap $1.82T (−2.95%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
-- **BORR** (Borr Drilling Ltd): 3 insiders, $21.11M
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
 - **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
 - **CLDI** (Calidi Biotherapeutics, Inc.): 3 insiders, $950.00K
@@ -79,23 +73,16 @@ _No new open-market insider buys above threshold._
 - **PRLD** (Prelude Therapeutics Inc): 2 insiders, $16.00M
 - **GLNG** (GOLAR LNG LTD): 2 insiders, $5.20M
 - **MITT** (TPG Mortgage Investment Trust, Inc.): 2 insiders, $1.24M
-- **LIS** (LIS Technologies Inc): 2 insiders, $492.00K
-- **ELUT** (ELUTIA INC.): 2 insiders, $392.40K
-- **XPRO** (Expro Ltd): 2 insiders, $359.71K
 - **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $235.01K
-- **IE** (Ivanhoe Electric Inc.): 2 insiders, $216.44K
-- **FBLG** (FibroBiologics, Inc.): 2 insiders, $208.27K
 - **JUSH** (Jushi Holdings Inc.): 2 insiders, $201.71K
 - **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
 - **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
-- **FMAO** (FARMERS & MERCHANTS BANCORP INC): 2 insiders, $55.84K
 - **BBT** (Beacon Financial Corp): 2 insiders, $54.05K
 
 ## 🔴 Large Insider Sells
 - [SYY](https://www.sec.gov/Archives/edgar/data/2168014/000114036126048884/0001140361-26-048884-index.htm) Ki Atlantic Holdings Limited (10% Owner): $5.05B @ $75.67
 - [RKT](https://www.sec.gov/Archives/edgar/data/1817411/000095015726001315/0000950157-26-001315-index.htm) Gilbert Jennifer L. (10% Owner): $600.00M @ $15.0
 - [LFST](https://www.sec.gov/Archives/edgar/data/1099776/000199937126027056/0001999371-26-027056-index.htm) Tpg Gp A, Llc & Coulter James G & Winkelried Jon (Former 10% Owner): $589.33M @ $13.88
-- [BLKB](https://www.sec.gov/Archives/edgar/data/1280058/000090514826005194/0000905148-26-005194-index.htm) Clearlake Capital Group, L.P. & Feliciano Jose Enrique & Eghbali Behdad (10% Owner): $414.16M @ $51.77
 - [CHWY](https://www.sec.gov/Archives/edgar/data/1778195/000119312526496425/0001193125-26-496425-index.htm) Argos Holdings Gp Llc & Argos Holdings L.P. & Cie Management Ix Ltd & Bc Partner (10% Owner): $400.00M @ $24.0
 - [INGM](https://www.sec.gov/Archives/edgar/data/1471783/000110465926135963/0001104659-26-135963-index.htm) Platinum Equity, Llc & Platinum Equity Investment Holdings, Llc & Platinum Equit (10% Owner): $344.56M @ $26.71
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
@@ -107,6 +94,7 @@ _No new open-market insider buys above threshold._
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+- [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
