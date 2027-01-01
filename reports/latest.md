@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:31 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:36 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -18,7 +18,7 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Businesses must now make it easier to cancel an unwanted subscription - here's how
 
 **Crypto**
-BTC $49,397 (−2.60% 24h, −17.5% 30d) · ETH $1,600 (−1.01% 24h, −3.9% 30d).
+BTC $49,395 (−2.90% 24h, −17.5% 30d) · ETH $1,600 (−1.16% 24h, −3.9% 30d).
 Total mkt cap $1.82T (−3.45%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -37,7 +37,7 @@ Total mkt cap $1.82T (−3.45%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,397.00 | -2.60% | +0.20% | -17.15% |
+| Bitcoin | 49,395.00 | -2.90% | +0.14% | -17.20% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,6 +52,7 @@ Total mkt cap $1.82T (−3.45%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
+| META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
 
 **Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
