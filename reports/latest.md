@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:56 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Fri 4:56 AM ET)_
+
 **Bottom line**
 U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.84%) to India Sensex (+0.84%).
 
@@ -34,11 +36,10 @@ Total mkt cap $1.83T (−4.74%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
-| 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
-| Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
-| Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
-| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,460.00 | -2.77% | +0.34% | -16.08% |
+| Dollar Index | 107.44 | +0.41% | +1.01% | +2.60% |
+| Gold | 3,596.70 | +1.79% | -0.61% | -0.85% |
+| Oil (WTI) | 80.87 | +5.91% | -0.52% | -6.41% |
+| Bitcoin | 49,455.00 | -2.69% | +0.43% | -16.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -93,9 +94,6 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
-
-## 📰 Headlines
-- [NIO December deliveries rise 3.7% M/M, full-year total climbs 24.1%](https://seekingalpha.com/news/4687943-nio-december-deliveries-rise-37-mm-full-year-total-climbs-241?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
