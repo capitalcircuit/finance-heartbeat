@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 2:41 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 2:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.90% at 7,265.61 at the close; 59 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 59/444 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.90% vs. index −0.90%.
 
 **Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
+UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%).
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
@@ -17,7 +17,7 @@ VIX 17.69 (+0.87 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pt
 
 **Single names**
 Leaders: FCX +12.53% (3.5x normal volume); BG +3.73%; CHRW +3.31% (earnings or outlook news); ALB +1.96% (with other materials stocks).
-Laggards: NCLH −5.06% (oil +5.61%: pricier fuel); UAL −4.21% (oil +5.61%: pricier fuel); CARR −4.03% (with other industrials stocks); CCL −4.00% (oil +5.61%: pricier fuel).
+Laggards: NCLH −5.06% (with other cruise lines); UAL −4.21% (with other airlines); CARR −4.03% (with other industrials stocks); CCL −4.00% (with other cruise lines).
 Relative volume (session vs. 20-day avg.): FCX 3.5x, NWS 3.1x, NWSA 3.0x.
 
 **Disclosed flows**
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,108 (−0.47% 24h, −17.6% 30d) · ETH $1,613 (+1.58% 24h, −3.1% 30d).
+BTC $49,091 (−0.36% 24h, −17.6% 30d) · ETH $1,613 (+1.65% 24h, −3.1% 30d).
 Total mkt cap $1.82T (−2.25%) · BTC dominance 54.2% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
@@ -45,8 +45,7 @@ Total mkt cap $1.82T (−2.25%) · BTC dominance 54.2% · Fear & Greed 19 (extre
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
-| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,108.00 | -0.47% | -0.32% | -16.63% |
+| Bitcoin | 49,091.00 | -0.36% | -0.34% | -16.65% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
