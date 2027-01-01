@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:06 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,15 +9,15 @@ SPX −0.90% at 7,265.61 at the close; 59 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 59/444 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.90% vs. index −0.90%.
 
 **Rates, FX, commodities**
-DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
-Largest move vs. 60-day vol: WTI +5.61% (2.0σ).
+UST 10Y 5.20% (+14 bp) · DXY 107.44 (+0.41%) · Gold 3,596.70 (+1.79%) · WTI 80.87 (+5.91%).
+Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
 VIX 17.69 (+0.87 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
 
 **Single names**
 Leaders: FCX +12.53% (3.5x normal volume); BG +3.73%; CHRW +3.31% (earnings or outlook news); ALB +1.96% (with other materials stocks).
-Laggards: NCLH −5.06% (oil +5.61%: pricier fuel); UAL −4.21% (oil +5.61%: pricier fuel); CARR −4.03% (with other industrials stocks); CCL −4.00% (oil +5.61%: pricier fuel).
+Laggards: NCLH −5.06% (oil +5.91%: pricier fuel); UAL −4.21% (oil +5.91%: pricier fuel); CARR −4.03% (with other industrials stocks); CCL −4.00% (oil +5.91%: pricier fuel).
 Relative volume (session vs. 20-day avg.): FCX 3.5x, NWS 3.1x, NWSA 3.0x.
 
 **Disclosed flows**
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,142 (+0.14% 24h, −17.7% 30d) · ETH $1,618 (+2.39% 24h, −3.1% 30d).
-Total mkt cap $1.82T (−2.17%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,138 (+0.07% 24h, −17.7% 30d) · ETH $1,618 (+2.30% 24h, −3.1% 30d).
+Total mkt cap $1.82T (−2.13%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -42,10 +42,11 @@ Total mkt cap $1.82T (−2.17%) · BTC dominance 54.1% · Fear & Greed 19 (extre
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
-| Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
-| Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
-| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,142.00 | +0.14% | -0.22% | -16.55% |
+| 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
+| Dollar Index | 107.44 | +0.41% | +1.01% | +2.60% |
+| Gold | 3,596.70 | +1.79% | -0.61% | -0.85% |
+| Oil (WTI) | 80.87 | +5.91% | -0.52% | -6.41% |
+| Bitcoin | 49,138.00 | +0.07% | -0.26% | -16.58% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -102,7 +103,7 @@ _No new open-market insider buys above threshold._
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
 
 ## 📰 Headlines
-- [‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.](https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories)
+- [My husband has two kids. Should they get a share of his $650,000 401(k)?](https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
