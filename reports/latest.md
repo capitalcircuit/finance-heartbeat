@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 8:21 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 8:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16% · RTY −1.28%.
 Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%; Dollar index 107.45 (+0.01%).
 
 **Crypto**
-BTC $49,485 (−2.78% 24h, −17.8% 30d) · ETH $1,620 (−0.90% 24h, −4.0% 30d).
+BTC $49,485 (−2.74% 24h, −17.8% 30d) · ETH $1,623 (−0.70% 24h, −4.0% 30d).
 Total mkt cap $1.83T (−4.71%) · BTC dominance 54.3% · Fear & Greed 19 (extreme fear; prior 19).
 
 ## Market
@@ -20,11 +20,10 @@ Total mkt cap $1.83T (−4.71%) · BTC dominance 54.3% · Fear & Greed 19 (extre
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
-| 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,485.00 | -2.78% | +0.45% | -15.99% |
+| Bitcoin | 49,485.00 | -2.74% | +0.49% | -15.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
