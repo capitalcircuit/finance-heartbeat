@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:21 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.07%) to India Sensex (−0.07%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.04%) to India Sensex (−0.04%).
 
 **Asia**
-India Sensex −0.07%.
+India Sensex −0.04%.
 
 **Europe**
 Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
@@ -21,7 +21,7 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Could you be entitled to a £100 energy payment?
 
 **Crypto**
-BTC $49,191 (−3.83% 24h, −18.3% 30d) · ETH $1,596 (−3.14% 24h, −4.8% 30d).
+BTC $49,214 (−3.81% 24h, −18.3% 30d) · ETH $1,598 (−3.03% 24h, −4.8% 30d).
 Total mkt cap $1.81T (−5.95%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -41,7 +41,7 @@ Total mkt cap $1.81T (−5.95%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,191.00 | -3.83% | -0.27% | -17.54% |
+| Bitcoin | 49,214.00 | -3.81% | -0.07% | -17.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
