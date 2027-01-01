@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:16 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,058 (−0.06% 24h, −17.7% 30d) · ETH $1,614 (+2.05% 24h, −3.1% 30d).
-Total mkt cap $1.82T (−2.13%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,024 (−0.25% 24h, −17.7% 30d) · ETH $1,613 (+1.95% 24h, −3.1% 30d).
+Total mkt cap $1.82T (−2.32%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -46,7 +46,7 @@ Total mkt cap $1.82T (−2.13%) · BTC dominance 54.1% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,058.00 | -0.06% | -0.48% | -16.76% |
+| Bitcoin | 49,024.00 | -0.25% | -0.55% | -16.82% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -57,7 +57,6 @@ Total mkt cap $1.82T (−2.13%) · BTC dominance 54.1% · Fear & Greed 19 (extre
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
 | MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
-| AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
@@ -101,9 +100,6 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
-
-## 📰 Headlines
-- [‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco](https://seekingalpha.com/news/4687873-get-ready-for-monday-as-data-point-to-new-year-s-swings-jim-bianco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
