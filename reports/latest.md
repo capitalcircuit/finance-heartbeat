@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:16 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.75%) to India Sensex (+0.75%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.73%) to India Sensex (+0.73%).
 
 **Asia**
-India Sensex +0.75%.
+India Sensex +0.73%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
@@ -15,11 +15,11 @@ Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Eu
 Japan & Asia: Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say
 China: Made to order: Shanghai Disney teams up with another tourism college on talent training
 Global: Will the Iran war end in 2027? Why experts see a prolonged standoff
-Europe: Energy bills are soaring - four things you can do that could help
+Europe: Energy bills rise for millions as new price cap kicks in
 
 **Crypto**
-BTC $49,453 (−3.15% 24h, −17.9% 30d) · ETH $1,605 (−2.08% 24h, −4.5% 30d).
-Total mkt cap $1.82T (−4.91%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,418 (−2.72% 24h, −17.9% 30d) · ETH $1,603 (−1.69% 24h, −4.5% 30d).
+Total mkt cap $1.82T (−4.85%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -38,7 +38,7 @@ Total mkt cap $1.82T (−4.91%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,453.00 | -3.15% | +0.40% | -16.03% |
+| Bitcoin | 49,418.00 | -2.72% | +0.34% | -16.07% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
