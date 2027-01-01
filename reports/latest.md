@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:06 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:11 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -18,8 +18,8 @@ Global: Will the Iran war end in 2027? Why experts see a prolonged standoff
 Europe: Energy bills rise for millions as price cap jumps by 26%
 
 **Crypto**
-BTC $49,478 (−2.62% 24h, −17.6% 30d) · ETH $1,612 (−1.09% 24h, −4.0% 30d).
-Total mkt cap $1.82T (−4.80%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,502 (−2.69% 24h, −17.6% 30d) · ETH $1,613 (−1.16% 24h, −4.0% 30d).
+Total mkt cap $1.83T (−4.57%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -38,7 +38,7 @@ Total mkt cap $1.82T (−4.80%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,478.00 | -2.62% | +0.48% | -15.96% |
+| Bitcoin | 49,502.00 | -2.69% | +0.48% | -15.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
