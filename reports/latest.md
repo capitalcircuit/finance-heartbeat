@@ -1,27 +1,25 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:01 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Fri 4:56 AM ET)_
-
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.84%) to India Sensex (+0.84%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.86%) to India Sensex (+0.86%).
 
 **Asia**
-India Sensex +0.84%.
+India Sensex +0.86%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
 
 **Headlines**
 Japan & Asia: Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say
-China: Made to order: Shanghai Disney teams up with another tourism college on talent training
+China: Luxury rebound? Western brands face challenges from local peers, changing consumer habits
 Global: Will the Iran war end in 2027? Why experts see a prolonged standoff
-Europe: Energy bills rise for millions as higher prices kick in
+Europe: Energy bills rise for millions as price cap jumps by 26%
 
 **Crypto**
-BTC $49,460 (−2.77% 24h, −17.9% 30d) · ETH $1,611 (−1.40% 24h, −4.5% 30d).
-Total mkt cap $1.83T (−4.74%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,478 (−2.62% 24h, −17.6% 30d) · ETH $1,612 (−1.09% 24h, −4.0% 30d).
+Total mkt cap $1.82T (−4.80%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -36,10 +34,11 @@ Total mkt cap $1.83T (−4.74%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
-| Dollar Index | 107.44 | +0.41% | +1.01% | +2.60% |
-| Gold | 3,596.70 | +1.79% | -0.61% | -0.85% |
-| Oil (WTI) | 80.87 | +5.91% | -0.52% | -6.41% |
-| Bitcoin | 49,455.00 | -2.69% | +0.43% | -16.00% |
+| 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
+| Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
+| Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
+| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
+| Bitcoin | 49,478.00 | -2.62% | +0.48% | -15.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
