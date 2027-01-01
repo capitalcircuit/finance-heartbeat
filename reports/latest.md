@@ -1,35 +1,27 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:48 PM ET
-_daily run_ · **[Open the dashboard](https://capitalcircuit.org/)**
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:51 PM ET
+_hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-SPX −0.90% at 7,265.61 at the close; 59 of 503 constituents higher. Consumer Staples led (−0.09%), Industrials lagged (−1.43%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%.
 
-**Equities**
-Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 59/444 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.90% vs. index −0.90%.
+**Europe**
+Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
 
-**Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
-Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
+**Macro**
+Dollar-yen (USD/JPY) 162.86 (+0.07%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
 
-**Volatility**
-VIX 17.69 (+0.87 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
+**Headlines**
+Japan & Asia: The U.S. economy enters 2027 on solid footing but with new risks
+China: What will the US ban on Chinese cars mean for the auto industry’s future?
+Global: Trump hikes Canada auto tariffs to 35%
+Europe: Will I get the £100 energy payment and when will I receive it?
 
-**Single names**
-Leaders: FCX +12.53% (3.5x normal volume); BG +3.73%; CHRW +3.31%; ALB +1.96% (with other materials stocks).
-Laggards: NCLH −5.06% (oil +5.61%: pricier fuel); UAL −4.21% (oil +5.61%: pricier fuel); CARR −4.03% (with other industrials stocks); CCL −4.00% (oil +5.61%: pricier fuel).
-Relative volume (session vs. 20-day avg.): FCX 3.5x, NWS 3.1x, NWSA 3.0x.
-
-**Disclosed flows**
-Insider cluster buys (14d): CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K); CLDI (3 insiders, $950.00K).
-Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
-Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
-
-**Digital assets**
-BTC $49,244 (−3.43% 24h, −17.4% 30d) · ETH $1,592 (−3.10% 24h, −4.0% 30d).
+**Crypto**
+BTC $49,234 (−3.57% 24h, −17.4% 30d) · ETH $1,592 (−3.20% 24h, −4.0% 30d).
 Total mkt cap $1.82T (−5.36%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
-**Calendar**
+**Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
 - Wednesday after the close: Constellation Brands, Inc. (STZ) reports earnings; analysts expect EPS of $2.72.
 
@@ -45,7 +37,7 @@ Total mkt cap $1.82T (−5.36%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,244.00 | -3.43% | -0.16% | -17.45% |
+| Bitcoin | 49,234.00 | -3.57% | -0.19% | -17.47% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
