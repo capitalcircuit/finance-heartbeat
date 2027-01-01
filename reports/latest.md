@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 11:56 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 12:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.07%) to India Sensex (−0.07%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.11%) to India Sensex (−0.11%).
 
 **Asia**
-India Sensex −0.07%.
+India Sensex −0.11%.
 
 **Europe**
 Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
@@ -16,31 +16,32 @@ Dollar-yen (USD/JPY) 162.86 (+0.07%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro
 
 **Headlines**
 Japan & Asia: The U.S. economy enters 2027 on solid footing but with new risks
-China: What will the US ban on Chinese cars mean for the auto industry’s future?
+China: What’s the next step for Hong Kong as it grows into an offshore yuan hub?
 Global: Trump hikes Canada auto tariffs to 35%
 Europe: Trump raises US auto tariffs on Canada in trade war escalation
 
 **Crypto**
-BTC $49,104 (−4.36% 24h, −17.7% 30d) · ETH $1,588 (−3.62% 24h, −4.2% 30d).
+BTC $49,100 (−4.24% 24h, −17.9% 30d) · ETH $1,588 (−3.51% 24h, −4.5% 30d).
 Total mkt cap $1.81T (−5.65%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
 - Wednesday after the close: Constellation Brands, Inc. (STZ) reports earnings; analysts expect EPS of $2.72.
+- Thursday, 10:00 AM ET: ISM Services PMI.
 
 ## Market
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,265.61 | -0.90% | -1.53% | -1.87% |
 | Nasdaq | 24,493.17 | -0.96% | -2.14% | -1.24% |
-| Dow | 49,520.80 | -0.88% | -1.17% | -2.78% |
+| Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,104.00 | -4.36% | -0.42% | -17.66% |
+| Bitcoin | 49,100.00 | -4.24% | -0.47% | -17.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,6 +50,7 @@ Total mkt cap $1.81T (−5.65%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
 | XOM | 163.73 | +1.19% | +2.86% | +1.00% |
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
+| MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
