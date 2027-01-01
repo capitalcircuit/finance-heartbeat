@@ -1,9 +1,7 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:11 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
-_(written Thu 10:08 PM ET)_
-
 **Bottom line**
 U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%.
 
@@ -20,8 +18,8 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Will I get the £100 energy payment and when will I receive it?
 
 **Crypto**
-BTC $49,328 (−2.89% 24h, −17.4% 30d) · ETH $1,594 (−2.95% 24h, −4.0% 30d).
-Total mkt cap $1.82T (−5.27%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,286 (−2.97% 24h, −17.4% 30d) · ETH $1,593 (−2.89% 24h, −4.0% 30d).
+Total mkt cap $1.82T (−5.30%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -39,7 +37,7 @@ Total mkt cap $1.82T (−5.27%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,325.00 | -2.87% | -0.03% | -17.34% |
+| Bitcoin | 49,286.00 | -2.97% | -0.07% | -17.38% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
