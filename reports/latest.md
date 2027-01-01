@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:08 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 10:11 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Thu 10:08 PM ET)_
+
 **Bottom line**
 U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%.
 
@@ -37,7 +39,7 @@ Total mkt cap $1.82T (−5.27%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,328.00 | -2.89% | +0.01% | -17.31% |
+| Bitcoin | 49,325.00 | -2.87% | -0.03% | -17.34% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
