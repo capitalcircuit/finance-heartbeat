@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 11:51 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 11:56 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.14%) to India Sensex (−0.14%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.07%) to India Sensex (−0.07%).
 
 **Asia**
-India Sensex −0.14%.
+India Sensex −0.07%.
 
 **Europe**
 Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
@@ -21,8 +21,8 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Trump raises US auto tariffs on Canada in trade war escalation
 
 **Crypto**
-BTC $49,084 (−4.21% 24h, −17.7% 30d) · ETH $1,588 (−3.55% 24h, −4.2% 30d).
-Total mkt cap $1.81T (−5.67%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,104 (−4.36% 24h, −17.7% 30d) · ETH $1,588 (−3.62% 24h, −4.2% 30d).
+Total mkt cap $1.81T (−5.65%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -40,7 +40,7 @@ Total mkt cap $1.81T (−5.67%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,084.00 | -4.21% | -0.42% | -17.67% |
+| Bitcoin | 49,104.00 | -4.36% | -0.42% | -17.66% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -49,7 +49,6 @@ Total mkt cap $1.81T (−5.67%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
 | XOM | 163.73 | +1.19% | +2.86% | +1.00% |
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
-| MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
