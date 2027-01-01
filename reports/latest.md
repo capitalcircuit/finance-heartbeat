@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:31 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:33 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -20,7 +20,7 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Businesses must now make it easier to cancel an unwanted subscription - here's how
 
 **Crypto**
-BTC $49,168 (−4.48% 24h, −17.5% 30d) · ETH $1,590 (−3.86% 24h, −4.2% 30d).
+BTC $49,150 (−4.07% 24h, −17.5% 30d) · ETH $1,589 (−3.52% 24h, −4.2% 30d).
 Total mkt cap $1.82T (−5.48%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -39,7 +39,7 @@ Total mkt cap $1.82T (−5.48%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,155.00 | -4.17% | -0.39% | -17.64% |
+| Bitcoin | 49,150.00 | -4.07% | -0.37% | -17.62% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
