@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:11 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:16 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%.
 Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.75 (+0.00%); Dollar-yuan (USD/CNY) 6.665 (+0.17%); Euro (EUR/USD) 1.054 (+0.00%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
+Dollar-yuan (USD/CNY) 6.665 (+0.17%); Euro (EUR/USD) 1.054 (+0.00%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
 
 **Headlines**
 Japan & Asia: The world’s richest got richer for a fourth straight year in 2026
@@ -18,8 +18,8 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Businesses must now make it easier to cancel an unwanted subscription - here's how
 
 **Crypto**
-BTC $49,214 (−4.42% 24h, −17.5% 30d) · ETH $1,594 (−3.38% 24h, −4.2% 30d).
-Total mkt cap $1.82T (−5.36%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,210 (−4.40% 24h, −17.5% 30d) · ETH $1,593 (−3.31% 24h, −4.2% 30d).
+Total mkt cap $1.82T (−5.37%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -37,7 +37,7 @@ Total mkt cap $1.82T (−5.36%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,214.00 | -4.42% | -0.21% | -17.49% |
+| Bitcoin | 49,210.00 | -4.40% | -0.22% | -17.50% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,7 +59,7 @@ Total mkt cap $1.82T (−5.36%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 2 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
