@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 3:21 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 3:26 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.84%) to India Sensex (+0.84%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.82%) to India Sensex (+0.82%).
 
 **Asia**
-India Sensex +0.84%.
+India Sensex +0.82%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
@@ -18,7 +18,7 @@ Global: Will the Iran war end in 2027? Why experts see a prolonged standoff
 Europe: Why it's getting easier to end your subscriptions
 
 **Crypto**
-BTC $49,379 (−3.23% 24h, −17.5% 30d) · ETH $1,601 (−2.12% 24h, −4.1% 30d).
+BTC $49,378 (−3.49% 24h, −17.5% 30d) · ETH $1,602 (−2.39% 24h, −4.1% 30d).
 Total mkt cap $1.82T (−5.02%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -35,10 +35,10 @@ Total mkt cap $1.82T (−5.02%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
-| Dollar Index | 107.44 | +0.41% | +1.01% | +2.60% |
+| Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,379.00 | -3.23% | +0.20% | -16.19% |
+| Bitcoin | 49,378.00 | -3.49% | +0.27% | -16.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
