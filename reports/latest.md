@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 6:11 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 6:16 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16% · RTY −1.28%.
 Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%; Dollar index 107.45 (+0.01%).
 
 **Crypto**
-BTC $49,559 (−2.81% 24h, −17.0% 30d) · ETH $1,618 (−1.11% 24h, −3.0% 30d).
+BTC $49,587 (−2.80% 24h, −17.0% 30d) · ETH $1,618 (−1.06% 24h, −3.0% 30d).
 Total mkt cap $1.80T (−5.89%) · BTC dominance 55.3% · Fear & Greed 19 (extreme fear; prior 19).
 
 ## Market
@@ -23,7 +23,8 @@ Total mkt cap $1.80T (−5.89%) · BTC dominance 55.3% · Fear & Greed 19 (extre
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
-| Bitcoin | 49,559.00 | -2.81% | +0.69% | -15.79% |
+| Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
+| Bitcoin | 49,587.00 | -2.80% | +0.65% | -15.81% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -78,9 +79,6 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
-
-## 📰 Headlines
-- [Trump says nothing imminent on Iran amid fears of renewed fighting](https://seekingalpha.com/news/4687945-trump-says-nothing-imminent-on-iran-amid-fears-of-renewed-fighting?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
