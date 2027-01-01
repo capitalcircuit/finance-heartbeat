@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 11:16 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 11:21 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,106 (−0.78% 24h, −17.6% 30d) · ETH $1,618 (+1.10% 24h, −3.3% 30d).
-Total mkt cap $1.82T (−3.24%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,162 (−0.48% 24h, −17.6% 30d) · ETH $1,620 (+1.39% 24h, −3.3% 30d).
+Total mkt cap $1.82T (−3.12%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -46,7 +46,7 @@ Total mkt cap $1.82T (−3.24%) · BTC dominance 54.1% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,106.00 | -0.78% | -0.42% | -16.71% |
+| Bitcoin | 49,162.00 | -0.48% | -0.24% | -16.57% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -61,7 +61,6 @@ Total mkt cap $1.82T (−3.24%) · BTC dominance 54.1% · Fear & Greed 19 (extre
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
-| META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
 
 **Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
