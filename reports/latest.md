@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 12:16 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 12:21 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,313 (+0.45% 24h, −17.8% 30d) · ETH $1,625 (+2.63% 24h, −3.2% 30d).
-Total mkt cap $1.83T (−2.11%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,270 (+0.24% 24h, −17.8% 30d) · ETH $1,624 (+2.64% 24h, −3.2% 30d).
+Total mkt cap $1.83T (−1.97%) · BTC dominance 54.2% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -46,7 +46,7 @@ Total mkt cap $1.83T (−2.11%) · BTC dominance 54.1% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,313.00 | +0.45% | +0.04% | -16.33% |
+| Bitcoin | 49,270.00 | +0.24% | +0.01% | -16.35% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -101,6 +101,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
+
+## 📰 Headlines
+- [Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.](https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
