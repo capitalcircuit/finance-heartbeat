@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 7:56 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -12,13 +12,13 @@ Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
 Dollar-yen (USD/JPY) 162.75 (+0.00%); Dollar-yuan (USD/CNY) 6.665 (+0.17%); Euro (EUR/USD) 1.054 (+0.00%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
 
 **Headlines**
-Japan & Asia: U.S. raises tariff on Canadian autos, intensifying trade war
+Japan & Asia: The world’s richest got richer for a fourth straight year in 2026
 China: Golden hour: HKGX chairman says exchange can bridge mainland refineries, global firms
 Global: Trump hikes Canada auto tariffs to 35%
 Europe: Businesses must now make it easier to cancel an unwanted subscription - here's how
 
 **Crypto**
-BTC $49,202 (−3.38% 24h, −17.5% 30d) · ETH $1,593 (−2.15% 24h, −3.9% 30d).
+BTC $49,175 (−3.68% 24h, −17.5% 30d) · ETH $1,592 (−2.78% 24h, −4.2% 30d).
 Total mkt cap $1.82T (−3.75%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -37,7 +37,7 @@ Total mkt cap $1.82T (−3.75%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,202.00 | -3.38% | -0.24% | -17.51% |
+| Bitcoin | 49,175.00 | -3.68% | -0.12% | -17.42% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,14 +52,19 @@ Total mkt cap $1.82T (−3.75%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
+| META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
 
 **Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
-_No new open-market insider buys above threshold._
+## 🟢 Insider Buys (1 new, 3 filings checked)
+| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
+|---|---|---|---:|---:|---:|---|
+| [SNES](https://www.sec.gov/Archives/edgar/data/1680378/000173112226001611/0001731122-26-001611-index.htm) | Glenbrook Capital Management | 10% Owner | $41.45K | -0.4 | +2.6% | 2026-12-31 |
+
+<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
