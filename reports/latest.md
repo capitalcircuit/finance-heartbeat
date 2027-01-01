@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 12:56 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -21,12 +21,13 @@ Laggards: NCLH −5.06% (oil +5.61%: pricier fuel); UAL −4.21% (oil +5.61%: pr
 Relative volume (session vs. 20-day avg.): FCX 3.5x, NWS 3.1x, NWSA 3.0x.
 
 **Disclosed flows**
+Insider cluster buys (14d): CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K); CLDI (3 insiders, $950.00K).
 Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $49,148 (+0.26% 24h, −17.8% 30d) · ETH $1,618 (+2.54% 24h, −3.2% 30d).
-Total mkt cap $1.83T (−2.03%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,155 (+0.11% 24h, −17.7% 30d) · ETH $1,619 (+2.37% 24h, −3.1% 30d).
+Total mkt cap $1.82T (−2.17%) · BTC dominance 54.1% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -45,7 +46,7 @@ Total mkt cap $1.83T (−2.03%) · BTC dominance 54.1% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,148.00 | +0.26% | -0.23% | -16.56% |
+| Bitcoin | 49,155.00 | +0.11% | -0.24% | -16.56% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -69,6 +70,37 @@ Total mkt cap $1.83T (−2.03%) · BTC dominance 54.1% · Fear & Greed 19 (extre
 
 ## 🟢 Insider Buys (0 new, 0 filings checked)
 _No new open-market insider buys above threshold._
+
+## 🔥 Cluster Buys (2+ insiders, recent)
+- **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
+- **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
+- **CLDI** (Calidi Biotherapeutics, Inc.): 3 insiders, $950.00K
+- **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
+- **PRLD** (Prelude Therapeutics Inc): 2 insiders, $16.00M
+- **GLNG** (GOLAR LNG LTD): 2 insiders, $5.20M
+- **MITT** (TPG Mortgage Investment Trust, Inc.): 2 insiders, $1.24M
+- **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $235.01K
+- **JUSH** (Jushi Holdings Inc.): 2 insiders, $201.71K
+- **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
+- **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
+- **BBT** (Beacon Financial Corp): 2 insiders, $54.05K
+
+## 🔴 Large Insider Sells
+- [SYY](https://www.sec.gov/Archives/edgar/data/2168014/000114036126048884/0001140361-26-048884-index.htm) Ki Atlantic Holdings Limited (10% Owner): $5.05B @ $75.67
+- [RKT](https://www.sec.gov/Archives/edgar/data/1817411/000095015726001315/0000950157-26-001315-index.htm) Gilbert Jennifer L. (10% Owner): $600.00M @ $15.0
+- [LFST](https://www.sec.gov/Archives/edgar/data/1099776/000199937126027056/0001999371-26-027056-index.htm) Tpg Gp A, Llc & Coulter James G & Winkelried Jon (Former 10% Owner): $589.33M @ $13.88
+- [CHWY](https://www.sec.gov/Archives/edgar/data/1778195/000119312526496425/0001193125-26-496425-index.htm) Argos Holdings Gp Llc & Argos Holdings L.P. & Cie Management Ix Ltd & Bc Partner (10% Owner): $400.00M @ $24.0
+- [INGM](https://www.sec.gov/Archives/edgar/data/1471783/000110465926135963/0001104659-26-135963-index.htm) Platinum Equity, Llc & Platinum Equity Investment Holdings, Llc & Platinum Equit (10% Owner): $344.56M @ $26.71
+- [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
+- [AVGO](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/0001104659-26-137886-index.htm) Samueli Henry (Director): $225.01M @ $356.23
+- [MRNA](https://www.sec.gov/Archives/edgar/data/1760669/000168285226000224/0001682852-26-000224-index.htm) Hoge Stephen (President): $220.16M @ $239.98
+- [U](https://www.sec.gov/Archives/edgar/data/1824494/000119312526499465/0001193125-26-499465-index.htm) Slta Iv (Gp), L.L.C. & Silver Lake Partners Iv, L.P. & Silver Lake Technology In (Director): $207.00M @ $51.75
+- [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
+- [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
+- [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
+- [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
+- [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
+- [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
