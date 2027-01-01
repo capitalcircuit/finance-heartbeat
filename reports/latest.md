@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:46 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:51 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.75%) to India Sensex (+0.75%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.84%) to India Sensex (+0.84%).
 
 **Asia**
-India Sensex +0.75%.
+India Sensex +0.84%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
@@ -18,8 +18,8 @@ Global: Will the Iran war end in 2027? Why experts see a prolonged standoff
 Europe: Energy bills rise for millions as price cap jumps by 26%
 
 **Crypto**
-BTC $49,474 (−2.88% 24h, −17.6% 30d) · ETH $1,614 (−1.14% 24h, −4.0% 30d).
-Total mkt cap $1.80T (−6.14%) · BTC dominance 55.3% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,481 (−2.85% 24h, −17.6% 30d) · ETH $1,615 (−1.10% 24h, −4.0% 30d).
+Total mkt cap $1.80T (−6.09%) · BTC dominance 55.3% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -38,7 +38,7 @@ Total mkt cap $1.80T (−6.14%) · BTC dominance 55.3% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,474.00 | -2.88% | +0.44% | -15.99% |
+| Bitcoin | 49,481.00 | -2.85% | +0.47% | -15.96% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
