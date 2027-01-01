@@ -1,7 +1,9 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:26 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
+_(written Thu 8:26 PM ET)_
+
 **Bottom line**
 U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%.
 
@@ -37,29 +39,29 @@ Total mkt cap $1.82T (−5.48%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,168.00 | -4.48% | -0.27% | -17.54% |
+| Bitcoin | 49,155.00 | -4.17% | -0.39% | -17.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
-| AVGO | 386.85 | -1.74% | -3.20% | +13.16% |
-| NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
-| XOM | 163.73 | +1.19% | +2.86% | +1.00% |
-| PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
-| MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
-| JPM | 305.29 | -0.95% | -1.20% | -5.81% |
-| AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
-| BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
-| AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
-| TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
-| META | 703.13 | -0.29% | -3.71% | +8.51% |
-| GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
+| NVDA | 136.67 | -2.46% | +1.29% | -10.41% |
+| META | 705.19 | -2.34% | -3.67% | +11.32% |
+| PLTR | 212.92 | +2.11% | +3.48% | +26.44% |
+| GOOGL | 282.05 | -1.23% | -2.71% | -4.44% |
+| AVGO | 393.69 | -1.08% | +1.22% | +21.40% |
+| AAPL | 339.98 | -1.00% | -0.46% | -3.96% |
+| JPM | 308.22 | -0.95% | +0.23% | -4.37% |
+| TSLA | 387.54 | +0.86% | -1.18% | -6.33% |
+| AMZN | 271.84 | -0.78% | -0.36% | +5.06% |
+| XOM | 161.81 | -0.63% | +1.98% | +0.19% |
+| BRK-B | 591.36 | +0.08% | +1.23% | +3.00% |
+| MSFT | 462.17 | +0.07% | +0.71% | -5.14% |
 
 **Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 1 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
