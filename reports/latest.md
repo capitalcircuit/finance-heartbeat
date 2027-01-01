@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 6:56 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 7:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,8 +9,8 @@ U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16% · RTY −1.28%.
 Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%; Dollar index 107.45 (+0.01%).
 
 **Crypto**
-BTC $49,451 (−3.07% 24h, −17.0% 30d) · ETH $1,614 (−1.62% 24h, −3.0% 30d).
-Total mkt cap $1.80T (−6.00%) · BTC dominance 55.3% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,422 (−3.01% 24h, −17.0% 30d) · ETH $1,612 (−1.55% 24h, −3.1% 30d).
+Total mkt cap $1.80T (−6.10%) · BTC dominance 55.3% · Fear & Greed 19 (extreme fear; prior 19).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -24,7 +24,7 @@ Total mkt cap $1.80T (−6.00%) · BTC dominance 55.3% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,451.00 | -3.07% | +0.37% | -16.05% |
+| Bitcoin | 49,422.00 | -3.01% | +0.38% | -16.04% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -34,6 +34,7 @@ Total mkt cap $1.80T (−6.00%) · BTC dominance 55.3% · Fear & Greed 19 (extre
 | XOM | 163.73 | +1.19% | +2.86% | +1.00% |
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
 | MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
+| JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
