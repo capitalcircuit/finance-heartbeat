@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:36 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -18,7 +18,7 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Will I get the £100 energy payment and when will I receive it?
 
 **Crypto**
-BTC $49,199 (−3.22% 24h, −17.9% 30d) · ETH $1,589 (−3.25% 24h, −4.7% 30d).
+BTC $49,231 (−3.26% 24h, −17.9% 30d) · ETH $1,591 (−3.24% 24h, −4.7% 30d).
 Total mkt cap $1.82T (−5.17%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -37,7 +37,7 @@ Total mkt cap $1.82T (−5.17%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,199.00 | -3.22% | -0.12% | -17.41% |
+| Bitcoin | 49,231.00 | -3.26% | -0.14% | -17.43% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
