@@ -1,28 +1,28 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:26 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 1:31 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.04%) to India Sensex (−0.04%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.08%) to India Sensex (−0.08%).
 
 **Asia**
-India Sensex −0.04%.
+India Sensex −0.08%.
 
 **Europe**
-Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
+Euro Stoxx 50 +0.06%; France CAC 40 −0.32%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
 
 **Headlines**
-Japan & Asia: AI and chip demand seen continuing to support Japanese economy in 2027
-China: What are the 5 Hong Kong IPOs highly anticipated this year?
+Japan & Asia: Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say
+China: Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts
 Global: Trump hikes Canada auto tariffs to 35%
 Europe: Could you be entitled to a £100 energy payment?
 
 **Crypto**
-BTC $49,214 (−3.81% 24h, −18.3% 30d) · ETH $1,598 (−3.03% 24h, −4.8% 30d).
-Total mkt cap $1.81T (−5.95%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,285 (−3.66% 24h, −18.3% 30d) · ETH $1,599 (−2.93% 24h, −4.8% 30d).
+Total mkt cap $1.82T (−5.76%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -41,7 +41,7 @@ Total mkt cap $1.81T (−5.95%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,214.00 | -3.81% | -0.07% | -17.38% |
+| Bitcoin | 49,285.00 | -3.66% | -0.02% | -17.33% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
