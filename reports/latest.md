@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 7:56 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 8:01 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,8 +9,8 @@ U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16% · RTY −1.28%.
 Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%; Dollar index 107.45 (+0.01%).
 
 **Crypto**
-BTC $49,285 (−3.20% 24h, −17.0% 30d) · ETH $1,612 (−1.50% 24h, −3.1% 30d).
-Total mkt cap $1.80T (−6.38%) · BTC dominance 55.2% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,335 (−3.23% 24h, −17.8% 30d) · ETH $1,614 (−1.55% 24h, −4.0% 30d).
+Total mkt cap $1.80T (−6.48%) · BTC dominance 55.2% · Fear & Greed 19 (extreme fear; prior 19).
 
 ## Market
 | | Last | 1D | 5D | 1M |
@@ -24,7 +24,7 @@ Total mkt cap $1.80T (−6.38%) · BTC dominance 55.2% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,285.00 | -3.20% | +0.11% | -16.26% |
+| Bitcoin | 49,335.00 | -3.23% | +0.21% | -16.18% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -79,6 +79,9 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
+
+## 📰 Headlines
+- [OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1](https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
