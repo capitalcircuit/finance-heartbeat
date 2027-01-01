@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:01 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 8:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -18,8 +18,8 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Businesses must now make it easier to cancel an unwanted subscription - here's how
 
 **Crypto**
-BTC $49,175 (−3.68% 24h, −17.5% 30d) · ETH $1,592 (−2.78% 24h, −4.2% 30d).
-Total mkt cap $1.82T (−3.75%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,214 (−4.28% 24h, −17.5% 30d) · ETH $1,593 (−3.20% 24h, −4.2% 30d).
+Total mkt cap $1.82T (−5.36%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -37,7 +37,7 @@ Total mkt cap $1.82T (−3.75%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,175.00 | -3.68% | -0.12% | -17.42% |
+| Bitcoin | 49,214.00 | -4.28% | -0.24% | -17.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,12 +59,8 @@ Total mkt cap $1.82T (−3.75%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (1 new, 3 filings checked)
-| Ticker | Insider | Role | Value | Signal | Stake Δ | Date |
-|---|---|---|---:|---:|---:|---|
-| [SNES](https://www.sec.gov/Archives/edgar/data/1680378/000173112226001611/0001731122-26-001611-index.htm) | Glenbrook Capital Management | 10% Owner | $41.45K | -0.4 | +2.6% | 2026-12-31 |
-
-<sub>ⓟ = pre-planned 10b5-1 trade (weaker signal)</sub>
+## 🟢 Insider Buys (0 new, 3 filings checked)
+_No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
 - **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
