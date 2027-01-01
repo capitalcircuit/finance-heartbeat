@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:26 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -18,7 +18,7 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Will I get the £100 energy payment and when will I receive it?
 
 **Crypto**
-BTC $49,245 (−3.22% 24h, −17.9% 30d) · ETH $1,591 (−3.22% 24h, −4.7% 30d).
+BTC $49,186 (−3.50% 24h, −17.9% 30d) · ETH $1,589 (−3.42% 24h, −4.7% 30d).
 Total mkt cap $1.82T (−5.10%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -37,7 +37,7 @@ Total mkt cap $1.82T (−5.10%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,245.00 | -3.22% | -0.11% | -17.41% |
+| Bitcoin | 49,186.00 | -3.50% | -0.24% | -17.51% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,7 +59,7 @@ Total mkt cap $1.82T (−5.10%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 **Top losers:** LYCA -7.99% · ALK -6.65% · FTAI -6.20% · ANT -5.65% · RGTI -5.44% · ALGT -5.40% · YOU -5.34% · AXTI -5.14%
 **Most active:** NVDA -1.33% · ANT -5.65% · SNDK -2.08% · INTC -1.86% · SPCX +0.89% · GRAB +1.92% · IREN -3.14% · USAR -2.71%
 
-## 🟢 Insider Buys (0 new, 0 filings checked)
+## 🟢 Insider Buys (0 new, 2 filings checked)
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
