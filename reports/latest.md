@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 12:31 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 12:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.01%) to India Sensex (+0.01%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 0 of 1 indexes are higher, from India Sensex (−0.06%) to India Sensex (−0.06%).
 
 **Asia**
-India Sensex +0.01%.
+India Sensex −0.06%.
 
 **Europe**
 Euro Stoxx 50 +0.06%; UK FTSE 100 +0.11%; France CAC 40 −0.32%.
@@ -21,8 +21,8 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Trump raises US auto tariffs on Canada in trade war escalation
 
 **Crypto**
-BTC $49,108 (−3.93% 24h, −17.9% 30d) · ETH $1,591 (−3.17% 24h, −4.5% 30d).
-Total mkt cap $1.81T (−5.95%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,120 (−4.06% 24h, −17.9% 30d) · ETH $1,592 (−3.36% 24h, −4.5% 30d).
+Total mkt cap $1.81T (−5.91%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -41,7 +41,7 @@ Total mkt cap $1.81T (−5.95%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,108.00 | -3.93% | -0.41% | -17.66% |
+| Bitcoin | 49,120.00 | -4.06% | -0.42% | -17.67% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
