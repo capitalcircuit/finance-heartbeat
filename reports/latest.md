@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:41 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:46 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $48,002 (−2.69% 24h, −18.3% 30d) · ETH $1,574 (−1.29% 24h, −4.4% 30d).
+BTC $47,645 (−3.56% 24h, −18.3% 30d) · ETH $1,566 (−1.90% 24h, −4.4% 30d).
 Total mkt cap $1.80T (−4.10%) · BTC dominance 53.9% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Calendar**
@@ -46,11 +46,12 @@ Total mkt cap $1.80T (−4.10%) · BTC dominance 53.9% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 48,002.00 | -2.69% | -3.50% | -19.29% |
+| Bitcoin | 47,645.00 | -3.56% | -3.31% | -19.13% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
+| AVGO | 386.85 | -1.74% | -3.20% | +13.16% |
 | NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
 | XOM | 163.73 | +1.19% | +2.86% | +1.00% |
 | PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
