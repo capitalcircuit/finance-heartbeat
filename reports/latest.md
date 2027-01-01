@@ -1,15 +1,15 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:01 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 4:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.71%) to India Sensex (+0.71%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.70%) to India Sensex (+0.70%).
 
 **Asia**
-India Sensex +0.71%.
+India Sensex +0.70%.
 
 **Macro**
-Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
+Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
 
 **Headlines**
 Japan & Asia: Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say
@@ -18,7 +18,7 @@ Global: Will the Iran war end in 2027? Why experts see a prolonged standoff
 Europe: It's now easier to end a subscription - here's how to do it
 
 **Crypto**
-BTC $49,348 (−3.14% 24h, −17.9% 30d) · ETH $1,600 (−2.13% 24h, −4.5% 30d).
+BTC $49,391 (−3.09% 24h, −17.9% 30d) · ETH $1,602 (−2.03% 24h, −4.5% 30d).
 Total mkt cap $1.82T (−4.97%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
@@ -38,7 +38,7 @@ Total mkt cap $1.82T (−4.97%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,348.00 | -3.14% | +0.20% | -16.20% |
+| Bitcoin | 49,391.00 | -3.09% | +0.34% | -16.08% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -93,13 +93,6 @@ _No new open-market insider buys above threshold._
 - [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
-
-## 📰 Headlines
-- [SmartStop Self Storage REIT declares $0.1333 dividend](https://seekingalpha.com/news/4687942-smartstop-self-storage-reit-declares-01333-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Neuberger Energy Infrastructure and Income Fund declares $0.0701 dividend](https://seekingalpha.com/news/4687941-neuberger-energy-infrastructure-and-income-fund-declares-0_0701-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Neuberger Berman Next Generation Connectivity Fund declares $0.132 dividend](https://seekingalpha.com/news/4687940-neuberger-berman-next-generation-connectivity-fund-declares-0_132-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Neuberger High Yield Strategies Fund Inc. declares $0.0905 dividend](https://seekingalpha.com/news/4687939-neuberger-high-yield-strategies-fund-inc-declares-0_0905-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
-- [Neuberger Real Estate Secs Inc Fund Inc. declares $0.0312 dividend](https://seekingalpha.com/news/4687938-neuberger-real-estate-secs-inc-fund-inc-declares-0_0312-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
