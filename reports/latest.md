@@ -1,12 +1,12 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:36 AM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 5:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
 **Bottom line**
-U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.84%) to India Sensex (+0.84%).
+U.S. equity futures: ES −1.16% · NQ −1.25% · YM −1.16%. In Asia, 1 of 1 indexes are higher, from India Sensex (+0.75%) to India Sensex (+0.75%).
 
 **Asia**
-India Sensex +0.84%.
+India Sensex +0.75%.
 
 **Macro**
 Dollar-yen (USD/JPY) 162.55 (−0.12%); Dollar-yuan (USD/CNY) 6.665 (+0.16%); Euro (EUR/USD) 1.055 (+0.12%); Oil (WTI) 80.64 (+5.61%); Gold 3,588.90 (+1.56%); 10-year Treasury yield 5.20%.
@@ -18,8 +18,8 @@ Global: Will the Iran war end in 2027? Why experts see a prolonged standoff
 Europe: Energy bills rise for millions as price cap jumps by 26%
 
 **Crypto**
-BTC $49,432 (−2.60% 24h, −17.6% 30d) · ETH $1,613 (−1.05% 24h, −4.0% 30d).
-Total mkt cap $1.82T (−4.66%) · BTC dominance 54.4% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,461 (−2.83% 24h, −17.6% 30d) · ETH $1,613 (−1.16% 24h, −4.0% 30d).
+Total mkt cap $1.80T (−6.14%) · BTC dominance 55.3% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -38,7 +38,7 @@ Total mkt cap $1.82T (−4.66%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,432.00 | -2.60% | +0.40% | -16.03% |
+| Bitcoin | 49,461.00 | -2.83% | +0.45% | -15.98% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -52,6 +52,7 @@ Total mkt cap $1.82T (−4.66%) · BTC dominance 54.4% · Fear & Greed 19 (extre
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
+| TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
 | META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
 
