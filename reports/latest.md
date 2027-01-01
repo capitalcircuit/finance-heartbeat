@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:01 PM ET
+# 📈 Finance Heartbeat — Thu Dec 31, 2026 9:06 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -18,8 +18,8 @@ Global: Trump hikes Canada auto tariffs to 35%
 Europe: Will I get the £100 energy payment and when will I receive it?
 
 **Crypto**
-BTC $49,131 (−3.31% 24h, −17.9% 30d) · ETH $1,587 (−3.27% 24h, −4.7% 30d).
-Total mkt cap $1.81T (−5.51%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $49,231 (−2.95% 24h, −17.9% 30d) · ETH $1,589 (−3.07% 24h, −4.7% 30d).
+Total mkt cap $1.82T (−5.14%) · BTC dominance 54.5% · Fear & Greed 19 (extreme fear; prior 19).
 
 **Watch next**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -29,6 +29,7 @@ Total mkt cap $1.81T (−5.51%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | | Last | 1D | 5D | 1M |
 |---|---:|---:|---:|---:|
 | S&P 500 | 7,265.61 | -0.90% | -1.53% | -1.87% |
+| Nasdaq | 24,493.17 | -0.96% | -2.14% | -1.24% |
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
@@ -36,7 +37,7 @@ Total mkt cap $1.81T (−5.51%) · BTC dominance 54.5% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 49,131.00 | -3.31% | -0.40% | -17.65% |
+| Bitcoin | 49,231.00 | -2.95% | -0.10% | -17.40% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
