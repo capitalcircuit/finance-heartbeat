@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Jan 2, 2027 5:36 AM ET
+# 📈 Finance Heartbeat — Sat Jan 2, 2027 5:41 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.90% at 7,265.61 at the close; 59 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 59/444 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.90% vs. index −0.90%.
 
 **Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
+UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · WTI 80.64 (+5.61%).
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,156 (−4.63% 24h, −16.0% 30d) · ETH $1,527 (−5.38% 24h, −3.0% 30d).
+BTC $47,117 (−4.76% 24h, −16.0% 30d) · ETH $1,526 (−5.45% 24h, −3.0% 30d).
 Total mkt cap $1.73T (−6.48%) · BTC dominance 54.9% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
@@ -43,9 +43,9 @@ Total mkt cap $1.73T (−6.48%) · BTC dominance 54.9% · Fear & Greed 12 (extre
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
-| Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
+| Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,156.00 | -4.63% | -3.83% | -10.75% |
+| Bitcoin | 47,117.00 | -4.76% | -3.82% | -10.74% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -97,10 +97,6 @@ _No new open-market insider buys above threshold._
 - [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492235/0001193125-26-492235-index.htm) Capobianco David N (10% Owner, Director): $120.00M @ $80.0
 - [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492240/0001193125-26-492240-index.htm) Landbridge Holdings Llc & Five Point Energy Fund Ii Aiv-Vii Lp & Five Point Ener (10% Owner, Director): $120.00M @ $80.0
 - [NP](https://www.sec.gov/Archives/edgar/data/2087987/000119312526488405/0001193125-26-488405-index.htm) Bsiv Hold 101, Lp & Bsiv Hold 101 Gp, Llc & Bregal Sagemount Iv General Partner  (10% Owner): $114.01M @ $25.85
-
-## 📰 Headlines
-- [Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran](https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html)
-- [Domain experts: How industry experience can help you land your dream AI job](https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
