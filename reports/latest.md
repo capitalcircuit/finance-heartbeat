@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Jan 2, 2027 11:41 AM ET
+# 📈 Finance Heartbeat — Sat Jan 2, 2027 11:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,719 (−4.73% 24h, −10.8% 30d) · ETH $1,489 (−7.62% 24h, −2.3% 30d).
-Total mkt cap $1.72T (−8.39%) · BTC dominance 54.9% · Fear & Greed 12 (extreme fear; prior 19).
+BTC $46,766 (−4.57% 24h, −10.8% 30d) · ETH $1,493 (−7.35% 24h, −2.3% 30d).
+Total mkt cap $1.72T (−8.50%) · BTC dominance 54.8% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -46,7 +46,7 @@ Total mkt cap $1.72T (−8.39%) · BTC dominance 54.9% · Fear & Greed 12 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 46,719.00 | -4.73% | -4.48% | -11.35% |
+| Bitcoin | 46,766.00 | -4.57% | -4.50% | -11.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
