@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Jan 2, 2027 2:46 PM ET
+# 📈 Finance Heartbeat — Sat Jan 2, 2027 2:51 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,148 (−3.95% 24h, −10.2% 30d) · ETH $1,500 (−6.99% 24h, −5.7% 30d).
+BTC $47,101 (−4.03% 24h, −10.2% 30d) · ETH $1,500 (−6.97% 24h, −5.7% 30d).
 Total mkt cap $1.72T (−7.80%) · BTC dominance 54.9% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
@@ -46,7 +46,7 @@ Total mkt cap $1.72T (−7.80%) · BTC dominance 54.9% · Fear & Greed 12 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,148.00 | -3.95% | -3.76% | -10.69% |
+| Bitcoin | 47,101.00 | -4.03% | -3.78% | -10.70% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -98,9 +98,6 @@ _No new open-market insider buys above threshold._
 - [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492235/0001193125-26-492235-index.htm) Capobianco David N (10% Owner, Director): $120.00M @ $80.0
 - [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492240/0001193125-26-492240-index.htm) Landbridge Holdings Llc & Five Point Energy Fund Ii Aiv-Vii Lp & Five Point Ener (10% Owner, Director): $120.00M @ $80.0
 - [NP](https://www.sec.gov/Archives/edgar/data/2087987/000119312526488405/0001193125-26-488405-index.htm) Bsiv Hold 101, Lp & Bsiv Hold 101 Gp, Llc & Bregal Sagemount Iv General Partner  (10% Owner): $114.01M @ $25.85
-
-## 📰 Headlines
-- [Oil prices are said to hit $100 a barrel amid renewed Middle East tensions](https://seekingalpha.com/news/4687986-oil-prices-to-hit-100-barrel-amid-new-middle-east-tensions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
