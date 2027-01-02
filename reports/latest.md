@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 6:56 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 7:01 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -21,13 +21,13 @@ Laggards: NCLH −5.06% (oil +5.61%: pricier fuel); UAL −4.21% (oil +5.61%: pr
 Relative volume (session vs. 20-day avg.): FCX 3.5x, NWS 3.1x, NWSA 3.0x.
 
 **Disclosed flows**
-Insider cluster buys (14d): CMCT (3 insiders, $7.66M); ESOA (3 insiders, $994.39K); CLDI (3 insiders, $950.00K).
+Insider cluster buys (14d): CLDI (3 insiders, $950.00K); PRLD (2 insiders, $16.00M); GLNG (2 insiders, $5.20M).
 Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,339 (−4.07% 24h, −19.6% 30d) · ETH $1,549 (−3.04% 24h, −5.8% 30d).
-Total mkt cap $1.77T (−5.82%) · BTC dominance 53.7% · Fear & Greed 19 (extreme fear; prior 19).
+BTC $47,363 (−3.97% 24h, −19.9% 30d) · ETH $1,550 (−3.03% 24h, −6.4% 30d).
+Total mkt cap $1.77T (−5.70%) · BTC dominance 53.8% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -46,7 +46,7 @@ Total mkt cap $1.77T (−5.82%) · BTC dominance 53.7% · Fear & Greed 19 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,339.00 | -4.07% | -3.88% | -19.60% |
+| Bitcoin | 47,363.00 | -3.97% | -4.01% | -19.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,7 +58,6 @@ Total mkt cap $1.77T (−5.82%) · BTC dominance 53.7% · Fear & Greed 19 (extre
 | MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
-| BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
 | META | 703.13 | -0.29% | -3.71% | +8.51% |
@@ -72,23 +71,18 @@ Total mkt cap $1.77T (−5.82%) · BTC dominance 53.7% · Fear & Greed 19 (extre
 _No new open-market insider buys above threshold._
 
 ## 🔥 Cluster Buys (2+ insiders, recent)
-- **CMCT** (Creative Media & Community Trust Corp): 3 insiders, $7.66M
-- **ESOA** (Energy Services of America CORP): 3 insiders, $994.39K
 - **CLDI** (Calidi Biotherapeutics, Inc.): 3 insiders, $950.00K
-- **XZO** (Exzeo Group, Inc.): 3 insiders, $453.75K
 - **PRLD** (Prelude Therapeutics Inc): 2 insiders, $16.00M
 - **GLNG** (GOLAR LNG LTD): 2 insiders, $5.20M
 - **MITT** (TPG Mortgage Investment Trust, Inc.): 2 insiders, $1.24M
+- **ESOA** (Energy Services of America CORP): 2 insiders, $966.00K
 - **TSM** (TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD): 2 insiders, $235.01K
 - **JUSH** (Jushi Holdings Inc.): 2 insiders, $201.71K
 - **VRA** (Vera Bradley, Inc.): 2 insiders, $131.32K
 - **UBCP** (UNITED BANCORP INC /OH/): 2 insiders, $90.33K
-- **BBT** (Beacon Financial Corp): 2 insiders, $54.05K
 
 ## 🔴 Large Insider Sells
 - [SYY](https://www.sec.gov/Archives/edgar/data/2168014/000114036126048884/0001140361-26-048884-index.htm) Ki Atlantic Holdings Limited (10% Owner): $5.05B @ $75.67
-- [RKT](https://www.sec.gov/Archives/edgar/data/1817411/000095015726001315/0000950157-26-001315-index.htm) Gilbert Jennifer L. (10% Owner): $600.00M @ $15.0
-- [LFST](https://www.sec.gov/Archives/edgar/data/1099776/000199937126027056/0001999371-26-027056-index.htm) Tpg Gp A, Llc & Coulter James G & Winkelried Jon (Former 10% Owner): $589.33M @ $13.88
 - [CHWY](https://www.sec.gov/Archives/edgar/data/1778195/000119312526496425/0001193125-26-496425-index.htm) Argos Holdings Gp Llc & Argos Holdings L.P. & Cie Management Ix Ltd & Bc Partner (10% Owner): $400.00M @ $24.0
 - [INGM](https://www.sec.gov/Archives/edgar/data/1471783/000110465926135963/0001104659-26-135963-index.htm) Platinum Equity, Llc & Platinum Equity Investment Holdings, Llc & Platinum Equit (10% Owner): $344.56M @ $26.71
 - [ANET](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000323/0001596532-26-000323-index.htm) Ullal Jayshree (CEO and Chairperson, Director): $265.60M @ $201.39
@@ -98,12 +92,11 @@ _No new open-market insider buys above threshold._
 - [LFTO](https://www.sec.gov/Archives/edgar/data/2094443/000119312526492115/0001193125-26-492115-index.htm) Redbird Ml Holdco Lp & Redbird Ml Holdco Gp Llc & Bcp Redbird Aggregator L.P. &  (10% Owner): $199.72M @ $22.32
 - [CRBG](https://www.sec.gov/Archives/edgar/data/2017585/000119312526492114/0001193125-26-492114-index.htm) Argon Holdco Llc & Blackstone Holdings Ii L.P. & Blackstone Holdings I/Ii Gp L.L (10% Owner): $166.60M @ $34.35
 - [ATAT](https://www.sec.gov/Archives/edgar/data/1965684/000095010326019583/0000950103-26-019583-index.htm) Wang Haijun (Chief Executive Officer, Director): $162.70M @ $35.37
-- [KNTK](https://www.sec.gov/Archives/edgar/data/2020876/000090514826005207/0000905148-26-005207-index.htm) Isq Global Fund Ii Gp Llc & I Squared Capital, Llc & Isq Holdings, Llc & Wahba S (10% Owner): $130.25M @ $57.86
 - [NNI](https://www.sec.gov/Archives/edgar/data/1269797/000100888626000272/0001008886-26-000272-index.htm) Dunlap Michael S (10% Owner, Director, Executive Chairman of Board): $127.31M @ $108.12
 - [REF](https://www.sec.gov/Archives/edgar/data/2148099/000162828026077469/0001628280-26-077469-index.htm) Refo Scsp & P6 Gp Sarl & Permira Vi L.P.1 & Permira Vi G.P. Ltd (10% Owner): $123.77M @ $17.19
-
-## 📰 Headlines
-- [U.S., Israel launch joint strikes on Iran](https://seekingalpha.com/news/4687971-us-israel-launch-joint-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
+- [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492235/0001193125-26-492235-index.htm) Capobianco David N (10% Owner, Director): $120.00M @ $80.0
+- [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492240/0001193125-26-492240-index.htm) Landbridge Holdings Llc & Five Point Energy Fund Ii Aiv-Vii Lp & Five Point Ener (10% Owner, Director): $120.00M @ $80.0
+- [NP](https://www.sec.gov/Archives/edgar/data/2087987/000119312526488405/0001193125-26-488405-index.htm) Bsiv Hold 101, Lp & Bsiv Hold 101 Gp, Llc & Bregal Sagemount Iv General Partner  (10% Owner): $114.01M @ $25.85
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
