@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Jan 2, 2027 2:26 PM ET
+# 📈 Finance Heartbeat — Sat Jan 2, 2027 2:31 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,084 (−4.01% 24h, −10.2% 30d) · ETH $1,497 (−7.13% 24h, −5.7% 30d).
+BTC $47,097 (−4.04% 24h, −10.2% 30d) · ETH $1,497 (−7.09% 24h, −5.7% 30d).
 Total mkt cap $1.72T (−7.83%) · BTC dominance 55.0% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
@@ -46,7 +46,7 @@ Total mkt cap $1.72T (−7.83%) · BTC dominance 55.0% · Fear & Greed 12 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,084.00 | -4.01% | -3.83% | -10.75% |
+| Bitcoin | 47,097.00 | -4.04% | -3.81% | -10.73% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -100,7 +100,7 @@ _No new open-market insider buys above threshold._
 - [NP](https://www.sec.gov/Archives/edgar/data/2087987/000119312526488405/0001193125-26-488405-index.htm) Bsiv Hold 101, Lp & Bsiv Hold 101 Gp, Llc & Bregal Sagemount Iv General Partner  (10% Owner): $114.01M @ $25.85
 
 ## 📰 Headlines
-- [What I misjudged about the stock market heading into 2027](https://www.cnbc.com/investingclub/2027/01/02/jim-cramer-what-i-got-wrong-about-the-stock-market-heading-into-2027.html)
+- [Iran's Supreme Leader Mojtaba Khamenei killed in U.S.-Israeli strike, Trump announces](https://www.cnbc.com/2027/01/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-us-israeli-strike-.html)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
