@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Jan 2, 2027 2:31 AM ET
+# 📈 Finance Heartbeat — Sat Jan 2, 2027 2:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,7 +26,7 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,951 (−4.69% 24h, −17.4% 30d) · ETH $1,527 (−4.33% 24h, −3.6% 30d).
+BTC $46,850 (−4.98% 24h, −17.4% 30d) · ETH $1,523 (−4.60% 24h, −3.6% 30d).
 Total mkt cap $1.72T (−8.07%) · BTC dominance 54.7% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
@@ -46,7 +46,7 @@ Total mkt cap $1.72T (−8.07%) · BTC dominance 54.7% · Fear & Greed 12 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 46,951.00 | -4.69% | -4.20% | -11.10% |
+| Bitcoin | 46,850.00 | -4.98% | -4.50% | -11.37% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -54,7 +54,6 @@ Total mkt cap $1.72T (−8.07%) · BTC dominance 54.7% · Fear & Greed 12 (extre
 | AVGO | 386.85 | -1.74% | -3.20% | +13.16% |
 | NVDA | 134.85 | -1.33% | -4.23% | -13.93% |
 | XOM | 163.73 | +1.19% | +2.86% | +1.00% |
-| PLTR | 210.54 | -1.12% | +1.30% | +16.61% |
 | MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
