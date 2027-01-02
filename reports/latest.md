@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Jan 2, 2027 4:41 AM ET
+# 📈 Finance Heartbeat — Sat Jan 2, 2027 4:46 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -9,7 +9,7 @@ SPX −0.90% at 7,265.61 at the close; 59 of 503 constituents higher. Consumer S
 Nasdaq Comp. −0.96% · INDU −0.88% · RTY −0.90%. Internals: A/D 59/444 · 52% above 200-day MA · 9 within 1% of 52-week high · avg. constituent −0.90% vs. index −0.90%.
 
 **Rates, FX, commodities**
-UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · WTI 80.64 (+5.61%).
+UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 80.64 (+5.61%).
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,969 (−5.04% 24h, −16.4% 30d) · ETH $1,524 (−5.20% 24h, −3.4% 30d).
-Total mkt cap $1.72T (−8.05%) · BTC dominance 54.8% · Fear & Greed 12 (extreme fear; prior 19).
+BTC $47,023 (−5.03% 24h, −16.4% 30d) · ETH $1,525 (−5.25% 24h, −3.4% 30d).
+Total mkt cap $1.73T (−7.98%) · BTC dominance 54.8% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -44,8 +44,9 @@ Total mkt cap $1.72T (−8.05%) · BTC dominance 54.8% · Fear & Greed 12 (extre
 | VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
+| Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 46,969.00 | -5.04% | -3.98% | -10.88% |
+| Bitcoin | 47,023.00 | -5.03% | -4.05% | -10.95% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,7 +60,7 @@ Total mkt cap $1.72T (−8.05%) · BTC dominance 54.8% · Fear & Greed 12 (extre
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
-| TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
+| META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
 
 **Top gainers:** TGB +24.18% · HBM +13.05% · FCX +12.53% · JSM +7.48% · SLS +7.45% · KC +5.53% · HCM +5.24% · AGLT +5.04%
