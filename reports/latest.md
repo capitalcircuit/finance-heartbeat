@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 10:36 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 10:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,253 (−4.06% 24h, −20.5% 30d) · ETH $1,545 (−2.98% 24h, −7.3% 30d).
-Total mkt cap $1.77T (−5.67%) · BTC dominance 53.8% · Fear & Greed 12 (extreme fear; prior 19).
+BTC $47,314 (−3.90% 24h, −20.5% 30d) · ETH $1,546 (−2.86% 24h, −7.3% 30d).
+Total mkt cap $1.77T (−5.62%) · BTC dominance 53.8% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -46,7 +46,7 @@ Total mkt cap $1.77T (−5.67%) · BTC dominance 53.8% · Fear & Greed 12 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,253.00 | -4.06% | -4.05% | -19.75% |
+| Bitcoin | 47,314.00 | -3.90% | -3.93% | -19.64% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -98,9 +98,6 @@ _No new open-market insider buys above threshold._
 - [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492235/0001193125-26-492235-index.htm) Capobianco David N (10% Owner, Director): $120.00M @ $80.0
 - [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492240/0001193125-26-492240-index.htm) Landbridge Holdings Llc & Five Point Energy Fund Ii Aiv-Vii Lp & Five Point Ener (10% Owner, Director): $120.00M @ $80.0
 - [NP](https://www.sec.gov/Archives/edgar/data/2087987/000119312526488405/0001193125-26-488405-index.htm) Bsiv Hold 101, Lp & Bsiv Hold 101 Gp, Llc & Bregal Sagemount Iv General Partner  (10% Owner): $114.01M @ $25.85
-
-## 📰 Headlines
-- [Value beats growth by 27.8 percentage points in 2026, marking biggest gap since 2000](https://seekingalpha.com/news/4687972-value-beats-growth-by-278-percentage-points-in-2026-marking-biggest-gap-since-2000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
