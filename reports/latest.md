@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Jan 2, 2027 6:31 AM ET
+# 📈 Finance Heartbeat — Sat Jan 2, 2027 6:36 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,180 (−4.69% 24h, −10.8% 30d) · ETH $1,532 (−5.24% 24h, −0.0% 30d).
-Total mkt cap $1.73T (−6.69%) · BTC dominance 54.8% · Fear & Greed 12 (extreme fear; prior 19).
+BTC $47,163 (−4.68% 24h, −10.8% 30d) · ETH $1,531 (−5.13% 24h, −0.0% 30d).
+Total mkt cap $1.73T (−6.65%) · BTC dominance 54.8% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -46,7 +46,7 @@ Total mkt cap $1.73T (−6.69%) · BTC dominance 54.8% · Fear & Greed 12 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,180.00 | -4.69% | -3.65% | -10.58% |
+| Bitcoin | 47,163.00 | -4.68% | -3.80% | -10.72% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -59,7 +59,6 @@ Total mkt cap $1.73T (−6.69%) · BTC dominance 54.8% · Fear & Greed 12 (extre
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
 | BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
-| AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
 | META | 703.13 | -0.29% | -3.71% | +8.51% |
 | GOOGL | 281.25 | -0.28% | -2.82% | -6.24% |
