@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Fri Jan 1, 2027 9:36 PM ET
+# 📈 Finance Heartbeat — Fri Jan 1, 2027 9:41 PM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -13,7 +13,7 @@ UST 10Y 5.20% (+14 bp) · DXY 107.45 (+0.42%) · Gold 3,588.90 (+1.56%) · WTI 8
 Largest move vs. 60-day vol: 10Y Yield +2.85% (2.6σ).
 
 **Volatility**
-SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
+VIX 17.69 (+0.87 pts); SPX 20-day realized 20.6%, implied discount of 2.9 vol pts. SPY 1.5% below its 200-day MA; RSI(2) 6 (oversold).
 
 **Single names**
 Leaders: FCX +12.53% (3.5x normal volume); BG +3.73%; CHRW +3.31% (earnings or outlook news); ALB +1.96% (with other materials stocks).
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $47,249 (−4.00% 24h, −20.4% 30d) · ETH $1,546 (−2.78% 24h, −6.6% 30d).
-Total mkt cap $1.76T (−5.42%) · BTC dominance 53.8% · Fear & Greed 12 (extreme fear; prior 19).
+BTC $47,262 (−4.01% 24h, −20.4% 30d) · ETH $1,546 (−2.86% 24h, −6.6% 30d).
+Total mkt cap $1.77T (−5.34%) · BTC dominance 53.8% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -41,11 +41,12 @@ Total mkt cap $1.76T (−5.42%) · BTC dominance 53.8% · Fear & Greed 12 (extre
 | Nasdaq | 24,493.17 | -0.96% | -2.14% | -1.24% |
 | Dow | 49,520.78 | -0.88% | -1.17% | -2.78% |
 | Russell 2000 | 2,621.44 | -0.90% | -2.50% | -5.23% |
+| VIX | 17.69 | +5.17% | +12.82% | -8.15% |
 | 10Y Yield | 5.20 | +2.85% | +3.42% | +2.89% |
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 47,249.00 | -4.00% | -4.00% | -19.70% |
+| Bitcoin | 47,262.00 | -4.01% | -4.09% | -19.78% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
