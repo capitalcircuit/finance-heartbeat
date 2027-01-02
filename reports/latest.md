@@ -1,4 +1,4 @@
-# 📈 Finance Heartbeat — Sat Jan 2, 2027 8:01 AM ET
+# 📈 Finance Heartbeat — Sat Jan 2, 2027 8:06 AM ET
 _hourly run_ · **[Open the dashboard](https://capitalcircuit.org/)**
 
 ## Market brief
@@ -26,8 +26,8 @@ Largest open-market insider purchases (30d): DAL $308.42M; KOD $163.80M.
 Congressional buying, 2+ members (90d, disclosed): MSFT (5), NVDA (5), AMD (3), ANT (3).
 
 **Digital assets**
-BTC $46,973 (−4.81% 24h, −10.4% 30d) · ETH $1,526 (−5.51% 24h, +0.4% 30d).
-Total mkt cap $1.72T (−8.29%) · BTC dominance 54.8% · Fear & Greed 12 (extreme fear; prior 19).
+BTC $46,999 (−4.88% 24h, −10.4% 30d) · ETH $1,527 (−5.53% 24h, +0.4% 30d).
+Total mkt cap $1.72T (−8.26%) · BTC dominance 54.8% · Fear & Greed 12 (extreme fear; prior 19).
 
 **Calendar**
 - Tuesday, 10:00 AM ET: ISM Manufacturing PMI.
@@ -46,7 +46,7 @@ Total mkt cap $1.72T (−8.29%) · BTC dominance 54.8% · Fear & Greed 12 (extre
 | Dollar Index | 107.45 | +0.42% | +1.01% | +2.60% |
 | Gold | 3,588.90 | +1.56% | -0.82% | -1.07% |
 | Oil (WTI) | 80.64 | +5.61% | -0.80% | -6.68% |
-| Bitcoin | 46,973.00 | -4.81% | -4.11% | -11.01% |
+| Bitcoin | 46,999.00 | -4.88% | -4.10% | -11.00% |
 
 ## Watchlist (sorted by today's move)
 | Ticker | Last | 1D | 5D | 1M |
@@ -58,6 +58,7 @@ Total mkt cap $1.72T (−8.29%) · BTC dominance 54.8% · Fear & Greed 12 (extre
 | MSFT | 457.31 | -1.05% | -0.63% | -3.82% |
 | JPM | 305.29 | -0.95% | -1.20% | -5.81% |
 | AAPL | 337.33 | -0.78% | -1.49% | -3.95% |
+| BRK-B | 587.01 | -0.74% | +0.27% | +2.32% |
 | AMZN | 270.02 | -0.67% | -1.18% | +2.87% |
 | TSLA | 389.99 | +0.63% | -1.02% | -8.12% |
 | META | 703.13 | -0.29% | -3.71% | +8.51% |
@@ -97,9 +98,6 @@ _No new open-market insider buys above threshold._
 - [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492235/0001193125-26-492235-index.htm) Capobianco David N (10% Owner, Director): $120.00M @ $80.0
 - [LB](https://www.sec.gov/Archives/edgar/data/1298438/000119312526492240/0001193125-26-492240-index.htm) Landbridge Holdings Llc & Five Point Energy Fund Ii Aiv-Vii Lp & Five Point Ener (10% Owner, Director): $120.00M @ $80.0
 - [NP](https://www.sec.gov/Archives/edgar/data/2087987/000119312526488405/0001193125-26-488405-index.htm) Bsiv Hold 101, Lp & Bsiv Hold 101 Gp, Llc & Bregal Sagemount Iv General Partner  (10% Owner): $114.01M @ $25.85
-
-## 📰 Headlines
-- [AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027](https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories)
 
 ---
 <sub>Data: SEC EDGAR, Yahoo Finance, public RSS. Prices may be delayed. Not financial advice.</sub>
